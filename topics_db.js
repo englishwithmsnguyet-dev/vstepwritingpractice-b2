@@ -281079,8 +281079,8 @@ const ESSAY_DATA = [
                 "title": "VIEW 01",
                 "point_vi": "Hôn nhân sắp đặt đảm bảo sự hòa hợp về mặt xã hội và tài chính.",
                 "point_en": "Arranged marriages ensure social and financial compatibility.",
-                "evidence_vi": "Cha mẹ thường xem xét kỹ lưỡng về nền tảng gia đình, giáo dục và tài chính. Điều này làm giảm nguy cơ xảy ra mâu thuẫn liên quan đến tiền bạc hoặc lối sống trong tương lai. Ngoài ra, sự ủng hộ mạnh mẽ từ cả hai gia đình tạo ra một mạng lưới hỗ trợ vững chắc. Nhờ đó, các cặp đôi có thể vượt qua những giai đoạn khó khăn trong cuộc sống dễ dàng hơn.",
-                "evidence_en": "Parents usually carefully consider family background, education, and financial status. This reduces the risk of conflicts related to money or lifestyle differences in the future. In addition, strong support from both families creates a solid support network. As a result, couples can overcome difficult periods in life more easily.",
+                "evidence_vi": "Cha mẹ thường xem xét kỹ lưỡng về nền tảng gia đình, giáo dục và tài chính. Điều này làm giảm nguy cơ xảy ra mâu thuẫn liên quan đến tiền bạc hoặc lối sống trong tương lai. Ngoài ra, sự ủng hộ mạnh mẽ từ cả hai gia đình tạo ra một mạng lưới hỗ trợ vững chắc. Nhờ đó, các cặp đôi có thể vượt qua những giai đoạn khó khăn trong cuộc sống dễ dàng hơn. Ví dụ, ở nhiều nền văn hóa truyền thống, các cuộc hôn nhân do gia đình sắp đặt thường duy trì tỷ lệ ly hôn thấp và sự ổn định lâu dài.",
+                "evidence_en": "Parents usually carefully consider family background, education, and financial status. This reduces the risk of conflicts related to money or lifestyle differences in the future. In addition, strong support from both families creates a solid support network. As a result, couples can overcome difficult periods in life more easily. For example, in many traditional cultures, arranged marriages often maintain lower divorce rates and long-term family stability.",
                 "collocations": [
                   {
                     "en": "social and financial compatibility",
@@ -281113,6 +281113,10 @@ const ESSAY_DATA = [
                   {
                     "en": "financial and emotional assistance",
                     "vi": "hỗ trợ tài chính và tinh thần"
+                  },
+                  {
+                    "en": "long-term family stability",
+                    "vi": "sự ổn định gia đình lâu dài"
                   }
                 ]
               }
@@ -281122,8 +281126,8 @@ const ESSAY_DATA = [
                 "title": "VIEW 02",
                 "point_vi": "Hôn nhân dựa trên tình yêu mang lại sự gắn kết cảm xúc sâu sắc và sự thấu hiểu lẫn nhau.",
                 "point_en": "Marriages based on love bring deep emotional connection and mutual understanding.",
-                "evidence_vi": "Các cá nhân có cơ hội tìm hiểu kỹ lưỡng về đối tác của mình trước khi đưa ra cam kết cả đời. Tình yêu chân chính giúp họ dễ dàng chấp nhận những khuyết điểm của nhau. Hơn nữa, khi đối mặt với thử thách, tình cảm gắn bó giúp họ hợp tác và tìm ra giải pháp tốt hơn. Cuối cùng, sự tự chủ trong quyết định kết hôn dẫn đến mức độ hài lòng cá nhân cao hơn.",
-                "evidence_en": "Individuals have the opportunity to learn thoroughly about their partners before making a lifelong commitment. Genuine love helps them easily accept each other's flaws. Furthermore, when facing challenges, their strong emotional bond helps them cooperate and find better solutions. Ultimately, autonomy in marriage decisions leads to higher levels of personal satisfaction.",
+                "evidence_vi": "Các cá nhân có cơ hội tìm hiểu kỹ lưỡng về đối tác của mình trước khi đưa ra cam kết cả đời. Tình yêu chân chính giúp họ dễ dàng chấp nhận những khuyết điểm của nhau. Hơn nữa, khi đối mặt với thử thách, tình cảm gắn bó giúp họ hợp tác và tìm ra giải pháp tốt hơn. Cuối cùng, sự tự chủ trong quyết định kết hôn dẫn đến mức độ hài lòng cá nhân cao hơn. Do đó, hôn nhân dựa trên tình yêu tự nguyện ngày càng được xem là nền tảng bền vững cho hạnh phúc gia đình hiện đại.",
+                "evidence_en": "Individuals have the opportunity to learn thoroughly about their partners before making a lifelong commitment. Genuine love helps them easily accept each other's flaws. Furthermore, when facing challenges, their strong emotional bond helps them cooperate and find better solutions. Ultimately, autonomy in marriage decisions leads to higher levels of personal satisfaction. Consequently, love-based marriages are increasingly regarded as a sustainable foundation for modern family happiness.",
                 "collocations": [
                   {
                     "en": "deep emotional connection",
@@ -281160,6 +281164,10 @@ const ESSAY_DATA = [
                   {
                     "en": "personal satisfaction",
                     "vi": "mức độ hài lòng cá nhân"
+                  },
+                  {
+                    "en": "sustainable foundation",
+                    "vi": "nền tảng bền vững"
                   }
                 ]
               }
@@ -290587,474 +290595,242 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: TẠO SỰ BÌNH ĐẲNG VÀ GIẢM PHÂN BIỆT GIÀU NGHÈO",
-                "point_vi": "Áp dụng đồng phục đại học bắt buộc giúp tạo sự bình đẳng và giảm sự so sánh về hoàn cảnh kinh tế.",
-                "point_en": "Enforcing a mandatory university uniform helps create equality and reduce comparisons over family wealth.",
+                "title": "VIEW 01: ỦNG HỘ ĐỒNG PHỤC ĐẠI HỌC BẮT BUỘC",
+                "point_vi": "Áp dụng đồng phục đại học bắt buộc mang lại nhiều lợi ích thiết thực cho sinh viên và nhà trường.",
+                "point_en": "Requiring university uniforms brings many practical benefits to both students and schools.",
                 "point_collocations": [
                   {
-                    "en": "mandatory university uniform",
-                    "vi": "đồng phục đại học bắt buộc"
+                    "en": "university uniforms",
+                    "vi": "đồng phục đại học"
+                  },
+                  {
+                    "en": "practical benefits",
+                    "vi": "lợi ích thiết thực"
+                  }
+                ],
+                "evidence_vi": "Trước hết, mặc trang phục giống nhau giúp tạo sự bình đẳng và giảm sự so sánh về hoàn cảnh kinh tế giữa các sinh viên. Thứ hai, sinh viên tiết kiệm được nhiều thời gian chọn quần áo mỗi sáng và giảm chi phí mua đồ thời trang đắt tiền. Ngoài ra, đồng phục giúp xây dựng môi trường học đường gọn gàng, lịch sự và rèn thói quen ăn mặc chuyên nghiệp trước khi đi làm. Việc cùng mặc đồng phục còn tăng tinh thần đoàn kết và niềm tự hào của sinh viên đối với ngôi trường mình theo học. Cuối cùng, đồng phục giúp bảo vệ dễ dàng nhận diện sinh viên trong trường và đảm bảo an ninh khuôn viên tốt hơn.",
+                "evidence_en": "First, wearing the same outfit creates equality and reduces comparisons over family wealth among students. Second, students save time choosing clothes every morning and spend less money on expensive fashion items. In addition, uniforms create a neat campus environment and prepare students for professional dress codes at work. Wearing uniforms also strengthens school spirit and gives students a shared sense of pride in their university. Finally, uniforms help security staff easily recognize students and keep the university campus safer.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "create equality",
+                      "vi": "tạo sự bình đẳng"
+                    },
+                    {
+                      "en": "family wealth",
+                      "vi": "hoàn cảnh kinh tế gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    },
+                    {
+                      "en": "expensive fashion items",
+                      "vi": "đồ thời trang đắt tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "neat campus environment",
+                      "vi": "môi trường học đường gọn gàng"
+                    },
+                    {
+                      "en": "professional dress codes",
+                      "vi": "quy định trang phục chuyên nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "school spirit",
+                      "vi": "tinh thần đoàn kết ở trường"
+                    },
+                    {
+                      "en": "sense of pride",
+                      "vi": "niềm tự hào"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "security staff",
+                      "vi": "nhân viên bảo vệ"
+                    },
+                    {
+                      "en": "keep the campus safer",
+                      "vi": "giữ khuôn viên an toàn hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "university uniforms",
+                    "vi": "đồng phục đại học"
+                  },
+                  {
+                    "en": "practical benefits",
+                    "vi": "lợi ích thiết thực"
                   },
                   {
                     "en": "create equality",
                     "vi": "tạo sự bình đẳng"
-                  }
-                ],
-                "evidence_vi": "Khi mọi sinh viên mặc trang phục giống nhau, những bạn có thu nhập thấp sẽ không cảm thấy tự ti trước các bạn mặc đồ hàng hiệu.",
-                "evidence_en": "When all students wear the same outfit, those from lower-income families will not feel insecure next to peers wearing luxury brands.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "lower-income families",
-                      "vi": "gia đình thu nhập thấp"
-                    },
-                    {
-                      "en": "luxury brands",
-                      "vi": "đồ hàng hiệu"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "mandatory university uniform",
-                    "vi": "đồng phục đại học bắt buộc"
                   },
                   {
-                    "en": "create equality",
-                    "vi": "tạo sự bình đẳng"
+                    "en": "family wealth",
+                    "vi": "hoàn cảnh kinh tế gia đình"
                   },
                   {
-                    "en": "lower-income families",
-                    "vi": "gia đình thu nhập thấp"
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
                   },
                   {
-                    "en": "luxury brands",
-                    "vi": "đồ hàng hiệu"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: TIẾT KIỆM THỜI GIAN VÀ CHI PHÍ MUA SẮM CHO SINH VIÊN",
-                "point_vi": "Mặc đồng phục giúp sinh viên tiết kiệm thời gian mỗi sáng và giảm tiền mua quần áo thời trang.",
-                "point_en": "Wearing uniforms saves students time every morning and lowers spending on fashionable clothes.",
-                "point_collocations": [
-                  {
-                    "en": "saves students time",
-                    "vi": "tiết kiệm thời gian cho sinh viên"
+                    "en": "expensive fashion items",
+                    "vi": "đồ thời trang đắt tiền"
                   },
                   {
-                    "en": "fashionable clothes",
-                    "vi": "quần áo thời trang"
-                  }
-                ],
-                "evidence_vi": "Thay vì lo lắng chọn đồ đi học hằng ngày hay chạy theo xu hướng mới, sinh viên có thể tập trung ngân sách và tâm trí vào việc học.",
-                "evidence_en": "Instead of worrying about daily outfits or chasing new trends, students can focus their money and energy on their studies.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "chasing new trends",
-                      "vi": "chạy theo xu hướng mới"
-                    },
-                    {
-                      "en": "focus on studies",
-                      "vi": "tập trung vào việc học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "saves students time",
-                    "vi": "tiết kiệm thời gian cho sinh viên"
-                  },
-                  {
-                    "en": "fashionable clothes",
-                    "vi": "quần áo thời trang"
-                  },
-                  {
-                    "en": "chasing new trends",
-                    "vi": "chạy theo xu hướng mới"
-                  },
-                  {
-                    "en": "focus on studies",
-                    "vi": "tập trung vào việc học"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: XÂY DỰNG HÌNH ẢNH CHUYÊN NGHIỆP VÀ KỶ LUẬT HỌC ĐƯỜNG",
-                "point_vi": "Đồng phục tạo nên môi trường giảng đường gọn gàng, lịch sự và rèn luyện tác phong chuyên nghiệp.",
-                "point_en": "Uniforms create a neat, respectful campus environment and prepare students for professional dress codes.",
-                "point_collocations": [
-                  {
-                    "en": "campus environment",
-                    "vi": "môi trường giảng đường"
+                    "en": "neat campus environment",
+                    "vi": "môi trường học đường gọn gàng"
                   },
                   {
                     "en": "professional dress codes",
-                    "vi": "quy chuẩn trang phục chuyên nghiệp"
-                  }
-                ],
-                "evidence_vi": "Nhiều ngành nghề như ngân hàng, khách sạn hay luật đòi hỏi ăn mặc chỉnh tề, nên mặc đồng phục giúp sinh viên sớm quen với kỷ luật công sở.",
-                "evidence_en": "Many professions such as banking, hospitality, or law require formal attire, so uniforms help students get used to workplace discipline early.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "formal attire",
-                      "vi": "trang phục trang trọng / chỉnh tề"
-                    },
-                    {
-                      "en": "workplace discipline",
-                      "vi": "kỷ luật công sở"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "campus environment",
-                    "vi": "môi trường giảng đường"
+                    "vi": "quy định trang phục chuyên nghiệp"
                   },
-                  {
-                    "en": "professional dress codes",
-                    "vi": "quy chuẩn trang phục chuyên nghiệp"
-                  },
-                  {
-                    "en": "formal attire",
-                    "vi": "trang phục trang trọng / chỉnh tề"
-                  },
-                  {
-                    "en": "workplace discipline",
-                    "vi": "kỷ luật công sở"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: TĂNG NIỀM TỰ HÀO VÀ SỰ GẮN KẾT VỚI NHÀ TRƯỜNG",
-                "point_vi": "Đồng phục đại học giúp tăng cảm giác gắn kết cộng đồng và niềm tự hào về ngôi trường đang theo học.",
-                "point_en": "University uniforms strengthen school spirit and give students a shared sense of pride in their institution.",
-                "point_collocations": [
                   {
                     "en": "school spirit",
-                    "vi": "tinh thần gắn kết trường lớp"
-                  },
-                  {
-                    "en": "sense of pride",
-                    "vi": "niềm tự hào"
-                  }
-                ],
-                "evidence_vi": "Khi tham gia các sự kiện hay hoạt động tình nguyện, bộ đồng phục chung giúp sinh viên dễ nhận ra nhau và thể hiện hình ảnh đẹp của trường.",
-                "evidence_en": "During campus events or volunteer activities, wearing the same uniform helps students recognize one another and represent their university proudly.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "campus events",
-                      "vi": "sự kiện ở trường đại học"
-                    },
-                    {
-                      "en": "represent proudly",
-                      "vi": "đại diện một cách tự hào"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "school spirit",
-                    "vi": "tinh thần gắn kết trường lớp"
+                    "vi": "tinh thần đoàn kết ở trường"
                   },
                   {
                     "en": "sense of pride",
                     "vi": "niềm tự hào"
                   },
                   {
-                    "en": "campus events",
-                    "vi": "sự kiện ở trường đại học"
+                    "en": "security staff",
+                    "vi": "nhân viên bảo vệ"
                   },
                   {
-                    "en": "represent proudly",
-                    "vi": "đại diện một cách tự hào"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: TĂNG CƯỜNG AN NINH TRONG KHUÔN VIÊN ĐẠI HỌC",
-                "point_vi": "Quy định đồng phục giúp nhân viên bảo vệ dễ nhận diện sinh viên và giữ an toàn cho khuôn viên trường.",
-                "point_en": "A uniform policy helps campus security staff easily identify students and keep the university safer.",
-                "point_collocations": [
-                  {
-                    "en": "campus security",
-                    "vi": "an ninh khuôn viên trường"
-                  },
-                  {
-                    "en": "identify students",
-                    "vi": "nhận diện sinh viên"
-                  }
-                ],
-                "evidence_vi": "Tại các trường đại học lớn có hàng nghìn người ra vào mỗi ngày, đồng phục giúp nhanh chóng phát hiện người lạ không có nhiệm vụ.",
-                "evidence_en": "At large universities with thousands of visitors daily, uniforms make it much easier to spot unauthorized outsiders quickly.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "unauthorized outsiders",
-                      "vi": "người lạ không có phận sự"
-                    },
-                    {
-                      "en": "keep the university safer",
-                      "vi": "giữ an toàn cho trường"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "campus security",
-                    "vi": "an ninh khuôn viên trường"
-                  },
-                  {
-                    "en": "identify students",
-                    "vi": "nhận diện sinh viên"
-                  },
-                  {
-                    "en": "unauthorized outsiders",
-                    "vi": "người lạ không có phận sự"
-                  },
-                  {
-                    "en": "keep the university safer",
-                    "vi": "giữ an toàn cho trường"
+                    "en": "keep the campus safer",
+                    "vi": "giữ khuôn viên an toàn hơn"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: TÔN TRỌNG QUYỀN TỰ DO CÁ NHÂN CỦA NGƯỜI TRƯỞNG THÀNH",
-                "point_vi": "Sinh viên đại học đã là người trưởng thành nên họ xứng đáng có quyền tự do quyết định cách ăn mặc.",
-                "point_en": "University students are legal adults, so they deserve the freedom to decide what they wear.",
+                "title": "VIEW 02: ỦNG HỘ QUYỀN TỰ DO CHỌN TRANG PHỤC CỦA SINH VIÊN",
+                "point_vi": "Tuy nhiên, nhiều người cho rằng sinh viên đại học nên được tự do lựa chọn trang phục của riêng mình.",
+                "point_en": "However, many people believe that university students should be free to choose their own clothes.",
                 "point_collocations": [
                   {
-                    "en": "legal adults",
-                    "vi": "người trưởng thành về mặt pháp lý"
+                    "en": "free to choose",
+                    "vi": "tự do lựa chọn"
                   },
                   {
-                    "en": "freedom to decide",
-                    "vi": "tự do quyết định"
+                    "en": "own clothes",
+                    "vi": "trang phục riêng"
                   }
                 ],
-                "evidence_vi": "Việc áp đặt đồng phục như ở cấp phổ thông khiến nhiều sinh viên cảm thấy bị kiểm soát quá mức và thiếu sự tôn trọng.",
-                "evidence_en": "Forcing uniforms like in high school makes many university students feel overly controlled and treated like children.",
+                "evidence_vi": "Sinh viên đại học đã là người trưởng thành, nên họ xứng đáng có quyền tự quyết định cách ăn mặc hằng ngày. Tự do chọn trang phục cho phép sinh viên thể hiện cá tính riêng và khuyến khích tư duy sáng tạo trong học tập. Các bạn cũng có thể chọn quần áo thoải mái phù hợp với vóc dáng, thời tiết và lịch học kéo dài cả ngày. Hơn nữa, đồng phục không thực sự xóa bỏ khoảng cách giàu nghèo vì sinh viên vẫn dùng điện thoại, túi xách và xe khác nhau. Cuối cùng, tự chọn trang phục giúp sinh viên học cách ăn mặc lịch sự và phù hợp với từng hoàn cảnh thực tế sau khi ra trường.",
+                "evidence_en": "University students are young adults, so they deserve the right to decide what they wear every day. Freedom of dress allows students to express their personal style and encourages creative thinking in their studies. They can also wear comfortable clothes that suit their body types, the weather, and long study schedules. Moreover, uniforms cannot truly remove economic gaps because students still use different phones, bags, and vehicles. Finally, choosing their own outfits teaches students how to dress politely for different real-life situations after graduation.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "overly controlled",
-                      "vi": "bị kiểm soát quá mức"
+                      "en": "young adults",
+                      "vi": "người trưởng thành"
                     },
                     {
-                      "en": "treated like children",
-                      "vi": "bị đối xử như trẻ con"
+                      "en": "deserve the right",
+                      "vi": "xứng đáng có quyền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express personal style",
+                      "vi": "thể hiện phong cách cá nhân"
+                    },
+                    {
+                      "en": "creative thinking",
+                      "vi": "tư duy sáng tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "comfortable clothes",
+                      "vi": "quần áo thoải mái"
+                    },
+                    {
+                      "en": "long study schedules",
+                      "vi": "lịch học dài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "economic gaps",
+                      "vi": "khoảng cách giàu nghèo"
+                    },
+                    {
+                      "en": "truly remove",
+                      "vi": "thực sự xóa bỏ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "dress politely",
+                      "vi": "ăn mặc lịch sự"
+                    },
+                    {
+                      "en": "real-life situations",
+                      "vi": "hoàn cảnh thực tế"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "legal adults",
-                    "vi": "người trưởng thành về mặt pháp lý"
+                    "en": "free to choose",
+                    "vi": "tự do lựa chọn"
                   },
                   {
-                    "en": "freedom to decide",
-                    "vi": "tự do quyết định"
+                    "en": "own clothes",
+                    "vi": "trang phục riêng"
                   },
                   {
-                    "en": "overly controlled",
-                    "vi": "bị kiểm soát quá mức"
+                    "en": "young adults",
+                    "vi": "người trưởng thành"
                   },
                   {
-                    "en": "treated like children",
-                    "vi": "bị đối xử như trẻ con"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: THỂ HIỆN CÁ TÍNH VÀ NUÔI DƯỠNG SỰ SÁNG TẠO",
-                "point_vi": "Tự do chọn trang phục cho phép sinh viên thể hiện cá tính riêng và khuyến khích tư duy sáng tạo.",
-                "point_en": "Freedom of dress allows students to express their individuality and encourages creative thinking.",
-                "point_collocations": [
-                  {
-                    "en": "freedom of dress",
-                    "vi": "tự do lựa chọn trang phục"
+                    "en": "deserve the right",
+                    "vi": "xứng đáng có quyền"
                   },
                   {
-                    "en": "express individuality",
-                    "vi": "thể hiện cá tính riêng"
-                  }
-                ],
-                "evidence_vi": "Đặc biệt với các ngành thiết kế, truyền thông hay nghệ thuật, phong cách ăn mặc cá nhân là cách tự nhiên để bộc lộ gu thẩm mỹ.",
-                "evidence_en": "Especially in fields such as design, media, or the arts, personal fashion is a natural way to showcase creative taste.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "personal fashion",
-                      "vi": "thời trang cá nhân"
-                    },
-                    {
-                      "en": "creative taste",
-                      "vi": "gu thẩm mỹ sáng tạo"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "freedom of dress",
-                    "vi": "tự do lựa chọn trang phục"
+                    "en": "express personal style",
+                    "vi": "thể hiện phong cách cá nhân"
                   },
                   {
-                    "en": "express individuality",
-                    "vi": "thể hiện cá tính riêng"
+                    "en": "creative thinking",
+                    "vi": "tư duy sáng tạo"
                   },
-                  {
-                    "en": "personal fashion",
-                    "vi": "thời trang cá nhân"
-                  },
-                  {
-                    "en": "creative taste",
-                    "vi": "gu thẩm mỹ sáng tạo"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: MANG LẠI SỰ THOẢI MÁI VÀ PHÙ HỢP VỚI THỜI TIẾT",
-                "point_vi": "Sinh viên có thể chọn quần áo thoải mái phù hợp với vóc dáng, lịch học và điều kiện thời tiết.",
-                "point_en": "Students can choose comfortable clothes that suit their body types, daily schedules, and weather conditions.",
-                "point_collocations": [
                   {
                     "en": "comfortable clothes",
                     "vi": "quần áo thoải mái"
                   },
                   {
-                    "en": "weather conditions",
-                    "vi": "điều kiện thời tiết"
-                  }
-                ],
-                "evidence_vi": "Đồng phục thiết kế theo một mẫu chung thường khó vừa vặn với tất cả mọi người và có thể gây nóng bức hoặc bất tiện khi học cả ngày.",
-                "evidence_en": "Standard uniforms designed in one fixed style rarely fit every body comfortably and can feel hot or inconvenient during long study days.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "standard uniforms",
-                      "vi": "đồng phục mẫu chuẩn"
-                    },
-                    {
-                      "en": "long study days",
-                      "vi": "những ngày học dài"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "comfortable clothes",
-                    "vi": "quần áo thoải mái"
+                    "en": "long study schedules",
+                    "vi": "lịch học dài"
                   },
                   {
-                    "en": "weather conditions",
-                    "vi": "điều kiện thời tiết"
+                    "en": "economic gaps",
+                    "vi": "khoảng cách giàu nghèo"
                   },
                   {
-                    "en": "standard uniforms",
-                    "vi": "đồng phục mẫu chuẩn"
+                    "en": "truly remove",
+                    "vi": "thực sự xóa bỏ"
                   },
                   {
-                    "en": "long study days",
-                    "vi": "những ngày học dài"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: ĐỒNG PHỤC KHÔNG THỰC SỰ XÓA BỎ BẤT BÌNH ĐẲNG",
-                "point_vi": "Mặc đồng phục không thể che giấu hoàn toàn sự chênh lệch giàu nghèo giữa các sinh viên.",
-                "point_en": "Wearing uniforms cannot truly eliminate economic inequality among university students.",
-                "point_collocations": [
-                  {
-                    "en": "economic inequality",
-                    "vi": "bất bình đẳng kinh tế"
+                    "en": "dress politely",
+                    "vi": "ăn mặc lịch sự"
                   },
                   {
-                    "en": "cannot eliminate",
-                    "vi": "không thể xóa bỏ"
-                  }
-                ],
-                "evidence_vi": "Sự khác biệt về điều kiện kinh tế vẫn thể hiện rõ qua điện thoại, máy tính xách tay, xe cộ và phụ kiện mà sinh viên sử dụng.",
-                "evidence_en": "Differences in wealth remain obvious through the smartphones, laptops, motorbikes, and accessories that students bring to campus.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "differences in wealth",
-                      "vi": "sự khác biệt về giàu nghèo"
-                    },
-                    {
-                      "en": "bring to campus",
-                      "vi": "mang đến giảng đường"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "economic inequality",
-                    "vi": "bất bình đẳng kinh tế"
-                  },
-                  {
-                    "en": "cannot eliminate",
-                    "vi": "không thể xóa bỏ"
-                  },
-                  {
-                    "en": "differences in wealth",
-                    "vi": "sự khác biệt về giàu nghèo"
-                  },
-                  {
-                    "en": "bring to campus",
-                    "vi": "mang đến giảng đường"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: PHÁT TRIỂN KỸ NĂNG TỰ CHỌN TRANG PHỤC PHÙ HỢP HOÀN CẢNH",
-                "point_vi": "Tự do ăn mặc giúp sinh viên rèn luyện kỹ năng tự chọn trang phục lịch sự cho từng hoàn cảnh khác nhau.",
-                "point_en": "Choosing their own clothes teaches students how to dress appropriately for different real-world situations.",
-                "point_collocations": [
-                  {
-                    "en": "dress appropriately",
-                    "vi": "ăn mặc phù hợp hoàn cảnh"
-                  },
-                  {
-                    "en": "real-world situations",
-                    "vi": "tình huống thực tế"
-                  }
-                ],
-                "evidence_vi": "Biết cách phối đồ gọn gàng cho buổi thuyết trình hay phỏng vấn xin việc là kỹ năng sống cần thiết mà người trẻ cần tự học.",
-                "evidence_en": "Learning how to dress neatly for class presentations or job interviews is a practical life skill that young adults must practice independently.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "job interviews",
-                      "vi": "phỏng vấn xin việc"
-                    },
-                    {
-                      "en": "practical life skill",
-                      "vi": "kỹ năng sống thiết thực"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "dress appropriately",
-                    "vi": "ăn mặc phù hợp hoàn cảnh"
-                  },
-                  {
-                    "en": "real-world situations",
-                    "vi": "tình huống thực tế"
-                  },
-                  {
-                    "en": "job interviews",
-                    "vi": "phỏng vấn xin việc"
-                  },
-                  {
-                    "en": "practical life skill",
-                    "vi": "kỹ năng sống thiết thực"
+                    "en": "real-life situations",
+                    "vi": "hoàn cảnh thực tế"
                   }
                 ]
               }
@@ -291063,654 +290839,242 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: THÚC ĐẨY BÌNH ĐẲNG XÃ HỘI VÀ GIẢM ÁP LỰC PHÂN TẦNG (SOCIOECONOMIC EQUALITY)",
-                "point_vi": "Quy định đồng phục bắt buộc tại đại học góp phần thúc đẩy bình đẳng và làm mờ khoảng cách kinh tế giữa sinh viên.",
-                "point_en": "Mandating university uniforms promotes campus equality by visibly reducing socioeconomic distinctions among students.",
+                "title": "VIEW 01: ARGUMENTS FOR MANDATORY UNIVERSITY UNIFORMS",
+                "point_vi": "Áp dụng đồng phục đại học bắt buộc mang lại nhiều lợi ích rõ rệt về bình đẳng, kỷ luật và bản sắc nhà trường.",
+                "point_en": "Mandating university uniforms brings clear advantages in terms of equality, discipline, and institutional identity.",
                 "point_collocations": [
                   {
+                    "en": "mandating uniforms",
+                    "vi": "bắt buộc mặc đồng phục"
+                  },
+                  {
+                    "en": "institutional identity",
+                    "vi": "bản sắc nhà trường"
+                  }
+                ],
+                "evidence_vi": "Trước hết, đồng phục thúc đẩy sự bình đẳng trong khuôn viên trường bằng cách giảm bớt sự phân biệt giàu nghèo dễ thấy qua trang phục. Thứ hai, quy định đồng phục giúp cắt giảm chi tiêu không cần thiết cho thời trang và hướng sự tập trung vào thành tích học tập. Ngoài ra, tuân thủ trang phục chuẩn mực giúp rèn tính kỷ luật và chuẩn bị cho sinh viên làm quen với tác phong công sở chuyên nghiệp. Đồng phục đại học còn củng cố niềm tự hào tập thể và tạo nên sự gắn kết trong các sự kiện học thuật hay hoạt động cộng đồng. Cuối cùng, chính sách này hỗ trợ công tác quản lý an ninh khuôn viên tốt hơn và ngăn chặn trang phục thiếu phù hợp trong môi trường học thuật.",
+                "evidence_en": "First, uniforms promote campus equality by visibly reducing socioeconomic distinctions among students. Second, uniform dress codes curb unnecessary fashion expenditure and redirect student attention toward academic achievement. In addition, following a structured dress code instills discipline and prepares undergraduates for professional workplace expectations. University uniforms also reinforce collective pride and cultivate a cohesive institutional identity during campus events. Finally, uniform policies strengthen campus security management and prevent overly casual attire in academic settings.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "campus equality",
+                      "vi": "bình đẳng học đường"
+                    },
+                    {
+                      "en": "socioeconomic distinctions",
+                      "vi": "khác biệt kinh tế xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "curb unnecessary expenditure",
+                      "vi": "kiềm chế chi tiêu không cần thiết"
+                    },
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "instill discipline",
+                      "vi": "rèn tính kỷ luật"
+                    },
+                    {
+                      "en": "workplace expectations",
+                      "vi": "yêu cầu môi trường công sở"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "collective pride",
+                      "vi": "niềm tự hào tập thể"
+                    },
+                    {
+                      "en": "cohesive identity",
+                      "vi": "bản sắc gắn kết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "campus security",
+                      "vi": "an ninh khuôn viên"
+                    },
+                    {
+                      "en": "overly casual attire",
+                      "vi": "trang phục quá xuề xòa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "mandating uniforms",
+                    "vi": "bắt buộc mặc đồng phục"
+                  },
+                  {
+                    "en": "institutional identity",
+                    "vi": "bản sắc nhà trường"
+                  },
+                  {
                     "en": "campus equality",
-                    "vi": "sự bình đẳng trên giảng đường"
+                    "vi": "bình đẳng học đường"
                   },
                   {
                     "en": "socioeconomic distinctions",
-                    "vi": "sự phân biệt kinh tế - xã hội"
-                  }
-                ],
-                "evidence_vi": "Trong môi trường đại học ngày càng chịu tác động của chủ nghĩa tiêu dùng, trang phục hàng hiệu dễ tạo ra sự so sánh ngầm và mặc cảm cho sinh viên khó khăn. Một bộ đồng phục thống nhất giúp san bằng sân chơi về mặt hình thức, tạo nên không gian học tập hòa nhập hơn cho mọi tầng lớp.",
-                "evidence_en": "In university environments increasingly shaped by consumer culture, designer labels can easily fuel unspoken status comparisons and insecurity among less affluent students. A standardized uniform levels the visible playing field and fosters a more inclusive academic community for learners from all backgrounds.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "consumer culture",
-                      "vi": "văn hóa tiêu dùng"
-                    },
-                    {
-                      "en": "status comparisons",
-                      "vi": "sự so sánh địa vị"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "level the playing field",
-                      "vi": "san bằng sân chơi"
-                    },
-                    {
-                      "en": "inclusive academic community",
-                      "vi": "cộng đồng học thuật hòa nhập"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "campus equality",
-                    "vi": "sự bình đẳng trên giảng đường"
+                    "vi": "khác biệt kinh tế xã hội"
                   },
                   {
-                    "en": "socioeconomic distinctions",
-                    "vi": "sự phân biệt kinh tế - xã hội"
-                  },
-                  {
-                    "en": "consumer culture",
-                    "vi": "văn hóa tiêu dùng"
-                  },
-                  {
-                    "en": "status comparisons",
-                    "vi": "sự so sánh địa vị"
-                  },
-                  {
-                    "en": "level the playing field",
-                    "vi": "san bằng sân chơi"
-                  },
-                  {
-                    "en": "inclusive academic community",
-                    "vi": "cộng đồng học thuật hòa nhập"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: GIẢM GÁNH NẶNG TÀI CHÍNH VÀ TĂNG TẬP TRUNG HỌC THUẬT (FINANCIAL AND ACADEMIC FOCUS)",
-                "point_vi": "Đồng phục giúp sinh viên cắt giảm chi tiêu thời trang không cần thiết và dồn toàn tâm cho việc nghiên cứu, học tập.",
-                "point_en": "Uniform dress codes curb unnecessary fashion expenditure and redirect student attention toward academic achievement.",
-                "point_collocations": [
-                  {
-                    "en": "fashion expenditure",
-                    "vi": "chi tiêu cho thời trang"
+                    "en": "curb unnecessary expenditure",
+                    "vi": "kiềm chế chi tiêu không cần thiết"
                   },
                   {
                     "en": "academic achievement",
-                    "vi": "thành tích học thuật"
-                  }
-                ],
-                "evidence_vi": "Nhiều sinh viên tiêu tốn đáng kể thời gian và ngân sách hạn hẹp để cập nhật trang phục mỗi tuần chỉ nhằm duy trì hình ảnh trước bạn bè. Việc loại bỏ nỗi băn khoăn mặc gì hằng ngày vừa giúp giảm bớt áp lực tài chính vừa hạn chế sự phân tâm về ngoại hình trên giảng đường.",
-                "evidence_en": "Many undergraduates spend disproportionate time and limited allowances updating their wardrobes to keep pace with campus fashion trends. Removing daily wardrobe decisions eases financial strain while minimizing appearance-related distractions in lecture halls.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "limited allowances",
-                      "vi": "tiền sinh hoạt hạn chế"
-                    },
-                    {
-                      "en": "campus fashion trends",
-                      "vi": "xu hướng thời trang giảng đường"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "financial strain",
-                      "vi": "áp lực tài chính"
-                    },
-                    {
-                      "en": "lecture halls",
-                      "vi": "giảng đường đại học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "fashion expenditure",
-                    "vi": "chi tiêu cho thời trang"
+                    "vi": "thành tích học tập"
                   },
                   {
-                    "en": "academic achievement",
-                    "vi": "thành tích học thuật"
-                  },
-                  {
-                    "en": "limited allowances",
-                    "vi": "tiền sinh hoạt hạn chế"
-                  },
-                  {
-                    "en": "campus fashion trends",
-                    "vi": "xu hướng thời trang giảng đường"
-                  },
-                  {
-                    "en": "financial strain",
-                    "vi": "áp lực tài chính"
-                  },
-                  {
-                    "en": "lecture halls",
-                    "vi": "giảng đường đại học"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: RÈN LUYỆN TÁC PHONG CHUYÊN NGHIỆP VÀ KỶ LUẬT (PROFESSIONAL READINESS)",
-                "point_vi": "Áp dụng quy chuẩn trang phục rõ ràng giúp sinh viên làm quen sớm với tác phong chuyên nghiệp trong môi trường doanh nghiệp.",
-                "point_en": "Enforcing a structured dress code instills discipline and prepares undergraduates for professional workplace expectations.",
-                "point_collocations": [
-                  {
-                    "en": "structured dress code",
-                    "vi": "quy chuẩn trang phục rõ ràng"
+                    "en": "instill discipline",
+                    "vi": "rèn tính kỷ luật"
                   },
                   {
                     "en": "workplace expectations",
-                    "vi": "yêu cầu nơi làm việc"
-                  }
-                ],
-                "evidence_vi": "Các lĩnh vực như tài chính, luật pháp, hàng không và quản trị khách sạn đều yêu cầu trang phục chuẩn mực nhằm thể hiện sự tôn trọng khách hàng. Thói quen ăn mặc chỉn chu ngay từ đại học sẽ giúp sinh viên chuyển tiếp mượt mà hơn từ giảng đường sang thị trường lao động.",
-                "evidence_en": "Sectors such as finance, law, aviation, and hospitality enforce formal attire to project credibility and respect for clients. Cultivating neat presentation habits during university smooths the transition from academic life to corporate careers.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "project credibility",
-                      "vi": "thể hiện sự đáng tin cậy"
-                    },
-                    {
-                      "en": "formal attire",
-                      "vi": "trang phục trang trọng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "neat presentation habits",
-                      "vi": "thói quen ăn mặc chỉn chu"
-                    },
-                    {
-                      "en": "corporate careers",
-                      "vi": "sự nghiệp doanh nghiệp"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "structured dress code",
-                    "vi": "quy chuẩn trang phục rõ ràng"
+                    "vi": "yêu cầu môi trường công sở"
                   },
-                  {
-                    "en": "workplace expectations",
-                    "vi": "yêu cầu nơi làm việc"
-                  },
-                  {
-                    "en": "project credibility",
-                    "vi": "thể hiện sự đáng tin cậy"
-                  },
-                  {
-                    "en": "formal attire",
-                    "vi": "trang phục trang trọng"
-                  },
-                  {
-                    "en": "neat presentation habits",
-                    "vi": "thói quen ăn mặc chỉn chu"
-                  },
-                  {
-                    "en": "corporate careers",
-                    "vi": "sự nghiệp doanh nghiệp"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: NUÔI DƯỠNG BẢN SẮC HỌC THUẬT VÀ ĐOÀN KẾT CỘNG ĐỒNG (INSTITUTIONAL IDENTITY)",
-                "point_vi": "Đồng phục đại học củng cố niềm tự hào tập thể và tạo nên bản sắc nhận diện rõ nét cho nhà trường.",
-                "point_en": "University uniforms reinforce collective pride and cultivate a cohesive institutional identity.",
-                "point_collocations": [
                   {
                     "en": "collective pride",
                     "vi": "niềm tự hào tập thể"
                   },
                   {
-                    "en": "institutional identity",
-                    "vi": "bản sắc của nhà trường"
-                  }
-                ],
-                "evidence_vi": "Khi sinh viên cùng mặc đồng phục trong các hội thảo, cuộc thi học thuật hay chiến dịch cộng đồng, tinh thần gắn kết giữa các khoa và khóa học trở nên mạnh mẽ hơn. Hình ảnh đồng bộ và văn minh này cũng góp phần nâng cao uy tín của trường đại học trong mắt xã hội.",
-                "evidence_en": "When students wear uniform attire at conferences, academic competitions, and outreach programs, camaraderie across faculties grows noticeably stronger. This cohesive, dignified visual presence also enhances the university's public reputation.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "academic competitions",
-                      "vi": "cuộc thi học thuật"
-                    },
-                    {
-                      "en": "camaraderie",
-                      "vi": "tình đồng đội / sự gắn bó"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "dignified visual presence",
-                      "vi": "hình ảnh trang nghiêm"
-                    },
-                    {
-                      "en": "public reputation",
-                      "vi": "uy tín trước công chúng"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "collective pride",
-                    "vi": "niềm tự hào tập thể"
+                    "en": "cohesive identity",
+                    "vi": "bản sắc gắn kết"
                   },
                   {
-                    "en": "institutional identity",
-                    "vi": "bản sắc của nhà trường"
+                    "en": "campus security",
+                    "vi": "an ninh khuôn viên"
                   },
                   {
-                    "en": "academic competitions",
-                    "vi": "cuộc thi học thuật"
-                  },
-                  {
-                    "en": "camaraderie",
-                    "vi": "tình đồng đội / sự gắn bó"
-                  },
-                  {
-                    "en": "dignified visual presence",
-                    "vi": "hình ảnh trang nghiêm"
-                  },
-                  {
-                    "en": "public reputation",
-                    "vi": "uy tín trước công chúng"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: TĂNG AN NINH VÀ NGĂN NGỪA TRANG PHỤC PHẢN CẢM (CAMPUS SECURITY AND DECORUM)",
-                "point_vi": "Quy định đồng phục hỗ trợ quản lý an ninh giảng đường hiệu quả hơn và tránh những lựa chọn trang phục thiếu phù hợp.",
-                "point_en": "Uniform policies strengthen campus security management and prevent overly casual or inappropriate attire in academic settings.",
-                "point_collocations": [
-                  {
-                    "en": "campus security management",
-                    "vi": "quản lý an ninh khuôn viên"
-                  },
-                  {
-                    "en": "inappropriate attire",
-                    "vi": "trang phục không phù hợp"
-                  }
-                ],
-                "evidence_vi": "Tại các khuôn viên mở rộng lớn, việc nhận diện ngay lập tức sinh viên đang theo học giúp đội ngũ bảo vệ giảm thiểu nguy cơ xâm nhập trái phép. Đồng thời, một tiêu chuẩn chung cũng xóa bỏ những tranh cãi không cần thiết về ranh giới giữa tự do ăn mặc và sự lịch sự học đường.",
-                "evidence_en": "Across sprawling open campuses, rapid visual identification of enrolled students helps security teams deter unauthorized entry and theft. Equally, a uniform standard removes ambiguity over where personal expression crosses the line into campus indiscretion.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "sprawling open campuses",
-                      "vi": "khuôn viên đại học mở rộng lớn"
-                    },
-                    {
-                      "en": "deter unauthorized entry",
-                      "vi": "ngăn chặn xâm nhập trái phép"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "remove ambiguity",
-                      "vi": "xóa bỏ sự mơ hồ"
-                    },
-                    {
-                      "en": "personal expression",
-                      "vi": "sự thể hiện cá nhân"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "campus security management",
-                    "vi": "quản lý an ninh khuôn viên"
-                  },
-                  {
-                    "en": "inappropriate attire",
-                    "vi": "trang phục không phù hợp"
-                  },
-                  {
-                    "en": "sprawling open campuses",
-                    "vi": "khuôn viên đại học mở rộng lớn"
-                  },
-                  {
-                    "en": "deter unauthorized entry",
-                    "vi": "ngăn chặn xâm nhập trái phép"
-                  },
-                  {
-                    "en": "remove ambiguity",
-                    "vi": "xóa bỏ sự mơ hồ"
-                  },
-                  {
-                    "en": "personal expression",
-                    "vi": "sự thể hiện cá nhân"
+                    "en": "overly casual attire",
+                    "vi": "trang phục quá xuề xòa"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: TÔN TRỌNG QUYỀN TỰ CHỦ CỦA CÔNG DÂN TRƯỞNG THÀNH (ADULT AUTONOMY)",
-                "point_vi": "Sinh viên đại học là những người trưởng thành độc lập, vì vậy việc ép buộc mặc đồng phục đi ngược lại tinh thần tự chủ của giáo dục bậc cao.",
-                "point_en": "University students are independent adults, meaning mandatory uniforms contradict the autonomy central to higher education.",
+                "title": "VIEW 02: ARGUMENTS FOR FREEDOM OF DRESS AT UNIVERSITY",
+                "point_vi": "Ngược lại, nhiều người khẳng định sinh viên đại học xứng đáng được tự do lựa chọn trang phục phù hợp với bản thân.",
+                "point_en": "Conversely, many argue that university students deserve full freedom to choose their own attire.",
                 "point_collocations": [
                   {
-                    "en": "independent adults",
-                    "vi": "người trưởng thành độc lập"
+                    "en": "freedom of dress",
+                    "vi": "tự do ăn mặc"
                   },
                   {
-                    "en": "higher education",
-                    "vi": "giáo dục bậc cao / đại học"
+                    "en": "choose their own attire",
+                    "vi": "chọn trang phục riêng"
                   }
                 ],
-                "evidence_vi": "Khác với học sinh phổ thông, sinh viên đại học đủ chín chắn để bầu cử, đi làm thêm và tự chịu trách nhiệm về mọi quyết định cá nhân. Áp đặt quy định trang phục cứng nhắc mang tính bao bọc quá mức dễ làm suy giảm tinh thần tự lập mà đại học vốn có nhiệm vụ bồi dưỡng.",
-                "evidence_en": "Unlike secondary pupils, university learners are mature enough to vote, hold part-time jobs, and manage independent lives. Imposing rigid dress mandates feels paternalistic and undermines the personal responsibility that higher education is meant to cultivate.",
+                "evidence_vi": "Sinh viên đại học là những công dân trưởng thành độc lập, nên đồng phục bắt buộc đi ngược lại tinh thần tự chủ của giáo dục đại học. Tự do ăn mặc bảo vệ quyền thể hiện bản thân, kích thích tư duy sáng tạo và tôn vinh sự đa dạng văn hóa trong trường học. Hơn nữa, đồng phục chỉ tạo ra sự bình đẳng bề nổi bởi khoảng cách kinh tế vẫn hiện rõ qua điện thoại, laptop hay phương tiện đi lại. Đồng phục sản xuất hàng loạt thường thiếu linh hoạt cho lịch học đa dạng và đôi khi trở thành khoản chi bắt buộc gây tốn kém thêm. Cuối cùng, tự do chọn trang phục trong khuôn khổ lịch sự giúp sinh viên rèn khả năng đánh giá chín chắn cho các tình huống nghề nghiệp thực tế.",
+                "evidence_en": "University students are independent adults, meaning mandatory uniforms contradict the autonomy central to higher education. Freedom of dress protects self-expression, stimulates creativity, and celebrates cultural diversity across campus. Moreover, uniforms create only superficial equality because socioeconomic gaps remain clearly visible through gadgets and vehicles. Mass-produced uniforms lack practicality for varied schedules and can impose an extra mandatory expense on students. Finally, personal freedom within sensible guidelines trains students to exercise mature judgment when dressing for real-world contexts.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "manage independent lives",
-                      "vi": "tự quản lý cuộc sống độc lập"
+                      "en": "independent adults",
+                      "vi": "người trưởng thành độc lập"
                     },
                     {
-                      "en": "part-time jobs",
-                      "vi": "việc làm bán thời gian"
+                      "en": "autonomy",
+                      "vi": "tính tự chủ"
                     }
                   ],
                   [
                     {
-                      "en": "rigid dress mandates",
-                      "vi": "quy định trang phục cứng nhắc"
+                      "en": "self-expression",
+                      "vi": "thể hiện bản thân"
                     },
                     {
-                      "en": "personal responsibility",
-                      "vi": "trách nhiệm cá nhân"
+                      "en": "cultural diversity",
+                      "vi": "đa dạng văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "superficial equality",
+                      "vi": "bình đẳng bề nổi"
+                    },
+                    {
+                      "en": "socioeconomic gaps",
+                      "vi": "khoảng cách kinh tế xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lack practicality",
+                      "vi": "thiếu tính thực tế"
+                    },
+                    {
+                      "en": "mandatory expense",
+                      "vi": "chi phí bắt buộc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sensible guidelines",
+                      "vi": "quy chuẩn hợp lý"
+                    },
+                    {
+                      "en": "mature judgment",
+                      "vi": "sự đánh giá chín chắn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
+                    "en": "freedom of dress",
+                    "vi": "tự do ăn mặc"
+                  },
+                  {
+                    "en": "choose their own attire",
+                    "vi": "chọn trang phục riêng"
+                  },
+                  {
                     "en": "independent adults",
                     "vi": "người trưởng thành độc lập"
                   },
                   {
-                    "en": "higher education",
-                    "vi": "giáo dục bậc cao / đại học"
+                    "en": "autonomy",
+                    "vi": "tính tự chủ"
                   },
-                  {
-                    "en": "manage independent lives",
-                    "vi": "tự quản lý cuộc sống độc lập"
-                  },
-                  {
-                    "en": "part-time jobs",
-                    "vi": "việc làm bán thời gian"
-                  },
-                  {
-                    "en": "rigid dress mandates",
-                    "vi": "quy định trang phục cứng nhắc"
-                  },
-                  {
-                    "en": "personal responsibility",
-                    "vi": "trách nhiệm cá nhân"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: KHUYẾN KHÍCH SÁNG TẠO VÀ ĐA DẠNG BẢN SẮC (CREATIVITY AND DIVERSITY)",
-                "point_vi": "Tự do trang phục bảo vệ quyền tự do biểu đạt, nuôi dưỡng sự sáng tạo và tôn vinh đa dạng văn hóa trên giảng đường.",
-                "point_en": "Freedom of dress protects self-expression, stimulates creativity, and celebrates cultural diversity across campus.",
-                "point_collocations": [
                   {
                     "en": "self-expression",
-                    "vi": "sự tự do biểu đạt bản thân"
-                  },
-                  {
-                    "en": "cultural diversity",
-                    "vi": "đa dạng văn hóa"
-                  }
-                ],
-                "evidence_vi": "Đại học là môi trường quy tụ sinh viên đến từ nhiều vùng miền, tôn giáo và lĩnh vực chuyên môn khác nhau, từ kỹ thuật đến nghệ thuật đương đại. Việc tự do thể hiện cá tính qua phong cách ăn mặc góp phần tạo nên bầu không khí cởi mở, nơi tư duy khác biệt được trân trọng.",
-                "evidence_en": "Universities bring together students from diverse regions, religious traditions, and disciplines ranging from engineering to fine arts. Allowing authentic stylistic freedom nurtures an open-minded atmosphere where original thinking and cultural identity are respected.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "diverse regions",
-                      "vi": "nhiều vùng miền khác nhau"
-                    },
-                    {
-                      "en": "stylistic freedom",
-                      "vi": "tự do phong cách"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "open-minded atmosphere",
-                      "vi": "bầu không khí cởi mở"
-                    },
-                    {
-                      "en": "original thinking",
-                      "vi": "tư duy độc đáo / mới mẻ"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "self-expression",
-                    "vi": "sự tự do biểu đạt bản thân"
+                    "vi": "thể hiện bản thân"
                   },
                   {
                     "en": "cultural diversity",
                     "vi": "đa dạng văn hóa"
                   },
                   {
-                    "en": "diverse regions",
-                    "vi": "nhiều vùng miền khác nhau"
-                  },
-                  {
-                    "en": "stylistic freedom",
-                    "vi": "tự do phong cách"
-                  },
-                  {
-                    "en": "open-minded atmosphere",
-                    "vi": "bầu không khí cởi mở"
-                  },
-                  {
-                    "en": "original thinking",
-                    "vi": "tư duy độc đáo / mới mẻ"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: BÌNH ĐẲNG BỀ NỔI KHÔNG GIẢI QUYẾT BẤT BÌNH ĐẲNG THỰC CHẤT (SUPERFICIAL EQUALITY)",
-                "point_vi": "Đồng phục chỉ tạo ra cảm giác bình đẳng bề nổi bởi sự chênh lệch giàu nghèo vẫn bộc lộ qua nhiều yếu tố khác.",
-                "point_en": "Uniforms create only superficial equality because socioeconomic gaps remain clearly visible through other possessions.",
-                "point_collocations": [
-                  {
                     "en": "superficial equality",
-                    "vi": "sự bình đẳng bề nổi"
+                    "vi": "bình đẳng bề nổi"
                   },
                   {
                     "en": "socioeconomic gaps",
-                    "vi": "khoảng cách kinh tế - xã hội"
-                  }
-                ],
-                "evidence_vi": "Sinh viên khá giả vẫn dễ dàng nổi bật qua thiết bị công nghệ đắt tiền, đồng hồ, giày dép, phương tiện di chuyển hay lối sống ngoài giờ học. Thực tế hơn, nhà trường nên thúc đẩy bình đẳng thật sự thông qua học bổng, hỗ trợ ký túc xá và tạo cơ hội học tập công bằng thay vì đồng nhất quần áo.",
-                "evidence_en": "Wealthier students still stand out unmistakably through high-end laptops, smartphones, footwear, vehicles, and off-campus lifestyles. Universities would promote far more meaningful equality through scholarships, affordable housing, and fair academic support rather than identical outfits.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "high-end laptops",
-                      "vi": "máy tính xách tay cao cấp"
-                    },
-                    {
-                      "en": "off-campus lifestyles",
-                      "vi": "lối sống ngoài giảng đường"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "meaningful equality",
-                      "vi": "sự bình đẳng thực chất"
-                    },
-                    {
-                      "en": "affordable housing",
-                      "vi": "nhà ở giá hợp lý"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "superficial equality",
-                    "vi": "sự bình đẳng bề nổi"
+                    "vi": "khoảng cách kinh tế xã hội"
                   },
                   {
-                    "en": "socioeconomic gaps",
-                    "vi": "khoảng cách kinh tế - xã hội"
-                  },
-                  {
-                    "en": "high-end laptops",
-                    "vi": "máy tính xách tay cao cấp"
-                  },
-                  {
-                    "en": "off-campus lifestyles",
-                    "vi": "lối sống ngoài giảng đường"
-                  },
-                  {
-                    "en": "meaningful equality",
-                    "vi": "sự bình đẳng thực chất"
-                  },
-                  {
-                    "en": "affordable housing",
-                    "vi": "nhà ở giá hợp lý"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: SỰ THOẢI MÁI CÁ NHÂN VÀ CHI PHÍ PHÁT SINH (COMFORT AND EXTRA EXPENSE)",
-                "point_vi": "Đồng phục sản xuất đại trà thường thiếu tính linh hoạt cho lịch trình đa dạng và vô tình tạo thêm chi phí bắt buộc cho sinh viên.",
-                "point_en": "Mass-produced uniforms lack practicality for varied schedules and can impose an extra mandatory expense on students.",
-                "point_collocations": [
-                  {
-                    "en": "mass-produced uniforms",
-                    "vi": "đồng phục sản xuất đại trà"
+                    "en": "lack practicality",
+                    "vi": "thiếu tính thực tế"
                   },
                   {
                     "en": "mandatory expense",
-                    "vi": "khoản chi phí bắt buộc"
-                  }
-                ],
-                "evidence_vi": "Sinh viên đại học thường kết hợp việc lên lớp với thực hành phòng thí nghiệm, đi làm thêm hoặc tham gia câu lạc bộ thể thao trong cùng một ngày. Việc phải mua nhiều bộ đồng phục riêng biệt ngoài quần áo thường ngày có thể trở thành gánh nặng bất hợp lý với những bạn có ngân sách eo hẹp.",
-                "evidence_en": "Undergraduates frequently juggle lectures, lab work, part-time shifts, and sports clubs within a single day, requiring adaptable clothing. Having to purchase multiple official uniform sets on top of everyday attire can actually add an unwelcome cost for budget-conscious students.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "adaptable clothing",
-                      "vi": "trang phục linh hoạt"
-                    },
-                    {
-                      "en": "part-time shifts",
-                      "vi": "ca làm thêm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "official uniform sets",
-                      "vi": "bộ đồng phục chính thức"
-                    },
-                    {
-                      "en": "budget-conscious students",
-                      "vi": "sinh viên tiết kiệm ngân sách"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "mass-produced uniforms",
-                    "vi": "đồng phục sản xuất đại trà"
+                    "vi": "chi phí bắt buộc"
                   },
-                  {
-                    "en": "mandatory expense",
-                    "vi": "khoản chi phí bắt buộc"
-                  },
-                  {
-                    "en": "adaptable clothing",
-                    "vi": "trang phục linh hoạt"
-                  },
-                  {
-                    "en": "part-time shifts",
-                    "vi": "ca làm thêm"
-                  },
-                  {
-                    "en": "official uniform sets",
-                    "vi": "bộ đồng phục chính thức"
-                  },
-                  {
-                    "en": "budget-conscious students",
-                    "vi": "sinh viên tiết kiệm ngân sách"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: RÈN LUYỆN KHẢ NĂNG TỰ ĐÁNH GIÁ VÀ CHỌN TRANG PHỤC (SITUATIONAL JUDGMENT)",
-                "point_vi": "Tự do lựa chọn trang phục trong khuôn khổ lịch sự giúp sinh viên rèn luyện kỹ năng ăn mặc phù hợp bối cảnh thực tế.",
-                "point_en": "Personal freedom within sensible guidelines trains students to exercise mature judgment when dressing for real-world contexts.",
-                "point_collocations": [
                   {
                     "en": "sensible guidelines",
-                    "vi": "hướng dẫn hợp lý"
+                    "vi": "quy chuẩn hợp lý"
                   },
                   {
                     "en": "mature judgment",
-                    "vi": "khả năng đánh giá chín chắn"
-                  }
-                ],
-                "evidence_vi": "Thay vì dựa dẫm vào đồng phục cứng nhắc, người trẻ cần tự học cách chọn trang phục phù hợp cho bài thuyết trình, buổi thực tập hay sự kiện giao lưu nghề nghiệp. Kỹ năng tự điều chỉnh phong thái chuyên nghiệp này sẽ mang lại lợi thế lớn hơn nhiều sau khi tốt nghiệp.",
-                "evidence_en": "Rather than relying on strict uniform rules, young adults need practice selecting appropriate outfits for presentations, internships, and networking events. Developing this self-directed professional judgment serves graduates far better once they enter diverse workplaces.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "networking events",
-                      "vi": "sự kiện kết nối nghề nghiệp"
-                    },
-                    {
-                      "en": "internships",
-                      "vi": "kỳ thực tập"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "self-directed judgment",
-                      "vi": "khả năng tự phán đoán"
-                    },
-                    {
-                      "en": "diverse workplaces",
-                      "vi": "môi trường làm việc đa dạng"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "sensible guidelines",
-                    "vi": "hướng dẫn hợp lý"
-                  },
-                  {
-                    "en": "mature judgment",
-                    "vi": "khả năng đánh giá chín chắn"
-                  },
-                  {
-                    "en": "networking events",
-                    "vi": "sự kiện kết nối nghề nghiệp"
-                  },
-                  {
-                    "en": "internships",
-                    "vi": "kỳ thực tập"
-                  },
-                  {
-                    "en": "self-directed judgment",
-                    "vi": "khả năng tự phán đoán"
-                  },
-                  {
-                    "en": "diverse workplaces",
-                    "vi": "môi trường làm việc đa dạng"
+                    "vi": "sự đánh giá chín chắn"
                   }
                 ]
               }
@@ -293604,30 +292968,70 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: GIÚP NGƯỜI TRẺ CÓ KỸ NĂNG THỰC TẾ VÀ DỄ TÌM VIỆC NHANH",
-                "point_vi": "Đầu tư vào đào tạo nghề giúp giới trẻ học kỹ năng thực hành và sớm tìm được việc làm ổn định.",
-                "point_en": "Investing in vocational training helps young people learn practical skills and find steady jobs quickly.",
+                "title": "VIEW 01: ƯU TIÊN ĐẦU TƯ NGÂN SÁCH VÀO ĐÀO TẠO NGHỀ",
+                "point_vi": "Đầu tư nhiều ngân sách hơn vào đào tạo nghề mang lại nhiều lợi ích trực tiếp cho giới trẻ và nền kinh tế.",
+                "point_en": "Investing more public money in vocational training brings direct benefits to young people and the economy.",
                 "point_collocations": [
                   {
                     "en": "vocational training",
                     "vi": "đào tạo nghề"
                   },
                   {
-                    "en": "practical skills",
-                    "vi": "kỹ năng thực hành"
+                    "en": "direct benefits",
+                    "vi": "lợi ích trực tiếp"
                   }
                 ],
-                "evidence_vi": "Các khóa học nghề thường ngắn hơn đại học và tập trung trực tiếp vào kỹ thuật sửa chữa, nấu ăn, cơ khí hay công nghệ thông tin thực hành.",
-                "evidence_en": "Vocational courses are shorter than university degrees and focus directly on hands-on trades such as mechanics, cooking, or technical repair.",
+                "evidence_vi": "Trước hết, học nghề giúp thanh niên nhanh chóng nắm vững kỹ năng thực hành và sớm tìm được công việc ổn định. Thứ hai, phát triển trường nghề giúp giải quyết tình trạng thiếu thợ lành nghề và giảm tỷ lệ sinh viên đại học thất nghiệp. Chi phí đào tạo nghề cũng rẻ hơn nhiều so với bốn năm đại học, giúp tiết kiệm tiền cho cả nhà nước lẫn gia đình. Ngoài ra, mở rộng trường nghề tạo cơ hội công bằng cho những học sinh giỏi thực hành hơn là học lý thuyết sách vở. Cuối cùng, đội ngũ kỹ thuật viên tay nghề cao đóng vai trò rất quan trọng trong phát triển sản xuất, xây dựng và du lịch.",
+                "evidence_en": "First, vocational training helps young people quickly learn practical skills and find steady jobs sooner. Second, funding trade schools helps solve the shortage of skilled workers and reduces graduate unemployment. Vocational courses also cost much less than four-year university degrees, saving money for both governments and families. In addition, expanding vocational programs creates fair chances for students who are better at hands-on work than theory. Finally, a well-trained technical workforce plays an important role in growing manufacturing, construction, and tourism.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "hands-on trades",
-                      "vi": "nghề thực hành tay nghề"
+                      "en": "practical skills",
+                      "vi": "kỹ năng thực hành"
                     },
                     {
-                      "en": "technical repair",
-                      "vi": "sửa chữa kỹ thuật"
+                      "en": "steady jobs",
+                      "vi": "công việc ổn định"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "skilled workers",
+                      "vi": "thợ lành nghề"
+                    },
+                    {
+                      "en": "graduate unemployment",
+                      "vi": "thất nghiệp ở cử nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cost much less",
+                      "vi": "rẻ hơn nhiều"
+                    },
+                    {
+                      "en": "university degrees",
+                      "vi": "bằng đại học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "hands-on work",
+                      "vi": "công việc thực hành"
+                    },
+                    {
+                      "en": "fair chances",
+                      "vi": "cơ hội công bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technical workforce",
+                      "vi": "đội ngũ kỹ thuật"
+                    },
+                    {
+                      "en": "play an important role",
+                      "vi": "đóng vai trò quan trọng"
                     }
                   ]
                 ],
@@ -293637,234 +293041,118 @@ const ESSAY_DATA = [
                     "vi": "đào tạo nghề"
                   },
                   {
+                    "en": "direct benefits",
+                    "vi": "lợi ích trực tiếp"
+                  },
+                  {
                     "en": "practical skills",
                     "vi": "kỹ năng thực hành"
                   },
                   {
-                    "en": "hands-on trades",
-                    "vi": "nghề thực hành tay nghề"
+                    "en": "steady jobs",
+                    "vi": "công việc ổn định"
                   },
                   {
-                    "en": "technical repair",
-                    "vi": "sửa chữa kỹ thuật"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: GIẢI QUYẾT TÌNH TRẠNG THIẾU THỢ LÀNH NGHỀ VÀ THẤT NGHIỆP CỬ NHÂN",
-                "point_vi": "Hỗ trợ trường nghề giúp giảm cảnh thừa cử nhân đại học nhưng lại thiếu trầm trọng lao động kỹ thuật.",
-                "point_en": "Funding vocational schools helps solve the shortage of skilled workers while reducing graduate unemployment.",
-                "point_collocations": [
-                  {
                     "en": "skilled workers",
-                    "vi": "lao động lành nghề"
-                  },
-                  {
-                    "en": "graduate unemployment",
-                    "vi": "thất nghiệp ở cử nhân"
-                  }
-                ],
-                "evidence_vi": "Nhiều sinh viên đại học khó xin việc đúng ngành trong khi các nhà máy và doanh nghiệp lại rất cần thợ điện, kỹ thuật viên và điều dưỡng.",
-                "evidence_en": "Many university graduates struggle to find jobs in their majors while factories and businesses urgently need electricians, technicians, and nurses.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "urgently need",
-                      "vi": "rất cần gấp"
-                    },
-                    {
-                      "en": "electricians and technicians",
-                      "vi": "thợ điện và kỹ thuật viên"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "skilled workers",
-                    "vi": "lao động lành nghề"
+                    "vi": "thợ lành nghề"
                   },
                   {
                     "en": "graduate unemployment",
                     "vi": "thất nghiệp ở cử nhân"
                   },
                   {
-                    "en": "urgently need",
-                    "vi": "rất cần gấp"
+                    "en": "cost much less",
+                    "vi": "rẻ hơn nhiều"
                   },
                   {
-                    "en": "electricians and technicians",
-                    "vi": "thợ điện và kỹ thuật viên"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: TIẾT KIỆM NGÂN SÁCH NHÀ NƯỚC VÀ GIẢM GÁNH NẶNG HỌC PHÍ",
-                "point_vi": "Đào tạo nghề có chi phí thấp hơn nhiều so với giáo dục đại học bốn năm cho cả chính phủ lẫn gia đình.",
-                "point_en": "Vocational education costs far less than four-year university degrees for both governments and families.",
-                "point_collocations": [
-                  {
-                    "en": "vocational education",
-                    "vi": "giáo dục nghề nghiệp"
+                    "en": "university degrees",
+                    "vi": "bằng đại học"
                   },
                   {
-                    "en": "four-year university degrees",
-                    "vi": "bằng đại học bốn năm"
-                  }
-                ],
-                "evidence_vi": "Với cùng một khoản ngân sách, nhà nước có thể đào tạo nhiều lao động có tay nghề hơn và giúp học sinh nghèo sớm tự lập tài chính.",
-                "evidence_en": "With the same public budget, governments can train more skilled workers and help poorer youths achieve financial independence earlier.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "public budget",
-                      "vi": "ngân sách nhà nước"
-                    },
-                    {
-                      "en": "financial independence",
-                      "vi": "độc lập tài chính"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "vocational education",
-                    "vi": "giáo dục nghề nghiệp"
+                    "en": "hands-on work",
+                    "vi": "công việc thực hành"
                   },
                   {
-                    "en": "four-year university degrees",
-                    "vi": "bằng đại học bốn năm"
-                  },
-                  {
-                    "en": "public budget",
-                    "vi": "ngân sách nhà nước"
-                  },
-                  {
-                    "en": "financial independence",
-                    "vi": "độc lập tài chính"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: PHÙ HỢP VỚI NHỮNG BẠN TRẺ KHÔNG THIÊN VỀ HỌC THUẬT LÝ THUYẾT",
-                "point_vi": "Mở rộng trường nghề tạo cơ hội thành công cho những học sinh giỏi thực hành hơn là học lý thuyết sách vở.",
-                "point_en": "Expanding vocational programs creates fair opportunities for students who excel at practical work rather than academic theory.",
-                "point_collocations": [
-                  {
-                    "en": "academic theory",
-                    "vi": "lý thuyết học thuật"
-                  },
-                  {
-                    "en": "fair opportunities",
-                    "vi": "cơ hội công bằng"
-                  }
-                ],
-                "evidence_vi": "Không phải ai cũng phù hợp với bài giảng hàn lâm nên trường nghề chất lượng cao giúp họ phát huy thế mạnh và có mức lương hấp dẫn.",
-                "evidence_en": "Not everyone thrives in lecture-heavy classrooms, so quality trade schools help them use their talents and earn attractive incomes.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "quality trade schools",
-                      "vi": "trường nghề chất lượng cao"
-                    },
-                    {
-                      "en": "attractive incomes",
-                      "vi": "mức thu nhập hấp dẫn"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "academic theory",
-                    "vi": "lý thuyết học thuật"
-                  },
-                  {
-                    "en": "fair opportunities",
+                    "en": "fair chances",
                     "vi": "cơ hội công bằng"
                   },
                   {
-                    "en": "quality trade schools",
-                    "vi": "trường nghề chất lượng cao"
-                  },
-                  {
-                    "en": "attractive incomes",
-                    "vi": "mức thu nhập hấp dẫn"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: THÚC ĐẨY NGÀNH SẢN XUẤT, XÂY DỰNG VÀ DỊCH VỤ THIẾT YẾU",
-                "point_vi": "Đội ngũ lao động tay nghề cao giữ vai trò thiết yếu trong việc phát triển sản xuất, hạ tầng và du lịch.",
-                "point_en": "A well-trained technical workforce plays an essential role in growing manufacturing, construction, and tourism.",
-                "point_collocations": [
-                  {
                     "en": "technical workforce",
-                    "vi": "lực lượng lao động kỹ thuật"
+                    "vi": "đội ngũ kỹ thuật"
                   },
                   {
-                    "en": "manufacturing and construction",
-                    "vi": "sản xuất và xây dựng"
-                  }
-                ],
-                "evidence_vi": "Các ngành kinh tế mũi nhọn đều cần đội ngũ thợ giỏi để đảm bảo chất lượng sản phẩm, dịch vụ và thu hút đầu tư nước ngoài.",
-                "evidence_en": "Core economic sectors depend on capable craftspeople and technicians to maintain quality services and attract foreign investment.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "core economic sectors",
-                      "vi": "ngành kinh tế mũi nhọn"
-                    },
-                    {
-                      "en": "foreign investment",
-                      "vi": "đầu tư nước ngoài"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "technical workforce",
-                    "vi": "lực lượng lao động kỹ thuật"
-                  },
-                  {
-                    "en": "manufacturing and construction",
-                    "vi": "sản xuất và xây dựng"
-                  },
-                  {
-                    "en": "core economic sectors",
-                    "vi": "ngành kinh tế mũi nhọn"
-                  },
-                  {
-                    "en": "foreign investment",
-                    "vi": "đầu tư nước ngoài"
+                    "en": "play an important role",
+                    "vi": "đóng vai trò quan trọng"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: ĐÀO TẠO CHUYÊN GIA TRÌNH ĐỘ CAO CHO CÁC NGÀNH THIẾT YẾU",
-                "point_vi": "Giáo dục đại học là con đường không thể thiếu để đào tạo bác sĩ, kỹ sư, nhà khoa học và giáo viên.",
-                "point_en": "University education is indispensable for training doctors, engineers, scientists, and teachers.",
+                "title": "VIEW 02: DUY TRÌ ĐẦU TƯ MẠNH MẼ CHO GIÁO DỤC ĐẠI HỌC",
+                "point_vi": "Mặt khác, giáo dục đại học vẫn giữ vai trò không thể thiếu và cần tiếp tục được nhà nước đầu tư mạnh mẽ.",
+                "point_en": "On the other hand, university education remains essential and still needs strong government funding.",
                 "point_collocations": [
                   {
                     "en": "university education",
                     "vi": "giáo dục đại học"
                   },
                   {
-                    "en": "doctors and engineers",
-                    "vi": "bác sĩ và kỹ sư"
+                    "en": "government funding",
+                    "vi": "ngân sách nhà nước"
                   }
                 ],
-                "evidence_vi": "Những ngành nghề chuyên môn sâu này đòi hỏi nhiều năm học kiến thức nền tảng và nghiên cứu mà trường nghề ngắn hạn không thể thay thế.",
-                "evidence_en": "These specialized professions require years of deep foundational knowledge and research that short trade courses cannot replace.",
+                "evidence_vi": "Xã hội hiện đại không thể phát triển nếu thiếu bác sĩ, kỹ sư, nhà khoa học và giáo viên được đào tạo tại trường đại học. Nguồn vốn lớn cho đại học còn thúc đẩy nghiên cứu khoa học và đổi mới công nghệ, giúp đất nước cạnh tranh tốt hơn. Ngoài kiến thức chuyên ngành, môi trường đại học giúp sinh viên rèn tư duy phản biện và khả năng thích nghi lâu dài. Một tấm bằng đại học thường mở ra cơ hội đảm nhận vị trí quản lý và mang lại mức thu nhập cao hơn trong tương lai. Cuối cùng, đầu tư công vào đại học giúp học sinh giỏi có hoàn cảnh khó khăn vẫn được tiếp cận học bổng và giáo dục bậc cao.",
+                "evidence_en": "Modern society cannot develop without doctors, engineers, scientists, and teachers trained at universities. Strong funding for universities also drives scientific research and new technology, making a country more competitive. Besides major subjects, universities help students build critical thinking and long-term adaptability in a changing job market. A university degree often opens doors to management jobs and higher lifetime earnings for graduates. Finally, public support for universities helps talented low-income students access scholarships and higher education.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "specialized professions",
-                      "vi": "nghề nghiệp chuyên môn sâu"
+                      "en": "modern society",
+                      "vi": "xã hội hiện đại"
                     },
                     {
-                      "en": "foundational knowledge",
-                      "vi": "kiến thức nền tảng"
+                      "en": "trained at universities",
+                      "vi": "được đào tạo tại đại học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "scientific research",
+                      "vi": "nghiên cứu khoa học"
+                    },
+                    {
+                      "en": "more competitive",
+                      "vi": "cạnh tranh tốt hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "critical thinking",
+                      "vi": "tư duy phản biện"
+                    },
+                    {
+                      "en": "changing job market",
+                      "vi": "thị trường việc làm biến đổi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "management jobs",
+                      "vi": "vị trí quản lý"
+                    },
+                    {
+                      "en": "higher earnings",
+                      "vi": "thu nhập cao hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "low-income students",
+                      "vi": "sinh viên thu nhập thấp"
+                    },
+                    {
+                      "en": "access scholarships",
+                      "vi": "tiếp cận học bổng"
                     }
                   ]
                 ],
@@ -293874,204 +293162,48 @@ const ESSAY_DATA = [
                     "vi": "giáo dục đại học"
                   },
                   {
-                    "en": "doctors and engineers",
-                    "vi": "bác sĩ và kỹ sư"
+                    "en": "government funding",
+                    "vi": "ngân sách nhà nước"
                   },
                   {
-                    "en": "specialized professions",
-                    "vi": "nghề nghiệp chuyên môn sâu"
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
                   },
                   {
-                    "en": "foundational knowledge",
-                    "vi": "kiến thức nền tảng"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: THÚC ĐẨY NGHIÊN CỨU KHOA HỌC VÀ ĐỔI MỚI CÔNG NGHỆ",
-                "point_vi": "Đầu tư mạnh cho đại học tạo ra các phát minh khoa học và động lực đổi mới cho nền kinh tế hiện đại.",
-                "point_en": "Strong funding for universities drives scientific research and technological innovation in a modern economy.",
-                "point_collocations": [
+                    "en": "trained at universities",
+                    "vi": "được đào tạo tại đại học"
+                  },
                   {
                     "en": "scientific research",
                     "vi": "nghiên cứu khoa học"
                   },
                   {
-                    "en": "technological innovation",
-                    "vi": "đổi mới công nghệ"
-                  }
-                ],
-                "evidence_vi": "Các phòng thí nghiệm đại học là nơi ra đời nhiều tiến bộ trong y học, trí tuệ nhân tạo và năng lượng xanh giúp đất nước cạnh tranh toàn cầu.",
-                "evidence_en": "University laboratories generate major breakthroughs in medicine, artificial intelligence, and green energy that keep nations competitive globally.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "major breakthroughs",
-                      "vi": "những bước đột phá lớn"
-                    },
-                    {
-                      "en": "green energy",
-                      "vi": "năng lượng xanh"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "scientific research",
-                    "vi": "nghiên cứu khoa học"
+                    "en": "more competitive",
+                    "vi": "cạnh tranh tốt hơn"
                   },
-                  {
-                    "en": "technological innovation",
-                    "vi": "đổi mới công nghệ"
-                  },
-                  {
-                    "en": "major breakthroughs",
-                    "vi": "những bước đột phá lớn"
-                  },
-                  {
-                    "en": "green energy",
-                    "vi": "năng lượng xanh"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: PHÁT TRIỂN TƯ DUY PHẢN BIỆN VÀ KHẢ NĂNG THÍCH ỨNG LÂU DÀI",
-                "point_vi": "Đại học rèn luyện tư duy phản biện, giải quyết vấn đề và khả năng thích nghi trước thị trường biến đổi.",
-                "point_en": "Universities develop critical thinking, problem-solving skills, and long-term adaptability in a changing job market.",
-                "point_collocations": [
                   {
                     "en": "critical thinking",
                     "vi": "tư duy phản biện"
                   },
                   {
                     "en": "changing job market",
-                    "vi": "thị trường lao động biến đổi"
-                  }
-                ],
-                "evidence_vi": "Khi tự động hóa thay thế nhiều công việc tay chân, sinh viên đại học có nền tảng tư duy rộng dễ chuyển đổi nghề nghiệp và học kỹ năng mới hơn.",
-                "evidence_en": "As automation replaces many routine technical tasks, university graduates with broad analytical skills can retrain and switch careers more easily.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "analytical skills",
-                      "vi": "kỹ năng phân tích"
-                    },
-                    {
-                      "en": "switch careers",
-                      "vi": "chuyển đổi nghề nghiệp"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "critical thinking",
-                    "vi": "tư duy phản biện"
+                    "vi": "thị trường việc làm biến đổi"
                   },
                   {
-                    "en": "changing job market",
-                    "vi": "thị trường lao động biến đổi"
-                  },
-                  {
-                    "en": "analytical skills",
-                    "vi": "kỹ năng phân tích"
-                  },
-                  {
-                    "en": "switch careers",
-                    "vi": "chuyển đổi nghề nghiệp"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: MỞ RỘNG CƠ HỘI LÃNH ĐẠO VÀ THU NHẬP CAO DÀI HẠN",
-                "point_vi": "Bằng đại học thường mở ra nhiều vị trí quản lý, lãnh đạo và triển vọng thu nhập cao hơn về lâu dài.",
-                "point_en": "A university degree often opens doors to management roles and higher lifetime earnings.",
-                "point_collocations": [
-                  {
-                    "en": "management roles",
+                    "en": "management jobs",
                     "vi": "vị trí quản lý"
                   },
                   {
-                    "en": "lifetime earnings",
-                    "vi": "thu nhập trọn đời"
-                  }
-                ],
-                "evidence_vi": "Hỗ trợ học bổng và ngân sách đại học giúp học sinh tài năng từ gia đình nghèo có cơ hội vươn lên các vị trí lãnh đạo xã hội.",
-                "evidence_en": "Funding university scholarships enables talented students from poor backgrounds to climb into leadership positions across society.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "university scholarships",
-                      "vi": "học bổng đại học"
-                    },
-                    {
-                      "en": "leadership positions",
-                      "vi": "vị trí lãnh đạo"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "management roles",
-                    "vi": "vị trí quản lý"
+                    "en": "higher earnings",
+                    "vi": "thu nhập cao hơn"
                   },
                   {
-                    "en": "lifetime earnings",
-                    "vi": "thu nhập trọn đời"
+                    "en": "low-income students",
+                    "vi": "sinh viên thu nhập thấp"
                   },
                   {
-                    "en": "university scholarships",
-                    "vi": "học bổng đại học"
-                  },
-                  {
-                    "en": "leadership positions",
-                    "vi": "vị trí lãnh đạo"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: NÂNG CAO DÂN TRÍ VÀ GIÁ TRỊ VĂN HÓA XÃ HỘI",
-                "point_vi": "Giáo dục đại học còn bồi dưỡng nhận thức xã hội, đạo đức nghề nghiệp và đóng góp vào sự phát triển văn hóa.",
-                "point_en": "Higher education also nurtures social awareness, professional ethics, and cultural progress.",
-                "point_collocations": [
-                  {
-                    "en": "social awareness",
-                    "vi": "nhận thức xã hội"
-                  },
-                  {
-                    "en": "cultural progress",
-                    "vi": "sự tiến bộ văn hóa"
-                  }
-                ],
-                "evidence_vi": "Sinh viên đại học được tiếp xúc với lịch sử, kinh tế, nghệ thuật và môi trường đa chiều, giúp hình thành những công dân có trách nhiệm.",
-                "evidence_en": "University students explore history, economics, arts, and global issues, helping shape well-informed and responsible citizens.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "global issues",
-                      "vi": "các vấn đề toàn cầu"
-                    },
-                    {
-                      "en": "responsible citizens",
-                      "vi": "công dân có trách nhiệm"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "social awareness",
-                    "vi": "nhận thức xã hội"
-                  },
-                  {
-                    "en": "cultural progress",
-                    "vi": "sự tiến bộ văn hóa"
-                  },
-                  {
-                    "en": "global issues",
-                    "vi": "các vấn đề toàn cầu"
-                  },
-                  {
-                    "en": "responsible citizens",
-                    "vi": "công dân có trách nhiệm"
+                    "en": "access scholarships",
+                    "vi": "tiếp cận học bổng"
                   }
                 ]
               }
@@ -294080,654 +293212,242 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: KHẮC PHỤC MẤT CÂN ĐỐI LAO ĐỘNG VÀ THẤT NGHIỆP CỬ NHÂN (SKILLS MISMATCH)",
-                "point_vi": "Tăng cường đầu tư vào đào tạo nghề trực tiếp giải quyết tình trạng mất cân đối kỹ năng và thất nghiệp ở sinh viên tốt nghiệp đại học.",
-                "point_en": "Directing greater public funding toward vocational training directly tackles skills mismatches and chronic graduate unemployment.",
+                "title": "VIEW 01: PRIORITIZING PUBLIC FUNDING FOR VOCATIONAL TRAINING",
+                "point_vi": "Tăng cường đầu tư ngân sách công vào đào tạo nghề mang lại hiệu quả kinh tế thiết thực và giải quyết bài toán nhân lực.",
+                "point_en": "Directing greater public funding toward vocational training delivers practical economic returns and addresses urgent labor needs.",
                 "point_collocations": [
                   {
-                    "en": "skills mismatches",
-                    "vi": "sự mất cân đối kỹ năng"
+                    "en": "public funding",
+                    "vi": "ngân sách công"
                   },
                   {
-                    "en": "graduate unemployment",
-                    "vi": "thất nghiệp cử nhân"
+                    "en": "urgent labor needs",
+                    "vi": "nhu cầu nhân lực cấp thiết"
                   }
                 ],
-                "evidence_vi": "Tại nhiều nền kinh tế, hàng loạt cử nhân lý thuyết phải làm việc trái ngành trong khi các doanh nghiệp sản xuất, năng lượng và xây dựng thiếu trầm trọng kỹ thuật viên tay nghề cao. Tài trợ trang thiết bị hiện đại và chương trình học nghề gắn với doanh nghiệp sẽ nhanh chóng lấp đầy khoảng trống nhân lực thiết yếu này.",
-                "evidence_en": "Across many economies, thousands of theoretical degree holders remain underemployed while manufacturing, construction, and green-energy firms suffer acute shortages of certified technicians. Financing modern workshops and industry-linked apprenticeships rapidly bridges this damaging labor gap.",
+                "evidence_vi": "Trước hết, mở rộng đào tạo nghề giúp giải quyết trực tiếp sự lệch pha kỹ năng và tình trạng thất nghiệp kéo dài ở cử nhân đại học. Thứ hai, lộ trình học nghề có hiệu quả chi phí vượt trội và giúp thanh niên gia nhập thị trường lao động sớm hơn nhiều. Nguồn vốn công dồi dào còn giúp hiện đại hóa cơ sở thực hành và xóa bỏ định kiến xã hội lâu đời đối với giáo dục nghề nghiệp. Ngoài ra, chú trọng đào tạo nghề giúp phát huy năng lực thực tiễn đa dạng thay vì ép mọi học sinh theo khuôn mẫu học thuật duy nhất. Cuối cùng, lực lượng lao động kỹ thuật vững mạnh chính là xương sống của sản xuất trong nước, chuyển dịch năng lượng và hạ tầng quốc gia.",
+                "evidence_en": "First, investing in vocational training directly tackles skills mismatches and chronic graduate unemployment. Second, vocational pathways deliver superior cost-effectiveness and enable young adults to enter the workforce far sooner. Substantial public investment is also crucial to modernize trade institutes and dismantle long-standing social stigma around vocational tracks. Furthermore, prioritizing vocational education harnesses diverse practical talents rather than forcing every student into an academic mold. Finally, a robust technical workforce forms the indispensable backbone of domestic manufacturing, energy transitions, and national infrastructure.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "underemployed",
-                      "vi": "làm việc dưới trình độ / thiếu việc đúng ngành"
+                      "en": "skills mismatches",
+                      "vi": "sự lệch pha kỹ năng"
                     },
                     {
-                      "en": "certified technicians",
-                      "vi": "kỹ thuật viên có chứng chỉ"
+                      "en": "chronic unemployment",
+                      "vi": "thất nghiệp kéo dài"
                     }
                   ],
                   [
                     {
-                      "en": "industry-linked apprenticeships",
-                      "vi": "chương trình học nghề gắn doanh nghiệp"
+                      "en": "cost-effectiveness",
+                      "vi": "hiệu quả chi phí"
                     },
                     {
-                      "en": "bridge the labor gap",
-                      "vi": "lấp đầy khoảng trống nhân lực"
+                      "en": "enter the workforce",
+                      "vi": "gia nhập lực lượng lao động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "modernize trade institutes",
+                      "vi": "hiện đại hóa trường nghề"
+                    },
+                    {
+                      "en": "social stigma",
+                      "vi": "định kiến xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical talents",
+                      "vi": "tài năng thực tiễn"
+                    },
+                    {
+                      "en": "academic mold",
+                      "vi": "khuôn mẫu học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "indispensable backbone",
+                      "vi": "xương sống không thể thiếu"
+                    },
+                    {
+                      "en": "national infrastructure",
+                      "vi": "hạ tầng quốc gia"
                     }
                   ]
                 ],
                 "collocations": [
                   {
+                    "en": "public funding",
+                    "vi": "ngân sách công"
+                  },
+                  {
+                    "en": "urgent labor needs",
+                    "vi": "nhu cầu nhân lực cấp thiết"
+                  },
+                  {
                     "en": "skills mismatches",
-                    "vi": "sự mất cân đối kỹ năng"
+                    "vi": "sự lệch pha kỹ năng"
                   },
                   {
-                    "en": "graduate unemployment",
-                    "vi": "thất nghiệp cử nhân"
+                    "en": "chronic unemployment",
+                    "vi": "thất nghiệp kéo dài"
                   },
                   {
-                    "en": "underemployed",
-                    "vi": "làm việc dưới trình độ / thiếu việc đúng ngành"
-                  },
-                  {
-                    "en": "certified technicians",
-                    "vi": "kỹ thuật viên có chứng chỉ"
-                  },
-                  {
-                    "en": "industry-linked apprenticeships",
-                    "vi": "chương trình học nghề gắn doanh nghiệp"
-                  },
-                  {
-                    "en": "bridge the labor gap",
-                    "vi": "lấp đầy khoảng trống nhân lực"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: HIỆU QUẢ CHI PHÍ VÀ KHẢ NĂNG TỰ LẬP KINH TẾ SỚM (COST-EFFECTIVENESS)",
-                "point_vi": "Đào tạo nghề mang lại hiệu quả sử dụng ngân sách cao hơn và giúp thanh niên gia nhập thị trường lao động sớm hơn đáng kể.",
-                "point_en": "Vocational pathways deliver superior cost-effectiveness and enable young adults to enter the workforce far sooner.",
-                "point_collocations": [
-                  {
-                    "en": "superior cost-effectiveness",
-                    "vi": "hiệu quả chi phí vượt trội"
-                  },
-                  {
-                    "en": "enter the workforce",
-                    "vi": "gia nhập lực lượng lao động"
-                  }
-                ],
-                "evidence_vi": "Thay vì tiêu tốn bốn đến năm năm học phí nặng nề và gánh nợ sinh viên, học viên trường nghề có thể hoàn thành chương trình thực chiến trong một đến hai năm. Sự chuyển tiếp nhanh sang công việc có thu nhập không chỉ giảm gánh nặng cho gia đình thu nhập thấp mà còn sớm tạo ra nguồn thu thuế cho nền kinh tế.",
-                "evidence_en": "Rather than spending four or five years accumulating tuition debt, vocational trainees complete job-ready certifications within one to two years. Faster entry into salaried employment relieves financial pressure on lower-income households while generating earlier tax contributions for the state.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "tuition debt",
-                      "vi": "nợ học phí"
-                    },
-                    {
-                      "en": "job-ready certifications",
-                      "vi": "chứng chỉ sẵn sàng làm việc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "salaried employment",
-                      "vi": "việc làm có lương"
-                    },
-                    {
-                      "en": "tax contributions",
-                      "vi": "đóng góp thuế"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "superior cost-effectiveness",
-                    "vi": "hiệu quả chi phí vượt trội"
+                    "en": "cost-effectiveness",
+                    "vi": "hiệu quả chi phí"
                   },
                   {
                     "en": "enter the workforce",
                     "vi": "gia nhập lực lượng lao động"
                   },
                   {
-                    "en": "tuition debt",
-                    "vi": "nợ học phí"
-                  },
-                  {
-                    "en": "job-ready certifications",
-                    "vi": "chứng chỉ sẵn sàng làm việc"
-                  },
-                  {
-                    "en": "salaried employment",
-                    "vi": "việc làm có lương"
-                  },
-                  {
-                    "en": "tax contributions",
-                    "vi": "đóng góp thuế"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: NÂNG TẦM CHẤT LƯỢNG VÀ VỊ THẾ XÃ HỘI CỦA GIÁO DỤC NGHỀ (ELEVATING TRADE PRESTIGE)",
-                "point_vi": "Nguồn vốn nhà nước dồi dào là đòn bẩy thiết yếu để hiện đại hóa trường nghề và xóa bỏ định kiến xã hội về việc học nghề.",
-                "point_en": "Substantial public investment is crucial to modernize trade institutes and dismantle long-standing social stigma surrounding vocational education.",
-                "point_collocations": [
-                  {
-                    "en": "trade institutes",
-                    "vi": "trường / viện đào tạo nghề"
-                  },
-                  {
-                    "en": "social stigma",
-                    "vi": "định kiến xã hội"
-                  }
-                ],
-                "evidence_vi": "Tại nhiều quốc gia, giáo dục nghề vẫn bị xem nhẹ do cơ sở vật chất lạc hậu và chương trình chưa bắt kịp công nghệ công nghiệp mới. Khi chính phủ đầu tư bài bản như mô hình đào tạo kép ở Đức hay Thụy Sĩ, học nghề trở thành lựa chọn danh giá mang lại thu nhập cao không kém đại học.",
-                "evidence_en": "In many societies, vocational tracks are unfairly viewed as second-tier options largely because of outdated equipment and underfunded curricula. When governments invest systematically—as seen in Germany's and Switzerland's dual-training models—vocational careers become respected, lucrative pathways.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "second-tier options",
-                      "vi": "lựa chọn hạng hai"
-                    },
-                    {
-                      "en": "underfunded curricula",
-                      "vi": "chương trình thiếu kinh phí"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "dual-training models",
-                      "vi": "mô hình đào tạo kép"
-                    },
-                    {
-                      "en": "lucrative pathways",
-                      "vi": "con đường thu nhập hấp dẫn"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "trade institutes",
-                    "vi": "trường / viện đào tạo nghề"
+                    "en": "modernize trade institutes",
+                    "vi": "hiện đại hóa trường nghề"
                   },
                   {
                     "en": "social stigma",
                     "vi": "định kiến xã hội"
                   },
                   {
-                    "en": "second-tier options",
-                    "vi": "lựa chọn hạng hai"
-                  },
-                  {
-                    "en": "underfunded curricula",
-                    "vi": "chương trình thiếu kinh phí"
-                  },
-                  {
-                    "en": "dual-training models",
-                    "vi": "mô hình đào tạo kép"
-                  },
-                  {
-                    "en": "lucrative pathways",
-                    "vi": "con đường thu nhập hấp dẫn"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: ĐA DẠNG HÓA CƠ HỘI PHÁT HUY NĂNG LỰC THỰC TIỄN (INCLUSIVE TALENT DEVELOPMENT)",
-                "point_vi": "Chú trọng đào tạo nghề giúp khai thác đúng thế mạnh đa dạng của thế hệ trẻ thay vì ép buộc mọi học sinh đi theo một khuôn mẫu học thuật.",
-                "point_en": "Prioritizing vocational training harnesses diverse practical talents rather than forcing every student into a uniform academic mold.",
-                "point_collocations": [
-                  {
                     "en": "practical talents",
                     "vi": "tài năng thực tiễn"
                   },
                   {
-                    "en": "uniform academic mold",
-                    "vi": "khuôn mẫu học thuật đồng nhất"
-                  }
-                ],
-                "evidence_vi": "Nhiều bạn trẻ sở hữu tư duy kỹ thuật, khả năng thủ công tinh xảo hoặc năng khiếu dịch vụ xuất sắc nhưng lại kém hứng thú với nghiên cứu lý thuyết thuần túy. Cung cấp lộ trình đào tạo thực hành chất lượng giúp giảm tỷ lệ bỏ học và tối đa hóa tiềm năng con người trong xã hội.",
-                "evidence_en": "Many adolescents possess strong mechanical intuition, craftsmanship, or hospitality aptitude yet struggle in heavily theoretical lectures. Offering high-caliber hands-on pathways lowers dropout rates and unlocks human potential that traditional university admission often overlooks.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "mechanical intuition",
-                      "vi": "tư duy kỹ thuật trực giác"
-                    },
-                    {
-                      "en": "dropout rates",
-                      "vi": "tỷ lệ bỏ học"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "high-caliber pathways",
-                      "vi": "lộ trình chất lượng cao"
-                    },
-                    {
-                      "en": "unlock human potential",
-                      "vi": "khai mở tiềm năng con người"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "practical talents",
-                    "vi": "tài năng thực tiễn"
+                    "en": "academic mold",
+                    "vi": "khuôn mẫu học thuật"
                   },
-                  {
-                    "en": "uniform academic mold",
-                    "vi": "khuôn mẫu học thuật đồng nhất"
-                  },
-                  {
-                    "en": "mechanical intuition",
-                    "vi": "tư duy kỹ thuật trực giác"
-                  },
-                  {
-                    "en": "dropout rates",
-                    "vi": "tỷ lệ bỏ học"
-                  },
-                  {
-                    "en": "high-caliber pathways",
-                    "vi": "lộ trình chất lượng cao"
-                  },
-                  {
-                    "en": "unlock human potential",
-                    "vi": "khai mở tiềm năng con người"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: CỦNG CỐ NỀN TẢNG CÔNG NGHIỆP VÀ HẠ TẦNG QUỐC GIA (INDUSTRIAL BACKBONE)",
-                "point_vi": "Một lực lượng lao động kỹ thuật vững mạnh là xương sống của công nghiệp chế tạo, chuyển đổi năng lượng và hạ tầng quốc gia.",
-                "point_en": "A robust technical workforce forms the indispensable backbone of domestic manufacturing, energy transitions, and national infrastructure.",
-                "point_collocations": [
                   {
                     "en": "indispensable backbone",
                     "vi": "xương sống không thể thiếu"
                   },
                   {
-                    "en": "energy transitions",
-                    "vi": "chuyển đổi năng lượng"
-                  }
-                ],
-                "evidence_vi": "Các dự án hạ tầng lớn, lắp đặt điện mặt trời, bảo trì mạng viễn thông hay sản xuất công nghệ cao đều đòi hỏi hàng triệu kỹ thuật viên lành nghề để vận hành thực tế. Đầu tư sớm cho đào tạo nghề vì thế trực tiếp nâng cao năng suất lao động và sức hấp dẫn đầu tư của quốc gia.",
-                "evidence_en": "Major infrastructure upgrades, solar-grid installations, telecom maintenance, and high-tech assembly lines all rely on skilled technicians to turn blueprints into reality. Investing heavily in trade education therefore directly strengthens national productivity and global industrial competitiveness.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "turn blueprints into reality",
-                      "vi": "biến bản vẽ thành hiện thực"
-                    },
-                    {
-                      "en": "high-tech assembly lines",
-                      "vi": "dây chuyền lắp ráp công nghệ cao"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "national productivity",
-                      "vi": "năng suất quốc gia"
-                    },
-                    {
-                      "en": "industrial competitiveness",
-                      "vi": "năng lực cạnh tranh công nghiệp"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "indispensable backbone",
-                    "vi": "xương sống không thể thiếu"
-                  },
-                  {
-                    "en": "energy transitions",
-                    "vi": "chuyển đổi năng lượng"
-                  },
-                  {
-                    "en": "turn blueprints into reality",
-                    "vi": "biến bản vẽ thành hiện thực"
-                  },
-                  {
-                    "en": "high-tech assembly lines",
-                    "vi": "dây chuyền lắp ráp công nghệ cao"
-                  },
-                  {
-                    "en": "national productivity",
-                    "vi": "năng suất quốc gia"
-                  },
-                  {
-                    "en": "industrial competitiveness",
-                    "vi": "năng lực cạnh tranh công nghiệp"
+                    "en": "national infrastructure",
+                    "vi": "hạ tầng quốc gia"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: ĐỘNG LỰC NGHIÊN CỨU, PHÁT MINH VÀ KINH TẾ TRI THỨC (INNOVATION AND KNOWLEDGE ECONOMY)",
-                "point_vi": "Cắt giảm đầu tư cho giáo dục đại học sẽ làm suy yếu năng lực nghiên cứu khoa học và năng lực cạnh tranh trong nền kinh tế tri thức.",
-                "point_en": "Underfunding university education risks undermining scientific research capacity and long-term competitiveness in the knowledge economy.",
+                "title": "VIEW 02: SUSTAINING STRONG INVESTMENT IN UNIVERSITY EDUCATION",
+                "point_vi": "Mặt khác, cắt giảm đầu tư cho đại học có thể đe dọa năng lực nghiên cứu, đổi mới sáng tạo và sự phát triển dài hạn của đất nước.",
+                "point_en": "On the other hand, underfunding university education risks undermining research capacity, innovation, and long-term national progress.",
                 "point_collocations": [
                   {
-                    "en": "scientific research capacity",
-                    "vi": "năng lực nghiên cứu khoa học"
+                    "en": "underfunding universities",
+                    "vi": "đầu tư thiếu cho đại học"
                   },
                   {
-                    "en": "knowledge economy",
-                    "vi": "nền kinh tế tri thức"
+                    "en": "research capacity",
+                    "vi": "năng lực nghiên cứu"
                   }
                 ],
-                "evidence_vi": "Các trường đại học nghiên cứu là cái nôi của công nghệ bán dẫn, y sinh, trí tuệ nhân tạo và giải pháp chống biến đổi khí hậu — những lĩnh vực định hình tăng trưởng tương lai. Nếu thiếu ngân sách công bền vững cho đại học, quốc gia sẽ mãi phụ thuộc vào công nghệ nhập khẩu với giá trị gia tăng thấp.",
-                "evidence_en": "Research universities serve as the primary incubators of biotechnology, artificial intelligence, semiconductors, and climate solutions that drive future economic growth. Without sustained public funding for higher education, a country risks remaining reliant on imported innovation and low-margin industries.",
+                "evidence_vi": "Xã hội hiện đại không thể vận hành nếu thiếu đội ngũ bác sĩ, kỹ sư, chuyên gia kinh tế và nhà giáo được đào tạo chuyên sâu ở bậc đại học. Các trường đại học là trung tâm của nghiên cứu khoa học và đột phá công nghệ, quyết định sức cạnh tranh trong nền kinh tế tri thức. Giáo dục đại học trang bị tư duy phản biện, năng lực phân tích và khả năng thích ứng giúp người lao động đứng vững trước tự động hóa. Đầu tư công vào đại học còn bảo vệ cơ hội thăng tiến xã hội, đảm bảo sinh viên giỏi có thu nhập thấp không bị bỏ lại phía sau. Cuối cùng, vượt lên trên việc làm, môi trường đại học nuôi dưỡng công dân có trách nhiệm, năng lực lãnh đạo đạo đức và đời sống văn hóa.",
+                "evidence_en": "Modern society cannot function without rigorously trained doctors, engineers, economists, and educators produced by universities. Universities serve as engines of scientific research and technological breakthroughs that determine competitiveness in the knowledge economy. University education equips graduates with critical thinking, analytical reasoning, and adaptability needed to withstand rapid automation. Public investment in universities safeguards social mobility by ensuring talented low-income youth are not priced out of higher education. Finally, beyond employment metrics, universities cultivate informed citizenship, ethical leadership, and lasting cultural vitality.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "primary incubators",
-                      "vi": "vườn ươm chủ lực"
+                      "en": "rigorously trained",
+                      "vi": "được đào tạo bài bản nghiêm ngặt"
                     },
                     {
-                      "en": "climate solutions",
-                      "vi": "giải pháp khí hậu"
+                      "en": "cannot function without",
+                      "vi": "không thể vận hành nếu thiếu"
                     }
                   ],
                   [
                     {
-                      "en": "imported innovation",
-                      "vi": "công nghệ đổi mới nhập khẩu"
+                      "en": "technological breakthroughs",
+                      "vi": "đột phá công nghệ"
                     },
                     {
-                      "en": "low-margin industries",
-                      "vi": "ngành công nghiệp biên lợi nhuận thấp"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "scientific research capacity",
-                    "vi": "năng lực nghiên cứu khoa học"
-                  },
-                  {
-                    "en": "knowledge economy",
-                    "vi": "nền kinh tế tri thức"
-                  },
-                  {
-                    "en": "primary incubators",
-                    "vi": "vườn ươm chủ lực"
-                  },
-                  {
-                    "en": "climate solutions",
-                    "vi": "giải pháp khí hậu"
-                  },
-                  {
-                    "en": "imported innovation",
-                    "vi": "công nghệ đổi mới nhập khẩu"
-                  },
-                  {
-                    "en": "low-margin industries",
-                    "vi": "ngành công nghiệp biên lợi nhuận thấp"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: ĐÀO TẠO NHÂN LỰC CHUYÊN SÂU KHÔNG THỂ THAY THẾ (SPECIALIZED PROFESSIONS)",
-                "point_vi": "Xã hội hiện đại không thể vận hành nếu thiếu đội ngũ bác sĩ, kỹ sư, nhà kinh tế và giáo viên được đào tạo bài bản tại đại học.",
-                "point_en": "Modern society cannot function without rigorously trained doctors, engineers, economists, and educators produced by universities.",
-                "point_collocations": [
-                  {
-                    "en": "rigorously trained",
-                    "vi": "được đào tạo bài bản nghiêm ngặt"
-                  },
-                  {
-                    "en": "modern society",
-                    "vi": "xã hội hiện đại"
-                  }
-                ],
-                "evidence_vi": "Những nghề nghiệp đòi hỏi kiến thức chuyên ngành phức tạp, đạo đức học thuật và hàng nghìn giờ nghiên cứu lâm sàng hay thiết kế hệ thống không thể rút gọn thành khóa học nghề ngắn hạn. Duy trì tài trợ mạnh cho đại học đảm bảo chất lượng dịch vụ y tế, pháp lý và giáo dục của cả quốc gia.",
-                "evidence_en": "Professions requiring deep theoretical mastery, clinical training, legal reasoning, or complex system design cannot be condensed into brief vocational courses. Maintaining robust university funding directly safeguards the quality of national healthcare, governance, and education.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "theoretical mastery",
-                      "vi": "làm chủ lý thuyết chuyên sâu"
-                    },
-                    {
-                      "en": "clinical training",
-                      "vi": "đào tạo lâm sàng"
+                      "en": "knowledge economy",
+                      "vi": "nền kinh tế tri thức"
                     }
                   ],
                   [
                     {
-                      "en": "robust funding",
-                      "vi": "nguồn tài trợ vững mạnh"
+                      "en": "analytical reasoning",
+                      "vi": "tư duy phân tích"
                     },
                     {
-                      "en": "national governance",
-                      "vi": "quản trị quốc gia"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "rigorously trained",
-                    "vi": "được đào tạo bài bản nghiêm ngặt"
-                  },
-                  {
-                    "en": "modern society",
-                    "vi": "xã hội hiện đại"
-                  },
-                  {
-                    "en": "theoretical mastery",
-                    "vi": "làm chủ lý thuyết chuyên sâu"
-                  },
-                  {
-                    "en": "clinical training",
-                    "vi": "đào tạo lâm sàng"
-                  },
-                  {
-                    "en": "robust funding",
-                    "vi": "nguồn tài trợ vững mạnh"
-                  },
-                  {
-                    "en": "national governance",
-                    "vi": "quản trị quốc gia"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: TƯ DUY PHẢN BIỆN VÀ SỨC CHỐNG CHỊU TRƯỚC TỰ ĐỘNG HÓA (RESILIENCE TO AUTOMATION)",
-                "point_vi": "Giáo dục đại học trang bị tư duy phản biện, năng lực phân tích và khả năng tự học giúp người lao động thích nghi lâu dài với tự động hóa.",
-                "point_en": "University education equips graduates with critical thinking, analytical reasoning, and adaptability needed to withstand rapid automation.",
-                "point_collocations": [
-                  {
-                    "en": "analytical reasoning",
-                    "vi": "tư duy phân tích"
-                  },
-                  {
-                    "en": "rapid automation",
-                    "vi": "tự động hóa nhanh chóng"
-                  }
-                ],
-                "evidence_vi": "Trong khi các kỹ năng nghề hẹp có nguy cơ trở nên lỗi thời chỉ sau một thập kỷ khi robot và trí tuệ nhân tạo phát triển, năng lực tư duy liên ngành giúp cử nhân linh hoạt chuyển đổi công việc. Do đó, đầu tư vào đại học là khoản đầu tư dài hạn cho khả năng thích ứng của toàn lực lượng lao động.",
-                "evidence_en": "Whereas narrow technical skills can become obsolete within a decade as robotics and artificial intelligence advance, broad interdisciplinary training allows graduates to pivot across evolving industries. Investing in universities thus builds enduring resilience across the national workforce.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "interdisciplinary training",
-                      "vi": "đào tạo liên ngành"
-                    },
-                    {
-                      "en": "pivot across industries",
-                      "vi": "linh hoạt chuyển đổi giữa các ngành"
+                      "en": "withstand automation",
+                      "vi": "đứng vững trước tự động hóa"
                     }
                   ],
                   [
                     {
-                      "en": "enduring resilience",
-                      "vi": "sức chống chịu bền bỉ"
+                      "en": "social mobility",
+                      "vi": "cơ hội thăng tiến xã hội"
                     },
                     {
-                      "en": "obsolete technical skills",
-                      "vi": "kỹ năng kỹ thuật lỗi thời"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "analytical reasoning",
-                    "vi": "tư duy phân tích"
-                  },
-                  {
-                    "en": "rapid automation",
-                    "vi": "tự động hóa nhanh chóng"
-                  },
-                  {
-                    "en": "interdisciplinary training",
-                    "vi": "đào tạo liên ngành"
-                  },
-                  {
-                    "en": "pivot across industries",
-                    "vi": "linh hoạt chuyển đổi giữa các ngành"
-                  },
-                  {
-                    "en": "enduring resilience",
-                    "vi": "sức chống chịu bền bỉ"
-                  },
-                  {
-                    "en": "obsolete technical skills",
-                    "vi": "kỹ năng kỹ thuật lỗi thời"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: THÚC ĐẨY CÔNG BẰNG XÃ HỘI VÀ DỊCH CHUYỂN GIAI TẦNG (SOCIAL MOBILITY)",
-                "point_vi": "Tài trợ công cho đại học bảo đảm học sinh tài năng từ gia đình thu nhập thấp vẫn có cơ hội tiếp cận giáo dục đỉnh cao và vươn lên.",
-                "point_en": "Public investment in universities safeguards social mobility by ensuring talented low-income youth are not priced out of higher education.",
-                "point_collocations": [
-                  {
-                    "en": "social mobility",
-                    "vi": "sự dịch chuyển / thăng tiến xã hội"
-                  },
-                  {
-                    "en": "priced out",
-                    "vi": "bị gạt ra ngoài vì chi phí quá cao"
-                  }
-                ],
-                "evidence_vi": "Nếu ngân sách đại học bị thu hẹp để chuyển sang trường nghề, học phí đại học sẽ tăng vọt và biến các nghề nghiệp lãnh đạo thành đặc quyền riêng của con em nhà giàu. Giữ vững học bổng và hỗ trợ công lập giúp duy trì một xã hội công bằng và trọng dụng nhân tài.",
-                "evidence_en": "If public university budgets are slashed in favor of trade schools, soaring tuition fees could turn elite professions into the exclusive preserve of wealthy families. Sustaining public grants and scholarships preserves meritocracy and equitable social advancement.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "soaring tuition fees",
-                      "vi": "học phí tăng vọt"
-                    },
-                    {
-                      "en": "exclusive preserve",
-                      "vi": "đặc quyền riêng"
+                      "en": "priced out of",
+                      "vi": "bị gạt ra ngoài vì chi phí cao"
                     }
                   ],
                   [
                     {
-                      "en": "preserve meritocracy",
-                      "vi": "bảo vệ chế độ trọng dụng nhân tài"
-                    },
-                    {
-                      "en": "social advancement",
-                      "vi": "sự thăng tiến xã hội"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "social mobility",
-                    "vi": "sự dịch chuyển / thăng tiến xã hội"
-                  },
-                  {
-                    "en": "priced out",
-                    "vi": "bị gạt ra ngoài vì chi phí quá cao"
-                  },
-                  {
-                    "en": "soaring tuition fees",
-                    "vi": "học phí tăng vọt"
-                  },
-                  {
-                    "en": "exclusive preserve",
-                    "vi": "đặc quyền riêng"
-                  },
-                  {
-                    "en": "preserve meritocracy",
-                    "vi": "bảo vệ chế độ trọng dụng nhân tài"
-                  },
-                  {
-                    "en": "social advancement",
-                    "vi": "sự thăng tiến xã hội"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: BỒI ĐẮP TƯ DUY CÔNG DÂN VÀ GIÁ TRỊ NHÂN VĂN (CIVIC AND CULTURAL DEVELOPMENT)",
-                "point_vi": "Ngoài mục tiêu việc làm, giáo dục đại học đóng vai trò nuôi dưỡng công dân hiểu biết, tư duy đạo đức và bản sắc văn hóa dân tộc.",
-                "point_en": "Beyond employment metrics, universities cultivate informed citizenship, ethical leadership, and cultural vitality.",
-                "point_collocations": [
-                  {
-                    "en": "informed citizenship",
-                    "vi": "tư cách công dân có hiểu biết"
-                  },
-                  {
-                    "en": "cultural vitality",
-                    "vi": "sức sống văn hóa"
-                  }
-                ],
-                "evidence_vi": "Các ngành khoa học xã hội, nhân văn, lịch sử và nghệ thuật giúp xã hội suy ngẫm về công lý, dân chủ và di sản văn hóa — những giá trị không thể đo đếm bằng năng suất thuần túy. Một nền giáo dục đại học mạnh mẽ góp phần xây dựng xã hội văn minh và ổn định lâu dài.",
-                "evidence_en": "Humanities, social sciences, history, and the arts enable society to examine ethics, public policy, and cultural heritage—dimensions that pure industrial output cannot measure. A vibrant university system therefore anchors civic stability and long-term cultural richness.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "cultural heritage",
-                      "vi": "di sản văn hóa"
-                    },
-                    {
-                      "en": "industrial output",
-                      "vi": "sản lượng công nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "civic stability",
-                      "vi": "sự ổn định dân sự / xã hội"
+                      "en": "informed citizenship",
+                      "vi": "công dân hiểu biết"
                     },
                     {
                       "en": "ethical leadership",
-                      "vi": "năng lực lãnh đạo có đạo đức"
+                      "vi": "lãnh đạo có đạo đức"
                     }
                   ]
                 ],
                 "collocations": [
                   {
+                    "en": "underfunding universities",
+                    "vi": "đầu tư thiếu cho đại học"
+                  },
+                  {
+                    "en": "research capacity",
+                    "vi": "năng lực nghiên cứu"
+                  },
+                  {
+                    "en": "rigorously trained",
+                    "vi": "được đào tạo bài bản nghiêm ngặt"
+                  },
+                  {
+                    "en": "cannot function without",
+                    "vi": "không thể vận hành nếu thiếu"
+                  },
+                  {
+                    "en": "technological breakthroughs",
+                    "vi": "đột phá công nghệ"
+                  },
+                  {
+                    "en": "knowledge economy",
+                    "vi": "nền kinh tế tri thức"
+                  },
+                  {
+                    "en": "analytical reasoning",
+                    "vi": "tư duy phân tích"
+                  },
+                  {
+                    "en": "withstand automation",
+                    "vi": "đứng vững trước tự động hóa"
+                  },
+                  {
+                    "en": "social mobility",
+                    "vi": "cơ hội thăng tiến xã hội"
+                  },
+                  {
+                    "en": "priced out of",
+                    "vi": "bị gạt ra ngoài vì chi phí cao"
+                  },
+                  {
                     "en": "informed citizenship",
-                    "vi": "tư cách công dân có hiểu biết"
-                  },
-                  {
-                    "en": "cultural vitality",
-                    "vi": "sức sống văn hóa"
-                  },
-                  {
-                    "en": "cultural heritage",
-                    "vi": "di sản văn hóa"
-                  },
-                  {
-                    "en": "industrial output",
-                    "vi": "sản lượng công nghiệp"
-                  },
-                  {
-                    "en": "civic stability",
-                    "vi": "sự ổn định dân sự / xã hội"
+                    "vi": "công dân hiểu biết"
                   },
                   {
                     "en": "ethical leadership",
-                    "vi": "năng lực lãnh đạo có đạo đức"
+                    "vi": "lãnh đạo có đạo đức"
                   }
                 ]
               }
@@ -296621,30 +295341,70 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: CUNG CẤP LỘ TRÌNH NGÔN NGỮ CÓ HỆ THỐNG VÀ RÕ RÀNG",
-                "point_vi": "Sách giáo khoa in cung cấp lộ trình ngữ pháp, từ vựng và kỹ năng theo trình tự rõ ràng cho người học ngoại ngữ.",
-                "point_en": "Printed textbooks provide a clear, step-by-step sequence of grammar, vocabulary, and language skills.",
+                "title": "VIEW 01: GIÁ TRỊ BỀN VỮNG CỦA SÁCH GIÁO KHOA IN TRUYỀN THỐNG",
+                "point_vi": "Sách giáo khoa in vẫn giữ nhiều ưu điểm quan trọng trong lớp học ngoại ngữ hiện đại.",
+                "point_en": "Printed textbooks still offer many important advantages in modern language classrooms.",
                 "point_collocations": [
                   {
                     "en": "printed textbooks",
                     "vi": "sách giáo khoa in"
                   },
                   {
-                    "en": "step-by-step sequence",
-                    "vi": "trình tự từng bước rõ ràng"
+                    "en": "language classrooms",
+                    "vi": "lớp học ngoại ngữ"
                   }
                 ],
-                "evidence_vi": "Nhờ cấu trúc bài học khoa học từ dễ đến khó, cả giáo viên lẫn học sinh đều dễ theo dõi tiến độ và ôn tập chuẩn bị cho kỳ thi.",
-                "evidence_en": "Thanks to well-organized units moving from simple to advanced levels, both teachers and learners can track progress and review for exams easily.",
+                "evidence_vi": "Trước hết, sách giáo khoa cung cấp lộ trình học tập rõ ràng theo từng cấp độ, giúp người học nắm chắc từ vựng và ngữ pháp nền tảng. Thứ hai, nội dung sách in được chuyên gia biên soạn và kiểm duyệt kỹ nên rất chuẩn xác và đáng tin cậy. Khi học bằng sách giấy, học sinh không bị làm phiền bởi tin nhắn hay thông báo mạng và cũng ít bị mỏi mắt hơn. Ngoài ra, sách in giúp giáo viên dễ dàng soạn bài và đảm bảo mọi học sinh đều tiếp cận tài liệu giống nhau dù không có laptop. Cuối cùng, học sinh có thể ghi chú, gạch chân trực tiếp trên trang giấy để ôn tập hiệu quả trước các kỳ thi quan trọng.",
+                "evidence_en": "First, textbooks provide a clear step-by-step learning path that helps learners build strong basic vocabulary and grammar. Second, printed book content is carefully written and checked by experts, so it is very accurate and reliable. When studying with paper books, students are not distracted by online messages and suffer less eye strain. In addition, printed books help teachers plan lessons easily and ensure fair access for students without laptops. Finally, learners can write notes and underline key points directly on paper to review well before exams.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "track progress",
-                      "vi": "theo dõi tiến độ"
+                      "en": "step-by-step learning path",
+                      "vi": "lộ trình học từng bước"
                     },
                     {
-                      "en": "well-organized units",
-                      "vi": "các bài học sắp xếp khoa học"
+                      "en": "basic vocabulary",
+                      "vi": "từ vựng nền tảng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "checked by experts",
+                      "vi": "kiểm duyệt bởi chuyên gia"
+                    },
+                    {
+                      "en": "accurate and reliable",
+                      "vi": "chuẩn xác và đáng tin cậy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "not distracted by",
+                      "vi": "không bị làm phiền bởi"
+                    },
+                    {
+                      "en": "eye strain",
+                      "vi": "mỏi mắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "plan lessons easily",
+                      "vi": "soạn bài dễ dàng"
+                    },
+                    {
+                      "en": "fair access",
+                      "vi": "tiếp cận công bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "underline key points",
+                      "vi": "gạch chân ý chính"
+                    },
+                    {
+                      "en": "before exams",
+                      "vi": "trước kỳ thi"
                     }
                   ]
                 ],
@@ -296654,234 +295414,118 @@ const ESSAY_DATA = [
                     "vi": "sách giáo khoa in"
                   },
                   {
-                    "en": "step-by-step sequence",
-                    "vi": "trình tự từng bước rõ ràng"
+                    "en": "language classrooms",
+                    "vi": "lớp học ngoại ngữ"
                   },
                   {
-                    "en": "track progress",
-                    "vi": "theo dõi tiến độ"
+                    "en": "step-by-step learning path",
+                    "vi": "lộ trình học từng bước"
                   },
                   {
-                    "en": "well-organized units",
-                    "vi": "các bài học sắp xếp khoa học"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: NỘI DUNG ĐƯỢC CHUYÊN GIA KIỂM DUYỆT ĐÁNG TIN CẬY",
-                "point_vi": "Kiến thức trong sách giáo khoa được các chuyên gia ngôn ngữ biên soạn và kiểm duyệt kỹ lưỡng nên rất chính xác.",
-                "point_en": "Textbook content is carefully written and checked by language experts, ensuring high accuracy.",
-                "point_collocations": [
-                  {
-                    "en": "language experts",
-                    "vi": "chuyên gia ngôn ngữ"
+                    "en": "basic vocabulary",
+                    "vi": "từ vựng nền tảng"
                   },
                   {
-                    "en": "high accuracy",
-                    "vi": "độ chính xác cao"
-                  }
-                ],
-                "evidence_vi": "Ngược lại, nhiều tài liệu miễn phí trên Internet chứa lỗi ngữ pháp hoặc thiếu hệ thống, dễ khiến người mới học bị nhầm lẫn.",
-                "evidence_en": "By contrast, many free online materials contain grammar errors or unverified explanations that can easily confuse beginners.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "grammar errors",
-                      "vi": "lỗi ngữ pháp"
-                    },
-                    {
-                      "en": "confuse beginners",
-                      "vi": "gây nhầm lẫn cho người mới học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "language experts",
-                    "vi": "chuyên gia ngôn ngữ"
+                    "en": "checked by experts",
+                    "vi": "kiểm duyệt bởi chuyên gia"
                   },
                   {
-                    "en": "high accuracy",
-                    "vi": "độ chính xác cao"
+                    "en": "accurate and reliable",
+                    "vi": "chuẩn xác và đáng tin cậy"
                   },
                   {
-                    "en": "grammar errors",
-                    "vi": "lỗi ngữ pháp"
+                    "en": "not distracted by",
+                    "vi": "không bị làm phiền bởi"
                   },
                   {
-                    "en": "confuse beginners",
-                    "vi": "gây nhầm lẫn cho người mới học"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: HẠN CHẾ XAO NHÃNG VÀ BẢO VỆ THỊ LỰC NGƯỜI HỌC",
-                "point_vi": "Học bằng sách giấy giúp học sinh tập trung sâu hơn, tránh bị phân tâm bởi thông báo điện thoại và giảm mỏi mắt.",
-                "point_en": "Studying with paper textbooks helps students focus deeply without digital distractions and protects their eyesight.",
-                "point_collocations": [
-                  {
-                    "en": "digital distractions",
-                    "vi": "sự xao nhãng kỹ thuật số"
+                    "en": "eye strain",
+                    "vi": "mỏi mắt"
                   },
                   {
-                    "en": "protects their eyesight",
-                    "vi": "bảo vệ thị lực"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể ghi chú trực tiếp bằng bút lên trang sách mà không bị cám dỗ mở mạng xã hội hay trò chơi như khi dùng máy tính bảng.",
-                "evidence_en": "Learners can underline key phrases and write notes directly on paper without being tempted to open social media or games on tablets.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "write notes directly",
-                      "vi": "ghi chú trực tiếp"
-                    },
-                    {
-                      "en": "underline key phrases",
-                      "vi": "gạch chân cụm từ trọng tâm"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "digital distractions",
-                    "vi": "sự xao nhãng kỹ thuật số"
+                    "en": "plan lessons easily",
+                    "vi": "soạn bài dễ dàng"
                   },
                   {
-                    "en": "protects their eyesight",
-                    "vi": "bảo vệ thị lực"
+                    "en": "fair access",
+                    "vi": "tiếp cận công bằng"
                   },
                   {
-                    "en": "write notes directly",
-                    "vi": "ghi chú trực tiếp"
+                    "en": "underline key points",
+                    "vi": "gạch chân ý chính"
                   },
                   {
-                    "en": "underline key phrases",
-                    "vi": "gạch chân cụm từ trọng tâm"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: CÔNG BẰNG VÀ KHÔNG PHỤ THUỘC VÀO INTERNET HAY ĐIỆN",
-                "point_vi": "Sách giáo khoa in có thể sử dụng ở mọi lớp học mà không cần đường truyền Internet mạnh hay thiết bị đắt tiền.",
-                "point_en": "Printed textbooks work reliably in any classroom without needing fast Internet or expensive electronic devices.",
-                "point_collocations": [
-                  {
-                    "en": "work reliably",
-                    "vi": "sử dụng ổn định đáng tin cậy"
-                  },
-                  {
-                    "en": "expensive electronic devices",
-                    "vi": "thiết bị điện tử đắt tiền"
-                  }
-                ],
-                "evidence_vi": "Điều này đặc biệt quan trọng tại các trường vùng nông thôn hoặc gia đình thu nhập thấp nơi không phải học sinh nào cũng có máy tính riêng.",
-                "evidence_en": "This is especially vital in rural schools or low-income families where not every student owns a personal laptop or tablet.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "rural schools",
-                      "vi": "trường học vùng nông thôn"
-                    },
-                    {
-                      "en": "personal laptop",
-                      "vi": "máy tính xách tay cá nhân"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "work reliably",
-                    "vi": "sử dụng ổn định đáng tin cậy"
-                  },
-                  {
-                    "en": "expensive electronic devices",
-                    "vi": "thiết bị điện tử đắt tiền"
-                  },
-                  {
-                    "en": "rural schools",
-                    "vi": "trường học vùng nông thôn"
-                  },
-                  {
-                    "en": "personal laptop",
-                    "vi": "máy tính xách tay cá nhân"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: GIÚP GIÁO VIÊN TIẾT KIỆM THỜI GIAN SOẠN BÀI VÀ ĐỒNG BỘ CHƯƠNG TRÌNH",
-                "point_vi": "Sách giáo khoa cung cấp sẵn bài đọc, bài tập và bài kiểm tra giúp giáo viên tiết kiệm đáng kể thời gian chuẩn bị.",
-                "point_en": "Textbooks include ready-made readings, exercises, and tests that save teachers valuable preparation time.",
-                "point_collocations": [
-                  {
-                    "en": "preparation time",
-                    "vi": "thời gian soạn bài"
-                  },
-                  {
-                    "en": "ready-made exercises",
-                    "vi": "bài tập thiết kế sẵn"
-                  }
-                ],
-                "evidence_vi": "Nhờ có tài liệu chuẩn chung, giáo viên có thể dành nhiều năng lượng hơn cho việc sửa lỗi phát âm và hỗ trợ từng học sinh trên lớp.",
-                "evidence_en": "With a standard shared coursebook, teachers can devote more energy to correcting pronunciation and supporting individual students in class.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "correcting pronunciation",
-                      "vi": "sửa lỗi phát âm"
-                    },
-                    {
-                      "en": "individual students",
-                      "vi": "từng học sinh"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "preparation time",
-                    "vi": "thời gian soạn bài"
-                  },
-                  {
-                    "en": "ready-made exercises",
-                    "vi": "bài tập thiết kế sẵn"
-                  },
-                  {
-                    "en": "correcting pronunciation",
-                    "vi": "sửa lỗi phát âm"
-                  },
-                  {
-                    "en": "individual students",
-                    "vi": "từng học sinh"
+                    "en": "before exams",
+                    "vi": "trước kỳ thi"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: TÀI NGUYÊN SỐ TƯƠNG TÁC TĂNG HỨNG THÚ VÀ KỸ NĂNG NGHE NÓI",
-                "point_vi": "Tài nguyên số tương tác giúp bài học ngoại ngữ sinh động hơn và luyện kỹ năng nghe nói tự nhiên hiệu quả hơn.",
-                "point_en": "Interactive digital resources make language lessons far more engaging and train natural listening and speaking better.",
+                "title": "VIEW 02: ƯU THẾ VƯỢT TRỘI CỦA TÀI NGUYÊN SỐ TƯƠNG TÁC",
+                "point_vi": "Ngược lại, tài nguyên số tương tác đang mang lại trải nghiệm học ngoại ngữ sinh động và hiệu quả hơn nhiều.",
+                "point_en": "In contrast, interactive digital resources offer a much livelier and more effective language learning experience.",
                 "point_collocations": [
                   {
                     "en": "interactive digital resources",
                     "vi": "tài nguyên số tương tác"
                   },
                   {
-                    "en": "listening and speaking",
-                    "vi": "kỹ năng nghe và nói"
+                    "en": "learning experience",
+                    "vi": "trải nghiệm học tập"
                   }
                 ],
-                "evidence_vi": "Video bản ngữ, podcast, trò chơi từ vựng và bài luyện phát âm trực tuyến giúp học sinh nghe giọng nói thực tế thay vì chỉ đọc chữ in.",
-                "evidence_en": "Native videos, podcasts, vocabulary games, and pronunciation apps expose learners to authentic spoken language rather than silent printed text.",
+                "evidence_vi": "Video, podcast và bài nghe trực tuyến giúp học sinh tiếp xúc với giọng nói tự nhiên của người bản xứ mỗi ngày. Khác với sách in dễ bị cũ kỹ, tài liệu số luôn được cập nhật nhanh các chủ đề thời sự và cách diễn đạt hiện đại. Các ứng dụng thông minh còn chấm bài ngay lập tức, sửa lỗi phát âm và điều chỉnh bài tập theo tốc độ từng học viên. Bên cạnh đó, trò chơi trắc nghiệm trực tuyến giúp giờ học vui nhộn và khuyến khích cả những bạn nhút nhát mạnh dạn tham gia. Cuối cùng, tài liệu điện tử giúp học sinh không phải mang cặp sách nặng và góp phần giảm lượng giấy in thải ra môi trường.",
+                "evidence_en": "Online videos, podcasts, and audio clips help students listen to natural native speakers every day. Unlike paper books that quickly get outdated, digital materials are constantly updated with current topics and modern expressions. Smart apps also give instant feedback, check pronunciation, and adjust exercises to each learner's speed. Besides, online quiz games make lessons fun and encourage even shy students to take part actively. Finally, digital materials save students from carrying heavy books and help reduce paper waste for the environment.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "authentic spoken language",
-                      "vi": "ngôn ngữ nói thực tế"
+                      "en": "native speakers",
+                      "vi": "người bản xứ"
                     },
                     {
-                      "en": "pronunciation apps",
-                      "vi": "ứng dụng luyện phát âm"
+                      "en": "audio clips",
+                      "vi": "bài nghe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "get outdated",
+                      "vi": "bị lỗi thời"
+                    },
+                    {
+                      "en": "modern expressions",
+                      "vi": "cách diễn đạt hiện đại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "instant feedback",
+                      "vi": "phản hồi ngay lập tức"
+                    },
+                    {
+                      "en": "check pronunciation",
+                      "vi": "kiểm tra phát âm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online quiz games",
+                      "vi": "trò chơi trắc nghiệm trực tuyến"
+                    },
+                    {
+                      "en": "take part actively",
+                      "vi": "tham gia tích cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "carrying heavy books",
+                      "vi": "mang sách nặng"
+                    },
+                    {
+                      "en": "reduce paper waste",
+                      "vi": "giảm rác thải giấy"
                     }
                   ]
                 ],
@@ -296891,204 +295535,48 @@ const ESSAY_DATA = [
                     "vi": "tài nguyên số tương tác"
                   },
                   {
-                    "en": "listening and speaking",
-                    "vi": "kỹ năng nghe và nói"
+                    "en": "learning experience",
+                    "vi": "trải nghiệm học tập"
                   },
                   {
-                    "en": "authentic spoken language",
-                    "vi": "ngôn ngữ nói thực tế"
+                    "en": "native speakers",
+                    "vi": "người bản xứ"
                   },
                   {
-                    "en": "pronunciation apps",
-                    "vi": "ứng dụng luyện phát âm"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: CẬP NHẬT LIÊN TỤC NGÔN NGỮ VÀ CHỦ ĐỀ HIỆN ĐẠI",
-                "point_vi": "Tài liệu kỹ thuật số luôn cập nhật nhanh các từ vựng mới và chủ đề thực tế mà sách giáo khoa in thường bị lỗi thời.",
-                "point_en": "Digital resources stay up to date with modern vocabulary and current topics, whereas printed textbooks quickly become outdated.",
-                "point_collocations": [
-                  {
-                    "en": "become outdated",
-                    "vi": "trở nên lỗi thời"
+                    "en": "audio clips",
+                    "vi": "bài nghe"
                   },
                   {
-                    "en": "modern vocabulary",
-                    "vi": "từ vựng hiện đại"
-                  }
-                ],
-                "evidence_vi": "Giáo viên có thể đưa tin tức mới nhất, đoạn phim ngắn và bài báo đương đại vào bài giảng để học sinh học cách giao tiếp sát đời sống.",
-                "evidence_en": "Teachers can bring recent news articles, short films, and contemporary blogs into class so students learn practical, real-world communication.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "real-world communication",
-                      "vi": "giao tiếp thực tế đời sống"
-                    },
-                    {
-                      "en": "recent news articles",
-                      "vi": "bài báo thời sự mới nhất"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "become outdated",
-                    "vi": "trở nên lỗi thời"
+                    "en": "get outdated",
+                    "vi": "bị lỗi thời"
                   },
                   {
-                    "en": "modern vocabulary",
-                    "vi": "từ vựng hiện đại"
+                    "en": "modern expressions",
+                    "vi": "cách diễn đạt hiện đại"
                   },
-                  {
-                    "en": "real-world communication",
-                    "vi": "giao tiếp thực tế đời sống"
-                  },
-                  {
-                    "en": "recent news articles",
-                    "vi": "bài báo thời sự mới nhất"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: CÁ NHÂN HÓA VIỆC HỌC VÀ PHẢN HỒI TỨC THÌ",
-                "point_vi": "Các nền tảng học trực tuyến có thể điều chỉnh bài tập theo trình độ riêng và chấm điểm phản hồi ngay lập tức.",
-                "point_en": "Digital learning platforms adapt exercises to each student's level and give instant feedback.",
-                "point_collocations": [
                   {
                     "en": "instant feedback",
-                    "vi": "phản hồi tức thì"
+                    "vi": "phản hồi ngay lập tức"
                   },
                   {
-                    "en": "each student's level",
-                    "vi": "trình độ của từng học sinh"
-                  }
-                ],
-                "evidence_vi": "Học sinh yếu có thể luyện thêm các điểm ngữ pháp còn hổng trong khi bạn giỏi hơn tiếp tục thử sức với bài tập nâng cao.",
-                "evidence_en": "Weaker learners can review difficult grammar points repeatedly while faster students move ahead with more challenging tasks.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "challenging tasks",
-                      "vi": "bài tập nâng cao"
-                    },
-                    {
-                      "en": "grammar points",
-                      "vi": "điểm ngữ pháp"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "instant feedback",
-                    "vi": "phản hồi tức thì"
+                    "en": "check pronunciation",
+                    "vi": "kiểm tra phát âm"
                   },
                   {
-                    "en": "each student's level",
-                    "vi": "trình độ của từng học sinh"
+                    "en": "online quiz games",
+                    "vi": "trò chơi trắc nghiệm trực tuyến"
                   },
                   {
-                    "en": "challenging tasks",
-                    "vi": "bài tập nâng cao"
-                  },
-                  {
-                    "en": "grammar points",
-                    "vi": "điểm ngữ pháp"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: TIỆN LỢI, GỌN NHẸ VÀ THÂN THIỆN VỚI MÔI TRƯỜNG",
-                "point_vi": "Tài nguyên kỹ thuật số giúp giảm gánh nặng mang vác sách vở và hạn chế lượng giấy in tiêu thụ hằng năm.",
-                "point_en": "Digital materials save students from carrying heavy books and reduce paper waste every school year.",
-                "point_collocations": [
-                  {
-                    "en": "heavy books",
-                    "vi": "sách vở nặng nề"
-                  },
-                  {
-                    "en": "paper waste",
-                    "vi": "lãng phí giấy in"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể truy cập hàng trăm bài học, từ điển và tệp âm thanh ngay trên một thiết bị nhỏ gọn ở bất kỳ đâu.",
-                "evidence_en": "Students can access hundreds of lessons, dictionaries, and audio files on a single lightweight device anywhere they go.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "lightweight device",
-                      "vi": "thiết bị gọn nhẹ"
-                    },
-                    {
-                      "en": "audio files",
-                      "vi": "tệp âm thanh"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "heavy books",
-                    "vi": "sách vở nặng nề"
-                  },
-                  {
-                    "en": "paper waste",
-                    "vi": "lãng phí giấy in"
-                  },
-                  {
-                    "en": "lightweight device",
-                    "vi": "thiết bị gọn nhẹ"
-                  },
-                  {
-                    "en": "audio files",
-                    "vi": "tệp âm thanh"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: KHUYẾN KHÍCH TƯƠNG TÁC LỚP HỌC VÀ HỢP TÁC TRỰC TUYẾN",
-                "point_vi": "Công cụ số như trò chơi trắc nghiệm và bảng tương tác khuyến khích mọi học sinh, kể cả bạn nhút nhát, cùng tham gia.",
-                "point_en": "Digital tools such as interactive quizzes and shared boards encourage every learner, including shy students, to participate actively.",
-                "point_collocations": [
-                  {
-                    "en": "interactive quizzes",
-                    "vi": "trò chơi trắc nghiệm tương tác"
-                  },
-                  {
-                    "en": "participate actively",
-                    "vi": "tham gia tích cực"
-                  }
-                ],
-                "evidence_vi": "Các hoạt động trực tuyến sôi nổi biến lớp học ngoại ngữ thành môi trường năng động nơi học sinh hứng thú thực hành cùng nhau.",
-                "evidence_en": "Lively online polls and collaborative games transform language classes into dynamic spaces where learners enjoy practicing together.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "collaborative games",
-                      "vi": "trò chơi hợp tác"
-                    },
-                    {
-                      "en": "dynamic spaces",
-                      "vi": "không gian năng động"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "interactive quizzes",
-                    "vi": "trò chơi trắc nghiệm tương tác"
-                  },
-                  {
-                    "en": "participate actively",
+                    "en": "take part actively",
                     "vi": "tham gia tích cực"
                   },
                   {
-                    "en": "collaborative games",
-                    "vi": "trò chơi hợp tác"
+                    "en": "carrying heavy books",
+                    "vi": "mang sách nặng"
                   },
                   {
-                    "en": "dynamic spaces",
-                    "vi": "không gian năng động"
+                    "en": "reduce paper waste",
+                    "vi": "giảm rác thải giấy"
                   }
                 ]
               }
@@ -297097,654 +295585,242 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – Ý 01: KHUNG CHƯƠNG TRÌNH SƯ PHẠM KHOA HỌC VÀ NHẤT QUÁN (PEDAGOGICAL STRUCTURE)",
-                "point_vi": "Sách giáo khoa in vẫn giữ vai trò cốt lõi nhờ cung cấp khung chương trình sư phạm nhất quán và lộ trình phát triển ngôn ngữ có hệ thống.",
-                "point_en": "Printed textbooks remain indispensable because they deliver a coherent pedagogical framework and systematic linguistic progression.",
+                "title": "VIEW 01: ENDURING VALUE OF PRINTED TEXTBOOKS IN LANGUAGE LEARNING",
+                "point_vi": "Sách giáo khoa in vẫn giữ giá trị cốt lõi nhờ tính hệ thống, độ tin cậy học thuật và khả năng tiếp cận công bằng.",
+                "point_en": "Printed textbooks retain core value due to their structured progression, academic rigor, and universal accessibility.",
                 "point_collocations": [
+                  {
+                    "en": "structured progression",
+                    "vi": "tiến trình có hệ thống"
+                  },
+                  {
+                    "en": "academic rigor",
+                    "vi": "độ chuẩn xác học thuật"
+                  }
+                ],
+                "evidence_vi": "Trước hết, sách giáo khoa cung cấp khung sư phạm chặt chẽ giúp người học phát triển đồng bộ ngữ pháp, từ vựng và bốn kỹ năng ngôn ngữ. Thứ hai, tài liệu in trải qua quá trình thẩm định học thuật nghiêm ngặt đồng thời hỗ trợ đọc sâu và ghi nhớ tốt hơn màn hình số. Sách giáo khoa cũng bảo vệ sự công bằng trong giáo dục vì mọi học sinh đều tiếp cận được bất kể điều kiện kinh tế hay hạ tầng công nghệ. Ngoài ra, bộ sách chuẩn hóa giúp giảm tải gánh nặng soạn giảng cho giáo viên và duy trì chuẩn chất lượng đồng đều giữa các lớp học. Cuối cùng, hệ thống bài ôn tập và luyện tập bài bản trong sách in vẫn đặc biệt hiệu quả cho các kỳ thi năng lực ngoại ngữ chuẩn hóa.",
+                "evidence_en": "First, printed textbooks deliver a coherent pedagogical framework for systematically building grammar, vocabulary, and all four language skills. Second, printed textbooks undergo rigorous academic vetting while supporting deeper comprehension and stronger memory retention than screens. Textbooks also safeguard educational equity by remaining universally accessible regardless of household wealth or technological infrastructure. In addition, standardized textbooks ease lesson-preparation burdens for educators and maintain consistent academic standards across classes. Finally, the structured review sections and systematic drills in printed textbooks remain highly effective for standardized language exams.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pedagogical framework",
+                      "vi": "khung sư phạm"
+                    },
+                    {
+                      "en": "systematically building",
+                      "vi": "xây dựng có hệ thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic vetting",
+                      "vi": "thẩm định học thuật"
+                    },
+                    {
+                      "en": "memory retention",
+                      "vi": "khả năng ghi nhớ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "educational equity",
+                      "vi": "công bằng giáo dục"
+                    },
+                    {
+                      "en": "technological infrastructure",
+                      "vi": "hạ tầng công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lesson-preparation burdens",
+                      "vi": "gánh nặng soạn bài"
+                    },
+                    {
+                      "en": "academic standards",
+                      "vi": "chuẩn chất lượng học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "systematic drills",
+                      "vi": "bài luyện tập bài bản"
+                    },
+                    {
+                      "en": "standardized exams",
+                      "vi": "kỳ thi chuẩn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "structured progression",
+                    "vi": "tiến trình có hệ thống"
+                  },
+                  {
+                    "en": "academic rigor",
+                    "vi": "độ chuẩn xác học thuật"
+                  },
                   {
                     "en": "pedagogical framework",
-                    "vi": "khung chương trình sư phạm"
+                    "vi": "khung sư phạm"
                   },
                   {
-                    "en": "linguistic progression",
-                    "vi": "lộ trình phát triển ngôn ngữ"
-                  }
-                ],
-                "evidence_vi": "Việc tiếp thu một ngoại ngữ đòi hỏi sự tích lũy có chủ đích về ngữ pháp, từ vựng và bốn kỹ năng theo chuẩn đầu ra rõ ràng. Nếu chỉ dựa vào tài nguyên mạng rời rạc, học sinh rất dễ bị hổng kiến thức nền tảng và mất phương hướng trong quá trình ôn luyện dài hạn.",
-                "evidence_en": "Acquiring a foreign language demands deliberate scaffolding of grammar, lexical range, and core skills aligned with clear proficiency benchmarks. Relying solely on fragmented online resources risks leaving foundational gaps and undermining long-term curriculum continuity.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "deliberate scaffolding",
-                      "vi": "xây dựng kiến thức từng bước có chủ đích"
-                    },
-                    {
-                      "en": "proficiency benchmarks",
-                      "vi": "chuẩn trình độ đầu ra"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "fragmented online resources",
-                      "vi": "tài nguyên trực tuyến rời rạc"
-                    },
-                    {
-                      "en": "curriculum continuity",
-                      "vi": "tính liên tục của chương trình học"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "pedagogical framework",
-                    "vi": "khung chương trình sư phạm"
+                    "en": "systematically building",
+                    "vi": "xây dựng có hệ thống"
                   },
                   {
-                    "en": "linguistic progression",
-                    "vi": "lộ trình phát triển ngôn ngữ"
+                    "en": "academic vetting",
+                    "vi": "thẩm định học thuật"
                   },
                   {
-                    "en": "deliberate scaffolding",
-                    "vi": "xây dựng kiến thức từng bước có chủ đích"
+                    "en": "memory retention",
+                    "vi": "khả năng ghi nhớ"
                   },
-                  {
-                    "en": "proficiency benchmarks",
-                    "vi": "chuẩn trình độ đầu ra"
-                  },
-                  {
-                    "en": "fragmented online resources",
-                    "vi": "tài nguyên trực tuyến rời rạc"
-                  },
-                  {
-                    "en": "curriculum continuity",
-                    "vi": "tính liên tục của chương trình học"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 02: ĐỘ TIN CẬY HỌC THUẬT VÀ ĐỌC HIỂU CHUYÊN SÂU (RELIABILITY AND DEEP READING)",
-                "point_vi": "Sách giáo khoa trải qua quy trình biên tập học thuật nghiêm ngặt đồng thời hỗ trợ khả năng đọc hiểu sâu và ghi nhớ vượt trội hơn màn hình.",
-                "point_en": "Printed textbooks undergo rigorous academic vetting while supporting deeper reading comprehension and stronger memory retention than digital screens.",
-                "point_collocations": [
-                  {
-                    "en": "rigorous academic vetting",
-                    "vi": "thẩm định học thuật nghiêm ngặt"
-                  },
-                  {
-                    "en": "reading comprehension",
-                    "vi": "khả năng đọc hiểu"
-                  }
-                ],
-                "evidence_vi": "Nhiều nghiên cứu khoa học nhận thức chỉ ra rằng đọc văn bản trên giấy và ghi chú bằng tay giúp người học ghi nhớ cấu trúc câu và từ vựng sâu sắc hơn so với lướt màn hình. Hơn nữa, sách giấy loại bỏ hoàn toàn sự xao nhãng từ thông báo ứng dụng và bảo vệ học sinh khỏi tình trạng mỏi mắt kéo dài.",
-                "evidence_en": "Cognitive studies repeatedly show that reading physical pages and annotating by hand fosters deeper lexical retention than skimming backlit screens. Furthermore, printed coursebooks eliminate pop-up notifications and protect learners from prolonged visual fatigue.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "lexical retention",
-                      "vi": "khả năng ghi nhớ từ vựng"
-                    },
-                    {
-                      "en": "skimming backlit screens",
-                      "vi": "đọc lướt trên màn hình phát sáng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "pop-up notifications",
-                      "vi": "thông báo bật lên"
-                    },
-                    {
-                      "en": "visual fatigue",
-                      "vi": "mỏi mắt kéo dài"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "rigorous academic vetting",
-                    "vi": "thẩm định học thuật nghiêm ngặt"
-                  },
-                  {
-                    "en": "reading comprehension",
-                    "vi": "khả năng đọc hiểu"
-                  },
-                  {
-                    "en": "lexical retention",
-                    "vi": "khả năng ghi nhớ từ vựng"
-                  },
-                  {
-                    "en": "skimming backlit screens",
-                    "vi": "đọc lướt trên màn hình phát sáng"
-                  },
-                  {
-                    "en": "pop-up notifications",
-                    "vi": "thông báo bật lên"
-                  },
-                  {
-                    "en": "visual fatigue",
-                    "vi": "mỏi mắt kéo dài"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 03: BẢO ĐẢM CÔNG BẰNG GIÁO DỤC VÀ TÍNH ỔN ĐỊNH KỸ THUẬT (EDUCATIONAL EQUITY)",
-                "point_vi": "Sách giáo khoa in bảo đảm quyền tiếp cận học tập bình đẳng vì không phụ thuộc vào hạ tầng công nghệ hay điều kiện kinh tế gia đình.",
-                "point_en": "Printed textbooks safeguard educational equity by remaining universally accessible regardless of household wealth or technological infrastructure.",
-                "point_collocations": [
                   {
                     "en": "educational equity",
-                    "vi": "sự công bằng trong giáo dục"
-                  },
-                  {
-                    "en": "technological infrastructure",
-                    "vi": "hạ tầng công nghệ"
-                  }
-                ],
-                "evidence_vi": "Tại nhiều trường học thiếu ngân sách hoặc khu vực nông thôn, đường truyền Internet chập chờn và sự thiếu hụt thiết bị cá nhân có thể làm gián đoạn nghiêm trọng các lớp học thuần kỹ thuật số. Một cuốn sách in bền bỉ bảo đảm mọi học sinh đều có công cụ học tập ổn định và công bằng.",
-                "evidence_en": "In underfunded schools and rural districts, unstable Wi-Fi and limited access to personal tablets can severely disrupt fully digital classrooms. Durable printed books guarantee that every learner holds an identical, glitch-free learning tool regardless of socioeconomic background.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "underfunded schools",
-                      "vi": "trường học thiếu kinh phí"
-                    },
-                    {
-                      "en": "fully digital classrooms",
-                      "vi": "lớp học thuần kỹ thuật số"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "glitch-free learning tool",
-                      "vi": "công cụ học tập không lỗi kỹ thuật"
-                    },
-                    {
-                      "en": "socioeconomic background",
-                      "vi": "hoàn cảnh kinh tế - xã hội"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "educational equity",
-                    "vi": "sự công bằng trong giáo dục"
+                    "vi": "công bằng giáo dục"
                   },
                   {
                     "en": "technological infrastructure",
                     "vi": "hạ tầng công nghệ"
                   },
                   {
-                    "en": "underfunded schools",
-                    "vi": "trường học thiếu kinh phí"
-                  },
-                  {
-                    "en": "fully digital classrooms",
-                    "vi": "lớp học thuần kỹ thuật số"
-                  },
-                  {
-                    "en": "glitch-free learning tool",
-                    "vi": "công cụ học tập không lỗi kỹ thuật"
-                  },
-                  {
-                    "en": "socioeconomic background",
-                    "vi": "hoàn cảnh kinh tế - xã hội"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 04: GIẢM TẢI ÁP LỰC SOẠN GIẢNG VÀ CHUẨN HÓA ĐÁNH GIÁ (TEACHER EFFICIENCY)",
-                "point_vi": "Sách giáo khoa chuẩn hóa giúp giảm áp lực tìm kiếm tài liệu cho giáo viên và bảo đảm tính nhất quán giữa các lớp học.",
-                "point_en": "Standardized textbooks ease lesson-preparation burdens for educators and maintain consistent academic standards across classes.",
-                "point_collocations": [
-                  {
                     "en": "lesson-preparation burdens",
-                    "vi": "gánh nặng soạn giáo án"
+                    "vi": "gánh nặng soạn bài"
                   },
                   {
                     "en": "academic standards",
-                    "vi": "tiêu chuẩn học thuật"
-                  }
-                ],
-                "evidence_vi": "Việc tự tuyển chọn, kiểm chứng và thiết kế bài tập kỹ thuật số cho từng tiết học tiêu tốn rất nhiều thời gian, đặc biệt với giáo viên trẻ. Nhờ nền tảng bài học sẵn có, giáo viên có thể tập trung nâng cao chất lượng tương tác, sửa lỗi phát âm và kèm cặp học sinh trực tiếp.",
-                "evidence_en": "Sourcing, verifying, and designing bespoke digital activities for every lesson demands immense time, particularly for less experienced instructors. Relying on a vetted coursebook frees teachers to invest more energy in interactive speaking practice and individualized mentoring.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "bespoke digital activities",
-                      "vi": "hoạt động số tự thiết kế riêng"
-                    },
-                    {
-                      "en": "vetted coursebook",
-                      "vi": "giáo trình đã kiểm định"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "interactive speaking practice",
-                      "vi": "thực hành nói tương tác"
-                    },
-                    {
-                      "en": "individualized mentoring",
-                      "vi": "kèm cặp cá nhân hóa"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "lesson-preparation burdens",
-                    "vi": "gánh nặng soạn giáo án"
-                  },
-                  {
-                    "en": "academic standards",
-                    "vi": "tiêu chuẩn học thuật"
-                  },
-                  {
-                    "en": "bespoke digital activities",
-                    "vi": "hoạt động số tự thiết kế riêng"
-                  },
-                  {
-                    "en": "vetted coursebook",
-                    "vi": "giáo trình đã kiểm định"
-                  },
-                  {
-                    "en": "interactive speaking practice",
-                    "vi": "thực hành nói tương tác"
-                  },
-                  {
-                    "en": "individualized mentoring",
-                    "vi": "kèm cặp cá nhân hóa"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – Ý 05: HỖ TRỢ ÔN TẬP HỆ THỐNG VÀ CHUẨN BỊ KỲ THI CHUẨN HÓA (EXAM READINESS)",
-                "point_vi": "Cấu trúc tích hợp ôn tập và hệ thống bài tập chuẩn của sách giáo khoa đặc biệt hiệu quả cho các kỳ thi chứng chỉ ngoại ngữ.",
-                "point_en": "The structured review sections and systematic drills in printed textbooks remain highly effective for standardized language exams.",
-                "point_collocations": [
-                  {
-                    "en": "standardized language exams",
-                    "vi": "kỳ thi ngoại ngữ chuẩn hóa"
+                    "vi": "chuẩn chất lượng học thuật"
                   },
                   {
                     "en": "systematic drills",
-                    "vi": "bài tập thực hành có hệ thống"
-                  }
-                ],
-                "evidence_vi": "Các kỳ thi uy tín như VSTEP hay IELTS đòi hỏi người học nắm vững kiến thức hàn lâm, cấu trúc bài luận và chiến lược làm bài chặt chẽ. Sách giáo trình biên soạn chuyên biệt giúp học viên tự tra cứu, hệ thống hóa lỗi sai và ôn luyện có mục tiêu rõ ràng.",
-                "evidence_en": "Recognized assessments such as VSTEP and IELTS demand solid mastery of formal writing conventions, academic vocabulary, and structured test strategies. Dedicated coursebooks allow candidates to annotate rules, review mistakes systematically, and prepare with clear focus.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "formal writing conventions",
-                      "vi": "quy chuẩn viết học thuật"
-                    },
-                    {
-                      "en": "test strategies",
-                      "vi": "chiến lược làm bài thi"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "annotate rules",
-                      "vi": "ghi chú các quy tắc"
-                    },
-                    {
-                      "en": "review systematically",
-                      "vi": "ôn tập có hệ thống"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "standardized language exams",
-                    "vi": "kỳ thi ngoại ngữ chuẩn hóa"
+                    "vi": "bài luyện tập bài bản"
                   },
                   {
-                    "en": "systematic drills",
-                    "vi": "bài tập thực hành có hệ thống"
-                  },
-                  {
-                    "en": "formal writing conventions",
-                    "vi": "quy chuẩn viết học thuật"
-                  },
-                  {
-                    "en": "test strategies",
-                    "vi": "chiến lược làm bài thi"
-                  },
-                  {
-                    "en": "annotate rules",
-                    "vi": "ghi chú các quy tắc"
-                  },
-                  {
-                    "en": "review systematically",
-                    "vi": "ôn tập có hệ thống"
+                    "en": "standardized exams",
+                    "vi": "kỳ thi chuẩn hóa"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – Ý 01: TÁI HIỆN NGÔN NGỮ SỐNG ĐỘNG VÀ ĐA PHƯƠNG TIỆN (AUTHENTIC MULTIMEDIA IMMERSION)",
-                "point_vi": "Tài nguyên số tương tác mang lại trải nghiệm ngôn ngữ đa phương tiện chân thực vượt xa giới hạn tĩnh của trang giấy in.",
-                "point_en": "Interactive digital resources deliver authentic multimedia immersion that static printed pages simply cannot replicate.",
+                "title": "VIEW 02: ADVANTAGES OF INTERACTIVE DIGITAL LANGUAGE RESOURCES",
+                "point_vi": "Tuy nhiên, tài nguyên số tương tác đang chuyển đổi mạnh mẽ việc học ngoại ngữ nhờ tính cập nhật, cá nhân hóa và tương tác cao.",
+                "point_en": "However, interactive digital resources are transforming language learning through authentic immersion, personalization, and active engagement.",
                 "point_collocations": [
                   {
+                    "en": "authentic immersion",
+                    "vi": "đắm mình vào ngôn ngữ thực tế"
+                  },
+                  {
+                    "en": "active engagement",
+                    "vi": "sự tham gia tích cực"
+                  }
+                ],
+                "evidence_vi": "Tài nguyên số mang đến trải nghiệm nghe nhìn đa phương tiện chân thực với nhiều giọng bản xứ mà trang sách tĩnh không thể tái hiện. Khác với sách in dễ lỗi thời sau khi xuất bản, học liệu số liên tục được cập nhật theo ngôn ngữ và văn hóa đương đại. Các nền tảng học tập thông minh có thể cá nhân hóa tốc độ học và cung cấp phản hồi sửa lỗi tức thì theo điểm yếu từng học viên. Hơn nữa, tính năng tương tác và trò chơi hóa bài học giúp tăng mạnh động lực và khuyến khích học sinh rụt rè tham gia tích cực hơn. Cuối cùng, học liệu điện tử mang lại sự gọn nhẹ tiện lợi mọi lúc mọi nơi đồng thời giảm đáng kể chi phí in ấn và lượng giấy tiêu thụ.",
+                "evidence_en": "Interactive digital platforms deliver authentic multimedia immersion with diverse native accents that static printed pages cannot replicate. Unlike printed textbooks that quickly grow obsolete after publication, digital materials continuously evolve alongside contemporary language and culture. Adaptive digital platforms personalize learning pace and provide immediate diagnostic feedback tailored to each student's weaknesses. Moreover, interactive tools and gamified learning activities dramatically boost motivation and encourage shy learners to participate actively. Finally, digital resources offer effortless portability for anytime study while substantially lowering printing costs and paper consumption.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "multimedia immersion",
+                      "vi": "trải nghiệm đa phương tiện"
+                    },
+                    {
+                      "en": "static printed pages",
+                      "vi": "trang sách tĩnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "grow obsolete",
+                      "vi": "trở nên lỗi thời"
+                    },
+                    {
+                      "en": "contemporary culture",
+                      "vi": "văn hóa đương đại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personalize learning pace",
+                      "vi": "cá nhân hóa tốc độ học"
+                    },
+                    {
+                      "en": "diagnostic feedback",
+                      "vi": "phản hồi chẩn đoán lỗi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gamified learning",
+                      "vi": "trò chơi hóa học tập"
+                    },
+                    {
+                      "en": "boost motivation",
+                      "vi": "tăng động lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "effortless portability",
+                      "vi": "tính di động gọn nhẹ"
+                    },
+                    {
+                      "en": "paper consumption",
+                      "vi": "lượng giấy tiêu thụ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "authentic immersion",
+                    "vi": "đắm mình vào ngôn ngữ thực tế"
+                  },
+                  {
+                    "en": "active engagement",
+                    "vi": "sự tham gia tích cực"
+                  },
+                  {
                     "en": "multimedia immersion",
-                    "vi": "trải nghiệm đắm mình đa phương tiện"
+                    "vi": "trải nghiệm đa phương tiện"
                   },
                   {
                     "en": "static printed pages",
-                    "vi": "trang giấy in tĩnh"
-                  }
-                ],
-                "evidence_vi": "Học ngoại ngữ hiệu quả đòi hỏi tiếp xúc thường xuyên với ngữ điệu tự nhiên, giọng vùng miền đa dạng và ngữ cảnh giao tiếp thực tế. Các nền tảng số tích hợp video bản ngữ, podcast, phần mềm nhận diện phát âm bằng trí tuệ nhân tạo giúp cải thiện kỹ năng nghe nói nhanh hơn hẳn sách giấy truyền thống.",
-                "evidence_en": "Effective language acquisition requires regular exposure to natural intonation, diverse regional accents, and real-life conversational contexts. Digital platforms integrating native videos, podcasts, and AI-assisted pronunciation feedback accelerate listening and speaking fluency far beyond paper texts.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "natural intonation",
-                      "vi": "ngữ điệu tự nhiên"
-                    },
-                    {
-                      "en": "regional accents",
-                      "vi": "giọng vùng miền"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "pronunciation feedback",
-                      "vi": "phản hồi phát âm"
-                    },
-                    {
-                      "en": "speaking fluency",
-                      "vi": "sự trôi chảy khi nói"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "multimedia immersion",
-                    "vi": "trải nghiệm đắm mình đa phương tiện"
+                    "vi": "trang sách tĩnh"
                   },
-                  {
-                    "en": "static printed pages",
-                    "vi": "trang giấy in tĩnh"
-                  },
-                  {
-                    "en": "natural intonation",
-                    "vi": "ngữ điệu tự nhiên"
-                  },
-                  {
-                    "en": "regional accents",
-                    "vi": "giọng vùng miền"
-                  },
-                  {
-                    "en": "pronunciation feedback",
-                    "vi": "phản hồi phát âm"
-                  },
-                  {
-                    "en": "speaking fluency",
-                    "vi": "sự trôi chảy khi nói"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 02: CẬP NHẬT TỨC THỜI NGÔN NGỮ ĐƯƠNG ĐẠI (REAL-TIME CURRENCY)",
-                "point_vi": "Không giống sách giáo khoa nhanh chóng lỗi thời sau vài năm xuất bản, tài nguyên số luôn cập nhật sát sao ngôn ngữ và văn hóa hiện đại.",
-                "point_en": "Unlike printed textbooks that quickly grow obsolete after publication, digital materials continuously evolve alongside contemporary language and culture.",
-                "point_collocations": [
                   {
                     "en": "grow obsolete",
-                    "vi": "nhanh chóng lỗi thời"
+                    "vi": "trở nên lỗi thời"
                   },
                   {
-                    "en": "contemporary language",
-                    "vi": "ngôn ngữ đương đại"
-                  }
-                ],
-                "evidence_vi": "Ngôn ngữ biến đổi không ngừng theo công nghệ và đời sống xã hội, khiến nhiều bài đọc về thư giấy hay công nghệ cũ trong sách in trở nên xa rời thực tế. Tài nguyên trực tuyến cho phép giáo viên khai thác bài báo mới nhất, cách diễn đạt hiện hành và chủ đề toàn cầu đang được giới trẻ quan tâm.",
-                "evidence_en": "Living languages evolve rapidly alongside technology and social trends, leaving printed chapters about outdated gadgets or stiff dialogues disconnected from reality. Online resources allow instructors to weave current journalism, modern idioms, and relevant global debates seamlessly into lessons.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "stiff dialogues",
-                      "vi": "hội thoại cứng nhắc"
-                    },
-                    {
-                      "en": "disconnected from reality",
-                      "vi": "xa rời thực tế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "current journalism",
-                      "vi": "báo chí thời sự hiện hành"
-                    },
-                    {
-                      "en": "modern idioms",
-                      "vi": "thành ngữ hiện đại"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "grow obsolete",
-                    "vi": "nhanh chóng lỗi thời"
+                    "en": "contemporary culture",
+                    "vi": "văn hóa đương đại"
                   },
                   {
-                    "en": "contemporary language",
-                    "vi": "ngôn ngữ đương đại"
-                  },
-                  {
-                    "en": "stiff dialogues",
-                    "vi": "hội thoại cứng nhắc"
-                  },
-                  {
-                    "en": "disconnected from reality",
-                    "vi": "xa rời thực tế"
-                  },
-                  {
-                    "en": "current journalism",
-                    "vi": "báo chí thời sự hiện hành"
-                  },
-                  {
-                    "en": "modern idioms",
-                    "vi": "thành ngữ hiện đại"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 03: CÁ NHÂN HÓA LỘ TRÌNH VÀ PHẢN HỒI THÍCH ỨNG (ADAPTIVE PERSONALIZATION)",
-                "point_vi": "Công nghệ học tập thích ứng cho phép cá nhân hóa độ khó bài tập và cung cấp phản hồi tức thì cho từng người học.",
-                "point_en": "Adaptive digital platforms personalize learning pace and provide immediate diagnostic feedback tailored to each student.",
-                "point_collocations": [
-                  {
-                    "en": "adaptive platforms",
-                    "vi": "nền tảng học thích ứng"
-                  },
-                  {
-                    "en": "diagnostic feedback",
-                    "vi": "phản hồi chẩn đoán lỗi"
-                  }
-                ],
-                "evidence_vi": "Một cuốn sách giáo khoa duy nhất khó lòng đáp ứng đồng thời cả học sinh mất gốc lẫn học sinh xuất sắc trong cùng một lớp đông. Phần mềm học ngôn ngữ thông minh có thể tự động gợi ý bài ôn tập cho từng lỗ hổng cụ thể và theo dõi tiến bộ chi tiết của mỗi cá nhân.",
-                "evidence_en": "A single uniform textbook struggles to serve both struggling learners and advanced students inside a mixed-ability classroom. Intelligent learning apps automatically assign targeted revision for individual weak spots while tracking mastery with precision.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "mixed-ability classroom",
-                      "vi": "lớp học nhiều trình độ khác nhau"
-                    },
-                    {
-                      "en": "targeted revision",
-                      "vi": "ôn tập đúng trọng tâm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "individual weak spots",
-                      "vi": "điểm yếu riêng của từng người"
-                    },
-                    {
-                      "en": "track mastery",
-                      "vi": "theo dõi mức độ thành thạo"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "adaptive platforms",
-                    "vi": "nền tảng học thích ứng"
+                    "en": "personalize learning pace",
+                    "vi": "cá nhân hóa tốc độ học"
                   },
                   {
                     "en": "diagnostic feedback",
                     "vi": "phản hồi chẩn đoán lỗi"
                   },
                   {
-                    "en": "mixed-ability classroom",
-                    "vi": "lớp học nhiều trình độ khác nhau"
+                    "en": "gamified learning",
+                    "vi": "trò chơi hóa học tập"
                   },
                   {
-                    "en": "targeted revision",
-                    "vi": "ôn tập đúng trọng tâm"
+                    "en": "boost motivation",
+                    "vi": "tăng động lực"
                   },
-                  {
-                    "en": "individual weak spots",
-                    "vi": "điểm yếu riêng của từng người"
-                  },
-                  {
-                    "en": "track mastery",
-                    "vi": "theo dõi mức độ thành thạo"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 04: TĂNG ĐỘNG LỰC HỌC TẬP QUA TRÒ CHƠI HÓA (GAMIFICATION AND ENGAGEMENT)",
-                "point_vi": "Các yếu tố tương tác và trò chơi hóa trên nền tảng số thúc đẩy mạnh mẽ động lực và sự tham gia chủ động của học sinh thế hệ mới.",
-                "point_en": "Interactive features and gamified learning tools dramatically boost motivation and active participation among digital-native learners.",
-                "point_collocations": [
-                  {
-                    "en": "gamified learning tools",
-                    "vi": "công cụ học tập trò chơi hóa"
-                  },
-                  {
-                    "en": "digital-native learners",
-                    "vi": "người học thế hệ số"
-                  }
-                ],
-                "evidence_vi": "Các câu đố trực tiếp, dự án viết chung trên đám mây và cuộc gọi trao đổi ngôn ngữ với bạn học quốc tế biến giờ học ngoại ngữ thành trải nghiệm giao tiếp thực thụ. Ngay cả những học sinh vốn rụt rè cũng mạnh dạn đóng góp ý kiến hơn khi tham gia qua công cụ tương tác nhóm.",
-                "evidence_en": "Live quizzes, collaborative cloud writing tasks, and virtual language exchanges with international peers turn foreign-language study into genuine communication. Even reserved learners frequently participate far more confidently through interactive digital response tools.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "collaborative cloud tasks",
-                      "vi": "bài tập cộng tác trên đám mây"
-                    },
-                    {
-                      "en": "virtual language exchanges",
-                      "vi": "giao lưu ngôn ngữ trực tuyến"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "reserved learners",
-                      "vi": "người học rụt rè"
-                    },
-                    {
-                      "en": "digital response tools",
-                      "vi": "công cụ phản hồi tương tác số"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "gamified learning tools",
-                    "vi": "công cụ học tập trò chơi hóa"
-                  },
-                  {
-                    "en": "digital-native learners",
-                    "vi": "người học thế hệ số"
-                  },
-                  {
-                    "en": "collaborative cloud tasks",
-                    "vi": "bài tập cộng tác trên đám mây"
-                  },
-                  {
-                    "en": "virtual language exchanges",
-                    "vi": "giao lưu ngôn ngữ trực tuyến"
-                  },
-                  {
-                    "en": "reserved learners",
-                    "vi": "người học rụt rè"
-                  },
-                  {
-                    "en": "digital response tools",
-                    "vi": "công cụ phản hồi tương tác số"
-                  }
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – Ý 05: TÍNH DI ĐỘNG VÀ BỀN VỮNG MÔI TRƯỜNG (PORTABILITY AND SUSTAINABILITY)",
-                "point_vi": "Tài nguyên số mang lại sự linh hoạt tối đa mọi lúc mọi nơi đồng thời giảm đáng kể chi phí in ấn và tác động môi trường.",
-                "point_en": "Digital resources offer effortless portability for anytime study while substantially lowering printing costs and paper consumption.",
-                "point_collocations": [
                   {
                     "en": "effortless portability",
-                    "vi": "tính di động linh hoạt"
+                    "vi": "tính di động gọn nhẹ"
                   },
                   {
                     "en": "paper consumption",
-                    "vi": "lượng tiêu thụ giấy"
-                  }
-                ],
-                "evidence_vi": "Thay vì tái bản và tiêu hủy hàng triệu cuốn sách giáo khoa giấy mỗi khi cải cách chương trình, nội dung điện tử có thể cập nhật tức thì chỉ bằng một bản chỉnh sửa trực tuyến. Điều này vừa giảm bớt gánh nặng cặp sách cho học sinh vừa góp phần bảo vệ tài nguyên rừng.",
-                "evidence_en": "Rather than reprinting and discarding millions of paper volumes whenever curricula change, digital syllabi can be revised instantaneously online. This shift lightens students' heavy schoolbags while supporting broader environmental sustainability.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "revised instantaneously",
-                      "vi": "chỉnh sửa cập nhật tức thì"
-                    },
-                    {
-                      "en": "digital syllabi",
-                      "vi": "giáo trình điện tử"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "environmental sustainability",
-                      "vi": "phát triển bền vững môi trường"
-                    },
-                    {
-                      "en": "heavy schoolbags",
-                      "vi": "cặp sách nặng nề"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "effortless portability",
-                    "vi": "tính di động linh hoạt"
-                  },
-                  {
-                    "en": "paper consumption",
-                    "vi": "lượng tiêu thụ giấy"
-                  },
-                  {
-                    "en": "revised instantaneously",
-                    "vi": "chỉnh sửa cập nhật tức thì"
-                  },
-                  {
-                    "en": "digital syllabi",
-                    "vi": "giáo trình điện tử"
-                  },
-                  {
-                    "en": "environmental sustainability",
-                    "vi": "phát triển bền vững môi trường"
-                  },
-                  {
-                    "en": "heavy schoolbags",
-                    "vi": "cặp sách nặng nề"
+                    "vi": "lượng giấy tiêu thụ"
                   }
                 ]
               }

@@ -2322,6 +2322,10 @@ function splitSentences(text) {
 // --- Interactive Idea Selection Helpers ---
 function hasSelectableIdeas(topic) {
   if (!topic) return false;
+  // Dạng luận 04 (Discussion Essays): thân bài 2 đoạn = 2 quan điểm (1 luận điểm + 5 luận cứ/đoạn), không cho học viên tự chọn
+  if (typeof currentCategory !== 'undefined' && currentCategory && Number(currentCategory.id) === 4) {
+    return false;
+  }
   let details = topic.details;
   if (!details && topic.approaches && topic.approaches.length > 0) {
     details = topic.approaches[0].details;
