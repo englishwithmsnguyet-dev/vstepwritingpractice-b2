@@ -1071,7 +1071,7 @@ function startPractice(catId, topicId) {
     if (userClass === 'B212') {
       showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Lớp hiện mở tất cả các đề thuộc DẠNG LUẬN 01!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
-      showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}. Hiện tại Dạng 02 mở các đề phân tích "Nguyên nhân & Giải pháp", "Nguyên nhân & Ảnh hưởng" cùng Đề 16 & 28 (đủ 5 bước)!`, 'warning');
+      showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 & DẠNG LUẬN 02 (đủ 5 bước)!`, 'warning');
     } else {
       showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}!`, 'warning');
     }
@@ -10953,25 +10953,9 @@ function isTopicAllowedForUser(catId, topicId, topic) {
   }
 
   // Classes ONB103, 0NB103, CB211, CB213:
-  // - Category 1: ALL topics are unlocked
-  // - Category 2: ONLY topics analyzing "Nguyên nhân & Giải pháp" OR "Nguyên nhân & Ảnh hưởng" are unlocked, plus Topic 16 (Khởi nghiệp ở giới trẻ) & Topic 28 (Tội phạm mạng); other topics remain locked
+  // - Category 1 & Category 2 (TYPE 01 & TYPE 02): ALL topics are unlocked (full 5 steps)
   if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
-    if (catId === 1 || String(catId) === '1') return true;
-    if (catId === 2 || String(catId) === '2') {
-      const tid = Number(topicId || (topic ? topic.id : 0));
-      const allowedCat2Ids = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 23, 24, 27, 30, 32, 33, 34, 36, 37, 40, 41, 42, 43];
-      if (allowedCat2Ids.includes(tid)) return true;
-      if (topic) {
-        const subtype = typeof getTopicSubtypeLabel === 'function' ? getTopicSubtypeLabel(topic, 2) : '';
-        if (subtype === 'NGUYÊN NHÂN & GIẢI PHÁP' || subtype === 'NGUYÊN NHÂN & ẢNH HƯỞNG') return true;
-      }
-      // Additionally open Topic 16 (Khởi nghiệp ở giới trẻ) and Topic 28 (Tội phạm mạng) in Category 2
-      if (tid === 16 || tid === 28) {
-        return true;
-      }
-      return false;
-    }
-    return false;
+    return catId === 1 || catId === 2 || String(catId) === '1' || String(catId) === '2';
   }
 
   return true;
