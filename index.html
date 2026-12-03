@@ -6,7 +6,11 @@
   <title>PHÒNG VIẾT LUẬN B2 - ENGLISH WITH MISS NGUYET</title>
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=166">
+  <link rel="stylesheet" href="pro_redesign.css?v=1">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -44,59 +48,50 @@
       <nav class="nav-menu">
         <li class="nav-item">
           <a class="nav-link active" onclick="switchScreen('dashboard')">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
-            </svg>
-            HOME PAGE
+            <i class="fa-solid fa-house"></i>
+            <span>HOME PAGE</span>
           </a>
         </li>
+
+        <li class="nav-item">
+          <span class="nav-section-label">CÁC DẠNG LUẬN VSTEP</span>
+        </li>
+
         <li class="nav-item">
           <a class="nav-link" id="nav-link-cat-1" onclick="switchCategory(1)">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3" />
-            </svg>
-            Advantages & Disadvantages
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span>Advantages & Disadvantages</span>
           </a>
         </li>
         <li class="nav-item">
           <a class="nav-link" id="nav-link-cat-2" onclick="switchCategory(2)">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-            </svg>
-            Causes, Effects & Solutions
+            <i class="fa-solid fa-diagram-project"></i>
+            <span>Causes, Effects & Solutions</span>
           </a>
         </li>
         <li class="nav-item">
           <a class="nav-link" id="nav-link-cat-3" onclick="switchCategory(3)">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9s3 0 3 3.5-3 3.5-3 3.5h-9s-3 0-3-3.5 3-3.5 3-3.5zM10.5 14.25v2.25M13.5 14.25v2.25" />
-            </svg>
-            Opinion Essays
+            <i class="fa-solid fa-comment-dots"></i>
+            <span>Opinion Essays</span>
           </a>
         </li>
         <li class="nav-item">
           <a class="nav-link" id="nav-link-cat-4" onclick="switchCategory(4)">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 10.742l1.968-.5a1.5 1.5 0 001.127-1.127l.5-1.969a1.5 1.5 0 012.772 0l.5 1.97a1.5 1.5 0 001.127 1.126l1.97.5a1.5 1.5 0 010 2.772l-1.97.5a1.5 1.5 0 00-1.126 1.127l-.5 1.97a1.5 1.5 0 01-2.772 0l-.5-1.97a1.5 1.5 0 00-1.127-1.126l-1.969-.5a1.5 1.5 0 010-2.772zM2 19.5h20" />
-            </svg>
-            Discussion Essays
+            <i class="fa-solid fa-people-arrows"></i>
+            <span>Discussion Essays</span>
           </a>
         </li>
         
-        <li class="nav-item" style="margin-top: 1.5rem; border-top: 1px solid var(--panel-border); padding-top: 1rem;">
+        <li class="nav-item" style="margin-top: 1rem; border-top: 1px solid var(--panel-border); padding-top: 0.75rem;">
           <a class="nav-link" onclick="switchScreen('history')">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            Lịch sử bài viết
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>Lịch sử bài viết</span>
           </a>
         </li>
         <li class="nav-item">
           <a class="nav-link" onclick="switchScreen('drafts')">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5A3.375 3.375 0 0010.125 2.25H6.108c-.41 0-.796.223-1.002.585l-1.62 2.855A1.125 1.125 0 004.5 6.273v12.727c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125v-4.75z" />
-            </svg>
-            Bản nháp đã lưu
+            <i class="fa-solid fa-floppy-disk"></i>
+            <span>Bản nháp đã lưu</span>
           </a>
         </li>
       </nav>
@@ -114,18 +109,15 @@
         <div class="theme-toggle">
           <span class="theme-label">Giao diện</span>
           <div class="theme-btn-group">
-            <button class="theme-btn active" onclick="setTheme('light')" id="theme-light">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" style="width: 14px; height: 14px;">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M3 12h2.25m-.386-6.364l1.591 1.591M12 7.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9z" />
-              </svg>
+            <button class="theme-btn active" onclick="setTheme('light')" id="theme-light" title="Giao diện sáng">
+              <i class="fa-solid fa-sun" style="font-size: 13px;"></i>
             </button>
-            <button class="theme-btn" onclick="setTheme('dark')" id="theme-dark">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" style="width: 14px; height: 14px;">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
-              </svg>
+            <button class="theme-btn" onclick="setTheme('dark')" id="theme-dark" title="Giao diện tối">
+              <i class="fa-solid fa-moon" style="font-size: 13px;"></i>
             </button>
           </div>
         </div>
+        <div class="sidebar-footer-hashtag">#englishwithmissnguyet</div>
       </div>
     </aside>
     
@@ -136,14 +128,30 @@
     <main class="main-content">
       <!-- Header Bar -->
       <header class="top-header">
-        <button id="mobile-menu-btn" class="mobile-menu-btn" onclick="toggleMobileSidebar()" aria-label="Menu" title="Menu">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor" style="width: 22px; height: 22px;">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-          </svg>
-        </button>
-        <h1 class="page-title" id="page-header-title">PHÒNG VIẾT LUẬN B2</h1>
-        <a href="https://www.facebook.com/nguyetpham28" target="_blank" class="header-middle-brand">ENGLISH WITH MISS NGUYET</a>
+        <div class="header-left">
+          <button id="mobile-menu-btn" class="mobile-menu-btn" onclick="toggleMobileSidebar()" aria-label="Menu" title="Menu">
+            <i class="fa-solid fa-bars" style="font-size: 18px;"></i>
+          </button>
+          <h1 class="page-title" id="page-header-title">PHÒNG VIẾT LUẬN B2</h1>
+        </div>
+        <a href="https://www.facebook.com/nguyetpham28" target="_blank" rel="noopener noreferrer" class="header-middle-brand">ENGLISH WITH MISS NGUYET</a>
         <div class="header-actions">
+          <!-- Gamification Stats & Controls -->
+          <div class="gamify-header-group">
+            <div class="streak-badge" id="header-streak-badge" onclick="openBadgesModal()" title="Chuỗi ngày luyện viết liên tục">
+              <i class="fa-solid fa-fire" style="color: #f97316;"></i> <span id="streak-days">1</span> <span class="hide-xs">ngày</span>
+            </div>
+            <div class="xp-badge" id="header-xp-badge" onclick="openBadgesModal()" title="Điểm kinh nghiệm (XP) tích lũy">
+              <i class="fa-solid fa-star" style="color: #eab308;"></i> <span id="user-xp">100</span> <span class="hide-xs">XP</span>
+            </div>
+            <button type="button" class="icon-round-btn sound-toggle-btn" id="soundToggleBtn" onclick="toggleSound()" title="Bật/Tắt âm thanh tương tác">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+            <button type="button" class="icon-round-btn achieve-btn" onclick="openBadgesModal()" title="Bảng thành tích & Huy hiệu">
+              <i class="fa-solid fa-trophy" style="color: #f59e0b;"></i>
+            </button>
+          </div>
+
           <div class="search-box" id="global-search-container">
             <input type="text" class="search-input" id="search-input-field" placeholder="Tìm đề tài, từ khóa..." oninput="handleSearch(this.value)">
             <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -175,9 +183,7 @@
         <div class="stats-row">
           <div class="stats-card">
             <div class="stats-icon-wrapper" style="background-color: var(--success-bg); color: var(--success);">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px; height: 24px;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
+              <i class="fa-solid fa-circle-check"></i>
             </div>
             <div class="stats-info">
               <h3>Đã viết</h3>
@@ -186,9 +192,7 @@
           </div>
           <div class="stats-card">
             <div class="stats-icon-wrapper" style="background-color: var(--info-bg); color: var(--info);">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px; height: 24px;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
-              </svg>
+              <i class="fa-solid fa-floppy-disk"></i>
             </div>
             <div class="stats-info">
               <h3>Bản nháp</h3>
@@ -197,9 +201,7 @@
           </div>
           <div class="stats-card">
             <div class="stats-icon-wrapper" style="background-color: var(--warning-bg); color: var(--warning);">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px; height: 24px;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-              </svg>
+              <i class="fa-solid fa-book-bookmark"></i>
             </div>
             <div class="stats-info">
               <h3>Từ vựng tích lũy</h3>
@@ -208,9 +210,7 @@
           </div>
           <div class="stats-card">
             <div class="stats-icon-wrapper" style="background-color: var(--danger-bg); color: var(--danger);">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width: 24px; height: 24px;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
+              <i class="fa-solid fa-award"></i>
             </div>
             <div class="stats-info">
               <h3>Điểm trung bình</h3>
@@ -303,6 +303,9 @@
                   <span class="item-meta">Kết hợp linh hoạt câu đơn, câu ghép và câu phức. Tránh các lỗi sai chính tả cơ bản.</span>
                 </li>
               </ul>
+              <button type="button" class="btn-rubric-lookup" onclick="openRubricModal()">
+                <i class="fa-solid fa-table-list"></i> Tra cứu Thang điểm Chuẩn VSTEP Task 2
+              </button>
             </div>
           </div>
         </div>
@@ -356,14 +359,40 @@
           
           <!-- CENTER PANEL: main text editor (Takes full space) -->
           <div class="workspace-pane">
-            <div class="resources-header" style="border-bottom: 1px solid var(--panel-border); background-color: rgba(0, 0, 0, 0.05); padding: 0.75rem 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-direction: row; gap: 1rem;">
+            <div class="resources-header" style="border-bottom: 1px solid var(--panel-border); background-color: rgba(0, 0, 0, 0.03); padding: 0.75rem 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-direction: row; gap: 1rem; flex-wrap: wrap;">
               <div style="display: flex; flex-direction: column; gap: 0.15rem;">
-                <span class="topic-header-title" id="workspace-topic-title" style="font-size: 1.15rem; font-weight: 700; color: var(--accent-primary); margin: 0; text-transform: uppercase;">Chủ đề viết bài</span>
-                <span id="workspace-topic-category" style="font-size: 0.8rem; color: var(--text-muted);">Dạng luận</span>
+                <span class="topic-header-title" id="workspace-topic-title" style="font-size: 1.15rem; font-weight: 800; color: var(--accent-primary); margin: 0; text-transform: uppercase;">Chủ đề viết bài</span>
+                <span id="workspace-topic-category" style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Dạng luận</span>
               </div>
-              <div style="display: flex; align-items: center; gap: 0.5rem;">
+              <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+                <button type="button" class="btn-ws-outline" onclick="openMasterOutlineModal()" title="Xem khung dàn ý chuẩn 4 đoạn của Miss Nguyet">
+                  <i class="fa-solid fa-list-check" style="color: var(--accent-primary);"></i> DÀN Ý CHUẨN
+                </button>
+                <button type="button" class="btn-ws-outline" onclick="openRubricModal()" title="Tra cứu thang điểm chính thức VSTEP Writing Task 2">
+                  <i class="fa-solid fa-award" style="color: #f59e0b;"></i> THANG ĐIỂM
+                </button>
                 <span class="workspace-stick-badge" id="workspace-stick-badge" style="display: none;" onclick="toggleCurrentTopicStick()" title="Nhấp để chuyển trạng thái Đã viết / Chưa viết">✓ ĐÃ VIẾT</span>
-                <span class="detail-badge" id="workspace-enrichment-badge" style="padding: 0.25rem 0.65rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; color: #fff;">Nâng cao</span>
+                <span class="detail-badge" id="workspace-enrichment-badge" style="padding: 0.28rem 0.7rem; border-radius: 999px; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #fff;">Nâng cao</span>
+              </div>
+            </div>
+
+            <!-- Workspace Action Bar -->
+            <div class="workspace-action-bar" id="workspace-action-bar">
+              <div class="workspace-action-left">
+                <span class="workspace-action-tag" id="workspace-step-status-tag">
+                  <i class="fa-solid fa-layer-group"></i> BƯỚC 1 / 5: ĐỌC HIỂU ĐỀ
+                </span>
+                <span class="workspace-save-status" id="workspace-save-status">
+                  <i class="fa-solid fa-cloud-arrow-up" style="color: #10b981;"></i> Tự động lưu tiến độ
+                </span>
+              </div>
+              <div class="workspace-action-right">
+                <button type="button" class="btn-action-save" onclick="saveProgressAction()" title="Lưu lại tiến độ làm bài hiện tại">
+                  <i class="fa-solid fa-floppy-disk"></i> LƯU TIẾN ĐỘ
+                </button>
+                <button type="button" class="btn-action-clear" onclick="clearProgressAction()" title="Xóa bản nháp hiện tại để làm lại">
+                  <i class="fa-solid fa-trash-can"></i> XOÁ NHÁP
+                </button>
               </div>
             </div>
 
@@ -458,6 +487,8 @@
                    </div>
 
                    <div class="editor-actions">
+                     <button type="button" class="btn btn-secondary" id="ambientRainBtn" onclick="toggleAmbientRainSound()" title="Bật/Tắt tiếng mưa êm dịu giúp tập trung viết bài"><i class="fa-solid fa-cloud-rain"></i> Tiếng mưa</button>
+                     <button type="button" class="btn btn-secondary" id="zenModeBtn" onclick="toggleZenWritingMode()" title="Bật/Tắt chế độ tập trung toàn màn hình"><i class="fa-solid fa-expand"></i> Zen Mode</button>
                      <button class="btn btn-secondary btn-icon-only" style="color: var(--danger-color); border-color: var(--danger-color);" title="Xóa bản nháp" onclick="clearProgressAction()">
                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" style="width: 18px; height: 18px;">
                          <path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0" />
@@ -466,23 +497,71 @@
                      <button class="btn btn-secondary" onclick="saveProgressAction()">SAO LƯU TIẾN ĐỘ</button>
                      <button class="btn btn-secondary" onclick="copyToClipboard()">Sao chép</button>
                      <button class="btn btn-secondary" style="border-color: var(--accent-primary); color: var(--accent-primary); font-weight: 600;" onclick="downloadStudentEssay('pdf')" title="Xuất bài viết & Báo cáo phân tích (.pdf)">📄 XUẤT FILE PDF</button>
-                     <button class="btn btn-primary" onclick="submitEssay()">Nộp Bài chấm điểm</button>
+                     <button class="btn btn-primary" id="btn-submit-essay-main" onclick="submitEssay()">Nộp Bài chấm điểm</button>
                      <button class="btn btn-secondary" style="color: var(--danger); border-color: var(--danger); font-weight: 700;" onclick="exitExamMode()" title="Thoát khỏi phòng thi">🚪 THOÁT PHÒNG THI</button>
                    </div>
                  </div>
 
-                 <div class="textarea-container" style="flex-grow: 1;">
-                   <textarea class="writing-textarea" autocomplete="off" id="essay-textarea" placeholder="Nhập bài viết của bạn tại đây... (Nhắc nhở: Hãy sử dụng các từ vựng và câu đã luyện dịch ở Bước 2 để hoàn thành bài viết xuất sắc nhất)" oninput="updateWordCount()"></textarea>
+                 <!-- Quick Prompt Preview Bar -->
+                 <div class="quick-prompt-bar" id="quick-prompt-bar">
+                   <span class="quick-prompt-preview" id="quick-prompt-preview">
+                     <strong style="color: var(--accent-primary);"><i class="fa-solid fa-file-lines"></i> Đề bài:</strong> <span id="quick-prompt-text">Đang tải đề bài...</span>
+                   </span>
+                   <div class="quick-prompt-actions">
+                     <button type="button" class="btn-quick-prompt" onclick="openPromptModal()">
+                       <i class="fa-solid fa-eye"></i> Xem đề đầy đủ
+                     </button>
+                     <button type="button" class="btn-quick-prompt" onclick="openMasterOutlineModal()">
+                       <i class="fa-solid fa-list-check"></i> Dàn ý 4 đoạn
+                     </button>
+                   </div>
                  </div>
 
-                 <div class="editor-status-bar">
-                   <div class="word-count-widget">
-                     <span style="white-space: nowrap;"><strong id="words-typed">0</strong> từ / tối thiểu 250 từ</span>
-                     <div class="progress-bar-container">
-                       <div class="progress-bar-fill" id="word-progress-fill"></div>
+                 <div class="textarea-container" style="flex-grow: 1;">
+                   <textarea class="writing-textarea" autocomplete="off" id="essay-textarea" placeholder="Nhập bài viết của bạn tại đây... (Nhắc nhở: Hãy sử dụng các từ vựng và câu đã luyện dịch ở Bước trước để hoàn thành bài viết xuất sắc nhất)" oninput="updateWordCount()"></textarea>
+                 </div>
+
+                 <!-- Live Structure Realtime Checklist (Task 2 Essay) -->
+                 <div class="live-checklist-bar" id="live-structure-checklist">
+                   <div class="checklist-item" id="chk-intro" title="Đoạn 1: Mở bài giới thiệu chủ đề & định hướng bài viết">
+                     <i class="fa-regular fa-circle"></i> <span>1. Mở bài (Intro)</span>
+                   </div>
+                   <div class="checklist-item" id="chk-body1" title="Đoạn 2: Thân bài 1 phát triển nhóm ý đầu tiên">
+                     <i class="fa-regular fa-circle"></i> <span>2. Thân bài 1</span>
+                   </div>
+                   <div class="checklist-item" id="chk-body2" title="Đoạn 3: Thân bài 2 phát triển nhóm ý thứ hai">
+                     <i class="fa-regular fa-circle"></i> <span>3. Thân bài 2</span>
+                   </div>
+                   <div class="checklist-item" id="chk-linkers" title="Sử dụng tối thiểu 4 từ nối học thuật (Firstly, In addition, However, Therefore...)">
+                     <i class="fa-regular fa-circle"></i> <span>4. Từ nối (<span id="chk-link-count">0/4</span>)</span>
+                   </div>
+                   <div class="checklist-item" id="chk-conclusion" title="Đoạn 4: Kết bài tóm tắt lại quan điểm (In conclusion, To sum up...)">
+                     <i class="fa-regular fa-circle"></i> <span>5. Kết bài (Conclusion)</span>
+                   </div>
+                   <div class="checklist-item" id="chk-wordcount" title="Đạt mốc tối thiểu 250 từ theo chuẩn VSTEP Task 2">
+                     <i class="fa-regular fa-circle"></i> <span>6. Mốc 250+ từ</span>
+                   </div>
+                 </div>
+
+                 <!-- Lively Word Count Gauge Card -->
+                 <div class="wordcount-gauge-card">
+                   <div class="wordcount-gauge-header">
+                     <div class="wordcount-gauge-label">
+                       <i class="fa-solid fa-chart-simple" style="color: var(--accent-primary);"></i>
+                       <span>Độ dài bài luận: <strong id="words-typed" style="color: var(--accent-primary); font-size: 1.05rem;">0</strong> từ</span>
+                     </div>
+                     <div class="wordcount-gauge-status status-low" id="wordcount-gauge-status">
+                       <i class="fa-solid fa-circle-exclamation"></i> Cần viết thêm (tối thiểu 250 từ)
                      </div>
                    </div>
-                   <span id="char-count-display">0 ký tự</span>
+                   <div class="wordcount-gauge-track">
+                     <div class="wordcount-gauge-fill" id="word-progress-fill" style="width: 0%; background: #f43f5e;"></div>
+                   </div>
+                   <div style="display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--text-muted); margin-top: 2px;">
+                     <span>0 từ</span>
+                     <span>Mục tiêu chuẩn VSTEP Task 2: 250 – 320 từ</span>
+                     <span id="char-count-display">0 ký tự</span>
+                   </div>
                  </div>
                </div>
 
@@ -815,6 +894,61 @@
     </div>
   </div>
 
+  <!-- MODAL: FULL PROMPT VIEW -->
+  <div class="modal-overlay" id="promptModalOverlay" onclick="if(event.target===this) closePromptModal()">
+    <div class="modal-content" style="max-width: 720px; width: 94%;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-prompt-title"><i class="fa-solid fa-file-lines" style="color: var(--accent-primary);"></i> ĐỀ BÀI CHI TIẾT</h3>
+        <button class="modal-close" onclick="closePromptModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-prompt-body" style="line-height: 1.75; font-size: 0.95rem; overflow-y: auto; max-height: 75vh;">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: MASTER OUTLINE 4 PARAGRAPHS (CÔ NGUYỆT) -->
+  <div class="modal-overlay" id="masterOutlineModalOverlay" onclick="if(event.target===this) closeMasterOutlineModal()">
+    <div class="modal-content" style="max-width: 840px; width: 94%; max-height: 90vh;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-master-outline-title"><i class="fa-solid fa-graduation-cap" style="color: var(--accent-primary);"></i> KHUNG DÀN Ý CHUẨN 4 ĐOẠN (CÔ NGUYỆT)</h3>
+        <button class="modal-close" onclick="closeMasterOutlineModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-master-outline-body" style="overflow-y: auto; max-height: calc(90vh - 110px);">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ACHIEVEMENTS & BADGES -->
+  <div class="modal-overlay" id="achievementsModalOverlay" onclick="if(event.target===this) closeBadgesModal()">
+    <div class="modal-content" style="max-width: 700px; width: 94%; max-height: 90vh;">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fa-solid fa-trophy" style="color: #f59e0b;"></i> THÀNH TÍCH & HUY HIỆU LUYỆN VIẾT LUẬN</h3>
+        <button class="modal-close" onclick="closeBadgesModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-achievements-body" style="overflow-y: auto; max-height: calc(90vh - 110px);">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: OFFICIAL VSTEP TASK 2 RUBRIC GUIDE -->
+  <div class="modal-overlay" id="vstepRubricModalOverlay" onclick="if(event.target===this) closeRubricModal()">
+    <div class="modal-content" style="max-width: 980px; width: 95%; max-height: 90vh;">
+      <div class="modal-header">
+        <h3 class="modal-title" style="display: flex; align-items: center; gap: 0.5rem;">
+          <i class="fa-solid fa-award" style="color: var(--accent-primary);"></i>
+          THANG ĐIỂM CHÍNH THỨC VSTEP WRITING TASK 2 (BANDS 0 – 10)
+        </h3>
+        <button class="modal-close" onclick="closeRubricModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-rubric-body" style="overflow-y: auto; max-height: calc(90vh - 110px); padding: 1.25rem;">
+        <!-- Filled dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
   <!-- Notification Toast Container -->
   <div id="toast-container"></div>
 
@@ -825,5 +959,7 @@
   <!-- Application Logic -->
   <script src="app.js?v=184"></script>
   <script src="vstep_ai_grader.js?v=163"></script>
+  <!-- Professional Redesign Module (Synced with Writing Letters UI) -->
+  <script src="pro_redesign.js?v=1"></script>
 </body>
 </html>
