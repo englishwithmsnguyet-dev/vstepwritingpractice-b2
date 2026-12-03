@@ -2359,13 +2359,12 @@
           </button>
           <div class="pro-vocab-dropdown-panel" id="trans-vocab-hints-${idx}">
             <div class="pro-vocab-dropdown-hint-bar">
-              <span><i class="fa-solid fa-circle-info"></i> Bấm nút <strong>+ Chèn</strong> để đưa nhanh cụm từ vào ô dịch bên dưới</span>
+              <span><i class="fa-solid fa-keyboard"></i> Tham khảo từ/cụm từ bên dưới và <strong>tự tay gõ</strong> vào ô dịch để ghi nhớ sâu hơn</span>
             </div>
             <ul class="pro-vocab-list">
               ${safeHints.map(h => {
                 const escapedEn = escapeHtml(h.en);
                 const escapedVi = escapeHtml(h.vi);
-                const jsArg = h.en.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
                 return `
                   <li class="pro-vocab-item">
                     <div class="pro-vocab-item-main">
@@ -2374,9 +2373,6 @@
                       <span class="pro-vocab-sep">—</span>
                       <span class="pro-vocab-vi">${escapedVi}</span>
                     </div>
-                    <button type="button" class="pro-vocab-insert-btn" onclick="insertVocabHintIntoTrans(${idx}, '${jsArg}')" title="Chèn cụm từ này vào ô dịch">
-                      <i class="fa-solid fa-plus"></i> Chèn
-                    </button>
                   </li>
                 `;
               }).join('')}
