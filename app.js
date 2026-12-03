@@ -403,7 +403,7 @@ function switchCategory(catId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp mở tất cả các đề thuộc DẠNG LUẬN 01!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và 2 đề DẠNG LUẬN 02 (Obesity & Single-parent families - Bước 1-3)!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Dạng luận này tạm thời chưa mở cho lớp ${userClass}. Lớp hiện đã mở Dạng 01 & Dạng 02!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1050,7 +1050,7 @@ function startPractice(catId, topicId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp mở tất cả các đề thuộc DẠNG LUẬN 01!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và 2 đề DẠNG LUẬN 02 (Obesity & Single-parent families - Bước 1-3)!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài thuộc Dạng luận chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở DẠNG LUẬN 01 & DẠNG LUẬN 02!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1069,7 +1069,7 @@ function startPractice(catId, topicId) {
 
   if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
     if (userClass === 'B212') {
-      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Lớp hiện mở tất cả các đề thuộc DẠNG LUẬN 01!', 'warning');
+      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Hiện tại Dạng 02 chỉ mở đề "Béo phì ở giới trẻ" (Obesity) và "Gia đình đơn thân" (Single-parent families) - Bước 1-3!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 & DẠNG LUẬN 02 (đủ 5 bước)!`, 'warning');
     } else {
@@ -10914,9 +10914,9 @@ function isCategoryAllowedForUser(catId) {
     return true;
   }
 
-  // Class B212: ONLY Category 1 is opened; Categories 2, 3, 4 are locked
+  // Class B212: Categories 1 & 2 are opened; Categories 3 & 4 are locked
   if (userClass === 'B212') {
-    return catId === 1 || String(catId) === '1';
+    return catId === 1 || catId === 2 || String(catId) === '1' || String(catId) === '2';
   }
 
   // Classes ONB103, 0NB103, CB211, CB213: Categories 1 & 2 are opened
@@ -10947,9 +10947,20 @@ function isTopicAllowedForUser(catId, topicId, topic) {
     return false;
   }
 
-  // Class B212: in Category 1 (TYPE 01), ALL topics are opened; all other categories are locked
+  // Class B212:
+  // - Category 1 (TYPE 01): ALL topics are opened (full 5 steps)
+  // - Category 2 (TYPE 02): ONLY Topic 3 (Obesity) and Topic 9 (Single-parent families) are opened (steps 1-3 only)
+  // - Categories 3, 4: locked
   if (userClass === 'B212') {
-    return catId === 1 || String(catId) === '1';
+    if (catId === 1 || String(catId) === '1') return true;
+    if (catId === 2 || String(catId) === '2') {
+      const tid = Number(topicId || (topic ? topic.id : 0));
+      const ten = topic ? (topic.title_en || '').toLowerCase() : '';
+      const isObesity = (tid === 3 || ten.includes('obesity'));
+      const isSingleParent = (tid === 9 || ten.includes('single-parent') || ten.includes('single parent') || ten.includes('single families'));
+      return isObesity || isSingleParent;
+    }
+    return false;
   }
 
   // Classes ONB103, 0NB103, CB211, CB213:
@@ -10973,14 +10984,22 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
 
   // Class B212:
   // - Category 1 (TYPE 01): ALL topics have ALL steps (1..5) unlocked!
-  // - Categories 2, 3, 4: locked
+  // - Category 2 (TYPE 02): Topic 3 (Obesity) & Topic 9 (Single-parent families) are unlocked ONLY for steps 1, 2, 3 ('read', 'vocab', 'trans'); steps 4 & 5 ('write', 'model') are locked!
+  // - Categories 3, 4: locked
   if (userClass === 'B212') {
     if (catId === 1 || String(catId) === '1') {
       return true; // All steps 1..5 unlocked for all topics in Category 1!
     }
-    if (stepKey === 'write' || stepKey === 'model') {
-      return false;
+    if (catId === 2 || String(catId) === '2') {
+      if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
+        return false;
+      }
+      if (stepKey === 'write' || stepKey === 'model') {
+        return false;
+      }
+      return true;
     }
+    return false;
   }
 
   // Classes CB211, ONB103, 0NB103, CB213:
@@ -11018,7 +11037,7 @@ function updateClassAccessUI() {
       link.classList.add('is-locked');
       let lockMsg = 'Dạng luận này tạm thời chưa mở';
       if (isB212) {
-        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp mở tất cả các đề thuộc DẠNG LUẬN 01)';
+        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp đã mở DẠNG LUẬN 01 và 2 đề DẠNG LUẬN 02: Obesity & Single-parent families - Bước 1-3)';
       } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
         lockMsg = `Dạng luận này tạm thời chưa mở cho lớp ${userClass} (Hiện tại lớp đã mở DẠNG LUẬN 01 & 02)`;
       } else if (isCB210) {
