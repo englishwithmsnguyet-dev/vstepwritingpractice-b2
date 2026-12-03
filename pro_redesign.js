@@ -1178,6 +1178,1324 @@
   }
 
   // --------------------------------------------------------------------------
+  // 8. RICH COLLAPSIBLE VOCAB HINTS & ACCURATE SENTENCE DIAGNOSIS ENGINE
+  // --------------------------------------------------------------------------
+  const VSTEP_ESSAY_VOCAB_BANK = [
+    // Opening & Linking phrases
+    { en: 'in recent years', vi: 'trong những năm gần đây', tag: 'Từ nối' },
+    { en: 'nowadays', vi: 'ngày nay', tag: 'Từ nối' },
+    { en: 'on the one hand', vi: 'một mặt', tag: 'Từ nối' },
+    { en: 'on the other hand', vi: 'mặt khác', tag: 'Từ nối' },
+    { en: 'first of all', vi: 'trước hết', tag: 'Từ nối' },
+    { en: 'to begin with', vi: 'đầu tiên', tag: 'Từ nối' },
+    { en: 'firstly', vi: 'thứ nhất', tag: 'Từ nối' },
+    { en: 'secondly', vi: 'thứ hai', tag: 'Từ nối' },
+    { en: 'in addition', vi: 'thêm vào đó / ngoài ra', tag: 'Từ nối' },
+    { en: 'furthermore', vi: 'hơn nữa', tag: 'Từ nối' },
+    { en: 'moreover', vi: 'hơn thế nữa', tag: 'Từ nối' },
+    { en: 'besides', vi: 'bên cạnh đó', tag: 'Từ nối' },
+    { en: 'however', vi: 'tuy nhiên', tag: 'Từ nối' },
+    { en: 'nevertheless', vi: 'tuy nhiên / mặc dù vậy', tag: 'Từ nối' },
+    { en: 'although', vi: 'mặc dù', tag: 'Từ nối' },
+    { en: 'even though', vi: 'mặc dù', tag: 'Từ nối' },
+    { en: 'despite', vi: 'bất chấp / mặc dù (+ N/V-ing)', tag: 'Từ nối' },
+    { en: 'therefore', vi: 'vì vậy / do đó', tag: 'Từ nối' },
+    { en: 'as a result', vi: 'kết quả là', tag: 'Từ nối' },
+    { en: 'consequently', vi: 'hậu quả là / do đó', tag: 'Từ nối' },
+    { en: 'for example', vi: 'ví dụ', tag: 'Từ nối' },
+    { en: 'for instance', vi: 'chẳng hạn', tag: 'Từ nối' },
+    { en: 'such as', vi: 'chẳng hạn như', tag: 'Từ nối' },
+    { en: 'in conclusion', vi: 'tóm lại / kết luận lại', tag: 'Từ nối' },
+    { en: 'to sum up', vi: 'tóm lại', tag: 'Từ nối' },
+    { en: 'overall', vi: 'nhìn chung', tag: 'Từ nối' },
+    { en: 'from my perspective', vi: 'theo góc nhìn của tôi', tag: 'Từ nối' },
+    { en: 'in my opinion', vi: 'theo quan điểm của tôi', tag: 'Từ nối' },
+
+    // Core Essay Structures
+    { en: 'become increasingly popular', vi: 'trở nên ngày càng phổ biến', tag: 'Cấu trúc' },
+    { en: 'modern society', vi: 'xã hội hiện đại', tag: 'Collocation' },
+    { en: 'growing concern', vi: 'mối lo ngại ngày càng tăng', tag: 'Collocation' },
+    { en: 'common topic of discussion', vi: 'chủ đề thảo luận phổ biến', tag: 'Cấu trúc' },
+    { en: 'discuss both sides', vi: 'thảo luận cả hai mặt', tag: 'Cấu trúc' },
+    { en: 'advantages and disadvantages', vi: 'lợi ích và bất lợi', tag: 'Cấu trúc' },
+    { en: 'benefits and drawbacks', vi: 'ưu điểm và nhược điểm', tag: 'Cấu trúc' },
+    { en: 'one major benefit is that', vi: 'một lợi ích lớn là...', tag: 'Cấu trúc' },
+    { en: 'one major advantage is that', vi: 'một ưu điểm lớn là...', tag: 'Cấu trúc' },
+    { en: 'another positive aspect is that', vi: 'một khía cạnh tích cực khác là...', tag: 'Cấu trúc' },
+    { en: 'one major drawback is that', vi: 'một hạn chế lớn là...', tag: 'Cấu trúc' },
+    { en: 'one possible drawback is that', vi: 'một bất lợi có thể thấy là...', tag: 'Cấu trúc' },
+    { en: 'another negative aspect is that', vi: 'một khía cạnh tiêu cực khác là...', tag: 'Cấu trúc' },
+    { en: 'one major cause is that', vi: 'một nguyên nhân chính là...', tag: 'Cấu trúc' },
+    { en: 'another contributing factor is that', vi: 'một yếu tố góp phần khác là...', tag: 'Cấu trúc' },
+    { en: 'one practical solution is', vi: 'một giải pháp thiết thực là', tag: 'Cấu trúc' },
+    { en: 'suggest some practical solutions', vi: 'đề xuất một số giải pháp thiết thực', tag: 'Cấu trúc' },
+    { en: 'strongly agree', vi: 'hoàn toàn đồng ý', tag: 'Cấu trúc' },
+    { en: 'completely agree', vi: 'hoàn toàn đồng ý', tag: 'Cấu trúc' },
+    { en: 'strongly disagree', vi: 'hoàn toàn không đồng ý', tag: 'Cấu trúc' },
+    { en: 'some people believe that', vi: 'một số người tin rằng', tag: 'Cấu trúc' },
+    { en: 'while others argue that', vi: 'trong khi những người khác cho rằng', tag: 'Cấu trúc' },
+    { en: 'this is because', vi: 'điều này là bởi vì', tag: 'Cấu trúc' },
+    { en: 'play an important role', vi: 'đóng vai trò quan trọng', tag: 'Collocation' },
+    { en: 'have a negative impact on', vi: 'có tác động tiêu cực đến', tag: 'Collocation' },
+    { en: 'have a positive effect on', vi: 'có ảnh hưởng tích cực đến', tag: 'Collocation' },
+    { en: 'lead to', vi: 'dẫn đến', tag: 'Collocation' },
+    { en: 'result in', vi: 'gây ra / dẫn đến', tag: 'Collocation' },
+    { en: 'contribute to', vi: 'góp phần vào', tag: 'Collocation' },
+    { en: 'be attributed to', vi: 'bắt nguồn từ / do nguyên nhân', tag: 'Collocation' },
+    { en: 'take measures to', vi: 'thực hiện các biện pháp để', tag: 'Collocation' },
+    { en: 'raise awareness', vi: 'nâng cao nhận thức', tag: 'Collocation' },
+    { en: 'solve this problem', vi: 'giải quyết vấn đề này', tag: 'Collocation' },
+    { en: 'address this issue', vi: 'xử lý vấn đề này', tag: 'Collocation' },
+    { en: 'reduce the risk of', vi: 'giảm nguy cơ', tag: 'Collocation' },
+
+    // High-frequency Academic Vocabulary across VSTEP themes
+    { en: 'save time and money', vi: 'tiết kiệm thời gian và tiền bạc', tag: 'Collocation' },
+    { en: 'save time', vi: 'tiết kiệm thời gian', tag: 'Collocation' },
+    { en: 'save money', vi: 'tiết kiệm tiền bạc', tag: 'Collocation' },
+    { en: 'transportation costs', vi: 'chi phí đi lại', tag: 'Collocation' },
+    { en: 'public transport', vi: 'giao thông công cộng', tag: 'Collocation' },
+    { en: 'private vehicles', vi: 'phương tiện cá nhân', tag: 'Collocation' },
+    { en: 'traffic congestion', vi: 'ùn tắc giao thông', tag: 'Collocation' },
+    { en: 'traffic jams', vi: 'tắc đường', tag: 'Collocation' },
+    { en: 'air pollution', vi: 'ô nhiễm không khí', tag: 'Collocation' },
+    { en: 'environmental pollution', vi: 'ô nhiễm môi trường', tag: 'Collocation' },
+    { en: 'climate change', vi: 'biến đổi khí hậu', tag: 'Collocation' },
+    { en: 'natural resources', vi: 'tài nguyên thiên nhiên', tag: 'Collocation' },
+    { en: 'online learning', vi: 'học trực tuyến', tag: 'Từ khóa' },
+    { en: 'distance learning', vi: 'học từ xa', tag: 'Từ khóa' },
+    { en: 'face-to-face interaction', vi: 'tương tác trực tiếp', tag: 'Collocation' },
+    { en: 'communication skills', vi: 'kỹ năng giao tiếp', tag: 'Collocation' },
+    { en: 'social skills', vi: 'kỹ năng xã hội', tag: 'Collocation' },
+    { en: 'critical thinking', vi: 'tư duy phản biện', tag: 'Collocation' },
+    { en: 'self-discipline', vi: 'tính tự giác / kỷ luật bản thân', tag: 'Từ vựng' },
+    { en: 'academic performance', vi: 'thành tích học tập', tag: 'Collocation' },
+    { en: 'mental health', vi: 'sức khỏe tinh thần', tag: 'Collocation' },
+    { en: 'physical health', vi: 'sức khỏe thể chất', tag: 'Collocation' },
+    { en: 'healthy lifestyle', vi: 'lối sống lành mạnh', tag: 'Collocation' },
+    { en: 'fast food', vi: 'thức ăn nhanh', tag: 'Từ vựng' },
+    { en: 'work-life balance', vi: 'cân bằng công việc và cuộc sống', tag: 'Collocation' },
+    { en: 'living standards', vi: 'mức sống', tag: 'Collocation' },
+    { en: 'quality of life', vi: 'chất lượng cuộc sống', tag: 'Collocation' },
+    { en: 'economic growth', vi: 'tăng trưởng kinh tế', tag: 'Collocation' },
+    { en: 'job opportunities', vi: 'cơ hội việc làm', tag: 'Collocation' },
+    { en: 'career development', vi: 'phát triển sự nghiệp', tag: 'Collocation' },
+    { en: 'financial burden', vi: 'gánh nặng tài chính', tag: 'Collocation' },
+    { en: 'social media', vi: 'mạng xã hội', tag: 'Từ khóa' },
+    { en: 'mobile phones', vi: 'điện thoại di động', tag: 'Từ khóa' },
+    { en: 'young people', vi: 'giới trẻ / thanh thiếu niên', tag: 'Từ vựng' },
+    { en: 'individuals and society', vi: 'cá nhân và xã hội', tag: 'Collocation' },
+    { en: 'the government', vi: 'chính phủ', tag: 'Từ vựng' },
+    { en: 'local authorities', vi: 'chính quyền địa phương', tag: 'Collocation' },
+    { en: 'strict regulations', vi: 'quy định nghiêm ngặt', tag: 'Collocation' },
+    { en: 'public awareness', vi: 'nhận thức cộng đồng', tag: 'Collocation' },
+    { en: 'convenient', vi: 'thuận tiện / tiện lợi', tag: 'Tính từ' },
+    { en: 'flexible', vi: 'linh hoạt', tag: 'Tính từ' },
+    { en: 'affordable', vi: 'giá cả phải chăng', tag: 'Tính từ' },
+    { en: 'effective', vi: 'hiệu quả', tag: 'Tính từ' },
+    { en: 'practical', vi: 'thiết thực / thực tế', tag: 'Tính từ' },
+    { en: 'essential', vi: 'thiết yếu / cực kỳ quan trọng', tag: 'Tính từ' },
+    { en: 'significant', vi: 'đáng kể / quan trọng', tag: 'Tính từ' },
+    { en: 'harmful', vi: 'có hại', tag: 'Tính từ' },
+    { en: 'beneficial', vi: 'có lợi / mang lại lợi ích', tag: 'Tính từ' },
+    { en: 'distract', vi: 'làm xao nhãng / mất tập trung', tag: 'Động từ' },
+    { en: 'encourage', vi: 'khuyến khích', tag: 'Động từ' },
+    { en: 'improve', vi: 'cải thiện / nâng cao', tag: 'Động từ' },
+    { en: 'develop', vi: 'phát triển', tag: 'Động từ' },
+    { en: 'provide', vi: 'cung cấp', tag: 'Động từ' },
+    { en: 'reduce', vi: 'giảm bớt / cắt giảm', tag: 'Động từ' },
+    { en: 'increase', vi: 'tăng lên / gia tăng', tag: 'Động từ' },
+    { en: 'affect', vi: 'ảnh hưởng đến', tag: 'Động từ' },
+    { en: 'support', vi: 'hỗ trợ / ủng hộ', tag: 'Động từ' },
+    { en: 'prevent', vi: 'ngăn ngừa', tag: 'Động từ' },
+    { en: 'protect', vi: 'bảo vệ', tag: 'Động từ' },
+    { en: 'environment', vi: 'môi trường', tag: 'Danh từ' },
+    { en: 'education', vi: 'giáo dục', tag: 'Danh từ' },
+    { en: 'technology', vi: 'công nghệ', tag: 'Danh từ' },
+    { en: 'knowledge', vi: 'kiến thức', tag: 'Danh từ' },
+    { en: 'experience', vi: 'kinh nghiệm / trải nghiệm', tag: 'Danh từ' },
+    { en: 'opportunity', vi: 'cơ hội', tag: 'Danh từ' },
+    { en: 'responsibility', vi: 'trách nhiệm', tag: 'Danh từ' },
+    { en: 'independence', vi: 'sự tự lập / độc lập', tag: 'Danh từ' },
+    { en: 'imagination', vi: 'trí tưởng tượng', tag: 'Danh từ' },
+    { en: 'creativity', vi: 'sự sáng tạo', tag: 'Danh từ' },
+    { en: 'pressure', vi: 'áp lực', tag: 'Danh từ' },
+    { en: 'stress', vi: 'căng thẳng', tag: 'Danh từ' },
+    { en: 'obesity', vi: 'bệnh béo phì', tag: 'Danh từ' },
+    { en: 'learners', vi: 'người học / học viên', tag: 'Danh từ' },
+    { en: 'students', vi: 'học sinh / sinh viên', tag: 'Danh từ' },
+    { en: 'parents', vi: 'cha mẹ / phụ huynh', tag: 'Danh từ' },
+    { en: 'children', vi: 'trẻ em', tag: 'Danh từ' },
+    { en: 'employees', vi: 'nhân viên / người lao động', tag: 'Danh từ' },
+    { en: 'consumers', vi: 'người tiêu dùng', tag: 'Danh từ' },
+    { en: 'citizens', vi: 'công dân / người dân', tag: 'Danh từ' },
+    // Extended VSTEP Academic Vocabulary & Expressions
+    { en: 'attend classes', vi: 'tham gia lớp học', tag: 'Collocation' },
+    { en: 'watch lectures', vi: 'xem bài giảng', tag: 'Collocation' },
+    { en: 'submit assignments', vi: 'nộp bài tập', tag: 'Collocation' },
+    { en: 'daily life', vi: 'cuộc sống hàng ngày', tag: 'Collocation' },
+    { en: 'free time', vi: 'thời gian rảnh rỗi', tag: 'Collocation' },
+    { en: 'family members', vi: 'các thành viên trong gia đình', tag: 'Collocation' },
+    { en: 'young generation', vi: 'thế hệ trẻ', tag: 'Collocation' },
+    { en: 'public places', vi: 'những nơi công cộng', tag: 'Collocation' },
+    { en: 'urban areas', vi: 'khu vực thành thị', tag: 'Collocation' },
+    { en: 'rural areas', vi: 'khu vực nông thôn', tag: 'Collocation' },
+    { en: 'big cities', vi: 'các thành phố lớn', tag: 'Collocation' },
+    { en: 'developing countries', vi: 'các nước đang phát triển', tag: 'Collocation' },
+    { en: 'modern technology', vi: 'công nghệ hiện đại', tag: 'Collocation' },
+    { en: 'digital devices', vi: 'thiết bị kỹ thuật số', tag: 'Collocation' },
+    { en: 'internet connection', vi: 'kết nối internet', tag: 'Collocation' },
+    { en: 'plastic waste', vi: 'rác thải nhựa', tag: 'Collocation' },
+    { en: 'renewable energy', vi: 'năng lượng tái tạo', tag: 'Collocation' },
+    { en: 'fresh water', vi: 'nước ngọt', tag: 'Collocation' },
+    { en: 'public health', vi: 'sức khỏe cộng đồng', tag: 'Collocation' },
+    { en: 'balanced diet', vi: 'chế độ ăn uống cân bằng', tag: 'Collocation' },
+    { en: 'regular exercise', vi: 'tập thể dục thường xuyên', tag: 'Collocation' },
+    { en: 'outdoor activities', vi: 'hoạt động ngoài trời', tag: 'Collocation' },
+    { en: 'teamwork skills', vi: 'kỹ năng làm việc nhóm', tag: 'Collocation' },
+    { en: 'time management', vi: 'quản lý thời gian', tag: 'Collocation' },
+    { en: 'long-term', vi: 'lâu dài / dài hạn', tag: 'Tính từ' },
+    { en: 'short-term', vi: 'ngắn hạn', tag: 'Tính từ' },
+    { en: 'wide range of', vi: 'nhiều / đa dạng', tag: 'Cấu trúc' },
+    { en: 'a large number of', vi: 'một số lượng lớn', tag: 'Cấu trúc' },
+    { en: 'due to', vi: 'do / bởi vì (+ N/V-ing)', tag: 'Từ nối' },
+    { en: 'thanks to', vi: 'nhờ có (+ N)', tag: 'Từ nối' },
+    { en: 'instead of', vi: 'thay vì (+ N/V-ing)', tag: 'Từ nối' },
+    { en: 'in order to', vi: 'để (+ V nguyên mẫu)', tag: 'Cấu trúc' },
+    { en: 'so that', vi: 'để mà (+ S + V)', tag: 'Từ nối' },
+    { en: 'not only ... but also', vi: 'không những ... mà còn', tag: 'Cấu trúc' },
+    { en: 'compared to', vi: 'so với', tag: 'Cấu trúc' },
+    { en: 'focus on', vi: 'tập trung vào', tag: 'Collocation' },
+    { en: 'depend on', vi: 'phụ thuộc vào', tag: 'Collocation' },
+    { en: 'participate in', vi: 'tham gia vào', tag: 'Collocation' },
+    { en: 'deal with', vi: 'đối phó / xử lý với', tag: 'Collocation' },
+    { en: 'suffer from', vi: 'chịu đựng / mắc phải', tag: 'Collocation' },
+    { en: 'spend time', vi: 'dành thời gian', tag: 'Collocation' },
+    { en: 'spend money', vi: 'chi tiêu tiền bạc', tag: 'Collocation' },
+    { en: 'waste time', vi: 'lãng phí thời gian', tag: 'Collocation' },
+    { en: 'gain knowledge', vi: 'tích lũy kiến thức', tag: 'Collocation' },
+    { en: 'make friends', vi: 'kết bạn', tag: 'Collocation' },
+    { en: 'make decisions', vi: 'đưa ra quyết định', tag: 'Collocation' },
+    { en: 'take care of', vi: 'chăm sóc', tag: 'Collocation' },
+    { en: 'keep in touch', vi: 'giữ liên lạc', tag: 'Collocation' },
+    { en: 'face challenges', vi: 'đối mặt với thử thách', tag: 'Collocation' },
+    { en: 'achieve goals', vi: 'đạt được mục tiêu', tag: 'Collocation' },
+    { en: 'convenience', vi: 'sự tiện lợi', tag: 'Danh từ' },
+    { en: 'flexibility', vi: 'sự linh hoạt', tag: 'Danh từ' },
+    { en: 'efficiency', vi: 'hiệu quả / năng suất', tag: 'Danh từ' },
+    { en: 'productivity', vi: 'năng suất làm việc', tag: 'Danh từ' },
+    { en: 'community', vi: 'cộng đồng', tag: 'Danh từ' },
+    { en: 'society', vi: 'xã hội', tag: 'Danh từ' },
+    { en: 'individual', vi: 'cá nhân', tag: 'Danh từ' },
+    { en: 'company', vi: 'công ty / doanh nghiệp', tag: 'Danh từ' },
+    { en: 'business', vi: 'doanh nghiệp / kinh doanh', tag: 'Danh từ' },
+    { en: 'economy', vi: 'nền kinh tế', tag: 'Danh từ' },
+    { en: 'economic', vi: 'thuộc về kinh tế', tag: 'Tính từ' },
+    { en: 'financial', vi: 'thuộc về tài chính', tag: 'Tính từ' },
+    { en: 'traditional', vi: 'truyền thống', tag: 'Tính từ' },
+    { en: 'modern', vi: 'hiện đại', tag: 'Tính từ' },
+    { en: 'serious', vi: 'nghiêm trọng', tag: 'Tính từ' },
+    { en: 'negative', vi: 'tiêu cực', tag: 'Tính từ' },
+    { en: 'positive', vi: 'tích cực', tag: 'Tính từ' },
+    { en: 'major', vi: 'chính / lớn', tag: 'Tính từ' },
+    { en: 'common', vi: 'phổ biến / chung', tag: 'Tính từ' },
+    { en: 'popular', vi: 'phổ biến / được ưa chuộng', tag: 'Tính từ' },
+    { en: 'important', vi: 'quan trọng', tag: 'Tính từ' },
+    { en: 'necessary', vi: 'cần thiết', tag: 'Tính từ' },
+    { en: 'valuable', vi: 'có giá trị / quý giá', tag: 'Tính từ' },
+    { en: 'useful', vi: 'hữu ích', tag: 'Tính từ' },
+    { en: 'healthy', vi: 'lành mạnh / khỏe mạnh', tag: 'Tính từ' },
+    { en: 'dangerous', vi: 'nguy hiểm', tag: 'Tính từ' },
+    { en: 'expensive', vi: 'đắt đỏ', tag: 'Tính từ' },
+    { en: 'suitable', vi: 'phù hợp', tag: 'Tính từ' },
+    { en: 'comfortable', vi: 'thoải mái', tag: 'Tính từ' },
+    { en: 'confident', vi: 'tự tin', tag: 'Tính từ' },
+    { en: 'independent', vi: 'độc lập / tự lập', tag: 'Tính từ' },
+    { en: 'responsible', vi: 'có trách nhiệm', tag: 'Tính từ' },
+    { en: 'difficult', vi: 'khó khăn', tag: 'Tính từ' },
+    { en: 'various', vi: 'đa dạng / nhiều loại khác nhau', tag: 'Tính từ' },
+    { en: 'different', vi: 'khác nhau', tag: 'Tính từ' },
+    { en: 'several', vi: 'một vài / nhiều', tag: 'Từ vựng' },
+    { en: 'advantage', vi: 'ưu điểm / lợi ích', tag: 'Danh từ' },
+    { en: 'disadvantage', vi: 'nhược điểm / bất lợi', tag: 'Danh từ' },
+    { en: 'benefit', vi: 'lợi ích', tag: 'Danh từ' },
+    { en: 'drawback', vi: 'hạn chế / mặt trái', tag: 'Danh từ' },
+    { en: 'cause', vi: 'nguyên nhân / gây ra', tag: 'Từ vựng' },
+    { en: 'reason', vi: 'lý do', tag: 'Danh từ' },
+    { en: 'factor', vi: 'yếu tố', tag: 'Danh từ' },
+    { en: 'effect', vi: 'tác động / ảnh hưởng', tag: 'Danh từ' },
+    { en: 'impact', vi: 'tác động', tag: 'Danh từ' },
+    { en: 'consequence', vi: 'hậu quả / hệ quả', tag: 'Danh từ' },
+    { en: 'solution', vi: 'giải pháp', tag: 'Danh từ' },
+    { en: 'measure', vi: 'biện pháp', tag: 'Danh từ' },
+    { en: 'problem', vi: 'vấn đề', tag: 'Danh từ' },
+    { en: 'issue', vi: 'vấn đề đang quan tâm', tag: 'Danh từ' },
+    { en: 'concern', vi: 'mối lo ngại', tag: 'Danh từ' },
+    { en: 'challenge', vi: 'thử thách / khó khăn', tag: 'Danh từ' },
+    { en: 'opinion', vi: 'ý kiến / quan điểm', tag: 'Danh từ' },
+    { en: 'viewpoint', vi: 'quan điểm', tag: 'Danh từ' },
+    { en: 'perspective', vi: 'góc nhìn', tag: 'Danh từ' },
+    { en: 'argument', vi: 'lập luận', tag: 'Danh từ' },
+    { en: 'ability', vi: 'khả năng / năng lực', tag: 'Danh từ' },
+    { en: 'skill', vi: 'kỹ năng', tag: 'Danh từ' },
+    { en: 'habit', vi: 'thói quen', tag: 'Danh từ' },
+    { en: 'lifestyle', vi: 'lối sống', tag: 'Danh từ' },
+    { en: 'behavior', vi: 'hành vi / cách cư xử', tag: 'Danh từ' },
+    { en: 'relationship', vi: 'mối quan hệ', tag: 'Danh từ' },
+    { en: 'interaction', vi: 'sự tương tác', tag: 'Danh từ' },
+    { en: 'communication', vi: 'sự giao tiếp', tag: 'Danh từ' },
+    { en: 'information', vi: 'thông tin', tag: 'Danh từ' },
+    { en: 'entertainment', vi: 'giải trí', tag: 'Danh từ' },
+    { en: 'equipment', vi: 'trang thiết bị', tag: 'Danh từ' },
+    { en: 'facility', vi: 'cơ sở vật chất', tag: 'Danh từ' },
+    { en: 'infrastructure', vi: 'cơ sở hạ tầng', tag: 'Danh từ' },
+    { en: 'service', vi: 'dịch vụ', tag: 'Danh từ' },
+    { en: 'product', vi: 'sản phẩm', tag: 'Danh từ' },
+    { en: 'activity', vi: 'hoạt động', tag: 'Danh từ' },
+    { en: 'situation', vi: 'tình huống / thực trạng', tag: 'Danh từ' },
+    { en: 'attention', vi: 'sự chú ý / tập trung', tag: 'Danh từ' },
+    { en: 'concentration', vi: 'sự tập trung', tag: 'Danh từ' },
+    { en: 'motivation', vi: 'động lực', tag: 'Danh từ' },
+    { en: 'energy', vi: 'năng lượng', tag: 'Danh từ' },
+    { en: 'income', vi: 'thu nhập', tag: 'Danh từ' },
+    { en: 'salary', vi: 'tiền lương', tag: 'Danh từ' },
+    { en: 'budget', vi: 'ngân sách', tag: 'Danh từ' },
+    { en: 'career', vi: 'sự nghiệp', tag: 'Danh từ' },
+    { en: 'future', vi: 'tương lai', tag: 'Danh từ' },
+    { en: 'allow', vi: 'cho phép', tag: 'Động từ' },
+    { en: 'enable', vi: 'tạo điều kiện / giúp cho', tag: 'Động từ' },
+    { en: 'require', vi: 'đòi hỏi / yêu cầu', tag: 'Động từ' },
+    { en: 'create', vi: 'tạo ra', tag: 'Động từ' },
+    { en: 'offer', vi: 'mang lại / cung cấp', tag: 'Động từ' },
+    { en: 'bring', vi: 'mang lại', tag: 'Động từ' },
+    { en: 'maintain', vi: 'duy trì', tag: 'Động từ' },
+    { en: 'balance', vi: 'cân bằng', tag: 'Động từ' },
+    { en: 'control', vi: 'kiểm soát', tag: 'Động từ' },
+    { en: 'limit', vi: 'hạn chế / giới hạn', tag: 'Động từ' },
+    { en: 'avoid', vi: 'tránh', tag: 'Động từ' },
+    { en: 'prefer', vi: 'thích hơn / ưu tiên', tag: 'Động từ' },
+    { en: 'choose', vi: 'lựa chọn', tag: 'Động từ' },
+    { en: 'consider', vi: 'cân nhắc / xem xét', tag: 'Động từ' },
+    { en: 'discuss', vi: 'thảo luận', tag: 'Động từ' },
+    { en: 'examine', vi: 'xem xét / phân tích', tag: 'Động từ' },
+    { en: 'explain', vi: 'giải thích', tag: 'Động từ' },
+    { en: 'suggest', vi: 'đề xuất / gợi ý', tag: 'Động từ' },
+    { en: 'believe', vi: 'tin rằng', tag: 'Động từ' },
+    { en: 'argue', vi: 'lập luận / cho rằng', tag: 'Động từ' },
+    { en: 'access', vi: 'tiếp cận / truy cập', tag: 'Động từ' },
+    { en: 'connect', vi: 'kết nối', tag: 'Động từ' },
+    { en: 'share', vi: 'chia sẻ', tag: 'Động từ' },
+    { en: 'ban', vi: 'cấm', tag: 'Động từ' },
+    { en: 'build', vi: 'xây dựng', tag: 'Động từ' },
+    { en: 'travel', vi: 'di chuyển / đi lại', tag: 'Động từ' },
+    { en: 'commute', vi: 'đi làm / đi học hàng ngày', tag: 'Động từ' },
+    { en: 'learn', vi: 'học tập', tag: 'Động từ' },
+    { en: 'study', vi: 'học / nghiên cứu', tag: 'Động từ' },
+    { en: 'teach', vi: 'giảng dạy', tag: 'Động từ' },
+    { en: 'read', vi: 'đọc', tag: 'Động từ' },
+    { en: 'help', vi: 'giúp đỡ', tag: 'Động từ' }
+  ];
+
+  // Rich Synonym Groups for Fair & Accurate Meaning Evaluation
+  const ESSAY_SYNONYM_GROUPS = [
+    ['advantage', 'advantages', 'benefit', 'benefits', 'merit', 'merits', 'pro', 'pros', 'strength', 'strengths', 'upside', 'positive'],
+    ['disadvantage', 'disadvantages', 'drawback', 'drawbacks', 'downside', 'con', 'cons', 'weakness', 'weaknesses', 'shortcoming', 'limitation', 'limitations', 'negative', 'problem', 'problems'],
+    ['cause', 'causes', 'reason', 'reasons', 'factor', 'factors', 'root', 'source'],
+    ['effect', 'effects', 'impact', 'impacts', 'consequence', 'consequences', 'result', 'results', 'outcome', 'outcomes', 'influence'],
+    ['solution', 'solutions', 'measure', 'measures', 'way', 'ways', 'method', 'methods', 'step', 'steps', 'action', 'actions', 'approach', 'approaches'],
+    ['important', 'crucial', 'essential', 'vital', 'necessary', 'significant', 'major', 'key', 'main', 'primary', 'central'],
+    ['nowadays', 'today', 'currently', 'recently', 'present', 'modern'],
+    ['popular', 'common', 'widespread', 'prevalent', 'trendy', 'famous'],
+    ['student', 'students', 'learner', 'learners', 'pupil', 'pupils', 'scholar', 'scholars'],
+    ['children', 'child', 'kid', 'kids', 'youth', 'youngster', 'youngsters', 'teenager', 'teenagers', 'adolescent', 'adolescents'],
+    ['people', 'individuals', 'citizens', 'residents', 'humans', 'person', 'persons', 'users', 'members', 'public', 'everyone'],
+    ['government', 'authorities', 'state', 'policymakers', 'officials', 'leaders'],
+    ['help', 'helps', 'assist', 'assists', 'support', 'supports', 'enable', 'enables', 'allow', 'allows', 'aid', 'aids'],
+    ['reduce', 'reduces', 'decrease', 'decreases', 'lower', 'lowers', 'cut', 'cuts', 'minimize', 'minimizes', 'limit', 'limits', 'lessen'],
+    ['increase', 'increases', 'rise', 'rises', 'grow', 'grows', 'boost', 'boosts', 'raise', 'raises', 'expand', 'expands'],
+    ['improve', 'improves', 'enhance', 'enhances', 'upgrade', 'develop', 'develops', 'strengthen', 'strengthens', 'promote', 'promotes'],
+    ['solve', 'solves', 'tackle', 'tackles', 'address', 'addresses', 'resolve', 'resolves', 'handle', 'handles', 'deal', 'overcome', 'fix'],
+    ['save', 'saves', 'conserve', 'conserves', 'preserve', 'preserves', 'spare'],
+    ['cost', 'costs', 'expense', 'expenses', 'fee', 'fees', 'price', 'prices', 'money', 'spending', 'budget'],
+    ['travel', 'commute', 'commuting', 'travelling', 'traveling', 'go', 'move', 'moving', 'transport', 'transportation'],
+    ['online', 'digital', 'internet', 'virtual', 'remote', 'distance', 'electronic', 'e-learning'],
+    ['study', 'studying', 'learn', 'learning', 'education', 'schooling', 'courses', 'classes', 'lessons'],
+    ['work', 'working', 'job', 'jobs', 'career', 'employment', 'occupation', 'profession', 'workplace'],
+    ['convenient', 'handy', 'easy', 'easier', 'accessible', 'comfortable', 'practical', 'useful'],
+    ['flexible', 'flexibility', 'adaptable', 'freely', 'freedom'],
+    ['harmful', 'bad', 'damaging', 'dangerous', 'detrimental', 'negative', 'unhealthy', 'risky', 'serious', 'severe'],
+    ['good', 'great', 'positive', 'beneficial', 'helpful', 'valuable', 'effective', 'useful', 'healthy'],
+    ['believe', 'think', 'argue', 'claim', 'maintain', 'hold', 'consider', 'feel', 'view', 'suppose', 'opinion'],
+    ['agree', 'support', 'favor', 'favour', 'approve', 'endorse', 'accept'],
+    ['disagree', 'oppose', 'reject', 'against', 'object'],
+    ['discuss', 'examine', 'explore', 'analyze', 'analyse', 'look', 'present', 'outline', 'show'],
+    ['because', 'since', 'as', 'due', 'owing'],
+    ['however', 'nevertheless', 'yet', 'but', 'still', 'nonetheless'],
+    ['therefore', 'thus', 'hence', 'consequently', 'so', 'result'],
+    ['moreover', 'furthermore', 'besides', 'additionally', 'addition', 'also'],
+    ['although', 'though', 'even', 'despite', 'while', 'whereas'],
+    ['many', 'several', 'numerous', 'various', 'multiple', 'lots', 'plenty', 'different'],
+    ['issue', 'issues', 'problem', 'problems', 'concern', 'concerns', 'matter', 'challenge', 'challenges', 'difficulty', 'difficulties'],
+    ['environment', 'environmental', 'nature', 'natural', 'ecology', 'ecological', 'planet', 'earth'],
+    ['health', 'healthy', 'well-being', 'wellbeing', 'fitness', 'medical'],
+    ['stress', 'stressed', 'stressful', 'pressure', 'anxiety', 'anxious', 'tension', 'burden'],
+    ['communicate', 'communication', 'interact', 'interaction', 'connect', 'connection', 'socialize', 'contact'],
+    ['distract', 'distracts', 'distracted', 'distraction', 'distractions', 'lose', 'focus', 'concentrate', 'concentration'],
+    ['ban', 'banned', 'prohibit', 'prohibited', 'forbid', 'forbidden', 'restrict', 'restricted', 'stop'],
+    ['encourage', 'encourages', 'motivate', 'motivates', 'inspire', 'inspires', 'promote', 'promotes'],
+    ['protect', 'protects', 'safeguard', 'defend', 'preserve', 'prevent', 'prevents']
+  ];
+
+  const SYNONYM_LOOKUP = new Map();
+  ESSAY_SYNONYM_GROUPS.forEach((group, gIdx) => {
+    group.forEach(w => {
+      if (!SYNONYM_LOOKUP.has(w)) SYNONYM_LOOKUP.set(w, new Set());
+      SYNONYM_LOOKUP.get(w).add(gIdx);
+    });
+  });
+
+  function stemEnWord(w) {
+    let s = String(w || '').toLowerCase().replace(/[^a-z']/g, '');
+    if (s.length <= 3) return s;
+    if (s.endsWith('ies') && s.length > 4) return s.slice(0, -3) + 'y';
+    if (s.endsWith('es') && s.length > 4 && /(ch|sh|s|x|z|o)es$/.test(s)) return s.slice(0, -2);
+    if (s.endsWith('ing') && s.length > 5) return s.slice(0, -3);
+    if (s.endsWith('ed') && s.length > 4) return s.slice(0, -2);
+    if (s.endsWith('s') && !s.endsWith('ss') && s.length > 3) return s.slice(0, -1);
+    return s;
+  }
+
+  function areWordsSemanticallyEquivalent(w1, w2) {
+    const a = String(w1 || '').toLowerCase().replace(/[^a-z0-9']/g, '');
+    const b = String(w2 || '').toLowerCase().replace(/[^a-z0-9']/g, '');
+    if (!a || !b) return false;
+    if (a === b) return true;
+    const sa = stemEnWord(a);
+    const sb = stemEnWord(b);
+    if (sa && sb && sa === sb) return true;
+    const ga = SYNONYM_LOOKUP.get(a) || SYNONYM_LOOKUP.get(sa);
+    const gb = SYNONYM_LOOKUP.get(b) || SYNONYM_LOOKUP.get(sb);
+    if (ga && gb) {
+      for (const id of ga) {
+        if (gb.has(id)) return true;
+      }
+    }
+    return false;
+  }
+
+  function collectAllTopicVocabPool(topic) {
+    const pool = [];
+    if (!topic || !topic.details) return pool;
+    const seen = new Set();
+
+    function pushItem(en, vi, tag, priority) {
+      const ce = String(en || '').trim();
+      const cv = String(vi || '').trim();
+      if (!ce || !cv || ce.length > 65 || ce.split(/\s+/).length > 8) return;
+      const key = ce.toLowerCase();
+      if (seen.has(key)) return;
+      seen.add(key);
+      pool.push({ en: ce, vi: cv, tag, priority });
+    }
+
+    function walk(node, hintTag) {
+      if (!node || typeof node !== 'object') return;
+      if (Array.isArray(node)) {
+        node.forEach(item => walk(item, hintTag));
+        return;
+      }
+      // If object looks like a vocabulary/collocation pair
+      const enVal = node.en || node.word || node.phrase || node.term;
+      const viVal = node.vi || node.meaning || node.translation;
+      if (typeof enVal === 'string' && typeof viVal === 'string') {
+        // Skip full sentences (usually end with period and > 8 words)
+        if (enVal.trim().split(/\s+/).length <= 7 && !/[.!?]$/.test(enVal.trim())) {
+          pushItem(enVal, viVal, hintTag || 'Từ khóa đề', 2);
+        }
+      }
+      // Recurse into relevant keys (skip huge full essays)
+      Object.keys(node).forEach(k => {
+        if (/^(sample_|translation_|articles|mindmap)/i.test(k)) return;
+        const nextTag = k.includes('collocation') ? 'Collocation'
+          : k.includes('vocab') ? 'Từ vựng chủ đề'
+          : k.includes('paraphrase') ? 'Paraphrase'
+          : hintTag;
+        walk(node[k], nextTag);
+      });
+    }
+
+    walk(topic.details, 'Từ khóa đề');
+    if (topic.paraphrases) walk(topic.paraphrases, 'Paraphrase');
+    return pool;
+  }
+
+  function phraseMatchesSentence(phraseEn, phraseVi, normEn, normVi, enWords, enStems) {
+    const cleanEn = String(phraseEn || '').replace(/\(.*?\)/g, '').replace(/\/.*/g, '').toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+    const cleanVi = String(phraseVi || '').replace(/\(.*?\)/g, '').replace(/\/.*/g, '').toLowerCase().trim();
+    if (!cleanEn) return false;
+
+    // 1. Direct phrase match in English sentence
+    if ((' ' + normEn + ' ').includes(' ' + cleanEn + ' ')) return true;
+
+    // 2. Stemmed word sequence match in English sentence
+    const pWords = cleanEn.split(/\s+/).filter(w => w.length > 1 && !['sb', 'sth', 'to', 'a', 'an', 'the', 'of'].includes(w));
+    if (pWords.length >= 2) {
+      const pStems = pWords.map(stemEnWord);
+      let matched = 0;
+      pStems.forEach(ps => {
+        if (enStems.includes(ps) || enWords.includes(ps)) matched++;
+      });
+      if (matched === pStems.length) return true;
+    } else if (pWords.length === 1 && pWords[0].length >= 4) {
+      const ps = stemEnWord(pWords[0]);
+      if (enWords.includes(pWords[0]) || enStems.includes(ps)) return true;
+    }
+
+    // 3. Exact Vietnamese phrase match in Vietnamese prompt
+    if (cleanVi && cleanVi.length >= 4 && (' ' + normVi + ' ').includes(' ' + cleanVi + ' ')) {
+      return true;
+    }
+
+    return false;
+  }
+
+  function buildRichSentenceVocabHints(ex, topic) {
+    const enSent = stripHtmlTags(ex.en || '');
+    const viSent = stripHtmlTags(ex.vi || '');
+    const normEn = enSent.toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+    const normVi = viSent.toLowerCase().replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
+    const enWords = normEn.split(/\s+/).filter(Boolean);
+    const enStems = enWords.map(stemEnWord);
+
+    const candidates = [];
+
+    // Priority 1: Exercise-specific collocations
+    if (Array.isArray(ex.collocations)) {
+      ex.collocations.forEach(c => {
+        if (c && c.en && c.vi) {
+          candidates.push({ en: c.en.trim(), vi: c.vi.trim(), tag: 'Từ khóa câu', priority: 1 });
+        }
+      });
+    }
+
+    // Priority 2: Topic-level vocabulary & vocab_step matched to this sentence
+    const topicPool = collectAllTopicVocabPool(topic);
+    topicPool.forEach(item => {
+      if (phraseMatchesSentence(item.en, item.vi, normEn, normVi, enWords, enStems)) {
+        candidates.push(item);
+      }
+    });
+
+    // Priority 3: Built-in VSTEP Academic Bank matched to this sentence
+    VSTEP_ESSAY_VOCAB_BANK.forEach(item => {
+      if (phraseMatchesSentence(item.en, item.vi, normEn, normVi, enWords, enStems)) {
+        candidates.push({ ...item, priority: 3 });
+      }
+    });
+
+    // Deduplicate & prefer longer / higher-priority phrases
+    const unique = [];
+    candidates.sort((a, b) => (a.priority - b.priority) || (b.en.length - a.en.length));
+
+    candidates.forEach(item => {
+      const k = item.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+      if (!k) return;
+      const isDup = unique.some(u => {
+        const uk = u.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
+        return uk === k || (' ' + uk + ' ').includes(' ' + k + ' ') || (item.priority >= 3 && (' ' + k + ' ').includes(' ' + uk + ' '));
+      });
+      if (!isDup) unique.push(item);
+    });
+
+    // Sort by appearance position in enSent so learners translate left-to-right effortlessly
+    const getPos = (phrase) => {
+      const clean = phrase.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9'\s-]/g, ' ').trim();
+      const idx = normEn.indexOf(clean);
+      if (idx !== -1) return idx;
+      const firstWord = clean.split(/\s+/).find(w => w.length >= 3) || clean;
+      const wIdx = normEn.indexOf(stemEnWord(firstWord));
+      return wIdx !== -1 ? wIdx : 9999;
+    };
+
+    unique.sort((a, b) => getPos(a.en) - getPos(b.en));
+    return unique.slice(0, 10);
+  }
+
+  window.insertVocabHintIntoTrans = function (idx, phrase) {
+    const ta = document.getElementById(`trans-input-${idx}`);
+    if (!ta) return;
+    const cleanPhrase = String(phrase || '').replace(/\(.*?\)/g, '').trim();
+    if (!cleanPhrase) return;
+    const start = ta.selectionStart != null ? ta.selectionStart : ta.value.length;
+    const end = ta.selectionEnd != null ? ta.selectionEnd : ta.value.length;
+    const before = ta.value.slice(0, start);
+    const after = ta.value.slice(end);
+    const needSpaceBefore = before.length > 0 && !/\s$/.test(before);
+    const needSpaceAfter = after.length > 0 && !/^\s/.test(after);
+    const insertText = (needSpaceBefore ? ' ' : '') + cleanPhrase + (needSpaceAfter ? ' ' : '');
+    ta.value = before + insertText + after;
+    const newPos = before.length + insertText.length;
+    ta.focus();
+    try { ta.setSelectionRange(newPos, newPos); } catch (e) {}
+    if (typeof saveTransInput === 'function') saveTransInput(idx);
+    playPopSound();
+  };
+
+  window.toggleProVocabDropdown = function (idx) {
+    const panel = document.getElementById(`trans-vocab-hints-${idx}`);
+    const btn = document.getElementById(`vocab-dropdown-btn-${idx}`);
+    if (!panel || !btn) return;
+    const isOpen = panel.classList.toggle('is-open');
+    btn.classList.toggle('is-open', isOpen);
+    const labelEl = btn.querySelector('.vocab-btn-label');
+    const count = btn.getAttribute('data-count') || '0';
+    if (labelEl) {
+      labelEl.textContent = isOpen
+        ? `Ẩn danh sách gợi ý từ vựng (${count} cụm)`
+        : `Sổ xuống gợi ý từ vựng & cụm từ (${count} cụm)`;
+    }
+    playPopSound();
+  };
+
+  // --- Accurate Clause Splitting & Multi-Criteria Sentence Evaluation ---
+  const STOP_WORDS_EVAL = new Set([
+    'a', 'an', 'the', 'is', 'am', 'are', 'was', 'were', 'be', 'been', 'being',
+    'to', 'of', 'in', 'on', 'at', 'for', 'with', 'by', 'from', 'as', 'into', 'about',
+    'and', 'or', 'that', 'this', 'these', 'those', 'it', 'its', 'they', 'them', 'their',
+    'we', 'us', 'our', 'you', 'your', 'i', 'my', 'me', 'can', 'may', 'will', 'would', 'should', 'could',
+    'has', 'have', 'had', 'do', 'does', 'did', 'not', 'very', 'more', 'most', 'some', 'many', 'such', 'there'
+  ]);
+
+  function extractContentWords(str) {
+    return String(str || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9'\s-]/g, ' ')
+      .split(/\s+/)
+      .filter(w => w.length >= 2 && !STOP_WORDS_EVAL.has(w));
+  }
+
+  function buildDynamicEssayClauses(ex) {
+    const enFull = stripHtmlTags(ex.en || '').trim();
+    const viFull = stripHtmlTags(ex.vi || '').trim();
+
+    // Split EN by sentence or major clause boundaries
+    let enParts = enFull
+      .split(/(?<=[.!?])\s+/)
+      .map(s => s.trim())
+      .filter(Boolean);
+
+    if (enParts.length === 1) {
+      // Split single long sentence into meaningful clauses
+      const splitByClause = enFull
+        .split(/(?:,\s+(?=(?:which|while|whereas|although|though|because|since|so|but|and|for example|for instance|such as|including|especially)\b)|;\s+|\s+(?=(?:because|since|although|while|whereas|so that)\b))/i)
+        .map(s => s.trim())
+        .filter(s => s.split(/\s+/).length >= 3);
+
+      if (splitByClause.length >= 2) {
+        enParts = splitByClause;
+      } else {
+        // Check if sentence starts with a connector + comma ("In recent years, ...", "On the one hand, ...")
+        const mConn = enFull.match(/^([A-Za-z\s'-]{3,28},)\s+(.+)$/);
+        if (mConn && mConn[2].split(/\s+/).length >= 5) {
+          // Split remaining main clause roughly if very long (> 14 words)
+          const rest = mConn[2].trim();
+          const restWords = rest.split(/\s+/);
+          if (restWords.length >= 14) {
+            const mid = Math.floor(restWords.length / 2);
+            enParts = [mConn[1], restWords.slice(0, mid).join(' '), restWords.slice(mid).join(' ')];
+          } else {
+            enParts = [mConn[1], rest];
+          }
+        } else {
+          // Fallback: split a long single clause into Subject/Opening & Core Idea
+          const words = enFull.split(/\s+/);
+          if (words.length >= 12) {
+            const mid = Math.floor(words.length / 2);
+            enParts = [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
+          } else {
+            enParts = [enFull];
+          }
+        }
+      }
+    }
+
+    // Cap at 4 clauses max so feedback stays crisp and pedagogical
+    while (enParts.length > 4) {
+      const last = enParts.pop();
+      enParts[enParts.length - 1] = enParts[enParts.length - 1] + ' ' + last;
+    }
+
+    // Split VI proportionally for clear Vietnamese explanation per clause
+    let viParts = viFull
+      .split(/(?<=[.!?])\s+/)
+      .map(s => s.trim())
+      .filter(Boolean);
+    if (viParts.length !== enParts.length) {
+      const viByComma = viFull
+        .split(/(?:,\s+|\s+(?=(?:vì|bởi vì|mặc dù|trong khi|để|nhưng|nên|do đó)\b))/i)
+        .map(s => s.trim())
+        .filter(Boolean);
+      if (viByComma.length >= enParts.length) {
+        viParts = [];
+        const step = viByComma.length / enParts.length;
+        for (let i = 0; i < enParts.length; i++) {
+          const from = Math.floor(i * step);
+          const to = i === enParts.length - 1 ? viByComma.length : Math.floor((i + 1) * step);
+          viParts.push(viByComma.slice(from, Math.max(from + 1, to)).join(', '));
+        }
+      } else {
+        viParts = enParts.map((_, i) => (i === 0 ? viFull : ''));
+      }
+    }
+
+    const labelClause = (enSeg, idx, total) => {
+      const low = enSeg.toLowerCase();
+      if (/^(in recent years|nowadays|today|currently|on the one hand|on the other hand|firstly|first of all|to begin with|secondly|in addition|furthermore|moreover|however|therefore|as a result|in conclusion|to sum up|from my perspective|in my opinion|for example|for instance)\b/.test(low) && enSeg.split(/\s+/).length <= 5) {
+        return 'Liên từ mở đầu / Dẫn ý (Connector)';
+      }
+      if (/^(because|since|due to|as\b)/i.test(low)) return 'Vế giải thích / Nguyên nhân (Reason)';
+      if (/^(which|so that|therefore|as a result|consequently|leading to)/i.test(low)) return 'Vế hệ quả / Mở rộng ý (Result / Extension)';
+      if (/^(for example|for instance|such as|including)/i.test(low)) return 'Vế ví dụ minh họa (Example)';
+      if (/^(although|even though|while|whereas|but|however)/i.test(low)) return 'Vế tương phản / Nhượng bộ (Contrast)';
+      if (idx === 0) return 'Vế mở đầu & Chủ đề chính (Opening / Subject)';
+      if (idx === total - 1 && total >= 2) return 'Vế hoàn thiện ý / Chi tiết hỗ trợ (Supporting Detail)';
+      return 'Vế luận điểm cốt lõi (Core Idea)';
+    };
+
+    return enParts.map((enSeg, idx) => ({
+      name: labelClause(enSeg, idx, enParts.length),
+      enSeg,
+      viSeg: viParts[idx] || ''
+    }));
+  }
+
+  function evaluateClauseMatch(clause, userTokens, lowerUser) {
+    const cleanSeg = clause.enSeg.toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!cleanSeg) return true;
+
+    // Direct phrase match
+    if (lowerUser.includes(cleanSeg)) return true;
+
+    // For short connector clauses (e.g. "On the one hand,", "In recent years,")
+    const segAllWords = cleanSeg.split(/\s+/).filter(Boolean);
+    const contentWords = extractContentWords(cleanSeg);
+    const targetWords = contentWords.length > 0 ? contentWords : segAllWords;
+
+    if (targetWords.length === 0) return true;
+
+    let hit = 0;
+    targetWords.forEach(tw => {
+      if (userTokens.some(ut => areWordsSemanticallyEquivalent(ut, tw))) {
+        hit++;
+      }
+    });
+
+    const ratio = hit / targetWords.length;
+    const threshold = targetWords.length <= 2 ? 0.5 : 0.45;
+    return ratio >= threshold;
+  }
+
+  function diagnoseEssaySentence(userText, ex, topic) {
+    const cleanUser = String(userText || '').trim();
+    const modelEn = stripHtmlTags(ex.en || '').trim();
+    const clauses = buildDynamicEssayClauses(ex);
+
+    // 0. Check empty or invalid non-English / gibberish input (Fixes the "Ư -> 15%" bug!)
+    const hasVietnameseDiacritics = /[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i.test(cleanUser);
+    const englishWordTokens = cleanUser
+      .replace(/[^a-zA-Z0-9'\s-]/g, ' ')
+      .split(/\s+/)
+      .filter(w => /[a-zA-Z]{2,}/.test(w) || /^(I|a)$/i.test(w));
+
+    const isInvalidInput = !cleanUser || hasVietnameseDiacritics || englishWordTokens.length < 2;
+
+    if (isInvalidInput) {
+      const evaluatedClauses = clauses.map(c => ({ ...c, passed: false }));
+      const grammarIssues = [];
+      if (!cleanUser) {
+        grammarIssues.push({
+          type: 'warning',
+          title: 'Chưa nhập câu dịch',
+          message: 'Bạn chưa nhập nội dung câu dịch. Hãy tham khảo danh sách <strong>Gợi ý từ vựng</strong> ngay phía trên và tự dịch sang tiếng Anh.'
+        });
+      } else if (hasVietnameseDiacritics) {
+        grammarIssues.push({
+          type: 'warning',
+          title: 'Phát hiện ký tự Tiếng Việt trong câu dịch',
+          message: `Nội dung bạn nhập ("<code>${escapeHtml(cleanUser)}</code>") có chứa chữ tiếng Việt có dấu. Bạn cần viết câu hoàn chỉnh bằng <strong>tiếng Anh</strong>.`
+        });
+      } else {
+        grammarIssues.push({
+          type: 'warning',
+          title: 'Nội dung quá ngắn / Chưa thành câu tiếng Anh',
+          message: `Bạn mới nhập "<code>${escapeHtml(cleanUser)}</code>" (chưa đủ thành phần câu tiếng Anh tối thiểu). Hãy viết đầy đủ chủ ngữ, động từ và ý chính của câu.`
+        });
+      }
+      return {
+        score: 0,
+        isCorrect: false,
+        statusClass: 'score-review',
+        statusText: !cleanUser ? 'Chưa nhập câu trả lời' : 'Chưa phải câu tiếng Anh hợp lệ',
+        statusIcon: 'fa-circle-xmark',
+        evaluatedClauses,
+        passedCount: 0,
+        totalCount: evaluatedClauses.length,
+        grammarIssues,
+        diffHtml: cleanUser
+          ? `<span class="wrong" title="Không phải câu tiếng Anh hợp lệ">${escapeHtml(cleanUser)}</span>`
+          : '<em style="color: var(--text-muted);">(Chưa nhập nội dung)</em>'
+      };
+    }
+
+    const lowerUser = cleanUser.toLowerCase();
+    const userTokensAll = lowerUser.replace(/[^a-z0-9'\s-]/g, ' ').split(/\s+/).filter(Boolean);
+    const modelContentWords = extractContentWords(modelEn);
+    const userContentWords = extractContentWords(cleanUser);
+
+    // 1. Evaluate each core clause
+    const evaluatedClauses = clauses.map(c => ({
+      ...c,
+      passed: evaluateClauseMatch(c, userTokensAll, lowerUser)
+    }));
+    const passedCount = evaluatedClauses.filter(c => c.passed).length;
+    const totalCount = evaluatedClauses.length;
+    const clauseRatio = totalCount > 0 ? passedCount / totalCount : 0;
+
+    // 2. Semantic content coverage score
+    let matchedContent = 0;
+    modelContentWords.forEach(mw => {
+      if (userTokensAll.some(ut => areWordsSemanticallyEquivalent(ut, mw))) {
+        matchedContent++;
+      }
+    });
+    const contentRatio = modelContentWords.length > 0 ? (matchedContent / modelContentWords.length) : 0;
+
+    // 3. Detailed Grammar, Mechanics, Preposition, Collocation & Spelling checks
+    const grammarIssues = [];
+    const spellingBadWords = new Map();
+    const grammarBadWords = new Set();
+
+    // 3.1 Sentence capitalization
+    const firstChar = cleanUser.charAt(0);
+    if (!/[A-Z]/.test(firstChar)) {
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Viết hoa chữ cái đầu câu',
+        message: `Chữ cái đầu câu "<code>${escapeHtml(firstChar)}</code>" chưa được viết hoa. Câu tiếng Anh chuẩn luôn bắt đầu bằng chữ in hoa.`
+      });
+    }
+
+    // 3.2 Ending punctuation
+    if (!/[.!?]$/.test(cleanUser)) {
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Dấu kết thúc câu',
+        message: 'Câu của bạn chưa có dấu chấm kết thúc (<code>.</code>). Luôn kết thúc câu hoàn chỉnh bằng dấu câu.'
+      });
+    }
+
+    // 3.3 Standalone lowercase 'i'
+    if (/(?:^|\s)i(?:\s|'|$)/.test(cleanUser)) {
+      grammarBadWords.add('i');
+      grammarIssues.push({
+        type: 'warning',
+        title: "Đại từ 'I' viết thường",
+        message: 'Đại từ nhân xưng <code>I</code> trong tiếng Anh luôn luôn phải viết hoa ở mọi vị trí trong câu.'
+      });
+    }
+
+    // 3.4 Comma after opening academic connector
+    const openConn = cleanUser.match(/^(Firstly|Secondly|Thirdly|Finally|However|Therefore|Moreover|Furthermore|In addition|On the one hand|On the other hand|In conclusion|To sum up|For example|For instance|In recent years|As a result|Consequently|Overall|Besides)\s+[a-zA-Z]/i);
+    if (openConn) {
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Thiếu dấu phẩy sau từ nối đầu câu',
+        message: `Sau cụm liên từ mở đầu "<code>${escapeHtml(openConn[1])}</code>" cần có dấu phẩy: hãy viết <code>${escapeHtml(openConn[1])}, ...</code>.`
+      });
+    }
+
+    // 3.5 Academic contractions check (Task 2 Essay must avoid contractions)
+    const contractionMap = {
+      "don't": 'do not', "doesn't": 'does not', "didn't": 'did not', "can't": 'cannot',
+      "couldn't": 'could not', "won't": 'will not', "wouldn't": 'would not', "shouldn't": 'should not',
+      "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "weren't": 'were not',
+      "haven't": 'have not', "hasn't": 'has not', "it's": 'it is', "that's": 'that is',
+      "they're": 'they are', "we're": 'we are', "i'm": 'I am'
+    };
+    Object.keys(contractionMap).forEach(contr => {
+      const rx = new RegExp(`\\b${contr.replace("'", "['’]")}\\b`, 'i');
+      if (rx.test(cleanUser)) {
+        grammarBadWords.add(contr);
+        grammarIssues.push({
+          type: 'warning',
+          title: 'Tránh viết tắt trong văn luận học thuật',
+          message: `Bài luận VSTEP Task 2 yêu cầu văn phong trang trọng (Formal). Nên viết đầy đủ <code>${contractionMap[contr]}</code> thay vì <code>${contr}</code>.`
+        });
+      }
+    });
+
+    // 3.6 Modal + to V error
+    const modalTo = cleanUser.match(/\b(can|could|should|will|would|may|might|must)\s+to\s+([a-z]+)\b/i);
+    if (modalTo) {
+      grammarBadWords.add(modalTo[1].toLowerCase());
+      grammarIssues.push({
+        type: 'warning',
+        title: "Sau động từ khiếm khuyết không dùng 'to'",
+        message: `Sau <code>${modalTo[1]}</code> luôn dùng động từ nguyên mẫu không 'to': sửa <code>${modalTo[0]}</code> thành <code>${modalTo[1]} ${modalTo[2]}</code>.`
+      });
+    }
+
+    // 3.7 Missing 'to be' before common adjectives
+    const adjList = 'important|convenient|popular|common|flexible|useful|harmful|beneficial|necessary|essential|easy|difficult|hard|expensive|cheap|affordable|effective|serious|dangerous|healthy|unhealthy|stressful|busy|good|bad';
+    const missBe = cleanUser.match(new RegExp(`\\b(it|this|that|online learning|public transport|traffic|pollution)\\s+(${adjList})\\b`, 'i'));
+    if (missBe) {
+      grammarIssues.push({
+        type: 'warning',
+        title: "Thiếu động từ 'to be' (is)",
+        message: `Trước tính từ <code>${missBe[2]}</code> cần có động từ liên kết 'to be': hãy sửa <code>${missBe[0]}</code> thành <code>${missBe[1]} is ${missBe[2]}</code>.`
+      });
+    }
+
+    // 3.8 Subject-Verb Agreement quick patterns
+    const svaSing = cleanUser.match(/\b(it|this|that|online learning|distance learning|technology|the internet|the government|society|pollution|public transport)\s+(help|make|allow|enable|provide|give|cause|create|affect|reduce|increase|have|bring|offer|lead)\b/i);
+    if (svaSing) {
+      const verb = svaSing[2].toLowerCase();
+      const fixedVerb = verb === 'have' ? 'has' : (verb.endsWith('s') ? verb : verb + 's');
+      grammarBadWords.add(verb);
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Hòa hợp chủ ngữ – động từ (số ít)',
+        message: `Chủ ngữ số ít <code>${svaSing[1]}</code> ở thì hiện tại đơn cần chia động từ số ít: sửa <code>${svaSing[0]}</code> thành <code>${svaSing[1]} ${fixedVerb}</code>.`
+      });
+    }
+    const svaPlur = cleanUser.match(/\b(students|learners|people|children|parents|individuals|employees|benefits|drawbacks|advantages|disadvantages|solutions|they|we)\s+(is|was|has|helps|makes|allows|provides|gives|causes|creates|affects|reduces|increases|brings|offers)\b/i);
+    if (svaPlur) {
+      const verb = svaPlur[2].toLowerCase();
+      const mapPlur = { is: 'are', was: 'were', has: 'have' };
+      const fixedVerb = mapPlur[verb] || verb.replace(/s$/, '');
+      grammarBadWords.add(verb);
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Hòa hợp chủ ngữ – động từ (số nhiều)',
+        message: `Chủ ngữ số nhiều <code>${svaPlur[1]}</code> cần động từ số nhiều: sửa <code>${svaPlur[0]}</code> thành <code>${svaPlur[1]} ${fixedVerb}</code>.`
+      });
+    }
+
+    // 3.9 Prepositions & Academic Collocations
+    const prepRules = [
+      { rx: /\bspend\s+(?:a lot of\s+|much\s+|more\s+|less\s+|their\s+|our\s+)?(time|money|hours|days)\s+for\b/i, title: "Giới từ đi với 'spend'", msg: "Cấu trúc chuẩn là <code>spend time/money on [sth/V-ing]</code>, không dùng giới từ <code>for</code>." },
+      { rx: /\bfocus\s+(to|in|at|for)\b/i, title: "Giới từ đi với 'focus'", msg: "Động từ <code>focus</code> luôn đi với giới từ <code>on</code> (<code>focus on something</code>)." },
+      { rx: /\bparticipate\s+(on|to|for|at)\b/i, title: "Giới từ đi với 'participate'", msg: "Động từ <code>participate</code> đi với giới từ <code>in</code> (<code>participate in activities</code>)." },
+      { rx: /\bdepend\s+(in|of|to|for)\b/i, title: "Giới từ đi với 'depend'", msg: "Động từ <code>depend</code> luôn đi với giới từ <code>on</code> (<code>depend on something</code>)." },
+      { rx: /\b(impact|effect|influence)\s+(for|to|with)\b/i, title: "Giới từ đi với 'impact / effect'", msg: "Danh từ <code>impact / effect / influence</code> đi với giới từ <code>on</code> (ví dụ: <code>have a negative impact on...</code>)." },
+      { rx: /\b(an\s+advice|advices|an\s+information|informations|knowledges)\b/i, title: 'Danh từ không đếm được', msg: 'Các danh từ <code>advice, information, knowledge</code> không đếm được (không dùng <code>an</code> hay thêm <code>-s</code>).' },
+      { rx: /\b(many\s+(?:money|time|information|advice|knowledge|pollution|traffic)|much\s+(?:people|students|learners|children|cars|problems|reasons|benefits))\b/i, title: "Phân biệt 'many' và 'much'", msg: 'Dùng <code>many</code> cho danh từ đếm được số nhiều (<code>many students/problems</code>) và <code>much</code> cho danh từ không đếm được (<code>much time/money</code>).' }
+    ];
+    prepRules.forEach(r => {
+      if (r.rx.test(cleanUser)) {
+        grammarIssues.push({ type: 'warning', title: r.title, message: r.msg });
+      }
+    });
+
+    // 3.10 Spelling Check (using app.js dictionary + topic/model vocabulary to prevent false positives)
+    const validDict = (typeof getValidWordDictionary === 'function') ? new Set(getValidWordDictionary()) : new Set();
+    const modelWordList = modelEn.toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').split(/\s+/).filter(Boolean);
+    modelWordList.forEach(w => {
+      validDict.add(w);
+      validDict.add(w.replace(/[^a-z]/g, ''));
+      validDict.add(stemEnWord(w));
+    });
+    ESSAY_SYNONYM_GROUPS.forEach(g => g.forEach(w => validDict.add(w)));
+    if (topic && topic.details) {
+      collectAllTopicVocabPool(topic).forEach(v => {
+        v.en.toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).forEach(w => { if (w) validDict.add(w); });
+      });
+    }
+
+    const editDist = (a, b) => {
+      if (typeof getLevenshteinDistance === 'function') return getLevenshteinDistance(a, b);
+      const m = a.length, n = b.length;
+      const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+      for (let i = 0; i <= m; i++) dp[i][0] = i;
+      for (let j = 0; j <= n; j++) dp[0][j] = j;
+      for (let i = 1; i <= m; i++) {
+        for (let j = 1; j <= n; j++) {
+          dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] : 1 + Math.min(dp[i - 1][j - 1], dp[i - 1][j], dp[i][j - 1]);
+        }
+      }
+      return dp[m][n];
+    };
+
+    const rawTokens = cleanUser.split(/\s+/);
+    rawTokens.forEach(rawTok => {
+      const pure = rawTok.toLowerCase().replace(/[^a-z]/g, '');
+      if (pure.length < 3 || /[0-9]/.test(rawTok)) return;
+      if (contractionMap[rawTok.toLowerCase().replace(/[.,!?;:]+$/, '')]) return;
+      if (validDict.has(pure) || validDict.has(stemEnWord(pure))) return;
+      // Ignore likely proper nouns capitalized in middle
+      if (/^[A-Z][a-z]+$/.test(rawTok.replace(/[.,!?;:]+$/, '')) && rawTokens.indexOf(rawTok) > 0) return;
+
+      let best = '';
+      let minD = 99;
+      for (const mw of modelWordList) {
+        const cmw = mw.replace(/[^a-z]/g, '');
+        if (cmw.length >= 3 && Math.abs(cmw.length - pure.length) <= 2) {
+          const d = editDist(pure, cmw);
+          if (d < minD) { minD = d; best = cmw; }
+        }
+      }
+      if (best && ((minD === 1 && best.length >= 4) || (minD === 2 && best.length >= 7))) {
+        spellingBadWords.set(pure, best);
+        if (!grammarIssues.some(g => g.title === 'Lỗi chính tả (Spelling)' && g.message.includes(pure))) {
+          grammarIssues.push({
+            type: 'warning',
+            title: 'Lỗi chính tả (Spelling)',
+            message: `Từ "<code>${escapeHtml(rawTok.replace(/[.,!?;:]+$/, ''))}</code>" có vẻ sai chính tả — bạn nên sửa thành "<code>${escapeHtml(best)}</code>".`
+          });
+        }
+      }
+    });
+
+    // 3.11 Too-short check
+    const modelLen = modelWordList.length;
+    if (modelLen >= 8 && userTokensAll.length < Math.max(4, Math.floor(modelLen * 0.45))) {
+      grammarIssues.push({
+        type: 'warning',
+        title: 'Câu dịch còn quá ngắn so với ý gốc',
+        message: `Câu mẫu khoảng <strong>${modelLen} từ</strong>, trong khi bạn mới viết <strong>${userTokensAll.length} từ</strong>. Hãy kiểm tra các vế bị thiếu ở phần trên để bổ sung đầy đủ.`
+      });
+    }
+
+    // 4. Composite Score Calculation (0 - 100%, truthful and fair)
+    const warningCount = grammarIssues.filter(g => g.type === 'warning').length;
+    let mechScore = 15;
+    if (warningCount === 1) mechScore = 10;
+    else if (warningCount === 2) mechScore = 5;
+    else if (warningCount >= 3) mechScore = 0;
+
+    let score = Math.round((clauseRatio * 55) + (Math.min(1, contentRatio) * 30) + mechScore);
+
+    // Fair penalty caps so score always matches diagnosis honestly
+    if (passedCount === 0) {
+      score = Math.min(25, score);
+    } else if (passedCount < totalCount) {
+      score = Math.min(78, score);
+    }
+    if (warningCount >= 3) score = Math.min(62, score);
+    else if (warningCount === 2) score = Math.min(74, score);
+    else if (warningCount === 1) score = Math.min(88, score);
+
+    // Exact or near-perfect boost when clean
+    if (warningCount === 0 && passedCount === totalCount && contentRatio >= 0.85) {
+      score = Math.max(92, Math.min(100, score));
+    }
+    score = Math.max(0, Math.min(100, score));
+
+    let statusClass = 'score-review';
+    let statusText = 'Chưa đạt • Cần bổ sung ý & sửa lỗi';
+    let statusIcon = 'fa-circle-exclamation';
+
+    if (score >= 85 && passedCount === totalCount && warningCount === 0) {
+      statusClass = 'score-excellent';
+      statusText = 'Xuất sắc • Chính xác & tự nhiên';
+      statusIcon = 'fa-circle-check';
+    } else if (score >= 70 && passedCount === totalCount) {
+      statusClass = 'score-good';
+      statusText = warningCount > 0 ? 'Khá tốt • Đủ ý, cần sửa lỗi nhỏ' : 'Khá tốt • Đạt ý chính';
+      statusIcon = 'fa-circle-half-stroke';
+    } else if (score >= 50) {
+      statusClass = 'score-good';
+      statusText = 'Cần cải thiện • Thiếu ý hoặc lỗi ngữ pháp';
+      statusIcon = 'fa-circle-half-stroke';
+    }
+
+    // 5. Visual Word-by-Word Diff HTML
+    const diffHtml = rawTokens.map(tok => {
+      const pure = tok.toLowerCase().replace(/[^a-z0-9']/g, '');
+      const pureAlpha = pure.replace(/[^a-z]/g, '');
+      if (spellingBadWords.has(pureAlpha)) {
+        return `<span class="wrong" title="Gợi ý sửa: ${escapeHtml(spellingBadWords.get(pureAlpha))}">${escapeHtml(tok)}</span>`;
+      }
+      if (grammarBadWords.has(pure) || (tok === 'i')) {
+        return `<span class="warning-word" title="Cần kiểm tra ngữ pháp / văn phong">${escapeHtml(tok)}</span>`;
+      }
+      if (modelWordList.some(mw => areWordsSemanticallyEquivalent(pure, mw))) {
+        return `<span class="correct">${escapeHtml(tok)}</span>`;
+      }
+      return `<span class="alt-diff">${escapeHtml(tok)}</span>`;
+    }).join(' ');
+
+    const isCorrect = score >= 70 && passedCount === totalCount && warningCount <= 1;
+
+    return {
+      score,
+      isCorrect,
+      statusClass,
+      statusText,
+      statusIcon,
+      evaluatedClauses,
+      passedCount,
+      totalCount,
+      grammarIssues,
+      diffHtml
+    };
+  }
+
+  function renderProDiagnosisHtml(diag, modelEn) {
+    return `
+      <div class="trans-feedback-container">
+        <div class="trans-fb-header">
+          <div class="trans-fb-header-title">
+            <i class="fa-solid fa-graduation-cap" style="color: var(--accent-primary); font-size: 1.2rem;"></i>
+            <span>NHẬN XÉT CHI TIẾT & CHẨN ĐOÁN CÂU DỊCH</span>
+          </div>
+          <div class="trans-score-pill ${diag.statusClass}">
+            <i class="fa-solid ${diag.statusIcon}"></i>
+            <span>${diag.score}% • ${diag.statusText}</span>
+          </div>
+        </div>
+
+        <div class="trans-fb-section">
+          <div class="trans-fb-section-title">
+            <i class="fa-solid fa-code-compare" style="color: var(--accent-primary);"></i>
+            ĐỐI CHIẾU CÂU CỦA BẠN VỚI ĐÁP ÁN GỢI Ý
+          </div>
+          <div class="trans-diff-card">
+            <div style="margin-bottom: 0.65rem;">
+              <strong style="color: var(--text-primary); font-size: 0.86rem; display: block; margin-bottom: 0.25rem;">
+                <i class="fa-solid fa-pencil" style="font-size: 0.78rem; color: var(--text-muted);"></i> Câu bạn đã viết:
+              </strong>
+              <div class="trans-diff-view">${diag.diffHtml}</div>
+            </div>
+            <div class="trans-answer-model">
+              <strong style="display: block; margin-bottom: 0.25rem; font-size: 0.86rem;">
+                <i class="fa-solid fa-circle-check" style="color: #10b981;"></i> Đáp án chuẩn gợi ý:
+              </strong>
+              <div style="font-family: var(--font-reading); font-size: 0.98rem;">${escapeHtml(modelEn)}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trans-fb-section">
+          <div class="trans-fb-section-title">
+            <i class="fa-solid fa-list-check" style="color: var(--accent-primary);"></i>
+            PHÂN TÍCH CÁC VẾ Ý CỐT LÕI (${diag.passedCount}/${diag.totalCount} VẾ ĐẠT)
+          </div>
+          <div class="trans-checkpoints-card">
+            ${diag.evaluatedClauses.map((cp, cIdx) => `
+              <div class="trans-checkpoint-row ${cp.passed ? 'status-pass' : 'status-miss'}">
+                <div class="trans-checkpoint-icon ${cp.passed ? 'icon-pass' : 'icon-miss'}">
+                  <i class="fa-solid ${cp.passed ? 'fa-circle-check' : 'fa-triangle-exclamation'}"></i>
+                </div>
+                <div class="trans-checkpoint-content">
+                  <div class="trans-checkpoint-title">
+                    Vế ${cIdx + 1}: ${escapeHtml(cp.name)}
+                    <span class="cp-status-tag ${cp.passed ? 'pass' : 'miss'}">${cp.passed ? '✓ ĐÃ ĐẠT' : '⚠ THIẾU Ý'}</span>
+                  </div>
+                  <div class="trans-checkpoint-desc">
+                    ${cp.passed
+                      ? `✓ <em>Bạn đã diễn đạt rõ ý này</em>${cp.viSeg ? `: <strong>${escapeHtml(cp.viSeg)}</strong>` : '.'}`
+                      : `⚠️ <strong>Góp ý:</strong> Bạn chưa thể hiện đầy đủ vế ${cp.viSeg ? `"<em>${escapeHtml(cp.viSeg)}</em>"` : 'này'} (gợi ý tiếng Anh: <code>${escapeHtml(cp.enSeg)}</code>).`
+                    }
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="trans-fb-section" style="margin-bottom: 0;">
+          ${diag.grammarIssues.length > 0 ? `
+            <div class="trans-fb-section-title">
+              <i class="fa-solid fa-spell-check" style="color: #f59e0b;"></i>
+              LƯU Ý NGỮ PHÁP, GIỚI TỪ & COLLOCATION (${diag.grammarIssues.length} ĐIỂM CẦN LƯU Ý)
+            </div>
+            <div class="trans-grammar-box">
+              ${diag.grammarIssues.map(gi => `
+                <div class="trans-grammar-item">
+                  <strong style="color: ${gi.type === 'warning' ? '#b45309' : 'var(--accent-primary)'};">
+                    <i class="fa-solid ${gi.type === 'warning' ? 'fa-triangle-exclamation' : 'fa-lightbulb'}"></i>
+                    ${escapeHtml(gi.title)}:
+                  </strong>
+                  <span>${gi.message}</span>
+                </div>
+              `).join('')}
+            </div>
+          ` : `
+            <div class="trans-grammar-box is-clean">
+              <div class="trans-grammar-item" style="color: #047857;">
+                <i class="fa-solid fa-circle-check" style="color: #10b981;"></i>
+                <strong>Ngữ pháp, chính tả & dấu câu chuẩn xác:</strong> Câu dịch của bạn không mắc lỗi ngữ pháp, chính tả hay giới từ thường gặp!
+              </div>
+            </div>
+          `}
+        </div>
+      </div>
+    `;
+  }
+
+  function enhanceRenderedTranslationCards() {
+    if (typeof currentTopic === 'undefined' || !currentTopic || !currentTopic.has_full_details || !currentTopic.details) return;
+    if (typeof buildTranslationExercises !== 'function') return;
+
+    const exercises = buildTranslationExercises(currentTopic, currentTransLevel, currentCategory);
+    const cards = document.querySelectorAll('#ws-translation-list .translation-card');
+    if (!cards.length || !exercises.length) return;
+
+    cards.forEach((card, idx) => {
+      const ex = exercises[idx];
+      if (!ex) return;
+
+      const richHints = buildRichSentenceVocabHints(ex, currentTopic);
+      const safeHints = richHints.length > 0 ? richHints : [{ en: stripHtmlTags(ex.en).split(/\s+/).slice(0, 4).join(' '), vi: 'Cụm từ mở đầu câu mẫu', tag: 'Gợi ý' }];
+
+      const dropdownHtml = `
+        <div class="pro-vocab-dropdown-wrap">
+          <button type="button" class="pro-vocab-dropdown-btn" id="vocab-dropdown-btn-${idx}" data-count="${safeHints.length}" onclick="toggleProVocabDropdown(${idx})">
+            <span class="pro-vocab-btn-left">
+              <i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i>
+              <span class="vocab-btn-label">Sổ xuống gợi ý từ vựng & cụm từ (${safeHints.length} cụm)</span>
+            </span>
+            <i class="fa-solid fa-chevron-down pro-vocab-chevron"></i>
+          </button>
+          <div class="pro-vocab-dropdown-panel" id="trans-vocab-hints-${idx}">
+            <div class="pro-vocab-dropdown-hint-bar">
+              <span><i class="fa-solid fa-circle-info"></i> Bấm nút <strong>+ Chèn</strong> để đưa nhanh cụm từ vào ô dịch bên dưới</span>
+            </div>
+            <ul class="pro-vocab-list">
+              ${safeHints.map(h => {
+                const escapedEn = escapeHtml(h.en);
+                const escapedVi = escapeHtml(h.vi);
+                const jsArg = h.en.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+                return `
+                  <li class="pro-vocab-item">
+                    <div class="pro-vocab-item-main">
+                      <span class="pro-vocab-tag">${escapeHtml(h.tag || 'Từ vựng')}</span>
+                      <strong class="pro-vocab-en">${escapedEn}</strong>
+                      <span class="pro-vocab-sep">—</span>
+                      <span class="pro-vocab-vi">${escapedVi}</span>
+                    </div>
+                    <button type="button" class="pro-vocab-insert-btn" onclick="insertVocabHintIntoTrans(${idx}, '${jsArg}')" title="Chèn cụm từ này vào ô dịch">
+                      <i class="fa-solid fa-plus"></i> Chèn
+                    </button>
+                  </li>
+                `;
+              }).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+
+      // Replace old vocab toggle wrapper or insert right after .trans-vi-prompt
+      const oldWrap = card.querySelector('.trans-vocab-toggle-wrapper');
+      if (oldWrap) {
+        oldWrap.outerHTML = dropdownHtml;
+      } else {
+        const promptEl = card.querySelector('.trans-vi-prompt');
+        if (promptEl) promptEl.insertAdjacentHTML('afterend', dropdownHtml);
+      }
+
+      // Upgrade action buttons: primary "Kiểm tra & Chẩn đoán câu dịch" + secondary collapse button
+      const actionsEl = card.querySelector('.trans-actions');
+      if (actionsEl) {
+        actionsEl.innerHTML = `
+          <button type="button" class="btn btn-primary pro-btn-diagnose" id="trans-check-btn-${idx}" onclick="checkTranslation(${idx})">
+            <i class="fa-solid fa-magnifying-glass-chart"></i> Kiểm tra & Nhận xét chi tiết
+          </button>
+          <button type="button" class="btn btn-secondary pro-btn-collapse" id="trans-hide-btn-${idx}" style="display: none;" onclick="hideProTransAnswer(${idx})">
+            <i class="fa-solid fa-chevron-up"></i> Thu gọn nhận xét
+          </button>
+        `;
+      }
+
+      // Clean duplicate raw answer title inside #trans-answer-box-${idx}
+      const ansBox = card.querySelector(`#trans-answer-box-${idx}`);
+      if (ansBox) {
+        ansBox.innerHTML = `<div id="trans-eval-result-${idx}"></div>`;
+      }
+    });
+  }
+
+  window.hideProTransAnswer = function (idx) {
+    const ansBox = document.getElementById(`trans-answer-box-${idx}`);
+    const hideBtn = document.getElementById(`trans-hide-btn-${idx}`);
+    if (ansBox) ansBox.classList.remove('active');
+    if (hideBtn) hideBtn.style.display = 'none';
+  };
+
+  function installTranslationProUpgrade() {
+    // 1. Wrap renderTranslationExercises to attach rich collapsible vocab dropdowns
+    if (typeof window.renderTranslationExercises === 'function') {
+      const origRenderTrans = window.renderTranslationExercises;
+      window.renderTranslationExercises = function () {
+        const res = origRenderTrans.apply(this, arguments);
+        try { enhanceRenderedTranslationCards(); } catch (e) { console.error(e); }
+        return res;
+      };
+    }
+
+    // 2. Replace checkTranslation with accurate clause-by-clause diagnosis while preserving ALL tracking/gating logic
+    window.checkTranslation = function (idx) {
+      const ansBox = document.getElementById(`trans-answer-box-${idx}`);
+      const evalDiv = document.getElementById(`trans-eval-result-${idx}`);
+      const hideBtn = document.getElementById(`trans-hide-btn-${idx}`);
+      const inputEl = document.getElementById(`trans-input-${idx}`);
+      if (!ansBox || !evalDiv || !inputEl || typeof currentTopic === 'undefined' || !currentTopic) return;
+
+      const exercises = buildTranslationExercises(currentTopic, currentTransLevel, currentCategory);
+      const ex = exercises[idx];
+      if (!ex) return;
+
+      const userInput = inputEl.value || '';
+      const modelEn = stripHtmlTags(ex.en || '');
+      const diag = diagnoseEssaySentence(userInput, ex, currentTopic);
+
+      evalDiv.innerHTML = renderProDiagnosisHtml(diag, modelEn);
+      ansBox.classList.add('active');
+      if (hideBtn) hideBtn.style.display = 'inline-flex';
+
+      // Preserve exact progress/attempt/gating/cloud-sync behavior from app.js
+      try {
+        const checkedKey = getStudentTransKey('checked', currentCategory.id, currentTopic.id, currentTransLevel, idx);
+        const inputKey = getStudentTransKey('input', currentCategory.id, currentTopic.id, currentTransLevel, idx);
+        if (userInput.trim()) localStorage.setItem(inputKey, userInput);
+        localStorage.setItem(checkedKey, 'true');
+
+        const typedEnglishWords = userInput.trim().split(/\s+/).filter(w => /[a-zA-Z]/.test(w) && !/[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i.test(w)).length;
+        const transKey = `${currentCategory.id}_${currentTopic.id}_${currentTransLevel}_${idx}`;
+
+        if (typedEnglishWords >= 3) {
+          localStorage.setItem(getStudentTransKey('attempted', currentCategory.id, currentTopic.id, currentTransLevel, idx), 'true');
+          localStorage.setItem(getStudentTransKey('correct', currentCategory.id, currentTopic.id, currentTransLevel, idx), diag.isCorrect ? 'true' : 'false');
+          if (typeof sessionTracking !== 'undefined' && sessionTracking.isLoggedIn) {
+            sessionTracking.transResults[transKey] = { isCorrect: Boolean(diag.isCorrect) };
+            const transStats = getTranslationSessionStats(currentTopic, currentCategory, currentTransLevel);
+            if (transStats.topicTotal > 0 && transStats.topicAttempted === transStats.topicTotal && typeof reportTranslationProgressIfAny === 'function') {
+              reportTranslationProgressIfAny();
+            }
+          }
+          if (typeof checkAndNotifyWriteStepUnlocked === 'function') checkAndNotifyWriteStepUnlocked();
+          if (window.StudentHistorySync && typeof window.StudentHistorySync.schedulePush === 'function') {
+            window.StudentHistorySync.schedulePush(true);
+          }
+        } else if (typeof showToast === 'function') {
+          showToast('⚠️ Bạn cần tự dịch bằng tiếng Anh (ít nhất 3 từ) rồi bấm Kiểm tra mới được tính hoàn thành câu này!', 'warning');
+        }
+      } catch (e) {}
+
+      // Audio & XP feedback
+      if (diag.score >= 85) {
+        playSuccessChime();
+        addXP(10);
+      } else if (diag.score >= 70) {
+        playPopSound();
+        addXP(5, true);
+      } else {
+        playPopSound();
+      }
+    };
+  }
+
+  // --------------------------------------------------------------------------
   // 7. SAFE HOOKS INTO EXISTING APP.JS FUNCTIONS (ZERO BREAKAGE)
   // --------------------------------------------------------------------------
   function installAppHooks() {
@@ -1242,17 +2560,6 @@
       };
     }
 
-    // Hook checkTranslation -> award small XP + pop sound
-    if (typeof window.checkTranslation === 'function') {
-      const origCheckTrans = window.checkTranslation;
-      window.checkTranslation = function () {
-        const res = origCheckTrans.apply(this, arguments);
-        playPopSound();
-        addXP(5, true);
-        return res;
-      };
-    }
-
     // Hook openComparisonModal -> show 4-color highlighted model essay in modal too
     if (typeof window.openComparisonModal === 'function') {
       const origComp = window.openComparisonModal;
@@ -1279,13 +2586,16 @@
     }
 
     installModelEssayUpgrade();
+    installTranslationProUpgrade();
   }
 
   // Expose helper for automated testing if needed
   window.__proRedesign = {
     highlightEssayBilingual,
     updateEssayLiveChecklistAndGauge,
-    updateWorkspaceProHeader
+    updateWorkspaceProHeader,
+    buildRichSentenceVocabHints,
+    diagnoseEssaySentence
   };
 
   // Boot cleanly

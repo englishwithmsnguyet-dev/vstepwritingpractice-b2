@@ -1184,3 +1184,475 @@ body.zen-active .writing-textarea {
     padding: 0.55rem 0.85rem;
   }
 }
+
+
+/* ==========================================================================
+   9. COLLAPSIBLE RICH VOCABULARY DROPDOWN (SỔ XUỐNG DANH SÁCH TỪ VỰNG)
+   ========================================================================== */
+.pro-vocab-dropdown-wrap {
+  margin: 0.75rem 0 0.9rem;
+  border: 1.5px solid var(--panel-border);
+  border-radius: 12px;
+  background: var(--bg-inner);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pro-vocab-dropdown-wrap:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+}
+
+.pro-vocab-dropdown-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.68rem 1rem;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.08) 0%, rgba(99, 102, 241, 0.06) 100%);
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s ease;
+}
+
+.pro-vocab-dropdown-btn:hover {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.14) 0%, rgba(99, 102, 241, 0.12) 100%);
+}
+
+.pro-vocab-btn-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pro-vocab-chevron {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pro-vocab-dropdown-btn.is-open .pro-vocab-chevron {
+  transform: rotate(180deg);
+  color: var(--accent-primary);
+}
+
+.pro-vocab-dropdown-panel {
+  display: none;
+  border-top: 1px solid var(--panel-border);
+  background: var(--bg-card);
+  padding: 0.65rem 0.9rem 0.85rem;
+}
+
+.pro-vocab-dropdown-panel.is-open {
+  display: block;
+  animation: fadeSlideDown 0.22s ease;
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pro-vocab-dropdown-hint-bar {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 0.55rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px dashed var(--panel-border);
+}
+
+.pro-vocab-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.pro-vocab-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.48rem 0.7rem;
+  border-radius: 8px;
+  background: var(--bg-inner);
+  border: 1px solid var(--panel-border);
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.pro-vocab-item:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+  background: rgba(99, 102, 241, 0.05);
+}
+
+.pro-vocab-item-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 0.87rem;
+  line-height: 1.45;
+  flex: 1;
+  min-width: 0;
+}
+
+.pro-vocab-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.12);
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .pro-vocab-tag {
+  background: rgba(129, 140, 248, 0.2);
+  color: #a5b4fc;
+}
+
+.pro-vocab-en {
+  color: var(--text-primary);
+  font-weight: 800;
+}
+
+.pro-vocab-sep {
+  color: var(--text-muted);
+}
+
+.pro-vocab-vi {
+  color: var(--text-secondary);
+}
+
+.pro-vocab-insert-btn {
+  flex-shrink: 0;
+  padding: 0.26rem 0.62rem;
+  border-radius: 7px;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  background: rgba(16, 185, 129, 0.1);
+  color: #059669;
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+[data-theme="dark"] .pro-vocab-insert-btn {
+  color: #34d399;
+}
+
+.pro-vocab-insert-btn:hover {
+  background: #10b981;
+  color: #ffffff;
+  border-color: #10b981;
+}
+
+/* ==========================================================================
+   10. DETAILED SENTENCE TRANSLATION DIAGNOSIS CARD (EXACT MATCH PHÒNG VIẾT THƯ)
+   ========================================================================== */
+.trans-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.pro-btn-diagnose {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+}
+
+.trans-feedback-container {
+  background: var(--bg-card);
+  border: 1px solid var(--panel-border);
+  border-left: 4px solid var(--accent-primary);
+  border-radius: 12px;
+  padding: 1.15rem 1.25rem;
+  margin-top: 0.4rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.trans-fb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.trans-fb-header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.trans-score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.trans-score-pill.score-excellent {
+  background: rgba(16, 185, 129, 0.14);
+  color: #059669;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+[data-theme="dark"] .trans-score-pill.score-excellent {
+  color: #34d399;
+}
+
+.trans-score-pill.score-good {
+  background: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+[data-theme="dark"] .trans-score-pill.score-good {
+  color: #fbbf24;
+}
+
+.trans-score-pill.score-review {
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+  border: 1px solid rgba(239, 68, 68, 0.32);
+}
+
+[data-theme="dark"] .trans-score-pill.score-review {
+  color: #f87171;
+}
+
+.trans-fb-section {
+  margin-bottom: 1.05rem;
+}
+
+.trans-fb-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.55rem;
+}
+
+.trans-diff-card {
+  background: var(--bg-inner);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  padding: 0.9rem 1.05rem;
+}
+
+.trans-diff-view {
+  font-family: var(--font-reading);
+  font-size: 0.96rem;
+  line-height: 1.85;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+
+.trans-diff-view .correct {
+  color: #047857;
+  font-weight: 700;
+  background: rgba(16, 185, 129, 0.12);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+[data-theme="dark"] .trans-diff-view .correct {
+  color: #34d399;
+}
+
+.trans-diff-view .wrong {
+  color: #dc2626;
+  font-weight: 700;
+  text-decoration: line-through;
+  background: rgba(239, 68, 68, 0.14);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+[data-theme="dark"] .trans-diff-view .wrong {
+  color: #f87171;
+}
+
+.trans-diff-view .warning-word {
+  color: #b45309;
+  font-weight: 700;
+  text-decoration: underline wavy #f59e0b;
+  background: rgba(245, 158, 11, 0.12);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+[data-theme="dark"] .trans-diff-view .warning-word {
+  color: #fbbf24;
+}
+
+.trans-diff-view .alt-diff {
+  color: var(--text-primary);
+  background: rgba(148, 163, 184, 0.14);
+  padding: 1px 5px;
+  border-radius: 4px;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.5);
+}
+
+.trans-answer-model {
+  margin-top: 0.75rem;
+  background: rgba(99, 102, 241, 0.06);
+  border: 1px solid rgba(99, 102, 241, 0.22);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: var(--text-primary);
+  line-height: 1.65;
+}
+
+.trans-answer-model strong {
+  color: var(--accent-primary);
+}
+
+.trans-checkpoints-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trans-checkpoint-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.68rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.87rem;
+  line-height: 1.55;
+}
+
+.trans-checkpoint-row.status-pass {
+  background: rgba(16, 185, 129, 0.07);
+  border-left: 3.5px solid #10b981;
+}
+
+.trans-checkpoint-row.status-miss {
+  background: rgba(239, 68, 68, 0.07);
+  border-left: 3.5px solid #ef4444;
+}
+
+.trans-checkpoint-icon {
+  font-size: 0.98rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.trans-checkpoint-icon.icon-pass { color: #10b981; }
+.trans-checkpoint-icon.icon-miss { color: #ef4444; }
+
+.trans-checkpoint-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.trans-checkpoint-title {
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cp-status-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.cp-status-tag.pass {
+  background: rgba(16, 185, 129, 0.16);
+  color: #059669;
+}
+
+.cp-status-tag.miss {
+  background: rgba(239, 68, 68, 0.16);
+  color: #dc2626;
+}
+
+[data-theme="dark"] .cp-status-tag.pass { color: #34d399; }
+[data-theme="dark"] .cp-status-tag.miss { color: #f87171; }
+
+.trans-checkpoint-desc {
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+}
+
+.trans-checkpoint-desc code {
+  background: rgba(99, 102, 241, 0.1);
+  color: var(--accent-primary);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.trans-grammar-box {
+  background: rgba(245, 158, 11, 0.08);
+  border-left: 3.5px solid #f59e0b;
+  border-radius: 8px;
+  padding: 0.78rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.trans-grammar-box.is-clean {
+  background: rgba(16, 185, 129, 0.08);
+  border-left-color: #10b981;
+}
+
+.trans-grammar-item {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.trans-grammar-item code {
+  background: rgba(0, 0, 0, 0.06);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: #b45309;
+}
+
+[data-theme="dark"] .trans-grammar-item code {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fbbf24;
+}
