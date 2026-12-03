@@ -1669,6 +1669,10 @@ function renderStepVocab() {
           </div>
         </div>
       `;
+      if (window.VocabPractice && typeof window.VocabPractice.mount === 'function') {
+        const legacyLvl = (typeof currentVocabLevel !== 'undefined' && currentVocabLevel === 'B1') ? 'B1' : 'B2';
+        window.VocabPractice.mount(container, topic, legacyLvl);
+      }
       return;
     }
     container.innerHTML = '<div class="empty-state">Chủ đề này chưa có dữ liệu Nạp từ vựng.</div>';
@@ -2093,6 +2097,10 @@ function renderStepVocab() {
       </button>
     </div>
   `;
+
+  if (window.VocabPractice && typeof window.VocabPractice.mount === 'function') {
+    window.VocabPractice.mount(container, topic, siteLevel);
+  }
 }
 
 // Switch between B1 and B2 level outlines for Step 1 Translation Exercises
