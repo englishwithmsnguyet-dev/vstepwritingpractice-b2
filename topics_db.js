@@ -272600,497 +272600,938 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: CÁCH MẠNG HÓA VÀ NÂNG CAO HIỆU QUẢ Y TẾ TOÀN CẦU",
-                "collocations": [
-                  {
-                    "en": "revolutionize clinical healthcare",
-                    "vi": "cách mạng hóa y tế lâm sàng"
-                  },
-                  {
-                    "en": "automating diagnostic screening",
-                    "vi": "tự động hóa sàng lọc chẩn đoán"
-                  },
-                  {
-                    "en": "accelerating drug discovery",
-                    "vi": "đẩy nhanh quá trình phát hiện điều chế thuốc"
-                  },
-                  {
-                    "en": "machine-learning algorithms",
-                    "vi": "các thuật toán học máy"
-                  },
-                  {
-                    "en": "radiological scans",
-                    "vi": "ảnh chụp X-quang / chẩn đoán hình ảnh"
-                  },
-                  {
-                    "en": "detect malignant tumors",
-                    "vi": "phát hiện các khối u ác tính"
-                  },
-                  {
-                    "en": "computational AI models",
-                    "vi": "mô hình trí tuệ nhân tạo tính toán"
-                  },
-                  {
-                    "en": "decode protein folds",
-                    "vi": "giải mã các nếp gấp protein"
-                  },
-                  {
-                    "en": "save millions of lives",
-                    "vi": "cứu sống hàng triệu sinh mạng"
-                  },
-                  {
-                    "en": "relieve strained hospital systems",
-                    "vi": "giải tải cho hệ thống bệnh viện đang quá tải"
-                  }
-                ],
-                "point_vi": "Trí tuệ nhân tạo hỗ trợ các bác sĩ chẩn đoán bệnh sớm với độ chính xác cao và đẩy nhanh quá trình điều chế thuốc mới.",
-                "point_en": "Artificial intelligence revolutionizes clinical healthcare by automating early diagnostic screening and accelerating drug discovery.",
-                "evidence_vi": "Các thuật toán học máy có khả năng quét hàng triệu ảnh chụp X-quang để phát hiện các khối u ung thư ở giai đoạn sớm mà mắt thường dễ bỏ sót. AI cũng giúp giải mã cấu trúc protein trong vài ngày thay vì mất hàng chục năm nghiên cứu trong phòng thí nghiệm. Đột phá y tế này đang cứu sống hàng triệu bệnh nhân và giảm tải gánh nặng cho hệ thống bệnh viện.",
-                "evidence_en": "Machine-learning algorithms scan millions of radiological scans to detect malignant tumors at asymptomatic stages overlooked by human eyes. Furthermore, computational AI models decode complex protein folds in minutes rather than decades of lab experimentation. These medical breakthroughs save millions of lives and relieve strained hospital systems globally.",
+                "title": "LÝ DO ĐỒNG Ý 01: NÂNG CAO HIỆU QUẢ CÔNG VIỆC",
+                "point_vi": "Sự phát triển của trí tuệ nhân tạo giúp nâng cao hiệu quả công việc trong nhiều lĩnh vực khác nhau.",
+                "point_en": "The development of artificial intelligence helps improve work efficiency in many different fields.",
                 "point_collocations": [
                   {
-                    "en": "revolutionize clinical healthcare",
-                    "vi": "cách mạng hóa y tế lâm sàng"
+                    "en": "artificial intelligence",
+                    "vi": "trí tuệ nhân tạo"
                   },
                   {
-                    "en": "automating diagnostic screening",
-                    "vi": "tự động hóa sàng lọc chẩn đoán"
-                  },
-                  {
-                    "en": "accelerating drug discovery",
-                    "vi": "đẩy nhanh quá trình phát hiện điều chế thuốc"
+                    "en": "improve work efficiency",
+                    "vi": "nâng cao hiệu quả công việc"
                   }
                 ],
+                "evidence_vi": "Các hệ thống AI có thể tự động hóa công việc lặp đi lặp lại trong văn phòng và nhà máy. Nhờ xử lý dữ liệu tự động, máy móc làm việc nhanh và chính xác hơn con người rất nhiều. Nhờ đó, doanh nghiệp tăng năng suất rõ rệt và nhân viên có thêm thời gian cho các nhiệm vụ sáng tạo.",
+                "evidence_en": "AI systems can automate repetitive work in offices and factories. By processing data automatically, machines work much faster and more accurately than humans. As a result, companies significantly increase productivity, and workers have more time for creative tasks.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "machine-learning algorithms",
-                      "vi": "các thuật toán học máy"
+                      "en": "automate repetitive work",
+                      "vi": "tự động hóa công việc lặp lại"
                     },
                     {
-                      "en": "radiological scans",
-                      "vi": "ảnh chụp X-quang / chẩn đoán hình ảnh"
-                    },
-                    {
-                      "en": "detect malignant tumors",
-                      "vi": "phát hiện các khối u ác tính"
+                      "en": "AI systems",
+                      "vi": "các hệ thống AI"
                     }
                   ],
                   [
                     {
-                      "en": "computational AI models",
-                      "vi": "mô hình trí tuệ nhân tạo tính toán"
+                      "en": "process data automatically",
+                      "vi": "xử lý dữ liệu tự động"
                     },
                     {
-                      "en": "decode protein folds",
-                      "vi": "giải mã các nếp gấp protein"
+                      "en": "faster and more accurately",
+                      "vi": "nhanh và chính xác hơn"
                     }
                   ],
                   [
                     {
-                      "en": "save millions of lives",
-                      "vi": "cứu sống hàng triệu sinh mạng"
+                      "en": "increase productivity",
+                      "vi": "tăng năng suất"
                     },
                     {
-                      "en": "relieve strained hospital systems",
-                      "vi": "giải tải cho hệ thống bệnh viện đang quá tải"
+                      "en": "creative tasks",
+                      "vi": "nhiệm vụ sáng tạo"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "artificial intelligence",
+                    "vi": "trí tuệ nhân tạo"
+                  },
+                  {
+                    "en": "improve work efficiency",
+                    "vi": "nâng cao hiệu quả công việc"
+                  },
+                  {
+                    "en": "automate repetitive work",
+                    "vi": "tự động hóa công việc lặp lại"
+                  },
+                  {
+                    "en": "AI systems",
+                    "vi": "các hệ thống AI"
+                  },
+                  {
+                    "en": "process data automatically",
+                    "vi": "xử lý dữ liệu tự động"
+                  },
+                  {
+                    "en": "faster and more accurately",
+                    "vi": "nhanh và chính xác hơn"
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất"
+                  },
+                  {
+                    "en": "creative tasks",
+                    "vi": "nhiệm vụ sáng tạo"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: TỐI ƯU HÓA HIỆU SUẤT VÀ TỰ ĐỘNG HÓA SẢN XUẤT CÔNG NGHIỆP",
-                "collocations": [
-                  {
-                    "en": "repetitive workflows",
-                    "vi": "quy trình công việc lặp đi lặp lại"
-                  },
-                  {
-                    "en": "flawless precision",
-                    "vi": "độ chính xác hoàn hảo không tì vết"
-                  },
-                  {
-                    "en": "boost economic productivity",
-                    "vi": "thúc đẩy năng suất kinh tế tăng vọt"
-                  },
-                  {
-                    "en": "AI-guided robotics",
-                    "vi": "hệ thống robot dẫn đường bằng AI"
-                  },
-                  {
-                    "en": "around the clock",
-                    "vi": "liên tục suốt ngày đêm"
-                  },
-                  {
-                    "en": "manual defects",
-                    "vi": "lỗi thủ công"
-                  },
-                  {
-                    "en": "supply-chain logistics",
-                    "vi": "hậu cần chuỗi cung ứng"
-                  },
-                  {
-                    "en": "orchestrate parcel delivery routes",
-                    "vi": "điều phối các tuyến đường giao hàng"
-                  },
-                  {
-                    "en": "colossal leap in efficiency",
-                    "vi": "bước nhảy vọt khổng lồ về hiệu suất"
-                  },
-                  {
-                    "en": "lower consumer costs",
-                    "vi": "hạ giá thành cho người tiêu dùng"
-                  }
-                ],
-                "point_vi": "AI đảm nhận các tác vụ lặp đi lặp lại với tốc độ siêu việt, giải phóng con người khỏi lao động chân tay cực nhọc.",
-                "point_en": "AI assumes mundane, dangerous, and repetitive workflows with flawless precision, boosting economic productivity exponentially.",
-                "evidence_vi": "Tại các nhà máy thông minh, robot điều khiển bằng AI có thể lắp ráp linh kiện vi mạch điện tử liên tục 24/7 mà không mắc lỗi do mệt mỏi. Trong ngành logistics, AI điều phối hàng triệu kiện hàng và tối ưu hóa tuyến đường giao hàng để tiết kiệm tối đa nhiên liệu. Năng suất lao động xã hội tăng vọt tạo ra nguồn của cải vật chất dồi dào và hạ giá thành sản phẩm cho người tiêu dùng.",
-                "evidence_en": "In smart factories, AI-guided robotics assemble microchips continuously around the clock without physical fatigue or manual defects. In supply-chain logistics, algorithmic engines orchestrate parcel delivery routes with minimal fuel consumption. This colossal leap in industrial efficiency lowers consumer costs and generates abundant material abundance.",
+                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CHẤT LƯỢNG GIÁO DỤC",
+                "point_vi": "Trí tuệ nhân tạo góp phần cải thiện chất lượng giáo dục và giúp học sinh học tập hiệu quả hơn.",
+                "point_en": "Artificial intelligence helps improve the quality of education and enables students to learn more effectively.",
                 "point_collocations": [
                   {
-                    "en": "repetitive workflows",
-                    "vi": "quy trình công việc lặp đi lặp lại"
+                    "en": "improve the quality of education",
+                    "vi": "cải thiện chất lượng giáo dục"
                   },
                   {
-                    "en": "flawless precision",
-                    "vi": "độ chính xác hoàn hảo không tì vết"
-                  },
-                  {
-                    "en": "boost economic productivity",
-                    "vi": "thúc đẩy năng suất kinh tế tăng vọt"
+                    "en": "learn more effectively",
+                    "vi": "học tập hiệu quả hơn"
                   }
                 ],
+                "evidence_vi": "Các ứng dụng học tập thông minh có thể cá nhân hóa việc học theo trình độ và tốc độ của từng học sinh. Công cụ AI còn hỗ trợ tìm kiếm thông tin và tài liệu tham khảo chỉ trong vài giây. Ngoài ra, AI có thể giải thích bài học dễ hiểu với nhiều ví dụ cụ thể để người học nắm bài nhanh hơn.",
+                "evidence_en": "Smart learning apps can personalize learning according to each student's level and pace. AI tools also help students search for information and reference materials in just a few seconds. In addition, AI can explain lessons clearly with practical examples so learners understand faster.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "AI-guided robotics",
-                      "vi": "hệ thống robot dẫn đường bằng AI"
+                      "en": "personalize learning",
+                      "vi": "cá nhân hóa việc học"
                     },
                     {
-                      "en": "around the clock",
-                      "vi": "liên tục suốt ngày đêm"
-                    },
-                    {
-                      "en": "manual defects",
-                      "vi": "lỗi thủ công"
+                      "en": "level and pace",
+                      "vi": "trình độ và tốc độ"
                     }
                   ],
                   [
                     {
-                      "en": "supply-chain logistics",
-                      "vi": "hậu cần chuỗi cung ứng"
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
                     },
                     {
-                      "en": "orchestrate parcel delivery routes",
-                      "vi": "điều phối các tuyến đường giao hàng"
+                      "en": "reference materials",
+                      "vi": "tài liệu tham khảo"
                     }
                   ],
                   [
                     {
-                      "en": "colossal leap in efficiency",
-                      "vi": "bước nhảy vọt khổng lồ về hiệu suất"
+                      "en": "explain lessons clearly",
+                      "vi": "giải thích bài học dễ hiểu"
                     },
                     {
-                      "en": "lower consumer costs",
-                      "vi": "hạ giá thành cho người tiêu dùng"
+                      "en": "practical examples",
+                      "vi": "ví dụ thực tế"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve the quality of education",
+                    "vi": "cải thiện chất lượng giáo dục"
+                  },
+                  {
+                    "en": "learn more effectively",
+                    "vi": "học tập hiệu quả hơn"
+                  },
+                  {
+                    "en": "personalize learning",
+                    "vi": "cá nhân hóa việc học"
+                  },
+                  {
+                    "en": "level and pace",
+                    "vi": "trình độ và tốc độ"
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin"
+                  },
+                  {
+                    "en": "reference materials",
+                    "vi": "tài liệu tham khảo"
+                  },
+                  {
+                    "en": "explain lessons clearly",
+                    "vi": "giải thích bài học dễ hiểu"
+                  },
+                  {
+                    "en": "practical examples",
+                    "vi": "ví dụ thực tế"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: CÁ NHÂN HÓA GIÁO DỤC VÀ BÌNH ĐẲNG HÓA TRI THỨC",
-                "collocations": [
-                  {
-                    "en": "AI-powered educational platforms",
-                    "vi": "nền tảng giáo dục tích hợp AI"
-                  },
-                  {
-                    "en": "bespoke adaptive tutoring",
-                    "vi": "dạy kèm thích ứng được cá nhân hóa"
-                  },
-                  {
-                    "en": "individual cognitive speeds",
-                    "vi": "tốc độ nhận thức của từng cá nhân"
-                  },
-                  {
-                    "en": "generative tutor",
-                    "vi": "gia sư AI tạo sinh"
-                  },
-                  {
-                    "en": "explanatory angles",
-                    "vi": "các góc độ giải thích khác nhau"
-                  },
-                  {
-                    "en": "until mastery is achieved",
-                    "vi": "cho đến khi đạt được sự thành thạo"
-                  },
-                  {
-                    "en": "underprivileged rural students",
-                    "vi": "học sinh nông thôn có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "world-class coaching",
-                    "vi": "sự kèm cặp hướng dẫn đẳng cấp thế giới"
-                  },
-                  {
-                    "en": "AI democratization",
-                    "vi": "sự đại chúng hóa / bình đẳng hóa của AI"
-                  },
-                  {
-                    "en": "economic barriers",
-                    "vi": "rào cản kinh tế"
-                  }
-                ],
-                "point_vi": "Các gia sư ảo tích hợp AI cung cấp phương pháp giảng dạy tùy biến theo tốc độ tiếp thu của từng học sinh.",
-                "point_en": "AI-powered educational platforms deliver bespoke, adaptive tutoring tailored directly to individual cognitive speeds.",
-                "evidence_vi": "Một gia sư AI có thể kiên nhẫn giải thích một bài toán khó theo mười cách khác nhau cho đến khi học sinh thực sự hiểu rõ bản chất. Học sinh nghèo ở vùng sâu vùng xa chỉ cần một chiếc điện thoại kết nối mạng là có thể học tập với chất lượng tương đương gia sư đắt tiền. Sự phổ cập của AI giúp xóa nhòa khoảng cách bất bình đẳng giáo dục trên toàn thế giới.",
-                "evidence_en": "An intelligent generative tutor can patiently rephrase complex calculus problems using ten diverse explanatory angles until mastery is achieved. Underprivileged rural students with smartphone connectivity can access world-class educational coaching previously reserved for wealthy elites. AI democratization dismantles geographic and economic barriers to academic excellence.",
+                "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN DỊCH VỤ Y TẾ",
+                "point_vi": "Ứng dụng AI mang lại bước tiến lớn giúp cải thiện dịch vụ y tế và bảo vệ sức khỏe cộng đồng.",
+                "point_en": "Applying AI brings major progress that improves healthcare services and protects public health.",
                 "point_collocations": [
                   {
-                    "en": "AI-powered educational platforms",
-                    "vi": "nền tảng giáo dục tích hợp AI"
+                    "en": "improve healthcare services",
+                    "vi": "cải thiện dịch vụ y tế"
                   },
                   {
-                    "en": "bespoke adaptive tutoring",
-                    "vi": "dạy kèm thích ứng được cá nhân hóa"
-                  },
-                  {
-                    "en": "individual cognitive speeds",
-                    "vi": "tốc độ nhận thức của từng cá nhân"
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
                   }
                 ],
+                "evidence_vi": "Công nghệ AI có thể hỗ trợ chẩn đoán sớm nhiều căn bệnh nguy hiểm thông qua ảnh chụp y khoa. Hệ thống này phân tích dữ liệu chính xác từ hàng nghìn hồ sơ bệnh án để giảm sai sót cho bác sĩ. Nhờ phát hiện bệnh kịp thời, các bệnh viện giúp điều trị hiệu quả hơn và cứu sống nhiều bệnh nhân.",
+                "evidence_en": "AI technology can support early diagnosis of many dangerous diseases through medical scans. These systems analyze data accurately from thousands of medical records to reduce human errors for doctors. Because illnesses are detected in time, hospitals provide more effective treatment and save many patients.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "generative tutor",
-                      "vi": "gia sư AI tạo sinh"
+                      "en": "support early diagnosis",
+                      "vi": "hỗ trợ chẩn đoán sớm"
                     },
                     {
-                      "en": "explanatory angles",
-                      "vi": "các góc độ giải thích khác nhau"
-                    },
-                    {
-                      "en": "until mastery is achieved",
-                      "vi": "cho đến khi đạt được sự thành thạo"
+                      "en": "medical scans",
+                      "vi": "ảnh chụp y khoa"
                     }
                   ],
                   [
                     {
-                      "en": "underprivileged rural students",
-                      "vi": "học sinh nông thôn có hoàn cảnh khó khăn"
+                      "en": "analyze data accurately",
+                      "vi": "phân tích dữ liệu chính xác"
                     },
                     {
-                      "en": "world-class coaching",
-                      "vi": "sự kèm cặp hướng dẫn đẳng cấp thế giới"
+                      "en": "medical records",
+                      "vi": "hồ sơ bệnh án"
                     }
                   ],
                   [
                     {
-                      "en": "AI democratization",
-                      "vi": "sự đại chúng hóa / bình đẳng hóa của AI"
+                      "en": "effective treatment",
+                      "vi": "điều trị hiệu quả"
                     },
                     {
-                      "en": "economic barriers",
-                      "vi": "rào cản kinh tế"
+                      "en": "save many patients",
+                      "vi": "cứu sống nhiều bệnh nhân"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve healthcare services",
+                    "vi": "cải thiện dịch vụ y tế"
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
+                  },
+                  {
+                    "en": "support early diagnosis",
+                    "vi": "hỗ trợ chẩn đoán sớm"
+                  },
+                  {
+                    "en": "medical scans",
+                    "vi": "ảnh chụp y khoa"
+                  },
+                  {
+                    "en": "analyze data accurately",
+                    "vi": "phân tích dữ liệu chính xác"
+                  },
+                  {
+                    "en": "medical records",
+                    "vi": "hồ sơ bệnh án"
+                  },
+                  {
+                    "en": "effective treatment",
+                    "vi": "điều trị hiệu quả"
+                  },
+                  {
+                    "en": "save many patients",
+                    "vi": "cứu sống nhiều bệnh nhân"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 04: GIẢI QUYẾT CÁC THÁCH THỨC TOÀN CẦU VỀ BIẾN ĐỔI KHÍ HẬU",
-                "collocations": [
-                  {
-                    "en": "intricate climatological datasets",
-                    "vi": "bộ dữ liệu khí hậu học phức tạp"
-                  },
-                  {
-                    "en": "optimize renewable energy grids",
-                    "vi": "tối ưu hóa lưới điện năng lượng tái tạo"
-                  },
-                  {
-                    "en": "predict natural catastrophes",
-                    "vi": "dự báo các thảm họa thiên nhiên"
-                  },
-                  {
-                    "en": "forecast hurricane paths",
-                    "vi": "dự báo đường đi của bão"
-                  },
-                  {
-                    "en": "flash floods and wildfires",
-                    "vi": "lũ quét và cháy rừng"
-                  },
-                  {
-                    "en": "emergency evacuations",
-                    "vi": "sơ tán khẩn cấp"
-                  },
-                  {
-                    "en": "dynamically balance energy supplies",
-                    "vi": "cân bằng nguồn cung cấp năng lượng một cách linh hoạt"
-                  },
-                  {
-                    "en": "thermal energy waste",
-                    "vi": "sự lãng phí năng lượng nhiệt"
-                  },
-                  {
-                    "en": "indispensable technological weapon",
-                    "vi": "vũ khí công nghệ không thể thiếu"
-                  },
-                  {
-                    "en": "existential climate emergency",
-                    "vi": "tình trạng khẩn cấp khí hậu đe dọa sự tồn vong"
-                  }
-                ],
-                "point_vi": "AI phân tích các mô hình khí hậu phức tạp và tối ưu hóa việc phân bổ năng lượng xanh để giảm phát thải carbon.",
-                "point_en": "AI models process intricate climatological datasets to optimize renewable energy grids and predict natural catastrophes accurately.",
-                "evidence_vi": "Hệ thống AI có thể dự đoán chính xác hướng đi của bão, lũ quét và hạn hán trước nhiều ngày để chính quyền kịp thời sơ tán người dân. AI cũng điều tiết nguồn điện gió và điện mặt trời thông minh để tránh lãng phí năng lượng trên diện rộng. Những ứng dụng này là công cụ đắc lực nhất giúp nhân loại chiến đấu chống lại khủng hoảng khí hậu.",
-                "evidence_en": "Sophisticated algorithms forecast hurricane paths, flash floods, and wildfires days in advance, facilitating lifesaving emergency evacuations. Machine intelligence dynamically balances variable wind and solar energy supplies across grids, minimizing thermal energy waste. AI represents our most indispensable technological weapon in navigating the existential climate emergency.",
+                "title": "LÝ DO ĐỒNG Ý 04: LÀM CHO CUỘC SỐNG THUẬN TIỆN HƠN",
+                "point_vi": "Trí tuệ nhân tạo làm cho cuộc sống hằng ngày của con người trở nên thuận tiện và thoải mái hơn rất nhiều.",
+                "point_en": "Artificial intelligence makes people's daily lives much more convenient and comfortable.",
                 "point_collocations": [
                   {
-                    "en": "intricate climatological datasets",
-                    "vi": "bộ dữ liệu khí hậu học phức tạp"
+                    "en": "daily lives",
+                    "vi": "cuộc sống hằng ngày"
                   },
                   {
-                    "en": "optimize renewable energy grids",
-                    "vi": "tối ưu hóa lưới điện năng lượng tái tạo"
-                  },
-                  {
-                    "en": "predict natural catastrophes",
-                    "vi": "dự báo các thảm họa thiên nhiên"
+                    "en": "convenient and comfortable",
+                    "vi": "thuận tiện và thoải mái"
                   }
                 ],
+                "evidence_vi": "Các thiết bị nhà thông minh và trợ lý ảo giúp mọi người tiết kiệm thời gian và công sức mỗi ngày. Người dùng được trải nghiệm nhiều dịch vụ thông minh và nhanh chóng như mua sắm, đặt đồ ăn hay thanh toán trực tuyến. Hơn nữa, AI còn hỗ trợ giao tiếp và di chuyển dễ dàng hơn nhờ ứng dụng dịch thuật và bản đồ chỉ đường.",
+                "evidence_en": "Smart home devices and virtual assistants help people save time and effort every day. Users can enjoy smart and fast services such as online shopping, food delivery, and digital payments. Moreover, AI supports easier communication and travel through translation apps and navigation maps.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "forecast hurricane paths",
-                      "vi": "dự báo đường đi của bão"
+                      "en": "virtual assistants",
+                      "vi": "trợ lý ảo"
                     },
                     {
-                      "en": "flash floods and wildfires",
-                      "vi": "lũ quét và cháy rừng"
-                    },
-                    {
-                      "en": "emergency evacuations",
-                      "vi": "sơ tán khẩn cấp"
+                      "en": "save time and effort",
+                      "vi": "tiết kiệm thời gian và công sức"
                     }
                   ],
                   [
                     {
-                      "en": "dynamically balance energy supplies",
-                      "vi": "cân bằng nguồn cung cấp năng lượng một cách linh hoạt"
+                      "en": "smart and fast services",
+                      "vi": "dịch vụ thông minh và nhanh chóng"
                     },
                     {
-                      "en": "thermal energy waste",
-                      "vi": "sự lãng phí năng lượng nhiệt"
+                      "en": "digital payments",
+                      "vi": "thanh toán trực tuyến"
                     }
                   ],
                   [
                     {
-                      "en": "indispensable technological weapon",
-                      "vi": "vũ khí công nghệ không thể thiếu"
+                      "en": "translation apps",
+                      "vi": "ứng dụng dịch thuật"
                     },
                     {
-                      "en": "existential climate emergency",
-                      "vi": "tình trạng khẩn cấp khí hậu đe dọa sự tồn vong"
+                      "en": "navigation maps",
+                      "vi": "bản đồ chỉ đường"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "daily lives",
+                    "vi": "cuộc sống hằng ngày"
+                  },
+                  {
+                    "en": "convenient and comfortable",
+                    "vi": "thuận tiện và thoải mái"
+                  },
+                  {
+                    "en": "virtual assistants",
+                    "vi": "trợ lý ảo"
+                  },
+                  {
+                    "en": "save time and effort",
+                    "vi": "tiết kiệm thời gian và công sức"
+                  },
+                  {
+                    "en": "smart and fast services",
+                    "vi": "dịch vụ thông minh và nhanh chóng"
+                  },
+                  {
+                    "en": "digital payments",
+                    "vi": "thanh toán trực tuyến"
+                  },
+                  {
+                    "en": "translation apps",
+                    "vi": "ứng dụng dịch thuật"
+                  },
+                  {
+                    "en": "navigation maps",
+                    "vi": "bản đồ chỉ đường"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 05: ĐỘT PHÁ TRONG GIAO THÔNG VÀ CUỘC SỐNG THƯỜNG NHẬT",
-                "collocations": [
-                  {
-                    "en": "autonomous driving technology",
-                    "vi": "công nghệ lái xe tự hành"
-                  },
-                  {
-                    "en": "smart home ecosystems",
-                    "vi": "hệ sinh thái nhà thông minh"
-                  },
-                  {
-                    "en": "eliminate human driver errors",
-                    "vi": "loại bỏ lỗi do tài xế con người"
-                  },
-                  {
-                    "en": "vehicular fatalities",
-                    "vi": "thương vong do phương tiện cơ giới"
-                  },
-                  {
-                    "en": "intoxicated driving",
-                    "vi": "lái xe khi say xỉn"
-                  },
-                  {
-                    "en": "autonomous vehicles",
-                    "vi": "xe tự hành"
-                  },
-                  {
-                    "en": "eliminate traffic fatalities",
-                    "vi": "xóa bỏ thương vong do tai nạn giao thông"
-                  },
-                  {
-                    "en": "bridge language chasms",
-                    "vi": "thu hẹp khoảng cách ngôn ngữ"
-                  },
-                  {
-                    "en": "monitor elderly relatives",
-                    "vi": "chăm sóc / giám sát người thân cao tuổi"
-                  }
-                ],
-                "point_vi": "Xe tự lái và các trợ lý ảo thông minh giúp cuộc sống con người trở nên an toàn, tiện nghi và văn minh hơn.",
-                "point_en": "Autonomous driving technology and smart home ecosystems eliminate human driver errors and elevate everyday living comfort.",
-                "evidence_vi": "Hơn 90% các vụ tai nạn giao thông thảm khốc xuất phát từ việc tài xế say xỉn, buồn ngủ hoặc phóng nhanh vượt ẩu. Xe tự lái điều khiển bằng AI không bao giờ bị phân tâm hay mệt mỏi, mang lại sự an toàn vượt trội trên các cung đường. Trong sinh hoạt thường nhật, trợ lý ảo giúp con người quản lý lịch trình, dịch ngôn ngữ tức thì và chăm sóc người già neo đơn.",
-                "evidence_en": "Over ninety percent of vehicular fatalities originate from human negligence, intoxicated driving, or fatigue. Sensor-guided autonomous vehicles operate without emotional road rage or exhaustion, promising to eliminate traffic fatalities systematically. In daily domestic routines, virtual assistants organize agendas, bridge language chasms, and monitor elderly relatives.",
+                "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Sự phát triển của trí tuệ nhân tạo đóng vai trò quan trọng trong việc thúc đẩy phát triển kinh tế quốc gia.",
+                "point_en": "The development of artificial intelligence plays an important role in promoting national economic growth.",
                 "point_collocations": [
                   {
-                    "en": "autonomous driving technology",
-                    "vi": "công nghệ lái xe tự hành"
+                    "en": "promote economic growth",
+                    "vi": "thúc đẩy phát triển kinh tế"
                   },
                   {
-                    "en": "smart home ecosystems",
-                    "vi": "hệ sinh thái nhà thông minh"
-                  },
-                  {
-                    "en": "eliminate human driver errors",
-                    "vi": "loại bỏ lỗi do tài xế con người"
+                    "en": "play an important role",
+                    "vi": "đóng vai trò quan trọng"
                   }
                 ],
+                "evidence_vi": "Ngành công nghệ AI đang tạo ra nhiều ngành nghề mới với thu nhập hấp dẫn cho người lao động trẻ. Việc ứng dụng máy móc thông minh giúp các nhà máy tăng hiệu quả sản xuất và giảm chi phí vận hành. Đồng thời, AI thúc đẩy đổi mới và sáng tạo, giúp các doanh nghiệp tạo ra nhiều sản phẩm chất lượng cao.",
+                "evidence_en": "The AI industry is creating many new careers with attractive incomes for young workers. Using smart machines helps factories increase production efficiency and lower operating costs. At the same time, AI encourages innovation and creativity, helping businesses develop high-quality products.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "vehicular fatalities",
-                      "vi": "thương vong do phương tiện cơ giới"
+                      "en": "create new careers",
+                      "vi": "tạo ra ngành nghề mới"
                     },
                     {
-                      "en": "intoxicated driving",
-                      "vi": "lái xe khi say xỉn"
+                      "en": "attractive incomes",
+                      "vi": "thu nhập hấp dẫn"
                     }
                   ],
                   [
                     {
-                      "en": "autonomous vehicles",
-                      "vi": "xe tự hành"
+                      "en": "increase production efficiency",
+                      "vi": "tăng hiệu quả sản xuất"
                     },
                     {
-                      "en": "eliminate traffic fatalities",
-                      "vi": "xóa bỏ thương vong do tai nạn giao thông"
+                      "en": "lower operating costs",
+                      "vi": "giảm chi phí vận hành"
                     }
                   ],
                   [
                     {
-                      "en": "bridge language chasms",
-                      "vi": "thu hẹp khoảng cách ngôn ngữ"
+                      "en": "encourage innovation",
+                      "vi": "thúc đẩy đổi mới"
                     },
                     {
-                      "en": "monitor elderly relatives",
-                      "vi": "chăm sóc / giám sát người thân cao tuổi"
+                      "en": "high-quality products",
+                      "vi": "sản phẩm chất lượng cao"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote economic growth",
+                    "vi": "thúc đẩy phát triển kinh tế"
+                  },
+                  {
+                    "en": "play an important role",
+                    "vi": "đóng vai trò quan trọng"
+                  },
+                  {
+                    "en": "create new careers",
+                    "vi": "tạo ra ngành nghề mới"
+                  },
+                  {
+                    "en": "attractive incomes",
+                    "vi": "thu nhập hấp dẫn"
+                  },
+                  {
+                    "en": "increase production efficiency",
+                    "vi": "tăng hiệu quả sản xuất"
+                  },
+                  {
+                    "en": "lower operating costs",
+                    "vi": "giảm chi phí vận hành"
+                  },
+                  {
+                    "en": "encourage innovation",
+                    "vi": "thúc đẩy đổi mới"
+                  },
+                  {
+                    "en": "high-quality products",
+                    "vi": "sản phẩm chất lượng cao"
+                  }
                 ]
               }
             ],
             "drawbacks": []
           },
-          "sample_b1": "Nowadays, the idea that <strong>the development of artificial intelligence brings significant benefits to society</strong> has become a common topic of discussion. From my perspective, <strong>I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\nThe first reason why I agree with this opinion is that <strong><em>artificial intelligence helps improve work efficiency.</em></strong> This is because AI systems can process data and perform repetitive tasks at very high speed. As a result, this helps workers reduce their workload and save a lot of time during the work process. In addition, AI can reduce errors in tasks that require high accuracy such as data management or checking information.\n\nAnother important reason is that <strong><em>artificial intelligence supports education and healthcare.</em></strong> In education, AI can help learners access materials suitable for their level and personal needs. Thanks to smart learning apps, students can practice more and improve their learning skills effectively. In healthcare, AI can assist doctors in analyzing data, detecting diseases earlier, and monitoring patients better.\n\nA further reason supporting my viewpoint is that <strong><em>artificial intelligence makes daily life more convenient.</em></strong> In fact, many devices and apps using AI support people in searching for information, studying, and managing daily work. Furthermore, smart technologies help users save time and effort when performing various tasks. In addition, AI provides personalized suggestions based on individual preferences, making life much more convenient.\n\nIn conclusion, <strong>I strongly agree with the idea</strong> that <strong><em>the development of artificial intelligence brings significant benefits to society.</em></strong> The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that people learn to use this modern technology wisely.",
-          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, <strong>tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\nLý do đầu tiên khiến tôi đồng ý với quan điểm này là <strong><em>trí tuệ nhân tạo giúp nâng cao hiệu quả công việc.</em></strong> Điều này là do các hệ thống AI có thể xử lý dữ liệu và thực hiện các công việc lặp đi lặp lại với tốc độ rất cao. Nhờ đó, điều này giúp người lao động giảm bớt khối lượng công việc và tiết kiệm nhiều thời gian trong quá trình làm việc. Ngoài ra, AI có thể giảm thiểu sai sót trong các công việc đòi hỏi độ chính xác cao như quản lý dữ liệu hoặc kiểm tra thông tin.\n\nMột lý do quan trọng khác là <strong><em>trí tuệ nhân tạo hỗ trợ đắc lực cho giáo dục và y tế.</em></strong> Trong giáo dục, AI có thể giúp người học tiếp cận các tài liệu phù hợp với trình độ và nhu cầu cá nhân. Nhờ các ứng dụng học tập thông minh, học sinh có thể thực hành nhiều hơn và cải thiện kỹ năng học tập một cách hiệu quả. Trong y tế, AI có thể hỗ trợ bác sĩ phân tích dữ liệu, phát hiện bệnh sớm hơn và theo dõi bệnh nhân tốt hơn.\n\nMột lý do sâu xa hơn ủng hộ quan điểm của tôi là <strong><em>trí tuệ nhân tạo giúp cuộc sống hằng ngày trở nên thuận tiện hơn.</em></strong> Trên thực tế, nhiều thiết bị và ứng dụng sử dụng AI hỗ trợ con người tìm kiếm thông tin, học tập và quản lý công việc hằng ngày. Hơn nữa, các công nghệ thông minh giúp người dùng tiết kiệm thời gian và công sức khi thực hiện nhiều nhiệm vụ khác nhau. Ngoài ra, AI còn đưa ra các gợi ý cá nhân hóa dựa trên sở thích của từng người, làm cho cuộc sống tiện lợi hơn rất nhiều.\n\nTóm lại, <strong>tôi hoàn toàn đồng ý với ý kiến</strong> cho rằng <strong><em>sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội.</em></strong> Những lý do trên giải thích rõ ràng tại sao tôi ủng hộ quan điểm này. Do đó, điều cốt yếu là mọi người cần học cách sử dụng công nghệ hiện đại này một cách khôn ngoan.",
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: NÂNG CAO HIỆU QUẢ CÔNG VIỆC",
+                "point_vi": "Sự phát triển của trí tuệ nhân tạo tạo ra bước nhảy vọt trong việc nâng cao hiệu quả công việc và tối ưu hóa vận hành ở hầu hết các ngành nghề.",
+                "point_en": "The advancement of artificial intelligence delivers a breakthrough in boosting workplace efficiency and streamlining operations across virtually every industry.",
+                "point_collocations": [
+                  {
+                    "en": "boost workplace efficiency",
+                    "vi": "nâng cao hiệu quả công việc"
+                  },
+                  {
+                    "en": "streamline operations",
+                    "vi": "tối ưu hóa vận hành"
+                  }
+                ],
+                "evidence_vi": "Các hệ thống thông minh có khả năng tự động hóa những tác vụ lặp đi lặp lại với tốc độ vượt trội và độ chính xác gần như tuyệt đối. Bằng cách giảm thiểu sai sót do mệt mỏi của con người, AI cho phép đội ngũ nhân sự chuyển trọng tâm sang tư duy chiến lược và đổi mới. Ví dụ, các ngân hàng và hãng logistics sử dụng thuật toán học máy để kiểm tra hàng triệu giao dịch hoặc tối ưu tuyến vận chuyển chỉ trong vài giây thay vì nhiều ngày làm thủ công. Về lâu dài, năng suất lao động tăng cao giúp tổ chức nâng tầm năng lực cạnh tranh và tạo ra giá trị thặng dư bền vững cho toàn xã hội.",
+                "evidence_en": "Intelligent systems are capable of automating repetitive administrative and industrial tasks at remarkable speed and near-perfect precision. By minimizing errors caused by human fatigue, AI enables employees to redirect their energy toward strategic planning and creative problem-solving. For example, major banks and logistics firms deploy machine learning algorithms to audit millions of transactions or optimize delivery routes within seconds rather than days of manual work. In the long run, this surge in productivity strengthens organizational competitiveness and generates sustainable value across the broader economy.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "automate repetitive tasks",
+                      "vi": "tự động hóa tác vụ lặp lại"
+                    },
+                    {
+                      "en": "near-perfect precision",
+                      "vi": "độ chính xác gần như tuyệt đối"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "human fatigue",
+                      "vi": "sự mệt mỏi của con người"
+                    },
+                    {
+                      "en": "strategic planning",
+                      "vi": "hoạch định chiến lược"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "machine learning algorithms",
+                      "vi": "thuật toán học máy"
+                    },
+                    {
+                      "en": "optimize delivery routes",
+                      "vi": "tối ưu tuyến vận chuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "surge in productivity",
+                      "vi": "bước nhảy vọt về năng suất"
+                    },
+                    {
+                      "en": "organizational competitiveness",
+                      "vi": "năng lực cạnh tranh của tổ chức"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "boost workplace efficiency",
+                    "vi": "nâng cao hiệu quả công việc"
+                  },
+                  {
+                    "en": "streamline operations",
+                    "vi": "tối ưu hóa vận hành"
+                  },
+                  {
+                    "en": "automate repetitive tasks",
+                    "vi": "tự động hóa tác vụ lặp lại"
+                  },
+                  {
+                    "en": "near-perfect precision",
+                    "vi": "độ chính xác gần như tuyệt đối"
+                  },
+                  {
+                    "en": "human fatigue",
+                    "vi": "sự mệt mỏi của con người"
+                  },
+                  {
+                    "en": "strategic planning",
+                    "vi": "hoạch định chiến lược"
+                  },
+                  {
+                    "en": "machine learning algorithms",
+                    "vi": "thuật toán học máy"
+                  },
+                  {
+                    "en": "optimize delivery routes",
+                    "vi": "tối ưu tuyến vận chuyển"
+                  },
+                  {
+                    "en": "surge in productivity",
+                    "vi": "bước nhảy vọt về năng suất"
+                  },
+                  {
+                    "en": "organizational competitiveness",
+                    "vi": "năng lực cạnh tranh của tổ chức"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CHẤT LƯỢNG GIÁO DỤC",
+                "point_vi": "Ứng dụng trí tuệ nhân tạo đang cách mạng hóa giáo dục bằng cách cá nhân hóa lộ trình học tập và mở rộng cơ hội tiếp cận tri thức chất lượng cao.",
+                "point_en": "The integration of artificial intelligence is revolutionizing education by personalizing learning pathways and widening access to high-quality knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "revolutionize education",
+                    "vi": "cách mạng hóa giáo dục"
+                  },
+                  {
+                    "en": "personalize learning pathways",
+                    "vi": "cá nhân hóa lộ trình học tập"
+                  }
+                ],
+                "evidence_vi": "Khác với mô hình giảng dạy đồng loạt truyền thống, nền tảng tích hợp AI có thể đánh giá điểm mạnh, lỗ hổng kiến thức và nhịp độ tiếp thu riêng của từng học sinh. Đồng thời, các trợ lý học tập số hỗ trợ tra cứu tài liệu chuẩn xác và diễn giải những khái niệm học thuật phức tạp theo cách trực quan, dễ nắm bắt. Chẳng hạn, nhiều học sinh ở vùng xa có thể luyện ngoại ngữ hoặc ôn toán cùng gia sư AI tương tác 24/7 với phản hồi sửa lỗi tức thì ngay tại nhà. Nhờ đó, chất lượng đào tạo được nâng cao đồng đều hơn, góp phần thu hẹp khoảng cách giáo dục giữa các khu vực và tầng lớp xã hội.",
+                "evidence_en": "Unlike traditional one-size-fits-all instruction, AI-powered platforms can accurately diagnose each learner's strengths, knowledge gaps, and individual pace. At the same time, digital study assistants facilitate rapid information retrieval and break down complex academic concepts into clear, digestible explanations. For instance, students in remote areas can now practice foreign languages or review mathematics with interactive AI tutors available around the clock, receiving immediate corrective feedback at home. Ultimately, this technological support elevates overall educational outcomes and helps narrow the learning gap between privileged and underserved communities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "one-size-fits-all instruction",
+                      "vi": "giảng dạy đồng loạt"
+                    },
+                    {
+                      "en": "knowledge gaps",
+                      "vi": "lỗ hổng kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rapid information retrieval",
+                      "vi": "tra cứu thông tin nhanh chóng"
+                    },
+                    {
+                      "en": "digestible explanations",
+                      "vi": "lời giải thích dễ nắm bắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interactive AI tutors",
+                      "vi": "gia sư AI tương tác"
+                    },
+                    {
+                      "en": "immediate corrective feedback",
+                      "vi": "phản hồi sửa lỗi tức thì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "educational outcomes",
+                      "vi": "kết quả giáo dục"
+                    },
+                    {
+                      "en": "narrow the learning gap",
+                      "vi": "thu hẹp khoảng cách học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "revolutionize education",
+                    "vi": "cách mạng hóa giáo dục"
+                  },
+                  {
+                    "en": "personalize learning pathways",
+                    "vi": "cá nhân hóa lộ trình học tập"
+                  },
+                  {
+                    "en": "one-size-fits-all instruction",
+                    "vi": "giảng dạy đồng loạt"
+                  },
+                  {
+                    "en": "knowledge gaps",
+                    "vi": "lỗ hổng kiến thức"
+                  },
+                  {
+                    "en": "rapid information retrieval",
+                    "vi": "tra cứu thông tin nhanh chóng"
+                  },
+                  {
+                    "en": "digestible explanations",
+                    "vi": "lời giải thích dễ nắm bắt"
+                  },
+                  {
+                    "en": "interactive AI tutors",
+                    "vi": "gia sư AI tương tác"
+                  },
+                  {
+                    "en": "immediate corrective feedback",
+                    "vi": "phản hồi sửa lỗi tức thì"
+                  },
+                  {
+                    "en": "educational outcomes",
+                    "vi": "kết quả giáo dục"
+                  },
+                  {
+                    "en": "narrow the learning gap",
+                    "vi": "thu hẹp khoảng cách học tập"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN DỊCH VỤ Y TẾ",
+                "point_vi": "Trí tuệ nhân tạo mang lại những đột phá vô giá trong lĩnh vực y tế thông qua chẩn đoán sớm chính xác và phác đồ điều trị cá nhân hóa.",
+                "point_en": "Artificial intelligence delivers invaluable breakthroughs in healthcare through accurate early diagnosis and personalized treatment plans.",
+                "point_collocations": [
+                  {
+                    "en": "invaluable breakthroughs",
+                    "vi": "đột phá vô giá"
+                  },
+                  {
+                    "en": "personalized treatment plans",
+                    "vi": "phác đồ điều trị cá nhân hóa"
+                  }
+                ],
+                "evidence_vi": "Các mô hình thị giác máy tính có thể quét hàng nghìn hình ảnh X-quang hoặc cộng hưởng từ để phát hiện dấu hiệu bệnh lý cực nhỏ mà mắt thường dễ bỏ sót. Ngoài ra, AI tổng hợp dữ liệu lâm sàng quy mô lớn giúp bác sĩ lựa chọn thuốc phù hợp với cơ địa từng bệnh nhân và rút ngắn đáng kể thời gian nghiên cứu dược phẩm. Ví dụ, nhiều bệnh viện hàng đầu hiện ứng dụng phần mềm AI sàng lọc ung thư phổi và bệnh võng mạc ở giai đoạn đầu, giúp tăng mạnh tỷ lệ điều trị thành công. Kết quả là hệ thống y tế không chỉ giảm tải áp lực cho đội ngũ y bác sĩ mà còn nâng cao tuổi thọ và chất lượng sống của cộng đồng.",
+                "evidence_en": "Computer vision models can scan thousands of X-rays and MRI images to detect microscopic signs of disease that the human eye might easily overlook. Furthermore, AI synthesizes massive clinical datasets to help physicians tailor medication to individual patients and dramatically accelerate pharmaceutical research. For example, leading hospitals currently deploy AI diagnostic software to screen for early-stage lung cancer and retinal disorders, substantially improving patient survival rates. Consequently, healthcare systems not only relieve pressure on overworked medical staff but also extend life expectancy and enhance public well-being.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "computer vision models",
+                      "vi": "mô hình thị giác máy tính"
+                    },
+                    {
+                      "en": "microscopic signs of disease",
+                      "vi": "dấu hiệu bệnh lý cực nhỏ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "clinical datasets",
+                      "vi": "dữ liệu lâm sàng"
+                    },
+                    {
+                      "en": "accelerate pharmaceutical research",
+                      "vi": "đẩy nhanh nghiên cứu dược phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "early-stage lung cancer",
+                      "vi": "ung thư phổi giai đoạn đầu"
+                    },
+                    {
+                      "en": "patient survival rates",
+                      "vi": "tỷ lệ sống sót của bệnh nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overworked medical staff",
+                      "vi": "đội ngũ y bác sĩ quá tải"
+                    },
+                    {
+                      "en": "extend life expectancy",
+                      "vi": "kéo dài tuổi thọ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "invaluable breakthroughs",
+                    "vi": "đột phá vô giá"
+                  },
+                  {
+                    "en": "personalized treatment plans",
+                    "vi": "phác đồ điều trị cá nhân hóa"
+                  },
+                  {
+                    "en": "computer vision models",
+                    "vi": "mô hình thị giác máy tính"
+                  },
+                  {
+                    "en": "microscopic signs of disease",
+                    "vi": "dấu hiệu bệnh lý cực nhỏ"
+                  },
+                  {
+                    "en": "clinical datasets",
+                    "vi": "dữ liệu lâm sàng"
+                  },
+                  {
+                    "en": "accelerate pharmaceutical research",
+                    "vi": "đẩy nhanh nghiên cứu dược phẩm"
+                  },
+                  {
+                    "en": "early-stage lung cancer",
+                    "vi": "ung thư phổi giai đoạn đầu"
+                  },
+                  {
+                    "en": "patient survival rates",
+                    "vi": "tỷ lệ sống sót của bệnh nhân"
+                  },
+                  {
+                    "en": "overworked medical staff",
+                    "vi": "đội ngũ y bác sĩ quá tải"
+                  },
+                  {
+                    "en": "extend life expectancy",
+                    "vi": "kéo dài tuổi thọ"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 04: LÀM CHO CUỘC SỐNG THUẬN TIỆN HƠN",
+                "point_vi": "Các ứng dụng AI làm cho đời sống hiện đại trở nên tiện nghi, linh hoạt và tiết kiệm công sức hơn đáng kể cho mọi nhóm đối tượng.",
+                "point_en": "AI applications make modern living remarkably more convenient, seamless, and effortless for diverse groups of people.",
+                "point_collocations": [
+                  {
+                    "en": "modern living",
+                    "vi": "đời sống hiện đại"
+                  },
+                  {
+                    "en": "seamless and effortless",
+                    "vi": "mượt mà và nhẹ nhàng"
+                  }
+                ],
+                "evidence_vi": "Từ hệ thống nhà thông minh tự điều chỉnh ánh sáng, nhiệt độ đến các dịch vụ giao nhận tự động, công nghệ AI giúp con người tiết kiệm đáng kể thời gian cho việc vặt hằng ngày. Không dừng lại ở tiện ích tiêu dùng, AI còn phá vỡ rào cản ngôn ngữ và hỗ trợ di chuyển an toàn thông qua công cụ dịch trực tiếp và điều phối giao thông thông minh. Chẳng hạn, du khách quốc tế có thể giao tiếp trôi chảy bằng ứng dụng phiên dịch giọng nói thời gian thực, trong khi người khiếm thị sử dụng phần mềm nhận diện hình ảnh để đi lại độc lập hơn. Nhìn tổng thể, những tiện ích thông minh này giải phóng con người khỏi công việc đơn điệu và nâng cao chất lượng tận hưởng cuộc sống.",
+                "evidence_en": "From smart home ecosystems that automatically regulate lighting and temperature to automated delivery platforms, AI saves households substantial time on routine chores. Beyond consumer convenience, AI breaks down language barriers and facilitates safer mobility through real-time translation tools and intelligent traffic management. For instance, international travelers can converse smoothly via live voice-translation apps, while visually impaired individuals rely on AI image-recognition software to navigate public spaces independently. Overall, these intelligent conveniences liberate people from mundane errands and enrich the overall quality of everyday life.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "smart home ecosystems",
+                      "vi": "hệ sinh thái nhà thông minh"
+                    },
+                    {
+                      "en": "routine chores",
+                      "vi": "việc vặt hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "break down language barriers",
+                      "vi": "phá vỡ rào cản ngôn ngữ"
+                    },
+                    {
+                      "en": "intelligent traffic management",
+                      "vi": "điều phối giao thông thông minh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "live voice-translation apps",
+                      "vi": "ứng dụng phiên dịch giọng nói trực tiếp"
+                    },
+                    {
+                      "en": "visually impaired individuals",
+                      "vi": "người khiếm thị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mundane errands",
+                      "vi": "những việc vặt đơn điệu"
+                    },
+                    {
+                      "en": "quality of everyday life",
+                      "vi": "chất lượng cuộc sống hằng ngày"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "modern living",
+                    "vi": "đời sống hiện đại"
+                  },
+                  {
+                    "en": "seamless and effortless",
+                    "vi": "mượt mà và nhẹ nhàng"
+                  },
+                  {
+                    "en": "smart home ecosystems",
+                    "vi": "hệ sinh thái nhà thông minh"
+                  },
+                  {
+                    "en": "routine chores",
+                    "vi": "việc vặt hằng ngày"
+                  },
+                  {
+                    "en": "break down language barriers",
+                    "vi": "phá vỡ rào cản ngôn ngữ"
+                  },
+                  {
+                    "en": "intelligent traffic management",
+                    "vi": "điều phối giao thông thông minh"
+                  },
+                  {
+                    "en": "live voice-translation apps",
+                    "vi": "ứng dụng phiên dịch giọng nói trực tiếp"
+                  },
+                  {
+                    "en": "visually impaired individuals",
+                    "vi": "người khiếm thị"
+                  },
+                  {
+                    "en": "mundane errands",
+                    "vi": "những việc vặt đơn điệu"
+                  },
+                  {
+                    "en": "quality of everyday life",
+                    "vi": "chất lượng cuộc sống hằng ngày"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Trí tuệ nhân tạo đóng vai trò động lực chiến lược thúc đẩy tăng trưởng kinh tế bền vững và đổi mới sáng tạo trên quy mô toàn cầu.",
+                "point_en": "Artificial intelligence serves as a strategic engine driving sustainable economic growth and innovation on a global scale.",
+                "point_collocations": [
+                  {
+                    "en": "strategic engine",
+                    "vi": "động lực chiến lược"
+                  },
+                  {
+                    "en": "sustainable economic growth",
+                    "vi": "tăng trưởng kinh tế bền vững"
+                  }
+                ],
+                "evidence_vi": "Bên cạnh việc tối ưu hóa dây chuyền sản xuất và cắt giảm chi phí vận hành, làn sóng AI còn khai sinh hàng loạt ngành nghề giá trị cao như kỹ thuật dữ liệu và an ninh mạng. Khả năng phân tích xu hướng thị trường chính xác giúp các doanh nghiệp khởi nghiệp nhanh chóng phát triển sản phẩm đột phá và mở rộng quy mô quốc tế. Ví dụ, các doanh nghiệp thương mại điện tử và nông nghiệp công nghệ cao ứng dụng AI dự báo nhu cầu tiêu dùng và tối ưu tưới tiêu, giúp giảm mạnh lãng phí tài nguyên đồng thời gia tăng doanh thu. Xét ở tầm vĩ mô, quá trình chuyển đổi số dựa trên AI củng cố sức bật của nền kinh tế quốc gia và tạo nền tảng thịnh vượng dài hạn.",
+                "evidence_en": "Alongside optimizing manufacturing chains and slashing operational expenses, the AI boom generates high-value professions such as data engineering and cybersecurity. Its capacity to forecast market trends with high accuracy empowers startups to design innovative products and scale rapidly across international markets. For example, e-commerce enterprises and high-tech farms utilize AI to predict consumer demand and optimize irrigation, sharply reducing resource waste while boosting revenue. At the macroeconomic level, AI-driven digital transformation fortifies national economic resilience and lays the groundwork for long-term prosperity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "slash operational expenses",
+                      "vi": "cắt giảm chi phí vận hành"
+                    },
+                    {
+                      "en": "high-value professions",
+                      "vi": "ngành nghề giá trị cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forecast market trends",
+                      "vi": "dự báo xu hướng thị trường"
+                    },
+                    {
+                      "en": "scale rapidly",
+                      "vi": "mở rộng quy mô nhanh chóng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "predict consumer demand",
+                      "vi": "dự báo nhu cầu tiêu dùng"
+                    },
+                    {
+                      "en": "reduce resource waste",
+                      "vi": "giảm lãng phí tài nguyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "digital transformation",
+                      "vi": "chuyển đổi số"
+                    },
+                    {
+                      "en": "national economic resilience",
+                      "vi": "sức bật kinh tế quốc gia"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "strategic engine",
+                    "vi": "động lực chiến lược"
+                  },
+                  {
+                    "en": "sustainable economic growth",
+                    "vi": "tăng trưởng kinh tế bền vững"
+                  },
+                  {
+                    "en": "slash operational expenses",
+                    "vi": "cắt giảm chi phí vận hành"
+                  },
+                  {
+                    "en": "high-value professions",
+                    "vi": "ngành nghề giá trị cao"
+                  },
+                  {
+                    "en": "forecast market trends",
+                    "vi": "dự báo xu hướng thị trường"
+                  },
+                  {
+                    "en": "scale rapidly",
+                    "vi": "mở rộng quy mô nhanh chóng"
+                  },
+                  {
+                    "en": "predict consumer demand",
+                    "vi": "dự báo nhu cầu tiêu dùng"
+                  },
+                  {
+                    "en": "reduce resource waste",
+                    "vi": "giảm lãng phí tài nguyên"
+                  },
+                  {
+                    "en": "digital transformation",
+                    "vi": "chuyển đổi số"
+                  },
+                  {
+                    "en": "national economic resilience",
+                    "vi": "sức bật kinh tế quốc gia"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [],
+          "sample_b1": "Nowadays, artificial intelligence plays an increasingly important role in human life, shaping the way people work, study, and communicate. Many people believe that the development of AI brings significant benefits to society. I strongly agree with this opinion because AI improves work efficiency, enhances the quality of education, and upgrades healthcare services.\n\nFirst of all, artificial intelligence helps improve work efficiency in many different fields. AI systems can automate repetitive work in offices and factories. By processing data automatically, machines work much faster and more accurately than humans. As a result, companies significantly increase productivity, and workers have more time for creative tasks.\n\nSecondly, AI improves the quality of education and enables students to learn more effectively. Smart learning apps can personalize learning according to each student's level and pace. AI tools also help students search for information and reference materials in just a few seconds. In addition, AI can explain lessons clearly with practical examples so learners understand faster.\n\nFinally, applying AI brings major progress that improves healthcare services and protects public health. AI technology can support early diagnosis of many dangerous diseases through medical scans. These systems analyze data accurately from thousands of medical records to reduce human errors for doctors. Because illnesses are detected in time, hospitals provide more effective treatment and save many patients.\n\nIn conclusion, I firmly agree that the growth of artificial intelligence brings huge advantages to society. By boosting productivity, supporting personalized education, and saving lives in healthcare, AI helps build a smarter and better future for everyone.",
+          "translation_b1": "Ngày nay, trí tuệ nhân tạo ngày càng đóng vai trò quan trọng trong cuộc sống con người, định hình cách chúng ta làm việc, học tập và giao tiếp. Nhiều người tin rằng sự phát triển của AI mang lại nhiều lợi ích đáng kể cho xã hội. Tôi hoàn toàn đồng ý với quan điểm này vì AI nâng cao hiệu quả công việc, cải thiện chất lượng giáo dục và nâng tầm dịch vụ y tế.\n\nTrước hết, trí tuệ nhân tạo giúp nâng cao hiệu quả công việc trong nhiều lĩnh vực khác nhau. Các hệ thống AI có thể tự động hóa công việc lặp đi lặp lại trong văn phòng và nhà máy. Nhờ xử lý dữ liệu tự động, máy móc làm việc nhanh và chính xác hơn con người rất nhiều. Nhờ đó, doanh nghiệp tăng năng suất rõ rệt và nhân viên có thêm thời gian cho các nhiệm vụ sáng tạo.\n\nThứ hai, AI cải thiện chất lượng giáo dục và giúp học sinh học tập hiệu quả hơn. Các ứng dụng học tập thông minh có thể cá nhân hóa việc học theo trình độ và tốc độ của từng học sinh. Công cụ AI còn hỗ trợ tìm kiếm thông tin và tài liệu tham khảo chỉ trong vài giây. Ngoài ra, AI có thể giải thích bài học dễ hiểu với nhiều ví dụ thực tế để người học nắm bài nhanh hơn.\n\nCuối cùng, ứng dụng AI mang lại bước tiến lớn giúp cải thiện dịch vụ y tế và bảo vệ sức khỏe cộng đồng. Công nghệ AI có thể hỗ trợ chẩn đoán sớm nhiều căn bệnh nguy hiểm thông qua ảnh chụp y khoa. Hệ thống này phân tích dữ liệu chính xác từ hàng nghìn hồ sơ bệnh án để giảm sai sót cho bác sĩ. Nhờ phát hiện bệnh kịp thời, các bệnh viện giúp điều trị hiệu quả hơn và cứu sống nhiều bệnh nhân.\n\nTóm lại, tôi hoàn toàn đồng ý rằng sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội. Nhờ thúc đẩy năng suất, hỗ trợ giáo dục cá nhân hóa và cứu sống người bệnh trong y tế, AI góp phần xây dựng một tương lai thông minh và tốt đẹp hơn cho mọi người.",
+          "sample_b2": "In recent decades, artificial intelligence has evolved rapidly and become an indispensable force reshaping how modern societies work, learn, and interact. Many observers contend that the development of AI delivers substantial benefits to humanity. I wholeheartedly agree with this perspective, as AI drives major breakthroughs in workplace efficiency, personalized education, and modern healthcare.\n\nFirst and foremost, the advancement of artificial intelligence delivers a breakthrough in boosting workplace efficiency and streamlining operations across virtually every industry. Intelligent systems are capable of automating repetitive administrative and industrial tasks at remarkable speed and near-perfect precision. By minimizing errors caused by human fatigue, AI enables employees to redirect their energy toward strategic planning and creative problem-solving. For example, major banks and logistics firms deploy machine learning algorithms to audit millions of transactions or optimize delivery routes within seconds rather than days of manual work. In the long run, this surge in productivity strengthens organizational competitiveness and generates sustainable value across the broader economy.\n\nSecondly, the integration of artificial intelligence is revolutionizing education by personalizing learning pathways and widening access to high-quality knowledge. Unlike traditional one-size-fits-all instruction, AI-powered platforms can accurately diagnose each learner's strengths, knowledge gaps, and individual pace. At the same time, digital study assistants facilitate rapid information retrieval and break down complex academic concepts into clear, digestible explanations. For instance, students in remote areas can now practice foreign languages or review mathematics with interactive AI tutors available around the clock, receiving immediate corrective feedback at home. Ultimately, this technological support elevates overall educational outcomes and helps narrow the learning gap between privileged and underserved communities.\n\nFinally, artificial intelligence delivers invaluable breakthroughs in healthcare through accurate early diagnosis and personalized treatment plans. Computer vision models can scan thousands of X-rays and MRI images to detect microscopic signs of disease that the human eye might easily overlook. Furthermore, AI synthesizes massive clinical datasets to help physicians tailor medication to individual patients and dramatically accelerate pharmaceutical research. For example, leading hospitals currently deploy AI diagnostic software to screen for early-stage lung cancer and retinal disorders, substantially improving patient survival rates. Consequently, healthcare systems not only relieve pressure on overworked medical staff but also extend life expectancy and enhance public well-being.\n\nIn conclusion, I firmly agree that the progression of artificial intelligence yields transformative advantages for modern society. By elevating productivity, democratizing tailored education, and saving lives through advanced medical diagnostics, AI represents a powerful catalyst for human progress.",
+          "translation_b2": "Trong những thập kỷ gần đây, trí tuệ nhân tạo phát triển nhanh chóng và trở thành động lực không thể thiếu làm thay đổi cách xã hội hiện đại làm việc, học tập và tương tác. Nhiều nhà quan sát cho rằng sự phát triển của AI mang lại những lợi ích đáng kể cho nhân loại. Tôi hoàn toàn đồng ý với quan điểm này vì AI tạo ra những đột phá lớn về hiệu quả công việc, giáo dục cá nhân hóa và y tế hiện đại.\n\nTrước hết, sự phát triển của trí tuệ nhân tạo tạo ra bước nhảy vọt trong việc nâng cao hiệu quả công việc và tối ưu hóa vận hành ở hầu hết các ngành nghề. Các hệ thống thông minh có khả năng tự động hóa những tác vụ hành chính và công nghiệp lặp đi lặp lại với tốc độ vượt trội và độ chính xác gần như tuyệt đối. Bằng cách giảm thiểu sai sót do mệt mỏi của con người, AI cho phép nhân viên chuyển trọng tâm sang hoạch định chiến lược và giải quyết vấn đề sáng tạo. Ví dụ, các ngân hàng và hãng logistics lớn triển khai thuật toán học máy để kiểm tra hàng triệu giao dịch hoặc tối ưu tuyến vận chuyển chỉ trong vài giây thay vì nhiều ngày làm thủ công. Về lâu dài, bước nhảy vọt về năng suất này củng cố năng lực cạnh tranh của tổ chức và tạo ra giá trị bền vững cho toàn nền kinh tế.\n\nThứ hai, ứng dụng trí tuệ nhân tạo đang cách mạng hóa giáo dục bằng cách cá nhân hóa lộ trình học tập và mở rộng cơ hội tiếp cận tri thức chất lượng cao. Khác với mô hình giảng dạy đồng loạt truyền thống, các nền tảng tích hợp AI có thể chẩn đoán chính xác điểm mạnh, lỗ hổng kiến thức và nhịp độ riêng của từng học sinh. Đồng thời, các trợ lý học tập số hỗ trợ tra cứu thông tin nhanh chóng và phân tách những khái niệm học thuật phức tạp thành lời giải thích rõ ràng, dễ tiếp thu. Chẳng hạn, học sinh ở vùng xa nay có thể luyện ngoại ngữ hoặc ôn toán cùng gia sư AI tương tác suốt 24/7 và nhận phản hồi sửa lỗi tức thì ngay tại nhà. Sau cùng, sự hỗ trợ công nghệ này nâng cao kết quả giáo dục chung và giúp thu hẹp khoảng cách học tập giữa các nhóm cộng đồng.\n\nCuối cùng, trí tuệ nhân tạo mang lại những đột phá vô giá trong y tế thông qua chẩn đoán sớm chính xác và phác đồ điều trị cá nhân hóa. Các mô hình thị giác máy tính có thể quét hàng nghìn ảnh chụp X-quang và MRI để phát hiện dấu hiệu bệnh lý vi mô mà mắt thường dễ bỏ sót. Hơn nữa, AI tổng hợp dữ liệu lâm sàng khổng lồ giúp bác sĩ cá nhân hóa đơn thuốc và đẩy nhanh vượt bậc tiến độ nghiên cứu dược phẩm. Ví dụ, các bệnh viện hàng đầu hiện ứng dụng phần mềm chẩn đoán AI để sàng lọc ung thư phổi giai đoạn đầu và bệnh võng mạc, cải thiện rõ rệt tỷ lệ sống sót của bệnh nhân. Nhờ đó, hệ thống y tế không chỉ giảm tải áp lực cho đội ngũ y bác sĩ mà còn kéo dài tuổi thọ và nâng cao phúc lợi cộng đồng.\n\nTóm lại, tôi hoàn toàn đồng ý rằng sự tiến bộ của trí tuệ nhân tạo mang lại những lợi ích mang tính chuyển đổi cho xã hội hiện đại. Nhờ nâng cao năng suất, phổ cập giáo dục cá nhân hóa và cứu sống con người qua chẩn đoán y khoa tiên tiến, AI thực sự là chất xúc tác mạnh mẽ cho sự tiến bộ của nhân loại.",
           "vocab_step": {
             "theme": "Trí tuệ Nhân tạo và Tiến bộ Xã hội (Artificial Intelligence & Societal Advancement)",
             "overview": "Từ vựng về thuật toán học máy (machine learning), tự động hóa thông minh (intelligent automation), chẩn đoán y tế đột phá và năng suất kinh tế.",
@@ -273528,498 +273969,6 @@ const ESSAY_DATA = [
               }
             ]
           },
-          "ideas_b2": {
-            "benefits": [
-              {
-                "title": "LÝ DO 01: CÁCH MẠNG HÓA VÀ NÂNG CAO HIỆU QUẢ Y TẾ TOÀN CẦU",
-                "collocations": [
-                  {
-                    "en": "revolutionize clinical healthcare",
-                    "vi": "cách mạng hóa y tế lâm sàng"
-                  },
-                  {
-                    "en": "automating diagnostic screening",
-                    "vi": "tự động hóa sàng lọc chẩn đoán"
-                  },
-                  {
-                    "en": "accelerating drug discovery",
-                    "vi": "đẩy nhanh quá trình phát hiện điều chế thuốc"
-                  },
-                  {
-                    "en": "machine-learning algorithms",
-                    "vi": "các thuật toán học máy"
-                  },
-                  {
-                    "en": "radiological scans",
-                    "vi": "ảnh chụp X-quang / chẩn đoán hình ảnh"
-                  },
-                  {
-                    "en": "detect malignant tumors",
-                    "vi": "phát hiện các khối u ác tính"
-                  },
-                  {
-                    "en": "computational AI models",
-                    "vi": "mô hình trí tuệ nhân tạo tính toán"
-                  },
-                  {
-                    "en": "decode protein folds",
-                    "vi": "giải mã các nếp gấp protein"
-                  },
-                  {
-                    "en": "save millions of lives",
-                    "vi": "cứu sống hàng triệu sinh mạng"
-                  },
-                  {
-                    "en": "relieve strained hospital systems",
-                    "vi": "giải tải cho hệ thống bệnh viện đang quá tải"
-                  }
-                ],
-                "point_vi": "Trí tuệ nhân tạo hỗ trợ các bác sĩ chẩn đoán bệnh sớm với độ chính xác cao và đẩy nhanh quá trình điều chế thuốc mới.",
-                "point_en": "Artificial intelligence revolutionizes clinical healthcare by automating early diagnostic screening and accelerating drug discovery.",
-                "evidence_vi": "Các thuật toán học máy có khả năng quét hàng triệu ảnh chụp X-quang để phát hiện các khối u ung thư ở giai đoạn sớm mà mắt thường dễ bỏ sót. AI cũng giúp giải mã cấu trúc protein trong vài ngày thay vì mất hàng chục năm nghiên cứu trong phòng thí nghiệm. Đột phá y tế này đang cứu sống hàng triệu bệnh nhân và giảm tải gánh nặng cho hệ thống bệnh viện.",
-                "evidence_en": "Machine-learning algorithms scan millions of radiological scans to detect malignant tumors at asymptomatic stages overlooked by human eyes. Furthermore, computational AI models decode complex protein folds in minutes rather than decades of lab experimentation. These medical breakthroughs save millions of lives and relieve strained hospital systems globally.",
-                "point_collocations": [
-                  {
-                    "en": "revolutionize clinical healthcare",
-                    "vi": "cách mạng hóa y tế lâm sàng"
-                  },
-                  {
-                    "en": "automating diagnostic screening",
-                    "vi": "tự động hóa sàng lọc chẩn đoán"
-                  },
-                  {
-                    "en": "accelerating drug discovery",
-                    "vi": "đẩy nhanh quá trình phát hiện điều chế thuốc"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "machine-learning algorithms",
-                      "vi": "các thuật toán học máy"
-                    },
-                    {
-                      "en": "radiological scans",
-                      "vi": "ảnh chụp X-quang / chẩn đoán hình ảnh"
-                    },
-                    {
-                      "en": "detect malignant tumors",
-                      "vi": "phát hiện các khối u ác tính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "computational AI models",
-                      "vi": "mô hình trí tuệ nhân tạo tính toán"
-                    },
-                    {
-                      "en": "decode protein folds",
-                      "vi": "giải mã các nếp gấp protein"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "save millions of lives",
-                      "vi": "cứu sống hàng triệu sinh mạng"
-                    },
-                    {
-                      "en": "relieve strained hospital systems",
-                      "vi": "giải tải cho hệ thống bệnh viện đang quá tải"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 02: TỐI ƯU HÓA HIỆU SUẤT VÀ TỰ ĐỘNG HÓA SẢN XUẤT CÔNG NGHIỆP",
-                "collocations": [
-                  {
-                    "en": "repetitive workflows",
-                    "vi": "quy trình công việc lặp đi lặp lại"
-                  },
-                  {
-                    "en": "flawless precision",
-                    "vi": "độ chính xác hoàn hảo không tì vết"
-                  },
-                  {
-                    "en": "boost economic productivity",
-                    "vi": "thúc đẩy năng suất kinh tế tăng vọt"
-                  },
-                  {
-                    "en": "AI-guided robotics",
-                    "vi": "hệ thống robot dẫn đường bằng AI"
-                  },
-                  {
-                    "en": "around the clock",
-                    "vi": "liên tục suốt ngày đêm"
-                  },
-                  {
-                    "en": "manual defects",
-                    "vi": "lỗi thủ công"
-                  },
-                  {
-                    "en": "supply-chain logistics",
-                    "vi": "hậu cần chuỗi cung ứng"
-                  },
-                  {
-                    "en": "orchestrate parcel delivery routes",
-                    "vi": "điều phối các tuyến đường giao hàng"
-                  },
-                  {
-                    "en": "colossal leap in efficiency",
-                    "vi": "bước nhảy vọt khổng lồ về hiệu suất"
-                  },
-                  {
-                    "en": "lower consumer costs",
-                    "vi": "hạ giá thành cho người tiêu dùng"
-                  }
-                ],
-                "point_vi": "AI đảm nhận các tác vụ lặp đi lặp lại với tốc độ siêu việt, giải phóng con người khỏi lao động chân tay cực nhọc.",
-                "point_en": "AI assumes mundane, dangerous, and repetitive workflows with flawless precision, boosting economic productivity exponentially.",
-                "evidence_vi": "Tại các nhà máy thông minh, robot điều khiển bằng AI có thể lắp ráp linh kiện vi mạch điện tử liên tục 24/7 mà không mắc lỗi do mệt mỏi. Trong ngành logistics, AI điều phối hàng triệu kiện hàng và tối ưu hóa tuyến đường giao hàng để tiết kiệm tối đa nhiên liệu. Năng suất lao động xã hội tăng vọt tạo ra nguồn của cải vật chất dồi dào và hạ giá thành sản phẩm cho người tiêu dùng.",
-                "evidence_en": "In smart factories, AI-guided robotics assemble microchips continuously around the clock without physical fatigue or manual defects. In supply-chain logistics, algorithmic engines orchestrate parcel delivery routes with minimal fuel consumption. This colossal leap in industrial efficiency lowers consumer costs and generates abundant material abundance.",
-                "point_collocations": [
-                  {
-                    "en": "repetitive workflows",
-                    "vi": "quy trình công việc lặp đi lặp lại"
-                  },
-                  {
-                    "en": "flawless precision",
-                    "vi": "độ chính xác hoàn hảo không tì vết"
-                  },
-                  {
-                    "en": "boost economic productivity",
-                    "vi": "thúc đẩy năng suất kinh tế tăng vọt"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "AI-guided robotics",
-                      "vi": "hệ thống robot dẫn đường bằng AI"
-                    },
-                    {
-                      "en": "around the clock",
-                      "vi": "liên tục suốt ngày đêm"
-                    },
-                    {
-                      "en": "manual defects",
-                      "vi": "lỗi thủ công"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "supply-chain logistics",
-                      "vi": "hậu cần chuỗi cung ứng"
-                    },
-                    {
-                      "en": "orchestrate parcel delivery routes",
-                      "vi": "điều phối các tuyến đường giao hàng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "colossal leap in efficiency",
-                      "vi": "bước nhảy vọt khổng lồ về hiệu suất"
-                    },
-                    {
-                      "en": "lower consumer costs",
-                      "vi": "hạ giá thành cho người tiêu dùng"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 03: CÁ NHÂN HÓA GIÁO DỤC VÀ BÌNH ĐẲNG HÓA TRI THỨC",
-                "collocations": [
-                  {
-                    "en": "AI-powered educational platforms",
-                    "vi": "nền tảng giáo dục tích hợp AI"
-                  },
-                  {
-                    "en": "bespoke adaptive tutoring",
-                    "vi": "dạy kèm thích ứng được cá nhân hóa"
-                  },
-                  {
-                    "en": "individual cognitive speeds",
-                    "vi": "tốc độ nhận thức của từng cá nhân"
-                  },
-                  {
-                    "en": "generative tutor",
-                    "vi": "gia sư AI tạo sinh"
-                  },
-                  {
-                    "en": "explanatory angles",
-                    "vi": "các góc độ giải thích khác nhau"
-                  },
-                  {
-                    "en": "until mastery is achieved",
-                    "vi": "cho đến khi đạt được sự thành thạo"
-                  },
-                  {
-                    "en": "underprivileged rural students",
-                    "vi": "học sinh nông thôn có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "world-class coaching",
-                    "vi": "sự kèm cặp hướng dẫn đẳng cấp thế giới"
-                  },
-                  {
-                    "en": "AI democratization",
-                    "vi": "sự đại chúng hóa / bình đẳng hóa của AI"
-                  },
-                  {
-                    "en": "economic barriers",
-                    "vi": "rào cản kinh tế"
-                  }
-                ],
-                "point_vi": "Các gia sư ảo tích hợp AI cung cấp phương pháp giảng dạy tùy biến theo tốc độ tiếp thu của từng học sinh.",
-                "point_en": "AI-powered educational platforms deliver bespoke, adaptive tutoring tailored directly to individual cognitive speeds.",
-                "evidence_vi": "Một gia sư AI có thể kiên nhẫn giải thích một bài toán khó theo mười cách khác nhau cho đến khi học sinh thực sự hiểu rõ bản chất. Học sinh nghèo ở vùng sâu vùng xa chỉ cần một chiếc điện thoại kết nối mạng là có thể học tập với chất lượng tương đương gia sư đắt tiền. Sự phổ cập của AI giúp xóa nhòa khoảng cách bất bình đẳng giáo dục trên toàn thế giới.",
-                "evidence_en": "An intelligent generative tutor can patiently rephrase complex calculus problems using ten diverse explanatory angles until mastery is achieved. Underprivileged rural students with smartphone connectivity can access world-class educational coaching previously reserved for wealthy elites. AI democratization dismantles geographic and economic barriers to academic excellence.",
-                "point_collocations": [
-                  {
-                    "en": "AI-powered educational platforms",
-                    "vi": "nền tảng giáo dục tích hợp AI"
-                  },
-                  {
-                    "en": "bespoke adaptive tutoring",
-                    "vi": "dạy kèm thích ứng được cá nhân hóa"
-                  },
-                  {
-                    "en": "individual cognitive speeds",
-                    "vi": "tốc độ nhận thức của từng cá nhân"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "generative tutor",
-                      "vi": "gia sư AI tạo sinh"
-                    },
-                    {
-                      "en": "explanatory angles",
-                      "vi": "các góc độ giải thích khác nhau"
-                    },
-                    {
-                      "en": "until mastery is achieved",
-                      "vi": "cho đến khi đạt được sự thành thạo"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "underprivileged rural students",
-                      "vi": "học sinh nông thôn có hoàn cảnh khó khăn"
-                    },
-                    {
-                      "en": "world-class coaching",
-                      "vi": "sự kèm cặp hướng dẫn đẳng cấp thế giới"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "AI democratization",
-                      "vi": "sự đại chúng hóa / bình đẳng hóa của AI"
-                    },
-                    {
-                      "en": "economic barriers",
-                      "vi": "rào cản kinh tế"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: GIẢI QUYẾT CÁC THÁCH THỨC TOÀN CẦU VỀ BIẾN ĐỔI KHÍ HẬU",
-                "collocations": [
-                  {
-                    "en": "intricate climatological datasets",
-                    "vi": "bộ dữ liệu khí hậu học phức tạp"
-                  },
-                  {
-                    "en": "optimize renewable energy grids",
-                    "vi": "tối ưu hóa lưới điện năng lượng tái tạo"
-                  },
-                  {
-                    "en": "predict natural catastrophes",
-                    "vi": "dự báo các thảm họa thiên nhiên"
-                  },
-                  {
-                    "en": "forecast hurricane paths",
-                    "vi": "dự báo đường đi của bão"
-                  },
-                  {
-                    "en": "flash floods and wildfires",
-                    "vi": "lũ quét và cháy rừng"
-                  },
-                  {
-                    "en": "emergency evacuations",
-                    "vi": "sơ tán khẩn cấp"
-                  },
-                  {
-                    "en": "dynamically balance energy supplies",
-                    "vi": "cân bằng nguồn cung cấp năng lượng một cách linh hoạt"
-                  },
-                  {
-                    "en": "thermal energy waste",
-                    "vi": "sự lãng phí năng lượng nhiệt"
-                  },
-                  {
-                    "en": "indispensable technological weapon",
-                    "vi": "vũ khí công nghệ không thể thiếu"
-                  },
-                  {
-                    "en": "existential climate emergency",
-                    "vi": "tình trạng khẩn cấp khí hậu đe dọa sự tồn vong"
-                  }
-                ],
-                "point_vi": "AI phân tích các mô hình khí hậu phức tạp và tối ưu hóa việc phân bổ năng lượng xanh để giảm phát thải carbon.",
-                "point_en": "AI models process intricate climatological datasets to optimize renewable energy grids and predict natural catastrophes accurately.",
-                "evidence_vi": "Hệ thống AI có thể dự đoán chính xác hướng đi của bão, lũ quét và hạn hán trước nhiều ngày để chính quyền kịp thời sơ tán người dân. AI cũng điều tiết nguồn điện gió và điện mặt trời thông minh để tránh lãng phí năng lượng trên diện rộng. Những ứng dụng này là công cụ đắc lực nhất giúp nhân loại chiến đấu chống lại khủng hoảng khí hậu.",
-                "evidence_en": "Sophisticated algorithms forecast hurricane paths, flash floods, and wildfires days in advance, facilitating lifesaving emergency evacuations. Machine intelligence dynamically balances variable wind and solar energy supplies across grids, minimizing thermal energy waste. AI represents our most indispensable technological weapon in navigating the existential climate emergency.",
-                "point_collocations": [
-                  {
-                    "en": "intricate climatological datasets",
-                    "vi": "bộ dữ liệu khí hậu học phức tạp"
-                  },
-                  {
-                    "en": "optimize renewable energy grids",
-                    "vi": "tối ưu hóa lưới điện năng lượng tái tạo"
-                  },
-                  {
-                    "en": "predict natural catastrophes",
-                    "vi": "dự báo các thảm họa thiên nhiên"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "forecast hurricane paths",
-                      "vi": "dự báo đường đi của bão"
-                    },
-                    {
-                      "en": "flash floods and wildfires",
-                      "vi": "lũ quét và cháy rừng"
-                    },
-                    {
-                      "en": "emergency evacuations",
-                      "vi": "sơ tán khẩn cấp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "dynamically balance energy supplies",
-                      "vi": "cân bằng nguồn cung cấp năng lượng một cách linh hoạt"
-                    },
-                    {
-                      "en": "thermal energy waste",
-                      "vi": "sự lãng phí năng lượng nhiệt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "indispensable technological weapon",
-                      "vi": "vũ khí công nghệ không thể thiếu"
-                    },
-                    {
-                      "en": "existential climate emergency",
-                      "vi": "tình trạng khẩn cấp khí hậu đe dọa sự tồn vong"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: ĐỘT PHÁ TRONG GIAO THÔNG VÀ CUỘC SỐNG THƯỜNG NHẬT",
-                "collocations": [
-                  {
-                    "en": "autonomous driving technology",
-                    "vi": "công nghệ lái xe tự hành"
-                  },
-                  {
-                    "en": "smart home ecosystems",
-                    "vi": "hệ sinh thái nhà thông minh"
-                  },
-                  {
-                    "en": "eliminate human driver errors",
-                    "vi": "loại bỏ lỗi do tài xế con người"
-                  },
-                  {
-                    "en": "vehicular fatalities",
-                    "vi": "thương vong do phương tiện cơ giới"
-                  },
-                  {
-                    "en": "intoxicated driving",
-                    "vi": "lái xe khi say xỉn"
-                  },
-                  {
-                    "en": "autonomous vehicles",
-                    "vi": "xe tự hành"
-                  },
-                  {
-                    "en": "eliminate traffic fatalities",
-                    "vi": "xóa bỏ thương vong do tai nạn giao thông"
-                  },
-                  {
-                    "en": "bridge language chasms",
-                    "vi": "thu hẹp khoảng cách ngôn ngữ"
-                  },
-                  {
-                    "en": "monitor elderly relatives",
-                    "vi": "chăm sóc / giám sát người thân cao tuổi"
-                  }
-                ],
-                "point_vi": "Xe tự lái và các trợ lý ảo thông minh giúp cuộc sống con người trở nên an toàn, tiện nghi và văn minh hơn.",
-                "point_en": "Autonomous driving technology and smart home ecosystems eliminate human driver errors and elevate everyday living comfort.",
-                "evidence_vi": "Hơn 90% các vụ tai nạn giao thông thảm khốc xuất phát từ việc tài xế say xỉn, buồn ngủ hoặc phóng nhanh vượt ẩu. Xe tự lái điều khiển bằng AI không bao giờ bị phân tâm hay mệt mỏi, mang lại sự an toàn vượt trội trên các cung đường. Trong sinh hoạt thường nhật, trợ lý ảo giúp con người quản lý lịch trình, dịch ngôn ngữ tức thì và chăm sóc người già neo đơn.",
-                "evidence_en": "Over ninety percent of vehicular fatalities originate from human negligence, intoxicated driving, or fatigue. Sensor-guided autonomous vehicles operate without emotional road rage or exhaustion, promising to eliminate traffic fatalities systematically. In daily domestic routines, virtual assistants organize agendas, bridge language chasms, and monitor elderly relatives.",
-                "point_collocations": [
-                  {
-                    "en": "autonomous driving technology",
-                    "vi": "công nghệ lái xe tự hành"
-                  },
-                  {
-                    "en": "smart home ecosystems",
-                    "vi": "hệ sinh thái nhà thông minh"
-                  },
-                  {
-                    "en": "eliminate human driver errors",
-                    "vi": "loại bỏ lỗi do tài xế con người"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "vehicular fatalities",
-                      "vi": "thương vong do phương tiện cơ giới"
-                    },
-                    {
-                      "en": "intoxicated driving",
-                      "vi": "lái xe khi say xỉn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "autonomous vehicles",
-                      "vi": "xe tự hành"
-                    },
-                    {
-                      "en": "eliminate traffic fatalities",
-                      "vi": "xóa bỏ thương vong do tai nạn giao thông"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "bridge language chasms",
-                      "vi": "thu hẹp khoảng cách ngôn ngữ"
-                    },
-                    {
-                      "en": "monitor elderly relatives",
-                      "vi": "chăm sóc / giám sát người thân cao tuổi"
-                    }
-                  ]
-                ]
-              }
-            ],
-            "drawbacks": []
-          },
           "reference_articles": {
             "vi": [
               {
@@ -274062,11 +274011,2870 @@ const ESSAY_DATA = [
               }
             ]
           },
-          "sample_b2": "<p>The epochal emergence of artificial intelligence represents arguably the most profound technological transformation in human history. While vocal critics caution against societal disruption and ethical perils, <strong>I unequivocally concur with the conviction that the rapid development of artificial intelligence confers extraordinary, multifaceted benefits upon human society</strong>.</p>\n<p>First and foremost, <strong>artificial intelligence is catalyzing unprecedented revolutions within medical science and clinical healthcare, saving millions of lives</strong>. Deep-learning algorithms possess the extraordinary capability to synthesize prodigious biomedical datasets far beyond human cognitive capacity. In radiology and oncology, diagnostic neural networks identify microscopic malignant cellular mutations and cardiovascular abnormalities months earlier and with vastly superior accuracy compared to standard clinical examinations. Furthermore, computational protein-folding models such as AlphaFold have accelerated pharmaceutical drug discovery from decades to mere months, unlocking therapies for previously intractable diseases and vastly expanding global human longevity.</p>\n<p>Equally transformative is the reality that <strong>intelligent automation supercharges macroeconomic productivity while liberating human workers from hazardous, repetitive toil</strong>. Across industrial manufacturing, logistics, and agriculture, algorithmic systems optimize complex supply chains, predict mechanical failures, and manage precision farming with minimal ecological waste. By automating mundane administrative and physically perilous labor—such as toxic chemical synthesis and deep-sea mining—AI prevents countless industrial casualties. Rather than rendering humanity obsolete, AI functions as a cognitive co-pilot, emancipating human workers to redirect their energies toward creative innovation, philosophical inquiry, and empathetic human care.</p>\n<p>To conclude, <strong>the ascendancy of artificial intelligence represents a monumental evolutionary milestone for human civilization</strong>. By conquering existential healthcare challenges and elevating global economic productivity to historic heights, artificial intelligence serves as an indispensable engine of human flourishing and collective progress.</p>",
-          "translation_b2": "<p>Sự xuất hiện mang tính thời đại của trí tuệ nhân tạo có thể nói là đại diện cho sự chuyển đổi công nghệ sâu sắc nhất trong lịch sử loài người. Trong khi những nhà phê bình lớn tiếng cảnh báo về sự gián đoạn xã hội và các mối nguy hiểm về đạo đức, <strong>tôi dứt khoát tán thành quan điểm rằng sự phát triển nhanh chóng của trí tuệ nhân tạo mang lại những lợi ích phi thường, nhiều mặt cho xã hội loài người</strong>.</p>\n<p>Trước hết, <strong>trí tuệ nhân tạo đang xúc tác cho những cuộc cách mạng chưa từng có tiền lệ trong khoa học y tế và chăm sóc sức khỏe lâm sàng, cứu sống hàng triệu sinh mạng</strong>. Các thuật toán học sâu sở hữu khả năng phi thường để tổng hợp các bộ dữ liệu y sinh khổng lồ vượt xa khả năng nhận thức của con người. Trong X quang và ung bướu học, các mạng nơ-ron chẩn đoán xác định các đột biến tế bào ác tính vi mô và các bất thường về tim mạch sớm hơn nhiều tháng và với độ chính xác vượt trội hơn nhiều so với các kiểm tra lâm sàng tiêu chuẩn. Hơn nữa, các mô hình gấp nếp protein tính toán như AlphaFold đã đẩy nhanh quá trình phát hiện thuốc dược phẩm từ nhiều thập kỷ xuống chỉ còn vài tháng, mở ra các liệu pháp điều trị cho các căn bệnh nan y trước đây và mở rộng đáng kể tuổi thọ của con người trên toàn cầu.</p>\n<p>Có tính chuyển đổi không kém là thực tế rằng <strong>sự tự động hóa thông minh nâng cao mạnh mẽ năng suất kinh tế vĩ mô đồng thời giải phóng người lao động khỏi sự cực nhọc nguy hiểm và lặp đi lặp lại</strong>. Trong toàn bộ các ngành sản xuất công nghiệp, logistics và nông nghiệp, các hệ thống thuật toán tối ưu hóa các chuỗi cung ứng phức tạp, dự đoán các sự cố cơ học và quản lý canh tác chính xác với mức lãng phí sinh thái tối thiểu. Bằng cách tự động hóa lao động hành chính tầm thường và nguy hiểm về thể chất—chẳng hạn như tổng hợp hóa chất độc hại và khai thác biển sâu—AI ngăn ngừa vô số thương vong trong công nghiệp. Thay vì làm cho nhân loại trở nên lỗi thời, AI hoạt động như một người đồng hành nhận thức, giải phóng người lao động để chuyển hướng năng lượng của họ sang sự đổi mới sáng tạo, sự tra vấn triết học và sự chăm sóc con người giàu lòng thấu cảm.</p>\n<p>Tóm lại, <strong>sự trỗi dậy của trí tuệ nhân tạo đại diện cho một cột mốc tiến hóa hoành tráng đối với nền văn minh nhân loại</strong>. Bằng cách chinh phục các thách thức chăm sóc sức khỏe hiện sinh và nâng năng suất kinh tế toàn cầu lên những tầm cao lịch sử, trí tuệ nhân tạo đóng vai trò như một động cơ không thể thiếu cho sự hưng thịnh của con người và tiến bộ tập thể.</p>"
+          "mindmap_img": "mindmap_cat3_t30.jpg"
         },
         "context_vi": "Trí tuệ nhân tạo đang ngày càng đóng vai trò quan trọng trong cuộc sống của con người, ảnh hưởng đến cách mọi người làm việc, học tập và giao tiếp. Do đó, nhiều người tin rằng sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội? Hãy viết một bài luận để bày tỏ quan điểm của bạn. Đưa ra lý do và bao gồm các ví dụ phù hợp từ kiến thức hoặc trải nghiệm của chính bạn. Viết ít nhất 250 từ."
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội? Hãy viết một bài luận để bày tỏ quan điểm của bạn. Đưa ra lý do và bao gồm các ví dụ phù hợp từ kiến thức hoặc trải nghiệm của chính bạn. Viết ít nhất 250 từ.",
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "Opinion"
+            ],
+            "paraphrases": [
+              "The rapid evolution of artificial intelligence confers monumental societal, economic, and scientific benefits upon civilization.",
+              "Advances in artificial intelligence technology serve as a powerful engine for global prosperity and human problem-solving.",
+              "AI systems offer unprecedented solutions that dramatically revolutionize modern healthcare, industry, and daily conveniences.",
+              "Harnessing machine learning and artificial intelligence generates profound societal dividends across virtually every sector."
+            ],
+            "details": {
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: NÂNG CAO HIỆU QUẢ CÔNG VIỆC",
+                    "point_vi": "Sự phát triển của trí tuệ nhân tạo giúp nâng cao hiệu quả công việc trong nhiều lĩnh vực khác nhau.",
+                    "point_en": "The development of artificial intelligence helps improve work efficiency in many different fields.",
+                    "point_collocations": [
+                      {
+                        "en": "artificial intelligence",
+                        "vi": "trí tuệ nhân tạo"
+                      },
+                      {
+                        "en": "improve work efficiency",
+                        "vi": "nâng cao hiệu quả công việc"
+                      }
+                    ],
+                    "evidence_vi": "Các hệ thống AI có thể tự động hóa công việc lặp đi lặp lại trong văn phòng và nhà máy. Nhờ xử lý dữ liệu tự động, máy móc làm việc nhanh và chính xác hơn con người rất nhiều. Nhờ đó, doanh nghiệp tăng năng suất rõ rệt và nhân viên có thêm thời gian cho các nhiệm vụ sáng tạo.",
+                    "evidence_en": "AI systems can automate repetitive work in offices and factories. By processing data automatically, machines work much faster and more accurately than humans. As a result, companies significantly increase productivity, and workers have more time for creative tasks.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "automate repetitive work",
+                          "vi": "tự động hóa công việc lặp lại"
+                        },
+                        {
+                          "en": "AI systems",
+                          "vi": "các hệ thống AI"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "process data automatically",
+                          "vi": "xử lý dữ liệu tự động"
+                        },
+                        {
+                          "en": "faster and more accurately",
+                          "vi": "nhanh và chính xác hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase productivity",
+                          "vi": "tăng năng suất"
+                        },
+                        {
+                          "en": "creative tasks",
+                          "vi": "nhiệm vụ sáng tạo"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "artificial intelligence",
+                        "vi": "trí tuệ nhân tạo"
+                      },
+                      {
+                        "en": "improve work efficiency",
+                        "vi": "nâng cao hiệu quả công việc"
+                      },
+                      {
+                        "en": "automate repetitive work",
+                        "vi": "tự động hóa công việc lặp lại"
+                      },
+                      {
+                        "en": "AI systems",
+                        "vi": "các hệ thống AI"
+                      },
+                      {
+                        "en": "process data automatically",
+                        "vi": "xử lý dữ liệu tự động"
+                      },
+                      {
+                        "en": "faster and more accurately",
+                        "vi": "nhanh và chính xác hơn"
+                      },
+                      {
+                        "en": "increase productivity",
+                        "vi": "tăng năng suất"
+                      },
+                      {
+                        "en": "creative tasks",
+                        "vi": "nhiệm vụ sáng tạo"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CHẤT LƯỢNG GIÁO DỤC",
+                    "point_vi": "Trí tuệ nhân tạo góp phần cải thiện chất lượng giáo dục và giúp học sinh học tập hiệu quả hơn.",
+                    "point_en": "Artificial intelligence helps improve the quality of education and enables students to learn more effectively.",
+                    "point_collocations": [
+                      {
+                        "en": "improve the quality of education",
+                        "vi": "cải thiện chất lượng giáo dục"
+                      },
+                      {
+                        "en": "learn more effectively",
+                        "vi": "học tập hiệu quả hơn"
+                      }
+                    ],
+                    "evidence_vi": "Các ứng dụng học tập thông minh có thể cá nhân hóa việc học theo trình độ và tốc độ của từng học sinh. Công cụ AI còn hỗ trợ tìm kiếm thông tin và tài liệu tham khảo chỉ trong vài giây. Ngoài ra, AI có thể giải thích bài học dễ hiểu với nhiều ví dụ cụ thể để người học nắm bài nhanh hơn.",
+                    "evidence_en": "Smart learning apps can personalize learning according to each student's level and pace. AI tools also help students search for information and reference materials in just a few seconds. In addition, AI can explain lessons clearly with practical examples so learners understand faster.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "personalize learning",
+                          "vi": "cá nhân hóa việc học"
+                        },
+                        {
+                          "en": "level and pace",
+                          "vi": "trình độ và tốc độ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "search for information",
+                          "vi": "tìm kiếm thông tin"
+                        },
+                        {
+                          "en": "reference materials",
+                          "vi": "tài liệu tham khảo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "explain lessons clearly",
+                          "vi": "giải thích bài học dễ hiểu"
+                        },
+                        {
+                          "en": "practical examples",
+                          "vi": "ví dụ thực tế"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "improve the quality of education",
+                        "vi": "cải thiện chất lượng giáo dục"
+                      },
+                      {
+                        "en": "learn more effectively",
+                        "vi": "học tập hiệu quả hơn"
+                      },
+                      {
+                        "en": "personalize learning",
+                        "vi": "cá nhân hóa việc học"
+                      },
+                      {
+                        "en": "level and pace",
+                        "vi": "trình độ và tốc độ"
+                      },
+                      {
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin"
+                      },
+                      {
+                        "en": "reference materials",
+                        "vi": "tài liệu tham khảo"
+                      },
+                      {
+                        "en": "explain lessons clearly",
+                        "vi": "giải thích bài học dễ hiểu"
+                      },
+                      {
+                        "en": "practical examples",
+                        "vi": "ví dụ thực tế"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN DỊCH VỤ Y TẾ",
+                    "point_vi": "Ứng dụng AI mang lại bước tiến lớn giúp cải thiện dịch vụ y tế và bảo vệ sức khỏe cộng đồng.",
+                    "point_en": "Applying AI brings major progress that improves healthcare services and protects public health.",
+                    "point_collocations": [
+                      {
+                        "en": "improve healthcare services",
+                        "vi": "cải thiện dịch vụ y tế"
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng"
+                      }
+                    ],
+                    "evidence_vi": "Công nghệ AI có thể hỗ trợ chẩn đoán sớm nhiều căn bệnh nguy hiểm thông qua ảnh chụp y khoa. Hệ thống này phân tích dữ liệu chính xác từ hàng nghìn hồ sơ bệnh án để giảm sai sót cho bác sĩ. Nhờ phát hiện bệnh kịp thời, các bệnh viện giúp điều trị hiệu quả hơn và cứu sống nhiều bệnh nhân.",
+                    "evidence_en": "AI technology can support early diagnosis of many dangerous diseases through medical scans. These systems analyze data accurately from thousands of medical records to reduce human errors for doctors. Because illnesses are detected in time, hospitals provide more effective treatment and save many patients.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "support early diagnosis",
+                          "vi": "hỗ trợ chẩn đoán sớm"
+                        },
+                        {
+                          "en": "medical scans",
+                          "vi": "ảnh chụp y khoa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "analyze data accurately",
+                          "vi": "phân tích dữ liệu chính xác"
+                        },
+                        {
+                          "en": "medical records",
+                          "vi": "hồ sơ bệnh án"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "effective treatment",
+                          "vi": "điều trị hiệu quả"
+                        },
+                        {
+                          "en": "save many patients",
+                          "vi": "cứu sống nhiều bệnh nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "improve healthcare services",
+                        "vi": "cải thiện dịch vụ y tế"
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng"
+                      },
+                      {
+                        "en": "support early diagnosis",
+                        "vi": "hỗ trợ chẩn đoán sớm"
+                      },
+                      {
+                        "en": "medical scans",
+                        "vi": "ảnh chụp y khoa"
+                      },
+                      {
+                        "en": "analyze data accurately",
+                        "vi": "phân tích dữ liệu chính xác"
+                      },
+                      {
+                        "en": "medical records",
+                        "vi": "hồ sơ bệnh án"
+                      },
+                      {
+                        "en": "effective treatment",
+                        "vi": "điều trị hiệu quả"
+                      },
+                      {
+                        "en": "save many patients",
+                        "vi": "cứu sống nhiều bệnh nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: LÀM CHO CUỘC SỐNG THUẬN TIỆN HƠN",
+                    "point_vi": "Trí tuệ nhân tạo làm cho cuộc sống hằng ngày của con người trở nên thuận tiện và thoải mái hơn rất nhiều.",
+                    "point_en": "Artificial intelligence makes people's daily lives much more convenient and comfortable.",
+                    "point_collocations": [
+                      {
+                        "en": "daily lives",
+                        "vi": "cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "convenient and comfortable",
+                        "vi": "thuận tiện và thoải mái"
+                      }
+                    ],
+                    "evidence_vi": "Các thiết bị nhà thông minh và trợ lý ảo giúp mọi người tiết kiệm thời gian và công sức mỗi ngày. Người dùng được trải nghiệm nhiều dịch vụ thông minh và nhanh chóng như mua sắm, đặt đồ ăn hay thanh toán trực tuyến. Hơn nữa, AI còn hỗ trợ giao tiếp và di chuyển dễ dàng hơn nhờ ứng dụng dịch thuật và bản đồ chỉ đường.",
+                    "evidence_en": "Smart home devices and virtual assistants help people save time and effort every day. Users can enjoy smart and fast services such as online shopping, food delivery, and digital payments. Moreover, AI supports easier communication and travel through translation apps and navigation maps.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "virtual assistants",
+                          "vi": "trợ lý ảo"
+                        },
+                        {
+                          "en": "save time and effort",
+                          "vi": "tiết kiệm thời gian và công sức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "smart and fast services",
+                          "vi": "dịch vụ thông minh và nhanh chóng"
+                        },
+                        {
+                          "en": "digital payments",
+                          "vi": "thanh toán trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "translation apps",
+                          "vi": "ứng dụng dịch thuật"
+                        },
+                        {
+                          "en": "navigation maps",
+                          "vi": "bản đồ chỉ đường"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "daily lives",
+                        "vi": "cuộc sống hằng ngày"
+                      },
+                      {
+                        "en": "convenient and comfortable",
+                        "vi": "thuận tiện và thoải mái"
+                      },
+                      {
+                        "en": "virtual assistants",
+                        "vi": "trợ lý ảo"
+                      },
+                      {
+                        "en": "save time and effort",
+                        "vi": "tiết kiệm thời gian và công sức"
+                      },
+                      {
+                        "en": "smart and fast services",
+                        "vi": "dịch vụ thông minh và nhanh chóng"
+                      },
+                      {
+                        "en": "digital payments",
+                        "vi": "thanh toán trực tuyến"
+                      },
+                      {
+                        "en": "translation apps",
+                        "vi": "ứng dụng dịch thuật"
+                      },
+                      {
+                        "en": "navigation maps",
+                        "vi": "bản đồ chỉ đường"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                    "point_vi": "Sự phát triển của trí tuệ nhân tạo đóng vai trò quan trọng trong việc thúc đẩy phát triển kinh tế quốc gia.",
+                    "point_en": "The development of artificial intelligence plays an important role in promoting national economic growth.",
+                    "point_collocations": [
+                      {
+                        "en": "promote economic growth",
+                        "vi": "thúc đẩy phát triển kinh tế"
+                      },
+                      {
+                        "en": "play an important role",
+                        "vi": "đóng vai trò quan trọng"
+                      }
+                    ],
+                    "evidence_vi": "Ngành công nghệ AI đang tạo ra nhiều ngành nghề mới với thu nhập hấp dẫn cho người lao động trẻ. Việc ứng dụng máy móc thông minh giúp các nhà máy tăng hiệu quả sản xuất và giảm chi phí vận hành. Đồng thời, AI thúc đẩy đổi mới và sáng tạo, giúp các doanh nghiệp tạo ra nhiều sản phẩm chất lượng cao.",
+                    "evidence_en": "The AI industry is creating many new careers with attractive incomes for young workers. Using smart machines helps factories increase production efficiency and lower operating costs. At the same time, AI encourages innovation and creativity, helping businesses develop high-quality products.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "create new careers",
+                          "vi": "tạo ra ngành nghề mới"
+                        },
+                        {
+                          "en": "attractive incomes",
+                          "vi": "thu nhập hấp dẫn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase production efficiency",
+                          "vi": "tăng hiệu quả sản xuất"
+                        },
+                        {
+                          "en": "lower operating costs",
+                          "vi": "giảm chi phí vận hành"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encourage innovation",
+                          "vi": "thúc đẩy đổi mới"
+                        },
+                        {
+                          "en": "high-quality products",
+                          "vi": "sản phẩm chất lượng cao"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "promote economic growth",
+                        "vi": "thúc đẩy phát triển kinh tế"
+                      },
+                      {
+                        "en": "play an important role",
+                        "vi": "đóng vai trò quan trọng"
+                      },
+                      {
+                        "en": "create new careers",
+                        "vi": "tạo ra ngành nghề mới"
+                      },
+                      {
+                        "en": "attractive incomes",
+                        "vi": "thu nhập hấp dẫn"
+                      },
+                      {
+                        "en": "increase production efficiency",
+                        "vi": "tăng hiệu quả sản xuất"
+                      },
+                      {
+                        "en": "lower operating costs",
+                        "vi": "giảm chi phí vận hành"
+                      },
+                      {
+                        "en": "encourage innovation",
+                        "vi": "thúc đẩy đổi mới"
+                      },
+                      {
+                        "en": "high-quality products",
+                        "vi": "sản phẩm chất lượng cao"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: NÂNG CAO HIỆU QUẢ CÔNG VIỆC",
+                    "point_vi": "Sự phát triển của trí tuệ nhân tạo tạo ra bước nhảy vọt trong việc nâng cao hiệu quả công việc và tối ưu hóa vận hành ở hầu hết các ngành nghề.",
+                    "point_en": "The advancement of artificial intelligence delivers a breakthrough in boosting workplace efficiency and streamlining operations across virtually every industry.",
+                    "point_collocations": [
+                      {
+                        "en": "boost workplace efficiency",
+                        "vi": "nâng cao hiệu quả công việc"
+                      },
+                      {
+                        "en": "streamline operations",
+                        "vi": "tối ưu hóa vận hành"
+                      }
+                    ],
+                    "evidence_vi": "Các hệ thống thông minh có khả năng tự động hóa những tác vụ lặp đi lặp lại với tốc độ vượt trội và độ chính xác gần như tuyệt đối. Bằng cách giảm thiểu sai sót do mệt mỏi của con người, AI cho phép đội ngũ nhân sự chuyển trọng tâm sang tư duy chiến lược và đổi mới. Ví dụ, các ngân hàng và hãng logistics sử dụng thuật toán học máy để kiểm tra hàng triệu giao dịch hoặc tối ưu tuyến vận chuyển chỉ trong vài giây thay vì nhiều ngày làm thủ công. Về lâu dài, năng suất lao động tăng cao giúp tổ chức nâng tầm năng lực cạnh tranh và tạo ra giá trị thặng dư bền vững cho toàn xã hội.",
+                    "evidence_en": "Intelligent systems are capable of automating repetitive administrative and industrial tasks at remarkable speed and near-perfect precision. By minimizing errors caused by human fatigue, AI enables employees to redirect their energy toward strategic planning and creative problem-solving. For example, major banks and logistics firms deploy machine learning algorithms to audit millions of transactions or optimize delivery routes within seconds rather than days of manual work. In the long run, this surge in productivity strengthens organizational competitiveness and generates sustainable value across the broader economy.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "automate repetitive tasks",
+                          "vi": "tự động hóa tác vụ lặp lại"
+                        },
+                        {
+                          "en": "near-perfect precision",
+                          "vi": "độ chính xác gần như tuyệt đối"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "human fatigue",
+                          "vi": "sự mệt mỏi của con người"
+                        },
+                        {
+                          "en": "strategic planning",
+                          "vi": "hoạch định chiến lược"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "machine learning algorithms",
+                          "vi": "thuật toán học máy"
+                        },
+                        {
+                          "en": "optimize delivery routes",
+                          "vi": "tối ưu tuyến vận chuyển"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "surge in productivity",
+                          "vi": "bước nhảy vọt về năng suất"
+                        },
+                        {
+                          "en": "organizational competitiveness",
+                          "vi": "năng lực cạnh tranh của tổ chức"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "boost workplace efficiency",
+                        "vi": "nâng cao hiệu quả công việc"
+                      },
+                      {
+                        "en": "streamline operations",
+                        "vi": "tối ưu hóa vận hành"
+                      },
+                      {
+                        "en": "automate repetitive tasks",
+                        "vi": "tự động hóa tác vụ lặp lại"
+                      },
+                      {
+                        "en": "near-perfect precision",
+                        "vi": "độ chính xác gần như tuyệt đối"
+                      },
+                      {
+                        "en": "human fatigue",
+                        "vi": "sự mệt mỏi của con người"
+                      },
+                      {
+                        "en": "strategic planning",
+                        "vi": "hoạch định chiến lược"
+                      },
+                      {
+                        "en": "machine learning algorithms",
+                        "vi": "thuật toán học máy"
+                      },
+                      {
+                        "en": "optimize delivery routes",
+                        "vi": "tối ưu tuyến vận chuyển"
+                      },
+                      {
+                        "en": "surge in productivity",
+                        "vi": "bước nhảy vọt về năng suất"
+                      },
+                      {
+                        "en": "organizational competitiveness",
+                        "vi": "năng lực cạnh tranh của tổ chức"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CHẤT LƯỢNG GIÁO DỤC",
+                    "point_vi": "Ứng dụng trí tuệ nhân tạo đang cách mạng hóa giáo dục bằng cách cá nhân hóa lộ trình học tập và mở rộng cơ hội tiếp cận tri thức chất lượng cao.",
+                    "point_en": "The integration of artificial intelligence is revolutionizing education by personalizing learning pathways and widening access to high-quality knowledge.",
+                    "point_collocations": [
+                      {
+                        "en": "revolutionize education",
+                        "vi": "cách mạng hóa giáo dục"
+                      },
+                      {
+                        "en": "personalize learning pathways",
+                        "vi": "cá nhân hóa lộ trình học tập"
+                      }
+                    ],
+                    "evidence_vi": "Khác với mô hình giảng dạy đồng loạt truyền thống, nền tảng tích hợp AI có thể đánh giá điểm mạnh, lỗ hổng kiến thức và nhịp độ tiếp thu riêng của từng học sinh. Đồng thời, các trợ lý học tập số hỗ trợ tra cứu tài liệu chuẩn xác và diễn giải những khái niệm học thuật phức tạp theo cách trực quan, dễ nắm bắt. Chẳng hạn, nhiều học sinh ở vùng xa có thể luyện ngoại ngữ hoặc ôn toán cùng gia sư AI tương tác 24/7 với phản hồi sửa lỗi tức thì ngay tại nhà. Nhờ đó, chất lượng đào tạo được nâng cao đồng đều hơn, góp phần thu hẹp khoảng cách giáo dục giữa các khu vực và tầng lớp xã hội.",
+                    "evidence_en": "Unlike traditional one-size-fits-all instruction, AI-powered platforms can accurately diagnose each learner's strengths, knowledge gaps, and individual pace. At the same time, digital study assistants facilitate rapid information retrieval and break down complex academic concepts into clear, digestible explanations. For instance, students in remote areas can now practice foreign languages or review mathematics with interactive AI tutors available around the clock, receiving immediate corrective feedback at home. Ultimately, this technological support elevates overall educational outcomes and helps narrow the learning gap between privileged and underserved communities.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "one-size-fits-all instruction",
+                          "vi": "giảng dạy đồng loạt"
+                        },
+                        {
+                          "en": "knowledge gaps",
+                          "vi": "lỗ hổng kiến thức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rapid information retrieval",
+                          "vi": "tra cứu thông tin nhanh chóng"
+                        },
+                        {
+                          "en": "digestible explanations",
+                          "vi": "lời giải thích dễ nắm bắt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "interactive AI tutors",
+                          "vi": "gia sư AI tương tác"
+                        },
+                        {
+                          "en": "immediate corrective feedback",
+                          "vi": "phản hồi sửa lỗi tức thì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "educational outcomes",
+                          "vi": "kết quả giáo dục"
+                        },
+                        {
+                          "en": "narrow the learning gap",
+                          "vi": "thu hẹp khoảng cách học tập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "revolutionize education",
+                        "vi": "cách mạng hóa giáo dục"
+                      },
+                      {
+                        "en": "personalize learning pathways",
+                        "vi": "cá nhân hóa lộ trình học tập"
+                      },
+                      {
+                        "en": "one-size-fits-all instruction",
+                        "vi": "giảng dạy đồng loạt"
+                      },
+                      {
+                        "en": "knowledge gaps",
+                        "vi": "lỗ hổng kiến thức"
+                      },
+                      {
+                        "en": "rapid information retrieval",
+                        "vi": "tra cứu thông tin nhanh chóng"
+                      },
+                      {
+                        "en": "digestible explanations",
+                        "vi": "lời giải thích dễ nắm bắt"
+                      },
+                      {
+                        "en": "interactive AI tutors",
+                        "vi": "gia sư AI tương tác"
+                      },
+                      {
+                        "en": "immediate corrective feedback",
+                        "vi": "phản hồi sửa lỗi tức thì"
+                      },
+                      {
+                        "en": "educational outcomes",
+                        "vi": "kết quả giáo dục"
+                      },
+                      {
+                        "en": "narrow the learning gap",
+                        "vi": "thu hẹp khoảng cách học tập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN DỊCH VỤ Y TẾ",
+                    "point_vi": "Trí tuệ nhân tạo mang lại những đột phá vô giá trong lĩnh vực y tế thông qua chẩn đoán sớm chính xác và phác đồ điều trị cá nhân hóa.",
+                    "point_en": "Artificial intelligence delivers invaluable breakthroughs in healthcare through accurate early diagnosis and personalized treatment plans.",
+                    "point_collocations": [
+                      {
+                        "en": "invaluable breakthroughs",
+                        "vi": "đột phá vô giá"
+                      },
+                      {
+                        "en": "personalized treatment plans",
+                        "vi": "phác đồ điều trị cá nhân hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các mô hình thị giác máy tính có thể quét hàng nghìn hình ảnh X-quang hoặc cộng hưởng từ để phát hiện dấu hiệu bệnh lý cực nhỏ mà mắt thường dễ bỏ sót. Ngoài ra, AI tổng hợp dữ liệu lâm sàng quy mô lớn giúp bác sĩ lựa chọn thuốc phù hợp với cơ địa từng bệnh nhân và rút ngắn đáng kể thời gian nghiên cứu dược phẩm. Ví dụ, nhiều bệnh viện hàng đầu hiện ứng dụng phần mềm AI sàng lọc ung thư phổi và bệnh võng mạc ở giai đoạn đầu, giúp tăng mạnh tỷ lệ điều trị thành công. Kết quả là hệ thống y tế không chỉ giảm tải áp lực cho đội ngũ y bác sĩ mà còn nâng cao tuổi thọ và chất lượng sống của cộng đồng.",
+                    "evidence_en": "Computer vision models can scan thousands of X-rays and MRI images to detect microscopic signs of disease that the human eye might easily overlook. Furthermore, AI synthesizes massive clinical datasets to help physicians tailor medication to individual patients and dramatically accelerate pharmaceutical research. For example, leading hospitals currently deploy AI diagnostic software to screen for early-stage lung cancer and retinal disorders, substantially improving patient survival rates. Consequently, healthcare systems not only relieve pressure on overworked medical staff but also extend life expectancy and enhance public well-being.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "computer vision models",
+                          "vi": "mô hình thị giác máy tính"
+                        },
+                        {
+                          "en": "microscopic signs of disease",
+                          "vi": "dấu hiệu bệnh lý cực nhỏ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "clinical datasets",
+                          "vi": "dữ liệu lâm sàng"
+                        },
+                        {
+                          "en": "accelerate pharmaceutical research",
+                          "vi": "đẩy nhanh nghiên cứu dược phẩm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "early-stage lung cancer",
+                          "vi": "ung thư phổi giai đoạn đầu"
+                        },
+                        {
+                          "en": "patient survival rates",
+                          "vi": "tỷ lệ sống sót của bệnh nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "overworked medical staff",
+                          "vi": "đội ngũ y bác sĩ quá tải"
+                        },
+                        {
+                          "en": "extend life expectancy",
+                          "vi": "kéo dài tuổi thọ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "invaluable breakthroughs",
+                        "vi": "đột phá vô giá"
+                      },
+                      {
+                        "en": "personalized treatment plans",
+                        "vi": "phác đồ điều trị cá nhân hóa"
+                      },
+                      {
+                        "en": "computer vision models",
+                        "vi": "mô hình thị giác máy tính"
+                      },
+                      {
+                        "en": "microscopic signs of disease",
+                        "vi": "dấu hiệu bệnh lý cực nhỏ"
+                      },
+                      {
+                        "en": "clinical datasets",
+                        "vi": "dữ liệu lâm sàng"
+                      },
+                      {
+                        "en": "accelerate pharmaceutical research",
+                        "vi": "đẩy nhanh nghiên cứu dược phẩm"
+                      },
+                      {
+                        "en": "early-stage lung cancer",
+                        "vi": "ung thư phổi giai đoạn đầu"
+                      },
+                      {
+                        "en": "patient survival rates",
+                        "vi": "tỷ lệ sống sót của bệnh nhân"
+                      },
+                      {
+                        "en": "overworked medical staff",
+                        "vi": "đội ngũ y bác sĩ quá tải"
+                      },
+                      {
+                        "en": "extend life expectancy",
+                        "vi": "kéo dài tuổi thọ"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: LÀM CHO CUỘC SỐNG THUẬN TIỆN HƠN",
+                    "point_vi": "Các ứng dụng AI làm cho đời sống hiện đại trở nên tiện nghi, linh hoạt và tiết kiệm công sức hơn đáng kể cho mọi nhóm đối tượng.",
+                    "point_en": "AI applications make modern living remarkably more convenient, seamless, and effortless for diverse groups of people.",
+                    "point_collocations": [
+                      {
+                        "en": "modern living",
+                        "vi": "đời sống hiện đại"
+                      },
+                      {
+                        "en": "seamless and effortless",
+                        "vi": "mượt mà và nhẹ nhàng"
+                      }
+                    ],
+                    "evidence_vi": "Từ hệ thống nhà thông minh tự điều chỉnh ánh sáng, nhiệt độ đến các dịch vụ giao nhận tự động, công nghệ AI giúp con người tiết kiệm đáng kể thời gian cho việc vặt hằng ngày. Không dừng lại ở tiện ích tiêu dùng, AI còn phá vỡ rào cản ngôn ngữ và hỗ trợ di chuyển an toàn thông qua công cụ dịch trực tiếp và điều phối giao thông thông minh. Chẳng hạn, du khách quốc tế có thể giao tiếp trôi chảy bằng ứng dụng phiên dịch giọng nói thời gian thực, trong khi người khiếm thị sử dụng phần mềm nhận diện hình ảnh để đi lại độc lập hơn. Nhìn tổng thể, những tiện ích thông minh này giải phóng con người khỏi công việc đơn điệu và nâng cao chất lượng tận hưởng cuộc sống.",
+                    "evidence_en": "From smart home ecosystems that automatically regulate lighting and temperature to automated delivery platforms, AI saves households substantial time on routine chores. Beyond consumer convenience, AI breaks down language barriers and facilitates safer mobility through real-time translation tools and intelligent traffic management. For instance, international travelers can converse smoothly via live voice-translation apps, while visually impaired individuals rely on AI image-recognition software to navigate public spaces independently. Overall, these intelligent conveniences liberate people from mundane errands and enrich the overall quality of everyday life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "smart home ecosystems",
+                          "vi": "hệ sinh thái nhà thông minh"
+                        },
+                        {
+                          "en": "routine chores",
+                          "vi": "việc vặt hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "break down language barriers",
+                          "vi": "phá vỡ rào cản ngôn ngữ"
+                        },
+                        {
+                          "en": "intelligent traffic management",
+                          "vi": "điều phối giao thông thông minh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "live voice-translation apps",
+                          "vi": "ứng dụng phiên dịch giọng nói trực tiếp"
+                        },
+                        {
+                          "en": "visually impaired individuals",
+                          "vi": "người khiếm thị"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "mundane errands",
+                          "vi": "những việc vặt đơn điệu"
+                        },
+                        {
+                          "en": "quality of everyday life",
+                          "vi": "chất lượng cuộc sống hằng ngày"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "modern living",
+                        "vi": "đời sống hiện đại"
+                      },
+                      {
+                        "en": "seamless and effortless",
+                        "vi": "mượt mà và nhẹ nhàng"
+                      },
+                      {
+                        "en": "smart home ecosystems",
+                        "vi": "hệ sinh thái nhà thông minh"
+                      },
+                      {
+                        "en": "routine chores",
+                        "vi": "việc vặt hằng ngày"
+                      },
+                      {
+                        "en": "break down language barriers",
+                        "vi": "phá vỡ rào cản ngôn ngữ"
+                      },
+                      {
+                        "en": "intelligent traffic management",
+                        "vi": "điều phối giao thông thông minh"
+                      },
+                      {
+                        "en": "live voice-translation apps",
+                        "vi": "ứng dụng phiên dịch giọng nói trực tiếp"
+                      },
+                      {
+                        "en": "visually impaired individuals",
+                        "vi": "người khiếm thị"
+                      },
+                      {
+                        "en": "mundane errands",
+                        "vi": "những việc vặt đơn điệu"
+                      },
+                      {
+                        "en": "quality of everyday life",
+                        "vi": "chất lượng cuộc sống hằng ngày"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                    "point_vi": "Trí tuệ nhân tạo đóng vai trò động lực chiến lược thúc đẩy tăng trưởng kinh tế bền vững và đổi mới sáng tạo trên quy mô toàn cầu.",
+                    "point_en": "Artificial intelligence serves as a strategic engine driving sustainable economic growth and innovation on a global scale.",
+                    "point_collocations": [
+                      {
+                        "en": "strategic engine",
+                        "vi": "động lực chiến lược"
+                      },
+                      {
+                        "en": "sustainable economic growth",
+                        "vi": "tăng trưởng kinh tế bền vững"
+                      }
+                    ],
+                    "evidence_vi": "Bên cạnh việc tối ưu hóa dây chuyền sản xuất và cắt giảm chi phí vận hành, làn sóng AI còn khai sinh hàng loạt ngành nghề giá trị cao như kỹ thuật dữ liệu và an ninh mạng. Khả năng phân tích xu hướng thị trường chính xác giúp các doanh nghiệp khởi nghiệp nhanh chóng phát triển sản phẩm đột phá và mở rộng quy mô quốc tế. Ví dụ, các doanh nghiệp thương mại điện tử và nông nghiệp công nghệ cao ứng dụng AI dự báo nhu cầu tiêu dùng và tối ưu tưới tiêu, giúp giảm mạnh lãng phí tài nguyên đồng thời gia tăng doanh thu. Xét ở tầm vĩ mô, quá trình chuyển đổi số dựa trên AI củng cố sức bật của nền kinh tế quốc gia và tạo nền tảng thịnh vượng dài hạn.",
+                    "evidence_en": "Alongside optimizing manufacturing chains and slashing operational expenses, the AI boom generates high-value professions such as data engineering and cybersecurity. Its capacity to forecast market trends with high accuracy empowers startups to design innovative products and scale rapidly across international markets. For example, e-commerce enterprises and high-tech farms utilize AI to predict consumer demand and optimize irrigation, sharply reducing resource waste while boosting revenue. At the macroeconomic level, AI-driven digital transformation fortifies national economic resilience and lays the groundwork for long-term prosperity.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "slash operational expenses",
+                          "vi": "cắt giảm chi phí vận hành"
+                        },
+                        {
+                          "en": "high-value professions",
+                          "vi": "ngành nghề giá trị cao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "forecast market trends",
+                          "vi": "dự báo xu hướng thị trường"
+                        },
+                        {
+                          "en": "scale rapidly",
+                          "vi": "mở rộng quy mô nhanh chóng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "predict consumer demand",
+                          "vi": "dự báo nhu cầu tiêu dùng"
+                        },
+                        {
+                          "en": "reduce resource waste",
+                          "vi": "giảm lãng phí tài nguyên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "digital transformation",
+                          "vi": "chuyển đổi số"
+                        },
+                        {
+                          "en": "national economic resilience",
+                          "vi": "sức bật kinh tế quốc gia"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "strategic engine",
+                        "vi": "động lực chiến lược"
+                      },
+                      {
+                        "en": "sustainable economic growth",
+                        "vi": "tăng trưởng kinh tế bền vững"
+                      },
+                      {
+                        "en": "slash operational expenses",
+                        "vi": "cắt giảm chi phí vận hành"
+                      },
+                      {
+                        "en": "high-value professions",
+                        "vi": "ngành nghề giá trị cao"
+                      },
+                      {
+                        "en": "forecast market trends",
+                        "vi": "dự báo xu hướng thị trường"
+                      },
+                      {
+                        "en": "scale rapidly",
+                        "vi": "mở rộng quy mô nhanh chóng"
+                      },
+                      {
+                        "en": "predict consumer demand",
+                        "vi": "dự báo nhu cầu tiêu dùng"
+                      },
+                      {
+                        "en": "reduce resource waste",
+                        "vi": "giảm lãng phí tài nguyên"
+                      },
+                      {
+                        "en": "digital transformation",
+                        "vi": "chuyển đổi số"
+                      },
+                      {
+                        "en": "national economic resilience",
+                        "vi": "sức bật kinh tế quốc gia"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [],
+              "sample_b1": "Nowadays, artificial intelligence plays an increasingly important role in human life, shaping the way people work, study, and communicate. Many people believe that the development of AI brings significant benefits to society. I strongly agree with this opinion because AI improves work efficiency, enhances the quality of education, and upgrades healthcare services.\n\nFirst of all, artificial intelligence helps improve work efficiency in many different fields. AI systems can automate repetitive work in offices and factories. By processing data automatically, machines work much faster and more accurately than humans. As a result, companies significantly increase productivity, and workers have more time for creative tasks.\n\nSecondly, AI improves the quality of education and enables students to learn more effectively. Smart learning apps can personalize learning according to each student's level and pace. AI tools also help students search for information and reference materials in just a few seconds. In addition, AI can explain lessons clearly with practical examples so learners understand faster.\n\nFinally, applying AI brings major progress that improves healthcare services and protects public health. AI technology can support early diagnosis of many dangerous diseases through medical scans. These systems analyze data accurately from thousands of medical records to reduce human errors for doctors. Because illnesses are detected in time, hospitals provide more effective treatment and save many patients.\n\nIn conclusion, I firmly agree that the growth of artificial intelligence brings huge advantages to society. By boosting productivity, supporting personalized education, and saving lives in healthcare, AI helps build a smarter and better future for everyone.",
+              "translation_b1": "Ngày nay, trí tuệ nhân tạo ngày càng đóng vai trò quan trọng trong cuộc sống con người, định hình cách chúng ta làm việc, học tập và giao tiếp. Nhiều người tin rằng sự phát triển của AI mang lại nhiều lợi ích đáng kể cho xã hội. Tôi hoàn toàn đồng ý với quan điểm này vì AI nâng cao hiệu quả công việc, cải thiện chất lượng giáo dục và nâng tầm dịch vụ y tế.\n\nTrước hết, trí tuệ nhân tạo giúp nâng cao hiệu quả công việc trong nhiều lĩnh vực khác nhau. Các hệ thống AI có thể tự động hóa công việc lặp đi lặp lại trong văn phòng và nhà máy. Nhờ xử lý dữ liệu tự động, máy móc làm việc nhanh và chính xác hơn con người rất nhiều. Nhờ đó, doanh nghiệp tăng năng suất rõ rệt và nhân viên có thêm thời gian cho các nhiệm vụ sáng tạo.\n\nThứ hai, AI cải thiện chất lượng giáo dục và giúp học sinh học tập hiệu quả hơn. Các ứng dụng học tập thông minh có thể cá nhân hóa việc học theo trình độ và tốc độ của từng học sinh. Công cụ AI còn hỗ trợ tìm kiếm thông tin và tài liệu tham khảo chỉ trong vài giây. Ngoài ra, AI có thể giải thích bài học dễ hiểu với nhiều ví dụ thực tế để người học nắm bài nhanh hơn.\n\nCuối cùng, ứng dụng AI mang lại bước tiến lớn giúp cải thiện dịch vụ y tế và bảo vệ sức khỏe cộng đồng. Công nghệ AI có thể hỗ trợ chẩn đoán sớm nhiều căn bệnh nguy hiểm thông qua ảnh chụp y khoa. Hệ thống này phân tích dữ liệu chính xác từ hàng nghìn hồ sơ bệnh án để giảm sai sót cho bác sĩ. Nhờ phát hiện bệnh kịp thời, các bệnh viện giúp điều trị hiệu quả hơn và cứu sống nhiều bệnh nhân.\n\nTóm lại, tôi hoàn toàn đồng ý rằng sự phát triển của trí tuệ nhân tạo mang lại những lợi ích to lớn cho xã hội. Nhờ thúc đẩy năng suất, hỗ trợ giáo dục cá nhân hóa và cứu sống người bệnh trong y tế, AI góp phần xây dựng một tương lai thông minh và tốt đẹp hơn cho mọi người.",
+              "sample_b2": "In recent decades, artificial intelligence has evolved rapidly and become an indispensable force reshaping how modern societies work, learn, and interact. Many observers contend that the development of AI delivers substantial benefits to humanity. I wholeheartedly agree with this perspective, as AI drives major breakthroughs in workplace efficiency, personalized education, and modern healthcare.\n\nFirst and foremost, the advancement of artificial intelligence delivers a breakthrough in boosting workplace efficiency and streamlining operations across virtually every industry. Intelligent systems are capable of automating repetitive administrative and industrial tasks at remarkable speed and near-perfect precision. By minimizing errors caused by human fatigue, AI enables employees to redirect their energy toward strategic planning and creative problem-solving. For example, major banks and logistics firms deploy machine learning algorithms to audit millions of transactions or optimize delivery routes within seconds rather than days of manual work. In the long run, this surge in productivity strengthens organizational competitiveness and generates sustainable value across the broader economy.\n\nSecondly, the integration of artificial intelligence is revolutionizing education by personalizing learning pathways and widening access to high-quality knowledge. Unlike traditional one-size-fits-all instruction, AI-powered platforms can accurately diagnose each learner's strengths, knowledge gaps, and individual pace. At the same time, digital study assistants facilitate rapid information retrieval and break down complex academic concepts into clear, digestible explanations. For instance, students in remote areas can now practice foreign languages or review mathematics with interactive AI tutors available around the clock, receiving immediate corrective feedback at home. Ultimately, this technological support elevates overall educational outcomes and helps narrow the learning gap between privileged and underserved communities.\n\nFinally, artificial intelligence delivers invaluable breakthroughs in healthcare through accurate early diagnosis and personalized treatment plans. Computer vision models can scan thousands of X-rays and MRI images to detect microscopic signs of disease that the human eye might easily overlook. Furthermore, AI synthesizes massive clinical datasets to help physicians tailor medication to individual patients and dramatically accelerate pharmaceutical research. For example, leading hospitals currently deploy AI diagnostic software to screen for early-stage lung cancer and retinal disorders, substantially improving patient survival rates. Consequently, healthcare systems not only relieve pressure on overworked medical staff but also extend life expectancy and enhance public well-being.\n\nIn conclusion, I firmly agree that the progression of artificial intelligence yields transformative advantages for modern society. By elevating productivity, democratizing tailored education, and saving lives through advanced medical diagnostics, AI represents a powerful catalyst for human progress.",
+              "translation_b2": "Trong những thập kỷ gần đây, trí tuệ nhân tạo phát triển nhanh chóng và trở thành động lực không thể thiếu làm thay đổi cách xã hội hiện đại làm việc, học tập và tương tác. Nhiều nhà quan sát cho rằng sự phát triển của AI mang lại những lợi ích đáng kể cho nhân loại. Tôi hoàn toàn đồng ý với quan điểm này vì AI tạo ra những đột phá lớn về hiệu quả công việc, giáo dục cá nhân hóa và y tế hiện đại.\n\nTrước hết, sự phát triển của trí tuệ nhân tạo tạo ra bước nhảy vọt trong việc nâng cao hiệu quả công việc và tối ưu hóa vận hành ở hầu hết các ngành nghề. Các hệ thống thông minh có khả năng tự động hóa những tác vụ hành chính và công nghiệp lặp đi lặp lại với tốc độ vượt trội và độ chính xác gần như tuyệt đối. Bằng cách giảm thiểu sai sót do mệt mỏi của con người, AI cho phép nhân viên chuyển trọng tâm sang hoạch định chiến lược và giải quyết vấn đề sáng tạo. Ví dụ, các ngân hàng và hãng logistics lớn triển khai thuật toán học máy để kiểm tra hàng triệu giao dịch hoặc tối ưu tuyến vận chuyển chỉ trong vài giây thay vì nhiều ngày làm thủ công. Về lâu dài, bước nhảy vọt về năng suất này củng cố năng lực cạnh tranh của tổ chức và tạo ra giá trị bền vững cho toàn nền kinh tế.\n\nThứ hai, ứng dụng trí tuệ nhân tạo đang cách mạng hóa giáo dục bằng cách cá nhân hóa lộ trình học tập và mở rộng cơ hội tiếp cận tri thức chất lượng cao. Khác với mô hình giảng dạy đồng loạt truyền thống, các nền tảng tích hợp AI có thể chẩn đoán chính xác điểm mạnh, lỗ hổng kiến thức và nhịp độ riêng của từng học sinh. Đồng thời, các trợ lý học tập số hỗ trợ tra cứu thông tin nhanh chóng và phân tách những khái niệm học thuật phức tạp thành lời giải thích rõ ràng, dễ tiếp thu. Chẳng hạn, học sinh ở vùng xa nay có thể luyện ngoại ngữ hoặc ôn toán cùng gia sư AI tương tác suốt 24/7 và nhận phản hồi sửa lỗi tức thì ngay tại nhà. Sau cùng, sự hỗ trợ công nghệ này nâng cao kết quả giáo dục chung và giúp thu hẹp khoảng cách học tập giữa các nhóm cộng đồng.\n\nCuối cùng, trí tuệ nhân tạo mang lại những đột phá vô giá trong y tế thông qua chẩn đoán sớm chính xác và phác đồ điều trị cá nhân hóa. Các mô hình thị giác máy tính có thể quét hàng nghìn ảnh chụp X-quang và MRI để phát hiện dấu hiệu bệnh lý vi mô mà mắt thường dễ bỏ sót. Hơn nữa, AI tổng hợp dữ liệu lâm sàng khổng lồ giúp bác sĩ cá nhân hóa đơn thuốc và đẩy nhanh vượt bậc tiến độ nghiên cứu dược phẩm. Ví dụ, các bệnh viện hàng đầu hiện ứng dụng phần mềm chẩn đoán AI để sàng lọc ung thư phổi giai đoạn đầu và bệnh võng mạc, cải thiện rõ rệt tỷ lệ sống sót của bệnh nhân. Nhờ đó, hệ thống y tế không chỉ giảm tải áp lực cho đội ngũ y bác sĩ mà còn kéo dài tuổi thọ và nâng cao phúc lợi cộng đồng.\n\nTóm lại, tôi hoàn toàn đồng ý rằng sự tiến bộ của trí tuệ nhân tạo mang lại những lợi ích mang tính chuyển đổi cho xã hội hiện đại. Nhờ nâng cao năng suất, phổ cập giáo dục cá nhân hóa và cứu sống con người qua chẩn đoán y khoa tiên tiến, AI thực sự là chất xúc tác mạnh mẽ cho sự tiến bộ của nhân loại.",
+              "vocab_step": {
+                "theme": "Trí tuệ Nhân tạo và Tiến bộ Xã hội (Artificial Intelligence & Societal Advancement)",
+                "overview": "Từ vựng về thuật toán học máy (machine learning), tự động hóa thông minh (intelligent automation), chẩn đoán y tế đột phá và năng suất kinh tế.",
+                "single_words": [
+                  {
+                    "word": "automation",
+                    "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tự động hóa",
+                    "example_en": "Intelligent automation streamlines complex logistics across manufacturing plants.",
+                    "example_vi": "Tự động hóa thông minh hợp lý hóa hoạt động hậu cần phức tạp tại các nhà máy sản xuất.",
+                    "family": "automate (v), automatic (adj)"
+                  },
+                  {
+                    "word": "diagnostic",
+                    "ipa": "/ˌdaɪ.əɡˈnɒs.tɪk/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "mang tính chẩn đoán (y khoa, kỹ thuật)",
+                    "example_en": "AI diagnostic tools detect malignant tumors months earlier than human doctors.",
+                    "example_vi": "Các công cụ chẩn đoán AI phát hiện các khối u ác tính sớm hơn nhiều tháng so với bác sĩ con người.",
+                    "family": "diagnosis (n), diagnose (v)"
+                  },
+                  {
+                    "word": "breakthrough",
+                    "ipa": "/ˈbreɪk.θruː/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "bước đột phá",
+                    "example_en": "AlphaFold represents a revolutionary scientific breakthrough in molecular biology.",
+                    "example_vi": "AlphaFold đại diện cho một bước đột phá khoa học mang tính cách mạng trong sinh học phân tử.",
+                    "family": "break through (phr v)"
+                  },
+                  {
+                    "word": "streamline",
+                    "ipa": "/ˈstriːm.laɪn/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "tinh giản, tối ưu hóa quy trình",
+                    "example_en": "Algorithms streamline supply chains, eliminating wasteful inventory storage.",
+                    "example_vi": "Các thuật toán tinh giản các chuỗi cung ứng, loại bỏ việc lưu trữ hàng tồn kho lãng phí.",
+                    "family": "streamlined (adj)"
+                  },
+                  {
+                    "word": "accuracy",
+                    "ipa": "/ˈæk.jə.rə.si/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "độ chính xác",
+                    "example_en": "Computer vision algorithms identify microscopic cellular mutations with high accuracy.",
+                    "example_vi": "Các thuật toán thị giác máy tính nhận diện các đột biến tế bào vi mô với độ chính xác cao.",
+                    "family": "accurate (adj)"
+                  },
+                  {
+                    "word": "prodigious",
+                    "ipa": "/prəˈdɪdʒ.əs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "phi thường, to lớn khổng lồ",
+                    "example_en": "AI processes prodigious amounts of genomic data in a fraction of a second.",
+                    "example_vi": "AI xử lý lượng dữ liệu bộ gen phi thường trong một phần nhỏ của giây.",
+                    "family": "prodigiously (adv)"
+                  },
+                  {
+                    "word": "hazardous",
+                    "ipa": "/ˈhæz.ə.dəs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "nguy hiểm, độc hại",
+                    "example_en": "Robots equipped with AI handle hazardous radioactive waste safely.",
+                    "example_vi": "Rô-bốt trang bị AI xử lý chất thải phóng xạ độc hại một cách an toàn.",
+                    "family": "hazard (n)"
+                  },
+                  {
+                    "word": "productivity",
+                    "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "năng suất lao động",
+                    "example_en": "Generative AI tools supercharge white-collar workplace productivity.",
+                    "example_vi": "Các công cụ AI tạo sinh nâng cao mạnh mẽ năng suất làm việc của dân văn phòng.",
+                    "family": "productive (adj)"
+                  },
+                  {
+                    "word": "optimization",
+                    "ipa": "/ˌɒp.tɪ.maɪˈzeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tối ưu hóa",
+                    "example_en": "Algorithmic grid optimization minimizes national electrical power grid loss.",
+                    "example_vi": "Sự tối ưu hóa lưới điện bằng thuật toán giúp giảm thiểu tổn thất lưới điện quốc gia.",
+                    "family": "optimize (v)"
+                  },
+                  {
+                    "word": "repetitive",
+                    "ipa": "/rɪˈpet.ə.tɪv/",
+                    "pos": "adjective",
+                    "level": "B1",
+                    "vi": "lặp đi lặp lại, nhàm chán",
+                    "example_en": "Automating repetitive data-entry relieves human workers from mind-numbing boredom.",
+                    "example_vi": "Tự động hóa việc nhập dữ liệu lặp đi lặp lại giúp giải phóng người lao động khỏi sự buồn chán mụ mẫm đầu óc.",
+                    "family": "repeat (v)"
+                  },
+                  {
+                    "word": "transformative",
+                    "ipa": "/trænsˈfɔː.mə.tɪv/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "có tính chuyển đổi sâu sắc",
+                    "example_en": "Machine learning has a transformative impact on contemporary scientific discovery.",
+                    "example_vi": "Học máy có tác động mang tính chuyển đổi sâu sắc đối với khám phá khoa học đương đại.",
+                    "family": "transform (v)"
+                  },
+                  {
+                    "word": "efficiency",
+                    "ipa": "/ɪˈfɪʃ.ən.si/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "hiệu quả, hiệu suất",
+                    "example_en": "High operational efficiency allows corporations to reduce retail prices for consumers.",
+                    "example_vi": "Hiệu quả vận hành cao cho phép các tập đoàn giảm giá bán lẻ cho người tiêu dùng.",
+                    "family": "efficient (adj)"
+                  },
+                  {
+                    "word": "ubiquitous",
+                    "ipa": "/juːˈbɪk.wɪ.təs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "phổ biến ở khắp mọi nơi",
+                    "example_en": "Intelligent virtual assistants have become ubiquitous on modern smartphones.",
+                    "example_vi": "Các trợ lý ảo thông minh đã trở nên phổ biến ở khắp mọi nơi trên điện thoại thông minh hiện đại.",
+                    "family": "ubiquity (n)"
+                  },
+                  {
+                    "word": "unprecedented",
+                    "ipa": "/ʌnˈpres.ɪ.den.tɪd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "chưa từng có tiền lệ",
+                    "example_en": "Modern neural networks achieve unprecedented computational speeds.",
+                    "example_vi": "Các mạng nơ-ron hiện đại đạt được tốc độ tính toán chưa từng có tiền lệ.",
+                    "family": "precedent (n)"
+                  },
+                  {
+                    "word": "innovation",
+                    "ipa": "/ˌɪn.əˈveɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "sự đổi mới, sáng kiến cải tiến",
+                    "example_en": "AI drives technological innovation across green agriculture and logistics.",
+                    "example_vi": "AI thúc đẩy sự đổi mới công nghệ trong nông nghiệp xanh và logistics.",
+                    "family": "innovate (v), innovative (adj)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "group_1",
+                    "name": "Nhóm 1: Quan điểm ủng hộ & Lý do chính",
+                    "icon": "🌟",
+                    "badge": "Key Arguments",
+                    "items": [
+                      {
+                        "en": "work faster and more efficiently",
+                        "vi": "làm việc nhanh hơn và hiệu quả hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "process data",
+                        "vi": "xử lý dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "perform repetitive tasks",
+                        "vi": "thực hiện các công việc lặp đi lặp lại",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "at very high speed",
+                        "vi": "với tốc độ rất cao",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "reduce workload",
+                        "vi": "giảm bớt khối lượng công việc",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "save a lot of time",
+                        "vi": "tiết kiệm nhiều thời gian",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "reduce errors",
+                        "vi": "hạn chế sai sót",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "high accuracy",
+                        "vi": "độ chính xác cao",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "data management",
+                        "vi": "quản lý dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "important benefits",
+                        "vi": "những lợi ích quan trọng",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "access suitable materials",
+                        "vi": "tiếp cận tài liệu phù hợp",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "personal needs",
+                        "vi": "nhu cầu cá nhân",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "smart learning applications",
+                        "vi": "ứng dụng học tập thông minh",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "improve learning skills",
+                        "vi": "cải thiện kỹ năng học tập",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "analyze data",
+                        "vi": "phân tích dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "detect diseases earlier",
+                        "vi": "phát hiện bệnh sớm hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "monitor patient conditions",
+                        "vi": "theo dõi tình trạng bệnh nhân",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "convenient and comfortable life",
+                        "vi": "cuộc sống tiện lợi và thoải mái",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "support people in daily activities",
+                        "vi": "hỗ trợ con người trong các hoạt động hằng ngày",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "save time and effort",
+                        "vi": "tiết kiệm thời gian và công sức",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "perform different tasks",
+                        "vi": "thực hiện các nhiệm vụ khác nhau",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "personalized suggestions",
+                        "vi": "các gợi ý cá nhân hóa",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "needs and preferences",
+                        "vi": "nhu cầu và sở thích",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "make life more convenient",
+                        "vi": "làm cho cuộc sống thuận tiện hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "automate mundane operations",
+                        "vi": "tự động hóa các thao tác lặp đi lặp lại",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "AI systems automate mundane operations to streamline corporate workflows.",
+                        "example_vi": "Hệ thống AI tự động hóa các thao tác nhàm chán nhằm tinh gọn quy trình làm việc doanh nghiệp."
+                      },
+                      {
+                        "en": "process massive datasets",
+                        "vi": "xử lý các tập dữ liệu khổng lồ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Machine learning algorithms can process massive datasets with unprecedented speed.",
+                        "example_vi": "Thuật toán học máy có thể xử lý các tập dữ liệu khổng lồ với tốc độ chưa từng có."
+                      },
+                      {
+                        "en": "optimize operational efficiency",
+                        "vi": "tối ưu hóa hiệu quả hoạt động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Integrating artificial intelligence helps enterprises optimize operational efficiency.",
+                        "example_vi": "Tích hợp trí tuệ nhân tạo giúp các doanh nghiệp tối ưu hóa hiệu quả hoạt động."
+                      },
+                      {
+                        "en": "minimize human fallibility",
+                        "vi": "giảm thiểu tối đa sai sót của con người",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Automated calculations significantly minimize human fallibility in medical diagnosis.",
+                        "example_vi": "Tính toán tự động giúp giảm thiểu đáng kể sai sót của con người trong chẩn đoán y khoa."
+                      },
+                      {
+                        "en": "facilitate customized learning experiences",
+                        "vi": "tạo điều kiện cho trải nghiệm học tập cá nhân hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Intelligent tutoring platforms facilitate customized learning experiences for students.",
+                        "example_vi": "Các nền tảng gia sư thông minh tạo điều kiện cho trải nghiệm học tập cá nhân hóa cho học sinh."
+                      },
+                      {
+                        "en": "revolutionize healthcare diagnostics",
+                        "vi": "cách mạng hóa việc chẩn đoán y tế",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "AI-driven image recognition is set to revolutionize healthcare diagnostics.",
+                        "example_vi": "Nhận diện hình ảnh bằng AI chuẩn bị cách mạng hóa việc chẩn đoán chăm sóc sức khỏe."
+                      },
+                      {
+                        "en": "pose substantial ethical dilemmas",
+                        "vi": "đặt ra các tình huống nan giải về đạo đức",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Autonomous decision-making systems pose substantial ethical dilemmas for society.",
+                        "example_vi": "Các hệ thống ra quyết định tự động đặt ra những tình thế tiến thoái lưỡng nan về đạo đức."
+                      },
+                      {
+                        "en": "accelerate labor market displacement",
+                        "vi": "đẩy nhanh sự dịch chuyển và mất việc làm trên thị trường lao động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Widespread automation might accelerate labor market displacement in repetitive sectors.",
+                        "example_vi": "Tự động hóa diện rộng có thể đẩy nhanh việc mất việc làm ở các ngành mang tính lặp đi lặp lại."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "group_2",
+                    "name": "Nhóm 2: Quan điểm phản biện & Góc nhìn đa chiều",
+                    "icon": "⚖️",
+                    "badge": "Counter-arguments",
+                    "items": []
+                  }
+                ]
+              },
+              "reference_articles": {
+                "vi": [
+                  {
+                    "title": "Trí tuệ nhân tạo đang làm thay đổi ngành y tế: Từ chẩn đoán sớm ung thư đến khám phá thuốc mới",
+                    "source": "VnExpress",
+                    "url": "https://vnexpress.net/ai-trong-y-te-va-chan-doan-benh-4698120.html",
+                    "summary": "Các bệnh viện lớn tại Việt Nam và thế giới ứng dụng thuật toán AI để phân tích phim X-quang, MRI chính xác tới 99%."
+                  },
+                  {
+                    "title": "Ứng dụng AI thúc đẩy năng suất lao động và phát triển kinh tế số quốc gia",
+                    "source": "Báo Nhân Dân",
+                    "url": "https://nhandan.vn/ung-dung-ai-thuc-day-kinh-te-so-post762198.html",
+                    "summary": "Khẳng định tự động hóa thông minh giúp giải phóng con người khỏi các công việc nặng nhọc, độc hại và lặp đi lặp lại."
+                  },
+                  {
+                    "title": "AI trong đời sống thường nhật: Từ trợ lý ảo đến tối ưu hóa lưới điện và giao thông thông minh",
+                    "source": "Dân Trí",
+                    "url": "https://dantri.com.vn/suc-manh-so/ai-trong-doi-song-hang-ngay-20231220.htm",
+                    "summary": "Phân tích cách các mô hình học máy tối ưu hóa tiêu thụ năng lượng và giảm thiểu ùn tắc giao thông đô thị."
+                  }
+                ],
+                "en": [
+                  {
+                    "title": "How Artificial Intelligence is Transforming Clinical Diagnosis and Drug Discovery",
+                    "source": "Nature Medicine",
+                    "url": "https://www.nature.com/articles/s41591-ai-clinical-diagnosis-transformations",
+                    "summary": "Seminal scientific review highlighting AI breakthroughs in protein folding, early oncological detection, and personalized therapy."
+                  },
+                  {
+                    "title": "The Macroeconomic Dividends of AI-Driven Automation and Productivity",
+                    "source": "MIT Technology Review",
+                    "url": "https://www.technologyreview.com/topic/artificial-intelligence/macroeconomics-ai-productivity",
+                    "summary": "Research assessing the multi-trillion-dollar economic impact of intelligent automation across logistics, finance, and engineering."
+                  },
+                  {
+                    "title": "Harnessing Artificial Intelligence for the Common Good of Humanity",
+                    "source": "World Economic Forum",
+                    "url": "https://www.weforum.org/agenda/ai-for-common-good-global-solutions",
+                    "summary": "Examines how neural networks model climate patterns, optimize green power grids, and democratize global education."
+                  }
+                ]
+              },
+              "mindmap_img": "mindmap_cat3_t30.jpg"
+            }
+          },
+          {
+            "name": "HƯỚNG 02: KHÔNG ĐỒNG Ý (DISAGREE)",
+            "tags": [
+              "Opinion"
+            ],
+            "paraphrases": [
+              "The rapid evolution of artificial intelligence confers monumental societal, economic, and scientific benefits upon civilization.",
+              "Advances in artificial intelligence technology serve as a powerful engine for global prosperity and human problem-solving.",
+              "AI systems offer unprecedented solutions that dramatically revolutionize modern healthcare, industry, and daily conveniences.",
+              "Harnessing machine learning and artificial intelligence generates profound societal dividends across virtually every sector."
+            ],
+            "details": {
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: THAY THẾ NGƯỜI LAO ĐỘNG",
+                    "point_vi": "Một vấn đề lớn của trí tuệ nhân tạo là nguy cơ thay thế người lao động trong nhiều ngành nghề.",
+                    "point_en": "A major problem of artificial intelligence is the risk of replacing human workers in many industries.",
+                    "point_collocations": [
+                      {
+                        "en": "replace human workers",
+                        "vi": "thay thế người lao động"
+                      },
+                      {
+                        "en": "a major problem",
+                        "vi": "một vấn đề lớn"
+                      }
+                    ],
+                    "evidence_vi": "Hiện nay, máy móc và phần mềm AI có thể tự động hóa nhiều công việc vốn do con người đảm nhiệm. Điều này làm giảm cơ hội việc làm, đặc biệt là với những lao động phổ thông ít kỹ năng công nghệ. Nếu không có giải pháp đào tạo lại, xã hội sẽ đối mặt với nguy cơ thất nghiệp ngày càng tăng.",
+                    "evidence_en": "Nowadays, machines and AI software can automate many jobs that were previously done by humans. This reduces job opportunities, especially for low-skilled workers who lack technical skills. Without retraining solutions, society will face a rising risk of unemployment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "automate many jobs",
+                          "vi": "tự động hóa nhiều công việc"
+                        },
+                        {
+                          "en": "AI software",
+                          "vi": "phần mềm AI"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce job opportunities",
+                          "vi": "giảm cơ hội việc làm"
+                        },
+                        {
+                          "en": "low-skilled workers",
+                          "vi": "lao động phổ thông"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "risk of unemployment",
+                          "vi": "nguy cơ thất nghiệp"
+                        },
+                        {
+                          "en": "retraining solutions",
+                          "vi": "giải pháp đào tạo lại"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "replace human workers",
+                        "vi": "thay thế người lao động"
+                      },
+                      {
+                        "en": "a major problem",
+                        "vi": "một vấn đề lớn"
+                      },
+                      {
+                        "en": "automate many jobs",
+                        "vi": "tự động hóa nhiều công việc"
+                      },
+                      {
+                        "en": "AI software",
+                        "vi": "phần mềm AI"
+                      },
+                      {
+                        "en": "reduce job opportunities",
+                        "vi": "giảm cơ hội việc làm"
+                      },
+                      {
+                        "en": "low-skilled workers",
+                        "vi": "lao động phổ thông"
+                      },
+                      {
+                        "en": "risk of unemployment",
+                        "vi": "nguy cơ thất nghiệp"
+                      },
+                      {
+                        "en": "retraining solutions",
+                        "vi": "giải pháp đào tạo lại"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐE DỌA QUYỀN RIÊNG TƯ CÁ NHÂN",
+                    "point_vi": "Sự mở rộng của các hệ thống AI đang đe dọa nghiêm trọng đến quyền riêng tư cá nhân của người dùng.",
+                    "point_en": "The expansion of AI systems poses a serious threat to users' personal privacy.",
+                    "point_collocations": [
+                      {
+                        "en": "pose a serious threat to",
+                        "vi": "đe dọa nghiêm trọng đến"
+                      },
+                      {
+                        "en": "personal privacy",
+                        "vi": "quyền riêng tư cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Để hoạt động hiệu quả, nhiều ứng dụng AI phải thu thập nhiều dữ liệu cá nhân như vị trí, hình ảnh và thói quen. Khi kho dữ liệu này bị tin tặc tấn công, người dùng phải đối mặt với nguy cơ rò rỉ thông tin rất cao. Thậm chí, dữ liệu riêng tư còn có thể bị sử dụng sai mục đích để lừa đảo hoặc quảng cáo trái phép.",
+                    "evidence_en": "To work effectively, many AI apps collect a large amount of personal data such as location, photos, and habits. When these databases are hacked, users face a very high risk of information leaks. Even worse, private data can be misused for online scams or unauthorized advertising.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "collect personal data",
+                          "vi": "thu thập dữ liệu cá nhân"
+                        },
+                        {
+                          "en": "work effectively",
+                          "vi": "hoạt động hiệu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "information leaks",
+                          "vi": "rò rỉ thông tin"
+                        },
+                        {
+                          "en": "face a high risk",
+                          "vi": "đối mặt với nguy cơ cao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be misused for",
+                          "vi": "bị sử dụng sai mục đích cho"
+                        },
+                        {
+                          "en": "online scams",
+                          "vi": "lừa đảo trực tuyến"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "pose a serious threat to",
+                        "vi": "đe dọa nghiêm trọng đến"
+                      },
+                      {
+                        "en": "personal privacy",
+                        "vi": "quyền riêng tư cá nhân"
+                      },
+                      {
+                        "en": "collect personal data",
+                        "vi": "thu thập dữ liệu cá nhân"
+                      },
+                      {
+                        "en": "work effectively",
+                        "vi": "hoạt động hiệu quả"
+                      },
+                      {
+                        "en": "information leaks",
+                        "vi": "rò rỉ thông tin"
+                      },
+                      {
+                        "en": "face a high risk",
+                        "vi": "đối mặt với nguy cơ cao"
+                      },
+                      {
+                        "en": "be misused for",
+                        "vi": "bị sử dụng sai mục đích cho"
+                      },
+                      {
+                        "en": "online scams",
+                        "vi": "lừa đảo trực tuyến"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: LÀM GIẢM TƯ DUY PHẢN BIỆN VÀ KHẢ NĂNG SÁNG TẠO",
+                    "point_vi": "Lạm dụng trí tuệ nhân tạo có thể làm giảm tư duy phản biện và khả năng sáng tạo của con người.",
+                    "point_en": "Overusing artificial intelligence can weaken people's critical thinking and creativity.",
+                    "point_collocations": [
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "weaken creativity",
+                        "vi": "làm giảm khả năng sáng tạo"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều học sinh và người đi làm rất dễ phụ thuộc vào AI để viết bài hoặc tìm câu trả lời nhanh. Thói quen sao chép kết quả có sẵn sẽ làm giảm khả năng tự giải quyết vấn đề khi gặp khó khăn thực tế. Về lâu dài, việc ít suy nghĩ độc lập có thể hạn chế sự sáng tạo và làm con người trở nên thụ động.",
+                    "evidence_en": "Many students and workers easily become dependent on AI to write essays or get quick answers. The habit of copying ready-made results reduces their ability to solve problems independently in real life. In the long run, thinking less for themselves can limit creativity and make people passive.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "become dependent on",
+                          "vi": "trở nên phụ thuộc vào"
+                        },
+                        {
+                          "en": "quick answers",
+                          "vi": "câu trả lời nhanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "solve problems independently",
+                          "vi": "tự giải quyết vấn đề"
+                        },
+                        {
+                          "en": "ready-made results",
+                          "vi": "kết quả có sẵn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "limit creativity",
+                          "vi": "hạn chế sự sáng tạo"
+                        },
+                        {
+                          "en": "become passive",
+                          "vi": "trở nên thụ động"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "weaken creativity",
+                        "vi": "làm giảm khả năng sáng tạo"
+                      },
+                      {
+                        "en": "become dependent on",
+                        "vi": "trở nên phụ thuộc vào"
+                      },
+                      {
+                        "en": "quick answers",
+                        "vi": "câu trả lời nhanh"
+                      },
+                      {
+                        "en": "solve problems independently",
+                        "vi": "tự giải quyết vấn đề"
+                      },
+                      {
+                        "en": "ready-made results",
+                        "vi": "kết quả có sẵn"
+                      },
+                      {
+                        "en": "limit creativity",
+                        "vi": "hạn chế sự sáng tạo"
+                      },
+                      {
+                        "en": "become passive",
+                        "vi": "trở nên thụ động"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: LAN TRUYỀN THÔNG TIN SAI LỆCH",
+                    "point_vi": "Công nghệ AI còn tạo điều kiện cho việc lan truyền thông tin sai lệch một cách nhanh chóng trên mạng.",
+                    "point_en": "AI technology also makes it easier to spread misinformation rapidly on the Internet.",
+                    "point_collocations": [
+                      {
+                        "en": "spread misinformation",
+                        "vi": "lan truyền thông tin sai lệch"
+                      },
+                      {
+                        "en": "rapidly on the Internet",
+                        "vi": "nhanh chóng trên mạng"
+                      }
+                    ],
+                    "evidence_vi": "Các công cụ AI hiện đại có thể tạo ra nội dung giả mạo như tin tức, hình ảnh và video trông giống như thật. Chất lượng hình ảnh quá chân thực khiến người dùng khó phân biệt đâu là sự thật và đâu là thông tin giả. Hậu quả là tin giả gây hiểu lầm nghiêm trọng và làm giảm niềm tin của công chúng vào truyền thông.",
+                    "evidence_en": "Modern AI tools can generate fake content such as realistic news articles, images, and videos. Such realistic quality makes it difficult for users to distinguish between truth and false information. Consequently, fake news causes serious misunderstandings and reduces public trust in the media.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "generate fake content",
+                          "vi": "tạo ra nội dung giả mạo"
+                        },
+                        {
+                          "en": "realistic videos",
+                          "vi": "video trông như thật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "distinguish between",
+                          "vi": "phân biệt giữa"
+                        },
+                        {
+                          "en": "false information",
+                          "vi": "thông tin giả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cause misunderstandings",
+                          "vi": "gây hiểu lầm"
+                        },
+                        {
+                          "en": "reduce public trust",
+                          "vi": "làm giảm niềm tin công chúng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "spread misinformation",
+                        "vi": "lan truyền thông tin sai lệch"
+                      },
+                      {
+                        "en": "rapidly on the Internet",
+                        "vi": "nhanh chóng trên mạng"
+                      },
+                      {
+                        "en": "generate fake content",
+                        "vi": "tạo ra nội dung giả mạo"
+                      },
+                      {
+                        "en": "realistic videos",
+                        "vi": "video trông như thật"
+                      },
+                      {
+                        "en": "distinguish between",
+                        "vi": "phân biệt giữa"
+                      },
+                      {
+                        "en": "false information",
+                        "vi": "thông tin giả"
+                      },
+                      {
+                        "en": "cause misunderstandings",
+                        "vi": "gây hiểu lầm"
+                      },
+                      {
+                        "en": "reduce public trust",
+                        "vi": "làm giảm niềm tin công chúng"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: NGUY CƠ MẤT KIỂM SOÁT VÀ RỦI RO ĐẠO ĐỨC",
+                    "point_vi": "Sự phát triển quá nhanh của AI cũng kéo theo nguy cơ mất kiểm soát và nhiều rủi ro đạo đức đáng lo ngại.",
+                    "point_en": "The rapid growth of AI also brings risks of losing control and serious ethical concerns.",
+                    "point_collocations": [
+                      {
+                        "en": "risks of losing control",
+                        "vi": "nguy cơ mất kiểm soát"
+                      },
+                      {
+                        "en": "ethical concerns",
+                        "vi": "rủi ro đạo đức"
+                      }
+                    ],
+                    "evidence_vi": "Nếu thiếu luật quản lý chặt chẽ, AI có thể bị sử dụng cho mục đích xấu như tấn công mạng hoặc lừa đảo công nghệ cao. Những hệ thống tự động gặp lỗi còn có thể gây rủi ro về an ninh và an toàn cho tính mạng con người. Bên cạnh đó, việc máy móc tự ra quyết định cũng đặt ra nhiều vấn đề đạo đức về trách nhiệm và sự công bằng.",
+                    "evidence_en": "Without strict regulations, AI can be used for harmful purposes such as cyberattacks or high-tech fraud. Faulty automated systems can also cause serious security and safety risks to human lives. Besides, allowing machines to make independent decisions raises many ethical questions about responsibility and fairness.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "harmful purposes",
+                          "vi": "mục đích xấu"
+                        },
+                        {
+                          "en": "strict regulations",
+                          "vi": "luật quản lý chặt chẽ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "security and safety risks",
+                          "vi": "rủi ro về an ninh và an toàn"
+                        },
+                        {
+                          "en": "automated systems",
+                          "vi": "hệ thống tự động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "ethical questions",
+                          "vi": "vấn đề đạo đức"
+                        },
+                        {
+                          "en": "responsibility and fairness",
+                          "vi": "trách nhiệm và sự công bằng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "risks of losing control",
+                        "vi": "nguy cơ mất kiểm soát"
+                      },
+                      {
+                        "en": "ethical concerns",
+                        "vi": "rủi ro đạo đức"
+                      },
+                      {
+                        "en": "harmful purposes",
+                        "vi": "mục đích xấu"
+                      },
+                      {
+                        "en": "strict regulations",
+                        "vi": "luật quản lý chặt chẽ"
+                      },
+                      {
+                        "en": "security and safety risks",
+                        "vi": "rủi ro về an ninh và an toàn"
+                      },
+                      {
+                        "en": "automated systems",
+                        "vi": "hệ thống tự động"
+                      },
+                      {
+                        "en": "ethical questions",
+                        "vi": "vấn đề đạo đức"
+                      },
+                      {
+                        "en": "responsibility and fairness",
+                        "vi": "trách nhiệm và sự công bằng"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: THAY THẾ NGƯỜI LAO ĐỘNG",
+                    "point_vi": "Một hệ lụy kinh tế - xã hội đáng báo động của trí tuệ nhân tạo là nguy cơ thay thế hàng loạt người lao động và làm trầm trọng thêm tình trạng thất nghiệp.",
+                    "point_en": "An alarming socioeconomic consequence of artificial intelligence is the widespread displacement of human workers and the escalation of structural unemployment.",
+                    "point_collocations": [
+                      {
+                        "en": "socioeconomic consequence",
+                        "vi": "hệ lụy kinh tế - xã hội"
+                      },
+                      {
+                        "en": "displacement of human workers",
+                        "vi": "sự thay thế người lao động"
+                      }
+                    ],
+                    "evidence_vi": "Khi doanh nghiệp ưu tiên cắt giảm chi phí bằng tự động hóa, không chỉ công việc tay chân mà cả nhiều vị trí văn phòng như nhập liệu, kế toán và chăm sóc khách hàng đều bị thu hẹp mạnh. Nhóm lao động trình độ phổ thông và trung niên thường gặp rất nhiều rào cản khi phải học lại kỹ năng số trong thời gian ngắn, dẫn tới mất sinh kế lâu dài. Ví dụ, nhiều tập đoàn bán lẻ và tổng đài dịch vụ đã thay thế hàng nghìn nhân viên thu ngân và tư vấn viên bằng hệ thống thanh toán tự động cùng chatbot trực tuyến. Nếu thiếu chính sách an sinh và đào tạo lại đồng bộ, làn sóng tự động hóa này sẽ đào sâu bất bình đẳng thu nhập và gây bất ổn xã hội nghiêm trọng.",
+                    "evidence_en": "As corporations prioritize cost-cutting through automation, not only manual labor but also white-collar roles such as data entry, accounting, and customer support are shrinking rapidly. Low-skilled and middle-aged employees often face steep barriers when attempting to acquire digital skills quickly, leaving them vulnerable to long-term job loss. For example, major retail chains and call centers have replaced thousands of cashiers and support agents with self-checkout kiosks and automated chatbots. Without comprehensive retraining policies and social safety nets, this wave of automation is likely to widen income inequality and fuel severe social instability.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "white-collar roles",
+                          "vi": "công việc văn phòng"
+                        },
+                        {
+                          "en": "prioritize cost-cutting",
+                          "vi": "ưu tiên cắt giảm chi phí"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "steep barriers",
+                          "vi": "rào cản lớn"
+                        },
+                        {
+                          "en": "long-term job loss",
+                          "vi": "mất việc lâu dài"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "self-checkout kiosks",
+                          "vi": "quầy thanh toán tự động"
+                        },
+                        {
+                          "en": "automated chatbots",
+                          "vi": "chatbot tự động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "social safety nets",
+                          "vi": "lưới an sinh xã hội"
+                        },
+                        {
+                          "en": "widen income inequality",
+                          "vi": "đào sâu bất bình đẳng thu nhập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "socioeconomic consequence",
+                        "vi": "hệ lụy kinh tế - xã hội"
+                      },
+                      {
+                        "en": "displacement of human workers",
+                        "vi": "sự thay thế người lao động"
+                      },
+                      {
+                        "en": "white-collar roles",
+                        "vi": "công việc văn phòng"
+                      },
+                      {
+                        "en": "prioritize cost-cutting",
+                        "vi": "ưu tiên cắt giảm chi phí"
+                      },
+                      {
+                        "en": "steep barriers",
+                        "vi": "rào cản lớn"
+                      },
+                      {
+                        "en": "long-term job loss",
+                        "vi": "mất việc lâu dài"
+                      },
+                      {
+                        "en": "self-checkout kiosks",
+                        "vi": "quầy thanh toán tự động"
+                      },
+                      {
+                        "en": "automated chatbots",
+                        "vi": "chatbot tự động"
+                      },
+                      {
+                        "en": "social safety nets",
+                        "vi": "lưới an sinh xã hội"
+                      },
+                      {
+                        "en": "widen income inequality",
+                        "vi": "đào sâu bất bình đẳng thu nhập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: ĐE DỌA QUYỀN RIÊNG TƯ CÁ NHÂN",
+                    "point_vi": "Sự bùng nổ của các nền tảng AI đặt ra mối đe dọa chưa từng có đối với quyền riêng tư và an toàn dữ liệu cá nhân của công dân.",
+                    "point_en": "The proliferation of AI platforms poses an unprecedented threat to personal privacy and citizens' data security.",
+                    "point_collocations": [
+                      {
+                        "en": "unprecedented threat",
+                        "vi": "mối đe dọa chưa từng có"
+                      },
+                      {
+                        "en": "data security",
+                        "vi": "an toàn dữ liệu"
+                      }
+                    ],
+                    "evidence_vi": "Để huấn luyện thuật toán ngày càng tinh vi, các tập đoàn công nghệ liên tục thu thập khối lượng khổng lồ dữ liệu nhạy cảm gồm lịch sử vị trí, sinh trắc học và hành vi trực tuyến. Một khi kho dữ liệu tập trung này bị rò rỉ hoặc mua bán trái phép, cá nhân dễ trở thành nạn nhân của hành vi đánh cắp danh tính, giám sát quá mức và thao túng hành vi tiêu dùng. Chẳng hạn, nhiều vụ xâm nhập hệ thống nhận diện khuôn mặt và ứng dụng trợ lý ảo đã làm lộ thông tin cá nhân của hàng triệu người dùng, tiếp tay cho các đường dây lừa đảo mạo danh tinh vi. Về lâu dài, tình trạng xói mòn quyền riêng tư làm suy yếu quyền tự chủ cá nhân và tạo ra cảm giác bất an thường trực trong đời sống số.",
+                    "evidence_en": "To train increasingly sophisticated algorithms, technology companies continuously harvest vast quantities of sensitive information, including location histories, biometrics, and online habits. Once these centralized databases suffer breaches or unauthorized trading, individuals become easy targets for identity theft, intrusive surveillance, and behavioral manipulation. For instance, high-profile breaches involving facial recognition databases and virtual assistant apps have exposed millions of users' private details, fueling sophisticated impersonation scams. In the long term, this erosion of privacy undermines personal autonomy and fosters a pervasive sense of insecurity in digital life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "harvest sensitive information",
+                          "vi": "thu thập thông tin nhạy cảm"
+                        },
+                        {
+                          "en": "biometrics",
+                          "vi": "dữ liệu sinh trắc học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "identity theft",
+                          "vi": "đánh cắp danh tính"
+                        },
+                        {
+                          "en": "intrusive surveillance",
+                          "vi": "giám sát xâm phạm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "facial recognition databases",
+                          "vi": "cơ sở dữ liệu nhận diện khuôn mặt"
+                        },
+                        {
+                          "en": "impersonation scams",
+                          "vi": "lừa đảo mạo danh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "erosion of privacy",
+                          "vi": "xói mòn quyền riêng tư"
+                        },
+                        {
+                          "en": "personal autonomy",
+                          "vi": "quyền tự chủ cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "unprecedented threat",
+                        "vi": "mối đe dọa chưa từng có"
+                      },
+                      {
+                        "en": "data security",
+                        "vi": "an toàn dữ liệu"
+                      },
+                      {
+                        "en": "harvest sensitive information",
+                        "vi": "thu thập thông tin nhạy cảm"
+                      },
+                      {
+                        "en": "biometrics",
+                        "vi": "dữ liệu sinh trắc học"
+                      },
+                      {
+                        "en": "identity theft",
+                        "vi": "đánh cắp danh tính"
+                      },
+                      {
+                        "en": "intrusive surveillance",
+                        "vi": "giám sát xâm phạm"
+                      },
+                      {
+                        "en": "facial recognition databases",
+                        "vi": "cơ sở dữ liệu nhận diện khuôn mặt"
+                      },
+                      {
+                        "en": "impersonation scams",
+                        "vi": "lừa đảo mạo danh"
+                      },
+                      {
+                        "en": "erosion of privacy",
+                        "vi": "xói mòn quyền riêng tư"
+                      },
+                      {
+                        "en": "personal autonomy",
+                        "vi": "quyền tự chủ cá nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: LÀM GIẢM TƯ DUY PHẢN BIỆN VÀ KHẢ NĂNG SÁNG TẠO",
+                    "point_vi": "Sự lệ thuộc quá mức vào trí tuệ nhân tạo có nguy cơ làm thui chột tư duy phản biện, năng lực tự giải quyết vấn đề và sức sáng tạo nguyên bản của con người.",
+                    "point_en": "Excessive reliance on artificial intelligence threatens to erode human critical thinking, independent problem-solving abilities, and original creativity.",
+                    "point_collocations": [
+                      {
+                        "en": "excessive reliance on",
+                        "vi": "sự lệ thuộc quá mức vào"
+                      },
+                      {
+                        "en": "original creativity",
+                        "vi": "sức sáng tạo nguyên bản"
+                      }
+                    ],
+                    "evidence_vi": "Khi mọi bài luận, bản thiết kế hay lời giải đều có thể tạo ra tức thì bằng vài câu lệnh, người dùng dễ hình thành thói quen ỷ lại thay vì tự phân tích và kiểm chứng thông tin. Quá trình bỏ qua các bước suy luận chuyên sâu khiến não bộ ít được rèn luyện, từ đó làm suy giảm khả năng xử lý những tình huống phức tạp không có đáp án sẵn. Ví dụ, nhiều sinh viên đại học sử dụng công cụ tạo văn bản tự động để hoàn thành bài tập mà không tự nghiên cứu, dẫn đến tình trạng lúng túng khi phải thuyết trình hoặc tranh biện trực tiếp. Xét về tương lai, một thế hệ phụ thuộc vào máy móc để suy nghĩ thay sẽ đánh mất bản sắc sáng tạo và khó tạo ra những phát minh đột phá thực thụ.",
+                    "evidence_en": "When essays, designs, and solutions can be produced instantaneously with a few prompts, users easily develop intellectual laziness instead of analyzing and verifying ideas independently. Bypassing deep cognitive effort deprives the brain of essential mental exercise, gradually weakening the capacity to tackle complex real-world challenges without ready-made templates. For example, numerous university students now rely on generative writing tools to complete assignments without conducting genuine research, leaving them unable to defend their arguments during live discussions. Looking ahead, a generation that outsources its thinking to machines risks losing creative originality and struggling to achieve true breakthroughs.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "intellectual laziness",
+                          "vi": "sự lười biếng tư duy"
+                        },
+                        {
+                          "en": "verify ideas independently",
+                          "vi": "kiểm chứng ý tưởng độc lập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "deep cognitive effort",
+                          "vi": "nỗ lực tư duy sâu"
+                        },
+                        {
+                          "en": "ready-made templates",
+                          "vi": "khuôn mẫu có sẵn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "generative writing tools",
+                          "vi": "công cụ tạo văn bản tự động"
+                        },
+                        {
+                          "en": "defend their arguments",
+                          "vi": "bảo vệ lập luận"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "outsource thinking",
+                          "vi": "khoán việc suy nghĩ"
+                        },
+                        {
+                          "en": "creative originality",
+                          "vi": "bản sắc sáng tạo nguyên bản"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "excessive reliance on",
+                        "vi": "sự lệ thuộc quá mức vào"
+                      },
+                      {
+                        "en": "original creativity",
+                        "vi": "sức sáng tạo nguyên bản"
+                      },
+                      {
+                        "en": "intellectual laziness",
+                        "vi": "sự lười biếng tư duy"
+                      },
+                      {
+                        "en": "verify ideas independently",
+                        "vi": "kiểm chứng ý tưởng độc lập"
+                      },
+                      {
+                        "en": "deep cognitive effort",
+                        "vi": "nỗ lực tư duy sâu"
+                      },
+                      {
+                        "en": "ready-made templates",
+                        "vi": "khuôn mẫu có sẵn"
+                      },
+                      {
+                        "en": "generative writing tools",
+                        "vi": "công cụ tạo văn bản tự động"
+                      },
+                      {
+                        "en": "defend their arguments",
+                        "vi": "bảo vệ lập luận"
+                      },
+                      {
+                        "en": "outsource thinking",
+                        "vi": "khoán việc suy nghĩ"
+                      },
+                      {
+                        "en": "creative originality",
+                        "vi": "bản sắc sáng tạo nguyên bản"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: LAN TRUYỀN THÔNG TIN SAI LỆCH",
+                    "point_vi": "Công nghệ AI tạo sinh đang khuếch đại tốc độ lan truyền thông tin sai lệch, gây hoang mang dư luận và xói mòn niềm tin xã hội.",
+                    "point_en": "Generative AI technologies are amplifying the spread of misinformation, causing public confusion and eroding social trust.",
+                    "point_collocations": [
+                      {
+                        "en": "generative AI",
+                        "vi": "AI tạo sinh"
+                      },
+                      {
+                        "en": "erode social trust",
+                        "vi": "xói mòn niềm tin xã hội"
+                      }
+                    ],
+                    "evidence_vi": "Chỉ với chi phí rất thấp, các phần mềm AI hiện đại có thể sản xuất hàng loạt bài báo bịa đặt, hình ảnh chỉnh sửa và video giả mạo giọng nói có độ chân thực đáng kinh ngạc. Sự tinh vi của các sản phẩm này khiến đại đa số người dùng mạng xã hội gần như không thể phân biệt rạch ròi giữa nguồn tin xác thực và nội dung dàn dựng. Chẳng hạn, các đoạn video deepfake giả mạo chuyên gia y tế hoặc lãnh đạo doanh nghiệp từng lan truyền chóng mặt trên mạng, khiến nhiều người tin vào sản phẩm giả mạo hoặc bị lừa chuyển tiền. Hậu quả sâu xa là công chúng dần mất niềm tin vào báo chí chính thống và các thiết chế xã hội, làm trầm trọng thêm sự chia rẽ trong cộng đồng.",
+                    "evidence_en": "At minimal cost, modern AI software can mass-produce fabricated news articles, altered photographs, and voice-cloned videos with startling realism. The high sophistication of these synthetic materials makes it virtually impossible for ordinary social media users to distinguish verified facts from deceptive fabrications. For instance, deepfake videos impersonating medical experts or business leaders have gone viral online, tricking citizens into buying counterfeit remedies or transferring money to fraudsters. As a deeper consequence, public confidence in credible journalism and civic institutions steadily declines, intensifying polarization across society.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fabricated news articles",
+                          "vi": "bài báo bịa đặt"
+                        },
+                        {
+                          "en": "voice-cloned videos",
+                          "vi": "video giả mạo giọng nói"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "synthetic materials",
+                          "vi": "nội dung tổng hợp giả tạo"
+                        },
+                        {
+                          "en": "verified facts",
+                          "vi": "thông tin đã kiểm chứng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "deepfake videos",
+                          "vi": "video giả mạo deepfake"
+                        },
+                        {
+                          "en": "go viral online",
+                          "vi": "lan truyền chóng mặt trên mạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "credible journalism",
+                          "vi": "báo chí chính thống đáng tin cậy"
+                        },
+                        {
+                          "en": "intensify polarization",
+                          "vi": "làm trầm trọng thêm sự chia rẽ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "generative AI",
+                        "vi": "AI tạo sinh"
+                      },
+                      {
+                        "en": "erode social trust",
+                        "vi": "xói mòn niềm tin xã hội"
+                      },
+                      {
+                        "en": "fabricated news articles",
+                        "vi": "bài báo bịa đặt"
+                      },
+                      {
+                        "en": "voice-cloned videos",
+                        "vi": "video giả mạo giọng nói"
+                      },
+                      {
+                        "en": "synthetic materials",
+                        "vi": "nội dung tổng hợp giả tạo"
+                      },
+                      {
+                        "en": "verified facts",
+                        "vi": "thông tin đã kiểm chứng"
+                      },
+                      {
+                        "en": "deepfake videos",
+                        "vi": "video giả mạo deepfake"
+                      },
+                      {
+                        "en": "go viral online",
+                        "vi": "lan truyền chóng mặt trên mạng"
+                      },
+                      {
+                        "en": "credible journalism",
+                        "vi": "báo chí chính thống đáng tin cậy"
+                      },
+                      {
+                        "en": "intensify polarization",
+                        "vi": "làm trầm trọng thêm sự chia rẽ"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: NGUY CƠ MẤT KIỂM SOÁT VÀ RỦI RO ĐẠO ĐỨC",
+                    "point_vi": "Tốc độ phát triển vượt khung pháp lý của trí tuệ nhân tạo kéo theo nguy cơ mất kiểm soát, rủi ro an ninh và nhiều bài toán đạo đức nan giải.",
+                    "point_en": "The unchecked pace of artificial intelligence development outstrips legal frameworks, introducing risks of losing control, security threats, and complex ethical dilemmas.",
+                    "point_collocations": [
+                      {
+                        "en": "outstrip legal frameworks",
+                        "vi": "vượt khỏi khung pháp lý"
+                      },
+                      {
+                        "en": "ethical dilemmas",
+                        "vi": "bài toán đạo đức nan giải"
+                      }
+                    ],
+                    "evidence_vi": "Khi năng lực tự động hóa vượt xa khả năng giám sát, AI rất dễ bị các đối tượng xấu lợi dụng để thực hiện tấn công mạng quy mô lớn hoặc chế tạo vũ khí tự hành nguy hiểm. Bên cạnh mối lo an ninh, thuật toán được huấn luyện từ dữ liệu thiên lệch có thể tự động đưa ra các quyết định bất công trong tuyển dụng, tín dụng và tư pháp mà thiếu minh bạch. Ví dụ, nhiều hệ thống sàng lọc hồ sơ ứng viên tự động từng bị phát hiện đánh giá bất lợi cho phụ nữ và nhóm thiểu số do lặp lại định kiến có sẵn trong dữ liệu lịch sử. Nếu nhân loại không thiết lập chuẩn mực đạo đức và cơ chế chịu trách nhiệm rõ ràng, việc phó mặc quyết định quan trọng cho máy móc sẽ đe dọa trực tiếp đến sự an toàn và công bằng xã hội.",
+                    "evidence_en": "When autonomous capabilities outpace human oversight, AI can readily be exploited by malicious actors to launch large-scale cyberattacks or build dangerous autonomous weapons. Beyond security hazards, algorithms trained on biased datasets can produce unfair and opaque decisions in hiring, banking, and criminal justice. For example, several automated recruitment screening tools have been found to penalize female and minority applicants by reproducing historical prejudices embedded in past data. Unless humanity establishes strict ethical standards and clear accountability mechanisms, delegating critical decisions to machines will directly jeopardize public safety and social fairness.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "human oversight",
+                          "vi": "sự giám sát của con người"
+                        },
+                        {
+                          "en": "malicious actors",
+                          "vi": "đối tượng xấu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "biased datasets",
+                          "vi": "dữ liệu thiên lệch"
+                        },
+                        {
+                          "en": "opaque decisions",
+                          "vi": "quyết định thiếu minh bạch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "recruitment screening tools",
+                          "vi": "công cụ sàng lọc tuyển dụng"
+                        },
+                        {
+                          "en": "historical prejudices",
+                          "vi": "định kiến lịch sử"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "accountability mechanisms",
+                          "vi": "cơ chế chịu trách nhiệm"
+                        },
+                        {
+                          "en": "jeopardize public safety",
+                          "vi": "đe dọa an toàn công cộng"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "outstrip legal frameworks",
+                        "vi": "vượt khỏi khung pháp lý"
+                      },
+                      {
+                        "en": "ethical dilemmas",
+                        "vi": "bài toán đạo đức nan giải"
+                      },
+                      {
+                        "en": "human oversight",
+                        "vi": "sự giám sát của con người"
+                      },
+                      {
+                        "en": "malicious actors",
+                        "vi": "đối tượng xấu"
+                      },
+                      {
+                        "en": "biased datasets",
+                        "vi": "dữ liệu thiên lệch"
+                      },
+                      {
+                        "en": "opaque decisions",
+                        "vi": "quyết định thiếu minh bạch"
+                      },
+                      {
+                        "en": "recruitment screening tools",
+                        "vi": "công cụ sàng lọc tuyển dụng"
+                      },
+                      {
+                        "en": "historical prejudices",
+                        "vi": "định kiến lịch sử"
+                      },
+                      {
+                        "en": "accountability mechanisms",
+                        "vi": "cơ chế chịu trách nhiệm"
+                      },
+                      {
+                        "en": "jeopardize public safety",
+                        "vi": "đe dọa an toàn công cộng"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [],
+              "sample_b1": "Nowadays, artificial intelligence plays an increasingly important role in human life, changing the way people work, study, and communicate. Although some people believe that AI brings significant benefits to society, I disagree with this view because its rapid growth also causes serious problems, including replacing human workers, threatening personal privacy, and weakening critical thinking.\n\nFirst of all, a major problem of artificial intelligence is the risk of replacing human workers in many industries. Nowadays, machines and AI software can automate many jobs that were previously done by humans. This reduces job opportunities, especially for low-skilled workers who lack technical skills. Without retraining solutions, society will face a rising risk of unemployment.\n\nSecondly, the expansion of AI systems poses a serious threat to users' personal privacy. To work effectively, many AI apps collect a large amount of personal data such as location, photos, and habits. When these databases are hacked, users face a very high risk of information leaks. Even worse, private data can be misused for online scams or unauthorized advertising.\n\nFinally, overusing artificial intelligence can weaken people's critical thinking and creativity. Many students and workers easily become dependent on AI to write essays or get quick answers. The habit of copying ready-made results reduces their ability to solve problems independently in real life. In the long run, thinking less for themselves can limit creativity and make people passive.\n\nIn conclusion, even though AI offers certain conveniences, I believe its development creates serious risks for individuals and society. Job losses, privacy threats, and declining independent thinking show that people must control and use AI carefully.",
+              "translation_b1": "Ngày nay, trí tuệ nhân tạo ngày càng đóng vai trò quan trọng trong cuộc sống con người, làm thay đổi cách chúng ta làm việc, học tập và giao tiếp. Mặc dù một số người tin rằng AI mang lại nhiều lợi ích đáng kể cho xã hội, tôi không đồng ý với quan điểm này vì sự phát triển nhanh chóng của nó cũng gây ra nhiều vấn đề nghiêm trọng, bao gồm thay thế người lao động, đe dọa quyền riêng tư cá nhân và làm giảm tư duy phản biện.\n\nTrước hết, một vấn đề lớn của trí tuệ nhân tạo là nguy cơ thay thế người lao động trong nhiều ngành nghề. Hiện nay, máy móc và phần mềm AI có thể tự động hóa nhiều công việc vốn do con người đảm nhiệm. Điều này làm giảm cơ hội việc làm, đặc biệt là với những lao động phổ thông ít kỹ năng công nghệ. Nếu không có giải pháp đào tạo lại, xã hội sẽ đối mặt với nguy cơ thất nghiệp ngày càng tăng.\n\nThứ hai, sự mở rộng của các hệ thống AI đang đe dọa nghiêm trọng đến quyền riêng tư cá nhân của người dùng. Để hoạt động hiệu quả, nhiều ứng dụng AI phải thu thập nhiều dữ liệu cá nhân như vị trí, hình ảnh và thói quen. Khi kho dữ liệu này bị tin tặc tấn công, người dùng phải đối mặt với nguy cơ rò rỉ thông tin rất cao. Thậm chí, dữ liệu riêng tư còn có thể bị sử dụng sai mục đích để lừa đảo hoặc quảng cáo trái phép.\n\nCuối cùng, lạm dụng trí tuệ nhân tạo có thể làm giảm tư duy phản biện và khả năng sáng tạo của con người. Nhiều học sinh và người đi làm rất dễ phụ thuộc vào AI để viết bài hoặc tìm câu trả lời nhanh. Thói quen sao chép kết quả có sẵn sẽ làm giảm khả năng tự giải quyết vấn đề khi gặp khó khăn thực tế. Về lâu dài, việc ít suy nghĩ độc lập có thể hạn chế sự sáng tạo và làm con người trở nên thụ động.\n\nTóm lại, dù AI mang lại một số tiện ích nhất định, tôi tin rằng sự phát triển của nó gây ra nhiều rủi ro nghiêm trọng cho cá nhân và xã hội. Mất việc làm, đe dọa quyền riêng tư và suy giảm tư duy độc lập cho thấy con người cần kiểm soát và sử dụng AI một cách thận trọng.",
+              "sample_b2": "Artificial intelligence has permeated nearly every sphere of contemporary life, transforming employment, communication, and daily decision-making. While proponents emphasize its convenience and efficiency, I strongly disagree with the assumption that AI is predominantly beneficial, as its rapid expansion triggers severe job displacement, threatens personal privacy, and erodes human critical thinking.\n\nFirst and foremost, an alarming socioeconomic consequence of artificial intelligence is the widespread displacement of human workers and the escalation of structural unemployment. As corporations prioritize cost-cutting through automation, not only manual labor but also white-collar roles such as data entry, accounting, and customer support are shrinking rapidly. Low-skilled and middle-aged employees often face steep barriers when attempting to acquire digital skills quickly, leaving them vulnerable to long-term job loss. For example, major retail chains and call centers have replaced thousands of cashiers and support agents with self-checkout kiosks and automated chatbots. Without comprehensive retraining policies and social safety nets, this wave of automation is likely to widen income inequality and fuel severe social instability.\n\nSecondly, the proliferation of AI platforms poses an unprecedented threat to personal privacy and citizens' data security. To train increasingly sophisticated algorithms, technology companies continuously harvest vast quantities of sensitive information, including location histories, biometrics, and online habits. Once these centralized databases suffer breaches or unauthorized trading, individuals become easy targets for identity theft, intrusive surveillance, and behavioral manipulation. For instance, high-profile breaches involving facial recognition databases and virtual assistant apps have exposed millions of users' private details, fueling sophisticated impersonation scams. In the long term, this erosion of privacy undermines personal autonomy and fosters a pervasive sense of insecurity in digital life.\n\nFinally, excessive reliance on artificial intelligence threatens to erode human critical thinking, independent problem-solving abilities, and original creativity. When essays, designs, and solutions can be produced instantaneously with a few prompts, users easily develop intellectual laziness instead of analyzing and verifying ideas independently. Bypassing deep cognitive effort deprives the brain of essential mental exercise, gradually weakening the capacity to tackle complex real-world challenges without ready-made templates. For example, numerous university students now rely on generative writing tools to complete assignments without conducting genuine research, leaving them unable to defend their arguments during live discussions. Looking ahead, a generation that outsources its thinking to machines risks losing creative originality and struggling to achieve true breakthroughs.\n\nIn conclusion, although AI offers undeniable technical capabilities, I contend that its unchecked expansion poses profound dangers to both individuals and society. Rising unemployment, compromised privacy, and declining intellectual independence demonstrate why artificial intelligence must be governed with strict caution rather than uncritical enthusiasm.",
+              "translation_b2": "Trí tuệ nhân tạo đã thấm sâu vào hầu hết mọi lĩnh vực của đời sống đương đại, làm thay đổi việc làm, giao tiếp và cách con người ra quyết định hằng ngày. Trong khi những người ủng hộ nhấn mạnh sự tiện lợi và hiệu suất của nó, tôi không đồng ý với nhận định rằng AI chủ yếu mang lại lợi ích, bởi sự mở rộng quá nhanh của công nghệ này kéo theo nguy cơ mất việc làm trên diện rộng, đe dọa quyền riêng tư cá nhân và bào mòn tư duy phản biện của con người.\n\nTrước hết, một hệ lụy kinh tế - xã hội đáng báo động của trí tuệ nhân tạo là sự thay thế hàng loạt người lao động và tình trạng thất nghiệp cơ cấu gia tăng. Khi doanh nghiệp ưu tiên cắt giảm chi phí bằng tự động hóa, không chỉ lao động tay chân mà cả các vị trí văn phòng như nhập liệu, kế toán và chăm sóc khách hàng cũng bị thu hẹp nhanh chóng. Lao động phổ thông và trung niên thường gặp nhiều rào cản lớn khi phải tiếp thu kỹ năng số trong thời gian ngắn, khiến họ dễ rơi vào cảnh mất việc lâu dài. Ví dụ, nhiều chuỗi bán lẻ và tổng đài lớn đã thay thế hàng nghìn thu ngân và nhân viên hỗ trợ bằng quầy thanh toán tự động cùng chatbot. Nếu thiếu chính sách đào tạo lại toàn diện và lưới an sinh xã hội, làn sóng tự động hóa này nhiều khả năng sẽ đào sâu bất bình đẳng thu nhập và gây bất ổn xã hội nghiêm trọng.\n\nThứ hai, sự bùng nổ của các nền tảng AI đặt ra mối đe dọa chưa từng có đối với quyền riêng tư cá nhân và an toàn dữ liệu công dân. Để huấn luyện các thuật toán ngày càng tinh vi, tập đoàn công nghệ liên tục thu thập khối lượng lớn dữ liệu nhạy cảm như lịch sử vị trí, sinh trắc học và thói quen trực tuyến. Một khi các cơ sở dữ liệu tập trung này bị xâm nhập hoặc mua bán trái phép, cá nhân dễ trở thành mục tiêu của đánh cắp danh tính, giám sát xâm phạm và thao túng hành vi. Chẳng hạn, nhiều vụ rò rỉ nghiêm trọng liên quan đến dữ liệu nhận diện khuôn mặt và trợ lý ảo đã làm lộ thông tin riêng tư của hàng triệu người dùng, tiếp tay cho các đường dây lừa đảo mạo danh tinh vi. Về lâu dài, sự xói mòn quyền riêng tư này làm suy yếu quyền tự chủ cá nhân và tạo ra tâm lý bất an thường trực trong đời sống số.\n\nCuối cùng, sự lệ thuộc quá mức vào trí tuệ nhân tạo có nguy cơ làm bào mòn tư duy phản biện, khả năng tự giải quyết vấn đề và sức sáng tạo nguyên bản của con người. Khi bài luận, bản thiết kế và lời giải có thể được tạo ra tức thì chỉ bằng vài câu lệnh, người dùng dễ hình thành sự lười biếng tư duy thay vì tự phân tích và kiểm chứng ý tưởng. Việc bỏ qua nỗ lực tư duy sâu khiến não bộ thiếu sự rèn luyện cần thiết, dần làm suy yếu khả năng xử lý các thách thức phức tạp ngoài đời thực khi không có khuôn mẫu có sẵn. Ví dụ, nhiều sinh viên đại học hiện phụ thuộc vào công cụ viết tự động để làm bài tập mà không tự nghiên cứu thực chất, khiến họ lúng túng khi phải bảo vệ lập luận trong các buổi thảo luận trực tiếp. Nhìn về tương lai, một thế hệ khoán việc suy nghĩ cho máy móc có nguy cơ đánh mất bản sắc sáng tạo và khó tạo ra những đột phá thực sự.\n\nTóm lại, dù AI sở hữu những năng lực kỹ thuật không thể phủ nhận, tôi cho rằng sự phát triển thiếu kiểm soát của nó tiềm ẩn những mối nguy sâu sắc đối với cả cá nhân lẫn xã hội. Thất nghiệp gia tăng, quyền riêng tư bị xâm phạm và sự suy giảm tư duy độc lập cho thấy trí tuệ nhân tạo cần được quản lý thận trọng nghiêm ngặt thay vì đón nhận một cách thiếu phê phán.",
+              "vocab_step": {
+                "theme": "Trí tuệ Nhân tạo và Tiến bộ Xã hội (Artificial Intelligence & Societal Advancement)",
+                "overview": "Từ vựng về thuật toán học máy (machine learning), tự động hóa thông minh (intelligent automation), chẩn đoán y tế đột phá và năng suất kinh tế.",
+                "single_words": [
+                  {
+                    "word": "automation",
+                    "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tự động hóa",
+                    "example_en": "Intelligent automation streamlines complex logistics across manufacturing plants.",
+                    "example_vi": "Tự động hóa thông minh hợp lý hóa hoạt động hậu cần phức tạp tại các nhà máy sản xuất.",
+                    "family": "automate (v), automatic (adj)"
+                  },
+                  {
+                    "word": "diagnostic",
+                    "ipa": "/ˌdaɪ.əɡˈnɒs.tɪk/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "mang tính chẩn đoán (y khoa, kỹ thuật)",
+                    "example_en": "AI diagnostic tools detect malignant tumors months earlier than human doctors.",
+                    "example_vi": "Các công cụ chẩn đoán AI phát hiện các khối u ác tính sớm hơn nhiều tháng so với bác sĩ con người.",
+                    "family": "diagnosis (n), diagnose (v)"
+                  },
+                  {
+                    "word": "breakthrough",
+                    "ipa": "/ˈbreɪk.θruː/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "bước đột phá",
+                    "example_en": "AlphaFold represents a revolutionary scientific breakthrough in molecular biology.",
+                    "example_vi": "AlphaFold đại diện cho một bước đột phá khoa học mang tính cách mạng trong sinh học phân tử.",
+                    "family": "break through (phr v)"
+                  },
+                  {
+                    "word": "streamline",
+                    "ipa": "/ˈstriːm.laɪn/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "tinh giản, tối ưu hóa quy trình",
+                    "example_en": "Algorithms streamline supply chains, eliminating wasteful inventory storage.",
+                    "example_vi": "Các thuật toán tinh giản các chuỗi cung ứng, loại bỏ việc lưu trữ hàng tồn kho lãng phí.",
+                    "family": "streamlined (adj)"
+                  },
+                  {
+                    "word": "accuracy",
+                    "ipa": "/ˈæk.jə.rə.si/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "độ chính xác",
+                    "example_en": "Computer vision algorithms identify microscopic cellular mutations with high accuracy.",
+                    "example_vi": "Các thuật toán thị giác máy tính nhận diện các đột biến tế bào vi mô với độ chính xác cao.",
+                    "family": "accurate (adj)"
+                  },
+                  {
+                    "word": "prodigious",
+                    "ipa": "/prəˈdɪdʒ.əs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "phi thường, to lớn khổng lồ",
+                    "example_en": "AI processes prodigious amounts of genomic data in a fraction of a second.",
+                    "example_vi": "AI xử lý lượng dữ liệu bộ gen phi thường trong một phần nhỏ của giây.",
+                    "family": "prodigiously (adv)"
+                  },
+                  {
+                    "word": "hazardous",
+                    "ipa": "/ˈhæz.ə.dəs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "nguy hiểm, độc hại",
+                    "example_en": "Robots equipped with AI handle hazardous radioactive waste safely.",
+                    "example_vi": "Rô-bốt trang bị AI xử lý chất thải phóng xạ độc hại một cách an toàn.",
+                    "family": "hazard (n)"
+                  },
+                  {
+                    "word": "productivity",
+                    "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "năng suất lao động",
+                    "example_en": "Generative AI tools supercharge white-collar workplace productivity.",
+                    "example_vi": "Các công cụ AI tạo sinh nâng cao mạnh mẽ năng suất làm việc của dân văn phòng.",
+                    "family": "productive (adj)"
+                  },
+                  {
+                    "word": "optimization",
+                    "ipa": "/ˌɒp.tɪ.maɪˈzeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tối ưu hóa",
+                    "example_en": "Algorithmic grid optimization minimizes national electrical power grid loss.",
+                    "example_vi": "Sự tối ưu hóa lưới điện bằng thuật toán giúp giảm thiểu tổn thất lưới điện quốc gia.",
+                    "family": "optimize (v)"
+                  },
+                  {
+                    "word": "repetitive",
+                    "ipa": "/rɪˈpet.ə.tɪv/",
+                    "pos": "adjective",
+                    "level": "B1",
+                    "vi": "lặp đi lặp lại, nhàm chán",
+                    "example_en": "Automating repetitive data-entry relieves human workers from mind-numbing boredom.",
+                    "example_vi": "Tự động hóa việc nhập dữ liệu lặp đi lặp lại giúp giải phóng người lao động khỏi sự buồn chán mụ mẫm đầu óc.",
+                    "family": "repeat (v)"
+                  },
+                  {
+                    "word": "transformative",
+                    "ipa": "/trænsˈfɔː.mə.tɪv/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "có tính chuyển đổi sâu sắc",
+                    "example_en": "Machine learning has a transformative impact on contemporary scientific discovery.",
+                    "example_vi": "Học máy có tác động mang tính chuyển đổi sâu sắc đối với khám phá khoa học đương đại.",
+                    "family": "transform (v)"
+                  },
+                  {
+                    "word": "efficiency",
+                    "ipa": "/ɪˈfɪʃ.ən.si/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "hiệu quả, hiệu suất",
+                    "example_en": "High operational efficiency allows corporations to reduce retail prices for consumers.",
+                    "example_vi": "Hiệu quả vận hành cao cho phép các tập đoàn giảm giá bán lẻ cho người tiêu dùng.",
+                    "family": "efficient (adj)"
+                  },
+                  {
+                    "word": "ubiquitous",
+                    "ipa": "/juːˈbɪk.wɪ.təs/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "phổ biến ở khắp mọi nơi",
+                    "example_en": "Intelligent virtual assistants have become ubiquitous on modern smartphones.",
+                    "example_vi": "Các trợ lý ảo thông minh đã trở nên phổ biến ở khắp mọi nơi trên điện thoại thông minh hiện đại.",
+                    "family": "ubiquity (n)"
+                  },
+                  {
+                    "word": "unprecedented",
+                    "ipa": "/ʌnˈpres.ɪ.den.tɪd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "chưa từng có tiền lệ",
+                    "example_en": "Modern neural networks achieve unprecedented computational speeds.",
+                    "example_vi": "Các mạng nơ-ron hiện đại đạt được tốc độ tính toán chưa từng có tiền lệ.",
+                    "family": "precedent (n)"
+                  },
+                  {
+                    "word": "innovation",
+                    "ipa": "/ˌɪn.əˈveɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1",
+                    "vi": "sự đổi mới, sáng kiến cải tiến",
+                    "example_en": "AI drives technological innovation across green agriculture and logistics.",
+                    "example_vi": "AI thúc đẩy sự đổi mới công nghệ trong nông nghiệp xanh và logistics.",
+                    "family": "innovate (v), innovative (adj)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "group_1",
+                    "name": "Nhóm 1: Quan điểm ủng hộ & Lý do chính",
+                    "icon": "🌟",
+                    "badge": "Key Arguments",
+                    "items": [
+                      {
+                        "en": "work faster and more efficiently",
+                        "vi": "làm việc nhanh hơn và hiệu quả hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "process data",
+                        "vi": "xử lý dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "perform repetitive tasks",
+                        "vi": "thực hiện các công việc lặp đi lặp lại",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "at very high speed",
+                        "vi": "với tốc độ rất cao",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "reduce workload",
+                        "vi": "giảm bớt khối lượng công việc",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "save a lot of time",
+                        "vi": "tiết kiệm nhiều thời gian",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "reduce errors",
+                        "vi": "hạn chế sai sót",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "high accuracy",
+                        "vi": "độ chính xác cao",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "data management",
+                        "vi": "quản lý dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help people work faster and more efficiently in many fields.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp con người làm việc nhanh hơn và hiệu quả hơn trong nhiều lĩnh vực."
+                      },
+                      {
+                        "en": "important benefits",
+                        "vi": "những lợi ích quan trọng",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "access suitable materials",
+                        "vi": "tiếp cận tài liệu phù hợp",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "personal needs",
+                        "vi": "nhu cầu cá nhân",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "smart learning applications",
+                        "vi": "ứng dụng học tập thông minh",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "improve learning skills",
+                        "vi": "cải thiện kỹ năng học tập",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "analyze data",
+                        "vi": "phân tích dữ liệu",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "detect diseases earlier",
+                        "vi": "phát hiện bệnh sớm hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "monitor patient conditions",
+                        "vi": "theo dõi tình trạng bệnh nhân",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI brings many important benefits in the fields of education and healthcare.",
+                        "example_vi": "AI mang lại nhiều lợi ích quan trọng trong lĩnh vực giáo dục và y tế."
+                      },
+                      {
+                        "en": "convenient and comfortable life",
+                        "vi": "cuộc sống tiện lợi và thoải mái",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "support people in daily activities",
+                        "vi": "hỗ trợ con người trong các hoạt động hằng ngày",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "save time and effort",
+                        "vi": "tiết kiệm thời gian và công sức",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "perform different tasks",
+                        "vi": "thực hiện các nhiệm vụ khác nhau",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "personalized suggestions",
+                        "vi": "các gợi ý cá nhân hóa",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "needs and preferences",
+                        "vi": "nhu cầu và sở thích",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "make life more convenient",
+                        "vi": "làm cho cuộc sống thuận tiện hơn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "AI helps people have a more convenient and comfortable life in daily activities.",
+                        "example_vi": "AI giúp con người có cuộc sống tiện lợi và thoải mái hơn trong sinh hoạt hằng ngày."
+                      },
+                      {
+                        "en": "automate mundane operations",
+                        "vi": "tự động hóa các thao tác lặp đi lặp lại",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "AI systems automate mundane operations to streamline corporate workflows.",
+                        "example_vi": "Hệ thống AI tự động hóa các thao tác nhàm chán nhằm tinh gọn quy trình làm việc doanh nghiệp."
+                      },
+                      {
+                        "en": "process massive datasets",
+                        "vi": "xử lý các tập dữ liệu khổng lồ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Machine learning algorithms can process massive datasets with unprecedented speed.",
+                        "example_vi": "Thuật toán học máy có thể xử lý các tập dữ liệu khổng lồ với tốc độ chưa từng có."
+                      },
+                      {
+                        "en": "optimize operational efficiency",
+                        "vi": "tối ưu hóa hiệu quả hoạt động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Integrating artificial intelligence helps enterprises optimize operational efficiency.",
+                        "example_vi": "Tích hợp trí tuệ nhân tạo giúp các doanh nghiệp tối ưu hóa hiệu quả hoạt động."
+                      },
+                      {
+                        "en": "minimize human fallibility",
+                        "vi": "giảm thiểu tối đa sai sót của con người",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Automated calculations significantly minimize human fallibility in medical diagnosis.",
+                        "example_vi": "Tính toán tự động giúp giảm thiểu đáng kể sai sót của con người trong chẩn đoán y khoa."
+                      },
+                      {
+                        "en": "facilitate customized learning experiences",
+                        "vi": "tạo điều kiện cho trải nghiệm học tập cá nhân hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Intelligent tutoring platforms facilitate customized learning experiences for students.",
+                        "example_vi": "Các nền tảng gia sư thông minh tạo điều kiện cho trải nghiệm học tập cá nhân hóa cho học sinh."
+                      },
+                      {
+                        "en": "revolutionize healthcare diagnostics",
+                        "vi": "cách mạng hóa việc chẩn đoán y tế",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "AI-driven image recognition is set to revolutionize healthcare diagnostics.",
+                        "example_vi": "Nhận diện hình ảnh bằng AI chuẩn bị cách mạng hóa việc chẩn đoán chăm sóc sức khỏe."
+                      },
+                      {
+                        "en": "pose substantial ethical dilemmas",
+                        "vi": "đặt ra các tình huống nan giải về đạo đức",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Autonomous decision-making systems pose substantial ethical dilemmas for society.",
+                        "example_vi": "Các hệ thống ra quyết định tự động đặt ra những tình thế tiến thoái lưỡng nan về đạo đức."
+                      },
+                      {
+                        "en": "accelerate labor market displacement",
+                        "vi": "đẩy nhanh sự dịch chuyển và mất việc làm trên thị trường lao động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Widespread automation might accelerate labor market displacement in repetitive sectors.",
+                        "example_vi": "Tự động hóa diện rộng có thể đẩy nhanh việc mất việc làm ở các ngành mang tính lặp đi lặp lại."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "group_2",
+                    "name": "Nhóm 2: Quan điểm phản biện & Góc nhìn đa chiều",
+                    "icon": "⚖️",
+                    "badge": "Counter-arguments",
+                    "items": []
+                  }
+                ]
+              },
+              "reference_articles": {
+                "vi": [
+                  {
+                    "title": "Trí tuệ nhân tạo đang làm thay đổi ngành y tế: Từ chẩn đoán sớm ung thư đến khám phá thuốc mới",
+                    "source": "VnExpress",
+                    "url": "https://vnexpress.net/ai-trong-y-te-va-chan-doan-benh-4698120.html",
+                    "summary": "Các bệnh viện lớn tại Việt Nam và thế giới ứng dụng thuật toán AI để phân tích phim X-quang, MRI chính xác tới 99%."
+                  },
+                  {
+                    "title": "Ứng dụng AI thúc đẩy năng suất lao động và phát triển kinh tế số quốc gia",
+                    "source": "Báo Nhân Dân",
+                    "url": "https://nhandan.vn/ung-dung-ai-thuc-day-kinh-te-so-post762198.html",
+                    "summary": "Khẳng định tự động hóa thông minh giúp giải phóng con người khỏi các công việc nặng nhọc, độc hại và lặp đi lặp lại."
+                  },
+                  {
+                    "title": "AI trong đời sống thường nhật: Từ trợ lý ảo đến tối ưu hóa lưới điện và giao thông thông minh",
+                    "source": "Dân Trí",
+                    "url": "https://dantri.com.vn/suc-manh-so/ai-trong-doi-song-hang-ngay-20231220.htm",
+                    "summary": "Phân tích cách các mô hình học máy tối ưu hóa tiêu thụ năng lượng và giảm thiểu ùn tắc giao thông đô thị."
+                  }
+                ],
+                "en": [
+                  {
+                    "title": "How Artificial Intelligence is Transforming Clinical Diagnosis and Drug Discovery",
+                    "source": "Nature Medicine",
+                    "url": "https://www.nature.com/articles/s41591-ai-clinical-diagnosis-transformations",
+                    "summary": "Seminal scientific review highlighting AI breakthroughs in protein folding, early oncological detection, and personalized therapy."
+                  },
+                  {
+                    "title": "The Macroeconomic Dividends of AI-Driven Automation and Productivity",
+                    "source": "MIT Technology Review",
+                    "url": "https://www.technologyreview.com/topic/artificial-intelligence/macroeconomics-ai-productivity",
+                    "summary": "Research assessing the multi-trillion-dollar economic impact of intelligent automation across logistics, finance, and engineering."
+                  },
+                  {
+                    "title": "Harnessing Artificial Intelligence for the Common Good of Humanity",
+                    "source": "World Economic Forum",
+                    "url": "https://www.weforum.org/agenda/ai-for-common-good-global-solutions",
+                    "summary": "Examines how neural networks model climate patterns, optimize green power grids, and democratize global education."
+                  }
+                ]
+              },
+              "mindmap_img": "mindmap_cat3_t30.jpg"
+            }
+          }
+        ]
       },
       {
         "id": 31,
