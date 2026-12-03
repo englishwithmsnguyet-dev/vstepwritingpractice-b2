@@ -111609,2074 +111609,2896 @@ const ESSAY_DATA = [
         "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về các nguyên nhân gây tai nạn giao thông và đề xuất các giải pháp khả thi cho vấn đề này. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp."
       },
       {
+        "id": 3,
         "title_en": "Obesity among young people",
         "title_vi": "Béo phì ở giới trẻ",
         "tags": "[Causes & Solutions]",
         "context": "Obesity is a serious global problem in today's society, especially among young people. More than one-third of adults and 17% of youth in the United States are obese, although the prevalence remained stable between 2003-2004 and 2009-2010. Obesity causes a lot of conditions, including heart disease, stroke, type 2 diabetes, and certain types of cancer, some of the leading causes of preventable death.",
+        "context_vi": "Béo phì là một vấn đề toàn cầu nghiêm trọng trong xã hội hiện nay, đặc biệt là ở giới trẻ. Tình trạng béo phì gây ra nhiều căn bệnh nguy hiểm, bao gồm bệnh tim mạch, đột quỵ, tiểu đường tuýp 2 và một số loại ung thư — những nguyên nhân hàng đầu dẫn đến tử vong có thể phòng ngừa được.",
         "prompt": "Write an essay to discuss the causes of obesity among young people and suggest possible solutions. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Hãy viết một bài luận để thảo luận về các nguyên nhân gây ra bệnh béo phì ở giới trẻ và đề xuất các giải pháp khả thi. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp.",
         "has_full_details": true,
+        "paraphrases": [
+          {
+            "en": "obesity among young people / youth obesity",
+            "vi": "béo phì ở giới trẻ"
+          },
+          {
+            "en": "childhood and adolescent overweight",
+            "vi": "tình trạng thừa cân ở trẻ em và thanh thiếu niên"
+          },
+          {
+            "en": "excessive weight gain among the younger generation",
+            "vi": "sự tăng cân quá mức ở thế hệ trẻ"
+          },
+          {
+            "en": "weight-related health problems in youth",
+            "vi": "các vấn đề sức khỏe liên quan đến cân nặng ở người trẻ"
+          }
+        ],
         "details": {
+          "mindmap_img": "obesity_mindmap.jpg",
           "vocab": [
             {
-              "en": "unhealthy eating habits",
-              "vi": "thói quen ăn uống không lành mạnh"
+              "en": "unhealthy / unbalanced diet",
+              "vi": "chế độ ăn không lành mạnh / mất cân đối"
             },
             {
-              "en": "consume fast food",
-              "vi": "tiêu thụ thức ăn nhanh"
+              "en": "fast food and fried dishes",
+              "vi": "thức ăn nhanh và đồ chiên rán"
             },
             {
-              "en": "sugary drinks",
-              "vi": "đồ uống ngọt / đồ uống có đường"
+              "en": "excessive sugar, fat, and calories",
+              "vi": "dư thừa đường, chất béo và calo"
             },
             {
-              "en": "excessive calories",
-              "vi": "lượng calo dư thừa"
+              "en": "sedentary / inactive lifestyle",
+              "vi": "lối sống ít vận động / ngồi nhiều"
             },
             {
-              "en": "gain weight",
-              "vi": "tăng cân"
+              "en": "sit in front of screens for hours",
+              "vi": "ngồi hàng giờ trước màn hình (TV, điện thoại, game)"
             },
             {
-              "en": "physical activity",
-              "vi": "hoạt động thể chất"
+              "en": "burn very few calories",
+              "vi": "đốt cháy rất ít calo"
             },
             {
-              "en": "outdoor activities",
-              "vi": "hoạt động ngoài trời"
+              "en": "accumulate excess fat",
+              "vi": "tích tụ mỡ thừa"
             },
             {
-              "en": "burn energy",
-              "vi": "đốt cháy năng lượng"
+              "en": "unhealthy / unscientific daily routine",
+              "vi": "thói quen sinh hoạt thiếu khoa học"
+            },
+            {
+              "en": "eat in a hurry",
+              "vi": "ăn uống vội vàng"
+            },
+            {
+              "en": "eat / snack late at night",
+              "vi": "hay ăn khuya / ăn vặt vào ban đêm"
+            },
+            {
+              "en": "stay up late and get insufficient sleep",
+              "vi": "thức khuya và ngủ không đủ giấc"
+            },
+            {
+              "en": "disrupt metabolism",
+              "vi": "làm rối loạn quá trình trao đổi chất"
+            },
+            {
+              "en": "prolonged stress and anxiety",
+              "vi": "căng thẳng và lo âu kéo dài"
+            },
+            {
+              "en": "turn to emotional eating",
+              "vi": "ăn uống theo cảm xúc để giải tỏa"
+            },
+            {
+              "en": "lack nutritional knowledge",
+              "vi": "thiếu kiến thức dinh dưỡng"
+            },
+            {
+              "en": "balance portion sizes",
+              "vi": "cân đối khẩu phần ăn"
+            },
+            {
+              "en": "recognize high-calorie foods",
+              "vi": "nhận biết thực phẩm giàu calo"
+            },
+            {
+              "en": "gain weight easily / rapidly",
+              "vi": "tăng cân dễ dàng / nhanh chóng"
+            },
+            {
+              "en": "follow / adopt a balanced and healthy diet",
+              "vi": "ăn uống cân bằng và lành mạnh"
+            },
+            {
+              "en": "green vegetables and fresh fruit",
+              "vi": "rau xanh và trái cây tươi"
+            },
+            {
+              "en": "limit sweets and sugary soft drinks",
+              "vi": "hạn chế đồ ngọt và nước có ga"
+            },
+            {
+              "en": "increase daily physical activity",
+              "vi": "tăng cường vận động thể chất hằng ngày"
+            },
+            {
+              "en": "exercise regularly (walking, swimming, cycling)",
+              "vi": "tập luyện đều đặn (đi bộ, bơi lội, đạp xe)"
+            },
+            {
+              "en": "reduce prolonged sitting time",
+              "vi": "giảm thời gian ngồi một chỗ"
+            },
+            {
+              "en": "build a scientific daily routine",
+              "vi": "xây dựng nếp sống khoa học"
+            },
+            {
+              "en": "establish a schedule for meals and workouts",
+              "vi": "lập lịch ăn uống và tập luyện"
+            },
+            {
+              "en": "get enough sleep and avoid staying up late",
+              "vi": "ngủ đủ giấc và hạn chế thức khuya"
+            },
+            {
+              "en": "manage stress effectively",
+              "vi": "kiểm soát căng thẳng hiệu quả"
+            },
+            {
+              "en": "unwind by listening to music, reading, or meditating",
+              "vi": "thư giãn bằng nghe nhạc, đọc sách hoặc thiền"
+            },
+            {
+              "en": "avoid overeating when sad or anxious",
+              "vi": "tránh ăn nhiều khi buồn hoặc lo âu"
+            },
+            {
+              "en": "improve nutritional knowledge",
+              "vi": "nâng cao kiến thức dinh dưỡng"
+            },
+            {
+              "en": "read nutrition labels carefully",
+              "vi": "đọc kỹ nhãn dinh dưỡng khi mua"
+            },
+            {
+              "en": "prioritize fresh ingredients and home-cooked meals",
+              "vi": "ưu tiên thực phẩm tươi và tự nấu tại nhà"
             },
             {
               "en": "maintain a healthy weight",
-              "vi": "duy trì cân nặng hợp lý"
+              "vi": "duy trì cân nặng hợp lý / khỏe mạnh"
+            }
+          ],
+          "key_vocab_notes": [
+            {
+              "en": "unhealthy / unbalanced diet",
+              "vi": "chế độ ăn không lành mạnh / mất cân đối"
             },
             {
-              "en": "spend little time on",
-              "vi": "dành ít thời gian cho"
+              "en": "fast food and fried dishes",
+              "vi": "thức ăn nhanh và đồ chiên rán"
             },
             {
-              "en": "sufficient knowledge",
-              "vi": "kiến thức đầy đủ"
+              "en": "excessive sugar, fat, and calories",
+              "vi": "dư thừa đường, chất béo và calo"
             },
             {
-              "en": "nutrition",
-              "vi": "dinh dưỡng"
+              "en": "sedentary / inactive lifestyle",
+              "vi": "lối sống ít vận động / ngồi nhiều"
             },
             {
-              "en": "unhealthy foods",
-              "vi": "thực phẩm không tốt cho sức khỏe"
+              "en": "sit in front of screens for hours",
+              "vi": "ngồi hàng giờ trước màn hình (TV, điện thoại, game)"
             },
             {
-              "en": "unbalanced eating habits",
-              "vi": "thói quen ăn uống không cân bằng"
+              "en": "burn very few calories",
+              "vi": "đốt cháy rất ít calo"
             },
             {
-              "en": "healthy diet",
-              "vi": "chế độ ăn uống lành mạnh"
+              "en": "accumulate excess fat",
+              "vi": "tích tụ mỡ thừa"
             },
             {
-              "en": "healthy eating habits",
-              "vi": "thói quen ăn uống lành mạnh"
+              "en": "unhealthy / unscientific daily routine",
+              "vi": "thói quen sinh hoạt thiếu khoa học"
             },
             {
-              "en": "fruit and vegetables",
-              "vi": "trái cây và rau củ"
+              "en": "eat in a hurry",
+              "vi": "ăn uống vội vàng"
             },
             {
-              "en": "maintain a healthy weight",
-              "vi": "duy trì cân nặng hợp lý"
+              "en": "eat / snack late at night",
+              "vi": "hay ăn khuya / ăn vặt vào ban đêm"
             },
             {
-              "en": "healthy diet",
-              "vi": "chế độ ăn uống lành mạnh"
+              "en": "stay up late and get insufficient sleep",
+              "vi": "thức khuya và ngủ không đủ giấc"
             },
             {
-              "en": "increase physical activity",
-              "vi": "tăng cường hoạt động thể chất"
+              "en": "disrupt metabolism",
+              "vi": "làm rối loạn quá trình trao đổi chất"
             },
             {
-              "en": "exercise regularly",
-              "vi": "tập thể dục thường xuyên"
+              "en": "prolonged stress and anxiety",
+              "vi": "căng thẳng và lo âu kéo dài"
             },
             {
-              "en": "burn calories",
-              "vi": "đốt cháy calo"
+              "en": "turn to emotional eating",
+              "vi": "ăn uống theo cảm xúc để giải tỏa"
             },
             {
-              "en": "improve health",
-              "vi": "cải thiện sức khỏe"
+              "en": "lack nutritional knowledge",
+              "vi": "thiếu kiến thức dinh dưỡng"
             },
             {
-              "en": "nutrition education",
-              "vi": "giáo dục dinh dưỡng"
-            },
-            {
-              "en": "nutrition education programmes",
-              "vi": "chương trình giáo dục dinh dưỡng"
-            },
-            {
-              "en": "balanced diet",
-              "vi": "chế độ ăn uống cân bằng"
-            },
-            {
-              "en": "understand the importance of",
-              "vi": "hiểu tầm quan trọng của"
-            },
-            {
-              "en": "healthier food choices",
-              "vi": "lựa chọn thực phẩm lành mạnh hơn"
-            },
-            {
-              "en": "daily lives",
-              "vi": "cuộc sống hằng ngày"
+              "en": "balance portion sizes",
+              "vi": "cân đối khẩu phần ăn"
             }
           ],
           "ideas_b1": {
             "causes": [
               {
-                "title": "NGUYÊN NHÂN 01: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
-                  },
-                  {
-                    "en": "fast food",
-                    "vi": "đồ ăn nhanh"
-                  },
-                  {
-                    "en": "sugary beverages",
-                    "vi": "đồ uống có đường"
-                  },
-                  {
-                    "en": "consume too much fat and sugar",
-                    "vi": "tiêu thụ quá nhiều chất béo và đường"
-                  }
-                ],
-                "point_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh.",
-                "point_en": "Many young people have unhealthy eating habits.",
-                "evidence_vi": "Điều này là do họ thường ăn đồ ăn nhanh và uống đồ uống có đường, vì vậy họ tiêu thụ quá nhiều chất béo và đường mỗi ngày.",
-                "evidence_en": "This is because they often eat fast food and drink sugary beverages, so they consume too much fat and sugar every day."
-              },
-              {
-                "title": "NGUYÊN NHÂN 02: KHÔNG TẬP THỂ DỤC THƯỜNG XUYÊN",
-                "collocations": [
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên"
-                  },
-                  {
-                    "en": "burn enough calories",
-                    "vi": "đốt cháy đủ calo"
-                  },
-                  {
-                    "en": "gain weight easily",
-                    "vi": "dễ bị tăng cân"
-                  }
-                ],
-                "point_vi": "Nhiều người trẻ không tập thể dục thường xuyên.",
-                "point_en": "Many young people do not exercise regularly.",
-                "evidence_vi": "Kết quả là họ không đốt cháy đủ calo và có thể tăng cân dễ dàng.",
-                "evidence_en": "As a result, they do not burn enough calories and may gain weight easily."
-              },
-              {
-                "title": "NGUYÊN NHÂN 03: THIẾU KIẾN THỨC VỀ DINH DƯỠNG",
-                "collocations": [
-                  {
-                    "en": "lack nutritional knowledge",
-                    "vi": "thiếu kiến thức về dinh dưỡng"
-                  },
-                  {
-                    "en": "choose unhealthy food",
-                    "vi": "chọn thực phẩm không lành mạnh"
-                  },
-                  {
-                    "en": "develop poor eating habits",
-                    "vi": "hình thành thói quen ăn uống kém"
-                  }
-                ],
-                "point_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng.",
-                "point_en": "Many teenagers lack nutritional knowledge.",
-                "evidence_vi": "Điều này có nghĩa là họ có thể chọn thực phẩm không lành mạnh và hình thành thói quen ăn uống kém.",
-                "evidence_en": "This means that they may choose unhealthy food and develop poor eating habits."
-              },
-              {
-                "title": "NGUYÊN NHÂN 04: ÁP LỰC HỌC TẬP VÀ THÓI QUEN NGỦ KÉM",
-                "point_vi": "Áp lực học tập và việc thiếu ngủ có thể khiến nhiều bạn trẻ dễ tăng cân.",
-                "point_en": "Study stress and a lack of sleep can make many young people gain weight easily.",
+                "title": "NGUYÊN NHÂN 01: CHẾ ĐỘ ĂN KHÔNG LÀNH MẠNH (UNHEALTHY DIET)",
+                "point_vi": "Một nguyên nhân chính gây béo phì là nhiều người trẻ có chế độ ăn uống không lành mạnh.",
+                "point_en": "One major cause of obesity is that many young people have an unhealthy diet.",
                 "point_collocations": [
                   {
-                    "en": "study stress",
-                    "vi": "áp lực học tập"
+                    "en": "major cause of obesity",
+                    "vi": "nguyên nhân chính gây béo phì"
                   },
                   {
-                    "en": "lack of sleep",
-                    "vi": "thiếu ngủ"
+                    "en": "young people",
+                    "vi": "người trẻ"
                   },
                   {
-                    "en": "gain weight",
-                    "vi": "tăng cân"
+                    "en": "have an unhealthy diet",
+                    "vi": "có chế độ ăn uống không lành mạnh"
                   }
                 ],
-                "evidence_vi": "Khi cảm thấy căng thẳng hoặc thức khuya học bài, nhiều học sinh thường ăn đồ ngọt và đồ ăn vặt vào ban đêm.",
-                "evidence_en": "When they feel stressed or stay up late to study, many students often eat sweets and snacks at night.",
+                "evidence_vi": "Họ thường ăn nhiều thức ăn nhanh và đồ chiên rán, nên cơ thể hấp thụ quá nhiều đường, chất béo và calo mỗi ngày.",
+                "evidence_en": "They often eat a lot of fast food and fried food, so their bodies take in too much sugar, fat, and calories every day.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "feel stressed",
-                      "vi": "cảm thấy căng thẳng"
+                      "en": "fast food",
+                      "vi": "thức ăn nhanh"
+                    },
+                    {
+                      "en": "fried food",
+                      "vi": "đồ chiên rán"
+                    },
+                    {
+                      "en": "take in",
+                      "vi": "hấp thụ / nạp vào"
+                    },
+                    {
+                      "en": "too much sugar, fat, and calories",
+                      "vi": "quá nhiều đường, chất béo và calo"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "have an unhealthy diet",
+                    "vi": "có chế độ ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "fried food",
+                    "vi": "đồ chiên rán"
+                  },
+                  {
+                    "en": "take in too much sugar, fat, and calories",
+                    "vi": "hấp thụ quá nhiều đường, chất béo và calo"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: LỐI SỐNG ÍT VẬN ĐỘNG (SEDENTARY LIFESTYLE)",
+                "point_vi": "Một nguyên nhân khác là nhiều bạn trẻ có lối sống ít vận động.",
+                "point_en": "Another cause is that many young people live an inactive lifestyle.",
+                "point_collocations": [
+                  {
+                    "en": "another cause",
+                    "vi": "một nguyên nhân khác"
+                  },
+                  {
+                    "en": "live an inactive lifestyle",
+                    "vi": "có lối sống ít vận động"
+                  },
+                  {
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động / ngồi nhiều"
+                  }
+                ],
+                "evidence_vi": "Họ thường ngồi lâu để xem TV, dùng điện thoại hoặc chơi game và ít tập thể dục, nên cơ thể đốt cháy rất ít calo.",
+                "evidence_en": "They often sit for a long time to watch TV, use smartphones, or play video games and rarely exercise, so their bodies burn very few calories.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sit for a long time",
+                      "vi": "ngồi lâu"
+                    },
+                    {
+                      "en": "use smartphones",
+                      "vi": "dùng điện thoại thông minh"
+                    },
+                    {
+                      "en": "play video games",
+                      "vi": "chơi trò chơi điện tử"
+                    },
+                    {
+                      "en": "rarely exercise",
+                      "vi": "ít tập thể dục"
+                    },
+                    {
+                      "en": "burn very few calories",
+                      "vi": "đốt cháy rất ít calo"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "live an inactive lifestyle",
+                    "vi": "có lối sống ít vận động"
+                  },
+                  {
+                    "en": "sit for a long time",
+                    "vi": "ngồi lâu"
+                  },
+                  {
+                    "en": "play video games",
+                    "vi": "chơi trò chơi điện tử"
+                  },
+                  {
+                    "en": "burn very few calories",
+                    "vi": "đốt cháy rất ít calo"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SINH HOẠT THIẾU KHOA HỌC (UNHEALTHY DAILY ROUTINE)",
+                "point_vi": "Thói quen sinh hoạt thiếu khoa học cũng khiến nhiều người trẻ dễ tăng cân.",
+                "point_en": "An unhealthy daily routine also makes many young people gain weight easily.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "make somebody do something",
+                    "vi": "khiến ai làm gì"
+                  },
+                  {
+                    "en": "gain weight easily",
+                    "vi": "dễ tăng cân"
+                  }
+                ],
+                "evidence_vi": "Nhiều bạn thường ăn uống vội vàng, hay ăn khuya và thức khuya ngủ không đủ giấc, điều này gây hại cho quá trình trao đổi chất.",
+                "evidence_en": "Many young people often eat in a hurry, eat late at night, and stay up late without enough sleep, which harms their metabolism.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "eat in a hurry",
+                      "vi": "ăn uống vội vàng"
+                    },
+                    {
+                      "en": "eat late at night",
+                      "vi": "ăn khuya"
                     },
                     {
                       "en": "stay up late",
                       "vi": "thức khuya"
                     },
                     {
-                      "en": "eat snacks at night",
-                      "vi": "ăn đồ ăn vặt vào ban đêm"
+                      "en": "without enough sleep",
+                      "vi": "ngủ không đủ giấc"
+                    },
+                    {
+                      "en": "harm one's metabolism",
+                      "vi": "gây hại cho quá trình trao đổi chất"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "study stress",
-                    "vi": "áp lực học tập"
+                    "en": "unhealthy daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
                   },
                   {
-                    "en": "lack of sleep",
-                    "vi": "thiếu ngủ"
+                    "en": "eat in a hurry",
+                    "vi": "ăn uống vội vàng"
                   },
                   {
-                    "en": "gain weight",
-                    "vi": "tăng cân"
-                  },
-                  {
-                    "en": "feel stressed",
-                    "vi": "cảm thấy căng thẳng"
+                    "en": "eat late at night",
+                    "vi": "ăn khuya"
                   },
                   {
                     "en": "stay up late",
                     "vi": "thức khuya"
                   },
                   {
-                    "en": "eat snacks at night",
-                    "vi": "ăn đồ ăn vặt vào ban đêm"
+                    "en": "gain weight easily",
+                    "vi": "dễ tăng cân"
                   }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 05: QUẢNG CÁO ĐỒ ĂN NHANH VÀ BẬN RỘN CỦA CHA MẸ",
-                "point_vi": "Quảng cáo đồ ăn nhanh và lịch trình bận rộn của cha mẹ cũng góp phần gây ra tình trạng béo phì ở trẻ em.",
-                "point_en": "Fast-food advertisements and parents' busy schedules also contribute to childhood obesity.",
+                "title": "NGUYÊN NHÂN 04: ÁP LỰC TÂM LÝ (PSYCHOLOGICAL PRESSURE)",
+                "point_vi": "Áp lực tâm lý cũng có thể dẫn đến tình trạng thừa cân và béo phì.",
+                "point_en": "Psychological pressure can also lead to being overweight and obesity.",
                 "point_collocations": [
                   {
-                    "en": "fast-food advertisements",
-                    "vi": "quảng cáo đồ ăn nhanh"
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
                   },
                   {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
+                    "en": "lead to",
+                    "vi": "dẫn đến"
                   },
                   {
-                    "en": "childhood obesity",
-                    "vi": "béo phì ở trẻ em"
+                    "en": "overweight and obesity",
+                    "vi": "thừa cân và béo phì"
                   }
                 ],
-                "evidence_vi": "Nhiều phụ huynh không có đủ thời gian nấu bữa ăn tại nhà nên thường mua đồ ăn chế biến sẵn hấp dẫn trẻ nhỏ.",
-                "evidence_en": "Many parents do not have enough time to cook at home, so they often buy ready-made food that attracts young children.",
+                "evidence_vi": "Khi bị căng thẳng và lo âu kéo dài, nhiều người có thói quen ăn uống theo cảm xúc để giải tỏa, đặc biệt là đồ ngọt và đồ ăn vặt.",
+                "evidence_en": "When people experience long-term stress and anxiety, many eat emotionally to feel better, especially sweets and snacks.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "cook at home",
-                      "vi": "nấu ăn tại nhà"
+                      "en": "long-term stress and anxiety",
+                      "vi": "căng thẳng và lo âu kéo dài"
                     },
                     {
-                      "en": "ready-made food",
-                      "vi": "đồ ăn chế biến sẵn"
+                      "en": "eat emotionally",
+                      "vi": "ăn uống theo cảm xúc"
                     },
                     {
-                      "en": "attract young children",
-                      "vi": "thu hút trẻ nhỏ"
+                      "en": "to feel better",
+                      "vi": "để giải tỏa / cảm thấy khá hơn"
+                    },
+                    {
+                      "en": "sweets and snacks",
+                      "vi": "đồ ngọt và đồ ăn vặt"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "fast-food advertisements",
-                    "vi": "quảng cáo đồ ăn nhanh"
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
                   },
                   {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
+                    "en": "long-term stress and anxiety",
+                    "vi": "căng thẳng và lo âu kéo dài"
                   },
                   {
-                    "en": "childhood obesity",
-                    "vi": "béo phì ở trẻ em"
+                    "en": "eat emotionally",
+                    "vi": "ăn uống theo cảm xúc"
                   },
                   {
-                    "en": "cook at home",
-                    "vi": "nấu ăn tại nhà"
+                    "en": "sweets and snacks",
+                    "vi": "đồ ngọt và đồ ăn vặt"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, nhiều bạn trẻ thiếu kiến thức cơ bản về dinh dưỡng.",
+                "point_en": "Finally, many young people lack basic knowledge about nutrition.",
+                "point_collocations": [
+                  {
+                    "en": "lack basic knowledge about",
+                    "vi": "thiếu kiến thức cơ bản về"
                   },
                   {
-                    "en": "ready-made food",
-                    "vi": "đồ ăn chế biến sẵn"
+                    "en": "nutrition",
+                    "vi": "dinh dưỡng"
                   },
                   {
-                    "en": "attract young children",
-                    "vi": "thu hút trẻ nhỏ"
+                    "en": "nutritional knowledge",
+                    "vi": "kiến thức dinh dưỡng"
+                  }
+                ],
+                "evidence_vi": "Vì họ chưa biết cách cân đối khẩu phần ăn và khó nhận biết thực phẩm giàu calo, họ thường chọn những món ăn không tốt cho sức khỏe.",
+                "evidence_en": "Because they do not know how to balance their portion sizes and find it hard to recognize high-calorie foods, they often choose unhealthy meals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balance portion sizes",
+                      "vi": "cân đối khẩu phần ăn"
+                    },
+                    {
+                      "en": "find it hard to recognize",
+                      "vi": "khó nhận biết"
+                    },
+                    {
+                      "en": "high-calorie foods",
+                      "vi": "thực phẩm giàu calo"
+                    },
+                    {
+                      "en": "choose unhealthy meals",
+                      "vi": "chọn các bữa ăn không lành mạnh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "lack basic knowledge about nutrition",
+                    "vi": "thiếu kiến thức cơ bản về dinh dưỡng"
+                  },
+                  {
+                    "en": "balance portion sizes",
+                    "vi": "cân đối khẩu phần ăn"
+                  },
+                  {
+                    "en": "high-calorie foods",
+                    "vi": "thực phẩm giàu calo"
+                  },
+                  {
+                    "en": "choose unhealthy meals",
+                    "vi": "chọn các bữa ăn không lành mạnh"
                   }
                 ]
               }
             ],
             "solutions": [
               {
-                "title": "GIẢI PHÁP 01: KHUYẾN KHÍCH CHẾ ĐỘ ĂN LÀNH MẠNH HƠN",
+                "title": "GIẢI PHÁP 01: ĂN UỐNG CÂN BẰNG, LÀNH MẠNH (HEALTHY AND BALANCED DIET)",
+                "point_vi": "Một giải pháp hiệu quả là khuyến khích người trẻ ăn uống cân bằng và lành mạnh hơn.",
+                "point_en": "One effective solution is to encourage young people to follow a balanced and healthy diet.",
+                "point_collocations": [
+                  {
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
+                  },
+                  {
+                    "en": "encourage young people to",
+                    "vi": "khuyến khích người trẻ"
+                  },
+                  {
+                    "en": "follow a balanced and healthy diet",
+                    "vi": "ăn uống cân bằng và lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Họ nên ăn nhiều rau xanh và trái cây tươi hơn, đồng thời hạn chế đồ ngọt và nước uống có ga để kiểm soát cân nặng.",
+                "evidence_en": "They should eat more green vegetables and fresh fruit while limiting sweets and soft drinks to control their weight.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "green vegetables",
+                      "vi": "rau xanh"
+                    },
+                    {
+                      "en": "fresh fruit",
+                      "vi": "trái cây tươi"
+                    },
+                    {
+                      "en": "limit sweets and soft drinks",
+                      "vi": "hạn chế đồ ngọt và nước có ga"
+                    },
+                    {
+                      "en": "control their weight",
+                      "vi": "kiểm soát cân nặng"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
-                    "en": "follow a healthier diet",
-                    "vi": "tuân theo chế độ ăn lành mạnh hơn"
+                    "en": "follow a balanced and healthy diet",
+                    "vi": "ăn uống cân bằng và lành mạnh"
                   },
                   {
-                    "en": "eating more vegetables",
-                    "vi": "ăn nhiều rau củ hơn"
+                    "en": "green vegetables and fresh fruit",
+                    "vi": "rau xanh và trái cây tươi"
                   },
                   {
-                    "en": "reducing junk food",
-                    "vi": "giảm đồ ăn vặt"
+                    "en": "limit sweets and soft drinks",
+                    "vi": "hạn chế đồ ngọt và nước có ga"
                   },
                   {
                     "en": "control their weight",
                     "vi": "kiểm soát cân nặng"
                   }
-                ],
-                "point_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn.",
-                "point_en": "Encourage young people to follow a healthier diet.",
-                "evidence_vi": "Điều này là do ăn nhiều rau hơn và giảm đồ ăn vặt có thể giúp họ kiểm soát cân nặng và cải thiện sức khỏe.",
-                "evidence_en": "This is because eating more vegetables and reducing junk food can help them control their weight and improve their health."
+                ]
               },
               {
-                "title": "GIẢI PHÁP 02: THÚC ĐẨY TẬP THỂ DỤC Ở TRƯỜNG HỌC",
-                "collocations": [
-                  {
-                    "en": "promote regular physical exercise",
-                    "vi": "thúc đẩy tập thể dục thường xuyên"
-                  },
-                  {
-                    "en": "sports activities",
-                    "vi": "các hoạt động thể thao"
-                  },
-                  {
-                    "en": "exercise clubs",
-                    "vi": "câu lạc bộ thể dục thể thao"
-                  }
-                ],
-                "point_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học.",
-                "point_en": "Promote regular physical exercise at schools.",
-                "evidence_vi": "Ví dụ, các trường học có thể tổ chức các hoạt động thể thao hoặc khuyến khích học sinh tham gia các câu lạc bộ thể dục sau giờ học.",
-                "evidence_en": "For example, schools can organize sports activities or encourage students to join exercise clubs after class."
-              },
-              {
-                "title": "GIẢI PHÁP 03: GIÁO DỤC VỀ THÓI QUEN ĂN UỐNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "educate young people",
-                    "vi": "giáo dục người trẻ"
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "make healthier choices",
-                    "vi": "đưa ra những lựa chọn lành mạnh hơn"
-                  }
-                ],
-                "point_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh.",
-                "point_en": "Educate young people about healthy eating habits.",
-                "evidence_vi": "Điều này có nghĩa là họ có thể đưa ra những lựa chọn lành mạnh hơn trong cuộc sống hàng ngày.",
-                "evidence_en": "This means that they can make healthier choices in their daily lives."
-              },
-              {
-                "title": "GIẢI PHÁP 04: KIỂM SOÁT QUẢNG CÁO VÀ THỰC ĐƠN CĂNG-TIN TRƯỜNG HỌC",
-                "point_vi": "Chính phủ và nhà trường nên hạn chế quảng cáo đồ ăn không lành mạnh và cải thiện bữa ăn học đường.",
-                "point_en": "Governments and schools should limit unhealthy food ads and improve school meals.",
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG VẬN ĐỘNG THỂ CHẤT (INCREASE PHYSICAL ACTIVITY)",
+                "point_vi": "Một biện pháp quan trọng khác là tăng cường vận động thể chất mỗi ngày.",
+                "point_en": "Another important measure is to increase daily physical activity.",
                 "point_collocations": [
                   {
-                    "en": "limit unhealthy food ads",
-                    "vi": "hạn chế quảng cáo đồ ăn không lành mạnh"
+                    "en": "important measure",
+                    "vi": "biện pháp quan trọng"
                   },
                   {
-                    "en": "improve school meals",
-                    "vi": "cải thiện bữa ăn học đường"
+                    "en": "increase daily physical activity",
+                    "vi": "tăng cường vận động thể chất hằng ngày"
                   }
                 ],
-                "evidence_vi": "Các căng-tin trường học có thể thay thế nước ngọt và đồ chiên rán bằng trái cây tươi và các món ăn bổ dưỡng hơn.",
-                "evidence_en": "School canteens can replace soft drinks and fried snacks with fresh fruit and healthier dishes.",
+                "evidence_vi": "Người trẻ nên tập luyện đều đặn như đi bộ, bơi lội hoặc đạp xe và giảm thời gian ngồi một chỗ để đốt cháy nhiều calo hơn.",
+                "evidence_en": "Young people should exercise regularly such as walking, swimming, or cycling and reduce sitting time to burn more calories.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "school canteens",
-                      "vi": "căng-tin trường học"
+                      "en": "exercise regularly",
+                      "vi": "tập luyện đều đặn"
                     },
                     {
-                      "en": "soft drinks",
-                      "vi": "nước ngọt có ga"
+                      "en": "walking, swimming, or cycling",
+                      "vi": "đi bộ, bơi lội hoặc đạp xe"
                     },
                     {
-                      "en": "healthier dishes",
-                      "vi": "những món ăn lành mạnh hơn"
+                      "en": "reduce sitting time",
+                      "vi": "giảm thời gian ngồi một chỗ"
+                    },
+                    {
+                      "en": "burn more calories",
+                      "vi": "đốt cháy nhiều calo hơn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "limit unhealthy food ads",
-                    "vi": "hạn chế quảng cáo đồ ăn không lành mạnh"
+                    "en": "increase daily physical activity",
+                    "vi": "tăng cường vận động thể chất hằng ngày"
                   },
                   {
-                    "en": "improve school meals",
-                    "vi": "cải thiện bữa ăn học đường"
+                    "en": "exercise regularly",
+                    "vi": "tập luyện đều đặn"
                   },
                   {
-                    "en": "school canteens",
-                    "vi": "căng-tin trường học"
+                    "en": "reduce sitting time",
+                    "vi": "giảm thời gian ngồi một chỗ"
                   },
                   {
-                    "en": "soft drinks",
-                    "vi": "nước ngọt có ga"
-                  },
-                  {
-                    "en": "healthier dishes",
-                    "vi": "những món ăn lành mạnh hơn"
+                    "en": "burn more calories",
+                    "vi": "đốt cháy nhiều calo hơn"
                   }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: CHA MẸ LÀM GƯƠNG VÀ XÂY DỰNG NẾP SỐNG ĐIỀU ĐỘ",
-                "point_vi": "Cha mẹ nên nấu các bữa ăn cân bằng tại nhà và giúp con hình thành thói quen ngủ nghỉ hợp lý.",
-                "point_en": "Parents should cook balanced meals at home and help children build healthy sleep routines.",
+                "title": "GIẢI PHÁP 03: XÂY DỰNG NẾP SỐNG KHOA HỌC (BUILD A HEALTHY DAILY ROUTINE)",
+                "point_vi": "Người trẻ cũng cần xây dựng một nếp sống khoa học và điều độ.",
+                "point_en": "Young people also need to build a healthy and regular daily routine.",
                 "point_collocations": [
                   {
-                    "en": "balanced meals",
-                    "vi": "bữa ăn cân bằng"
+                    "en": "build a healthy daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
                   },
                   {
-                    "en": "healthy sleep routines",
-                    "vi": "thói quen ngủ lành mạnh"
+                    "en": "regular",
+                    "vi": "điều độ / đều đặn"
                   }
                 ],
-                "evidence_vi": "Khi cả gia đình cùng ăn uống lành mạnh và giới hạn thời gian dùng điện thoại, trẻ sẽ dễ duy trì cân nặng hợp lý hơn.",
-                "evidence_en": "When the whole family eats well together and limits phone time, children can maintain a healthy weight more easily.",
+                "evidence_vi": "Họ nên lập lịch ăn uống và tập luyện hợp lý, ngủ đủ giấc và hạn chế thức khuya để giữ cho cơ thể khỏe mạnh.",
+                "evidence_en": "They should make a proper schedule for eating and exercising, get enough sleep, and avoid staying up late to keep their bodies healthy.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "limit phone time",
-                      "vi": "giới hạn thời gian dùng điện thoại"
+                      "en": "make a proper schedule",
+                      "vi": "lập lịch trình hợp lý"
                     },
                     {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "avoid staying up late",
+                      "vi": "hạn chế thức khuya"
+                    },
+                    {
+                      "en": "keep one's body healthy",
+                      "vi": "giữ cho cơ thể khỏe mạnh"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "balanced meals",
-                    "vi": "bữa ăn cân bằng"
+                    "en": "build a healthy daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
                   },
                   {
-                    "en": "healthy sleep routines",
-                    "vi": "thói quen ngủ lành mạnh"
+                    "en": "make a proper schedule",
+                    "vi": "lập lịch trình hợp lý"
                   },
                   {
-                    "en": "limit phone time",
-                    "vi": "giới hạn thời gian dùng điện thoại"
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc"
                   },
                   {
-                    "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý"
+                    "en": "avoid staying up late",
+                    "vi": "hạn chế thức khuya"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT CĂNG THẲNG (MANAGE STRESS)",
+                "point_vi": "Học cách kiểm soát căng thẳng cũng là một giải pháp hữu ích để phòng tránh béo phì.",
+                "point_en": "Learning how to manage stress is also a useful way to prevent obesity.",
+                "point_collocations": [
+                  {
+                    "en": "manage stress",
+                    "vi": "kiểm soát căng thẳng"
+                  },
+                  {
+                    "en": "useful way",
+                    "vi": "cách hữu ích"
+                  },
+                  {
+                    "en": "prevent obesity",
+                    "vi": "phòng tránh béo phì"
+                  }
+                ],
+                "evidence_vi": "Họ có thể thư giãn bằng cách nghe nhạc, đọc sách hoặc tập thiền, từ đó tránh ăn quá nhiều khi cảm thấy buồn hay lo âu.",
+                "evidence_en": "They can relax by listening to music, reading books, or practicing meditation, which helps them avoid overeating when they feel sad or anxious.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relax by",
+                      "vi": "thư giãn bằng cách"
+                    },
+                    {
+                      "en": "listen to music / read books",
+                      "vi": "nghe nhạc / đọc sách"
+                    },
+                    {
+                      "en": "practice meditation",
+                      "vi": "tập thiền"
+                    },
+                    {
+                      "en": "avoid overeating",
+                      "vi": "tránh ăn quá nhiều"
+                    },
+                    {
+                      "en": "feel sad or anxious",
+                      "vi": "cảm thấy buồn hay lo âu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "manage stress",
+                    "vi": "kiểm soát căng thẳng"
+                  },
+                  {
+                    "en": "practice meditation",
+                    "vi": "tập thiền"
+                  },
+                  {
+                    "en": "avoid overeating",
+                    "vi": "tránh ăn quá nhiều"
+                  },
+                  {
+                    "en": "feel sad or anxious",
+                    "vi": "cảm thấy buồn hay lo âu"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO KIẾN THỨC DINH DƯỠNG (IMPROVE NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, việc nâng cao kiến thức dinh dưỡng giúp người trẻ đưa ra lựa chọn thực phẩm thông minh hơn.",
+                "point_en": "Finally, improving nutritional knowledge helps young people make smarter food choices.",
+                "point_collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "make smarter food choices",
+                    "vi": "đưa ra lựa chọn thực phẩm thông minh hơn"
+                  }
+                ],
+                "evidence_vi": "Họ nên đọc kỹ nhãn dinh dưỡng khi mua hàng và ưu tiên thực phẩm tươi sống cũng như các bữa ăn tự nấu tại nhà.",
+                "evidence_en": "They should read nutrition labels carefully when shopping and choose fresh food as well as home-cooked meals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "read nutrition labels carefully",
+                      "vi": "đọc kỹ nhãn dinh dưỡng"
+                    },
+                    {
+                      "en": "fresh food",
+                      "vi": "thực phẩm tươi sống"
+                    },
+                    {
+                      "en": "as well as",
+                      "vi": "cũng như là"
+                    },
+                    {
+                      "en": "home-cooked meals",
+                      "vi": "các bữa ăn tự nấu tại nhà"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "read nutrition labels carefully",
+                    "vi": "đọc kỹ nhãn dinh dưỡng"
+                  },
+                  {
+                    "en": "fresh food",
+                    "vi": "thực phẩm tươi sống"
+                  },
+                  {
+                    "en": "home-cooked meals",
+                    "vi": "các bữa ăn tự nấu tại nhà"
                   }
                 ]
               }
             ],
             "benefits": [
               {
-                "title": "NGUYÊN NHÂN 01: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
-                  },
-                  {
-                    "en": "fast food",
-                    "vi": "đồ ăn nhanh"
-                  },
-                  {
-                    "en": "sugary beverages",
-                    "vi": "đồ uống có đường"
-                  },
-                  {
-                    "en": "consume too much fat and sugar",
-                    "vi": "tiêu thụ quá nhiều chất béo và đường"
-                  }
-                ],
-                "point_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh.",
-                "point_en": "Many young people have unhealthy eating habits.",
-                "evidence_vi": "Điều này là do họ thường ăn đồ ăn nhanh và uống đồ uống có đường, vì vậy họ tiêu thụ quá nhiều chất béo và đường mỗi ngày.",
-                "evidence_en": "This is because they often eat fast food and drink sugary beverages, so they consume too much fat and sugar every day.",
+                "title": "NGUYÊN NHÂN 01: CHẾ ĐỘ ĂN KHÔNG LÀNH MẠNH (UNHEALTHY DIET)",
+                "point_vi": "Một nguyên nhân chính gây béo phì là nhiều người trẻ có chế độ ăn uống không lành mạnh.",
+                "point_en": "One major cause of obesity is that many young people have an unhealthy diet.",
                 "point_collocations": [
                   {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
+                    "en": "major cause of obesity",
+                    "vi": "nguyên nhân chính gây béo phì"
                   },
                   {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng"
+                    "en": "young people",
+                    "vi": "người trẻ"
                   },
                   {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
+                    "en": "have an unhealthy diet",
+                    "vi": "có chế độ ăn uống không lành mạnh"
                   }
                 ],
+                "evidence_vi": "Họ thường ăn nhiều thức ăn nhanh và đồ chiên rán, nên cơ thể hấp thụ quá nhiều đường, chất béo và calo mỗi ngày.",
+                "evidence_en": "They often eat a lot of fast food and fried food, so their bodies take in too much sugar, fat, and calories every day.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "fast food",
-                      "vi": "đồ ăn nhanh"
+                      "vi": "thức ăn nhanh"
                     },
                     {
-                      "en": "sugary beverages",
-                      "vi": "đồ uống có đường"
+                      "en": "fried food",
+                      "vi": "đồ chiên rán"
                     },
                     {
-                      "en": "consume too much fat and sugar",
-                      "vi": "tiêu thụ quá nhiều chất béo và đường"
+                      "en": "take in",
+                      "vi": "hấp thụ / nạp vào"
                     },
                     {
-                      "en": "consume fast food",
-                      "vi": "tiêu thụ thức ăn nhanh"
-                    },
-                    {
-                      "en": "sugary drinks",
-                      "vi": "đồ uống ngọt / đồ uống có đường"
+                      "en": "too much sugar, fat, and calories",
+                      "vi": "quá nhiều đường, chất béo và calo"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "have an unhealthy diet",
+                    "vi": "có chế độ ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "fried food",
+                    "vi": "đồ chiên rán"
+                  },
+                  {
+                    "en": "take in too much sugar, fat, and calories",
+                    "vi": "hấp thụ quá nhiều đường, chất béo và calo"
+                  }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 02: KHÔNG TẬP THỂ DỤC THƯỜNG XUYÊN",
-                "collocations": [
+                "title": "NGUYÊN NHÂN 02: LỐI SỐNG ÍT VẬN ĐỘNG (SEDENTARY LIFESTYLE)",
+                "point_vi": "Một nguyên nhân khác là nhiều bạn trẻ có lối sống ít vận động.",
+                "point_en": "Another cause is that many young people live an inactive lifestyle.",
+                "point_collocations": [
                   {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên"
+                    "en": "another cause",
+                    "vi": "một nguyên nhân khác"
                   },
                   {
-                    "en": "burn enough calories",
-                    "vi": "đốt cháy đủ calo"
+                    "en": "live an inactive lifestyle",
+                    "vi": "có lối sống ít vận động"
+                  },
+                  {
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động / ngồi nhiều"
+                  }
+                ],
+                "evidence_vi": "Họ thường ngồi lâu để xem TV, dùng điện thoại hoặc chơi game và ít tập thể dục, nên cơ thể đốt cháy rất ít calo.",
+                "evidence_en": "They often sit for a long time to watch TV, use smartphones, or play video games and rarely exercise, so their bodies burn very few calories.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sit for a long time",
+                      "vi": "ngồi lâu"
+                    },
+                    {
+                      "en": "use smartphones",
+                      "vi": "dùng điện thoại thông minh"
+                    },
+                    {
+                      "en": "play video games",
+                      "vi": "chơi trò chơi điện tử"
+                    },
+                    {
+                      "en": "rarely exercise",
+                      "vi": "ít tập thể dục"
+                    },
+                    {
+                      "en": "burn very few calories",
+                      "vi": "đốt cháy rất ít calo"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "live an inactive lifestyle",
+                    "vi": "có lối sống ít vận động"
+                  },
+                  {
+                    "en": "sit for a long time",
+                    "vi": "ngồi lâu"
+                  },
+                  {
+                    "en": "play video games",
+                    "vi": "chơi trò chơi điện tử"
+                  },
+                  {
+                    "en": "burn very few calories",
+                    "vi": "đốt cháy rất ít calo"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SINH HOẠT THIẾU KHOA HỌC (UNHEALTHY DAILY ROUTINE)",
+                "point_vi": "Thói quen sinh hoạt thiếu khoa học cũng khiến nhiều người trẻ dễ tăng cân.",
+                "point_en": "An unhealthy daily routine also makes many young people gain weight easily.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "make somebody do something",
+                    "vi": "khiến ai làm gì"
                   },
                   {
                     "en": "gain weight easily",
-                    "vi": "dễ bị tăng cân"
+                    "vi": "dễ tăng cân"
                   }
                 ],
-                "point_vi": "Nhiều người trẻ không tập thể dục thường xuyên.",
-                "point_en": "Many young people do not exercise regularly.",
-                "evidence_vi": "Kết quả là họ không đốt cháy đủ calo và có thể tăng cân dễ dàng.",
-                "evidence_en": "As a result, they do not burn enough calories and may gain weight easily.",
-                "point_collocations": [
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên"
-                  },
-                  {
-                    "en": "burn enough calories",
-                    "vi": "đốt cháy đủ calo"
-                  },
-                  {
-                    "en": "gain weight easily",
-                    "vi": "dễ bị tăng cân"
-                  }
-                ],
+                "evidence_vi": "Nhiều bạn thường ăn uống vội vàng, hay ăn khuya và thức khuya ngủ không đủ giấc, điều này gây hại cho quá trình trao đổi chất.",
+                "evidence_en": "Many young people often eat in a hurry, eat late at night, and stay up late without enough sleep, which harms their metabolism.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "burn enough calories",
-                      "vi": "đốt cháy đủ calo"
+                      "en": "eat in a hurry",
+                      "vi": "ăn uống vội vàng"
                     },
                     {
-                      "en": "gain weight easily",
-                      "vi": "dễ bị tăng cân"
-                    },
-                    {
-                      "en": "gain weight",
-                      "vi": "tăng cân"
-                    },
-                    {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
-                    },
-                    {
-                      "en": "burn calories",
-                      "vi": "đốt cháy calo"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 03: THIẾU KIẾN THỨC VỀ DINH DƯỠNG",
-                "collocations": [
-                  {
-                    "en": "lack nutritional knowledge",
-                    "vi": "thiếu kiến thức về dinh dưỡng"
-                  },
-                  {
-                    "en": "choose unhealthy food",
-                    "vi": "chọn thực phẩm không lành mạnh"
-                  },
-                  {
-                    "en": "develop poor eating habits",
-                    "vi": "hình thành thói quen ăn uống kém"
-                  }
-                ],
-                "point_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng.",
-                "point_en": "Many teenagers lack nutritional knowledge.",
-                "evidence_vi": "Điều này có nghĩa là họ có thể chọn thực phẩm không lành mạnh và hình thành thói quen ăn uống kém.",
-                "evidence_en": "This means that they may choose unhealthy food and develop poor eating habits.",
-                "point_collocations": [
-                  {
-                    "en": "lack nutritional knowledge",
-                    "vi": "thiếu kiến thức về dinh dưỡng"
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng"
-                  },
-                  {
-                    "en": "choose unhealthy food",
-                    "vi": "chọn thực phẩm không lành mạnh"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "choose unhealthy food",
-                      "vi": "chọn thực phẩm không lành mạnh"
-                    },
-                    {
-                      "en": "develop poor eating habits",
-                      "vi": "hình thành thói quen ăn uống kém"
-                    },
-                    {
-                      "en": "unhealthy eating habits",
-                      "vi": "thói quen ăn uống không lành mạnh"
-                    },
-                    {
-                      "en": "unhealthy foods",
-                      "vi": "thực phẩm không tốt cho sức khỏe"
-                    },
-                    {
-                      "en": "unbalanced eating habits",
-                      "vi": "thói quen ăn uống không cân bằng"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 04: ÁP LỰC HỌC TẬP VÀ THÓI QUEN NGỦ KÉM",
-                "point_vi": "Áp lực học tập và việc thiếu ngủ có thể khiến nhiều bạn trẻ dễ tăng cân.",
-                "point_en": "Study stress and a lack of sleep can make many young people gain weight easily.",
-                "point_collocations": [
-                  {
-                    "en": "study stress",
-                    "vi": "áp lực học tập"
-                  },
-                  {
-                    "en": "lack of sleep",
-                    "vi": "thiếu ngủ"
-                  },
-                  {
-                    "en": "gain weight",
-                    "vi": "tăng cân"
-                  }
-                ],
-                "evidence_vi": "Khi cảm thấy căng thẳng hoặc thức khuya học bài, nhiều học sinh thường ăn đồ ngọt và đồ ăn vặt vào ban đêm.",
-                "evidence_en": "When they feel stressed or stay up late to study, many students often eat sweets and snacks at night.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "feel stressed",
-                      "vi": "cảm thấy căng thẳng"
+                      "en": "eat late at night",
+                      "vi": "ăn khuya"
                     },
                     {
                       "en": "stay up late",
                       "vi": "thức khuya"
                     },
                     {
-                      "en": "eat snacks at night",
-                      "vi": "ăn đồ ăn vặt vào ban đêm"
+                      "en": "without enough sleep",
+                      "vi": "ngủ không đủ giấc"
+                    },
+                    {
+                      "en": "harm one's metabolism",
+                      "vi": "gây hại cho quá trình trao đổi chất"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "study stress",
-                    "vi": "áp lực học tập"
+                    "en": "unhealthy daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
                   },
                   {
-                    "en": "lack of sleep",
-                    "vi": "thiếu ngủ"
+                    "en": "eat in a hurry",
+                    "vi": "ăn uống vội vàng"
                   },
                   {
-                    "en": "gain weight",
-                    "vi": "tăng cân"
-                  },
-                  {
-                    "en": "feel stressed",
-                    "vi": "cảm thấy căng thẳng"
+                    "en": "eat late at night",
+                    "vi": "ăn khuya"
                   },
                   {
                     "en": "stay up late",
                     "vi": "thức khuya"
                   },
                   {
-                    "en": "eat snacks at night",
-                    "vi": "ăn đồ ăn vặt vào ban đêm"
+                    "en": "gain weight easily",
+                    "vi": "dễ tăng cân"
                   }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 05: QUẢNG CÁO ĐỒ ĂN NHANH VÀ BẬN RỘN CỦA CHA MẸ",
-                "point_vi": "Quảng cáo đồ ăn nhanh và lịch trình bận rộn của cha mẹ cũng góp phần gây ra tình trạng béo phì ở trẻ em.",
-                "point_en": "Fast-food advertisements and parents' busy schedules also contribute to childhood obesity.",
+                "title": "NGUYÊN NHÂN 04: ÁP LỰC TÂM LÝ (PSYCHOLOGICAL PRESSURE)",
+                "point_vi": "Áp lực tâm lý cũng có thể dẫn đến tình trạng thừa cân và béo phì.",
+                "point_en": "Psychological pressure can also lead to being overweight and obesity.",
                 "point_collocations": [
                   {
-                    "en": "fast-food advertisements",
-                    "vi": "quảng cáo đồ ăn nhanh"
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
                   },
                   {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
+                    "en": "lead to",
+                    "vi": "dẫn đến"
                   },
                   {
-                    "en": "childhood obesity",
-                    "vi": "béo phì ở trẻ em"
+                    "en": "overweight and obesity",
+                    "vi": "thừa cân và béo phì"
                   }
                 ],
-                "evidence_vi": "Nhiều phụ huynh không có đủ thời gian nấu bữa ăn tại nhà nên thường mua đồ ăn chế biến sẵn hấp dẫn trẻ nhỏ.",
-                "evidence_en": "Many parents do not have enough time to cook at home, so they often buy ready-made food that attracts young children.",
+                "evidence_vi": "Khi bị căng thẳng và lo âu kéo dài, nhiều người có thói quen ăn uống theo cảm xúc để giải tỏa, đặc biệt là đồ ngọt và đồ ăn vặt.",
+                "evidence_en": "When people experience long-term stress and anxiety, many eat emotionally to feel better, especially sweets and snacks.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "cook at home",
-                      "vi": "nấu ăn tại nhà"
+                      "en": "long-term stress and anxiety",
+                      "vi": "căng thẳng và lo âu kéo dài"
                     },
                     {
-                      "en": "ready-made food",
-                      "vi": "đồ ăn chế biến sẵn"
+                      "en": "eat emotionally",
+                      "vi": "ăn uống theo cảm xúc"
                     },
                     {
-                      "en": "attract young children",
-                      "vi": "thu hút trẻ nhỏ"
+                      "en": "to feel better",
+                      "vi": "để giải tỏa / cảm thấy khá hơn"
+                    },
+                    {
+                      "en": "sweets and snacks",
+                      "vi": "đồ ngọt và đồ ăn vặt"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "fast-food advertisements",
-                    "vi": "quảng cáo đồ ăn nhanh"
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
                   },
                   {
-                    "en": "busy schedules",
-                    "vi": "lịch trình bận rộn"
+                    "en": "long-term stress and anxiety",
+                    "vi": "căng thẳng và lo âu kéo dài"
                   },
                   {
-                    "en": "childhood obesity",
-                    "vi": "béo phì ở trẻ em"
+                    "en": "eat emotionally",
+                    "vi": "ăn uống theo cảm xúc"
                   },
                   {
-                    "en": "cook at home",
-                    "vi": "nấu ăn tại nhà"
+                    "en": "sweets and snacks",
+                    "vi": "đồ ngọt và đồ ăn vặt"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, nhiều bạn trẻ thiếu kiến thức cơ bản về dinh dưỡng.",
+                "point_en": "Finally, many young people lack basic knowledge about nutrition.",
+                "point_collocations": [
+                  {
+                    "en": "lack basic knowledge about",
+                    "vi": "thiếu kiến thức cơ bản về"
                   },
                   {
-                    "en": "ready-made food",
-                    "vi": "đồ ăn chế biến sẵn"
+                    "en": "nutrition",
+                    "vi": "dinh dưỡng"
                   },
                   {
-                    "en": "attract young children",
-                    "vi": "thu hút trẻ nhỏ"
+                    "en": "nutritional knowledge",
+                    "vi": "kiến thức dinh dưỡng"
+                  }
+                ],
+                "evidence_vi": "Vì họ chưa biết cách cân đối khẩu phần ăn và khó nhận biết thực phẩm giàu calo, họ thường chọn những món ăn không tốt cho sức khỏe.",
+                "evidence_en": "Because they do not know how to balance their portion sizes and find it hard to recognize high-calorie foods, they often choose unhealthy meals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balance portion sizes",
+                      "vi": "cân đối khẩu phần ăn"
+                    },
+                    {
+                      "en": "find it hard to recognize",
+                      "vi": "khó nhận biết"
+                    },
+                    {
+                      "en": "high-calorie foods",
+                      "vi": "thực phẩm giàu calo"
+                    },
+                    {
+                      "en": "choose unhealthy meals",
+                      "vi": "chọn các bữa ăn không lành mạnh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "lack basic knowledge about nutrition",
+                    "vi": "thiếu kiến thức cơ bản về dinh dưỡng"
+                  },
+                  {
+                    "en": "balance portion sizes",
+                    "vi": "cân đối khẩu phần ăn"
+                  },
+                  {
+                    "en": "high-calorie foods",
+                    "vi": "thực phẩm giàu calo"
+                  },
+                  {
+                    "en": "choose unhealthy meals",
+                    "vi": "chọn các bữa ăn không lành mạnh"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "GIẢI PHÁP 01: KHUYẾN KHÍCH CHẾ ĐỘ ĂN LÀNH MẠNH HƠN",
+                "title": "GIẢI PHÁP 01: ĂN UỐNG CÂN BẰNG, LÀNH MẠNH (HEALTHY AND BALANCED DIET)",
+                "point_vi": "Một giải pháp hiệu quả là khuyến khích người trẻ ăn uống cân bằng và lành mạnh hơn.",
+                "point_en": "One effective solution is to encourage young people to follow a balanced and healthy diet.",
+                "point_collocations": [
+                  {
+                    "en": "effective solution",
+                    "vi": "giải pháp hiệu quả"
+                  },
+                  {
+                    "en": "encourage young people to",
+                    "vi": "khuyến khích người trẻ"
+                  },
+                  {
+                    "en": "follow a balanced and healthy diet",
+                    "vi": "ăn uống cân bằng và lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Họ nên ăn nhiều rau xanh và trái cây tươi hơn, đồng thời hạn chế đồ ngọt và nước uống có ga để kiểm soát cân nặng.",
+                "evidence_en": "They should eat more green vegetables and fresh fruit while limiting sweets and soft drinks to control their weight.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "green vegetables",
+                      "vi": "rau xanh"
+                    },
+                    {
+                      "en": "fresh fruit",
+                      "vi": "trái cây tươi"
+                    },
+                    {
+                      "en": "limit sweets and soft drinks",
+                      "vi": "hạn chế đồ ngọt và nước có ga"
+                    },
+                    {
+                      "en": "control their weight",
+                      "vi": "kiểm soát cân nặng"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
-                    "en": "follow a healthier diet",
-                    "vi": "tuân theo chế độ ăn lành mạnh hơn"
+                    "en": "follow a balanced and healthy diet",
+                    "vi": "ăn uống cân bằng và lành mạnh"
                   },
                   {
-                    "en": "eating more vegetables",
-                    "vi": "ăn nhiều rau củ hơn"
+                    "en": "green vegetables and fresh fruit",
+                    "vi": "rau xanh và trái cây tươi"
                   },
                   {
-                    "en": "reducing junk food",
-                    "vi": "giảm đồ ăn vặt"
+                    "en": "limit sweets and soft drinks",
+                    "vi": "hạn chế đồ ngọt và nước có ga"
                   },
                   {
                     "en": "control their weight",
                     "vi": "kiểm soát cân nặng"
                   }
-                ],
-                "point_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn.",
-                "point_en": "Encourage young people to follow a healthier diet.",
-                "evidence_vi": "Điều này là do ăn nhiều rau hơn và giảm đồ ăn vặt có thể giúp họ kiểm soát cân nặng và cải thiện sức khỏe.",
-                "evidence_en": "This is because eating more vegetables and reducing junk food can help them control their weight and improve their health.",
-                "point_collocations": [
-                  {
-                    "en": "follow a healthier diet",
-                    "vi": "tuân theo chế độ ăn lành mạnh hơn"
-                  },
-                  {
-                    "en": "as a result",
-                    "vi": "nhờ đó / kết quả là"
-                  },
-                  {
-                    "en": "eating more vegetables",
-                    "vi": "ăn nhiều rau củ hơn"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "eating more vegetables",
-                      "vi": "ăn nhiều rau củ hơn"
-                    },
-                    {
-                      "en": "reducing junk food",
-                      "vi": "giảm đồ ăn vặt"
-                    },
-                    {
-                      "en": "control their weight",
-                      "vi": "kiểm soát cân nặng"
-                    },
-                    {
-                      "en": "fruit and vegetables",
-                      "vi": "trái cây và rau củ"
-                    },
-                    {
-                      "en": "improve health",
-                      "vi": "cải thiện sức khỏe"
-                    }
-                  ]
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: THÚC ĐẨY TẬP THỂ DỤC Ở TRƯỜNG HỌC",
-                "collocations": [
-                  {
-                    "en": "promote regular physical exercise",
-                    "vi": "thúc đẩy tập thể dục thường xuyên"
-                  },
-                  {
-                    "en": "sports activities",
-                    "vi": "các hoạt động thể thao"
-                  },
-                  {
-                    "en": "exercise clubs",
-                    "vi": "câu lạc bộ thể dục thể thao"
-                  }
-                ],
-                "point_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học.",
-                "point_en": "Promote regular physical exercise at schools.",
-                "evidence_vi": "Ví dụ, các trường học có thể tổ chức các hoạt động thể thao hoặc khuyến khích học sinh tham gia các câu lạc bộ thể dục sau giờ học.",
-                "evidence_en": "For example, schools can organize sports activities or encourage students to join exercise clubs after class.",
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG VẬN ĐỘNG THỂ CHẤT (INCREASE PHYSICAL ACTIVITY)",
+                "point_vi": "Một biện pháp quan trọng khác là tăng cường vận động thể chất mỗi ngày.",
+                "point_en": "Another important measure is to increase daily physical activity.",
                 "point_collocations": [
                   {
-                    "en": "promote regular physical exercise",
-                    "vi": "thúc đẩy tập thể dục thường xuyên"
+                    "en": "important measure",
+                    "vi": "biện pháp quan trọng"
                   },
                   {
-                    "en": "sports activities",
-                    "vi": "các hoạt động thể thao"
-                  },
-                  {
-                    "en": "exercise clubs",
-                    "vi": "câu lạc bộ thể dục thể thao"
+                    "en": "increase daily physical activity",
+                    "vi": "tăng cường vận động thể chất hằng ngày"
                   }
                 ],
+                "evidence_vi": "Người trẻ nên tập luyện đều đặn như đi bộ, bơi lội hoặc đạp xe và giảm thời gian ngồi một chỗ để đốt cháy nhiều calo hơn.",
+                "evidence_en": "Young people should exercise regularly such as walking, swimming, or cycling and reduce sitting time to burn more calories.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sports activities",
-                      "vi": "các hoạt động thể thao"
+                      "en": "exercise regularly",
+                      "vi": "tập luyện đều đặn"
                     },
                     {
-                      "en": "exercise clubs",
-                      "vi": "câu lạc bộ thể dục thể thao"
+                      "en": "walking, swimming, or cycling",
+                      "vi": "đi bộ, bơi lội hoặc đạp xe"
                     },
                     {
-                      "en": "for example",
-                      "vi": "ví dụ"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "GIẢI PHÁP 03: GIÁO DỤC VỀ THÓI QUEN ĂN UỐNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "educate young people",
-                    "vi": "giáo dục người trẻ"
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "make healthier choices",
-                    "vi": "đưa ra những lựa chọn lành mạnh hơn"
-                  }
-                ],
-                "point_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh.",
-                "point_en": "Educate young people about healthy eating habits.",
-                "evidence_vi": "Điều này có nghĩa là họ có thể đưa ra những lựa chọn lành mạnh hơn trong cuộc sống hàng ngày.",
-                "evidence_en": "This means that they can make healthier choices in their daily lives.",
-                "point_collocations": [
-                  {
-                    "en": "educate young people",
-                    "vi": "giáo dục người trẻ"
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
-                  },
-                  {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "make healthier choices",
-                      "vi": "đưa ra những lựa chọn lành mạnh hơn"
+                      "en": "reduce sitting time",
+                      "vi": "giảm thời gian ngồi một chỗ"
                     },
                     {
-                      "en": "healthier food choices",
-                      "vi": "lựa chọn thực phẩm lành mạnh hơn"
-                    },
-                    {
-                      "en": "daily lives",
-                      "vi": "cuộc sống hằng ngày"
-                    },
-                    {
-                      "en": "in daily life",
-                      "vi": "trong đời sống hằng ngày"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "GIẢI PHÁP 04: KIỂM SOÁT QUẢNG CÁO VÀ THỰC ĐƠN CĂNG-TIN TRƯỜNG HỌC",
-                "point_vi": "Chính phủ và nhà trường nên hạn chế quảng cáo đồ ăn không lành mạnh và cải thiện bữa ăn học đường.",
-                "point_en": "Governments and schools should limit unhealthy food ads and improve school meals.",
-                "point_collocations": [
-                  {
-                    "en": "limit unhealthy food ads",
-                    "vi": "hạn chế quảng cáo đồ ăn không lành mạnh"
-                  },
-                  {
-                    "en": "improve school meals",
-                    "vi": "cải thiện bữa ăn học đường"
-                  }
-                ],
-                "evidence_vi": "Các căng-tin trường học có thể thay thế nước ngọt và đồ chiên rán bằng trái cây tươi và các món ăn bổ dưỡng hơn.",
-                "evidence_en": "School canteens can replace soft drinks and fried snacks with fresh fruit and healthier dishes.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "school canteens",
-                      "vi": "căng-tin trường học"
-                    },
-                    {
-                      "en": "soft drinks",
-                      "vi": "nước ngọt có ga"
-                    },
-                    {
-                      "en": "healthier dishes",
-                      "vi": "những món ăn lành mạnh hơn"
+                      "en": "burn more calories",
+                      "vi": "đốt cháy nhiều calo hơn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "limit unhealthy food ads",
-                    "vi": "hạn chế quảng cáo đồ ăn không lành mạnh"
+                    "en": "increase daily physical activity",
+                    "vi": "tăng cường vận động thể chất hằng ngày"
                   },
                   {
-                    "en": "improve school meals",
-                    "vi": "cải thiện bữa ăn học đường"
+                    "en": "exercise regularly",
+                    "vi": "tập luyện đều đặn"
                   },
                   {
-                    "en": "school canteens",
-                    "vi": "căng-tin trường học"
+                    "en": "reduce sitting time",
+                    "vi": "giảm thời gian ngồi một chỗ"
                   },
                   {
-                    "en": "soft drinks",
-                    "vi": "nước ngọt có ga"
-                  },
-                  {
-                    "en": "healthier dishes",
-                    "vi": "những món ăn lành mạnh hơn"
+                    "en": "burn more calories",
+                    "vi": "đốt cháy nhiều calo hơn"
                   }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: CHA MẸ LÀM GƯƠNG VÀ XÂY DỰNG NẾP SỐNG ĐIỀU ĐỘ",
-                "point_vi": "Cha mẹ nên nấu các bữa ăn cân bằng tại nhà và giúp con hình thành thói quen ngủ nghỉ hợp lý.",
-                "point_en": "Parents should cook balanced meals at home and help children build healthy sleep routines.",
+                "title": "GIẢI PHÁP 03: XÂY DỰNG NẾP SỐNG KHOA HỌC (BUILD A HEALTHY DAILY ROUTINE)",
+                "point_vi": "Người trẻ cũng cần xây dựng một nếp sống khoa học và điều độ.",
+                "point_en": "Young people also need to build a healthy and regular daily routine.",
                 "point_collocations": [
                   {
-                    "en": "balanced meals",
-                    "vi": "bữa ăn cân bằng"
+                    "en": "build a healthy daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
                   },
                   {
-                    "en": "healthy sleep routines",
-                    "vi": "thói quen ngủ lành mạnh"
+                    "en": "regular",
+                    "vi": "điều độ / đều đặn"
                   }
                 ],
-                "evidence_vi": "Khi cả gia đình cùng ăn uống lành mạnh và giới hạn thời gian dùng điện thoại, trẻ sẽ dễ duy trì cân nặng hợp lý hơn.",
-                "evidence_en": "When the whole family eats well together and limits phone time, children can maintain a healthy weight more easily.",
+                "evidence_vi": "Họ nên lập lịch ăn uống và tập luyện hợp lý, ngủ đủ giấc và hạn chế thức khuya để giữ cho cơ thể khỏe mạnh.",
+                "evidence_en": "They should make a proper schedule for eating and exercising, get enough sleep, and avoid staying up late to keep their bodies healthy.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "limit phone time",
-                      "vi": "giới hạn thời gian dùng điện thoại"
+                      "en": "make a proper schedule",
+                      "vi": "lập lịch trình hợp lý"
                     },
                     {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "avoid staying up late",
+                      "vi": "hạn chế thức khuya"
+                    },
+                    {
+                      "en": "keep one's body healthy",
+                      "vi": "giữ cho cơ thể khỏe mạnh"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "balanced meals",
-                    "vi": "bữa ăn cân bằng"
+                    "en": "build a healthy daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
                   },
                   {
-                    "en": "healthy sleep routines",
-                    "vi": "thói quen ngủ lành mạnh"
+                    "en": "make a proper schedule",
+                    "vi": "lập lịch trình hợp lý"
                   },
                   {
-                    "en": "limit phone time",
-                    "vi": "giới hạn thời gian dùng điện thoại"
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc"
                   },
                   {
-                    "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý"
+                    "en": "avoid staying up late",
+                    "vi": "hạn chế thức khuya"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT CĂNG THẲNG (MANAGE STRESS)",
+                "point_vi": "Học cách kiểm soát căng thẳng cũng là một giải pháp hữu ích để phòng tránh béo phì.",
+                "point_en": "Learning how to manage stress is also a useful way to prevent obesity.",
+                "point_collocations": [
+                  {
+                    "en": "manage stress",
+                    "vi": "kiểm soát căng thẳng"
+                  },
+                  {
+                    "en": "useful way",
+                    "vi": "cách hữu ích"
+                  },
+                  {
+                    "en": "prevent obesity",
+                    "vi": "phòng tránh béo phì"
+                  }
+                ],
+                "evidence_vi": "Họ có thể thư giãn bằng cách nghe nhạc, đọc sách hoặc tập thiền, từ đó tránh ăn quá nhiều khi cảm thấy buồn hay lo âu.",
+                "evidence_en": "They can relax by listening to music, reading books, or practicing meditation, which helps them avoid overeating when they feel sad or anxious.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relax by",
+                      "vi": "thư giãn bằng cách"
+                    },
+                    {
+                      "en": "listen to music / read books",
+                      "vi": "nghe nhạc / đọc sách"
+                    },
+                    {
+                      "en": "practice meditation",
+                      "vi": "tập thiền"
+                    },
+                    {
+                      "en": "avoid overeating",
+                      "vi": "tránh ăn quá nhiều"
+                    },
+                    {
+                      "en": "feel sad or anxious",
+                      "vi": "cảm thấy buồn hay lo âu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "manage stress",
+                    "vi": "kiểm soát căng thẳng"
+                  },
+                  {
+                    "en": "practice meditation",
+                    "vi": "tập thiền"
+                  },
+                  {
+                    "en": "avoid overeating",
+                    "vi": "tránh ăn quá nhiều"
+                  },
+                  {
+                    "en": "feel sad or anxious",
+                    "vi": "cảm thấy buồn hay lo âu"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO KIẾN THỨC DINH DƯỠNG (IMPROVE NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, việc nâng cao kiến thức dinh dưỡng giúp người trẻ đưa ra lựa chọn thực phẩm thông minh hơn.",
+                "point_en": "Finally, improving nutritional knowledge helps young people make smarter food choices.",
+                "point_collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "make smarter food choices",
+                    "vi": "đưa ra lựa chọn thực phẩm thông minh hơn"
+                  }
+                ],
+                "evidence_vi": "Họ nên đọc kỹ nhãn dinh dưỡng khi mua hàng và ưu tiên thực phẩm tươi sống cũng như các bữa ăn tự nấu tại nhà.",
+                "evidence_en": "They should read nutrition labels carefully when shopping and choose fresh food as well as home-cooked meals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "read nutrition labels carefully",
+                      "vi": "đọc kỹ nhãn dinh dưỡng"
+                    },
+                    {
+                      "en": "fresh food",
+                      "vi": "thực phẩm tươi sống"
+                    },
+                    {
+                      "en": "as well as",
+                      "vi": "cũng như là"
+                    },
+                    {
+                      "en": "home-cooked meals",
+                      "vi": "các bữa ăn tự nấu tại nhà"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "read nutrition labels carefully",
+                    "vi": "đọc kỹ nhãn dinh dưỡng"
+                  },
+                  {
+                    "en": "fresh food",
+                    "vi": "thực phẩm tươi sống"
+                  },
+                  {
+                    "en": "home-cooked meals",
+                    "vi": "các bữa ăn tự nấu tại nhà"
                   }
                 ]
               }
             ]
           },
           "ideas_b2": {
-            "benefits": [
+            "causes": [
               {
-                "title": "NGUYÊN NHÂN 01: CHẾ ĐỘ ĂN UỐNG KHÔNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
-                  },
-                  {
-                    "en": "consume fast food",
-                    "vi": "tiêu thụ thức ăn nhanh"
-                  },
-                  {
-                    "en": "sugary drinks",
-                    "vi": "đồ uống ngọt / đồ uống có đường"
-                  },
-                  {
-                    "en": "excessive calories",
-                    "vi": "lượng calo dư thừa"
-                  },
-                  {
-                    "en": "gain weight",
-                    "vi": "tăng cân"
-                  }
-                ],
-                "point_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh.",
-                "point_en": "Many young people have unhealthy eating habits.",
-                "evidence_vi": "Họ thường tiêu thụ nhiều đồ ăn nhanh và đồ uống có đường. Điều này có thể khiến họ hấp thụ quá nhiều calo và tăng cân nhanh chóng.",
-                "evidence_en": "They frequently consume fast food and sugary drinks. As a result, they may consume excessive calories and gain weight quickly.",
+                "title": "NGUYÊN NHÂN 01: CHẾ ĐỘ ĂN KHÔNG LÀNH MẠNH (UNHEALTHY DIET)",
+                "point_vi": "Một nguyên nhân hàng đầu dẫn đến béo phì ở giới trẻ là chế độ ăn uống mất cân đối và kém lành mạnh.",
+                "point_en": "A leading cause of youth obesity is an unbalanced and unhealthy diet.",
                 "point_collocations": [
                   {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
+                    "en": "leading cause",
+                    "vi": "nguyên nhân hàng đầu"
                   },
                   {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng"
+                    "en": "youth obesity",
+                    "vi": "béo phì ở giới trẻ"
                   },
                   {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
+                    "en": "unbalanced and unhealthy diet",
+                    "vi": "chế độ ăn uống mất cân đối và kém lành mạnh"
                   }
                 ],
+                "evidence_vi": "Ngày nay, nhiều bạn trẻ thường xuyên tiêu thụ thức ăn nhanh và đồ chiên rán vì sự tiện lợi và hương vị hấp dẫn. Những thực phẩm này chứa lượng đường, chất béo bão hòa và calo dư thừa, khiến người trẻ tăng cân nhanh chóng.",
+                "evidence_en": "Nowadays, many young people frequently consume fast food and fried dishes due to their convenience and appealing taste. These foods contain excessive amounts of sugar, saturated fat, and calories, causing young people to gain weight rapidly.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "consume fast food",
-                      "vi": "tiêu thụ thức ăn nhanh"
+                      "en": "frequently consume",
+                      "vi": "thường xuyên tiêu thụ"
                     },
                     {
-                      "en": "sugary drinks",
-                      "vi": "đồ uống ngọt / đồ uống có đường"
+                      "en": "fast food and fried dishes",
+                      "vi": "thức ăn nhanh và đồ chiên rán"
                     },
                     {
-                      "en": "frequently",
-                      "vi": "thường xuyên"
+                      "en": "convenience",
+                      "vi": "sự tiện lợi"
+                    },
+                    {
+                      "en": "appealing taste",
+                      "vi": "hương vị hấp dẫn"
                     }
                   ],
                   [
                     {
-                      "en": "excessive calories",
-                      "vi": "lượng calo dư thừa"
+                      "en": "contain excessive amounts of sugar",
+                      "vi": "chứa lượng đường dư thừa"
                     },
                     {
-                      "en": "gain weight",
-                      "vi": "tăng cân"
+                      "en": "saturated fat and calories",
+                      "vi": "chất béo bão hòa và calo"
                     },
                     {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
-                    },
-                    {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
+                      "en": "gain weight rapidly",
+                      "vi": "tăng cân nhanh chóng"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unbalanced and unhealthy diet",
+                    "vi": "chế độ ăn uống mất cân đối và kém lành mạnh"
+                  },
+                  {
+                    "en": "fast food and fried dishes",
+                    "vi": "thức ăn nhanh và đồ chiên rán"
+                  },
+                  {
+                    "en": "excessive amounts of sugar, fat, and calories",
+                    "vi": "lượng đường, chất béo và calo dư thừa"
+                  },
+                  {
+                    "en": "gain weight rapidly",
+                    "vi": "tăng cân nhanh chóng"
+                  }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 02: THIẾU HOẠT ĐỘNG THỂ CHẤT",
-                "collocations": [
-                  {
-                    "en": "physical activity",
-                    "vi": "hoạt động thể chất"
-                  },
-                  {
-                    "en": "outdoor activities",
-                    "vi": "hoạt động ngoài trời"
-                  },
-                  {
-                    "en": "burn energy",
-                    "vi": "đốt cháy năng lượng"
-                  },
-                  {
-                    "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý"
-                  },
-                  {
-                    "en": "spend little time on",
-                    "vi": "dành ít thời gian cho"
-                  }
-                ],
-                "point_vi": "Nhiều người trẻ không vận động đủ mỗi ngày.",
-                "point_en": "Many young people do not get enough physical activity.",
-                "evidence_vi": "Họ dành ít thời gian cho thể thao hoặc các hoạt động ngoài trời. Vì vậy, họ đốt cháy ít năng lượng hơn và khó duy trì cân nặng hợp lý.",
-                "evidence_en": "They spend little time on sports or outdoor activities. Consequently, they burn less energy and find it difficult to maintain a healthy weight.",
+                "title": "NGUYÊN NHÂN 02: LỐI SỐNG ÍT VẬN ĐỘNG (SEDENTARY LIFESTYLE)",
+                "point_vi": "Lối sống ít vận động là một yếu tố then chốt khác góp phần làm gia tăng tỷ lệ béo phì.",
+                "point_en": "A sedentary lifestyle is another key factor contributing to the rising rate of obesity.",
                 "point_collocations": [
                   {
-                    "en": "physical activity",
-                    "vi": "hoạt động thể chất"
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động / ngồi nhiều"
                   },
                   {
-                    "en": "increase physical activity",
-                    "vi": "tăng cường hoạt động thể chất"
+                    "en": "key factor",
+                    "vi": "yếu tố then chốt"
                   },
                   {
-                    "en": "outdoor activities",
-                    "vi": "hoạt động ngoài trời"
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
+                  },
+                  {
+                    "en": "rising rate of obesity",
+                    "vi": "tỷ lệ béo phì ngày càng tăng"
                   }
                 ],
+                "evidence_vi": "Nhiều thanh thiếu niên dành hàng giờ ngồi trước màn hình để xem TV, lướt điện thoại hoặc chơi trò chơi điện tử thay vì tham gia các hoạt động ngoài trời. Do ít tập luyện thể chất, cơ thể họ đốt cháy rất ít calo và dần tích tụ mỡ thừa.",
+                "evidence_en": "Many teenagers spend hours sitting in front of screens watching TV, scrolling through smartphones, or playing video games instead of doing outdoor activities. Because of limited physical exercise, their bodies burn very few calories and gradually accumulate excess fat.",
                 "evidence_collocations": [
                   [
+                    {
+                      "en": "spend hours sitting in front of screens",
+                      "vi": "dành hàng giờ ngồi trước màn hình"
+                    },
+                    {
+                      "en": "scroll through smartphones",
+                      "vi": "lướt điện thoại"
+                    },
+                    {
+                      "en": "play video games",
+                      "vi": "chơi trò chơi điện tử"
+                    },
                     {
                       "en": "outdoor activities",
-                      "vi": "hoạt động ngoài trời"
-                    },
-                    {
-                      "en": "spend little time on",
-                      "vi": "dành ít thời gian cho"
-                    },
-                    {
-                      "en": "physical activity",
-                      "vi": "hoạt động thể chất"
+                      "vi": "các hoạt động ngoài trời"
                     }
                   ],
                   [
                     {
-                      "en": "burn energy",
-                      "vi": "đốt cháy năng lượng"
+                      "en": "limited physical exercise",
+                      "vi": "ít tập luyện thể chất"
                     },
                     {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
+                      "en": "burn very few calories",
+                      "vi": "đốt cháy rất ít calo"
                     },
                     {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
-                    },
-                    {
-                      "en": "consequently",
-                      "vi": "hệ quả là / do đó"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 03: THIẾU KIẾN THỨC VỀ DINH DƯỠNG",
-                "collocations": [
-                  {
-                    "en": "sufficient knowledge",
-                    "vi": "kiến thức đầy đủ"
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng"
-                  },
-                  {
-                    "en": "unhealthy foods",
-                    "vi": "thực phẩm không tốt cho sức khỏe"
-                  },
-                  {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng"
-                  },
-                  {
-                    "en": "healthy diet",
-                    "vi": "chế độ ăn uống lành mạnh"
-                  }
-                ],
-                "point_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng.",
-                "point_en": "Some young people lack sufficient knowledge about nutrition.",
-                "evidence_vi": "Họ có thể lựa chọn những thực phẩm không tốt cho sức khỏe. Điều này có thể dẫn đến thói quen ăn uống không cân bằng.",
-                "evidence_en": "They may choose foods that are unhealthy. As a result, they may develop unbalanced eating habits.",
-                "point_collocations": [
-                  {
-                    "en": "sufficient knowledge",
-                    "vi": "kiến thức đầy đủ"
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng"
-                  },
-                  {
-                    "en": "unhealthy foods",
-                    "vi": "thực phẩm không tốt cho sức khỏe"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "unhealthy foods",
-                      "vi": "thực phẩm không tốt cho sức khỏe"
-                    },
-                    {
-                      "en": "sufficient knowledge",
-                      "vi": "kiến thức đầy đủ"
-                    },
-                    {
-                      "en": "nutrition",
-                      "vi": "dinh dưỡng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "unbalanced eating habits",
-                      "vi": "thói quen ăn uống không cân bằng"
-                    },
-                    {
-                      "en": "unhealthy eating habits",
-                      "vi": "thói quen ăn uống không lành mạnh"
-                    },
-                    {
-                      "en": "healthy eating habits",
-                      "vi": "thói quen ăn uống lành mạnh"
-                    },
-                    {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 04: ÁP LỰC HỌC TẬP VÀ THÓI QUEN NGỦ KHÔNG ĐIỀU ĐỘ",
-                "point_vi": "Áp lực học tập kéo dài và tình trạng thiếu ngủ có thể gây rối loạn thói quen ăn uống và quá trình trao đổi chất ở người trẻ.",
-                "point_en": "Prolonged academic stress and insufficient sleep can disrupt eating patterns and metabolism among young people.",
-                "point_collocations": [
-                  {
-                    "en": "prolonged academic stress",
-                    "vi": "áp lực học tập kéo dài"
-                  },
-                  {
-                    "en": "insufficient sleep",
-                    "vi": "thiếu ngủ"
-                  },
-                  {
-                    "en": "disrupt metabolism",
-                    "vi": "làm rối loạn quá trình trao đổi chất"
-                  }
-                ],
-                "evidence_vi": "Nhiều học sinh đối phó với căng thẳng bằng cách ăn vặt theo cảm xúc, đặc biệt là các món ăn giàu đường và chất béo vào đêm khuya. Bên cạnh đó, việc ngủ không đủ giấc làm mất cân bằng hormone kiểm soát cảm giác đói, khiến nguy cơ thừa cân tăng cao.",
-                "evidence_en": "Many students cope with pressure through emotional eating, frequently consuming sugary and fatty snacks late at night. Furthermore, sleep deprivation disturbs hunger-regulating hormones, significantly increasing the likelihood of weight gain.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "cope with pressure",
-                      "vi": "đối phó với áp lực"
-                    },
-                    {
-                      "en": "emotional eating",
-                      "vi": "ăn uống theo cảm xúc"
-                    },
-                    {
-                      "en": "sugary and fatty snacks",
-                      "vi": "đồ ăn vặt nhiều đường và chất béo"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "sleep deprivation",
-                      "vi": "tình trạng thiếu ngủ"
-                    },
-                    {
-                      "en": "likelihood of weight gain",
-                      "vi": "nguy cơ tăng cân"
+                      "en": "accumulate excess fat",
+                      "vi": "tích tụ mỡ thừa"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "prolonged academic stress",
-                    "vi": "áp lực học tập kéo dài"
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động"
+                  },
+                  {
+                    "en": "spend hours sitting in front of screens",
+                    "vi": "dành hàng giờ ngồi trước màn hình"
+                  },
+                  {
+                    "en": "burn very few calories",
+                    "vi": "đốt cháy rất ít calo"
+                  },
+                  {
+                    "en": "accumulate excess fat",
+                    "vi": "tích tụ mỡ thừa"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SINH HOẠT THIẾU KHOA HỌC (UNSCIENTIFIC DAILY ROUTINE)",
+                "point_vi": "Thói quen sinh hoạt thiếu khoa học cũng ảnh hưởng nghiêm trọng đến khả năng kiểm soát cân nặng của người trẻ.",
+                "point_en": "An unscientific daily routine also seriously affects young people's ability to control their weight.",
+                "point_collocations": [
+                  {
+                    "en": "unscientific daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "seriously affect",
+                    "vi": "ảnh hưởng nghiêm trọng đến"
+                  },
+                  {
+                    "en": "control their weight",
+                    "vi": "kiểm soát cân nặng"
+                  }
+                ],
+                "evidence_vi": "Do lịch học và làm việc bận rộn, nhiều bạn trẻ thường ăn uống vội vàng và có thói quen ăn khuya ngay trước khi đi ngủ. Hơn nữa, việc thường xuyên thức khuya và ngủ không đủ giấc làm rối loạn quá trình trao đổi chất, khiến cơ thể dễ tăng cân hơn.",
+                "evidence_en": "Due to busy study and work schedules, many young people tend to eat in a hurry and snack late at night right before bed. Moreover, frequently staying up late and getting insufficient sleep disrupt metabolism, making the body much more prone to weight gain.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "busy study and work schedules",
+                      "vi": "lịch học và làm việc bận rộn"
+                    },
+                    {
+                      "en": "eat in a hurry",
+                      "vi": "ăn uống vội vàng"
+                    },
+                    {
+                      "en": "snack late at night",
+                      "vi": "ăn khuya / ăn vặt vào ban đêm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay up late",
+                      "vi": "thức khuya"
+                    },
+                    {
+                      "en": "insufficient sleep",
+                      "vi": "ngủ không đủ giấc"
+                    },
+                    {
+                      "en": "disrupt metabolism",
+                      "vi": "làm rối loạn quá trình trao đổi chất"
+                    },
+                    {
+                      "en": "prone to weight gain",
+                      "vi": "dễ tăng cân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unscientific daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "eat in a hurry",
+                    "vi": "ăn uống vội vàng"
+                  },
+                  {
+                    "en": "snack late at night",
+                    "vi": "ăn khuya"
                   },
                   {
                     "en": "insufficient sleep",
-                    "vi": "thiếu ngủ"
+                    "vi": "ngủ không đủ giấc"
                   },
                   {
                     "en": "disrupt metabolism",
                     "vi": "làm rối loạn quá trình trao đổi chất"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: ÁP LỰC TÂM LÝ (PSYCHOLOGICAL PRESSURE)",
+                "point_vi": "Áp lực tâm lý kéo dài là một nguyên nhân thường bị xem nhẹ gây ra bệnh béo phì.",
+                "point_en": "Prolonged psychological pressure is an often overlooked cause of obesity.",
+                "point_collocations": [
+                  {
+                    "en": "prolonged psychological pressure",
+                    "vi": "áp lực tâm lý kéo dài"
                   },
                   {
-                    "en": "cope with pressure",
-                    "vi": "đối phó với áp lực"
+                    "en": "overlooked cause",
+                    "vi": "nguyên nhân bị xem nhẹ"
+                  }
+                ],
+                "evidence_vi": "Nhiều học sinh và người trẻ phải đối mặt với tình trạng căng thẳng và lo âu kéo dài từ việc học tập, thi cử hoặc công việc. Để giải tỏa cảm xúc tiêu cực, họ thường tìm đến việc ăn uống theo cảm xúc và tiêu thụ quá nhiều đồ ngọt hay đồ ăn giàu năng lượng.",
+                "evidence_en": "Many students and young adults experience prolonged stress and anxiety from studies, exams, or work. To relieve negative emotions, they often turn to emotional eating and overconsume sweets or high-energy snacks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prolonged stress and anxiety",
+                      "vi": "căng thẳng và lo âu kéo dài"
+                    },
+                    {
+                      "en": "experience",
+                      "vi": "trải qua / đối mặt với"
+                    },
+                    {
+                      "en": "young adults",
+                      "vi": "người trẻ trưởng thành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "relieve negative emotions",
+                      "vi": "giải tỏa cảm xúc tiêu cực"
+                    },
+                    {
+                      "en": "turn to emotional eating",
+                      "vi": "tìm đến việc ăn uống theo cảm xúc"
+                    },
+                    {
+                      "en": "overconsume sweets",
+                      "vi": "tiêu thụ quá nhiều đồ ngọt"
+                    },
+                    {
+                      "en": "high-energy snacks",
+                      "vi": "đồ ăn vặt giàu năng lượng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "prolonged psychological pressure",
+                    "vi": "áp lực tâm lý kéo dài"
+                  },
+                  {
+                    "en": "prolonged stress and anxiety",
+                    "vi": "căng thẳng và lo âu kéo dài"
                   },
                   {
                     "en": "emotional eating",
                     "vi": "ăn uống theo cảm xúc"
                   },
                   {
-                    "en": "sugary and fatty snacks",
-                    "vi": "đồ ăn vặt nhiều đường và chất béo"
-                  },
-                  {
-                    "en": "sleep deprivation",
-                    "vi": "tình trạng thiếu ngủ"
-                  },
-                  {
-                    "en": "likelihood of weight gain",
-                    "vi": "nguy cơ tăng cân"
+                    "en": "relieve negative emotions",
+                    "vi": "giải tỏa cảm xúc tiêu cực"
                   }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 05: QUẢNG CÁO ĐỒ ĂN NHANH VÀ THIẾU SỰ GIÁM SÁT CỦA GIA ĐÌNH",
-                "point_vi": "Các chiến dịch quảng cáo đồ ăn nhanh dày đặc cùng với lịch trình bận rộn của cha mẹ cũng thúc đẩy tình trạng béo phì ở giới trẻ.",
-                "point_en": "Aggressive fast-food marketing and parents' demanding work schedules also fuel youth obesity.",
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Thiếu kiến thức về dinh dưỡng cũng khiến nhiều người trẻ dễ mắc phải các sai lầm trong ăn uống.",
+                "point_en": "A lack of nutritional knowledge also causes many young people to make poor dietary mistakes.",
                 "point_collocations": [
                   {
-                    "en": "aggressive marketing",
-                    "vi": "chiến dịch tiếp thị dày đặc"
+                    "en": "lack of nutritional knowledge",
+                    "vi": "thiếu kiến thức dinh dưỡng"
                   },
                   {
-                    "en": "demanding work schedules",
-                    "vi": "lịch làm việc bận rộn"
-                  },
-                  {
-                    "en": "fuel youth obesity",
-                    "vi": "thúc đẩy tình trạng béo phì ở giới trẻ"
+                    "en": "dietary mistakes",
+                    "vi": "sai lầm trong ăn uống / chế độ ăn"
                   }
                 ],
-                "evidence_vi": "Trẻ em thường xuyên tiếp xúc với những quảng cáo bắt mắt về đồ ăn chế biến sẵn và nước giải khát trên truyền hình lẫn mạng xã hội. Đồng thời, nhiều phụ huynh bận rộn không có thời gian chuẩn bị bữa cơm gia đình, dẫn đến việc phụ thuộc vào đồ ăn mang về giàu calo.",
-                "evidence_en": "Children are constantly exposed to appealing advertisements for processed foods and sugary beverages on television and social media. Meanwhile, busy parents often lack time to prepare nutritious home-cooked meals, leading to heavy reliance on calorie-dense takeaways.",
+                "evidence_vi": "Nhiều bạn trẻ chưa biết cách cân đối khẩu phần ăn hợp lý giữa các nhóm chất thiết yếu. Bên cạnh đó, họ gặp khó khăn trong việc nhận biết các loại thực phẩm giàu calo ẩn giấu nhiều đường và dầu mỡ, dẫn đến nạp năng lượng vượt mức cần thiết.",
+                "evidence_en": "Many young people do not know how to balance their portion sizes properly among essential food groups. In addition, they find it difficult to recognize high-calorie foods containing hidden sugar and fat, leading to excessive energy intake.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "be exposed to",
-                      "vi": "tiếp xúc với"
+                      "en": "balance portion sizes",
+                      "vi": "cân đối khẩu phần ăn"
                     },
                     {
-                      "en": "processed foods",
-                      "vi": "thực phẩm chế biến sẵn"
-                    },
-                    {
-                      "en": "sugary beverages",
-                      "vi": "đồ uống nhiều đường"
+                      "en": "essential food groups",
+                      "vi": "các nhóm chất / thực phẩm thiết yếu"
                     }
                   ],
                   [
                     {
-                      "en": "home-cooked meals",
-                      "vi": "bữa ăn nấu tại nhà"
+                      "en": "recognize high-calorie foods",
+                      "vi": "nhận biết thực phẩm giàu calo"
                     },
                     {
-                      "en": "calorie-dense takeaways",
-                      "vi": "đồ ăn mang về giàu calo"
+                      "en": "hidden sugar and fat",
+                      "vi": "đường và dầu mỡ ẩn giấu"
+                    },
+                    {
+                      "en": "excessive energy intake",
+                      "vi": "lượng năng lượng nạp vào vượt mức"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "aggressive marketing",
-                    "vi": "chiến dịch tiếp thị dày đặc"
+                    "en": "lack of nutritional knowledge",
+                    "vi": "thiếu kiến thức dinh dưỡng"
                   },
                   {
-                    "en": "demanding work schedules",
-                    "vi": "lịch làm việc bận rộn"
+                    "en": "balance portion sizes",
+                    "vi": "cân đối khẩu phần ăn"
                   },
                   {
-                    "en": "fuel youth obesity",
-                    "vi": "thúc đẩy tình trạng béo phì ở giới trẻ"
+                    "en": "recognize high-calorie foods",
+                    "vi": "nhận biết thực phẩm giàu calo"
                   },
                   {
-                    "en": "be exposed to",
-                    "vi": "tiếp xúc với"
+                    "en": "excessive energy intake",
+                    "vi": "lượng năng lượng nạp vào vượt mức"
+                  }
+                ]
+              }
+            ],
+            "solutions": [
+              {
+                "title": "GIẢI PHÁP 01: ĂN UỐNG CÂN BẰNG, LÀNH MẠNH (HEALTHY AND BALANCED DIET)",
+                "point_vi": "Một giải pháp thiết yếu là xây dựng và duy trì chế độ ăn uống cân bằng, lành mạnh.",
+                "point_en": "One essential solution is to adopt and maintain a balanced and healthy diet.",
+                "point_collocations": [
+                  {
+                    "en": "essential solution",
+                    "vi": "giải pháp thiết yếu"
                   },
                   {
-                    "en": "processed foods",
-                    "vi": "thực phẩm chế biến sẵn"
+                    "en": "adopt and maintain",
+                    "vi": "xây dựng và duy trì"
                   },
                   {
-                    "en": "sugary beverages",
-                    "vi": "đồ uống nhiều đường"
+                    "en": "balanced and healthy diet",
+                    "vi": "chế độ ăn uống cân bằng, lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Người trẻ nên tăng cường bổ sung rau xanh và trái cây tươi vào bữa ăn hằng ngày để cung cấp chất xơ và vitamin. Đồng thời, họ cần hạn chế tối đa đồ ngọt và nước uống có ga nhằm giảm lượng đường và calo nạp vào cơ thể.",
+                "evidence_en": "Young people should incorporate more green vegetables and fresh fruit into their daily meals to provide fiber and vitamins. At the same time, they need to strictly limit sweets and sugary soft drinks to reduce their sugar and calorie intake.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "incorporate ... into daily meals",
+                      "vi": "bổ sung ... vào bữa ăn hằng ngày"
+                    },
+                    {
+                      "en": "green vegetables and fresh fruit",
+                      "vi": "rau xanh và trái cây tươi"
+                    },
+                    {
+                      "en": "provide fiber and vitamins",
+                      "vi": "cung cấp chất xơ và vitamin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strictly limit",
+                      "vi": "hạn chế tối đa"
+                    },
+                    {
+                      "en": "sweets and sugary soft drinks",
+                      "vi": "đồ ngọt và nước uống có ga"
+                    },
+                    {
+                      "en": "reduce sugar and calorie intake",
+                      "vi": "giảm lượng đường và calo nạp vào"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adopt a balanced and healthy diet",
+                    "vi": "xây dựng chế độ ăn cân bằng, lành mạnh"
+                  },
+                  {
+                    "en": "green vegetables and fresh fruit",
+                    "vi": "rau xanh và trái cây tươi"
+                  },
+                  {
+                    "en": "limit sweets and sugary soft drinks",
+                    "vi": "hạn chế đồ ngọt và nước có ga"
+                  },
+                  {
+                    "en": "reduce calorie intake",
+                    "vi": "giảm lượng calo nạp vào"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG VẬN ĐỘNG THỂ CHẤT (INCREASE PHYSICAL ACTIVITY)",
+                "point_vi": "Một biện pháp hiệu quả khác là tăng cường các hoạt động vận động thể chất trong cuộc sống hằng ngày.",
+                "point_en": "Another effective measure is to increase physical activity in daily life.",
+                "point_collocations": [
+                  {
+                    "en": "effective measure",
+                    "vi": "biện pháp hiệu quả"
+                  },
+                  {
+                    "en": "increase physical activity",
+                    "vi": "tăng cường vận động thể chất"
+                  },
+                  {
+                    "en": "in daily life",
+                    "vi": "trong cuộc sống hằng ngày"
+                  }
+                ],
+                "evidence_vi": "Thanh thiếu niên nên tập thể dục đều đặn thông qua các bộ môn đơn giản như đi bộ, bơi lội hoặc đạp xe ít nhất 30 phút mỗi ngày. Ngoài ra, họ cần chủ động giảm thời gian ngồi một chỗ trước màn hình để cơ thể tiêu hao năng lượng hiệu quả hơn.",
+                "evidence_en": "Teenagers should exercise regularly through accessible activities such as walking, swimming, or cycling for at least 30 minutes a day. In addition, they need to actively reduce prolonged sitting time in front of screens so that their bodies can burn energy more effectively.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exercise regularly",
+                      "vi": "tập thể dục đều đặn"
+                    },
+                    {
+                      "en": "accessible activities",
+                      "vi": "các bộ môn đơn giản / dễ tiếp cận"
+                    },
+                    {
+                      "en": "walking, swimming, or cycling",
+                      "vi": "đi bộ, bơi lội hoặc đạp xe"
+                    },
+                    {
+                      "en": "at least 30 minutes a day",
+                      "vi": "ít nhất 30 phút mỗi ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "actively reduce prolonged sitting time",
+                      "vi": "chủ động giảm thời gian ngồi một chỗ kéo dài"
+                    },
+                    {
+                      "en": "in front of screens",
+                      "vi": "trước màn hình"
+                    },
+                    {
+                      "en": "burn energy more effectively",
+                      "vi": "tiêu hao năng lượng hiệu quả hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase physical activity",
+                    "vi": "tăng cường vận động thể chất"
+                  },
+                  {
+                    "en": "exercise regularly",
+                    "vi": "tập thể dục đều đặn"
+                  },
+                  {
+                    "en": "reduce prolonged sitting time",
+                    "vi": "giảm thời gian ngồi một chỗ kéo dài"
+                  },
+                  {
+                    "en": "burn energy effectively",
+                    "vi": "tiêu hao năng lượng hiệu quả"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: XÂY DỰNG NẾP SỐNG KHOA HỌC (BUILD A HEALTHY DAILY ROUTINE)",
+                "point_vi": "Xây dựng một nếp sống khoa học và có kỷ luật đóng vai trò quan trọng trong việc duy trì cân nặng ổn định.",
+                "point_en": "Building a scientific and disciplined daily routine plays an important role in maintaining a healthy weight.",
+                "point_collocations": [
+                  {
+                    "en": "scientific and disciplined daily routine",
+                    "vi": "nếp sống khoa học và có kỷ luật"
+                  },
+                  {
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong"
+                  },
+                  {
+                    "en": "maintain a healthy weight",
+                    "vi": "duy trì cân nặng ổn định / hợp lý"
+                  }
+                ],
+                "evidence_vi": "Người trẻ nên lập thời gian biểu rõ ràng cho việc ăn uống đúng giờ và tập luyện thể thao mỗi tuần. Bên cạnh đó, việc ngủ đủ giấc và hạn chế thức khuya sẽ giúp ổn định nội tiết tố cũng như hỗ trợ quá trình trao đổi chất.",
+                "evidence_en": "Young people should establish a clear schedule for regular meals and weekly workouts. Furthermore, getting enough sleep and avoiding staying up late will help stabilize hormones and support healthy metabolism.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "establish a clear schedule",
+                      "vi": "lập thời gian biểu rõ ràng"
+                    },
+                    {
+                      "en": "regular meals",
+                      "vi": "ăn uống đúng giờ"
+                    },
+                    {
+                      "en": "weekly workouts",
+                      "vi": "tập luyện thể thao mỗi tuần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "avoid staying up late",
+                      "vi": "hạn chế thức khuya"
+                    },
+                    {
+                      "en": "stabilize hormones",
+                      "vi": "ổn định nội tiết tố"
+                    },
+                    {
+                      "en": "support healthy metabolism",
+                      "vi": "hỗ trợ quá trình trao đổi chất lành mạnh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "build a scientific daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
+                  },
+                  {
+                    "en": "establish a clear schedule",
+                    "vi": "lập thời gian biểu rõ ràng"
+                  },
+                  {
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc"
+                  },
+                  {
+                    "en": "avoid staying up late",
+                    "vi": "hạn chế thức khuya"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT CĂNG THẲNG (MANAGE STRESS EFFECTIVELY)",
+                "point_vi": "Kiểm soát căng thẳng hiệu quả cũng là giải pháp thiết thực nhằm ngăn ngừa thói quen ăn uống mất kiểm soát.",
+                "point_en": "Managing stress effectively is also a practical solution to prevent uncontrolled eating habits.",
+                "point_collocations": [
+                  {
+                    "en": "manage stress effectively",
+                    "vi": "kiểm soát căng thẳng hiệu quả"
+                  },
+                  {
+                    "en": "practical solution",
+                    "vi": "giải pháp thiết thực"
+                  },
+                  {
+                    "en": "uncontrolled eating habits",
+                    "vi": "thói quen ăn uống mất kiểm soát"
+                  }
+                ],
+                "evidence_vi": "Thay vì tìm đến đồ ăn, người trẻ có thể thư giãn tinh thần bằng những cách lành mạnh như nghe nhạc, đọc sách hoặc tập thiền. Nhờ giữ được tâm lý cân bằng, họ sẽ tránh được tình trạng ăn quá nhiều mỗi khi buồn bã hay lo âu.",
+                "evidence_en": "Instead of turning to food, young people can unwind through healthy methods such as listening to music, reading books, or practicing meditation. By keeping a balanced mindset, they can avoid overeating whenever they feel sad or anxious.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "instead of turning to food",
+                      "vi": "thay vì tìm đến đồ ăn"
+                    },
+                    {
+                      "en": "unwind through healthy methods",
+                      "vi": "thư giãn tinh thần bằng những cách lành mạnh"
+                    },
+                    {
+                      "en": "listen to music / read books",
+                      "vi": "nghe nhạc / đọc sách"
+                    },
+                    {
+                      "en": "practice meditation",
+                      "vi": "tập thiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "keep a balanced mindset",
+                      "vi": "giữ tâm lý cân bằng"
+                    },
+                    {
+                      "en": "avoid overeating",
+                      "vi": "tránh ăn quá nhiều"
+                    },
+                    {
+                      "en": "feel sad or anxious",
+                      "vi": "cảm thấy buồn bã hay lo âu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "manage stress effectively",
+                    "vi": "kiểm soát căng thẳng hiệu quả"
+                  },
+                  {
+                    "en": "practice meditation",
+                    "vi": "tập thiền"
+                  },
+                  {
+                    "en": "keep a balanced mindset",
+                    "vi": "giữ tâm lý cân bằng"
+                  },
+                  {
+                    "en": "avoid overeating",
+                    "vi": "tránh ăn quá nhiều"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO KIẾN THỨC DINH DƯỠNG (IMPROVE NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, việc nâng cao kiến thức dinh dưỡng đóng vai trò nền tảng để giải quyết bệnh béo phì lâu dài.",
+                "point_en": "Finally, improving nutritional knowledge plays a foundational role in tackling obesity in the long term.",
+                "point_collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "play a foundational role in",
+                    "vi": "đóng vai trò nền tảng trong"
+                  },
+                  {
+                    "en": "tackle obesity in the long term",
+                    "vi": "giải quyết bệnh béo phì lâu dài"
+                  }
+                ],
+                "evidence_vi": "Người trẻ nên hình thành thói quen đọc kỹ nhãn dinh dưỡng khi mua sắm để kiểm soát hàm lượng đường, chất béo và calo. Bên cạnh đó, họ cần ưu tiên sử dụng thực phẩm tươi sống và tự nấu ăn tại nhà thay vì phụ thuộc vào đồ ăn chế biến sẵn.",
+                "evidence_en": "Young people should develop the habit of reading nutrition labels carefully when shopping to monitor sugar, fat, and calorie levels. Additionally, they should prioritize fresh ingredients and home-cooked meals rather than relying on processed foods.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "develop the habit of",
+                      "vi": "hình thành thói quen"
+                    },
+                    {
+                      "en": "read nutrition labels carefully",
+                      "vi": "đọc kỹ nhãn dinh dưỡng"
+                    },
+                    {
+                      "en": "monitor sugar, fat, and calorie levels",
+                      "vi": "kiểm soát hàm lượng đường, chất béo và calo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prioritize fresh ingredients",
+                      "vi": "ưu tiên thực phẩm / nguyên liệu tươi sống"
+                    },
+                    {
+                      "en": "home-cooked meals",
+                      "vi": "bữa ăn tự nấu tại nhà"
+                    },
+                    {
+                      "en": "rely on processed foods",
+                      "vi": "phụ thuộc vào đồ ăn chế biến sẵn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "read nutrition labels carefully",
+                    "vi": "đọc kỹ nhãn dinh dưỡng"
+                  },
+                  {
+                    "en": "prioritize fresh ingredients",
+                    "vi": "ưu tiên thực phẩm tươi sống"
                   },
                   {
                     "en": "home-cooked meals",
-                    "vi": "bữa ăn nấu tại nhà"
+                    "vi": "bữa ăn tự nấu tại nhà"
                   },
                   {
-                    "en": "calorie-dense takeaways",
-                    "vi": "đồ ăn mang về giàu calo"
+                    "en": "processed foods",
+                    "vi": "đồ ăn chế biến sẵn"
+                  }
+                ]
+              }
+            ],
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: CHẾ ĐỘ ĂN KHÔNG LÀNH MẠNH (UNHEALTHY DIET)",
+                "point_vi": "Một nguyên nhân hàng đầu dẫn đến béo phì ở giới trẻ là chế độ ăn uống mất cân đối và kém lành mạnh.",
+                "point_en": "A leading cause of youth obesity is an unbalanced and unhealthy diet.",
+                "point_collocations": [
+                  {
+                    "en": "leading cause",
+                    "vi": "nguyên nhân hàng đầu"
+                  },
+                  {
+                    "en": "youth obesity",
+                    "vi": "béo phì ở giới trẻ"
+                  },
+                  {
+                    "en": "unbalanced and unhealthy diet",
+                    "vi": "chế độ ăn uống mất cân đối và kém lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Ngày nay, nhiều bạn trẻ thường xuyên tiêu thụ thức ăn nhanh và đồ chiên rán vì sự tiện lợi và hương vị hấp dẫn. Những thực phẩm này chứa lượng đường, chất béo bão hòa và calo dư thừa, khiến người trẻ tăng cân nhanh chóng.",
+                "evidence_en": "Nowadays, many young people frequently consume fast food and fried dishes due to their convenience and appealing taste. These foods contain excessive amounts of sugar, saturated fat, and calories, causing young people to gain weight rapidly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "frequently consume",
+                      "vi": "thường xuyên tiêu thụ"
+                    },
+                    {
+                      "en": "fast food and fried dishes",
+                      "vi": "thức ăn nhanh và đồ chiên rán"
+                    },
+                    {
+                      "en": "convenience",
+                      "vi": "sự tiện lợi"
+                    },
+                    {
+                      "en": "appealing taste",
+                      "vi": "hương vị hấp dẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "contain excessive amounts of sugar",
+                      "vi": "chứa lượng đường dư thừa"
+                    },
+                    {
+                      "en": "saturated fat and calories",
+                      "vi": "chất béo bão hòa và calo"
+                    },
+                    {
+                      "en": "gain weight rapidly",
+                      "vi": "tăng cân nhanh chóng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unbalanced and unhealthy diet",
+                    "vi": "chế độ ăn uống mất cân đối và kém lành mạnh"
+                  },
+                  {
+                    "en": "fast food and fried dishes",
+                    "vi": "thức ăn nhanh và đồ chiên rán"
+                  },
+                  {
+                    "en": "excessive amounts of sugar, fat, and calories",
+                    "vi": "lượng đường, chất béo và calo dư thừa"
+                  },
+                  {
+                    "en": "gain weight rapidly",
+                    "vi": "tăng cân nhanh chóng"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: LỐI SỐNG ÍT VẬN ĐỘNG (SEDENTARY LIFESTYLE)",
+                "point_vi": "Lối sống ít vận động là một yếu tố then chốt khác góp phần làm gia tăng tỷ lệ béo phì.",
+                "point_en": "A sedentary lifestyle is another key factor contributing to the rising rate of obesity.",
+                "point_collocations": [
+                  {
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động / ngồi nhiều"
+                  },
+                  {
+                    "en": "key factor",
+                    "vi": "yếu tố then chốt"
+                  },
+                  {
+                    "en": "contribute to",
+                    "vi": "góp phần vào"
+                  },
+                  {
+                    "en": "rising rate of obesity",
+                    "vi": "tỷ lệ béo phì ngày càng tăng"
+                  }
+                ],
+                "evidence_vi": "Nhiều thanh thiếu niên dành hàng giờ ngồi trước màn hình để xem TV, lướt điện thoại hoặc chơi trò chơi điện tử thay vì tham gia các hoạt động ngoài trời. Do ít tập luyện thể chất, cơ thể họ đốt cháy rất ít calo và dần tích tụ mỡ thừa.",
+                "evidence_en": "Many teenagers spend hours sitting in front of screens watching TV, scrolling through smartphones, or playing video games instead of doing outdoor activities. Because of limited physical exercise, their bodies burn very few calories and gradually accumulate excess fat.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend hours sitting in front of screens",
+                      "vi": "dành hàng giờ ngồi trước màn hình"
+                    },
+                    {
+                      "en": "scroll through smartphones",
+                      "vi": "lướt điện thoại"
+                    },
+                    {
+                      "en": "play video games",
+                      "vi": "chơi trò chơi điện tử"
+                    },
+                    {
+                      "en": "outdoor activities",
+                      "vi": "các hoạt động ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limited physical exercise",
+                      "vi": "ít tập luyện thể chất"
+                    },
+                    {
+                      "en": "burn very few calories",
+                      "vi": "đốt cháy rất ít calo"
+                    },
+                    {
+                      "en": "accumulate excess fat",
+                      "vi": "tích tụ mỡ thừa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "sedentary lifestyle",
+                    "vi": "lối sống ít vận động"
+                  },
+                  {
+                    "en": "spend hours sitting in front of screens",
+                    "vi": "dành hàng giờ ngồi trước màn hình"
+                  },
+                  {
+                    "en": "burn very few calories",
+                    "vi": "đốt cháy rất ít calo"
+                  },
+                  {
+                    "en": "accumulate excess fat",
+                    "vi": "tích tụ mỡ thừa"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SINH HOẠT THIẾU KHOA HỌC (UNSCIENTIFIC DAILY ROUTINE)",
+                "point_vi": "Thói quen sinh hoạt thiếu khoa học cũng ảnh hưởng nghiêm trọng đến khả năng kiểm soát cân nặng của người trẻ.",
+                "point_en": "An unscientific daily routine also seriously affects young people's ability to control their weight.",
+                "point_collocations": [
+                  {
+                    "en": "unscientific daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "seriously affect",
+                    "vi": "ảnh hưởng nghiêm trọng đến"
+                  },
+                  {
+                    "en": "control their weight",
+                    "vi": "kiểm soát cân nặng"
+                  }
+                ],
+                "evidence_vi": "Do lịch học và làm việc bận rộn, nhiều bạn trẻ thường ăn uống vội vàng và có thói quen ăn khuya ngay trước khi đi ngủ. Hơn nữa, việc thường xuyên thức khuya và ngủ không đủ giấc làm rối loạn quá trình trao đổi chất, khiến cơ thể dễ tăng cân hơn.",
+                "evidence_en": "Due to busy study and work schedules, many young people tend to eat in a hurry and snack late at night right before bed. Moreover, frequently staying up late and getting insufficient sleep disrupt metabolism, making the body much more prone to weight gain.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "busy study and work schedules",
+                      "vi": "lịch học và làm việc bận rộn"
+                    },
+                    {
+                      "en": "eat in a hurry",
+                      "vi": "ăn uống vội vàng"
+                    },
+                    {
+                      "en": "snack late at night",
+                      "vi": "ăn khuya / ăn vặt vào ban đêm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay up late",
+                      "vi": "thức khuya"
+                    },
+                    {
+                      "en": "insufficient sleep",
+                      "vi": "ngủ không đủ giấc"
+                    },
+                    {
+                      "en": "disrupt metabolism",
+                      "vi": "làm rối loạn quá trình trao đổi chất"
+                    },
+                    {
+                      "en": "prone to weight gain",
+                      "vi": "dễ tăng cân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unscientific daily routine",
+                    "vi": "thói quen sinh hoạt thiếu khoa học"
+                  },
+                  {
+                    "en": "eat in a hurry",
+                    "vi": "ăn uống vội vàng"
+                  },
+                  {
+                    "en": "snack late at night",
+                    "vi": "ăn khuya"
+                  },
+                  {
+                    "en": "insufficient sleep",
+                    "vi": "ngủ không đủ giấc"
+                  },
+                  {
+                    "en": "disrupt metabolism",
+                    "vi": "làm rối loạn quá trình trao đổi chất"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: ÁP LỰC TÂM LÝ (PSYCHOLOGICAL PRESSURE)",
+                "point_vi": "Áp lực tâm lý kéo dài là một nguyên nhân thường bị xem nhẹ gây ra bệnh béo phì.",
+                "point_en": "Prolonged psychological pressure is an often overlooked cause of obesity.",
+                "point_collocations": [
+                  {
+                    "en": "prolonged psychological pressure",
+                    "vi": "áp lực tâm lý kéo dài"
+                  },
+                  {
+                    "en": "overlooked cause",
+                    "vi": "nguyên nhân bị xem nhẹ"
+                  }
+                ],
+                "evidence_vi": "Nhiều học sinh và người trẻ phải đối mặt với tình trạng căng thẳng và lo âu kéo dài từ việc học tập, thi cử hoặc công việc. Để giải tỏa cảm xúc tiêu cực, họ thường tìm đến việc ăn uống theo cảm xúc và tiêu thụ quá nhiều đồ ngọt hay đồ ăn giàu năng lượng.",
+                "evidence_en": "Many students and young adults experience prolonged stress and anxiety from studies, exams, or work. To relieve negative emotions, they often turn to emotional eating and overconsume sweets or high-energy snacks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prolonged stress and anxiety",
+                      "vi": "căng thẳng và lo âu kéo dài"
+                    },
+                    {
+                      "en": "experience",
+                      "vi": "trải qua / đối mặt với"
+                    },
+                    {
+                      "en": "young adults",
+                      "vi": "người trẻ trưởng thành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "relieve negative emotions",
+                      "vi": "giải tỏa cảm xúc tiêu cực"
+                    },
+                    {
+                      "en": "turn to emotional eating",
+                      "vi": "tìm đến việc ăn uống theo cảm xúc"
+                    },
+                    {
+                      "en": "overconsume sweets",
+                      "vi": "tiêu thụ quá nhiều đồ ngọt"
+                    },
+                    {
+                      "en": "high-energy snacks",
+                      "vi": "đồ ăn vặt giàu năng lượng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "prolonged psychological pressure",
+                    "vi": "áp lực tâm lý kéo dài"
+                  },
+                  {
+                    "en": "prolonged stress and anxiety",
+                    "vi": "căng thẳng và lo âu kéo dài"
+                  },
+                  {
+                    "en": "emotional eating",
+                    "vi": "ăn uống theo cảm xúc"
+                  },
+                  {
+                    "en": "relieve negative emotions",
+                    "vi": "giải tỏa cảm xúc tiêu cực"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Thiếu kiến thức về dinh dưỡng cũng khiến nhiều người trẻ dễ mắc phải các sai lầm trong ăn uống.",
+                "point_en": "A lack of nutritional knowledge also causes many young people to make poor dietary mistakes.",
+                "point_collocations": [
+                  {
+                    "en": "lack of nutritional knowledge",
+                    "vi": "thiếu kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "dietary mistakes",
+                    "vi": "sai lầm trong ăn uống / chế độ ăn"
+                  }
+                ],
+                "evidence_vi": "Nhiều bạn trẻ chưa biết cách cân đối khẩu phần ăn hợp lý giữa các nhóm chất thiết yếu. Bên cạnh đó, họ gặp khó khăn trong việc nhận biết các loại thực phẩm giàu calo ẩn giấu nhiều đường và dầu mỡ, dẫn đến nạp năng lượng vượt mức cần thiết.",
+                "evidence_en": "Many young people do not know how to balance their portion sizes properly among essential food groups. In addition, they find it difficult to recognize high-calorie foods containing hidden sugar and fat, leading to excessive energy intake.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balance portion sizes",
+                      "vi": "cân đối khẩu phần ăn"
+                    },
+                    {
+                      "en": "essential food groups",
+                      "vi": "các nhóm chất / thực phẩm thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recognize high-calorie foods",
+                      "vi": "nhận biết thực phẩm giàu calo"
+                    },
+                    {
+                      "en": "hidden sugar and fat",
+                      "vi": "đường và dầu mỡ ẩn giấu"
+                    },
+                    {
+                      "en": "excessive energy intake",
+                      "vi": "lượng năng lượng nạp vào vượt mức"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "lack of nutritional knowledge",
+                    "vi": "thiếu kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "balance portion sizes",
+                    "vi": "cân đối khẩu phần ăn"
+                  },
+                  {
+                    "en": "recognize high-calorie foods",
+                    "vi": "nhận biết thực phẩm giàu calo"
+                  },
+                  {
+                    "en": "excessive energy intake",
+                    "vi": "lượng năng lượng nạp vào vượt mức"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "GIẢI PHÁP 01: KHUYẾN KHÍCH CHẾ ĐỘ ĂN UỐNG LÀNH MẠNH",
-                "collocations": [
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
-                  },
-                  {
-                    "en": "fruit and vegetables",
-                    "vi": "trái cây và rau củ"
-                  },
-                  {
-                    "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý"
-                  },
-                  {
-                    "en": "healthy diet",
-                    "vi": "chế độ ăn uống lành mạnh"
-                  }
-                ],
-                "point_vi": "Khuyến khích chế độ ăn uống lành mạnh.",
-                "point_en": "Encourage healthy eating habits.",
-                "evidence_vi": "Người trẻ nên ăn nhiều rau củ và trái cây hơn cũng như là hạn chế thức ăn nhanh. Điều này có thể giúp họ duy trì cân nặng khỏe mạnh.",
-                "evidence_en": "Young people should eat more fruit and vegetables as well as limit fast food. As a result, they can maintain a healthy weight.",
+                "title": "GIẢI PHÁP 01: ĂN UỐNG CÂN BẰNG, LÀNH MẠNH (HEALTHY AND BALANCED DIET)",
+                "point_vi": "Một giải pháp thiết yếu là xây dựng và duy trì chế độ ăn uống cân bằng, lành mạnh.",
+                "point_en": "One essential solution is to adopt and maintain a balanced and healthy diet.",
                 "point_collocations": [
                   {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh"
+                    "en": "essential solution",
+                    "vi": "giải pháp thiết yếu"
                   },
                   {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh"
+                    "en": "adopt and maintain",
+                    "vi": "xây dựng và duy trì"
                   },
                   {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng"
+                    "en": "balanced and healthy diet",
+                    "vi": "chế độ ăn uống cân bằng, lành mạnh"
                   }
                 ],
+                "evidence_vi": "Người trẻ nên tăng cường bổ sung rau xanh và trái cây tươi vào bữa ăn hằng ngày để cung cấp chất xơ và vitamin. Đồng thời, họ cần hạn chế tối đa đồ ngọt và nước uống có ga nhằm giảm lượng đường và calo nạp vào cơ thể.",
+                "evidence_en": "Young people should incorporate more green vegetables and fresh fruit into their daily meals to provide fiber and vitamins. At the same time, they need to strictly limit sweets and sugary soft drinks to reduce their sugar and calorie intake.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "fruit and vegetables",
-                      "vi": "trái cây và rau củ"
+                      "en": "incorporate ... into daily meals",
+                      "vi": "bổ sung ... vào bữa ăn hằng ngày"
                     },
                     {
-                      "en": "consume fast food",
-                      "vi": "tiêu thụ thức ăn nhanh"
+                      "en": "green vegetables and fresh fruit",
+                      "vi": "rau xanh và trái cây tươi"
                     },
                     {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
+                      "en": "provide fiber and vitamins",
+                      "vi": "cung cấp chất xơ và vitamin"
                     }
                   ],
                   [
                     {
-                      "en": "maintain a healthy weight",
-                      "vi": "duy trì cân nặng hợp lý"
+                      "en": "strictly limit",
+                      "vi": "hạn chế tối đa"
                     },
                     {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
+                      "en": "sweets and sugary soft drinks",
+                      "vi": "đồ ngọt và nước uống có ga"
                     },
                     {
-                      "en": "healthy eating habits",
-                      "vi": "thói quen ăn uống lành mạnh"
+                      "en": "reduce sugar and calorie intake",
+                      "vi": "giảm lượng đường và calo nạp vào"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adopt a balanced and healthy diet",
+                    "vi": "xây dựng chế độ ăn cân bằng, lành mạnh"
+                  },
+                  {
+                    "en": "green vegetables and fresh fruit",
+                    "vi": "rau xanh và trái cây tươi"
+                  },
+                  {
+                    "en": "limit sweets and sugary soft drinks",
+                    "vi": "hạn chế đồ ngọt và nước có ga"
+                  },
+                  {
+                    "en": "reduce calorie intake",
+                    "vi": "giảm lượng calo nạp vào"
+                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG HOẠT ĐỘNG THỂ CHẤT",
-                "collocations": [
-                  {
-                    "en": "increase physical activity",
-                    "vi": "tăng cường hoạt động thể chất"
-                  },
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên"
-                  },
-                  {
-                    "en": "burn calories",
-                    "vi": "đốt cháy calo"
-                  },
-                  {
-                    "en": "improve health",
-                    "vi": "cải thiện sức khỏe"
-                  }
-                ],
-                "point_vi": "Tăng cường hoạt động thể chất.",
-                "point_en": "Increase physical activity.",
-                "evidence_vi": "Người trẻ nên tập thể dục hoặc tham gia thể thao thường xuyên hơn. Nhờ đó, họ có thể đốt cháy nhiều calo hơn và cải thiện sức khỏe.",
-                "evidence_en": "Young people should exercise or play sports more regularly. Therefore, they can burn more calories and improve their health.",
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG VẬN ĐỘNG THỂ CHẤT (INCREASE PHYSICAL ACTIVITY)",
+                "point_vi": "Một biện pháp hiệu quả khác là tăng cường các hoạt động vận động thể chất trong cuộc sống hằng ngày.",
+                "point_en": "Another effective measure is to increase physical activity in daily life.",
                 "point_collocations": [
                   {
+                    "en": "effective measure",
+                    "vi": "biện pháp hiệu quả"
+                  },
+                  {
                     "en": "increase physical activity",
-                    "vi": "tăng cường hoạt động thể chất"
+                    "vi": "tăng cường vận động thể chất"
                   },
                   {
-                    "en": "physical activity",
-                    "vi": "hoạt động thể chất"
-                  },
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên"
+                    "en": "in daily life",
+                    "vi": "trong cuộc sống hằng ngày"
                   }
                 ],
+                "evidence_vi": "Thanh thiếu niên nên tập thể dục đều đặn thông qua các bộ môn đơn giản như đi bộ, bơi lội hoặc đạp xe ít nhất 30 phút mỗi ngày. Ngoài ra, họ cần chủ động giảm thời gian ngồi một chỗ trước màn hình để cơ thể tiêu hao năng lượng hiệu quả hơn.",
+                "evidence_en": "Teenagers should exercise regularly through accessible activities such as walking, swimming, or cycling for at least 30 minutes a day. In addition, they need to actively reduce prolonged sitting time in front of screens so that their bodies can burn energy more effectively.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "exercise regularly",
-                      "vi": "tập thể dục thường xuyên"
+                      "vi": "tập thể dục đều đặn"
                     },
                     {
-                      "en": "increase physical activity",
-                      "vi": "tăng cường hoạt động thể chất"
+                      "en": "accessible activities",
+                      "vi": "các bộ môn đơn giản / dễ tiếp cận"
                     },
                     {
-                      "en": "burn calories",
-                      "vi": "đốt cháy calo"
+                      "en": "walking, swimming, or cycling",
+                      "vi": "đi bộ, bơi lội hoặc đạp xe"
+                    },
+                    {
+                      "en": "at least 30 minutes a day",
+                      "vi": "ít nhất 30 phút mỗi ngày"
                     }
                   ],
                   [
                     {
-                      "en": "burn calories",
-                      "vi": "đốt cháy calo"
+                      "en": "actively reduce prolonged sitting time",
+                      "vi": "chủ động giảm thời gian ngồi một chỗ kéo dài"
                     },
                     {
-                      "en": "improve health",
-                      "vi": "cải thiện sức khỏe"
+                      "en": "in front of screens",
+                      "vi": "trước màn hình"
                     },
                     {
-                      "en": "therefore",
-                      "vi": "vì vậy / do đó"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "GIẢI PHÁP 03: NÂNG CAO KIẾN THỨC VỀ DINH DƯỠNG",
-                "collocations": [
-                  {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "nutrition education programmes",
-                    "vi": "chương trình giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "balanced diet",
-                    "vi": "chế độ ăn uống cân bằng"
-                  },
-                  {
-                    "en": "understand the importance of",
-                    "vi": "hiểu tầm quan trọng của"
-                  },
-                  {
-                    "en": "healthier food choices",
-                    "vi": "lựa chọn thực phẩm lành mạnh hơn"
-                  },
-                  {
-                    "en": "daily lives",
-                    "vi": "cuộc sống hằng ngày"
-                  }
-                ],
-                "point_vi": "Nâng cao kiến thức về dinh dưỡng.",
-                "point_en": "Improve nutrition education.",
-                "evidence_vi": "Trường học có thể tổ chức các chương trình giáo dục về dinh dưỡng để giúp học sinh hiểu tầm quan trọng của chế độ ăn uống cân bằng. Nhờ đó, học sinh có thể đưa ra những lựa chọn thực phẩm lành mạnh hơn trong cuộc sống hằng ngày.",
-                "evidence_en": "Schools can organize nutrition education programmes to help students understand the importance of a balanced diet. As a result, students can make healthier food choices in their daily lives.",
-                "point_collocations": [
-                  {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "nutrition education programmes",
-                    "vi": "chương trình giáo dục dinh dưỡng"
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "nutrition education",
-                      "vi": "giáo dục dinh dưỡng"
-                    },
-                    {
-                      "en": "nutrition education programmes",
-                      "vi": "chương trình giáo dục dinh dưỡng"
-                    },
-                    {
-                      "en": "balanced diet",
-                      "vi": "chế độ ăn uống cân bằng"
-                    },
-                    {
-                      "en": "understand the importance of",
-                      "vi": "hiểu tầm quan trọng của"
-                    },
-                    {
-                      "en": "nutrition",
-                      "vi": "dinh dưỡng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "healthier food choices",
-                      "vi": "lựa chọn thực phẩm lành mạnh hơn"
-                    },
-                    {
-                      "en": "daily lives",
-                      "vi": "cuộc sống hằng ngày"
-                    },
-                    {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
-                    },
-                    {
-                      "en": "on a daily basis",
-                      "vi": "hằng ngày"
-                    },
-                    {
-                      "en": "in daily life",
-                      "vi": "trong đời sống hằng ngày"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "GIẢI PHÁP 04: QUẢN LÝ QUẢNG CÁO THỰC PHẨM VÀ CẢI THIỆN BỮA ĂN HỌC ĐƯỜNG",
-                "point_vi": "Chính phủ nên kiểm soát chặt quảng cáo đồ ăn nhanh hướng tới trẻ em đồng thời nâng cao tiêu chuẩn dinh dưỡng tại trường học.",
-                "point_en": "Governments should regulate junk-food advertising aimed at children while raising nutritional standards in schools.",
-                "point_collocations": [
-                  {
-                    "en": "regulate advertising",
-                    "vi": "quản lý / kiểm soát quảng cáo"
-                  },
-                  {
-                    "en": "nutritional standards",
-                    "vi": "tiêu chuẩn dinh dưỡng"
-                  }
-                ],
-                "evidence_vi": "Việc áp thuế cao hơn đối với đồ uống nhiều đường và cấm bán đồ ăn vặt trong căng-tin trường học giúp hạn chế khả năng tiếp cận thực phẩm kém lành mạnh. Nhờ đó, học sinh sẽ dễ dàng tiếp cận hơn với các suất ăn cân bằng và bổ dưỡng mỗi ngày.",
-                "evidence_en": "Imposing higher taxes on sugary drinks and banning junk food in school canteens can restrict access to unhealthy products. Consequently, students will have much easier access to balanced and nutritious meals every day.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "impose higher taxes",
-                      "vi": "áp thuế cao hơn"
-                    },
-                    {
-                      "en": "restrict access to",
-                      "vi": "hạn chế quyền tiếp cận với"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "balanced and nutritious meals",
-                      "vi": "các bữa ăn cân bằng và bổ dưỡng"
+                      "en": "burn energy more effectively",
+                      "vi": "tiêu hao năng lượng hiệu quả hơn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "regulate advertising",
-                    "vi": "quản lý / kiểm soát quảng cáo"
+                    "en": "increase physical activity",
+                    "vi": "tăng cường vận động thể chất"
                   },
                   {
-                    "en": "nutritional standards",
-                    "vi": "tiêu chuẩn dinh dưỡng"
+                    "en": "exercise regularly",
+                    "vi": "tập thể dục đều đặn"
                   },
                   {
-                    "en": "impose higher taxes",
-                    "vi": "áp thuế cao hơn"
+                    "en": "reduce prolonged sitting time",
+                    "vi": "giảm thời gian ngồi một chỗ kéo dài"
                   },
                   {
-                    "en": "restrict access to",
-                    "vi": "hạn chế quyền tiếp cận với"
-                  },
-                  {
-                    "en": "balanced and nutritious meals",
-                    "vi": "các bữa ăn cân bằng và bổ dưỡng"
+                    "en": "burn energy effectively",
+                    "vi": "tiêu hao năng lượng hiệu quả"
                   }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: GIA ĐÌNH XÂY DỰNG LỐI SỐNG LÀNH MẠNH VÀ GIỚI HẠN THỜI GIAN MÀN HÌNH",
-                "point_vi": "Cha mẹ đóng vai trò then chốt trong việc làm gương về lối sống lành mạnh và quản lý thời gian sinh hoạt của con.",
-                "point_en": "Parents play a crucial role in modeling a healthy lifestyle and managing their children's daily routines.",
+                "title": "GIẢI PHÁP 03: XÂY DỰNG NẾP SỐNG KHOA HỌC (BUILD A HEALTHY DAILY ROUTINE)",
+                "point_vi": "Xây dựng một nếp sống khoa học và có kỷ luật đóng vai trò quan trọng trong việc duy trì cân nặng ổn định.",
+                "point_en": "Building a scientific and disciplined daily routine plays an important role in maintaining a healthy weight.",
                 "point_collocations": [
                   {
-                    "en": "play a crucial role in",
-                    "vi": "đóng vai trò then chốt trong"
+                    "en": "scientific and disciplined daily routine",
+                    "vi": "nếp sống khoa học và có kỷ luật"
                   },
                   {
-                    "en": "model a healthy lifestyle",
-                    "vi": "làm gương về lối sống lành mạnh"
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong"
+                  },
+                  {
+                    "en": "maintain a healthy weight",
+                    "vi": "duy trì cân nặng ổn định / hợp lý"
                   }
                 ],
-                "evidence_vi": "Phụ huynh có thể ưu tiên nấu các bữa ăn giàu rau xanh tại nhà, đặt giới hạn rõ ràng cho thời gian xem màn hình và khuyến khích con đi ngủ đúng giờ. Khi những thói quen tốt này được duy trì đều đặn trong gia đình, trẻ sẽ hình thành nếp sống khoa học lâu dài.",
-                "evidence_en": "Caregivers can prioritize home-cooked meals rich in vegetables, set clear limits on screen time, and encourage consistent bedtimes. When these positive habits are maintained within the household, young people are far more likely to sustain a healthy lifestyle long term.",
+                "evidence_vi": "Người trẻ nên lập thời gian biểu rõ ràng cho việc ăn uống đúng giờ và tập luyện thể thao mỗi tuần. Bên cạnh đó, việc ngủ đủ giấc và hạn chế thức khuya sẽ giúp ổn định nội tiết tố cũng như hỗ trợ quá trình trao đổi chất.",
+                "evidence_en": "Young people should establish a clear schedule for regular meals and weekly workouts. Furthermore, getting enough sleep and avoiding staying up late will help stabilize hormones and support healthy metabolism.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "set clear limits on",
-                      "vi": "đặt ra giới hạn rõ ràng cho"
+                      "en": "establish a clear schedule",
+                      "vi": "lập thời gian biểu rõ ràng"
                     },
                     {
-                      "en": "consistent bedtimes",
-                      "vi": "giờ đi ngủ đều đặn"
+                      "en": "regular meals",
+                      "vi": "ăn uống đúng giờ"
+                    },
+                    {
+                      "en": "weekly workouts",
+                      "vi": "tập luyện thể thao mỗi tuần"
                     }
                   ],
                   [
                     {
-                      "en": "sustain a healthy lifestyle",
-                      "vi": "duy trì lối sống lành mạnh lâu dài"
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "avoid staying up late",
+                      "vi": "hạn chế thức khuya"
+                    },
+                    {
+                      "en": "stabilize hormones",
+                      "vi": "ổn định nội tiết tố"
+                    },
+                    {
+                      "en": "support healthy metabolism",
+                      "vi": "hỗ trợ quá trình trao đổi chất lành mạnh"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "play a crucial role in",
-                    "vi": "đóng vai trò then chốt trong"
+                    "en": "build a scientific daily routine",
+                    "vi": "xây dựng nếp sống khoa học"
                   },
                   {
-                    "en": "model a healthy lifestyle",
-                    "vi": "làm gương về lối sống lành mạnh"
+                    "en": "establish a clear schedule",
+                    "vi": "lập thời gian biểu rõ ràng"
                   },
                   {
-                    "en": "set clear limits on",
-                    "vi": "đặt ra giới hạn rõ ràng cho"
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc"
                   },
                   {
-                    "en": "consistent bedtimes",
-                    "vi": "giờ đi ngủ đều đặn"
+                    "en": "avoid staying up late",
+                    "vi": "hạn chế thức khuya"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT CĂNG THẲNG (MANAGE STRESS EFFECTIVELY)",
+                "point_vi": "Kiểm soát căng thẳng hiệu quả cũng là giải pháp thiết thực nhằm ngăn ngừa thói quen ăn uống mất kiểm soát.",
+                "point_en": "Managing stress effectively is also a practical solution to prevent uncontrolled eating habits.",
+                "point_collocations": [
+                  {
+                    "en": "manage stress effectively",
+                    "vi": "kiểm soát căng thẳng hiệu quả"
                   },
                   {
-                    "en": "sustain a healthy lifestyle",
-                    "vi": "duy trì lối sống lành mạnh lâu dài"
+                    "en": "practical solution",
+                    "vi": "giải pháp thiết thực"
+                  },
+                  {
+                    "en": "uncontrolled eating habits",
+                    "vi": "thói quen ăn uống mất kiểm soát"
+                  }
+                ],
+                "evidence_vi": "Thay vì tìm đến đồ ăn, người trẻ có thể thư giãn tinh thần bằng những cách lành mạnh như nghe nhạc, đọc sách hoặc tập thiền. Nhờ giữ được tâm lý cân bằng, họ sẽ tránh được tình trạng ăn quá nhiều mỗi khi buồn bã hay lo âu.",
+                "evidence_en": "Instead of turning to food, young people can unwind through healthy methods such as listening to music, reading books, or practicing meditation. By keeping a balanced mindset, they can avoid overeating whenever they feel sad or anxious.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "instead of turning to food",
+                      "vi": "thay vì tìm đến đồ ăn"
+                    },
+                    {
+                      "en": "unwind through healthy methods",
+                      "vi": "thư giãn tinh thần bằng những cách lành mạnh"
+                    },
+                    {
+                      "en": "listen to music / read books",
+                      "vi": "nghe nhạc / đọc sách"
+                    },
+                    {
+                      "en": "practice meditation",
+                      "vi": "tập thiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "keep a balanced mindset",
+                      "vi": "giữ tâm lý cân bằng"
+                    },
+                    {
+                      "en": "avoid overeating",
+                      "vi": "tránh ăn quá nhiều"
+                    },
+                    {
+                      "en": "feel sad or anxious",
+                      "vi": "cảm thấy buồn bã hay lo âu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "manage stress effectively",
+                    "vi": "kiểm soát căng thẳng hiệu quả"
+                  },
+                  {
+                    "en": "practice meditation",
+                    "vi": "tập thiền"
+                  },
+                  {
+                    "en": "keep a balanced mindset",
+                    "vi": "giữ tâm lý cân bằng"
+                  },
+                  {
+                    "en": "avoid overeating",
+                    "vi": "tránh ăn quá nhiều"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO KIẾN THỨC DINH DƯỠNG (IMPROVE NUTRITIONAL KNOWLEDGE)",
+                "point_vi": "Cuối cùng, việc nâng cao kiến thức dinh dưỡng đóng vai trò nền tảng để giải quyết bệnh béo phì lâu dài.",
+                "point_en": "Finally, improving nutritional knowledge plays a foundational role in tackling obesity in the long term.",
+                "point_collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "play a foundational role in",
+                    "vi": "đóng vai trò nền tảng trong"
+                  },
+                  {
+                    "en": "tackle obesity in the long term",
+                    "vi": "giải quyết bệnh béo phì lâu dài"
+                  }
+                ],
+                "evidence_vi": "Người trẻ nên hình thành thói quen đọc kỹ nhãn dinh dưỡng khi mua sắm để kiểm soát hàm lượng đường, chất béo và calo. Bên cạnh đó, họ cần ưu tiên sử dụng thực phẩm tươi sống và tự nấu ăn tại nhà thay vì phụ thuộc vào đồ ăn chế biến sẵn.",
+                "evidence_en": "Young people should develop the habit of reading nutrition labels carefully when shopping to monitor sugar, fat, and calorie levels. Additionally, they should prioritize fresh ingredients and home-cooked meals rather than relying on processed foods.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "develop the habit of",
+                      "vi": "hình thành thói quen"
+                    },
+                    {
+                      "en": "read nutrition labels carefully",
+                      "vi": "đọc kỹ nhãn dinh dưỡng"
+                    },
+                    {
+                      "en": "monitor sugar, fat, and calorie levels",
+                      "vi": "kiểm soát hàm lượng đường, chất béo và calo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prioritize fresh ingredients",
+                      "vi": "ưu tiên thực phẩm / nguyên liệu tươi sống"
+                    },
+                    {
+                      "en": "home-cooked meals",
+                      "vi": "bữa ăn tự nấu tại nhà"
+                    },
+                    {
+                      "en": "rely on processed foods",
+                      "vi": "phụ thuộc vào đồ ăn chế biến sẵn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve nutritional knowledge",
+                    "vi": "nâng cao kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "read nutrition labels carefully",
+                    "vi": "đọc kỹ nhãn dinh dưỡng"
+                  },
+                  {
+                    "en": "prioritize fresh ingredients",
+                    "vi": "ưu tiên thực phẩm tươi sống"
+                  },
+                  {
+                    "en": "home-cooked meals",
+                    "vi": "bữa ăn tự nấu tại nhà"
+                  },
+                  {
+                    "en": "processed foods",
+                    "vi": "đồ ăn chế biến sẵn"
                   }
                 ]
               }
             ]
           },
-          "sample_b1": "In recent years, <strong>obesity among young people</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>many young people have unhealthy eating habits</em></strong>. This is because they often eat fast food and drink sugary beverages, so they consume too much fat and sugar every day. Another contributing factor is that <strong><em>many young people do not exercise regularly</em></strong>. As a result, they do not burn enough calories and may gain weight easily. A further reason is that <strong><em>many teenagers lack nutritional knowledge</em></strong>. This means that they may choose unhealthy food and develop poor eating habits.\n\n<strong>To solve this problem, several measures can be taken.</strong> One effective solution is to <strong><em>encourage young people to follow a healthier diet</em></strong>. This is because eating more vegetables and reducing junk food can help them control their weight and improve their health. Another possible measure is to <strong><em>promote regular physical exercise at schools</em></strong>. For example, schools can organize sports activities or encourage students to join exercise clubs after class. Finally, it is important to <strong><em>educate young people about healthy eating habits</em></strong>. This means that they can make healthier choices in their daily lives.\n\nIn conclusion, <strong>obesity among young people</strong> has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
-          "sample_b2": "In recent years, <strong>obesity among young people</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and suggest possible solutions.</strong>\n\n<strong>This issue can be attributed to several key factors.</strong> One major cause is that <strong><em>many young people have unhealthy eating habits</em></strong>. In fact, they frequently consume fast food and sugary drinks. As a result, they may consume excessive calories and gain weight quickly. Another contributing factor is that <strong><em>many young </em></strong><strong><em>individuals</em></strong><strong><em> do not get enough physical activity</em></strong>. They spend little time on sports or outdoor activities. Consequently, they burn less energy and find it difficult to maintain a healthy weight. A further reason is that <strong><em>some</em></strong><strong><em> of</em></strong><strong><em> </em></strong><strong><em>the youth</em></strong><strong><em> lack sufficient knowledge about nutrition</em></strong>. Because of this, they may choose foods that are unhealthy. As a result, they may develop unbalanced eating habits.\n\n<strong>To address this problem, several practical solutions can be implemented.</strong> One effective solution is to <strong><em>encourage healthy eating habits</em></strong>. For example, young people should eat more fruit and vegetables as well as limit fast food. As a result, they can maintain a healthy weight. Another possible measure is to <strong><em>increase physical activity</em></strong>. This means that teenagers should exercise or play sports more regularly. Therefore, they can burn more calories and improve their health. Finally, it is necessary to <strong><em>improve nutrition education</em></strong>. For example, schools can organize nutrition education programmes to help students understand the importance of a balanced diet. As a result, students can make healthier food choices in their daily lives.\n\nIn conclusion, <strong>obesity among young people</strong> is primarily driven by <strong><em>unhealthy eating habits</em></strong>, <strong><em>insufficient physical activity</em></strong>, and <strong><em>limited nutritional knowledge</em></strong>. However, by implementing targeted measures such as <strong><em>encouraging healthy eating habits</em></strong>, <strong><em>increasing physical activity</em></strong>, and <strong><em>improving nutrition education</em></strong>, this issue can be effectively addressed. These actions can help improve the situation in the long term.",
-          "translation_b1": "Trong những năm gần đây, <strong>béo phì ở giới trẻ</strong> đã trở thành mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo những cách khác nhau. <strong>Bài viết này sẽ thảo luận về những nguyên nhân chính của vấn đề này và đề xuất các giải pháp khả thi.</strong>\n\n<strong>Vấn đề này có thể do một vài yếu tố gây ra.</strong> Một nguyên nhân lớn là <strong><em>nhiều người trẻ có thói quen ăn uống không lành mạnh</em></strong>. Điều này là do họ thường ăn thức ăn nhanh và uống nước ngọt có đường, và những thực phẩm này thường chứa một lượng lớn calo. Một yếu tố đóng góp khác là <strong><em>nhiều người trẻ không hoạt động thể chất đầy đủ</em></strong>. Kết quả là, họ dành ít thời gian cho thể thao hoặc các hoạt động ngoài trời và đốt cháy ít calo hơn. Một lý do khác nữa là <strong><em>một số người trẻ không có đủ kiến thức về dinh dưỡng</em></strong>. Hệ quả là, họ có thể lựa chọn những thực phẩm không tốt cho sức khỏe và hình thành thói quen ăn uống không lành mạnh.\n\n<strong>Để giải quyết vấn đề này, một số biện pháp có thể được thực hiện.</strong> Một giải pháp hiệu quả là <strong><em>khuyến khích thói quen ăn uống lành mạnh</em></strong>. Lý do chính là người trẻ nên ăn nhiều trái cây và rau củ thay vì thức ăn nhanh để duy trì sức khỏe tốt hơn. Một biện pháp khả thi khác là <strong><em>tăng cường hoạt động thể chất</em></strong>. Ví dụ, người trẻ nên tập thể dục hoặc chơi thể thao thường xuyên hơn để đốt cháy nhiều calo hơn. Cuối cùng, điều quan trọng là phải <strong><em>cải thiện giáo dục dinh dưỡng</em></strong>. Do đó, các trường học có thể giúp học sinh hiểu được tầm quan trọng của một chế độ ăn uống cân bằng và một lối sống lành mạnh.\n\nTóm lại, <strong>béo phì ở giới trẻ</strong> do nhiều yếu tố gây ra và đòi hỏi những giải pháp thực tế. Bằng cách giải quyết các nguyên nhân và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm thiểu trong tương lai. Những hành động này có thể giúp tạo ra những thay đổi tích cực cho cả cá nhân và xã hội.",
-          "translation_b2": "Trong những năm gần đây, <strong>béo phì ở giới trẻ</strong> đã trở thành mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra một số thách thức cho cả cá nhân và xã hội. <strong>Bài viết này sẽ xem xét các nguyên nhân chính của vấn đề này và đề xuất các giải pháp khả thi.</strong>\n\n<strong>Vấn đề này có thể xuất phát từ một vài yếu tố then chốt.</strong> Một nguyên nhân lớn là <strong><em>nhiều người trẻ có thói quen ăn uống không lành mạnh</em></strong>. Trên thực tế, họ thường xuyên tiêu thụ thức ăn nhanh và đồ uống có đường. Kết quả là, họ có thể hấp thụ lượng calo dư thừa và tăng cân nhanh chóng. Một yếu tố đóng góp khác là <strong><em>nhiều cá nhân trẻ tuổi không hoạt động thể chất đầy đủ</em></strong>. Họ dành ít thời gian cho thể thao hoặc các hoạt động ngoài trời. Hệ quả là, họ đốt cháy ít năng lượng hơn và gặp khó khăn trong việc duy trì cân nặng khỏe mạnh. Một lý do khác nữa là <strong><em>một số người trẻ thiếu kiến thức đầy đủ về dinh dưỡng</em></strong>. Vì điều này, họ có thể lựa chọn những thực phẩm không tốt cho sức khỏe. Kết quả là, họ có thể hình thành thói quen ăn uống không cân bằng.\n\n<strong>Để giải quyết vấn đề này, một số giải pháp thực tế có thể được thực hiện.</strong> Một giải pháp hiệu quả là <strong><em>khuyến khích thói quen ăn uống lành mạnh</em></strong>. Ví dụ, người trẻ nên ăn nhiều trái cây và rau củ hơn cũng như hạn chế thức ăn nhanh. Kết quả là, họ có thể duy trì cân nặng khỏe mạnh. Một biện pháp khả thi khác là <strong><em>tăng cường hoạt động thể chất</em></strong>. Điều này có nghĩa là thanh thiếu niên nên tập thể dục hoặc chơi thể thao thường xuyên hơn. Do đó, họ có thể đốt cháy nhiều calo hơn và cải thiện sức khỏe. Cuối cùng, cần phải <strong><em>cải thiện giáo dục dinh dưỡng</em></strong>. Ví dụ, các trường học có thể tổ chức các chương trình giáo dục dinh dưỡng để giúp học sinh hiểu được tầm quan trọng của một chế độ ăn uống cân bằng. Kết quả là, học sinh có thể đưa ra những lựa chọn thực phẩm lành mạnh hơn trong cuộc sống hàng ngày.\n\nTóm lại, <strong>béo phì ở giới trẻ</strong> chủ yếu do <strong><em>thói quen ăn uống không lành mạnh</em></strong>, <strong><em>hoạt động thể chất không đầy đủ</em></strong>, và <strong><em>kiến thức dinh dưỡng hạn chế</em></strong>. Tuy như vậy, bằng cách thực hiện các biện pháp mục tiêu như <strong><em>khuyến khích thói quen ăn uống lành mạnh</em></strong>, <strong><em>tăng cường hoạt động thể chất</em></strong>, và <strong><em>cải thiện giáo dục dinh dưỡng</em></strong>, vấn đề này có thể được giải quyết một cách hiệu quả. Những hành động này có thể giúp cải thiện tình hình trong dài hạn.",
-          "key_vocab_notes": [
-            {
-              "en": "unhealthy eating habits",
-              "vi": "thói quen ăn uống không lành mạnh"
-            },
-            {
-              "en": "consume fast food",
-              "vi": "tiêu thụ thức ăn nhanh"
-            },
-            {
-              "en": "sugary drinks",
-              "vi": "đồ uống ngọt / đồ uống có đường"
-            },
-            {
-              "en": "excessive calories",
-              "vi": "lượng calo dư thừa"
-            },
-            {
-              "en": "gain weight",
-              "vi": "tăng cân"
-            },
-            {
-              "en": "physical activity",
-              "vi": "hoạt động thể chất"
-            },
-            {
-              "en": "outdoor activities",
-              "vi": "hoạt động ngoài trời"
-            },
-            {
-              "en": "burn energy",
-              "vi": "đốt cháy năng lượng"
-            },
-            {
-              "en": "maintain a healthy weight",
-              "vi": "duy trì cân nặng hợp lý"
-            },
-            {
-              "en": "spend little time on",
-              "vi": "dành ít thời gian cho"
-            },
-            {
-              "en": "sufficient knowledge",
-              "vi": "kiến thức đầy đủ"
-            },
-            {
-              "en": "nutrition",
-              "vi": "dinh dưỡng"
-            },
-            {
-              "en": "unhealthy foods",
-              "vi": "thực phẩm không tốt cho sức khỏe"
-            },
-            {
-              "en": "unbalanced eating habits",
-              "vi": "thói quen ăn uống không cân bằng"
-            },
-            {
-              "en": "healthy diet",
-              "vi": "chế độ ăn uống lành mạnh"
-            },
-            {
-              "en": "healthy eating habits",
-              "vi": "thói quen ăn uống lành mạnh"
-            },
-            {
-              "en": "fruit and vegetables",
-              "vi": "trái cây và rau củ"
-            },
-            {
-              "en": "maintain a healthy weight",
-              "vi": "duy trì cân nặng hợp lý"
-            },
-            {
-              "en": "healthy diet",
-              "vi": "chế độ ăn uống lành mạnh"
-            },
-            {
-              "en": "increase physical activity",
-              "vi": "tăng cường hoạt động thể chất"
-            },
-            {
-              "en": "exercise regularly",
-              "vi": "tập thể dục thường xuyên"
-            },
-            {
-              "en": "burn calories",
-              "vi": "đốt cháy calo"
-            },
-            {
-              "en": "improve health",
-              "vi": "cải thiện sức khỏe"
-            },
-            {
-              "en": "nutrition education",
-              "vi": "giáo dục dinh dưỡng"
-            },
-            {
-              "en": "nutrition education programmes",
-              "vi": "chương trình giáo dục dinh dưỡng"
-            },
-            {
-              "en": "balanced diet",
-              "vi": "chế độ ăn uống cân bằng"
-            },
-            {
-              "en": "understand the importance of",
-              "vi": "hiểu tầm quan trọng của"
-            },
-            {
-              "en": "healthier food choices",
-              "vi": "lựa chọn thực phẩm lành mạnh hơn"
-            },
-            {
-              "en": "daily lives",
-              "vi": "cuộc sống hằng ngày"
-            }
-          ],
           "vocab_step": {
             "theme": "Bệnh béo phì ở giới trẻ (Obesity Among Young People)",
-            "overview": "Hệ thống từ vựng về chế độ ăn uống, lối sống ít vận động, các nguy cơ bệnh tật và giải pháp hình thành lối sống lành mạnh.",
+            "overview": "Hệ thống từ vựng và cụm từ cốt lõi bao quát đầy đủ 5 Nguyên nhân và 5 Giải pháp trên sơ đồ tư duy (chế độ ăn, vận động, nếp sống sinh hoạt, áp lực tâm lý và kiến thức dinh dưỡng), giúp học viên chuyển hóa trôi chảy sang Bước 3 (Tập diễn đạt ý tưởng).",
             "single_words": [
               {
                 "word": "obesity",
                 "ipa": "/əʊˈbiː.sə.ti/",
                 "pos": "noun",
-                "level": "B2",
+                "level": "B1, B2",
                 "vi": "bệnh béo phì",
                 "family": "obese (adj)",
-                "example_en": "Childhood obesity has become a serious public health crisis.",
-                "example_vi": "Béo phì ở trẻ em đã trở thành một cuộc khủng hoảng y tế công cộng nghiêm trọng."
-              },
-              {
-                "word": "sedentary",
-                "ipa": "/ˈsed.ən.tər.i/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "ít vận động, ngồi nhiều",
-                "family": "sedentariness (n)",
-                "example_en": "A sedentary lifestyle contributes heavily to excessive weight gain.",
-                "example_vi": "Lối sống ít vận động góp phần lớn vào việc tăng cân quá mức."
-              },
-              {
-                "word": "nutrition",
-                "ipa": "/njuːˈtrɪʃ.ən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "dinh dưỡng",
-                "family": "nutritious (adj), nutrient (n), nutritionist (n)",
-                "example_en": "Good nutrition is essential for teenagers' physical development.",
-                "example_vi": "Dinh dưỡng tốt là điều thiết yếu cho sự phát triển thể chất của thanh thiếu niên."
-              },
-              {
-                "word": "calorie",
-                "ipa": "/ˈkæl.ər.i/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "calo (năng lượng thực phẩm)",
-                "family": "caloric (adj)",
-                "example_en": "Fast food meals often contain excessive calories and fat.",
-                "example_vi": "Các bữa ăn nhanh thường chứa quá nhiều calo và chất béo."
-              },
-              {
-                "word": "diabetes",
-                "ipa": "/ˌdaɪ.əˈbiː.tiːz/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "bệnh tiểu đường",
-                "family": "diabetic (adj/n)",
-                "example_en": "Obesity significantly increases the risk of type 2 diabetes.",
-                "example_vi": "Béo phì làm tăng đáng kể nguy cơ mắc bệnh tiểu đường tuýp 2."
-              },
-              {
-                "word": "cardiovascular",
-                "ipa": "/ˌkɑː.di.əʊˈvæs.kjə.lər/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "thuộc tim mạch",
-                "family": "cardio (n)",
-                "example_en": "Regular exercise protects against cardiovascular disease.",
-                "example_vi": "Tập thể dục thường xuyên giúp phòng chống bệnh tim mạch."
-              },
-              {
-                "word": "metabolism",
-                "ipa": "/məˈtæb.əl.ɪ.zəm/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự trao đổi chất",
-                "family": "metabolic (adj)",
-                "example_en": "Physical activity speeds up the body's metabolism.",
-                "example_vi": "Hoạt động thể chất đẩy nhanh quá trình trao đổi chất của cơ thể."
-              },
-              {
-                "word": "portion",
-                "ipa": "/ˈpɔː.ʃən/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "khẩu phần ăn",
-                "family": "portion (v)",
-                "example_en": "Controlling portion sizes helps prevent overeating.",
-                "example_vi": "Kiểm soát kích cỡ khẩu phần ăn giúp ngăn ngừa ăn quá nhiều."
-              },
-              {
-                "word": "beverage",
-                "ipa": "/ˈbev.ər.ɪdʒ/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "đồ uống",
-                "family": "beverages (pl)",
-                "example_en": "Sugary beverages like soda contribute to weight gain.",
-                "example_vi": "Các loại đồ uống có đường như nước ngọt có ga góp phần gây tăng cân."
-              },
-              {
-                "word": "lifestyle",
-                "ipa": "/ˈlaɪf.staɪl/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "lối sống",
-                "family": "lifestyles (pl)",
-                "example_en": "Adopting a healthy lifestyle requires balanced meals and daily sports.",
-                "example_vi": "Theo đuổi lối sống lành mạnh đòi hỏi bữa ăn cân bằng và thể thao hằng ngày."
-              },
-              {
-                "word": "processed",
-                "ipa": "/ˈprəʊ.sest/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "đã qua chế biến (sẵn)",
-                "family": "process (v/n)",
-                "example_en": "Processed foods often contain high levels of sodium and preservatives.",
-                "example_vi": "Thực phẩm chế biến sẵn thường chứa lượng lớn muối và chất bảo quản."
-              },
-              {
-                "word": "habit",
-                "ipa": "/ˈhæb.ɪt/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "thói quen",
-                "family": "habitual (adj), habitually (adv)",
-                "example_en": "Healthy eating habits should be formed from early childhood.",
-                "example_vi": "Thói quen ăn uống lành mạnh nên được hình thành từ thuở nhỏ."
+                "example_en": "Youth obesity has become a serious health concern worldwide.",
+                "example_vi": "Béo phì ở giới trẻ đã trở thành mối lo ngại sức khỏe nghiêm trọng trên toàn cầu."
               },
               {
                 "word": "overweight",
@@ -113685,713 +114507,575 @@ const ESSAY_DATA = [
                 "level": "B1, B2",
                 "vi": "thừa cân",
                 "family": "weight (n)",
-                "example_en": "More teenagers are becoming overweight due to screen time.",
-                "example_vi": "Ngày càng nhiều thanh thiếu niên bị thừa cân do thời gian ngồi trước màn hình."
+                "example_en": "Many teenagers become overweight because they eat too much fast food.",
+                "example_vi": "Nhiều thanh thiếu niên bị thừa cân vì ăn quá nhiều thức ăn nhanh."
               },
               {
-                "word": "exercise",
-                "ipa": "/ˈek.sə.saɪz/",
+                "word": "diet",
+                "ipa": "/ˈdaɪ.ət/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chế độ ăn uống",
+                "family": "dietary (adj), dietician (n)",
+                "example_en": "Following a balanced diet is essential for maintaining a healthy weight.",
+                "example_vi": "Tuân theo chế độ ăn uống cân bằng là điều thiết yếu để duy trì cân nặng hợp lý."
+              },
+              {
+                "word": "calorie",
+                "ipa": "/ˈkæl.ər.i/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "calo (đơn vị năng lượng thực phẩm)",
+                "family": "caloric (adj), high-calorie (adj)",
+                "example_en": "Fried dishes and soft drinks contain excessive calories.",
+                "example_vi": "Đồ chiên rán và nước ngọt có ga chứa lượng calo dư thừa."
+              },
+              {
+                "word": "sedentary",
+                "ipa": "/ˈsed.ən.tər.i/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "ít vận động, ngồi nhiều",
+                "family": "sedentariness (n)",
+                "example_en": "A sedentary lifestyle leads to low calorie burning and weight gain.",
+                "example_vi": "Lối sống ít vận động dẫn đến đốt cháy ít calo và tăng cân."
+              },
+              {
+                "word": "inactive",
+                "ipa": "/ɪnˈæk.tɪv/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "thiếu năng động, ít vận động",
+                "family": "inactivity (n), active (adj)",
+                "example_en": "Young people who live an inactive lifestyle rarely burn enough energy.",
+                "example_vi": "Những người trẻ có lối sống ít vận động hiếm khi đốt cháy đủ năng lượng."
+              },
+              {
+                "word": "routine",
+                "ipa": "/ruːˈtiːn/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "nếp sống, thói quen sinh hoạt hằng ngày",
+                "family": "routinely (adv)",
+                "example_en": "Building a healthy daily routine helps stabilize body weight.",
+                "example_vi": "Xây dựng nếp sống hằng ngày khoa học giúp ổn định cân nặng cơ thể."
+              },
+              {
+                "word": "metabolism",
+                "ipa": "/məˈtæb.əl.ɪ.zəm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "quá trình trao đổi chất",
+                "family": "metabolic (adj)",
+                "example_en": "Staying up late and getting insufficient sleep can disrupt metabolism.",
+                "example_vi": "Thức khuya và ngủ không đủ giấc có thể làm rối loạn quá trình trao đổi chất."
+              },
+              {
+                "word": "psychological",
+                "ipa": "/ˌsaɪ.kəˈlɒdʒ.ɪ.kəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "thuộc về tâm lý",
+                "family": "psychology (n), psychologically (adv)",
+                "example_en": "Psychological pressure from exams often triggers unhealthy snacking.",
+                "example_vi": "Áp lực tâm lý từ thi cử thường kích thích thói quen ăn vặt thiếu lành mạnh."
+              },
+              {
+                "word": "anxiety",
+                "ipa": "/æŋˈzaɪ.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự lo âu, bất an",
+                "family": "anxious (adj), anxiously (adv)",
+                "example_en": "Prolonged stress and anxiety can cause people to overeat.",
+                "example_vi": "Căng thẳng và lo âu kéo dài có thể khiến mọi người ăn quá nhiều."
+              },
+              {
+                "word": "emotional",
+                "ipa": "/ɪˈməʊ.ʃən.əl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "theo cảm xúc, thuộc cảm xúc",
+                "family": "emotion (n), emotionally (adv)",
+                "example_en": "Many stressed students turn to emotional eating to feel better.",
+                "example_vi": "Nhiều học sinh căng thẳng tìm đến việc ăn uống theo cảm xúc để giải tỏa."
+              },
+              {
+                "word": "nutrition",
+                "ipa": "/njuːˈtrɪʃ.ən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "dinh dưỡng",
+                "family": "nutritional (adj), nutritious (adj), nutrient (n)",
+                "example_en": "A lack of basic knowledge about nutrition results in poor meal choices.",
+                "example_vi": "Thiếu kiến thức cơ bản về dinh dưỡng dẫn đến những lựa chọn bữa ăn kém lành mạnh."
+              },
+              {
+                "word": "portion",
+                "ipa": "/ˈpɔː.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "khẩu phần ăn",
+                "family": "portion size (n.phr)",
+                "example_en": "Knowing how to balance portion sizes prevents excessive calorie intake.",
+                "example_vi": "Biết cách cân đối khẩu phần ăn giúp ngăn ngừa nạp calo quá mức."
+              },
+              {
+                "word": "label",
+                "ipa": "/ˈleɪ.bəl/",
                 "pos": "noun/verb",
                 "level": "B1, B2",
-                "vi": "tập thể dục",
-                "family": "exercising (n)",
-                "example_en": "Teens should get at least 60 minutes of exercise every day.",
-                "example_vi": "Thanh thiếu niên nên vận động thể chất ít nhất 60 phút mỗi ngày."
+                "vi": "nhãn mác (nhãn dinh dưỡng)",
+                "family": "nutrition label (n.phr)",
+                "example_en": "Consumers should read nutrition labels carefully before buying packaged food.",
+                "example_vi": "Người tiêu dùng nên đọc kỹ nhãn dinh dưỡng trước khi mua thực phẩm đóng gói."
               },
               {
-                "word": "dietary",
-                "ipa": "/ˈdaɪ.ə.tər.i/",
+                "word": "meditation",
+                "ipa": "/ˌmed.ɪˈteɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thiền định",
+                "family": "meditate (v)",
+                "example_en": "Practicing meditation is a great way to relax and manage stress.",
+                "example_vi": "Tập thiền là một cách tuyệt vời để thư giãn và kiểm soát căng thẳng."
+              },
+              {
+                "word": "overeat",
+                "ipa": "/ˌəʊ.vərˈiːt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "ăn quá nhiều",
+                "family": "overeating (n)",
+                "example_en": "Managing stress helps young people avoid overeating when feeling sad.",
+                "example_vi": "Kiểm soát căng thẳng giúp người trẻ tránh ăn quá nhiều khi cảm thấy buồn."
+              },
+              {
+                "word": "schedule",
+                "ipa": "/ˈʃed.juːl/",
+                "pos": "noun/verb",
+                "level": "B1, B2",
+                "vi": "lịch trình, thời gian biểu",
+                "family": "scheduled (adj)",
+                "example_en": "Making a proper schedule for meals and workouts builds healthy habits.",
+                "example_vi": "Lập lịch trình hợp lý cho bữa ăn và tập luyện giúp hình thành thói quen tốt."
+              },
+              {
+                "word": "processed",
+                "ipa": "/ˈprəʊ.sest/",
                 "pos": "adj",
-                "level": "B2",
-                "vi": "thuộc về chế độ ăn uống",
-                "family": "diet (n), dietician (n)",
-                "example_en": "Making dietary changes is vital to manage weight.",
-                "example_vi": "Thay đổi chế độ ăn uống là điều sống còn để kiểm soát cân nặng."
+                "level": "B1, B2",
+                "vi": "chế biến sẵn",
+                "family": "process (v/n)",
+                "example_en": "People should choose fresh ingredients instead of relying on processed foods.",
+                "example_vi": "Mọi người nên ưu tiên nguyên liệu tươi thay vì phụ thuộc vào thực phẩm chế biến sẵn."
               },
               {
-                "word": "stamina",
-                "ipa": "/ˈstæm.ɪ.nə/",
-                "pos": "noun",
+                "word": "accumulate",
+                "ipa": "/əˈkjuː.mjə.leɪt/",
+                "pos": "verb",
                 "level": "B2",
-                "vi": "sức bền, thể lực",
-                "family": "endurance (synonym)",
-                "example_en": "Regular running builds physical stamina and burns calories.",
-                "example_vi": "Chạy bộ thường xuyên xây dựng sức bền thể chất và đốt cháy calo."
-              },
-              {
-                "word": "curriculum",
-                "ipa": "/kəˈrɪk.jə.ləm/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chương trình giảng dạy",
-                "family": "curricular (adj)",
-                "example_en": "Physical education should be an essential part of the school curriculum.",
-                "example_vi": "Giáo dục thể chất nên là một phần thiết yếu trong chương trình học."
+                "vi": "tích tụ, tích lũy",
+                "family": "accumulation (n)",
+                "example_en": "Without regular exercise, the body gradually accumulates excess fat.",
+                "example_vi": "Nếu không tập thể dục đều đặn, cơ thể sẽ dần tích tụ mỡ thừa."
               },
               {
                 "word": "intake",
                 "ipa": "/ˈɪn.teɪk/",
                 "pos": "noun",
                 "level": "B2",
-                "vi": "lượng tiêu thụ",
-                "family": "take in (v)",
-                "example_en": "Reducing sugar intake helps stabilize energy levels.",
-                "example_vi": "Cắt giảm lượng đường tiêu thụ giúp ổn định mức năng lượng."
+                "vi": "lượng nạp vào / tiêu thụ",
+                "family": "take in (v.phr)",
+                "example_en": "Limiting sugary drinks is the fastest way to cut daily calorie intake.",
+                "example_vi": "Hạn chế đồ uống có đường là cách nhanh nhất để cắt giảm lượng calo nạp hằng ngày."
               },
               {
-                "word": "canteen",
-                "ipa": "/kænˈtiːn/",
+                "word": "prioritize",
+                "ipa": "/praɪˈɒr.ə.taɪz/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "ưu tiên",
+                "family": "priority (n)",
+                "example_en": "Families should prioritize fresh vegetables and home-cooked meals.",
+                "example_vi": "Các gia đình nên ưu tiên rau tươi và bữa ăn tự nấu tại nhà."
+              },
+              {
+                "word": "stabilize",
+                "ipa": "/ˈsteɪ.bə.laɪz/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "ổn định",
+                "family": "stability (n), stable (adj)",
+                "example_en": "Getting enough sleep helps stabilize hunger-controlling hormones.",
+                "example_vi": "Ngủ đủ giấc giúp ổn định các nội tiết tố kiểm soát cơn đói."
+              },
+              {
+                "word": "consume",
+                "ipa": "/kənˈsjuːm/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "tiêu thụ (thức ăn, đồ uống)",
+                "family": "consumption (n), consumer (n)",
+                "example_en": "Many teenagers frequently consume fast food and sugary beverages.",
+                "example_vi": "Nhiều thanh thiếu niên thường xuyên tiêu thụ thức ăn nhanh và đồ uống có đường."
+              },
+              {
+                "word": "pressure",
+                "ipa": "/ˈpreʃ.ər/",
                 "pos": "noun",
                 "level": "B1, B2",
-                "vi": "căng tin trường học",
-                "family": "cafeteria (synonym)",
-                "example_en": "School canteens should serve fresh vegetables instead of fried snacks.",
-                "example_vi": "Căng tin trường học nên phục vụ rau củ tươi thay vì đồ ăn nhẹ chiên rán."
+                "vi": "áp lực",
+                "family": "pressurize (v)",
+                "example_en": "Prolonged psychological pressure can cause unhealthy eating habits.",
+                "example_vi": "Áp lực tâm lý kéo dài có thể gây ra thói quen ăn uống không lành mạnh."
               },
               {
-                "word": "initiative",
-                "ipa": "/ɪˈnɪʃ.ə.tɪv/",
+                "word": "prevent",
+                "ipa": "/prɪˈvent/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "phòng tránh, ngăn ngừa",
+                "family": "prevention (n), preventive (adj)",
+                "example_en": "Daily exercise and balanced meals help prevent obesity effectively.",
+                "example_vi": "Tập luyện hằng ngày và bữa ăn cân bằng giúp phòng tránh béo phì hiệu quả."
+              },
+              {
+                "word": "hormone",
+                "ipa": "/ˈhɔː.məʊn/",
                 "pos": "noun",
                 "level": "B2",
-                "vi": "sáng kiến, giải pháp",
-                "family": "initiate (v), initial (adj)",
-                "example_en": "Community sports initiatives motivate youth to get active.",
-                "example_vi": "Các sáng kiến thể thao cộng đồng thúc đẩy giới trẻ vận động tích cực."
+                "vi": "nội tiết tố, hoóc-môn",
+                "family": "hormonal (adj)",
+                "example_en": "Sufficient sleep helps stabilize hormones that regulate hunger.",
+                "example_vi": "Ngủ đủ giấc giúp ổn định các nội tiết tố điều hòa cảm giác đói."
+              },
+              {
+                "word": "fiber",
+                "ipa": "/ˈfaɪ.bər/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "chất xơ",
+                "family": "high-fiber (adj)",
+                "example_en": "Green vegetables and fresh fruit provide essential fiber and vitamins.",
+                "example_vi": "Rau xanh và trái cây tươi cung cấp chất xơ và vitamin thiết yếu."
+              },
+              {
+                "word": "unwind",
+                "ipa": "/ʌnˈwaɪnd/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "thư giãn, thả lỏng tinh thần",
+                "family": "relax (synonym)",
+                "example_en": "Reading books and meditating help young people unwind after stressful days.",
+                "example_vi": "Đọc sách và tập thiền giúp người trẻ thư giãn sau những ngày căng thẳng."
+              },
+              {
+                "word": "monitor",
+                "ipa": "/ˈmɒn.ɪ.tər/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "theo dõi, kiểm soát",
+                "family": "monitoring (n)",
+                "example_en": "Reading nutrition labels helps shoppers monitor sugar and calorie levels.",
+                "example_vi": "Đọc nhãn dinh dưỡng giúp người mua sắm kiểm soát lượng đường và calo."
               }
             ],
             "collocation_groups": [
               {
                 "id": "causes",
-                "name": "Nhóm Collocations: Nguyên nhân béo phì (Causes of Youth Obesity)",
+                "name": "Nhóm Collocations: Nguyên nhân gây béo phì (5 Causes)",
                 "icon": "🍔",
                 "badge": "Thân bài 1 (Body 1)",
                 "items": [
                   {
-                    "en": "consume junk food",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "vi": "tiêu thụ đồ ăn vặt / thức ăn nhanh",
-                    "example": "Teenagers frequently consume junk food and sugary sodas."
+                    "en": "unhealthy / unbalanced diet",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "chế độ ăn không lành mạnh / mất cân đối",
+                    "example_en": "Many young people gain weight because they follow an unhealthy diet.",
+                    "example_vi": "Nhiều người trẻ tăng cân vì họ theo đuổi một chế độ ăn không lành mạnh."
                   },
                   {
-                    "en": "sedentary lifestyle",
+                    "en": "fast food and fried dishes",
                     "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "thức ăn nhanh và đồ chiên rán",
+                    "example_en": "Teenagers frequently consume fast food and fried dishes for convenience.",
+                    "example_vi": "Thanh thiếu niên thường xuyên tiêu thụ thức ăn nhanh và đồ chiên rán vì tiện lợi."
+                  },
+                  {
+                    "en": "excessive sugar, fat, and calories",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "dư thừa đường, chất béo và calo",
+                    "example_en": "Processed snacks contain excessive sugar, fat, and calories.",
+                    "example_vi": "Đồ ăn vặt chế biến sẵn chứa dư thừa đường, chất béo và calo."
+                  },
+                  {
+                    "en": "sedentary / inactive lifestyle",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "lối sống ít vận động / ngồi nhiều",
+                    "example_en": "A sedentary lifestyle is a major cause of obesity among young people.",
+                    "example_vi": "Lối sống ít vận động là nguyên nhân chính gây béo phì ở giới trẻ."
+                  },
+                  {
+                    "en": "sit in front of screens for hours",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "ngồi hàng giờ trước màn hình (TV, điện thoại, game)",
+                    "example_en": "Students often sit in front of screens for hours playing video games.",
+                    "example_vi": "Học sinh thường ngồi hàng giờ trước màn hình chơi trò chơi điện tử."
+                  },
+                  {
+                    "en": "burn very few calories",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "đốt cháy rất ít calo",
+                    "example_en": "Because they rarely exercise, their bodies burn very few calories.",
+                    "example_vi": "Vì ít tập thể dục, cơ thể họ đốt cháy rất ít calo."
+                  },
+                  {
+                    "en": "accumulate excess fat",
+                    "type": "v.phr",
                     "level": "B2",
-                    "vi": "lối sống ít vận động",
-                    "example": "Playing video games for hours leads to a sedentary lifestyle."
+                    "vi": "tích tụ mỡ thừa",
+                    "example_en": "Low energy expenditure causes the body to gradually accumulate excess fat.",
+                    "example_vi": "Tiêu hao năng lượng thấp khiến cơ thể dần tích tụ mỡ thừa."
                   },
                   {
-                    "en": "excessive screen time",
+                    "en": "unhealthy / unscientific daily routine",
                     "type": "n.phr",
-                    "level": "B2",
-                    "vi": "thời gian ngồi trước màn hình quá mức",
-                    "example": "Excessive screen time replaces outdoor sports and physical games."
+                    "level": "B1, B2",
+                    "vi": "thói quen sinh hoạt thiếu khoa học",
+                    "example_en": "An unscientific daily routine seriously affects weight control.",
+                    "example_vi": "Thói quen sinh hoạt thiếu khoa học ảnh hưởng nghiêm trọng đến việc kiểm soát cân nặng."
                   },
                   {
-                    "en": "high-calorie snacks",
+                    "en": "eat in a hurry",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "ăn uống vội vàng",
+                    "example_en": "Busy students often eat in a hurry and chew poorly.",
+                    "example_vi": "Học sinh bận rộn thường ăn uống vội vàng và nhai không kỹ."
+                  },
+                  {
+                    "en": "eat / snack late at night",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "hay ăn khuya / ăn vặt vào ban đêm",
+                    "example_en": "Eating late at night right before bed easily causes weight gain.",
+                    "example_vi": "Ăn khuya ngay trước khi đi ngủ rất dễ gây tăng cân."
+                  },
+                  {
+                    "en": "stay up late and get insufficient sleep",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "thức khuya và ngủ không đủ giấc",
+                    "example_en": "Young people who stay up late and get insufficient sleep tend to gain weight.",
+                    "example_vi": "Những người trẻ thức khuya và ngủ không đủ giấc có xu hướng tăng cân."
+                  },
+                  {
+                    "en": "disrupt metabolism",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "làm rối loạn quá trình trao đổi chất",
+                    "example_en": "Poor sleeping habits can disrupt metabolism and increase appetite.",
+                    "example_vi": "Thói quen ngủ kém có thể làm rối loạn quá trình trao đổi chất và tăng cảm giác thèm ăn."
+                  },
+                  {
+                    "en": "prolonged stress and anxiety",
                     "type": "n.phr",
-                    "level": "B1",
-                    "vi": "đồ ăn nhẹ nhiều calo",
-                    "example": "Eating high-calorie snacks between meals causes rapid weight gain."
+                    "level": "B1, B2",
+                    "vi": "căng thẳng và lo âu kéo dài",
+                    "example_en": "Prolonged stress and anxiety push many students toward unhealthy snacks.",
+                    "example_vi": "Căng thẳng và lo âu kéo dài đẩy nhiều học sinh tìm đến đồ ăn vặt thiếu lành mạnh."
                   },
                   {
-                    "en": "lack of physical activity",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "vi": "thiếu hoạt động thể chất",
-                    "example": "A lack of physical activity impairs cardiovascular fitness."
-                  },
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh",
+                    "en": "turn to emotional eating",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "sugary beverages",
-                    "vi": "đồ uống có đường",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
-                  },
-                  {
-                    "en": "gain weight easily",
-                    "vi": "dễ bị tăng cân",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
-                  },
-                  {
-                    "en": "choose unhealthy food",
-                    "vi": "chọn thực phẩm không lành mạnh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many teenagers lack nutritional knowledge.",
-                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "follow a healthier diet",
-                    "vi": "tuân theo chế độ ăn lành mạnh hơn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
-                  },
-                  {
-                    "en": "reducing junk food",
-                    "vi": "giảm đồ ăn vặt",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
-                  },
-                  {
-                    "en": "promote regular physical exercise",
-                    "vi": "thúc đẩy tập thể dục thường xuyên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
-                  },
-                  {
-                    "en": "exercise clubs",
-                    "vi": "câu lạc bộ thể dục thể thao",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "burn enough calories",
-                    "vi": "đốt cháy đủ calo",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
+                    "level": "B1, B2",
+                    "vi": "ăn uống theo cảm xúc để giải tỏa",
+                    "example_en": "When feeling overwhelmed, some people turn to emotional eating to relieve stress.",
+                    "example_vi": "Khi cảm thấy quá tải, một số người ăn uống theo cảm xúc để giải tỏa căng thẳng."
                   },
                   {
                     "en": "lack nutritional knowledge",
-                    "vi": "thiếu kiến thức về dinh dưỡng",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many teenagers lack nutritional knowledge.",
-                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng."
+                    "level": "B1, B2",
+                    "vi": "thiếu kiến thức dinh dưỡng",
+                    "example_en": "Many teenagers lack nutritional knowledge and choose unhealthy meals.",
+                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức dinh dưỡng và chọn các bữa ăn kém lành mạnh."
                   },
                   {
-                    "en": "eating more vegetables",
-                    "vi": "ăn nhiều rau củ hơn",
+                    "en": "balance portion sizes",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
+                    "level": "B1, B2",
+                    "vi": "cân đối khẩu phần ăn",
+                    "example_en": "Without guidance, youth do not know how to balance portion sizes properly.",
+                    "example_vi": "Nếu không có hướng dẫn, người trẻ không biết cách cân đối khẩu phần ăn hợp lý."
                   },
                   {
-                    "en": "control their weight",
-                    "vi": "kiểm soát cân nặng",
+                    "en": "recognize high-calorie foods",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
+                    "level": "B1, B2",
+                    "vi": "nhận biết thực phẩm giàu calo",
+                    "example_en": "Consumers often find it hard to recognize high-calorie foods with hidden sugar.",
+                    "example_vi": "Người tiêu dùng thường khó nhận biết thực phẩm giàu calo chứa nhiều đường ẩn."
                   },
                   {
-                    "en": "as a result",
-                    "vi": "nhờ đó / kết quả là",
+                    "en": "gain weight easily / rapidly",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
-                  },
-                  {
-                    "en": "sports activities",
-                    "vi": "các hoạt động thể thao",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
-                  },
-                  {
-                    "en": "educate young people",
-                    "vi": "giáo dục người trẻ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "make healthier choices",
-                    "vi": "đưa ra những lựa chọn lành mạnh hơn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "sugary drinks",
-                    "vi": "đồ uống ngọt / đồ uống có đường",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "gain weight",
-                    "vi": "tăng cân",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "physical activity",
-                    "vi": "hoạt động thể chất",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "burn energy",
-                    "vi": "đốt cháy năng lượng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "spend little time on",
-                    "vi": "dành ít thời gian cho",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "increase physical activity",
-                    "vi": "tăng cường hoạt động thể chất",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "sufficient knowledge",
-                    "vi": "kiến thức đầy đủ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "unhealthy foods",
-                    "vi": "thực phẩm không tốt cho sức khỏe",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "healthy diet",
-                    "vi": "chế độ ăn uống lành mạnh",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Encourage healthy eating habits.",
-                    "example_vi": "Khuyến khích chế độ ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "improve health",
-                    "vi": "cải thiện sức khỏe",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Increase physical activity.",
-                    "example_vi": "Tăng cường hoạt động thể chất."
-                  },
-                  {
-                    "en": "nutrition education",
-                    "vi": "giáo dục dinh dưỡng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "balanced diet",
-                    "vi": "chế độ ăn uống cân bằng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "healthier food choices",
-                    "vi": "lựa chọn thực phẩm lành mạnh hơn",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
+                    "level": "B1, B2",
+                    "vi": "tăng cân dễ dàng / nhanh chóng",
+                    "example_en": "Eating too much fat and exercising little makes people gain weight rapidly.",
+                    "example_vi": "Ăn quá nhiều chất béo và ít vận động khiến mọi người tăng cân nhanh chóng."
                   }
                 ]
               },
               {
                 "id": "solutions",
-                "name": "Nhóm Collocations: Giải pháp phòng chống (Solutions & Healthy Habits)",
+                "name": "Nhóm Collocations: Giải pháp phòng chống béo phì (5 Solutions)",
                 "icon": "🥗",
                 "badge": "Thân bài 2 (Body 2)",
                 "items": [
                   {
-                    "en": "balanced diet",
+                    "en": "follow / adopt a balanced and healthy diet",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "ăn uống cân bằng và lành mạnh",
+                    "example_en": "One effective solution is to adopt a balanced and healthy diet.",
+                    "example_vi": "Một giải pháp hiệu quả là xây dựng chế độ ăn uống cân bằng và lành mạnh."
+                  },
+                  {
+                    "en": "green vegetables and fresh fruit",
                     "type": "n.phr",
-                    "level": "B1",
-                    "vi": "chế độ ăn uống cân bằng",
-                    "example": "Schools should teach students how to maintain a balanced diet."
+                    "level": "B1, B2",
+                    "vi": "rau xanh và trái cây tươi",
+                    "example_en": "Young people should add more green vegetables and fresh fruit to daily meals.",
+                    "example_vi": "Người trẻ nên bổ sung thêm rau xanh và trái cây tươi vào bữa ăn hằng ngày."
                   },
                   {
-                    "en": "promote physical education",
+                    "en": "limit sweets and sugary soft drinks",
                     "type": "v.phr",
-                    "level": "B2",
-                    "vi": "đẩy mạnh giáo dục thể chất",
-                    "example": "Schools must promote physical education with engaging team sports."
+                    "level": "B1, B2",
+                    "vi": "hạn chế đồ ngọt và nước có ga",
+                    "example_en": "Teenagers need to limit sweets and sugary soft drinks to reduce calorie intake.",
+                    "example_vi": "Thanh thiếu niên cần hạn chế đồ ngọt và nước có ga để giảm lượng calo nạp vào."
                   },
                   {
-                    "en": "limit sugary drinks",
+                    "en": "increase daily physical activity",
                     "type": "v.phr",
-                    "level": "B1",
-                    "vi": "hạn chế đồ uống có đường",
-                    "example": "Parents should limit sugary drinks and offer water instead."
+                    "level": "B1, B2",
+                    "vi": "tăng cường vận động thể chất hằng ngày",
+                    "example_en": "Schools and families should encourage youth to increase daily physical activity.",
+                    "example_vi": "Nhà trường và gia đình nên khuyến khích giới trẻ tăng cường vận động thể chất hằng ngày."
                   },
                   {
-                    "en": "outdoor sports",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "vi": "thể thao ngoài trời",
-                    "example": "Playing outdoor sports on weekends keeps teenagers energized."
-                  },
-                  {
-                    "en": "raise dietary awareness",
+                    "en": "exercise regularly (walking, swimming, cycling)",
                     "type": "v.phr",
-                    "level": "B2",
-                    "vi": "nâng cao nhận thức dinh dưỡng",
-                    "example": "Nutrition campaigns raise dietary awareness among young families."
+                    "level": "B1, B2",
+                    "vi": "tập luyện đều đặn (đi bộ, bơi lội, đạp xe)",
+                    "example_en": "Young people should exercise regularly by walking, swimming, or cycling.",
+                    "example_vi": "Người trẻ nên tập luyện đều đặn bằng cách đi bộ, bơi lội hoặc đạp xe."
                   },
                   {
-                    "en": "fast food",
-                    "vi": "đồ ăn nhanh",
+                    "en": "reduce prolonged sitting time",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
+                    "level": "B1, B2",
+                    "vi": "giảm thời gian ngồi một chỗ",
+                    "example_en": "Reducing prolonged sitting time helps the body burn energy more effectively.",
+                    "example_vi": "Giảm thời gian ngồi một chỗ giúp cơ thể tiêu hao năng lượng hiệu quả hơn."
                   },
                   {
-                    "en": "consume too much fat and sugar",
-                    "vi": "tiêu thụ quá nhiều chất béo và đường",
+                    "en": "build a scientific daily routine",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
+                    "level": "B1, B2",
+                    "vi": "xây dựng nếp sống khoa học",
+                    "example_en": "Building a scientific daily routine plays a vital role in weight control.",
+                    "example_vi": "Xây dựng nếp sống khoa học đóng vai trò thiết yếu trong việc kiểm soát cân nặng."
                   },
                   {
-                    "en": "burn enough calories",
-                    "vi": "đốt cháy đủ calo",
+                    "en": "establish a schedule for meals and workouts",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
+                    "level": "B1, B2",
+                    "vi": "lập lịch ăn uống và tập luyện",
+                    "example_en": "Students should establish a schedule for regular meals and weekly workouts.",
+                    "example_vi": "Học sinh nên lập lịch trình cho các bữa ăn đúng giờ và buổi tập hằng tuần."
                   },
                   {
-                    "en": "lack nutritional knowledge",
-                    "vi": "thiếu kiến thức về dinh dưỡng",
+                    "en": "get enough sleep and avoid staying up late",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many teenagers lack nutritional knowledge.",
-                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng."
+                    "level": "B1, B2",
+                    "vi": "ngủ đủ giấc và hạn chế thức khuya",
+                    "example_en": "Getting enough sleep and avoiding staying up late supports healthy metabolism.",
+                    "example_vi": "Ngủ đủ giấc và hạn chế thức khuya giúp hỗ trợ quá trình trao đổi chất lành mạnh."
                   },
                   {
-                    "en": "develop poor eating habits",
-                    "vi": "hình thành thói quen ăn uống kém",
+                    "en": "manage stress effectively",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many teenagers lack nutritional knowledge.",
-                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng."
+                    "level": "B1, B2",
+                    "vi": "kiểm soát căng thẳng hiệu quả",
+                    "example_en": "Learning how to manage stress effectively prevents uncontrolled eating.",
+                    "example_vi": "Học cách kiểm soát căng thẳng hiệu quả giúp ngăn ngừa ăn uống mất kiểm soát."
                   },
                   {
-                    "en": "eating more vegetables",
-                    "vi": "ăn nhiều rau củ hơn",
+                    "en": "unwind by listening to music, reading, or meditating",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
+                    "level": "B1, B2",
+                    "vi": "thư giãn bằng nghe nhạc, đọc sách hoặc thiền",
+                    "example_en": "Young people can unwind by listening to music, reading books, or practicing meditation.",
+                    "example_vi": "Người trẻ có thể thư giãn bằng cách nghe nhạc, đọc sách hoặc tập thiền."
                   },
                   {
-                    "en": "control their weight",
-                    "vi": "kiểm soát cân nặng",
+                    "en": "avoid overeating when sad or anxious",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
+                    "level": "B1, B2",
+                    "vi": "tránh ăn nhiều khi buồn hoặc lo âu",
+                    "example_en": "Keeping a balanced mindset helps youth avoid overeating when sad or anxious.",
+                    "example_vi": "Giữ tâm lý cân bằng giúp giới trẻ tránh ăn nhiều khi buồn hoặc lo âu."
                   },
                   {
-                    "en": "sports activities",
-                    "vi": "các hoạt động thể thao",
+                    "en": "improve nutritional knowledge",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
+                    "level": "B1, B2",
+                    "vi": "nâng cao kiến thức dinh dưỡng",
+                    "example_en": "Improving nutritional knowledge empowers students to make smarter food choices.",
+                    "example_vi": "Nâng cao kiến thức dinh dưỡng giúp học sinh đưa ra lựa chọn thực phẩm thông minh hơn."
                   },
                   {
-                    "en": "educate young people",
-                    "vi": "giáo dục người trẻ",
+                    "en": "read nutrition labels carefully",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
+                    "level": "B1, B2",
+                    "vi": "đọc kỹ nhãn dinh dưỡng khi mua",
+                    "example_en": "Shoppers should read nutrition labels carefully to check sugar and calorie levels.",
+                    "example_vi": "Người mua sắm nên đọc kỹ nhãn dinh dưỡng để kiểm tra lượng đường và calo."
                   },
                   {
-                    "en": "make healthier choices",
-                    "vi": "đưa ra những lựa chọn lành mạnh hơn",
+                    "en": "prioritize fresh ingredients and home-cooked meals",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "unbalanced eating habits",
-                    "vi": "thói quen ăn uống không cân bằng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "exercise regularly",
-                    "vi": "tập thể dục thường xuyên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
-                  },
-                  {
-                    "en": "gain weight easily",
-                    "vi": "dễ bị tăng cân",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many young people do not exercise regularly.",
-                    "example_vi": "Nhiều người trẻ không tập thể dục thường xuyên."
-                  },
-                  {
-                    "en": "nutrition",
-                    "vi": "dinh dưỡng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Many teenagers lack nutritional knowledge.",
-                    "example_vi": "Nhiều thanh thiếu niên thiếu kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "follow a healthier diet",
-                    "vi": "tuân theo chế độ ăn lành mạnh hơn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
-                  },
-                  {
-                    "en": "reducing junk food",
-                    "vi": "giảm đồ ăn vặt",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Encourage young people to follow a healthier diet.",
-                    "example_vi": "Khuyến khích người trẻ tuân theo chế độ ăn uống lành mạnh hơn."
-                  },
-                  {
-                    "en": "promote regular physical exercise",
-                    "vi": "thúc đẩy tập thể dục thường xuyên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
-                  },
-                  {
-                    "en": "exercise clubs",
-                    "vi": "câu lạc bộ thể dục thể thao",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Promote regular physical exercise at schools.",
-                    "example_vi": "Thúc đẩy việc tập thể dục thường xuyên tại các trường học."
-                  },
-                  {
-                    "en": "healthy eating habits",
-                    "vi": "thói quen ăn uống lành mạnh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "unhealthy eating habits",
-                    "vi": "thói quen ăn uống không lành mạnh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Educate young people about healthy eating habits.",
-                    "example_vi": "Giáo dục người trẻ về thói quen ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "consume fast food",
-                    "vi": "tiêu thụ thức ăn nhanh",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "excessive calories",
-                    "vi": "lượng calo dư thừa",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people have unhealthy eating habits.",
-                    "example_vi": "Nhiều người trẻ có thói quen ăn uống không lành mạnh."
-                  },
-                  {
-                    "en": "outdoor activities",
-                    "vi": "hoạt động ngoài trời",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
+                    "level": "B1, B2",
+                    "vi": "ưu tiên thực phẩm tươi và tự nấu tại nhà",
+                    "example_en": "Families should prioritize fresh ingredients and home-cooked meals over processed food.",
+                    "example_vi": "Các gia đình nên ưu tiên thực phẩm tươi và bữa ăn tự nấu thay vì đồ chế biến sẵn."
                   },
                   {
                     "en": "maintain a healthy weight",
-                    "vi": "duy trì cân nặng hợp lý",
                     "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "physical activity",
-                    "vi": "hoạt động thể chất",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Many young people do not get enough physical activity.",
-                    "example_vi": "Nhiều người trẻ không vận động đủ mỗi ngày."
-                  },
-                  {
-                    "en": "sufficient knowledge",
-                    "vi": "kiến thức đầy đủ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "unhealthy foods",
-                    "vi": "thực phẩm không tốt cho sức khỏe",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Some young people lack sufficient knowledge about nutrition.",
-                    "example_vi": "Một số người trẻ chưa có đủ kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "fruit and vegetables",
-                    "vi": "trái cây và rau củ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Encourage healthy eating habits.",
-                    "example_vi": "Khuyến khích chế độ ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "healthy diet",
-                    "vi": "chế độ ăn uống lành mạnh",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Encourage healthy eating habits.",
-                    "example_vi": "Khuyến khích chế độ ăn uống lành mạnh."
-                  },
-                  {
-                    "en": "increase physical activity",
-                    "vi": "tăng cường hoạt động thể chất",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Increase physical activity.",
-                    "example_vi": "Tăng cường hoạt động thể chất."
-                  },
-                  {
-                    "en": "burn calories",
-                    "vi": "đốt cháy calo",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Increase physical activity.",
-                    "example_vi": "Tăng cường hoạt động thể chất."
-                  },
-                  {
-                    "en": "nutrition education programmes",
-                    "vi": "chương trình giáo dục dinh dưỡng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "understand the importance of",
-                    "vi": "hiểu tầm quan trọng của",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
-                  },
-                  {
-                    "en": "daily lives",
-                    "vi": "cuộc sống hằng ngày",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Improve nutrition education.",
-                    "example_vi": "Nâng cao kiến thức về dinh dưỡng."
+                    "level": "B1, B2",
+                    "vi": "duy trì cân nặng hợp lý / khỏe mạnh",
+                    "example_en": "Combining balanced meals with regular exercise helps people maintain a healthy weight.",
+                    "example_vi": "Kết hợp bữa ăn cân bằng với tập luyện đều đặn giúp mọi người duy trì cân nặng khỏe mạnh."
                   }
                 ]
               }
             ]
           },
+          "sample_b1": "In recent years, <strong>obesity among young people</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>many young people have an unhealthy diet</em></strong>. They often eat a lot of fast food and fried food, so their bodies take in too much sugar, fat, and calories every day. Another contributing factor is that <strong><em>many young people live an inactive lifestyle</em></strong>. They often sit for a long time to watch TV, use smartphones, or play video games and rarely exercise, so their bodies burn very few calories. A further reason is that <strong><em>many young people lack basic knowledge about nutrition</em></strong>. Because they do not know how to balance their portion sizes and find it hard to recognize high-calorie foods, they often choose unhealthy meals.\n\n<strong>To solve this problem, several measures can be taken.</strong> One effective solution is to <strong><em>encourage young people to follow a balanced and healthy diet</em></strong>. They should eat more green vegetables and fresh fruit while limiting sweets and soft drinks to control their weight. Another possible measure is to <strong><em>increase daily physical activity</em></strong>. Young people should exercise regularly such as walking, swimming, or cycling and reduce sitting time to burn more calories. Finally, it is important to <strong><em>improve nutritional knowledge</em></strong>. They should read nutrition labels carefully when shopping and choose fresh food as well as home-cooked meals.\n\nIn conclusion, <strong>obesity among young people</strong> has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>béo phì ở giới trẻ</strong> đã trở thành mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài viết này sẽ thảo luận về những nguyên nhân chính và đề xuất các giải pháp khả thi.</strong>\n\n<strong>Vấn đề này có thể do một số yếu tố gây ra.</strong> Một nguyên nhân chính là <strong><em>nhiều người trẻ có chế độ ăn uống không lành mạnh</em></strong>. Họ thường ăn nhiều thức ăn nhanh và đồ chiên rán, nên cơ thể hấp thụ quá nhiều đường, chất béo và calo mỗi ngày. Một yếu tố góp phần khác là <strong><em>nhiều bạn trẻ có lối sống ít vận động</em></strong>. Họ thường ngồi lâu để xem TV, dùng điện thoại hoặc chơi game và ít tập thể dục, nên cơ thể đốt cháy rất ít calo. Một lý do nữa là <strong><em>nhiều bạn trẻ thiếu kiến thức cơ bản về dinh dưỡng</em></strong>. Vì họ chưa biết cách cân đối khẩu phần ăn và khó nhận biết thực phẩm giàu calo, họ thường chọn những món ăn không tốt cho sức khỏe.\n\n<strong>Để giải quyết vấn đề này, một số biện pháp có thể được thực hiện.</strong> Một giải pháp hiệu quả là <strong><em>khuyến khích người trẻ ăn uống cân bằng và lành mạnh hơn</em></strong>. Họ nên ăn nhiều rau xanh và trái cây tươi hơn, đồng thời hạn chế đồ ngọt và nước uống có ga để kiểm soát cân nặng. Một biện pháp khả thi khác là <strong><em>tăng cường vận động thể chất mỗi ngày</em></strong>. Người trẻ nên tập luyện đều đặn như đi bộ, bơi lội hoặc đạp xe và giảm thời gian ngồi một chỗ để đốt cháy nhiều calo hơn. Cuối cùng, điều quan trọng là <strong><em>nâng cao kiến thức dinh dưỡng</em></strong>. Họ nên đọc kỹ nhãn dinh dưỡng khi mua hàng và ưu tiên thực phẩm tươi sống cũng như các bữa ăn tự nấu tại nhà.\n\nTóm lại, <strong>béo phì ở giới trẻ</strong> xuất phát từ nhiều nguyên nhân và đòi hỏi những giải pháp thực tế. Bằng cách giải quyết các nguyên nhân này và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm thiểu trong tương lai. Những hành động này sẽ mang lại thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>obesity among young people</strong> has become an alarming public health concern across the globe. This condition not only harms physical well-being but also places a heavy burden on families and healthcare systems. <strong>This essay will examine the main causes of youth obesity and propose practical solutions to address it.</strong>\n\n<strong>Youth obesity can be attributed to several key factors.</strong> First, a leading cause is <strong><em>an unbalanced and unhealthy diet</em></strong>. Nowadays, many young people frequently consume fast food and fried dishes due to their convenience and appealing taste. These foods contain excessive amounts of sugar, saturated fat, and calories, causing them to gain weight rapidly. Second, <strong><em>a sedentary lifestyle</em></strong> plays a major role in this trend. Many teenagers spend hours sitting in front of screens watching TV, scrolling through smartphones, or playing video games instead of doing outdoor activities. Because of limited physical exercise, their bodies burn very few calories and gradually accumulate excess fat. Finally, <strong><em>an unscientific daily routine</em></strong> makes weight control even harder. Many students eat in a hurry, snack late at night, and stay up late without enough sleep, which disrupts metabolism and increases the risk of weight gain.\n\n<strong>To tackle this issue, several effective measures should be implemented.</strong> One essential solution is to <strong><em>adopt a balanced and healthy diet</em></strong>. Young people should incorporate more green vegetables and fresh fruit into their daily meals while strictly limiting sweets and sugary soft drinks to reduce calorie intake. Another effective measure is to <strong><em>increase physical activity in daily life</em></strong>. Teenagers should exercise regularly through activities such as walking, swimming, or cycling and actively reduce prolonged sitting time so that their bodies burn energy more effectively. Furthermore, <strong><em>improving nutritional knowledge</em></strong> is vital for long-term prevention. Young people should develop the habit of reading nutrition labels carefully when shopping and prioritize fresh ingredients and home-cooked meals rather than relying on processed foods.\n\nIn conclusion, <strong>obesity among young people</strong> stems largely from <strong><em>unhealthy eating habits</em></strong>, <strong><em>sedentary lifestyles</em></strong>, and <strong><em>unscientific daily routines</em></strong>. However, by adopting balanced diets, exercising regularly, and strengthening nutritional awareness, young people can maintain a healthy weight and enjoy a better quality of life in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>béo phì ở giới trẻ</strong> đã trở thành một mối lo ngại đáng báo động về y tế công cộng trên toàn cầu. Tình trạng này không chỉ gây hại cho sức khỏe thể chất mà còn tạo ra gánh nặng lớn cho gia đình và hệ thống y tế. <strong>Bài luận này sẽ phân tích những nguyên nhân chính gây ra béo phì ở giới trẻ và đề xuất các giải pháp thiết thực để khắc phục.</strong>\n\n<strong>Tình trạng béo phì ở giới trẻ bắt nguồn từ một số yếu tố then chốt.</strong> Thứ nhất, nguyên nhân hàng đầu là <strong><em>chế độ ăn uống mất cân đối và kém lành mạnh</em></strong>. Ngày nay, nhiều bạn trẻ thường xuyên tiêu thụ thức ăn nhanh và đồ chiên rán vì sự tiện lợi và hương vị hấp dẫn. Những thực phẩm này chứa lượng đường, chất béo bão hòa và calo dư thừa, khiến họ tăng cân nhanh chóng. Thứ hai, <strong><em>lối sống ít vận động</em></strong> đóng vai trò lớn trong xu hướng này. Nhiều thanh thiếu niên dành hàng giờ ngồi trước màn hình để xem TV, lướt điện thoại hoặc chơi trò chơi điện tử thay vì tham gia các hoạt động ngoài trời. Do ít tập luyện thể chất, cơ thể họ đốt cháy rất ít calo và dần tích tụ mỡ thừa. Cuối cùng, <strong><em>thói quen sinh hoạt thiếu khoa học</em></strong> khiến việc kiểm soát cân nặng càng trở nên khó khăn hơn. Nhiều học sinh ăn uống vội vàng, hay ăn khuya và thức khuya ngủ không đủ giấc, điều này làm rối loạn quá trình trao đổi chất và làm tăng nguy cơ tăng cân.\n\n<strong>Để giải quyết vấn đề này, một số biện pháp hiệu quả cần được triển khai.</strong> Một giải pháp thiết yếu là <strong><em>xây dựng chế độ ăn uống cân bằng và lành mạnh</em></strong>. Người trẻ nên bổ sung thêm rau xanh và trái cây tươi vào bữa ăn hằng ngày đồng thời hạn chế tối đa đồ ngọt và nước uống có ga để giảm lượng calo nạp vào. Một biện pháp hiệu quả khác là <strong><em>tăng cường vận động thể chất trong cuộc sống hằng ngày</em></strong>. Thanh thiếu niên nên tập luyện đều đặn qua các hoạt động như đi bộ, bơi lội hoặc đạp xe và chủ động giảm thời gian ngồi một chỗ kéo dài để cơ thể tiêu hao năng lượng hiệu quả hơn. Hơn nữa, <strong><em>nâng cao kiến thức dinh dưỡng</em></strong> là yếu tố sống còn để phòng ngừa lâu dài. Người trẻ nên hình thành thói quen đọc kỹ nhãn dinh dưỡng khi mua sắm và ưu tiên thực phẩm tươi sống cũng như bữa ăn tự nấu tại nhà thay vì phụ thuộc vào đồ ăn chế biến sẵn.\n\nTóm lại, <strong>béo phì ở giới trẻ</strong> phần lớn xuất phát từ <strong><em>thói quen ăn uống kém lành mạnh</em></strong>, <strong><em>lối sống ít vận động</em></strong> và <strong><em>nếp sống sinh hoạt thiếu khoa học</em></strong>. Tuy nhiên, bằng cách duy trì chế độ ăn cân bằng, tập luyện thường xuyên và nâng cao hiểu biết về dinh dưỡng, người trẻ có thể giữ được cân nặng hợp lý và tận hưởng chất lượng cuộc sống tốt hơn về lâu dài.",
           "reference_articles": {
             "vi": [
               {
@@ -114434,28 +115118,7 @@ const ESSAY_DATA = [
               }
             ]
           }
-        },
-        "id": 3,
-        "paraphrases": [
-          {
-            "en": "obesity among young people",
-            "vi": "béo phì ở giới trẻ"
-          },
-          {
-            "en": "childhood and adolescent overweight",
-            "vi": "thừa cân ở trẻ em và thanh thiếu niên"
-          },
-          {
-            "en": "excessive weight gain among the youth",
-            "vi": "sự tăng cân quá mức ở người trẻ"
-          },
-          {
-            "en": "youth obesity and weight-related health issues",
-            "vi": "béo phì và các vấn đề sức khỏe liên quan đến cân nặng ở giới trẻ"
-          }
-        ],
-        "context_vi": "Béo phì là một vấn đề toàn cầu nghiêm trọng trong xã hội hiện nay, đặc biệt là ở giới trẻ. Tình trạng béo phì gây ra nhiều căn bệnh nguy hiểm, bao gồm bệnh tim mạch, đột quỵ, tiểu đường tuýp 2 và một số loại ung thư — những nguyên nhân hàng đầu dẫn đến tử vong có thể phòng ngừa được.",
-        "prompt_vi": "Hãy viết một bài luận để thảo luận về các nguyên nhân gây ra bệnh béo phì ở giới trẻ và đề xuất các giải pháp khả thi. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp."
+        }
       },
       {
         "title_en": "Electronic waste",
@@ -127971,1489 +128634,1384 @@ const ESSAY_DATA = [
         "title_vi": "Gia đình đơn thân",
         "tags": "[Causes & Effects]",
         "context": "In many countries, the number of single-parent families has been rising steadily in recent decades. This trend has raised concerns about its possible causes and effects on individuals and society.",
+        "context_vi": "Tại nhiều quốc gia, số lượng gia đình đơn thân đã và đang gia tăng đều đặn trong những thập kỷ gần đây. Xu hướng này làm nảy sinh những băn khoăn về các nguyên nhân dẫn đến hiện tượng này cũng như các tác động của nó đối với từng cá nhân và toàn xã hội.",
         "prompt": "Write an essay to an educated reader to discuss the causes of this trend and its effects. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về các nguyên nhân của xu hướng này và những tác động của nó. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp.",
         "has_full_details": true,
         "paraphrases": [
           {
-            "en": "one-parent households",
-            "vi": "hộ gia đình một cha hoặc mẹ"
+            "en": "the rise of single-parent families / one-parent households",
+            "vi": "sự gia tăng số lượng gia đình đơn thân / hộ gia đình một phụ huynh"
           },
           {
-            "en": "raising children as a lone parent",
-            "vi": "nuôi dạy con cái như một phụ huynh đơn thân"
+            "en": "raising children as a lone / solo parent",
+            "vi": "nuôi dạy con cái với tư cách cha/mẹ đơn thân"
           },
           {
-            "en": "single-parent family structures",
-            "vi": "cấu trúc gia đình đơn thân"
+            "en": "single parenthood / solo parenting",
+            "vi": "việc làm cha mẹ đơn thân"
           },
           {
-            "en": "the rise of solo parenting",
-            "vi": "sự gia tăng của việc làm cha mẹ đơn thân"
+            "en": "diverse modern family structures",
+            "vi": "các cấu trúc gia đình hiện đại đa dạng"
           }
         ],
         "details": {
+          "mindmap_img": "single_parent_families_mindmap.jpg",
+          "vocab": [
+            {
+              "en": "rising / increasing divorce rate",
+              "vi": "tỷ lệ ly hôn ngày càng tăng"
+            },
+            {
+              "en": "prolonged / long-term conflicts",
+              "vi": "mâu thuẫn kéo dài"
+            },
+            {
+              "en": "lack of mutual trust",
+              "vi": "thiếu tin tưởng lẫn nhau"
+            },
+            {
+              "en": "directly raise the children",
+              "vi": "trực tiếp nuôi dạy con cái"
+            },
+            {
+              "en": "unplanned pregnancy",
+              "vi": "mang thai ngoài ý muốn"
+            },
+            {
+              "en": "become pregnant before marriage",
+              "vi": "có thai khi chưa kết hôn"
+            },
+            {
+              "en": "participate in child-rearing / raising the child",
+              "vi": "tham gia vào việc nuôi con"
+            },
+            {
+              "en": "changing views on marriage",
+              "vi": "quan niệm về hôn nhân thay đổi"
+            },
+            {
+              "en": "prioritize personal independence",
+              "vi": "ưu tiên sự độc lập cá nhân"
+            },
+            {
+              "en": "adopt a child without getting married",
+              "vi": "nhận con nuôi mà không cần kết hôn"
+            },
+            {
+              "en": "changing social attitudes",
+              "vi": "quan điểm xã hội thay đổi"
+            },
+            {
+              "en": "reduce social stigma and negative judgment",
+              "vi": "giảm sự kỳ thị và đánh giá tiêu cực"
+            },
+            {
+              "en": "respect the diversity of family structures",
+              "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
+            },
+            {
+              "en": "voluntarily choose single parenthood",
+              "vi": "chủ động lựa chọn làm cha mẹ đơn thân"
+            },
+            {
+              "en": "face heavy financial pressure",
+              "vi": "đối mặt với áp lực tài chính nặng nề"
+            },
+            {
+              "en": "earn an income and cover living costs",
+              "vi": "kiếm thu nhập và trang trải chi phí sinh hoạt"
+            },
+            {
+              "en": "sole breadwinner",
+              "vi": "trụ cột kinh tế duy nhất"
+            },
+            {
+              "en": "unstable income / financial hardship",
+              "vi": "thu nhập không ổn định / khó khăn tài chính"
+            },
+            {
+              "en": "suffer from heavy mental pressure",
+              "vi": "chịu áp lực tinh thần nặng nề"
+            },
+            {
+              "en": "balance / juggle work, housework, and childcare",
+              "vi": "cân bằng công việc, việc nhà và nuôi con"
+            },
+            {
+              "en": "chronic fatigue, stress, and burnout",
+              "vi": "mệt mỏi kéo dài, căng thẳng và kiệt sức"
+            },
+            {
+              "en": "psychological impact on children",
+              "vi": "ảnh hưởng tâm lý đối với trẻ em"
+            },
+            {
+              "en": "feel sad, anxious, and insecure",
+              "vi": "cảm thấy buồn bã, bất an và thiếu an toàn"
+            },
+            {
+              "en": "lack care and emotional support",
+              "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+            },
+            {
+              "en": "limit career development opportunities",
+              "vi": "hạn chế cơ hội phát triển sự nghiệp"
+            },
+            {
+              "en": "attend training courses and work overtime",
+              "vi": "tham gia đào tạo và làm thêm giờ"
+            },
+            {
+              "en": "compete in the workplace",
+              "vi": "cạnh tranh tại nơi làm việc"
+            },
+            {
+              "en": "fewer family responsibilities / obligations",
+              "vi": "ít trách nhiệm / nghĩa vụ gia đình hơn"
+            }
+          ],
+          "key_vocab_notes": [
+            {
+              "en": "rising / increasing divorce rate",
+              "vi": "tỷ lệ ly hôn ngày càng tăng"
+            },
+            {
+              "en": "prolonged / long-term conflicts",
+              "vi": "mâu thuẫn kéo dài"
+            },
+            {
+              "en": "lack of mutual trust",
+              "vi": "thiếu tin tưởng lẫn nhau"
+            },
+            {
+              "en": "directly raise the children",
+              "vi": "trực tiếp nuôi dạy con cái"
+            },
+            {
+              "en": "unplanned pregnancy",
+              "vi": "mang thai ngoài ý muốn"
+            },
+            {
+              "en": "become pregnant before marriage",
+              "vi": "có thai khi chưa kết hôn"
+            },
+            {
+              "en": "participate in child-rearing / raising the child",
+              "vi": "tham gia vào việc nuôi con"
+            },
+            {
+              "en": "changing views on marriage",
+              "vi": "quan niệm về hôn nhân thay đổi"
+            },
+            {
+              "en": "prioritize personal independence",
+              "vi": "ưu tiên sự độc lập cá nhân"
+            },
+            {
+              "en": "adopt a child without getting married",
+              "vi": "nhận con nuôi mà không cần kết hôn"
+            },
+            {
+              "en": "changing social attitudes",
+              "vi": "quan điểm xã hội thay đổi"
+            },
+            {
+              "en": "reduce social stigma and negative judgment",
+              "vi": "giảm sự kỳ thị và đánh giá tiêu cực"
+            },
+            {
+              "en": "respect the diversity of family structures",
+              "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
+            },
+            {
+              "en": "voluntarily choose single parenthood",
+              "vi": "chủ động lựa chọn làm cha mẹ đơn thân"
+            },
+            {
+              "en": "face heavy financial pressure",
+              "vi": "đối mặt với áp lực tài chính nặng nề"
+            },
+            {
+              "en": "earn an income and cover living costs",
+              "vi": "kiếm thu nhập và trang trải chi phí sinh hoạt"
+            }
+          ],
           "ideas_b1": {
             "causes": [
               {
-                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN GIA TĂNG",
-                "collocations": [
-                  {
-                    "en": "divorce rates",
-                    "vi": "tỷ lệ ly hôn"
-                  },
-                  {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính"
-                  },
-                  {
-                    "en": "relationship problems",
-                    "vi": "vấn đề trong mối quan hệ"
-                  },
-                  {
-                    "en": "decide to separate",
-                    "vi": "quyết định ly thân/chia tay"
-                  }
-                ],
-                "point_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia.",
-                "point_en": "Divorce rates are increasing in many countries.",
-                "evidence_vi": "Điều này là do nhiều cặp vợ chồng phải đối mặt với áp lực tài chính hoặc các vấn đề trong mối quan hệ, vì vậy họ quyết định ly hôn.",
-                "evidence_en": "This is because many couples face financial pressure or relationship problems, so they decide to separate."
-              },
-              {
-                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN",
-                "collocations": [
-                  {
-                    "en": "unplanned pregnancies",
-                    "vi": "mang thai ngoài ý muốn"
-                  },
-                  {
-                    "en": "raised by only one parent",
-                    "vi": "được nuôi dưỡng bởi một người cha/mẹ"
-                  }
-                ],
-                "point_vi": "Một số người trẻ mang thai ngoài ý muốn.",
-                "point_en": "Some young people have unplanned pregnancies.",
-                "evidence_vi": "Kết quả là một số đứa trẻ được nuôi dưỡng chỉ bởi một người cha hoặc mẹ.",
-                "evidence_en": "As a result, some children are raised by only one parent."
-              },
-              {
-                "title": "NGUYÊN NHÂN 03: XÃ HỘI CỞI MỞ HƠN",
-                "collocations": [
-                  {
-                    "en": "more accepting",
-                    "vi": "cởi mở/chấp nhận hơn"
-                  },
-                  {
-                    "en": "single-parent families",
-                    "vi": "gia đình đơn thân"
-                  },
-                  {
-                    "en": "feel comfortable",
-                    "vi": "cảm thấy thoải mái"
-                  }
-                ],
-                "point_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân.",
-                "point_en": "Society is more accepting of single-parent families nowadays.",
-                "evidence_vi": "Điều này có nghĩa là ngày càng có nhiều người cảm thấy thoải mái khi trở thành cha mẹ đơn thân.",
-                "evidence_en": "This means that more people feel comfortable becoming single parents."
-              },
-              {
-                "title": "NGUYÊN NHÂN 04: MẤT MÁT NGƯỜI BẠN ĐỜI DO TAI NẠN HOẶC BỆNH TẬT",
-                "point_vi": "Một số gia đình trở thành gia đình đơn thân vì cha hoặc mẹ qua đời sớm do bệnh tật hoặc tai nạn.",
-                "point_en": "Some families become single-parent households because one parent passes away due to illness or an accident.",
+                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
+                "point_vi": "Một nguyên nhân chính của xu hướng này là tỷ lệ ly hôn ngày càng tăng.",
+                "point_en": "One major cause of this trend is the rising divorce rate.",
                 "point_collocations": [
                   {
-                    "en": "single-parent households",
-                    "vi": "hộ gia đình đơn thân"
+                    "en": "major cause",
+                    "vi": "nguyên nhân chính"
                   },
                   {
-                    "en": "pass away",
-                    "vi": "qua đời"
+                    "en": "this trend",
+                    "vi": "xu hướng này"
+                  },
+                  {
+                    "en": "rising divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng tăng"
                   }
                 ],
-                "evidence_vi": "Khi sự mất mát bất ngờ này xảy ra, người cha hoặc người mẹ còn lại phải một mình gánh vác việc nuôi dạy con cái.",
-                "evidence_en": "When this sudden loss happens, the remaining parent has to take full responsibility for raising the children alone.",
+                "evidence_vi": "Nhiều cặp vợ chồng gặp mâu thuẫn kéo dài và thiếu tin tưởng lẫn nhau, nên sau khi ly hôn, một người phải trực tiếp nuôi con.",
+                "evidence_en": "Many couples have long-term conflicts and a lack of trust, so after divorce, one parent directly raises the children.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sudden loss",
-                      "vi": "sự mất mát đột ngột"
+                      "en": "long-term conflicts",
+                      "vi": "mâu thuẫn kéo dài"
                     },
                     {
-                      "en": "take full responsibility",
-                      "vi": "gánh vác toàn bộ trách nhiệm"
+                      "en": "lack of trust",
+                      "vi": "thiếu tin tưởng"
+                    },
+                    {
+                      "en": "after divorce",
+                      "vi": "sau khi ly hôn"
+                    },
+                    {
+                      "en": "directly raise the children",
+                      "vi": "trực tiếp nuôi con"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "single-parent households",
-                    "vi": "hộ gia đình đơn thân"
+                    "en": "rising divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng tăng"
                   },
                   {
-                    "en": "pass away",
-                    "vi": "qua đời"
+                    "en": "long-term conflicts",
+                    "vi": "mâu thuẫn kéo dài"
                   },
                   {
-                    "en": "sudden loss",
-                    "vi": "sự mất mát đột ngột"
+                    "en": "lack of trust",
+                    "vi": "thiếu tin tưởng"
                   },
                   {
-                    "en": "take full responsibility",
-                    "vi": "gánh vác toàn bộ trách nhiệm"
+                    "en": "directly raise the children",
+                    "vi": "trực tiếp nuôi con"
                   }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 05: BẠO LỰC GIA ĐÌNH VÀ THIẾU TRÁCH NHIỆM TRONG HÔN NHÂN",
-                "point_vi": "Mâu thuẫn nghiêm trọng hoặc sự thiếu trách nhiệm của người bạn đời khiến nhiều người quyết định nuôi con một mình.",
-                "point_en": "Serious family conflicts or an irresponsible partner cause many people to raise children alone.",
+                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
+                "point_vi": "Một nguyên nhân khác là tình trạng mang thai ngoài ý muốn.",
+                "point_en": "Another cause is unplanned pregnancy.",
                 "point_collocations": [
                   {
-                    "en": "family conflicts",
-                    "vi": "mâu thuẫn gia đình"
+                    "en": "another cause",
+                    "vi": "một nguyên nhân khác"
                   },
                   {
-                    "en": "irresponsible partner",
-                    "vi": "người bạn đời thiếu trách nhiệm"
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
                   }
                 ],
-                "evidence_vi": "Nhiều bậc cha mẹ chọn rời khỏi một cuộc hôn nhân không an toàn để bảo vệ sức khỏe và sự bình yên cho con cái.",
-                "evidence_en": "Many parents choose to leave an unsafe marriage to protect their children's safety and peace of mind.",
+                "evidence_vi": "Một số phụ nữ có thai khi chưa kết hôn hoặc chưa sẵn sàng, và người cha không tham gia nuôi con.",
+                "evidence_en": "Some women become pregnant before marriage or when they are not ready, and the father does not take part in raising the child.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "unsafe marriage",
-                      "vi": "cuộc hôn nhân không an toàn"
+                      "en": "become pregnant",
+                      "vi": "có thai / mang thai"
                     },
                     {
-                      "en": "peace of mind",
-                      "vi": "sự bình yên trong tâm trí"
+                      "en": "before marriage",
+                      "vi": "khi chưa kết hôn"
+                    },
+                    {
+                      "en": "not ready",
+                      "vi": "chưa sẵn sàng"
+                    },
+                    {
+                      "en": "take part in raising the child",
+                      "vi": "tham gia nuôi con"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "family conflicts",
-                    "vi": "mâu thuẫn gia đình"
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
                   },
                   {
-                    "en": "irresponsible partner",
-                    "vi": "người bạn đời thiếu trách nhiệm"
+                    "en": "become pregnant before marriage",
+                    "vi": "có thai khi chưa kết hôn"
                   },
                   {
-                    "en": "unsafe marriage",
-                    "vi": "cuộc hôn nhân không an toàn"
+                    "en": "take part in raising the child",
+                    "vi": "tham gia nuôi con"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
+                "point_vi": "Quan niệm về hôn nhân thay đổi cũng làm tăng số lượng gia đình đơn thân.",
+                "point_en": "Changing views on marriage also increase the number of single-parent families.",
+                "point_collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
                   },
                   {
-                    "en": "peace of mind",
-                    "vi": "sự bình yên trong tâm trí"
+                    "en": "increase the number of",
+                    "vi": "làm tăng số lượng"
+                  },
+                  {
+                    "en": "single-parent families",
+                    "vi": "gia đình đơn thân"
+                  }
+                ],
+                "evidence_vi": "Nhiều người ngày nay ưu tiên sự độc lập và phát triển sự nghiệp, nên họ chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
+                "evidence_en": "Many people today prioritize independence and career development, so they choose to have or adopt a child without getting married.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prioritize independence",
+                      "vi": "ưu tiên sự độc lập"
+                    },
+                    {
+                      "en": "career development",
+                      "vi": "phát triển sự nghiệp"
+                    },
+                    {
+                      "en": "adopt a child",
+                      "vi": "nhận con nuôi"
+                    },
+                    {
+                      "en": "without getting married",
+                      "vi": "mà không cần kết hôn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
+                  },
+                  {
+                    "en": "prioritize independence",
+                    "vi": "ưu tiên sự độc lập"
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "adopt a child",
+                    "vi": "nhận con nuôi"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
+                "point_vi": "Cuối cùng, quan điểm xã hội ngày nay đã cởi mở hơn trước.",
+                "point_en": "Finally, social attitudes today are more open than in the past.",
+                "point_collocations": [
+                  {
+                    "en": "social attitudes",
+                    "vi": "quan điểm xã hội"
+                  },
+                  {
+                    "en": "more open than in the past",
+                    "vi": "cởi mở hơn trước"
+                  }
+                ],
+                "evidence_vi": "Xã hội giảm dần sự kỳ thị hay đánh giá tiêu cực và tôn trọng sự đa dạng về cấu trúc gia đình.",
+                "evidence_en": "Society has reduced stigma and negative judgment and now respects the diversity of family structures.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce stigma",
+                      "vi": "giảm sự kỳ thị"
+                    },
+                    {
+                      "en": "negative judgment",
+                      "vi": "đánh giá tiêu cực"
+                    },
+                    {
+                      "en": "respect the diversity of",
+                      "vi": "tôn trọng sự đa dạng về"
+                    },
+                    {
+                      "en": "family structures",
+                      "vi": "cấu trúc gia đình"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "social attitudes",
+                    "vi": "quan điểm xã hội"
+                  },
+                  {
+                    "en": "reduce stigma",
+                    "vi": "giảm sự kỳ thị"
+                  },
+                  {
+                    "en": "negative judgment",
+                    "vi": "đánh giá tiêu cực"
+                  },
+                  {
+                    "en": "diversity of family structures",
+                    "vi": "sự đa dạng về cấu trúc gia đình"
                   }
                 ]
               }
             ],
             "effects": [
               {
-                "title": "ẢNH HƯỞNG 01: THIẾU SỰ GIÁM SÁT CỦA CHA MẸ",
-                "collocations": [
-                  {
-                    "en": "parental supervision",
-                    "vi": "sự giám sát của cha mẹ"
-                  },
-                  {
-                    "en": "working to earn money",
-                    "vi": "làm việc để kiếm tiền"
-                  },
-                  {
-                    "en": "spend time with children",
-                    "vi": "dành thời gian cho con cái"
-                  }
-                ],
-                "point_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ.",
-                "point_en": "Children in single-parent families may not receive enough parental supervision.",
-                "evidence_vi": "Ví dụ, một người cha hoặc mẹ đơn thân có thể dành phần lớn thời gian làm việc để kiếm tiền, vì vậy họ không thể dành đủ thời gian cho con cái.",
-                "evidence_en": "For example, a single parent may spend most of their time working to earn money, so they cannot spend enough time with their children."
-              },
-              {
-                "title": "ẢNH HƯỞNG 02: GÁNH NẶNG TÀI CHÍNH",
-                "collocations": [
-                  {
-                    "en": "financial burdens",
-                    "vi": "gánh nặng tài chính"
-                  },
-                  {
-                    "en": "support the whole family",
-                    "vi": "chu cấp cho cả gia đình"
-                  }
-                ],
-                "point_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính.",
-                "point_en": "Single parents may face financial burdens.",
-                "evidence_vi": "Điều này là do họ thường phải một mình gánh vác nuôi sống cả gia đình.",
-                "evidence_en": "This is because they often have to support the whole family alone."
-              },
-              {
-                "title": "ẢNH HƯỞNG 03: VẤN ĐỀ HÀNH VI CỦA TRẺ",
-                "collocations": [
-                  {
-                    "en": "develop bad behavior",
-                    "vi": "hình thành hành vi xấu"
-                  },
-                  {
-                    "en": "guidance from parents",
-                    "vi": "sự định hướng từ cha mẹ"
-                  },
-                  {
-                    "en": "behave badly",
-                    "vi": "cư xử không tốt"
-                  }
-                ],
-                "point_vi": "Một số trẻ em có thể phát triển hành vi không tốt.",
-                "point_en": "Some children may develop bad behavior.",
-                "evidence_vi": "Điều này là do các em có thể không nhận được đủ sự định hướng từ cha mẹ, vì vậy các em có thể cư xử không tốt ở trường hoặc làm những điều tiêu cực.",
-                "evidence_en": "This is because they may not receive enough guidance from their parents, so they may behave badly at school or do negative things."
-              },
-              {
-                "title": "ẢNH HƯỞNG 04: CHA MẸ ĐƠN THÂN DỄ BỊ CĂNG THẲNG VÀ KIỆT SỨC",
-                "point_vi": "Cha mẹ đơn thân thường chịu nhiều căng thẳng vì phải làm mọi việc một mình.",
-                "point_en": "Single parents often suffer from heavy stress because they have to handle everything alone.",
+                "title": "ẢNH HƯỞNG 01: ÁP LỰC VỀ TÀI CHÍNH (FINANCIAL PRESSURE)",
+                "point_vi": "Một ảnh hưởng lớn là cha mẹ đơn thân phải đối mặt với áp lực tài chính nặng nề.",
+                "point_en": "One major effect is that single parents face heavy financial pressure.",
                 "point_collocations": [
                   {
-                    "en": "suffer from heavy stress",
-                    "vi": "chịu nhiều căng thẳng"
+                    "en": "major effect",
+                    "vi": "ảnh hưởng lớn"
                   },
                   {
-                    "en": "handle everything alone",
-                    "vi": "tự mình xoay xở mọi thứ"
+                    "en": "single parents",
+                    "vi": "cha mẹ đơn thân"
+                  },
+                  {
+                    "en": "face heavy financial pressure",
+                    "vi": "đối mặt với áp lực tài chính nặng nề"
                   }
                 ],
-                "evidence_vi": "Việc vừa đi làm kiếm tiền vừa làm việc nhà và chăm sóc con dễ khiến họ mệt mỏi và ảnh hưởng đến sức khỏe.",
-                "evidence_en": "Working for money while doing housework and caring for children can easily make them exhausted and harm their health.",
+                "evidence_vi": "Họ phải một mình kiếm thu nhập để trang trải mọi chi phí, nên họ dễ gặp khó khăn nếu thu nhập không ổn định.",
+                "evidence_en": "They have to earn an income alone to cover all expenses, so they easily face difficulties if their income is unstable.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "do housework",
-                      "vi": "làm việc nhà"
+                      "en": "earn an income alone",
+                      "vi": "một mình kiếm thu nhập"
                     },
                     {
-                      "en": "exhausted",
-                      "vi": "kiệt sức"
+                      "en": "cover all expenses",
+                      "vi": "trang trải mọi chi phí"
                     },
                     {
-                      "en": "harm one's health",
-                      "vi": "gây hại cho sức khỏe"
+                      "en": "face difficulties",
+                      "vi": "gặp khó khăn"
+                    },
+                    {
+                      "en": "unstable income",
+                      "vi": "thu nhập không ổn định"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "suffer from heavy stress",
-                    "vi": "chịu nhiều căng thẳng"
+                    "en": "face heavy financial pressure",
+                    "vi": "đối mặt với áp lực tài chính nặng nề"
                   },
                   {
-                    "en": "handle everything alone",
-                    "vi": "tự mình xoay xở mọi thứ"
+                    "en": "earn an income alone",
+                    "vi": "một mình kiếm thu nhập"
                   },
                   {
-                    "en": "do housework",
-                    "vi": "làm việc nhà"
+                    "en": "cover all expenses",
+                    "vi": "trang trải mọi chi phí"
                   },
                   {
-                    "en": "exhausted",
-                    "vi": "kiệt sức"
-                  },
-                  {
-                    "en": "harm one's health",
-                    "vi": "gây hại cho sức khỏe"
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
                   }
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 05: TRẺ CÓ THỂ RÈN LUYỆN TÍNH TỰ LẬP TỪ SỚM",
-                "point_vi": "Ở khía cạnh tích cực, trẻ em trong gia đình đơn thân thường trở nên tự lập và trưởng thành sớm hơn.",
-                "point_en": "On a positive note, children in single-parent families often become more independent and mature early.",
+                "title": "ẢNH HƯỞNG 02: ÁP LỰC TINH THẦN (MENTAL PRESSURE)",
+                "point_vi": "Một ảnh hưởng khác là cha mẹ đơn thân thường chịu nhiều áp lực tinh thần.",
+                "point_en": "Another effect is that single parents often suffer from heavy mental pressure.",
                 "point_collocations": [
                   {
-                    "en": "become more independent",
-                    "vi": "trở nên tự lập hơn"
+                    "en": "suffer from",
+                    "vi": "chịu đựng / gặp phải"
                   },
                   {
-                    "en": "mature early",
-                    "vi": "trưởng thành sớm"
+                    "en": "heavy mental pressure",
+                    "vi": "áp lực tinh thần nặng nề"
                   }
                 ],
-                "evidence_vi": "Các em thường học cách tự chăm sóc bản thân và giúp đỡ cha mẹ việc nhà từ khi còn nhỏ.",
-                "evidence_en": "They often learn to take care of themselves and help their parent with daily chores from a young age.",
+                "evidence_vi": "Vì họ phải cân bằng giữa công việc, việc nhà và việc nuôi con một mình, họ dễ bị mệt mỏi, căng thẳng và kiệt sức.",
+                "evidence_en": "Because they have to balance work, housework, and raising children alone, they easily feel tired, stressed, and exhausted.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "take care of oneself",
-                      "vi": "tự chăm sóc bản thân"
-                    },
-                    {
-                      "en": "daily chores",
-                      "vi": "việc nhà hằng ngày"
-                    },
-                    {
-                      "en": "from a young age",
-                      "vi": "từ khi còn nhỏ"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "become more independent",
-                    "vi": "trở nên tự lập hơn"
-                  },
-                  {
-                    "en": "mature early",
-                    "vi": "trưởng thành sớm"
-                  },
-                  {
-                    "en": "take care of oneself",
-                    "vi": "tự chăm sóc bản thân"
-                  },
-                  {
-                    "en": "daily chores",
-                    "vi": "việc nhà hằng ngày"
-                  },
-                  {
-                    "en": "from a young age",
-                    "vi": "từ khi còn nhỏ"
-                  }
-                ]
-              }
-            ],
-            "benefits": [
-              {
-                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN GIA TĂNG",
-                "collocations": [
-                  {
-                    "en": "divorce rates",
-                    "vi": "tỷ lệ ly hôn"
-                  },
-                  {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính"
-                  },
-                  {
-                    "en": "relationship problems",
-                    "vi": "vấn đề trong mối quan hệ"
-                  },
-                  {
-                    "en": "decide to separate",
-                    "vi": "quyết định ly thân/chia tay"
-                  }
-                ],
-                "point_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia.",
-                "point_en": "Divorce rates are increasing in many countries.",
-                "evidence_vi": "Điều này là do nhiều cặp vợ chồng phải đối mặt với áp lực tài chính hoặc các vấn đề trong mối quan hệ, vì vậy họ quyết định ly hôn.",
-                "evidence_en": "This is because many couples face financial pressure or relationship problems, so they decide to separate.",
-                "point_collocations": [
-                  {
-                    "en": "divorce rates",
-                    "vi": "tỷ lệ ly hôn"
-                  },
-                  {
-                    "en": "divorce rate",
-                    "vi": "tỷ lệ ly hôn"
-                  },
-                  {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "financial pressure",
-                      "vi": "áp lực tài chính"
-                    },
-                    {
-                      "en": "relationship problems",
-                      "vi": "vấn đề trong mối quan hệ"
-                    },
-                    {
-                      "en": "decide to separate",
-                      "vi": "quyết định ly thân/chia tay"
-                    },
-                    {
-                      "en": "significant financial pressure",
-                      "vi": "áp lực tài chính đáng kể"
-                    },
-                    {
-                      "en": "solve this problem",
-                      "vi": "giải quyết vấn đề này"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN",
-                "collocations": [
-                  {
-                    "en": "unplanned pregnancies",
-                    "vi": "mang thai ngoài ý muốn"
-                  },
-                  {
-                    "en": "raised by only one parent",
-                    "vi": "được nuôi dưỡng bởi một người cha/mẹ"
-                  }
-                ],
-                "point_vi": "Một số người trẻ mang thai ngoài ý muốn.",
-                "point_en": "Some young people have unplanned pregnancies.",
-                "evidence_vi": "Kết quả là một số đứa trẻ được nuôi dưỡng chỉ bởi một người cha hoặc mẹ.",
-                "evidence_en": "As a result, some children are raised by only one parent.",
-                "point_collocations": [
-                  {
-                    "en": "unplanned pregnancies",
-                    "vi": "mang thai ngoài ý muốn"
-                  },
-                  {
-                    "en": "raised by only one parent",
-                    "vi": "được nuôi dưỡng bởi một người cha/mẹ"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "raised by only one parent",
-                      "vi": "được nuôi dưỡng bởi một người cha/mẹ"
-                    },
-                    {
-                      "en": "live with one parent",
-                      "vi": "sống với một phụ huynh"
+                      "en": "balance work and housework",
+                      "vi": "cân bằng công việc và việc nhà"
                     },
                     {
                       "en": "raise children alone",
                       "vi": "nuôi con một mình"
                     },
                     {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
+                      "en": "feel tired, stressed, and exhausted",
+                      "vi": "cảm thấy mệt mỏi, căng thẳng và kiệt sức"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "heavy mental pressure",
+                    "vi": "áp lực tinh thần nặng nề"
+                  },
+                  {
+                    "en": "balance work, housework, and childcare",
+                    "vi": "cân bằng công việc, việc nhà và nuôi con"
+                  },
+                  {
+                    "en": "tired, stressed, and exhausted",
+                    "vi": "mệt mỏi, căng thẳng và kiệt sức"
+                  }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 03: XÃ HỘI CỞI MỞ HƠN",
+                "title": "ẢNH HƯỞNG 03: ẢNH HƯỞNG TÂM LÝ CỦA TRẺ (PSYCHOLOGICAL IMPACT ON CHILDREN)",
+                "point_vi": "Gia đình đơn thân cũng có thể ảnh hưởng đến tâm lý của trẻ em.",
+                "point_en": "Single-parent families can also affect children's mental health.",
+                "point_collocations": [
+                  {
+                    "en": "affect",
+                    "vi": "ảnh hưởng đến"
+                  },
+                  {
+                    "en": "children's mental health",
+                    "vi": "tâm lý / sức khỏe tinh thần của trẻ em"
+                  }
+                ],
+                "evidence_vi": "Trẻ có thể cảm thấy buồn bã, bất an và thiếu an toàn vì thiếu sự quan tâm và hỗ trợ tình cảm từ cả cha lẫn mẹ.",
+                "evidence_en": "Children may feel sad, worried, and insecure because they lack care and emotional support from both parents.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel sad, worried, and insecure",
+                      "vi": "cảm thấy buồn bã, bất an và thiếu an toàn"
+                    },
+                    {
+                      "en": "lack care",
+                      "vi": "thiếu sự quan tâm"
+                    },
+                    {
+                      "en": "emotional support",
+                      "vi": "sự hỗ trợ tình cảm"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
-                    "en": "more accepting",
-                    "vi": "cởi mở/chấp nhận hơn"
+                    "en": "children's mental health",
+                    "vi": "tâm lý của trẻ em"
+                  },
+                  {
+                    "en": "feel sad and insecure",
+                    "vi": "cảm thấy buồn bã và thiếu an toàn"
+                  },
+                  {
+                    "en": "lack care and emotional support",
+                    "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: ẢNH HƯỞNG CƠ HỘI PHÁT TRIỂN SỰ NGHIỆP (IMPACT ON CAREER DEVELOPMENT)",
+                "point_vi": "Cuối cùng, việc nuôi con một mình có thể ảnh hưởng đến cơ hội phát triển sự nghiệp của cha mẹ.",
+                "point_en": "Finally, raising children alone can affect parents' career development opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "raise children alone",
+                    "vi": "nuôi con một mình"
+                  },
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  }
+                ],
+                "evidence_vi": "Họ có ít thời gian tham gia đào tạo, làm thêm giờ để thăng tiến, nên họ khó cạnh tranh với những người có ít trách nhiệm gia đình hơn.",
+                "evidence_en": "They have little time to join training courses or work overtime for promotion, so it is hard for them to compete with people who have fewer family responsibilities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "join training courses",
+                      "vi": "tham gia đào tạo"
+                    },
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    },
+                    {
+                      "en": "for promotion",
+                      "vi": "để thăng tiến"
+                    },
+                    {
+                      "en": "compete with",
+                      "vi": "cạnh tranh với"
+                    },
+                    {
+                      "en": "fewer family responsibilities",
+                      "vi": "ít trách nhiệm gia đình hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "join training courses",
+                    "vi": "tham gia đào tạo"
+                  },
+                  {
+                    "en": "work overtime for promotion",
+                    "vi": "làm thêm giờ để thăng tiến"
+                  },
+                  {
+                    "en": "compete with",
+                    "vi": "cạnh tranh với"
+                  },
+                  {
+                    "en": "family responsibilities",
+                    "vi": "trách nhiệm gia đình"
+                  }
+                ]
+              }
+            ],
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
+                "point_vi": "Một nguyên nhân chính của xu hướng này là tỷ lệ ly hôn ngày càng tăng.",
+                "point_en": "One major cause of this trend is the rising divorce rate.",
+                "point_collocations": [
+                  {
+                    "en": "major cause",
+                    "vi": "nguyên nhân chính"
+                  },
+                  {
+                    "en": "this trend",
+                    "vi": "xu hướng này"
+                  },
+                  {
+                    "en": "rising divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng tăng"
+                  }
+                ],
+                "evidence_vi": "Nhiều cặp vợ chồng gặp mâu thuẫn kéo dài và thiếu tin tưởng lẫn nhau, nên sau khi ly hôn, một người phải trực tiếp nuôi con.",
+                "evidence_en": "Many couples have long-term conflicts and a lack of trust, so after divorce, one parent directly raises the children.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "long-term conflicts",
+                      "vi": "mâu thuẫn kéo dài"
+                    },
+                    {
+                      "en": "lack of trust",
+                      "vi": "thiếu tin tưởng"
+                    },
+                    {
+                      "en": "after divorce",
+                      "vi": "sau khi ly hôn"
+                    },
+                    {
+                      "en": "directly raise the children",
+                      "vi": "trực tiếp nuôi con"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "rising divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng tăng"
+                  },
+                  {
+                    "en": "long-term conflicts",
+                    "vi": "mâu thuẫn kéo dài"
+                  },
+                  {
+                    "en": "lack of trust",
+                    "vi": "thiếu tin tưởng"
+                  },
+                  {
+                    "en": "directly raise the children",
+                    "vi": "trực tiếp nuôi con"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
+                "point_vi": "Một nguyên nhân khác là tình trạng mang thai ngoài ý muốn.",
+                "point_en": "Another cause is unplanned pregnancy.",
+                "point_collocations": [
+                  {
+                    "en": "another cause",
+                    "vi": "một nguyên nhân khác"
+                  },
+                  {
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
+                  }
+                ],
+                "evidence_vi": "Một số phụ nữ có thai khi chưa kết hôn hoặc chưa sẵn sàng, và người cha không tham gia nuôi con.",
+                "evidence_en": "Some women become pregnant before marriage or when they are not ready, and the father does not take part in raising the child.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "become pregnant",
+                      "vi": "có thai / mang thai"
+                    },
+                    {
+                      "en": "before marriage",
+                      "vi": "khi chưa kết hôn"
+                    },
+                    {
+                      "en": "not ready",
+                      "vi": "chưa sẵn sàng"
+                    },
+                    {
+                      "en": "take part in raising the child",
+                      "vi": "tham gia nuôi con"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
+                  },
+                  {
+                    "en": "become pregnant before marriage",
+                    "vi": "có thai khi chưa kết hôn"
+                  },
+                  {
+                    "en": "take part in raising the child",
+                    "vi": "tham gia nuôi con"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
+                "point_vi": "Quan niệm về hôn nhân thay đổi cũng làm tăng số lượng gia đình đơn thân.",
+                "point_en": "Changing views on marriage also increase the number of single-parent families.",
+                "point_collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
+                  },
+                  {
+                    "en": "increase the number of",
+                    "vi": "làm tăng số lượng"
                   },
                   {
                     "en": "single-parent families",
                     "vi": "gia đình đơn thân"
-                  },
-                  {
-                    "en": "feel comfortable",
-                    "vi": "cảm thấy thoải mái"
                   }
                 ],
-                "point_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân.",
-                "point_en": "Society is more accepting of single-parent families nowadays.",
-                "evidence_vi": "Điều này có nghĩa là ngày càng có nhiều người cảm thấy thoải mái khi trở thành cha mẹ đơn thân.",
-                "evidence_en": "This means that more people feel comfortable becoming single parents.",
-                "point_collocations": [
-                  {
-                    "en": "more accepting",
-                    "vi": "cởi mở/chấp nhận hơn"
-                  },
-                  {
-                    "en": "single-parent families",
-                    "vi": "gia đình đơn thân"
-                  },
-                  {
-                    "en": "feel comfortable",
-                    "vi": "cảm thấy thoải mái"
-                  }
-                ],
+                "evidence_vi": "Nhiều người ngày nay ưu tiên sự độc lập và phát triển sự nghiệp, nên họ chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
+                "evidence_en": "Many people today prioritize independence and career development, so they choose to have or adopt a child without getting married.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "single-parent families",
-                      "vi": "gia đình đơn thân"
+                      "en": "prioritize independence",
+                      "vi": "ưu tiên sự độc lập"
                     },
                     {
-                      "en": "feel comfortable",
-                      "vi": "cảm thấy thoải mái"
+                      "en": "career development",
+                      "vi": "phát triển sự nghiệp"
                     },
                     {
-                      "en": "more accepting",
-                      "vi": "cởi mở/chấp nhận hơn"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "NGUYÊN NHÂN 04: MẤT MÁT NGƯỜI BẠN ĐỜI DO TAI NẠN HOẶC BỆNH TẬT",
-                "point_vi": "Một số gia đình trở thành gia đình đơn thân vì cha hoặc mẹ qua đời sớm do bệnh tật hoặc tai nạn.",
-                "point_en": "Some families become single-parent households because one parent passes away due to illness or an accident.",
-                "point_collocations": [
-                  {
-                    "en": "single-parent households",
-                    "vi": "hộ gia đình đơn thân"
-                  },
-                  {
-                    "en": "pass away",
-                    "vi": "qua đời"
-                  }
-                ],
-                "evidence_vi": "Khi sự mất mát bất ngờ này xảy ra, người cha hoặc người mẹ còn lại phải một mình gánh vác việc nuôi dạy con cái.",
-                "evidence_en": "When this sudden loss happens, the remaining parent has to take full responsibility for raising the children alone.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "sudden loss",
-                      "vi": "sự mất mát đột ngột"
+                      "en": "adopt a child",
+                      "vi": "nhận con nuôi"
                     },
                     {
-                      "en": "take full responsibility",
-                      "vi": "gánh vác toàn bộ trách nhiệm"
+                      "en": "without getting married",
+                      "vi": "mà không cần kết hôn"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "single-parent households",
-                    "vi": "hộ gia đình đơn thân"
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
                   },
                   {
-                    "en": "pass away",
-                    "vi": "qua đời"
+                    "en": "prioritize independence",
+                    "vi": "ưu tiên sự độc lập"
                   },
                   {
-                    "en": "sudden loss",
-                    "vi": "sự mất mát đột ngột"
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
                   },
                   {
-                    "en": "take full responsibility",
-                    "vi": "gánh vác toàn bộ trách nhiệm"
+                    "en": "adopt a child",
+                    "vi": "nhận con nuôi"
                   }
                 ]
               },
               {
-                "title": "NGUYÊN NHÂN 05: BẠO LỰC GIA ĐÌNH VÀ THIẾU TRÁCH NHIỆM TRONG HÔN NHÂN",
-                "point_vi": "Mâu thuẫn nghiêm trọng hoặc sự thiếu trách nhiệm của người bạn đời khiến nhiều người quyết định nuôi con một mình.",
-                "point_en": "Serious family conflicts or an irresponsible partner cause many people to raise children alone.",
+                "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
+                "point_vi": "Cuối cùng, quan điểm xã hội ngày nay đã cởi mở hơn trước.",
+                "point_en": "Finally, social attitudes today are more open than in the past.",
                 "point_collocations": [
                   {
-                    "en": "family conflicts",
-                    "vi": "mâu thuẫn gia đình"
+                    "en": "social attitudes",
+                    "vi": "quan điểm xã hội"
                   },
                   {
-                    "en": "irresponsible partner",
-                    "vi": "người bạn đời thiếu trách nhiệm"
+                    "en": "more open than in the past",
+                    "vi": "cởi mở hơn trước"
                   }
                 ],
-                "evidence_vi": "Nhiều bậc cha mẹ chọn rời khỏi một cuộc hôn nhân không an toàn để bảo vệ sức khỏe và sự bình yên cho con cái.",
-                "evidence_en": "Many parents choose to leave an unsafe marriage to protect their children's safety and peace of mind.",
+                "evidence_vi": "Xã hội giảm dần sự kỳ thị hay đánh giá tiêu cực và tôn trọng sự đa dạng về cấu trúc gia đình.",
+                "evidence_en": "Society has reduced stigma and negative judgment and now respects the diversity of family structures.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "unsafe marriage",
-                      "vi": "cuộc hôn nhân không an toàn"
+                      "en": "reduce stigma",
+                      "vi": "giảm sự kỳ thị"
                     },
                     {
-                      "en": "peace of mind",
-                      "vi": "sự bình yên trong tâm trí"
+                      "en": "negative judgment",
+                      "vi": "đánh giá tiêu cực"
+                    },
+                    {
+                      "en": "respect the diversity of",
+                      "vi": "tôn trọng sự đa dạng về"
+                    },
+                    {
+                      "en": "family structures",
+                      "vi": "cấu trúc gia đình"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "family conflicts",
-                    "vi": "mâu thuẫn gia đình"
+                    "en": "social attitudes",
+                    "vi": "quan điểm xã hội"
                   },
                   {
-                    "en": "irresponsible partner",
-                    "vi": "người bạn đời thiếu trách nhiệm"
+                    "en": "reduce stigma",
+                    "vi": "giảm sự kỳ thị"
                   },
                   {
-                    "en": "unsafe marriage",
-                    "vi": "cuộc hôn nhân không an toàn"
+                    "en": "negative judgment",
+                    "vi": "đánh giá tiêu cực"
                   },
                   {
-                    "en": "peace of mind",
-                    "vi": "sự bình yên trong tâm trí"
+                    "en": "diversity of family structures",
+                    "vi": "sự đa dạng về cấu trúc gia đình"
                   }
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "ẢNH HƯỞNG 01: THIẾU SỰ GIÁM SÁT CỦA CHA MẸ",
-                "collocations": [
-                  {
-                    "en": "parental supervision",
-                    "vi": "sự giám sát của cha mẹ"
-                  },
-                  {
-                    "en": "working to earn money",
-                    "vi": "làm việc để kiếm tiền"
-                  },
-                  {
-                    "en": "spend time with children",
-                    "vi": "dành thời gian cho con cái"
-                  }
-                ],
-                "point_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ.",
-                "point_en": "Children in single-parent families may not receive enough parental supervision.",
-                "evidence_vi": "Ví dụ, một người cha hoặc mẹ đơn thân có thể dành phần lớn thời gian làm việc để kiếm tiền, vì vậy họ không thể dành đủ thời gian cho con cái.",
-                "evidence_en": "For example, a single parent may spend most of their time working to earn money, so they cannot spend enough time with their children.",
+                "title": "ẢNH HƯỞNG 01: ÁP LỰC VỀ TÀI CHÍNH (FINANCIAL PRESSURE)",
+                "point_vi": "Một ảnh hưởng lớn là cha mẹ đơn thân phải đối mặt với áp lực tài chính nặng nề.",
+                "point_en": "One major effect is that single parents face heavy financial pressure.",
                 "point_collocations": [
                   {
-                    "en": "parental supervision",
-                    "vi": "sự giám sát của cha mẹ"
+                    "en": "major effect",
+                    "vi": "ảnh hưởng lớn"
                   },
                   {
-                    "en": "diminished parental supervision",
-                    "vi": "sự giám sát của phụ huynh bị giảm"
+                    "en": "single parents",
+                    "vi": "cha mẹ đơn thân"
                   },
                   {
-                    "en": "working to earn money",
-                    "vi": "làm việc để kiếm tiền"
+                    "en": "face heavy financial pressure",
+                    "vi": "đối mặt với áp lực tài chính nặng nề"
                   }
                 ],
+                "evidence_vi": "Họ phải một mình kiếm thu nhập để trang trải mọi chi phí, nên họ dễ gặp khó khăn nếu thu nhập không ổn định.",
+                "evidence_en": "They have to earn an income alone to cover all expenses, so they easily face difficulties if their income is unstable.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "working to earn money",
-                      "vi": "làm việc để kiếm tiền"
+                      "en": "earn an income alone",
+                      "vi": "một mình kiếm thu nhập"
                     },
                     {
-                      "en": "spend time with children",
-                      "vi": "dành thời gian cho con cái"
+                      "en": "cover all expenses",
+                      "vi": "trang trải mọi chi phí"
                     },
                     {
-                      "en": "live with one parent",
-                      "vi": "sống với một phụ huynh"
+                      "en": "face difficulties",
+                      "vi": "gặp khó khăn"
                     },
                     {
-                      "en": "less time for children",
-                      "vi": "ít thời gian cho con cái"
-                    },
-                    {
-                      "en": "earn a living",
-                      "vi": "kiếm sống"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "ẢNH HƯỞNG 02: GÁNH NẶNG TÀI CHÍNH",
-                "collocations": [
-                  {
-                    "en": "financial burdens",
-                    "vi": "gánh nặng tài chính"
-                  },
-                  {
-                    "en": "support the whole family",
-                    "vi": "chu cấp cho cả gia đình"
-                  }
-                ],
-                "point_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính.",
-                "point_en": "Single parents may face financial burdens.",
-                "evidence_vi": "Điều này là do họ thường phải một mình gánh vác nuôi sống cả gia đình.",
-                "evidence_en": "This is because they often have to support the whole family alone.",
-                "point_collocations": [
-                  {
-                    "en": "financial burdens",
-                    "vi": "gánh nặng tài chính"
-                  },
-                  {
-                    "en": "household financial burden",
-                    "vi": "gánh nặng tài chính hộ gia đình"
-                  },
-                  {
-                    "en": "support the whole family",
-                    "vi": "chu cấp cho cả gia đình"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "support the whole family",
-                      "vi": "chu cấp cho cả gia đình"
-                    },
-                    {
-                      "en": "financial burdens",
-                      "vi": "gánh nặng tài chính"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "ẢNH HƯỞNG 03: VẤN ĐỀ HÀNH VI CỦA TRẺ",
-                "collocations": [
-                  {
-                    "en": "develop bad behavior",
-                    "vi": "hình thành hành vi xấu"
-                  },
-                  {
-                    "en": "guidance from parents",
-                    "vi": "sự định hướng từ cha mẹ"
-                  },
-                  {
-                    "en": "behave badly",
-                    "vi": "cư xử không tốt"
-                  }
-                ],
-                "point_vi": "Một số trẻ em có thể phát triển hành vi không tốt.",
-                "point_en": "Some children may develop bad behavior.",
-                "evidence_vi": "Điều này là do các em có thể không nhận được đủ sự định hướng từ cha mẹ, vì vậy các em có thể cư xử không tốt ở trường hoặc làm những điều tiêu cực.",
-                "evidence_en": "This is because they may not receive enough guidance from their parents, so they may behave badly at school or do negative things.",
-                "point_collocations": [
-                  {
-                    "en": "develop bad behavior",
-                    "vi": "hình thành hành vi xấu"
-                  },
-                  {
-                    "en": "guidance from parents",
-                    "vi": "sự định hướng từ cha mẹ"
-                  },
-                  {
-                    "en": "behave badly",
-                    "vi": "cư xử không tốt"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "guidance from parents",
-                      "vi": "sự định hướng từ cha mẹ"
-                    },
-                    {
-                      "en": "behave badly",
-                      "vi": "cư xử không tốt"
-                    },
-                    {
-                      "en": "develop bad behavior",
-                      "vi": "hình thành hành vi xấu"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "ẢNH HƯỞNG 04: CHA MẸ ĐƠN THÂN DỄ BỊ CĂNG THẲNG VÀ KIỆT SỨC",
-                "point_vi": "Cha mẹ đơn thân thường chịu nhiều căng thẳng vì phải làm mọi việc một mình.",
-                "point_en": "Single parents often suffer from heavy stress because they have to handle everything alone.",
-                "point_collocations": [
-                  {
-                    "en": "suffer from heavy stress",
-                    "vi": "chịu nhiều căng thẳng"
-                  },
-                  {
-                    "en": "handle everything alone",
-                    "vi": "tự mình xoay xở mọi thứ"
-                  }
-                ],
-                "evidence_vi": "Việc vừa đi làm kiếm tiền vừa làm việc nhà và chăm sóc con dễ khiến họ mệt mỏi và ảnh hưởng đến sức khỏe.",
-                "evidence_en": "Working for money while doing housework and caring for children can easily make them exhausted and harm their health.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "do housework",
-                      "vi": "làm việc nhà"
-                    },
-                    {
-                      "en": "exhausted",
-                      "vi": "kiệt sức"
-                    },
-                    {
-                      "en": "harm one's health",
-                      "vi": "gây hại cho sức khỏe"
+                      "en": "unstable income",
+                      "vi": "thu nhập không ổn định"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "suffer from heavy stress",
-                    "vi": "chịu nhiều căng thẳng"
+                    "en": "face heavy financial pressure",
+                    "vi": "đối mặt với áp lực tài chính nặng nề"
                   },
                   {
-                    "en": "handle everything alone",
-                    "vi": "tự mình xoay xở mọi thứ"
+                    "en": "earn an income alone",
+                    "vi": "một mình kiếm thu nhập"
                   },
                   {
-                    "en": "do housework",
-                    "vi": "làm việc nhà"
+                    "en": "cover all expenses",
+                    "vi": "trang trải mọi chi phí"
                   },
                   {
-                    "en": "exhausted",
-                    "vi": "kiệt sức"
-                  },
-                  {
-                    "en": "harm one's health",
-                    "vi": "gây hại cho sức khỏe"
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
                   }
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 05: TRẺ CÓ THỂ RÈN LUYỆN TÍNH TỰ LẬP TỪ SỚM",
-                "point_vi": "Ở khía cạnh tích cực, trẻ em trong gia đình đơn thân thường trở nên tự lập và trưởng thành sớm hơn.",
-                "point_en": "On a positive note, children in single-parent families often become more independent and mature early.",
+                "title": "ẢNH HƯỞNG 02: ÁP LỰC TINH THẦN (MENTAL PRESSURE)",
+                "point_vi": "Một ảnh hưởng khác là cha mẹ đơn thân thường chịu nhiều áp lực tinh thần.",
+                "point_en": "Another effect is that single parents often suffer from heavy mental pressure.",
                 "point_collocations": [
                   {
-                    "en": "become more independent",
-                    "vi": "trở nên tự lập hơn"
+                    "en": "suffer from",
+                    "vi": "chịu đựng / gặp phải"
                   },
                   {
-                    "en": "mature early",
-                    "vi": "trưởng thành sớm"
+                    "en": "heavy mental pressure",
+                    "vi": "áp lực tinh thần nặng nề"
                   }
                 ],
-                "evidence_vi": "Các em thường học cách tự chăm sóc bản thân và giúp đỡ cha mẹ việc nhà từ khi còn nhỏ.",
-                "evidence_en": "They often learn to take care of themselves and help their parent with daily chores from a young age.",
+                "evidence_vi": "Vì họ phải cân bằng giữa công việc, việc nhà và việc nuôi con một mình, họ dễ bị mệt mỏi, căng thẳng và kiệt sức.",
+                "evidence_en": "Because they have to balance work, housework, and raising children alone, they easily feel tired, stressed, and exhausted.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "take care of oneself",
-                      "vi": "tự chăm sóc bản thân"
+                      "en": "balance work and housework",
+                      "vi": "cân bằng công việc và việc nhà"
                     },
                     {
-                      "en": "daily chores",
-                      "vi": "việc nhà hằng ngày"
+                      "en": "raise children alone",
+                      "vi": "nuôi con một mình"
                     },
                     {
-                      "en": "from a young age",
-                      "vi": "từ khi còn nhỏ"
+                      "en": "feel tired, stressed, and exhausted",
+                      "vi": "cảm thấy mệt mỏi, căng thẳng và kiệt sức"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "become more independent",
-                    "vi": "trở nên tự lập hơn"
+                    "en": "heavy mental pressure",
+                    "vi": "áp lực tinh thần nặng nề"
                   },
                   {
-                    "en": "mature early",
-                    "vi": "trưởng thành sớm"
+                    "en": "balance work, housework, and childcare",
+                    "vi": "cân bằng công việc, việc nhà và nuôi con"
                   },
                   {
-                    "en": "take care of oneself",
-                    "vi": "tự chăm sóc bản thân"
+                    "en": "tired, stressed, and exhausted",
+                    "vi": "mệt mỏi, căng thẳng và kiệt sức"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: ẢNH HƯỞNG TÂM LÝ CỦA TRẺ (PSYCHOLOGICAL IMPACT ON CHILDREN)",
+                "point_vi": "Gia đình đơn thân cũng có thể ảnh hưởng đến tâm lý của trẻ em.",
+                "point_en": "Single-parent families can also affect children's mental health.",
+                "point_collocations": [
+                  {
+                    "en": "affect",
+                    "vi": "ảnh hưởng đến"
                   },
                   {
-                    "en": "daily chores",
-                    "vi": "việc nhà hằng ngày"
+                    "en": "children's mental health",
+                    "vi": "tâm lý / sức khỏe tinh thần của trẻ em"
+                  }
+                ],
+                "evidence_vi": "Trẻ có thể cảm thấy buồn bã, bất an và thiếu an toàn vì thiếu sự quan tâm và hỗ trợ tình cảm từ cả cha lẫn mẹ.",
+                "evidence_en": "Children may feel sad, worried, and insecure because they lack care and emotional support from both parents.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel sad, worried, and insecure",
+                      "vi": "cảm thấy buồn bã, bất an và thiếu an toàn"
+                    },
+                    {
+                      "en": "lack care",
+                      "vi": "thiếu sự quan tâm"
+                    },
+                    {
+                      "en": "emotional support",
+                      "vi": "sự hỗ trợ tình cảm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "children's mental health",
+                    "vi": "tâm lý của trẻ em"
                   },
                   {
-                    "en": "from a young age",
-                    "vi": "từ khi còn nhỏ"
+                    "en": "feel sad and insecure",
+                    "vi": "cảm thấy buồn bã và thiếu an toàn"
+                  },
+                  {
+                    "en": "lack care and emotional support",
+                    "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: ẢNH HƯỞNG CƠ HỘI PHÁT TRIỂN SỰ NGHIỆP (IMPACT ON CAREER DEVELOPMENT)",
+                "point_vi": "Cuối cùng, việc nuôi con một mình có thể ảnh hưởng đến cơ hội phát triển sự nghiệp của cha mẹ.",
+                "point_en": "Finally, raising children alone can affect parents' career development opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "raise children alone",
+                    "vi": "nuôi con một mình"
+                  },
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  }
+                ],
+                "evidence_vi": "Họ có ít thời gian tham gia đào tạo, làm thêm giờ để thăng tiến, nên họ khó cạnh tranh với những người có ít trách nhiệm gia đình hơn.",
+                "evidence_en": "They have little time to join training courses or work overtime for promotion, so it is hard for them to compete with people who have fewer family responsibilities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "join training courses",
+                      "vi": "tham gia đào tạo"
+                    },
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    },
+                    {
+                      "en": "for promotion",
+                      "vi": "để thăng tiến"
+                    },
+                    {
+                      "en": "compete with",
+                      "vi": "cạnh tranh với"
+                    },
+                    {
+                      "en": "fewer family responsibilities",
+                      "vi": "ít trách nhiệm gia đình hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "join training courses",
+                    "vi": "tham gia đào tạo"
+                  },
+                  {
+                    "en": "work overtime for promotion",
+                    "vi": "làm thêm giờ để thăng tiến"
+                  },
+                  {
+                    "en": "compete with",
+                    "vi": "cạnh tranh với"
+                  },
+                  {
+                    "en": "family responsibilities",
+                    "vi": "trách nhiệm gia đình"
                   }
                 ]
               }
             ]
           },
           "ideas_b2": {
-            "benefits": [
+            "causes": [
               {
-                "title": "CAUSE 01",
-                "collocations": [
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình"
-                  },
-                  {
-                    "en": "long-term domestic conflicts",
-                    "vi": "mâu thuẫn gia đình kéo dài"
-                  },
-                  {
-                    "en": "marital breakdown",
-                    "vi": "sự đổ vỡ hôn nhân"
-                  },
-                  {
-                    "en": "custody arrangements",
-                    "vi": "sự sắp xếp quyền nuôi con"
-                  },
-                  {
-                    "en": "dissolve the marriage",
-                    "vi": "chấm dứt cuộc hôn nhân"
-                  }
-                ],
-                "point_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến.",
-                "point_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                "evidence_vi": "Những mâu thuẫn kéo dài có thể khiến cha mẹ quyết định chấm dứt cuộc hôn nhân. Sau khi ly hôn, con cái thường sống chủ yếu với một trong hai người.",
-                "evidence_en": "Long-term conflicts may lead parents to end their marriage. After divorce, children often live mainly with one parent.",
+                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
+                "point_vi": "Một nguyên nhân hàng đầu dẫn đến sự gia tăng các gia đình đơn thân là tỷ lệ ly hôn ngày càng cao.",
+                "point_en": "A primary cause behind the rise of single-parent families is the steadily increasing divorce rate.",
                 "point_collocations": [
                   {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình"
+                    "en": "primary cause",
+                    "vi": "nguyên nhân hàng đầu"
                   },
                   {
-                    "en": "marital breakdown",
-                    "vi": "sự đổ vỡ hôn nhân"
+                    "en": "the rise of single-parent families",
+                    "vi": "sự gia tăng các gia đình đơn thân"
                   },
                   {
-                    "en": "divorce rate",
-                    "vi": "tỷ lệ ly hôn"
+                    "en": "steadily increasing divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng cao"
                   }
                 ],
+                "evidence_vi": "Nhiều cặp vợ chồng phải đối mặt với những mâu thuẫn kéo dài và sự thiếu tin tưởng lẫn nhau trong đời sống hôn nhân. Khi họ quyết định ly hôn, con cái thường sống cùng một người và người đó trực tiếp đảm nhận việc nuôi dạy con.",
+                "evidence_en": "Many married couples experience prolonged conflicts and a lack of mutual trust in their marital life. Once they decide to divorce, the children usually live with one parent who directly takes responsibility for raising them.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "long-term domestic conflicts",
-                      "vi": "mâu thuẫn gia đình kéo dài"
+                      "en": "married couples",
+                      "vi": "các cặp vợ chồng"
                     },
                     {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
+                      "en": "prolonged conflicts",
+                      "vi": "mâu thuẫn kéo dài"
                     },
                     {
-                      "en": "divorce and family breakdown",
-                      "vi": "ly hôn và sự tan vỡ gia đình"
+                      "en": "lack of mutual trust",
+                      "vi": "sự thiếu tin tưởng lẫn nhau"
+                    },
+                    {
+                      "en": "marital life",
+                      "vi": "đời sống hôn nhân"
                     }
                   ],
                   [
                     {
-                      "en": "live with one parent",
-                      "vi": "sống với một phụ huynh"
+                      "en": "decide to divorce",
+                      "vi": "quyết định ly hôn"
                     },
                     {
-                      "en": "divorce and family breakdown",
-                      "vi": "ly hôn và sự tan vỡ gia đình"
-                    },
-                    {
-                      "en": "long-term domestic conflicts",
-                      "vi": "mâu thuẫn gia đình kéo dài"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "CAUSE 02",
-                "collocations": [
-                  {
-                    "en": "economic strain on households",
-                    "vi": "áp lực kinh tế lên hộ gia đình"
-                  },
-                  {
-                    "en": "financial disputes",
-                    "vi": "tranh cãi về tài chính"
-                  },
-                  {
-                    "en": "maintain family stability",
-                    "vi": "duy trì sự ổn định gia đình"
-                  },
-                  {
-                    "en": "socio-economic pressure",
-                    "vi": "áp lực kinh tế - xã hội"
-                  },
-                  {
-                    "en": "household financial burden",
-                    "vi": "gánh nặng tài chính hộ gia đình"
-                  }
-                ],
-                "point_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân.",
-                "point_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                "evidence_vi": "Khó khăn về tiền bạc có thể gây ra những mâu thuẫn nghiêm trọng giữa cha mẹ. Những vấn đề kéo dài có thể khiến gia đình không thể duy trì cuộc sống ổn định.",
-                "evidence_en": "Financial difficulties can create serious conflicts between parents. Long-term problems may make it difficult for families to maintain a stable life.",
-                "point_collocations": [
-                  {
-                    "en": "socio-economic pressure",
-                    "vi": "áp lực kinh tế - xã hội"
-                  },
-                  {
-                    "en": "economic pressure",
-                    "vi": "áp lực kinh tế"
-                  },
-                  {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính"
-                  },
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình"
-                  },
-                  {
-                    "en": "significant financial pressure",
-                    "vi": "áp lực tài chính đáng kể"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "financial difficulties",
-                      "vi": "khó khăn tài chính"
-                    },
-                    {
-                      "en": "economic strain on households",
-                      "vi": "áp lực kinh tế lên hộ gia đình"
-                    },
-                    {
-                      "en": "financial disputes",
-                      "vi": "tranh cãi về tài chính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "maintain family stability",
-                      "vi": "duy trì sự ổn định gia đình"
-                    },
-                    {
-                      "en": "maintain a stable life",
-                      "vi": "duy trì cuộc sống ổn định"
-                    },
-                    {
-                      "en": "long-term domestic conflicts",
-                      "vi": "mâu thuẫn gia đình kéo dài"
-                    },
-                    {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "CAUSE 03",
-                "collocations": [
-                  {
-                    "en": "evolving societal norms",
-                    "vi": "chuẩn mực xã hội đang thay đổi"
-                  },
-                  {
-                    "en": "unsuitable relationships",
-                    "vi": "mối quan hệ không phù hợp"
-                  },
-                  {
-                    "en": "alternative family models",
-                    "vi": "các mô hình gia đình thay thế"
-                  },
-                  {
-                    "en": "autonomous parenting decisions",
-                    "vi": "quyết định nuôi con tự chủ"
-                  },
-                  {
-                    "en": "shifting cultural paradigms",
-                    "vi": "sự chuyển dịch hệ giá trị văn hóa"
-                  }
-                ],
-                "point_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này.",
-                "point_en": "Personal choices and changing social values also contribute to this trend.",
-                "evidence_vi": "Một số người lựa chọn nuôi con một mình thay vì duy trì một mối quan hệ không phù hợp. Xã hội hiện đại cũng chấp nhận nhiều hình thức gia đình khác nhau hơn trước.",
-                "evidence_en": "Some people choose to raise children alone rather than remain in an unsuitable relationship. Modern society also accepts different family structures more than in the past.",
-                "point_collocations": [
-                  {
-                    "en": "personal choices",
-                    "vi": "lựa chọn cá nhân"
-                  },
-                  {
-                    "en": "changing family values",
-                    "vi": "quan niệm gia đình thay đổi"
-                  },
-                  {
-                    "en": "evolving societal norms",
-                    "vi": "chuẩn mực xã hội đang thay đổi"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "unsuitable relationships",
-                      "vi": "mối quan hệ không phù hợp"
-                    },
-                    {
-                      "en": "raise children alone",
-                      "vi": "nuôi con một mình"
-                    },
-                    {
-                      "en": "evolving societal norms",
-                      "vi": "chuẩn mực xã hội đang thay đổi"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "family structure",
-                      "vi": "cấu trúc gia đình"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "trong dài hạn"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
-                    },
-                    {
-                      "en": "in the future",
-                      "vi": "trong tương lai"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "CAUSE 04",
-                "point_vi": "Sự ra đi đột ngột của người bạn đời do bệnh hiểm nghèo hoặc tai nạn cũng dẫn đến sự hình thành của nhiều gia đình đơn thân.",
-                "point_en": "The unexpected loss of a spouse due to serious illness or tragic accidents also results in single-parent households.",
-                "point_collocations": [
-                  {
-                    "en": "unexpected loss of a spouse",
-                    "vi": "sự mất mát đột ngột người bạn đời"
-                  },
-                  {
-                    "en": "serious illness",
-                    "vi": "bệnh hiểm nghèo"
-                  }
-                ],
-                "evidence_vi": "Những biến cố ngoài ý muốn này buộc người cha hoặc người mẹ còn lại phải gánh vác toàn bộ vai trò trụ cột kinh tế lẫn tinh thần. Dù không phải là lựa chọn tự nguyện, hoàn cảnh này vẫn chiếm một tỷ lệ đáng kể trong số các gia đình đơn thân hiện nay.",
-                "evidence_en": "Such unforeseen tragedies force the surviving parent to assume both financial and emotional responsibilities single-handedly. Although involuntary, bereavement remains a notable factor behind the number of single-parent families.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "unforeseen tragedies",
-                      "vi": "những biến cố không lường trước"
-                    },
-                    {
-                      "en": "single-handedly",
-                      "vi": "một mình gánh vác"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "bereavement",
-                      "vi": "sự mất mát người thân"
-                    },
-                    {
-                      "en": "notable factor",
-                      "vi": "yếu tố đáng kể"
+                      "en": "directly take responsibility for raising",
+                      "vi": "trực tiếp đảm nhận việc nuôi dạy"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "unexpected loss of a spouse",
-                    "vi": "sự mất mát đột ngột người bạn đời"
+                    "en": "steadily increasing divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng cao"
                   },
                   {
-                    "en": "serious illness",
-                    "vi": "bệnh hiểm nghèo"
+                    "en": "prolonged conflicts",
+                    "vi": "mâu thuẫn kéo dài"
                   },
                   {
-                    "en": "unforeseen tragedies",
-                    "vi": "những biến cố không lường trước"
+                    "en": "lack of mutual trust",
+                    "vi": "thiếu tin tưởng lẫn nhau"
                   },
                   {
-                    "en": "single-handedly",
-                    "vi": "một mình gánh vác"
-                  },
-                  {
-                    "en": "bereavement",
-                    "vi": "sự mất mát người thân"
-                  },
-                  {
-                    "en": "notable factor",
-                    "vi": "yếu tố đáng kể"
+                    "en": "take responsibility for raising children",
+                    "vi": "đảm nhận việc nuôi dạy con cái"
                   }
                 ]
               },
               {
-                "title": "CAUSE 05",
-                "point_vi": "Bạo lực gia đình và sự thiếu cam kết trong hôn nhân buộc nhiều bậc cha mẹ phải chọn cuộc sống nuôi con một mình.",
-                "point_en": "Domestic abuse and a lack of marital commitment compel many parents to raise their children independently.",
+                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
+                "point_vi": "Tình trạng mang thai ngoài ý muốn cũng là một nguyên nhân phổ biến làm gia tăng các hộ gia đình đơn thân.",
+                "point_en": "Unplanned pregnancy is another common factor contributing to the growth of single-parent households.",
                 "point_collocations": [
                   {
-                    "en": "domestic abuse",
-                    "vi": "bạo lực gia đình"
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
                   },
                   {
-                    "en": "marital commitment",
-                    "vi": "sự cam kết trong hôn nhân"
+                    "en": "common factor",
+                    "vi": "nguyên nhân phổ biến"
+                  },
+                  {
+                    "en": "single-parent households",
+                    "vi": "các hộ gia đình đơn thân"
                   }
                 ],
-                "evidence_vi": "Khi một mối quan hệ trở nên độc hại hoặc thiếu sự tôn trọng, việc tiếp tục chung sống có thể gây tổn thương sâu sắc cho cả người lớn lẫn trẻ nhỏ. Do đó, nhiều người chủ động chấm dứt mối quan hệ để xây dựng một mái ấm an toàn và lành mạnh hơn cho con.",
-                "evidence_en": "When a relationship becomes abusive or lacks mutual respect, staying together can inflict lasting psychological harm on both adults and children. Consequently, many individuals leave toxic partnerships to create a safer, healthier home for their offspring.",
+                "evidence_vi": "Trong nhiều trường hợp, phụ nữ mang thai khi chưa kết hôn hoặc khi cả hai phía chưa sẵn sàng về mặt tài chính lẫn tâm lý. Khi người cha không tham gia vào quá trình nuôi con, người mẹ buộc phải một mình gánh vác vai trò chăm sóc đứa trẻ.",
+                "evidence_en": "In many cases, women become pregnant before marriage or when neither partner is financially or emotionally ready. When the father fails to participate in child-rearing, the mother is left to raise the child on her own.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "mutual respect",
-                      "vi": "sự tôn trọng lẫn nhau"
+                      "en": "become pregnant before marriage",
+                      "vi": "mang thai khi chưa kết hôn"
                     },
                     {
-                      "en": "psychological harm",
-                      "vi": "tổn thương tâm lý"
+                      "en": "financially or emotionally ready",
+                      "vi": "sẵn sàng về mặt tài chính lẫn tâm lý"
                     }
                   ],
                   [
                     {
-                      "en": "toxic partnerships",
-                      "vi": "mối quan hệ độc hại"
+                      "en": "fail to participate in child-rearing",
+                      "vi": "không tham gia vào quá trình nuôi con"
                     },
                     {
-                      "en": "healthier home",
-                      "vi": "mái ấm lành mạnh hơn"
+                      "en": "raise the child on one's own",
+                      "vi": "một mình nuôi dạy đứa trẻ"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "domestic abuse",
-                    "vi": "bạo lực gia đình"
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
                   },
                   {
-                    "en": "marital commitment",
-                    "vi": "sự cam kết trong hôn nhân"
+                    "en": "become pregnant before marriage",
+                    "vi": "mang thai khi chưa kết hôn"
                   },
                   {
-                    "en": "mutual respect",
-                    "vi": "sự tôn trọng lẫn nhau"
+                    "en": "participate in child-rearing",
+                    "vi": "tham gia vào quá trình nuôi con"
                   },
                   {
-                    "en": "psychological harm",
-                    "vi": "tổn thương tâm lý"
+                    "en": "raise a child on one's own",
+                    "vi": "một mình nuôi dạy con"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
+                "point_vi": "Sự thay đổi trong quan niệm về hôn nhân cũng thúc đẩy nhiều người chủ động lựa chọn cuộc sống làm cha mẹ đơn thân.",
+                "point_en": "Changing views on marriage also encourage many individuals to voluntarily choose single parenthood.",
+                "point_collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "sự thay đổi trong quan niệm về hôn nhân"
                   },
                   {
-                    "en": "toxic partnerships",
-                    "vi": "mối quan hệ độc hại"
+                    "en": "voluntarily choose",
+                    "vi": "chủ động / tự nguyện lựa chọn"
                   },
                   {
-                    "en": "healthier home",
-                    "vi": "mái ấm lành mạnh hơn"
+                    "en": "single parenthood",
+                    "vi": "việc làm cha mẹ đơn thân"
+                  }
+                ],
+                "evidence_vi": "Nhiều người trẻ hiện đại ưu tiên sự độc lập cá nhân và tập trung phát triển sự nghiệp thay vì ràng buộc bởi hôn nhân truyền thống. Khi đã vững vàng về kinh tế, họ hoàn toàn có thể lựa chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
+                "evidence_en": "Many modern individuals prioritize personal independence and career advancement rather than being tied down by traditional marriage. Once financially secure, they can choose to have biological children or adopt a child without getting married.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prioritize personal independence",
+                      "vi": "ưu tiên sự độc lập cá nhân"
+                    },
+                    {
+                      "en": "career advancement",
+                      "vi": "phát triển / thăng tiến sự nghiệp"
+                    },
+                    {
+                      "en": "be tied down by traditional marriage",
+                      "vi": "bị ràng buộc bởi hôn nhân truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financially secure",
+                      "vi": "vững vàng về kinh tế"
+                    },
+                    {
+                      "en": "have biological children",
+                      "vi": "sinh con ruột"
+                    },
+                    {
+                      "en": "adopt a child",
+                      "vi": "nhận con nuôi"
+                    },
+                    {
+                      "en": "without getting married",
+                      "vi": "mà không cần kết hôn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
+                  },
+                  {
+                    "en": "prioritize personal independence",
+                    "vi": "ưu tiên sự độc lập cá nhân"
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "adopt a child without getting married",
+                    "vi": "nhận con nuôi mà không cần kết hôn"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
+                "point_vi": "Cuối cùng, sự thay đổi tích cực trong quan điểm xã hội giúp mô hình gia đình đơn thân trở nên phổ biến hơn.",
+                "point_en": "Finally, positive shifts in social attitudes have made single-parent families far more common.",
+                "point_collocations": [
+                  {
+                    "en": "positive shifts in social attitudes",
+                    "vi": "sự thay đổi tích cực trong quan điểm xã hội"
+                  },
+                  {
+                    "en": "far more common",
+                    "vi": "trở nên phổ biến hơn nhiều"
+                  }
+                ],
+                "evidence_vi": "So với quá khứ, xã hội hiện đại đã giảm đáng kể sự kỳ thị và những đánh giá tiêu cực đối với cha mẹ đơn thân. Thay vào đó, cộng đồng ngày càng tôn trọng sự đa dạng về cấu trúc gia đình và ủng hộ quyền lựa chọn lối sống của mỗi cá nhân.",
+                "evidence_en": "Compared to the past, modern society has significantly reduced social stigma and negative judgment toward single parents. Instead, communities increasingly respect the diversity of family structures and support individual lifestyle choices.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "significantly reduce social stigma",
+                      "vi": "giảm đáng kể sự kỳ thị xã hội"
+                    },
+                    {
+                      "en": "negative judgment",
+                      "vi": "những đánh giá tiêu cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respect the diversity of family structures",
+                      "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
+                    },
+                    {
+                      "en": "individual lifestyle choices",
+                      "vi": "lựa chọn lối sống của mỗi cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "shifts in social attitudes",
+                    "vi": "sự thay đổi trong quan điểm xã hội"
+                  },
+                  {
+                    "en": "reduce social stigma",
+                    "vi": "giảm sự kỳ thị xã hội"
+                  },
+                  {
+                    "en": "negative judgment",
+                    "vi": "đánh giá tiêu cực"
+                  },
+                  {
+                    "en": "respect the diversity of family structures",
+                    "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
                   }
                 ]
               }
             ],
-            "drawbacks": [
+            "effects": [
               {
-                "title": "EFFECT 01",
-                "collocations": [
-                  {
-                    "en": "significant financial pressure",
-                    "vi": "áp lực tài chính đáng kể"
-                  },
-                  {
-                    "en": "costs of housing and education",
-                    "vi": "chi phí nhà ở và giáo dục"
-                  },
-                  {
-                    "en": "sole breadwinner burden",
-                    "vi": "gánh nặng của trụ cột duy nhất"
-                  },
-                  {
-                    "en": "supplementary income sources",
-                    "vi": "các nguồn thu nhập bổ sung"
-                  },
-                  {
-                    "en": "economic vulnerability",
-                    "vi": "sự dễ bị tổn thương về kinh tế"
-                  }
-                ],
-                "point_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ.",
-                "point_en": "Single-parent families can create significant financial pressure on parents.",
-                "evidence_vi": "Một người phải chịu phần lớn chi phí cho nhà ở, giáo dục và các nhu cầu hằng ngày của con cái. Điều này có thể khiến cha mẹ phải làm việc nhiều giờ hơn hoặc tìm thêm nguồn thu nhập.",
-                "evidence_en": "One parent has to cover most of the costs of housing, education, and children's daily needs. This may require parents to work longer hours or find additional sources of income.",
+                "title": "ẢNH HƯỞNG 01: ÁP LỰC VỀ TÀI CHÍNH (FINANCIAL PRESSURE)",
+                "point_vi": "Một hệ quả rõ rệt nhất của gia đình đơn thân là áp lực tài chính nặng nề đặt lên vai người trụ cột.",
+                "point_en": "One of the most noticeable effects of single-parent families is the heavy financial pressure placed on the sole parent.",
                 "point_collocations": [
                   {
-                    "en": "significant financial pressure",
-                    "vi": "áp lực tài chính đáng kể"
+                    "en": "noticeable effect",
+                    "vi": "hệ quả rõ rệt"
                   },
                   {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính"
+                    "en": "heavy financial pressure",
+                    "vi": "áp lực tài chính nặng nề"
                   },
                   {
-                    "en": "costs of housing and education",
-                    "vi": "chi phí nhà ở và giáo dục"
+                    "en": "sole parent",
+                    "vi": "người cha/mẹ đơn thân duy nhất"
                   }
                 ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "live with one parent",
-                      "vi": "sống với một phụ huynh"
-                    },
-                    {
-                      "en": "cost of living",
-                      "vi": "chi phí sinh hoạt"
-                    },
-                    {
-                      "en": "cover living costs",
-                      "vi": "chi trả chi phí sinh hoạt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "supplementary income sources",
-                      "vi": "các nguồn thu nhập bổ sung"
-                    },
-                    {
-                      "en": "work longer hours",
-                      "vi": "làm việc nhiều giờ hơn"
-                    },
-                    {
-                      "en": "significant financial pressure",
-                      "vi": "áp lực tài chính đáng kể"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "EFFECT 02",
-                "collocations": [
-                  {
-                    "en": "compromised parental time",
-                    "vi": "thời gian dành cho con bị hạn chế"
-                  },
-                  {
-                    "en": "balance work and childcare",
-                    "vi": "cân bằng công việc và chăm con"
-                  },
-                  {
-                    "en": "deficit in parent-child interactions",
-                    "vi": "thiếu hụt tương tác cha mẹ - con cái"
-                  },
-                  {
-                    "en": "diminished parental supervision",
-                    "vi": "sự giám sát của phụ huynh bị giảm"
-                  },
-                  {
-                    "en": "work-family conflict",
-                    "vi": "xung đột công việc - gia đình"
-                  }
-                ],
-                "point_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ.",
-                "point_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                "evidence_vi": "Cha mẹ đơn thân thường phải cân bằng giữa công việc và việc chăm sóc con cái. Vì vậy, họ có thể có ít thời gian hơn để trò chuyện, chăm sóc và hỗ trợ con.",
-                "evidence_en": "Single parents often have to balance work and childcare responsibilities. Therefore, they may have less time to talk to, care for, and support their children.",
-                "point_collocations": [
-                  {
-                    "en": "less time for children",
-                    "vi": "ít thời gian cho con cái"
-                  },
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình"
-                  },
-                  {
-                    "en": "at the same time",
-                    "vi": "đồng thời / cùng lúc đó"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "balance work and childcare",
-                      "vi": "cân bằng công việc và chăm con"
-                    },
-                    {
-                      "en": "compromised parental time",
-                      "vi": "thời gian dành cho con bị hạn chế"
-                    },
-                    {
-                      "en": "deficit in parent-child interactions",
-                      "vi": "thiếu hụt tương tác cha mẹ - con cái"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "less time for children",
-                      "vi": "ít thời gian cho con cái"
-                    },
-                    {
-                      "en": "therefore",
-                      "vi": "vì vậy / do đó"
-                    },
-                    {
-                      "en": "compromised parental time",
-                      "vi": "thời gian dành cho con bị hạn chế"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "EFFECT 03",
-                "collocations": [
-                  {
-                    "en": "emotional and psychological distress",
-                    "vi": "nỗi đau tâm lý và cảm xúc"
-                  },
-                  {
-                    "en": "absence of dual-parental support",
-                    "vi": "sự thiếu vắng hỗ trợ từ cả hai phụ huynh"
-                  },
-                  {
-                    "en": "interpersonal communication",
-                    "vi": "giao tiếp giữa các cá nhân"
-                  },
-                  {
-                    "en": "social alienation",
-                    "vi": "sự xa lánh xã hội"
-                  },
-                  {
-                    "en": "developmental hurdles",
-                    "vi": "các rào cản phát triển"
-                  }
-                ],
-                "point_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội.",
-                "point_en": "Children in single-parent families may experience emotional and social difficulties.",
-                "evidence_vi": "Các em có thể cảm thấy buồn, cô đơn hoặc căng thẳng vì thiếu sự hiện diện của một phụ huynh. Những cảm xúc này có thể ảnh hưởng đến cách các em giao tiếp và hòa nhập với những người khác.",
-                "evidence_en": "They may feel sad, lonely, or stressed because one parent is not present. These feelings may affect how they communicate and interact with others.",
-                "point_collocations": [
-                  {
-                    "en": "emotional and psychological distress",
-                    "vi": "nỗi đau tâm lý và cảm xúc"
-                  },
-                  {
-                    "en": "emotional difficulties",
-                    "vi": "khó khăn về cảm xúc"
-                  },
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "live with one parent",
-                      "vi": "sống với một phụ huynh"
-                    },
-                    {
-                      "en": "feel sad and lonely",
-                      "vi": "cảm thấy buồn và cô đơn"
-                    },
-                    {
-                      "en": "emotional and psychological distress",
-                      "vi": "nỗi đau tâm lý và cảm xúc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "emotional and psychological distress",
-                      "vi": "nỗi đau tâm lý và cảm xúc"
-                    },
-                    {
-                      "en": "absence of dual-parental support",
-                      "vi": "sự thiếu vắng hỗ trợ từ cả hai phụ huynh"
-                    },
-                    {
-                      "en": "interpersonal communication",
-                      "vi": "giao tiếp giữa các cá nhân"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "EFFECT 04",
-                "point_vi": "Cha mẹ đơn thân có nguy cơ cao rơi vào tình trạng kiệt sức và suy giảm sức khỏe tinh thần do áp lực kép.",
-                "point_en": "Single parents face a high risk of chronic burnout and declining mental health due to dual responsibilities.",
-                "point_collocations": [
-                  {
-                    "en": "chronic burnout",
-                    "vi": "sự kiệt sức kéo dài"
-                  },
-                  {
-                    "en": "dual responsibilities",
-                    "vi": "trách nhiệm kép"
-                  }
-                ],
-                "evidence_vi": "Việc phải đồng thời đảm nhiệm vai trò trụ cột tài chính và người chăm sóc chính khiến họ hầu như không có thời gian nghỉ ngơi hay tự chăm sóc bản thân. Về lâu dài, sự căng thẳng tích tụ có thể dẫn đến kiệt quệ thể chất và ảnh hưởng đến bầu không khí gia đình.",
-                "evidence_en": "Simultaneously acting as the sole breadwinner and primary caregiver leaves them with virtually no time for rest or self-care. Over time, accumulated stress can result in physical exhaustion and strain the overall family atmosphere.",
+                "evidence_vi": "Cha hoặc mẹ đơn thân phải một mình kiếm thu nhập để trang trải toàn bộ chi phí sinh hoạt, nhà ở và học phí cho con. Nếu thu nhập không ổn định hoặc gặp sự cố mất việc, gia đình rất dễ rơi vào tình trạng khó khăn về kinh tế.",
+                "evidence_en": "A single parent must act as the sole breadwinner to earn an income and cover all living costs, housing, and tuition fees. If their income is unstable or they face job loss, the household can easily fall into severe financial hardship.",
                 "evidence_collocations": [
                   [
                     {
@@ -129461,380 +130019,940 @@ const ESSAY_DATA = [
                       "vi": "trụ cột kinh tế duy nhất"
                     },
                     {
-                      "en": "primary caregiver",
-                      "vi": "người chăm sóc chính"
+                      "en": "earn an income",
+                      "vi": "kiếm thu nhập"
+                    },
+                    {
+                      "en": "cover living costs, housing, and tuition fees",
+                      "vi": "trang trải chi phí sinh hoạt, nhà ở và học phí"
                     }
                   ],
                   [
                     {
-                      "en": "accumulated stress",
-                      "vi": "căng thẳng tích tụ"
+                      "en": "unstable income",
+                      "vi": "thu nhập không ổn định"
                     },
                     {
-                      "en": "physical exhaustion",
-                      "vi": "kiệt quệ thể chất"
+                      "en": "face job loss",
+                      "vi": "gặp sự cố mất việc"
+                    },
+                    {
+                      "en": "fall into severe financial hardship",
+                      "vi": "rơi vào khó khăn kinh tế nghiêm trọng"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "chronic burnout",
-                    "vi": "sự kiệt sức kéo dài"
-                  },
-                  {
-                    "en": "dual responsibilities",
-                    "vi": "trách nhiệm kép"
+                    "en": "heavy financial pressure",
+                    "vi": "áp lực tài chính nặng nề"
                   },
                   {
                     "en": "sole breadwinner",
                     "vi": "trụ cột kinh tế duy nhất"
                   },
                   {
-                    "en": "primary caregiver",
-                    "vi": "người chăm sóc chính"
+                    "en": "cover living costs",
+                    "vi": "trang trải chi phí sinh hoạt"
                   },
                   {
-                    "en": "accumulated stress",
-                    "vi": "căng thẳng tích tụ"
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
                   },
                   {
-                    "en": "physical exhaustion",
-                    "vi": "kiệt quệ thể chất"
+                    "en": "financial hardship",
+                    "vi": "khó khăn về kinh tế"
                   }
                 ]
               },
               {
-                "title": "EFFECT 05",
-                "point_vi": "Ở góc độ tích cực, trẻ lớn lên trong gia đình đơn thân có thể sớm hình thành tính tự lập và sự gắn kết sâu sắc với cha hoặc mẹ.",
-                "point_en": "On a constructive note, children raised in single-parent households may develop early independence and a strong bond with their parent.",
+                "title": "ẢNH HƯỞNG 02: ÁP LỰC TINH THẦN (MENTAL PRESSURE)",
+                "point_vi": "Bên cạnh gánh nặng kinh tế, cha mẹ đơn thân còn phải đối mặt với áp lực tinh thần rất lớn.",
+                "point_en": "Alongside economic burdens, single parents also face immense mental and emotional pressure.",
                 "point_collocations": [
                   {
-                    "en": "early independence",
-                    "vi": "tính tự lập sớm"
+                    "en": "alongside economic burdens",
+                    "vi": "bên cạnh gánh nặng kinh tế"
                   },
                   {
-                    "en": "strong bond",
-                    "vi": "sự gắn kết bền chặt"
+                    "en": "immense mental pressure",
+                    "vi": "áp lực tinh thần rất lớn"
                   }
                 ],
-                "evidence_vi": "Vì sớm nhận thức được những vất vả của cha hoặc mẹ, nhiều trẻ chủ động phụ giúp việc nhà và học cách tự giải quyết các vấn đề cá nhân. Những trải nghiệm này có thể rèn luyện tinh thần trách nhiệm, sự đồng cảm và bản lĩnh vững vàng khi các em trưởng thành.",
-                "evidence_en": "Recognizing their parent's daily sacrifices, many children willingly take on household duties and learn to manage personal tasks responsibly. These experiences can cultivate resilience, empathy, and maturity that benefit them well into adulthood.",
+                "evidence_vi": "Họ buộc phải tự mình cân bằng giữa công việc mưu sinh, việc nhà và trách nhiệm chăm sóc, giáo dục con cái mỗi ngày. Về lâu dài, khối lượng công việc quá tải này khiến họ rất dễ rơi vào trạng thái mệt mỏi, căng thẳng và kiệt sức.",
+                "evidence_en": "They have to juggle full-time work, domestic chores, and child-rearing responsibilities every single day without a partner's support. Over time, this overwhelming workload easily leads to chronic fatigue, stress, and burnout.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "daily sacrifices",
-                      "vi": "sự hy sinh hằng ngày"
+                      "en": "juggle work, domestic chores, and child-rearing",
+                      "vi": "cân bằng công việc, việc nhà và nuôi con"
                     },
                     {
-                      "en": "household duties",
-                      "vi": "công việc gia đình"
+                      "en": "without a partner's support",
+                      "vi": "không có sự hỗ trợ của bạn đời"
                     }
                   ],
                   [
                     {
-                      "en": "cultivate resilience",
-                      "vi": "rèn luyện bản lĩnh / sự kiên cường"
+                      "en": "overwhelming workload",
+                      "vi": "khối lượng công việc quá tải"
                     },
                     {
-                      "en": "into adulthood",
-                      "vi": "khi trưởng thành"
+                      "en": "chronic fatigue, stress, and burnout",
+                      "vi": "mệt mỏi kéo dài, căng thẳng và kiệt sức"
                     }
                   ]
                 ],
                 "collocations": [
                   {
-                    "en": "early independence",
-                    "vi": "tính tự lập sớm"
+                    "en": "immense mental pressure",
+                    "vi": "áp lực tinh thần rất lớn"
                   },
                   {
-                    "en": "strong bond",
-                    "vi": "sự gắn kết bền chặt"
+                    "en": "juggle work and domestic chores",
+                    "vi": "cân bằng công việc và việc nhà"
                   },
                   {
-                    "en": "daily sacrifices",
-                    "vi": "sự hy sinh hằng ngày"
+                    "en": "overwhelming workload",
+                    "vi": "khối lượng công việc quá tải"
                   },
                   {
-                    "en": "household duties",
-                    "vi": "công việc gia đình"
+                    "en": "chronic fatigue and burnout",
+                    "vi": "mệt mỏi kéo dài và kiệt sức"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: ẢNH HƯỞNG TÂM LÝ CỦA TRẺ (PSYCHOLOGICAL IMPACT ON CHILDREN)",
+                "point_vi": "Sự thiếu vắng một phụ huynh cũng có thể gây ra những tác động đáng kể đến tâm lý của trẻ nhỏ.",
+                "point_en": "The absence of one parent can also have a significant psychological impact on children.",
+                "point_collocations": [
+                  {
+                    "en": "absence of one parent",
+                    "vi": "sự thiếu vắng một phụ huynh"
                   },
                   {
-                    "en": "cultivate resilience",
-                    "vi": "rèn luyện bản lĩnh / sự kiên cường"
+                    "en": "significant psychological impact",
+                    "vi": "tác động tâm lý đáng kể"
+                  }
+                ],
+                "evidence_vi": "Nhiều trẻ em trong gia đình đơn thân có thể cảm thấy buồn bã, bất an hoặc thiếu cảm giác an toàn khi so sánh hoàn cảnh của mình với bạn bè. Do cha hoặc mẹ quá bận rộn mưu sinh, các em còn dễ rơi vào tình trạng thiếu sự quan tâm và hỗ trợ tình cảm kịp thời.",
+                "evidence_en": "Many children in single-parent households may feel sad, anxious, or insecure when comparing their family situation with their peers. Because the sole parent is often busy making ends meet, children may also suffer from a lack of attention and timely emotional support.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel sad, anxious, or insecure",
+                      "vi": "cảm thấy buồn bã, bất an hoặc thiếu an toàn"
+                    },
+                    {
+                      "en": "compare ... with peers",
+                      "vi": "so sánh ... với bạn bè đồng trang lứa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "make ends meet",
+                      "vi": "trang trải cuộc sống / mưu sinh"
+                    },
+                    {
+                      "en": "lack of attention and emotional support",
+                      "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "psychological impact on children",
+                    "vi": "tác động tâm lý lên trẻ em"
                   },
                   {
-                    "en": "into adulthood",
-                    "vi": "khi trưởng thành"
+                    "en": "feel sad, anxious, or insecure",
+                    "vi": "cảm thấy buồn bã, bất an hoặc thiếu an toàn"
+                  },
+                  {
+                    "en": "lack of attention and emotional support",
+                    "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: ẢNH HƯỞNG CƠ HỘI PHÁT TRIỂN SỰ NGHIỆP (IMPACT ON CAREER DEVELOPMENT)",
+                "point_vi": "Cuối cùng, gánh nặng chăm sóc gia đình một mình có thể hạn chế cơ hội phát triển sự nghiệp của cha mẹ đơn thân.",
+                "point_en": "Finally, carrying family responsibilities alone can limit single parents' career development opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "carry family responsibilities alone",
+                    "vi": "gánh vác trách nhiệm gia đình một mình"
+                  },
+                  {
+                    "en": "limit career development opportunities",
+                    "vi": "hạn chế cơ hội phát triển sự nghiệp"
+                  }
+                ],
+                "evidence_vi": "Họ thường có rất ít thời gian để tham gia các khóa đào tạo nâng cao, làm thêm giờ hoặc đi công tác nhằm tìm kiếm cơ hội thăng tiến. Vì vậy, cha mẹ đơn thân gặp nhiều khó khăn khi cạnh tranh tại nơi làm việc với những đồng nghiệp có ít trách nhiệm gia đình hơn.",
+                "evidence_en": "They often have very little time to attend professional training courses, work overtime, or travel for business in pursuit of promotion. Consequently, single parents find it difficult to compete in the workplace with colleagues who have fewer family obligations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attend professional training courses",
+                      "vi": "tham gia các khóa đào tạo nâng cao"
+                    },
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    },
+                    {
+                      "en": "travel for business",
+                      "vi": "đi công tác"
+                    },
+                    {
+                      "en": "in pursuit of promotion",
+                      "vi": "nhằm tìm kiếm cơ hội thăng tiến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "compete in the workplace",
+                      "vi": "cạnh tranh tại nơi làm việc"
+                    },
+                    {
+                      "en": "colleagues",
+                      "vi": "đồng nghiệp"
+                    },
+                    {
+                      "en": "fewer family obligations",
+                      "vi": "ít trách nhiệm gia đình hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "attend professional training courses",
+                    "vi": "tham gia các khóa đào tạo nâng cao"
+                  },
+                  {
+                    "en": "work overtime for promotion",
+                    "vi": "làm thêm giờ để thăng tiến"
+                  },
+                  {
+                    "en": "compete in the workplace",
+                    "vi": "cạnh tranh tại nơi làm việc"
+                  },
+                  {
+                    "en": "family obligations",
+                    "vi": "trách nhiệm gia đình"
+                  }
+                ]
+              }
+            ],
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
+                "point_vi": "Một nguyên nhân hàng đầu dẫn đến sự gia tăng các gia đình đơn thân là tỷ lệ ly hôn ngày càng cao.",
+                "point_en": "A primary cause behind the rise of single-parent families is the steadily increasing divorce rate.",
+                "point_collocations": [
+                  {
+                    "en": "primary cause",
+                    "vi": "nguyên nhân hàng đầu"
+                  },
+                  {
+                    "en": "the rise of single-parent families",
+                    "vi": "sự gia tăng các gia đình đơn thân"
+                  },
+                  {
+                    "en": "steadily increasing divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng cao"
+                  }
+                ],
+                "evidence_vi": "Nhiều cặp vợ chồng phải đối mặt với những mâu thuẫn kéo dài và sự thiếu tin tưởng lẫn nhau trong đời sống hôn nhân. Khi họ quyết định ly hôn, con cái thường sống cùng một người và người đó trực tiếp đảm nhận việc nuôi dạy con.",
+                "evidence_en": "Many married couples experience prolonged conflicts and a lack of mutual trust in their marital life. Once they decide to divorce, the children usually live with one parent who directly takes responsibility for raising them.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "married couples",
+                      "vi": "các cặp vợ chồng"
+                    },
+                    {
+                      "en": "prolonged conflicts",
+                      "vi": "mâu thuẫn kéo dài"
+                    },
+                    {
+                      "en": "lack of mutual trust",
+                      "vi": "sự thiếu tin tưởng lẫn nhau"
+                    },
+                    {
+                      "en": "marital life",
+                      "vi": "đời sống hôn nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "decide to divorce",
+                      "vi": "quyết định ly hôn"
+                    },
+                    {
+                      "en": "directly take responsibility for raising",
+                      "vi": "trực tiếp đảm nhận việc nuôi dạy"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "steadily increasing divorce rate",
+                    "vi": "tỷ lệ ly hôn ngày càng cao"
+                  },
+                  {
+                    "en": "prolonged conflicts",
+                    "vi": "mâu thuẫn kéo dài"
+                  },
+                  {
+                    "en": "lack of mutual trust",
+                    "vi": "thiếu tin tưởng lẫn nhau"
+                  },
+                  {
+                    "en": "take responsibility for raising children",
+                    "vi": "đảm nhận việc nuôi dạy con cái"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
+                "point_vi": "Tình trạng mang thai ngoài ý muốn cũng là một nguyên nhân phổ biến làm gia tăng các hộ gia đình đơn thân.",
+                "point_en": "Unplanned pregnancy is another common factor contributing to the growth of single-parent households.",
+                "point_collocations": [
+                  {
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
+                  },
+                  {
+                    "en": "common factor",
+                    "vi": "nguyên nhân phổ biến"
+                  },
+                  {
+                    "en": "single-parent households",
+                    "vi": "các hộ gia đình đơn thân"
+                  }
+                ],
+                "evidence_vi": "Trong nhiều trường hợp, phụ nữ mang thai khi chưa kết hôn hoặc khi cả hai phía chưa sẵn sàng về mặt tài chính lẫn tâm lý. Khi người cha không tham gia vào quá trình nuôi con, người mẹ buộc phải một mình gánh vác vai trò chăm sóc đứa trẻ.",
+                "evidence_en": "In many cases, women become pregnant before marriage or when neither partner is financially or emotionally ready. When the father fails to participate in child-rearing, the mother is left to raise the child on her own.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "become pregnant before marriage",
+                      "vi": "mang thai khi chưa kết hôn"
+                    },
+                    {
+                      "en": "financially or emotionally ready",
+                      "vi": "sẵn sàng về mặt tài chính lẫn tâm lý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fail to participate in child-rearing",
+                      "vi": "không tham gia vào quá trình nuôi con"
+                    },
+                    {
+                      "en": "raise the child on one's own",
+                      "vi": "một mình nuôi dạy đứa trẻ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unplanned pregnancy",
+                    "vi": "mang thai ngoài ý muốn"
+                  },
+                  {
+                    "en": "become pregnant before marriage",
+                    "vi": "mang thai khi chưa kết hôn"
+                  },
+                  {
+                    "en": "participate in child-rearing",
+                    "vi": "tham gia vào quá trình nuôi con"
+                  },
+                  {
+                    "en": "raise a child on one's own",
+                    "vi": "một mình nuôi dạy con"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
+                "point_vi": "Sự thay đổi trong quan niệm về hôn nhân cũng thúc đẩy nhiều người chủ động lựa chọn cuộc sống làm cha mẹ đơn thân.",
+                "point_en": "Changing views on marriage also encourage many individuals to voluntarily choose single parenthood.",
+                "point_collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "sự thay đổi trong quan niệm về hôn nhân"
+                  },
+                  {
+                    "en": "voluntarily choose",
+                    "vi": "chủ động / tự nguyện lựa chọn"
+                  },
+                  {
+                    "en": "single parenthood",
+                    "vi": "việc làm cha mẹ đơn thân"
+                  }
+                ],
+                "evidence_vi": "Nhiều người trẻ hiện đại ưu tiên sự độc lập cá nhân và tập trung phát triển sự nghiệp thay vì ràng buộc bởi hôn nhân truyền thống. Khi đã vững vàng về kinh tế, họ hoàn toàn có thể lựa chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
+                "evidence_en": "Many modern individuals prioritize personal independence and career advancement rather than being tied down by traditional marriage. Once financially secure, they can choose to have biological children or adopt a child without getting married.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prioritize personal independence",
+                      "vi": "ưu tiên sự độc lập cá nhân"
+                    },
+                    {
+                      "en": "career advancement",
+                      "vi": "phát triển / thăng tiến sự nghiệp"
+                    },
+                    {
+                      "en": "be tied down by traditional marriage",
+                      "vi": "bị ràng buộc bởi hôn nhân truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financially secure",
+                      "vi": "vững vàng về kinh tế"
+                    },
+                    {
+                      "en": "have biological children",
+                      "vi": "sinh con ruột"
+                    },
+                    {
+                      "en": "adopt a child",
+                      "vi": "nhận con nuôi"
+                    },
+                    {
+                      "en": "without getting married",
+                      "vi": "mà không cần kết hôn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "changing views on marriage",
+                    "vi": "quan niệm về hôn nhân thay đổi"
+                  },
+                  {
+                    "en": "prioritize personal independence",
+                    "vi": "ưu tiên sự độc lập cá nhân"
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "adopt a child without getting married",
+                    "vi": "nhận con nuôi mà không cần kết hôn"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
+                "point_vi": "Cuối cùng, sự thay đổi tích cực trong quan điểm xã hội giúp mô hình gia đình đơn thân trở nên phổ biến hơn.",
+                "point_en": "Finally, positive shifts in social attitudes have made single-parent families far more common.",
+                "point_collocations": [
+                  {
+                    "en": "positive shifts in social attitudes",
+                    "vi": "sự thay đổi tích cực trong quan điểm xã hội"
+                  },
+                  {
+                    "en": "far more common",
+                    "vi": "trở nên phổ biến hơn nhiều"
+                  }
+                ],
+                "evidence_vi": "So với quá khứ, xã hội hiện đại đã giảm đáng kể sự kỳ thị và những đánh giá tiêu cực đối với cha mẹ đơn thân. Thay vào đó, cộng đồng ngày càng tôn trọng sự đa dạng về cấu trúc gia đình và ủng hộ quyền lựa chọn lối sống của mỗi cá nhân.",
+                "evidence_en": "Compared to the past, modern society has significantly reduced social stigma and negative judgment toward single parents. Instead, communities increasingly respect the diversity of family structures and support individual lifestyle choices.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "significantly reduce social stigma",
+                      "vi": "giảm đáng kể sự kỳ thị xã hội"
+                    },
+                    {
+                      "en": "negative judgment",
+                      "vi": "những đánh giá tiêu cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respect the diversity of family structures",
+                      "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
+                    },
+                    {
+                      "en": "individual lifestyle choices",
+                      "vi": "lựa chọn lối sống của mỗi cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "shifts in social attitudes",
+                    "vi": "sự thay đổi trong quan điểm xã hội"
+                  },
+                  {
+                    "en": "reduce social stigma",
+                    "vi": "giảm sự kỳ thị xã hội"
+                  },
+                  {
+                    "en": "negative judgment",
+                    "vi": "đánh giá tiêu cực"
+                  },
+                  {
+                    "en": "respect the diversity of family structures",
+                    "vi": "tôn trọng sự đa dạng về cấu trúc gia đình"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: ÁP LỰC VỀ TÀI CHÍNH (FINANCIAL PRESSURE)",
+                "point_vi": "Một hệ quả rõ rệt nhất của gia đình đơn thân là áp lực tài chính nặng nề đặt lên vai người trụ cột.",
+                "point_en": "One of the most noticeable effects of single-parent families is the heavy financial pressure placed on the sole parent.",
+                "point_collocations": [
+                  {
+                    "en": "noticeable effect",
+                    "vi": "hệ quả rõ rệt"
+                  },
+                  {
+                    "en": "heavy financial pressure",
+                    "vi": "áp lực tài chính nặng nề"
+                  },
+                  {
+                    "en": "sole parent",
+                    "vi": "người cha/mẹ đơn thân duy nhất"
+                  }
+                ],
+                "evidence_vi": "Cha hoặc mẹ đơn thân phải một mình kiếm thu nhập để trang trải toàn bộ chi phí sinh hoạt, nhà ở và học phí cho con. Nếu thu nhập không ổn định hoặc gặp sự cố mất việc, gia đình rất dễ rơi vào tình trạng khó khăn về kinh tế.",
+                "evidence_en": "A single parent must act as the sole breadwinner to earn an income and cover all living costs, housing, and tuition fees. If their income is unstable or they face job loss, the household can easily fall into severe financial hardship.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sole breadwinner",
+                      "vi": "trụ cột kinh tế duy nhất"
+                    },
+                    {
+                      "en": "earn an income",
+                      "vi": "kiếm thu nhập"
+                    },
+                    {
+                      "en": "cover living costs, housing, and tuition fees",
+                      "vi": "trang trải chi phí sinh hoạt, nhà ở và học phí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unstable income",
+                      "vi": "thu nhập không ổn định"
+                    },
+                    {
+                      "en": "face job loss",
+                      "vi": "gặp sự cố mất việc"
+                    },
+                    {
+                      "en": "fall into severe financial hardship",
+                      "vi": "rơi vào khó khăn kinh tế nghiêm trọng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "heavy financial pressure",
+                    "vi": "áp lực tài chính nặng nề"
+                  },
+                  {
+                    "en": "sole breadwinner",
+                    "vi": "trụ cột kinh tế duy nhất"
+                  },
+                  {
+                    "en": "cover living costs",
+                    "vi": "trang trải chi phí sinh hoạt"
+                  },
+                  {
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
+                  },
+                  {
+                    "en": "financial hardship",
+                    "vi": "khó khăn về kinh tế"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: ÁP LỰC TINH THẦN (MENTAL PRESSURE)",
+                "point_vi": "Bên cạnh gánh nặng kinh tế, cha mẹ đơn thân còn phải đối mặt với áp lực tinh thần rất lớn.",
+                "point_en": "Alongside economic burdens, single parents also face immense mental and emotional pressure.",
+                "point_collocations": [
+                  {
+                    "en": "alongside economic burdens",
+                    "vi": "bên cạnh gánh nặng kinh tế"
+                  },
+                  {
+                    "en": "immense mental pressure",
+                    "vi": "áp lực tinh thần rất lớn"
+                  }
+                ],
+                "evidence_vi": "Họ buộc phải tự mình cân bằng giữa công việc mưu sinh, việc nhà và trách nhiệm chăm sóc, giáo dục con cái mỗi ngày. Về lâu dài, khối lượng công việc quá tải này khiến họ rất dễ rơi vào trạng thái mệt mỏi, căng thẳng và kiệt sức.",
+                "evidence_en": "They have to juggle full-time work, domestic chores, and child-rearing responsibilities every single day without a partner's support. Over time, this overwhelming workload easily leads to chronic fatigue, stress, and burnout.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "juggle work, domestic chores, and child-rearing",
+                      "vi": "cân bằng công việc, việc nhà và nuôi con"
+                    },
+                    {
+                      "en": "without a partner's support",
+                      "vi": "không có sự hỗ trợ của bạn đời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overwhelming workload",
+                      "vi": "khối lượng công việc quá tải"
+                    },
+                    {
+                      "en": "chronic fatigue, stress, and burnout",
+                      "vi": "mệt mỏi kéo dài, căng thẳng và kiệt sức"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "immense mental pressure",
+                    "vi": "áp lực tinh thần rất lớn"
+                  },
+                  {
+                    "en": "juggle work and domestic chores",
+                    "vi": "cân bằng công việc và việc nhà"
+                  },
+                  {
+                    "en": "overwhelming workload",
+                    "vi": "khối lượng công việc quá tải"
+                  },
+                  {
+                    "en": "chronic fatigue and burnout",
+                    "vi": "mệt mỏi kéo dài và kiệt sức"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: ẢNH HƯỞNG TÂM LÝ CỦA TRẺ (PSYCHOLOGICAL IMPACT ON CHILDREN)",
+                "point_vi": "Sự thiếu vắng một phụ huynh cũng có thể gây ra những tác động đáng kể đến tâm lý của trẻ nhỏ.",
+                "point_en": "The absence of one parent can also have a significant psychological impact on children.",
+                "point_collocations": [
+                  {
+                    "en": "absence of one parent",
+                    "vi": "sự thiếu vắng một phụ huynh"
+                  },
+                  {
+                    "en": "significant psychological impact",
+                    "vi": "tác động tâm lý đáng kể"
+                  }
+                ],
+                "evidence_vi": "Nhiều trẻ em trong gia đình đơn thân có thể cảm thấy buồn bã, bất an hoặc thiếu cảm giác an toàn khi so sánh hoàn cảnh của mình với bạn bè. Do cha hoặc mẹ quá bận rộn mưu sinh, các em còn dễ rơi vào tình trạng thiếu sự quan tâm và hỗ trợ tình cảm kịp thời.",
+                "evidence_en": "Many children in single-parent households may feel sad, anxious, or insecure when comparing their family situation with their peers. Because the sole parent is often busy making ends meet, children may also suffer from a lack of attention and timely emotional support.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel sad, anxious, or insecure",
+                      "vi": "cảm thấy buồn bã, bất an hoặc thiếu an toàn"
+                    },
+                    {
+                      "en": "compare ... with peers",
+                      "vi": "so sánh ... với bạn bè đồng trang lứa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "make ends meet",
+                      "vi": "trang trải cuộc sống / mưu sinh"
+                    },
+                    {
+                      "en": "lack of attention and emotional support",
+                      "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "psychological impact on children",
+                    "vi": "tác động tâm lý lên trẻ em"
+                  },
+                  {
+                    "en": "feel sad, anxious, or insecure",
+                    "vi": "cảm thấy buồn bã, bất an hoặc thiếu an toàn"
+                  },
+                  {
+                    "en": "lack of attention and emotional support",
+                    "vi": "thiếu sự quan tâm và hỗ trợ tình cảm"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: ẢNH HƯỞNG CƠ HỘI PHÁT TRIỂN SỰ NGHIỆP (IMPACT ON CAREER DEVELOPMENT)",
+                "point_vi": "Cuối cùng, gánh nặng chăm sóc gia đình một mình có thể hạn chế cơ hội phát triển sự nghiệp của cha mẹ đơn thân.",
+                "point_en": "Finally, carrying family responsibilities alone can limit single parents' career development opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "carry family responsibilities alone",
+                    "vi": "gánh vác trách nhiệm gia đình một mình"
+                  },
+                  {
+                    "en": "limit career development opportunities",
+                    "vi": "hạn chế cơ hội phát triển sự nghiệp"
+                  }
+                ],
+                "evidence_vi": "Họ thường có rất ít thời gian để tham gia các khóa đào tạo nâng cao, làm thêm giờ hoặc đi công tác nhằm tìm kiếm cơ hội thăng tiến. Vì vậy, cha mẹ đơn thân gặp nhiều khó khăn khi cạnh tranh tại nơi làm việc với những đồng nghiệp có ít trách nhiệm gia đình hơn.",
+                "evidence_en": "They often have very little time to attend professional training courses, work overtime, or travel for business in pursuit of promotion. Consequently, single parents find it difficult to compete in the workplace with colleagues who have fewer family obligations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attend professional training courses",
+                      "vi": "tham gia các khóa đào tạo nâng cao"
+                    },
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    },
+                    {
+                      "en": "travel for business",
+                      "vi": "đi công tác"
+                    },
+                    {
+                      "en": "in pursuit of promotion",
+                      "vi": "nhằm tìm kiếm cơ hội thăng tiến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "compete in the workplace",
+                      "vi": "cạnh tranh tại nơi làm việc"
+                    },
+                    {
+                      "en": "colleagues",
+                      "vi": "đồng nghiệp"
+                    },
+                    {
+                      "en": "fewer family obligations",
+                      "vi": "ít trách nhiệm gia đình hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career development opportunities",
+                    "vi": "cơ hội phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "attend professional training courses",
+                    "vi": "tham gia các khóa đào tạo nâng cao"
+                  },
+                  {
+                    "en": "work overtime for promotion",
+                    "vi": "làm thêm giờ để thăng tiến"
+                  },
+                  {
+                    "en": "compete in the workplace",
+                    "vi": "cạnh tranh tại nơi làm việc"
+                  },
+                  {
+                    "en": "family obligations",
+                    "vi": "trách nhiệm gia đình"
                   }
                 ]
               }
             ]
           },
-          "vocab": [
-            {
-              "en": "divorce rate",
-              "vi": "tỷ lệ ly hôn"
-            },
-            {
-              "en": "live with one parent",
-              "vi": "sống với một phụ huynh"
-            },
-            {
-              "en": "marital breakdown",
-              "vi": "sự tan vỡ hôn nhân"
-            },
-            {
-              "en": "parental separation",
-              "vi": "sự ly thân của cha mẹ"
-            },
-            {
-              "en": "family structure",
-              "vi": "cấu trúc gia đình"
-            },
-            {
-              "en": "financial difficulties",
-              "vi": "khó khăn tài chính"
-            },
-            {
-              "en": "maintain a stable life",
-              "vi": "duy trì cuộc sống ổn định"
-            },
-            {
-              "en": "economic pressure",
-              "vi": "áp lực kinh tế"
-            },
-            {
-              "en": "financial instability",
-              "vi": "sự bất ổn tài chính"
-            },
-            {
-              "en": "cost of living",
-              "vi": "chi phí sinh hoạt"
-            },
-            {
-              "en": "personal choices",
-              "vi": "lựa chọn cá nhân"
-            },
-            {
-              "en": "changing family values",
-              "vi": "quan niệm gia đình thay đổi"
-            },
-            {
-              "en": "raise children alone",
-              "vi": "nuôi con một mình"
-            },
-            {
-              "en": "personal circumstances",
-              "vi": "hoàn cảnh cá nhân"
-            },
-            {
-              "en": "independent parenting",
-              "vi": "nuôi dạy con tự lập"
-            },
-            {
-              "en": "financial pressure",
-              "vi": "áp lực tài chính"
-            },
-            {
-              "en": "cover living costs",
-              "vi": "chi trả chi phí sinh hoạt"
-            },
-            {
-              "en": "single-income household",
-              "vi": "hộ gia đình một nguồn thu nhập"
-            },
-            {
-              "en": "daily expenses",
-              "vi": "chi tiêu hằng ngày"
-            },
-            {
-              "en": "childcare costs",
-              "vi": "chi phí chăm sóc con cái"
-            },
-            {
-              "en": "less time for children",
-              "vi": "ít thời gian cho con cái"
-            },
-            {
-              "en": "work longer hours",
-              "vi": "làm việc nhiều giờ hơn"
-            },
-            {
-              "en": "earn a living",
-              "vi": "kiếm sống"
-            },
-            {
-              "en": "lack of parental care",
-              "vi": "thiếu sự chăm sóc của cha mẹ"
-            },
-            {
-              "en": "work-life imbalance",
-              "vi": "mất cân bằng công việc - cuộc sống"
-            },
-            {
-              "en": "emotional difficulties",
-              "vi": "khó khăn về cảm xúc"
-            },
-            {
-              "en": "feel sad and lonely",
-              "vi": "cảm thấy buồn và cô đơn"
-            },
-            {
-              "en": "lack of parental attention",
-              "vi": "thiếu sự quan tâm của cha mẹ"
-            },
-            {
-              "en": "emotional support",
-              "vi": "sự hỗ trợ về mặt tình cảm"
-            },
-            {
-              "en": "psychological impact",
-              "vi": "tác động tâm lý"
-            },
-            {
-              "en": "divorce and family breakdown",
-              "vi": "ly hôn và sự tan vỡ gia đình"
-            },
-            {
-              "en": "long-term domestic conflicts",
-              "vi": "mâu thuẫn gia đình kéo dài"
-            },
-            {
-              "en": "custody arrangements",
-              "vi": "sự sắp xếp quyền nuôi con"
-            },
-            {
-              "en": "dissolve the marriage",
-              "vi": "chấm dứt cuộc hôn nhân"
-            },
-            {
-              "en": "economic strain on households",
-              "vi": "áp lực kinh tế lên hộ gia đình"
-            },
-            {
-              "en": "financial disputes",
-              "vi": "tranh cãi về tài chính"
-            },
-            {
-              "en": "maintain family stability",
-              "vi": "duy trì sự ổn định gia đình"
-            },
-            {
-              "en": "socio-economic pressure",
-              "vi": "áp lực kinh tế - xã hội"
-            },
-            {
-              "en": "household financial burden",
-              "vi": "gánh nặng tài chính hộ gia đình"
-            },
-            {
-              "en": "evolving societal norms",
-              "vi": "chuẩn mực xã hội đang thay đổi"
-            },
-            {
-              "en": "unsuitable relationships",
-              "vi": "mối quan hệ không phù hợp"
-            },
-            {
-              "en": "alternative family models",
-              "vi": "các mô hình gia đình thay thế"
-            },
-            {
-              "en": "autonomous parenting decisions",
-              "vi": "quyết định nuôi con tự chủ"
-            },
-            {
-              "en": "shifting cultural paradigms",
-              "vi": "sự chuyển dịch hệ giá trị văn hóa"
-            },
-            {
-              "en": "significant financial pressure",
-              "vi": "áp lực tài chính đáng kể"
-            },
-            {
-              "en": "costs of housing and education",
-              "vi": "chi phí nhà ở và giáo dục"
-            },
-            {
-              "en": "sole breadwinner burden",
-              "vi": "gánh nặng của trụ cột duy nhất"
-            },
-            {
-              "en": "supplementary income sources",
-              "vi": "các nguồn thu nhập bổ sung"
-            },
-            {
-              "en": "economic vulnerability",
-              "vi": "sự dễ bị tổn thương về kinh tế"
-            },
-            {
-              "en": "compromised parental time",
-              "vi": "thời gian dành cho con bị hạn chế"
-            },
-            {
-              "en": "balance work and childcare",
-              "vi": "cân bằng công việc và chăm con"
-            },
-            {
-              "en": "deficit in parent-child interactions",
-              "vi": "thiếu hụt tương tác cha mẹ - con cái"
-            },
-            {
-              "en": "diminished parental supervision",
-              "vi": "sự giám sát của phụ huynh bị giảm"
-            },
-            {
-              "en": "work-family conflict",
-              "vi": "xung đột công việc - gia đình"
-            },
-            {
-              "en": "emotional and psychological distress",
-              "vi": "nỗi đau tâm lý và cảm xúc"
-            },
-            {
-              "en": "absence of dual-parental support",
-              "vi": "sự thiếu vắng hỗ trợ từ cả hai phụ huynh"
-            },
-            {
-              "en": "interpersonal communication",
-              "vi": "giao tiếp giữa các cá nhân"
-            },
-            {
-              "en": "social alienation",
-              "vi": "sự xa lánh xã hội"
-            },
-            {
-              "en": "developmental hurdles",
-              "vi": "các rào cản phát triển"
-            }
-          ],
-          "sample_b1": "In recent years, <strong>the increase in single-parent families</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and possible effects.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>divorce rates are increasing in many countries</em></strong>. This is because many couples face financial pressure or relationship problems, so they decide to separate. Another contributing factor is that <strong><em>some young people have unplanned pregnancies</em></strong>. As a result, some children are raised by only one parent. A further reason is that <strong><em>society is more accepting of single-parent families nowadays</em></strong>. This means that more people feel comfortable becoming single parents.\n\n<strong>This issue can lead to several negative effects.</strong> One serious impact is that <strong><em>children in single-parent families may not receive enough parental supervision</em></strong>. For example, a single parent may spend most of their time working to earn money, so they cannot spend enough time with their children. Another consequence is that <strong><em>single parents may face financial burdens</em></strong>. This is because they often have to support the whole family alone. A further problem is that <strong><em>some children may develop bad behavior</em></strong>. This is because they may not receive enough guidance from their parents, so they may behave badly at school.\n\nIn conclusion, <strong>the increase in single-parent families</strong> has several causes and can lead to various negative effects. By understanding the causes and paying more attention to this problem, people can help improve the situation in the future. These efforts will support families better.",
-          "translation_b1": "Trong những năm gần đây, <strong>sự gia tăng của các gia đình đơn thân</strong> đã trở thành một chủ đề quan trọng trong xã hội hiện đại. Vấn đề này đã thu hút sự chú ý đáng kể. <strong>Bài tiểu luận này sẽ tìm hiểu cả nguyên nhân và tác động của vấn đề này.</strong>\n\n<strong>Vấn đề này có thể do một số yếu tố gây ra.</strong> Một nguyên nhân chính là <strong><em>tỷ lệ ly hôn ngày càng gia tăng trong xã hội hiện đại.</em></strong> Sau khi cha mẹ ly hôn, con cái có thể sống chủ yếu với một trong hai người. Một yếu tố khác là <strong><em>khó khăn tài chính có thể dẫn đến gia đình đơn thân.</em></strong> Một số gia đình không đủ khả năng duy trì một cuộc sống gia đình ổn định do áp lực kinh tế. Một lý do nữa là <strong><em>những lựa chọn cá nhân và quan niệm gia đình thay đổi cũng có thể dẫn đến gia đình đơn thân.</em></strong> Một số người lựa chọn nuôi con một mình vì họ muốn có một cuộc sống phù hợp hơn với hoàn cảnh cá nhân.\n\n<strong>Vấn đề này cũng dẫn đến một số hậu quả.</strong> Một tác động lớn là <strong><em>gia đình đơn thân có thể tạo ra áp lực tài chính cho cha hoặc mẹ.</em></strong> Một người phải chịu phần lớn chi phí cho con cái và gia đình. Một hậu quả khác là <strong><em>cha mẹ đơn thân có thể có ít thời gian dành cho con cái.</em></strong> Họ thường phải làm việc nhiều hơn để kiếm đủ tiền trang trải cuộc sống. Một tác động nữa là <strong><em>trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc.</em></strong> Các em có thể cảm thấy buồn hoặc thiếu sự quan tâm từ cả cha và mẹ.\n\nTóm lại, <strong>gia đình đơn thân</strong> chịu ảnh hưởng bởi nhiều nguyên nhân và gây ra những tác động quan trọng. Những yếu tố này cho thấy nó có ảnh hưởng đáng kể đến xã hội. Việc hiểu rõ chúng có thể giúp mọi người tìm ra những cách tốt hơn để giải quyết vấn đề này.",
-          "sample_b2": "In recent years, <strong>the prevalence of single-parent families</strong> has become an increasingly significant issue in modern society. This trend has raised concerns among researchers and policymakers. <strong>This essay will examine both the causes and the effects of this issue.</strong>\n\n<strong>This trend is driven by several underlying factors.</strong> One primary cause is that <strong><em>the rising rate of divorce and marital breakdown has become more prevalent.</em></strong> Long-term conflicts may lead parents to end their marriage. After divorce, children often live mainly with one parent. Another contributing factor is that <strong><em>financial and economic pressure can also contribute to the growth of single-parent families.</em></strong> Financial difficulties can create serious conflicts between parents. Long-term problems may make it difficult for families to maintain a stable life. A further advantage to consider is that <strong><em>personal choices and changing social values also contribute to this trend.</em></strong> Some people choose to raise children alone rather than remain in an unsuitable relationship. Modern society also accepts different family structures more than in the past.\n\n<strong>This development produces several notable consequences.</strong> One major effect is that <strong><em>single-parent families can create significant financial pressure on parents.</em></strong> One parent has to cover most of the costs of housing, education, and children's daily needs. This may require parents to work longer hours or find additional sources of income. Another consequence is that <strong><em>single-parent families can reduce the amount of time and support children receive from their parents.</em></strong> Single parents often have to balance work and childcare responsibilities. Therefore, they may have less time to talk to, care for, and support their children. A further concern is that <strong><em>children in single-parent families may experience emotional and social difficulties.</em></strong> They may feel sad, lonely, or stressed because one parent is not present. These feelings may affect how they communicate and interact with others.\n\nIn conclusion, <strong>single-parent families</strong> stem from several key factors and result in far-reaching effects. These points highlight the complex nature of this issue. A comprehensive understanding of both aspects is essential for developing effective responses.",
-          "translation_b2": "Trong những năm gần đây, <strong>sự phổ biến của các gia đình đơn thân</strong> đã trở thành một vấn đề ngày càng đáng kể trong xã hội hiện đại. Xu hướng này đã làm dấy lên mối lo ngại trong giới nghiên cứu và các nhà hoạch định chính sách. <strong>Bài tiểu luận này sẽ xem xét cả nguyên nhân và tác động của vấn đề này.</strong>\n\n<strong>Xu hướng này được thúc đẩy bởi một số yếu tố tiềm ẩn.</strong> Một nguyên nhân chính là <strong><em>sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến.</em></strong> Những mâu thuẫn kéo dài có thể khiến cha mẹ quyết định chấm dứt cuộc hôn nhân. Sau khi ly hôn, con cái thường sống chủ yếu với một trong hai người. Một yếu tố đóng góp khác là <strong><em>áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân.</em></strong> Khó khăn về tiền bạc có thể gây ra những mâu thuẫn nghiêm trọng giữa cha mẹ. Những vấn đề kéo dài có thể khiến gia đình không thể duy trì cuộc sống ổn định. Một khía cạnh nữa cần xem xét là <strong><em>những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này.</em></strong> Một số người lựa chọn nuôi con một mình thay vì duy trì một mối quan hệ không phù hợp. Xã hội hiện đại cũng chấp nhận nhiều hình thức gia đình khác nhau hơn trước.\n\n<strong>Sự phát triển này tạo ra một số hậu quả đáng chú ý.</strong> Một tác động lớn là <strong><em>gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ.</em></strong> Một người phải chịu phần lớn chi phí cho nhà ở, giáo dục và các nhu cầu hằng ngày của con cái. Điều này có thể khiến cha mẹ phải làm việc nhiều giờ hơn hoặc tìm thêm nguồn thu nhập. Một hậu quả khác là <strong><em>gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ.</em></strong> Cha mẹ đơn thân thường phải cân bằng giữa công việc và việc chăm sóc con cái. Vì vậy, họ có thể có ít thời gian hơn để trò chuyện, chăm sóc và hỗ trợ con. Một mối lo ngại nữa là <strong><em>trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội.</em></strong> Các em có thể cảm thấy buồn, cô đơn hoặc căng thẳng vì thiếu sự hiện diện của một phụ huynh. Những cảm xúc này có thể ảnh hưởng đến cách các em giao tiếp và hòa nhập với những người khác.\n\nTóm lại, <strong>gia đình đơn thân</strong> bắt nguồn từ một số yếu tố chính và dẫn đến những tác động sâu rộng. Những điểm này làm nổi bật tính chất phức tạp của vấn đề này. Việc hiểu biết toàn diện về cả hai khía cạnh là điều cần thiết để phát triển các giải pháp ứng phó hiệu quả.",
           "vocab_step": {
-            "theme": "Gia đình đơn thân (Single-Parent Families)",
-            "overview": "Hệ thống từ vựng về nguyên nhân gia tăng gia đình đơn thân (ly hôn, thay đổi quan niệm xã hội) và các thách thức về kinh tế, giáo dục con cái.",
+            "theme": "Gia đình đơn thân (The Rise of Single-Parent Families)",
+            "overview": "Hệ thống từ vựng và cụm từ cốt lõi bao quát trọn vẹn 4 Nguyên nhân và 4 Ảnh hưởng trên sơ đồ tư duy (ly hôn, mang thai ngoài ý muốn, quan niệm hôn nhân & xã hội, áp lực tài chính, tinh thần, tâm lý trẻ và sự nghiệp), giúp học viên dễ dàng hoàn thành Bước 3 (Tập diễn đạt ý tưởng).",
             "single_words": [
               {
                 "word": "divorce",
                 "ipa": "/dɪˈvɔːs/",
                 "pos": "noun/verb",
                 "level": "B1, B2",
-                "vi": "sự ly hôn",
+                "vi": "sự ly hôn, ly hôn",
                 "family": "divorced (adj)",
-                "example_en": "Rising divorce rates are a key factor in single parenthood.",
-                "example_vi": "Tỷ lệ ly hôn gia tăng là yếu tố chính dẫn đến việc nuôi con một mình."
+                "example_en": "The rising divorce rate is a major cause of single-parent families.",
+                "example_vi": "Tỷ lệ ly hôn ngày càng tăng là nguyên nhân chính dẫn đến các gia đình đơn thân."
               },
               {
-                "word": "custody",
-                "ipa": "/ˈkʌs.tə.di/",
+                "word": "conflict",
+                "ipa": "/ˈkɒn.flɪkt/",
                 "pos": "noun",
-                "level": "B2",
-                "vi": "quyền nuôi con",
-                "family": "custodial (adj)",
-                "example_en": "The mother was granted sole legal custody of the children.",
-                "example_vi": "Người mẹ đã được trao toàn quyền nuôi con hợp pháp."
+                "level": "B1, B2",
+                "vi": "mâu thuẫn, xung đột",
+                "family": "conflicting (adj)",
+                "example_en": "Prolonged conflicts and a lack of trust often lead couples to divorce.",
+                "example_vi": "Những mâu thuẫn kéo dài và thiếu tin tưởng thường khiến các cặp đôi ly hôn."
+              },
+              {
+                "word": "trust",
+                "ipa": "/trʌst/",
+                "pos": "noun/verb",
+                "level": "B1, B2",
+                "vi": "sự tin tưởng, niềm tin",
+                "family": "trustworthy (adj), distrust (n)",
+                "example_en": "A lack of mutual trust can break down even a long marriage.",
+                "example_vi": "Sự thiếu tin tưởng lẫn nhau có thể làm tan vỡ ngay cả một cuộc hôn nhân lâu năm."
+              },
+              {
+                "word": "pregnancy",
+                "ipa": "/ˈpreɡ.nən.si/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "việc mang thai",
+                "family": "pregnant (adj)",
+                "example_en": "Unplanned pregnancy before marriage often results in single motherhood.",
+                "example_vi": "Mang thai ngoài ý muốn trước hôn nhân thường dẫn đến việc làm mẹ đơn thân."
+              },
+              {
+                "word": "independence",
+                "ipa": "/ˌɪn.dɪˈpen.dəns/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự độc lập, tự chủ",
+                "family": "independent (adj), independently (adv)",
+                "example_en": "Many modern people prioritize personal independence and career growth.",
+                "example_vi": "Nhiều người hiện đại ưu tiên sự độc lập cá nhân và phát triển sự nghiệp."
+              },
+              {
+                "word": "adopt",
+                "ipa": "/əˈdɒpt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "nhận con nuôi",
+                "family": "adoption (n), adoptive (adj)",
+                "example_en": "Financially independent adults can choose to adopt a child without getting married.",
+                "example_vi": "Người trưởng thành độc lập tài chính có thể chọn nhận con nuôi mà không cần kết hôn."
+              },
+              {
+                "word": "stigma",
+                "ipa": "/ˈstɪɡ.mə/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự kỳ thị, định kiến xã hội",
+                "family": "stigmatize (v)",
+                "example_en": "Modern society has reduced social stigma toward single parents.",
+                "example_vi": "Xã hội hiện đại đã giảm bớt sự kỳ thị đối với các bậc cha mẹ đơn thân."
+              },
+              {
+                "word": "judgment",
+                "ipa": "/ˈdʒʌdʒ.mənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự đánh giá, phán xét",
+                "family": "judge (v), judgmental (adj)",
+                "example_en": "Single mothers today face much less negative judgment than in the past.",
+                "example_vi": "Các bà mẹ đơn thân ngày nay ít gặp đánh giá tiêu cực hơn nhiều so với quá khứ."
+              },
+              {
+                "word": "diversity",
+                "ipa": "/daɪˈvɜː.sə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự đa dạng",
+                "family": "diverse (adj), diversify (v)",
+                "example_en": "Communities increasingly respect the diversity of family structures.",
+                "example_vi": "Cộng đồng ngày càng tôn trọng sự đa dạng về cấu trúc gia đình."
+              },
+              {
+                "word": "structure",
+                "ipa": "/ˈstrʌk.tʃər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cấu trúc (cấu trúc gia đình)",
+                "family": "structural (adj)",
+                "example_en": "Single-parent households are now a widely accepted family structure.",
+                "example_vi": "Hộ gia đình đơn thân hiện là một cấu trúc gia đình được chấp nhận rộng rãi."
+              },
+              {
+                "word": "income",
+                "ipa": "/ˈɪŋ.kʌm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thu nhập",
+                "family": "single-income (adj)",
+                "example_en": "Raising children alone is very challenging when a parent has an unstable income.",
+                "example_vi": "Nuôi con một mình rất khó khăn khi cha hoặc mẹ có thu nhập không ổn định."
+              },
+              {
+                "word": "unstable",
+                "ipa": "/ʌnˈsteɪ.bəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "không ổn định, bấp bênh",
+                "family": "instability (n), stable (adj)",
+                "example_en": "An unstable income makes it difficult to cover monthly living costs.",
+                "example_vi": "Thu nhập không ổn định khiến việc trang trải chi phí sinh hoạt hằng tháng trở nên khó khăn."
+              },
+              {
+                "word": "exhausted",
+                "ipa": "/ɪɡˈzɔː.stɪd/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "kiệt sức, mệt lả",
+                "family": "exhaustion (n), exhausting (adj)",
+                "example_en": "Balancing work, housework, and childcare alone leaves many parents exhausted.",
+                "example_vi": "Cân bằng công việc, việc nhà và nuôi con một mình khiến nhiều phụ huynh kiệt sức."
+              },
+              {
+                "word": "insecure",
+                "ipa": "/ˌɪn.sɪˈkjʊər/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "bất an, thiếu an toàn",
+                "family": "insecurity (n), secure (adj)",
+                "example_en": "Children in single-parent homes may sometimes feel lonely or insecure.",
+                "example_vi": "Trẻ em trong gia đình đơn thân đôi khi có thể cảm thấy cô đơn hoặc thiếu an toàn."
+              },
+              {
+                "word": "emotional",
+                "ipa": "/ɪˈməʊ.ʃən.əl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "thuộc tình cảm, cảm xúc",
+                "family": "emotion (n), emotionally (adv)",
+                "example_en": "Young children need consistent care and emotional support to grow well.",
+                "example_vi": "Trẻ nhỏ cần sự quan tâm đều đặn và hỗ trợ tình cảm để phát triển tốt."
+              },
+              {
+                "word": "promotion",
+                "ipa": "/prəˈməʊ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự thăng tiến, thăng chức",
+                "family": "promote (v)",
+                "example_en": "Single parents may miss opportunities for promotion due to limited time.",
+                "example_vi": "Cha mẹ đơn thân có thể bỏ lỡ cơ hội thăng tiến vì quỹ thời gian hạn hẹp."
+              },
+              {
+                "word": "compete",
+                "ipa": "/kəmˈpiːt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "cạnh tranh",
+                "family": "competition (n), competitive (adj)",
+                "example_en": "It is hard for single parents to compete with colleagues who have fewer family duties.",
+                "example_vi": "Cha mẹ đơn thân khó cạnh tranh với những đồng nghiệp có ít trách nhiệm gia đình hơn."
+              },
+              {
+                "word": "responsibility",
+                "ipa": "/rɪˌspɒn.səˈbɪl.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "trách nhiệm",
+                "family": "responsible (adj)",
+                "example_en": "Heavy family responsibilities can restrict a parent's working hours.",
+                "example_vi": "Trách nhiệm gia đình nặng nề có thể hạn chế thời gian làm việc của phụ huynh."
               },
               {
                 "word": "breadwinner",
@@ -129842,129 +130960,39 @@ const ESSAY_DATA = [
                 "pos": "noun",
                 "level": "B2",
                 "vi": "trụ cột kinh tế gia đình",
-                "family": "breadwinning (n)",
-                "example_en": "Single mothers must act as both sole caregiver and primary breadwinner.",
-                "example_vi": "Những người mẹ đơn thân phải vừa là người chăm sóc vừa là trụ cột kinh tế duy nhất."
-              },
-              {
-                "word": "stigma",
-                "ipa": "/ˈstɪɡ.mə/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự kỳ thị, định kiến",
-                "family": "stigmatize (v)",
-                "example_en": "The social stigma surrounding single mothers has decreased dramatically.",
-                "example_vi": "Sự kỳ thị xã hội đối với mẹ đơn thân đã giảm đi rõ rệt."
-              },
-              {
-                "word": "hardship",
-                "ipa": "/ˈhɑːd.ʃɪp/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự gian nan, khó khăn",
-                "family": "hard (adj)",
-                "example_en": "Single parents often overcome severe economic hardship.",
-                "example_vi": "Cha mẹ đơn thân thường vượt qua những khó khăn kinh tế nặng nề."
-              },
-              {
-                "word": "alimony",
-                "ipa": "/ˈæl.ɪ.mə.ni/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tiền cấp dưỡng sau ly hôn",
-                "family": "maintenance (synonym)",
-                "example_en": "Failure to pay child alimony leaves single parents in distress.",
-                "example_vi": "Việc không trả tiền cấp dưỡng nuôi con khiến cha mẹ đơn thân rơi vào cảnh khốn đốn."
-              },
-              {
-                "word": "nurture",
-                "ipa": "/ˈnɜː.tʃər/",
-                "pos": "verb/noun",
-                "level": "B2",
-                "vi": "nuôi dưỡng, chăm sóc",
-                "family": "nurturing (adj)",
-                "example_en": "It takes tremendous dedication to nurture a child alone.",
-                "example_vi": "Cần sự tận tụy to lớn để một mình nuôi dưỡng một đứa trẻ nên người."
-              },
-              {
-                "word": "supervision",
-                "ipa": "/ˌsuː.pəˈvɪʒ.ən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự giám sát, trông nom",
-                "family": "supervise (v), supervisor (n)",
-                "example_en": "Working long shifts may limit parental supervision at home.",
-                "example_vi": "Làm việc ca kíp dài có thể hạn chế sự trông nom của cha mẹ ở nhà."
-              },
-              {
-                "word": "unplanned",
-                "ipa": "/ʌnˈplænd/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "ngoài ý muốn",
-                "family": "plan (n/v)",
-                "example_en": "Unplanned pregnancies contribute to the rise of young single mothers.",
-                "example_vi": "Mang thai ngoài ý muốn góp phần làm tăng số bà mẹ đơn thân trẻ tuổi."
-              },
-              {
-                "word": "independent",
-                "ipa": "/ˌɪn.dɪˈpen.dənt/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "độc lập, tự chủ",
-                "family": "independence (n)",
-                "example_en": "Modern women feel more financially independent and confident.",
-                "example_vi": "Phụ nữ hiện đại cảm thấy độc lập hơn về tài chính và tự tin hơn."
-              },
-              {
-                "word": "separation",
-                "ipa": "/ˌsep.ərˈeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "sự ly thân, chia tách",
-                "family": "separate (v/adj)",
-                "example_en": "Marital separation can be emotionally taxing for adolescents.",
-                "example_vi": "Sự ly thân của cha mẹ có thể gây tổn thương cảm xúc cho trẻ mới lớn."
-              },
-              {
-                "word": "upbringing",
-                "ipa": "/ˈʌpˌbrɪŋ.ɪŋ/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự nuôi dạy con cái",
-                "family": "bring up (v)",
-                "example_en": "Loving upbringing can help children thrive in single-parent homes.",
-                "example_vi": "Sự nuôi dạy giàu yêu thương giúp trẻ phát triển tốt trong gia đình đơn thân."
+                "family": "sole breadwinner (n.phr)",
+                "example_en": "Acting as the sole breadwinner puts intense financial strain on a single parent.",
+                "example_vi": "Đảm nhiệm vai trò trụ cột kinh tế duy nhất gây áp lực tài chính lớn cho cha mẹ đơn thân."
               },
               {
                 "word": "juggle",
                 "ipa": "/ˈdʒʌɡ.əl/",
                 "pos": "verb",
                 "level": "B2",
-                "vi": "cáng đáng nhiều việc cùng lúc",
+                "vi": "cân bằng / xoay xở nhiều việc cùng lúc",
                 "family": "juggling (n)",
-                "example_en": "Single fathers must juggle workplace deadlines and domestic chores.",
-                "example_vi": "Người cha đơn thân phải vừa cáng đáng việc công sở vừa lo toan việc nhà."
+                "example_en": "Single mothers must juggle full-time jobs, domestic chores, and child-rearing.",
+                "example_vi": "Các bà mẹ đơn thân phải cùng lúc xoay xở công việc toàn thời gian, việc nhà và nuôi con."
               },
               {
-                "word": "adolescence",
-                "ipa": "/ˌæd.əˈles.əns/",
+                "word": "burnout",
+                "ipa": "/ˈbɜːn.aʊt/",
                 "pos": "noun",
                 "level": "B2",
-                "vi": "tuổi dậy thì, tuổi vị thành niên",
-                "family": "adolescent (n/adj)",
-                "example_en": "Guiding children through adolescence requires extra patience.",
-                "example_vi": "Định hướng con cái qua tuổi dậy thì đòi hỏi sự kiên nhẫn gấp bội."
+                "vi": "sự kiệt quệ (tinh thần & thể chất)",
+                "family": "burnt-out (adj)",
+                "example_en": "An overwhelming daily workload can easily result in stress and burnout.",
+                "example_vi": "Khối lượng công việc hằng ngày quá tải có thể dễ dàng dẫn đến căng thẳng và kiệt quệ."
               },
               {
-                "word": "welfare",
-                "ipa": "/ˈwel.feər/",
+                "word": "obligation",
+                "ipa": "/ˌɒb.lɪˈɡeɪ.ʃən/",
                 "pos": "noun",
                 "level": "B2",
-                "vi": "phúc lợi xã hội",
-                "family": "well-being (synonym)",
-                "example_en": "Government child welfare payments alleviate household poverty.",
-                "example_vi": "Khoản trợ cấp phúc lợi trẻ em của chính phủ giúp giảm đói nghèo cho gia đình."
+                "vi": "nghĩa vụ, bổn phận",
+                "family": "obligated (adj)",
+                "example_en": "Colleagues with fewer family obligations often have more time for overtime.",
+                "example_vi": "Những đồng nghiệp có ít nghĩa vụ gia đình hơn thường có nhiều thời gian làm thêm hơn."
               },
               {
                 "word": "household",
@@ -129972,724 +131000,318 @@ const ESSAY_DATA = [
                 "pos": "noun",
                 "level": "B1, B2",
                 "vi": "hộ gia đình",
-                "family": "house (n)",
-                "example_en": "Single-earner households face greater risk of financial shocks.",
-                "example_vi": "Các hộ gia đình chỉ có một nguồn thu nhập đối mặt rủi ro tài chính cao hơn."
+                "family": "single-parent household (n.phr)",
+                "example_en": "The number of single-parent households has grown rapidly in recent years.",
+                "example_vi": "Số lượng hộ gia đình đơn thân đã tăng nhanh trong những năm gần đây."
               },
               {
-                "word": "emotional",
-                "ipa": "/ɪˈməʊ.ʃən.əl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "thuộc về cảm xúc",
-                "family": "emotion (n), emotionally (adv)",
-                "example_en": "Children need strong emotional support when parents divorce.",
-                "example_vi": "Trẻ em cần điểm tựa cảm xúc vững chắc khi cha mẹ ly hôn."
-              },
-              {
-                "word": "daycare",
-                "ipa": "/ˈdeɪ.keər/",
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
                 "pos": "noun",
                 "level": "B1, B2",
-                "vi": "trung tâm trông giữ trẻ",
-                "family": "care (n)",
-                "example_en": "Affordable daycare facilities allow single parents to maintain jobs.",
-                "example_vi": "Nhà trẻ giá cả hợp lý cho phép cha mẹ đơn thân duy trì công việc."
+                "vi": "chi phí, khoản chi tiêu",
+                "family": "expensive (adj)",
+                "example_en": "One parent has to earn enough money to cover all daily expenses.",
+                "example_vi": "Một người cha hoặc mẹ phải kiếm đủ tiền để trang trải mọi chi phí hằng ngày."
               },
               {
-                "word": "coping",
-                "ipa": "/ˈkəʊ.pɪŋ/",
+                "word": "hardship",
+                "ipa": "/ˈhɑːd.ʃɪp/",
                 "pos": "noun",
                 "level": "B2",
-                "vi": "sự đối phó, thích ứng",
-                "family": "cope (v)",
-                "example_en": "Developing positive coping mechanisms reduces stress for single moms.",
-                "example_vi": "Phát triển các cơ chế thích ứng tích cực giúp giảm căng thẳng cho mẹ đơn thân."
+                "vi": "khó khăn, gian nan (tài chính)",
+                "family": "hard (adj)",
+                "example_en": "Job loss can push a single-income family into severe financial hardship.",
+                "example_vi": "Mất việc có thể đẩy gia đình có một nguồn thu nhập vào khó khăn tài chính nghiêm trọng."
               },
               {
-                "word": "resilient",
-                "ipa": "/rɪˈzɪl.jənt/",
-                "pos": "adj",
+                "word": "fatigue",
+                "ipa": "/fəˈtiːɡ/",
+                "pos": "noun",
                 "level": "B2",
-                "vi": "kiên cường, mau phục hồi",
-                "family": "resilience (n)",
-                "example_en": "Children raised by dedicated single parents often become resilient adults.",
-                "example_vi": "Trẻ được nuôi dưỡng bởi cha mẹ đơn thân tận tụy thường trở thành người kiên cường."
+                "vi": "sự mệt mỏi kéo dài",
+                "family": "fatigued (adj)",
+                "example_en": "Handling work and childcare without help often causes chronic fatigue.",
+                "example_vi": "Một mình xoay xở công việc và nuôi con thường gây ra sự mệt mỏi kéo dài."
+              },
+              {
+                "word": "workload",
+                "ipa": "/ˈwɜːk.ləʊd/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "khối lượng công việc",
+                "family": "overwhelming workload (n.phr)",
+                "example_en": "An overwhelming daily workload leaves single parents with no time to rest.",
+                "example_vi": "Khối lượng công việc hằng ngày quá tải khiến cha mẹ đơn thân không có thời gian nghỉ ngơi."
+              },
+              {
+                "word": "absence",
+                "ipa": "/ˈæb.səns/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự thiếu vắng, vắng mặt",
+                "family": "absent (adj)",
+                "example_en": "The absence of one parent may leave children feeling emotionally insecure.",
+                "example_vi": "Sự thiếu vắng một phụ huynh có thể khiến trẻ cảm thấy bất an về mặt tình cảm."
+              },
+              {
+                "word": "colleague",
+                "ipa": "/ˈkɒl.iːɡ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "đồng nghiệp",
+                "family": "co-worker (synonym)",
+                "example_en": "Single parents may struggle to compete with colleagues who can work overtime.",
+                "example_vi": "Cha mẹ đơn thân có thể gặp khó khăn khi cạnh tranh với đồng nghiệp có thể làm thêm giờ."
               }
             ],
             "collocation_groups": [
               {
                 "id": "causes",
-                "name": "Nhóm Collocations: Nguyên nhân gia tăng (Causes of Single Parenthood)",
+                "name": "Nhóm Collocations: Nguyên nhân gia tăng gia đình đơn thân (4 Causes)",
                 "icon": "💔",
                 "badge": "Thân bài 1 (Body 1)",
                 "items": [
                   {
-                    "en": "increasing divorce rates",
+                    "en": "rising / increasing divorce rate",
                     "type": "n.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "vi": "tỷ lệ ly hôn ngày càng tăng",
-                    "example": "Increasing divorce rates are leading to more single-parent households."
+                    "example_en": "One primary cause behind this trend is the steadily rising divorce rate.",
+                    "example_vi": "Một nguyên nhân hàng đầu đứng sau xu hướng này là tỷ lệ ly hôn ngày càng tăng."
                   },
                   {
-                    "en": "unplanned pregnancies",
+                    "en": "prolonged / long-term conflicts",
                     "type": "n.phr",
-                    "level": "B1",
-                    "vi": "mang thai ngoài kế hoạch",
-                    "example": "Unplanned pregnancies sometimes result in women raising babies alone."
+                    "level": "B1, B2",
+                    "vi": "mâu thuẫn kéo dài",
+                    "example_en": "Prolonged conflicts often push married couples toward separation.",
+                    "example_vi": "Những mâu thuẫn kéo dài thường đẩy các cặp vợ chồng đến bờ vực chia tay."
                   },
                   {
-                    "en": "greater social acceptance",
+                    "en": "lack of mutual trust",
                     "type": "n.phr",
-                    "level": "B2",
-                    "vi": "sự đón nhận cởi mở hơn của xã hội",
-                    "example": "Greater social acceptance empowers women to embrace single motherhood."
+                    "level": "B1, B2",
+                    "vi": "thiếu tin tưởng lẫn nhau",
+                    "example_en": "A lack of mutual trust makes it impossible to maintain a happy marriage.",
+                    "example_vi": "Sự thiếu tin tưởng lẫn nhau khiến việc duy trì một cuộc hôn nhân hạnh phúc trở nên bất khả thi."
                   },
                   {
-                    "en": "financial independence of women",
+                    "en": "directly raise the children",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "trực tiếp nuôi dạy con cái",
+                    "example_en": "After divorce, one parent usually directly raises the children.",
+                    "example_vi": "Sau khi ly hôn, một người thường trực tiếp nuôi dạy con cái."
+                  },
+                  {
+                    "en": "unplanned pregnancy",
                     "type": "n.phr",
-                    "level": "B2",
-                    "vi": "sự độc lập tài chính của phụ nữ",
-                    "example": "The growing financial independence of women makes leaving bad marriages possible."
+                    "level": "B1, B2",
+                    "vi": "mang thai ngoài ý muốn",
+                    "example_en": "Unplanned pregnancy is another common factor leading to single parenthood.",
+                    "example_vi": "Mang thai ngoài ý muốn là một nguyên nhân phổ biến khác dẫn đến làm cha mẹ đơn thân."
                   },
                   {
-                    "en": "marital breakdown",
+                    "en": "become pregnant before marriage",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "có thai khi chưa kết hôn",
+                    "example_en": "Some women become pregnant before marriage or when they are not ready.",
+                    "example_vi": "Một số phụ nữ có thai khi chưa kết hôn hoặc khi chưa sẵn sàng."
+                  },
+                  {
+                    "en": "participate in child-rearing / raising the child",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "tham gia vào việc nuôi con",
+                    "example_en": "When the father does not participate in child-rearing, the mother raises the child alone.",
+                    "example_vi": "Khi người cha không tham gia nuôi con, người mẹ phải một mình nuôi dạy con."
+                  },
+                  {
+                    "en": "changing views on marriage",
                     "type": "n.phr",
-                    "level": "B2",
-                    "vi": "sự đổ vỡ hôn nhân",
-                    "example": "Chronic conflict often culminates in unavoidable marital breakdown."
+                    "level": "B1, B2",
+                    "vi": "quan niệm về hôn nhân thay đổi",
+                    "example_en": "Changing views on marriage have reshaped how young adults build families.",
+                    "example_vi": "Quan niệm về hôn nhân thay đổi đã định hình lại cách người trẻ xây dựng gia đình."
                   },
                   {
-                    "en": "divorce rates",
-                    "vi": "tỷ lệ ly hôn",
+                    "en": "prioritize personal independence",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
+                    "level": "B1, B2",
+                    "vi": "ưu tiên sự độc lập cá nhân",
+                    "example_en": "Many modern people prioritize personal independence and career development.",
+                    "example_vi": "Nhiều người hiện đại ưu tiên sự độc lập cá nhân và phát triển sự nghiệp."
                   },
                   {
-                    "en": "relationship problems",
-                    "vi": "vấn đề trong mối quan hệ",
+                    "en": "adopt a child without getting married",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
+                    "level": "B1, B2",
+                    "vi": "nhận con nuôi mà không cần kết hôn",
+                    "example_en": "Financially secure individuals may choose to have or adopt a child without getting married.",
+                    "example_vi": "Những người vững vàng tài chính có thể chọn sinh con hoặc nhận con nuôi mà không cần kết hôn."
                   },
                   {
-                    "en": "more accepting",
-                    "vi": "cởi mở/chấp nhận hơn",
+                    "en": "changing social attitudes",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "quan điểm xã hội thay đổi",
+                    "example_en": "Positive shifts in social attitudes have made single-parent families more common.",
+                    "example_vi": "Sự thay đổi tích cực trong quan điểm xã hội giúp gia đình đơn thân phổ biến hơn."
+                  },
+                  {
+                    "en": "reduce social stigma and negative judgment",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
+                    "level": "B1, B2",
+                    "vi": "giảm sự kỳ thị và đánh giá tiêu cực",
+                    "example_en": "Modern society has significantly reduced social stigma and negative judgment.",
+                    "example_vi": "Xã hội hiện đại đã giảm đáng kể sự kỳ thị và những đánh giá tiêu cực."
                   },
                   {
-                    "en": "feel comfortable",
-                    "vi": "cảm thấy thoải mái",
+                    "en": "respect the diversity of family structures",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
+                    "level": "B1, B2",
+                    "vi": "tôn trọng sự đa dạng về cấu trúc gia đình",
+                    "example_en": "Communities now respect the diversity of family structures much more than before.",
+                    "example_vi": "Cộng đồng ngày nay tôn trọng sự đa dạng về cấu trúc gia đình hơn trước rất nhiều."
                   },
                   {
-                    "en": "working to earn money",
-                    "vi": "làm việc để kiếm tiền",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
-                  },
-                  {
-                    "en": "financial burdens",
-                    "vi": "gánh nặng tài chính",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Single parents may face financial burdens.",
-                    "example_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính."
-                  },
-                  {
-                    "en": "develop bad behavior",
-                    "vi": "hình thành hành vi xấu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "behave badly",
-                    "vi": "cư xử không tốt",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
-                  },
-                  {
-                    "en": "decide to separate",
-                    "vi": "quyết định ly thân/chia tay",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
-                  },
-                  {
-                    "en": "divorce rate",
-                    "vi": "tỷ lệ ly hôn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
-                  },
-                  {
-                    "en": "single-parent families",
-                    "vi": "gia đình đơn thân",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
-                  },
-                  {
-                    "en": "parental supervision",
-                    "vi": "sự giám sát của cha mẹ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
-                  },
-                  {
-                    "en": "spend time with children",
-                    "vi": "dành thời gian cho con cái",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
-                  },
-                  {
-                    "en": "diminished parental supervision",
-                    "vi": "sự giám sát của phụ huynh bị giảm",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
-                  },
-                  {
-                    "en": "support the whole family",
-                    "vi": "chu cấp cho cả gia đình",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Single parents may face financial burdens.",
-                    "example_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính."
-                  },
-                  {
-                    "en": "guidance from parents",
-                    "vi": "sự định hướng từ cha mẹ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình",
+                    "en": "voluntarily choose single parenthood",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "dissolve the marriage",
-                    "vi": "chấm dứt cuộc hôn nhân",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "economic strain on households",
-                    "vi": "áp lực kinh tế lên hộ gia đình",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "maintain family stability",
-                    "vi": "duy trì sự ổn định gia đình",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "household financial burden",
-                    "vi": "gánh nặng tài chính hộ gia đình",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "economic pressure",
-                    "vi": "áp lực kinh tế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "evolving societal norms",
-                    "vi": "chuẩn mực xã hội đang thay đổi",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "alternative family models",
-                    "vi": "các mô hình gia đình thay thế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "shifting cultural paradigms",
-                    "vi": "sự chuyển dịch hệ giá trị văn hóa",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "changing family values",
-                    "vi": "quan niệm gia đình thay đổi",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "significant financial pressure",
-                    "vi": "áp lực tài chính đáng kể",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can create significant financial pressure on parents.",
-                    "example_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ."
-                  },
-                  {
-                    "en": "sole breadwinner burden",
-                    "vi": "gánh nặng của trụ cột duy nhất",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can create significant financial pressure on parents.",
-                    "example_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ."
-                  },
-                  {
-                    "en": "economic vulnerability",
-                    "vi": "sự dễ bị tổn thương về kinh tế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can create significant financial pressure on parents.",
-                    "example_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ."
-                  },
-                  {
-                    "en": "compromised parental time",
-                    "vi": "thời gian dành cho con bị hạn chế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "deficit in parent-child interactions",
-                    "vi": "thiếu hụt tương tác cha mẹ - con cái",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "work-family conflict",
-                    "vi": "xung đột công việc - gia đình",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "emotional and psychological distress",
-                    "vi": "nỗi đau tâm lý và cảm xúc",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
-                  },
-                  {
-                    "en": "interpersonal communication",
-                    "vi": "giao tiếp giữa các cá nhân",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
-                  },
-                  {
-                    "en": "developmental hurdles",
-                    "vi": "các rào cản phát triển",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
-                  },
-                  {
-                    "en": "emotional difficulties",
-                    "vi": "khó khăn về cảm xúc",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
+                    "vi": "chủ động lựa chọn làm cha mẹ đơn thân",
+                    "example_en": "Greater financial freedom allows some adults to voluntarily choose single parenthood.",
+                    "example_vi": "Tự do tài chính lớn hơn cho phép một số người trưởng thành chủ động chọn làm cha mẹ đơn thân."
                   }
                 ]
               },
               {
                 "id": "effects",
-                "name": "Nhóm Collocations: Tác động & Thách thức (Effects & Challenges)",
+                "name": "Nhóm Collocations: Ảnh hưởng của gia đình đơn thân (4 Effects)",
                 "icon": "🏡",
                 "badge": "Thân bài 2 (Body 2)",
                 "items": [
                   {
-                    "en": "financial burden",
+                    "en": "face heavy financial pressure",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "đối mặt với áp lực tài chính nặng nề",
+                    "example_en": "Single parents often face heavy financial pressure when raising children alone.",
+                    "example_vi": "Cha mẹ đơn thân thường đối mặt với áp lực tài chính nặng nề khi nuôi con một mình."
+                  },
+                  {
+                    "en": "earn an income and cover living costs",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "vi": "kiếm thu nhập và trang trải chi phí sinh hoạt",
+                    "example_en": "One parent must earn an income alone to cover all living costs and tuition fees.",
+                    "example_vi": "Một người phải tự mình kiếm thu nhập để trang trải chi phí sinh hoạt và học phí."
+                  },
+                  {
+                    "en": "sole breadwinner",
                     "type": "n.phr",
-                    "level": "B1",
-                    "vi": "gánh nặng tài chính",
-                    "example": "Managing living costs on a single income creates a heavy financial burden."
-                  },
-                  {
-                    "en": "lack parental supervision",
-                    "type": "v.phr",
                     "level": "B2",
-                    "vi": "thiếu sự trông nom của cha mẹ",
-                    "example": "Lacking parental supervision after school may lead teens into delinquency."
+                    "vi": "trụ cột kinh tế duy nhất",
+                    "example_en": "Serving as the sole breadwinner leaves little margin for unexpected expenses.",
+                    "example_vi": "Làm trụ cột kinh tế duy nhất khiến gia đình ít có khoản dự phòng cho chi tiêu phát sinh."
                   },
                   {
-                    "en": "emotional distress",
+                    "en": "unstable income / financial hardship",
                     "type": "n.phr",
-                    "level": "B2",
-                    "vi": "nỗi đau buồn cảm xúc",
-                    "example": "Children of divorce may suffer emotional distress during the initial adjustment."
+                    "level": "B1, B2",
+                    "vi": "thu nhập không ổn định / khó khăn tài chính",
+                    "example_en": "If their income is unstable, the family can easily fall into financial hardship.",
+                    "example_vi": "Nếu thu nhập không ổn định, gia đình rất dễ rơi vào khó khăn tài chính."
                   },
                   {
-                    "en": "juggle work and family",
+                    "en": "suffer from heavy mental pressure",
                     "type": "v.phr",
-                    "level": "B2",
-                    "vi": "vừa làm việc vừa chăm lo gia đình",
-                    "example": "Single parents must juggle demanding work and family chores daily."
+                    "level": "B1, B2",
+                    "vi": "chịu áp lực tinh thần nặng nề",
+                    "example_en": "Alongside money worries, single parents suffer from heavy mental pressure.",
+                    "example_vi": "Bên cạnh nỗi lo tiền bạc, cha mẹ đơn thân còn chịu áp lực tinh thần nặng nề."
                   },
                   {
-                    "en": "develop behavioral problems",
+                    "en": "balance / juggle work, housework, and childcare",
                     "type": "v.phr",
-                    "level": "B2",
-                    "vi": "phát triển các vấn đề về hành vi",
-                    "example": "Without proper guidance, neglected youths may develop behavioral problems."
+                    "level": "B1, B2",
+                    "vi": "cân bằng công việc, việc nhà và nuôi con",
+                    "example_en": "Single parents must balance work, housework, and childcare every single day.",
+                    "example_vi": "Cha mẹ đơn thân phải cân bằng công việc, việc nhà và nuôi con mỗi ngày."
                   },
                   {
-                    "en": "financial pressure",
-                    "vi": "áp lực tài chính",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
+                    "en": "chronic fatigue, stress, and burnout",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "mệt mỏi kéo dài, căng thẳng và kiệt sức",
+                    "example_en": "An overwhelming workload easily leads to fatigue, stress, and burnout.",
+                    "example_vi": "Khối lượng công việc quá tải dễ dàng dẫn đến mệt mỏi, căng thẳng và kiệt sức."
                   },
                   {
-                    "en": "decide to separate",
-                    "vi": "quyết định ly thân/chia tay",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
+                    "en": "psychological impact on children",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "ảnh hưởng tâm lý đối với trẻ em",
+                    "example_en": "The absence of one parent can have a significant psychological impact on children.",
+                    "example_vi": "Sự thiếu vắng một phụ huynh có thể gây ra ảnh hưởng tâm lý đáng kể cho trẻ."
                   },
                   {
-                    "en": "raised by only one parent",
-                    "vi": "được nuôi dưỡng bởi một người cha/mẹ",
+                    "en": "feel sad, anxious, and insecure",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some young people have unplanned pregnancies.",
-                    "example_vi": "Một số người trẻ mang thai ngoài ý muốn."
+                    "level": "B1, B2",
+                    "vi": "cảm thấy buồn bã, bất an và thiếu an toàn",
+                    "example_en": "Children in single-parent families may sometimes feel sad, anxious, and insecure.",
+                    "example_vi": "Trẻ em trong gia đình đơn thân đôi khi cảm thấy buồn bã, bất an và thiếu an toàn."
                   },
                   {
-                    "en": "single-parent families",
-                    "vi": "gia đình đơn thân",
+                    "en": "lack care and emotional support",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
+                    "level": "B1, B2",
+                    "vi": "thiếu sự quan tâm và hỗ trợ tình cảm",
+                    "example_en": "When the sole parent works long hours, children may lack care and emotional support.",
+                    "example_vi": "Khi cha hoặc mẹ đơn thân làm việc nhiều giờ, trẻ có thể thiếu sự quan tâm và hỗ trợ tình cảm."
                   },
                   {
-                    "en": "parental supervision",
-                    "vi": "sự giám sát của cha mẹ",
+                    "en": "limit career development opportunities",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
+                    "level": "B1, B2",
+                    "vi": "hạn chế cơ hội phát triển sự nghiệp",
+                    "example_en": "Raising children alone can significantly limit career development opportunities.",
+                    "example_vi": "Nuôi con một mình có thể hạn chế đáng kể cơ hội phát triển sự nghiệp."
                   },
                   {
-                    "en": "spend time with children",
-                    "vi": "dành thời gian cho con cái",
+                    "en": "attend training courses and work overtime",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
+                    "level": "B1, B2",
+                    "vi": "tham gia đào tạo và làm thêm giờ",
+                    "example_en": "Single parents have little time to attend training courses or work overtime for promotion.",
+                    "example_vi": "Cha mẹ đơn thân có ít thời gian tham gia đào tạo hoặc làm thêm giờ để thăng tiến."
                   },
                   {
-                    "en": "support the whole family",
-                    "vi": "chu cấp cho cả gia đình",
+                    "en": "compete in the workplace",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Single parents may face financial burdens.",
-                    "example_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính."
+                    "level": "B1, B2",
+                    "vi": "cạnh tranh tại nơi làm việc",
+                    "example_en": "They often find it hard to compete in the workplace with colleagues who have fewer family duties.",
+                    "example_vi": "Họ thường thấy khó cạnh tranh tại nơi làm việc với đồng nghiệp có ít trách nhiệm gia đình hơn."
                   },
                   {
-                    "en": "guidance from parents",
-                    "vi": "sự định hướng từ cha mẹ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "divorce rates",
-                    "vi": "tỷ lệ ly hôn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
-                  },
-                  {
-                    "en": "relationship problems",
-                    "vi": "vấn đề trong mối quan hệ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Divorce rates are increasing in many countries.",
-                    "example_vi": "Tỷ lệ ly hôn đang gia tăng ở nhiều quốc gia."
-                  },
-                  {
-                    "en": "more accepting",
-                    "vi": "cởi mở/chấp nhận hơn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
-                  },
-                  {
-                    "en": "feel comfortable",
-                    "vi": "cảm thấy thoải mái",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Society is more accepting of single-parent families nowadays.",
-                    "example_vi": "Xã hội ngày nay cởi mở hơn với các gia đình đơn thân."
-                  },
-                  {
-                    "en": "working to earn money",
-                    "vi": "làm việc để kiếm tiền",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Children in single-parent families may not receive enough parental supervision.",
-                    "example_vi": "Trẻ em trong các gia đình đơn thân có thể không nhận được đủ sự giám sát của cha mẹ."
-                  },
-                  {
-                    "en": "household financial burden",
-                    "vi": "gánh nặng tài chính hộ gia đình",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Single parents may face financial burdens.",
-                    "example_vi": "Cha mẹ đơn thân có thể phải đối mặt với những gánh nặng tài chính."
-                  },
-                  {
-                    "en": "develop bad behavior",
-                    "vi": "hình thành hành vi xấu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "behave badly",
-                    "vi": "cư xử không tốt",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some children may develop bad behavior.",
-                    "example_vi": "Một số trẻ em có thể phát triển hành vi không tốt."
-                  },
-                  {
-                    "en": "long-term domestic conflicts",
-                    "vi": "mâu thuẫn gia đình kéo dài",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "custody arrangements",
-                    "vi": "sự sắp xếp quyền nuôi con",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "divorce and family breakdown",
-                    "vi": "ly hôn và sự tan vỡ gia đình",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "divorce rate",
-                    "vi": "tỷ lệ ly hôn",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "The rising rate of divorce and marital breakdown has become more prevalent.",
-                    "example_vi": "Sự gia tăng của các vụ ly hôn và đổ vỡ gia đình ngày càng trở nên phổ biến."
-                  },
-                  {
-                    "en": "financial disputes",
-                    "vi": "tranh cãi về tài chính",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "socio-economic pressure",
-                    "vi": "áp lực kinh tế - xã hội",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "significant financial pressure",
-                    "vi": "áp lực tài chính đáng kể",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Financial and economic pressure can also contribute to the growth of single-parent families.",
-                    "example_vi": "Áp lực tài chính và kinh tế cũng có thể góp phần làm gia tăng các gia đình đơn thân."
-                  },
-                  {
-                    "en": "unsuitable relationships",
-                    "vi": "mối quan hệ không phù hợp",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "autonomous parenting decisions",
-                    "vi": "quyết định nuôi con tự chủ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "personal choices",
-                    "vi": "lựa chọn cá nhân",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "evolving societal norms",
-                    "vi": "chuẩn mực xã hội đang thay đổi",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Personal choices and changing social values also contribute to this trend.",
-                    "example_vi": "Những lựa chọn cá nhân và sự thay đổi trong quan niệm xã hội về gia đình cũng góp phần vào xu hướng này."
-                  },
-                  {
-                    "en": "costs of housing and education",
-                    "vi": "chi phí nhà ở và giáo dục",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can create significant financial pressure on parents.",
-                    "example_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ."
-                  },
-                  {
-                    "en": "supplementary income sources",
-                    "vi": "các nguồn thu nhập bổ sung",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can create significant financial pressure on parents.",
-                    "example_vi": "Gia đình đơn thân có thể tạo ra áp lực tài chính đáng kể cho cha hoặc mẹ."
-                  },
-                  {
-                    "en": "balance work and childcare",
-                    "vi": "cân bằng công việc và chăm con",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "diminished parental supervision",
-                    "vi": "sự giám sát của phụ huynh bị giảm",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "less time for children",
-                    "vi": "ít thời gian cho con cái",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "at the same time",
-                    "vi": "đồng thời / cùng lúc đó",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Single-parent families can reduce the amount of time and support children receive from their parents.",
-                    "example_vi": "Gia đình đơn thân có thể làm giảm lượng thời gian và sự hỗ trợ mà trẻ nhận được từ cha mẹ."
-                  },
-                  {
-                    "en": "absence of dual-parental support",
-                    "vi": "sự thiếu vắng hỗ trợ từ cả hai phụ huynh",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
-                  },
-                  {
-                    "en": "social alienation",
-                    "vi": "sự xa lánh xã hội",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
-                  },
-                  {
-                    "en": "emotional and psychological distress",
-                    "vi": "nỗi đau tâm lý và cảm xúc",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Children in single-parent families may experience emotional and social difficulties.",
-                    "example_vi": "Trẻ em trong gia đình đơn thân có thể gặp một số khó khăn về cảm xúc và xã hội."
+                    "en": "fewer family responsibilities / obligations",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "vi": "ít trách nhiệm / nghĩa vụ gia đình hơn",
+                    "example_en": "Employees with fewer family responsibilities can easily accept extra projects.",
+                    "example_vi": "Những nhân viên có ít trách nhiệm gia đình hơn có thể dễ dàng nhận thêm dự án."
                   }
                 ]
               }
             ]
           },
+          "sample_b1": "In recent years, <strong>the rise of single-parent families</strong> has become a common trend in many countries. This change has attracted growing attention from both families and society. <strong>This essay will discuss the main causes of this trend and its possible effects.</strong>\n\n<strong>This trend can be caused by several factors.</strong> One major cause is <strong><em>the rising divorce rate</em></strong>. Many couples have long-term conflicts and a lack of trust, so after divorce, one parent directly raises the children. Another cause is <strong><em>unplanned pregnancy</em></strong>. Some women become pregnant before marriage or when they are not ready, and the father does not take part in raising the child. A further reason is <strong><em>changing views on marriage</em></strong>. Many people today prioritize independence and career development, so they choose to have or adopt a child without getting married.\n\n<strong>This issue can lead to several negative effects.</strong> One major effect is that <strong><em>single parents face heavy financial pressure</em></strong>. They have to earn an income alone to cover all expenses, so they easily face difficulties if their income is unstable. Another effect is that <strong><em>single parents often suffer from heavy mental pressure</em></strong>. Because they have to balance work, housework, and raising children alone, they easily feel tired, stressed, and exhausted. Finally, <strong><em>single-parent families can affect children's mental health</em></strong>. Children may feel sad, worried, and insecure because they lack care and emotional support from both parents.\n\nIn conclusion, <strong>the increase in single-parent families</strong> comes from higher divorce rates, unplanned pregnancies, and changing views on marriage, and it creates financial, mental, and emotional challenges. Understanding these causes and effects can help society provide better support for single-parent households in the future.",
+          "translation_b1": "Trong những năm gần đây, <strong>sự gia tăng số lượng gia đình đơn thân</strong> đã trở thành một xu hướng phổ biến ở nhiều quốc gia. Sự thay đổi này thu hút sự quan tâm ngày càng lớn từ cả gia đình và xã hội. <strong>Bài viết này sẽ thảo luận về các nguyên nhân chính của xu hướng này và những ảnh hưởng có thể xảy ra.</strong>\n\n<strong>Xu hướng này có thể do một số yếu tố gây ra.</strong> Một nguyên nhân chính là <strong><em>tỷ lệ ly hôn ngày càng tăng</em></strong>. Nhiều cặp vợ chồng gặp mâu thuẫn kéo dài và thiếu tin tưởng lẫn nhau, nên sau khi ly hôn, một người phải trực tiếp nuôi con. Một nguyên nhân khác là <strong><em>tình trạng mang thai ngoài ý muốn</em></strong>. Một số phụ nữ có thai khi chưa kết hôn hoặc chưa sẵn sàng, và người cha không tham gia nuôi con. Một lý do nữa là <strong><em>quan niệm về hôn nhân thay đổi</em></strong>. Nhiều người ngày nay ưu tiên sự độc lập và phát triển sự nghiệp, nên họ chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.\n\n<strong>Vấn đề này có thể dẫn đến một số ảnh hưởng tiêu cực.</strong> Một ảnh hưởng lớn là <strong><em>cha mẹ đơn thân phải đối mặt với áp lực tài chính nặng nề</em></strong>. Họ phải một mình kiếm thu nhập để trang trải mọi chi phí, nên họ dễ gặp khó khăn nếu thu nhập không ổn định. Một ảnh hưởng khác là <strong><em>cha mẹ đơn thân thường chịu nhiều áp lực tinh thần</em></strong>. Vì họ phải cân bằng giữa công việc, việc nhà và việc nuôi con một mình, họ dễ bị mệt mỏi, căng thẳng và kiệt sức. Cuối cùng, <strong><em>gia đình đơn thân có thể ảnh hưởng đến tâm lý của trẻ em</em></strong>. Trẻ có thể cảm thấy buồn bã, bất an và thiếu an toàn vì thiếu sự quan tâm và hỗ trợ tình cảm từ cả cha lẫn mẹ.\n\nTóm lại, <strong>sự gia tăng các gia đình đơn thân</strong> bắt nguồn từ tỷ lệ ly hôn cao hơn, mang thai ngoài ý muốn và quan niệm hôn nhân thay đổi, đồng thời tạo ra nhiều thách thức về tài chính, tinh thần và cảm xúc. Hiểu rõ những nguyên nhân và ảnh hưởng này có thể giúp xã hội hỗ trợ tốt hơn cho các hộ gia đình đơn thân trong tương lai.",
+          "sample_b2": "In recent decades, <strong>the rise of single-parent families</strong> has become a noticeable social trend in many parts of the world. This shift reflects profound changes in modern lifestyles and brings significant challenges to both parents and children. <strong>This essay will examine the key causes behind this trend and analyze its major effects.</strong>\n\n<strong>The growing number of single-parent households stems from several underlying factors.</strong> First, a primary cause is <strong><em>the steadily increasing divorce rate</em></strong>. Many married couples experience prolonged conflicts and a lack of mutual trust in their marital life; once they divorce, one parent directly takes responsibility for raising the children. Second, <strong><em>changing views on marriage</em></strong> have encouraged more people to choose solo parenting. Many modern individuals prioritize personal independence and career advancement, so when they are financially secure, they may decide to have or adopt a child without getting married. In addition, <strong><em>positive shifts in social attitudes</em></strong> have played an important role. Compared to the past, society has greatly reduced social stigma and negative judgment while increasingly respecting the diversity of family structures.\n\n<strong>However, this trend also produces several serious consequences.</strong> One major effect is <strong><em>heavy financial pressure</em></strong> on the sole parent. Acting as the sole breadwinner to cover all living costs, housing, and tuition fees leaves families vulnerable to financial hardship if their income becomes unstable. Another significant consequence is <strong><em>immense mental pressure</em></strong>. Having to juggle full-time work, domestic chores, and child-rearing alone easily leads to chronic fatigue, stress, and burnout. Furthermore, <strong><em>children's psychological well-being and parents' career opportunities</em></strong> can both be negatively affected. Children may feel insecure due to a lack of emotional support, while single parents have little time for training or overtime, making it harder to compete for promotion in the workplace.\n\nIn conclusion, <strong>single-parent families</strong> are becoming more common due to rising divorce rates, evolving views on marriage, and greater social acceptance. Although this model reflects modern independence, it creates considerable financial, psychological, and career challenges that deserve practical support from both communities and governments.",
+          "translation_b2": "Trong những thập kỷ gần đây, <strong>sự gia tăng số lượng gia đình đơn thân</strong> đã trở thành một xu hướng xã hội đáng chú ý ở nhiều nơi trên thế giới. Sự dịch chuyển này phản ánh những thay đổi sâu sắc trong lối sống hiện đại và mang lại nhiều thách thức lớn cho cả cha mẹ lẫn con cái. <strong>Bài luận này sẽ phân tích các nguyên nhân cốt lõi đằng sau xu hướng này cũng như những ảnh hưởng chính của nó.</strong>\n\n<strong>Số lượng hộ gia đình đơn thân ngày càng tăng bắt nguồn từ nhiều yếu tố sâu xa.</strong> Thứ nhất, nguyên nhân hàng đầu là <strong><em>tỷ lệ ly hôn ngày càng gia tăng</em></strong>. Nhiều cặp vợ chồng trải qua những mâu thuẫn kéo dài và thiếu tin tưởng lẫn nhau trong đời sống hôn nhân; sau khi ly hôn, một người phải trực tiếp đảm nhận việc nuôi dạy con. Thứ hai, <strong><em>sự thay đổi trong quan niệm về hôn nhân</em></strong> đã thúc đẩy nhiều người lựa chọn nuôi con một mình. Nhiều cá nhân hiện đại ưu tiên sự độc lập cá nhân và phát triển sự nghiệp, nên khi đã vững vàng về kinh tế, họ có thể quyết định sinh con hoặc nhận con nuôi mà không cần kết hôn. Ngoài ra, <strong><em>sự thay đổi tích cực trong quan điểm xã hội</em></strong> cũng đóng vai trò quan trọng. So với quá khứ, xã hội đã giảm mạnh sự kỳ thị và đánh giá tiêu cực, đồng thời ngày càng tôn trọng sự đa dạng về cấu trúc gia đình.\n\n<strong>Tuy nhiên, xu hướng này cũng tạo ra nhiều hệ quả đáng kể.</strong> Một ảnh hưởng lớn là <strong><em>áp lực tài chính nặng nề</em></strong> đặt lên người cha hoặc mẹ đơn thân. Việc phải làm trụ cột kinh tế duy nhất để trang trải toàn bộ chi phí sinh hoạt, nhà ở và học phí khiến gia đình dễ rơi vào khó khăn nếu thu nhập không ổn định. Một hệ quả lớn khác là <strong><em>áp lực tinh thần rất lớn</em></strong>. Phải một mình cân bằng giữa công việc toàn thời gian, việc nhà và nuôi dạy con cái rất dễ dẫn đến mệt mỏi kéo dài, căng thẳng và kiệt sức. Hơn nữa, <strong><em>tâm lý của trẻ em và cơ hội phát triển sự nghiệp của cha mẹ</em></strong> đều có thể chịu tác động tiêu cực. Trẻ có thể cảm thấy bất an vì thiếu sự hỗ trợ tình cảm, trong khi cha mẹ đơn thân có ít thời gian tham gia đào tạo hay làm thêm giờ, khiến họ khó cạnh tranh để thăng tiến tại nơi làm việc.\n\nTóm lại, <strong>gia đình đơn thân</strong> ngày càng phổ biến do tỷ lệ ly hôn gia tăng, quan niệm hôn nhân thay đổi và sự đón nhận cởi mở hơn của xã hội. Dù mô hình này phản ánh tinh thần độc lập hiện đại, nó vẫn tạo ra những thách thức đáng kể về tài chính, tâm lý và sự nghiệp, rất cần sự hỗ trợ thiết thực từ cộng đồng và chính phủ.",
           "reference_articles": {
             "vi": [
               {
@@ -130732,9 +131354,7 @@ const ESSAY_DATA = [
               }
             ]
           }
-        },
-        "context_vi": "Tại nhiều quốc gia, số lượng gia đình đơn thân đã và đang gia tăng đều đặn trong những thập kỷ gần đây. Xu hướng này làm nảy sinh những băn khoăn về các nguyên nhân dẫn đến hiện tượng này cũng như các tác động của nó đối với từng cá nhân và toàn xã hội.",
-        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về các nguyên nhân của xu hướng này và những tác động của nó. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp."
+        }
       },
       {
         "id": 10,

@@ -10195,10 +10195,10 @@ function renderStep1Reading() {
                 <button type="button" class="btn-mindmap-tab" id="btn-mindmap-en" style="border: none; background: transparent; color: var(--text-secondary); padding: 3px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; cursor: pointer;" onclick="switchMindmapLang('en')">🇬🇧 English</button>
               </div>
             ` : ''}
-            <span style="font-size: 0.8rem; background: rgba(99, 102, 241, 0.15); color: var(--primary); padding: 4px 10px; border-radius: 999px; font-weight: 700;">5 LỰA CHỌN Ý TƯỞNG</span>
+            <span style="font-size: 0.8rem; background: rgba(99, 102, 241, 0.15); color: var(--primary); padding: 4px 10px; border-radius: 999px; font-weight: 700;">${(() => { const idObj = topic.details.ideas_b2 || topic.details.ideas_b1 || {}; const g1 = (idObj.causes || idObj.benefits || idObj.reasons || idObj.views || []).length; const g2 = (idObj.solutions || idObj.effects || idObj.drawbacks || []).length; return Math.max(g1, g2, 1); })()} LỰA CHỌN Ý TƯỞNG</span>
           </div>
         </div>
-        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.75rem;">Học viên có thể tham khảo sơ đồ tư duy dưới đây (bản Tiếng Việt & Tiếng Anh) để tự do lựa chọn các ý mình muốn đưa vào bài viết:</p>
+        <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.75rem;">Học viên có thể tham khảo sơ đồ tư duy dưới đây${topic.details.mindmap_img_en ? ' (bản Tiếng Việt & Tiếng Anh)' : ''} để tự do lựa chọn các ý mình muốn đưa vào bài viết:</p>
         <div style="text-align: center; background: #fff; padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--panel-border); cursor: pointer;" onclick="openActiveMindmapModal()">
           <img id="active-mindmap-img" src="${topic.details.mindmap_img}" alt="Mindmap" style="max-width: 100%; max-height: 480px; object-fit: contain; border-radius: var(--radius-sm);" title="Bấm vào để phóng to">
           <div style="margin-top: 8px; font-size: 0.8rem; color: #64748b; font-weight: 600;">🔍 Bấm vào ảnh để xem kích thước lớn</div>
