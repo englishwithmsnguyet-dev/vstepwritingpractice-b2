@@ -86323,7 +86323,1793 @@ const ESSAY_DATA = [
         "title_vi": "Học trực tiếp thay vì học trực tuyến",
         "context": "Nowadays, students can choose between studying at school and learning online. Although online education offers flexibility and convenience, many students still prefer attending classes in person. Some people believe that studying at school brings several benefits, while others argue that it also has certain disadvantages.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of studying at school instead of online. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Ngày nay, học sinh có thể lựa chọn giữa việc học trực tiếp tại trường và học trực tuyến. Mặc dù giáo dục trực tuyến mang lại sự linh hoạt và tiện lợi, nhiều học sinh vẫn thích tham gia các lớp học trực tiếp hơn. Một số người tin rằng học tại trường mang lại nhiều lợi ích, trong khi những người khác cho rằng hình thức này cũng tồn tại một số bất lợi nhất định.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về những thuận lợi và bất lợi của việc học trực tiếp tại trường thay vì học trực tuyến. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "studying at school / attending classes in person",
+            "vi": "học trực tiếp tại trường / tham gia lớp học trực tiếp"
+          },
+          {
+            "en": "traditional classroom learning / face-to-face education",
+            "vi": "học trên lớp truyền thống / giáo dục trực tiếp"
+          },
+          {
+            "en": "in-person schooling instead of online courses",
+            "vi": "học trực tiếp thay cho các khóa học trực tuyến"
+          },
+          {
+            "en": "physical classrooms rather than virtual learning",
+            "vi": "lớp học trực tiếp thay vì học trực tuyến"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "face-to-face interaction",
+              "vi": "tương tác trực tiếp"
+            },
+            {
+              "en": "immediate explanation",
+              "vi": "sự giải thích ngay lập tức"
+            },
+            {
+              "en": "classroom environment",
+              "vi": "môi trường lớp học"
+            },
+            {
+              "en": "be distracted by",
+              "vi": "bị phân tâm bởi"
+            },
+            {
+              "en": "teamwork skills",
+              "vi": "kỹ năng làm việc nhóm"
+            },
+            {
+              "en": "social relationships",
+              "vi": "các mối quan hệ xã hội"
+            },
+            {
+              "en": "disciplined study habits",
+              "vi": "thói quen học tập có kỷ luật"
+            },
+            {
+              "en": "commuting time and costs",
+              "vi": "thời gian và chi phí đi lại"
+            },
+            {
+              "en": "fixed schedule",
+              "vi": "lịch học cố định"
+            },
+            {
+              "en": "academic pressure",
+              "vi": "áp lực học tập"
+            },
+            {
+              "en": "learn at one's own pace",
+              "vi": "học theo tốc độ riêng"
+            },
+            {
+              "en": "individual learning needs",
+              "vi": "nhu cầu học tập riêng"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TĂNG CƯỜNG SỰ TƯƠNG TÁC VỚI GIÁO VIÊN VÀ BẠN HỌC",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh tăng cường sự tương tác với giáo viên và bạn học.",
+                "point_en": "Studying at school helps students increase interaction with teachers and classmates.",
+                "point_collocations": [
+                  {
+                    "en": "studying at school",
+                    "vi": "học trực tiếp tại trường"
+                  },
+                  {
+                    "en": "increase interaction with",
+                    "vi": "tăng cường sự tương tác với"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể đặt câu hỏi trực tiếp trong giờ học và nhận được sự giải thích ngay lập tức khi chưa hiểu bài.",
+                "evidence_en": "Students can ask questions directly during lessons and receive immediate explanations when they do not understand the material.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ask questions directly",
+                      "vi": "đặt câu hỏi trực tiếp"
+                    },
+                    {
+                      "en": "receive immediate explanations",
+                      "vi": "nhận được sự giải thích ngay lập tức"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "studying at school",
+                    "vi": "học trực tiếp tại trường"
+                  },
+                  {
+                    "en": "increase interaction with",
+                    "vi": "tăng cường sự tương tác với"
+                  },
+                  {
+                    "en": "ask questions directly",
+                    "vi": "đặt câu hỏi trực tiếp"
+                  },
+                  {
+                    "en": "receive immediate explanations",
+                    "vi": "nhận được sự giải thích ngay lập tức"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẬP TRUNG TỐT HƠN VÀO VIỆC HỌC",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh tập trung tốt hơn vào việc học.",
+                "point_en": "Studying at school helps students concentrate better on their studies.",
+                "point_collocations": [
+                  {
+                    "en": "concentrate better on",
+                    "vi": "tập trung tốt hơn vào"
+                  },
+                  {
+                    "en": "their studies",
+                    "vi": "việc học của họ"
+                  }
+                ],
+                "evidence_vi": "Môi trường lớp học giúp học sinh chú ý vào bài giảng vì các em ít bị phân tâm bởi điện thoại, trò chơi hoặc việc nhà.",
+                "evidence_en": "The classroom environment helps students pay attention to lectures because they are less distracted by phones, games, or housework.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "classroom environment",
+                      "vi": "môi trường lớp học"
+                    },
+                    {
+                      "en": "pay attention to lectures",
+                      "vi": "chú ý vào bài giảng"
+                    },
+                    {
+                      "en": "less distracted by",
+                      "vi": "ít bị phân tâm bởi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "concentrate better on",
+                    "vi": "tập trung tốt hơn vào"
+                  },
+                  {
+                    "en": "their studies",
+                    "vi": "việc học của họ"
+                  },
+                  {
+                    "en": "classroom environment",
+                    "vi": "môi trường lớp học"
+                  },
+                  {
+                    "en": "pay attention to lectures",
+                    "vi": "chú ý vào bài giảng"
+                  },
+                  {
+                    "en": "less distracted by",
+                    "vi": "ít bị phân tâm bởi"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ LÀM VIỆC NHÓM",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh phát triển kỹ năng giao tiếp và làm việc nhóm.",
+                "point_en": "Studying at school helps students develop communication and teamwork skills.",
+                "point_collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động thảo luận và làm việc nhóm tạo cơ hội cho học sinh chia sẻ ý kiến, hợp tác và học hỏi lẫn nhau.",
+                "evidence_en": "Class discussions and group work create opportunities for students to share ideas, cooperate, and learn from one another.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "class discussions",
+                      "vi": "hoạt động thảo luận"
+                    },
+                    {
+                      "en": "share ideas",
+                      "vi": "chia sẻ ý kiến"
+                    },
+                    {
+                      "en": "learn from one another",
+                      "vi": "học hỏi lẫn nhau"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm"
+                  },
+                  {
+                    "en": "class discussions",
+                    "vi": "hoạt động thảo luận"
+                  },
+                  {
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý kiến"
+                  },
+                  {
+                    "en": "learn from one another",
+                    "vi": "học hỏi lẫn nhau"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: XÂY DỰNG CÁC MỐI QUAN HỆ XÃ HỘI TỐT HƠN",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh xây dựng các mối quan hệ xã hội tốt hơn.",
+                "point_en": "Studying at school helps students build better social relationships.",
+                "point_collocations": [
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể gặp gỡ bạn bè mỗi ngày, kết bạn mới và chia sẻ những sở thích cũng như trải nghiệm chung.",
+                "evidence_en": "Students can meet friends every day, make new friends, and share common interests and experiences.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make new friends",
+                      "vi": "kết bạn mới"
+                    },
+                    {
+                      "en": "common interests and experiences",
+                      "vi": "sở thích và trải nghiệm chung"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội"
+                  },
+                  {
+                    "en": "make new friends",
+                    "vi": "kết bạn mới"
+                  },
+                  {
+                    "en": "common interests and experiences",
+                    "vi": "sở thích và trải nghiệm chung"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: HÌNH THÀNH THÓI QUEN HỌC TẬP CÓ TỔ CHỨC VÀ KỶ LUẬT",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh hình thành thói quen học tập có tổ chức và kỷ luật.",
+                "point_en": "Studying at school helps students form organized and disciplined study habits.",
+                "point_collocations": [
+                  {
+                    "en": "organized and disciplined",
+                    "vi": "có tổ chức và kỷ luật"
+                  },
+                  {
+                    "en": "study habits",
+                    "vi": "thói quen học tập"
+                  }
+                ],
+                "evidence_vi": "Việc tuân thủ thời khóa biểu và nội quy của nhà trường giúp học sinh quản lý thời gian và có trách nhiệm hơn với việc học.",
+                "evidence_en": "Following school timetables and rules helps students manage their time and become more responsible for their learning.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "follow school timetables",
+                      "vi": "tuân thủ thời khóa biểu"
+                    },
+                    {
+                      "en": "manage their time",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "more responsible for",
+                      "vi": "có trách nhiệm hơn với"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "organized and disciplined",
+                    "vi": "có tổ chức và kỷ luật"
+                  },
+                  {
+                    "en": "study habits",
+                    "vi": "thói quen học tập"
+                  },
+                  {
+                    "en": "follow school timetables",
+                    "vi": "tuân thủ thời khóa biểu"
+                  },
+                  {
+                    "en": "manage their time",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "more responsible for",
+                    "vi": "có trách nhiệm hơn với"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: MẤT NHIỀU THỜI GIAN VÀ CHI PHÍ ĐI LẠI",
+                "point_vi": "Học trực tiếp tại trường khiến học sinh mất nhiều thời gian và chi phí cho việc đi lại.",
+                "point_en": "Studying at school causes students to spend a lot of time and money on commuting.",
+                "point_collocations": [
+                  {
+                    "en": "spend time and money on",
+                    "vi": "mất thời gian và chi phí cho"
+                  },
+                  {
+                    "en": "commuting",
+                    "vi": "việc đi lại"
+                  }
+                ],
+                "evidence_vi": "Học sinh phải di chuyển đến trường mỗi ngày, đặc biệt những em sống xa trường có thể mất nhiều thời gian và tiền bạc cho việc đi lại.",
+                "evidence_en": "Students have to travel to school every day, and those who live far from school may spend a lot of time and money on transportation.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "travel to school every day",
+                      "vi": "di chuyển đến trường mỗi ngày"
+                    },
+                    {
+                      "en": "live far from school",
+                      "vi": "sống xa trường"
+                    },
+                    {
+                      "en": "transportation",
+                      "vi": "việc đi lại / phương tiện"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "spend time and money on",
+                    "vi": "mất thời gian và chi phí cho"
+                  },
+                  {
+                    "en": "commuting",
+                    "vi": "việc đi lại"
+                  },
+                  {
+                    "en": "travel to school every day",
+                    "vi": "di chuyển đến trường mỗi ngày"
+                  },
+                  {
+                    "en": "live far from school",
+                    "vi": "sống xa trường"
+                  },
+                  {
+                    "en": "transportation",
+                    "vi": "việc đi lại / phương tiện"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: ÍT SỰ LINH HOẠT VỀ THỜI GIAN VÀ ĐỊA ĐIỂM HỌC TẬP",
+                "point_vi": "Học trực tiếp tại trường khiến học sinh có ít sự linh hoạt về thời gian và địa điểm học tập.",
+                "point_en": "Studying at school gives students less flexibility in study time and location.",
+                "point_collocations": [
+                  {
+                    "en": "less flexibility",
+                    "vi": "ít sự linh hoạt"
+                  },
+                  {
+                    "en": "study time and location",
+                    "vi": "thời gian và địa điểm học tập"
+                  }
+                ],
+                "evidence_vi": "Học sinh phải có mặt tại trường theo lịch cố định nên khó sắp xếp việc học phù hợp với công việc hoặc kế hoạch cá nhân.",
+                "evidence_en": "Students must attend school on a fixed schedule, so it is difficult to arrange their studies around work or personal plans.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a fixed schedule",
+                      "vi": "lịch cố định"
+                    },
+                    {
+                      "en": "arrange their studies",
+                      "vi": "sắp xếp việc học"
+                    },
+                    {
+                      "en": "personal plans",
+                      "vi": "kế hoạch cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "less flexibility",
+                    "vi": "ít sự linh hoạt"
+                  },
+                  {
+                    "en": "study time and location",
+                    "vi": "thời gian và địa điểm học tập"
+                  },
+                  {
+                    "en": "a fixed schedule",
+                    "vi": "lịch cố định"
+                  },
+                  {
+                    "en": "arrange their studies",
+                    "vi": "sắp xếp việc học"
+                  },
+                  {
+                    "en": "personal plans",
+                    "vi": "kế hoạch cá nhân"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: GÂY ÁP LỰC VÀ CĂNG THẲNG CHO HỌC SINH",
+                "point_vi": "Học trực tiếp tại trường có thể gây áp lực và căng thẳng cho học sinh.",
+                "point_en": "Studying at school can cause pressure and stress for students.",
+                "point_collocations": [
+                  {
+                    "en": "cause pressure and stress",
+                    "vi": "gây áp lực và căng thẳng"
+                  }
+                ],
+                "evidence_vi": "Học sinh thường phải hoàn thành nhiều bài tập, tham gia kiểm tra và đáp ứng các yêu cầu học tập trong một khoảng thời gian nhất định.",
+                "evidence_en": "Students often have to finish a lot of homework, take exams, and meet academic requirements within a limited period of time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take exams",
+                      "vi": "tham gia kiểm tra"
+                    },
+                    {
+                      "en": "meet academic requirements",
+                      "vi": "đáp ứng các yêu cầu học tập"
+                    },
+                    {
+                      "en": "within a limited period of time",
+                      "vi": "trong khoảng thời gian nhất định"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cause pressure and stress",
+                    "vi": "gây áp lực và căng thẳng"
+                  },
+                  {
+                    "en": "take exams",
+                    "vi": "tham gia kiểm tra"
+                  },
+                  {
+                    "en": "meet academic requirements",
+                    "vi": "đáp ứng các yêu cầu học tập"
+                  },
+                  {
+                    "en": "within a limited period of time",
+                    "vi": "trong khoảng thời gian nhất định"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: HẠN CHẾ KHẢ NĂNG HỌC THEO TỐC ĐỘ RIÊNG",
+                "point_vi": "Học trực tiếp tại trường hạn chế khả năng học theo tốc độ riêng của từng học sinh.",
+                "point_en": "Studying at school limits students' ability to learn at their own pace.",
+                "point_collocations": [
+                  {
+                    "en": "limit students' ability",
+                    "vi": "hạn chế khả năng của học sinh"
+                  },
+                  {
+                    "en": "learn at their own pace",
+                    "vi": "học theo tốc độ riêng"
+                  }
+                ],
+                "evidence_vi": "Giáo viên thường phải giảng dạy theo tiến độ chung nên những học sinh tiếp thu chậm có thể không đủ thời gian để hiểu bài.",
+                "evidence_en": "Teachers usually have to follow a common pace, so slower learners may not have enough time to fully understand the lessons.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "follow a common pace",
+                      "vi": "giảng dạy theo tiến độ chung"
+                    },
+                    {
+                      "en": "slower learners",
+                      "vi": "học sinh tiếp thu chậm"
+                    },
+                    {
+                      "en": "fully understand the lessons",
+                      "vi": "hiểu bài trọn vẹn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "limit students' ability",
+                    "vi": "hạn chế khả năng của học sinh"
+                  },
+                  {
+                    "en": "learn at their own pace",
+                    "vi": "học theo tốc độ riêng"
+                  },
+                  {
+                    "en": "follow a common pace",
+                    "vi": "giảng dạy theo tiến độ chung"
+                  },
+                  {
+                    "en": "slower learners",
+                    "vi": "học sinh tiếp thu chậm"
+                  },
+                  {
+                    "en": "fully understand the lessons",
+                    "vi": "hiểu bài trọn vẹn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: KHÓ ĐÁP ỨNG NHU CẦU HỌC TẬP RIÊNG CỦA TỪNG HỌC SINH",
+                "point_vi": "Học trực tiếp tại trường khiến giáo viên khó đáp ứng nhu cầu học tập riêng của từng học sinh.",
+                "point_en": "Studying at school makes it difficult for teachers to meet each student's individual learning needs.",
+                "point_collocations": [
+                  {
+                    "en": "individual learning needs",
+                    "vi": "nhu cầu học tập riêng"
+                  },
+                  {
+                    "en": "make it difficult for",
+                    "vi": "khiến ... gặp khó khăn"
+                  }
+                ],
+                "evidence_vi": "Trong những lớp học đông, giáo viên khó dành đủ thời gian để hướng dẫn riêng cho từng học sinh hoặc giúp đỡ những em gặp khó khăn.",
+                "evidence_en": "In crowded classrooms, teachers find it hard to spend enough time guiding each student individually or helping those who struggle.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "crowded classrooms",
+                      "vi": "lớp học đông"
+                    },
+                    {
+                      "en": "guide each student individually",
+                      "vi": "hướng dẫn riêng cho từng học sinh"
+                    },
+                    {
+                      "en": "those who struggle",
+                      "vi": "những em gặp khó khăn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "individual learning needs",
+                    "vi": "nhu cầu học tập riêng"
+                  },
+                  {
+                    "en": "make it difficult for",
+                    "vi": "khiến ... gặp khó khăn"
+                  },
+                  {
+                    "en": "crowded classrooms",
+                    "vi": "lớp học đông"
+                  },
+                  {
+                    "en": "guide each student individually",
+                    "vi": "hướng dẫn riêng cho từng học sinh"
+                  },
+                  {
+                    "en": "those who struggle",
+                    "vi": "những em gặp khó khăn"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TĂNG CƯỜNG SỰ TƯƠNG TÁC VỚI GIÁO VIÊN VÀ BẠN HỌC",
+                "point_vi": "Học trực tiếp tại trường mang lại môi trường tương tác trực diện sinh động giữa giáo viên và học sinh, điều mà các lớp học trực tuyến khó lòng thay thế.",
+                "point_en": "Attending classes at school fosters dynamic face-to-face interaction between teachers and students that virtual platforms struggle to replicate.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực diện"
+                  },
+                  {
+                    "en": "struggle to replicate",
+                    "vi": "khó lòng thay thế / tái tạo"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể đặt câu hỏi trực tiếp ngay trong giờ học và nhận được sự giải đáp kịp thời kèm hướng dẫn trực quan khi gặp kiến thức khó. Bên cạnh đó, giáo viên dễ dàng quan sát nét mặt và ngôn ngữ cơ thể của người học để điều chỉnh cách giảng giải ngay lập tức. Ví dụ, trong giờ học toán hoặc ngoại ngữ, một lời chỉnh sửa phát âm hay hướng dẫn giải bài trực tiếp tại bảng giúp học sinh hiểu sâu hơn rất nhiều so với việc chờ phản hồi qua tin nhắn.",
+                "evidence_en": "Students can raise questions directly during class and receive immediate clarification along with visual guidance whenever they encounter challenging concepts. Furthermore, teachers can easily read learners' facial expressions and body language to adapt their explanations on the spot. For example, during a mathematics or foreign language lesson, instant feedback at the board or live pronunciation correction deepens understanding far more effectively than waiting for text replies online.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "immediate clarification",
+                      "vi": "giải đáp kịp thời"
+                    },
+                    {
+                      "en": "challenging concepts",
+                      "vi": "kiến thức khó"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "facial expressions and body language",
+                      "vi": "nét mặt và ngôn ngữ cơ thể"
+                    },
+                    {
+                      "en": "adapt their explanations on the spot",
+                      "vi": "điều chỉnh cách giảng ngay lập tức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "instant feedback",
+                      "vi": "phản hồi tức thì"
+                    },
+                    {
+                      "en": "deepen understanding",
+                      "vi": "hiểu sâu hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực diện"
+                  },
+                  {
+                    "en": "struggle to replicate",
+                    "vi": "khó lòng thay thế / tái tạo"
+                  },
+                  {
+                    "en": "immediate clarification",
+                    "vi": "giải đáp kịp thời"
+                  },
+                  {
+                    "en": "challenging concepts",
+                    "vi": "kiến thức khó"
+                  },
+                  {
+                    "en": "facial expressions and body language",
+                    "vi": "nét mặt và ngôn ngữ cơ thể"
+                  },
+                  {
+                    "en": "adapt their explanations on the spot",
+                    "vi": "điều chỉnh cách giảng ngay lập tức"
+                  },
+                  {
+                    "en": "instant feedback",
+                    "vi": "phản hồi tức thì"
+                  },
+                  {
+                    "en": "deepen understanding",
+                    "vi": "hiểu sâu hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẬP TRUNG TỐT HƠN VÀO VIỆC HỌC",
+                "point_vi": "Không gian lớp học truyền thống giúp học sinh duy trì sự tập trung cao độ và hạn chế tối đa các yếu tố gây xao nhãng.",
+                "point_en": "A traditional classroom setting enables students to maintain sharper concentration and minimize everyday distractions.",
+                "point_collocations": [
+                  {
+                    "en": "traditional classroom setting",
+                    "vi": "không gian lớp học truyền thống"
+                  },
+                  {
+                    "en": "maintain sharper concentration",
+                    "vi": "duy trì sự tập trung cao độ"
+                  }
+                ],
+                "evidence_vi": "Khác với việc học tại nhà nơi điện thoại, mạng xã hội, trò chơi điện tử và việc nhà dễ dàng cắt ngang dòng suy nghĩ, trường học tạo ra bầu không khí học thuật nghiêm túc. Sự hiện diện trực tiếp của giáo viên cùng bạn bè xung quanh còn thúc đẩy tinh thần tự giác và giữ học sinh luôn chú tâm theo dõi bài giảng. Nhờ duy trì mức độ tập trung ổn định suốt tiết học, học sinh ghi nhớ kiến thức lâu hơn và cải thiện rõ rệt kết quả học tập.",
+                "evidence_en": "Unlike studying at home, where smartphones, social media notifications, video games, and household chores easily interrupt focus, schools provide a structured academic atmosphere. The physical presence of teachers and attentive peers further reinforces accountability and keeps learners engaged throughout the lecture. By sustaining steady concentration across lessons, students retain knowledge more effectively and achieve noticeably stronger academic performance.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social media notifications",
+                      "vi": "thông báo mạng xã hội"
+                    },
+                    {
+                      "en": "structured academic atmosphere",
+                      "vi": "bầu không khí học thuật nghiêm túc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reinforce accountability",
+                      "vi": "thúc đẩy tinh thần tự giác"
+                    },
+                    {
+                      "en": "keep learners engaged",
+                      "vi": "giữ người học luôn tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "retain knowledge",
+                      "vi": "ghi nhớ kiến thức"
+                    },
+                    {
+                      "en": "stronger academic performance",
+                      "vi": "kết quả học tập tốt hơn rõ rệt"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "traditional classroom setting",
+                    "vi": "không gian lớp học truyền thống"
+                  },
+                  {
+                    "en": "maintain sharper concentration",
+                    "vi": "duy trì sự tập trung cao độ"
+                  },
+                  {
+                    "en": "social media notifications",
+                    "vi": "thông báo mạng xã hội"
+                  },
+                  {
+                    "en": "structured academic atmosphere",
+                    "vi": "bầu không khí học thuật nghiêm túc"
+                  },
+                  {
+                    "en": "reinforce accountability",
+                    "vi": "thúc đẩy tinh thần tự giác"
+                  },
+                  {
+                    "en": "keep learners engaged",
+                    "vi": "giữ người học luôn tập trung"
+                  },
+                  {
+                    "en": "retain knowledge",
+                    "vi": "ghi nhớ kiến thức"
+                  },
+                  {
+                    "en": "stronger academic performance",
+                    "vi": "kết quả học tập tốt hơn rõ rệt"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ LÀM VIỆC NHÓM",
+                "point_vi": "Học trực tiếp tại trường tạo điều kiện lý tưởng để học sinh rèn luyện kỹ năng giao tiếp, hợp tác và làm việc nhóm thiết yếu.",
+                "point_en": "In-person schooling offers an ideal environment for students to cultivate essential communication, collaboration, and teamwork skills.",
+                "point_collocations": [
+                  {
+                    "en": "in-person schooling",
+                    "vi": "học trực tiếp tại trường"
+                  },
+                  {
+                    "en": "cultivate essential skills",
+                    "vi": "rèn luyện các kỹ năng thiết yếu"
+                  }
+                ],
+                "evidence_vi": "Thông qua các buổi thảo luận trực tiếp, dự án nhóm và thuyết trình trước lớp, học sinh học cách trình bày quan điểm mạch lạc và lắng nghe ý kiến đa chiều. Quá trình cùng nhau phân công nhiệm vụ và giải quyết bất đồng giúp các em biết cách phối hợp nhịp nhàng thay vì làm việc đơn lẻ trước màn hình. Ví dụ, khi chuẩn bị một bài thuyết trình khoa học theo nhóm tại lớp, học sinh rèn luyện sự tự tin trước đám đông — một năng lực cốt lõi cho sự nghiệp tương lai.",
+                "evidence_en": "Through live class discussions, collaborative projects, and in-class presentations, students learn to articulate their viewpoints clearly and listen to diverse perspectives. Dividing responsibilities and resolving disagreements together teaches young people how to cooperate smoothly rather than working in isolation behind a screen. For instance, preparing a group science presentation in class builds public speaking confidence, which serves as a core competence for future careers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "collaborative projects",
+                      "vi": "dự án hợp tác"
+                    },
+                    {
+                      "en": "articulate their viewpoints",
+                      "vi": "trình bày quan điểm mạch lạc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "resolve disagreements",
+                      "vi": "giải quyết bất đồng"
+                    },
+                    {
+                      "en": "working in isolation",
+                      "vi": "làm việc đơn lẻ / cô lập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public speaking confidence",
+                      "vi": "sự tự tin thuyết trình trước đám đông"
+                    },
+                    {
+                      "en": "core competence",
+                      "vi": "năng lực cốt lõi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "in-person schooling",
+                    "vi": "học trực tiếp tại trường"
+                  },
+                  {
+                    "en": "cultivate essential skills",
+                    "vi": "rèn luyện các kỹ năng thiết yếu"
+                  },
+                  {
+                    "en": "collaborative projects",
+                    "vi": "dự án hợp tác"
+                  },
+                  {
+                    "en": "articulate their viewpoints",
+                    "vi": "trình bày quan điểm mạch lạc"
+                  },
+                  {
+                    "en": "resolve disagreements",
+                    "vi": "giải quyết bất đồng"
+                  },
+                  {
+                    "en": "working in isolation",
+                    "vi": "làm việc đơn lẻ / cô lập"
+                  },
+                  {
+                    "en": "public speaking confidence",
+                    "vi": "sự tự tin thuyết trình trước đám đông"
+                  },
+                  {
+                    "en": "core competence",
+                    "vi": "năng lực cốt lõi"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: XÂY DỰNG CÁC MỐI QUAN HỆ XÃ HỘI TỐT HƠN",
+                "point_vi": "Trường học đóng vai trò cầu nối xã hội quan trọng giúp học sinh xây dựng tình bạn bền chặt và phát triển đời sống cảm xúc lành mạnh.",
+                "point_en": "Schools serve as vital social hubs where students forge meaningful friendships and develop healthy emotional intelligence.",
+                "point_collocations": [
+                  {
+                    "en": "vital social hubs",
+                    "vi": "cầu nối xã hội quan trọng"
+                  },
+                  {
+                    "en": "forge meaningful friendships",
+                    "vi": "xây dựng tình bạn bền chặt"
+                  }
+                ],
+                "evidence_vi": "Việc gặp gỡ bạn bè hằng ngày trong giờ học, giờ ra chơi và các câu lạc bộ ngoại khóa giúp học sinh dễ dàng kết bạn mới và chia sẻ sở thích chung. Những trải nghiệm gắn bó trực tiếp này góp phần ngăn ngừa cảm giác cô đơn vốn rất phổ biến ở những người học trực tuyến dài ngày. Về lâu dài, mạng lưới quan hệ bạn bè tích cực mang lại chỗ dựa tinh thần quý giá và giúp học sinh tự tin hòa nhập với cộng đồng.",
+                "evidence_en": "Meeting peers daily during lessons, break times, and extracurricular clubs allows students to make new friends effortlessly and bond over shared interests. These genuine personal interactions help prevent the sense of social isolation that frequently affects long-term online learners. In the long run, a supportive peer network provides valuable emotional backing and helps young people integrate confidently into wider society.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "extracurricular clubs",
+                      "vi": "câu lạc bộ ngoại khóa"
+                    },
+                    {
+                      "en": "bond over shared interests",
+                      "vi": "gắn kết qua sở thích chung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social isolation",
+                      "vi": "sự cô lập xã hội"
+                    },
+                    {
+                      "en": "genuine personal interactions",
+                      "vi": "tương tác cá nhân chân thực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "supportive peer network",
+                      "vi": "mạng lưới bạn bè tích cực"
+                    },
+                    {
+                      "en": "emotional backing",
+                      "vi": "chỗ dựa tinh thần"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "vital social hubs",
+                    "vi": "cầu nối xã hội quan trọng"
+                  },
+                  {
+                    "en": "forge meaningful friendships",
+                    "vi": "xây dựng tình bạn bền chặt"
+                  },
+                  {
+                    "en": "extracurricular clubs",
+                    "vi": "câu lạc bộ ngoại khóa"
+                  },
+                  {
+                    "en": "bond over shared interests",
+                    "vi": "gắn kết qua sở thích chung"
+                  },
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội"
+                  },
+                  {
+                    "en": "genuine personal interactions",
+                    "vi": "tương tác cá nhân chân thực"
+                  },
+                  {
+                    "en": "supportive peer network",
+                    "vi": "mạng lưới bạn bè tích cực"
+                  },
+                  {
+                    "en": "emotional backing",
+                    "vi": "chỗ dựa tinh thần"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: HÌNH THÀNH THÓI QUEN HỌC TẬP CÓ TỔ CHỨC VÀ KỶ LUẬT",
+                "point_vi": "Học trực tiếp tại trường giúp học sinh xây dựng nếp sống có tổ chức, tính kỷ luật và tinh thần trách nhiệm bền vững.",
+                "point_en": "Attending school in person instills structured routines, self-discipline, and a lasting sense of responsibility in students.",
+                "point_collocations": [
+                  {
+                    "en": "structured routines",
+                    "vi": "nếp sống có tổ chức"
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật tự giác"
+                  }
+                ],
+                "evidence_vi": "Việc tuân thủ thời khóa biểu cố định, đến lớp đúng giờ và chấp hành nội quy nhà trường giúp học sinh rèn luyện khả năng quản lý thời gian khoa học. Môi trường có giám sát rõ ràng cũng ngăn chặn thói quen trì hoãn vốn dễ phát sinh khi người học tự sắp xếp lịch tại nhà. Nhờ hình thành tác phong kỷ luật từ sớm, học sinh dễ dàng thích nghi với môi trường đại học và yêu cầu chuyên nghiệp tại nơi làm việc sau này.",
+                "evidence_en": "Adhering to fixed timetables, arriving punctually, and respecting school regulations trains students to manage their time systematically. A well-supervised academic environment also curbs procrastination, a habit that easily emerges when learners organize their schedules independently at home. By cultivating disciplined habits early in life, students adapt far more smoothly to university demands and professional workplace expectations later on.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "adhere to fixed timetables",
+                      "vi": "tuân thủ thời khóa biểu cố định"
+                    },
+                    {
+                      "en": "manage time systematically",
+                      "vi": "quản lý thời gian khoa học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "curb procrastination",
+                      "vi": "ngăn chặn thói quen trì hoãn"
+                    },
+                    {
+                      "en": "well-supervised environment",
+                      "vi": "môi trường có giám sát tốt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional workplace expectations",
+                      "vi": "yêu cầu chuyên nghiệp tại nơi làm việc"
+                    },
+                    {
+                      "en": "adapt smoothly",
+                      "vi": "thích nghi suôn sẻ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "structured routines",
+                    "vi": "nếp sống có tổ chức"
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật tự giác"
+                  },
+                  {
+                    "en": "adhere to fixed timetables",
+                    "vi": "tuân thủ thời khóa biểu cố định"
+                  },
+                  {
+                    "en": "manage time systematically",
+                    "vi": "quản lý thời gian khoa học"
+                  },
+                  {
+                    "en": "curb procrastination",
+                    "vi": "ngăn chặn thói quen trì hoãn"
+                  },
+                  {
+                    "en": "well-supervised environment",
+                    "vi": "môi trường có giám sát tốt"
+                  },
+                  {
+                    "en": "professional workplace expectations",
+                    "vi": "yêu cầu chuyên nghiệp tại nơi làm việc"
+                  },
+                  {
+                    "en": "adapt smoothly",
+                    "vi": "thích nghi suôn sẻ"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: MẤT NHIỀU THỜI GIAN VÀ CHI PHÍ ĐI LẠI",
+                "point_vi": "Một bất lợi dễ nhận thấy của việc học trực tiếp tại trường là gánh nặng đáng kể về thời gian và chi phí di chuyển hằng ngày.",
+                "point_en": "A prominent drawback of studying at school is the considerable burden of daily commuting time and transportation expenses.",
+                "point_collocations": [
+                  {
+                    "en": "prominent drawback",
+                    "vi": "bất lợi dễ nhận thấy"
+                  },
+                  {
+                    "en": "daily commuting time",
+                    "vi": "thời gian di chuyển hằng ngày"
+                  }
+                ],
+                "evidence_vi": "Học sinh phải di chuyển đến trường mỗi ngày dù thời tiết bất lợi hay kẹt xe giờ cao điểm, gây tiêu hao nhiều sức lực trước cả khi bước vào lớp. Đặc biệt với những em sống ở ngoại ô hoặc xa trung tâm, chi phí xăng xe, vé xe buýt và ăn uống ngoài nhà trở thành khoản gánh nặng tài chính đáng kể cho gia đình. Ví dụ, nhiều sinh viên đại học ở các thành phố lớn mất hơn hai giờ mỗi ngày trên đường, khoảng thời gian lẽ ra có thể dùng để ôn bài hoặc nghỉ ngơi.",
+                "evidence_en": "Students must commute every day regardless of harsh weather or rush-hour congestion, which drains their physical energy even before lessons begin. Especially for those residing in suburbs or far from campus, ongoing spending on fuel, public transit fares, and meals away from home places a noticeable financial strain on families. For example, many university students in major cities lose over two hours a day in traffic—valuable time that could otherwise be devoted to revision or rest.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rush-hour congestion",
+                      "vi": "kẹt xe giờ cao điểm"
+                    },
+                    {
+                      "en": "drain physical energy",
+                      "vi": "tiêu hao sức lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public transit fares",
+                      "vi": "vé phương tiện công cộng"
+                    },
+                    {
+                      "en": "financial strain",
+                      "vi": "gánh nặng tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose hours in traffic",
+                      "vi": "mất nhiều giờ kẹt xe"
+                    },
+                    {
+                      "en": "devote to revision",
+                      "vi": "dành cho việc ôn bài"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "prominent drawback",
+                    "vi": "bất lợi dễ nhận thấy"
+                  },
+                  {
+                    "en": "daily commuting time",
+                    "vi": "thời gian di chuyển hằng ngày"
+                  },
+                  {
+                    "en": "rush-hour congestion",
+                    "vi": "kẹt xe giờ cao điểm"
+                  },
+                  {
+                    "en": "drain physical energy",
+                    "vi": "tiêu hao sức lực"
+                  },
+                  {
+                    "en": "public transit fares",
+                    "vi": "vé phương tiện công cộng"
+                  },
+                  {
+                    "en": "financial strain",
+                    "vi": "gánh nặng tài chính"
+                  },
+                  {
+                    "en": "lose hours in traffic",
+                    "vi": "mất nhiều giờ kẹt xe"
+                  },
+                  {
+                    "en": "devote to revision",
+                    "vi": "dành cho việc ôn bài"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: ÍT SỰ LINH HOẠT VỀ THỜI GIAN VÀ ĐỊA ĐIỂM HỌC TẬP",
+                "point_vi": "Mô hình học tại trường thiếu sự linh hoạt về lịch trình và địa điểm, gây nhiều trở ngại cho người học có quỹ thời gian bận rộn.",
+                "point_en": "Traditional schooling lacks flexibility in scheduling and location, creating major obstacles for learners with busy commitments.",
+                "point_collocations": [
+                  {
+                    "en": "lack flexibility",
+                    "vi": "thiếu sự linh hoạt"
+                  },
+                  {
+                    "en": "busy commitments",
+                    "vi": "lịch trình / trách nhiệm bận rộn"
+                  }
+                ],
+                "evidence_vi": "Do buộc phải có mặt tại phòng học theo khung giờ cố định, học sinh và sinh viên rất khó điều chỉnh lịch học cho phù hợp với việc làm thêm, trách nhiệm gia đình hay kế hoạch cá nhân. Khi bị ốm hoặc có việc đột xuất phải nghỉ học, người học dễ bỏ lỡ hoàn toàn nội dung bài giảng vì không có bản ghi hình để xem lại như lớp học trực tuyến. Hạn chế này đặc biệt bất tiện đối với sinh viên vừa học vừa làm hoặc những người muốn theo đuổi các khóa học ở khu vực địa lý khác.",
+                "evidence_en": "Because attendance is mandatory at fixed hours in a physical venue, students struggle to coordinate classes with part-time jobs, family obligations, or personal commitments. Whenever learners fall ill or face unexpected emergencies, they risk missing essential instruction altogether due to the absence of recorded lectures for later review. This rigidity proves especially inconvenient for working students or individuals hoping to enroll in specialized programs outside their local area.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "mandatory attendance",
+                      "vi": "bắt buộc có mặt"
+                    },
+                    {
+                      "en": "part-time jobs",
+                      "vi": "việc làm thêm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recorded lectures",
+                      "vi": "bài giảng ghi hình"
+                    },
+                    {
+                      "en": "miss essential instruction",
+                      "vi": "bỏ lỡ kiến thức quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rigidity",
+                      "vi": "sự cứng nhắc"
+                    },
+                    {
+                      "en": "specialized programs",
+                      "vi": "chương trình học chuyên sâu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "lack flexibility",
+                    "vi": "thiếu sự linh hoạt"
+                  },
+                  {
+                    "en": "busy commitments",
+                    "vi": "lịch trình / trách nhiệm bận rộn"
+                  },
+                  {
+                    "en": "mandatory attendance",
+                    "vi": "bắt buộc có mặt"
+                  },
+                  {
+                    "en": "part-time jobs",
+                    "vi": "việc làm thêm"
+                  },
+                  {
+                    "en": "recorded lectures",
+                    "vi": "bài giảng ghi hình"
+                  },
+                  {
+                    "en": "miss essential instruction",
+                    "vi": "bỏ lỡ kiến thức quan trọng"
+                  },
+                  {
+                    "en": "rigidity",
+                    "vi": "sự cứng nhắc"
+                  },
+                  {
+                    "en": "specialized programs",
+                    "vi": "chương trình học chuyên sâu"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: GÂY ÁP LỰC VÀ CĂNG THẲNG CHO HỌC SINH",
+                "point_vi": "Môi trường học đường truyền thống đôi khi tạo ra áp lực học thuật nặng nề và căng thẳng tâm lý cho học sinh.",
+                "point_en": "Traditional school environments can generate intense academic pressure and psychological stress for students.",
+                "point_collocations": [
+                  {
+                    "en": "intense academic pressure",
+                    "vi": "áp lực học thuật nặng nề"
+                  },
+                  {
+                    "en": "psychological stress",
+                    "vi": "căng thẳng tâm lý"
+                  }
+                ],
+                "evidence_vi": "Học sinh thường xuyên phải hoàn thành khối lượng bài tập lớn, tham dự các kỳ kiểm tra định kỳ và đáp ứng chuẩn đánh giá nghiêm ngặt trong thời gian eo hẹp. Ngoài gánh nặng điểm số, sự so sánh trực tiếp với bạn bè đồng trang lứa ngay trong lớp học cũng dễ khiến nhiều em cảm thấy tự ti và lo âu kéo dài. Nếu không được cân bằng hợp lý, tình trạng căng thẳng học đường này có thể làm suy giảm động lực học tập và ảnh hưởng tiêu cực đến sức khỏe tinh thần.",
+                "evidence_en": "Students are frequently required to complete heavy workloads, sit regular examinations, and meet strict grading benchmarks within tight deadlines. Beyond exam demands, constant direct comparison with high-achieving classmates can easily trigger self-doubt and persistent anxiety. If left unmanaged, this school-related stress can erode intrinsic motivation and take a serious toll on learners' mental well-being.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy workloads",
+                      "vi": "khối lượng bài tập lớn"
+                    },
+                    {
+                      "en": "tight deadlines",
+                      "vi": "thời hạn eo hẹp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "direct comparison",
+                      "vi": "sự so sánh trực tiếp"
+                    },
+                    {
+                      "en": "persistent anxiety",
+                      "vi": "lo âu kéo dài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "erode intrinsic motivation",
+                      "vi": "làm suy giảm động lực học tập"
+                    },
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "intense academic pressure",
+                    "vi": "áp lực học thuật nặng nề"
+                  },
+                  {
+                    "en": "psychological stress",
+                    "vi": "căng thẳng tâm lý"
+                  },
+                  {
+                    "en": "heavy workloads",
+                    "vi": "khối lượng bài tập lớn"
+                  },
+                  {
+                    "en": "tight deadlines",
+                    "vi": "thời hạn eo hẹp"
+                  },
+                  {
+                    "en": "direct comparison",
+                    "vi": "sự so sánh trực tiếp"
+                  },
+                  {
+                    "en": "persistent anxiety",
+                    "vi": "lo âu kéo dài"
+                  },
+                  {
+                    "en": "erode intrinsic motivation",
+                    "vi": "làm suy giảm động lực học tập"
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: HẠN CHẾ KHẢ NĂNG HỌC THEO TỐC ĐỘ RIÊNG",
+                "point_vi": "Việc giảng dạy đồng loạt tại trường hạn chế nghiêm trọng quyền chủ động học theo tốc độ tiếp thu riêng của mỗi học sinh.",
+                "point_en": "Standardized classroom instruction severely restricts students' ability to progress at their own individual learning pace.",
+                "point_collocations": [
+                  {
+                    "en": "standardized instruction",
+                    "vi": "giảng dạy đồng loạt / chuẩn hóa"
+                  },
+                  {
+                    "en": "individual learning pace",
+                    "vi": "tốc độ tiếp thu riêng"
+                  }
+                ],
+                "evidence_vi": "Để bảo đảm hoàn thành giáo trình đúng hạn, giáo viên buộc phải giảng bài theo tiến độ chung cho cả lớp mà không thể dừng lại quá lâu ở từng phần. Hệ quả là những học sinh tiếp thu chậm thường bị tụt lại phía sau vì chưa kịp tiêu hóa kiến thức cũ đã phải chuyển sang bài mới, trong khi học sinh giỏi lại dễ cảm thấy nhàm chán. Trái lại, các nền tảng trực tuyến cho phép người học tua lại bài giảng nhiều lần hoặc học vượt tiến độ theo đúng năng lực của bản thân.",
+                "evidence_en": "To complete the syllabus on schedule, teachers must follow a uniform pace for the entire class without lingering too long on any single section. Consequently, slower learners often fall behind because new topics are introduced before they have absorbed previous ones, whereas advanced students may feel under-challenged and bored. By contrast, online platforms allow individuals to replay complex explanations repeatedly or accelerate ahead according to their personal readiness.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "complete the syllabus on schedule",
+                      "vi": "hoàn thành giáo trình đúng hạn"
+                    },
+                    {
+                      "en": "uniform pace",
+                      "vi": "tiến độ chung đồng loạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fall behind",
+                      "vi": "bị tụt lại phía sau"
+                    },
+                    {
+                      "en": "under-challenged",
+                      "vi": "chưa đủ thử thách"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "replay complex explanations",
+                      "vi": "xem lại lời giải thích khó"
+                    },
+                    {
+                      "en": "personal readiness",
+                      "vi": "mức độ sẵn sàng của cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "standardized instruction",
+                    "vi": "giảng dạy đồng loạt / chuẩn hóa"
+                  },
+                  {
+                    "en": "individual learning pace",
+                    "vi": "tốc độ tiếp thu riêng"
+                  },
+                  {
+                    "en": "complete the syllabus on schedule",
+                    "vi": "hoàn thành giáo trình đúng hạn"
+                  },
+                  {
+                    "en": "uniform pace",
+                    "vi": "tiến độ chung đồng loạt"
+                  },
+                  {
+                    "en": "fall behind",
+                    "vi": "bị tụt lại phía sau"
+                  },
+                  {
+                    "en": "under-challenged",
+                    "vi": "chưa đủ thử thách"
+                  },
+                  {
+                    "en": "replay complex explanations",
+                    "vi": "xem lại lời giải thích khó"
+                  },
+                  {
+                    "en": "personal readiness",
+                    "vi": "mức độ sẵn sàng của cá nhân"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: KHÓ ĐÁP ỨNG NHU CẦU HỌC TẬP RIÊNG CỦA TỪNG HỌC SINH",
+                "point_vi": "Quy mô lớp học đông khiến giáo viên tại trường khó cung cấp sự hỗ trợ cá nhân hóa phù hợp với nhu cầu riêng của từng học sinh.",
+                "point_en": "Large class sizes at traditional schools make it challenging for teachers to provide personalized support tailored to each learner's unique needs.",
+                "point_collocations": [
+                  {
+                    "en": "large class sizes",
+                    "vi": "quy mô lớp học đông"
+                  },
+                  {
+                    "en": "personalized support",
+                    "vi": "sự hỗ trợ cá nhân hóa"
+                  }
+                ],
+                "evidence_vi": "Trong một tiết học ngắn ngủi với hàng chục học sinh có trình độ và phong cách tiếp thu khác nhau, giáo viên gần như không đủ thời gian kèm cặp sát sao từng em. Những học sinh nhút nhát hoặc đang gặp lỗ hổng kiến thức thường ngại giơ tay trước đám đông nên dễ bị bỏ sót sự trợ giúp cần thiết. Về lâu dài, việc thiếu lộ trình hỗ trợ cá nhân hóa có thể nới rộng khoảng cách trình độ ngay trong cùng một lớp học.",
+                "evidence_en": "Within a brief class period filled with dozens of learners who possess varying proficiency levels and learning styles, teachers rarely have enough time to mentor every student individually. Shy learners or those facing foundational knowledge gaps often hesitate to speak up in front of peers, leaving their difficulties unnoticed. Over time, this lack of tailored guidance can widen achievement gaps among students within the very same classroom.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "varying proficiency levels",
+                      "vi": "trình độ đa dạng khác nhau"
+                    },
+                    {
+                      "en": "mentor individually",
+                      "vi": "kèm cặp sát sao từng cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "foundational knowledge gaps",
+                      "vi": "lỗ hổng kiến thức nền tảng"
+                    },
+                    {
+                      "en": "hesitate to speak up",
+                      "vi": "ngại lên tiếng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tailored guidance",
+                      "vi": "hướng dẫn cá nhân hóa"
+                    },
+                    {
+                      "en": "widen achievement gaps",
+                      "vi": "nới rộng khoảng cách thành tích"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "large class sizes",
+                    "vi": "quy mô lớp học đông"
+                  },
+                  {
+                    "en": "personalized support",
+                    "vi": "sự hỗ trợ cá nhân hóa"
+                  },
+                  {
+                    "en": "varying proficiency levels",
+                    "vi": "trình độ đa dạng khác nhau"
+                  },
+                  {
+                    "en": "mentor individually",
+                    "vi": "kèm cặp sát sao từng cá nhân"
+                  },
+                  {
+                    "en": "foundational knowledge gaps",
+                    "vi": "lỗ hổng kiến thức nền tảng"
+                  },
+                  {
+                    "en": "hesitate to speak up",
+                    "vi": "ngại lên tiếng"
+                  },
+                  {
+                    "en": "tailored guidance",
+                    "vi": "hướng dẫn cá nhân hóa"
+                  },
+                  {
+                    "en": "widen achievement gaps",
+                    "vi": "nới rộng khoảng cách thành tích"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, students can choose between studying at school and learning online. Although online education offers flexibility and convenience, many learners still prefer attending classes in person. This essay will discuss both the advantages and disadvantages of studying at school instead of online.\n\nOn the one hand, studying at school brings several clear benefits for students. First of all, it helps students increase interaction with teachers and classmates. Students can ask questions directly during lessons and receive immediate explanations when they do not understand the material. Secondly, studying at school helps students concentrate better on their studies. The classroom environment helps students pay attention to lectures because they are less distracted by phones, games, or housework. Finally, it helps students develop communication and teamwork skills. Class discussions and group work create opportunities for students to share ideas, cooperate, and learn from one another.\n\nOn the other hand, attending school in person also has some noticeable disadvantages. One major drawback is that studying at school causes students to spend a lot of time and money on commuting. Students have to travel to school every day, and those who live far from school may spend a lot of time and money on transportation. Another disadvantage is that it gives students less flexibility in study time and location. Students must attend school on a fixed schedule, so it is difficult to arrange their studies around work or personal plans. In addition, studying at school limits students' ability to learn at their own pace. Teachers usually have to follow a common pace, so slower learners may not have enough time to fully understand the lessons.\n\nIn conclusion, studying at school instead of online offers valuable advantages such as better interaction, stronger focus, and teamwork skills, while also creating challenges like commuting costs, rigid schedules, and limited self-paced study. Therefore, students and schools should combine in-person learning with helpful digital tools to achieve the best results.",
+          "translation_b1": "Ngày nay, học sinh có thể lựa chọn giữa việc học trực tiếp tại trường và học trực tuyến. Mặc dù giáo dục trực tuyến mang lại sự linh hoạt và tiện lợi, nhiều người học vẫn thích tham gia các lớp học trực tiếp hơn. Bài luận này sẽ thảo luận cả những thuận lợi và bất lợi của việc học tại trường thay vì học trực tuyến.\n\nMột mặt, học trực tiếp tại trường mang lại nhiều lợi ích rõ rệt cho học sinh. Trước hết, nó giúp học sinh tăng cường sự tương tác với giáo viên và bạn học. Học sinh có thể đặt câu hỏi trực tiếp trong giờ học và nhận được sự giải thích ngay lập tức khi chưa hiểu bài. Thứ hai, học trực tiếp tại trường giúp học sinh tập trung tốt hơn vào việc học. Môi trường lớp học giúp học sinh chú ý vào bài giảng vì các em ít bị phân tâm bởi điện thoại, trò chơi hoặc việc nhà. Cuối cùng, nó giúp học sinh phát triển kỹ năng giao tiếp và làm việc nhóm. Các hoạt động thảo luận và làm việc nhóm tạo cơ hội cho học sinh chia sẻ ý kiến, hợp tác và học hỏi lẫn nhau.\n\nMặt khác, học trực tiếp tại trường cũng tồn tại một số bất lợi đáng chú ý. Một hạn chế lớn là học trực tiếp tại trường khiến học sinh mất nhiều thời gian và chi phí cho việc đi lại. Học sinh phải di chuyển đến trường mỗi ngày, đặc biệt những em sống xa trường có thể mất nhiều thời gian và tiền bạc cho việc đi lại. Một bất lợi khác là nó khiến học sinh có ít sự linh hoạt về thời gian và địa điểm học tập. Học sinh phải có mặt tại trường theo lịch cố định nên khó sắp xếp việc học phù hợp với công việc hoặc kế hoạch cá nhân. Ngoài ra, học trực tiếp tại trường hạn chế khả năng học theo tốc độ riêng của từng học sinh. Giáo viên thường phải giảng dạy theo tiến độ chung nên những học sinh tiếp thu chậm có thể không đủ thời gian để hiểu bài.\n\nTóm lại, học trực tiếp tại trường thay vì học trực tuyến mang lại những lợi ích quý giá như tương tác tốt hơn, khả năng tập trung cao hơn và kỹ năng làm việc nhóm, đồng thời cũng tạo ra những thách thức như chi phí đi lại, lịch trình cứng nhắc và hạn chế học theo tốc độ riêng. Vì vậy, học sinh và nhà trường nên kết hợp học trực tiếp với các công cụ số hữu ích để đạt hiệu quả tốt nhất.",
+          "sample_b2": "In the digital era, learners have unprecedented freedom to choose between traditional in-person schooling and virtual courses. While online platforms are widely praised for their convenience, attending classes at school remains the preferred mode of education for many students. This essay will examine both the compelling advantages and notable drawbacks of studying at school instead of online.\n\nOn the one hand, face-to-face education at school offers distinct academic and social benefits that digital platforms struggle to replicate. First and foremost, attending classes in person fosters dynamic interaction between teachers and learners. Students can raise questions directly during class and receive immediate clarification, while teachers can read facial expressions to adjust their explanations on the spot. For example, instant pronunciation feedback in a language lesson deepens comprehension far more effectively than waiting for text replies online. Secondly, a traditional classroom setting enables students to maintain sharper concentration and minimize everyday distractions. Unlike studying at home where smartphones and household chores interrupt focus, schools provide a structured academic atmosphere that reinforces accountability and improves knowledge retention. Furthermore, in-person schooling cultivates essential communication and teamwork skills through live discussions, collaborative projects, and presentations that prepare young people for future careers.\n\nOn the other hand, studying at school entails several practical limitations that cannot be overlooked. A prominent drawback is the considerable burden of daily commuting time and transportation expenses. Students must travel regardless of rush-hour congestion or harsh weather, draining physical energy and straining family budgets—particularly for university students in major cities who lose hours in traffic every day. Another major concern is the lack of flexibility in scheduling and location. Because physical attendance is mandatory at fixed hours, learners find it difficult to balance classes with part-time jobs or family commitments, and absences often mean missing vital instruction without recorded lectures to review. Finally, standardized instruction in crowded classrooms restricts students' ability to learn at their own pace, leaving slower learners at risk of falling behind while teachers struggle to offer personalized guidance to every individual.\n\nIn conclusion, studying at school instead of online delivers invaluable benefits in terms of direct interaction, concentration, and collaborative skills, yet it also imposes commuting burdens, rigid timetables, and limited individualization. Ultimately, adopting a blended model that pairs classroom engagement with flexible online resources represents the most effective path forward for modern education.",
+          "translation_b2": "Trong kỷ nguyên số, người học có quyền tự do chưa từng có khi lựa chọn giữa học trực tiếp truyền thống tại trường và các khóa học trực tuyến. Dù nền tảng trực tuyến được ca ngợi rộng rãi nhờ sự tiện lợi, việc đến lớp trực tiếp vẫn là phương thức giáo dục được nhiều học sinh ưa chuộng. Bài luận này sẽ phân tích cả những thuận lợi nổi bật lẫn bất lợi đáng lưu ý của việc học trực tiếp tại trường thay vì học trực tuyến.\n\nMột mặt, giáo dục trực tiếp tại trường mang lại những lợi ích học thuật và xã hội rõ rệt mà nền tảng số khó lòng thay thế. Trước hết, tham gia lớp học trực tiếp thúc đẩy sự tương tác sinh động giữa giáo viên và học sinh. Học sinh có thể đặt câu hỏi trực tiếp trong giờ học để được giải đáp kịp thời, còn giáo viên dễ dàng quan sát nét mặt để điều chỉnh cách giảng ngay tại chỗ. Ví dụ, phản hồi chỉnh phát âm tức thì trong tiết ngoại ngữ giúp hiểu bài sâu hơn nhiều so với chờ tin nhắn trả lời qua mạng. Thứ hai, không gian lớp học truyền thống giúp học sinh duy trì sự tập trung cao độ và giảm thiểu yếu tố gây xao nhãng. Khác với học tại nhà nơi điện thoại và việc nhà dễ cắt ngang suy nghĩ, trường học tạo bầu không khí học thuật nghiêm túc giúp củng cố tính tự giác và khả năng ghi nhớ kiến thức. Hơn nữa, học trực tiếp rèn luyện kỹ năng giao tiếp và làm việc nhóm thiết yếu qua thảo luận, dự án hợp tác và thuyết trình nhằm chuẩn bị cho sự nghiệp tương lai.\n\nMặt khác, học trực tiếp tại trường cũng đi kèm nhiều hạn chế thực tế không thể bỏ qua. Bất lợi dễ thấy nhất là gánh nặng đáng kể về thời gian và chi phí di chuyển hằng ngày. Học sinh phải đi lại bất kể kẹt xe giờ cao điểm hay thời tiết xấu, gây tiêu hao năng lượng và tạo áp lực tài chính cho gia đình — đặc biệt với sinh viên tại các thành phố lớn mất hàng giờ trên đường mỗi ngày. Một vấn đề lớn khác là sự thiếu linh hoạt về lịch trình và địa điểm. Do phải có mặt trực tiếp theo khung giờ cố định, người học khó cân bằng việc học với làm thêm hay trách nhiệm gia đình, và khi nghỉ học dễ bỏ lỡ bài giảng do thiếu video ghi hình để xem lại. Cuối cùng, việc giảng dạy đồng loạt trong lớp học đông hạn chế khả năng học theo tốc độ riêng, khiến học sinh tiếp thu chậm dễ tụt lại phía sau trong khi giáo viên khó hướng dẫn cá nhân hóa cho từng em.\n\nTóm lại, học tại trường thay vì học trực tuyến mang lại những lợi ích vô giá về tương tác trực tiếp, sự tập trung và kỹ năng hợp tác, nhưng đồng thời tạo ra gánh nặng đi lại, lịch trình cứng nhắc và hạn chế tính cá nhân hóa. Sau cùng, áp dụng mô hình kết hợp giữa lớp học trực tiếp và tài nguyên trực tuyến linh hoạt chính là hướng đi hiệu quả nhất cho giáo dục hiện đại.",
+          "vocab_step": {
+            "theme": "Studying at School vs. Online Learning (Học trực tiếp tại trường thay vì học trực tuyến)",
+            "overview": "Bộ từ vựng trọng tâm giúp học viên phân tích rõ hai mặt thuận lợi (tương tác, tập trung, kỹ năng nhóm, kỷ luật) và bất lợi (đi lại, lịch cố định, áp lực, tốc độ học, lớp đông) của việc học trực tiếp tại trường.",
+            "single_words": [
+              {
+                "word": "interaction",
+                "ipa": "/ˌɪn.təˈræk.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tương tác",
+                "example_en": "Studying at school encourages direct interaction between teachers and students.",
+                "example_vi": "Học trực tiếp tại trường khuyến khích sự tương tác trực tiếp giữa giáo viên và học sinh.",
+                "family": "interact (v), interactive (adj)"
+              },
+              {
+                "word": "concentrate",
+                "ipa": "/ˈkɒn.sən.treɪt/",
+                "pos": "verb",
+                "level": "B1",
+                "vi": "tập trung",
+                "example_en": "Students can concentrate better on lessons in a quiet classroom.",
+                "example_vi": "Học sinh có thể tập trung tốt hơn vào bài học trong lớp học yên tĩnh.",
+                "family": "concentration (n), concentrated (adj)"
+              },
+              {
+                "word": "distract",
+                "ipa": "/dɪˈstrækt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "làm phân tâm, gây xao nhãng",
+                "example_en": "Smartphones and games often distract learners when they study at home.",
+                "example_vi": "Điện thoại và trò chơi thường làm người học phân tâm khi học ở nhà.",
+                "family": "distraction (n), distracted (adj)"
+              },
+              {
+                "word": "cooperate",
+                "ipa": "/kəʊˈɒp.ə.reɪt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "hợp tác, phối hợp",
+                "example_en": "Group projects teach students how to cooperate effectively with classmates.",
+                "example_vi": "Các dự án nhóm dạy học sinh cách hợp tác hiệu quả với bạn cùng lớp.",
+                "family": "cooperation (n), cooperative (adj)"
+              },
+              {
+                "word": "discipline",
+                "ipa": "/ˈdɪs.ə.plɪn/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "tính kỷ luật",
+                "example_en": "Following school rules helps young people build strong self-discipline.",
+                "example_vi": "Tuân thủ nội quy nhà trường giúp người trẻ xây dựng tính tự giác kỷ luật vững chắc.",
+                "family": "disciplined (adj), disciplinary (adj)"
+              },
+              {
+                "word": "commute",
+                "ipa": "/kəˈmjuːt/",
+                "pos": "verb/noun",
+                "level": "B1, B2",
+                "vi": "đi lại hằng ngày (đến trường/chỗ làm)",
+                "example_en": "Many students spend more than an hour commuting to school every morning.",
+                "example_vi": "Nhiều học sinh mất hơn một giờ di chuyển đến trường mỗi sáng.",
+                "family": "commuter (n), commuting (n)"
+              },
+              {
+                "word": "flexibility",
+                "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự linh hoạt",
+                "example_en": "Attending physical classes offers less flexibility than studying online.",
+                "example_vi": "Tham gia lớp học trực tiếp mang lại ít sự linh hoạt hơn học trực tuyến.",
+                "family": "flexible (adj), inflexible (adj)"
+              },
+              {
+                "word": "timetable",
+                "ipa": "/ˈtaɪmˌteɪ.bəl/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "thời khóa biểu, lịch trình",
+                "example_en": "Students must follow a fixed school timetable from Monday to Friday.",
+                "example_vi": "Học sinh phải tuân theo thời khóa biểu cố định của trường từ thứ Hai đến thứ Sáu.",
+                "family": "schedule (n)"
+              },
+              {
+                "word": "pressure",
+                "ipa": "/ˈpreʃ.ər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "áp lực",
+                "example_en": "Frequent exams and heavy homework can put great pressure on students.",
+                "example_vi": "Các bài kiểm tra thường xuyên và lượng bài tập lớn có thể tạo áp lực lớn cho học sinh.",
+                "family": "pressurize (v), stressful (adj)"
+              },
+              {
+                "word": "pace",
+                "ipa": "/peɪs/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "tốc độ, nhịp độ",
+                "example_en": "In a large class, not every student can learn at their own pace.",
+                "example_vi": "Trong một lớp học đông, không phải học sinh nào cũng có thể học theo tốc độ riêng.",
+                "family": "self-paced (adj)"
+              },
+              {
+                "word": "crowded",
+                "ipa": "/ˈkraʊ.dɪd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "đông đúc",
+                "example_en": "In crowded classrooms, teachers cannot easily help every student individually.",
+                "example_vi": "Trong những lớp học đông, giáo viên khó có thể giúp đỡ riêng cho từng học sinh.",
+                "family": "crowd (n), overcrowding (n)"
+              },
+              {
+                "word": "personalized",
+                "ipa": "/ˈpɜː.sən.əl.aɪzd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "được cá nhân hóa",
+                "example_en": "Providing personalized support is difficult when one teacher manages forty students.",
+                "example_vi": "Cung cấp sự hỗ trợ cá nhân hóa là rất khó khi một giáo viên phụ trách bốn mươi học sinh.",
+                "family": "personalize (v), personalization (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_interaction_focus",
+                "name": "THUẬN LỢI 01–02: TƯƠNG TÁC & TẬP TRUNG",
+                "icon": "✅",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "increase interaction with teachers and classmates",
+                    "vi": "tăng cường sự tương tác với giáo viên và bạn học",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Studying at school helps students increase interaction with teachers and classmates.",
+                    "example_vi": "Học trực tiếp tại trường giúp học sinh tăng cường sự tương tác với giáo viên và bạn học."
+                  },
+                  {
+                    "en": "receive immediate explanations",
+                    "vi": "nhận được sự giải thích ngay lập tức",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Students can ask questions directly and receive immediate explanations in class.",
+                    "example_vi": "Học sinh có thể đặt câu hỏi trực tiếp và nhận được sự giải thích ngay lập tức trên lớp."
+                  },
+                  {
+                    "en": "pay attention to lectures",
+                    "vi": "chú ý vào bài giảng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "The classroom environment helps learners pay attention to lectures more easily.",
+                    "example_vi": "Môi trường lớp học giúp người học chú ý vào bài giảng dễ dàng hơn."
+                  },
+                  {
+                    "en": "less distracted by phones and games",
+                    "vi": "ít bị phân tâm bởi điện thoại và trò chơi",
+                    "type": "adj.phr",
+                    "level": "B1",
+                    "example_en": "At school, students are less distracted by phones, games, or housework.",
+                    "example_vi": "Ở trường, học sinh ít bị phân tâm bởi điện thoại, trò chơi hoặc việc nhà."
+                  },
+                  {
+                    "en": "maintain sharper concentration",
+                    "vi": "duy trì sự tập trung cao độ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "A structured academic setting helps students maintain sharper concentration.",
+                    "example_vi": "Một môi trường học thuật có tổ chức giúp học sinh duy trì sự tập trung cao độ."
+                  }
+                ]
+              },
+              {
+                "id": "adv_skills_habits",
+                "name": "THUẬN LỢI 03–05: KỸ NĂNG, QUAN HỆ & KỶ LUẬT",
+                "icon": "🤝",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "develop communication and teamwork skills",
+                    "vi": "phát triển kỹ năng giao tiếp và làm việc nhóm",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Group activities help students develop communication and teamwork skills.",
+                    "example_vi": "Các hoạt động nhóm giúp học sinh phát triển kỹ năng giao tiếp và làm việc nhóm."
+                  },
+                  {
+                    "en": "build better social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội tốt hơn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Meeting friends daily allows students to build better social relationships.",
+                    "example_vi": "Gặp gỡ bạn bè hằng ngày cho phép học sinh xây dựng các mối quan hệ xã hội tốt hơn."
+                  },
+                  {
+                    "en": "form organized and disciplined study habits",
+                    "vi": "hình thành thói quen học tập có tổ chức và kỷ luật",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Attending school helps students form organized and disciplined study habits.",
+                    "example_vi": "Học tại trường giúp học sinh hình thành thói quen học tập có tổ chức và kỷ luật."
+                  },
+                  {
+                    "en": "follow school timetables and rules",
+                    "vi": "tuân thủ thời khóa biểu và nội quy nhà trường",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Following school timetables and rules teaches students to manage their time well.",
+                    "example_vi": "Tuân thủ thời khóa biểu và nội quy nhà trường dạy học sinh quản lý thời gian tốt."
+                  },
+                  {
+                    "en": "curb procrastination",
+                    "vi": "ngăn chặn thói quen trì hoãn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Regular classroom supervision helps curb procrastination among young learners.",
+                    "example_vi": "Sự giám sát thường xuyên trên lớp giúp ngăn chặn thói quen trì hoãn ở người học trẻ."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_commute_flexibility",
+                "name": "BẤT LỢI 01–03: ĐI LẠI, LỊCH CỐ ĐỊNH & ÁP LỰC",
+                "icon": "⚠️",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "spend time and money on commuting",
+                    "vi": "mất thời gian và chi phí cho việc đi lại",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Students living far away spend a lot of time and money on commuting.",
+                    "example_vi": "Học sinh sống xa trường mất nhiều thời gian và tiền bạc cho việc đi lại."
+                  },
+                  {
+                    "en": "attend school on a fixed schedule",
+                    "vi": "có mặt tại trường theo lịch cố định",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Because learners attend school on a fixed schedule, they have less flexibility.",
+                    "example_vi": "Vì phải đến trường theo lịch cố định, người học có ít sự linh hoạt hơn."
+                  },
+                  {
+                    "en": "meet academic requirements",
+                    "vi": "đáp ứng các yêu cầu học tập",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Meeting strict academic requirements within a short time can cause stress.",
+                    "example_vi": "Đáp ứng các yêu cầu học tập trong thời gian ngắn có thể gây căng thẳng."
+                  },
+                  {
+                    "en": "rush-hour congestion",
+                    "vi": "kẹt xe giờ cao điểm",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Daily rush-hour congestion drains students' energy before class even starts.",
+                    "example_vi": "Kẹt xe giờ cao điểm hằng ngày làm tiêu hao năng lượng của học sinh trước cả khi vào lớp."
+                  },
+                  {
+                    "en": "intense academic pressure",
+                    "vi": "áp lực học thuật nặng nề",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Frequent examinations can create intense academic pressure for students.",
+                    "example_vi": "Các kỳ kiểm tra liên tục có thể tạo ra áp lực học thuật nặng nề cho học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_pace_crowded",
+                "name": "BẤT LỢI 04–05: TỐC ĐỘ HỌC & LỚP ĐÔNG",
+                "icon": "📌",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "learn at their own pace",
+                    "vi": "học theo tốc độ riêng của mình",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Studying at school limits students' ability to learn at their own pace.",
+                    "example_vi": "Học tại trường hạn chế khả năng học theo tốc độ riêng của từng học sinh."
+                  },
+                  {
+                    "en": "follow a common pace",
+                    "vi": "giảng dạy theo tiến độ chung",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Teachers have to follow a common pace, which can challenge slower learners.",
+                    "example_vi": "Giáo viên phải giảng dạy theo tiến độ chung, gây khó khăn cho học sinh tiếp thu chậm."
+                  },
+                  {
+                    "en": "meet individual learning needs",
+                    "vi": "đáp ứng nhu cầu học tập riêng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "In crowded classes, teachers struggle to meet individual learning needs.",
+                    "example_vi": "Trong lớp học đông, giáo viên khó đáp ứng nhu cầu học tập riêng của từng học sinh."
+                  },
+                  {
+                    "en": "guide each student individually",
+                    "vi": "hướng dẫn riêng cho từng học sinh",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Teachers rarely have enough time to guide each student individually.",
+                    "example_vi": "Giáo viên hiếm khi có đủ thời gian để hướng dẫn riêng cho từng học sinh."
+                  },
+                  {
+                    "en": "widen achievement gaps",
+                    "vi": "nới rộng khoảng cách thành tích",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "A lack of tailored guidance can widen achievement gaps within the same classroom.",
+                    "example_vi": "Thiếu hướng dẫn cá nhân hóa có thể nới rộng khoảng cách thành tích trong cùng một lớp học."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Học trực tiếp và học trực tuyến: Đâu là ưu thế của lớp học truyền thống?",
+                "summary": "Phân tích giá trị của tương tác trực diện, sự tập trung và kỹ năng xã hội khi học tại trường bên cạnh thách thức về thời gian đi lại và sĩ số lớp học.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Học trên lớp giúp rèn kỷ luật và kỹ năng hợp tác cho học sinh ra sao?",
+                "summary": "Các chuyên gia giáo dục chỉ ra vai trò không thể thay thế của môi trường học đường trong việc hình thành thói quen học tập và kết nối bạn bè.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "Edutopia",
+                "title": "The Power of In-Person Classroom Interaction",
+                "summary": "Explores how face-to-face learning fosters real-time feedback, peer collaboration, and stronger student engagement compared with fully remote classes.",
+                "url": "https://www.edutopia.org/"
+              },
+              {
+                "source": "UNESCO Education",
+                "title": "Balancing Traditional Schooling and Digital Learning",
+                "summary": "Examines the strengths and limitations of physical classrooms, including social development, equity, class size challenges, and blended education models.",
+                "url": "https://www.unesco.org/en/education"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 46,
