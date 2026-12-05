@@ -80854,7 +80854,1625 @@ const ESSAY_DATA = [
         "title_vi": "Đa nhiệm (làm nhiều việc cùng lúc)",
         "context": "In today’s fast-paced society, multitasking has become common in study, work, and daily life. Many people try to do several tasks at the same time, such as checking messages while studying, answering emails during meetings, or handling different duties at work. Some people believe that multitasking helps people save time and become more productive, while others argue that it may reduce concentration and work quality.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of multitasking. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Trong xã hội nhịp độ nhanh ngày nay, làm nhiều việc cùng lúc (đa nhiệm) đã trở nên phổ biến trong học tập, công việc và đời sống hằng ngày. Nhiều người cố gắng thực hiện nhiều nhiệm vụ cùng một lúc, chẳng hạn như kiểm tra tin nhắn trong khi học, trả lời email trong cuộc họp hoặc xử lý nhiều đầu việc khác nhau tại nơi làm việc. Một số người tin rằng đa nhiệm giúp tiết kiệm thời gian và nâng cao năng suất, trong khi những người khác cho rằng nó có thể làm giảm sự tập trung và chất lượng công việc.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về những thuận lợi và bất lợi của việc đa nhiệm. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "multitasking / doing several tasks at the same time",
+            "vi": "đa nhiệm / làm nhiều việc cùng một lúc"
+          },
+          {
+            "en": "juggling multiple responsibilities simultaneously",
+            "vi": "xoay xở nhiều trách nhiệm cùng lúc"
+          },
+          {
+            "en": "handling several duties at once",
+            "vi": "xử lý nhiều đầu việc cùng lúc"
+          },
+          {
+            "en": "switching between different tasks",
+            "vi": "chuyển đổi qua lại giữa các nhiệm vụ khác nhau"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "save time",
+              "vi": "tiết kiệm thời gian"
+            },
+            {
+              "en": "combine tasks",
+              "vi": "kết hợp các nhiệm vụ"
+            },
+            {
+              "en": "handle responsibilities",
+              "vi": "đảm nhận trách nhiệm"
+            },
+            {
+              "en": "increase productivity",
+              "vi": "nâng cao năng suất"
+            },
+            {
+              "en": "idle time",
+              "vi": "thời gian nhàn rỗi"
+            },
+            {
+              "en": "adjust priorities",
+              "vi": "điều chỉnh thứ tự ưu tiên"
+            },
+            {
+              "en": "allocate time",
+              "vi": "phân bổ thời gian"
+            },
+            {
+              "en": "reduce concentration",
+              "vi": "giảm khả năng tập trung"
+            },
+            {
+              "en": "regain concentration",
+              "vi": "lấy lại sự tập trung"
+            },
+            {
+              "en": "overlook important details",
+              "vi": "bỏ sót những chi tiết quan trọng"
+            },
+            {
+              "en": "feel overwhelmed",
+              "vi": "cảm thấy quá tải"
+            },
+            {
+              "en": "prioritize tasks",
+              "vi": "ưu tiên các nhiệm vụ"
+            },
+            {
+              "en": "absorb information",
+              "vi": "tiếp thu thông tin"
+            },
+            {
+              "en": "understand something in depth",
+              "vi": "hiểu sâu vấn đề"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TIẾT KIỆM THỜI GIAN",
+                "point_vi": "Làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian.",
+                "point_en": "Multitasking helps people save time.",
+                "point_collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể kết hợp những công việc đơn giản, chẳng hạn như nghe bài giảng ghi âm trong khi làm việc nhà, thay vì thực hiện chúng riêng biệt.",
+                "evidence_en": "People can combine simple tasks, such as listening to recorded lessons while doing housework, instead of completing them separately.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "combine tasks",
+                      "vi": "kết hợp các nhiệm vụ"
+                    },
+                    {
+                      "en": "recorded lessons",
+                      "vi": "bài giảng ghi âm"
+                    },
+                    {
+                      "en": "doing housework",
+                      "vi": "làm việc nhà"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  },
+                  {
+                    "en": "combine tasks",
+                    "vi": "kết hợp các nhiệm vụ"
+                  },
+                  {
+                    "en": "recorded lessons",
+                    "vi": "bài giảng ghi âm"
+                  },
+                  {
+                    "en": "doing housework",
+                    "vi": "làm việc nhà"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: XỬ LÝ ĐƯỢC NHIỀU TRÁCH NHIỆM HƠN",
+                "point_vi": "Đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn.",
+                "point_en": "Multitasking allows people to handle more responsibilities.",
+                "point_collocations": [
+                  {
+                    "en": "handle responsibilities",
+                    "vi": "đảm nhận trách nhiệm"
+                  }
+                ],
+                "evidence_vi": "Nhân viên có thể xử lý nhiều nhiệm vụ liên quan trong ngày, chẳng hạn như trả lời email, sắp xếp tài liệu và cập nhật tiến độ công việc.",
+                "evidence_en": "Employees can handle several related tasks during the day, such as answering emails, organizing documents, and updating work progress.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "related tasks",
+                      "vi": "nhiệm vụ liên quan"
+                    },
+                    {
+                      "en": "organizing documents",
+                      "vi": "sắp xếp tài liệu"
+                    },
+                    {
+                      "en": "work progress",
+                      "vi": "tiến độ công việc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "handle responsibilities",
+                    "vi": "đảm nhận trách nhiệm"
+                  },
+                  {
+                    "en": "related tasks",
+                    "vi": "nhiệm vụ liên quan"
+                  },
+                  {
+                    "en": "organizing documents",
+                    "vi": "sắp xếp tài liệu"
+                  },
+                  {
+                    "en": "work progress",
+                    "vi": "tiến độ công việc"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: NÂNG CAO NĂNG SUẤT LÀM VIỆC",
+                "point_vi": "Đa nhiệm có thể giúp mọi người nâng cao năng suất làm việc.",
+                "point_en": "Multitasking can increase productivity.",
+                "point_collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất"
+                  }
+                ],
+                "evidence_vi": "Khi biết cách sắp xếp các nhiệm vụ phù hợp, mọi người có thể hoàn thành nhiều công việc hơn và đạt được mục tiêu trong thời gian ngắn hơn.",
+                "evidence_en": "When people know how to organize suitable tasks, they can complete more work and achieve their goals in less time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "organize suitable tasks",
+                      "vi": "sắp xếp các nhiệm vụ phù hợp"
+                    },
+                    {
+                      "en": "achieve goals",
+                      "vi": "đạt được mục tiêu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất"
+                  },
+                  {
+                    "en": "organize suitable tasks",
+                    "vi": "sắp xếp các nhiệm vụ phù hợp"
+                  },
+                  {
+                    "en": "achieve goals",
+                    "vi": "đạt được mục tiêu"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: TRỞ NÊN LINH HOẠT HƠN",
+                "point_vi": "Đa nhiệm giúp mọi người trở nên linh hoạt hơn trong công việc và cuộc sống.",
+                "point_en": "Multitasking helps people become more flexible.",
+                "point_collocations": [
+                  {
+                    "en": "become more flexible",
+                    "vi": "trở nên linh hoạt hơn"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể chuyển đổi giữa các nhiệm vụ khác nhau để thích nghi với những thay đổi bất ngờ trong công việc hoặc cuộc sống hằng ngày.",
+                "evidence_en": "People can switch between different tasks to adapt to unexpected changes at work or in their daily lives.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switch between tasks",
+                      "vi": "chuyển đổi giữa các nhiệm vụ"
+                    },
+                    {
+                      "en": "adapt to changes",
+                      "vi": "thích nghi với những thay đổi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "become more flexible",
+                    "vi": "trở nên linh hoạt hơn"
+                  },
+                  {
+                    "en": "switch between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ"
+                  },
+                  {
+                    "en": "adapt to changes",
+                    "vi": "thích nghi với những thay đổi"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: PHÁT TRIỂN NHỮNG KỸ NĂNG HỮU ÍCH",
+                "point_vi": "Đa nhiệm có thể giúp mọi người phát triển những kỹ năng hữu ích.",
+                "point_en": "Multitasking can help people develop useful skills.",
+                "point_collocations": [
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển kỹ năng hữu ích"
+                  }
+                ],
+                "evidence_vi": "Khi phải xử lý nhiều nhiệm vụ, mọi người có cơ hội rèn luyện kỹ năng quản lý thời gian, sắp xếp công việc và giải quyết vấn đề.",
+                "evidence_en": "When handling multiple tasks, people have opportunities to develop time management, organization, and problem-solving skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển kỹ năng hữu ích"
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
+                "point_vi": "Đa nhiệm làm giảm khả năng tập trung của mọi người.",
+                "point_en": "Multitasking reduces people's concentration.",
+                "point_collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  }
+                ],
+                "evidence_vi": "Việc liên tục chuyển sự chú ý giữa các nhiệm vụ khiến mọi người khó tập trung hoàn toàn vào một công việc cụ thể.",
+                "evidence_en": "Constantly switching attention between tasks makes it difficult for people to focus fully on a particular activity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switch attention",
+                      "vi": "chuyển sự chú ý"
+                    },
+                    {
+                      "en": "focus fully on",
+                      "vi": "tập trung hoàn toàn vào"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  },
+                  {
+                    "en": "switch attention",
+                    "vi": "chuyển sự chú ý"
+                  },
+                  {
+                    "en": "focus fully on",
+                    "vi": "tập trung hoàn toàn vào"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: LÀM GIẢM CHẤT LƯỢNG CÔNG VIỆC",
+                "point_vi": "Đa nhiệm có thể làm giảm chất lượng công việc.",
+                "point_en": "Multitasking can reduce the quality of work.",
+                "point_collocations": [
+                  {
+                    "en": "work quality",
+                    "vi": "chất lượng công việc"
+                  }
+                ],
+                "evidence_vi": "Khi phải xử lý nhiều nhiệm vụ cùng lúc, mọi người có thể bỏ qua những chi tiết quan trọng hoặc mắc lỗi do không chú ý đầy đủ.",
+                "evidence_en": "When handling several tasks at the same time, people may overlook important details or make mistakes because they do not pay enough attention.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "overlook important details",
+                      "vi": "bỏ sót những chi tiết quan trọng"
+                    },
+                    {
+                      "en": "make mistakes",
+                      "vi": "mắc lỗi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "work quality",
+                    "vi": "chất lượng công việc"
+                  },
+                  {
+                    "en": "overlook important details",
+                    "vi": "bỏ sót những chi tiết quan trọng"
+                  },
+                  {
+                    "en": "make mistakes",
+                    "vi": "mắc lỗi"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: GIA TĂNG CĂNG THẲNG VÀ ÁP LỰC",
+                "point_vi": "Đa nhiệm có thể làm gia tăng căng thẳng và áp lực.",
+                "point_en": "Multitasking can increase stress and pressure.",
+                "point_collocations": [
+                  {
+                    "en": "increase stress and pressure",
+                    "vi": "gia tăng căng thẳng và áp lực"
+                  }
+                ],
+                "evidence_vi": "Việc phải giải quyết nhiều nhiệm vụ trong cùng một khoảng thời gian có thể khiến mọi người cảm thấy quá tải và khó kiểm soát công việc.",
+                "evidence_en": "Having to deal with several tasks within the same period can make people feel overwhelmed and find it difficult to manage their workload.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel overwhelmed",
+                      "vi": "cảm thấy quá tải"
+                    },
+                    {
+                      "en": "manage one's workload",
+                      "vi": "quản lý khối lượng công việc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase stress and pressure",
+                    "vi": "gia tăng căng thẳng và áp lực"
+                  },
+                  {
+                    "en": "feel overwhelmed",
+                    "vi": "cảm thấy quá tải"
+                  },
+                  {
+                    "en": "manage one's workload",
+                    "vi": "quản lý khối lượng công việc"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: QUẢN LÝ THỜI GIAN KÉM HIỆU QUẢ",
+                "point_vi": "Đa nhiệm có thể khiến mọi người quản lý thời gian kém hiệu quả.",
+                "point_en": "Multitasking can lead to poor time management.",
+                "point_collocations": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể dành quá nhiều thời gian để chuyển đổi giữa các nhiệm vụ mà không hoàn thành tốt bất kỳ công việc nào.",
+                "evidence_en": "People may spend too much time switching between tasks without completing any of them properly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switching between tasks",
+                      "vi": "chuyển đổi giữa các nhiệm vụ"
+                    },
+                    {
+                      "en": "complete properly",
+                      "vi": "hoàn thành tốt"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém"
+                  },
+                  {
+                    "en": "switching between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ"
+                  },
+                  {
+                    "en": "complete properly",
+                    "vi": "hoàn thành tốt"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN HỌC TẬP VÀ GHI NHỚ",
+                "point_vi": "Đa nhiệm có thể ảnh hưởng tiêu cực đến khả năng học tập và ghi nhớ.",
+                "point_en": "Multitasking can negatively affect learning and memory.",
+                "point_collocations": [
+                  {
+                    "en": "affect learning and memory",
+                    "vi": "ảnh hưởng đến việc học và trí nhớ"
+                  }
+                ],
+                "evidence_vi": "Khi vừa học vừa kiểm tra tin nhắn hoặc sử dụng mạng xã hội, học sinh có thể không tiếp thu và ghi nhớ thông tin hiệu quả.",
+                "evidence_en": "When studying while checking messages or using social media, students may not absorb and remember information effectively.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "absorb information",
+                      "vi": "tiếp thu thông tin"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "affect learning and memory",
+                    "vi": "ảnh hưởng đến việc học và trí nhớ"
+                  },
+                  {
+                    "en": "absorb information",
+                    "vi": "tiếp thu thông tin"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TIẾT KIỆM THỜI GIAN",
+                "point_vi": "Làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian.",
+                "point_en": "Multitasking helps people save time.",
+                "point_collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể kết hợp những công việc đơn giản, chẳng hạn như nghe bài giảng ghi âm trong khi làm việc nhà, thay vì thực hiện chúng riêng biệt. Việc kết hợp các nhiệm vụ phù hợp giúp mọi người tận dụng thời gian hiệu quả hơn. Nhờ đó, họ có thể hoàn thành nhiều công việc trong cùng một khoảng thời gian.",
+                "evidence_en": "People can combine simple tasks, such as listening to recorded lessons while doing housework, instead of completing them separately. Combining suitable tasks allows people to make better use of their time. As a result, they can complete more tasks within the same period.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "combine tasks",
+                      "vi": "kết hợp các nhiệm vụ"
+                    },
+                    {
+                      "en": "recorded lessons",
+                      "vi": "bài giảng ghi âm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "make better use of time",
+                      "vi": "tận dụng thời gian tốt hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "complete more tasks",
+                      "vi": "hoàn thành nhiều công việc hơn"
+                    },
+                    {
+                      "en": "within the same period",
+                      "vi": "trong cùng một khoảng thời gian"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  },
+                  {
+                    "en": "combine tasks",
+                    "vi": "kết hợp các nhiệm vụ"
+                  },
+                  {
+                    "en": "recorded lessons",
+                    "vi": "bài giảng ghi âm"
+                  },
+                  {
+                    "en": "make better use of time",
+                    "vi": "tận dụng thời gian tốt hơn"
+                  },
+                  {
+                    "en": "complete more tasks",
+                    "vi": "hoàn thành nhiều công việc hơn"
+                  },
+                  {
+                    "en": "within the same period",
+                    "vi": "trong cùng một khoảng thời gian"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: XỬ LÝ ĐƯỢC NHIỀU TRÁCH NHIỆM HƠN",
+                "point_vi": "Đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn.",
+                "point_en": "Multitasking allows people to handle more responsibilities.",
+                "point_collocations": [
+                  {
+                    "en": "handle responsibilities",
+                    "vi": "đảm nhận trách nhiệm"
+                  }
+                ],
+                "evidence_vi": "Nhân viên có thể xử lý nhiều nhiệm vụ liên quan trong ngày, chẳng hạn như trả lời email, sắp xếp tài liệu và cập nhật tiến độ công việc. Điều này đặc biệt hữu ích đối với những người phải đảm nhận nhiều vai trò tại nơi làm việc. Họ có thể giải quyết nhiều yêu cầu khác nhau mà không cần dành quá nhiều thời gian cho từng nhiệm vụ.",
+                "evidence_en": "Employees can handle several related tasks during the day, such as answering emails, organizing documents, and updating work progress. This is particularly useful for people who have to take on several roles at work. They can deal with different demands without spending too much time on each task.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work progress",
+                      "vi": "tiến độ công việc"
+                    },
+                    {
+                      "en": "organizing documents",
+                      "vi": "sắp xếp tài liệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "take on several roles",
+                      "vi": "đảm nhận nhiều vai trò"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "deal with different demands",
+                      "vi": "giải quyết nhiều yêu cầu khác nhau"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "handle responsibilities",
+                    "vi": "đảm nhận trách nhiệm"
+                  },
+                  {
+                    "en": "work progress",
+                    "vi": "tiến độ công việc"
+                  },
+                  {
+                    "en": "organizing documents",
+                    "vi": "sắp xếp tài liệu"
+                  },
+                  {
+                    "en": "take on several roles",
+                    "vi": "đảm nhận nhiều vai trò"
+                  },
+                  {
+                    "en": "deal with different demands",
+                    "vi": "giải quyết nhiều yêu cầu khác nhau"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: NÂNG CAO NĂNG SUẤT LÀM VIỆC",
+                "point_vi": "Đa nhiệm có thể giúp mọi người nâng cao năng suất làm việc.",
+                "point_en": "Multitasking can increase productivity.",
+                "point_collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất"
+                  }
+                ],
+                "evidence_vi": "Khi biết cách sắp xếp các nhiệm vụ phù hợp, mọi người có thể hoàn thành nhiều công việc hơn và đạt được mục tiêu trong thời gian ngắn hơn. Việc xử lý các nhiệm vụ nhỏ xen kẽ giúp hạn chế thời gian nhàn rỗi trong quá trình làm việc. Điều này có thể giúp nhân viên hoàn thành công việc hiệu quả hơn, đặc biệt khi họ phải xử lý nhiều nhiệm vụ thường ngày.",
+                "evidence_en": "When people know how to organize suitable tasks, they can complete more work and achieve their goals in less time. Handling small tasks in between can reduce idle time during the working process. This can help employees work more efficiently, especially when they have to deal with multiple routine tasks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "achieve goals",
+                      "vi": "đạt được mục tiêu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "idle time",
+                      "vi": "thời gian nhàn rỗi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work efficiently",
+                      "vi": "làm việc hiệu quả"
+                    },
+                    {
+                      "en": "routine tasks",
+                      "vi": "nhiệm vụ thường ngày"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất"
+                  },
+                  {
+                    "en": "achieve goals",
+                    "vi": "đạt được mục tiêu"
+                  },
+                  {
+                    "en": "idle time",
+                    "vi": "thời gian nhàn rỗi"
+                  },
+                  {
+                    "en": "work efficiently",
+                    "vi": "làm việc hiệu quả"
+                  },
+                  {
+                    "en": "routine tasks",
+                    "vi": "nhiệm vụ thường ngày"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: TRỞ NÊN LINH HOẠT HƠN",
+                "point_vi": "Đa nhiệm giúp mọi người trở nên linh hoạt hơn trong công việc và cuộc sống.",
+                "point_en": "Multitasking helps people become more flexible.",
+                "point_collocations": [
+                  {
+                    "en": "become more flexible",
+                    "vi": "trở nên linh hoạt hơn"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể chuyển đổi giữa các nhiệm vụ khác nhau để thích nghi với những thay đổi bất ngờ trong công việc hoặc cuộc sống hằng ngày. Họ có thể điều chỉnh thứ tự ưu tiên khi xuất hiện những nhiệm vụ khẩn cấp. Khả năng xử lý nhiều yêu cầu khác nhau cũng giúp họ thích nghi tốt hơn với môi trường làm việc năng động.",
+                "evidence_en": "People can switch between different tasks to adapt to unexpected changes at work or in their daily lives. They can adjust their priorities when urgent tasks arise. The ability to handle different demands also helps them adapt better to a dynamic working environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switch between tasks",
+                      "vi": "chuyển đổi giữa các nhiệm vụ"
+                    },
+                    {
+                      "en": "adapt to changes",
+                      "vi": "thích nghi với những thay đổi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "adjust priorities",
+                      "vi": "điều chỉnh thứ tự ưu tiên"
+                    },
+                    {
+                      "en": "urgent tasks",
+                      "vi": "nhiệm vụ khẩn cấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "dynamic working environment",
+                      "vi": "môi trường làm việc năng động"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "become more flexible",
+                    "vi": "trở nên linh hoạt hơn"
+                  },
+                  {
+                    "en": "switch between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ"
+                  },
+                  {
+                    "en": "adapt to changes",
+                    "vi": "thích nghi với những thay đổi"
+                  },
+                  {
+                    "en": "adjust priorities",
+                    "vi": "điều chỉnh thứ tự ưu tiên"
+                  },
+                  {
+                    "en": "urgent tasks",
+                    "vi": "nhiệm vụ khẩn cấp"
+                  },
+                  {
+                    "en": "dynamic working environment",
+                    "vi": "môi trường làm việc năng động"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: PHÁT TRIỂN NHỮNG KỸ NĂNG HỮU ÍCH",
+                "point_vi": "Đa nhiệm có thể giúp mọi người phát triển những kỹ năng hữu ích.",
+                "point_en": "Multitasking can help people develop useful skills.",
+                "point_collocations": [
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển kỹ năng hữu ích"
+                  }
+                ],
+                "evidence_vi": "Khi phải xử lý nhiều nhiệm vụ, mọi người có cơ hội rèn luyện kỹ năng quản lý thời gian, sắp xếp công việc và giải quyết vấn đề. Họ học cách xác định nhiệm vụ quan trọng và phân bổ thời gian hợp lý. Những kỹ năng này có thể hỗ trợ họ trong học tập, công việc và các hoạt động thường ngày.",
+                "evidence_en": "When handling multiple tasks, people have opportunities to develop time management, organization, and problem-solving skills. They learn to identify important tasks and allocate their time appropriately. These skills can benefit them in their studies, at work, and in everyday activities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "allocate time",
+                      "vi": "phân bổ thời gian"
+                    },
+                    {
+                      "en": "identify important tasks",
+                      "vi": "xác định nhiệm vụ quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "everyday activities",
+                      "vi": "các hoạt động thường ngày"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển kỹ năng hữu ích"
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  },
+                  {
+                    "en": "allocate time",
+                    "vi": "phân bổ thời gian"
+                  },
+                  {
+                    "en": "identify important tasks",
+                    "vi": "xác định nhiệm vụ quan trọng"
+                  },
+                  {
+                    "en": "everyday activities",
+                    "vi": "các hoạt động thường ngày"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
+                "point_vi": "Đa nhiệm làm giảm khả năng tập trung của mọi người.",
+                "point_en": "Multitasking reduces people's concentration.",
+                "point_collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  }
+                ],
+                "evidence_vi": "Việc liên tục chuyển sự chú ý giữa các nhiệm vụ khiến mọi người khó tập trung hoàn toàn vào một công việc cụ thể. Những thông báo hoặc tin nhắn xuất hiện liên tục có thể làm gián đoạn quá trình học tập và làm việc. Mọi người có thể mất nhiều thời gian để tập trung trở lại sau mỗi lần bị gián đoạn.",
+                "evidence_en": "Constantly switching attention between tasks makes it difficult for people to focus fully on a particular activity. Frequent notifications or messages can interrupt the learning and working process. People may need considerable time to regain their concentration after each interruption.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switch attention",
+                      "vi": "chuyển sự chú ý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interrupt the working process",
+                      "vi": "làm gián đoạn quá trình làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regain concentration",
+                      "vi": "lấy lại sự tập trung"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  },
+                  {
+                    "en": "switch attention",
+                    "vi": "chuyển sự chú ý"
+                  },
+                  {
+                    "en": "interrupt the working process",
+                    "vi": "làm gián đoạn quá trình làm việc"
+                  },
+                  {
+                    "en": "regain concentration",
+                    "vi": "lấy lại sự tập trung"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: LÀM GIẢM CHẤT LƯỢNG CÔNG VIỆC",
+                "point_vi": "Đa nhiệm có thể làm giảm chất lượng công việc.",
+                "point_en": "Multitasking can reduce the quality of work.",
+                "point_collocations": [
+                  {
+                    "en": "work quality",
+                    "vi": "chất lượng công việc"
+                  }
+                ],
+                "evidence_vi": "Khi phải xử lý nhiều nhiệm vụ cùng lúc, mọi người có thể bỏ qua những chi tiết quan trọng hoặc mắc lỗi do không chú ý đầy đủ. Họ khó kiểm tra kỹ từng nhiệm vụ trước khi hoàn thành. Điều này có thể dẫn đến kết quả kém chính xác và khiến họ phải dành thêm thời gian để sửa lỗi.",
+                "evidence_en": "When handling several tasks at the same time, people may overlook important details or make mistakes because they do not pay enough attention. They may find it difficult to check each task carefully before completing it. This can lead to less accurate results and force them to spend extra time correcting mistakes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "overlook important details",
+                      "vi": "bỏ sót những chi tiết quan trọng"
+                    },
+                    {
+                      "en": "make mistakes",
+                      "vi": "mắc lỗi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "check each task carefully",
+                      "vi": "kiểm tra kỹ từng nhiệm vụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "correct mistakes",
+                      "vi": "sửa lỗi"
+                    },
+                    {
+                      "en": "less accurate results",
+                      "vi": "kết quả kém chính xác"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "work quality",
+                    "vi": "chất lượng công việc"
+                  },
+                  {
+                    "en": "overlook important details",
+                    "vi": "bỏ sót những chi tiết quan trọng"
+                  },
+                  {
+                    "en": "make mistakes",
+                    "vi": "mắc lỗi"
+                  },
+                  {
+                    "en": "check each task carefully",
+                    "vi": "kiểm tra kỹ từng nhiệm vụ"
+                  },
+                  {
+                    "en": "correct mistakes",
+                    "vi": "sửa lỗi"
+                  },
+                  {
+                    "en": "less accurate results",
+                    "vi": "kết quả kém chính xác"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: GIA TĂNG CĂNG THẲNG VÀ ÁP LỰC",
+                "point_vi": "Đa nhiệm có thể làm gia tăng căng thẳng và áp lực.",
+                "point_en": "Multitasking can increase stress and pressure.",
+                "point_collocations": [
+                  {
+                    "en": "increase stress and pressure",
+                    "vi": "gia tăng căng thẳng và áp lực"
+                  }
+                ],
+                "evidence_vi": "Việc phải giải quyết nhiều nhiệm vụ trong cùng một khoảng thời gian có thể khiến mọi người cảm thấy quá tải và khó kiểm soát công việc. Họ có thể lo lắng khi không thể hoàn thành tất cả nhiệm vụ đúng thời hạn. Áp lực kéo dài có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần và sự hài lòng trong công việc.",
+                "evidence_en": "Having to deal with several tasks within the same period can make people feel overwhelmed and find it difficult to manage their workload. They may feel anxious when they cannot complete all their tasks on time. Prolonged pressure can negatively affect their mental health and job satisfaction.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel overwhelmed",
+                      "vi": "cảm thấy quá tải"
+                    },
+                    {
+                      "en": "manage one's workload",
+                      "vi": "quản lý khối lượng công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "meet deadlines",
+                      "vi": "đáp ứng thời hạn"
+                    },
+                    {
+                      "en": "feel anxious",
+                      "vi": "cảm thấy lo lắng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental health",
+                      "vi": "sức khỏe tinh thần"
+                    },
+                    {
+                      "en": "job satisfaction",
+                      "vi": "sự hài lòng trong công việc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase stress and pressure",
+                    "vi": "gia tăng căng thẳng và áp lực"
+                  },
+                  {
+                    "en": "feel overwhelmed",
+                    "vi": "cảm thấy quá tải"
+                  },
+                  {
+                    "en": "manage one's workload",
+                    "vi": "quản lý khối lượng công việc"
+                  },
+                  {
+                    "en": "meet deadlines",
+                    "vi": "đáp ứng thời hạn"
+                  },
+                  {
+                    "en": "feel anxious",
+                    "vi": "cảm thấy lo lắng"
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "job satisfaction",
+                    "vi": "sự hài lòng trong công việc"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: QUẢN LÝ THỜI GIAN KÉM HIỆU QUẢ",
+                "point_vi": "Đa nhiệm có thể khiến mọi người quản lý thời gian kém hiệu quả.",
+                "point_en": "Multitasking can lead to poor time management.",
+                "point_collocations": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể dành quá nhiều thời gian để chuyển đổi giữa các nhiệm vụ mà không hoàn thành tốt bất kỳ công việc nào. Việc liên tục thay đổi công việc khiến họ khó xác định nhiệm vụ nào cần được ưu tiên. Kết quả là những công việc quan trọng có thể bị trì hoãn hoặc hoàn thành không đúng hạn.",
+                "evidence_en": "People may spend too much time switching between tasks without completing any of them properly. Constantly changing tasks makes it difficult for them to decide which ones should be prioritized. As a result, important tasks may be delayed or not completed on time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "switching between tasks",
+                      "vi": "chuyển đổi giữa các nhiệm vụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prioritize tasks",
+                      "vi": "ưu tiên các nhiệm vụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "delay important tasks",
+                      "vi": "trì hoãn những nhiệm vụ quan trọng"
+                    },
+                    {
+                      "en": "complete something on time",
+                      "vi": "hoàn thành việc gì đúng hạn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém"
+                  },
+                  {
+                    "en": "switching between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ"
+                  },
+                  {
+                    "en": "prioritize tasks",
+                    "vi": "ưu tiên các nhiệm vụ"
+                  },
+                  {
+                    "en": "delay important tasks",
+                    "vi": "trì hoãn những nhiệm vụ quan trọng"
+                  },
+                  {
+                    "en": "complete something on time",
+                    "vi": "hoàn thành việc gì đúng hạn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN HỌC TẬP VÀ GHI NHỚ",
+                "point_vi": "Đa nhiệm có thể ảnh hưởng tiêu cực đến khả năng học tập và ghi nhớ.",
+                "point_en": "Multitasking can negatively affect learning and memory.",
+                "point_collocations": [
+                  {
+                    "en": "affect learning and memory",
+                    "vi": "ảnh hưởng đến việc học và trí nhớ"
+                  }
+                ],
+                "evidence_vi": "Khi vừa học vừa kiểm tra tin nhắn hoặc sử dụng mạng xã hội, học sinh có thể không tiếp thu và ghi nhớ thông tin hiệu quả. Việc thường xuyên bị phân tâm khiến học sinh khó hiểu sâu những kiến thức phức tạp. Các em cũng có thể phải đọc lại bài nhiều lần vì không ghi nhớ được những nội dung đã học.",
+                "evidence_en": "When studying while checking messages or using social media, students may not absorb and remember information effectively. Frequent distractions make it difficult for students to understand complex information in depth. They may also have to reread lessons several times because they cannot remember what they have studied.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "absorb information",
+                      "vi": "tiếp thu thông tin"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be easily distracted",
+                      "vi": "dễ bị phân tâm"
+                    },
+                    {
+                      "en": "understand something in depth",
+                      "vi": "hiểu sâu vấn đề"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reread lessons",
+                      "vi": "đọc lại bài học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "affect learning and memory",
+                    "vi": "ảnh hưởng đến việc học và trí nhớ"
+                  },
+                  {
+                    "en": "absorb information",
+                    "vi": "tiếp thu thông tin"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  },
+                  {
+                    "en": "be easily distracted",
+                    "vi": "dễ bị phân tâm"
+                  },
+                  {
+                    "en": "understand something in depth",
+                    "vi": "hiểu sâu vấn đề"
+                  },
+                  {
+                    "en": "reread lessons",
+                    "vi": "đọc lại bài học"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In today's fast-paced society, multitasking has become very common in study, work, and daily life. While many people believe that doing several tasks at once saves time and boosts productivity, others argue that it harms concentration and work quality. This essay will discuss both the advantages and disadvantages of multitasking.\n\nOn the one hand, multitasking offers several clear benefits. First of all, multitasking helps people save time. People can combine simple tasks, such as listening to recorded lessons while doing housework, instead of completing them separately. Secondly, multitasking allows people to handle more responsibilities. Employees can handle several related tasks during the day, such as answering emails, organizing documents, and updating work progress. Finally, multitasking helps people become more flexible. People can switch between different tasks to adapt to unexpected changes at work or in their daily lives.\n\nOn the other hand, multitasking also brings noticeable disadvantages. One major drawback is that multitasking reduces people's concentration. Constantly switching attention between tasks makes it difficult for people to focus fully on a particular activity. Another disadvantage is that multitasking can reduce the quality of work. When handling several tasks at the same time, people may overlook important details or make mistakes because they do not pay enough attention. In addition, multitasking can increase stress and pressure. Having to deal with several tasks within the same period can make people feel overwhelmed and find it difficult to manage their workload.\n\nIn conclusion, multitasking has both positive and negative aspects. Although it helps people save time, handle more duties, and stay flexible, it can also lower focus, hurt work quality, and cause stress. Therefore, people should only multitask with simple routines and focus on one important task at a time.",
+          "translation_b1": "Trong xã hội nhịp độ nhanh ngày nay, đa nhiệm đã trở nên rất phổ biến trong học tập, công việc và đời sống hằng ngày. Trong khi nhiều người tin rằng làm nhiều việc cùng lúc giúp tiết kiệm thời gian và tăng năng suất, những người khác cho rằng nó làm hại sự tập trung và chất lượng công việc. Bài luận này sẽ thảo luận cả những thuận lợi và bất lợi của việc đa nhiệm.\n\nMột mặt, đa nhiệm mang lại nhiều lợi ích rõ rệt. Trước hết, làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian. Mọi người có thể kết hợp những công việc đơn giản, chẳng hạn như nghe bài giảng ghi âm trong khi làm việc nhà, thay vì thực hiện chúng riêng biệt. Thứ hai, đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn. Nhân viên có thể xử lý nhiều nhiệm vụ liên quan trong ngày, chẳng hạn như trả lời email, sắp xếp tài liệu và cập nhật tiến độ công việc. Cuối cùng, đa nhiệm giúp mọi người trở nên linh hoạt hơn trong công việc và cuộc sống. Mọi người có thể chuyển đổi giữa các nhiệm vụ khác nhau để thích nghi với những thay đổi bất ngờ trong công việc hoặc cuộc sống hằng ngày.\n\nMặt khác, đa nhiệm cũng mang lại những bất lợi đáng chú ý. Một hạn chế lớn là đa nhiệm làm giảm khả năng tập trung của mọi người. Việc liên tục chuyển sự chú ý giữa các nhiệm vụ khiến mọi người khó tập trung hoàn toàn vào một công việc cụ thể. Một bất lợi khác là đa nhiệm có thể làm giảm chất lượng công việc. Khi phải xử lý nhiều nhiệm vụ cùng lúc, mọi người có thể bỏ qua những chi tiết quan trọng hoặc mắc lỗi do không chú ý đầy đủ. Ngoài ra, đa nhiệm có thể làm gia tăng căng thẳng và áp lực. Việc phải giải quyết nhiều nhiệm vụ trong cùng một khoảng thời gian có thể khiến mọi người cảm thấy quá tải và khó kiểm soát công việc.\n\nTóm lại, đa nhiệm có cả mặt tích cực lẫn tiêu cực. Dù giúp mọi người tiết kiệm thời gian, xử lý nhiều nhiệm vụ và linh hoạt hơn, nó cũng có thể làm giảm tập trung, ảnh hưởng chất lượng công việc và gây căng thẳng. Vì vậy, mọi người chỉ nên đa nhiệm với những việc đơn giản và tập trung vào từng nhiệm vụ quan trọng một.",
+          "sample_b2": "In today's fast-paced world, multitasking has become a widespread habit across academic, professional, and personal settings. While many individuals believe that juggling several tasks simultaneously enhances efficiency and saves valuable time, others contend that it compromises focus and overall output. This essay will examine both the advantages and disadvantages of multitasking.\n\nOn the one hand, multitasking can bring practical benefits when applied to appropriate tasks. First and foremost, multitasking helps people save time. People can combine simple tasks, such as listening to recorded lessons while doing housework, instead of completing them separately. Combining suitable tasks allows people to make better use of their time, and as a result, they can complete more tasks within the same period. Secondly, multitasking allows people to handle more responsibilities. Employees can handle several related tasks during the day, such as answering emails, organizing documents, and updating work progress. This is particularly useful for people who have to take on several roles at work, as they can deal with different demands without spending too much time on each task. Furthermore, multitasking helps people become more flexible by enabling them to adjust their priorities when urgent tasks arise and adapt better to a dynamic working environment.\n\nOn the other hand, relying heavily on multitasking carries significant drawbacks. The first major problem is that multitasking reduces people's concentration. Constantly switching attention between tasks makes it difficult for people to focus fully on a particular activity. Frequent notifications or messages can interrupt the learning and working process, and people may need considerable time to regain their concentration after each interruption. Secondly, multitasking can reduce the quality of work. When handling several tasks at the same time, people may overlook important details or make mistakes because they do not pay enough attention. Since they find it difficult to check each task carefully before completing it, this can lead to less accurate results and force them to spend extra time correcting mistakes. Finally, multitasking can increase stress and pressure, leaving workers anxious about meeting deadlines and negatively affecting both their mental health and job satisfaction.\n\nIn conclusion, multitasking offers clear advantages in terms of time efficiency, handling multiple duties, and workplace flexibility, yet it also poses serious risks to concentration, accuracy, and mental well-being. Therefore, people should use multitasking selectively for low-effort routines while reserving undivided attention for complex and high-priority work.",
+          "translation_b2": "Trong thế giới nhịp độ nhanh ngày nay, đa nhiệm đã trở thành một thói quen phổ biến trong học tập, công việc và đời sống cá nhân. Trong khi nhiều người tin rằng xử lý nhiều việc cùng lúc giúp nâng cao hiệu quả và tiết kiệm thời gian quý báu, những người khác cho rằng điều này làm giảm sự tập trung và chất lượng đầu ra. Bài luận này sẽ phân tích cả những lợi ích lẫn bất lợi của việc đa nhiệm.\n\nMột mặt, đa nhiệm có thể mang lại những lợi ích thiết thực khi áp dụng cho các nhiệm vụ phù hợp. Trước hết, làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian. Mọi người có thể kết hợp những công việc đơn giản, chẳng hạn như nghe bài giảng ghi âm trong khi làm việc nhà, thay vì thực hiện chúng riêng biệt. Việc kết hợp các nhiệm vụ phù hợp giúp mọi người tận dụng thời gian hiệu quả hơn, và nhờ đó họ có thể hoàn thành nhiều công việc trong cùng một khoảng thời gian. Thứ hai, đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn. Nhân viên có thể xử lý nhiều nhiệm vụ liên quan trong ngày, chẳng hạn như trả lời email, sắp xếp tài liệu và cập nhật tiến độ công việc. Điều này đặc biệt hữu ích đối với những người phải đảm nhận nhiều vai trò tại nơi làm việc, vì họ có thể giải quyết nhiều yêu cầu khác nhau mà không cần dành quá nhiều thời gian cho từng nhiệm vụ. Hơn nữa, đa nhiệm giúp mọi người trở nên linh hoạt hơn nhờ khả năng điều chỉnh thứ tự ưu tiên khi có việc khẩn cấp và thích nghi tốt hơn với môi trường làm việc năng động.\n\nMặt khác, phụ thuộc nhiều vào đa nhiệm tiềm ẩn những bất lợi đáng kể. Vấn đề lớn đầu tiên là đa nhiệm làm giảm khả năng tập trung của mọi người. Việc liên tục chuyển sự chú ý giữa các nhiệm vụ khiến mọi người khó tập trung hoàn toàn vào một công việc cụ thể. Những thông báo hoặc tin nhắn xuất hiện liên tục có thể làm gián đoạn quá trình học tập và làm việc, và mọi người có thể mất nhiều thời gian để tập trung trở lại sau mỗi lần bị gián đoạn. Thứ hai, đa nhiệm có thể làm giảm chất lượng công việc. Khi phải xử lý nhiều nhiệm vụ cùng lúc, mọi người có thể bỏ qua những chi tiết quan trọng hoặc mắc lỗi do không chú ý đầy đủ. Vì khó kiểm tra kỹ từng nhiệm vụ trước khi hoàn thành, điều này có thể dẫn đến kết quả kém chính xác và buộc họ phải tốn thêm thời gian sửa lỗi. Cuối cùng, đa nhiệm làm gia tăng căng thẳng và áp lực, khiến người lao động lo lắng về việc đáp ứng thời hạn và ảnh hưởng tiêu cực đến cả sức khỏe tinh thần lẫn sự hài lòng trong công việc.\n\nTóm lại, đa nhiệm mang lại những thuận lợi rõ ràng về tiết kiệm thời gian, đảm nhận nhiều đầu việc và sự linh hoạt nơi công sở, nhưng đồng thời gây ra rủi ro lớn đối với sự tập trung, độ chính xác và sức khỏe tinh thần. Do đó, mọi người nên áp dụng đa nhiệm một cách chọn lọc cho các công việc đơn giản và dành sự tập trung trọn vẹn cho những nhiệm vụ phức tạp, ưu tiên cao.",
+          "vocab_step": {
+            "theme": "Multitasking — Đa nhiệm (làm nhiều việc cùng lúc)",
+            "overview": "Bộ từ vựng & cụm từ trọng tâm theo đúng 5 thuận lợi và 5 bất lợi của chủ đề Multitasking ở cả trình độ B1 và B2.",
+            "single_words": [
+              {
+                "word": "multitasking",
+                "ipa": "/ˌmʌl.tiˈtɑːs.kɪŋ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "việc đa nhiệm, làm nhiều việc cùng lúc",
+                "example_en": "Multitasking has become common in modern offices and classrooms.",
+                "example_vi": "Đa nhiệm đã trở nên phổ biến trong các văn phòng và lớp học hiện đại.",
+                "family": "multitask (v), multitasker (n)"
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "năng suất làm việc",
+                "example_en": "Organizing suitable tasks properly can increase productivity.",
+                "example_vi": "Sắp xếp các nhiệm vụ phù hợp có thể nâng cao năng suất làm việc.",
+                "family": "productive (adj), productively (adv)"
+              },
+              {
+                "word": "flexible",
+                "ipa": "/ˈflek.sə.bəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "linh hoạt",
+                "example_en": "Multitasking helps employees become more flexible when unexpected changes happen.",
+                "example_vi": "Đa nhiệm giúp nhân viên trở nên linh hoạt hơn khi có những thay đổi bất ngờ.",
+                "family": "flexibility (n), flexibly (adv)"
+              },
+              {
+                "word": "priority",
+                "ipa": "/praɪˈɒr.ə.ti/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "thứ tự ưu tiên, điều ưu tiên",
+                "example_en": "Workers can adjust their priorities when urgent tasks arise.",
+                "example_vi": "Nhân viên có thể điều chỉnh thứ tự ưu tiên khi xuất hiện nhiệm vụ khẩn cấp.",
+                "family": "prioritize (v)"
+              },
+              {
+                "word": "allocate",
+                "ipa": "/ˈæl.ə.keɪt/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "phân bổ",
+                "example_en": "Students should learn how to allocate their time appropriately.",
+                "example_vi": "Học sinh nên học cách phân bổ thời gian một cách hợp lý.",
+                "family": "allocation (n)"
+              },
+              {
+                "word": "concentration",
+                "ipa": "/ˌkɒn.sənˈtreɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tập trung",
+                "example_en": "People may need considerable time to regain their concentration after an interruption.",
+                "example_vi": "Mọi người có thể mất nhiều thời gian để lấy lại sự tập trung sau mỗi lần bị gián đoạn.",
+                "family": "concentrate (v)"
+              },
+              {
+                "word": "interrupt",
+                "ipa": "/ˌɪn.təˈrʌpt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "làm gián đoạn",
+                "example_en": "Frequent notifications can interrupt the learning and working process.",
+                "example_vi": "Những thông báo liên tục có thể làm gián đoạn quá trình học tập và làm việc.",
+                "family": "interruption (n)"
+              },
+              {
+                "word": "overlook",
+                "ipa": "/ˌəʊ.vəˈlʊk/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "bỏ sót, bỏ qua",
+                "example_en": "When multitasking, people may overlook important details and make mistakes.",
+                "example_vi": "Khi đa nhiệm, mọi người có thể bỏ sót những chi tiết quan trọng và mắc lỗi.",
+                "family": "oversight (n)"
+              },
+              {
+                "word": "overwhelmed",
+                "ipa": "/ˌəʊ.vəˈwelmd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "quá tải, choáng ngợp",
+                "example_en": "Handling too many deadlines at once makes employees feel overwhelmed.",
+                "example_vi": "Xử lý quá nhiều hạn chót cùng lúc khiến nhân viên cảm thấy quá tải.",
+                "family": "overwhelm (v), overwhelming (adj)"
+              },
+              {
+                "word": "workload",
+                "ipa": "/ˈwɜːk.ləʊd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "khối lượng công việc",
+                "example_en": "Multitasking can make it difficult for workers to manage their workload.",
+                "example_vi": "Đa nhiệm có thể khiến người lao động khó quản lý khối lượng công việc của mình.",
+                "family": "work (n)"
+              },
+              {
+                "word": "delay",
+                "ipa": "/dɪˈleɪ/",
+                "pos": "verb/noun",
+                "level": "B1",
+                "vi": "trì hoãn",
+                "example_en": "Constantly changing tasks can delay important projects.",
+                "example_vi": "Liên tục thay đổi công việc có thể trì hoãn các dự án quan trọng.",
+                "family": "delayed (adj)"
+              },
+              {
+                "word": "absorb",
+                "ipa": "/əbˈzɔːb/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "tiếp thu, lĩnh hội",
+                "example_en": "Students cannot absorb information effectively if they check social media while studying.",
+                "example_vi": "Học sinh không thể tiếp thu thông tin hiệu quả nếu vừa học vừa lướt mạng xã hội.",
+                "family": "absorption (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_time_productivity",
+                "name": "THUẬN LỢI 01–03: TIẾT KIỆM THỜI GIAN, TRÁCH NHIỆM & NĂNG SUẤT",
+                "icon": "✅",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking helps people save time.",
+                    "example_vi": "Làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian."
+                  },
+                  {
+                    "en": "combine tasks",
+                    "vi": "kết hợp các nhiệm vụ",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "People can combine simple tasks instead of completing them separately.",
+                    "example_vi": "Mọi người có thể kết hợp những công việc đơn giản thay vì thực hiện riêng biệt."
+                  },
+                  {
+                    "en": "make better use of time",
+                    "vi": "tận dụng thời gian tốt hơn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Combining suitable tasks allows people to make better use of their time.",
+                    "example_vi": "Việc kết hợp các nhiệm vụ phù hợp giúp mọi người tận dụng thời gian hiệu quả hơn."
+                  },
+                  {
+                    "en": "handle responsibilities",
+                    "vi": "đảm nhận trách nhiệm",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking allows people to handle more responsibilities.",
+                    "example_vi": "Đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn."
+                  },
+                  {
+                    "en": "take on several roles",
+                    "vi": "đảm nhận nhiều vai trò",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "This is particularly useful for people who have to take on several roles at work.",
+                    "example_vi": "Điều này đặc biệt hữu ích đối với những người phải đảm nhận nhiều vai trò tại nơi làm việc."
+                  },
+                  {
+                    "en": "work progress",
+                    "vi": "tiến độ công việc",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Employees can answer emails and update work progress during the day.",
+                    "example_vi": "Nhân viên có thể trả lời email và cập nhật tiến độ công việc trong ngày."
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can increase productivity.",
+                    "example_vi": "Đa nhiệm có thể giúp mọi người nâng cao năng suất làm việc."
+                  },
+                  {
+                    "en": "achieve goals",
+                    "vi": "đạt được mục tiêu",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "They can complete more work and achieve their goals in less time.",
+                    "example_vi": "Họ có thể hoàn thành nhiều việc hơn và đạt được mục tiêu trong thời gian ngắn hơn."
+                  },
+                  {
+                    "en": "idle time",
+                    "vi": "thời gian nhàn rỗi",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Handling small tasks in between can reduce idle time during the working process.",
+                    "example_vi": "Việc xử lý các nhiệm vụ nhỏ xen kẽ giúp hạn chế thời gian nhàn rỗi trong quá trình làm việc."
+                  },
+                  {
+                    "en": "work efficiently",
+                    "vi": "làm việc hiệu quả",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "This can help employees work more efficiently with routine tasks.",
+                    "example_vi": "Điều này có thể giúp nhân viên làm việc hiệu quả hơn với các nhiệm vụ thường ngày."
+                  }
+                ]
+              },
+              {
+                "id": "adv_flexibility_skills",
+                "name": "THUẬN LỢI 04–05: SỰ LINH HOẠT & KỸ NĂNG HỮU ÍCH",
+                "icon": "🌟",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "become more flexible",
+                    "vi": "trở nên linh hoạt hơn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking helps people become more flexible.",
+                    "example_vi": "Đa nhiệm giúp mọi người trở nên linh hoạt hơn trong công việc và cuộc sống."
+                  },
+                  {
+                    "en": "switch between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "People can switch between different tasks to adapt to unexpected changes.",
+                    "example_vi": "Mọi người có thể chuyển đổi giữa các nhiệm vụ khác nhau để thích nghi với thay đổi bất ngờ."
+                  },
+                  {
+                    "en": "adjust priorities",
+                    "vi": "điều chỉnh thứ tự ưu tiên",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "They can adjust their priorities when urgent tasks arise.",
+                    "example_vi": "Họ có thể điều chỉnh thứ tự ưu tiên khi xuất hiện những nhiệm vụ khẩn cấp."
+                  },
+                  {
+                    "en": "adapt to changes",
+                    "vi": "thích nghi với những thay đổi",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking helps workers adapt to changes in a dynamic environment.",
+                    "example_vi": "Đa nhiệm giúp người lao động thích nghi với những thay đổi trong môi trường năng động."
+                  },
+                  {
+                    "en": "develop useful skills",
+                    "vi": "phát triển kỹ năng hữu ích",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can help people develop useful skills.",
+                    "example_vi": "Đa nhiệm có thể giúp mọi người phát triển những kỹ năng hữu ích."
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Handling multiple tasks develops time management and organization skills.",
+                    "example_vi": "Xử lý nhiều nhiệm vụ giúp rèn luyện kỹ năng quản lý thời gian và sắp xếp công việc."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People have opportunities to develop problem-solving skills.",
+                    "example_vi": "Mọi người có cơ hội phát triển kỹ năng giải quyết vấn đề."
+                  },
+                  {
+                    "en": "allocate time",
+                    "vi": "phân bổ thời gian",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "They learn to identify important tasks and allocate their time appropriately.",
+                    "example_vi": "Họ học cách xác định nhiệm vụ quan trọng và phân bổ thời gian hợp lý."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_focus_quality_stress",
+                "name": "BẤT LỢI 01–03: TẬP TRUNG, CHẤT LƯỢNG & CĂNG THẲNG",
+                "icon": "⚠️",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking reduces people's concentration.",
+                    "example_vi": "Đa nhiệm làm giảm khả năng tập trung của mọi người."
+                  },
+                  {
+                    "en": "switch attention",
+                    "vi": "chuyển sự chú ý",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Constantly switching attention makes it hard to focus fully.",
+                    "example_vi": "Liên tục chuyển sự chú ý khiến mọi người khó tập trung hoàn toàn."
+                  },
+                  {
+                    "en": "interrupt the working process",
+                    "vi": "làm gián đoạn quá trình làm việc",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Frequent notifications can interrupt the learning and working process.",
+                    "example_vi": "Những thông báo liên tục có thể làm gián đoạn quá trình học tập và làm việc."
+                  },
+                  {
+                    "en": "regain concentration",
+                    "vi": "lấy lại sự tập trung",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "People may need considerable time to regain their concentration after each interruption.",
+                    "example_vi": "Mọi người có thể mất nhiều thời gian để tập trung trở lại sau mỗi lần bị gián đoạn."
+                  },
+                  {
+                    "en": "work quality",
+                    "vi": "chất lượng công việc",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can reduce work quality.",
+                    "example_vi": "Đa nhiệm có thể làm giảm chất lượng công việc."
+                  },
+                  {
+                    "en": "overlook important details",
+                    "vi": "bỏ sót những chi tiết quan trọng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "People may overlook important details when doing several tasks at once.",
+                    "example_vi": "Mọi người có thể bỏ sót những chi tiết quan trọng khi làm nhiều việc cùng lúc."
+                  },
+                  {
+                    "en": "make mistakes / correct mistakes",
+                    "vi": "mắc lỗi / sửa lỗi",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "They may make mistakes and have to spend extra time correcting mistakes.",
+                    "example_vi": "Họ có thể mắc lỗi và phải dành thêm thời gian để sửa lỗi."
+                  },
+                  {
+                    "en": "increase stress and pressure",
+                    "vi": "gia tăng căng thẳng và áp lực",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can increase stress and pressure.",
+                    "example_vi": "Đa nhiệm có thể làm gia tăng căng thẳng và áp lực."
+                  },
+                  {
+                    "en": "feel overwhelmed",
+                    "vi": "cảm thấy quá tải",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Dealing with several tasks at once can make people feel overwhelmed.",
+                    "example_vi": "Giải quyết nhiều nhiệm vụ cùng lúc có thể khiến mọi người cảm thấy quá tải."
+                  },
+                  {
+                    "en": "manage one's workload / meet deadlines",
+                    "vi": "quản lý khối lượng công việc / đáp ứng thời hạn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Workers may struggle to manage their workload and meet deadlines.",
+                    "example_vi": "Nhân viên có thể khó quản lý khối lượng công việc và đáp ứng thời hạn."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_time_learning",
+                "name": "BẤT LỢI 04–05: QUẢN LÝ THỜI GIAN & HỌC TẬP, GHI NHỚ",
+                "icon": "📌",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can lead to poor time management.",
+                    "example_vi": "Đa nhiệm có thể khiến mọi người quản lý thời gian kém hiệu quả."
+                  },
+                  {
+                    "en": "prioritize tasks",
+                    "vi": "ưu tiên các nhiệm vụ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Constantly changing tasks makes it hard to prioritize tasks.",
+                    "example_vi": "Liên tục thay đổi công việc khiến họ khó ưu tiên các nhiệm vụ."
+                  },
+                  {
+                    "en": "delay important tasks",
+                    "vi": "trì hoãn những nhiệm vụ quan trọng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "As a result, important tasks may be delayed.",
+                    "example_vi": "Kết quả là những công việc quan trọng có thể bị trì hoãn."
+                  },
+                  {
+                    "en": "complete something on time",
+                    "vi": "hoàn thành việc gì đúng hạn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "They may feel anxious when they cannot complete all tasks on time.",
+                    "example_vi": "Họ có thể lo lắng khi không thể hoàn thành tất cả nhiệm vụ đúng thời hạn."
+                  },
+                  {
+                    "en": "affect learning and memory",
+                    "vi": "ảnh hưởng đến việc học và trí nhớ",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Multitasking can negatively affect learning and memory.",
+                    "example_vi": "Đa nhiệm có thể ảnh hưởng tiêu cực đến khả năng học tập và ghi nhớ."
+                  },
+                  {
+                    "en": "absorb information / remember information",
+                    "vi": "tiếp thu thông tin / ghi nhớ thông tin",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Students may not absorb and remember information effectively.",
+                    "example_vi": "Học sinh có thể không tiếp thu và ghi nhớ thông tin hiệu quả."
+                  },
+                  {
+                    "en": "be easily distracted",
+                    "vi": "dễ bị phân tâm",
+                    "type": "adj.phr",
+                    "level": "B1",
+                    "example_en": "Students who check messages while studying are easily distracted.",
+                    "example_vi": "Học sinh vừa học vừa kiểm tra tin nhắn rất dễ bị phân tâm."
+                  },
+                  {
+                    "en": "understand something in depth",
+                    "vi": "hiểu sâu vấn đề",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Frequent distractions make it difficult to understand complex information in depth.",
+                    "example_vi": "Sự phân tâm thường xuyên khiến học sinh khó hiểu sâu những kiến thức phức tạp."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Đa nhiệm (Multitasking): Lợi bất cập hại nếu lạm dụng trong học tập và công việc",
+                "summary": "Phân tích khi nào đa nhiệm giúp tiết kiệm thời gian và khi nào việc chuyển đổi tác vụ liên tục làm giảm sự tập trung, trí nhớ và chất lượng công việc.",
+                "url": "https://vnexpress.net/doi-song"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Làm nhiều việc cùng lúc có thực sự tăng năng suất?",
+                "summary": "Các nghiên cứu tâm lý học chỉ ra chi phí chuyển đổi sự chú ý (switching cost) và cách sắp xếp thứ tự ưu tiên để làm việc hiệu quả hơn.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "American Psychological Association (APA)",
+                "title": "Multitasking: Switching Costs",
+                "summary": "Explains how repeatedly shifting attention between tasks can erode productivity, accuracy, and memory retention.",
+                "url": "https://www.apa.org/topics/research/multitasking"
+              },
+              {
+                "source": "Harvard Business Review",
+                "title": "How Multitasking Affects Productivity and Focus",
+                "summary": "Examines why pairing simple routine tasks can save time, while juggling demanding cognitive duties increases stress and errors.",
+                "url": "https://hbr.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 38,
