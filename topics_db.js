@@ -180584,7 +180584,1643 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects]",
         "context": "Visiting historical sites is a popular activity in many countries. People visit places such as ancient buildings, monuments, museums, battlefields, and cultural heritage sites to learn about history and explore the traditions of different societies. This activity has become increasingly common among both local residents and tourists.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of visiting historical sites. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "positive_effects": true,
+        "context_vi": "Tham quan các di tích lịch sử là một hoạt động phổ biến ở nhiều quốc gia. Mọi người đến thăm những địa điểm như công trình cổ, tượng đài, bảo tàng, chiến trường xưa và khu di sản văn hóa để tìm hiểu lịch sử và khám phá truyền thống của các xã hội khác nhau. Hoạt động này ngày càng trở nên phổ biến đối với cả người dân địa phương lẫn khách du lịch.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về nguyên nhân và những ảnh hưởng tích cực của việc tham quan các di tích lịch sử. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "visiting historical sites / exploring historical landmarks and heritage sites",
+            "vi": "tham quan di tích lịch sử / khám phá các địa danh lịch sử và di sản"
+          },
+          {
+            "en": "taking educational trips to museums and monuments",
+            "vi": "tham gia các chuyến tham quan giáo dục đến bảo tàng và tượng đài"
+          },
+          {
+            "en": "reasons why people visit cultural heritage places",
+            "vi": "những nguyên nhân khiến mọi người tham quan các địa điểm di sản văn hóa"
+          },
+          {
+            "en": "positive effects on young people and society",
+            "vi": "những ảnh hưởng tích cực đối với giới trẻ và xã hội"
+          }
+        ],
+        "details": {
+          "positive_effects": true,
+          "vocab": [
+            {
+              "en": "historical sites",
+              "vi": "di tích lịch sử"
+            },
+            {
+              "en": "historical events",
+              "vi": "sự kiện lịch sử"
+            },
+            {
+              "en": "historical objects",
+              "vi": "hiện vật lịch sử"
+            },
+            {
+              "en": "long-standing traditions",
+              "vi": "truyền thống lâu đời"
+            },
+            {
+              "en": "educational trips",
+              "vi": "chuyến tham quan giáo dục"
+            },
+            {
+              "en": "sightseeing tours",
+              "vi": "các chuyến tham quan"
+            },
+            {
+              "en": "national pride",
+              "vi": "lòng tự hào dân tộc"
+            },
+            {
+              "en": "previous generations",
+              "vi": "các thế hệ trước"
+            },
+            {
+              "en": "cultural preservation",
+              "vi": "bảo tồn văn hóa"
+            },
+            {
+              "en": "cultural heritage",
+              "vi": "di sản văn hóa"
+            },
+            {
+              "en": "promote tourism",
+              "vi": "thúc đẩy du lịch"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về lịch sử.",
+                "point_en": "People visit historical sites to learn more about history.",
+                "point_collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ],
+                "evidence_vi": "Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ.",
+                "evidence_en": "Many people want to learn about historical events, famous figures, and important periods in the past.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical events",
+                      "vi": "sự kiện lịch sử"
+                    },
+                    {
+                      "en": "famous figures",
+                      "vi": "nhân vật nổi tiếng"
+                    },
+                    {
+                      "en": "important periods",
+                      "vi": "những giai đoạn quan trọng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử"
+                  },
+                  {
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng"
+                  },
+                  {
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TRẢI NGHIỆM CÁC NỀN VĂN HÓA VÀ TRUYỀN THỐNG KHÁC NHAU",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để trải nghiệm những nền văn hóa và truyền thống khác nhau.",
+                "point_en": "People visit historical sites to experience different cultures and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ.",
+                "evidence_en": "Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs",
+                      "vi": "phong tục"
+                    },
+                    {
+                      "en": "architecture",
+                      "vi": "kiến trúc"
+                    },
+                    {
+                      "en": "lifestyles",
+                      "vi": "lối sống"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs",
+                    "vi": "phong tục"
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc"
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "point_vi": "Các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục.",
+                "point_en": "Schools encourage students to visit historical sites for educational purposes.",
+                "point_collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  }
+                ],
+                "evidence_vi": "Những chuyến tham quan thực tế giúp học sinh, sinh viên hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn.",
+                "evidence_en": "Educational trips help students understand history lessons more easily and remember information longer.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational trips",
+                      "vi": "chuyến tham quan giáo dục"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới.",
+                "point_en": "People visit historical sites to relax and enjoy new experiences.",
+                "point_collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  }
+                ],
+                "evidence_vi": "Tham quan những địa điểm mới giúp mọi người tạm rời xa công việc và học tập hằng ngày, từ đó giảm căng thẳng.",
+                "evidence_en": "Visiting new places helps people take a break from their daily work and studies, so they can reduce stress.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take a break from",
+                      "vi": "tạm rời xa"
+                    },
+                    {
+                      "en": "reduce stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa"
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI QUẢNG BÁ",
+                "point_vi": "Các chương trình du lịch và mạng xã hội khuyến khích mọi người đến thăm các di tích lịch sử.",
+                "point_en": "Tourism programs and social media encourage people to visit historical sites.",
+                "point_collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  }
+                ],
+                "evidence_vi": "Các công ty du lịch thường quảng bá những địa điểm nổi tiếng thông qua các tour tham quan và chương trình du lịch hấp dẫn.",
+                "evidence_en": "Travel companies often promote famous places through sightseeing tours and attractive travel programs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promote famous places",
+                      "vi": "quảng bá địa điểm nổi tiếng"
+                    },
+                    {
+                      "en": "sightseeing tours",
+                      "vi": "các chuyến tham quan"
+                    },
+                    {
+                      "en": "attractive travel programs",
+                      "vi": "chương trình du lịch hấp dẫn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng"
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan"
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 01: GIÚP GIỚI TRẺ NÂNG CAO KIẾN THỨC LỊCH SỬ",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử.",
+                "point_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích.",
+                "evidence_en": "Young people can understand historical events and figures better by observing objects and learning information at historical sites.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical figures",
+                      "vi": "nhân vật lịch sử"
+                    },
+                    {
+                      "en": "historical sites",
+                      "vi": "di tích lịch sử"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  },
+                  {
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử"
+                  },
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "point_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "point_collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  }
+                ],
+                "evidence_vi": "Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình.",
+                "evidence_en": "When learning about the victories and achievements of previous generations, young people may feel prouder of their country.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "victories and achievements",
+                      "vi": "chiến công và thành tựu"
+                    },
+                    {
+                      "en": "previous generations",
+                      "vi": "các thế hệ trước"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu"
+                  },
+                  {
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC VỀ BẢO TỒN VĂN HÓA",
+                "point_vi": "Tham quan các di tích lịch sử nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa.",
+                "point_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu được giá trị của các di tích và nhận ra tầm quan trọng của việc bảo vệ những công trình lịch sử cho các thế hệ tương lai.",
+                "evidence_en": "Young people can understand the value of historical sites and recognize the importance of protecting these places for future generations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protect historical sites",
+                      "vi": "bảo vệ di tích lịch sử"
+                    },
+                    {
+                      "en": "future generations",
+                      "vi": "các thế hệ tương lai"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử"
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO CƠ HỘI VIỆC LÀM",
+                "point_vi": "Tham quan các di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm.",
+                "point_en": "Visiting historical sites promotes tourism and creates job opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên.",
+                "evidence_en": "When more tourists visit historical sites, local businesses can earn more money and hire more workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local businesses",
+                      "vi": "doanh nghiệp địa phương"
+                    },
+                    {
+                      "en": "earn more money",
+                      "vi": "kiếm thêm tiền"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương"
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "point_vi": "Tham quan các di tích lịch sử góp phần bảo tồn bản sắc văn hóa và tăng cường sự gắn kết xã hội.",
+                "point_en": "Visiting historical sites helps preserve cultural identity and strengthen social connections.",
+                "point_collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động tham quan và tìm hiểu di sản giúp mọi người hiểu rõ hơn về truyền thống địa phương và nâng cao ý thức gìn giữ bản sắc văn hóa.",
+                "evidence_en": "Visits and heritage activities help people understand local traditions better and develop greater awareness of cultural preservation.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
+                    },
+                    {
+                      "en": "cultural preservation",
+                      "vi": "bảo tồn văn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về lịch sử.",
+                "point_en": "People visit historical sites to learn more about history.",
+                "point_collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ],
+                "evidence_vi": "Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ. Họ có thể tìm hiểu về những sự kiện quan trọng thông qua các hiện vật và tài liệu được trưng bày tại các di tích. Những chuyến tham quan giúp họ hiểu rõ hơn về lịch sử thay vì chỉ học kiến thức qua sách giáo khoa.",
+                "evidence_en": "Many people want to learn about historical events, famous figures, and important periods in the past. They can learn about important events through objects and documents displayed at historical sites. These visits help them understand history better instead of only learning from textbooks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical events",
+                      "vi": "sự kiện lịch sử"
+                    },
+                    {
+                      "en": "famous figures",
+                      "vi": "nhân vật nổi tiếng"
+                    },
+                    {
+                      "en": "important periods",
+                      "vi": "những giai đoạn quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "historical objects",
+                      "vi": "hiện vật lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "textbooks",
+                      "vi": "sách giáo khoa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử"
+                  },
+                  {
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng"
+                  },
+                  {
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng"
+                  },
+                  {
+                    "en": "historical objects",
+                    "vi": "hiện vật lịch sử"
+                  },
+                  {
+                    "en": "textbooks",
+                    "vi": "sách giáo khoa"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TRẢI NGHIỆM CÁC NỀN VĂN HÓA VÀ TRUYỀN THỐNG KHÁC NHAU",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để trải nghiệm những nền văn hóa và truyền thống khác nhau.",
+                "point_en": "People visit historical sites to experience different cultures and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ. Du khách có thể quan sát những công trình kiến trúc cổ và các nét văn hóa đặc trưng của từng địa phương. Họ cũng có cơ hội tham gia các hoạt động văn hóa và tìm hiểu những truyền thống lâu đời.",
+                "evidence_en": "Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past. Visitors can observe ancient buildings and cultural features of different regions. They also have opportunities to join cultural activities and learn about long-standing traditions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs",
+                      "vi": "phong tục"
+                    },
+                    {
+                      "en": "architecture",
+                      "vi": "kiến trúc"
+                    },
+                    {
+                      "en": "lifestyles",
+                      "vi": "lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural features",
+                      "vi": "nét văn hóa đặc trưng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-standing traditions",
+                      "vi": "truyền thống lâu đời"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs",
+                    "vi": "phong tục"
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc"
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống"
+                  },
+                  {
+                    "en": "cultural features",
+                    "vi": "nét văn hóa đặc trưng"
+                  },
+                  {
+                    "en": "long-standing traditions",
+                    "vi": "truyền thống lâu đời"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "point_vi": "Các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục.",
+                "point_en": "Schools encourage students to visit historical sites for educational purposes.",
+                "point_collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  }
+                ],
+                "evidence_vi": "Những chuyến tham quan thực tế giúp học sinh, sinh viên hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn. Học sinh có thể quan sát trực tiếp các hiện vật và địa điểm được đề cập trong bài học. Các hoạt động thực tế cũng giúp bài học trở nên thú vị và tạo thêm hứng thú học tập.",
+                "evidence_en": "Educational trips help students understand history lessons more easily and remember information longer. Students can directly observe objects and places mentioned in their lessons. Practical activities also make lessons more interesting and increase students' interest in learning.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational trips",
+                      "vi": "chuyến tham quan giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "observe directly",
+                      "vi": "quan sát trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical activities",
+                      "vi": "hoạt động thực tế"
+                    },
+                    {
+                      "en": "increase interest in learning",
+                      "vi": "tăng hứng thú học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục"
+                  },
+                  {
+                    "en": "observe directly",
+                    "vi": "quan sát trực tiếp"
+                  },
+                  {
+                    "en": "practical activities",
+                    "vi": "hoạt động thực tế"
+                  },
+                  {
+                    "en": "increase interest in learning",
+                    "vi": "tăng hứng thú học tập"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới.",
+                "point_en": "People visit historical sites to relax and enjoy new experiences.",
+                "point_collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  }
+                ],
+                "evidence_vi": "Tham quan những địa điểm mới giúp mọi người tạm rời xa công việc và học tập hằng ngày, từ đó giảm căng thẳng. Nhiều di tích lịch sử có cảnh quan đẹp và không gian yên bình, tạo điều kiện thuận lợi cho việc nghỉ ngơi. Du khách có thể chụp ảnh, khám phá những địa điểm mới và tận hưởng thời gian bên gia đình hoặc bạn bè.",
+                "evidence_en": "Visiting new places helps people take a break from their daily work and studies, so they can reduce stress. Many historical sites have beautiful scenery and peaceful surroundings, so they provide good places for relaxation. Visitors can take photos, explore new places, and enjoy time with family or friends.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take a break from",
+                      "vi": "tạm rời xa"
+                    },
+                    {
+                      "en": "reduce stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "beautiful scenery",
+                      "vi": "cảnh quan đẹp"
+                    },
+                    {
+                      "en": "peaceful surroundings",
+                      "vi": "không gian yên bình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "explore new places",
+                      "vi": "khám phá những địa điểm mới"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa"
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  },
+                  {
+                    "en": "beautiful scenery",
+                    "vi": "cảnh quan đẹp"
+                  },
+                  {
+                    "en": "peaceful surroundings",
+                    "vi": "không gian yên bình"
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI QUẢNG BÁ",
+                "point_vi": "Các chương trình du lịch và mạng xã hội khuyến khích mọi người đến thăm các di tích lịch sử.",
+                "point_en": "Tourism programs and social media encourage people to visit historical sites.",
+                "point_collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  }
+                ],
+                "evidence_vi": "Các công ty du lịch thường quảng bá những địa điểm nổi tiếng thông qua các tour tham quan và chương trình du lịch hấp dẫn. Hình ảnh và video trên mạng xã hội giúp mọi người biết đến nhiều di tích lịch sử hơn. Những đánh giá và chia sẻ từ du khách cũng có thể khuyến khích người khác đến trải nghiệm trực tiếp.",
+                "evidence_en": "Travel companies often promote famous places through sightseeing tours and attractive travel programs. Photos and videos on social media help people discover more historical sites. Reviews and posts from visitors can also encourage others to visit these places in person.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promote famous places",
+                      "vi": "quảng bá địa điểm nổi tiếng"
+                    },
+                    {
+                      "en": "sightseeing tours",
+                      "vi": "các chuyến tham quan"
+                    },
+                    {
+                      "en": "attractive travel programs",
+                      "vi": "chương trình du lịch hấp dẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "discover historical sites",
+                      "vi": "khám phá di tích lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reviews",
+                      "vi": "đánh giá"
+                    },
+                    {
+                      "en": "visit in person",
+                      "vi": "trực tiếp đến tham quan"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng"
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan"
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn"
+                  },
+                  {
+                    "en": "discover historical sites",
+                    "vi": "khám phá di tích lịch sử"
+                  },
+                  {
+                    "en": "reviews",
+                    "vi": "đánh giá"
+                  },
+                  {
+                    "en": "visit in person",
+                    "vi": "trực tiếp đến tham quan"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 01: GIÚP GIỚI TRẺ NÂNG CAO KIẾN THỨC LỊCH SỬ",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử.",
+                "point_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích. Những trải nghiệm thực tế giúp các em ghi nhớ kiến thức lịch sử lâu hơn. Các em cũng có thể hiểu rõ hơn về những bài học trong sách giáo khoa.",
+                "evidence_en": "Young people can understand historical events and figures better by observing objects and learning information at historical sites. Practical experiences help them remember historical knowledge longer. They can also understand their textbook lessons better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical figures",
+                      "vi": "nhân vật lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical experiences",
+                      "vi": "trải nghiệm thực tế"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "textbook lessons",
+                      "vi": "bài học trong sách giáo khoa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  },
+                  {
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử"
+                  },
+                  {
+                    "en": "practical experiences",
+                    "vi": "trải nghiệm thực tế"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  },
+                  {
+                    "en": "textbook lessons",
+                    "vi": "bài học trong sách giáo khoa"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "point_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "point_collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  }
+                ],
+                "evidence_vi": "Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình. Họ có thể hiểu rõ hơn về những hy sinh và đóng góp của các thế hệ đi trước. Điều này giúp họ trân trọng lịch sử và có ý thức hơn trong việc bảo vệ những giá trị truyền thống.",
+                "evidence_en": "When learning about the victories and achievements of previous generations, young people may feel prouder of their country. They can better understand the sacrifices and contributions of previous generations. This helps them value history and become more aware of the need to protect traditional values.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "victories and achievements",
+                      "vi": "chiến công và thành tựu"
+                    },
+                    {
+                      "en": "previous generations",
+                      "vi": "các thế hệ trước"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sacrifices",
+                      "vi": "sự hy sinh"
+                    },
+                    {
+                      "en": "contributions",
+                      "vi": "những đóng góp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional values",
+                      "vi": "các giá trị truyền thống"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu"
+                  },
+                  {
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước"
+                  },
+                  {
+                    "en": "sacrifices",
+                    "vi": "sự hy sinh"
+                  },
+                  {
+                    "en": "contributions",
+                    "vi": "những đóng góp"
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC VỀ BẢO TỒN VĂN HÓA",
+                "point_vi": "Tham quan các di tích lịch sử nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa.",
+                "point_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu được giá trị của các di tích và nhận ra tầm quan trọng của việc bảo vệ những công trình lịch sử cho các thế hệ tương lai. Họ có thể học cách giữ gìn các di tích và không thực hiện những hành vi gây hư hại. Họ cũng có thể tham gia các hoạt động tình nguyện và chương trình bảo tồn di sản văn hóa.",
+                "evidence_en": "Young people can understand the value of historical sites and recognize the importance of protecting these places for future generations. They can learn to protect historical sites and avoid actions that cause damage. They can also join volunteer activities and cultural heritage preservation programs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical sites",
+                      "vi": "di tích lịch sử"
+                    },
+                    {
+                      "en": "future generations",
+                      "vi": "các thế hệ tương lai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protect historical sites",
+                      "vi": "bảo vệ di tích lịch sử"
+                    },
+                    {
+                      "en": "cause damage",
+                      "vi": "gây hư hại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural heritage",
+                      "vi": "di sản văn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai"
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử"
+                  },
+                  {
+                    "en": "cause damage",
+                    "vi": "gây hư hại"
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO CƠ HỘI VIỆC LÀM",
+                "point_vi": "Tham quan các di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm.",
+                "point_en": "Visiting historical sites promotes tourism and creates job opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên. Các hoạt động du lịch giúp tăng nhu cầu đối với dịch vụ khách sạn, nhà hàng và phương tiện vận chuyển. Người dân địa phương có thể kiếm thêm thu nhập thông qua việc bán hàng, hướng dẫn du lịch và cung cấp dịch vụ cho du khách.",
+                "evidence_en": "When more tourists visit historical sites, local businesses can earn more money and hire more workers. Tourism activities increase the demand for hotels, restaurants, and transport services. Local people can earn extra income by selling products, working as tour guides, and providing services for visitors.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local businesses",
+                      "vi": "doanh nghiệp địa phương"
+                    },
+                    {
+                      "en": "earn more money",
+                      "vi": "kiếm thêm tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "transport services",
+                      "vi": "dịch vụ vận chuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tour guides",
+                      "vi": "hướng dẫn viên du lịch"
+                    },
+                    {
+                      "en": "earn extra income",
+                      "vi": "kiếm thêm thu nhập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương"
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền"
+                  },
+                  {
+                    "en": "transport services",
+                    "vi": "dịch vụ vận chuyển"
+                  },
+                  {
+                    "en": "tour guides",
+                    "vi": "hướng dẫn viên du lịch"
+                  },
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "point_vi": "Tham quan các di tích lịch sử góp phần bảo tồn bản sắc văn hóa và tăng cường sự gắn kết xã hội.",
+                "point_en": "Visiting historical sites helps preserve cultural identity and strengthen social connections.",
+                "point_collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động tham quan và tìm hiểu di sản giúp mọi người hiểu rõ hơn về truyền thống địa phương và nâng cao ý thức gìn giữ bản sắc văn hóa. Các di tích lịch sử giúp truyền lại những giá trị văn hóa và truyền thống cho thế hệ trẻ. Những chuyến tham quan chung cũng tạo cơ hội để các thành viên gia đình và cộng đồng cùng học hỏi, chia sẻ trải nghiệm.",
+                "evidence_en": "Visits and heritage activities help people understand local traditions better and develop greater awareness of cultural preservation. Historical sites help pass cultural values and traditions on to younger generations. Group visits also give family members and community members opportunities to learn and share experiences together.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
+                    },
+                    {
+                      "en": "cultural preservation",
+                      "vi": "bảo tồn văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pass something on to",
+                      "vi": "truyền lại cho"
+                    },
+                    {
+                      "en": "younger generations",
+                      "vi": "thế hệ trẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share experiences",
+                      "vi": "chia sẻ trải nghiệm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "pass something on to",
+                    "vi": "truyền lại cho"
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "thế hệ trẻ"
+                  },
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ trải nghiệm"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Visiting historical sites has become an increasingly popular activity among people of all ages, especially young people. Many individuals visit museums, monuments, and ancient buildings to discover the past and explore local culture. This essay will discuss the main causes of visiting historical sites and the positive effects this activity brings to young people and society.\n\nThere are several key reasons why people choose to visit historical sites. First of all, people visit historical sites to learn more about history. Many people want to learn about historical events, famous figures, and important periods in the past. Secondly, people visit historical sites to experience different cultures and traditions. Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past. In addition, schools encourage students to visit historical sites for educational purposes. Educational trips help students understand history lessons more easily and remember information longer.\n\nOn the other hand, visiting historical sites brings many positive effects for both young people and society. Firstly, it helps young people improve their historical knowledge. Young people can understand historical events and figures better by observing objects and learning information at historical sites. Secondly, visiting historical sites helps young people develop a sense of national pride. When learning about the victories and achievements of previous generations, young people may feel prouder of their country. Finally, visiting historical sites promotes tourism and creates job opportunities. When more tourists visit historical sites, local businesses can earn more money and hire more workers.\n\nIn conclusion, people visit historical sites mainly to learn about history, experience local traditions, and take part in educational trips. More importantly, this meaningful activity creates lasting positive effects by broadening young people's knowledge, nurturing national pride, and supporting local economies.",
+          "translation_b1": "Tham quan các di tích lịch sử đã trở thành một hoạt động ngày càng phổ biến đối với mọi lứa tuổi, đặc biệt là giới trẻ. Nhiều người đến thăm bảo tàng, tượng đài và các công trình cổ để khám phá quá khứ và tìm hiểu văn hóa địa phương. Bài luận này sẽ thảo luận những nguyên nhân chính khiến mọi người tham quan di tích lịch sử và các ảnh hưởng tích cực mà hoạt động này mang lại cho giới trẻ và xã hội.\n\nCó một số lý do chính khiến mọi người lựa chọn tham quan các di tích lịch sử. Trước hết, mọi người đến thăm di tích lịch sử để tìm hiểu thêm về lịch sử. Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ. Thứ hai, mọi người đến thăm di tích để trải nghiệm những nền văn hóa và truyền thống khác nhau. Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ. Ngoài ra, các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục. Những chuyến tham quan thực tế giúp học sinh hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn.\n\nMặt khác, việc tham quan các di tích lịch sử mang lại nhiều ảnh hưởng tích cực cho cả giới trẻ và xã hội. Thứ nhất, hoạt động này giúp giới trẻ nâng cao kiến thức lịch sử. Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích. Thứ hai, tham quan di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc. Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình. Cuối cùng, tham quan di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm. Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên.\n\nTóm lại, mọi người tham quan di tích lịch sử chủ yếu để tìm hiểu lịch sử, trải nghiệm truyền thống địa phương và tham gia các chuyến tham quan giáo dục. Quan trọng hơn, hoạt động ý nghĩa này tạo ra nhiều tác động tích cực bền vững nhờ mở rộng kiến thức cho giới trẻ, nuôi dưỡng lòng tự hào dân tộc và hỗ trợ kinh tế địa phương.",
+          "sample_b2": "In recent years, visiting historical sites such as museums, monuments, and heritage landmarks has grown significantly in popularity among both young learners and the wider public. Driven by curiosity, education, and modern tourism, this trend plays a valuable role in contemporary life. This essay will examine the primary reasons why people visit historical sites and highlight the positive effects this activity has on young people and society.\n\nSeveral factors explain why historical sites continue to attract large numbers of visitors. First and foremost, people visit historical sites to learn more about history. By observing historical objects and original documents displayed at these landmarks, visitors gain deeper insight into historical events, famous figures, and key periods instead of only learning from textbooks. Secondly, people visit historical sites to experience different cultures and traditions. Exploring ancient buildings and regional cultural features allows travellers to appreciate customs, architecture, and long-standing traditions. Moreover, schools actively encourage students to take educational trips so that they can directly observe places mentioned in lessons, making history more engaging and increasing their interest in learning.\n\nIn turn, visiting historical sites generates remarkable positive effects for young people and society as a whole. Firstly, these visits improve young people's historical knowledge and strengthen their sense of national pride. Practical experiences help students remember textbook lessons longer, while learning about the victories, sacrifices, and contributions of previous generations inspires them to value history and protect traditional values. Secondly, visiting historical landmarks raises young people's awareness of cultural preservation, encouraging them to protect heritage sites, avoid causing damage, and participate in preservation programs. Finally, heritage visits deliver major social and economic benefits: they promote tourism, boost demand for hotels, restaurants, and transport services, help local residents earn extra income as tour guides or sellers, and pass cultural identity on to younger generations.\n\nIn conclusion, educational curiosity, cultural exploration, and school initiatives are the main reasons behind the growing popularity of visiting historical sites. Because this activity brings overwhelmingly positive effects—ranging from deeper historical awareness and national pride to cultural preservation and economic growth—governments and schools should continue to promote responsible visits to heritage landmarks.",
+          "translation_b2": "Trong những năm gần đây, việc tham quan các di tích lịch sử như bảo tàng, tượng đài và danh thắng di sản ngày càng trở nên phổ biến đối với cả học sinh, sinh viên lẫn đông đảo công chúng. Xuất phát từ nhu cầu khám phá, giáo dục và du lịch hiện đại, xu hướng này đóng vai trò quý giá trong đời sống đương đại. Bài luận này sẽ phân tích những nguyên nhân chính khiến mọi người đến thăm di tích lịch sử và làm nổi bật những ảnh hưởng tích cực mà hoạt động này mang lại cho giới trẻ và xã hội.\n\nNhiều yếu tố lý giải vì sao các di tích lịch sử luôn thu hút đông đảo du khách. Trước hết, mọi người đến thăm di tích lịch sử để tìm hiểu thêm về lịch sử. Thông qua việc quan sát các hiện vật lịch sử và tài liệu trưng bày tại di tích, du khách hiểu sâu sắc hơn về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng thay vì chỉ học qua sách giáo khoa. Thứ hai, mọi người đến thăm di tích để trải nghiệm các nền văn hóa và truyền thống khác nhau. Khám phá những công trình kiến trúc cổ và nét văn hóa đặc trưng từng vùng miền giúp du khách trân trọng phong tục, kiến trúc và các truyền thống lâu đời. Hơn nữa, nhà trường tích cực khuyến khích học sinh tham gia các chuyến tham quan giáo dục để quan sát trực tiếp những địa điểm trong bài học, giúp môn lịch sử trở nên hấp dẫn và tăng hứng thú học tập.\n\nĐổi lại, tham quan di tích lịch sử mang lại nhiều ảnh hưởng tích cực đáng kể cho giới trẻ và toàn xã hội. Thứ nhất, các chuyến đi này giúp giới trẻ nâng cao kiến thức lịch sử và bồi đắp lòng tự hào dân tộc. Trải nghiệm thực tế giúp học sinh ghi nhớ bài học sách giáo khoa lâu hơn, trong khi tìm hiểu về chiến công, sự hy sinh và đóng góp của các thế hệ trước khơi dậy sự trân trọng lịch sử và ý thức gìn giữ giá trị truyền thống. Thứ hai, tham quan di tích nâng cao nhận thức của giới trẻ về bảo tồn văn hóa, khuyến khích các em giữ gìn di tích, tránh gây hư hại và tham gia các chương trình bảo tồn di sản. Cuối cùng, tham quan di sản mang lại lợi ích kinh tế – xã hội to lớn: thúc đẩy du lịch, tăng nhu cầu dịch vụ khách sạn, nhà hàng và vận chuyển, giúp người dân địa phương kiếm thêm thu nhập từ bán hàng hoặc hướng dẫn du lịch, đồng thời truyền lại bản sắc văn hóa cho thế hệ trẻ.\n\nTóm lại, nhu cầu học hỏi, khám phá văn hóa và các chương trình của nhà trường là những nguyên nhân chính thúc đẩy hoạt động tham quan di tích lịch sử. Bởi hoạt động này mang lại những tác động tích cực vượt trội — từ mở rộng kiến thức lịch sử, bồi đắp lòng tự hào dân tộc đến bảo tồn văn hóa và phát triển kinh tế — chính phủ và nhà trường nên tiếp tục khuyến khích các chuyến tham quan di sản có trách nhiệm.",
+          "vocab_step": {
+            "theme": "Causes & Positive Effects of Visiting Historical Sites — Nguyên nhân & Ảnh hưởng tích cực của việc tham quan di tích lịch sử",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát 5 nguyên nhân và 5 ảnh hưởng tích cực đối với giới trẻ & xã hội khi tham quan di tích lịch sử ở cả B1 và B2.",
+            "single_words": [
+              {
+                "word": "heritage",
+                "ipa": "/ˈher.ɪ.tɪdʒ/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "Young people can join cultural heritage preservation programs.",
+                "example_vi": "Giới trẻ có thể tham gia các chương trình bảo tồn di sản văn hóa.",
+                "family": "cultural heritage (n.phr)"
+              },
+              {
+                "word": "architecture",
+                "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "kiến trúc",
+                "example_en": "Historical sites help visitors learn about the customs and architecture of the past.",
+                "example_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục và kiến trúc trong quá khứ.",
+                "family": "architect (n), architectural (adj)"
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌs.təm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "phong tục",
+                "example_en": "Travellers can explore local customs and long-standing traditions.",
+                "example_vi": "Du khách có thể khám phá phong tục địa phương và những truyền thống lâu đời.",
+                "family": "customary (adj)"
+              },
+              {
+                "word": "observe",
+                "ipa": "/əbˈzɜːv/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "quan sát",
+                "example_en": "Students can directly observe historical objects and places mentioned in lessons.",
+                "example_vi": "Học sinh có thể quan sát trực tiếp hiện vật và địa điểm được nhắc đến trong bài học.",
+                "family": "observation (n)"
+              },
+              {
+                "word": "scenery",
+                "ipa": "/ˈsiː.nər.i/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "cảnh quan, phong cảnh",
+                "example_en": "Many historical sites have beautiful scenery and peaceful surroundings.",
+                "example_vi": "Nhiều di tích lịch sử có cảnh quan đẹp và không gian yên bình.",
+                "family": "scenic (adj)"
+              },
+              {
+                "word": "promote",
+                "ipa": "/prəˈməʊt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "quảng bá, thúc đẩy",
+                "example_en": "Travel companies promote famous places through attractive sightseeing tours.",
+                "example_vi": "Các công ty du lịch quảng bá địa điểm nổi tiếng qua các tour tham quan hấp dẫn.",
+                "family": "promotion (n), promotional (adj)"
+              },
+              {
+                "word": "pride",
+                "ipa": "/praɪd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "lòng tự hào",
+                "example_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "example_vi": "Tham quan di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "family": "proud (adj), proudly (adv)"
+              },
+              {
+                "word": "sacrifice",
+                "ipa": "/ˈsæk.rɪ.faɪs/",
+                "pos": "noun/verb",
+                "level": "B2",
+                "vi": "sự hy sinh",
+                "example_en": "They can better understand the sacrifices and contributions of previous generations.",
+                "example_vi": "Họ có thể hiểu rõ hơn những hy sinh và đóng góp của các thế hệ đi trước.",
+                "family": "sacrificial (adj)"
+              },
+              {
+                "word": "contribution",
+                "ipa": "/ˌkɒn.trɪˈbjuː.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự đóng góp",
+                "example_en": "Learning about ancestors' contributions helps students value national history.",
+                "example_vi": "Tìm hiểu về đóng góp của cha ông giúp học sinh trân trọng lịch sử dân tộc.",
+                "family": "contribute (v)"
+              },
+              {
+                "word": "preservation",
+                "ipa": "/ˌprez.əˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự bảo tồn, gìn giữ",
+                "example_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "example_vi": "Tham quan di tích lịch sử nâng cao nhận thức của giới trẻ về bảo tồn văn hóa.",
+                "family": "preserve (v)"
+              },
+              {
+                "word": "identity",
+                "ipa": "/aɪˈden.tə.ti/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "bản sắc",
+                "example_en": "Heritage activities help preserve cultural identity for younger generations.",
+                "example_vi": "Các hoạt động di sản giúp bảo tồn bản sắc văn hóa cho thế hệ trẻ.",
+                "family": "identify (v)"
+              },
+              {
+                "word": "income",
+                "ipa": "/ˈɪŋ.kʌm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thu nhập",
+                "example_en": "Local people can earn extra income by working as tour guides and selling products.",
+                "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ hướng dẫn du lịch và bán hàng.",
+                "family": "earnings (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "cause_history_culture",
+                "name": "NGUYÊN NHÂN 01–03: LỊCH SỬ, VĂN HÓA & GIÁO DỤC",
+                "icon": "🔍",
+                "badge": "Causes 01–03",
+                "items": [
+                  {
+                    "en": "historical sites / historical events / famous figures",
+                    "vi": "di tích lịch sử / sự kiện lịch sử / nhân vật nổi tiếng",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People visit historical sites to learn about historical events and famous figures.",
+                    "example_vi": "Mọi người tham quan di tích để tìm hiểu về sự kiện lịch sử và nhân vật nổi tiếng."
+                  },
+                  {
+                    "en": "important periods / historical objects / textbooks",
+                    "vi": "giai đoạn quan trọng / hiện vật lịch sử / sách giáo khoa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Viewing historical objects helps people understand important periods better than textbooks alone.",
+                    "example_vi": "Quan sát hiện vật lịch sử giúp hiểu rõ các giai đoạn quan trọng hơn chỉ đọc sách giáo khoa."
+                  },
+                  {
+                    "en": "experience different cultures / customs / architecture",
+                    "vi": "trải nghiệm văn hóa khác nhau / phong tục / kiến trúc",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Historical sites allow visitors to experience different cultures, customs, and architecture.",
+                    "example_vi": "Di tích lịch sử cho phép du khách trải nghiệm văn hóa, phong tục và kiến trúc khác nhau."
+                  },
+                  {
+                    "en": "lifestyles / cultural features / long-standing traditions",
+                    "vi": "lối sống / nét văn hóa đặc trưng / truyền thống lâu đời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can observe cultural features and learn about long-standing traditions.",
+                    "example_vi": "Du khách có thể quan sát nét văn hóa đặc trưng và tìm hiểu truyền thống lâu đời."
+                  },
+                  {
+                    "en": "educational purposes / educational trips / observe directly",
+                    "vi": "mục đích giáo dục / chuyến tham quan giáo dục / quan sát trực tiếp",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Schools organize educational trips so students can observe historical places directly.",
+                    "example_vi": "Nhà trường tổ chức chuyến tham quan giáo dục để học sinh quan sát trực tiếp."
+                  },
+                  {
+                    "en": "practical activities / increase interest in learning",
+                    "vi": "hoạt động thực tế / tăng hứng thú học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Practical activities make lessons more engaging and increase students' interest in learning.",
+                    "example_vi": "Các hoạt động thực tế làm bài học thú vị và tăng hứng thú học tập."
+                  }
+                ]
+              },
+              {
+                "id": "cause_relax_tourism",
+                "name": "NGUYÊN NHÂN 04–05: THƯ GIÃN, DU LỊCH & MẠNG XÃ HỘI",
+                "icon": "🧭",
+                "badge": "Causes 04–05",
+                "items": [
+                  {
+                    "en": "relax / enjoy new experiences / take a break from",
+                    "vi": "thư giãn / tận hưởng trải nghiệm mới / tạm rời xa",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visiting historical sites helps people take a break from daily work and enjoy new experiences.",
+                    "example_vi": "Tham quan di tích giúp mọi người tạm rời xa công việc hằng ngày và tận hưởng trải nghiệm mới."
+                  },
+                  {
+                    "en": "reduce stress / beautiful scenery / peaceful surroundings",
+                    "vi": "giảm căng thẳng / cảnh quan đẹp / không gian yên bình",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Beautiful scenery and peaceful surroundings help visitors relax and reduce stress.",
+                    "example_vi": "Cảnh quan đẹp và không gian yên bình giúp du khách thư giãn và giảm căng thẳng."
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visitors can take photos and explore new places with family or friends.",
+                    "example_vi": "Du khách có thể chụp ảnh và khám phá những địa điểm mới cùng gia đình hoặc bạn bè."
+                  },
+                  {
+                    "en": "tourism programs / social media / promote famous places",
+                    "vi": "chương trình du lịch / mạng xã hội / quảng bá địa điểm nổi tiếng",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Tourism programs and social media promote famous places to wider audiences.",
+                    "example_vi": "Các chương trình du lịch và mạng xã hội quảng bá những địa điểm nổi tiếng rộng rãi hơn."
+                  },
+                  {
+                    "en": "sightseeing tours / attractive travel programs",
+                    "vi": "các chuyến tham quan / chương trình du lịch hấp dẫn",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Travel companies attract visitors with sightseeing tours and attractive travel programs.",
+                    "example_vi": "Các công ty du lịch thu hút khách bằng các tour tham quan và chương trình du lịch hấp dẫn."
+                  },
+                  {
+                    "en": "reviews / visit in person",
+                    "vi": "đánh giá / trực tiếp đến tham quan",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Positive reviews on social media encourage people to visit historical sites in person.",
+                    "example_vi": "Những đánh giá tích cực trên mạng xã hội khuyến khích mọi người đến tham quan trực tiếp."
+                  }
+                ]
+              },
+              {
+                "id": "effect_youth",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 01–03: KIẾN THỨC, TỰ HÀO DÂN TỘC & BẢO TỒN",
+                "icon": "✨",
+                "badge": "Positive Effects (Youth)",
+                "items": [
+                  {
+                    "en": "historical knowledge / historical figures / textbook lessons",
+                    "vi": "kiến thức lịch sử / nhân vật lịch sử / bài học sách giáo khoa",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Practical experiences improve young people's historical knowledge and textbook lessons.",
+                    "example_vi": "Trải nghiệm thực tế nâng cao kiến thức lịch sử và giúp hiểu bài học sách giáo khoa hơn."
+                  },
+                  {
+                    "en": "practical experiences / remember information",
+                    "vi": "trải nghiệm thực tế / ghi nhớ thông tin",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Practical experiences help students remember historical information longer.",
+                    "example_vi": "Trải nghiệm thực tế giúp học sinh ghi nhớ thông tin lịch sử lâu hơn."
+                  },
+                  {
+                    "en": "national pride / previous generations / victories and achievements",
+                    "vi": "lòng tự hào dân tộc / các thế hệ trước / chiến công và thành tựu",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learning about the victories and achievements of previous generations builds national pride.",
+                    "example_vi": "Tìm hiểu chiến công và thành tựu của các thế hệ trước bồi đắp lòng tự hào dân tộc."
+                  },
+                  {
+                    "en": "sacrifices / contributions / traditional values",
+                    "vi": "sự hy sinh / những đóng góp / các giá trị truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Understanding past sacrifices and contributions inspires youth to protect traditional values.",
+                    "example_vi": "Thấu hiểu sự hy sinh và đóng góp của thế hệ trước truyền cảm hứng bảo vệ giá trị truyền thống."
+                  },
+                  {
+                    "en": "raise awareness / cultural preservation / future generations",
+                    "vi": "nâng cao nhận thức / bảo tồn văn hóa / thế hệ tương lai",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visits raise awareness of cultural preservation for future generations.",
+                    "example_vi": "Chuyến tham quan nâng cao nhận thức về bảo tồn văn hóa cho các thế hệ tương lai."
+                  },
+                  {
+                    "en": "protect historical sites / cause damage / cultural heritage",
+                    "vi": "bảo vệ di tích lịch sử / gây hư hại / di sản văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Young people learn to protect historical sites, avoid causing damage, and preserve cultural heritage.",
+                    "example_vi": "Giới trẻ học cách bảo vệ di tích, tránh gây hư hại và gìn giữ di sản văn hóa."
+                  }
+                ]
+              },
+              {
+                "id": "effect_society",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 04–05: DU LỊCH, VIỆC LÀM & BẢN SẮC XÃ HỘI",
+                "icon": "🏛️",
+                "badge": "Positive Effects (Society)",
+                "items": [
+                  {
+                    "en": "promote tourism / job opportunities / local businesses",
+                    "vi": "thúc đẩy du lịch / cơ hội việc làm / doanh nghiệp địa phương",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visiting historical sites promotes tourism and creates job opportunities for local businesses.",
+                    "example_vi": "Tham quan di tích thúc đẩy du lịch và tạo cơ hội việc làm cho doanh nghiệp địa phương."
+                  },
+                  {
+                    "en": "earn more money / transport services / tour guides",
+                    "vi": "kiếm thêm tiền / dịch vụ vận chuyển / hướng dẫn viên du lịch",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Tourism boosts demand for hotels, transport services, and local tour guides.",
+                    "example_vi": "Du lịch tăng nhu cầu về khách sạn, dịch vụ vận chuyển và hướng dẫn viên du lịch."
+                  },
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Local residents can earn extra income by selling souvenirs and providing visitor services.",
+                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ bán sản phẩm và dịch vụ cho du khách."
+                  },
+                  {
+                    "en": "cultural identity / social connections / local traditions",
+                    "vi": "bản sắc văn hóa / sự gắn kết xã hội / truyền thống địa phương",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Heritage visits help preserve cultural identity, local traditions, and social connections.",
+                    "example_vi": "Tham quan di sản giúp bảo tồn bản sắc văn hóa, truyền thống địa phương và gắn kết xã hội."
+                  },
+                  {
+                    "en": "pass something on to / younger generations / share experiences",
+                    "vi": "truyền lại cho / thế hệ trẻ / chia sẻ trải nghiệm",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Historical sites pass cultural values on to younger generations as families share experiences together.",
+                    "example_vi": "Di tích lịch sử truyền lại giá trị văn hóa cho thế hệ trẻ khi gia đình cùng chia sẻ trải nghiệm."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Tham quan di tích lịch sử: Cách học sử sống động và nuôi dưỡng lòng tự hào dân tộc",
+                "summary": "Phân tích lợi ích giáo dục, bảo tồn di sản và phát triển du lịch bền vững khi học sinh và du khách đến thăm các di tích lịch sử.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Du lịch di sản tạo sinh kế cho cộng đồng địa phương và gắn kết thế hệ trẻ",
+                "summary": "Nêu bật những tác động tích cực về kinh tế, văn hóa và xã hội từ các hoạt động tham quan di tích và bảo tồn di sản.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO World Heritage Centre",
+                "title": "Why Visiting Cultural Heritage Sites Matters for Youth",
+                "summary": "Explores how heritage education fosters historical understanding, cultural pride, preservation awareness, and sustainable community tourism.",
+                "url": "https://whc.unesco.org/"
+              },
+              {
+                "source": "National Geographic Education",
+                "title": "Learning History Beyond the Textbook Through Field Trips",
+                "summary": "Highlights the positive educational and social impacts of experiencing museums, monuments, and ancient architecture in person.",
+                "url": "https://education.nationalgeographic.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 31,
@@ -192540,7 +194176,1643 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects – on Youth and Society]",
         "context": "Visiting historical sites has become a popular activity among people of all ages, especially young people. Many individuals visit museums, monuments, ancient buildings, and cultural heritage sites to learn about history, explore local traditions, and gain a deeper understanding of the past. This activity is encouraged by schools, tourism programs, and cultural organizations in many countries.",
         "prompt": "Write an essay to an educated reader to discuss the causes of visiting historical sites and the effects of this activity on young people and society. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "positive_effects": true,
+        "context_vi": "Tham quan các di tích lịch sử đã trở thành một hoạt động phổ biến đối với mọi lứa tuổi, đặc biệt là giới trẻ. Nhiều người đến thăm bảo tàng, tượng đài, các công trình cổ và khu di sản văn hóa để tìm hiểu về lịch sử, khám phá truyền thống địa phương và hiểu sâu hơn về quá khứ. Hoạt động này được các trường học, chương trình du lịch và tổ chức văn hóa ở nhiều quốc gia khuyến khích.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về nguyên nhân của việc tham quan các di tích lịch sử và những ảnh hưởng tích cực của hoạt động này đối với giới trẻ và xã hội. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "visiting historical sites / exploring historical landmarks and heritage sites",
+            "vi": "tham quan di tích lịch sử / khám phá các địa danh lịch sử và di sản"
+          },
+          {
+            "en": "taking educational trips to museums and monuments",
+            "vi": "tham gia các chuyến tham quan giáo dục đến bảo tàng và tượng đài"
+          },
+          {
+            "en": "reasons why people visit cultural heritage places",
+            "vi": "những nguyên nhân khiến mọi người tham quan các địa điểm di sản văn hóa"
+          },
+          {
+            "en": "positive effects on young people and society",
+            "vi": "những ảnh hưởng tích cực đối với giới trẻ và xã hội"
+          }
+        ],
+        "details": {
+          "positive_effects": true,
+          "vocab": [
+            {
+              "en": "historical sites",
+              "vi": "di tích lịch sử"
+            },
+            {
+              "en": "historical events",
+              "vi": "sự kiện lịch sử"
+            },
+            {
+              "en": "historical objects",
+              "vi": "hiện vật lịch sử"
+            },
+            {
+              "en": "long-standing traditions",
+              "vi": "truyền thống lâu đời"
+            },
+            {
+              "en": "educational trips",
+              "vi": "chuyến tham quan giáo dục"
+            },
+            {
+              "en": "sightseeing tours",
+              "vi": "các chuyến tham quan"
+            },
+            {
+              "en": "national pride",
+              "vi": "lòng tự hào dân tộc"
+            },
+            {
+              "en": "previous generations",
+              "vi": "các thế hệ trước"
+            },
+            {
+              "en": "cultural preservation",
+              "vi": "bảo tồn văn hóa"
+            },
+            {
+              "en": "cultural heritage",
+              "vi": "di sản văn hóa"
+            },
+            {
+              "en": "promote tourism",
+              "vi": "thúc đẩy du lịch"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về lịch sử.",
+                "point_en": "People visit historical sites to learn more about history.",
+                "point_collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ],
+                "evidence_vi": "Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ.",
+                "evidence_en": "Many people want to learn about historical events, famous figures, and important periods in the past.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical events",
+                      "vi": "sự kiện lịch sử"
+                    },
+                    {
+                      "en": "famous figures",
+                      "vi": "nhân vật nổi tiếng"
+                    },
+                    {
+                      "en": "important periods",
+                      "vi": "những giai đoạn quan trọng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử"
+                  },
+                  {
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng"
+                  },
+                  {
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TRẢI NGHIỆM CÁC NỀN VĂN HÓA VÀ TRUYỀN THỐNG KHÁC NHAU",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để trải nghiệm những nền văn hóa và truyền thống khác nhau.",
+                "point_en": "People visit historical sites to experience different cultures and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ.",
+                "evidence_en": "Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs",
+                      "vi": "phong tục"
+                    },
+                    {
+                      "en": "architecture",
+                      "vi": "kiến trúc"
+                    },
+                    {
+                      "en": "lifestyles",
+                      "vi": "lối sống"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs",
+                    "vi": "phong tục"
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc"
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "point_vi": "Các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục.",
+                "point_en": "Schools encourage students to visit historical sites for educational purposes.",
+                "point_collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  }
+                ],
+                "evidence_vi": "Những chuyến tham quan thực tế giúp học sinh, sinh viên hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn.",
+                "evidence_en": "Educational trips help students understand history lessons more easily and remember information longer.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational trips",
+                      "vi": "chuyến tham quan giáo dục"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới.",
+                "point_en": "People visit historical sites to relax and enjoy new experiences.",
+                "point_collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  }
+                ],
+                "evidence_vi": "Tham quan những địa điểm mới giúp mọi người tạm rời xa công việc và học tập hằng ngày, từ đó giảm căng thẳng.",
+                "evidence_en": "Visiting new places helps people take a break from their daily work and studies, so they can reduce stress.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take a break from",
+                      "vi": "tạm rời xa"
+                    },
+                    {
+                      "en": "reduce stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa"
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI QUẢNG BÁ",
+                "point_vi": "Các chương trình du lịch và mạng xã hội khuyến khích mọi người đến thăm các di tích lịch sử.",
+                "point_en": "Tourism programs and social media encourage people to visit historical sites.",
+                "point_collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  }
+                ],
+                "evidence_vi": "Các công ty du lịch thường quảng bá những địa điểm nổi tiếng thông qua các tour tham quan và chương trình du lịch hấp dẫn.",
+                "evidence_en": "Travel companies often promote famous places through sightseeing tours and attractive travel programs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promote famous places",
+                      "vi": "quảng bá địa điểm nổi tiếng"
+                    },
+                    {
+                      "en": "sightseeing tours",
+                      "vi": "các chuyến tham quan"
+                    },
+                    {
+                      "en": "attractive travel programs",
+                      "vi": "chương trình du lịch hấp dẫn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng"
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan"
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 01: GIÚP GIỚI TRẺ NÂNG CAO KIẾN THỨC LỊCH SỬ",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử.",
+                "point_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích.",
+                "evidence_en": "Young people can understand historical events and figures better by observing objects and learning information at historical sites.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical figures",
+                      "vi": "nhân vật lịch sử"
+                    },
+                    {
+                      "en": "historical sites",
+                      "vi": "di tích lịch sử"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  },
+                  {
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử"
+                  },
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "point_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "point_collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  }
+                ],
+                "evidence_vi": "Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình.",
+                "evidence_en": "When learning about the victories and achievements of previous generations, young people may feel prouder of their country.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "victories and achievements",
+                      "vi": "chiến công và thành tựu"
+                    },
+                    {
+                      "en": "previous generations",
+                      "vi": "các thế hệ trước"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu"
+                  },
+                  {
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC VỀ BẢO TỒN VĂN HÓA",
+                "point_vi": "Tham quan các di tích lịch sử nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa.",
+                "point_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu được giá trị của các di tích và nhận ra tầm quan trọng của việc bảo vệ những công trình lịch sử cho các thế hệ tương lai.",
+                "evidence_en": "Young people can understand the value of historical sites and recognize the importance of protecting these places for future generations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protect historical sites",
+                      "vi": "bảo vệ di tích lịch sử"
+                    },
+                    {
+                      "en": "future generations",
+                      "vi": "các thế hệ tương lai"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử"
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO CƠ HỘI VIỆC LÀM",
+                "point_vi": "Tham quan các di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm.",
+                "point_en": "Visiting historical sites promotes tourism and creates job opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên.",
+                "evidence_en": "When more tourists visit historical sites, local businesses can earn more money and hire more workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local businesses",
+                      "vi": "doanh nghiệp địa phương"
+                    },
+                    {
+                      "en": "earn more money",
+                      "vi": "kiếm thêm tiền"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương"
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "point_vi": "Tham quan các di tích lịch sử góp phần bảo tồn bản sắc văn hóa và tăng cường sự gắn kết xã hội.",
+                "point_en": "Visiting historical sites helps preserve cultural identity and strengthen social connections.",
+                "point_collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động tham quan và tìm hiểu di sản giúp mọi người hiểu rõ hơn về truyền thống địa phương và nâng cao ý thức gìn giữ bản sắc văn hóa.",
+                "evidence_en": "Visits and heritage activities help people understand local traditions better and develop greater awareness of cultural preservation.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
+                    },
+                    {
+                      "en": "cultural preservation",
+                      "vi": "bảo tồn văn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về lịch sử.",
+                "point_en": "People visit historical sites to learn more about history.",
+                "point_collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  }
+                ],
+                "evidence_vi": "Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ. Họ có thể tìm hiểu về những sự kiện quan trọng thông qua các hiện vật và tài liệu được trưng bày tại các di tích. Những chuyến tham quan giúp họ hiểu rõ hơn về lịch sử thay vì chỉ học kiến thức qua sách giáo khoa.",
+                "evidence_en": "Many people want to learn about historical events, famous figures, and important periods in the past. They can learn about important events through objects and documents displayed at historical sites. These visits help them understand history better instead of only learning from textbooks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical events",
+                      "vi": "sự kiện lịch sử"
+                    },
+                    {
+                      "en": "famous figures",
+                      "vi": "nhân vật nổi tiếng"
+                    },
+                    {
+                      "en": "important periods",
+                      "vi": "những giai đoạn quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "historical objects",
+                      "vi": "hiện vật lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "textbooks",
+                      "vi": "sách giáo khoa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử"
+                  },
+                  {
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng"
+                  },
+                  {
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng"
+                  },
+                  {
+                    "en": "historical objects",
+                    "vi": "hiện vật lịch sử"
+                  },
+                  {
+                    "en": "textbooks",
+                    "vi": "sách giáo khoa"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TRẢI NGHIỆM CÁC NỀN VĂN HÓA VÀ TRUYỀN THỐNG KHÁC NHAU",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để trải nghiệm những nền văn hóa và truyền thống khác nhau.",
+                "point_en": "People visit historical sites to experience different cultures and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ. Du khách có thể quan sát những công trình kiến trúc cổ và các nét văn hóa đặc trưng của từng địa phương. Họ cũng có cơ hội tham gia các hoạt động văn hóa và tìm hiểu những truyền thống lâu đời.",
+                "evidence_en": "Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past. Visitors can observe ancient buildings and cultural features of different regions. They also have opportunities to join cultural activities and learn about long-standing traditions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs",
+                      "vi": "phong tục"
+                    },
+                    {
+                      "en": "architecture",
+                      "vi": "kiến trúc"
+                    },
+                    {
+                      "en": "lifestyles",
+                      "vi": "lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural features",
+                      "vi": "nét văn hóa đặc trưng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-standing traditions",
+                      "vi": "truyền thống lâu đời"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs",
+                    "vi": "phong tục"
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc"
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống"
+                  },
+                  {
+                    "en": "cultural features",
+                    "vi": "nét văn hóa đặc trưng"
+                  },
+                  {
+                    "en": "long-standing traditions",
+                    "vi": "truyền thống lâu đời"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "point_vi": "Các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục.",
+                "point_en": "Schools encourage students to visit historical sites for educational purposes.",
+                "point_collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  }
+                ],
+                "evidence_vi": "Những chuyến tham quan thực tế giúp học sinh, sinh viên hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn. Học sinh có thể quan sát trực tiếp các hiện vật và địa điểm được đề cập trong bài học. Các hoạt động thực tế cũng giúp bài học trở nên thú vị và tạo thêm hứng thú học tập.",
+                "evidence_en": "Educational trips help students understand history lessons more easily and remember information longer. Students can directly observe objects and places mentioned in their lessons. Practical activities also make lessons more interesting and increase students' interest in learning.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational trips",
+                      "vi": "chuyến tham quan giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "observe directly",
+                      "vi": "quan sát trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical activities",
+                      "vi": "hoạt động thực tế"
+                    },
+                    {
+                      "en": "increase interest in learning",
+                      "vi": "tăng hứng thú học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh"
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục"
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục"
+                  },
+                  {
+                    "en": "observe directly",
+                    "vi": "quan sát trực tiếp"
+                  },
+                  {
+                    "en": "practical activities",
+                    "vi": "hoạt động thực tế"
+                  },
+                  {
+                    "en": "increase interest in learning",
+                    "vi": "tăng hứng thú học tập"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "point_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới.",
+                "point_en": "People visit historical sites to relax and enjoy new experiences.",
+                "point_collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  }
+                ],
+                "evidence_vi": "Tham quan những địa điểm mới giúp mọi người tạm rời xa công việc và học tập hằng ngày, từ đó giảm căng thẳng. Nhiều di tích lịch sử có cảnh quan đẹp và không gian yên bình, tạo điều kiện thuận lợi cho việc nghỉ ngơi. Du khách có thể chụp ảnh, khám phá những địa điểm mới và tận hưởng thời gian bên gia đình hoặc bạn bè.",
+                "evidence_en": "Visiting new places helps people take a break from their daily work and studies, so they can reduce stress. Many historical sites have beautiful scenery and peaceful surroundings, so they provide good places for relaxation. Visitors can take photos, explore new places, and enjoy time with family or friends.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take a break from",
+                      "vi": "tạm rời xa"
+                    },
+                    {
+                      "en": "reduce stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "beautiful scenery",
+                      "vi": "cảnh quan đẹp"
+                    },
+                    {
+                      "en": "peaceful surroundings",
+                      "vi": "không gian yên bình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "explore new places",
+                      "vi": "khám phá những địa điểm mới"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn"
+                  },
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới"
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa"
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  },
+                  {
+                    "en": "beautiful scenery",
+                    "vi": "cảnh quan đẹp"
+                  },
+                  {
+                    "en": "peaceful surroundings",
+                    "vi": "không gian yên bình"
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới"
+                  }
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI QUẢNG BÁ",
+                "point_vi": "Các chương trình du lịch và mạng xã hội khuyến khích mọi người đến thăm các di tích lịch sử.",
+                "point_en": "Tourism programs and social media encourage people to visit historical sites.",
+                "point_collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  }
+                ],
+                "evidence_vi": "Các công ty du lịch thường quảng bá những địa điểm nổi tiếng thông qua các tour tham quan và chương trình du lịch hấp dẫn. Hình ảnh và video trên mạng xã hội giúp mọi người biết đến nhiều di tích lịch sử hơn. Những đánh giá và chia sẻ từ du khách cũng có thể khuyến khích người khác đến trải nghiệm trực tiếp.",
+                "evidence_en": "Travel companies often promote famous places through sightseeing tours and attractive travel programs. Photos and videos on social media help people discover more historical sites. Reviews and posts from visitors can also encourage others to visit these places in person.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promote famous places",
+                      "vi": "quảng bá địa điểm nổi tiếng"
+                    },
+                    {
+                      "en": "sightseeing tours",
+                      "vi": "các chuyến tham quan"
+                    },
+                    {
+                      "en": "attractive travel programs",
+                      "vi": "chương trình du lịch hấp dẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "discover historical sites",
+                      "vi": "khám phá di tích lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reviews",
+                      "vi": "đánh giá"
+                    },
+                    {
+                      "en": "visit in person",
+                      "vi": "trực tiếp đến tham quan"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch"
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội"
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng"
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan"
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn"
+                  },
+                  {
+                    "en": "discover historical sites",
+                    "vi": "khám phá di tích lịch sử"
+                  },
+                  {
+                    "en": "reviews",
+                    "vi": "đánh giá"
+                  },
+                  {
+                    "en": "visit in person",
+                    "vi": "trực tiếp đến tham quan"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 01: GIÚP GIỚI TRẺ NÂNG CAO KIẾN THỨC LỊCH SỬ",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử.",
+                "point_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích. Những trải nghiệm thực tế giúp các em ghi nhớ kiến thức lịch sử lâu hơn. Các em cũng có thể hiểu rõ hơn về những bài học trong sách giáo khoa.",
+                "evidence_en": "Young people can understand historical events and figures better by observing objects and learning information at historical sites. Practical experiences help them remember historical knowledge longer. They can also understand their textbook lessons better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical figures",
+                      "vi": "nhân vật lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical experiences",
+                      "vi": "trải nghiệm thực tế"
+                    },
+                    {
+                      "en": "remember information",
+                      "vi": "ghi nhớ thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "textbook lessons",
+                      "vi": "bài học trong sách giáo khoa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử"
+                  },
+                  {
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử"
+                  },
+                  {
+                    "en": "practical experiences",
+                    "vi": "trải nghiệm thực tế"
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin"
+                  },
+                  {
+                    "en": "textbook lessons",
+                    "vi": "bài học trong sách giáo khoa"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "point_vi": "Tham quan các di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "point_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "point_collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  }
+                ],
+                "evidence_vi": "Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình. Họ có thể hiểu rõ hơn về những hy sinh và đóng góp của các thế hệ đi trước. Điều này giúp họ trân trọng lịch sử và có ý thức hơn trong việc bảo vệ những giá trị truyền thống.",
+                "evidence_en": "When learning about the victories and achievements of previous generations, young people may feel prouder of their country. They can better understand the sacrifices and contributions of previous generations. This helps them value history and become more aware of the need to protect traditional values.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "victories and achievements",
+                      "vi": "chiến công và thành tựu"
+                    },
+                    {
+                      "en": "previous generations",
+                      "vi": "các thế hệ trước"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sacrifices",
+                      "vi": "sự hy sinh"
+                    },
+                    {
+                      "en": "contributions",
+                      "vi": "những đóng góp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional values",
+                      "vi": "các giá trị truyền thống"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc"
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu"
+                  },
+                  {
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước"
+                  },
+                  {
+                    "en": "sacrifices",
+                    "vi": "sự hy sinh"
+                  },
+                  {
+                    "en": "contributions",
+                    "vi": "những đóng góp"
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC VỀ BẢO TỒN VĂN HÓA",
+                "point_vi": "Tham quan các di tích lịch sử nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa.",
+                "point_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  }
+                ],
+                "evidence_vi": "Giới trẻ có thể hiểu được giá trị của các di tích và nhận ra tầm quan trọng của việc bảo vệ những công trình lịch sử cho các thế hệ tương lai. Họ có thể học cách giữ gìn các di tích và không thực hiện những hành vi gây hư hại. Họ cũng có thể tham gia các hoạt động tình nguyện và chương trình bảo tồn di sản văn hóa.",
+                "evidence_en": "Young people can understand the value of historical sites and recognize the importance of protecting these places for future generations. They can learn to protect historical sites and avoid actions that cause damage. They can also join volunteer activities and cultural heritage preservation programs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "historical sites",
+                      "vi": "di tích lịch sử"
+                    },
+                    {
+                      "en": "future generations",
+                      "vi": "các thế hệ tương lai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protect historical sites",
+                      "vi": "bảo vệ di tích lịch sử"
+                    },
+                    {
+                      "en": "cause damage",
+                      "vi": "gây hư hại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural heritage",
+                      "vi": "di sản văn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử"
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai"
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử"
+                  },
+                  {
+                    "en": "cause damage",
+                    "vi": "gây hư hại"
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO CƠ HỘI VIỆC LÀM",
+                "point_vi": "Tham quan các di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm.",
+                "point_en": "Visiting historical sites promotes tourism and creates job opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên. Các hoạt động du lịch giúp tăng nhu cầu đối với dịch vụ khách sạn, nhà hàng và phương tiện vận chuyển. Người dân địa phương có thể kiếm thêm thu nhập thông qua việc bán hàng, hướng dẫn du lịch và cung cấp dịch vụ cho du khách.",
+                "evidence_en": "When more tourists visit historical sites, local businesses can earn more money and hire more workers. Tourism activities increase the demand for hotels, restaurants, and transport services. Local people can earn extra income by selling products, working as tour guides, and providing services for visitors.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local businesses",
+                      "vi": "doanh nghiệp địa phương"
+                    },
+                    {
+                      "en": "earn more money",
+                      "vi": "kiếm thêm tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "transport services",
+                      "vi": "dịch vụ vận chuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tour guides",
+                      "vi": "hướng dẫn viên du lịch"
+                    },
+                    {
+                      "en": "earn extra income",
+                      "vi": "kiếm thêm thu nhập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch"
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương"
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền"
+                  },
+                  {
+                    "en": "transport services",
+                    "vi": "dịch vụ vận chuyển"
+                  },
+                  {
+                    "en": "tour guides",
+                    "vi": "hướng dẫn viên du lịch"
+                  },
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập"
+                  }
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "point_vi": "Tham quan các di tích lịch sử góp phần bảo tồn bản sắc văn hóa và tăng cường sự gắn kết xã hội.",
+                "point_en": "Visiting historical sites helps preserve cultural identity and strengthen social connections.",
+                "point_collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động tham quan và tìm hiểu di sản giúp mọi người hiểu rõ hơn về truyền thống địa phương và nâng cao ý thức gìn giữ bản sắc văn hóa. Các di tích lịch sử giúp truyền lại những giá trị văn hóa và truyền thống cho thế hệ trẻ. Những chuyến tham quan chung cũng tạo cơ hội để các thành viên gia đình và cộng đồng cùng học hỏi, chia sẻ trải nghiệm.",
+                "evidence_en": "Visits and heritage activities help people understand local traditions better and develop greater awareness of cultural preservation. Historical sites help pass cultural values and traditions on to younger generations. Group visits also give family members and community members opportunities to learn and share experiences together.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
+                    },
+                    {
+                      "en": "cultural preservation",
+                      "vi": "bảo tồn văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pass something on to",
+                      "vi": "truyền lại cho"
+                    },
+                    {
+                      "en": "younger generations",
+                      "vi": "thế hệ trẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share experiences",
+                      "vi": "chia sẻ trải nghiệm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  },
+                  {
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội"
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương"
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa"
+                  },
+                  {
+                    "en": "pass something on to",
+                    "vi": "truyền lại cho"
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "thế hệ trẻ"
+                  },
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ trải nghiệm"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Visiting historical sites has become an increasingly popular activity among people of all ages, especially young people. Many individuals visit museums, monuments, and ancient buildings to discover the past and explore local culture. This essay will discuss the main causes of visiting historical sites and the positive effects this activity brings to young people and society.\n\nThere are several key reasons why people choose to visit historical sites. First of all, people visit historical sites to learn more about history. Many people want to learn about historical events, famous figures, and important periods in the past. Secondly, people visit historical sites to experience different cultures and traditions. Historical sites help visitors learn about the customs, architecture, and lifestyles of people in the past. In addition, schools encourage students to visit historical sites for educational purposes. Educational trips help students understand history lessons more easily and remember information longer.\n\nOn the other hand, visiting historical sites brings many positive effects for both young people and society. Firstly, it helps young people improve their historical knowledge. Young people can understand historical events and figures better by observing objects and learning information at historical sites. Secondly, visiting historical sites helps young people develop a sense of national pride. When learning about the victories and achievements of previous generations, young people may feel prouder of their country. Finally, visiting historical sites promotes tourism and creates job opportunities. When more tourists visit historical sites, local businesses can earn more money and hire more workers.\n\nIn conclusion, people visit historical sites mainly to learn about history, experience local traditions, and take part in educational trips. More importantly, this meaningful activity creates lasting positive effects by broadening young people's knowledge, nurturing national pride, and supporting local economies.",
+          "translation_b1": "Tham quan các di tích lịch sử đã trở thành một hoạt động ngày càng phổ biến đối với mọi lứa tuổi, đặc biệt là giới trẻ. Nhiều người đến thăm bảo tàng, tượng đài và các công trình cổ để khám phá quá khứ và tìm hiểu văn hóa địa phương. Bài luận này sẽ thảo luận những nguyên nhân chính khiến mọi người tham quan di tích lịch sử và các ảnh hưởng tích cực mà hoạt động này mang lại cho giới trẻ và xã hội.\n\nCó một số lý do chính khiến mọi người lựa chọn tham quan các di tích lịch sử. Trước hết, mọi người đến thăm di tích lịch sử để tìm hiểu thêm về lịch sử. Nhiều người muốn tìm hiểu về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng trong quá khứ. Thứ hai, mọi người đến thăm di tích để trải nghiệm những nền văn hóa và truyền thống khác nhau. Các di tích lịch sử giúp du khách tìm hiểu về phong tục, kiến trúc và lối sống của người dân trong quá khứ. Ngoài ra, các trường học khuyến khích học sinh, sinh viên tham quan di tích lịch sử nhằm phục vụ mục đích giáo dục. Những chuyến tham quan thực tế giúp học sinh hiểu bài học lịch sử dễ dàng hơn và ghi nhớ kiến thức lâu hơn.\n\nMặt khác, việc tham quan các di tích lịch sử mang lại nhiều ảnh hưởng tích cực cho cả giới trẻ và xã hội. Thứ nhất, hoạt động này giúp giới trẻ nâng cao kiến thức lịch sử. Giới trẻ có thể hiểu rõ hơn về các sự kiện và nhân vật lịch sử thông qua việc quan sát hiện vật và tìm hiểu thông tin tại các di tích. Thứ hai, tham quan di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc. Khi tìm hiểu về những chiến công và thành tựu của các thế hệ trước, giới trẻ có thể cảm thấy tự hào hơn về đất nước mình. Cuối cùng, tham quan di tích lịch sử thúc đẩy du lịch và tạo ra cơ hội việc làm. Khi nhiều du khách đến tham quan, các doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên.\n\nTóm lại, mọi người tham quan di tích lịch sử chủ yếu để tìm hiểu lịch sử, trải nghiệm truyền thống địa phương và tham gia các chuyến tham quan giáo dục. Quan trọng hơn, hoạt động ý nghĩa này tạo ra nhiều tác động tích cực bền vững nhờ mở rộng kiến thức cho giới trẻ, nuôi dưỡng lòng tự hào dân tộc và hỗ trợ kinh tế địa phương.",
+          "sample_b2": "In recent years, visiting historical sites such as museums, monuments, and heritage landmarks has grown significantly in popularity among both young learners and the wider public. Driven by curiosity, education, and modern tourism, this trend plays a valuable role in contemporary life. This essay will examine the primary reasons why people visit historical sites and highlight the positive effects this activity has on young people and society.\n\nSeveral factors explain why historical sites continue to attract large numbers of visitors. First and foremost, people visit historical sites to learn more about history. By observing historical objects and original documents displayed at these landmarks, visitors gain deeper insight into historical events, famous figures, and key periods instead of only learning from textbooks. Secondly, people visit historical sites to experience different cultures and traditions. Exploring ancient buildings and regional cultural features allows travellers to appreciate customs, architecture, and long-standing traditions. Moreover, schools actively encourage students to take educational trips so that they can directly observe places mentioned in lessons, making history more engaging and increasing their interest in learning.\n\nIn turn, visiting historical sites generates remarkable positive effects for young people and society as a whole. Firstly, these visits improve young people's historical knowledge and strengthen their sense of national pride. Practical experiences help students remember textbook lessons longer, while learning about the victories, sacrifices, and contributions of previous generations inspires them to value history and protect traditional values. Secondly, visiting historical landmarks raises young people's awareness of cultural preservation, encouraging them to protect heritage sites, avoid causing damage, and participate in preservation programs. Finally, heritage visits deliver major social and economic benefits: they promote tourism, boost demand for hotels, restaurants, and transport services, help local residents earn extra income as tour guides or sellers, and pass cultural identity on to younger generations.\n\nIn conclusion, educational curiosity, cultural exploration, and school initiatives are the main reasons behind the growing popularity of visiting historical sites. Because this activity brings overwhelmingly positive effects—ranging from deeper historical awareness and national pride to cultural preservation and economic growth—governments and schools should continue to promote responsible visits to heritage landmarks.",
+          "translation_b2": "Trong những năm gần đây, việc tham quan các di tích lịch sử như bảo tàng, tượng đài và danh thắng di sản ngày càng trở nên phổ biến đối với cả học sinh, sinh viên lẫn đông đảo công chúng. Xuất phát từ nhu cầu khám phá, giáo dục và du lịch hiện đại, xu hướng này đóng vai trò quý giá trong đời sống đương đại. Bài luận này sẽ phân tích những nguyên nhân chính khiến mọi người đến thăm di tích lịch sử và làm nổi bật những ảnh hưởng tích cực mà hoạt động này mang lại cho giới trẻ và xã hội.\n\nNhiều yếu tố lý giải vì sao các di tích lịch sử luôn thu hút đông đảo du khách. Trước hết, mọi người đến thăm di tích lịch sử để tìm hiểu thêm về lịch sử. Thông qua việc quan sát các hiện vật lịch sử và tài liệu trưng bày tại di tích, du khách hiểu sâu sắc hơn về các sự kiện lịch sử, nhân vật nổi tiếng và những giai đoạn quan trọng thay vì chỉ học qua sách giáo khoa. Thứ hai, mọi người đến thăm di tích để trải nghiệm các nền văn hóa và truyền thống khác nhau. Khám phá những công trình kiến trúc cổ và nét văn hóa đặc trưng từng vùng miền giúp du khách trân trọng phong tục, kiến trúc và các truyền thống lâu đời. Hơn nữa, nhà trường tích cực khuyến khích học sinh tham gia các chuyến tham quan giáo dục để quan sát trực tiếp những địa điểm trong bài học, giúp môn lịch sử trở nên hấp dẫn và tăng hứng thú học tập.\n\nĐổi lại, tham quan di tích lịch sử mang lại nhiều ảnh hưởng tích cực đáng kể cho giới trẻ và toàn xã hội. Thứ nhất, các chuyến đi này giúp giới trẻ nâng cao kiến thức lịch sử và bồi đắp lòng tự hào dân tộc. Trải nghiệm thực tế giúp học sinh ghi nhớ bài học sách giáo khoa lâu hơn, trong khi tìm hiểu về chiến công, sự hy sinh và đóng góp của các thế hệ trước khơi dậy sự trân trọng lịch sử và ý thức gìn giữ giá trị truyền thống. Thứ hai, tham quan di tích nâng cao nhận thức của giới trẻ về bảo tồn văn hóa, khuyến khích các em giữ gìn di tích, tránh gây hư hại và tham gia các chương trình bảo tồn di sản. Cuối cùng, tham quan di sản mang lại lợi ích kinh tế – xã hội to lớn: thúc đẩy du lịch, tăng nhu cầu dịch vụ khách sạn, nhà hàng và vận chuyển, giúp người dân địa phương kiếm thêm thu nhập từ bán hàng hoặc hướng dẫn du lịch, đồng thời truyền lại bản sắc văn hóa cho thế hệ trẻ.\n\nTóm lại, nhu cầu học hỏi, khám phá văn hóa và các chương trình của nhà trường là những nguyên nhân chính thúc đẩy hoạt động tham quan di tích lịch sử. Bởi hoạt động này mang lại những tác động tích cực vượt trội — từ mở rộng kiến thức lịch sử, bồi đắp lòng tự hào dân tộc đến bảo tồn văn hóa và phát triển kinh tế — chính phủ và nhà trường nên tiếp tục khuyến khích các chuyến tham quan di sản có trách nhiệm.",
+          "vocab_step": {
+            "theme": "Causes & Positive Effects of Visiting Historical Sites — Nguyên nhân & Ảnh hưởng tích cực của việc tham quan di tích lịch sử",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát 5 nguyên nhân và 5 ảnh hưởng tích cực đối với giới trẻ & xã hội khi tham quan di tích lịch sử ở cả B1 và B2.",
+            "single_words": [
+              {
+                "word": "heritage",
+                "ipa": "/ˈher.ɪ.tɪdʒ/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "Young people can join cultural heritage preservation programs.",
+                "example_vi": "Giới trẻ có thể tham gia các chương trình bảo tồn di sản văn hóa.",
+                "family": "cultural heritage (n.phr)"
+              },
+              {
+                "word": "architecture",
+                "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "kiến trúc",
+                "example_en": "Historical sites help visitors learn about the customs and architecture of the past.",
+                "example_vi": "Các di tích lịch sử giúp du khách tìm hiểu về phong tục và kiến trúc trong quá khứ.",
+                "family": "architect (n), architectural (adj)"
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌs.təm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "phong tục",
+                "example_en": "Travellers can explore local customs and long-standing traditions.",
+                "example_vi": "Du khách có thể khám phá phong tục địa phương và những truyền thống lâu đời.",
+                "family": "customary (adj)"
+              },
+              {
+                "word": "observe",
+                "ipa": "/əbˈzɜːv/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "quan sát",
+                "example_en": "Students can directly observe historical objects and places mentioned in lessons.",
+                "example_vi": "Học sinh có thể quan sát trực tiếp hiện vật và địa điểm được nhắc đến trong bài học.",
+                "family": "observation (n)"
+              },
+              {
+                "word": "scenery",
+                "ipa": "/ˈsiː.nər.i/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "cảnh quan, phong cảnh",
+                "example_en": "Many historical sites have beautiful scenery and peaceful surroundings.",
+                "example_vi": "Nhiều di tích lịch sử có cảnh quan đẹp và không gian yên bình.",
+                "family": "scenic (adj)"
+              },
+              {
+                "word": "promote",
+                "ipa": "/prəˈməʊt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "quảng bá, thúc đẩy",
+                "example_en": "Travel companies promote famous places through attractive sightseeing tours.",
+                "example_vi": "Các công ty du lịch quảng bá địa điểm nổi tiếng qua các tour tham quan hấp dẫn.",
+                "family": "promotion (n), promotional (adj)"
+              },
+              {
+                "word": "pride",
+                "ipa": "/praɪd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "lòng tự hào",
+                "example_en": "Visiting historical sites helps young people develop a sense of national pride.",
+                "example_vi": "Tham quan di tích lịch sử giúp giới trẻ phát triển lòng tự hào dân tộc.",
+                "family": "proud (adj), proudly (adv)"
+              },
+              {
+                "word": "sacrifice",
+                "ipa": "/ˈsæk.rɪ.faɪs/",
+                "pos": "noun/verb",
+                "level": "B2",
+                "vi": "sự hy sinh",
+                "example_en": "They can better understand the sacrifices and contributions of previous generations.",
+                "example_vi": "Họ có thể hiểu rõ hơn những hy sinh và đóng góp của các thế hệ đi trước.",
+                "family": "sacrificial (adj)"
+              },
+              {
+                "word": "contribution",
+                "ipa": "/ˌkɒn.trɪˈbjuː.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự đóng góp",
+                "example_en": "Learning about ancestors' contributions helps students value national history.",
+                "example_vi": "Tìm hiểu về đóng góp của cha ông giúp học sinh trân trọng lịch sử dân tộc.",
+                "family": "contribute (v)"
+              },
+              {
+                "word": "preservation",
+                "ipa": "/ˌprez.əˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự bảo tồn, gìn giữ",
+                "example_en": "Visiting historical sites raises young people's awareness of cultural preservation.",
+                "example_vi": "Tham quan di tích lịch sử nâng cao nhận thức của giới trẻ về bảo tồn văn hóa.",
+                "family": "preserve (v)"
+              },
+              {
+                "word": "identity",
+                "ipa": "/aɪˈden.tə.ti/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "bản sắc",
+                "example_en": "Heritage activities help preserve cultural identity for younger generations.",
+                "example_vi": "Các hoạt động di sản giúp bảo tồn bản sắc văn hóa cho thế hệ trẻ.",
+                "family": "identify (v)"
+              },
+              {
+                "word": "income",
+                "ipa": "/ˈɪŋ.kʌm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thu nhập",
+                "example_en": "Local people can earn extra income by working as tour guides and selling products.",
+                "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ hướng dẫn du lịch và bán hàng.",
+                "family": "earnings (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "cause_history_culture",
+                "name": "NGUYÊN NHÂN 01–03: LỊCH SỬ, VĂN HÓA & GIÁO DỤC",
+                "icon": "🔍",
+                "badge": "Causes 01–03",
+                "items": [
+                  {
+                    "en": "historical sites / historical events / famous figures",
+                    "vi": "di tích lịch sử / sự kiện lịch sử / nhân vật nổi tiếng",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People visit historical sites to learn about historical events and famous figures.",
+                    "example_vi": "Mọi người tham quan di tích để tìm hiểu về sự kiện lịch sử và nhân vật nổi tiếng."
+                  },
+                  {
+                    "en": "important periods / historical objects / textbooks",
+                    "vi": "giai đoạn quan trọng / hiện vật lịch sử / sách giáo khoa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Viewing historical objects helps people understand important periods better than textbooks alone.",
+                    "example_vi": "Quan sát hiện vật lịch sử giúp hiểu rõ các giai đoạn quan trọng hơn chỉ đọc sách giáo khoa."
+                  },
+                  {
+                    "en": "experience different cultures / customs / architecture",
+                    "vi": "trải nghiệm văn hóa khác nhau / phong tục / kiến trúc",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Historical sites allow visitors to experience different cultures, customs, and architecture.",
+                    "example_vi": "Di tích lịch sử cho phép du khách trải nghiệm văn hóa, phong tục và kiến trúc khác nhau."
+                  },
+                  {
+                    "en": "lifestyles / cultural features / long-standing traditions",
+                    "vi": "lối sống / nét văn hóa đặc trưng / truyền thống lâu đời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can observe cultural features and learn about long-standing traditions.",
+                    "example_vi": "Du khách có thể quan sát nét văn hóa đặc trưng và tìm hiểu truyền thống lâu đời."
+                  },
+                  {
+                    "en": "educational purposes / educational trips / observe directly",
+                    "vi": "mục đích giáo dục / chuyến tham quan giáo dục / quan sát trực tiếp",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Schools organize educational trips so students can observe historical places directly.",
+                    "example_vi": "Nhà trường tổ chức chuyến tham quan giáo dục để học sinh quan sát trực tiếp."
+                  },
+                  {
+                    "en": "practical activities / increase interest in learning",
+                    "vi": "hoạt động thực tế / tăng hứng thú học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Practical activities make lessons more engaging and increase students' interest in learning.",
+                    "example_vi": "Các hoạt động thực tế làm bài học thú vị và tăng hứng thú học tập."
+                  }
+                ]
+              },
+              {
+                "id": "cause_relax_tourism",
+                "name": "NGUYÊN NHÂN 04–05: THƯ GIÃN, DU LỊCH & MẠNG XÃ HỘI",
+                "icon": "🧭",
+                "badge": "Causes 04–05",
+                "items": [
+                  {
+                    "en": "relax / enjoy new experiences / take a break from",
+                    "vi": "thư giãn / tận hưởng trải nghiệm mới / tạm rời xa",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visiting historical sites helps people take a break from daily work and enjoy new experiences.",
+                    "example_vi": "Tham quan di tích giúp mọi người tạm rời xa công việc hằng ngày và tận hưởng trải nghiệm mới."
+                  },
+                  {
+                    "en": "reduce stress / beautiful scenery / peaceful surroundings",
+                    "vi": "giảm căng thẳng / cảnh quan đẹp / không gian yên bình",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Beautiful scenery and peaceful surroundings help visitors relax and reduce stress.",
+                    "example_vi": "Cảnh quan đẹp và không gian yên bình giúp du khách thư giãn và giảm căng thẳng."
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visitors can take photos and explore new places with family or friends.",
+                    "example_vi": "Du khách có thể chụp ảnh và khám phá những địa điểm mới cùng gia đình hoặc bạn bè."
+                  },
+                  {
+                    "en": "tourism programs / social media / promote famous places",
+                    "vi": "chương trình du lịch / mạng xã hội / quảng bá địa điểm nổi tiếng",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Tourism programs and social media promote famous places to wider audiences.",
+                    "example_vi": "Các chương trình du lịch và mạng xã hội quảng bá những địa điểm nổi tiếng rộng rãi hơn."
+                  },
+                  {
+                    "en": "sightseeing tours / attractive travel programs",
+                    "vi": "các chuyến tham quan / chương trình du lịch hấp dẫn",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Travel companies attract visitors with sightseeing tours and attractive travel programs.",
+                    "example_vi": "Các công ty du lịch thu hút khách bằng các tour tham quan và chương trình du lịch hấp dẫn."
+                  },
+                  {
+                    "en": "reviews / visit in person",
+                    "vi": "đánh giá / trực tiếp đến tham quan",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Positive reviews on social media encourage people to visit historical sites in person.",
+                    "example_vi": "Những đánh giá tích cực trên mạng xã hội khuyến khích mọi người đến tham quan trực tiếp."
+                  }
+                ]
+              },
+              {
+                "id": "effect_youth",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 01–03: KIẾN THỨC, TỰ HÀO DÂN TỘC & BẢO TỒN",
+                "icon": "✨",
+                "badge": "Positive Effects (Youth)",
+                "items": [
+                  {
+                    "en": "historical knowledge / historical figures / textbook lessons",
+                    "vi": "kiến thức lịch sử / nhân vật lịch sử / bài học sách giáo khoa",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Practical experiences improve young people's historical knowledge and textbook lessons.",
+                    "example_vi": "Trải nghiệm thực tế nâng cao kiến thức lịch sử và giúp hiểu bài học sách giáo khoa hơn."
+                  },
+                  {
+                    "en": "practical experiences / remember information",
+                    "vi": "trải nghiệm thực tế / ghi nhớ thông tin",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Practical experiences help students remember historical information longer.",
+                    "example_vi": "Trải nghiệm thực tế giúp học sinh ghi nhớ thông tin lịch sử lâu hơn."
+                  },
+                  {
+                    "en": "national pride / previous generations / victories and achievements",
+                    "vi": "lòng tự hào dân tộc / các thế hệ trước / chiến công và thành tựu",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learning about the victories and achievements of previous generations builds national pride.",
+                    "example_vi": "Tìm hiểu chiến công và thành tựu của các thế hệ trước bồi đắp lòng tự hào dân tộc."
+                  },
+                  {
+                    "en": "sacrifices / contributions / traditional values",
+                    "vi": "sự hy sinh / những đóng góp / các giá trị truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Understanding past sacrifices and contributions inspires youth to protect traditional values.",
+                    "example_vi": "Thấu hiểu sự hy sinh và đóng góp của thế hệ trước truyền cảm hứng bảo vệ giá trị truyền thống."
+                  },
+                  {
+                    "en": "raise awareness / cultural preservation / future generations",
+                    "vi": "nâng cao nhận thức / bảo tồn văn hóa / thế hệ tương lai",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visits raise awareness of cultural preservation for future generations.",
+                    "example_vi": "Chuyến tham quan nâng cao nhận thức về bảo tồn văn hóa cho các thế hệ tương lai."
+                  },
+                  {
+                    "en": "protect historical sites / cause damage / cultural heritage",
+                    "vi": "bảo vệ di tích lịch sử / gây hư hại / di sản văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Young people learn to protect historical sites, avoid causing damage, and preserve cultural heritage.",
+                    "example_vi": "Giới trẻ học cách bảo vệ di tích, tránh gây hư hại và gìn giữ di sản văn hóa."
+                  }
+                ]
+              },
+              {
+                "id": "effect_society",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 04–05: DU LỊCH, VIỆC LÀM & BẢN SẮC XÃ HỘI",
+                "icon": "🏛️",
+                "badge": "Positive Effects (Society)",
+                "items": [
+                  {
+                    "en": "promote tourism / job opportunities / local businesses",
+                    "vi": "thúc đẩy du lịch / cơ hội việc làm / doanh nghiệp địa phương",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Visiting historical sites promotes tourism and creates job opportunities for local businesses.",
+                    "example_vi": "Tham quan di tích thúc đẩy du lịch và tạo cơ hội việc làm cho doanh nghiệp địa phương."
+                  },
+                  {
+                    "en": "earn more money / transport services / tour guides",
+                    "vi": "kiếm thêm tiền / dịch vụ vận chuyển / hướng dẫn viên du lịch",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Tourism boosts demand for hotels, transport services, and local tour guides.",
+                    "example_vi": "Du lịch tăng nhu cầu về khách sạn, dịch vụ vận chuyển và hướng dẫn viên du lịch."
+                  },
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Local residents can earn extra income by selling souvenirs and providing visitor services.",
+                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ bán sản phẩm và dịch vụ cho du khách."
+                  },
+                  {
+                    "en": "cultural identity / social connections / local traditions",
+                    "vi": "bản sắc văn hóa / sự gắn kết xã hội / truyền thống địa phương",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Heritage visits help preserve cultural identity, local traditions, and social connections.",
+                    "example_vi": "Tham quan di sản giúp bảo tồn bản sắc văn hóa, truyền thống địa phương và gắn kết xã hội."
+                  },
+                  {
+                    "en": "pass something on to / younger generations / share experiences",
+                    "vi": "truyền lại cho / thế hệ trẻ / chia sẻ trải nghiệm",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Historical sites pass cultural values on to younger generations as families share experiences together.",
+                    "example_vi": "Di tích lịch sử truyền lại giá trị văn hóa cho thế hệ trẻ khi gia đình cùng chia sẻ trải nghiệm."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Tham quan di tích lịch sử: Cách học sử sống động và nuôi dưỡng lòng tự hào dân tộc",
+                "summary": "Phân tích lợi ích giáo dục, bảo tồn di sản và phát triển du lịch bền vững khi học sinh và du khách đến thăm các di tích lịch sử.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Du lịch di sản tạo sinh kế cho cộng đồng địa phương và gắn kết thế hệ trẻ",
+                "summary": "Nêu bật những tác động tích cực về kinh tế, văn hóa và xã hội từ các hoạt động tham quan di tích và bảo tồn di sản.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO World Heritage Centre",
+                "title": "Why Visiting Cultural Heritage Sites Matters for Youth",
+                "summary": "Explores how heritage education fosters historical understanding, cultural pride, preservation awareness, and sustainable community tourism.",
+                "url": "https://whc.unesco.org/"
+              },
+              {
+                "source": "National Geographic Education",
+                "title": "Learning History Beyond the Textbook Through Field Trips",
+                "summary": "Highlights the positive educational and social impacts of experiencing museums, monuments, and ancient architecture in person.",
+                "url": "https://education.nationalgeographic.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 41,

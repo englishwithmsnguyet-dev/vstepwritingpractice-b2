@@ -2480,10 +2480,11 @@ function renderIdeaSelectionComponent(topic) {
       bLabel = "ẢNH HƯỞNG TIÊU CỰC";
       bIcon = "⚠️";
     } else if (subtype === "NGUYÊN NHÂN & ẢNH HƯỞNG") {
+      const isPositiveEffects = !!(topic.positive_effects || (topic.details && topic.details.positive_effects));
       bLabel = "NGUYÊN NHÂN";
-      dLabel = "ẢNH HƯỞNG / HỆ QUẢ";
+      dLabel = isPositiveEffects ? "ẢNH HƯỞNG TÍCH CỰC" : "ẢNH HƯỞNG / HỆ QUẢ";
       bIcon = "🔍";
-      dIcon = "⚠️";
+      dIcon = isPositiveEffects ? "✨" : "⚠️";
     } else if (subtype === "ẢNH HƯỞNG & GIẢI PHÁP") {
       bLabel = "ẢNH HƯỞNG / TÁC ĐỘNG";
       dLabel = "GIẢI PHÁP / BIỆN PHÁP";
@@ -4905,8 +4906,9 @@ function renderOutline() {
     const tags = (Array.isArray(currentTopic.tags) ? currentTopic.tags.join(', ') : (currentTopic.tags || '')).toLowerCase();
     if (tags.includes('effect') || tags.includes('impact')) {
       if (tags.includes('cause')) {
+        const isPosEff = !!(currentTopic.positive_effects || (currentTopic.details && currentTopic.details.positive_effects));
         benefitLabel = "CAUSES (NGUYÊN NHÂN)";
-        drawbackLabel = "EFFECTS (ẢNH HƯỞNG)";
+        drawbackLabel = isPosEff ? "POSITIVE EFFECTS (ẢNH HƯỞNG TÍCH CỰC)" : "EFFECTS (ẢNH HƯỞNG)";
       } else if (tags.includes('solution') || tags.includes('measure')) {
         benefitLabel = "EFFECTS (ẢNH HƯỞNG)";
         drawbackLabel = "SOLUTIONS (GIẢI PHÁP)";
