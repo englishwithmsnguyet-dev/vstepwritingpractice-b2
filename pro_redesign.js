@@ -620,6 +620,9 @@
       }
     } catch (e) {}
 
+    const hasHtmlTags = /<[a-z][\s\S]*>/i.test(promptVi);
+    const promptViRendered = hasHtmlTags ? promptVi : escapeHtml(promptVi).replace(/\n/g, '<br>');
+
     bodyEl.innerHTML = `
       <div class="master-outline-block" style="border-left-color: #6366f1;">
         <h4><i class="fa-solid fa-earth-americas"></i> Đề bài Tiếng Anh (VSTEP Task 2)</h4>
@@ -628,7 +631,7 @@
       ${promptVi ? `
         <div class="master-outline-block" style="border-left-color: #10b981;">
           <h4 style="color: #059669;"><i class="fa-solid fa-language"></i> Bản dịch Tiếng Việt tham khảo</h4>
-          <div style="white-space: pre-line; font-size: 0.94rem; line-height: 1.7; color: var(--text-secondary);">${escapeHtml(promptVi)}</div>
+          <div style="font-size: 0.94rem; line-height: 1.7; color: var(--text-secondary);">${promptViRendered}</div>
         </div>
       ` : ''}
     `;
