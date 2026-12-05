@@ -295795,7 +295795,785 @@ const ESSAY_DATA = [
         "title_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội: tích cực hay tiêu cực?",
         "context": "Social media has become an important platform where people share different aspects of their lives, including academic achievements, career progress, financial success, and personal milestones. Some people believe that sharing personal success on social media can motivate and inspire others to pursue their own goals. Others argue that such posts may encourage unhealthy comparisons, create social pressure, and make some people feel inadequate or inferior.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Mạng xã hội đã trở thành một nền tảng quan trọng nơi mọi người chia sẻ nhiều khía cạnh khác nhau trong cuộc sống, bao gồm thành tích học tập, tiến bộ nghề nghiệp, thành công tài chính và những cột mốc cá nhân. Một số người tin rằng việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo động lực và truyền cảm hứng cho người khác theo đuổi mục tiêu của riêng họ. Những người khác lập luận rằng những bài đăng như vậy có thể khuyến khích sự so sánh không lành mạnh, tạo áp lực xã hội và khiến một số người cảm thấy kém cỏi hoặc tự ti.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm trên và đưa ra ý kiến cá nhân của riêng bạn. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "sharing personal success on social media / posting personal achievements online",
+            "vi": "chia sẻ thành công cá nhân trên mạng xã hội / đăng tải thành tựu cá nhân trực tuyến"
+          },
+          {
+            "en": "broadcasting career and academic milestones on digital platforms",
+            "vi": "chia sẻ các cột mốc sự nghiệp và học tập trên nền tảng số"
+          },
+          {
+            "en": "inspiring and motivating others to pursue their goals",
+            "vi": "truyền cảm hứng và tạo động lực cho người khác theo đuổi mục tiêu"
+          },
+          {
+            "en": "creating unhealthy comparisons and social pressure",
+            "vi": "tạo ra sự so sánh không lành mạnh và áp lực xã hội"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "share personal success",
+              "vi": "chia sẻ thành công cá nhân"
+            },
+            {
+              "en": "inspire and motivate others",
+              "vi": "truyền cảm hứng và động lực cho người khác"
+            },
+            {
+              "en": "pursue one's goals",
+              "vi": "theo đuổi mục tiêu"
+            },
+            {
+              "en": "success stories",
+              "vi": "những câu chuyện thành công"
+            },
+            {
+              "en": "persistence",
+              "vi": "sự kiên trì"
+            },
+            {
+              "en": "develop one's potential",
+              "vi": "phát triển tiềm năng"
+            },
+            {
+              "en": "unhealthy comparisons",
+              "vi": "sự so sánh không lành mạnh"
+            },
+            {
+              "en": "social pressure",
+              "vi": "áp lực xã hội"
+            },
+            {
+              "en": "feel inferior",
+              "vi": "cảm thấy tự ti, thấp kém"
+            },
+            {
+              "en": "unrealistic standards",
+              "vi": "những tiêu chuẩn không thực tế"
+            },
+            {
+              "en": "seek recognition",
+              "vi": "tìm kiếm sự công nhận"
+            },
+            {
+              "en": "others' approval",
+              "vi": "sự công nhận của người khác"
+            },
+            {
+              "en": "anxiety and dissatisfaction",
+              "vi": "sự lo âu và bất mãn"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: CHIA SẺ THÀNH CÔNG CÁ NHÂN CÓ THỂ TRUYỀN CẢM HỨNG VÀ TẠO ĐỘNG LỰC",
+                "point_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể truyền cảm hứng và tạo động lực cho người khác theo đuổi mục tiêu của họ.",
+                "point_en": "Sharing personal success on social media can inspire and motivate others to pursue their goals.",
+                "point_collocations": [
+                  {
+                    "en": "share personal success",
+                    "vi": "chia sẻ thành công cá nhân"
+                  },
+                  {
+                    "en": "inspire and motivate others",
+                    "vi": "truyền cảm hứng và động lực cho người khác"
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu"
+                  }
+                ],
+                "evidence_vi": "Những câu chuyện thành công có thể khuyến khích mọi người nỗ lực hơn trong học tập và công việc. Mọi người có thể học hỏi kinh nghiệm và phương pháp từ những người đã đạt được thành tựu. Những thành tựu được chia sẻ có thể giúp người khác tin tưởng hơn vào khả năng của bản thân. Những câu chuyện vượt qua khó khăn có thể giúp mọi người không dễ dàng từ bỏ mục tiêu. Những bài đăng tích cực có thể tạo ra một môi trường trực tuyến khuyến khích sự phát triển và tiến bộ.",
+                "evidence_en": "Success stories can encourage people to work harder in their studies and careers. People can learn useful experiences and methods from successful individuals. Shared achievements can help others believe more in their own abilities. Stories about overcoming difficulties can encourage people not to give up on their goals easily. Positive posts can create an online environment that encourages growth and improvement.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "success stories",
+                      "vi": "những câu chuyện thành công"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn from experience",
+                      "vi": "học hỏi từ kinh nghiệm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal achievements",
+                      "vi": "thành tựu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcome difficulties",
+                      "vi": "vượt qua khó khăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "growth and improvement",
+                      "vi": "sự phát triển và tiến bộ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "share personal success",
+                    "vi": "chia sẻ thành công cá nhân"
+                  },
+                  {
+                    "en": "inspire and motivate others",
+                    "vi": "truyền cảm hứng và động lực cho người khác"
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu"
+                  },
+                  {
+                    "en": "success stories",
+                    "vi": "những câu chuyện thành công"
+                  },
+                  {
+                    "en": "learn from experience",
+                    "vi": "học hỏi từ kinh nghiệm"
+                  },
+                  {
+                    "en": "personal achievements",
+                    "vi": "thành tựu cá nhân"
+                  },
+                  {
+                    "en": "overcome difficulties",
+                    "vi": "vượt qua khó khăn"
+                  },
+                  {
+                    "en": "growth and improvement",
+                    "vi": "sự phát triển và tiến bộ"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: CHIA SẺ THÀNH CÔNG CÁ NHÂN CÓ THỂ TẠO RA SỰ SO SÁNH KHÔNG LÀNH MẠNH VÀ ÁP LỰC XÃ HỘI",
+                "point_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội.",
+                "point_en": "Sharing personal success on social media can create unhealthy comparisons and social pressure.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy comparisons",
+                    "vi": "sự so sánh không lành mạnh"
+                  },
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể so sánh thành tích của bản thân với thành công của người khác và cảm thấy tự ti. Những bài đăng về thành công có thể khiến một số người cảm thấy áp lực phải đạt được những mục tiêu tương tự. Mọi người có thể cảm thấy cuộc sống của mình kém thú vị khi nhìn thấy những thành tựu của người khác. Một số người có thể chạy theo sự công nhận trên mạng xã hội thay vì tập trung vào những mục tiêu thực sự quan trọng. Việc thường xuyên so sánh bản thân với người khác có thể gây căng thẳng và ảnh hưởng đến sức khỏe tinh thần.",
+                "evidence_en": "People may compare their achievements with others' success and feel inferior. Posts about success can make some people feel pressured to achieve similar goals. People may feel that their lives are less interesting when they see others' achievements. Some people may seek recognition on social media instead of focusing on their truly important goals. Frequently comparing themselves with others can cause stress and affect people's mental health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel inferior",
+                      "vi": "cảm thấy tự ti, thấp kém"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel pressured",
+                      "vi": "cảm thấy bị áp lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "others' achievements",
+                      "vi": "thành tựu của người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "seek recognition",
+                      "vi": "tìm kiếm sự công nhận"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental health",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unhealthy comparisons",
+                    "vi": "sự so sánh không lành mạnh"
+                  },
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội"
+                  },
+                  {
+                    "en": "feel inferior",
+                    "vi": "cảm thấy tự ti, thấp kém"
+                  },
+                  {
+                    "en": "feel pressured",
+                    "vi": "cảm thấy bị áp lực"
+                  },
+                  {
+                    "en": "others' achievements",
+                    "vi": "thành tựu của người khác"
+                  },
+                  {
+                    "en": "seek recognition",
+                    "vi": "tìm kiếm sự công nhận"
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: SHARING PERSONAL SUCCESS CAN MOTIVATE AND INSPIRE OTHERS",
+                "point_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể truyền cảm hứng và tạo động lực cho người khác theo đuổi mục tiêu của họ.",
+                "point_en": "Sharing personal success on social media can inspire and motivate others to pursue their goals.",
+                "point_collocations": [
+                  {
+                    "en": "share personal success",
+                    "vi": "chia sẻ thành công cá nhân"
+                  },
+                  {
+                    "en": "inspire and motivate others",
+                    "vi": "truyền cảm hứng và động lực cho người khác"
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu"
+                  }
+                ],
+                "evidence_vi": "Những câu chuyện thành công có thể khuyến khích mọi người đặt ra mục tiêu cao hơn và nỗ lực đạt được chúng. Mọi người có thể học hỏi những kinh nghiệm thực tế và chiến lược hiệu quả từ người khác. Những thành tựu được chia sẻ có thể giúp người khác nhận ra rằng sự kiên trì có thể mang lại kết quả tích cực. Những câu chuyện vượt qua thất bại có thể truyền động lực cho những người đang gặp khó khăn trong cuộc sống. Những bài đăng về thành công có thể khuyến khích mọi người khám phá khả năng và phát triển tiềm năng của bản thân. Việc chia sẻ thành tựu cũng có thể tạo ra sự kết nối giữa những người có cùng mục tiêu và sở thích.",
+                "evidence_en": "Success stories can encourage people to set higher goals and work hard to achieve them. People can learn practical experiences and effective strategies from others. Shared achievements can help others realize that persistence can lead to positive results. Stories about overcoming failure can motivate people who are facing difficulties in life. Posts about success can encourage people to explore their abilities and develop their potential. Sharing achievements can also create connections among people with similar goals and interests.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "success stories",
+                      "vi": "những câu chuyện thành công"
+                    },
+                    {
+                      "en": "set higher goals",
+                      "vi": "đặt mục tiêu cao hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn from experience",
+                      "vi": "học hỏi từ kinh nghiệm"
+                    },
+                    {
+                      "en": "effective strategies",
+                      "vi": "chiến lược hiệu quả"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal achievements",
+                      "vi": "thành tựu cá nhân"
+                    },
+                    {
+                      "en": "persistence",
+                      "vi": "sự kiên trì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcome difficulties",
+                      "vi": "vượt qua khó khăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop one's potential",
+                      "vi": "phát triển tiềm năng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create connections",
+                      "vi": "tạo sự kết nối"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "share personal success",
+                    "vi": "chia sẻ thành công cá nhân"
+                  },
+                  {
+                    "en": "inspire and motivate others",
+                    "vi": "truyền cảm hứng và động lực cho người khác"
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu"
+                  },
+                  {
+                    "en": "success stories",
+                    "vi": "những câu chuyện thành công"
+                  },
+                  {
+                    "en": "set higher goals",
+                    "vi": "đặt mục tiêu cao hơn"
+                  },
+                  {
+                    "en": "learn from experience",
+                    "vi": "học hỏi từ kinh nghiệm"
+                  },
+                  {
+                    "en": "effective strategies",
+                    "vi": "chiến lược hiệu quả"
+                  },
+                  {
+                    "en": "personal achievements",
+                    "vi": "thành tựu cá nhân"
+                  },
+                  {
+                    "en": "persistence",
+                    "vi": "sự kiên trì"
+                  },
+                  {
+                    "en": "overcome difficulties",
+                    "vi": "vượt qua khó khăn"
+                  },
+                  {
+                    "en": "develop one's potential",
+                    "vi": "phát triển tiềm năng"
+                  },
+                  {
+                    "en": "create connections",
+                    "vi": "tạo sự kết nối"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: SHARING PERSONAL SUCCESS CAN CREATE UNHEALTHY COMPARISONS AND SOCIAL PRESSURE",
+                "point_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội.",
+                "point_en": "Sharing personal success on social media can create unhealthy comparisons and social pressure.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy comparisons",
+                    "vi": "sự so sánh không lành mạnh"
+                  },
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể cảm thấy bản thân kém thành công khi liên tục nhìn thấy những thành tựu nổi bật của người khác. Những bài đăng về thành công có thể tạo ra áp lực cạnh tranh và khiến mọi người phải đạt được những tiêu chuẩn không thực tế. Một số người có thể mất tự tin vì họ cho rằng bản thân đang tụt lại phía sau bạn bè và những người cùng trang lứa. Mọi người có thể tập trung quá nhiều vào hình ảnh cá nhân và sự công nhận từ người khác thay vì những giá trị thực sự của cuộc sống. Việc chạy theo thành công của người khác có thể khiến mọi người đưa ra những quyết định vội vàng về học tập, công việc hoặc tài chính. Sự so sánh thường xuyên có thể gây lo âu, bất mãn và ảnh hưởng tiêu cực đến sức khỏe tinh thần.",
+                "evidence_en": "People may feel less successful when they constantly see others' impressive achievements. Posts about success can create competitive pressure and make people meet unrealistic standards. Some people may lose confidence because they believe they are falling behind their friends and peers. People may focus too much on their public image and others' approval instead of the real values of life. Following other people's success may lead people to make rushed decisions about their studies, careers, or finances. Frequent comparisons can cause anxiety and dissatisfaction, and they can negatively affect mental health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impressive achievements",
+                      "vi": "thành tựu nổi bật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unrealistic standards",
+                      "vi": "những tiêu chuẩn không thực tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose confidence",
+                      "vi": "mất tự tin"
+                    },
+                    {
+                      "en": "fall behind others",
+                      "vi": "tụt lại phía sau người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public image",
+                      "vi": "hình ảnh cá nhân trước công chúng"
+                    },
+                    {
+                      "en": "others' approval",
+                      "vi": "sự công nhận của người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rushed decisions",
+                      "vi": "những quyết định vội vàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "anxiety and dissatisfaction",
+                      "vi": "sự lo âu và bất mãn"
+                    },
+                    {
+                      "en": "mental health",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unhealthy comparisons",
+                    "vi": "sự so sánh không lành mạnh"
+                  },
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội"
+                  },
+                  {
+                    "en": "impressive achievements",
+                    "vi": "thành tựu nổi bật"
+                  },
+                  {
+                    "en": "unrealistic standards",
+                    "vi": "những tiêu chuẩn không thực tế"
+                  },
+                  {
+                    "en": "lose confidence",
+                    "vi": "mất tự tin"
+                  },
+                  {
+                    "en": "fall behind others",
+                    "vi": "tụt lại phía sau người khác"
+                  },
+                  {
+                    "en": "public image",
+                    "vi": "hình ảnh cá nhân trước công chúng"
+                  },
+                  {
+                    "en": "others' approval",
+                    "vi": "sự công nhận của người khác"
+                  },
+                  {
+                    "en": "rushed decisions",
+                    "vi": "những quyết định vội vàng"
+                  },
+                  {
+                    "en": "anxiety and dissatisfaction",
+                    "vi": "sự lo âu và bất mãn"
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ]
+              }
+            ]
+          },
+          "personal_opinion_b1": {
+            "vi": "Tôi đồng ý với quan điểm thứ nhất vì việc chia sẻ thành công có thể truyền cảm hứng và động lực cho người khác. Tuy nhiên, mọi người không nên so sánh bản thân với người khác.",
+            "en": "I agree with View 1 because sharing success can inspire and motivate others. However, people should not compare themselves with others."
+          },
+          "personal_opinion_b2": {
+            "vi": "Tôi cho rằng việc chia sẻ thành công cá nhân trên mạng xã hội mang lại nhiều lợi ích vì nó có thể truyền cảm hứng và động lực cho người khác. Tuy nhiên, mọi người không nên so sánh bản thân với những thành tựu được đăng tải trên mạng xã hội vì mỗi người có hoàn cảnh và hành trình phát triển riêng.",
+            "en": "I believe that sharing personal success on social media brings many benefits because it can inspire and motivate others. However, people should not compare themselves with achievements posted online because everyone has different circumstances and personal journeys."
+          },
+          "sample_b1": "Nowadays, social media has become a popular place where people share their academic achievements, career progress, and personal milestones. Some people believe that sharing personal success online can inspire and motivate others, while others argue that it creates unhealthy comparisons and social pressure. This essay will discuss both views and give my own opinion.\n\nOn the one hand, sharing personal success on social media can inspire and motivate others to pursue their goals. Success stories can encourage people to work harder in their studies and careers. In addition, people can learn useful experiences and methods from successful individuals. Shared achievements can also help others believe more in their own abilities, while stories about overcoming difficulties can encourage people not to give up on their goals easily. Finally, positive posts can create an online environment that encourages growth and improvement.\n\nOn the other hand, sharing personal success on social media can create unhealthy comparisons and social pressure. People may compare their achievements with others' success and feel inferior. Posts about success can make some people feel pressured to achieve similar goals, and they may feel that their lives are less interesting when they see others' achievements. Furthermore, some people may seek recognition on social media instead of focusing on their truly important goals. As a result, frequently comparing themselves with others can cause stress and affect people's mental health.\n\nIn conclusion, both views have reasonable arguments. From my perspective, I agree with View 1 because sharing success can inspire and motivate others. However, people should not compare themselves with others.",
+          "translation_b1": "Ngày nay, mạng xã hội đã trở thành một không gian phổ biến nơi mọi người chia sẻ thành tích học tập, tiến bộ trong sự nghiệp và những cột mốc cá nhân. Một số người tin rằng việc chia sẻ thành công cá nhân trực tuyến có thể truyền cảm hứng và tạo động lực cho người khác, trong khi những người khác cho rằng nó tạo ra sự so sánh không lành mạnh và áp lực xã hội. Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.\n\nMột mặt, việc chia sẻ thành công cá nhân trên mạng xã hội có thể truyền cảm hứng và tạo động lực cho người khác theo đuổi mục tiêu của họ. Những câu chuyện thành công có thể khuyến khích mọi người nỗ lực hơn trong học tập và công việc. Bên cạnh đó, mọi người có thể học hỏi kinh nghiệm và phương pháp hữu ích từ những người đã đạt được thành tựu. Những thành tựu được chia sẻ cũng giúp người khác tin tưởng hơn vào khả năng của bản thân, trong khi những câu chuyện vượt qua khó khăn khuyến khích họ không dễ dàng từ bỏ mục tiêu. Cuối cùng, những bài đăng tích cực có thể tạo ra một môi trường trực tuyến khuyến khích sự phát triển và tiến bộ.\n\nMặt khác, việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội. Mọi người có thể so sánh thành tích của bản thân với thành công của người khác và cảm thấy tự ti. Những bài đăng về thành công có thể khiến một số người cảm thấy áp lực phải đạt được những mục tiêu tương tự, và họ có thể thấy cuộc sống của mình kém thú vị khi nhìn thấy thành tựu của người khác. Hơn nữa, một số người có thể chạy theo sự công nhận trên mạng xã hội thay vì tập trung vào những mục tiêu thực sự quan trọng. Kết quả là việc thường xuyên so sánh bản thân với người khác có thể gây căng thẳng và ảnh hưởng đến sức khỏe tinh thần.\n\nTóm lại, cả hai quan điểm đều có những lập luận hợp lý. Theo quan điểm của tôi, tôi đồng ý với quan điểm thứ nhất vì việc chia sẻ thành công có thể truyền cảm hứng và động lực cho người khác. Tuy nhiên, mọi người không nên so sánh bản thân với người khác.",
+          "sample_b2": "In today's digital age, social media serves as a prominent platform where individuals frequently broadcast their academic milestones, career promotions, and financial achievements. While many observers argue that posting personal success stories inspires and motivates others, critics contend that such content fosters unhealthy comparisons and intensifies social pressure. This essay will examine both perspectives before presenting my own viewpoint.\n\nOn the one hand, sharing personal success on social media can inspire and motivate others to pursue their goals. Success stories can encourage people to set higher goals and work hard to achieve them, while enabling audiences to learn practical experiences and effective strategies from others. Furthermore, shared achievements can help others realize that persistence can lead to positive results, and stories about overcoming failure can motivate people who are facing difficulties in life. In addition, posts about success can encourage people to explore their abilities and develop their potential. Finally, sharing achievements can also create meaningful connections among people with similar goals and interests.\n\nOn the other hand, sharing personal success on social media can create unhealthy comparisons and social pressure. People may feel less successful when they constantly see others' impressive achievements. Such posts can create competitive pressure and push individuals to meet unrealistic standards, causing some people to lose confidence because they believe they are falling behind their friends and peers. Moreover, people may focus too much on their public image and others' approval instead of the real values of life, and following other people's success may lead them to make rushed decisions about their studies, careers, or finances. Ultimately, frequent comparisons can cause anxiety and dissatisfaction, and they can negatively affect mental health.\n\nIn conclusion, although sharing accomplishments online carries clear psychological risks, I believe that sharing personal success on social media brings many benefits because it can inspire and motivate others. However, people should not compare themselves with achievements posted online because everyone has different circumstances and personal journeys.",
+          "translation_b2": "Trong thời đại kỹ thuật số ngày nay, mạng xã hội là một nền tảng nổi bật nơi các cá nhân thường xuyên chia sẻ cột mốc học tập, sự thăng tiến nghề nghiệp và thành tựu tài chính. Trong khi nhiều người cho rằng việc đăng tải câu chuyện thành công cá nhân truyền cảm hứng và tạo động lực cho người khác, những ý kiến phản biện lại khẳng định nội dung này thúc đẩy sự so sánh không lành mạnh và gia tăng áp lực xã hội. Bài luận này sẽ phân tích cả hai góc nhìn trước khi nêu quan điểm cá nhân của tôi.\n\nMột mặt, việc chia sẻ thành công cá nhân trên mạng xã hội có thể truyền cảm hứng và tạo động lực cho người khác theo đuổi mục tiêu của họ. Những câu chuyện thành công có thể khuyến khích mọi người đặt ra mục tiêu cao hơn và nỗ lực đạt được chúng, đồng thời giúp người xem học hỏi những kinh nghiệm thực tế và chiến lược hiệu quả từ người khác. Hơn nữa, những thành tựu được chia sẻ giúp mọi người nhận ra rằng sự kiên trì có thể mang lại kết quả tích cực, còn những câu chuyện vượt qua thất bại có thể truyền động lực cho người đang gặp khó khăn trong cuộc sống. Thêm vào đó, các bài đăng về thành công khuyến khích mọi người khám phá khả năng và phát triển tiềm năng của bản thân. Cuối cùng, chia sẻ thành tựu còn tạo ra sự kết nối ý nghĩa giữa những người có cùng mục tiêu và sở thích.\n\nMặt khác, việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội. Mọi người có thể cảm thấy bản thân kém thành công khi liên tục nhìn thấy những thành tựu nổi bật của người khác. Những bài đăng như vậy có thể tạo ra áp lực cạnh tranh và khiến mọi người chạy theo những tiêu chuẩn không thực tế, làm một số người mất tự tin vì cho rằng mình đang tụt lại phía sau bạn bè và người cùng trang lứa. Hơn thế nữa, mọi người có thể tập trung quá mức vào hình ảnh cá nhân và sự công nhận từ người khác thay vì những giá trị thực sự của cuộc sống, và việc chạy theo thành công của người khác có thể dẫn đến những quyết định vội vàng về học tập, công việc hoặc tài chính. Sau cùng, sự so sánh thường xuyên có thể gây lo âu, bất mãn và ảnh hưởng tiêu cực đến sức khỏe tinh thần.\n\nTóm lại, dù việc chia sẻ thành tựu trực tuyến tiềm ẩn những rủi ro tâm lý rõ rệt, tôi cho rằng việc chia sẻ thành công cá nhân trên mạng xã hội mang lại nhiều lợi ích vì nó có thể truyền cảm hứng và động lực cho người khác. Tuy nhiên, mọi người không nên so sánh bản thân với những thành tựu được đăng tải trên mạng xã hội vì mỗi người có hoàn cảnh và hành trình phát triển riêng.",
+          "vocab_step": {
+            "theme": "Sharing Personal Success on Social Media — Chia sẻ thành công cá nhân trên mạng xã hội",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát 2 luồng quan điểm (View 1: Truyền cảm hứng & tạo động lực vs. View 2: So sánh không lành mạnh & áp lực xã hội) cho cả B1 và B2.",
+            "single_words": [
+              {
+                "word": "inspire",
+                "ipa": "/ɪnˈspaɪər/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "truyền cảm hứng",
+                "example_en": "Sharing personal success on social media can inspire and motivate others.",
+                "example_vi": "Chia sẻ thành công cá nhân trên mạng xã hội có thể truyền cảm hứng và động lực cho người khác.",
+                "family": "inspiration (n), inspiring (adj)"
+              },
+              {
+                "word": "pursue",
+                "ipa": "/pəˈsjuː/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "theo đuổi (mục tiêu, sự nghiệp)",
+                "example_en": "Success stories motivate young people to pursue their goals.",
+                "example_vi": "Những câu chuyện thành công tạo động lực cho người trẻ theo đuổi mục tiêu của mình.",
+                "family": "pursuit (n)"
+              },
+              {
+                "word": "achievement",
+                "ipa": "/əˈtʃiːv.mənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thành tựu, thành tích",
+                "example_en": "Shared achievements can help others believe more in their own abilities.",
+                "example_vi": "Những thành tựu được chia sẻ có thể giúp người khác tin tưởng hơn vào khả năng của bản thân.",
+                "family": "achieve (v), achievable (adj)"
+              },
+              {
+                "word": "persistence",
+                "ipa": "/pəˈsɪs.təns/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự kiên trì, bền bỉ",
+                "example_en": "Shared achievements help others realize that persistence can lead to positive results.",
+                "example_vi": "Những thành tựu được chia sẻ giúp người khác nhận ra sự kiên trì có thể mang lại kết quả tích cực.",
+                "family": "persist (v), persistent (adj)"
+              },
+              {
+                "word": "potential",
+                "ipa": "/pəˈten.ʃəl/",
+                "pos": "noun/adj",
+                "level": "B2",
+                "vi": "tiềm năng",
+                "example_en": "Positive posts encourage learners to explore their abilities and develop their potential.",
+                "example_vi": "Những bài đăng tích cực khuyến khích người học khám phá khả năng và phát triển tiềm năng.",
+                "family": "potentially (adv)"
+              },
+              {
+                "word": "comparison",
+                "ipa": "/kəmˈpær.ɪ.sən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự so sánh",
+                "example_en": "Online success posts can create unhealthy comparisons among young users.",
+                "example_vi": "Các bài đăng thành công trực tuyến có thể tạo ra sự so sánh không lành mạnh ở người dùng trẻ.",
+                "family": "compare (v), comparative (adj)"
+              },
+              {
+                "word": "inferior",
+                "ipa": "/ɪnˈfɪə.ri.ər/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thấp kém, tự ti",
+                "example_en": "People may compare their achievements with others' success and feel inferior.",
+                "example_vi": "Mọi người có thể so sánh thành tích của bản thân với thành công của người khác và cảm thấy tự ti.",
+                "family": "inferiority (n)"
+              },
+              {
+                "word": "unrealistic",
+                "ipa": "/ˌʌn.rɪəˈlɪs.tɪk/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không thực tế, phi thực tế",
+                "example_en": "Social media posts can pressure people into meeting unrealistic standards.",
+                "example_vi": "Các bài đăng mạng xã hội có thể gây áp lực buộc mọi người đạt tiêu chuẩn không thực tế.",
+                "family": "realistic (adj), reality (n)"
+              },
+              {
+                "word": "peer",
+                "ipa": "/pɪər/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "người cùng trang lứa, bạn đồng lứa",
+                "example_en": "Some people lose confidence when they feel they are falling behind their peers.",
+                "example_vi": "Một số người mất tự tin khi cho rằng mình đang tụt lại phía sau bạn bè cùng trang lứa.",
+                "family": "peer pressure (n.phr)"
+              },
+              {
+                "word": "recognition",
+                "ipa": "/ˌrek.əɡˈnɪʃ.ən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự công nhận",
+                "example_en": "Some users seek recognition online instead of focusing on truly important goals.",
+                "example_vi": "Một số người dùng chạy theo sự công nhận trên mạng thay vì tập trung vào mục tiêu thực sự quan trọng.",
+                "family": "recognize (v), recognizable (adj)"
+              },
+              {
+                "word": "approval",
+                "ipa": "/əˈpruː.vəl/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự tán thành, sự công nhận của người khác",
+                "example_en": "People may focus too much on their public image and others' approval.",
+                "example_vi": "Mọi người có thể tập trung quá nhiều vào hình ảnh cá nhân và sự công nhận của người khác.",
+                "family": "approve (v), disapprove (v)"
+              },
+              {
+                "word": "dissatisfaction",
+                "ipa": "/ˌdɪs.sæt.ɪsˈfæk.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự bất mãn, không hài lòng",
+                "example_en": "Frequent comparisons can cause anxiety and dissatisfaction.",
+                "example_vi": "Sự so sánh thường xuyên có thể gây ra lo âu và bất mãn.",
+                "family": "dissatisfied (adj), satisfy (v)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "view1_inspire",
+                "name": "VIEW 01: TRUYỀN CẢM HỨNG & TẠO ĐỘNG LỰC",
+                "icon": "🌟",
+                "badge": "View 1",
+                "items": [
+                  {
+                    "en": "share personal success",
+                    "vi": "chia sẻ thành công cá nhân",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Sharing personal success on social media can motivate many young people.",
+                    "example_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo động lực cho nhiều người trẻ."
+                  },
+                  {
+                    "en": "inspire and motivate others",
+                    "vi": "truyền cảm hứng và động lực cho người khác",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Positive posts can inspire and motivate others to pursue their goals.",
+                    "example_vi": "Các bài đăng tích cực có thể truyền cảm hứng và động lực cho người khác theo đuổi mục tiêu."
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Encouraging stories help people pursue their goals with confidence.",
+                    "example_vi": "Những câu chuyện tích cực giúp mọi người tự tin theo đuổi mục tiêu."
+                  },
+                  {
+                    "en": "success stories / learn from experience",
+                    "vi": "những câu chuyện thành công / học hỏi từ kinh nghiệm",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People can read success stories and learn from others' practical experience.",
+                    "example_vi": "Mọi người có thể đọc câu chuyện thành công và học hỏi từ kinh nghiệm thực tế của người khác."
+                  },
+                  {
+                    "en": "personal achievements / overcome difficulties",
+                    "vi": "thành tựu cá nhân / vượt qua khó khăn",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Stories about personal achievements and overcoming difficulties encourage persistence.",
+                    "example_vi": "Những câu chuyện về thành tựu cá nhân và vượt qua khó khăn khuyến khích sự kiên trì."
+                  },
+                  {
+                    "en": "persistence / develop one's potential",
+                    "vi": "sự kiên trì / phát triển tiềm năng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Persistence helps learners explore their abilities and develop their potential.",
+                    "example_vi": "Sự kiên trì giúp người học khám phá năng lực và phát triển tiềm năng của bản thân."
+                  },
+                  {
+                    "en": "create connections",
+                    "vi": "tạo sự kết nối",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Sharing achievements can create connections among people with similar goals.",
+                    "example_vi": "Chia sẻ thành tựu có thể tạo sự kết nối giữa những người có cùng mục tiêu."
+                  }
+                ]
+              },
+              {
+                "id": "view2_pressure",
+                "name": "VIEW 02: SO SÁNH KHÔNG LÀNH MẠNH & ÁP LỰC XÃ HỘI",
+                "icon": "⚠️",
+                "badge": "View 2",
+                "items": [
+                  {
+                    "en": "unhealthy comparisons / social pressure",
+                    "vi": "sự so sánh không lành mạnh / áp lực xã hội",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Posting achievements online can create unhealthy comparisons and social pressure.",
+                    "example_vi": "Đăng tải thành tựu trên mạng có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội."
+                  },
+                  {
+                    "en": "feel inferior / feel pressured",
+                    "vi": "cảm thấy tự ti, thấp kém / cảm thấy bị áp lực",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Comparing themselves with others can make users feel inferior and pressured.",
+                    "example_vi": "So sánh bản thân với người khác có thể khiến người dùng cảm thấy tự ti và bị áp lực."
+                  },
+                  {
+                    "en": "unrealistic standards",
+                    "vi": "những tiêu chuẩn không thực tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Success posts can push people to meet unrealistic standards.",
+                    "example_vi": "Những bài đăng thành công có thể thúc ép mọi người đạt những tiêu chuẩn không thực tế."
+                  },
+                  {
+                    "en": "lose confidence / fall behind others",
+                    "vi": "mất tự tin / tụt lại phía sau người khác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Some people lose confidence because they think they are falling behind others.",
+                    "example_vi": "Một số người mất tự tin vì cho rằng bản thân đang tụt lại phía sau người khác."
+                  },
+                  {
+                    "en": "seek recognition / public image / others' approval",
+                    "vi": "tìm kiếm sự công nhận / hình ảnh cá nhân / sự công nhận của người khác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Focusing too much on public image and others' approval makes people seek recognition endlessly.",
+                    "example_vi": "Tập trung quá mức vào hình ảnh cá nhân và sự công nhận của người khác khiến người ta chạy theo sự công nhận."
+                  },
+                  {
+                    "en": "mental health / anxiety and dissatisfaction",
+                    "vi": "sức khỏe tinh thần / sự lo âu và bất mãn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Frequent comparisons can cause anxiety and dissatisfaction and harm mental health.",
+                    "example_vi": "Sự so sánh thường xuyên có thể gây lo âu, bất mãn và ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Áp lực đồng trang lứa (Peer Pressure) khi nhìn thấy thành công của người khác trên mạng xã hội",
+                "summary": "Phân tích hai mặt của việc chia sẻ thành tựu cá nhân trên mạng xã hội: vừa là nguồn cảm hứng học hỏi, vừa dễ gây tâm lý so sánh và lo âu.",
+                "url": "https://vnexpress.net/doi-song"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Biến thành công của người khác thành động lực thay vì áp lực",
+                "summary": "Các chuyên gia tâm lý chia sẻ cách tiếp nhận thông tin tích cực trên mạng xã hội mà không đánh mất sự tự tin vào hành trình riêng của bản thân.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "Psychology Today",
+                "title": "Social Media, Inspiration, and Upward Social Comparison",
+                "summary": "Explores when seeing others' accomplishments motivates self-improvement and when constant comparison triggers anxiety and lowered self-esteem.",
+                "url": "https://www.psychologytoday.com/"
+              },
+              {
+                "source": "BBC Future",
+                "title": "How Social Media Shapes Our Sense of Success",
+                "summary": "Examines highlight-reel culture, realistic goal-setting, and healthy digital habits for young adults.",
+                "url": "https://www.bbc.com/future"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 10,
