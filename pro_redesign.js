@@ -1580,33 +1580,166 @@
     return pool;
   }
 
-  function phraseMatchesSentence(phraseEn, phraseVi, normEn, normVi, enWords, enStems) {
-    const cleanEn = String(phraseEn || '').replace(/\(.*?\)/g, '').replace(/\/.*/g, '').toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
-    const cleanVi = String(phraseVi || '').replace(/\(.*?\)/g, '').replace(/\/.*/g, '').toLowerCase().trim();
-    if (!cleanEn) return false;
+  const HINT_FUNC_WORDS = new Set([
+    'a', 'an', 'the', 'to', 'of', 'in', 'on', 'at', 'for', 'with', 'by', 'from', 'into', 'about', 'as', 'and', 'or',
+    'sb', 'sth', 'someone', 'something', 'somebody', 'one', 'ones', 'their', 'his', 'her', 'its', 'our', 'my', 'your',
+    'them', 'themselves', 'himself', 'herself', 'ourselves', 'yourself', 'yourselves', 'be', 'is', 'are', 'was', 'were', 'been'
+  ]);
 
-    // 1. Direct phrase match in English sentence
-    if ((' ' + normEn + ' ').includes(' ' + cleanEn + ' ')) return true;
+  function stemForHint(w) {
+    let s = stemEnWord(w);
+    if (s.length >= 4 && s.endsWith('e') && !s.endsWith('ee')) {
+      s = s.slice(0, -1);
+    }
+    return s;
+  }
 
-    // 2. Stemmed word sequence match in English sentence
-    const pWords = cleanEn.split(/\s+/).filter(w => w.length > 1 && !['sb', 'sth', 'to', 'a', 'an', 'the', 'of'].includes(w));
-    if (pWords.length >= 2) {
-      const pStems = pWords.map(stemEnWord);
-      let matched = 0;
-      pStems.forEach(ps => {
-        if (enStems.includes(ps) || enWords.includes(ps)) matched++;
-      });
-      if (matched === pStems.length) return true;
-    } else if (pWords.length === 1 && pWords[0].length >= 4) {
-      const ps = stemEnWord(pWords[0]);
-      if (enWords.includes(pWords[0]) || enStems.includes(ps)) return true;
+  function getHintCoreStems(phraseEn) {
+    const clean = String(phraseEn || '')
+      .replace(/\(.*?\)/g, ' ')
+      .replace(/\/.*/g, ' ')
+      .replace(/\.{2,}|…/g, ' ')
+      .toLowerCase()
+      .replace(/\bone['’]s\b/g, ' ')
+      .replace(/[^a-z0-9\s-]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const words = clean.split(/\s+/).filter(Boolean);
+    const core = words.filter(w => w.length > 1 && !HINT_FUNC_WORDS.has(w)).map(stemForHint);
+    return core.length > 0 ? core : words.map(stemForHint);
+  }
+
+  function normHintVi(vi) {
+    return String(vi || '')
+      .replace(/\(.*?\)/g, ' ')
+      .replace(/\.{2,}|…/g, ' ')
+      .toLowerCase()
+      .replace(/[.,!?;:"'’\-–—]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function matchOrderedPart(partClean, normEn, enWords, enHintStems, startFrom) {
+    const pWords = partClean.split(/\s+/).filter(w => w.length > 1 && !HINT_FUNC_WORDS.has(w));
+    if (pWords.length === 0) return -1;
+    const pStems = pWords.map(stemForHint);
+
+    if (pStems.length === 1) {
+      const ps = pStems[0];
+      if (pWords[0].length < 4 && pWords[0].length < 2) return -1;
+      for (let i = startFrom; i < enHintStems.length; i++) {
+        if (enWords[i] === pWords[0] || (pWords[0].length >= 4 && enHintStems[i] === ps)) {
+          return i;
+        }
+      }
+      return -1;
     }
 
-    // 3. Exact Vietnamese phrase match in Vietnamese prompt
-    if (cleanVi && cleanVi.length >= 4 && (' ' + normVi + ' ').includes(' ' + cleanVi + ' ')) {
+    const maxSpan = pStems.length + 2;
+    for (let start = startFrom; start < enHintStems.length; start++) {
+      if (enHintStems[start] !== pStems[0] && enWords[start] !== pWords[0]) continue;
+      let cur = start;
+      let ok = true;
+      for (let j = 1; j < pStems.length; j++) {
+        let found = -1;
+        const limit = Math.min(enHintStems.length - 1, start + maxSpan + j - 1);
+        for (let k = cur + 1; k <= limit; k++) {
+          if (enHintStems[k] === pStems[j] || enWords[k] === pWords[j]) {
+            found = k;
+            break;
+          }
+        }
+        if (found === -1) { ok = false; break; }
+        cur = found;
+      }
+      if (ok && (cur - start) <= maxSpan + 1) {
+        return cur;
+      }
+    }
+    return -1;
+  }
+
+  function phraseMatchesEnStrict(phraseEn, normEn, enWords, enHintStems) {
+    const raw = String(phraseEn || '').replace(/\(.*?\)/g, ' ').replace(/\/.*/g, ' ');
+    // Support ellipsis patterns like "incorporate ... into daily meals"
+    if (/\.{2,}|…/.test(raw)) {
+      const parts = raw
+        .split(/\.{2,}|…/)
+        .map(p => p.toLowerCase().replace(/\bone['’]s\b/g, ' ').replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim())
+        .filter(Boolean);
+      if (parts.length >= 2) {
+        let pos = 0;
+        for (const part of parts) {
+          const endIdx = matchOrderedPart(part, normEn, enWords, enHintStems, pos);
+          if (endIdx === -1) return { matched: false, exact: false };
+          pos = endIdx + 1;
+        }
+        return { matched: true, exact: true };
+      }
+    }
+
+    const cleanEn = raw
+      .toLowerCase()
+      .replace(/\bone['’]s\b/g, ' ')
+      .replace(/[^a-z0-9'\s-]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!cleanEn) return { matched: false, exact: false };
+
+    // 1. Direct contiguous phrase match in English sentence
+    if ((' ' + normEn + ' ').includes(' ' + cleanEn + ' ')) {
+      return { matched: true, exact: true };
+    }
+
+    // 2. Ordered tight-window stem match in English sentence (prevents scattered false positives like "own a business" from "business ... own decisions")
+    const endIdx = matchOrderedPart(cleanEn, normEn, enWords, enHintStems, 0);
+    if (endIdx !== -1) {
+      return { matched: true, exact: false };
+    }
+
+    return { matched: false, exact: false };
+  }
+
+  function phraseMatchesViStrict(phraseVi, normVi) {
+    const variants = String(phraseVi || '')
+      .split(/[\/;]/)
+      .map(normHintVi)
+      .filter(v => v.length >= 4);
+    return variants.some(v => (' ' + normVi + ' ').includes(' ' + v + ' '));
+  }
+
+  function areHintsRedundant(a, b) {
+    const aEn = a.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+    const bEn = b.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+    if (!aEn || !bEn) return true;
+    if (aEn === bEn || (' ' + aEn + ' ').includes(' ' + bEn + ' ') || (' ' + bEn + ' ').includes(' ' + aEn + ' ')) {
       return true;
     }
 
+    // Core content stems subset/equivalence check (collapses "make own decisions" + "make their own decisions" + "make decisions")
+    const sa = new Set(getHintCoreStems(a.en));
+    const sb = new Set(getHintCoreStems(b.en));
+    const inter = [...sa].filter(x => sb.has(x));
+    if (inter.length > 0) {
+      if (inter.length === sa.size || inter.length === sb.size) return true;
+      // Also collapse minor emphasis modifier "own" ("make own decisions" vs "make decisions")
+      const saNoOwn = [...sa].filter(x => x !== 'own');
+      const sbNoOwn = [...sb].filter(x => x !== 'own');
+      if (saNoOwn.length > 0 && sbNoOwn.length > 0) {
+        const interNoOwn = saNoOwn.filter(x => sbNoOwn.includes(x));
+        if (interNoOwn.length === saNoOwn.length || interNoOwn.length === sbNoOwn.length) return true;
+      }
+    }
+
+    // Identical or overlapping Vietnamese meaning
+    const vaList = String(a.vi || '').split(/[\/;]/).map(normHintVi).filter(Boolean);
+    const vbList = String(b.vi || '').split(/[\/;]/).map(normHintVi).filter(Boolean);
+    for (const va of vaList) {
+      for (const vb of vbList) {
+        if (va === vb) return true;
+        if (inter.length >= 1 && (va.includes(vb) || vb.includes(va))) return true;
+      }
+    }
     return false;
   }
 
@@ -1614,57 +1747,73 @@
     const enSent = stripHtmlTags(ex.en || '');
     const viSent = stripHtmlTags(ex.vi || '');
     const normEn = enSent.toLowerCase().replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
-    const normVi = viSent.toLowerCase().replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
+    const normVi = normHintVi(viSent);
     const enWords = normEn.split(/\s+/).filter(Boolean);
-    const enStems = enWords.map(stemEnWord);
+    const enHintStems = enWords.map(stemForHint);
 
     const candidates = [];
+    const fallbackExColls = [];
 
-    // Priority 1: Exercise-specific collocations
+    // Priority 1: Exercise-specific collocations (filtered so irrelevant auto-filled connectors/phrases don't leak in)
     if (Array.isArray(ex.collocations)) {
       ex.collocations.forEach(c => {
         if (c && c.en && c.vi) {
-          candidates.push({ en: c.en.trim(), vi: c.vi.trim(), tag: 'Từ khóa câu', priority: 1 });
+          const item = { en: c.en.trim(), vi: c.vi.trim(), tag: 'Từ khóa câu', priority: 1 };
+          const enMatch = phraseMatchesEnStrict(item.en, normEn, enWords, enHintStems);
+          const viMatch = phraseMatchesViStrict(item.vi, normVi);
+          if (enMatch.matched || viMatch) {
+            candidates.push({ ...item, exactEn: enMatch.exact, enMatched: enMatch.matched });
+          } else if (!/^(as a result|in addition|at the same time|over time|on a daily basis|therefore|however|moreover|furthermore|for example|for instance|consequently)$/i.test(item.en)) {
+            fallbackExColls.push({ ...item, exactEn: false, enMatched: false });
+          }
         }
       });
     }
 
-    // Priority 2: Topic-level vocabulary & vocab_step matched to this sentence
+    // Priority 2: Topic-level vocabulary & vocab_step strictly matched to English sentence
     const topicPool = collectAllTopicVocabPool(topic);
     topicPool.forEach(item => {
-      if (phraseMatchesSentence(item.en, item.vi, normEn, normVi, enWords, enStems)) {
-        candidates.push(item);
+      const enMatch = phraseMatchesEnStrict(item.en, normEn, enWords, enHintStems);
+      if (enMatch.matched) {
+        candidates.push({ ...item, exactEn: enMatch.exact, enMatched: true });
       }
     });
 
-    // Priority 3: Built-in VSTEP Academic Bank matched to this sentence
+    // Priority 3: Built-in VSTEP Academic Bank strictly matched to English sentence
     VSTEP_ESSAY_VOCAB_BANK.forEach(item => {
-      if (phraseMatchesSentence(item.en, item.vi, normEn, normVi, enWords, enStems)) {
-        candidates.push({ ...item, priority: 3 });
+      const enMatch = phraseMatchesEnStrict(item.en, normEn, enWords, enHintStems);
+      if (enMatch.matched) {
+        candidates.push({ ...item, priority: 3, exactEn: enMatch.exact, enMatched: true });
       }
     });
 
-    // Deduplicate & prefer longer / higher-priority phrases
-    const unique = [];
-    candidates.sort((a, b) => (a.priority - b.priority) || (b.en.length - a.en.length));
+    const poolToUse = candidates.length > 0 ? candidates : fallbackExColls;
 
-    candidates.forEach(item => {
-      const k = item.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
-      if (!k) return;
-      const isDup = unique.some(u => {
-        const uk = u.en.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim();
-        return uk === k || (' ' + uk + ' ').includes(' ' + k + ' ') || (item.priority >= 3 && (' ' + k + ' ').includes(' ' + uk + ' '));
-      });
-      if (!isDup) unique.push(item);
+    // Prefer exact sentence matches, richer multi-word collocations, and grammatically complete phrases over fragments/duplicates
+    const rankScore = (it) => {
+      const stemsCount = getHintCoreStems(it.en).length;
+      return (it.exactEn ? 1000 : 0)
+        + (it.enMatched ? 250 : 0)
+        + Math.min(stemsCount, 5) * 45
+        + (it.en.length * 0.6)
+        - (it.priority * 12);
+    };
+    poolToUse.sort((a, b) => rankScore(b) - rankScore(a));
+
+    const unique = [];
+    poolToUse.forEach(item => {
+      if (!unique.some(u => areHintsRedundant(u, item))) {
+        unique.push(item);
+      }
     });
 
     // Sort by appearance position in enSent so learners translate left-to-right effortlessly
     const getPos = (phrase) => {
-      const clean = phrase.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9'\s-]/g, ' ').trim();
+      const clean = phrase.toLowerCase().replace(/\(.*?\)/g, '').replace(/\.{2,}|…/g, ' ').replace(/[^a-z0-9'\s-]/g, ' ').replace(/\s+/g, ' ').trim();
       const idx = normEn.indexOf(clean);
       if (idx !== -1) return idx;
-      const firstWord = clean.split(/\s+/).find(w => w.length >= 3) || clean;
-      const wIdx = normEn.indexOf(stemEnWord(firstWord));
+      const firstWord = clean.split(/\s+/).find(w => w.length >= 3 && !HINT_FUNC_WORDS.has(w)) || clean;
+      const wIdx = normEn.indexOf(stemForHint(firstWord));
       return wIdx !== -1 ? wIdx : 9999;
     };
 
