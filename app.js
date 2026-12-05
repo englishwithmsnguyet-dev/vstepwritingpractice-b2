@@ -7894,6 +7894,9 @@ function formatDurationVi(totalSeconds) {
 function sendTrackingReport(message, useBeacon = false) {
   try {
     if (!message) return;
+    if (!/\[LUẬN B2\]|BÀI VIẾT B2|RỜI WEB B2|DỊCH CÂU B2|\(B2\)/i.test(message)) {
+      message = `[LUẬN B2] ${message}`;
+    }
     if (useBeacon && typeof navigator !== 'undefined' && navigator.sendBeacon) {
       const params = new URLSearchParams();
       params.append(TRACKING_FORM_ENTRY, message);
