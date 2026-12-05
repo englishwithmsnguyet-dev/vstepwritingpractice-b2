@@ -1702,8 +1702,8 @@
     const count = btn.getAttribute('data-count') || '0';
     if (labelEl) {
       labelEl.textContent = isOpen
-        ? `Ẩn danh sách gợi ý từ vựng (${count} cụm)`
-        : `Sổ xuống gợi ý từ vựng & cụm từ (${count} cụm)`;
+        ? `Ẩn gợi ý từ vựng & cụm từ (${count} cụm)`
+        : `Gợi ý từ vựng & cụm từ (${count} cụm)`;
     }
     playPopSound();
   };
@@ -2305,7 +2305,7 @@
           <button type="button" class="pro-vocab-dropdown-btn" id="vocab-dropdown-btn-${idx}" data-count="${safeHints.length}" onclick="toggleProVocabDropdown(${idx})">
             <span class="pro-vocab-btn-left">
               <i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i>
-              <span class="vocab-btn-label">Sổ xuống gợi ý từ vựng & cụm từ (${safeHints.length} cụm)</span>
+              <span class="vocab-btn-label">Gợi ý từ vựng & cụm từ (${safeHints.length} cụm)</span>
             </span>
             <i class="fa-solid fa-chevron-down pro-vocab-chevron"></i>
           </button>
