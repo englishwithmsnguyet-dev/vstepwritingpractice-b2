@@ -84018,7 +84018,1537 @@ const ESSAY_DATA = [
         "title_vi": "Học ở quán cà phê",
         "context": "In many cities, studying at coffee shops has become popular among students and young people. Some students prefer coffee shops because they provide a comfortable atmosphere, drinks, background music, and a change of environment from home or school. However, others believe that studying in coffee shops may also create several problems, such as noise, distractions, and extra spending.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of studying at coffee shops. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Ở nhiều thành phố, việc học tập tại các quán cà phê đã trở nên phổ biến trong giới học sinh, sinh viên và người trẻ. Một số học sinh, sinh viên thích quán cà phê vì chúng mang lại bầu không khí thoải mái, đồ uống, nhạc nền và sự thay đổi không gian so với ở nhà hay trường học. Tuy nhiên, những người khác tin rằng học tập tại quán cà phê cũng có thể gây ra nhiều vấn đề như tiếng ồn, sự phân tâm và chi phí phát sinh.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về những thuận lợi và bất lợi của việc học tập tại các quán cà phê. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "studying at coffee shops / learning in cafés",
+            "vi": "học tập tại quán cà phê"
+          },
+          {
+            "en": "using cafés as a study space",
+            "vi": "sử dụng quán cà phê làm không gian học tập"
+          },
+          {
+            "en": "doing academic work in public coffee shops",
+            "vi": "làm bài tập và học tập tại các quán cà phê công cộng"
+          },
+          {
+            "en": "choosing cafés over home or libraries for studying",
+            "vi": "chọn quán cà phê thay vì ở nhà hay thư viện để học"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "comfortable learning environment",
+              "vi": "môi trường học tập thoải mái"
+            },
+            {
+              "en": "pleasant atmosphere",
+              "vi": "bầu không khí dễ chịu"
+            },
+            {
+              "en": "escape distractions",
+              "vi": "tránh những yếu tố gây xao nhãng"
+            },
+            {
+              "en": "study in groups",
+              "vi": "học nhóm"
+            },
+            {
+              "en": "improve motivation",
+              "vi": "cải thiện động lực"
+            },
+            {
+              "en": "avoid boredom",
+              "vi": "tránh sự nhàm chán"
+            },
+            {
+              "en": "power outlets",
+              "vi": "ổ cắm điện"
+            },
+            {
+              "en": "interrupt the learning process",
+              "vi": "làm gián đoạn quá trình học tập"
+            },
+            {
+              "en": "learning efficiency",
+              "vi": "hiệu quả học tập"
+            },
+            {
+              "en": "financial pressure",
+              "vi": "áp lực tài chính"
+            },
+            {
+              "en": "limited budget",
+              "vi": "ngân sách hạn chế"
+            },
+            {
+              "en": "closely arranged tables",
+              "vi": "bàn ghế được bố trí gần nhau"
+            },
+            {
+              "en": "busy hours",
+              "vi": "giờ cao điểm"
+            },
+            {
+              "en": "sleep quality",
+              "vi": "chất lượng giấc ngủ"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: MÔI TRƯỜNG HỌC TẬP THOẢI MÁI",
+                "point_vi": "Học tập tại quán cà phê mang đến cho học sinh, sinh viên một môi trường học tập thoải mái.",
+                "point_en": "Studying at coffee shops provides students with a comfortable learning environment.",
+                "point_collocations": [
+                  {
+                    "en": "comfortable learning environment",
+                    "vi": "môi trường học tập thoải mái"
+                  }
+                ],
+                "evidence_vi": "Quán cà phê thường có bàn ghế thoải mái, ánh sáng phù hợp và không gian dễ chịu, giúp học sinh, sinh viên cảm thấy thư giãn hơn khi học tập.",
+                "evidence_en": "Coffee shops often have comfortable tables and chairs, suitable lighting, and a pleasant atmosphere, so students can feel more relaxed while studying.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "suitable lighting",
+                      "vi": "ánh sáng phù hợp"
+                    },
+                    {
+                      "en": "pleasant atmosphere",
+                      "vi": "bầu không khí dễ chịu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "comfortable learning environment",
+                    "vi": "môi trường học tập thoải mái"
+                  },
+                  {
+                    "en": "suitable lighting",
+                    "vi": "ánh sáng phù hợp"
+                  },
+                  {
+                    "en": "pleasant atmosphere",
+                    "vi": "bầu không khí dễ chịu"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TRÁNH ĐƯỢC NHỮNG YẾU TỐ GÂY XAO NHÃNG Ở NHÀ",
+                "point_vi": "Học tập tại quán cà phê giúp học sinh, sinh viên tránh được những yếu tố gây xao nhãng ở nhà.",
+                "point_en": "Studying at coffee shops helps students escape distractions at home.",
+                "point_collocations": [
+                  {
+                    "en": "escape distractions",
+                    "vi": "tránh những yếu tố gây xao nhãng"
+                  }
+                ],
+                "evidence_vi": "Ở nhà, học sinh, sinh viên có thể bị phân tâm bởi việc nhà, tivi hoặc những thành viên khác trong gia đình, vì vậy thay đổi địa điểm học tập có thể giúp họ tập trung hơn.",
+                "evidence_en": "At home, students may be distracted by housework, television, or other family members, so changing their study location can help them concentrate better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be distracted by",
+                      "vi": "bị phân tâm bởi"
+                    },
+                    {
+                      "en": "change one's study location",
+                      "vi": "thay đổi địa điểm học tập"
+                    },
+                    {
+                      "en": "concentrate better",
+                      "vi": "tập trung tốt hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "escape distractions",
+                    "vi": "tránh những yếu tố gây xao nhãng"
+                  },
+                  {
+                    "en": "be distracted by",
+                    "vi": "bị phân tâm bởi"
+                  },
+                  {
+                    "en": "change one's study location",
+                    "vi": "thay đổi địa điểm học tập"
+                  },
+                  {
+                    "en": "concentrate better",
+                    "vi": "tập trung tốt hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: CƠ HỘI GIAO LƯU VỚI MỌI NGƯỜI",
+                "point_vi": "Học tập tại quán cà phê mang đến cho học sinh, sinh viên cơ hội giao lưu với mọi người.",
+                "point_en": "Studying at coffee shops gives students opportunities to socialize.",
+                "point_collocations": [
+                  {
+                    "en": "socialize",
+                    "vi": "giao lưu, tương tác xã hội"
+                  }
+                ],
+                "evidence_vi": "Học sinh, sinh viên có thể gặp gỡ bạn bè, cùng nhau học nhóm và trao đổi kiến thức trong một không gian thoải mái.",
+                "evidence_en": "Students can meet their friends, study in groups, and exchange knowledge in a comfortable environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study in groups",
+                      "vi": "học nhóm"
+                    },
+                    {
+                      "en": "exchange knowledge",
+                      "vi": "trao đổi kiến thức"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "socialize",
+                    "vi": "giao lưu, tương tác xã hội"
+                  },
+                  {
+                    "en": "study in groups",
+                    "vi": "học nhóm"
+                  },
+                  {
+                    "en": "exchange knowledge",
+                    "vi": "trao đổi kiến thức"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN ĐỘNG LỰC HỌC TẬP",
+                "point_vi": "Học tập tại quán cà phê có thể cải thiện động lực học tập của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can improve students' motivation.",
+                "point_collocations": [
+                  {
+                    "en": "improve motivation",
+                    "vi": "cải thiện động lực"
+                  }
+                ],
+                "evidence_vi": "Việc thay đổi không gian học tập và tận hưởng một bầu không khí mới có thể giúp học sinh, sinh viên cảm thấy hứng thú hơn và có thêm động lực học tập.",
+                "evidence_en": "A change of study environment and a new atmosphere can make students feel more interested and give them more motivation to study.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study environment",
+                      "vi": "môi trường học tập"
+                    },
+                    {
+                      "en": "feel interested",
+                      "vi": "cảm thấy hứng thú"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve motivation",
+                    "vi": "cải thiện động lực"
+                  },
+                  {
+                    "en": "study environment",
+                    "vi": "môi trường học tập"
+                  },
+                  {
+                    "en": "feel interested",
+                    "vi": "cảm thấy hứng thú"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: TIỆN ÍCH VÀ DỊCH VỤ THUẬN TIỆN",
+                "point_vi": "Quán cà phê cung cấp cho học sinh, sinh viên những tiện ích và dịch vụ thuận tiện.",
+                "point_en": "Coffee shops provide students with convenient facilities and services.",
+                "point_collocations": [
+                  {
+                    "en": "convenient facilities",
+                    "vi": "tiện ích thuận tiện"
+                  }
+                ],
+                "evidence_vi": "Nhiều quán cà phê có Wi-Fi miễn phí, ổ cắm điện và đồ uống, giúp học sinh, sinh viên dễ dàng học tập và sử dụng các thiết bị điện tử.",
+                "evidence_en": "Many coffee shops offer free Wi-Fi, power outlets, and drinks, so students can study and use their electronic devices more easily.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "free Wi-Fi",
+                      "vi": "Wi-Fi miễn phí"
+                    },
+                    {
+                      "en": "power outlets",
+                      "vi": "ổ cắm điện"
+                    },
+                    {
+                      "en": "electronic devices",
+                      "vi": "thiết bị điện tử"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "convenient facilities",
+                    "vi": "tiện ích thuận tiện"
+                  },
+                  {
+                    "en": "free Wi-Fi",
+                    "vi": "Wi-Fi miễn phí"
+                  },
+                  {
+                    "en": "power outlets",
+                    "vi": "ổ cắm điện"
+                  },
+                  {
+                    "en": "electronic devices",
+                    "vi": "thiết bị điện tử"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
+                "point_vi": "Học tập tại quán cà phê có thể làm giảm khả năng tập trung của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can reduce students' concentration.",
+                "point_collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  }
+                ],
+                "evidence_vi": "Tiếng nói chuyện, tiếng nhạc và tiếng máy pha cà phê có thể làm gián đoạn quá trình học tập, khiến học sinh, sinh viên khó tập trung vào bài học.",
+                "evidence_en": "Conversations, background music, and coffee machine noises can interrupt the learning process, so students may find it difficult to concentrate on their lessons.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "background music",
+                      "vi": "nhạc nền"
+                    },
+                    {
+                      "en": "coffee machine noises",
+                      "vi": "tiếng máy pha cà phê"
+                    },
+                    {
+                      "en": "interrupt the learning process",
+                      "vi": "làm gián đoạn quá trình học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  },
+                  {
+                    "en": "background music",
+                    "vi": "nhạc nền"
+                  },
+                  {
+                    "en": "coffee machine noises",
+                    "vi": "tiếng máy pha cà phê"
+                  },
+                  {
+                    "en": "interrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: LÀM TĂNG CHI PHÍ",
+                "point_vi": "Học tập tại quán cà phê có thể làm tăng chi phí của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can increase students' expenses.",
+                "point_collocations": [
+                  {
+                    "en": "increase expenses",
+                    "vi": "tăng chi phí"
+                  }
+                ],
+                "evidence_vi": "Học sinh, sinh viên thường phải mua đồ uống hoặc thức ăn mỗi lần đến quán, vì vậy họ có thể phải chi tiêu khá nhiều tiền nếu học ở đó thường xuyên.",
+                "evidence_en": "Students often have to buy drinks or food every time they visit a coffee shop, so they may spend quite a lot of money if they study there regularly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend money on",
+                      "vi": "chi tiền cho"
+                    },
+                    {
+                      "en": "regularly",
+                      "vi": "thường xuyên"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase expenses",
+                    "vi": "tăng chi phí"
+                  },
+                  {
+                    "en": "spend money on",
+                    "vi": "chi tiền cho"
+                  },
+                  {
+                    "en": "regularly",
+                    "vi": "thường xuyên"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: KHÔNG CUNG CẤP ĐỦ SỰ RIÊNG TƯ",
+                "point_vi": "Quán cà phê có thể không cung cấp đủ sự riêng tư cho việc học tập.",
+                "point_en": "Coffee shops may not provide enough privacy for studying.",
+                "point_collocations": [
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  }
+                ],
+                "evidence_vi": "Quán cà phê thường có nhiều khách hàng và bàn ghế được bố trí gần nhau, vì vậy học sinh, sinh viên có thể cảm thấy không thoải mái khi học tập hoặc làm việc cá nhân.",
+                "evidence_en": "Coffee shops often have many customers and closely arranged tables, so students may feel uncomfortable when they study or do personal work.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "closely arranged tables",
+                      "vi": "bàn ghế được bố trí gần nhau"
+                    },
+                    {
+                      "en": "personal work",
+                      "vi": "công việc cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  },
+                  {
+                    "en": "closely arranged tables",
+                    "vi": "bàn ghế được bố trí gần nhau"
+                  },
+                  {
+                    "en": "personal work",
+                    "vi": "công việc cá nhân"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: KHÔNG THOẢI MÁI VÀO GIỜ CAO ĐIỂM",
+                "point_vi": "Học tập tại quán cà phê có thể trở nên không thoải mái vào những giờ cao điểm.",
+                "point_en": "Studying at coffee shops can be uncomfortable during busy hours.",
+                "point_collocations": [
+                  {
+                    "en": "busy hours",
+                    "vi": "giờ cao điểm"
+                  }
+                ],
+                "evidence_vi": "Vào những thời điểm đông khách, quán cà phê có thể trở nên ồn ào và chật chội, khiến học sinh, sinh viên khó tìm được chỗ ngồi phù hợp.",
+                "evidence_en": "During busy hours, coffee shops can become noisy and crowded, so students may find it difficult to get suitable seats.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "noisy and crowded",
+                      "vi": "ồn ào và đông đúc"
+                    },
+                    {
+                      "en": "suitable seats",
+                      "vi": "chỗ ngồi phù hợp"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "busy hours",
+                    "vi": "giờ cao điểm"
+                  },
+                  {
+                    "en": "noisy and crowded",
+                    "vi": "ồn ào và đông đúc"
+                  },
+                  {
+                    "en": "suitable seats",
+                    "vi": "chỗ ngồi phù hợp"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: DẪN ĐẾN NHỮNG THÓI QUEN KHÔNG LÀNH MẠNH",
+                "point_vi": "Học tập tại quán cà phê có thể dẫn đến những thói quen không lành mạnh.",
+                "point_en": "Studying at coffee shops may lead to unhealthy habits.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy habits",
+                    "vi": "thói quen không lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Một số học sinh, sinh viên thường uống nhiều cà phê hoặc đồ uống có đường trong lúc học, vì vậy họ có thể tiêu thụ quá nhiều caffeine và đường.",
+                "evidence_en": "Some students often drink too much coffee or sugary drinks while studying, so they may consume excessive amounts of caffeine and sugar.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường"
+                    },
+                    {
+                      "en": "consume caffeine",
+                      "vi": "tiêu thụ caffeine"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unhealthy habits",
+                    "vi": "thói quen không lành mạnh"
+                  },
+                  {
+                    "en": "sugary drinks",
+                    "vi": "đồ uống có đường"
+                  },
+                  {
+                    "en": "consume caffeine",
+                    "vi": "tiêu thụ caffeine"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: MÔI TRƯỜNG HỌC TẬP THOẢI MÁI",
+                "point_vi": "Học tập tại quán cà phê mang đến cho học sinh, sinh viên một môi trường học tập thoải mái.",
+                "point_en": "Studying at coffee shops provides students with a comfortable learning environment.",
+                "point_collocations": [
+                  {
+                    "en": "comfortable learning environment",
+                    "vi": "môi trường học tập thoải mái"
+                  }
+                ],
+                "evidence_vi": "Quán cà phê thường có bàn ghế thoải mái, ánh sáng phù hợp và không gian dễ chịu, giúp học sinh, sinh viên cảm thấy thư giãn hơn khi học tập. Một không gian dễ chịu có thể giúp học sinh, sinh viên duy trì tâm trạng tích cực trong quá trình học. Họ cũng có thể cảm thấy thoải mái hơn khi dành nhiều giờ để đọc sách hoặc làm bài tập.",
+                "evidence_en": "Coffee shops often have comfortable tables and chairs, suitable lighting, and a pleasant atmosphere, so students can feel more relaxed while studying. A pleasant environment can help students maintain a positive mood during their study sessions. They may also feel more comfortable when they spend several hours reading books or doing assignments.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "suitable lighting",
+                      "vi": "ánh sáng phù hợp"
+                    },
+                    {
+                      "en": "pleasant atmosphere",
+                      "vi": "bầu không khí dễ chịu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain a positive mood",
+                      "vi": "duy trì tâm trạng tích cực"
+                    },
+                    {
+                      "en": "study session",
+                      "vi": "buổi học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "doing assignments",
+                      "vi": "làm bài tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "comfortable learning environment",
+                    "vi": "môi trường học tập thoải mái"
+                  },
+                  {
+                    "en": "suitable lighting",
+                    "vi": "ánh sáng phù hợp"
+                  },
+                  {
+                    "en": "pleasant atmosphere",
+                    "vi": "bầu không khí dễ chịu"
+                  },
+                  {
+                    "en": "maintain a positive mood",
+                    "vi": "duy trì tâm trạng tích cực"
+                  },
+                  {
+                    "en": "study session",
+                    "vi": "buổi học"
+                  },
+                  {
+                    "en": "doing assignments",
+                    "vi": "làm bài tập"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TRÁNH ĐƯỢC NHỮNG YẾU TỐ GÂY XAO NHÃNG Ở NHÀ",
+                "point_vi": "Học tập tại quán cà phê giúp học sinh, sinh viên tránh được những yếu tố gây xao nhãng ở nhà.",
+                "point_en": "Studying at coffee shops helps students escape distractions at home.",
+                "point_collocations": [
+                  {
+                    "en": "escape distractions",
+                    "vi": "tránh những yếu tố gây xao nhãng"
+                  }
+                ],
+                "evidence_vi": "Ở nhà, học sinh, sinh viên có thể bị phân tâm bởi việc nhà, tivi hoặc những thành viên khác trong gia đình, vì vậy thay đổi địa điểm học tập có thể giúp họ tập trung hơn. Một địa điểm học tập riêng biệt giúp họ tạm thời tránh xa những hoạt động cá nhân ở nhà. Nhờ đó, họ có thể dành nhiều thời gian hơn cho việc đọc tài liệu và hoàn thành bài tập.",
+                "evidence_en": "At home, students may be distracted by housework, television, or other family members, so changing their study location can help them concentrate better. A separate study location helps them stay away from personal activities at home for a while. As a result, they can spend more time reading materials and completing assignments.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be distracted by",
+                      "vi": "bị phân tâm bởi"
+                    },
+                    {
+                      "en": "change one's study location",
+                      "vi": "thay đổi địa điểm học tập"
+                    },
+                    {
+                      "en": "concentrate better",
+                      "vi": "tập trung tốt hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "separate study location",
+                      "vi": "địa điểm học tập riêng biệt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "complete assignments",
+                      "vi": "hoàn thành bài tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "escape distractions",
+                    "vi": "tránh những yếu tố gây xao nhãng"
+                  },
+                  {
+                    "en": "be distracted by",
+                    "vi": "bị phân tâm bởi"
+                  },
+                  {
+                    "en": "change one's study location",
+                    "vi": "thay đổi địa điểm học tập"
+                  },
+                  {
+                    "en": "concentrate better",
+                    "vi": "tập trung tốt hơn"
+                  },
+                  {
+                    "en": "separate study location",
+                    "vi": "địa điểm học tập riêng biệt"
+                  },
+                  {
+                    "en": "complete assignments",
+                    "vi": "hoàn thành bài tập"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: CƠ HỘI GIAO LƯU VỚI MỌI NGƯỜI",
+                "point_vi": "Học tập tại quán cà phê mang đến cho học sinh, sinh viên cơ hội giao lưu với mọi người.",
+                "point_en": "Studying at coffee shops gives students opportunities to socialize.",
+                "point_collocations": [
+                  {
+                    "en": "socialize",
+                    "vi": "giao lưu, tương tác xã hội"
+                  }
+                ],
+                "evidence_vi": "Học sinh, sinh viên có thể gặp gỡ bạn bè, cùng nhau học nhóm và trao đổi kiến thức trong một không gian thoải mái. Những buổi học nhóm giúp họ chia sẻ ý tưởng và hỗ trợ nhau giải quyết những vấn đề khó. Các hoạt động này cũng giúp họ cải thiện kỹ năng giao tiếp và xây dựng mối quan hệ bạn bè.",
+                "evidence_en": "Students can meet their friends, study in groups, and exchange knowledge in a comfortable environment. Group study sessions allow them to share ideas and help each other solve difficult problems. These activities also help them improve their communication skills and build friendships.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study in groups",
+                      "vi": "học nhóm"
+                    },
+                    {
+                      "en": "exchange knowledge",
+                      "vi": "trao đổi kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share ideas",
+                      "vi": "chia sẻ ý tưởng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "build friendships",
+                      "vi": "xây dựng tình bạn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "socialize",
+                    "vi": "giao lưu, tương tác xã hội"
+                  },
+                  {
+                    "en": "study in groups",
+                    "vi": "học nhóm"
+                  },
+                  {
+                    "en": "exchange knowledge",
+                    "vi": "trao đổi kiến thức"
+                  },
+                  {
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý tưởng"
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "build friendships",
+                    "vi": "xây dựng tình bạn"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN ĐỘNG LỰC HỌC TẬP",
+                "point_vi": "Học tập tại quán cà phê có thể cải thiện động lực học tập của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can improve students' motivation.",
+                "point_collocations": [
+                  {
+                    "en": "improve motivation",
+                    "vi": "cải thiện động lực"
+                  }
+                ],
+                "evidence_vi": "Việc thay đổi không gian học tập và tận hưởng một bầu không khí mới có thể giúp học sinh, sinh viên cảm thấy hứng thú hơn và có thêm động lực học tập. Một không gian mới có thể giúp họ thoát khỏi cảm giác nhàm chán khi học tập ở cùng một địa điểm trong thời gian dài. Họ cũng có thể cảm thấy sẵn sàng bắt đầu những nhiệm vụ học tập mới.",
+                "evidence_en": "A change of study environment and a new atmosphere can make students feel more interested and give them more motivation to study. A new environment can help them avoid boredom after studying in the same place for a long time. They may also feel more ready to start new study tasks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study environment",
+                      "vi": "môi trường học tập"
+                    },
+                    {
+                      "en": "feel interested",
+                      "vi": "cảm thấy hứng thú"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid boredom",
+                      "vi": "tránh sự nhàm chán"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study tasks",
+                      "vi": "nhiệm vụ học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "improve motivation",
+                    "vi": "cải thiện động lực"
+                  },
+                  {
+                    "en": "study environment",
+                    "vi": "môi trường học tập"
+                  },
+                  {
+                    "en": "feel interested",
+                    "vi": "cảm thấy hứng thú"
+                  },
+                  {
+                    "en": "avoid boredom",
+                    "vi": "tránh sự nhàm chán"
+                  },
+                  {
+                    "en": "study tasks",
+                    "vi": "nhiệm vụ học tập"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: TIỆN ÍCH VÀ DỊCH VỤ THUẬN TIỆN",
+                "point_vi": "Quán cà phê cung cấp cho học sinh, sinh viên những tiện ích và dịch vụ thuận tiện.",
+                "point_en": "Coffee shops provide students with convenient facilities and services.",
+                "point_collocations": [
+                  {
+                    "en": "convenient facilities",
+                    "vi": "tiện ích thuận tiện"
+                  }
+                ],
+                "evidence_vi": "Nhiều quán cà phê có Wi-Fi miễn phí, ổ cắm điện và đồ uống, giúp học sinh, sinh viên dễ dàng học tập và sử dụng các thiết bị điện tử. Kết nối Internet giúp họ tìm kiếm tài liệu và tham gia các lớp học trực tuyến. Họ cũng không cần rời khỏi địa điểm học tập để mua đồ uống hoặc đồ ăn nhẹ.",
+                "evidence_en": "Many coffee shops offer free Wi-Fi, power outlets, and drinks, so students can study and use their electronic devices more easily. Internet access helps them search for study materials and attend online classes. They also do not need to leave their study location to buy drinks or snacks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "free Wi-Fi",
+                      "vi": "Wi-Fi miễn phí"
+                    },
+                    {
+                      "en": "power outlets",
+                      "vi": "ổ cắm điện"
+                    },
+                    {
+                      "en": "electronic devices",
+                      "vi": "thiết bị điện tử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "snacks",
+                      "vi": "đồ ăn nhẹ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "convenient facilities",
+                    "vi": "tiện ích thuận tiện"
+                  },
+                  {
+                    "en": "free Wi-Fi",
+                    "vi": "Wi-Fi miễn phí"
+                  },
+                  {
+                    "en": "power outlets",
+                    "vi": "ổ cắm điện"
+                  },
+                  {
+                    "en": "electronic devices",
+                    "vi": "thiết bị điện tử"
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "snacks",
+                    "vi": "đồ ăn nhẹ"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
+                "point_vi": "Học tập tại quán cà phê có thể làm giảm khả năng tập trung của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can reduce students' concentration.",
+                "point_collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  }
+                ],
+                "evidence_vi": "Tiếng nói chuyện, tiếng nhạc và tiếng máy pha cà phê có thể làm gián đoạn quá trình học tập, khiến học sinh, sinh viên khó tập trung vào bài học. Những âm thanh xung quanh có thể khiến họ thường xuyên mất tập trung và phải đọc lại tài liệu nhiều lần. Điều này có thể làm giảm hiệu quả học tập, đặc biệt khi họ cần ghi nhớ thông tin phức tạp.",
+                "evidence_en": "Conversations, background music, and coffee machine noises can interrupt the learning process, so students may find it difficult to concentrate on their lessons. Background noises may distract them frequently, so they have to read study materials several times. This can reduce their learning efficiency, especially when they need to remember complex information.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "background music",
+                      "vi": "nhạc nền"
+                    },
+                    {
+                      "en": "coffee machine noises",
+                      "vi": "tiếng máy pha cà phê"
+                    },
+                    {
+                      "en": "interrupt the learning process",
+                      "vi": "làm gián đoạn quá trình học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "background noises",
+                      "vi": "âm thanh xung quanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learning efficiency",
+                      "vi": "hiệu quả học tập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung"
+                  },
+                  {
+                    "en": "background music",
+                    "vi": "nhạc nền"
+                  },
+                  {
+                    "en": "coffee machine noises",
+                    "vi": "tiếng máy pha cà phê"
+                  },
+                  {
+                    "en": "interrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập"
+                  },
+                  {
+                    "en": "background noises",
+                    "vi": "âm thanh xung quanh"
+                  },
+                  {
+                    "en": "learning efficiency",
+                    "vi": "hiệu quả học tập"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: LÀM TĂNG CHI PHÍ",
+                "point_vi": "Học tập tại quán cà phê có thể làm tăng chi phí của học sinh, sinh viên.",
+                "point_en": "Studying at coffee shops can increase students' expenses.",
+                "point_collocations": [
+                  {
+                    "en": "increase expenses",
+                    "vi": "tăng chi phí"
+                  }
+                ],
+                "evidence_vi": "Học sinh, sinh viên thường phải mua đồ uống hoặc thức ăn mỗi lần đến quán, vì vậy họ có thể phải chi tiêu khá nhiều tiền nếu học ở đó thường xuyên. Những khoản chi nhỏ cho cà phê và đồ ăn nhẹ có thể tích lũy thành một số tiền đáng kể mỗi tháng. Điều này có thể tạo áp lực tài chính đối với những sinh viên có ngân sách hạn chế.",
+                "evidence_en": "Students often have to buy drinks or food every time they visit a coffee shop, so they may spend quite a lot of money if they study there regularly. Small expenses on coffee and snacks can add up to a considerable amount of money each month. This can create financial pressure for students with limited budgets.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend money on",
+                      "vi": "chi tiền cho"
+                    },
+                    {
+                      "en": "regularly",
+                      "vi": "thường xuyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "add up to",
+                      "vi": "cộng dồn thành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financial pressure",
+                      "vi": "áp lực tài chính"
+                    },
+                    {
+                      "en": "limited budget",
+                      "vi": "ngân sách hạn chế"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "increase expenses",
+                    "vi": "tăng chi phí"
+                  },
+                  {
+                    "en": "spend money on",
+                    "vi": "chi tiền cho"
+                  },
+                  {
+                    "en": "regularly",
+                    "vi": "thường xuyên"
+                  },
+                  {
+                    "en": "add up to",
+                    "vi": "cộng dồn thành"
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  },
+                  {
+                    "en": "limited budget",
+                    "vi": "ngân sách hạn chế"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: KHÔNG CUNG CẤP ĐỦ SỰ RIÊNG TƯ",
+                "point_vi": "Quán cà phê có thể không cung cấp đủ sự riêng tư cho việc học tập.",
+                "point_en": "Coffee shops may not provide enough privacy for studying.",
+                "point_collocations": [
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  }
+                ],
+                "evidence_vi": "Quán cà phê thường có nhiều khách hàng và bàn ghế được bố trí gần nhau, vì vậy học sinh, sinh viên có thể cảm thấy không thoải mái khi học tập hoặc làm việc cá nhân. Những người xung quanh có thể nhìn thấy màn hình máy tính hoặc tài liệu cá nhân của họ. Điều này đặc biệt bất tiện khi họ cần xử lý thông tin riêng tư hoặc tham gia các cuộc họp trực tuyến.",
+                "evidence_en": "Coffee shops often have many customers and closely arranged tables, so students may feel uncomfortable when they study or do personal work. People nearby may see their computer screens or personal documents. This is especially inconvenient when they need to handle private information or attend online meetings.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "closely arranged tables",
+                      "vi": "bàn ghế được bố trí gần nhau"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal documents",
+                      "vi": "tài liệu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "private information",
+                      "vi": "thông tin riêng tư"
+                    },
+                    {
+                      "en": "online meetings",
+                      "vi": "các cuộc họp trực tuyến"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  },
+                  {
+                    "en": "closely arranged tables",
+                    "vi": "bàn ghế được bố trí gần nhau"
+                  },
+                  {
+                    "en": "personal documents",
+                    "vi": "tài liệu cá nhân"
+                  },
+                  {
+                    "en": "private information",
+                    "vi": "thông tin riêng tư"
+                  },
+                  {
+                    "en": "online meetings",
+                    "vi": "các cuộc họp trực tuyến"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: KHÔNG THOẢI MÁI VÀO GIỜ CAO ĐIỂM",
+                "point_vi": "Học tập tại quán cà phê có thể trở nên không thoải mái vào những giờ cao điểm.",
+                "point_en": "Studying at coffee shops can be uncomfortable during busy hours.",
+                "point_collocations": [
+                  {
+                    "en": "busy hours",
+                    "vi": "giờ cao điểm"
+                  }
+                ],
+                "evidence_vi": "Vào những thời điểm đông khách, quán cà phê có thể trở nên ồn ào và chật chội, khiến học sinh, sinh viên khó tìm được chỗ ngồi phù hợp. Họ có thể phải chờ lâu hoặc chuyển sang một địa điểm khác để tìm chỗ ngồi. Nhân viên hoặc khách hàng đi lại thường xuyên cũng có thể làm gián đoạn quá trình học tập.",
+                "evidence_en": "During busy hours, coffee shops can become noisy and crowded, so students may find it difficult to get suitable seats. They may have to wait for a long time or move to another place to find a seat. Frequent movements by staff and customers can also interrupt their study sessions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "noisy and crowded",
+                      "vi": "ồn ào và đông đúc"
+                    },
+                    {
+                      "en": "suitable seats",
+                      "vi": "chỗ ngồi phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "wait for a long time",
+                      "vi": "chờ đợi lâu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interrupt study sessions",
+                      "vi": "làm gián đoạn buổi học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "busy hours",
+                    "vi": "giờ cao điểm"
+                  },
+                  {
+                    "en": "noisy and crowded",
+                    "vi": "ồn ào và đông đúc"
+                  },
+                  {
+                    "en": "suitable seats",
+                    "vi": "chỗ ngồi phù hợp"
+                  },
+                  {
+                    "en": "wait for a long time",
+                    "vi": "chờ đợi lâu"
+                  },
+                  {
+                    "en": "interrupt study sessions",
+                    "vi": "làm gián đoạn buổi học"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: DẪN ĐẾN NHỮNG THÓI QUEN KHÔNG LÀNH MẠNH",
+                "point_vi": "Học tập tại quán cà phê có thể dẫn đến những thói quen không lành mạnh.",
+                "point_en": "Studying at coffee shops may lead to unhealthy habits.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy habits",
+                    "vi": "thói quen không lành mạnh"
+                  }
+                ],
+                "evidence_vi": "Một số học sinh, sinh viên thường uống nhiều cà phê hoặc đồ uống có đường trong lúc học, vì vậy họ có thể tiêu thụ quá nhiều caffeine và đường. Uống quá nhiều caffeine có thể gây khó ngủ và ảnh hưởng đến chất lượng giấc ngủ. Việc thường xuyên sử dụng đồ uống có đường cũng có thể gây hại cho sức khỏe về lâu dài.",
+                "evidence_en": "Some students often drink too much coffee or sugary drinks while studying, so they may consume excessive amounts of caffeine and sugar. Too much caffeine can cause sleep problems and affect sleep quality. Regularly consuming sugary drinks can also harm people's health in the long term.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường"
+                    },
+                    {
+                      "en": "consume caffeine",
+                      "vi": "tiêu thụ caffeine"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sleep quality",
+                      "vi": "chất lượng giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "in the long term",
+                      "vi": "về lâu dài"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "unhealthy habits",
+                    "vi": "thói quen không lành mạnh"
+                  },
+                  {
+                    "en": "sugary drinks",
+                    "vi": "đồ uống có đường"
+                  },
+                  {
+                    "en": "consume caffeine",
+                    "vi": "tiêu thụ caffeine"
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ"
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In many cities, studying at coffee shops has become increasingly popular among students and young people. While many learners enjoy the relaxing atmosphere and convenient services of cafés, others argue that this habit also causes problems like noise and extra spending. This essay will discuss both the advantages and disadvantages of studying at coffee shops.\n\nOn the one hand, studying at coffee shops offers several clear benefits. First of all, studying at coffee shops provides students with a comfortable learning environment. Coffee shops often have comfortable tables and chairs, suitable lighting, and a pleasant atmosphere, so students can feel more relaxed while studying. Secondly, studying at coffee shops helps students escape distractions at home. At home, students may be distracted by housework, television, or other family members, so changing their study location can help them concentrate better. Finally, coffee shops provide students with convenient facilities and services. Many coffee shops offer free Wi-Fi, power outlets, and drinks, so students can study and use their electronic devices more easily.\n\nOn the other hand, studying at coffee shops also brings some noticeable disadvantages. One major drawback is that it can reduce students' concentration. Conversations, background music, and coffee machine noises can interrupt the learning process, so students may find it difficult to concentrate on their lessons. Another disadvantage is that studying at coffee shops can increase students' expenses. Students often have to buy drinks or food every time they visit a coffee shop, so they may spend quite a lot of money if they study there regularly. In addition, coffee shops may not provide enough privacy for studying. Coffee shops often have many customers and closely arranged tables, so students may feel uncomfortable when they study or do personal work.\n\nIn conclusion, studying at coffee shops provides comfort, fewer home distractions, and convenient facilities, yet it can also lead to noise, higher costs, and limited privacy. Therefore, students should choose quiet cafés during off-peak hours and manage their spending wisely.",
+          "translation_b1": "Ở nhiều thành phố, học tập tại quán cà phê ngày càng trở nên phổ biến trong giới học sinh, sinh viên và người trẻ. Trong khi nhiều người học yêu thích bầu không khí thư giãn và dịch vụ tiện lợi của quán cà phê, những người khác cho rằng thói quen này cũng gây ra nhiều vấn đề như tiếng ồn và chi tiêu phát sinh. Bài luận này sẽ thảo luận cả những thuận lợi và bất lợi của việc học tập tại quán cà phê.\n\nMột mặt, học tập tại quán cà phê mang lại nhiều lợi ích rõ rệt. Trước hết, học tập tại quán cà phê mang đến cho học sinh, sinh viên một môi trường học tập thoải mái. Quán cà phê thường có bàn ghế thoải mái, ánh sáng phù hợp và không gian dễ chịu, giúp học sinh, sinh viên cảm thấy thư giãn hơn khi học tập. Thứ hai, học tập tại quán cà phê giúp học sinh, sinh viên tránh được những yếu tố gây xao nhãng ở nhà. Ở nhà, học sinh, sinh viên có thể bị phân tâm bởi việc nhà, tivi hoặc những thành viên khác trong gia đình, vì vậy thay đổi địa điểm học tập có thể giúp họ tập trung hơn. Cuối cùng, quán cà phê cung cấp cho học sinh, sinh viên những tiện ích và dịch vụ thuận tiện. Nhiều quán cà phê có Wi-Fi miễn phí, ổ cắm điện và đồ uống, giúp học sinh, sinh viên dễ dàng học tập và sử dụng các thiết bị điện tử.\n\nMặt khác, học tập tại quán cà phê cũng tồn tại một số bất lợi đáng chú ý. Một hạn chế lớn là nó có thể làm giảm khả năng tập trung của học sinh, sinh viên. Tiếng nói chuyện, tiếng nhạc và tiếng máy pha cà phê có thể làm gián đoạn quá trình học tập, khiến học sinh, sinh viên khó tập trung vào bài học. Một bất lợi khác là học tập tại quán cà phê có thể làm tăng chi phí của học sinh, sinh viên. Học sinh, sinh viên thường phải mua đồ uống hoặc thức ăn mỗi lần đến quán, vì vậy họ có thể phải chi tiêu khá nhiều tiền nếu học ở đó thường xuyên. Ngoài ra, quán cà phê có thể không cung cấp đủ sự riêng tư cho việc học tập. Quán cà phê thường có nhiều khách hàng và bàn ghế được bố trí gần nhau, vì vậy học sinh, sinh viên có thể cảm thấy không thoải mái khi học tập hoặc làm việc cá nhân.\n\nTóm lại, học tập tại quán cà phê mang lại sự thoải mái, ít xao nhãng từ gia đình và nhiều tiện ích thuận tiện, nhưng đồng thời cũng có thể gây ồn ào, tốn kém chi phí và hạn chế sự riêng tư. Vì vậy, sinh viên nên chọn các quán yên tĩnh vào khung giờ vắng khách và quản lý chi tiêu hợp lý.",
+          "sample_b2": "In many modern cities, cafés have transformed from casual social venues into popular study spaces for students and young adults. While studying at coffee shops appeals to learners seeking comfort, motivation, and convenient amenities, it also introduces notable practical and health-related drawbacks. This essay will examine both the advantages and disadvantages of studying at coffee shops.\n\nOn the one hand, studying at coffee shops provides compelling benefits for modern students. First and foremost, it offers a comfortable learning environment with suitable lighting, pleasant music, and comfortable seating that helps students maintain a positive mood during long study sessions and feel at ease while reading books or completing assignments. Secondly, studying at coffee shops helps students escape distractions at home. Rather than being interrupted by housework, television, or family members, learners benefit from a separate study location that enables them to concentrate better and spend more time reading materials. Furthermore, coffee shops supply convenient facilities and services such as free Wi-Fi, power outlets, and refreshments, allowing students to search for study materials, attend online classes, and grab snacks without leaving their workspace.\n\nOn the other hand, relying regularly on coffee shops for studying carries clear disadvantages. A primary concern is that studying at coffee shops can reduce students' concentration. Conversations, background music, and coffee machine noises frequently interrupt the learning process, forcing students to reread study materials several times and reducing their learning efficiency when mastering complex information. Another drawback is rising personal expenses. Since students must purchase drinks or snacks on every visit, small daily outlays can quickly add up to a considerable monthly sum, creating financial pressure for those on limited budgets. Finally, cafés often lack sufficient privacy and can encourage unhealthy habits: closely arranged tables expose computer screens and personal documents to strangers, while regularly consuming excessive caffeine and sugary drinks can impair sleep quality and harm long-term health.\n\nIn conclusion, studying at coffee shops brings clear advantages in terms of comfort, escaping home distractions, and accessing useful facilities, yet it can also undermine focus, strain student budgets, and affect privacy and health. Ultimately, students should treat cafés as an occasional change of scenery rather than a daily substitute for quiet libraries or well-organized home desks.",
+          "translation_b2": "Ở nhiều thành phố hiện đại, quán cà phê đã chuyển mình từ điểm gặp gỡ thông thường thành không gian học tập quen thuộc của học sinh, sinh viên và giới trẻ. Dù việc học ở quán cà phê thu hút người học nhờ sự thoải mái, cảm hứng và tiện ích sẵn có, thói quen này cũng đi kèm nhiều bất lợi thực tế và ảnh hưởng đến sức khỏe. Bài luận này sẽ phân tích cả thuận lợi lẫn bất lợi của việc học tập tại quán cà phê.\n\nMột mặt, học tập tại quán cà phê mang lại nhiều lợi ích thuyết phục cho sinh viên hiện đại. Trước hết, quán cà phê cung cấp một môi trường học tập thoải mái với ánh sáng phù hợp, không gian dễ chịu và bàn ghế êm ái, giúp người học duy trì tâm trạng tích cực trong suốt buổi học và cảm thấy thư thái khi dành nhiều giờ đọc sách hoặc làm bài tập. Thứ hai, học ở quán cà phê giúp sinh viên tránh được những yếu tố gây xao nhãng ở nhà. Thay vì bị cắt ngang bởi việc nhà, tivi hay người thân, một địa điểm học tập riêng biệt giúp họ tập trung tốt hơn và dành nhiều thời gian hơn để đọc tài liệu. Hơn nữa, quán cà phê cung cấp các tiện ích thuận tiện như Wi-Fi miễn phí, ổ cắm điện và đồ uống, giúp sinh viên tìm tài liệu học tập, tham gia lớp học trực tuyến và mua đồ ăn nhẹ mà không cần rời khỏi chỗ ngồi.\n\nMặt khác, việc thường xuyên học tại quán cà phê cũng tiềm ẩn những bất lợi rõ ràng. Mối lo ngại hàng đầu là quán cà phê có thể làm giảm khả năng tập trung của người học. Tiếng trò chuyện, nhạc nền và tiếng máy pha cà phê liên tục làm gián đoạn quá trình học, khiến sinh viên phải đọc lại tài liệu nhiều lần và làm giảm hiệu quả học tập khi cần ghi nhớ kiến thức phức tạp. Một bất lợi khác là chi phí cá nhân gia tăng. Do phải mua đồ uống hoặc đồ ăn nhẹ mỗi lần đến quán, những khoản chi nhỏ hằng ngày có thể cộng dồn thành số tiền đáng kể mỗi tháng, tạo áp lực tài chính cho sinh viên có ngân sách hạn chế. Cuối cùng, quán cà phê thường thiếu sự riêng tư và dễ dẫn đến thói quen không lành mạnh: bàn ghế xếp sát nhau khiến người xung quanh dễ nhìn thấy màn hình máy tính và tài liệu cá nhân, trong khi tiêu thụ quá nhiều caffeine và đồ uống có đường có thể ảnh hưởng chất lượng giấc ngủ và gây hại cho sức khỏe về lâu dài.\n\nTóm lại, học tại quán cà phê mang lại những thuận lợi rõ ràng về sự thoải mái, thoát khỏi xao nhãng ở nhà và tiện ích hỗ trợ, nhưng đồng thời có thể làm giảm tập trung, tăng áp lực tài chính và ảnh hưởng đến sự riêng tư cũng như sức khỏe. Sau cùng, học sinh, sinh viên chỉ nên xem quán cà phê là nơi đổi gió thỉnh thoảng thay vì thay thế hoàn toàn thư viện yên tĩnh hay bàn học gọn gàng tại nhà.",
+          "vocab_step": {
+            "theme": "Studying at Coffee Shops — Học tập tại quán cà phê",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát 5 thuận lợi và 5 bất lợi của chủ đề học tập tại quán cà phê ở cả trình độ B1 và B2.",
+            "single_words": [
+              {
+                "word": "atmosphere",
+                "ipa": "/ˈæt.mə.sfɪər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "bầu không khí, không gian",
+                "example_en": "Coffee shops often have suitable lighting and a pleasant atmosphere for studying.",
+                "example_vi": "Quán cà phê thường có ánh sáng phù hợp và bầu không khí dễ chịu để học tập.",
+                "family": "atmospheric (adj)"
+              },
+              {
+                "word": "distraction",
+                "ipa": "/dɪˈstræk.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "yếu tố gây xao nhãng, sự phân tâm",
+                "example_en": "Studying at coffee shops helps students escape distractions at home.",
+                "example_vi": "Học tập tại quán cà phê giúp sinh viên tránh được những yếu tố gây xao nhãng ở nhà.",
+                "family": "distract (v), distracted (adj)"
+              },
+              {
+                "word": "socialize",
+                "ipa": "/ˈsəʊ.ʃəl.aɪz/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "giao lưu, tương tác xã hội",
+                "example_en": "Cafés give students opportunities to socialize and study in groups.",
+                "example_vi": "Quán cà phê mang đến cho sinh viên cơ hội giao lưu và học nhóm.",
+                "family": "social (adj), sociable (adj)"
+              },
+              {
+                "word": "motivation",
+                "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "động lực",
+                "example_en": "A change of study environment can improve students' motivation.",
+                "example_vi": "Thay đổi môi trường học tập có thể cải thiện động lực của sinh viên.",
+                "family": "motivate (v), motivated (adj)"
+              },
+              {
+                "word": "boredom",
+                "ipa": "/ˈbɔː.dəm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự nhàm chán",
+                "example_en": "A new environment helps learners avoid boredom after studying at home for too long.",
+                "example_vi": "Một không gian mới giúp người học tránh sự nhàm chán sau khi học ở nhà quá lâu.",
+                "family": "bore (v), bored (adj), boring (adj)"
+              },
+              {
+                "word": "outlet",
+                "ipa": "/ˈaʊt.let/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "ổ cắm điện (power outlet)",
+                "example_en": "Many coffee shops provide free Wi-Fi and power outlets for laptops.",
+                "example_vi": "Nhiều quán cà phê cung cấp Wi-Fi miễn phí và ổ cắm điện cho máy tính xách tay.",
+                "family": "power outlet (n.phr)"
+              },
+              {
+                "word": "efficiency",
+                "ipa": "/ɪˈfɪʃ.ən.si/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "hiệu quả, năng suất",
+                "example_en": "Background noises can reduce students' learning efficiency.",
+                "example_vi": "Những âm thanh xung quanh có thể làm giảm hiệu quả học tập của sinh viên.",
+                "family": "efficient (adj), efficiently (adv)"
+              },
+              {
+                "word": "budget",
+                "ipa": "/ˈbʌdʒ.ɪt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "ngân sách",
+                "example_en": "Buying drinks every day creates financial pressure for students with limited budgets.",
+                "example_vi": "Mua đồ uống mỗi ngày tạo áp lực tài chính cho sinh viên có ngân sách hạn chế.",
+                "family": "budgeting (n)"
+              },
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪv.ə.si/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự riêng tư",
+                "example_en": "Coffee shops may not provide enough privacy for handling personal documents.",
+                "example_vi": "Quán cà phê có thể không cung cấp đủ sự riêng tư khi xử lý tài liệu cá nhân.",
+                "family": "private (adj), privately (adv)"
+              },
+              {
+                "word": "crowded",
+                "ipa": "/ˈkraʊ.dɪd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "đông đúc, chật chội",
+                "example_en": "During busy hours, cafés become noisy and crowded.",
+                "example_vi": "Vào giờ cao điểm, các quán cà phê trở nên ồn ào và đông đúc.",
+                "family": "crowd (n)"
+              },
+              {
+                "word": "caffeine",
+                "ipa": "/ˈkæf.iːn/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chất caffeine (trong cà phê/trà)",
+                "example_en": "Consuming too much caffeine while studying can affect sleep quality.",
+                "example_vi": "Tiêu thụ quá nhiều caffeine trong lúc học có thể ảnh hưởng đến chất lượng giấc ngủ.",
+                "family": "caffeinated (adj)"
+              },
+              {
+                "word": "sugary",
+                "ipa": "/ˈʃʊɡ.ər.i/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "nhiều đường, có đường",
+                "example_en": "Regularly consuming sugary drinks can harm people's health in the long term.",
+                "example_vi": "Thường xuyên dùng đồ uống có đường có thể gây hại cho sức khỏe về lâu dài.",
+                "family": "sugar (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_comfort_distractions",
+                "name": "THUẬN LỢI 01–02: THOẢI MÁI & TRÁNH XAO NHÃNG Ở NHÀ",
+                "icon": "✅",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "comfortable learning environment",
+                    "vi": "môi trường học tập thoải mái",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Studying at coffee shops provides students with a comfortable learning environment.",
+                    "example_vi": "Học tập tại quán cà phê mang đến cho sinh viên một môi trường học tập thoải mái."
+                  },
+                  {
+                    "en": "suitable lighting / pleasant atmosphere",
+                    "vi": "ánh sáng phù hợp / bầu không khí dễ chịu",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Cafés offer suitable lighting and a pleasant atmosphere for reading.",
+                    "example_vi": "Quán cà phê có ánh sáng phù hợp và bầu không khí dễ chịu để đọc sách."
+                  },
+                  {
+                    "en": "maintain a positive mood / study session",
+                    "vi": "duy trì tâm trạng tích cực / buổi học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "A pleasant environment helps students maintain a positive mood during their study sessions.",
+                    "example_vi": "Một không gian dễ chịu giúp sinh viên duy trì tâm trạng tích cực trong buổi học."
+                  },
+                  {
+                    "en": "escape distractions / be distracted by",
+                    "vi": "tránh yếu tố xao nhãng / bị phân tâm bởi",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Studying at coffee shops helps students escape distractions at home.",
+                    "example_vi": "Học tại quán cà phê giúp học sinh tránh được những yếu tố gây xao nhãng ở nhà."
+                  },
+                  {
+                    "en": "change one's study location / concentrate better",
+                    "vi": "thay đổi địa điểm học tập / tập trung tốt hơn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Changing their study location can help learners concentrate better.",
+                    "example_vi": "Thay đổi địa điểm học tập có thể giúp người học tập trung tốt hơn."
+                  },
+                  {
+                    "en": "complete assignments",
+                    "vi": "hoàn thành bài tập",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Students can spend more time reading materials and completing assignments.",
+                    "example_vi": "Sinh viên có thể dành nhiều thời gian hơn để đọc tài liệu và hoàn thành bài tập."
+                  }
+                ]
+              },
+              {
+                "id": "adv_social_motivation_facilities",
+                "name": "THUẬN LỢI 03–05: GIAO LƯU, ĐỘNG LỰC & TIỆN ÍCH",
+                "icon": "☕",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "socialize / study in groups",
+                    "vi": "giao lưu / học nhóm",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Coffee shops give students opportunities to socialize and study in groups.",
+                    "example_vi": "Quán cà phê mang đến cho sinh viên cơ hội giao lưu và học nhóm."
+                  },
+                  {
+                    "en": "exchange knowledge / share ideas",
+                    "vi": "trao đổi kiến thức / chia sẻ ý tưởng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Group study sessions allow students to share ideas and exchange knowledge.",
+                    "example_vi": "Các buổi học nhóm cho phép sinh viên chia sẻ ý tưởng và trao đổi kiến thức."
+                  },
+                  {
+                    "en": "communication skills / build friendships",
+                    "vi": "kỹ năng giao tiếp / xây dựng tình bạn",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "These activities help them improve communication skills and build friendships.",
+                    "example_vi": "Những hoạt động này giúp họ cải thiện kỹ năng giao tiếp và xây dựng tình bạn."
+                  },
+                  {
+                    "en": "improve motivation / study environment",
+                    "vi": "cải thiện động lực / môi trường học tập",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "A change of study environment can improve students' motivation.",
+                    "example_vi": "Thay đổi môi trường học tập có thể cải thiện động lực của sinh viên."
+                  },
+                  {
+                    "en": "feel interested / avoid boredom / study tasks",
+                    "vi": "cảm thấy hứng thú / tránh nhàm chán / nhiệm vụ học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "A new space helps learners avoid boredom and feel ready for new study tasks.",
+                    "example_vi": "Không gian mới giúp người học tránh nhàm chán và sẵn sàng cho nhiệm vụ học tập mới."
+                  },
+                  {
+                    "en": "convenient facilities / free Wi-Fi / power outlets",
+                    "vi": "tiện ích thuận tiện / Wi-Fi miễn phí / ổ cắm điện",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Many cafés provide convenient facilities such as free Wi-Fi and power outlets.",
+                    "example_vi": "Nhiều quán cà phê cung cấp tiện ích thuận tiện như Wi-Fi miễn phí và ổ cắm điện."
+                  },
+                  {
+                    "en": "electronic devices / study materials / snacks",
+                    "vi": "thiết bị điện tử / tài liệu học tập / đồ ăn nhẹ",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Students can easily use electronic devices, find study materials, and buy snacks.",
+                    "example_vi": "Sinh viên có thể dễ dàng dùng thiết bị điện tử, tìm tài liệu học tập và mua đồ ăn nhẹ."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_noise_expenses",
+                "name": "BẤT LỢI 01–02: TIẾNG ỒN & TĂNG CHI PHÍ",
+                "icon": "⚠️",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "reduce concentration / interrupt the learning process",
+                    "vi": "giảm tập trung / làm gián đoạn quá trình học tập",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Noise can interrupt the learning process and reduce students' concentration.",
+                    "example_vi": "Tiếng ồn có thể làm gián đoạn quá trình học tập và giảm sự tập trung của sinh viên."
+                  },
+                  {
+                    "en": "background music / coffee machine noises",
+                    "vi": "nhạc nền / tiếng máy pha cà phê",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Conversations, background music, and coffee machine noises often distract learners.",
+                    "example_vi": "Tiếng nói chuyện, nhạc nền và tiếng máy pha cà phê thường làm người học phân tâm."
+                  },
+                  {
+                    "en": "learning efficiency",
+                    "vi": "hiệu quả học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Frequent distractions can reduce students' learning efficiency.",
+                    "example_vi": "Sự phân tâm thường xuyên có thể làm giảm hiệu quả học tập của sinh viên."
+                  },
+                  {
+                    "en": "increase expenses / spend money on",
+                    "vi": "tăng chi phí / chi tiền cho",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Studying at coffee shops regularly can increase expenses for students.",
+                    "example_vi": "Học tại quán cà phê thường xuyên có thể làm tăng chi phí cho sinh viên."
+                  },
+                  {
+                    "en": "add up to / financial pressure / limited budget",
+                    "vi": "cộng dồn thành / áp lực tài chính / ngân sách hạn chế",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Small daily costs can add up to financial pressure for students with limited budgets.",
+                    "example_vi": "Các khoản chi nhỏ hằng ngày có thể cộng dồn thành áp lực tài chính cho sinh viên có ngân sách hạn chế."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_privacy_busy_health",
+                "name": "BẤT LỢI 03–05: RIÊNG TƯ, GIỜ CAO ĐIỂM & SỨC KHỎE",
+                "icon": "📌",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "privacy / closely arranged tables",
+                    "vi": "sự riêng tư / bàn ghế bố trí gần nhau",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Closely arranged tables mean coffee shops may not provide enough privacy.",
+                    "example_vi": "Bàn ghế bố trí gần nhau khiến quán cà phê có thể không đủ sự riêng tư."
+                  },
+                  {
+                    "en": "personal documents / private information / online meetings",
+                    "vi": "tài liệu cá nhân / thông tin riêng tư / họp trực tuyến",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Public cafés are inconvenient for handling private information or attending online meetings.",
+                    "example_vi": "Quán cà phê công cộng bất tiện khi cần xử lý thông tin riêng tư hoặc tham gia họp trực tuyến."
+                  },
+                  {
+                    "en": "busy hours / noisy and crowded / suitable seats",
+                    "vi": "giờ cao điểm / ồn ào đông đúc / chỗ ngồi phù hợp",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "During busy hours, cafés become noisy and crowded with few suitable seats.",
+                    "example_vi": "Vào giờ cao điểm, quán cà phê trở nên ồn ào, đông đúc và khó tìm chỗ ngồi phù hợp."
+                  },
+                  {
+                    "en": "wait for a long time / interrupt study sessions",
+                    "vi": "chờ đợi lâu / làm gián đoạn buổi học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Frequent movement by customers and staff can interrupt study sessions.",
+                    "example_vi": "Việc nhân viên và khách hàng đi lại thường xuyên có thể làm gián đoạn buổi học."
+                  },
+                  {
+                    "en": "unhealthy habits / sugary drinks / consume caffeine",
+                    "vi": "thói quen không lành mạnh / đồ uống có đường / tiêu thụ caffeine",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Drinking too many sugary drinks and consuming excessive caffeine are unhealthy habits.",
+                    "example_vi": "Uống nhiều đồ uống có đường và tiêu thụ quá nhiều caffeine là thói quen không lành mạnh."
+                  },
+                  {
+                    "en": "sleep quality / in the long term",
+                    "vi": "chất lượng giấc ngủ / về lâu dài",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Too much caffeine affects sleep quality and harms health in the long term.",
+                    "example_vi": "Quá nhiều caffeine ảnh hưởng chất lượng giấc ngủ và gây hại sức khỏe về lâu dài."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Vì sao sinh viên thích ra quán cà phê học bài thay vì ở nhà?",
+                "summary": "Phân tích tâm lý đổi không gian để tăng cảm hứng học tập tại quán cà phê cùng các lưu ý về chi phí, tiếng ồn và thói quen dùng đồ uống ngọt.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Học ở quán cà phê: Hiệu quả thật hay chỉ là trào lưu?",
+                "summary": "So sánh ưu nhược điểm giữa quán cà phê, thư viện và góc học tập tại nhà đối với khả năng tập trung và hiệu suất làm bài của sinh viên.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Worklife",
+                "title": "Why You're More Creative in Coffee Shops",
+                "summary": "Explores how moderate ambient noise and a fresh environment can stimulate motivation, while highlighting when crowds and noise hinder deep focus.",
+                "url": "https://www.bbc.com/worklife"
+              },
+              {
+                "source": "University Study Skills Guide",
+                "title": "Choosing the Best Study Environment: Café vs. Library vs. Home",
+                "summary": "Compares convenience, Wi-Fi access, privacy, budget impact, and concentration levels across common student study locations.",
+                "url": "https://www.ox.ac.uk/students"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 40,
