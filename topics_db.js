@@ -82480,7 +82480,1537 @@ const ESSAY_DATA = [
         "title_vi": "Giới trẻ chuyển từ thành phố về nông thôn",
         "context": "In recent years, some young people have chosen to move from big cities to the countryside. They may want to escape the high cost of living, heavy traffic, pollution, and stressful lifestyles in urban areas. Some people believe that this trend brings many benefits, while others argue that it may also create several difficulties for young people.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of young people moving from big cities to the countryside. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Trong những năm gần đây, một số người trẻ đã lựa chọn chuyển từ các thành phố lớn về nông thôn sinh sống. Họ có thể muốn thoát khỏi chi phí sinh hoạt đắt đỏ, giao thông đông đúc, ô nhiễm và lối sống căng thẳng ở khu vực đô thị. Một số người tin rằng xu hướng này mang lại nhiều lợi ích, trong khi những người khác lập luận rằng nó cũng có thể gây ra nhiều khó khăn cho người trẻ.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về những thuận lợi và bất lợi của việc người trẻ chuyển từ các thành phố lớn về nông thôn. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "moving from big cities to the countryside",
+            "vi": "chuyển từ các thành phố lớn về nông thôn"
+          },
+          {
+            "en": "relocating from urban centres to rural areas",
+            "vi": "chuyển chỗ ở từ trung tâm đô thị về vùng nông thôn"
+          },
+          {
+            "en": "leaving major cities to settle in the countryside",
+            "vi": "rời bỏ các thành phố lớn để định cư ở nông thôn"
+          },
+          {
+            "en": "escaping busy city life for a peaceful rural lifestyle",
+            "vi": "rời xa cuộc sống đô thị bận rộn để tìm lối sống nông thôn yên bình"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "living expenses",
+              "vi": "chi phí sinh hoạt"
+            },
+            {
+              "en": "affordable prices",
+              "vi": "mức giá phải chăng"
+            },
+            {
+              "en": "a healthier environment",
+              "vi": "môi trường lành mạnh hơn"
+            },
+            {
+              "en": "respiratory problems",
+              "vi": "các vấn đề về hô hấp"
+            },
+            {
+              "en": "mental well-being",
+              "vi": "sức khỏe tinh thần"
+            },
+            {
+              "en": "connect with nature",
+              "vi": "gần gũi với thiên nhiên"
+            },
+            {
+              "en": "ecotourism",
+              "vi": "du lịch sinh thái"
+            },
+            {
+              "en": "e-commerce platforms",
+              "vi": "nền tảng thương mại điện tử"
+            },
+            {
+              "en": "career opportunities",
+              "vi": "cơ hội nghề nghiệp"
+            },
+            {
+              "en": "modern facilities",
+              "vi": "cơ sở vật chất hiện đại"
+            },
+            {
+              "en": "specialized medical care",
+              "vi": "dịch vụ chăm sóc y tế chuyên sâu"
+            },
+            {
+              "en": "feel socially isolated",
+              "vi": "cảm thấy bị cô lập về mặt xã hội"
+            },
+            {
+              "en": "educational opportunities",
+              "vi": "cơ hội giáo dục"
+            },
+            {
+              "en": "adjustment process",
+              "vi": "quá trình thích nghi"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIẢM CHI PHÍ SINH HOẠT",
+                "point_vi": "Chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt.",
+                "point_en": "Moving to the countryside helps young people reduce their living expenses.",
+                "point_collocations": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt"
+                  }
+                ],
+                "evidence_vi": "Chi phí thuê nhà, thực phẩm và các dịch vụ thiết yếu ở nông thôn thường thấp hơn so với các thành phố lớn, vì vậy người trẻ có thể tiết kiệm được nhiều tiền hơn.",
+                "evidence_en": "Housing, food, and essential services are often cheaper in the countryside, so young people can save more money.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "essential services",
+                      "vi": "các dịch vụ thiết yếu"
+                    },
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt"
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "các dịch vụ thiết yếu"
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẬN HƯỞNG MÔI TRƯỜNG SỐNG LÀNH MẠNH HƠN",
+                "point_vi": "Sống ở nông thôn cho phép người trẻ tận hưởng môi trường sống lành mạnh hơn.",
+                "point_en": "Living in the countryside allows young people to enjoy a healthier environment.",
+                "point_collocations": [
+                  {
+                    "en": "a healthier environment",
+                    "vi": "môi trường lành mạnh hơn"
+                  }
+                ],
+                "evidence_vi": "Nông thôn thường có không khí trong lành hơn và ít khói bụi, tiếng ồn hơn, vì vậy người trẻ có thể cải thiện sức khỏe thể chất.",
+                "evidence_en": "The countryside often has fresher air and less pollution and noise, so young people can improve their physical health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fresh air",
+                      "vi": "không khí trong lành"
+                    },
+                    {
+                      "en": "air pollution",
+                      "vi": "ô nhiễm không khí"
+                    },
+                    {
+                      "en": "physical health",
+                      "vi": "sức khỏe thể chất"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "a healthier environment",
+                    "vi": "môi trường lành mạnh hơn"
+                  },
+                  {
+                    "en": "fresh air",
+                    "vi": "không khí trong lành"
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí"
+                  },
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM CĂNG THẲNG",
+                "point_vi": "Chuyển về nông thôn giúp người trẻ giảm căng thẳng.",
+                "point_en": "Moving to the countryside helps young people reduce stress.",
+                "point_collocations": [
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ],
+                "evidence_vi": "Cuộc sống ở nông thôn thường yên bình và ít áp lực hơn, vì vậy người trẻ có thể tránh xa tình trạng giao thông đông đúc và nhịp sống bận rộn ở thành phố.",
+                "evidence_en": "Life in the countryside is often more peaceful and less stressful, so young people can escape heavy traffic and the busy lifestyle in cities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a peaceful lifestyle",
+                      "vi": "lối sống yên bình"
+                    },
+                    {
+                      "en": "heavy traffic",
+                      "vi": "giao thông đông đúc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  },
+                  {
+                    "en": "a peaceful lifestyle",
+                    "vi": "lối sống yên bình"
+                  },
+                  {
+                    "en": "heavy traffic",
+                    "vi": "giao thông đông đúc"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: NHIỀU CƠ HỘI GẦN GŨI VỚI THIÊN NHIÊN HƠN",
+                "point_vi": "Sống ở nông thôn mang đến cho người trẻ nhiều cơ hội gần gũi với thiên nhiên hơn.",
+                "point_en": "Living in the countryside gives young people more opportunities to connect with nature.",
+                "point_collocations": [
+                  {
+                    "en": "connect with nature",
+                    "vi": "gần gũi với thiên nhiên"
+                  }
+                ],
+                "evidence_vi": "Người trẻ có thể dễ dàng tiếp xúc với cây xanh, sông hồ và cảnh quan tự nhiên, từ đó tận hưởng cuộc sống gần gũi với môi trường.",
+                "evidence_en": "Young people can easily enjoy green spaces, rivers, lakes, and natural landscapes, so they can live closer to nature.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "green spaces",
+                      "vi": "không gian xanh"
+                    },
+                    {
+                      "en": "natural landscapes",
+                      "vi": "cảnh quan thiên nhiên"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "connect with nature",
+                    "vi": "gần gũi với thiên nhiên"
+                  },
+                  {
+                    "en": "green spaces",
+                    "vi": "không gian xanh"
+                  },
+                  {
+                    "en": "natural landscapes",
+                    "vi": "cảnh quan thiên nhiên"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: TẠO RA CƠ HỘI KINH DOANH MỚI",
+                "point_vi": "Chuyển về nông thôn có thể tạo ra những cơ hội kinh doanh mới cho người trẻ.",
+                "point_en": "Moving to the countryside can create new business opportunities for young people.",
+                "point_collocations": [
+                  {
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh"
+                  }
+                ],
+                "evidence_vi": "Người trẻ có thể phát triển các mô hình kinh doanh như du lịch sinh thái, kinh doanh nông sản hoặc bán sản phẩm địa phương để tạo thu nhập.",
+                "evidence_en": "Young people can start businesses in ecotourism, agriculture, or local product sales to earn an income.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ecotourism",
+                      "vi": "du lịch sinh thái"
+                    },
+                    {
+                      "en": "agricultural products",
+                      "vi": "nông sản"
+                    },
+                    {
+                      "en": "earn an income",
+                      "vi": "tạo thu nhập"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh"
+                  },
+                  {
+                    "en": "ecotourism",
+                    "vi": "du lịch sinh thái"
+                  },
+                  {
+                    "en": "agricultural products",
+                    "vi": "nông sản"
+                  },
+                  {
+                    "en": "earn an income",
+                    "vi": "tạo thu nhập"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: HẠN CHẾ CƠ HỘI NGHỀ NGHIỆP",
+                "point_vi": "Chuyển về nông thôn có thể hạn chế cơ hội nghề nghiệp của người trẻ.",
+                "point_en": "Moving to the countryside can limit young people's career opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Các khu vực nông thôn thường có ít công ty và tập đoàn lớn hơn, vì vậy người trẻ có thể gặp khó khăn khi tìm việc làm phù hợp với trình độ chuyên môn.",
+                "evidence_en": "Rural areas often have fewer large companies and corporations, so young people may find it difficult to get jobs that match their qualifications.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "large companies and corporations",
+                      "vi": "công ty và tập đoàn lớn"
+                    },
+                    {
+                      "en": "qualifications",
+                      "vi": "trình độ chuyên môn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  },
+                  {
+                    "en": "large companies and corporations",
+                    "vi": "công ty và tập đoàn lớn"
+                  },
+                  {
+                    "en": "qualifications",
+                    "vi": "trình độ chuyên môn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: HẠN CHẾ TIẾP CẬN CƠ SỞ VẬT CHẤT VÀ DỊCH VỤ HIỆN ĐẠI",
+                "point_vi": "Sống ở nông thôn có thể hạn chế khả năng tiếp cận các cơ sở vật chất và dịch vụ hiện đại.",
+                "point_en": "Living in the countryside may limit access to modern facilities and services.",
+                "point_collocations": [
+                  {
+                    "en": "modern facilities",
+                    "vi": "cơ sở vật chất hiện đại"
+                  },
+                  {
+                    "en": "access to services",
+                    "vi": "tiếp cận các dịch vụ"
+                  }
+                ],
+                "evidence_vi": "Một số khu vực nông thôn thiếu bệnh viện lớn, trung tâm thương mại và cơ sở giải trí hiện đại, vì vậy cuộc sống hằng ngày có thể trở nên bất tiện.",
+                "evidence_en": "Some rural areas do not have major hospitals, shopping centres, or modern entertainment facilities, so daily life can be less convenient.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment facilities",
+                      "vi": "cơ sở giải trí"
+                    },
+                    {
+                      "en": "daily life",
+                      "vi": "cuộc sống hằng ngày"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "modern facilities",
+                    "vi": "cơ sở vật chất hiện đại"
+                  },
+                  {
+                    "en": "access to services",
+                    "vi": "tiếp cận các dịch vụ"
+                  },
+                  {
+                    "en": "entertainment facilities",
+                    "vi": "cơ sở giải trí"
+                  },
+                  {
+                    "en": "daily life",
+                    "vi": "cuộc sống hằng ngày"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: CẢM THẤY BỊ CÔ LẬP VỀ MẶT XÃ HỘI",
+                "point_vi": "Chuyển về nông thôn có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội.",
+                "point_en": "Moving to the countryside can make young people feel socially isolated.",
+                "point_collocations": [
+                  {
+                    "en": "feel socially isolated",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội"
+                  }
+                ],
+                "evidence_vi": "Khi sống xa bạn bè và những mối quan hệ quen thuộc ở thành phố, người trẻ có thể cảm thấy cô đơn và khó hòa nhập với cộng đồng mới.",
+                "evidence_en": "Young people may live far away from their friends and familiar social circles in the city, so they may feel lonely and find it difficult to fit into a new community.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social circles",
+                      "vi": "các mối quan hệ xã hội"
+                    },
+                    {
+                      "en": "feel lonely",
+                      "vi": "cảm thấy cô đơn"
+                    },
+                    {
+                      "en": "fit into a community",
+                      "vi": "hòa nhập với cộng đồng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "feel socially isolated",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội"
+                  },
+                  {
+                    "en": "social circles",
+                    "vi": "các mối quan hệ xã hội"
+                  },
+                  {
+                    "en": "feel lonely",
+                    "vi": "cảm thấy cô đơn"
+                  },
+                  {
+                    "en": "fit into a community",
+                    "vi": "hòa nhập với cộng đồng"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: GIẢM KHẢ NĂNG TIẾP CẬN CƠ HỘI GIÁO DỤC",
+                "point_vi": "Sống ở nông thôn có thể làm giảm khả năng tiếp cận các cơ hội giáo dục của người trẻ.",
+                "point_en": "Living in the countryside may reduce young people's access to educational opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_vi": "Các khu vực nông thôn có thể có ít trung tâm đào tạo, khóa học chuyên môn và chương trình phát triển kỹ năng hơn so với các thành phố lớn.",
+                "evidence_en": "Rural areas may have fewer training centres, professional courses, and skill development programmes than big cities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training centres",
+                      "vi": "trung tâm đào tạo"
+                    },
+                    {
+                      "en": "professional courses",
+                      "vi": "khóa học chuyên môn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  },
+                  {
+                    "en": "training centres",
+                    "vi": "trung tâm đào tạo"
+                  },
+                  {
+                    "en": "professional courses",
+                    "vi": "khóa học chuyên môn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: ĐÒI HỎI PHẢI THÍCH NGHI VỚI LỐI SỐNG KHÁC BIỆT",
+                "point_vi": "Chuyển về nông thôn có thể đòi hỏi người trẻ phải thích nghi với một lối sống khác biệt.",
+                "point_en": "Moving to the countryside may require young people to adapt to a different lifestyle.",
+                "point_collocations": [
+                  {
+                    "en": "adapt to a different lifestyle",
+                    "vi": "thích nghi với lối sống khác biệt"
+                  }
+                ],
+                "evidence_vi": "Nhiều người trẻ đã quen với nhịp sống hiện đại và các dịch vụ tiện lợi ở thành phố, vì vậy họ có thể gặp khó khăn khi thay đổi thói quen sinh hoạt hằng ngày.",
+                "evidence_en": "Many young people are used to the modern lifestyle and convenient services in cities, so they may find it difficult to change their daily routines.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "modern lifestyle",
+                      "vi": "lối sống hiện đại"
+                    },
+                    {
+                      "en": "daily routines",
+                      "vi": "thói quen sinh hoạt hằng ngày"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt to a different lifestyle",
+                    "vi": "thích nghi với lối sống khác biệt"
+                  },
+                  {
+                    "en": "modern lifestyle",
+                    "vi": "lối sống hiện đại"
+                  },
+                  {
+                    "en": "daily routines",
+                    "vi": "thói quen sinh hoạt hằng ngày"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIẢM CHI PHÍ SINH HOẠT",
+                "point_vi": "Chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt.",
+                "point_en": "Moving to the countryside helps young people reduce their living expenses.",
+                "point_collocations": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt"
+                  }
+                ],
+                "evidence_vi": "Chi phí thuê nhà, thực phẩm và các dịch vụ thiết yếu ở nông thôn thường thấp hơn so với các thành phố lớn, vì vậy người trẻ có thể tiết kiệm được nhiều tiền hơn. Người trẻ có thể thuê hoặc mua nhà với mức giá phải chăng hơn. Họ có thể sử dụng khoản tiền tiết kiệm cho việc học tập, kinh doanh hoặc những mục tiêu cá nhân khác.",
+                "evidence_en": "Housing, food, and essential services are often cheaper in the countryside, so young people can save more money. Young people can rent or buy houses at more affordable prices. They can use their savings for education, business activities, or other personal goals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "essential services",
+                      "vi": "các dịch vụ thiết yếu"
+                    },
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "affordable prices",
+                      "vi": "mức giá phải chăng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal goals",
+                      "vi": "mục tiêu cá nhân"
+                    },
+                    {
+                      "en": "business activities",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt"
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "các dịch vụ thiết yếu"
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền"
+                  },
+                  {
+                    "en": "affordable prices",
+                    "vi": "mức giá phải chăng"
+                  },
+                  {
+                    "en": "personal goals",
+                    "vi": "mục tiêu cá nhân"
+                  },
+                  {
+                    "en": "business activities",
+                    "vi": "hoạt động kinh doanh"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẬN HƯỞNG MÔI TRƯỜNG SỐNG LÀNH MẠNH HƠN",
+                "point_vi": "Sống ở nông thôn cho phép người trẻ tận hưởng môi trường sống lành mạnh hơn.",
+                "point_en": "Living in the countryside allows young people to enjoy a healthier environment.",
+                "point_collocations": [
+                  {
+                    "en": "a healthier environment",
+                    "vi": "môi trường lành mạnh hơn"
+                  }
+                ],
+                "evidence_vi": "Nông thôn thường có không khí trong lành hơn và ít khói bụi, tiếng ồn hơn, vì vậy người trẻ có thể cải thiện sức khỏe thể chất. Môi trường ít ô nhiễm giúp giảm nguy cơ mắc các vấn đề về hô hấp. Không gian xanh và yên tĩnh cũng giúp người trẻ thư giãn và nghỉ ngơi tốt hơn.",
+                "evidence_en": "The countryside often has fresher air and less pollution and noise, so young people can improve their physical health. A less polluted environment can reduce the risk of respiratory problems. Green and peaceful surroundings also help young people relax and rest better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fresh air",
+                      "vi": "không khí trong lành"
+                    },
+                    {
+                      "en": "air pollution",
+                      "vi": "ô nhiễm không khí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respiratory problems",
+                      "vi": "các vấn đề về hô hấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "green surroundings",
+                      "vi": "không gian xanh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "a healthier environment",
+                    "vi": "môi trường lành mạnh hơn"
+                  },
+                  {
+                    "en": "fresh air",
+                    "vi": "không khí trong lành"
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí"
+                  },
+                  {
+                    "en": "respiratory problems",
+                    "vi": "các vấn đề về hô hấp"
+                  },
+                  {
+                    "en": "green surroundings",
+                    "vi": "không gian xanh"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM CĂNG THẲNG",
+                "point_vi": "Chuyển về nông thôn giúp người trẻ giảm căng thẳng.",
+                "point_en": "Moving to the countryside helps young people reduce stress.",
+                "point_collocations": [
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ],
+                "evidence_vi": "Cuộc sống ở nông thôn thường yên bình và ít áp lực hơn, vì vậy người trẻ có thể tránh xa tình trạng giao thông đông đúc và nhịp sống bận rộn ở thành phố. Họ có nhiều cơ hội tham gia các hoạt động ngoài trời như đi bộ, làm vườn hoặc đạp xe. Những hoạt động này giúp họ cải thiện sức khỏe tinh thần và tận hưởng cuộc sống thoải mái hơn.",
+                "evidence_en": "Life in the countryside is often more peaceful and less stressful, so young people can escape heavy traffic and the busy lifestyle in cities. They have more opportunities to enjoy outdoor activities such as walking, gardening, or cycling. These activities help them improve their mental well-being and enjoy a more comfortable life.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a peaceful lifestyle",
+                      "vi": "lối sống yên bình"
+                    },
+                    {
+                      "en": "heavy traffic",
+                      "vi": "giao thông đông đúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "outdoor activities",
+                      "vi": "các hoạt động ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng"
+                  },
+                  {
+                    "en": "a peaceful lifestyle",
+                    "vi": "lối sống yên bình"
+                  },
+                  {
+                    "en": "heavy traffic",
+                    "vi": "giao thông đông đúc"
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "các hoạt động ngoài trời"
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: NHIỀU CƠ HỘI GẦN GŨI VỚI THIÊN NHIÊN HƠN",
+                "point_vi": "Sống ở nông thôn mang đến cho người trẻ nhiều cơ hội gần gũi với thiên nhiên hơn.",
+                "point_en": "Living in the countryside gives young people more opportunities to connect with nature.",
+                "point_collocations": [
+                  {
+                    "en": "connect with nature",
+                    "vi": "gần gũi với thiên nhiên"
+                  }
+                ],
+                "evidence_vi": "Người trẻ có thể dễ dàng tiếp xúc với cây xanh, sông hồ và cảnh quan tự nhiên, từ đó tận hưởng cuộc sống gần gũi với môi trường. Họ có thể tham gia các hoạt động như trồng cây, làm vườn và chăm sóc động vật. Những trải nghiệm này giúp họ hiểu rõ hơn về thiên nhiên và nâng cao ý thức bảo vệ môi trường.",
+                "evidence_en": "Young people can easily enjoy green spaces, rivers, lakes, and natural landscapes, so they can live closer to nature. They can take part in activities such as planting trees, gardening, and looking after animals. These experiences help them understand nature better and develop greater awareness of environmental protection.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural landscapes",
+                      "vi": "cảnh quan thiên nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "take part in activities",
+                      "vi": "tham gia các hoạt động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmental protection",
+                      "vi": "bảo vệ môi trường"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "connect with nature",
+                    "vi": "gần gũi với thiên nhiên"
+                  },
+                  {
+                    "en": "natural landscapes",
+                    "vi": "cảnh quan thiên nhiên"
+                  },
+                  {
+                    "en": "take part in activities",
+                    "vi": "tham gia các hoạt động"
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: TẠO RA CƠ HỘI KINH DOANH MỚI",
+                "point_vi": "Chuyển về nông thôn có thể tạo ra những cơ hội kinh doanh mới cho người trẻ.",
+                "point_en": "Moving to the countryside can create new business opportunities for young people.",
+                "point_collocations": [
+                  {
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh"
+                  }
+                ],
+                "evidence_vi": "Người trẻ có thể phát triển các mô hình kinh doanh như du lịch sinh thái, kinh doanh nông sản hoặc bán sản phẩm địa phương để tạo thu nhập. Họ có thể tận dụng nguồn tài nguyên và đặc sản địa phương để phát triển sản phẩm riêng. Internet và các nền tảng thương mại điện tử giúp họ tiếp cận khách hàng ở nhiều khu vực khác nhau.",
+                "evidence_en": "Young people can start businesses in ecotourism, agriculture, or local product sales to earn an income. They can use local resources and specialties to develop their own products. The Internet and e-commerce platforms help them reach customers in different areas.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ecotourism",
+                      "vi": "du lịch sinh thái"
+                    },
+                    {
+                      "en": "agricultural products",
+                      "vi": "nông sản"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local specialties",
+                      "vi": "đặc sản địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "e-commerce platforms",
+                      "vi": "nền tảng thương mại điện tử"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh"
+                  },
+                  {
+                    "en": "ecotourism",
+                    "vi": "du lịch sinh thái"
+                  },
+                  {
+                    "en": "agricultural products",
+                    "vi": "nông sản"
+                  },
+                  {
+                    "en": "local specialties",
+                    "vi": "đặc sản địa phương"
+                  },
+                  {
+                    "en": "e-commerce platforms",
+                    "vi": "nền tảng thương mại điện tử"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC HẠI 01: HẠN CHẾ CƠ HỘI NGHỀ NGHIỆP",
+                "point_vi": "Chuyển về nông thôn có thể hạn chế cơ hội nghề nghiệp của người trẻ.",
+                "point_en": "Moving to the countryside can limit young people's career opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Các khu vực nông thôn thường có ít công ty và tập đoàn lớn hơn, vì vậy người trẻ có thể gặp khó khăn khi tìm việc làm phù hợp với trình độ chuyên môn. Một số ngành nghề như tài chính, công nghệ và truyền thông chủ yếu tập trung ở các thành phố lớn. Vì vậy, người trẻ có thể gặp khó khăn trong việc thăng tiến và phát triển sự nghiệp lâu dài.",
+                "evidence_en": "Rural areas often have fewer large companies and corporations, so young people may find it difficult to get jobs that match their qualifications. Some industries, such as finance, technology, and media, are mainly based in big cities. Therefore, young people may find it difficult to get promoted and develop their careers in the long term.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "qualifications",
+                      "vi": "trình độ chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be based in",
+                      "vi": "đặt tại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "get promoted",
+                      "vi": "được thăng chức"
+                    },
+                    {
+                      "en": "career development",
+                      "vi": "phát triển sự nghiệp"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  },
+                  {
+                    "en": "qualifications",
+                    "vi": "trình độ chuyên môn"
+                  },
+                  {
+                    "en": "be based in",
+                    "vi": "đặt tại"
+                  },
+                  {
+                    "en": "get promoted",
+                    "vi": "được thăng chức"
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 02: HẠN CHẾ TIẾP CẬN CƠ SỞ VẬT CHẤT VÀ DỊCH VỤ HIỆN ĐẠI",
+                "point_vi": "Sống ở nông thôn có thể hạn chế khả năng tiếp cận các cơ sở vật chất và dịch vụ hiện đại.",
+                "point_en": "Living in the countryside may limit access to modern facilities and services.",
+                "point_collocations": [
+                  {
+                    "en": "modern facilities",
+                    "vi": "cơ sở vật chất hiện đại"
+                  },
+                  {
+                    "en": "access to services",
+                    "vi": "tiếp cận các dịch vụ"
+                  }
+                ],
+                "evidence_vi": "Một số khu vực nông thôn thiếu bệnh viện lớn, trung tâm thương mại và cơ sở giải trí hiện đại, vì vậy cuộc sống hằng ngày có thể trở nên bất tiện. Người trẻ có thể phải di chuyển một quãng đường dài để sử dụng các dịch vụ y tế chuyên sâu. Họ cũng có ít lựa chọn hơn khi muốn tham gia các hoạt động giải trí hoặc mua sắm.",
+                "evidence_en": "Some rural areas do not have major hospitals, shopping centres, or modern entertainment facilities, so daily life can be less convenient. Young people may have to travel long distances to receive specialized medical care. They also have fewer choices for entertainment and shopping.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment facilities",
+                      "vi": "cơ sở giải trí"
+                    },
+                    {
+                      "en": "daily life",
+                      "vi": "cuộc sống hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "specialized medical care",
+                      "vi": "dịch vụ chăm sóc y tế chuyên sâu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fewer choices for entertainment",
+                      "vi": "ít lựa chọn giải trí hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "modern facilities",
+                    "vi": "cơ sở vật chất hiện đại"
+                  },
+                  {
+                    "en": "access to services",
+                    "vi": "tiếp cận các dịch vụ"
+                  },
+                  {
+                    "en": "entertainment facilities",
+                    "vi": "cơ sở giải trí"
+                  },
+                  {
+                    "en": "daily life",
+                    "vi": "cuộc sống hằng ngày"
+                  },
+                  {
+                    "en": "specialized medical care",
+                    "vi": "dịch vụ chăm sóc y tế chuyên sâu"
+                  },
+                  {
+                    "en": "fewer choices for entertainment",
+                    "vi": "ít lựa chọn giải trí hơn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 03: CẢM THẤY BỊ CÔ LẬP VỀ MẶT XÃ HỘI",
+                "point_vi": "Chuyển về nông thôn có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội.",
+                "point_en": "Moving to the countryside can make young people feel socially isolated.",
+                "point_collocations": [
+                  {
+                    "en": "feel socially isolated",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội"
+                  }
+                ],
+                "evidence_vi": "Khi sống xa bạn bè và những mối quan hệ quen thuộc ở thành phố, người trẻ có thể cảm thấy cô đơn và khó hòa nhập với cộng đồng mới. Một số khu vực nông thôn có ít hoạt động giao lưu dành cho người trẻ hơn. Sự khác biệt về lối sống và thói quen sinh hoạt cũng có thể khiến họ mất nhiều thời gian để làm quen với cộng đồng địa phương.",
+                "evidence_en": "Young people may live far away from their friends and familiar social circles in the city, so they may feel lonely and find it difficult to fit into a new community. Some rural areas offer fewer social activities for young people. Differences in lifestyles and daily habits may also make it difficult for them to become familiar with the local community.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel lonely",
+                      "vi": "cảm thấy cô đơn"
+                    },
+                    {
+                      "en": "social circles",
+                      "vi": "các mối quan hệ xã hội"
+                    },
+                    {
+                      "en": "fit into a community",
+                      "vi": "hòa nhập với cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social activities",
+                      "vi": "hoạt động giao lưu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local community",
+                      "vi": "cộng đồng địa phương"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "feel socially isolated",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội"
+                  },
+                  {
+                    "en": "feel lonely",
+                    "vi": "cảm thấy cô đơn"
+                  },
+                  {
+                    "en": "social circles",
+                    "vi": "các mối quan hệ xã hội"
+                  },
+                  {
+                    "en": "fit into a community",
+                    "vi": "hòa nhập với cộng đồng"
+                  },
+                  {
+                    "en": "social activities",
+                    "vi": "hoạt động giao lưu"
+                  },
+                  {
+                    "en": "local community",
+                    "vi": "cộng đồng địa phương"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 04: GIẢM KHẢ NĂNG TIẾP CẬN CƠ HỘI GIÁO DỤC",
+                "point_vi": "Sống ở nông thôn có thể làm giảm khả năng tiếp cận các cơ hội giáo dục của người trẻ.",
+                "point_en": "Living in the countryside may reduce young people's access to educational opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_vi": "Các khu vực nông thôn có thể có ít trung tâm đào tạo, khóa học chuyên môn và chương trình phát triển kỹ năng hơn so với các thành phố lớn. Người trẻ có thể gặp khó khăn khi muốn tham gia các khóa học chất lượng cao hoặc học trực tiếp với chuyên gia. Điều này có thể hạn chế cơ hội nâng cao trình độ và cập nhật kiến thức chuyên môn của họ.",
+                "evidence_en": "Rural areas may have fewer training centres, professional courses, and skill development programmes than big cities. Young people may find it difficult to attend high-quality courses or learn directly from experts. This may limit their opportunities to improve their qualifications and update their professional knowledge.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training centres",
+                      "vi": "trung tâm đào tạo"
+                    },
+                    {
+                      "en": "professional courses",
+                      "vi": "khóa học chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn directly from experts",
+                      "vi": "học trực tiếp với chuyên gia"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve qualifications",
+                      "vi": "nâng cao trình độ"
+                    },
+                    {
+                      "en": "update professional knowledge",
+                      "vi": "cập nhật kiến thức chuyên môn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  },
+                  {
+                    "en": "training centres",
+                    "vi": "trung tâm đào tạo"
+                  },
+                  {
+                    "en": "professional courses",
+                    "vi": "khóa học chuyên môn"
+                  },
+                  {
+                    "en": "learn directly from experts",
+                    "vi": "học trực tiếp với chuyên gia"
+                  },
+                  {
+                    "en": "improve qualifications",
+                    "vi": "nâng cao trình độ"
+                  },
+                  {
+                    "en": "update professional knowledge",
+                    "vi": "cập nhật kiến thức chuyên môn"
+                  }
+                ]
+              },
+              {
+                "title": "TÁC HẠI 05: ĐÒI HỎI PHẢI THÍCH NGHI VỚI LỐI SỐNG KHÁC BIỆT",
+                "point_vi": "Chuyển về nông thôn có thể đòi hỏi người trẻ phải thích nghi với một lối sống khác biệt.",
+                "point_en": "Moving to the countryside may require young people to adapt to a different lifestyle.",
+                "point_collocations": [
+                  {
+                    "en": "adapt to a different lifestyle",
+                    "vi": "thích nghi với lối sống khác biệt"
+                  }
+                ],
+                "evidence_vi": "Nhiều người trẻ đã quen với nhịp sống hiện đại và các dịch vụ tiện lợi ở thành phố, vì vậy họ có thể gặp khó khăn khi thay đổi thói quen sinh hoạt hằng ngày. Họ có thể phải làm quen với hệ thống giao thông công cộng hạn chế và khoảng cách xa giữa các địa điểm. Sự khác biệt về nhịp sống và điều kiện sinh hoạt có thể khiến quá trình thích nghi mất nhiều thời gian.",
+                "evidence_en": "Many young people are used to the modern lifestyle and convenient services in cities, so they may find it difficult to change their daily routines. They may have to get used to limited public transport and long distances between places. Differences in the pace of life and living conditions can make the adjustment process take a long time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "daily routines",
+                      "vi": "thói quen sinh hoạt hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pace of life",
+                      "vi": "nhịp sống"
+                    },
+                    {
+                      "en": "adjustment process",
+                      "vi": "quá trình thích nghi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt to a different lifestyle",
+                    "vi": "thích nghi với lối sống khác biệt"
+                  },
+                  {
+                    "en": "daily routines",
+                    "vi": "thói quen sinh hoạt hằng ngày"
+                  },
+                  {
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng"
+                  },
+                  {
+                    "en": "pace of life",
+                    "vi": "nhịp sống"
+                  },
+                  {
+                    "en": "adjustment process",
+                    "vi": "quá trình thích nghi"
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, an increasing number of young people have chosen to move from big cities to the countryside to escape high living costs, pollution, and stressful urban routines. While this trend brings several clear benefits, it also presents notable challenges. This essay will discuss both the advantages and disadvantages of young people moving to rural areas.\n\nOn the one hand, relocating to the countryside offers many benefits for young people. First of all, moving to the countryside helps young people reduce their living expenses. Housing, food, and essential services are often cheaper in the countryside, so young people can save more money. Secondly, living in the countryside allows young people to enjoy a healthier environment. The countryside often has fresher air and less pollution and noise, so young people can improve their physical health. Finally, moving to the countryside helps young people reduce stress. Life in the countryside is often more peaceful and less stressful, so young people can escape heavy traffic and the busy lifestyle in cities.\n\nOn the other hand, leaving big cities for rural areas also creates several difficulties. One major drawback is that moving to the countryside can limit young people's career opportunities. Rural areas often have fewer large companies and corporations, so young people may find it difficult to get jobs that match their qualifications. Another disadvantage is that living in the countryside may limit access to modern facilities and services. Some rural areas do not have major hospitals, shopping centres, or modern entertainment facilities, so daily life can be less convenient. In addition, moving to the countryside can make young people feel socially isolated. Young people may live far away from their friends and familiar social circles in the city, so they may feel lonely and find it difficult to fit into a new community.\n\nIn conclusion, moving from big cities to the countryside gives young people lower expenses, cleaner air, and less stress, yet it can also restrict career growth, modern services, and social connections. Therefore, young adults should plan their finances and work options carefully before deciding to relocate.",
+          "translation_b1": "Trong những năm gần đây, ngày càng nhiều người trẻ lựa chọn chuyển từ các thành phố lớn về nông thôn để thoát khỏi chi phí sinh hoạt đắt đỏ, ô nhiễm và nhịp sống đô thị căng thẳng. Mặc dù xu hướng này mang lại nhiều lợi ích rõ rệt, nó cũng đặt ra không ít thách thức đáng kể. Bài luận này sẽ thảo luận cả những thuận lợi và bất lợi của việc người trẻ chuyển về vùng nông thôn.\n\nMột mặt, chuyển về nông thôn mang lại nhiều lợi ích cho người trẻ. Trước hết, chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt. Chi phí thuê nhà, thực phẩm và các dịch vụ thiết yếu ở nông thôn thường thấp hơn so với các thành phố lớn, vì vậy người trẻ có thể tiết kiệm được nhiều tiền hơn. Thứ hai, sống ở nông thôn cho phép người trẻ tận hưởng môi trường sống lành mạnh hơn. Nông thôn thường có không khí trong lành hơn và ít khói bụi, tiếng ồn hơn, vì vậy người trẻ có thể cải thiện sức khỏe thể chất. Cuối cùng, chuyển về nông thôn giúp người trẻ giảm căng thẳng. Cuộc sống ở nông thôn thường yên bình và ít áp lực hơn, vì vậy người trẻ có thể tránh xa tình trạng giao thông đông đúc và nhịp sống bận rộn ở thành phố.\n\nMặt khác, rời bỏ các thành phố lớn để về nông thôn cũng tạo ra một số khó khăn. Một hạn chế lớn là chuyển về nông thôn có thể hạn chế cơ hội nghề nghiệp của người trẻ. Các khu vực nông thôn thường có ít công ty và tập đoàn lớn hơn, vì vậy người trẻ có thể gặp khó khăn khi tìm việc làm phù hợp với trình độ chuyên môn. Một bất lợi khác là sống ở nông thôn có thể hạn chế khả năng tiếp cận các cơ sở vật chất và dịch vụ hiện đại. Một số khu vực nông thôn thiếu bệnh viện lớn, trung tâm thương mại và cơ sở giải trí hiện đại, vì vậy cuộc sống hằng ngày có thể trở nên bất tiện. Ngoài ra, chuyển về nông thôn có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội. Khi sống xa bạn bè và những mối quan hệ quen thuộc ở thành phố, người trẻ có thể cảm thấy cô đơn và khó hòa nhập với cộng đồng mới.\n\nTóm lại, việc chuyển từ thành phố lớn về nông thôn mang lại cho người trẻ chi phí thấp hơn, không khí trong lành hơn và ít căng thẳng hơn, nhưng đồng thời cũng có thể hạn chế phát triển sự nghiệp, dịch vụ hiện đại và kết nối xã hội. Vì vậy, người trẻ nên lập kế hoạch kỹ lưỡng về tài chính và công việc trước khi quyết định chuyển chỗ ở.",
+          "sample_b2": "In recent years, a growing number of young adults have opted to leave major metropolitan centres and settle in rural areas. Driven by soaring urban living costs, heavy traffic, and daily work pressure, this movement has attracted considerable attention. This essay will examine both the notable advantages and practical drawbacks of young people relocating from big cities to the countryside.\n\nOn the one hand, moving to the countryside provides substantial financial and health benefits for young people. First and foremost, it helps young people reduce their living expenses. Housing, food, and essential services are often cheaper in the countryside, so young people can save more money. Because they can rent or buy houses at more affordable prices, they are able to use their savings for education, business activities, or other personal goals. Secondly, living in the countryside allows young people to enjoy a healthier environment. The countryside often has fresher air and less pollution and noise, which improves physical health and reduces the risk of respiratory problems, while green and peaceful surroundings help them relax and rest better. Furthermore, moving to rural areas helps young people reduce stress by escaping heavy traffic and enjoying outdoor activities such as walking, gardening, or cycling that strengthen mental well-being.\n\nOn the other hand, relocating to rural areas entails significant professional and lifestyle challenges. A major concern is that moving to the countryside can limit young people's career opportunities. Rural areas often have fewer large companies and corporations, and industries such as finance, technology, and media are mainly based in big cities, making it difficult for young people to match their qualifications, get promoted, and develop their careers in the long term. Another drawback is limited access to modern facilities and services. Some rural areas lack major hospitals, shopping centres, and modern entertainment facilities, forcing young people to travel long distances for specialized medical care and leaving them with fewer choices for leisure. Finally, moving away from familiar urban social circles can make young people feel socially isolated, especially when rural communities offer fewer youth activities and require a lengthy adjustment process to different lifestyles.\n\nIn conclusion, while leaving big cities for the countryside allows young people to cut living expenses, breathe cleaner air, and live more peacefully, it also restricts career progression, modern conveniences, and social opportunities. Ultimately, young people should weigh their long-term career plans against their lifestyle priorities—and leverage remote work or e-commerce where possible—to make a well-informed choice.",
+          "translation_b2": "Trong những năm gần đây, ngày càng nhiều người trẻ lựa chọn rời bỏ các trung tâm đô thị lớn để về định cư ở vùng nông thôn. Xuất phát từ chi phí sinh hoạt đô thị đắt đỏ, giao thông tắc nghẽn và áp lực công việc hằng ngày, xu hướng này đang thu hút nhiều sự chú ý. Bài luận này sẽ phân tích cả những thuận lợi nổi bật lẫn các bất lợi thực tế của việc người trẻ chuyển từ thành phố lớn về nông thôn.\n\nMột mặt, chuyển về nông thôn mang lại những lợi ích đáng kể về tài chính và sức khỏe cho người trẻ. Trước hết, điều này giúp người trẻ giảm chi phí sinh hoạt. Chi phí thuê nhà, thực phẩm và các dịch vụ thiết yếu ở nông thôn thường rẻ hơn nên họ có thể tiết kiệm nhiều tiền hơn. Nhờ thuê hoặc mua nhà với mức giá phải chăng hơn, họ có thể sử dụng khoản tiền tiết kiệm cho việc học tập, kinh doanh hoặc các mục tiêu cá nhân khác. Thứ hai, sống ở nông thôn cho phép người trẻ tận hưởng môi trường sống lành mạnh hơn. Không khí trong lành, ít ô nhiễm và tiếng ồn giúp cải thiện sức khỏe thể chất và giảm nguy cơ mắc các vấn đề về hô hấp, trong khi không gian xanh yên tĩnh giúp họ thư giãn và nghỉ ngơi tốt hơn. Hơn nữa, chuyển về nông thôn giúp người trẻ giảm căng thẳng nhờ tránh xa giao thông đông đúc và tham gia các hoạt động ngoài trời như đi bộ, làm vườn hay đạp xe giúp nâng cao sức khỏe tinh thần.\n\nMặt khác, chuyển về vùng nông thôn cũng kéo theo những thách thức lớn về nghề nghiệp và lối sống. Mối lo ngại hàng đầu là việc này có thể hạn chế cơ hội nghề nghiệp của người trẻ. Khu vực nông thôn thường ít công ty và tập đoàn lớn, trong khi các ngành như tài chính, công nghệ và truyền thông chủ yếu tập trung tại thành phố lớn, khiến người trẻ khó tìm việc đúng trình độ chuyên môn, khó thăng tiến và phát triển sự nghiệp lâu dài. Một bất lợi khác là khả năng tiếp cận cơ sở vật chất và dịch vụ hiện đại bị hạn chế. Một số vùng nông thôn thiếu bệnh viện lớn, trung tâm thương mại và cơ sở giải trí hiện đại, buộc người trẻ phải đi quãng đường dài để sử dụng dịch vụ y tế chuyên sâu và có ít lựa chọn vui chơi hơn. Cuối cùng, sống xa những mối quan hệ quen thuộc ở thành phố có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội, đặc biệt khi nông thôn có ít hoạt động giao lưu cho giới trẻ và đòi hỏi quá trình thích nghi dài với lối sống khác biệt.\n\nTóm lại, dù rời thành phố lớn về nông thôn giúp người trẻ cắt giảm chi phí sinh hoạt, hít thở không khí trong lành và sống yên bình hơn, lựa chọn này cũng hạn chế thăng tiến nghề nghiệp, tiện ích hiện đại và cơ hội giao lưu xã hội. Sau cùng, người trẻ nên cân nhắc kỹ giữa định hướng sự nghiệp lâu dài với ưu tiên lối sống — đồng thời tận dụng làm việc từ xa hoặc thương mại điện tử nếu có thể — để đưa ra quyết định sáng suốt.",
+          "vocab_step": {
+            "theme": "Moving from Big Cities to the Countryside — Giới trẻ chuyển từ thành phố về nông thôn",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm theo đúng 5 thuận lợi và 5 bất lợi của xu hướng người trẻ rời thành phố lớn về nông thôn sinh sống ở cả trình độ B1 và B2.",
+            "single_words": [
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chi phí",
+                "example_en": "Moving to the countryside helps young people reduce their living expenses.",
+                "example_vi": "Chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt.",
+                "family": "expensive (adj), inexpensive (adj)"
+              },
+              {
+                "word": "affordable",
+                "ipa": "/əˈfɔː.də.bəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "có giá cả phải chăng",
+                "example_en": "Young people can rent or buy houses at more affordable prices in rural areas.",
+                "example_vi": "Người trẻ có thể thuê hoặc mua nhà với mức giá phải chăng hơn ở vùng nông thôn.",
+                "family": "afford (v), affordability (n)"
+              },
+              {
+                "word": "respiratory",
+                "ipa": "/rɪˈspɪr.ə.tər.i/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về đường hô hấp",
+                "example_en": "A less polluted environment can reduce the risk of respiratory problems.",
+                "example_vi": "Môi trường ít ô nhiễm có thể giảm nguy cơ mắc các vấn đề về hô hấp.",
+                "family": "respiration (n)"
+              },
+              {
+                "word": "peaceful",
+                "ipa": "/ˈpiːs.fəl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "yên bình, thanh bình",
+                "example_en": "Green and peaceful surroundings help young people relax and rest better.",
+                "example_vi": "Không gian xanh và yên tĩnh giúp người trẻ thư giãn và nghỉ ngơi tốt hơn.",
+                "family": "peace (n), peacefully (adv)"
+              },
+              {
+                "word": "landscape",
+                "ipa": "/ˈlænd.skeɪp/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cảnh quan, phong cảnh",
+                "example_en": "Young people can enjoy natural landscapes such as rivers, lakes, and green hills.",
+                "example_vi": "Người trẻ có thể tận hưởng cảnh quan thiên nhiên như sông hồ và đồi xanh.",
+                "family": "scenery (n)"
+              },
+              {
+                "word": "ecotourism",
+                "ipa": "/ˈiː.kəʊˌtʊə.rɪ.zəm/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "du lịch sinh thái",
+                "example_en": "Young entrepreneurs can start businesses in ecotourism and local agriculture.",
+                "example_vi": "Các doanh nhân trẻ có thể khởi nghiệp trong lĩnh vực du lịch sinh thái và nông nghiệp địa phương.",
+                "family": "ecotourist (n), ecological (adj)"
+              },
+              {
+                "word": "specialty",
+                "ipa": "/ˈspeʃ.əl.ti/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "đặc sản, sản phẩm đặc trưng",
+                "example_en": "They can use local resources and specialties to develop their own products.",
+                "example_vi": "Họ có thể tận dụng nguồn tài nguyên và đặc sản địa phương để phát triển sản phẩm riêng.",
+                "family": "special (adj), specialize (v)"
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "trình độ chuyên môn, bằng cấp",
+                "example_en": "It may be difficult to find rural jobs that match their qualifications.",
+                "example_vi": "Có thể khó tìm được công việc ở nông thôn phù hợp với trình độ chuyên môn của họ.",
+                "family": "qualify (v), qualified (adj)"
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪl.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cơ sở vật chất, tiện ích",
+                "example_en": "Some rural areas lack major hospitals and modern entertainment facilities.",
+                "example_vi": "Một số khu vực nông thôn thiếu bệnh viện lớn và cơ sở giải trí hiện đại.",
+                "family": "facilitate (v)"
+              },
+              {
+                "word": "isolated",
+                "ipa": "/ˈaɪ.sə.leɪ.tɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "bị cô lập, tách biệt",
+                "example_en": "Living far away from old friends can make young people feel socially isolated.",
+                "example_vi": "Sống xa bạn bè cũ có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội.",
+                "family": "isolate (v), isolation (n)"
+              },
+              {
+                "word": "community",
+                "ipa": "/kəˈmjuː.nə.ti/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "cộng đồng",
+                "example_en": "Newcomers may need time to fit into the local community.",
+                "example_vi": "Người mới đến có thể cần thời gian để hòa nhập với cộng đồng địa phương.",
+                "family": "communal (adj)"
+              },
+              {
+                "word": "adjustment",
+                "ipa": "/əˈdʒʌst.mənt/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự thích nghi, điều chỉnh",
+                "example_en": "Differences in living conditions can make the adjustment process take a long time.",
+                "example_vi": "Sự khác biệt về điều kiện sinh hoạt có thể khiến quá trình thích nghi mất nhiều thời gian.",
+                "family": "adjust (v), adjustable (adj)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_cost_health_stress",
+                "name": "THUẬN LỢI 01–03: CHI PHÍ, SỨC KHỎE & GIẢM CĂNG THẲNG",
+                "icon": "✅",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Moving to the countryside helps young people reduce their living expenses.",
+                    "example_vi": "Chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt."
+                  },
+                  {
+                    "en": "essential services / affordable prices",
+                    "vi": "các dịch vụ thiết yếu / mức giá phải chăng",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Housing and essential services are available at more affordable prices.",
+                    "example_vi": "Nhà ở và các dịch vụ thiết yếu có mức giá phải chăng hơn."
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Young people can save more money for education or business goals.",
+                    "example_vi": "Người trẻ có thể tiết kiệm nhiều tiền hơn cho việc học tập hoặc kinh doanh."
+                  },
+                  {
+                    "en": "a healthier environment / fresh air",
+                    "vi": "môi trường lành mạnh hơn / không khí trong lành",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "The countryside provides a healthier environment with fresh air.",
+                    "example_vi": "Nông thôn mang lại môi trường lành mạnh hơn với không khí trong lành."
+                  },
+                  {
+                    "en": "air pollution / respiratory problems",
+                    "vi": "ô nhiễm không khí / các vấn đề về hô hấp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Less air pollution reduces the risk of respiratory problems.",
+                    "example_vi": "Ít ô nhiễm không khí hơn giúp giảm nguy cơ mắc các vấn đề về hô hấp."
+                  },
+                  {
+                    "en": "green surroundings / a peaceful lifestyle",
+                    "vi": "không gian xanh / lối sống yên bình",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Green surroundings and a peaceful lifestyle help young people relax.",
+                    "example_vi": "Không gian xanh và lối sống yên bình giúp người trẻ thư giãn."
+                  },
+                  {
+                    "en": "reduce stress / heavy traffic",
+                    "vi": "giảm căng thẳng / giao thông đông đúc",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Escaping heavy traffic helps young people reduce stress.",
+                    "example_vi": "Tránh xa giao thông đông đúc giúp người trẻ giảm căng thẳng."
+                  },
+                  {
+                    "en": "outdoor activities / mental well-being",
+                    "vi": "các hoạt động ngoài trời / sức khỏe tinh thần",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Outdoor activities such as cycling and gardening improve mental well-being.",
+                    "example_vi": "Các hoạt động ngoài trời như đạp xe và làm vườn giúp cải thiện sức khỏe tinh thần."
+                  }
+                ]
+              },
+              {
+                "id": "adv_nature_business",
+                "name": "THUẬN LỢI 04–05: THIÊN NHIÊN & CƠ HỘI KINH DOANH",
+                "icon": "🌿",
+                "badge": "Advantages",
+                "items": [
+                  {
+                    "en": "connect with nature",
+                    "vi": "gần gũi với thiên nhiên",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Living in the countryside gives young people more opportunities to connect with nature.",
+                    "example_vi": "Sống ở nông thôn mang đến cho người trẻ nhiều cơ hội gần gũi với thiên nhiên hơn."
+                  },
+                  {
+                    "en": "natural landscapes",
+                    "vi": "cảnh quan thiên nhiên",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "They can easily enjoy rivers, lakes, and natural landscapes.",
+                    "example_vi": "Họ có thể dễ dàng tận hưởng sông hồ và cảnh quan thiên nhiên."
+                  },
+                  {
+                    "en": "take part in activities / environmental protection",
+                    "vi": "tham gia các hoạt động / bảo vệ môi trường",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Taking part in gardening activities raises awareness of environmental protection.",
+                    "example_vi": "Tham gia các hoạt động làm vườn nâng cao ý thức bảo vệ môi trường."
+                  },
+                  {
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Moving to the countryside can create new business opportunities.",
+                    "example_vi": "Chuyển về nông thôn có thể tạo ra những cơ hội kinh doanh mới."
+                  },
+                  {
+                    "en": "ecotourism / agricultural products",
+                    "vi": "du lịch sinh thái / nông sản",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people can start businesses in ecotourism or agricultural products.",
+                    "example_vi": "Người trẻ có thể khởi nghiệp với du lịch sinh thái hoặc nông sản."
+                  },
+                  {
+                    "en": "local specialties / e-commerce platforms",
+                    "vi": "đặc sản địa phương / nền tảng thương mại điện tử",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "E-commerce platforms help them sell local specialties to customers nationwide.",
+                    "example_vi": "Các nền tảng thương mại điện tử giúp họ bán đặc sản địa phương cho khách hàng nhiều khu vực."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_career_facilities",
+                "name": "BẤT LỢI 01–02: NGHỀ NGHIỆP & CƠ SỞ VẬT CHẤT",
+                "icon": "⚠️",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "career opportunities / qualifications",
+                    "vi": "cơ hội nghề nghiệp / trình độ chuyên môn",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Rural areas have fewer career opportunities matching young people's qualifications.",
+                    "example_vi": "Khu vực nông thôn có ít cơ hội nghề nghiệp phù hợp với trình độ chuyên môn."
+                  },
+                  {
+                    "en": "be based in",
+                    "vi": "đặt tại, tập trung tại",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Finance, technology, and media industries are mainly based in big cities.",
+                    "example_vi": "Các ngành tài chính, công nghệ và truyền thông chủ yếu tập trung ở thành phố lớn."
+                  },
+                  {
+                    "en": "get promoted / career development",
+                    "vi": "được thăng chức / phát triển sự nghiệp",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Young workers may find it hard to get promoted and focus on career development.",
+                    "example_vi": "Người trẻ có thể gặp khó khăn khi thăng tiến và phát triển sự nghiệp."
+                  },
+                  {
+                    "en": "modern facilities / access to services",
+                    "vi": "cơ sở vật chất hiện đại / tiếp cận các dịch vụ",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Living in rural areas may limit access to modern facilities and services.",
+                    "example_vi": "Sống ở nông thôn có thể hạn chế khả năng tiếp cận cơ sở vật chất và dịch vụ hiện đại."
+                  },
+                  {
+                    "en": "entertainment facilities / daily life",
+                    "vi": "cơ sở giải trí / cuộc sống hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Without modern entertainment facilities, daily life can feel less convenient.",
+                    "example_vi": "Thiếu cơ sở giải trí hiện đại khiến cuộc sống hằng ngày có thể bất tiện hơn."
+                  },
+                  {
+                    "en": "specialized medical care",
+                    "vi": "dịch vụ chăm sóc y tế chuyên sâu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people may travel long distances to receive specialized medical care.",
+                    "example_vi": "Người trẻ có thể phải di chuyển xa để sử dụng dịch vụ chăm sóc y tế chuyên sâu."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_social_edu_lifestyle",
+                "name": "BẤT LỢI 03–05: XÃ HỘI, GIÁO DỤC & THÍCH NGHI LỐI SỐNG",
+                "icon": "📌",
+                "badge": "Disadvantages",
+                "items": [
+                  {
+                    "en": "feel socially isolated / feel lonely",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội / cảm thấy cô đơn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Living away from city friends can make young people feel lonely and socially isolated.",
+                    "example_vi": "Sống xa bạn bè ở thành phố có thể khiến người trẻ cảm thấy cô đơn và bị cô lập."
+                  },
+                  {
+                    "en": "social circles / fit into a community",
+                    "vi": "các mối quan hệ xã hội / hòa nhập với cộng đồng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Leaving familiar social circles makes it hard to fit into a new local community.",
+                    "example_vi": "Rời xa các mối quan hệ quen thuộc khiến họ khó hòa nhập với cộng đồng địa phương."
+                  },
+                  {
+                    "en": "educational opportunities / training centres",
+                    "vi": "cơ hội giáo dục / trung tâm đào tạo",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Rural areas often have fewer training centres and educational opportunities.",
+                    "example_vi": "Nông thôn thường có ít trung tâm đào tạo và cơ hội giáo dục hơn."
+                  },
+                  {
+                    "en": "professional courses / improve qualifications",
+                    "vi": "khóa học chuyên môn / nâng cao trình độ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fewer professional courses limit chances to improve qualifications and update professional knowledge.",
+                    "example_vi": "Ít khóa học chuyên môn hơn làm hạn chế cơ hội nâng cao trình độ và cập nhật kiến thức chuyên môn."
+                  },
+                  {
+                    "en": "adapt to a different lifestyle / daily routines",
+                    "vi": "thích nghi với lối sống khác biệt / thói quen sinh hoạt hằng ngày",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "They need time to adapt to a different lifestyle and change their daily routines.",
+                    "example_vi": "Họ cần thời gian để thích nghi với lối sống khác biệt và thay đổi thói quen sinh hoạt hằng ngày."
+                  },
+                  {
+                    "en": "public transport / pace of life / adjustment process",
+                    "vi": "phương tiện giao thông công cộng / nhịp sống / quá trình thích nghi",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Limited public transport and a slower pace of life can prolong the adjustment process.",
+                    "example_vi": "Giao thông công cộng hạn chế và nhịp sống khác biệt có thể làm kéo dài quá trình thích nghi."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Người trẻ 'bỏ phố về quê': Giấc mơ sống xanh và những thách thức thực tế",
+                "summary": "Góc nhìn thực tế về xu hướng người trẻ rời thành phố lớn về nông thôn: tiết kiệm chi phí, sống gần thiên nhiên nhưng cần chuẩn bị kỹ về thu nhập và tiện ích.",
+                "url": "https://vnexpress.net/doi-song"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Khởi nghiệp nông nghiệp và du lịch sinh thái của giới trẻ ở nông thôn",
+                "summary": "Nhiều bạn trẻ tận dụng đặc sản địa phương và nền tảng thương mại điện tử để tạo thu nhập bền vững khi rời đô thị.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Worklife",
+                "title": "Why Young Workers Are Leaving Big Cities for Rural Life",
+                "summary": "Explores how lower housing costs, cleaner environments, and remote work attract young adults to the countryside, alongside trade-offs in career networks and amenities.",
+                "url": "https://www.bbc.com/worklife"
+              },
+              {
+                "source": "OECD Rural Development",
+                "title": "Opportunities and Challenges of Rural Living for Youth",
+                "summary": "Examines quality of life, entrepreneurship, digital connectivity, healthcare access, and education gaps in rural communities.",
+                "url": "https://www.oecd.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 39,
