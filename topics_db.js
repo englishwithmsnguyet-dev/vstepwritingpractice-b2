@@ -85556,7 +85556,1092 @@ const ESSAY_DATA = [
         "title_vi": "Học một ngôn ngữ mới",
         "context": "In an increasingly connected world, learning a new language has become important for study, work, travel, and communication. People who know another language can access more information, understand different cultures, and communicate with people from other countries more easily. Many people believe that learning a new language brings valuable benefits to individuals and society.",
         "prompt": "Write an essay to an educated reader to discuss the advantages of learning a new language. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "type": "benefits_only",
+        "context_vi": "Trong một thế giới ngày càng kết nối chặt chẽ, việc học một ngôn ngữ mới đã trở nên quan trọng đối với học tập, công việc, du lịch và giao tiếp. Những người biết thêm một ngôn ngữ khác có thể tiếp cận nhiều thông tin hơn, hiểu biết các nền văn hóa khác nhau và giao tiếp với người đến từ quốc gia khác dễ dàng hơn. Nhiều người tin rằng việc học một ngôn ngữ mới mang lại những lợi ích quý giá cho cá nhân và xã hội.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến một độc giả có học thức để thảo luận về những thuận lợi của việc học một ngôn ngữ mới. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "learning a new language / acquiring a foreign language",
+            "vi": "học một ngôn ngữ mới / tiếp thu một ngoại ngữ"
+          },
+          {
+            "en": "studying a second language / mastering another language",
+            "vi": "học ngôn ngữ thứ hai / làm chủ một ngôn ngữ khác"
+          },
+          {
+            "en": "developing foreign language proficiency",
+            "vi": "phát triển năng lực ngoại ngữ"
+          },
+          {
+            "en": "becoming bilingual or multilingual",
+            "vi": "trở thành người song ngữ hoặc đa ngôn ngữ"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "career opportunities",
+              "vi": "cơ hội nghề nghiệp"
+            },
+            {
+              "en": "foreign language skills",
+              "vi": "kỹ năng ngoại ngữ"
+            },
+            {
+              "en": "international environment",
+              "vi": "môi trường quốc tế"
+            },
+            {
+              "en": "opportunities for promotion",
+              "vi": "cơ hội thăng tiến"
+            },
+            {
+              "en": "communication skills",
+              "vi": "kỹ năng giao tiếp"
+            },
+            {
+              "en": "cooperate effectively",
+              "vi": "hợp tác hiệu quả"
+            },
+            {
+              "en": "customs and traditions",
+              "vi": "phong tục và truyền thống"
+            },
+            {
+              "en": "avoid misunderstandings",
+              "vi": "tránh hiểu lầm"
+            },
+            {
+              "en": "cognitive abilities",
+              "vi": "khả năng nhận thức"
+            },
+            {
+              "en": "information-processing skills",
+              "vi": "kỹ năng xử lý thông tin"
+            },
+            {
+              "en": "study-abroad programmes",
+              "vi": "chương trình du học"
+            },
+            {
+              "en": "tourist attractions",
+              "vi": "địa điểm tham quan"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TẠO RA NHIỀU CƠ HỘI NGHỀ NGHIỆP HƠN",
+                "point_vi": "Học một ngôn ngữ mới tạo ra nhiều cơ hội nghề nghiệp hơn.",
+                "point_en": "Learning a new language creates more career opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Người biết ngoại ngữ có thể ứng tuyển vào nhiều vị trí công việc khác nhau. Họ có thể làm việc tại các công ty quốc tế hoặc doanh nghiệp nước ngoài. Khả năng ngoại ngữ giúp họ có lợi thế khi tìm kiếm việc làm.",
+                "evidence_en": "People with foreign language skills can apply for different jobs. They can work for international companies or foreign businesses. Foreign language skills give them an advantage when looking for a job.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign language skills",
+                      "vi": "kỹ năng ngoại ngữ"
+                    },
+                    {
+                      "en": "apply for a job",
+                      "vi": "ứng tuyển công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international companies",
+                      "vi": "công ty quốc tế"
+                    },
+                    {
+                      "en": "foreign businesses",
+                      "vi": "doanh nghiệp nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "give them an advantage",
+                      "vi": "mang lại lợi thế cho họ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  },
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ"
+                  },
+                  {
+                    "en": "apply for a job",
+                    "vi": "ứng tuyển công việc"
+                  },
+                  {
+                    "en": "international companies",
+                    "vi": "công ty quốc tế"
+                  },
+                  {
+                    "en": "foreign businesses",
+                    "vi": "doanh nghiệp nước ngoài"
+                  },
+                  {
+                    "en": "give them an advantage",
+                    "vi": "mang lại lợi thế cho họ"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KỸ NĂNG GIAO TIẾP",
+                "point_vi": "Học một ngôn ngữ mới cải thiện kỹ năng giao tiếp.",
+                "point_en": "Learning a new language improves communication skills.",
+                "point_collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể trò chuyện với người nước ngoài dễ dàng hơn. Họ có thể trao đổi thông tin và chia sẻ ý tưởng với nhiều người hơn. Điều này giúp họ tự tin hơn khi giao tiếp trong môi trường quốc tế.",
+                "evidence_en": "People can communicate with foreigners more easily. They can exchange information and share ideas with more people. This helps them become more confident when communicating in international settings.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communicate with foreigners",
+                      "vi": "giao tiếp với người nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exchange information",
+                      "vi": "trao đổi thông tin"
+                    },
+                    {
+                      "en": "share ideas",
+                      "vi": "chia sẻ ý tưởng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international settings",
+                      "vi": "môi trường quốc tế"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "communicate with foreigners",
+                    "vi": "giao tiếp với người nước ngoài"
+                  },
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin"
+                  },
+                  {
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý tưởng"
+                  },
+                  {
+                    "en": "international settings",
+                    "vi": "môi trường quốc tế"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: HIỂU CÁC NỀN VĂN HÓA KHÁC NHAU",
+                "point_vi": "Học một ngôn ngữ mới giúp mọi người hiểu các nền văn hóa khác nhau.",
+                "point_en": "Learning a new language helps people understand different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể tìm hiểu về phong tục và truyền thống của các quốc gia khác. Họ có thể hiểu rõ hơn về lối sống của người dân ở những nền văn hóa khác nhau. Điều này giúp họ tôn trọng sự khác biệt văn hóa.",
+                "evidence_en": "People can learn about the customs and traditions of other countries. They can understand the lifestyles of people in different cultures better. This helps them respect cultural differences.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs and traditions",
+                      "vi": "phong tục và truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lifestyles",
+                      "vi": "lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural differences",
+                      "vi": "sự khác biệt văn hóa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống"
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống"
+                  },
+                  {
+                    "en": "cultural differences",
+                    "vi": "sự khác biệt văn hóa"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN CÁC KHẢ NĂNG NHẬN THỨC",
+                "point_vi": "Học một ngôn ngữ mới cải thiện các khả năng nhận thức của con người.",
+                "point_en": "Learning a new language improves cognitive abilities.",
+                "point_collocations": [
+                  {
+                    "en": "cognitive abilities",
+                    "vi": "khả năng nhận thức"
+                  }
+                ],
+                "evidence_vi": "Người học phải thường xuyên ghi nhớ từ vựng và cấu trúc ngữ pháp mới. Quá trình này giúp họ rèn luyện trí nhớ. Họ cũng có thể phát triển khả năng tư duy và xử lý thông tin.",
+                "evidence_en": "Learners have to remember new vocabulary and grammatical structures regularly. This process helps them improve their memory. They can also develop their thinking and information-processing skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "grammatical structures",
+                      "vi": "cấu trúc ngữ pháp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve memory",
+                      "vi": "cải thiện trí nhớ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "information-processing skills",
+                      "vi": "kỹ năng xử lý thông tin"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cognitive abilities",
+                    "vi": "khả năng nhận thức"
+                  },
+                  {
+                    "en": "grammatical structures",
+                    "vi": "cấu trúc ngữ pháp"
+                  },
+                  {
+                    "en": "improve memory",
+                    "vi": "cải thiện trí nhớ"
+                  },
+                  {
+                    "en": "information-processing skills",
+                    "vi": "kỹ năng xử lý thông tin"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: NHIỀU CƠ HỘI HƠN TRONG HỌC TẬP VÀ DU LỊCH",
+                "point_vi": "Học một ngôn ngữ mới mang đến nhiều cơ hội hơn trong học tập và du lịch.",
+                "point_en": "Learning a new language provides more opportunities for education and travel.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_vi": "Người học có thể tiếp cận nhiều tài liệu học tập bằng ngoại ngữ. Họ có thể tham gia các chương trình du học ở nước ngoài. Họ cũng có thể giao tiếp thuận tiện hơn khi đi du lịch quốc tế.",
+                "evidence_en": "Learners can access more study materials in foreign languages. They can join study-abroad programmes. They can also communicate more easily when travelling abroad.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study-abroad programmes",
+                      "vi": "chương trình du học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "travelling abroad",
+                      "vi": "đi du lịch nước ngoài"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "study-abroad programmes",
+                    "vi": "chương trình du học"
+                  },
+                  {
+                    "en": "travelling abroad",
+                    "vi": "đi du lịch nước ngoài"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TẠO RA NHIỀU CƠ HỘI NGHỀ NGHIỆP HƠN",
+                "point_vi": "Học một ngôn ngữ mới tạo ra nhiều cơ hội nghề nghiệp hơn.",
+                "point_en": "Learning a new language creates more career opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Nhiều công ty cần nhân viên có khả năng giao tiếp với khách hàng và đối tác nước ngoài. Người biết ngoại ngữ có thể tiếp cận nhiều vị trí công việc có mức lương tốt hơn. Họ có thể làm việc trong môi trường quốc tế và mở rộng kinh nghiệm nghề nghiệp. Khả năng sử dụng ngoại ngữ cũng giúp họ có thêm cơ hội thăng tiến trong công việc.",
+                "evidence_en": "Many companies need employees who can communicate with foreign customers and business partners. People with foreign language skills can access more well-paid job positions. They can work in international environments and gain more professional experience. Foreign language skills also give them more opportunities for promotion.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign customers and business partners",
+                      "vi": "khách hàng và đối tác nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "foreign language skills",
+                      "vi": "kỹ năng ngoại ngữ"
+                    },
+                    {
+                      "en": "well-paid job positions",
+                      "vi": "vị trí công việc lương tốt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international environment",
+                      "vi": "môi trường quốc tế"
+                    },
+                    {
+                      "en": "professional experience",
+                      "vi": "kinh nghiệm nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "opportunities for promotion",
+                      "vi": "cơ hội thăng tiến"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  },
+                  {
+                    "en": "foreign customers and business partners",
+                    "vi": "khách hàng và đối tác nước ngoài"
+                  },
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ"
+                  },
+                  {
+                    "en": "well-paid job positions",
+                    "vi": "vị trí công việc lương tốt"
+                  },
+                  {
+                    "en": "international environment",
+                    "vi": "môi trường quốc tế"
+                  },
+                  {
+                    "en": "professional experience",
+                    "vi": "kinh nghiệm nghề nghiệp"
+                  },
+                  {
+                    "en": "opportunities for promotion",
+                    "vi": "cơ hội thăng tiến"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KỸ NĂNG GIAO TIẾP",
+                "point_vi": "Học một ngôn ngữ mới cải thiện kỹ năng giao tiếp.",
+                "point_en": "Learning a new language improves communication skills.",
+                "point_collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  }
+                ],
+                "evidence_vi": "Họ có thể giao tiếp với người đến từ nhiều quốc gia khác nhau. Họ có thể tham gia các cuộc trò chuyện và thảo luận quốc tế. Khả năng giao tiếp tốt giúp họ xây dựng các mối quan hệ xã hội và nghề nghiệp. Họ cũng có thể hợp tác hiệu quả hơn với đồng nghiệp và đối tác nước ngoài.",
+                "evidence_en": "They can communicate with people from different countries. They can take part in international conversations and discussions. Good communication skills help them build social and professional relationships. They can also cooperate more effectively with foreign colleagues and business partners.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communicate with foreigners",
+                      "vi": "giao tiếp với người nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international conversations and discussions",
+                      "vi": "các cuộc trò chuyện và thảo luận quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social relationships",
+                      "vi": "các mối quan hệ xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cooperate effectively",
+                      "vi": "hợp tác hiệu quả"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp"
+                  },
+                  {
+                    "en": "communicate with foreigners",
+                    "vi": "giao tiếp với người nước ngoài"
+                  },
+                  {
+                    "en": "international conversations and discussions",
+                    "vi": "các cuộc trò chuyện và thảo luận quốc tế"
+                  },
+                  {
+                    "en": "social relationships",
+                    "vi": "các mối quan hệ xã hội"
+                  },
+                  {
+                    "en": "cooperate effectively",
+                    "vi": "hợp tác hiệu quả"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: HIỂU CÁC NỀN VĂN HÓA KHÁC NHAU",
+                "point_vi": "Học một ngôn ngữ mới giúp mọi người hiểu các nền văn hóa khác nhau.",
+                "point_en": "Learning a new language helps people understand different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau"
+                  }
+                ],
+                "evidence_vi": "Họ có thể tìm hiểu về phong tục, truyền thống và các giá trị văn hóa của quốc gia khác. Họ có thể hiểu rõ hơn về cách suy nghĩ và cách ứng xử của người dân ở những nền văn hóa khác nhau. Kiến thức này giúp họ tránh những hiểu lầm trong quá trình giao tiếp quốc tế. Họ cũng có thái độ cởi mở và tôn trọng hơn đối với những nền văn hóa khác.",
+                "evidence_en": "They can learn about the customs, traditions, and cultural values of other countries. They can better understand the ways of thinking and behaving in different cultures. This knowledge helps them avoid misunderstandings during international communication. They can also develop a more open and respectful attitude towards other cultures.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs and traditions",
+                      "vi": "phong tục và truyền thống"
+                    },
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ways of thinking",
+                      "vi": "cách suy nghĩ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid misunderstandings",
+                      "vi": "tránh hiểu lầm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respectful attitude",
+                      "vi": "thái độ tôn trọng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau"
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống"
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa"
+                  },
+                  {
+                    "en": "ways of thinking",
+                    "vi": "cách suy nghĩ"
+                  },
+                  {
+                    "en": "avoid misunderstandings",
+                    "vi": "tránh hiểu lầm"
+                  },
+                  {
+                    "en": "respectful attitude",
+                    "vi": "thái độ tôn trọng"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN CÁC KHẢ NĂNG NHẬN THỨC",
+                "point_vi": "Học một ngôn ngữ mới cải thiện các khả năng nhận thức của con người.",
+                "point_en": "Learning a new language improves cognitive abilities.",
+                "point_collocations": [
+                  {
+                    "en": "cognitive abilities",
+                    "vi": "khả năng nhận thức"
+                  }
+                ],
+                "evidence_vi": "Người học phải ghi nhớ một lượng lớn từ vựng và cấu trúc ngôn ngữ mới. Họ cần vận dụng kiến thức để hiểu và sử dụng ngôn ngữ trong các tình huống khác nhau. Những hoạt động này giúp cải thiện trí nhớ và khả năng tập trung. Quá trình học ngoại ngữ cũng giúp họ phát triển kỹ năng tư duy và giải quyết vấn đề.",
+                "evidence_en": "Learners have to remember a large amount of new vocabulary and language structures. They need to use their knowledge to understand and use the language in different situations. These activities help improve memory and concentration. The language-learning process also helps them develop thinking and problem-solving skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "grammatical structures",
+                      "vi": "cấu trúc ngữ pháp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "different situations",
+                      "vi": "các tình huống khác nhau"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve memory",
+                      "vi": "cải thiện trí nhớ"
+                    },
+                    {
+                      "en": "concentration",
+                      "vi": "sự tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cognitive abilities",
+                    "vi": "khả năng nhận thức"
+                  },
+                  {
+                    "en": "grammatical structures",
+                    "vi": "cấu trúc ngữ pháp"
+                  },
+                  {
+                    "en": "different situations",
+                    "vi": "các tình huống khác nhau"
+                  },
+                  {
+                    "en": "improve memory",
+                    "vi": "cải thiện trí nhớ"
+                  },
+                  {
+                    "en": "concentration",
+                    "vi": "sự tập trung"
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: NHIỀU CƠ HỘI HƠN TRONG HỌC TẬP VÀ DU LỊCH",
+                "point_vi": "Học một ngôn ngữ mới mang đến nhiều cơ hội hơn trong học tập và du lịch.",
+                "point_en": "Learning a new language provides more opportunities for education and travel.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_vi": "Họ có thể đọc sách và nghiên cứu tài liệu từ nhiều nguồn quốc tế. Họ có thể tham gia các khóa học và chương trình đào tạo ở nước ngoài. Khi đi du lịch, họ có thể tự hỏi đường và tìm kiếm thông tin cần thiết. Họ có thể tìm hiểu các địa điểm tham quan và trải nghiệm văn hóa địa phương một cách thuận tiện hơn.",
+                "evidence_en": "They can read books and study materials from various international sources. They can attend courses and training programmes in other countries. When travelling, they can ask for directions and find necessary information by themselves. They can explore tourist attractions and experience local culture more easily.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study materials",
+                      "vi": "tài liệu học tập"
+                    },
+                    {
+                      "en": "international sources",
+                      "vi": "các nguồn quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study-abroad programmes",
+                      "vi": "chương trình du học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ask for directions",
+                      "vi": "hỏi đường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tourist attractions",
+                      "vi": "địa điểm tham quan"
+                    },
+                    {
+                      "en": "local culture",
+                      "vi": "văn hóa địa phương"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "international sources",
+                    "vi": "các nguồn quốc tế"
+                  },
+                  {
+                    "en": "study-abroad programmes",
+                    "vi": "chương trình du học"
+                  },
+                  {
+                    "en": "ask for directions",
+                    "vi": "hỏi đường"
+                  },
+                  {
+                    "en": "tourist attractions",
+                    "vi": "địa điểm tham quan"
+                  },
+                  {
+                    "en": "local culture",
+                    "vi": "văn hóa địa phương"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "sample_b1": "In an increasingly connected world, learning a new language has become essential for study, work, travel, and communication. Many people believe that acquiring another language brings valuable benefits to both individuals and society. This essay will discuss three major advantages of learning a new language: expanding career opportunities, improving communication skills, and understanding different cultures.\n\nFirst of all, learning a new language creates more career opportunities. People with foreign language skills can apply for different jobs. They can work for international companies or foreign businesses. As a result, foreign language skills give them an advantage when looking for a job.\n\nSecondly, learning a new language improves communication skills. People can communicate with foreigners more easily. They can exchange information and share ideas with more people around the world. This helps them become more confident when communicating in international settings.\n\nFinally, learning a new language helps people understand different cultures. People can learn about the customs and traditions of other countries. They can also understand the lifestyles of people in different cultures better. Consequently, this helps them respect cultural differences and get along better with others.\n\nIn conclusion, learning a new language offers significant advantages in career growth, global communication, and cultural understanding. Therefore, both students and working adults should be encouraged to learn at least one foreign language to open up wider opportunities in life.",
+          "translation_b1": "Trong một thế giới ngày càng kết nối chặt chẽ, việc học một ngôn ngữ mới đã trở nên thiết yếu cho học tập, công việc, du lịch và giao tiếp. Nhiều người tin rằng việc tiếp thu thêm một ngôn ngữ mang lại nhiều lợi ích quý giá cho cả cá nhân và xã hội. Bài luận này sẽ thảo luận ba lợi ích lớn của việc học một ngôn ngữ mới: mở rộng cơ hội nghề nghiệp, cải thiện kỹ năng giao tiếp và hiểu các nền văn hóa khác nhau.\n\nTrước hết, học một ngôn ngữ mới tạo ra nhiều cơ hội nghề nghiệp hơn. Người biết ngoại ngữ có thể ứng tuyển vào nhiều vị trí công việc khác nhau. Họ có thể làm việc tại các công ty quốc tế hoặc doanh nghiệp nước ngoài. Nhờ đó, khả năng ngoại ngữ giúp họ có lợi thế khi tìm kiếm việc làm.\n\nThứ hai, học một ngôn ngữ mới cải thiện kỹ năng giao tiếp. Mọi người có thể trò chuyện với người nước ngoài dễ dàng hơn. Họ có thể trao đổi thông tin và chia sẻ ý tưởng với nhiều người hơn trên khắp thế giới. Điều này giúp họ tự tin hơn khi giao tiếp trong môi trường quốc tế.\n\nCuối cùng, học một ngôn ngữ mới giúp mọi người hiểu các nền văn hóa khác nhau. Mọi người có thể tìm hiểu về phong tục và truyền thống của các quốc gia khác. Họ cũng có thể hiểu rõ hơn về lối sống của người dân ở những nền văn hóa khác nhau. Nhờ vậy, điều này giúp họ tôn trọng sự khác biệt văn hóa và hòa hợp hơn với mọi người.\n\nTóm lại, học một ngôn ngữ mới mang lại những lợi ích to lớn về phát triển nghề nghiệp, giao tiếp toàn cầu và sự thấu hiểu văn hóa. Vì vậy, cả học sinh lẫn người đi làm nên được khuyến khích học ít nhất một ngoại ngữ để mở ra nhiều cơ hội rộng lớn hơn trong cuộc sống.",
+          "sample_b2": "In an era of rapid globalization, learning a new language has evolved from an optional hobby into a vital life skill across education, business, and international travel. Acquiring a foreign language brings wide-ranging benefits for personal growth and social connection. This essay will examine three key advantages of learning a new language: enhancing career prospects, strengthening communication skills, and deepening cultural understanding.\n\nFirst and foremost, learning a new language creates more career opportunities in an increasingly competitive job market. Many companies need employees who can communicate with foreign customers and business partners. Consequently, people with foreign language skills can access more well-paid job positions across various industries. They can work in international environments and gain more professional experience, while foreign language skills also give them more opportunities for promotion in the long run.\n\nSecondly, learning a new language significantly improves communication skills. Multilingual individuals can communicate with people from different countries and take part in international conversations and discussions with ease. Moreover, good communication skills help them build lasting social and professional relationships across borders. In the workplace, they can also cooperate more effectively with foreign colleagues and business partners, contributing to smoother teamwork and shared success.\n\nFinally, learning a new language helps people understand different cultures on a much deeper level. Through language study, learners can explore the customs, traditions, and cultural values of other countries, enabling them to better understand the ways of thinking and behaving in different cultures. This knowledge helps them avoid misunderstandings during international communication. Ultimately, they can also develop a more open and respectful attitude towards other cultures, which promotes harmony in a diverse world.\n\nIn conclusion, learning a new language delivers remarkable benefits by unlocking career advancement, enriching interpersonal communication, and fostering cross-cultural appreciation. Investing time and effort in mastering another language is therefore one of the most rewarding decisions individuals can make in the modern world.",
+          "translation_b2": "Trong kỷ nguyên toàn cầu hóa nhanh chóng, việc học một ngôn ngữ mới đã chuyển từ một sở thích tùy chọn thành một kỹ năng sống thiết yếu trong giáo dục, kinh doanh và du lịch quốc tế. Việc thành thạo một ngoại ngữ mang lại lợi ích sâu rộng cho sự phát triển cá nhân và kết nối xã hội. Bài luận này sẽ phân tích ba thuận lợi then chốt của việc học ngôn ngữ mới: mở rộng triển vọng nghề nghiệp, tăng cường kỹ năng giao tiếp và làm sâu sắc sự thấu hiểu văn hóa.\n\nTrước hết, học một ngôn ngữ mới tạo ra nhiều cơ hội nghề nghiệp hơn trong thị trường lao động ngày càng cạnh tranh. Nhiều công ty cần nhân viên có khả năng giao tiếp với khách hàng và đối tác nước ngoài. Do đó, người có kỹ năng ngoại ngữ có thể tiếp cận nhiều vị trí công việc có mức lương tốt hơn trong nhiều ngành nghề. Họ có thể làm việc trong môi trường quốc tế và tích lũy thêm kinh nghiệm chuyên môn, đồng thời khả năng ngoại ngữ cũng mang lại nhiều cơ hội thăng tiến lâu dài.\n\nThứ hai, học một ngôn ngữ mới cải thiện rõ rệt kỹ năng giao tiếp. Người biết nhiều ngôn ngữ có thể giao tiếp với người đến từ nhiều quốc gia khác nhau và dễ dàng tham gia các cuộc trò chuyện, thảo luận quốc tế. Hơn nữa, kỹ năng giao tiếp tốt giúp họ xây dựng các mối quan hệ xã hội và nghề nghiệp bền vững xuyên biên giới. Tại nơi làm việc, họ cũng có thể hợp tác hiệu quả hơn với đồng nghiệp và đối tác nước ngoài, góp phần thúc đẩy làm việc nhóm suôn sẻ và thành công chung.\n\nCuối cùng, học một ngôn ngữ mới giúp con người hiểu các nền văn hóa khác nhau ở chiều sâu hơn nhiều. Qua việc học ngôn ngữ, người học có thể khám phá phong tục, truyền thống và các giá trị văn hóa của quốc gia khác, từ đó hiểu rõ hơn cách suy nghĩ và ứng xử trong từng nền văn hóa. Kiến thức này giúp họ tránh những hiểu lầm trong quá trình giao tiếp quốc tế. Sau cùng, họ cũng hình thành thái độ cởi mở và tôn trọng hơn đối với các nền văn hóa khác, góp phần thúc đẩy sự hòa hợp trong một thế giới đa dạng.\n\nTóm lại, học một ngôn ngữ mới mang lại những lợi ích nổi bật nhờ mở ra cơ hội thăng tiến sự nghiệp, làm phong phú giao tiếp giữa người với người và nuôi dưỡng sự trân trọng đa văn hóa. Đầu tư thời gian và công sức để làm chủ một ngoại ngữ vì thế là một trong những quyết định xứng đáng nhất của mỗi cá nhân trong thế giới hiện đại.",
+          "vocab_step": {
+            "theme": "Advantages of Learning a New Language — Lợi ích của việc học một ngôn ngữ mới",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát 5 lợi ích lớn của việc học ngoại ngữ (nghề nghiệp, giao tiếp, văn hóa, nhận thức, giáo dục & du lịch) cho cả hai trình độ B1 và B2.",
+            "single_words": [
+              {
+                "word": "promotion",
+                "ipa": "/prəˈməʊ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự thăng chức, thăng tiến",
+                "example_en": "Foreign language skills give employees more opportunities for promotion.",
+                "example_vi": "Kỹ năng ngoại ngữ mang lại cho nhân viên nhiều cơ hội thăng tiến hơn.",
+                "family": "promote (v)"
+              },
+              {
+                "word": "colleague",
+                "ipa": "/ˈkɒl.iːɡ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "đồng nghiệp",
+                "example_en": "They can cooperate more effectively with foreign colleagues and business partners.",
+                "example_vi": "Họ có thể hợp tác hiệu quả hơn với đồng nghiệp và đối tác nước ngoài.",
+                "family": "co-worker (n)"
+              },
+              {
+                "word": "cooperate",
+                "ipa": "/kəʊˈɒp.ə.reɪt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "hợp tác",
+                "example_en": "Good communication skills help teams cooperate effectively across borders.",
+                "example_vi": "Kỹ năng giao tiếp tốt giúp các nhóm hợp tác hiệu quả xuyên biên giới.",
+                "family": "cooperation (n), cooperative (adj)"
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌs.təm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "phong tục, tập quán",
+                "example_en": "Learning a language helps people learn about the customs and traditions of other countries.",
+                "example_vi": "Học ngoại ngữ giúp mọi người tìm hiểu về phong tục và truyền thống của các quốc gia khác.",
+                "family": "customary (adj)"
+              },
+              {
+                "word": "misunderstanding",
+                "ipa": "/ˌmɪs.ʌn.dəˈstæn.dɪŋ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự hiểu lầm",
+                "example_en": "Cultural knowledge helps people avoid misunderstandings during international communication.",
+                "example_vi": "Kiến thức văn hóa giúp mọi người tránh hiểu lầm trong quá trình giao tiếp quốc tế.",
+                "family": "misunderstand (v)"
+              },
+              {
+                "word": "respectful",
+                "ipa": "/rɪˈspekt.fəl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "tôn trọng, lễ phép",
+                "example_en": "Learners develop a more open and respectful attitude towards other cultures.",
+                "example_vi": "Người học hình thành thái độ cởi mở và tôn trọng hơn đối với các nền văn hóa khác.",
+                "family": "respect (v/n), respectfully (adv)"
+              },
+              {
+                "word": "cognitive",
+                "ipa": "/ˈkɒɡ.nə.tɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về nhận thức",
+                "example_en": "Learning a new language significantly improves human cognitive abilities.",
+                "example_vi": "Học một ngôn ngữ mới cải thiện đáng kể khả năng nhận thức của con người.",
+                "family": "cognition (n)"
+              },
+              {
+                "word": "grammatical",
+                "ipa": "/ɡrəˈmæt.ɪ.kəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "thuộc về ngữ pháp",
+                "example_en": "Learners have to remember new vocabulary and grammatical structures regularly.",
+                "example_vi": "Người học phải thường xuyên ghi nhớ từ vựng và cấu trúc ngữ pháp mới.",
+                "family": "grammar (n), grammatically (adv)"
+              },
+              {
+                "word": "memory",
+                "ipa": "/ˈmem.ər.i/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "trí nhớ",
+                "example_en": "Practising a foreign language helps improve memory and concentration.",
+                "example_vi": "Luyện tập ngoại ngữ giúp cải thiện trí nhớ và khả năng tập trung.",
+                "family": "memorize (v), memorable (adj)"
+              },
+              {
+                "word": "concentration",
+                "ipa": "/ˌkɒn.sənˈtreɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tập trung",
+                "example_en": "These language-learning activities help improve memory and concentration.",
+                "example_vi": "Những hoạt động học ngôn ngữ này giúp cải thiện trí nhớ và sự tập trung.",
+                "family": "concentrate (v)"
+              },
+              {
+                "word": "attraction",
+                "ipa": "/əˈtræk.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "điểm tham quan, sức hút",
+                "example_en": "Travellers who speak the local language can explore tourist attractions more easily.",
+                "example_vi": "Du khách nói được ngôn ngữ địa phương có thể khám phá các địa điểm tham quan dễ dàng hơn.",
+                "family": "attract (v), attractive (adj)"
+              },
+              {
+                "word": "direction",
+                "ipa": "/daɪˈrek.ʃən/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "phương hướng, chỉ đường",
+                "example_en": "When travelling abroad, they can ask for directions by themselves.",
+                "example_vi": "Khi đi du lịch nước ngoài, họ có thể tự hỏi đường.",
+                "family": "direct (v/adj)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_career_comm",
+                "name": "LỢI ÍCH 01–02: NGHỀ NGHIỆP & GIAO TIẾP",
+                "icon": "💼",
+                "badge": "Advantages 01–02",
+                "items": [
+                  {
+                    "en": "career opportunities / apply for a job",
+                    "vi": "cơ hội nghề nghiệp / ứng tuyển công việc",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People with foreign language skills can apply for different jobs and gain more career opportunities.",
+                    "example_vi": "Người có kỹ năng ngoại ngữ có thể ứng tuyển nhiều việc làm và có thêm cơ hội nghề nghiệp."
+                  },
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Foreign language skills give candidates a clear advantage when looking for a job.",
+                    "example_vi": "Kỹ năng ngoại ngữ mang lại lợi thế rõ rệt khi tìm việc."
+                  },
+                  {
+                    "en": "international environment / professional experience",
+                    "vi": "môi trường quốc tế / kinh nghiệm nghề nghiệp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "They can work in international environments and gain more professional experience.",
+                    "example_vi": "Họ có thể làm việc trong môi trường quốc tế và mở rộng kinh nghiệm nghề nghiệp."
+                  },
+                  {
+                    "en": "opportunities for promotion",
+                    "vi": "cơ hội thăng tiến",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Foreign language skills also give employees more opportunities for promotion.",
+                    "example_vi": "Khả năng ngoại ngữ cũng mang lại nhiều cơ hội thăng tiến hơn."
+                  },
+                  {
+                    "en": "communication skills / communicate with foreigners",
+                    "vi": "kỹ năng giao tiếp / giao tiếp với người nước ngoài",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learning a new language improves communication skills and helps people communicate with foreigners.",
+                    "example_vi": "Học ngôn ngữ mới cải thiện kỹ năng giao tiếp và giúp trò chuyện với người nước ngoài dễ dàng hơn."
+                  },
+                  {
+                    "en": "exchange information / share ideas",
+                    "vi": "trao đổi thông tin / chia sẻ ý tưởng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "They can exchange information and share ideas with more people worldwide.",
+                    "example_vi": "Họ có thể trao đổi thông tin và chia sẻ ý tưởng với nhiều người hơn."
+                  },
+                  {
+                    "en": "social relationships / cooperate effectively",
+                    "vi": "các mối quan hệ xã hội / hợp tác hiệu quả",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Good communication helps them build social relationships and cooperate effectively with foreign colleagues.",
+                    "example_vi": "Giao tiếp tốt giúp xây dựng quan hệ xã hội và hợp tác hiệu quả với đồng nghiệp nước ngoài."
+                  }
+                ]
+              },
+              {
+                "id": "adv_culture",
+                "name": "LỢI ÍCH 03: HIỂU BIẾT VĂN HÓA",
+                "icon": "🌍",
+                "badge": "Advantage 03",
+                "items": [
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People can learn about the customs and traditions of other countries.",
+                    "example_vi": "Mọi người có thể tìm hiểu về phong tục và truyền thống của các quốc gia khác."
+                  },
+                  {
+                    "en": "cultural values / lifestyles",
+                    "vi": "các giá trị văn hóa / lối sống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Learners understand cultural values and lifestyles in different societies.",
+                    "example_vi": "Người học hiểu rõ các giá trị văn hóa và lối sống ở những xã hội khác nhau."
+                  },
+                  {
+                    "en": "ways of thinking",
+                    "vi": "cách suy nghĩ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "They can better understand the ways of thinking and behaving in different cultures.",
+                    "example_vi": "Họ có thể hiểu rõ hơn cách suy nghĩ và ứng xử ở các nền văn hóa khác nhau."
+                  },
+                  {
+                    "en": "avoid misunderstandings",
+                    "vi": "tránh hiểu lầm",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Cultural knowledge helps them avoid misunderstandings during international communication.",
+                    "example_vi": "Kiến thức văn hóa giúp họ tránh hiểu lầm khi giao tiếp quốc tế."
+                  },
+                  {
+                    "en": "cultural differences",
+                    "vi": "sự khác biệt văn hóa",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Understanding another language helps people respect cultural differences.",
+                    "example_vi": "Hiểu một ngôn ngữ khác giúp mọi người tôn trọng sự khác biệt văn hóa."
+                  }
+                ]
+              },
+              {
+                "id": "adv_cognitive",
+                "name": "LỢI ÍCH 04: KHẢ NĂNG NHẬN THỨC & TƯ DUY",
+                "icon": "🧠",
+                "badge": "Advantage 04",
+                "items": [
+                  {
+                    "en": "cognitive abilities",
+                    "vi": "khả năng nhận thức",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Learning a new language improves cognitive abilities.",
+                    "example_vi": "Học một ngôn ngữ mới cải thiện khả năng nhận thức."
+                  },
+                  {
+                    "en": "grammatical structures",
+                    "vi": "cấu trúc ngữ pháp",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learners have to remember new vocabulary and grammatical structures regularly.",
+                    "example_vi": "Người học phải thường xuyên ghi nhớ từ vựng và cấu trúc ngữ pháp mới."
+                  },
+                  {
+                    "en": "improve memory / concentration",
+                    "vi": "cải thiện trí nhớ / sự tập trung",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "These activities help improve memory and concentration.",
+                    "example_vi": "Những hoạt động này giúp cải thiện trí nhớ và sự tập trung."
+                  },
+                  {
+                    "en": "information-processing skills",
+                    "vi": "kỹ năng xử lý thông tin",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "They can also develop their thinking and information-processing skills.",
+                    "example_vi": "Họ cũng có thể phát triển kỹ năng tư duy và xử lý thông tin."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "The language-learning process helps learners develop problem-solving skills.",
+                    "example_vi": "Quá trình học ngoại ngữ giúp người học phát triển kỹ năng giải quyết vấn đề."
+                  }
+                ]
+              },
+              {
+                "id": "adv_edu_travel",
+                "name": "LỢI ÍCH 05: HỌC TẬP & DU LỊCH QUỐC TẾ",
+                "icon": "✈️",
+                "badge": "Advantage 05",
+                "items": [
+                  {
+                    "en": "educational opportunities / study materials",
+                    "vi": "cơ hội giáo dục / tài liệu học tập",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learners can access more study materials and educational opportunities.",
+                    "example_vi": "Người học có thể tiếp cận nhiều tài liệu học tập và cơ hội giáo dục hơn."
+                  },
+                  {
+                    "en": "study-abroad programmes",
+                    "vi": "chương trình du học",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Foreign language skills allow students to join study-abroad programmes.",
+                    "example_vi": "Kỹ năng ngoại ngữ giúp học sinh tham gia các chương trình du học."
+                  },
+                  {
+                    "en": "international sources",
+                    "vi": "các nguồn quốc tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "They can read books and research materials from various international sources.",
+                    "example_vi": "Họ có thể đọc sách và nghiên cứu tài liệu từ nhiều nguồn quốc tế."
+                  },
+                  {
+                    "en": "ask for directions",
+                    "vi": "hỏi đường",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "When travelling, they can ask for directions and find necessary information.",
+                    "example_vi": "Khi đi du lịch, họ có thể tự hỏi đường và tìm thông tin cần thiết."
+                  },
+                  {
+                    "en": "tourist attractions / local culture",
+                    "vi": "địa điểm tham quan / văn hóa địa phương",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "They can explore tourist attractions and experience local culture more easily.",
+                    "example_vi": "Họ có thể khám phá địa điểm tham quan và trải nghiệm văn hóa địa phương dễ dàng hơn."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Những lợi ích vượt trội của việc học ngoại ngữ đối với não bộ và sự nghiệp",
+                "summary": "Tổng hợp lợi ích của việc học một ngôn ngữ mới từ cơ hội nghề nghiệp toàn cầu, tăng cường trí nhớ đến mở rộng hiểu biết đa văn hóa.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Biết thêm một ngoại ngữ: Chìa khóa du học và hội nhập quốc tế",
+                "summary": "Phân tích cách ngoại ngữ giúp học sinh, sinh viên tiếp cận kho học liệu quốc tế và tự tin giao tiếp khi học tập, du lịch ở nước ngoài.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "Cambridge English",
+                "title": "The Benefits of Learning a Second Language",
+                "summary": "Highlights career progression, enhanced cognitive flexibility, cross-cultural understanding, and academic mobility for multilingual learners.",
+                "url": "https://www.cambridgeenglish.org/"
+              },
+              {
+                "source": "British Council",
+                "title": "Why Learning a Foreign Language Opens Doors Worldwide",
+                "summary": "Explores how foreign language proficiency strengthens communication, employability, and meaningful travel experiences.",
+                "url": "https://www.britishcouncil.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 41,
