@@ -301989,7 +301989,797 @@ const ESSAY_DATA = [
         "title_vi": "Sống trong căn hộ hay nhà riêng ở các thành phố lớn.",
         "context": "Housing is an important aspect of urban life, and many people living in large cities must choose between living in an apartment and living in a private house. Some people believe that apartments are a better option because they are more affordable, convenient, and often located close to workplaces, schools, and public services. Others argue that living in a private house is preferable because it provides more space, privacy, and freedom for residents.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Nhà ở là một khía cạnh quan trọng của đời sống đô thị, và nhiều người sinh sống tại các thành phố lớn phải lựa chọn giữa việc sống trong căn hộ chung cư và sống trong nhà riêng. Một số người tin rằng căn hộ là lựa chọn tốt hơn vì có giá cả phải chăng hơn, thuận tiện và thường nằm gần nơi làm việc, trường học cũng như các dịch vụ công cộng. Những người khác lập luận rằng sống trong nhà riêng đáng ưu tiên hơn vì nó mang lại nhiều không gian, sự riêng tư và tự do cho cư dân.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm trên và đưa ra ý kiến cá nhân của riêng bạn. Đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Bố cục bài viết, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "living in an apartment / residing in a flat or condominium",
+            "vi": "sống trong căn hộ / cư trú tại chung cư"
+          },
+          {
+            "en": "living in a private house / owning a detached home",
+            "vi": "sống trong nhà riêng / sở hữu nhà đất riêng"
+          },
+          {
+            "en": "affordable urban housing with shared facilities",
+            "vi": "nhà ở đô thị giá phải chăng có tiện ích chung"
+          },
+          {
+            "en": "spacious accommodation with greater privacy and freedom",
+            "vi": "chỗ ở rộng rãi với sự riêng tư và tự do cao hơn"
+          }
+        ],
+        "details": {
+          "vocab": [
+            {
+              "en": "affordable",
+              "vi": "có giá cả phải chăng"
+            },
+            {
+              "en": "rental prices",
+              "vi": "giá thuê"
+            },
+            {
+              "en": "central city areas",
+              "vi": "khu vực trung tâm thành phố"
+            },
+            {
+              "en": "essential services",
+              "vi": "dịch vụ thiết yếu"
+            },
+            {
+              "en": "surveillance cameras",
+              "vi": "camera giám sát"
+            },
+            {
+              "en": "maintenance and repair",
+              "vi": "bảo trì và sửa chữa"
+            },
+            {
+              "en": "private house",
+              "vi": "nhà riêng"
+            },
+            {
+              "en": "living space",
+              "vi": "không gian sinh hoạt"
+            },
+            {
+              "en": "share common areas",
+              "vi": "sử dụng chung các khu vực"
+            },
+            {
+              "en": "renovation",
+              "vi": "sự cải tạo, sửa chữa"
+            },
+            {
+              "en": "nearby households",
+              "vi": "các hộ gia đình lân cận"
+            },
+            {
+              "en": "management rules",
+              "vi": "quy định của ban quản lý"
+            }
+          ],
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: SỐNG TRONG CĂN HỘ LÀ LỰA CHỌN TỐT HƠN",
+                "point_vi": "Sống trong căn hộ là lựa chọn tốt hơn vì nó có giá cả phải chăng, thuận tiện và mang lại nhiều tiện ích cho cư dân.",
+                "point_en": "Living in an apartment is a better option because it is affordable and convenient, and it offers many facilities.",
+                "point_collocations": [
+                  {
+                    "en": "affordable",
+                    "vi": "có giá cả phải chăng"
+                  },
+                  {
+                    "en": "facilities",
+                    "vi": "tiện ích, cơ sở vật chất"
+                  }
+                ],
+                "evidence_vi": "Căn hộ thường có giá mua hoặc thuê thấp hơn nhà riêng ở các thành phố lớn. Nhiều căn hộ nằm gần nơi làm việc và trường học, giúp cư dân tiết kiệm thời gian đi lại. Các khu chung cư thường có những tiện ích như phòng tập thể dục, hồ bơi và siêu thị. Cư dân thường được hưởng các dịch vụ an ninh như camera giám sát và bảo vệ. Việc bảo trì và sửa chữa các khu vực chung thường do ban quản lý tòa nhà phụ trách.",
+                "evidence_en": "Apartments are often cheaper to buy or rent than private houses in big cities. Many apartments are close to workplaces and schools, so residents can save travel time. Apartment buildings often have facilities such as gyms, swimming pools, and supermarkets. Residents often have access to security services such as surveillance cameras and security guards. Building management teams usually take care of the maintenance and repair of shared areas.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cheaper to buy or rent",
+                      "vi": "rẻ hơn khi mua hoặc thuê"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save travel time",
+                      "vi": "tiết kiệm thời gian đi lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apartment buildings",
+                      "vi": "tòa nhà chung cư"
+                    },
+                    {
+                      "en": "facilities",
+                      "vi": "tiện ích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "security services",
+                      "vi": "dịch vụ an ninh"
+                    },
+                    {
+                      "en": "surveillance cameras",
+                      "vi": "camera giám sát"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintenance and repair",
+                      "vi": "bảo trì và sửa chữa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "affordable",
+                    "vi": "có giá cả phải chăng"
+                  },
+                  {
+                    "en": "facilities",
+                    "vi": "tiện ích, cơ sở vật chất"
+                  },
+                  {
+                    "en": "cheaper to buy or rent",
+                    "vi": "rẻ hơn khi mua hoặc thuê"
+                  },
+                  {
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian đi lại"
+                  },
+                  {
+                    "en": "apartment buildings",
+                    "vi": "tòa nhà chung cư"
+                  },
+                  {
+                    "en": "security services",
+                    "vi": "dịch vụ an ninh"
+                  },
+                  {
+                    "en": "surveillance cameras",
+                    "vi": "camera giám sát"
+                  },
+                  {
+                    "en": "maintenance and repair",
+                    "vi": "bảo trì và sửa chữa"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: SỐNG TRONG NHÀ RIÊNG LÀ LỰA CHỌN TỐT HƠN",
+                "point_vi": "Sống trong nhà riêng là lựa chọn tốt hơn vì nó mang lại nhiều không gian, sự riêng tư và tự do cho cư dân.",
+                "point_en": "Living in a private house is a better option because it provides more space, privacy, and freedom for residents.",
+                "point_collocations": [
+                  {
+                    "en": "private house",
+                    "vi": "nhà riêng"
+                  },
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  }
+                ],
+                "evidence_vi": "Nhà riêng thường có nhiều không gian hơn, giúp các thành viên trong gia đình sinh hoạt thoải mái. Cư dân có thể tận hưởng sự riêng tư vì họ không phải chia sẻ nhiều khu vực sinh hoạt với những người khác. Chủ nhà có thể tự do trang trí và thiết kế ngôi nhà theo sở thích cá nhân. Nhà riêng thường có sân vườn hoặc không gian ngoài trời, tạo điều kiện cho các hoạt động gia đình. Cư dân ít bị ảnh hưởng bởi tiếng ồn từ hàng xóm sống sát bên hoặc ở tầng trên.",
+                "evidence_en": "Private houses often have more space, so family members can live more comfortably. Residents can enjoy more privacy because they do not have to share many living areas with other people. Homeowners can freely decorate and design their houses according to their personal preferences. Private houses often have gardens or outdoor spaces, so families can enjoy outdoor activities. Residents are less affected by noise from neighbours living next door or upstairs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "living space",
+                      "vi": "không gian sinh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "enjoy more privacy",
+                      "vi": "tận hưởng nhiều sự riêng tư hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "homeowners",
+                      "vi": "chủ nhà"
+                    },
+                    {
+                      "en": "decorate",
+                      "vi": "trang trí"
+                    },
+                    {
+                      "en": "personal preferences",
+                      "vi": "sở thích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "outdoor spaces",
+                      "vi": "không gian ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "neighbours",
+                      "vi": "hàng xóm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "private house",
+                    "vi": "nhà riêng"
+                  },
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  },
+                  {
+                    "en": "living space",
+                    "vi": "không gian sinh hoạt"
+                  },
+                  {
+                    "en": "enjoy more privacy",
+                    "vi": "tận hưởng nhiều sự riêng tư hơn"
+                  },
+                  {
+                    "en": "homeowners",
+                    "vi": "chủ nhà"
+                  },
+                  {
+                    "en": "decorate",
+                    "vi": "trang trí"
+                  },
+                  {
+                    "en": "personal preferences",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "outdoor spaces",
+                    "vi": "không gian ngoài trời"
+                  },
+                  {
+                    "en": "neighbours",
+                    "vi": "hàng xóm"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: LIVING IN AN APARTMENT IS A BETTER OPTION",
+                "point_vi": "Sống trong căn hộ là lựa chọn tốt hơn vì nó có giá cả phải chăng, thuận tiện và mang lại nhiều tiện ích cho cư dân.",
+                "point_en": "Living in an apartment is a better option because it is more affordable and convenient, and it offers a wide range of facilities for residents.",
+                "point_collocations": [
+                  {
+                    "en": "affordable",
+                    "vi": "có giá cả phải chăng"
+                  },
+                  {
+                    "en": "facilities",
+                    "vi": "tiện ích, cơ sở vật chất"
+                  }
+                ],
+                "evidence_vi": "Căn hộ thường có giá mua hoặc thuê hợp lý hơn nhà riêng, đặc biệt tại những khu vực trung tâm thành phố. Vị trí thuận tiện giúp cư dân dễ dàng tiếp cận nơi làm việc, trường học và các dịch vụ thiết yếu. Các khu chung cư thường cung cấp nhiều tiện ích như phòng tập thể dục, hồ bơi và khu vui chơi. Hệ thống camera giám sát và đội ngũ bảo vệ giúp tăng cường an ninh cho cư dân. Cư dân có thể tiết kiệm thời gian vì ban quản lý thường chịu trách nhiệm bảo trì các khu vực chung. Sống trong chung cư cũng tạo cơ hội cho cư dân giao lưu và xây dựng mối quan hệ với hàng xóm.",
+                "evidence_en": "Apartments generally have more affordable purchase and rental prices than private houses, especially in central city areas. Convenient locations enable residents to access workplaces, schools, and essential services easily. Apartment complexes often provide various shared facilities, such as gyms, swimming pools, and playgrounds. Surveillance camera systems and security guards help enhance residents' safety. Residents can save considerable time because building management teams take responsibility for maintaining shared areas. Living in an apartment also gives residents opportunities to socialize and build relationships with their neighbours.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rental prices",
+                      "vi": "giá thuê"
+                    },
+                    {
+                      "en": "central city areas",
+                      "vi": "khu vực trung tâm thành phố"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "convenient location",
+                      "vi": "vị trí thuận tiện"
+                    },
+                    {
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "shared facilities",
+                      "vi": "tiện ích chung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "surveillance cameras",
+                      "vi": "camera giám sát"
+                    },
+                    {
+                      "en": "security services",
+                      "vi": "dịch vụ an ninh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintenance and repair",
+                      "vi": "bảo trì và sửa chữa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "socialize",
+                      "vi": "giao lưu, kết bạn"
+                    },
+                    {
+                      "en": "neighbours",
+                      "vi": "hàng xóm"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "affordable",
+                    "vi": "có giá cả phải chăng"
+                  },
+                  {
+                    "en": "facilities",
+                    "vi": "tiện ích, cơ sở vật chất"
+                  },
+                  {
+                    "en": "rental prices",
+                    "vi": "giá thuê"
+                  },
+                  {
+                    "en": "central city areas",
+                    "vi": "khu vực trung tâm thành phố"
+                  },
+                  {
+                    "en": "convenient location",
+                    "vi": "vị trí thuận tiện"
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu"
+                  },
+                  {
+                    "en": "shared facilities",
+                    "vi": "tiện ích chung"
+                  },
+                  {
+                    "en": "surveillance cameras",
+                    "vi": "camera giám sát"
+                  },
+                  {
+                    "en": "security services",
+                    "vi": "dịch vụ an ninh"
+                  },
+                  {
+                    "en": "maintenance and repair",
+                    "vi": "bảo trì và sửa chữa"
+                  },
+                  {
+                    "en": "socialize",
+                    "vi": "giao lưu, kết bạn"
+                  },
+                  {
+                    "en": "neighbours",
+                    "vi": "hàng xóm"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: LIVING IN A PRIVATE HOUSE IS A BETTER OPTION",
+                "point_vi": "Sống trong nhà riêng là lựa chọn tốt hơn vì nó mang lại nhiều không gian, sự riêng tư và tự do cho cư dân.",
+                "point_en": "Living in a private house is a preferable option because it provides greater living space, stronger privacy, and more personal freedom for residents.",
+                "point_collocations": [
+                  {
+                    "en": "private house",
+                    "vi": "nhà riêng"
+                  },
+                  {
+                    "en": "living space",
+                    "vi": "không gian sinh hoạt"
+                  },
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  }
+                ],
+                "evidence_vi": "Nhà riêng thường có nhiều phòng và không gian sinh hoạt hơn, giúp các thành viên trong gia đình cảm thấy thoải mái. Cư dân có thể tận hưởng sự riêng tư vì họ không phải chia sẻ hành lang, thang máy hoặc các khu vực chung với nhiều người. Chủ nhà có toàn quyền quyết định cách trang trí và cải tạo ngôi nhà. Sân vườn và không gian ngoài trời tạo điều kiện cho trẻ em vui chơi và người lớn thư giãn. Nhà riêng giúp cư dân giảm bớt tiếng ồn từ những hộ gia đình sống sát bên hoặc ở tầng trên. Chủ nhà có thể nuôi thú cưng và tổ chức các hoạt động gia đình mà không phải tuân theo quá nhiều quy định của ban quản lý chung cư.",
+                "evidence_en": "Private houses typically offer more rooms and generous living space, allowing family members to live comfortably. Residents can enjoy greater privacy because they do not have to share corridors, elevators, or common areas with numerous neighbours. Homeowners have full control over house decoration and renovation according to their personal preferences. Private gardens and outdoor spaces allow children to play safely and adults to relax. Living in a separate house helps residents avoid noise from nearby households or upstairs neighbours. Homeowners can also keep pets and organize family activities without having to follow strict apartment management rules.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "living space",
+                      "vi": "không gian sinh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share common areas",
+                      "vi": "sử dụng chung các khu vực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "homeowners",
+                      "vi": "chủ nhà"
+                    },
+                    {
+                      "en": "renovation",
+                      "vi": "sự cải tạo, sửa chữa"
+                    },
+                    {
+                      "en": "personal preferences",
+                      "vi": "sở thích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "outdoor spaces",
+                      "vi": "không gian ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "nearby households",
+                      "vi": "các hộ gia đình lân cận"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "keep pets",
+                      "vi": "nuôi thú cưng"
+                    },
+                    {
+                      "en": "management rules",
+                      "vi": "quy định của ban quản lý"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "private house",
+                    "vi": "nhà riêng"
+                  },
+                  {
+                    "en": "living space",
+                    "vi": "không gian sinh hoạt"
+                  },
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư"
+                  },
+                  {
+                    "en": "share common areas",
+                    "vi": "sử dụng chung các khu vực"
+                  },
+                  {
+                    "en": "homeowners",
+                    "vi": "chủ nhà"
+                  },
+                  {
+                    "en": "renovation",
+                    "vi": "sự cải tạo, sửa chữa"
+                  },
+                  {
+                    "en": "personal preferences",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "outdoor spaces",
+                    "vi": "không gian ngoài trời"
+                  },
+                  {
+                    "en": "nearby households",
+                    "vi": "các hộ gia đình lân cận"
+                  },
+                  {
+                    "en": "keep pets",
+                    "vi": "nuôi thú cưng"
+                  },
+                  {
+                    "en": "management rules",
+                    "vi": "quy định của ban quản lý"
+                  }
+                ]
+              }
+            ]
+          },
+          "personal_opinion_b1": {
+            "vi": "Tôi thích sống trong nhà riêng hơn vì nó rộng rãi và riêng tư hơn. Tôi cũng có thể tự do trang trí ngôi nhà theo sở thích của mình.",
+            "en": "I prefer living in a private house because it is more spacious and private. I can also decorate my house freely according to my preferences."
+          },
+          "personal_opinion_b2": {
+            "vi": "Theo tôi, cả hai loại hình nhà ở đều có những lợi ích riêng. Tuy nhiên, tôi thích sống trong nhà riêng hơn vì sự thoải mái, riêng tư và tự do mà nó mang lại.",
+            "en": "In my opinion, both types of housing have their own advantages. However, I prefer living in a private house because of the comfort, privacy, and freedom it offers."
+          },
+          "sample_b1": "Housing is an important aspect of urban life, and many people in big cities have to choose between living in an apartment and living in a private house. While some people believe that apartments are more affordable and convenient, others argue that private houses offer more space and freedom. This essay will discuss both views and give my own opinion.\n\nOn the one hand, living in an apartment is a better option because it is affordable and convenient, and it offers many facilities. Apartments are often cheaper to buy or rent than private houses in big cities. Many apartments are close to workplaces and schools, so residents can save travel time. In addition, apartment buildings often have facilities such as gyms, swimming pools, and supermarkets, while residents also have access to security services such as surveillance cameras and security guards. Finally, building management teams usually take care of the maintenance and repair of shared areas.\n\nOn the other hand, living in a private house is a better option because it provides more space, privacy, and freedom for residents. Private houses often have more space, so family members can live more comfortably. Residents can enjoy more privacy because they do not have to share many living areas with other people. Furthermore, homeowners can freely decorate and design their houses according to their personal preferences, and private houses often have gardens or outdoor spaces for family activities. Residents are also less affected by noise from neighbours living next door or upstairs.\n\nIn conclusion, both housing options have clear benefits. Personally, I prefer living in a private house because it is more spacious and private. I can also decorate my house freely according to my preferences.",
+          "translation_b1": "Nhà ở là một khía cạnh quan trọng của đời sống đô thị, và nhiều người ở các thành phố lớn phải lựa chọn giữa sống trong căn hộ và sống trong nhà riêng. Trong khi một số người tin rằng căn hộ có giá phải chăng và tiện lợi hơn, những người khác cho rằng nhà riêng mang lại nhiều không gian và tự do hơn. Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.\n\nMột mặt, sống trong căn hộ là lựa chọn tốt hơn vì nó có giá cả phải chăng, thuận tiện và mang lại nhiều tiện ích cho cư dân. Căn hộ thường có giá mua hoặc thuê thấp hơn nhà riêng ở các thành phố lớn. Nhiều căn hộ nằm gần nơi làm việc và trường học, giúp cư dân tiết kiệm thời gian đi lại. Bên cạnh đó, các khu chung cư thường có những tiện ích như phòng tập thể dục, hồ bơi và siêu thị, đồng thời cư dân được hưởng các dịch vụ an ninh như camera giám sát và bảo vệ. Cuối cùng, việc bảo trì và sửa chữa các khu vực chung thường do ban quản lý tòa nhà phụ trách.\n\nMặt khác, sống trong nhà riêng là lựa chọn tốt hơn vì nó mang lại nhiều không gian, sự riêng tư và tự do cho cư dân. Nhà riêng thường có nhiều không gian hơn, giúp các thành viên trong gia đình sinh hoạt thoải mái. Cư dân có thể tận hưởng sự riêng tư vì họ không phải chia sẻ nhiều khu vực sinh hoạt với những người khác. Hơn nữa, chủ nhà có thể tự do trang trí và thiết kế ngôi nhà theo sở thích cá nhân, và nhà riêng thường có sân vườn hoặc không gian ngoài trời cho các hoạt động gia đình. Cư dân cũng ít bị ảnh hưởng bởi tiếng ồn từ hàng xóm sống sát bên hoặc ở tầng trên.\n\nTóm lại, cả hai lựa chọn nhà ở đều có những lợi ích rõ rệt. Cá nhân tôi thích sống trong nhà riêng hơn vì nó rộng rãi và riêng tư hơn. Tôi cũng có thể tự do trang trí ngôi nhà theo sở thích của mình.",
+          "sample_b2": "In rapidly expanding cities, deciding between an apartment and a private house is one of the most important lifestyle choices for urban residents. While many people favour apartments for their affordability, prime locations, and modern amenities, others contend that private houses provide superior comfort, privacy, and independence. This essay will examine both viewpoints before presenting my own opinion.\n\nOn the one hand, living in an apartment is a better option because it is more affordable and convenient, and it offers a wide range of facilities for residents. Apartments generally have more affordable purchase and rental prices than private houses, especially in central city areas, and their convenient locations enable residents to access workplaces, schools, and essential services easily. Moreover, apartment complexes often provide various shared facilities, such as gyms, swimming pools, and playgrounds, while surveillance camera systems and security guards help enhance residents' safety. Residents can also save considerable time because building management teams take responsibility for maintaining shared areas, and apartment living creates opportunities to socialize and build friendly relationships with neighbours.\n\nOn the other hand, living in a private house is a preferable option because it provides greater living space, stronger privacy, and more personal freedom for residents. Private houses typically offer more rooms and generous living space, allowing family members to live comfortably, and residents can enjoy greater privacy because they do not have to share corridors, elevators, or common areas with numerous neighbours. Furthermore, homeowners have full control over house decoration and renovation according to their personal preferences, while private gardens and outdoor spaces allow children to play safely and adults to relax. Living in a separate house also helps residents avoid noise from nearby households or upstairs neighbours, and homeowners can keep pets and organize family activities without having to follow strict apartment management rules.\n\nIn conclusion, in my opinion, both types of housing have their own advantages. However, I prefer living in a private house because of the comfort, privacy, and freedom it offers.",
+          "translation_b2": "Tại các thành phố đang mở rộng nhanh chóng, lựa chọn giữa căn hộ chung cư và nhà riêng là một trong những quyết định lối sống quan trọng nhất đối với cư dân đô thị. Trong khi nhiều người ưa chuộng căn hộ nhờ giá cả hợp lý, vị trí đắc địa và tiện ích hiện đại, những người khác cho rằng nhà riêng mang lại sự thoải mái, riêng tư và tự chủ vượt trội. Bài luận này sẽ phân tích cả hai quan điểm trước khi trình bày ý kiến cá nhân của tôi.\n\nMột mặt, sống trong căn hộ là lựa chọn tốt hơn vì nó có giá cả phải chăng, thuận tiện và mang lại nhiều tiện ích cho cư dân. Căn hộ thường có giá mua hoặc thuê hợp lý hơn nhà riêng, đặc biệt ở các khu vực trung tâm thành phố, và vị trí thuận tiện giúp cư dân dễ dàng tiếp cận nơi làm việc, trường học và các dịch vụ thiết yếu. Hơn nữa, các khu chung cư thường cung cấp nhiều tiện ích chung như phòng tập thể dục, hồ bơi và khu vui chơi, trong khi hệ thống camera giám sát và đội ngũ bảo vệ giúp tăng cường an toàn cho cư dân. Cư dân cũng tiết kiệm đáng kể thời gian vì ban quản lý tòa nhà chịu trách nhiệm bảo trì khu vực chung, đồng thời cuộc sống chung cư tạo cơ hội giao lưu và xây dựng quan hệ thân thiện với hàng xóm.\n\nMặt khác, sống trong nhà riêng là lựa chọn đáng ưu tiên hơn vì nó mang lại nhiều không gian sinh hoạt, sự riêng tư cao hơn và tự do cá nhân lớn hơn cho cư dân. Nhà riêng thường có nhiều phòng và không gian rộng rãi giúp các thành viên gia đình sinh hoạt thoải mái, và cư dân được tận hưởng sự riêng tư cao hơn vì không phải dùng chung hành lang, thang máy hay khu vực chung với nhiều hàng xóm. Ngoài ra, chủ nhà có toàn quyền quyết định việc trang trí và cải tạo ngôi nhà theo sở thích cá nhân, còn sân vườn và không gian ngoài trời giúp trẻ em vui chơi an toàn và người lớn thư giãn. Sống trong ngôi nhà tách biệt cũng giúp cư dân tránh tiếng ồn từ các hộ lân cận hoặc tầng trên, đồng thời chủ nhà có thể nuôi thú cưng và tổ chức các hoạt động gia đình mà không phải tuân theo các quy định nghiêm ngặt của ban quản lý chung cư.\n\nTóm lại, theo tôi, cả hai loại hình nhà ở đều có những lợi ích riêng. Tuy nhiên, tôi thích sống trong nhà riêng hơn vì sự thoải mái, riêng tư và tự do mà nó mang lại.",
+          "vocab_step": {
+            "theme": "Living in an Apartment vs. a Private House — Sống trong căn hộ hay nhà riêng ở thành phố lớn",
+            "overview": "Bộ từ vựng và cụm từ trọng tâm bám sát hai quan điểm (View 1: Căn hộ giá phải chăng, tiện ích, an ninh vs. View 2: Nhà riêng rộng rãi, riêng tư, tự do) cho cả B1 và B2.",
+            "single_words": [
+              {
+                "word": "affordable",
+                "ipa": "/əˈfɔː.də.bəl/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "có giá cả phải chăng",
+                "example_en": "Apartments often have more affordable purchase and rental prices in central city areas.",
+                "example_vi": "Căn hộ thường có giá mua và giá thuê phải chăng hơn ở khu vực trung tâm thành phố.",
+                "family": "afford (v), affordability (n)"
+              },
+              {
+                "word": "resident",
+                "ipa": "/ˈrez.ɪ.dənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cư dân, người sinh sống",
+                "example_en": "Convenient locations help residents access workplaces and essential services easily.",
+                "example_vi": "Vị trí thuận tiện giúp cư dân tiếp cận nơi làm việc và dịch vụ thiết yếu dễ dàng.",
+                "family": "reside (v), residential (adj)"
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪl.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "tiện ích, cơ sở vật chất",
+                "example_en": "Apartment complexes provide shared facilities such as gyms, pools, and playgrounds.",
+                "example_vi": "Các khu chung cư cung cấp tiện ích chung như phòng gym, hồ bơi và khu vui chơi.",
+                "family": "facilitate (v)"
+              },
+              {
+                "word": "surveillance",
+                "ipa": "/səˈveɪ.ləns/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự giám sát (an ninh)",
+                "example_en": "Surveillance cameras and security guards help improve residents' safety.",
+                "example_vi": "Camera giám sát và bảo vệ giúp tăng cường an ninh cho cư dân.",
+                "family": "surveillance camera (n.phr)"
+              },
+              {
+                "word": "maintenance",
+                "ipa": "/ˈmeɪn.tən.əns/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự bảo trì, bảo dưỡng",
+                "example_en": "Building management teams usually handle the maintenance and repair of shared areas.",
+                "example_vi": "Ban quản lý tòa nhà thường phụ trách việc bảo trì và sửa chữa các khu vực chung.",
+                "family": "maintain (v)"
+              },
+              {
+                "word": "neighbour",
+                "ipa": "/ˈneɪ.bər/",
+                "pos": "noun",
+                "level": "B1",
+                "vi": "hàng xóm",
+                "example_en": "Living in an apartment gives residents chances to socialize with their neighbours.",
+                "example_vi": "Sống trong chung cư tạo cơ hội cho cư dân giao lưu với hàng xóm.",
+                "family": "neighbourhood (n), neighbouring (adj)"
+              },
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪv.ə.si/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự riêng tư",
+                "example_en": "Private houses offer greater privacy because families do not share common areas.",
+                "example_vi": "Nhà riêng mang lại sự riêng tư cao hơn vì gia đình không phải dùng chung khu vực sinh hoạt.",
+                "family": "private (adj), privately (adv)"
+              },
+              {
+                "word": "homeowner",
+                "ipa": "/ˈhəʊmˌəʊ.nər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chủ nhà",
+                "example_en": "Homeowners have full control over house decoration and renovation.",
+                "example_vi": "Chủ nhà có toàn quyền quyết định cách trang trí và cải tạo ngôi nhà.",
+                "family": "own (v), ownership (n)"
+              },
+              {
+                "word": "decorate",
+                "ipa": "/ˈdek.ə.reɪt/",
+                "pos": "verb",
+                "level": "B1",
+                "vi": "trang trí",
+                "example_en": "Homeowners can freely decorate their houses according to their personal preferences.",
+                "example_vi": "Chủ nhà có thể tự do trang trí ngôi nhà theo sở thích cá nhân.",
+                "family": "decoration (n), decorative (adj)"
+              },
+              {
+                "word": "renovation",
+                "ipa": "/ˌren.əˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự cải tạo, sửa chữa nhà",
+                "example_en": "Living in a private house makes home renovation much more flexible.",
+                "example_vi": "Sống trong nhà riêng giúp việc cải tạo nhà trở nên linh hoạt hơn nhiều.",
+                "family": "renovate (v)"
+              },
+              {
+                "word": "spacious",
+                "ipa": "/ˈspeɪ.ʃəs/",
+                "pos": "adj",
+                "level": "B1, B2",
+                "vi": "rộng rãi, thoáng đãng",
+                "example_en": "I prefer living in a private house because it is more spacious and private.",
+                "example_vi": "Tôi thích sống trong nhà riêng hơn vì nó rộng rãi và riêng tư hơn.",
+                "family": "space (n)"
+              },
+              {
+                "word": "household",
+                "ipa": "/ˈhaʊs.həʊld/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "hộ gia đình",
+                "example_en": "Private houses help residents avoid noise from nearby households.",
+                "example_vi": "Nhà riêng giúp cư dân giảm bớt tiếng ồn từ các hộ gia đình lân cận.",
+                "family": "house (n)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "view1_apartment",
+                "name": "VIEW 01: ƯU ĐIỂM CỦA CĂN HỘ CHUNG CƯ",
+                "icon": "🏢",
+                "badge": "View 1",
+                "items": [
+                  {
+                    "en": "affordable / rental prices",
+                    "vi": "giá phải chăng / giá thuê",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Apartments often have more affordable purchase and rental prices.",
+                    "example_vi": "Căn hộ thường có giá mua và giá thuê hợp lý hơn."
+                  },
+                  {
+                    "en": "central city areas / convenient location",
+                    "vi": "khu vực trung tâm thành phố / vị trí thuận tiện",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Apartments in central city areas offer a convenient location close to work.",
+                    "example_vi": "Căn hộ ở trung tâm thành phố có vị trí thuận tiện gần nơi làm việc."
+                  },
+                  {
+                    "en": "essential services / facilities",
+                    "vi": "dịch vụ thiết yếu / tiện ích, cơ sở vật chất",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Residents can access essential services and shared facilities such as gyms and pools.",
+                    "example_vi": "Cư dân dễ tiếp cận dịch vụ thiết yếu và tiện ích như phòng gym, hồ bơi."
+                  },
+                  {
+                    "en": "security services / surveillance cameras",
+                    "vi": "dịch vụ an ninh / camera giám sát",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Apartment buildings provide security services such as surveillance cameras and guards.",
+                    "example_vi": "Các khu chung cư cung cấp dịch vụ an ninh như camera giám sát và bảo vệ."
+                  },
+                  {
+                    "en": "maintenance and repair",
+                    "vi": "bảo trì và sửa chữa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Building management teams take care of the maintenance and repair of shared areas.",
+                    "example_vi": "Ban quản lý tòa nhà phụ trách bảo trì và sửa chữa các khu vực chung."
+                  },
+                  {
+                    "en": "socialize / neighbours",
+                    "vi": "giao lưu, kết bạn / hàng xóm",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Living in an apartment gives residents opportunities to socialize with their neighbours.",
+                    "example_vi": "Sống trong chung cư tạo cơ hội cho cư dân giao lưu với hàng xóm."
+                  }
+                ]
+              },
+              {
+                "id": "view2_house",
+                "name": "VIEW 02: ƯU ĐIỂM CỦA NHÀ RIÊNG",
+                "icon": "🏡",
+                "badge": "View 2",
+                "items": [
+                  {
+                    "en": "private house / living space",
+                    "vi": "nhà riêng / không gian sinh hoạt",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Private houses typically provide more rooms and generous living space.",
+                    "example_vi": "Nhà riêng thường có nhiều phòng và không gian sinh hoạt rộng rãi hơn."
+                  },
+                  {
+                    "en": "privacy / share common areas",
+                    "vi": "sự riêng tư / sử dụng chung các khu vực",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Residents enjoy greater privacy when they do not have to share common areas.",
+                    "example_vi": "Cư dân tận hưởng sự riêng tư cao hơn khi không phải dùng chung các khu vực sinh hoạt."
+                  },
+                  {
+                    "en": "homeowners / decorate / renovation",
+                    "vi": "chủ nhà / trang trí / sự cải tạo, sửa chữa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Homeowners have full control over house decoration and renovation.",
+                    "example_vi": "Chủ nhà có toàn quyền quyết định cách trang trí và cải tạo ngôi nhà."
+                  },
+                  {
+                    "en": "personal preferences / outdoor spaces",
+                    "vi": "sở thích cá nhân / không gian ngoài trời",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Families can design outdoor spaces and gardens according to their personal preferences.",
+                    "example_vi": "Các gia đình có thể thiết kế không gian ngoài trời và sân vườn theo sở thích cá nhân."
+                  },
+                  {
+                    "en": "nearby households",
+                    "vi": "các hộ gia đình lân cận",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Living in a separate house helps avoid noise from nearby households.",
+                    "example_vi": "Sống trong nhà riêng giúp tránh tiếng ồn từ các hộ gia đình lân cận."
+                  },
+                  {
+                    "en": "keep pets / management rules",
+                    "vi": "nuôi thú cưng / quy định của ban quản lý",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Homeowners can keep pets without having to follow strict apartment management rules.",
+                    "example_vi": "Chủ nhà có thể nuôi thú cưng mà không phải tuân theo quy định chặt chẽ của ban quản lý chung cư."
+                  }
+                ]
+              }
+            ]
+          },
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Nên mua chung cư hay nhà mặt đất ở thành phố lớn?",
+                "summary": "So sánh chi tiết chi phí, tiện ích, an ninh, không gian sinh hoạt và sự riêng tư giữa căn hộ chung cư và nhà riêng.",
+                "url": "https://vnexpress.net/bat-dong-san"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Xu hướng chọn nhà ở của gia đình trẻ tại các đô thị",
+                "summary": "Phân tích ưu nhược điểm của căn hộ gần trung tâm với nhà riêng có sân vườn đối với chất lượng sống lâu dài.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "Architectural Digest",
+                "title": "Apartment vs. House: Weighing Cost, Space, and Lifestyle",
+                "summary": "Compares affordability, shared amenities, maintenance responsibilities, privacy, and customization freedom between apartments and detached homes.",
+                "url": "https://www.architecturaldigest.com/"
+              },
+              {
+                "source": "BBC Worklife",
+                "title": "How Urban Housing Choices Shape Daily Life",
+                "summary": "Explores commuting convenience, community interaction, noise levels, and personal space in modern metropolitan housing.",
+                "url": "https://www.bbc.com/worklife"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 18,
