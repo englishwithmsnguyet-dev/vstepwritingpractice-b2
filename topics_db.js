@@ -82149,6 +82149,38 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Combining suitable tasks allows people to make better use of their time.",
                     "example_vi": "Việc kết hợp các nhiệm vụ phù hợp giúp mọi người tận dụng thời gian hiệu quả hơn."
+                  },
+                  {
+                    "en": "recorded lessons",
+                    "vi": "bài giảng ghi âm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students can listen to recorded lessons while doing simple housework.",
+                    "example_vi": "Học sinh có thể nghe bài giảng ghi âm trong khi làm việc nhà đơn giản."
+                  },
+                  {
+                    "en": "doing housework",
+                    "vi": "làm việc nhà",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People save time by listening to audio materials while doing housework.",
+                    "example_vi": "Mọi người tiết kiệm thời gian bằng cách nghe tài liệu trong lúc làm việc nhà."
+                  },
+                  {
+                    "en": "complete more tasks",
+                    "vi": "hoàn thành nhiều công việc hơn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Combining suitable activities lets people complete more tasks within the same period.",
+                    "example_vi": "Kết hợp công việc phù hợp giúp mọi người hoàn thành nhiều công việc hơn trong cùng khoảng thời gian."
+                  },
+                  {
+                    "en": "within the same period",
+                    "vi": "trong cùng một khoảng thời gian",
+                    "type": "adv.phr",
+                    "level": "B2",
+                    "example_en": "Effective multitaskers accomplish more within the same period.",
+                    "example_vi": "Người đa nhiệm hiệu quả hoàn thành nhiều việc hơn trong cùng một khoảng thời gian."
                   }
                 ]
               },
@@ -82181,6 +82213,30 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Staff can answer emails while updating their daily work progress.",
                     "example_vi": "Nhân viên có thể trả lời email trong lúc cập nhật tiến độ công việc hằng ngày."
+                  },
+                  {
+                    "en": "related tasks",
+                    "vi": "những nhiệm vụ liên quan",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Employees can handle several related tasks during the working day.",
+                    "example_vi": "Nhân viên có thể xử lý nhiều nhiệm vụ liên quan trong ngày làm việc."
+                  },
+                  {
+                    "en": "organizing documents",
+                    "vi": "sắp xếp tài liệu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Office workers often combine answering emails with organizing documents.",
+                    "example_vi": "Nhân viên văn phòng thường kết hợp trả lời email với sắp xếp tài liệu."
+                  },
+                  {
+                    "en": "deal with different demands",
+                    "vi": "giải quyết nhiều yêu cầu khác nhau",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Multitasking helps workers deal with different demands smoothly.",
+                    "example_vi": "Đa nhiệm giúp nhân viên giải quyết nhiều yêu cầu khác nhau một cách trôi chảy."
                   }
                 ]
               },
@@ -82221,6 +82277,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Managing routine tasks well helps employees work more efficiently.",
                     "example_vi": "Sắp xếp tốt các đầu việc thường ngày giúp nhân viên làm việc hiệu quả hơn."
+                  },
+                  {
+                    "en": "organize suitable tasks",
+                    "vi": "sắp xếp các nhiệm vụ phù hợp",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "When people know how to organize suitable tasks, they finish work faster.",
+                    "example_vi": "Khi biết cách sắp xếp các nhiệm vụ phù hợp, mọi người hoàn thành công việc nhanh hơn."
+                  },
+                  {
+                    "en": "routine tasks",
+                    "vi": "nhiệm vụ thường ngày",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Multitasking works best when dealing with multiple routine tasks.",
+                    "example_vi": "Đa nhiệm hiệu quả nhất khi xử lý nhiều nhiệm vụ thường ngày."
                   }
                 ]
               },
@@ -82261,6 +82333,22 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Handling various demands helps people adapt to changes smoothly.",
                     "example_vi": "Xử lý nhiều yêu cầu khác nhau giúp mọi người thích nghi tốt với những thay đổi."
+                  },
+                  {
+                    "en": "urgent tasks",
+                    "vi": "nhiệm vụ khẩn cấp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Workers can adjust their priorities immediately when urgent tasks arise.",
+                    "example_vi": "Nhân viên có thể điều chỉnh thứ tự ưu tiên ngay khi xuất hiện nhiệm vụ khẩn cấp."
+                  },
+                  {
+                    "en": "dynamic working environment",
+                    "vi": "môi trường làm việc năng động",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Flexibility helps employees adapt better to a dynamic working environment.",
+                    "example_vi": "Sự linh hoạt giúp nhân viên thích nghi tốt hơn với môi trường làm việc năng động."
                   }
                 ]
               },
@@ -82301,6 +82389,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "They learn to identify important tasks and allocate their time appropriately.",
                     "example_vi": "Họ học cách xác định nhiệm vụ quan trọng và phân bổ thời gian hợp lý."
+                  },
+                  {
+                    "en": "identify important tasks",
+                    "vi": "xác định nhiệm vụ quan trọng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Employees learn to identify important tasks and allocate time wisely.",
+                    "example_vi": "Nhân viên học cách xác định nhiệm vụ quan trọng và phân bổ thời gian hợp lý."
+                  },
+                  {
+                    "en": "everyday activities",
+                    "vi": "các hoạt động thường ngày",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Time management skills benefit people in studies, work, and everyday activities.",
+                    "example_vi": "Kỹ năng quản lý thời gian hỗ trợ mọi người trong học tập, công việc và các hoạt động thường ngày."
                   }
                 ]
               },
@@ -82341,6 +82445,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "People often need considerable time to regain concentration after each interruption.",
                     "example_vi": "Mọi người thường mất nhiều thời gian để lấy lại sự tập trung sau mỗi lần gián đoạn."
+                  },
+                  {
+                    "en": "focus fully on",
+                    "vi": "tập trung hoàn toàn vào",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Switching tasks constantly makes it hard to focus fully on a single activity.",
+                    "example_vi": "Chuyển đổi công việc liên tục khiến mọi người khó tập trung hoàn toàn vào một hoạt động."
                   }
                 ]
               },
@@ -82362,7 +82474,7 @@ const ESSAY_DATA = [
                     "en": "overlook important details",
                     "vi": "bỏ sót những chi tiết quan trọng",
                     "type": "v.phr",
-                    "level": "B2",
+                    "level": "B1, B2",
                     "example_en": "Busy workers may overlook important details when handling several tasks together.",
                     "example_vi": "Người bận rộn có thể bỏ sót những chi tiết quan trọng khi xử lý nhiều việc cùng lúc."
                   },
@@ -82381,6 +82493,22 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Less accurate results force employees to spend extra time correcting mistakes.",
                     "example_vi": "Kết quả kém chính xác buộc nhân viên phải tốn thêm thời gian sửa lỗi."
+                  },
+                  {
+                    "en": "check each task carefully",
+                    "vi": "kiểm tra kỹ từng nhiệm vụ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Busy multitaskers find it hard to check each task carefully before submitting.",
+                    "example_vi": "Người làm nhiều việc cùng lúc khó kiểm tra kỹ từng nhiệm vụ trước khi nộp."
+                  },
+                  {
+                    "en": "less accurate results",
+                    "vi": "kết quả kém chính xác",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Rushing through several tasks often leads to less accurate results.",
+                    "example_vi": "Làm vội nhiều việc cùng lúc thường dẫn đến kết quả kém chính xác."
                   }
                 ]
               },
@@ -82410,7 +82538,7 @@ const ESSAY_DATA = [
                     "en": "manage one's workload",
                     "vi": "quản lý khối lượng công việc",
                     "type": "v.phr",
-                    "level": "B2",
+                    "level": "B1, B2",
                     "example_en": "It becomes difficult for staff to manage their workload effectively.",
                     "example_vi": "Nhân viên gặp khó khăn trong việc quản lý khối lượng công việc hiệu quả."
                   },
@@ -82421,6 +82549,30 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Workers often feel anxious when they struggle to meet deadlines.",
                     "example_vi": "Người lao động thường lo lắng khi gặp khó khăn trong việc đáp ứng thời hạn."
+                  },
+                  {
+                    "en": "feel anxious",
+                    "vi": "cảm thấy lo lắng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Workers may feel anxious when they cannot complete all tasks on time.",
+                    "example_vi": "Nhân viên có thể cảm thấy lo lắng khi không thể hoàn thành tất cả nhiệm vụ đúng hạn."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Prolonged work pressure can negatively affect employees' mental health.",
+                    "example_vi": "Áp lực công việc kéo dài có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "job satisfaction",
+                    "vi": "sự hài lòng trong công việc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Constant stress reduces overall job satisfaction among office staff.",
+                    "example_vi": "Căng thẳng kéo dài làm giảm sự hài lòng trong công việc của nhân viên văn phòng."
                   }
                 ]
               },
@@ -82461,6 +82613,22 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Many people fail to complete key assignments on time when multitasking.",
                     "example_vi": "Nhiều người không hoàn thành được nhiệm vụ quan trọng đúng hạn khi đa nhiệm."
+                  },
+                  {
+                    "en": "switching between tasks",
+                    "vi": "chuyển đổi giữa các nhiệm vụ",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People may waste too much time switching between tasks all day.",
+                    "example_vi": "Mọi người có thể tốn quá nhiều thời gian để chuyển đổi giữa các nhiệm vụ cả ngày."
+                  },
+                  {
+                    "en": "complete properly",
+                    "vi": "hoàn thành tốt, chỉn chu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Doing too much at once prevents people from completing any task properly.",
+                    "example_vi": "Làm quá nhiều việc cùng lúc khiến mọi người không hoàn thành tốt bất kỳ việc nào."
                   }
                 ]
               },
@@ -82509,6 +82677,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Frequent distractions make it hard to understand complex knowledge in depth.",
                     "example_vi": "Sự phân tâm thường xuyên khiến học sinh khó hiểu sâu kiến thức phức tạp."
+                  },
+                  {
+                    "en": "reread lessons",
+                    "vi": "đọc lại bài học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Distracted students often have to reread lessons several times to remember them.",
+                    "example_vi": "Học sinh bị phân tâm thường phải đọc lại bài nhiều lần mới nhớ được."
                   }
                 ]
               }
@@ -83847,6 +84023,22 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Lower daily costs allow young adults to save money for future goals.",
                     "example_vi": "Chi phí hằng ngày thấp hơn giúp người trẻ tiết kiệm tiền cho các mục tiêu tương lai."
+                  },
+                  {
+                    "en": "personal goals",
+                    "vi": "mục tiêu cá nhân",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people can invest their savings in education or personal goals.",
+                    "example_vi": "Người trẻ có thể sử dụng khoản tiền tiết kiệm cho việc học hoặc các mục tiêu cá nhân."
+                  },
+                  {
+                    "en": "business activities",
+                    "vi": "hoạt động kinh doanh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Extra savings can be used to fund small business activities.",
+                    "example_vi": "Khoản tiền tiết kiệm thêm có thể dùng cho các hoạt động kinh doanh nhỏ."
                   }
                 ]
               },
@@ -83895,6 +84087,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Green surroundings help young people relax and rest better.",
                     "example_vi": "Không gian xanh giúp người trẻ thư giãn và nghỉ ngơi tốt hơn."
+                  },
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Fresh air and less noise help young people improve their physical health.",
+                    "example_vi": "Không khí trong lành và ít tiếng ồn giúp người trẻ cải thiện sức khỏe thể chất."
                   }
                 ]
               },
@@ -83983,6 +84183,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Living close to nature raises awareness of environmental protection.",
                     "example_vi": "Sống gần gũi với thiên nhiên giúp nâng cao ý thức bảo vệ môi trường."
+                  },
+                  {
+                    "en": "green spaces",
+                    "vi": "không gian xanh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Young people in the countryside can easily enjoy wide green spaces.",
+                    "example_vi": "Người trẻ ở nông thôn có thể dễ dàng tận hưởng không gian xanh rộng mở."
                   }
                 ]
               },
@@ -84031,6 +84239,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "E-commerce platforms help rural sellers reach customers nationwide.",
                     "example_vi": "Các nền tảng thương mại điện tử giúp người bán ở nông thôn tiếp cận khách hàng khắp nơi."
+                  },
+                  {
+                    "en": "earn an income",
+                    "vi": "tạo thu nhập",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Local product sales allow young entrepreneurs to earn a steady income.",
+                    "example_vi": "Bán sản phẩm địa phương giúp người trẻ khởi nghiệp tạo nguồn thu nhập ổn định."
                   }
                 ]
               },
@@ -84079,6 +84295,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Limited corporate networks can slow down long-term career development.",
                     "example_vi": "Mạng lưới doanh nghiệp hạn chế có thể làm chậm quá trình phát triển sự nghiệp lâu dài."
+                  },
+                  {
+                    "en": "large companies and corporations",
+                    "vi": "các công ty và tập đoàn lớn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Rural areas generally have fewer large companies and corporations.",
+                    "example_vi": "Khu vực nông thôn thường có ít công ty và tập đoàn lớn hơn."
                   }
                 ]
               },
@@ -84127,6 +84351,14 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Without shopping centres nearby, daily life can feel less convenient.",
                     "example_vi": "Thiếu trung tâm thương mại gần nhà khiến cuộc sống hằng ngày có thể kém tiện lợi."
+                  },
+                  {
+                    "en": "fewer choices for entertainment",
+                    "vi": "ít lựa chọn giải trí hơn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young residents have fewer choices for entertainment and shopping in rural towns.",
+                    "example_vi": "Người trẻ có ít lựa chọn giải trí và mua sắm hơn ở các thị trấn nông thôn."
                   }
                 ]
               },
@@ -84175,6 +84407,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Lifestyle differences make it take time to connect with the local community.",
                     "example_vi": "Sự khác biệt lối sống khiến họ mất thời gian để làm quen với cộng đồng địa phương."
+                  },
+                  {
+                    "en": "social activities",
+                    "vi": "hoạt động giao lưu xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Some rural areas offer fewer social activities for young people.",
+                    "example_vi": "Một số khu vực nông thôn có ít hoạt động giao lưu dành cho người trẻ hơn."
                   }
                 ]
               },
@@ -84223,6 +84463,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Learning directly from experts helps staff update professional knowledge.",
                     "example_vi": "Học trực tiếp với chuyên gia giúp nhân viên cập nhật kiến thức chuyên môn."
+                  },
+                  {
+                    "en": "learn directly from experts",
+                    "vi": "học trực tiếp với chuyên gia",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Living far from cities makes it harder to learn directly from experts.",
+                    "example_vi": "Sống xa thành phố khiến người trẻ khó học trực tiếp với các chuyên gia."
                   }
                 ]
               },
@@ -84271,6 +84519,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Differences in living conditions can make the adjustment process take longer.",
                     "example_vi": "Sự khác biệt về điều kiện sống có thể khiến quá trình thích nghi mất nhiều thời gian."
+                  },
+                  {
+                    "en": "modern lifestyle",
+                    "vi": "lối sống hiện đại",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many young people are already used to the modern lifestyle in big cities.",
+                    "example_vi": "Nhiều người trẻ đã quen với lối sống hiện đại tại các thành phố lớn."
                   }
                 ]
               }
@@ -85633,6 +85889,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Students feel more at ease during long study sessions at cafés.",
                     "example_vi": "Sinh viên cảm thấy thoải mái hơn trong những buổi học kéo dài tại quán cà phê."
+                  },
+                  {
+                    "en": "doing assignments",
+                    "vi": "làm bài tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Comfortable seating helps learners feel relaxed while spending hours doing assignments.",
+                    "example_vi": "Bàn ghế thoải mái giúp người học thư thái khi dành nhiều giờ làm bài tập."
                   }
                 ]
               },
@@ -85681,6 +85945,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Without home interruptions, students can complete assignments more efficiently.",
                     "example_vi": "Không bị gián đoạn bởi việc nhà, sinh viên có thể hoàn thành bài tập hiệu quả hơn."
+                  },
+                  {
+                    "en": "separate study location",
+                    "vi": "địa điểm học tập riêng biệt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A separate study location helps students stay away from household distractions.",
+                    "example_vi": "Một địa điểm học tập riêng biệt giúp sinh viên tạm tránh các yếu tố gây xao nhãng ở nhà."
                   }
                 ]
               },
@@ -85889,6 +86161,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Having to reread notes reduces overall learning efficiency.",
                     "example_vi": "Việc phải đọc lại tài liệu nhiều lần làm giảm hiệu quả học tập."
+                  },
+                  {
+                    "en": "background noises",
+                    "vi": "những âm thanh xung quanh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Background noises in busy cafés may distract students frequently.",
+                    "example_vi": "Những âm thanh xung quanh tại quán đông có thể khiến học sinh thường xuyên mất tập trung."
                   }
                 ]
               },
@@ -85993,6 +86273,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Attending online meetings in a noisy café is very inconvenient.",
                     "example_vi": "Tham gia các cuộc họp trực tuyến tại quán cà phê ồn ào rất bất tiện."
+                  },
+                  {
+                    "en": "personal work",
+                    "vi": "công việc cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students may feel uncomfortable doing personal work at closely arranged tables.",
+                    "example_vi": "Học sinh có thể cảm thấy không thoải mái khi làm việc cá nhân ở các bàn xếp gần nhau."
                   }
                 ]
               },
@@ -87030,6 +87318,46 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Fluency in another language provides more opportunities for promotion.",
                     "example_vi": "Thông thạo ngoại ngữ mang lại nhiều cơ hội thăng tiến hơn trong công việc."
+                  },
+                  {
+                    "en": "international companies",
+                    "vi": "các công ty quốc tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "People who know foreign languages can work for international companies.",
+                    "example_vi": "Người biết ngoại ngữ có thể làm việc tại các công ty quốc tế."
+                  },
+                  {
+                    "en": "foreign businesses",
+                    "vi": "doanh nghiệp nước ngoài",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Foreign businesses actively recruit staff with strong language skills.",
+                    "example_vi": "Các doanh nghiệp nước ngoài tích cực tuyển dụng nhân viên giỏi ngoại ngữ."
+                  },
+                  {
+                    "en": "give an advantage",
+                    "vi": "mang lại lợi thế",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Foreign language skills give job seekers a clear advantage.",
+                    "example_vi": "Khả năng ngoại ngữ mang lại lợi thế rõ rệt cho người tìm việc."
+                  },
+                  {
+                    "en": "foreign customers and business partners",
+                    "vi": "khách hàng và đối tác nước ngoài",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Many companies need staff who can communicate with foreign customers and business partners.",
+                    "example_vi": "Nhiều công ty cần nhân viên giao tiếp được với khách hàng và đối tác nước ngoài."
+                  },
+                  {
+                    "en": "well-paid job positions",
+                    "vi": "vị trí công việc lương tốt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Multilingual employees can access more well-paid job positions.",
+                    "example_vi": "Nhân viên biết nhiều ngoại ngữ có thể tiếp cận nhiều vị trí công việc lương tốt hơn."
                   }
                 ]
               },
@@ -87086,6 +87414,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Multilingual workers can cooperate effectively with foreign partners.",
                     "example_vi": "Nhân viên biết ngoại ngữ có thể hợp tác hiệu quả với đối tác nước ngoài."
+                  },
+                  {
+                    "en": "international settings",
+                    "vi": "môi trường quốc tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Speaking another language makes people more confident in international settings.",
+                    "example_vi": "Nói thêm ngoại ngữ giúp mọi người tự tin hơn trong môi trường quốc tế."
+                  },
+                  {
+                    "en": "international conversations and discussions",
+                    "vi": "các cuộc trò chuyện và thảo luận quốc tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fluency enables people to join international conversations and discussions.",
+                    "example_vi": "Sự thông thạo giúp mọi người tham gia các cuộc trò chuyện và thảo luận quốc tế."
                   }
                 ]
               },
@@ -87142,6 +87486,22 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Learning languages encourages people to respect cultural differences.",
                     "example_vi": "Học ngôn ngữ khuyến khích mọi người tôn trọng sự khác biệt văn hóa."
+                  },
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learning a new language helps people understand different cultures deeply.",
+                    "example_vi": "Học ngôn ngữ mới giúp mọi người hiểu sâu sắc các nền văn hóa khác nhau."
+                  },
+                  {
+                    "en": "respectful attitude",
+                    "vi": "thái độ tôn trọng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cultural knowledge helps learners develop a respectful attitude towards other societies.",
+                    "example_vi": "Kiến thức văn hóa giúp người học hình thành thái độ tôn trọng đối với các xã hội khác."
                   }
                 ]
               },
@@ -87198,6 +87558,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Using a language in real situations improves problem-solving skills.",
                     "example_vi": "Vận dụng ngôn ngữ trong tình huống thực tế giúp phát triển kỹ năng giải quyết vấn đề."
+                  },
+                  {
+                    "en": "different situations",
+                    "vi": "các tình huống khác nhau",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Learners apply vocabulary and grammar to use the language in different situations.",
+                    "example_vi": "Người học vận dụng từ vựng và ngữ pháp để sử dụng ngôn ngữ trong nhiều tình huống khác nhau."
                   }
                 ]
               },
@@ -87262,6 +87630,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Communicating directly with residents lets travellers experience local culture deeply.",
                     "example_vi": "Giao tiếp trực tiếp với người bản xứ giúp du khách trải nghiệm văn hóa địa phương sâu sắc."
+                  },
+                  {
+                    "en": "travelling abroad",
+                    "vi": "đi du lịch nước ngoài",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Knowing a foreign language makes communicating much easier when travelling abroad.",
+                    "example_vi": "Biết ngoại ngữ giúp việc giao tiếp trở nên dễ dàng hơn nhiều khi đi du lịch nước ngoài."
                   }
                 ]
               }
@@ -94341,6 +94717,70 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Face-to-face interaction builds stronger understanding between teachers and students.",
                     "example_vi": "Tương tác trực diện giúp tăng sự thấu hiểu giữa giáo viên và học sinh."
+                  },
+                  {
+                    "en": "studying at school",
+                    "vi": "học trực tiếp tại trường",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school brings valuable opportunities for real-time communication.",
+                    "example_vi": "Học trực tiếp tại trường mang lại cơ hội quý giá để giao tiếp tức thì."
+                  },
+                  {
+                    "en": "struggle to replicate",
+                    "vi": "khó lòng thay thế / tái tạo",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Physical classes foster interaction that online platforms struggle to replicate.",
+                    "example_vi": "Lớp học trực tiếp tạo ra sự tương tác mà nền tảng trực tuyến khó lòng thay thế."
+                  },
+                  {
+                    "en": "immediate clarification",
+                    "vi": "sự giải đáp kịp thời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students receive immediate clarification whenever they encounter challenging concepts.",
+                    "example_vi": "Học sinh nhận được sự giải đáp kịp thời mỗi khi gặp kiến thức khó."
+                  },
+                  {
+                    "en": "challenging concepts",
+                    "vi": "những kiến thức khó",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Teachers can explain challenging concepts step by step on the board.",
+                    "example_vi": "Giáo viên có thể giảng giải các kiến thức khó từng bước trên bảng."
+                  },
+                  {
+                    "en": "facial expressions and body language",
+                    "vi": "nét mặt và ngôn ngữ cơ thể",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Teachers read facial expressions and body language to adjust their pace.",
+                    "example_vi": "Giáo viên quan sát nét mặt và ngôn ngữ cơ thể để điều chỉnh tốc độ giảng."
+                  },
+                  {
+                    "en": "adapt explanations on the spot",
+                    "vi": "điều chỉnh cách giảng ngay lập tức",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "In-person teachers can adapt their explanations on the spot.",
+                    "example_vi": "Giáo viên dạy trực tiếp có thể điều chỉnh cách giảng giải ngay lập tức."
+                  },
+                  {
+                    "en": "instant feedback",
+                    "vi": "phản hồi tức thì",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Instant feedback during lessons helps deepen students' understanding.",
+                    "example_vi": "Phản hồi tức thì trong giờ học giúp học sinh hiểu bài sâu hơn."
+                  },
+                  {
+                    "en": "deepen understanding",
+                    "vi": "hiểu sâu hơn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Direct demonstrations help deepen understanding of complex subjects.",
+                    "example_vi": "Hướng dẫn trực tiếp giúp học sinh hiểu sâu hơn các môn học phức tạp."
                   }
                 ]
               },
@@ -94381,6 +94821,70 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "A structured academic setting enables learners to maintain sharper concentration.",
                     "example_vi": "Không gian học thuật nghiêm túc giúp người học duy trì sự tập trung cao độ."
+                  },
+                  {
+                    "en": "concentrate better on",
+                    "vi": "tập trung tốt hơn vào",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school helps students concentrate better on their studies.",
+                    "example_vi": "Học trực tiếp tại trường giúp học sinh tập trung tốt hơn vào việc học."
+                  },
+                  {
+                    "en": "traditional classroom setting",
+                    "vi": "không gian lớp học truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A traditional classroom setting helps learners minimize everyday distractions.",
+                    "example_vi": "Không gian lớp học truyền thống giúp người học giảm thiểu các yếu tố gây xao nhãng."
+                  },
+                  {
+                    "en": "social media notifications",
+                    "vi": "thông báo mạng xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "At home, social media notifications frequently interrupt students' focus.",
+                    "example_vi": "Ở nhà, thông báo mạng xã hội thường xuyên cắt ngang sự tập trung của học sinh."
+                  },
+                  {
+                    "en": "structured academic atmosphere",
+                    "vi": "bầu không khí học thuật nghiêm túc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Schools provide a structured academic atmosphere that encourages focus.",
+                    "example_vi": "Trường học tạo ra bầu không khí học thuật nghiêm túc giúp khuyến khích sự tập trung."
+                  },
+                  {
+                    "en": "reinforce accountability",
+                    "vi": "thúc đẩy tinh thần tự giác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "The physical presence of teachers reinforces accountability in class.",
+                    "example_vi": "Sự hiện diện trực tiếp của giáo viên thúc đẩy tinh thần tự giác trên lớp."
+                  },
+                  {
+                    "en": "keep learners engaged",
+                    "vi": "giữ người học luôn tập trung",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Interactive lectures keep learners engaged throughout the lesson.",
+                    "example_vi": "Bài giảng tương tác giúp giữ người học luôn tập trung suốt tiết học."
+                  },
+                  {
+                    "en": "retain knowledge",
+                    "vi": "ghi nhớ kiến thức",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Sustained concentration helps students retain knowledge more effectively.",
+                    "example_vi": "Duy trì sự tập trung giúp học sinh ghi nhớ kiến thức hiệu quả hơn."
+                  },
+                  {
+                    "en": "stronger academic performance",
+                    "vi": "kết quả học tập tốt hơn rõ rệt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Better focus in class leads to stronger academic performance.",
+                    "example_vi": "Sự tập trung tốt hơn trên lớp dẫn đến kết quả học tập tốt hơn rõ rệt."
                   }
                 ]
               },
@@ -94421,6 +94925,78 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Presenting in front of the class builds valuable public speaking confidence.",
                     "example_vi": "Thuyết trình trước lớp giúp rèn luyện sự tự tin nói trước đám đông."
+                  },
+                  {
+                    "en": "class discussions",
+                    "vi": "các hoạt động thảo luận trên lớp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Class discussions encourage students to share ideas and listen to others.",
+                    "example_vi": "Các hoạt động thảo luận trên lớp khuyến khích học sinh chia sẻ ý kiến và lắng nghe."
+                  },
+                  {
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý kiến",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Group work gives students chances to share ideas and cooperate.",
+                    "example_vi": "Làm việc nhóm tạo cơ hội để học sinh chia sẻ ý kiến và hợp tác."
+                  },
+                  {
+                    "en": "in-person schooling",
+                    "vi": "học trực tiếp tại trường",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "In-person schooling cultivates essential teamwork and communication skills.",
+                    "example_vi": "Học trực tiếp tại trường rèn luyện các kỹ năng giao tiếp và làm việc nhóm thiết yếu."
+                  },
+                  {
+                    "en": "cultivate essential skills",
+                    "vi": "rèn luyện các kỹ năng thiết yếu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "School activities help young people cultivate essential skills for work.",
+                    "example_vi": "Hoạt động trường học giúp người trẻ rèn luyện những kỹ năng thiết yếu cho công việc."
+                  },
+                  {
+                    "en": "collaborative projects",
+                    "vi": "dự án hợp tác",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Collaborative projects teach learners how to divide responsibilities fairly.",
+                    "example_vi": "Các dự án hợp tác dạy học sinh cách phân công trách nhiệm công bằng."
+                  },
+                  {
+                    "en": "articulate viewpoints",
+                    "vi": "trình bày quan điểm mạch lạc",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Students learn to articulate their viewpoints clearly in debates.",
+                    "example_vi": "Học sinh học cách trình bày quan điểm mạch lạc trong các buổi thảo luận."
+                  },
+                  {
+                    "en": "resolve disagreements",
+                    "vi": "giải quyết bất đồng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teamwork trains young learners to resolve disagreements constructively.",
+                    "example_vi": "Làm việc nhóm rèn luyện cách giải quyết bất đồng mang tính xây dựng."
+                  },
+                  {
+                    "en": "working in isolation",
+                    "vi": "làm việc đơn lẻ / cô lập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Group learning prevents students from working in isolation behind a screen.",
+                    "example_vi": "Học nhóm giúp học sinh tránh làm việc đơn lẻ trước màn hình."
+                  },
+                  {
+                    "en": "core competence",
+                    "vi": "năng lực cốt lõi",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Strong communication is a core competence for future careers.",
+                    "example_vi": "Giao tiếp tốt là một năng lực cốt lõi cho sự nghiệp tương lai."
                   }
                 ]
               },
@@ -94461,6 +95037,62 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Daily personal interactions help prevent social isolation among teenagers.",
                     "example_vi": "Tương tác trực tiếp hằng ngày giúp ngăn ngừa cảm giác cô lập xã hội ở thanh thiếu niên."
+                  },
+                  {
+                    "en": "vital social hubs",
+                    "vi": "cầu nối xã hội quan trọng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Schools serve as vital social hubs for teenagers.",
+                    "example_vi": "Trường học đóng vai trò cầu nối xã hội quan trọng đối với thanh thiếu niên."
+                  },
+                  {
+                    "en": "forge meaningful friendships",
+                    "vi": "xây dựng tình bạn bền chặt",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Daily interaction helps students forge meaningful friendships.",
+                    "example_vi": "Tương tác hằng ngày giúp học sinh xây dựng những tình bạn bền chặt."
+                  },
+                  {
+                    "en": "extracurricular clubs",
+                    "vi": "câu lạc bộ ngoại khóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Extracurricular clubs allow students to bond over shared interests.",
+                    "example_vi": "Các câu lạc bộ ngoại khóa cho phép học sinh gắn kết qua sở thích chung."
+                  },
+                  {
+                    "en": "bond over shared interests",
+                    "vi": "gắn kết qua sở thích chung",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Classmates bond over shared interests in sports and music.",
+                    "example_vi": "Bạn cùng lớp gắn kết với nhau qua sở thích chung về thể thao và âm nhạc."
+                  },
+                  {
+                    "en": "genuine personal interactions",
+                    "vi": "tương tác cá nhân chân thực",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Genuine personal interactions support healthy emotional development.",
+                    "example_vi": "Những tương tác cá nhân chân thực hỗ trợ phát triển cảm xúc lành mạnh."
+                  },
+                  {
+                    "en": "supportive peer network",
+                    "vi": "mạng lưới bạn bè tích cực",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A supportive peer network offers valuable emotional backing.",
+                    "example_vi": "Mạng lưới bạn bè tích cực mang lại chỗ dựa tinh thần quý giá."
+                  },
+                  {
+                    "en": "emotional backing",
+                    "vi": "chỗ dựa tinh thần",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Close school friends provide emotional backing during stressful exams.",
+                    "example_vi": "Bạn thân ở trường mang lại chỗ dựa tinh thần trong những kỳ thi căng thẳng."
                   }
                 ]
               },
@@ -94501,6 +95133,62 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Regular teacher supervision helps curb procrastination among learners.",
                     "example_vi": "Sự giám sát thường xuyên của giáo viên giúp ngăn chặn thói quen trì hoãn."
+                  },
+                  {
+                    "en": "organized and disciplined",
+                    "vi": "có tổ chức và kỷ luật",
+                    "type": "adj.phr",
+                    "level": "B1, B2",
+                    "example_en": "School routines help students develop organized and disciplined habits.",
+                    "example_vi": "Nếp sinh hoạt ở trường giúp học sinh hình thành thói quen có tổ chức và kỷ luật."
+                  },
+                  {
+                    "en": "manage their time",
+                    "vi": "quản lý thời gian",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Following timetables teaches young people to manage their time effectively.",
+                    "example_vi": "Tuân thủ thời khóa biểu dạy học sinh quản lý thời gian hiệu quả."
+                  },
+                  {
+                    "en": "structured routines",
+                    "vi": "nếp sống có tổ chức",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Attending school in person instills structured routines early in life.",
+                    "example_vi": "Học trực tiếp tại trường xây dựng nếp sống có tổ chức từ sớm."
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật tự giác",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Regular class schedules build strong self-discipline among students.",
+                    "example_vi": "Lịch học đều đặn giúp rèn luyện tính kỷ luật tự giác cho học sinh."
+                  },
+                  {
+                    "en": "adhere to fixed timetables",
+                    "vi": "tuân thủ thời khóa biểu cố định",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Adhering to fixed timetables trains learners to manage time systematically.",
+                    "example_vi": "Tuân thủ thời khóa biểu cố định rèn luyện khả năng quản lý thời gian khoa học."
+                  },
+                  {
+                    "en": "well-supervised environment",
+                    "vi": "môi trường có giám sát tốt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A well-supervised environment reduces laziness and procrastination.",
+                    "example_vi": "Môi trường có giám sát tốt giúp hạn chế sự lười biếng và trì hoãn."
+                  },
+                  {
+                    "en": "professional workplace expectations",
+                    "vi": "yêu cầu chuyên nghiệp tại nơi làm việc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Disciplined students adapt smoothly to professional workplace expectations.",
+                    "example_vi": "Học sinh có kỷ luật thích nghi suôn sẻ với yêu cầu chuyên nghiệp tại nơi làm việc."
                   }
                 ]
               },
@@ -94541,6 +95229,62 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Ongoing fuel and transit fares can place a financial strain on families.",
                     "example_vi": "Chi phí xăng xe và đi lại thường xuyên có thể tạo gánh nặng tài chính cho gia đình."
+                  },
+                  {
+                    "en": "spend time and money on",
+                    "vi": "mất thời gian và chi phí cho",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students have to spend time and money on travelling to school every day.",
+                    "example_vi": "Học sinh phải mất thời gian và chi phí cho việc đi đến trường mỗi ngày."
+                  },
+                  {
+                    "en": "live far from school",
+                    "vi": "sống xa trường",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Commuting is tiring for learners who live far from school.",
+                    "example_vi": "Việc đi lại rất mệt mỏi đối với những học sinh sống xa trường."
+                  },
+                  {
+                    "en": "transportation",
+                    "vi": "phương tiện / việc đi lại",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Daily transportation costs can add up over a school year.",
+                    "example_vi": "Chi phí đi lại hằng ngày có thể cộng dồn thành khoản lớn suốt năm học."
+                  },
+                  {
+                    "en": "prominent drawback",
+                    "vi": "bất lợi dễ nhận thấy",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Daily commuting is a prominent drawback of traditional schooling.",
+                    "example_vi": "Đi lại hằng ngày là một bất lợi dễ nhận thấy của việc học tại trường."
+                  },
+                  {
+                    "en": "drain physical energy",
+                    "vi": "tiêu hao sức lực",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Long commutes in traffic drain students' physical energy.",
+                    "example_vi": "Di chuyển xa trong cảnh kẹt xe làm tiêu hao sức lực của học sinh."
+                  },
+                  {
+                    "en": "public transit fares",
+                    "vi": "vé phương tiện công cộng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fuel and public transit fares increase monthly family expenses.",
+                    "example_vi": "Tiền xăng và vé phương tiện công cộng làm tăng chi tiêu hằng tháng của gia đình."
+                  },
+                  {
+                    "en": "devote to revision",
+                    "vi": "dành cho việc ôn bài",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Time lost in traffic could otherwise be devoted to revision or rest.",
+                    "example_vi": "Thời gian mất trên đường lẽ ra có thể dành cho việc ôn bài hoặc nghỉ ngơi."
                   }
                 ]
               },
@@ -94581,6 +95325,62 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Absent students may miss key content without recorded lectures to review.",
                     "example_vi": "Học sinh nghỉ học dễ bỏ lỡ kiến thức vì không có bài giảng ghi hình để xem lại."
+                  },
+                  {
+                    "en": "study time and location",
+                    "vi": "thời gian và địa điểm học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school offers less flexibility in study time and location.",
+                    "example_vi": "Học tại trường có ít sự linh hoạt về thời gian và địa điểm học tập."
+                  },
+                  {
+                    "en": "personal plans",
+                    "vi": "kế hoạch cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Fixed school hours make it hard to coordinate with personal plans.",
+                    "example_vi": "Giờ học cố định khiến học sinh khó sắp xếp phù hợp với kế hoạch cá nhân."
+                  },
+                  {
+                    "en": "mandatory attendance",
+                    "vi": "bắt buộc có mặt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Mandatory attendance in physical classrooms reduces schedule flexibility.",
+                    "example_vi": "Việc bắt buộc có mặt tại lớp học trực tiếp làm giảm tính linh hoạt về lịch trình."
+                  },
+                  {
+                    "en": "part-time jobs",
+                    "vi": "việc làm thêm",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "University students with part-time jobs struggle with fixed class hours.",
+                    "example_vi": "Sinh viên làm thêm gặp khó khăn với khung giờ học cố định."
+                  },
+                  {
+                    "en": "busy commitments",
+                    "vi": "lịch trình / trách nhiệm bận rộn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Rigid timetables create obstacles for adult learners with busy commitments.",
+                    "example_vi": "Thời khóa biểu cứng nhắc gây trở ngại cho người học có lịch trình bận rộn."
+                  },
+                  {
+                    "en": "rigidity",
+                    "vi": "sự cứng nhắc",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "The rigidity of traditional schedules inconveniences working learners.",
+                    "example_vi": "Sự cứng nhắc của lịch học truyền thống gây bất tiện cho người vừa học vừa làm."
+                  },
+                  {
+                    "en": "specialized programs",
+                    "vi": "chương trình học chuyên sâu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Location limits prevent learners from joining specialized programs in other cities.",
+                    "example_vi": "Giới hạn địa lý khiến người học khó tham gia chương trình chuyên sâu ở thành phố khác."
                   }
                 ]
               },
@@ -94621,6 +95421,70 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Intense academic pressure can negatively affect learners' mental well-being.",
                     "example_vi": "Áp lực học thuật nặng nề có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "take exams",
+                    "vi": "tham gia kiểm tra / thi cử",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students often have to finish homework and take exams under time pressure.",
+                    "example_vi": "Học sinh thường phải làm nhiều bài tập và tham gia kiểm tra dưới áp lực thời gian."
+                  },
+                  {
+                    "en": "within a limited period of time",
+                    "vi": "trong một khoảng thời gian nhất định",
+                    "type": "adv.phr",
+                    "level": "B1, B2",
+                    "example_en": "Meeting many requirements within a limited period of time causes stress.",
+                    "example_vi": "Đáp ứng nhiều yêu cầu học tập trong khoảng thời gian nhất định dễ gây căng thẳng."
+                  },
+                  {
+                    "en": "psychological stress",
+                    "vi": "căng thẳng tâm lý",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Constant exams and competition can create psychological stress.",
+                    "example_vi": "Thi cử liên tục và cạnh tranh có thể tạo ra căng thẳng tâm lý."
+                  },
+                  {
+                    "en": "tight deadlines",
+                    "vi": "thời hạn eo hẹp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students must meet strict grading benchmarks within tight deadlines.",
+                    "example_vi": "Học sinh phải đáp ứng tiêu chuẩn đánh giá nghiêm ngặt trong thời hạn eo hẹp."
+                  },
+                  {
+                    "en": "direct comparison",
+                    "vi": "sự so sánh trực tiếp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Direct comparison with classmates can trigger self-doubt.",
+                    "example_vi": "Sự so sánh trực tiếp với bạn cùng lớp dễ gây cảm giác tự ti."
+                  },
+                  {
+                    "en": "persistent anxiety",
+                    "vi": "lo âu kéo dài",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Heavy academic pressure may lead to persistent anxiety.",
+                    "example_vi": "Áp lực học thuật nặng nề có thể dẫn đến tình trạng lo âu kéo dài."
+                  },
+                  {
+                    "en": "erode intrinsic motivation",
+                    "vi": "làm suy giảm động lực học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Unmanaged school stress can erode students' intrinsic motivation.",
+                    "example_vi": "Căng thẳng học đường không được giải tỏa có thể làm suy giảm động lực học tập."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Excessive pressure takes a toll on learners' mental well-being.",
+                    "example_vi": "Áp lực quá mức ảnh hưởng tiêu cực đến sức khỏe tinh thần của học sinh."
                   }
                 ]
               },
@@ -94661,6 +95525,54 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Students who miss a concept can quickly fall behind the rest of the class.",
                     "example_vi": "Học sinh chưa kịp hiểu một kiến thức dễ nhanh chóng bị tụt lại phía sau cả lớp."
+                  },
+                  {
+                    "en": "limit students' ability",
+                    "vi": "hạn chế khả năng của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school limits students' ability to learn at their own pace.",
+                    "example_vi": "Học tại trường hạn chế khả năng học theo tốc độ riêng của học sinh."
+                  },
+                  {
+                    "en": "standardized instruction",
+                    "vi": "giảng dạy đồng loạt / chuẩn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Standardized instruction rarely fits every student's speed.",
+                    "example_vi": "Việc giảng dạy đồng loạt hiếm khi phù hợp với tốc độ của mọi học sinh."
+                  },
+                  {
+                    "en": "complete the syllabus on schedule",
+                    "vi": "hoàn thành giáo trình đúng hạn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teachers follow a uniform pace to complete the syllabus on schedule.",
+                    "example_vi": "Giáo viên dạy theo tiến độ chung để hoàn thành giáo trình đúng hạn."
+                  },
+                  {
+                    "en": "uniform pace",
+                    "vi": "tiến độ chung đồng loạt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A uniform pace can leave slower learners struggling to keep up.",
+                    "example_vi": "Tiến độ chung đồng loạt dễ khiến học sinh tiếp thu chậm gặp khó khăn."
+                  },
+                  {
+                    "en": "under-challenged",
+                    "vi": "chưa đủ thử thách",
+                    "type": "adj",
+                    "level": "B2",
+                    "example_en": "Advanced learners may feel under-challenged and bored in mixed-ability classes.",
+                    "example_vi": "Học sinh giỏi có thể cảm thấy chưa đủ thử thách và nhàm chán."
+                  },
+                  {
+                    "en": "replay complex explanations",
+                    "vi": "xem lại lời giải thích khó",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Unlike physical classes, online platforms let learners replay complex explanations.",
+                    "example_vi": "Khác với lớp trực tiếp, nền tảng trực tuyến cho phép xem lại lời giải thích khó."
                   }
                 ]
               },
@@ -94701,6 +95613,54 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "A lack of tailored guidance can widen achievement gaps within the same class.",
                     "example_vi": "Thiếu hướng dẫn cá nhân hóa có thể nới rộng khoảng cách trình độ trong cùng một lớp."
+                  },
+                  {
+                    "en": "those who struggle",
+                    "vi": "những em gặp khó khăn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "In large classes, teachers struggle to help those who struggle with lessons.",
+                    "example_vi": "Trong lớp đông, giáo viên khó giúp đỡ đầy đủ cho những em gặp khó khăn."
+                  },
+                  {
+                    "en": "large class sizes",
+                    "vi": "quy mô lớp học đông",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Large class sizes limit individualized attention in public schools.",
+                    "example_vi": "Quy mô lớp học đông hạn chế sự quan tâm cá nhân hóa tại trường công."
+                  },
+                  {
+                    "en": "personalized support",
+                    "vi": "sự hỗ trợ cá nhân hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Busy teachers find it challenging to provide personalized support.",
+                    "example_vi": "Giáo viên bận rộn gặp khó khăn khi cung cấp sự hỗ trợ cá nhân hóa."
+                  },
+                  {
+                    "en": "varying proficiency levels",
+                    "vi": "trình độ đa dạng khác nhau",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "One classroom often includes dozens of students with varying proficiency levels.",
+                    "example_vi": "Một lớp học thường có hàng chục học sinh với trình độ đa dạng khác nhau."
+                  },
+                  {
+                    "en": "foundational knowledge gaps",
+                    "vi": "lỗ hổng kiến thức nền tảng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Shy students with foundational knowledge gaps often hesitate to speak up.",
+                    "example_vi": "Học sinh nhút nhát có lỗ hổng kiến thức nền tảng thường ngại giơ tay."
+                  },
+                  {
+                    "en": "widen achievement gaps",
+                    "vi": "nới rộng khoảng cách thành tích",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Lack of individual mentoring can widen achievement gaps over time.",
+                    "example_vi": "Thiếu kèm cặp cá nhân có thể nới rộng khoảng cách thành tích về lâu dài."
                   }
                 ]
               }
@@ -182891,6 +183851,14 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Site visits help people understand history better instead of only reading textbooks.",
                     "example_vi": "Các chuyến tham quan giúp mọi người hiểu lịch sử rõ hơn thay vì chỉ đọc sách giáo khoa."
+                  },
+                  {
+                    "en": "displayed at historical sites",
+                    "vi": "được trưng bày tại các di tích lịch sử",
+                    "type": "adj.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can learn about important events through objects displayed at historical sites.",
+                    "example_vi": "Du khách có thể tìm hiểu các sự kiện quan trọng qua hiện vật được trưng bày tại di tích lịch sử."
                   }
                 ]
               },
@@ -182947,6 +183915,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Cultural activities allow tourists to learn about long-standing traditions.",
                     "example_vi": "Các hoạt động văn hóa cho phép du khách tìm hiểu những truyền thống lâu đời."
+                  },
+                  {
+                    "en": "ancient buildings",
+                    "vi": "những công trình kiến trúc cổ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can observe ancient buildings and cultural features of different regions.",
+                    "example_vi": "Du khách có thể quan sát những công trình kiến trúc cổ và nét văn hóa đặc trưng của từng vùng."
+                  },
+                  {
+                    "en": "join cultural activities",
+                    "vi": "tham gia các hoạt động văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Tourists have opportunities to join cultural activities and learn about traditions.",
+                    "example_vi": "Du khách có cơ hội tham gia các hoạt động văn hóa và tìm hiểu các truyền thống."
                   }
                 ]
               },
@@ -183059,6 +184043,14 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Visitors enjoy taking photos and exploring new places with friends.",
                     "example_vi": "Du khách thích chụp ảnh và khám phá những địa điểm mới cùng bạn bè."
+                  },
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn, nghỉ ngơi",
+                    "type": "v",
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to relax and enjoy new experiences.",
+                    "example_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng trải nghiệm mới."
                   }
                 ]
               },
@@ -183115,6 +184107,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Positive reviews inspire viewers to visit these historical sites in person.",
                     "example_vi": "Những đánh giá tích cực khuyến khích người xem trực tiếp đến tham quan các di tích này."
+                  },
+                  {
+                    "en": "reviews",
+                    "vi": "những bài đánh giá",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Reviews and posts from visitors encourage others to visit historical sites in person.",
+                    "example_vi": "Những đánh giá và chia sẻ từ du khách khuyến khích người khác đến tham quan trực tiếp."
                   }
                 ]
               },
@@ -183219,6 +184219,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Young visitors become more aware of the need to protect traditional values.",
                     "example_vi": "Người trẻ nâng cao ý thức về sự cần thiết phải gìn giữ các giá trị truyền thống."
+                  },
+                  {
+                    "en": "value history",
+                    "vi": "trân trọng lịch sử",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Understanding past sacrifices helps young people value history more deeply.",
+                    "example_vi": "Hiểu rõ những hy sinh trong quá khứ giúp giới trẻ trân trọng lịch sử hơn."
                   }
                 ]
               },
@@ -183275,6 +184283,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Young volunteers can join programs to protect cultural heritage.",
                     "example_vi": "Các tình nguyện viên trẻ có thể tham gia chương trình bảo tồn di sản văn hóa."
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "các hoạt động tình nguyện",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people can join volunteer activities to protect cultural heritage.",
+                    "example_vi": "Giới trẻ có thể tham gia các hoạt động tình nguyện để bảo vệ di sản văn hóa."
                   }
                 ]
               },
@@ -183331,6 +184347,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Local people can earn extra income by providing services for visitors.",
                     "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập nhờ cung cấp dịch vụ cho du khách."
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền, tăng doanh thu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "When more tourists arrive, local businesses can earn more money and hire more workers.",
+                    "example_vi": "Khi có nhiều du khách hơn, doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên."
+                  },
+                  {
+                    "en": "hire more workers",
+                    "vi": "tuyển thêm nhân viên",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Growing tourism allows local hotels and restaurants to hire more workers.",
+                    "example_vi": "Du lịch phát triển giúp khách sạn và nhà hàng địa phương tuyển thêm nhân viên."
                   }
                 ]
               },
@@ -196821,6 +197853,14 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Site visits help people understand history better instead of only reading textbooks.",
                     "example_vi": "Các chuyến tham quan giúp mọi người hiểu lịch sử rõ hơn thay vì chỉ đọc sách giáo khoa."
+                  },
+                  {
+                    "en": "displayed at historical sites",
+                    "vi": "được trưng bày tại các di tích lịch sử",
+                    "type": "adj.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can learn about important events through objects displayed at historical sites.",
+                    "example_vi": "Du khách có thể tìm hiểu các sự kiện quan trọng qua hiện vật được trưng bày tại di tích lịch sử."
                   }
                 ]
               },
@@ -196877,6 +197917,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Cultural activities allow tourists to learn about long-standing traditions.",
                     "example_vi": "Các hoạt động văn hóa cho phép du khách tìm hiểu những truyền thống lâu đời."
+                  },
+                  {
+                    "en": "ancient buildings",
+                    "vi": "những công trình kiến trúc cổ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Visitors can observe ancient buildings and cultural features of different regions.",
+                    "example_vi": "Du khách có thể quan sát những công trình kiến trúc cổ và nét văn hóa đặc trưng của từng vùng."
+                  },
+                  {
+                    "en": "join cultural activities",
+                    "vi": "tham gia các hoạt động văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Tourists have opportunities to join cultural activities and learn about traditions.",
+                    "example_vi": "Du khách có cơ hội tham gia các hoạt động văn hóa và tìm hiểu các truyền thống."
                   }
                 ]
               },
@@ -196989,6 +198045,14 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Visitors enjoy taking photos and exploring new places with friends.",
                     "example_vi": "Du khách thích chụp ảnh và khám phá những địa điểm mới cùng bạn bè."
+                  },
+                  {
+                    "en": "relax",
+                    "vi": "thư giãn, nghỉ ngơi",
+                    "type": "v",
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to relax and enjoy new experiences.",
+                    "example_vi": "Mọi người đến thăm các di tích lịch sử để thư giãn và tận hưởng trải nghiệm mới."
                   }
                 ]
               },
@@ -197045,6 +198109,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Positive reviews inspire viewers to visit these historical sites in person.",
                     "example_vi": "Những đánh giá tích cực khuyến khích người xem trực tiếp đến tham quan các di tích này."
+                  },
+                  {
+                    "en": "reviews",
+                    "vi": "những bài đánh giá",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Reviews and posts from visitors encourage others to visit historical sites in person.",
+                    "example_vi": "Những đánh giá và chia sẻ từ du khách khuyến khích người khác đến tham quan trực tiếp."
                   }
                 ]
               },
@@ -197149,6 +198221,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Young visitors become more aware of the need to protect traditional values.",
                     "example_vi": "Người trẻ nâng cao ý thức về sự cần thiết phải gìn giữ các giá trị truyền thống."
+                  },
+                  {
+                    "en": "value history",
+                    "vi": "trân trọng lịch sử",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Understanding past sacrifices helps young people value history more deeply.",
+                    "example_vi": "Hiểu rõ những hy sinh trong quá khứ giúp giới trẻ trân trọng lịch sử hơn."
                   }
                 ]
               },
@@ -197205,6 +198285,14 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Young volunteers can join programs to protect cultural heritage.",
                     "example_vi": "Các tình nguyện viên trẻ có thể tham gia chương trình bảo tồn di sản văn hóa."
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "các hoạt động tình nguyện",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people can join volunteer activities to protect cultural heritage.",
+                    "example_vi": "Giới trẻ có thể tham gia các hoạt động tình nguyện để bảo vệ di sản văn hóa."
                   }
                 ]
               },
@@ -197261,6 +198349,22 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Local people can earn extra income by providing services for visitors.",
                     "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập nhờ cung cấp dịch vụ cho du khách."
+                  },
+                  {
+                    "en": "earn more money",
+                    "vi": "kiếm thêm tiền, tăng doanh thu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "When more tourists arrive, local businesses can earn more money and hire more workers.",
+                    "example_vi": "Khi có nhiều du khách hơn, doanh nghiệp địa phương có thể tăng doanh thu và tuyển thêm nhân viên."
+                  },
+                  {
+                    "en": "hire more workers",
+                    "vi": "tuyển thêm nhân viên",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Growing tourism allows local hotels and restaurants to hire more workers.",
+                    "example_vi": "Du lịch phát triển giúp khách sạn và nhà hàng địa phương tuyển thêm nhân viên."
                   }
                 ]
               },
@@ -301180,7 +302284,7 @@ const ESSAY_DATA = [
                 "word": "inferior",
                 "ipa": "/ɪnˈfɪə.ri.ər/",
                 "pos": "adj",
-                "level": "B2",
+                "level": "B1, B2",
                 "vi": "thấp kém, tự ti",
                 "example_en": "People may compare their achievements with others' success and feel inferior.",
                 "example_vi": "Mọi người có thể so sánh thành tích của bản thân với thành công của người khác và cảm thấy tự ti.",
@@ -301200,7 +302304,7 @@ const ESSAY_DATA = [
                 "word": "peer",
                 "ipa": "/pɪər/",
                 "pos": "noun",
-                "level": "B2",
+                "level": "B1, B2",
                 "vi": "người cùng trang lứa, bạn đồng lứa",
                 "example_en": "Some people lose confidence when they feel they are falling behind their peers.",
                 "example_vi": "Một số người mất tự tin khi cho rằng mình đang tụt lại phía sau bạn bè cùng trang lứa.",
@@ -301323,6 +302427,30 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Sharing achievements can create connections among people with similar goals.",
                     "example_vi": "Chia sẻ thành tựu có thể tạo sự kết nối giữa những người có cùng mục tiêu."
+                  },
+                  {
+                    "en": "growth and improvement",
+                    "vi": "sự phát triển và tiến bộ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Positive posts create an online environment that encourages growth and improvement.",
+                    "example_vi": "Những bài đăng tích cực tạo ra môi trường trực tuyến khuyến khích sự phát triển và tiến bộ."
+                  },
+                  {
+                    "en": "set higher goals",
+                    "vi": "đặt mục tiêu cao hơn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Success stories encourage people to set higher goals and work hard.",
+                    "example_vi": "Những câu chuyện thành công khuyến khích mọi người đặt mục tiêu cao hơn và nỗ lực."
+                  },
+                  {
+                    "en": "effective strategies",
+                    "vi": "chiến lược hiệu quả",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "People can learn practical experiences and effective strategies from others.",
+                    "example_vi": "Mọi người có thể học hỏi kinh nghiệm thực tế và chiến lược hiệu quả từ người khác."
                   }
                 ]
               },
@@ -301427,6 +302555,30 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Constant social comparison can trigger anxiety and dissatisfaction.",
                     "example_vi": "Sự so sánh liên tục có thể gây ra cảm giác lo âu và bất mãn."
+                  },
+                  {
+                    "en": "others' achievements",
+                    "vi": "thành tựu của người khác",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Some people feel their lives are less interesting when seeing others' achievements.",
+                    "example_vi": "Một số người thấy cuộc sống của mình kém thú vị khi nhìn thấy thành tựu của người khác."
+                  },
+                  {
+                    "en": "impressive achievements",
+                    "vi": "những thành tựu nổi bật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Constantly seeing others' impressive achievements can make users feel less successful.",
+                    "example_vi": "Liên tục nhìn thấy thành tựu nổi bật của người khác khiến người dùng thấy mình kém thành công."
+                  },
+                  {
+                    "en": "rushed decisions",
+                    "vi": "những quyết định vội vàng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Chasing others' success may lead people to make rushed decisions about careers or finances.",
+                    "example_vi": "Chạy theo thành công của người khác có thể khiến mọi người đưa ra quyết định vội vàng."
                   }
                 ]
               }
@@ -307617,6 +308769,30 @@ const ESSAY_DATA = [
                     "level": "B1, B2",
                     "example_en": "Residents can build friendly relationships with their neighbours.",
                     "example_vi": "Cư dân có thể xây dựng mối quan hệ thân thiện với hàng xóm."
+                  },
+                  {
+                    "en": "cheaper to buy or rent",
+                    "vi": "rẻ hơn khi mua hoặc thuê",
+                    "type": "adj.phr",
+                    "level": "B1, B2",
+                    "example_en": "Apartments are often cheaper to buy or rent than private houses in big cities.",
+                    "example_vi": "Căn hộ thường có giá mua hoặc thuê thấp hơn nhà riêng ở các thành phố lớn."
+                  },
+                  {
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian đi lại",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Living close to workplaces and schools helps residents save travel time.",
+                    "example_vi": "Sống gần nơi làm việc và trường học giúp cư dân tiết kiệm thời gian đi lại."
+                  },
+                  {
+                    "en": "apartment buildings",
+                    "vi": "các tòa nhà chung cư",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Apartment buildings often include gyms, swimming pools, and supermarkets.",
+                    "example_vi": "Các tòa nhà chung cư thường có phòng gym, hồ bơi và siêu thị."
                   }
                 ]
               },
