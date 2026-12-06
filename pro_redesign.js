@@ -1152,6 +1152,19 @@
         `;
       }
 
+      const templateNote = activeLevel === 'B2'
+        ? (topic.details.sample_b2_template_note || '')
+        : (topic.details.sample_b1_template_note || '');
+      const templateNoteHtml = templateNote ? `
+        <div class="template-note-callout" style="margin: 0 0 1rem 0; padding: 0.9rem 1.15rem; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #f59e0b; border-left: 5px solid #d97706; border-radius: 12px; color: #78350f; font-family: var(--font-sans); font-size: 0.94rem; line-height: 1.65; box-shadow: 0 2px 8px rgba(217, 119, 6, 0.08);">
+          <div style="font-weight: 700; color: #92400e; margin-bottom: 0.25rem; display: flex; align-items: center; gap: 0.45rem;">
+            <span>📌</span>
+            <span>LƯU Ý ĐIỀU CHỈNH DÀN Ý ${activeLevel} (ĐỀ CÁ BIỆT)</span>
+          </div>
+          <div>${typeof escapeHtml === 'function' ? escapeHtml(templateNote) : templateNote}</div>
+        </div>
+      ` : '';
+
       container.innerHTML = `
         <div class="model-legend-bar">
           <div class="model-legend-items">
@@ -1163,6 +1176,8 @@
           </div>
           <span class="model-wordcount-badge">Độ dài bài mẫu: ${wordCount} từ (Band ${activeLevel}+)</span>
         </div>
+
+        ${templateNoteHtml}
 
         <div class="essay-comparison-grid">
           <div class="essay-col">
