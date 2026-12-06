@@ -82121,26 +82121,26 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "adv_time_productivity",
-                "name": "THUẬN LỢI 01–03: TIẾT KIỆM THỜI GIAN, TRÁCH NHIỆM & NĂNG SUẤT",
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: TIẾT KIỆM THỜI GIAN",
                 "icon": "✅",
-                "badge": "Advantages",
+                "badge": "Thuận lợi 01",
                 "items": [
                   {
                     "en": "save time",
                     "vi": "tiết kiệm thời gian",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking helps people save time.",
-                    "example_vi": "Làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking helps people save time in their busy daily lives.",
+                    "example_vi": "Làm nhiều việc cùng lúc giúp mọi người tiết kiệm thời gian trong cuộc sống bận rộn."
                   },
                   {
                     "en": "combine tasks",
                     "vi": "kết hợp các nhiệm vụ",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People can combine simple tasks instead of completing them separately.",
-                    "example_vi": "Mọi người có thể kết hợp những công việc đơn giản thay vì thực hiện riêng biệt."
+                    "level": "B1, B2",
+                    "example_en": "People can combine simple tasks such as listening to lessons while doing housework.",
+                    "example_vi": "Mọi người có thể kết hợp những việc đơn giản như nghe bài giảng trong khi làm việc nhà."
                   },
                   {
                     "en": "make better use of time",
@@ -82149,126 +82149,150 @@ const ESSAY_DATA = [
                     "level": "B2",
                     "example_en": "Combining suitable tasks allows people to make better use of their time.",
                     "example_vi": "Việc kết hợp các nhiệm vụ phù hợp giúp mọi người tận dụng thời gian hiệu quả hơn."
-                  },
+                  }
+                ]
+              },
+              {
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: XỬ LÝ NHIỀU TRÁCH NHIỆM HƠN",
+                "icon": "✅",
+                "badge": "Thuận lợi 02",
+                "items": [
                   {
                     "en": "handle responsibilities",
                     "vi": "đảm nhận trách nhiệm",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking allows people to handle more responsibilities.",
-                    "example_vi": "Đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking allows people to handle more responsibilities each day.",
+                    "example_vi": "Đa nhiệm giúp mọi người xử lý được nhiều trách nhiệm hơn mỗi ngày."
                   },
                   {
                     "en": "take on several roles",
                     "vi": "đảm nhận nhiều vai trò",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "This is particularly useful for people who have to take on several roles at work.",
-                    "example_vi": "Điều này đặc biệt hữu ích đối với những người phải đảm nhận nhiều vai trò tại nơi làm việc."
+                    "example_en": "This skill is useful for employees who have to take on several roles at work.",
+                    "example_vi": "Kỹ năng này hữu ích cho những nhân viên phải đảm nhận nhiều vai trò tại nơi làm việc."
                   },
                   {
                     "en": "work progress",
                     "vi": "tiến độ công việc",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Employees can answer emails and update work progress during the day.",
-                    "example_vi": "Nhân viên có thể trả lời email và cập nhật tiến độ công việc trong ngày."
-                  },
+                    "level": "B1, B2",
+                    "example_en": "Staff can answer emails while updating their daily work progress.",
+                    "example_vi": "Nhân viên có thể trả lời email trong lúc cập nhật tiến độ công việc hằng ngày."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: NÂNG CAO NĂNG SUẤT LÀM VIỆC",
+                "icon": "✅",
+                "badge": "Thuận lợi 03",
+                "items": [
                   {
                     "en": "increase productivity",
                     "vi": "nâng cao năng suất",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can increase productivity.",
-                    "example_vi": "Đa nhiệm có thể giúp mọi người nâng cao năng suất làm việc."
+                    "level": "B1, B2",
+                    "example_en": "Organizing suitable tasks properly can increase productivity.",
+                    "example_vi": "Sắp xếp các nhiệm vụ phù hợp có thể giúp nâng cao năng suất làm việc."
                   },
                   {
                     "en": "achieve goals",
                     "vi": "đạt được mục tiêu",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "They can complete more work and achieve their goals in less time.",
-                    "example_vi": "Họ có thể hoàn thành nhiều việc hơn và đạt được mục tiêu trong thời gian ngắn hơn."
+                    "level": "B1, B2",
+                    "example_en": "People can complete more work and achieve their goals in less time.",
+                    "example_vi": "Mọi người có thể hoàn thành nhiều việc hơn và đạt mục tiêu trong thời gian ngắn hơn."
                   },
                   {
                     "en": "idle time",
                     "vi": "thời gian nhàn rỗi",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Handling small tasks in between can reduce idle time during the working process.",
-                    "example_vi": "Việc xử lý các nhiệm vụ nhỏ xen kẽ giúp hạn chế thời gian nhàn rỗi trong quá trình làm việc."
+                    "example_en": "Handling small tasks in between can reduce idle time during work.",
+                    "example_vi": "Xử lý các nhiệm vụ nhỏ xen kẽ giúp hạn chế thời gian nhàn rỗi khi làm việc."
                   },
                   {
                     "en": "work efficiently",
                     "vi": "làm việc hiệu quả",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "This can help employees work more efficiently with routine tasks.",
-                    "example_vi": "Điều này có thể giúp nhân viên làm việc hiệu quả hơn với các nhiệm vụ thường ngày."
+                    "example_en": "Managing routine tasks well helps employees work more efficiently.",
+                    "example_vi": "Sắp xếp tốt các đầu việc thường ngày giúp nhân viên làm việc hiệu quả hơn."
                   }
                 ]
               },
               {
-                "id": "adv_flexibility_skills",
-                "name": "THUẬN LỢI 04–05: SỰ LINH HOẠT & KỸ NĂNG HỮU ÍCH",
-                "icon": "🌟",
-                "badge": "Advantages",
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: TRỞ NÊN LINH HOẠT HƠN",
+                "icon": "✅",
+                "badge": "Thuận lợi 04",
                 "items": [
                   {
                     "en": "become more flexible",
                     "vi": "trở nên linh hoạt hơn",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking helps people become more flexible.",
+                    "level": "B1, B2",
+                    "example_en": "Multitasking helps people become more flexible at work and in life.",
                     "example_vi": "Đa nhiệm giúp mọi người trở nên linh hoạt hơn trong công việc và cuộc sống."
                   },
                   {
                     "en": "switch between tasks",
                     "vi": "chuyển đổi giữa các nhiệm vụ",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People can switch between different tasks to adapt to unexpected changes.",
-                    "example_vi": "Mọi người có thể chuyển đổi giữa các nhiệm vụ khác nhau để thích nghi với thay đổi bất ngờ."
+                    "level": "B1, B2",
+                    "example_en": "Workers can switch between different tasks when unexpected needs arise.",
+                    "example_vi": "Nhân viên có thể chuyển đổi giữa các nhiệm vụ khác nhau khi có yêu cầu bất ngờ."
                   },
                   {
                     "en": "adjust priorities",
                     "vi": "điều chỉnh thứ tự ưu tiên",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "They can adjust their priorities when urgent tasks arise.",
-                    "example_vi": "Họ có thể điều chỉnh thứ tự ưu tiên khi xuất hiện những nhiệm vụ khẩn cấp."
+                    "example_en": "Flexible employees can quickly adjust their priorities for urgent duties.",
+                    "example_vi": "Nhân viên linh hoạt có thể nhanh chóng điều chỉnh thứ tự ưu tiên khi có việc khẩn cấp."
                   },
                   {
                     "en": "adapt to changes",
                     "vi": "thích nghi với những thay đổi",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking helps workers adapt to changes in a dynamic environment.",
-                    "example_vi": "Đa nhiệm giúp người lao động thích nghi với những thay đổi trong môi trường năng động."
-                  },
+                    "level": "B1, B2",
+                    "example_en": "Handling various demands helps people adapt to changes smoothly.",
+                    "example_vi": "Xử lý nhiều yêu cầu khác nhau giúp mọi người thích nghi tốt với những thay đổi."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: PHÁT TRIỂN KỸ NĂNG HỮU ÍCH",
+                "icon": "✅",
+                "badge": "Thuận lợi 05",
+                "items": [
                   {
                     "en": "develop useful skills",
                     "vi": "phát triển kỹ năng hữu ích",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can help people develop useful skills.",
-                    "example_vi": "Đa nhiệm có thể giúp mọi người phát triển những kỹ năng hữu ích."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking can help people develop useful skills for their future careers.",
+                    "example_vi": "Đa nhiệm có thể giúp mọi người phát triển những kỹ năng hữu ích cho sự nghiệp."
                   },
                   {
                     "en": "time management",
                     "vi": "quản lý thời gian",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Handling multiple tasks develops time management and organization skills.",
-                    "example_vi": "Xử lý nhiều nhiệm vụ giúp rèn luyện kỹ năng quản lý thời gian và sắp xếp công việc."
+                    "level": "B1, B2",
+                    "example_en": "Handling multiple duties gives learners chances to practice time management.",
+                    "example_vi": "Xử lý nhiều đầu việc mang lại cơ hội rèn luyện kỹ năng quản lý thời gian."
                   },
                   {
                     "en": "problem-solving skills",
                     "vi": "kỹ năng giải quyết vấn đề",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People have opportunities to develop problem-solving skills.",
-                    "example_vi": "Mọi người có cơ hội phát triển kỹ năng giải quyết vấn đề."
+                    "level": "B1, B2",
+                    "example_en": "Managing busy schedules helps students improve their problem-solving skills.",
+                    "example_vi": "Sắp xếp lịch trình bận rộn giúp học sinh cải thiện kỹ năng giải quyết vấn đề."
                   },
                   {
                     "en": "allocate time",
@@ -82281,162 +82305,210 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "id": "disadv_focus_quality_stress",
-                "name": "BẤT LỢI 01–03: TẬP TRUNG, CHẤT LƯỢNG & CĂNG THẲNG",
+                "id": "disadv_1",
+                "name": "BẤT LỢI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
                 "icon": "⚠️",
-                "badge": "Disadvantages",
+                "badge": "Bất lợi 01",
                 "items": [
                   {
                     "en": "reduce concentration",
                     "vi": "giảm khả năng tập trung",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking reduces people's concentration.",
-                    "example_vi": "Đa nhiệm làm giảm khả năng tập trung của mọi người."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking often reduces people's concentration on important work.",
+                    "example_vi": "Đa nhiệm thường làm giảm khả năng tập trung của mọi người vào việc quan trọng."
                   },
                   {
                     "en": "switch attention",
                     "vi": "chuyển sự chú ý",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Constantly switching attention makes it hard to focus fully.",
-                    "example_vi": "Liên tục chuyển sự chú ý khiến mọi người khó tập trung hoàn toàn."
+                    "level": "B1, B2",
+                    "example_en": "Constantly switching attention makes it difficult to focus fully on one activity.",
+                    "example_vi": "Liên tục chuyển sự chú ý khiến mọi người khó tập trung hoàn toàn vào một việc."
                   },
                   {
                     "en": "interrupt the working process",
                     "vi": "làm gián đoạn quá trình làm việc",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Frequent notifications can interrupt the learning and working process.",
-                    "example_vi": "Những thông báo liên tục có thể làm gián đoạn quá trình học tập và làm việc."
+                    "example_en": "Frequent notifications and messages can interrupt the working process.",
+                    "example_vi": "Những thông báo và tin nhắn liên tục có thể làm gián đoạn quá trình làm việc."
                   },
                   {
                     "en": "regain concentration",
                     "vi": "lấy lại sự tập trung",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "People may need considerable time to regain their concentration after each interruption.",
-                    "example_vi": "Mọi người có thể mất nhiều thời gian để tập trung trở lại sau mỗi lần bị gián đoạn."
-                  },
+                    "example_en": "People often need considerable time to regain concentration after each interruption.",
+                    "example_vi": "Mọi người thường mất nhiều thời gian để lấy lại sự tập trung sau mỗi lần gián đoạn."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_2",
+                "name": "BẤT LỢI 02: LÀM GIẢM CHẤT LƯỢNG CÔNG VIỆC",
+                "icon": "⚠️",
+                "badge": "Bất lợi 02",
+                "items": [
                   {
                     "en": "work quality",
                     "vi": "chất lượng công việc",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can reduce work quality.",
-                    "example_vi": "Đa nhiệm có thể làm giảm chất lượng công việc."
+                    "level": "B1, B2",
+                    "example_en": "Doing too many things at once can seriously reduce work quality.",
+                    "example_vi": "Làm quá nhiều việc cùng lúc có thể làm giảm nghiêm trọng chất lượng công việc."
                   },
                   {
                     "en": "overlook important details",
                     "vi": "bỏ sót những chi tiết quan trọng",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "People may overlook important details when doing several tasks at once.",
-                    "example_vi": "Mọi người có thể bỏ sót những chi tiết quan trọng khi làm nhiều việc cùng lúc."
+                    "example_en": "Busy workers may overlook important details when handling several tasks together.",
+                    "example_vi": "Người bận rộn có thể bỏ sót những chi tiết quan trọng khi xử lý nhiều việc cùng lúc."
                   },
                   {
-                    "en": "make mistakes / correct mistakes",
-                    "vi": "mắc lỗi / sửa lỗi",
+                    "en": "make mistakes",
+                    "vi": "mắc lỗi",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "They may make mistakes and have to spend extra time correcting mistakes.",
-                    "example_vi": "Họ có thể mắc lỗi và phải dành thêm thời gian để sửa lỗi."
+                    "level": "B1, B2",
+                    "example_en": "People easily make mistakes when they do not pay enough attention.",
+                    "example_vi": "Mọi người dễ mắc lỗi khi không dành đủ sự chú ý."
                   },
+                  {
+                    "en": "correct mistakes",
+                    "vi": "sửa lỗi",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Less accurate results force employees to spend extra time correcting mistakes.",
+                    "example_vi": "Kết quả kém chính xác buộc nhân viên phải tốn thêm thời gian sửa lỗi."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_3",
+                "name": "BẤT LỢI 03: GIA TĂNG CĂNG THẲNG VÀ ÁP LỰC",
+                "icon": "⚠️",
+                "badge": "Bất lợi 03",
+                "items": [
                   {
                     "en": "increase stress and pressure",
                     "vi": "gia tăng căng thẳng và áp lực",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can increase stress and pressure.",
-                    "example_vi": "Đa nhiệm có thể làm gia tăng căng thẳng và áp lực."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking can increase stress and pressure in the workplace.",
+                    "example_vi": "Đa nhiệm có thể làm gia tăng căng thẳng và áp lực tại nơi làm việc."
                   },
                   {
                     "en": "feel overwhelmed",
                     "vi": "cảm thấy quá tải",
                     "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Dealing with several tasks at once can make people feel overwhelmed.",
-                    "example_vi": "Giải quyết nhiều nhiệm vụ cùng lúc có thể khiến mọi người cảm thấy quá tải."
+                    "level": "B1, B2",
+                    "example_en": "Dealing with too many tasks at once makes employees feel overwhelmed.",
+                    "example_vi": "Giải quyết quá nhiều nhiệm vụ cùng lúc khiến nhân viên cảm thấy quá tải."
                   },
                   {
-                    "en": "manage one's workload / meet deadlines",
-                    "vi": "quản lý khối lượng công việc / đáp ứng thời hạn",
+                    "en": "manage one's workload",
+                    "vi": "quản lý khối lượng công việc",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Workers may struggle to manage their workload and meet deadlines.",
-                    "example_vi": "Nhân viên có thể khó quản lý khối lượng công việc và đáp ứng thời hạn."
+                    "example_en": "It becomes difficult for staff to manage their workload effectively.",
+                    "example_vi": "Nhân viên gặp khó khăn trong việc quản lý khối lượng công việc hiệu quả."
+                  },
+                  {
+                    "en": "meet deadlines",
+                    "vi": "đáp ứng thời hạn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Workers often feel anxious when they struggle to meet deadlines.",
+                    "example_vi": "Người lao động thường lo lắng khi gặp khó khăn trong việc đáp ứng thời hạn."
                   }
                 ]
               },
               {
-                "id": "disadv_time_learning",
-                "name": "BẤT LỢI 04–05: QUẢN LÝ THỜI GIAN & HỌC TẬP, GHI NHỚ",
-                "icon": "📌",
-                "badge": "Disadvantages",
+                "id": "disadv_4",
+                "name": "BẤT LỢI 04: QUẢN LÝ THỜI GIAN KÉM HIỆU QUẢ",
+                "icon": "⚠️",
+                "badge": "Bất lợi 04",
                 "items": [
                   {
                     "en": "poor time management",
                     "vi": "quản lý thời gian kém",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can lead to poor time management.",
-                    "example_vi": "Đa nhiệm có thể khiến mọi người quản lý thời gian kém hiệu quả."
+                    "level": "B1, B2",
+                    "example_en": "Unplanned multitasking can easily lead to poor time management.",
+                    "example_vi": "Đa nhiệm thiếu kế hoạch có thể dễ dàng dẫn đến quản lý thời gian kém."
                   },
                   {
                     "en": "prioritize tasks",
                     "vi": "ưu tiên các nhiệm vụ",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Constantly changing tasks makes it hard to prioritize tasks.",
-                    "example_vi": "Liên tục thay đổi công việc khiến họ khó ưu tiên các nhiệm vụ."
+                    "example_en": "Constantly changing activities makes it hard to prioritize tasks properly.",
+                    "example_vi": "Thay đổi công việc liên tục khiến họ khó ưu tiên các nhiệm vụ hợp lý."
                   },
                   {
                     "en": "delay important tasks",
                     "vi": "trì hoãn những nhiệm vụ quan trọng",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "As a result, important tasks may be delayed.",
-                    "example_vi": "Kết quả là những công việc quan trọng có thể bị trì hoãn."
+                    "example_en": "Spending time on minor duties may delay important tasks.",
+                    "example_vi": "Dành thời gian cho việc nhỏ có thể làm trì hoãn những nhiệm vụ quan trọng."
                   },
                   {
                     "en": "complete something on time",
                     "vi": "hoàn thành việc gì đúng hạn",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "They may feel anxious when they cannot complete all tasks on time.",
-                    "example_vi": "Họ có thể lo lắng khi không thể hoàn thành tất cả nhiệm vụ đúng thời hạn."
-                  },
+                    "level": "B1, B2",
+                    "example_en": "Many people fail to complete key assignments on time when multitasking.",
+                    "example_vi": "Nhiều người không hoàn thành được nhiệm vụ quan trọng đúng hạn khi đa nhiệm."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_5",
+                "name": "BẤT LỢI 05: ẢNH HƯỞNG ĐẾN HỌC TẬP VÀ GHI NHỚ",
+                "icon": "⚠️",
+                "badge": "Bất lợi 05",
+                "items": [
                   {
                     "en": "affect learning and memory",
                     "vi": "ảnh hưởng đến việc học và trí nhớ",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Multitasking can negatively affect learning and memory.",
-                    "example_vi": "Đa nhiệm có thể ảnh hưởng tiêu cực đến khả năng học tập và ghi nhớ."
+                    "level": "B1, B2",
+                    "example_en": "Multitasking can negatively affect students' learning and memory.",
+                    "example_vi": "Đa nhiệm có thể ảnh hưởng tiêu cực đến khả năng học tập và ghi nhớ của học sinh."
                   },
                   {
-                    "en": "absorb information / remember information",
-                    "vi": "tiếp thu thông tin / ghi nhớ thông tin",
+                    "en": "absorb information",
+                    "vi": "tiếp thu thông tin",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Students may not absorb and remember information effectively.",
-                    "example_vi": "Học sinh có thể không tiếp thu và ghi nhớ thông tin hiệu quả."
+                    "level": "B1, B2",
+                    "example_en": "Students cannot absorb information effectively while checking social media.",
+                    "example_vi": "Học sinh không thể tiếp thu thông tin hiệu quả khi vừa học vừa lướt mạng xã hội."
+                  },
+                  {
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learners have to reread lessons when they cannot remember information.",
+                    "example_vi": "Người học phải đọc lại bài nhiều lần khi không thể ghi nhớ thông tin."
                   },
                   {
                     "en": "be easily distracted",
                     "vi": "dễ bị phân tâm",
                     "type": "adj.phr",
-                    "level": "B1",
-                    "example_en": "Students who check messages while studying are easily distracted.",
-                    "example_vi": "Học sinh vừa học vừa kiểm tra tin nhắn rất dễ bị phân tâm."
+                    "level": "B1, B2",
+                    "example_en": "Young learners are easily distracted by phone notifications.",
+                    "example_vi": "Học sinh rất dễ bị phân tâm bởi thông báo trên điện thoại."
                   },
                   {
                     "en": "understand something in depth",
                     "vi": "hiểu sâu vấn đề",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Frequent distractions make it difficult to understand complex information in depth.",
-                    "example_vi": "Sự phân tâm thường xuyên khiến học sinh khó hiểu sâu những kiến thức phức tạp."
+                    "example_en": "Frequent distractions make it hard to understand complex knowledge in depth.",
+                    "example_vi": "Sự phân tâm thường xuyên khiến học sinh khó hiểu sâu kiến thức phức tạp."
                   }
                 ]
               }
@@ -83739,146 +83811,250 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "adv_cost_health_stress",
-                "name": "THUẬN LỢI 01–03: CHI PHÍ, SỨC KHỎE & GIẢM CĂNG THẲNG",
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: GIẢM CHI PHÍ SINH HOẠT",
                 "icon": "✅",
-                "badge": "Advantages",
+                "badge": "Thuận lợi 01",
                 "items": [
                   {
                     "en": "living expenses",
                     "vi": "chi phí sinh hoạt",
                     "type": "n.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Moving to the countryside helps young people reduce their living expenses.",
                     "example_vi": "Chuyển về nông thôn giúp người trẻ giảm chi phí sinh hoạt."
                   },
                   {
-                    "en": "essential services / affordable prices",
-                    "vi": "các dịch vụ thiết yếu / mức giá phải chăng",
+                    "en": "essential services",
+                    "vi": "các dịch vụ thiết yếu",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Housing and essential services are available at more affordable prices.",
-                    "example_vi": "Nhà ở và các dịch vụ thiết yếu có mức giá phải chăng hơn."
+                    "level": "B1, B2",
+                    "example_en": "Housing, food, and essential services are often cheaper in rural areas.",
+                    "example_vi": "Nhà ở, thực phẩm và các dịch vụ thiết yếu thường rẻ hơn ở nông thôn."
+                  },
+                  {
+                    "en": "affordable prices",
+                    "vi": "mức giá phải chăng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young people can rent or buy houses at more affordable prices.",
+                    "example_vi": "Người trẻ có thể thuê hoặc mua nhà với mức giá phải chăng hơn."
                   },
                   {
                     "en": "save money",
                     "vi": "tiết kiệm tiền",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Young people can save more money for education or business goals.",
-                    "example_vi": "Người trẻ có thể tiết kiệm nhiều tiền hơn cho việc học tập hoặc kinh doanh."
-                  },
-                  {
-                    "en": "a healthier environment / fresh air",
-                    "vi": "môi trường lành mạnh hơn / không khí trong lành",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "The countryside provides a healthier environment with fresh air.",
-                    "example_vi": "Nông thôn mang lại môi trường lành mạnh hơn với không khí trong lành."
-                  },
-                  {
-                    "en": "air pollution / respiratory problems",
-                    "vi": "ô nhiễm không khí / các vấn đề về hô hấp",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Less air pollution reduces the risk of respiratory problems.",
-                    "example_vi": "Ít ô nhiễm không khí hơn giúp giảm nguy cơ mắc các vấn đề về hô hấp."
-                  },
-                  {
-                    "en": "green surroundings / a peaceful lifestyle",
-                    "vi": "không gian xanh / lối sống yên bình",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Green surroundings and a peaceful lifestyle help young people relax.",
-                    "example_vi": "Không gian xanh và lối sống yên bình giúp người trẻ thư giãn."
-                  },
-                  {
-                    "en": "reduce stress / heavy traffic",
-                    "vi": "giảm căng thẳng / giao thông đông đúc",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Escaping heavy traffic helps young people reduce stress.",
-                    "example_vi": "Tránh xa giao thông đông đúc giúp người trẻ giảm căng thẳng."
-                  },
-                  {
-                    "en": "outdoor activities / mental well-being",
-                    "vi": "các hoạt động ngoài trời / sức khỏe tinh thần",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Outdoor activities such as cycling and gardening improve mental well-being.",
-                    "example_vi": "Các hoạt động ngoài trời như đạp xe và làm vườn giúp cải thiện sức khỏe tinh thần."
+                    "level": "B1, B2",
+                    "example_en": "Lower daily costs allow young adults to save money for future goals.",
+                    "example_vi": "Chi phí hằng ngày thấp hơn giúp người trẻ tiết kiệm tiền cho các mục tiêu tương lai."
                   }
                 ]
               },
               {
-                "id": "adv_nature_business",
-                "name": "THUẬN LỢI 04–05: THIÊN NHIÊN & CƠ HỘI KINH DOANH",
-                "icon": "🌿",
-                "badge": "Advantages",
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: MÔI TRƯỜNG SỐNG LÀNH MẠNH HƠN",
+                "icon": "✅",
+                "badge": "Thuận lợi 02",
+                "items": [
+                  {
+                    "en": "a healthier environment",
+                    "vi": "môi trường lành mạnh hơn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Living in the countryside allows young people to enjoy a healthier environment.",
+                    "example_vi": "Sống ở nông thôn cho phép người trẻ tận hưởng một môi trường lành mạnh hơn."
+                  },
+                  {
+                    "en": "fresh air",
+                    "vi": "không khí trong lành",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Rural areas provide fresh air and less noise than big cities.",
+                    "example_vi": "Khu vực nông thôn mang lại không khí trong lành và ít tiếng ồn hơn thành phố lớn."
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Moving away from cities helps residents avoid heavy air pollution.",
+                    "example_vi": "Rời xa thành phố giúp cư dân tránh tình trạng ô nhiễm không khí nặng nề."
+                  },
+                  {
+                    "en": "respiratory problems",
+                    "vi": "các vấn đề về hô hấp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "A cleaner environment can reduce the risk of respiratory problems.",
+                    "example_vi": "Một môi trường ít ô nhiễm giúp giảm nguy cơ mắc các vấn đề về hô hấp."
+                  },
+                  {
+                    "en": "green surroundings",
+                    "vi": "không gian xanh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Green surroundings help young people relax and rest better.",
+                    "example_vi": "Không gian xanh giúp người trẻ thư giãn và nghỉ ngơi tốt hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: GIẢM CĂNG THẲNG",
+                "icon": "✅",
+                "badge": "Thuận lợi 03",
+                "items": [
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Moving to the countryside helps young people reduce stress effectively.",
+                    "example_vi": "Chuyển về nông thôn giúp người trẻ giảm căng thẳng hiệu quả."
+                  },
+                  {
+                    "en": "a peaceful lifestyle",
+                    "vi": "lối sống yên bình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many young adults prefer a peaceful lifestyle away from urban pressure.",
+                    "example_vi": "Nhiều người trẻ yêu thích lối sống yên bình, tránh xa áp lực đô thị."
+                  },
+                  {
+                    "en": "heavy traffic",
+                    "vi": "giao thông đông đúc",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Living in rural towns helps commuters escape daily heavy traffic.",
+                    "example_vi": "Sống ở nông thôn giúp người dân thoát khỏi tình trạng giao thông đông đúc hằng ngày."
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "các hoạt động ngoài trời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Residents have more opportunities to enjoy outdoor activities such as cycling.",
+                    "example_vi": "Cư dân có nhiều cơ hội tham gia các hoạt động ngoài trời như đạp xe."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Outdoor hobbies help young people improve their mental well-being.",
+                    "example_vi": "Các hoạt động ngoài trời giúp người trẻ cải thiện sức khỏe tinh thần."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: GẦN GŨI VỚI THIÊN NHIÊN HƠN",
+                "icon": "✅",
+                "badge": "Thuận lợi 04",
                 "items": [
                   {
                     "en": "connect with nature",
                     "vi": "gần gũi với thiên nhiên",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Living in the countryside gives young people more opportunities to connect with nature.",
-                    "example_vi": "Sống ở nông thôn mang đến cho người trẻ nhiều cơ hội gần gũi với thiên nhiên hơn."
+                    "level": "B1, B2",
+                    "example_en": "Living in the countryside gives young people more chances to connect with nature.",
+                    "example_vi": "Sống ở nông thôn mang đến cho người trẻ nhiều cơ hội gần gũi với thiên nhiên."
                   },
                   {
                     "en": "natural landscapes",
                     "vi": "cảnh quan thiên nhiên",
                     "type": "n.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "They can easily enjoy rivers, lakes, and natural landscapes.",
                     "example_vi": "Họ có thể dễ dàng tận hưởng sông hồ và cảnh quan thiên nhiên."
                   },
                   {
-                    "en": "take part in activities / environmental protection",
-                    "vi": "tham gia các hoạt động / bảo vệ môi trường",
+                    "en": "take part in activities",
+                    "vi": "tham gia các hoạt động",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Taking part in gardening activities raises awareness of environmental protection.",
-                    "example_vi": "Tham gia các hoạt động làm vườn nâng cao ý thức bảo vệ môi trường."
+                    "level": "B1, B2",
+                    "example_en": "Young residents can take part in activities like planting trees and gardening.",
+                    "example_vi": "Người trẻ có thể tham gia các hoạt động như trồng cây và làm vườn."
                   },
                   {
-                    "en": "business opportunities",
-                    "vi": "cơ hội kinh doanh",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Moving to the countryside can create new business opportunities.",
-                    "example_vi": "Chuyển về nông thôn có thể tạo ra những cơ hội kinh doanh mới."
-                  },
-                  {
-                    "en": "ecotourism / agricultural products",
-                    "vi": "du lịch sinh thái / nông sản",
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Young people can start businesses in ecotourism or agricultural products.",
-                    "example_vi": "Người trẻ có thể khởi nghiệp với du lịch sinh thái hoặc nông sản."
-                  },
-                  {
-                    "en": "local specialties / e-commerce platforms",
-                    "vi": "đặc sản địa phương / nền tảng thương mại điện tử",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "E-commerce platforms help them sell local specialties to customers nationwide.",
-                    "example_vi": "Các nền tảng thương mại điện tử giúp họ bán đặc sản địa phương cho khách hàng nhiều khu vực."
+                    "example_en": "Living close to nature raises awareness of environmental protection.",
+                    "example_vi": "Sống gần gũi với thiên nhiên giúp nâng cao ý thức bảo vệ môi trường."
                   }
                 ]
               },
               {
-                "id": "disadv_career_facilities",
-                "name": "BẤT LỢI 01–02: NGHỀ NGHIỆP & CƠ SỞ VẬT CHẤT",
-                "icon": "⚠️",
-                "badge": "Disadvantages",
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: TẠO RA CƠ HỘI KINH DOANH MỚI",
+                "icon": "✅",
+                "badge": "Thuận lợi 05",
                 "items": [
                   {
-                    "en": "career opportunities / qualifications",
-                    "vi": "cơ hội nghề nghiệp / trình độ chuyên môn",
+                    "en": "business opportunities",
+                    "vi": "cơ hội kinh doanh",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Rural areas have fewer career opportunities matching young people's qualifications.",
-                    "example_vi": "Khu vực nông thôn có ít cơ hội nghề nghiệp phù hợp với trình độ chuyên môn."
+                    "level": "B1, B2",
+                    "example_en": "Moving to the countryside can create new business opportunities for youth.",
+                    "example_vi": "Chuyển về nông thôn có thể tạo ra những cơ hội kinh doanh mới cho người trẻ."
+                  },
+                  {
+                    "en": "ecotourism",
+                    "vi": "du lịch sinh thái",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Young entrepreneurs can develop small businesses in ecotourism.",
+                    "example_vi": "Các bạn trẻ có thể phát triển mô hình kinh doanh du lịch sinh thái."
+                  },
+                  {
+                    "en": "agricultural products",
+                    "vi": "nông sản",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Selling clean agricultural products can generate a stable income.",
+                    "example_vi": "Kinh doanh nông sản sạch có thể mang lại nguồn thu nhập ổn định."
+                  },
+                  {
+                    "en": "local specialties",
+                    "vi": "đặc sản địa phương",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "They can use local resources and local specialties to build unique brands.",
+                    "example_vi": "Họ có thể tận dụng tài nguyên và đặc sản địa phương để xây dựng thương hiệu riêng."
+                  },
+                  {
+                    "en": "e-commerce platforms",
+                    "vi": "nền tảng thương mại điện tử",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "E-commerce platforms help rural sellers reach customers nationwide.",
+                    "example_vi": "Các nền tảng thương mại điện tử giúp người bán ở nông thôn tiếp cận khách hàng khắp nơi."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_1",
+                "name": "BẤT LỢI 01: HẠN CHẾ CƠ HỘI NGHỀ NGHIỆP",
+                "icon": "⚠️",
+                "badge": "Bất lợi 01",
+                "items": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Moving to rural areas can limit young people's career opportunities.",
+                    "example_vi": "Chuyển về nông thôn có thể hạn chế cơ hội nghề nghiệp của người trẻ."
+                  },
+                  {
+                    "en": "qualifications",
+                    "vi": "trình độ chuyên môn",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "It is often difficult to find rural jobs that match their qualifications.",
+                    "example_vi": "Thường khó tìm được việc làm ở nông thôn phù hợp với trình độ chuyên môn."
                   },
                   {
                     "en": "be based in",
@@ -83886,95 +84062,215 @@ const ESSAY_DATA = [
                     "type": "v.phr",
                     "level": "B2",
                     "example_en": "Finance, technology, and media industries are mainly based in big cities.",
-                    "example_vi": "Các ngành tài chính, công nghệ và truyền thông chủ yếu tập trung ở thành phố lớn."
+                    "example_vi": "Các ngành tài chính, công nghệ và truyền thông chủ yếu tập trung tại thành phố lớn."
                   },
                   {
-                    "en": "get promoted / career development",
-                    "vi": "được thăng chức / phát triển sự nghiệp",
+                    "en": "get promoted",
+                    "vi": "được thăng chức",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Young workers may find it hard to get promoted and focus on career development.",
-                    "example_vi": "Người trẻ có thể gặp khó khăn khi thăng tiến và phát triển sự nghiệp."
+                    "example_en": "Young workers may find it harder to get promoted in small local firms.",
+                    "example_vi": "Người trẻ có thể gặp khó khăn hơn khi muốn thăng chức tại các công ty nhỏ ở địa phương."
                   },
                   {
-                    "en": "modern facilities / access to services",
-                    "vi": "cơ sở vật chất hiện đại / tiếp cận các dịch vụ",
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Living in rural areas may limit access to modern facilities and services.",
-                    "example_vi": "Sống ở nông thôn có thể hạn chế khả năng tiếp cận cơ sở vật chất và dịch vụ hiện đại."
+                    "level": "B2",
+                    "example_en": "Limited corporate networks can slow down long-term career development.",
+                    "example_vi": "Mạng lưới doanh nghiệp hạn chế có thể làm chậm quá trình phát triển sự nghiệp lâu dài."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_2",
+                "name": "BẤT LỢI 02: HẠN CHẾ TIẾP CẬN CƠ SỞ VẬT CHẤT VÀ DỊCH VỤ",
+                "icon": "⚠️",
+                "badge": "Bất lợi 02",
+                "items": [
+                  {
+                    "en": "modern facilities",
+                    "vi": "cơ sở vật chất hiện đại",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Some rural regions lack hospitals and modern facilities.",
+                    "example_vi": "Một số khu vực nông thôn thiếu bệnh viện và cơ sở vật chất hiện đại."
                   },
                   {
-                    "en": "entertainment facilities / daily life",
-                    "vi": "cơ sở giải trí / cuộc sống hằng ngày",
+                    "en": "access to services",
+                    "vi": "tiếp cận các dịch vụ",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Without modern entertainment facilities, daily life can feel less convenient.",
-                    "example_vi": "Thiếu cơ sở giải trí hiện đại khiến cuộc sống hằng ngày có thể bất tiện hơn."
+                    "level": "B1, B2",
+                    "example_en": "Living far from cities may limit access to public services.",
+                    "example_vi": "Sống xa thành phố có thể hạn chế khả năng tiếp cận các dịch vụ công."
+                  },
+                  {
+                    "en": "entertainment facilities",
+                    "vi": "cơ sở giải trí",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Young people have fewer modern entertainment facilities in small towns.",
+                    "example_vi": "Người trẻ có ít cơ sở giải trí hiện đại hơn ở các thị trấn nhỏ."
                   },
                   {
                     "en": "specialized medical care",
                     "vi": "dịch vụ chăm sóc y tế chuyên sâu",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Young people may travel long distances to receive specialized medical care.",
-                    "example_vi": "Người trẻ có thể phải di chuyển xa để sử dụng dịch vụ chăm sóc y tế chuyên sâu."
+                    "example_en": "Residents may have to travel long distances for specialized medical care.",
+                    "example_vi": "Cư dân có thể phải di chuyển xa để sử dụng dịch vụ chăm sóc y tế chuyên sâu."
+                  },
+                  {
+                    "en": "daily life",
+                    "vi": "cuộc sống hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Without shopping centres nearby, daily life can feel less convenient.",
+                    "example_vi": "Thiếu trung tâm thương mại gần nhà khiến cuộc sống hằng ngày có thể kém tiện lợi."
                   }
                 ]
               },
               {
-                "id": "disadv_social_edu_lifestyle",
-                "name": "BẤT LỢI 03–05: XÃ HỘI, GIÁO DỤC & THÍCH NGHI LỐI SỐNG",
-                "icon": "📌",
-                "badge": "Disadvantages",
+                "id": "disadv_3",
+                "name": "BẤT LỢI 03: CẢM THẤY BỊ CÔ LẬP VỀ MẶT XÃ HỘI",
+                "icon": "⚠️",
+                "badge": "Bất lợi 03",
                 "items": [
                   {
-                    "en": "feel socially isolated / feel lonely",
-                    "vi": "cảm thấy bị cô lập về mặt xã hội / cảm thấy cô đơn",
+                    "en": "feel socially isolated",
+                    "vi": "cảm thấy bị cô lập về mặt xã hội",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Living away from city friends can make young people feel lonely and socially isolated.",
-                    "example_vi": "Sống xa bạn bè ở thành phố có thể khiến người trẻ cảm thấy cô đơn và bị cô lập."
+                    "level": "B1, B2",
+                    "example_en": "Moving away from cities can make young people feel socially isolated.",
+                    "example_vi": "Chuyển về nông thôn có thể khiến người trẻ cảm thấy bị cô lập về mặt xã hội."
                   },
                   {
-                    "en": "social circles / fit into a community",
-                    "vi": "các mối quan hệ xã hội / hòa nhập với cộng đồng",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Leaving familiar social circles makes it hard to fit into a new local community.",
-                    "example_vi": "Rời xa các mối quan hệ quen thuộc khiến họ khó hòa nhập với cộng đồng địa phương."
-                  },
-                  {
-                    "en": "educational opportunities / training centres",
-                    "vi": "cơ hội giáo dục / trung tâm đào tạo",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Rural areas often have fewer training centres and educational opportunities.",
-                    "example_vi": "Nông thôn thường có ít trung tâm đào tạo và cơ hội giáo dục hơn."
-                  },
-                  {
-                    "en": "professional courses / improve qualifications",
-                    "vi": "khóa học chuyên môn / nâng cao trình độ",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Fewer professional courses limit chances to improve qualifications and update professional knowledge.",
-                    "example_vi": "Ít khóa học chuyên môn hơn làm hạn chế cơ hội nâng cao trình độ và cập nhật kiến thức chuyên môn."
-                  },
-                  {
-                    "en": "adapt to a different lifestyle / daily routines",
-                    "vi": "thích nghi với lối sống khác biệt / thói quen sinh hoạt hằng ngày",
+                    "en": "feel lonely",
+                    "vi": "cảm thấy cô đơn",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "They need time to adapt to a different lifestyle and change their daily routines.",
-                    "example_vi": "Họ cần thời gian để thích nghi với lối sống khác biệt và thay đổi thói quen sinh hoạt hằng ngày."
+                    "level": "B1, B2",
+                    "example_en": "Living far from old friends can cause newcomers to feel lonely.",
+                    "example_vi": "Sống xa bạn bè cũ có thể khiến người mới chuyển đến cảm thấy cô đơn."
                   },
                   {
-                    "en": "public transport / pace of life / adjustment process",
-                    "vi": "phương tiện giao thông công cộng / nhịp sống / quá trình thích nghi",
+                    "en": "social circles",
+                    "vi": "các mối quan hệ xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Relocating means leaving familiar social circles in the city.",
+                    "example_vi": "Chuyển chỗ ở đồng nghĩa với việc rời xa các mối quan hệ xã hội quen thuộc ở thành phố."
+                  },
+                  {
+                    "en": "fit into a community",
+                    "vi": "hòa nhập với cộng đồng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Some young adults find it difficult to fit into a new community.",
+                    "example_vi": "Một số người trẻ gặp khó khăn khi hòa nhập với một cộng đồng mới."
+                  },
+                  {
+                    "en": "local community",
+                    "vi": "cộng đồng địa phương",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Limited public transport and a slower pace of life can prolong the adjustment process.",
-                    "example_vi": "Giao thông công cộng hạn chế và nhịp sống khác biệt có thể làm kéo dài quá trình thích nghi."
+                    "example_en": "Lifestyle differences make it take time to connect with the local community.",
+                    "example_vi": "Sự khác biệt lối sống khiến họ mất thời gian để làm quen với cộng đồng địa phương."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_4",
+                "name": "BẤT LỢI 04: GIẢM CƠ HỘI GIÁO DỤC",
+                "icon": "⚠️",
+                "badge": "Bất lợi 04",
+                "items": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Living in the countryside may reduce access to educational opportunities.",
+                    "example_vi": "Sống ở nông thôn có thể làm giảm khả năng tiếp cận các cơ hội giáo dục."
+                  },
+                  {
+                    "en": "training centres",
+                    "vi": "trung tâm đào tạo",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Rural areas generally have fewer training centres than big cities.",
+                    "example_vi": "Khu vực nông thôn thường có ít trung tâm đào tạo hơn các thành phố lớn."
+                  },
+                  {
+                    "en": "professional courses",
+                    "vi": "khóa học chuyên môn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Young workers have fewer choices of professional courses nearby.",
+                    "example_vi": "Người trẻ có ít lựa chọn về các khóa học chuyên môn gần nơi ở."
+                  },
+                  {
+                    "en": "improve qualifications",
+                    "vi": "nâng cao trình độ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "This limitation can hinder their efforts to improve qualifications.",
+                    "example_vi": "Hạn chế này có thể cản trở cơ hội nâng cao trình độ của họ."
+                  },
+                  {
+                    "en": "update professional knowledge",
+                    "vi": "cập nhật kiến thức chuyên môn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Learning directly from experts helps staff update professional knowledge.",
+                    "example_vi": "Học trực tiếp với chuyên gia giúp nhân viên cập nhật kiến thức chuyên môn."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_5",
+                "name": "BẤT LỢI 05: PHẢI THÍCH NGHI VỚI LỐI SỐNG KHÁC BIỆT",
+                "icon": "⚠️",
+                "badge": "Bất lợi 05",
+                "items": [
+                  {
+                    "en": "adapt to a different lifestyle",
+                    "vi": "thích nghi với lối sống khác biệt",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Moving to the countryside requires young people to adapt to a different lifestyle.",
+                    "example_vi": "Chuyển về nông thôn đòi hỏi người trẻ phải thích nghi với một lối sống khác biệt."
+                  },
+                  {
+                    "en": "daily routines",
+                    "vi": "thói quen sinh hoạt hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many urban residents find it hard to change their daily routines.",
+                    "example_vi": "Nhiều cư dân đô thị gặp khó khăn khi thay đổi thói quen sinh hoạt hằng ngày."
+                  },
+                  {
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Newcomers have to get used to limited public transport in rural areas.",
+                    "example_vi": "Người mới chuyển về phải làm quen với hệ thống giao thông công cộng hạn chế."
+                  },
+                  {
+                    "en": "pace of life",
+                    "vi": "nhịp sống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "The slower pace of life in the countryside feels unfamiliar at first.",
+                    "example_vi": "Nhịp sống chậm hơn ở nông thôn có thể gây lạ lẫm trong thời gian đầu."
+                  },
+                  {
+                    "en": "adjustment process",
+                    "vi": "quá trình thích nghi",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Differences in living conditions can make the adjustment process take longer.",
+                    "example_vi": "Sự khác biệt về điều kiện sống có thể khiến quá trình thích nghi mất nhiều thời gian."
                   }
                 ]
               }
@@ -85293,226 +85589,506 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "adv_comfort_distractions",
-                "name": "THUẬN LỢI 01–02: THOẢI MÁI & TRÁNH XAO NHÃNG Ở NHÀ",
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: MÔI TRƯỜNG HỌC TẬP THOẢI MÁI",
                 "icon": "✅",
-                "badge": "Advantages",
+                "badge": "Thuận lợi 01",
                 "items": [
                   {
                     "en": "comfortable learning environment",
                     "vi": "môi trường học tập thoải mái",
                     "type": "n.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Studying at coffee shops provides students with a comfortable learning environment.",
                     "example_vi": "Học tập tại quán cà phê mang đến cho sinh viên một môi trường học tập thoải mái."
                   },
                   {
-                    "en": "suitable lighting / pleasant atmosphere",
-                    "vi": "ánh sáng phù hợp / bầu không khí dễ chịu",
+                    "en": "suitable lighting",
+                    "vi": "ánh sáng phù hợp",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Cafés offer suitable lighting and a pleasant atmosphere for reading.",
-                    "example_vi": "Quán cà phê có ánh sáng phù hợp và bầu không khí dễ chịu để đọc sách."
+                    "level": "B1, B2",
+                    "example_en": "Many cafés offer comfortable seating and suitable lighting for reading.",
+                    "example_vi": "Nhiều quán cà phê có bàn ghế thoải mái và ánh sáng phù hợp để đọc sách."
                   },
                   {
-                    "en": "maintain a positive mood / study session",
-                    "vi": "duy trì tâm trạng tích cực / buổi học",
+                    "en": "pleasant atmosphere",
+                    "vi": "bầu không khí dễ chịu",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "A pleasant atmosphere helps students feel more relaxed while studying.",
+                    "example_vi": "Một bầu không khí dễ chịu giúp sinh viên cảm thấy thư giãn hơn khi học."
+                  },
+                  {
+                    "en": "maintain a positive mood",
+                    "vi": "duy trì tâm trạng tích cực",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "A pleasant environment helps students maintain a positive mood during their study sessions.",
-                    "example_vi": "Một không gian dễ chịu giúp sinh viên duy trì tâm trạng tích cực trong buổi học."
+                    "example_en": "A comfortable space helps learners maintain a positive mood.",
+                    "example_vi": "Không gian dễ chịu giúp người học duy trì tâm trạng tích cực."
                   },
                   {
-                    "en": "escape distractions / be distracted by",
-                    "vi": "tránh yếu tố xao nhãng / bị phân tâm bởi",
+                    "en": "study session",
+                    "vi": "buổi học",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students feel more at ease during long study sessions at cafés.",
+                    "example_vi": "Sinh viên cảm thấy thoải mái hơn trong những buổi học kéo dài tại quán cà phê."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: TRÁNH YẾU TỐ GÂY XAO NHÃNG Ở NHÀ",
+                "icon": "✅",
+                "badge": "Thuận lợi 02",
+                "items": [
+                  {
+                    "en": "escape distractions",
+                    "vi": "tránh những yếu tố gây xao nhãng",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Studying at coffee shops helps students escape distractions at home.",
-                    "example_vi": "Học tại quán cà phê giúp học sinh tránh được những yếu tố gây xao nhãng ở nhà."
+                    "example_vi": "Học tại quán cà phê giúp sinh viên tránh được những yếu tố gây xao nhãng ở nhà."
                   },
                   {
-                    "en": "change one's study location / concentrate better",
-                    "vi": "thay đổi địa điểm học tập / tập trung tốt hơn",
+                    "en": "be distracted by",
+                    "vi": "bị phân tâm bởi",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Changing their study location can help learners concentrate better.",
-                    "example_vi": "Thay đổi địa điểm học tập có thể giúp người học tập trung tốt hơn."
+                    "level": "B1, B2",
+                    "example_en": "At home, learners can easily be distracted by housework or television.",
+                    "example_vi": "Ở nhà, người học dễ bị phân tâm bởi việc nhà hoặc tivi."
+                  },
+                  {
+                    "en": "change one's study location",
+                    "vi": "thay đổi địa điểm học tập",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Changing their study location helps students stay focused on lessons.",
+                    "example_vi": "Thay đổi địa điểm học tập giúp học sinh giữ sự tập trung vào bài học."
+                  },
+                  {
+                    "en": "concentrate better",
+                    "vi": "tập trung tốt hơn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "A separate space allows students to concentrate better on reading.",
+                    "example_vi": "Một không gian riêng biệt giúp học sinh tập trung tốt hơn vào việc đọc tài liệu."
                   },
                   {
                     "en": "complete assignments",
                     "vi": "hoàn thành bài tập",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Students can spend more time reading materials and completing assignments.",
-                    "example_vi": "Sinh viên có thể dành nhiều thời gian hơn để đọc tài liệu và hoàn thành bài tập."
+                    "level": "B2",
+                    "example_en": "Without home interruptions, students can complete assignments more efficiently.",
+                    "example_vi": "Không bị gián đoạn bởi việc nhà, sinh viên có thể hoàn thành bài tập hiệu quả hơn."
                   }
                 ]
               },
               {
-                "id": "adv_social_motivation_facilities",
-                "name": "THUẬN LỢI 03–05: GIAO LƯU, ĐỘNG LỰC & TIỆN ÍCH",
-                "icon": "☕",
-                "badge": "Advantages",
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: CƠ HỘI GIAO LƯU VỚI MỌI NGƯỜI",
+                "icon": "✅",
+                "badge": "Thuận lợi 03",
                 "items": [
                   {
-                    "en": "socialize / study in groups",
-                    "vi": "giao lưu / học nhóm",
+                    "en": "socialize",
+                    "vi": "giao lưu, tương tác xã hội",
+                    "type": "v",
+                    "level": "B1, B2",
+                    "example_en": "Studying at coffee shops gives students opportunities to socialize.",
+                    "example_vi": "Học tập tại quán cà phê mang đến cho sinh viên cơ hội giao lưu với mọi người."
+                  },
+                  {
+                    "en": "study in groups",
+                    "vi": "học nhóm",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Coffee shops give students opportunities to socialize and study in groups.",
-                    "example_vi": "Quán cà phê mang đến cho sinh viên cơ hội giao lưu và học nhóm."
+                    "level": "B1, B2",
+                    "example_en": "Friends often meet at cafés to study in groups before exams.",
+                    "example_vi": "Bạn bè thường hẹn nhau ở quán cà phê để học nhóm trước kỳ thi."
                   },
                   {
-                    "en": "exchange knowledge / share ideas",
-                    "vi": "trao đổi kiến thức / chia sẻ ý tưởng",
+                    "en": "exchange knowledge",
+                    "vi": "trao đổi kiến thức",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Group study sessions allow students to share ideas and exchange knowledge.",
-                    "example_vi": "Các buổi học nhóm cho phép sinh viên chia sẻ ý tưởng và trao đổi kiến thức."
+                    "level": "B1, B2",
+                    "example_en": "Students can exchange knowledge comfortably in a relaxed setting.",
+                    "example_vi": "Sinh viên có thể trao đổi kiến thức trong một không gian thoải mái."
                   },
                   {
-                    "en": "communication skills / build friendships",
-                    "vi": "kỹ năng giao tiếp / xây dựng tình bạn",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "These activities help them improve communication skills and build friendships.",
-                    "example_vi": "Những hoạt động này giúp họ cải thiện kỹ năng giao tiếp và xây dựng tình bạn."
-                  },
-                  {
-                    "en": "improve motivation / study environment",
-                    "vi": "cải thiện động lực / môi trường học tập",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "A change of study environment can improve students' motivation.",
-                    "example_vi": "Thay đổi môi trường học tập có thể cải thiện động lực của sinh viên."
-                  },
-                  {
-                    "en": "feel interested / avoid boredom / study tasks",
-                    "vi": "cảm thấy hứng thú / tránh nhàm chán / nhiệm vụ học tập",
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý tưởng",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "A new space helps learners avoid boredom and feel ready for new study tasks.",
-                    "example_vi": "Không gian mới giúp người học tránh nhàm chán và sẵn sàng cho nhiệm vụ học tập mới."
+                    "example_en": "Group study sessions allow learners to share ideas and solve hard problems.",
+                    "example_vi": "Các buổi học nhóm giúp họ chia sẻ ý tưởng và giải quyết vấn đề khó."
                   },
                   {
-                    "en": "convenient facilities / free Wi-Fi / power outlets",
-                    "vi": "tiện ích thuận tiện / Wi-Fi miễn phí / ổ cắm điện",
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Many cafés provide convenient facilities such as free Wi-Fi and power outlets.",
-                    "example_vi": "Nhiều quán cà phê cung cấp tiện ích thuận tiện như Wi-Fi miễn phí và ổ cắm điện."
+                    "level": "B2",
+                    "example_en": "Working with peers at cafés helps improve communication skills.",
+                    "example_vi": "Học cùng bạn bè tại quán cà phê giúp cải thiện kỹ năng giao tiếp."
                   },
                   {
-                    "en": "electronic devices / study materials / snacks",
-                    "vi": "thiết bị điện tử / tài liệu học tập / đồ ăn nhẹ",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Students can easily use electronic devices, find study materials, and buy snacks.",
-                    "example_vi": "Sinh viên có thể dễ dàng dùng thiết bị điện tử, tìm tài liệu học tập và mua đồ ăn nhẹ."
+                    "en": "build friendships",
+                    "vi": "xây dựng tình bạn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Regular group meetings help university students build friendships.",
+                    "example_vi": "Những buổi học nhóm thường xuyên giúp sinh viên xây dựng tình bạn."
                   }
                 ]
               },
               {
-                "id": "disadv_noise_expenses",
-                "name": "BẤT LỢI 01–02: TIẾNG ỒN & TĂNG CHI PHÍ",
-                "icon": "⚠️",
-                "badge": "Disadvantages",
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: CẢI THIỆN ĐỘNG LỰC HỌC TẬP",
+                "icon": "✅",
+                "badge": "Thuận lợi 04",
                 "items": [
                   {
-                    "en": "reduce concentration / interrupt the learning process",
-                    "vi": "giảm tập trung / làm gián đoạn quá trình học tập",
+                    "en": "improve motivation",
+                    "vi": "cải thiện động lực",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Noise can interrupt the learning process and reduce students' concentration.",
-                    "example_vi": "Tiếng ồn có thể làm gián đoạn quá trình học tập và giảm sự tập trung của sinh viên."
+                    "level": "B1, B2",
+                    "example_en": "Studying at coffee shops can improve students' motivation to learn.",
+                    "example_vi": "Học tập tại quán cà phê có thể cải thiện động lực học tập của sinh viên."
                   },
                   {
-                    "en": "background music / coffee machine noises",
-                    "vi": "nhạc nền / tiếng máy pha cà phê",
+                    "en": "study environment",
+                    "vi": "môi trường học tập",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Conversations, background music, and coffee machine noises often distract learners.",
-                    "example_vi": "Tiếng nói chuyện, nhạc nền và tiếng máy pha cà phê thường làm người học phân tâm."
+                    "level": "B1, B2",
+                    "example_en": "A fresh study environment often brings new energy to learners.",
+                    "example_vi": "Một môi trường học tập mới mẻ thường mang lại nguồn năng lượng mới."
+                  },
+                  {
+                    "en": "feel interested",
+                    "vi": "cảm thấy hứng thú",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "A lively atmosphere can make students feel more interested in studying.",
+                    "example_vi": "Bầu không khí mới có thể giúp học sinh cảm thấy hứng thú hơn khi học."
+                  },
+                  {
+                    "en": "avoid boredom",
+                    "vi": "tránh sự nhàm chán",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Changing places helps learners avoid boredom after studying at home for too long.",
+                    "example_vi": "Thay đổi không gian giúp họ tránh sự nhàm chán sau khi học ở nhà quá lâu."
+                  },
+                  {
+                    "en": "study tasks",
+                    "vi": "nhiệm vụ học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students feel more ready to start new study tasks in a fresh space.",
+                    "example_vi": "Họ cảm thấy sẵn sàng bắt đầu những nhiệm vụ học tập mới hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: TIỆN ÍCH VÀ DỊCH VỤ THUẬN TIỆN",
+                "icon": "✅",
+                "badge": "Thuận lợi 05",
+                "items": [
+                  {
+                    "en": "convenient facilities",
+                    "vi": "tiện ích thuận tiện",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Coffee shops provide students with convenient facilities and services.",
+                    "example_vi": "Quán cà phê cung cấp cho sinh viên nhiều tiện ích và dịch vụ thuận tiện."
+                  },
+                  {
+                    "en": "free Wi-Fi",
+                    "vi": "Wi-Fi miễn phí",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Free Wi-Fi enables learners to attend online classes anywhere.",
+                    "example_vi": "Wi-Fi miễn phí giúp người học tham gia các lớp học trực tuyến dễ dàng."
+                  },
+                  {
+                    "en": "power outlets",
+                    "vi": "ổ cắm điện",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Most study cafés provide plenty of power outlets near each table.",
+                    "example_vi": "Hầu hết các quán cà phê học bài đều có nhiều ổ cắm điện gần từng bàn."
+                  },
+                  {
+                    "en": "electronic devices",
+                    "vi": "thiết bị điện tử",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students can easily charge and use their electronic devices while studying.",
+                    "example_vi": "Sinh viên có thể dễ dàng sạc và sử dụng các thiết bị điện tử khi học."
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Reliable Internet access helps them search for study materials quickly.",
+                    "example_vi": "Kết nối Internet giúp họ tìm kiếm tài liệu học tập nhanh chóng."
+                  },
+                  {
+                    "en": "snacks",
+                    "vi": "đồ ăn nhẹ",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Learners do not need to leave their seat to order drinks or snacks.",
+                    "example_vi": "Người học không cần rời khỏi địa điểm học để mua đồ uống hoặc đồ ăn nhẹ."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_1",
+                "name": "BẤT LỢI 01: LÀM GIẢM KHẢ NĂNG TẬP TRUNG",
+                "icon": "⚠️",
+                "badge": "Bất lợi 01",
+                "items": [
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Noise in coffee shops can reduce students' concentration.",
+                    "example_vi": "Tiếng ồn tại quán cà phê có thể làm giảm khả năng tập trung của sinh viên."
+                  },
+                  {
+                    "en": "background music",
+                    "vi": "nhạc nền",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Loud conversations and background music often distract learners.",
+                    "example_vi": "Tiếng nói chuyện lớn và nhạc nền thường làm người học phân tâm."
+                  },
+                  {
+                    "en": "coffee machine noises",
+                    "vi": "tiếng máy pha cà phê",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Frequent coffee machine noises can break a student's focus.",
+                    "example_vi": "Tiếng máy pha cà phê liên tục có thể làm đứt mạch tập trung của học sinh."
+                  },
+                  {
+                    "en": "interrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Surrounding sounds can interrupt the learning process repeatedly.",
+                    "example_vi": "Những âm thanh xung quanh có thể làm gián đoạn quá trình học tập liên tục."
                   },
                   {
                     "en": "learning efficiency",
                     "vi": "hiệu quả học tập",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Frequent distractions can reduce students' learning efficiency.",
-                    "example_vi": "Sự phân tâm thường xuyên có thể làm giảm hiệu quả học tập của sinh viên."
-                  },
-                  {
-                    "en": "increase expenses / spend money on",
-                    "vi": "tăng chi phí / chi tiền cho",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Studying at coffee shops regularly can increase expenses for students.",
-                    "example_vi": "Học tại quán cà phê thường xuyên có thể làm tăng chi phí cho sinh viên."
-                  },
-                  {
-                    "en": "add up to / financial pressure / limited budget",
-                    "vi": "cộng dồn thành / áp lực tài chính / ngân sách hạn chế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Small daily costs can add up to financial pressure for students with limited budgets.",
-                    "example_vi": "Các khoản chi nhỏ hằng ngày có thể cộng dồn thành áp lực tài chính cho sinh viên có ngân sách hạn chế."
+                    "example_en": "Having to reread notes reduces overall learning efficiency.",
+                    "example_vi": "Việc phải đọc lại tài liệu nhiều lần làm giảm hiệu quả học tập."
                   }
                 ]
               },
               {
-                "id": "disadv_privacy_busy_health",
-                "name": "BẤT LỢI 03–05: RIÊNG TƯ, GIỜ CAO ĐIỂM & SỨC KHỎE",
-                "icon": "📌",
-                "badge": "Disadvantages",
+                "id": "disadv_2",
+                "name": "BẤT LỢI 02: LÀM TĂNG CHI PHÍ",
+                "icon": "⚠️",
+                "badge": "Bất lợi 02",
                 "items": [
                   {
-                    "en": "privacy / closely arranged tables",
-                    "vi": "sự riêng tư / bàn ghế bố trí gần nhau",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Closely arranged tables mean coffee shops may not provide enough privacy.",
-                    "example_vi": "Bàn ghế bố trí gần nhau khiến quán cà phê có thể không đủ sự riêng tư."
+                    "en": "increase expenses",
+                    "vi": "tăng chi phí",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at coffee shops regularly can increase students' expenses.",
+                    "example_vi": "Học tập tại quán cà phê thường xuyên có thể làm tăng chi phí của sinh viên."
                   },
                   {
-                    "en": "personal documents / private information / online meetings",
-                    "vi": "tài liệu cá nhân / thông tin riêng tư / họp trực tuyến",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Public cafés are inconvenient for handling private information or attending online meetings.",
-                    "example_vi": "Quán cà phê công cộng bất tiện khi cần xử lý thông tin riêng tư hoặc tham gia họp trực tuyến."
+                    "en": "spend money on",
+                    "vi": "chi tiền cho",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students have to spend money on drinks or food every time they visit.",
+                    "example_vi": "Sinh viên phải chi tiền cho đồ uống hoặc thức ăn mỗi lần đến quán."
                   },
                   {
-                    "en": "busy hours / noisy and crowded / suitable seats",
-                    "vi": "giờ cao điểm / ồn ào đông đúc / chỗ ngồi phù hợp",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "During busy hours, cafés become noisy and crowded with few suitable seats.",
-                    "example_vi": "Vào giờ cao điểm, quán cà phê trở nên ồn ào, đông đúc và khó tìm chỗ ngồi phù hợp."
+                    "en": "regularly",
+                    "vi": "thường xuyên",
+                    "type": "adv",
+                    "level": "B1, B2",
+                    "example_en": "Costs rise quickly if students study at cafés regularly.",
+                    "example_vi": "Chi phí tăng nhanh nếu sinh viên học tại quán cà phê thường xuyên."
                   },
                   {
-                    "en": "wait for a long time / interrupt study sessions",
-                    "vi": "chờ đợi lâu / làm gián đoạn buổi học",
+                    "en": "add up to",
+                    "vi": "cộng dồn thành",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Frequent movement by customers and staff can interrupt study sessions.",
-                    "example_vi": "Việc nhân viên và khách hàng đi lại thường xuyên có thể làm gián đoạn buổi học."
+                    "example_en": "Small purchases can add up to a considerable monthly amount.",
+                    "example_vi": "Những khoản chi nhỏ có thể cộng dồn thành số tiền đáng kể mỗi tháng."
                   },
                   {
-                    "en": "unhealthy habits / sugary drinks / consume caffeine",
-                    "vi": "thói quen không lành mạnh / đồ uống có đường / tiêu thụ caffeine",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Drinking too many sugary drinks and consuming excessive caffeine are unhealthy habits.",
-                    "example_vi": "Uống nhiều đồ uống có đường và tiêu thụ quá nhiều caffeine là thói quen không lành mạnh."
-                  },
-                  {
-                    "en": "sleep quality / in the long term",
-                    "vi": "chất lượng giấc ngủ / về lâu dài",
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Too much caffeine affects sleep quality and harms health in the long term.",
-                    "example_vi": "Quá nhiều caffeine ảnh hưởng chất lượng giấc ngủ và gây hại sức khỏe về lâu dài."
+                    "example_en": "Frequent café spending creates financial pressure for young learners.",
+                    "example_vi": "Chi tiêu quán cà phê thường xuyên tạo áp lực tài chính cho người học."
+                  },
+                  {
+                    "en": "limited budget",
+                    "vi": "ngân sách hạn chế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "This habit is especially costly for students with a limited budget.",
+                    "example_vi": "Thói quen này đặc biệt tốn kém đối với sinh viên có ngân sách hạn chế."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_3",
+                "name": "BẤT LỢI 03: KHÔNG ĐỦ SỰ RIÊNG TƯ",
+                "icon": "⚠️",
+                "badge": "Bất lợi 03",
+                "items": [
+                  {
+                    "en": "privacy",
+                    "vi": "sự riêng tư",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Coffee shops may not provide enough privacy for personal study.",
+                    "example_vi": "Quán cà phê có thể không cung cấp đủ sự riêng tư cho việc học cá nhân."
+                  },
+                  {
+                    "en": "closely arranged tables",
+                    "vi": "bàn ghế được bố trí gần nhau",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Closely arranged tables make it easy for strangers to overhear conversations.",
+                    "example_vi": "Bàn ghế bố trí gần nhau khiến người lạ dễ nghe thấy cuộc trò chuyện."
+                  },
+                  {
+                    "en": "personal documents",
+                    "vi": "tài liệu cá nhân",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "People sitting nearby may accidentally see your personal documents.",
+                    "example_vi": "Những người ngồi cạnh có thể nhìn thấy tài liệu cá nhân của bạn."
+                  },
+                  {
+                    "en": "private information",
+                    "vi": "thông tin riêng tư",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Public cafés are unsuitable when handling private information.",
+                    "example_vi": "Quán cà phê công cộng không phù hợp khi cần xử lý thông tin riêng tư."
+                  },
+                  {
+                    "en": "online meetings",
+                    "vi": "các cuộc họp trực tuyến",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Attending online meetings in a noisy café is very inconvenient.",
+                    "example_vi": "Tham gia các cuộc họp trực tuyến tại quán cà phê ồn ào rất bất tiện."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_4",
+                "name": "BẤT LỢI 04: KHÔNG THOẢI MÁI VÀO GIỜ CAO ĐIỂM",
+                "icon": "⚠️",
+                "badge": "Bất lợi 04",
+                "items": [
+                  {
+                    "en": "busy hours",
+                    "vi": "giờ cao điểm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at coffee shops becomes uncomfortable during busy hours.",
+                    "example_vi": "Học tập tại quán cà phê trở nên bất tiện vào những giờ cao điểm."
+                  },
+                  {
+                    "en": "noisy and crowded",
+                    "vi": "ồn ào và đông đúc",
+                    "type": "adj.phr",
+                    "level": "B1, B2",
+                    "example_en": "Popular cafés get very noisy and crowded on weekends.",
+                    "example_vi": "Các quán cà phê nổi tiếng trở nên rất ồn ào và đông đúc vào cuối tuần."
+                  },
+                  {
+                    "en": "suitable seats",
+                    "vi": "chỗ ngồi phù hợp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students may struggle to find suitable seats near power outlets.",
+                    "example_vi": "Sinh viên có thể khó tìm được chỗ ngồi phù hợp gần ổ cắm điện."
+                  },
+                  {
+                    "en": "wait for a long time",
+                    "vi": "chờ đợi lâu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Visitors sometimes have to wait for a long time to get a table.",
+                    "example_vi": "Khách đôi khi phải chờ đợi lâu mới có bàn trống."
+                  },
+                  {
+                    "en": "interrupt study sessions",
+                    "vi": "làm gián đoạn buổi học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Staff and customers walking past frequently can interrupt study sessions.",
+                    "example_vi": "Nhân viên và khách hàng đi lại thường xuyên có thể làm gián đoạn buổi học."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_5",
+                "name": "BẤT LỢI 05: DẪN ĐẾN THÓI QUEN KHÔNG LÀNH MẠNH",
+                "icon": "⚠️",
+                "badge": "Bất lợi 05",
+                "items": [
+                  {
+                    "en": "unhealthy habits",
+                    "vi": "thói quen không lành mạnh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at cafés too often may lead to unhealthy habits.",
+                    "example_vi": "Học tại quán cà phê quá thường xuyên có thể dẫn đến thói quen không lành mạnh."
+                  },
+                  {
+                    "en": "sugary drinks",
+                    "vi": "đồ uống có đường",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many students order sweet milk tea or sugary drinks while studying.",
+                    "example_vi": "Nhiều học sinh gọi trà sữa hoặc đồ uống có đường trong lúc học."
+                  },
+                  {
+                    "en": "consume caffeine",
+                    "vi": "tiêu thụ caffeine",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Drinking several cups of coffee causes learners to consume too much caffeine.",
+                    "example_vi": "Uống nhiều ly cà phê khiến người học tiêu thụ quá nhiều caffeine."
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Excessive caffeine late in the day negatively affects sleep quality.",
+                    "example_vi": "Tiêu thụ nhiều caffeine vào buổi tối ảnh hưởng tiêu cực đến chất lượng giấc ngủ."
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài",
+                    "type": "adv.phr",
+                    "level": "B2",
+                    "example_en": "Regular sugary beverages can harm students' health in the long term.",
+                    "example_vi": "Thường xuyên uống đồ ngọt có thể gây hại cho sức khỏe về lâu dài."
                   }
                 ]
               }
@@ -86402,210 +86978,290 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "adv_career_comm",
-                "name": "LỢI ÍCH 01–02: NGHỀ NGHIỆP & GIAO TIẾP",
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: TẠO RA NHIỀU CƠ HỘI NGHỀ NGHIỆP HƠN",
                 "icon": "💼",
-                "badge": "Advantages 01–02",
+                "badge": "Lợi ích 01",
                 "items": [
                   {
-                    "en": "career opportunities / apply for a job",
-                    "vi": "cơ hội nghề nghiệp / ứng tuyển công việc",
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People with foreign language skills can apply for different jobs and gain more career opportunities.",
-                    "example_vi": "Người có kỹ năng ngoại ngữ có thể ứng tuyển nhiều việc làm và có thêm cơ hội nghề nghiệp."
+                    "level": "B1, B2",
+                    "example_en": "Learning a new language creates more career opportunities worldwide.",
+                    "example_vi": "Học một ngôn ngữ mới tạo ra nhiều cơ hội nghề nghiệp hơn trên toàn cầu."
+                  },
+                  {
+                    "en": "apply for a job",
+                    "vi": "ứng tuyển công việc",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People with language skills can apply for a wider variety of jobs.",
+                    "example_vi": "Người có kỹ năng ngoại ngữ có thể ứng tuyển vào nhiều công việc khác nhau."
                   },
                   {
                     "en": "foreign language skills",
                     "vi": "kỹ năng ngoại ngữ",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Foreign language skills give candidates a clear advantage when looking for a job.",
-                    "example_vi": "Kỹ năng ngoại ngữ mang lại lợi thế rõ rệt khi tìm việc."
+                    "level": "B1, B2",
+                    "example_en": "Foreign language skills give candidates a clear edge in interviews.",
+                    "example_vi": "Kỹ năng ngoại ngữ mang lại cho ứng viên lợi thế rõ rệt khi phỏng vấn."
                   },
                   {
-                    "en": "international environment / professional experience",
-                    "vi": "môi trường quốc tế / kinh nghiệm nghề nghiệp",
+                    "en": "international environment",
+                    "vi": "môi trường quốc tế",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "They can work in international environments and gain more professional experience.",
-                    "example_vi": "Họ có thể làm việc trong môi trường quốc tế và mở rộng kinh nghiệm nghề nghiệp."
+                    "example_en": "Employees can work in an international environment and broaden their skills.",
+                    "example_vi": "Nhân viên có thể làm việc trong môi trường quốc tế và mở rộng kỹ năng."
+                  },
+                  {
+                    "en": "professional experience",
+                    "vi": "kinh nghiệm nghề nghiệp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Working for foreign companies helps staff gain valuable professional experience.",
+                    "example_vi": "Làm việc tại công ty nước ngoài giúp nhân viên tích lũy kinh nghiệm nghề nghiệp quý giá."
                   },
                   {
                     "en": "opportunities for promotion",
                     "vi": "cơ hội thăng tiến",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Foreign language skills also give employees more opportunities for promotion.",
-                    "example_vi": "Khả năng ngoại ngữ cũng mang lại nhiều cơ hội thăng tiến hơn."
-                  },
-                  {
-                    "en": "communication skills / communicate with foreigners",
-                    "vi": "kỹ năng giao tiếp / giao tiếp với người nước ngoài",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Learning a new language improves communication skills and helps people communicate with foreigners.",
-                    "example_vi": "Học ngôn ngữ mới cải thiện kỹ năng giao tiếp và giúp trò chuyện với người nước ngoài dễ dàng hơn."
-                  },
-                  {
-                    "en": "exchange information / share ideas",
-                    "vi": "trao đổi thông tin / chia sẻ ý tưởng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "They can exchange information and share ideas with more people worldwide.",
-                    "example_vi": "Họ có thể trao đổi thông tin và chia sẻ ý tưởng với nhiều người hơn."
-                  },
-                  {
-                    "en": "social relationships / cooperate effectively",
-                    "vi": "các mối quan hệ xã hội / hợp tác hiệu quả",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Good communication helps them build social relationships and cooperate effectively with foreign colleagues.",
-                    "example_vi": "Giao tiếp tốt giúp xây dựng quan hệ xã hội và hợp tác hiệu quả với đồng nghiệp nước ngoài."
+                    "example_en": "Fluency in another language provides more opportunities for promotion.",
+                    "example_vi": "Thông thạo ngoại ngữ mang lại nhiều cơ hội thăng tiến hơn trong công việc."
                   }
                 ]
               },
               {
-                "id": "adv_culture",
-                "name": "LỢI ÍCH 03: HIỂU BIẾT VĂN HÓA",
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: CẢI THIỆN KỸ NĂNG GIAO TIẾP",
+                "icon": "💬",
+                "badge": "Lợi ích 02",
+                "items": [
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learning a new language significantly improves communication skills.",
+                    "example_vi": "Học một ngôn ngữ mới cải thiện đáng kể kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "communicate with foreigners",
+                    "vi": "giao tiếp với người nước ngoài",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learners can communicate with foreigners more confidently and naturally.",
+                    "example_vi": "Người học có thể giao tiếp với người nước ngoài tự tin và tự nhiên hơn."
+                  },
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Knowing another language makes it easy to exchange information globally.",
+                    "example_vi": "Biết thêm ngoại ngữ giúp việc trao đổi thông tin toàn cầu trở nên dễ dàng."
+                  },
+                  {
+                    "en": "share ideas",
+                    "vi": "chia sẻ ý tưởng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Speakers can share ideas in international meetings and discussions.",
+                    "example_vi": "Người nói có thể chia sẻ ý tưởng trong các cuộc họp và thảo luận quốc tế."
+                  },
+                  {
+                    "en": "social relationships",
+                    "vi": "các mối quan hệ xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Good language ability helps people build meaningful social relationships.",
+                    "example_vi": "Khả năng ngôn ngữ tốt giúp mọi người xây dựng các mối quan hệ xã hội ý nghĩa."
+                  },
+                  {
+                    "en": "cooperate effectively",
+                    "vi": "hợp tác hiệu quả",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Multilingual workers can cooperate effectively with foreign partners.",
+                    "example_vi": "Nhân viên biết ngoại ngữ có thể hợp tác hiệu quả với đối tác nước ngoài."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: HIỂU CÁC NỀN VĂN HÓA KHÁC NHAU",
                 "icon": "🌍",
-                "badge": "Advantage 03",
+                "badge": "Lợi ích 03",
                 "items": [
                   {
                     "en": "customs and traditions",
                     "vi": "phong tục và truyền thống",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People can learn about the customs and traditions of other countries.",
-                    "example_vi": "Mọi người có thể tìm hiểu về phong tục và truyền thống của các quốc gia khác."
+                    "level": "B1, B2",
+                    "example_en": "Language learners discover the customs and traditions of other countries.",
+                    "example_vi": "Người học ngoại ngữ khám phá phong tục và truyền thống của các quốc gia khác."
                   },
                   {
-                    "en": "cultural values / lifestyles",
-                    "vi": "các giá trị văn hóa / lối sống",
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Learners understand cultural values and lifestyles in different societies.",
-                    "example_vi": "Người học hiểu rõ các giá trị văn hóa và lối sống ở những xã hội khác nhau."
+                    "example_en": "Studying a language reveals the deeper cultural values of a society.",
+                    "example_vi": "Học một ngôn ngữ giúp hiểu sâu hơn các giá trị văn hóa của một xã hội."
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "People can better understand the lifestyles of different communities.",
+                    "example_vi": "Mọi người có thể hiểu rõ hơn lối sống của các cộng đồng khác nhau."
                   },
                   {
                     "en": "ways of thinking",
                     "vi": "cách suy nghĩ",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "They can better understand the ways of thinking and behaving in different cultures.",
-                    "example_vi": "Họ có thể hiểu rõ hơn cách suy nghĩ và ứng xử ở các nền văn hóa khác nhau."
+                    "example_en": "Language reflects the unique ways of thinking in each culture.",
+                    "example_vi": "Ngôn ngữ phản ánh cách suy nghĩ đặc trưng trong từng nền văn hóa."
                   },
                   {
                     "en": "avoid misunderstandings",
                     "vi": "tránh hiểu lầm",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Cultural knowledge helps them avoid misunderstandings during international communication.",
-                    "example_vi": "Kiến thức văn hóa giúp họ tránh hiểu lầm khi giao tiếp quốc tế."
+                    "example_en": "Cultural awareness helps travellers avoid misunderstandings abroad.",
+                    "example_vi": "Hiểu biết văn hóa giúp du khách tránh hiểu lầm khi giao tiếp quốc tế."
                   },
                   {
                     "en": "cultural differences",
                     "vi": "sự khác biệt văn hóa",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Understanding another language helps people respect cultural differences.",
-                    "example_vi": "Hiểu một ngôn ngữ khác giúp mọi người tôn trọng sự khác biệt văn hóa."
+                    "level": "B1, B2",
+                    "example_en": "Learning languages encourages people to respect cultural differences.",
+                    "example_vi": "Học ngôn ngữ khuyến khích mọi người tôn trọng sự khác biệt văn hóa."
                   }
                 ]
               },
               {
-                "id": "adv_cognitive",
-                "name": "LỢI ÍCH 04: KHẢ NĂNG NHẬN THỨC & TƯ DUY",
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: CẢI THIỆN CÁC KHẢ NĂNG NHẬN THỨC",
                 "icon": "🧠",
-                "badge": "Advantage 04",
+                "badge": "Lợi ích 04",
                 "items": [
                   {
                     "en": "cognitive abilities",
                     "vi": "khả năng nhận thức",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Learning a new language improves cognitive abilities.",
-                    "example_vi": "Học một ngôn ngữ mới cải thiện khả năng nhận thức."
+                    "level": "B1, B2",
+                    "example_en": "Learning a new language strengthens human cognitive abilities.",
+                    "example_vi": "Học một ngôn ngữ mới giúp tăng cường khả năng nhận thức của con người."
                   },
                   {
                     "en": "grammatical structures",
                     "vi": "cấu trúc ngữ pháp",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Learners have to remember new vocabulary and grammatical structures regularly.",
-                    "example_vi": "Người học phải thường xuyên ghi nhớ từ vựng và cấu trúc ngữ pháp mới."
+                    "level": "B1, B2",
+                    "example_en": "Students regularly practice new vocabulary and grammatical structures.",
+                    "example_vi": "Học sinh thường xuyên luyện tập từ vựng và cấu trúc ngữ pháp mới."
                   },
                   {
-                    "en": "improve memory / concentration",
-                    "vi": "cải thiện trí nhớ / sự tập trung",
+                    "en": "improve memory",
+                    "vi": "cải thiện trí nhớ",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "These activities help improve memory and concentration.",
-                    "example_vi": "Những hoạt động này giúp cải thiện trí nhớ và sự tập trung."
+                    "level": "B1, B2",
+                    "example_en": "Memorizing new words helps learners improve memory over time.",
+                    "example_vi": "Ghi nhớ từ mới giúp người học cải thiện trí nhớ theo thời gian."
+                  },
+                  {
+                    "en": "concentration",
+                    "vi": "sự tập trung",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Language study requires active focus and strengthens concentration.",
+                    "example_vi": "Việc học ngôn ngữ đòi hỏi sự chú tâm và rèn luyện khả năng tập trung."
                   },
                   {
                     "en": "information-processing skills",
                     "vi": "kỹ năng xử lý thông tin",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "They can also develop their thinking and information-processing skills.",
-                    "example_vi": "Họ cũng có thể phát triển kỹ năng tư duy và xử lý thông tin."
+                    "level": "B1, B2",
+                    "example_en": "Bilingual learners develop sharper information-processing skills.",
+                    "example_vi": "Người học song ngữ phát triển kỹ năng xử lý thông tin nhạy bén hơn."
                   },
                   {
                     "en": "problem-solving skills",
                     "vi": "kỹ năng giải quyết vấn đề",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "The language-learning process helps learners develop problem-solving skills.",
-                    "example_vi": "Quá trình học ngoại ngữ giúp người học phát triển kỹ năng giải quyết vấn đề."
+                    "example_en": "Using a language in real situations improves problem-solving skills.",
+                    "example_vi": "Vận dụng ngôn ngữ trong tình huống thực tế giúp phát triển kỹ năng giải quyết vấn đề."
                   }
                 ]
               },
               {
-                "id": "adv_edu_travel",
-                "name": "LỢI ÍCH 05: HỌC TẬP & DU LỊCH QUỐC TẾ",
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: NHIỀU CƠ HỘI HỌC TẬP VÀ DU LỊCH",
                 "icon": "✈️",
-                "badge": "Advantage 05",
+                "badge": "Lợi ích 05",
                 "items": [
                   {
-                    "en": "educational opportunities / study materials",
-                    "vi": "cơ hội giáo dục / tài liệu học tập",
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Learners can access more study materials and educational opportunities.",
-                    "example_vi": "Người học có thể tiếp cận nhiều tài liệu học tập và cơ hội giáo dục hơn."
+                    "level": "B1, B2",
+                    "example_en": "Foreign languages open up wider educational opportunities abroad.",
+                    "example_vi": "Ngoại ngữ mở ra nhiều cơ hội giáo dục rộng lớn hơn ở nước ngoài."
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students can access a rich collection of study materials in foreign languages.",
+                    "example_vi": "Sinh viên có thể tiếp cận kho tài liệu học tập phong phú bằng ngoại ngữ."
                   },
                   {
                     "en": "study-abroad programmes",
                     "vi": "chương trình du học",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Foreign language skills allow students to join study-abroad programmes.",
-                    "example_vi": "Kỹ năng ngoại ngữ giúp học sinh tham gia các chương trình du học."
+                    "level": "B1, B2",
+                    "example_en": "Language certificates allow learners to join study-abroad programmes.",
+                    "example_vi": "Chứng chỉ ngoại ngữ cho phép học sinh tham gia các chương trình du học."
                   },
                   {
                     "en": "international sources",
                     "vi": "các nguồn quốc tế",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "They can read books and research materials from various international sources.",
-                    "example_vi": "Họ có thể đọc sách và nghiên cứu tài liệu từ nhiều nguồn quốc tế."
+                    "example_en": "Researchers can read books and articles from international sources.",
+                    "example_vi": "Người nghiên cứu có thể đọc sách và tài liệu từ nhiều nguồn quốc tế."
                   },
                   {
                     "en": "ask for directions",
                     "vi": "hỏi đường",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "When travelling, they can ask for directions and find necessary information.",
-                    "example_vi": "Khi đi du lịch, họ có thể tự hỏi đường và tìm thông tin cần thiết."
+                    "level": "B2",
+                    "example_en": "When travelling, visitors can easily ask for directions on their own.",
+                    "example_vi": "Khi đi du lịch, du khách có thể dễ dàng tự hỏi đường."
                   },
                   {
-                    "en": "tourist attractions / local culture",
-                    "vi": "địa điểm tham quan / văn hóa địa phương",
+                    "en": "tourist attractions",
+                    "vi": "địa điểm tham quan",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "They can explore tourist attractions and experience local culture more easily.",
-                    "example_vi": "Họ có thể khám phá địa điểm tham quan và trải nghiệm văn hóa địa phương dễ dàng hơn."
+                    "level": "B2",
+                    "example_en": "Speaking the language helps tourists explore famous tourist attractions smoothly.",
+                    "example_vi": "Biết ngoại ngữ giúp du khách khám phá các địa điểm tham quan nổi tiếng thuận lợi hơn."
+                  },
+                  {
+                    "en": "local culture",
+                    "vi": "văn hóa địa phương",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Communicating directly with residents lets travellers experience local culture deeply.",
+                    "example_vi": "Giao tiếp trực tiếp với người bản xứ giúp du khách trải nghiệm văn hóa địa phương sâu sắc."
                   }
                 ]
               }
@@ -93649,194 +94305,402 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "adv_interaction_focus",
-                "name": "THUẬN LỢI 01–02: TƯƠNG TÁC & TẬP TRUNG",
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: TĂNG CƯỜNG SỰ TƯƠNG TÁC",
                 "icon": "✅",
-                "badge": "Advantages",
+                "badge": "Thuận lợi 01",
                 "items": [
                   {
-                    "en": "increase interaction with teachers and classmates",
-                    "vi": "tăng cường sự tương tác với giáo viên và bạn học",
+                    "en": "increase interaction",
+                    "vi": "tăng cường sự tương tác",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Studying at school helps students increase interaction with teachers and classmates.",
                     "example_vi": "Học trực tiếp tại trường giúp học sinh tăng cường sự tương tác với giáo viên và bạn học."
                   },
                   {
-                    "en": "receive immediate explanations",
-                    "vi": "nhận được sự giải thích ngay lập tức",
+                    "en": "ask questions directly",
+                    "vi": "đặt câu hỏi trực tiếp",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Students can ask questions directly and receive immediate explanations in class.",
-                    "example_vi": "Học sinh có thể đặt câu hỏi trực tiếp và nhận được sự giải thích ngay lập tức trên lớp."
+                    "level": "B1, B2",
+                    "example_en": "Students can ask questions directly whenever they feel confused in class.",
+                    "example_vi": "Học sinh có thể đặt câu hỏi trực tiếp bất cứ khi nào chưa hiểu bài."
+                  },
+                  {
+                    "en": "receive immediate explanations",
+                    "vi": "nhận sự giải thích ngay lập tức",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learners receive immediate explanations from teachers during face-to-face lessons.",
+                    "example_vi": "Người học nhận được sự giải thích ngay lập tức từ giáo viên trong giờ học trực tiếp."
+                  },
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực diện",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Face-to-face interaction builds stronger understanding between teachers and students.",
+                    "example_vi": "Tương tác trực diện giúp tăng sự thấu hiểu giữa giáo viên và học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: TẬP TRUNG TỐT HƠN VÀO VIỆC HỌC",
+                "icon": "✅",
+                "badge": "Thuận lợi 02",
+                "items": [
+                  {
+                    "en": "classroom environment",
+                    "vi": "môi trường lớp học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "The classroom environment helps students focus better on lectures.",
+                    "example_vi": "Môi trường lớp học giúp học sinh tập trung tốt hơn vào bài giảng."
                   },
                   {
                     "en": "pay attention to lectures",
                     "vi": "chú ý vào bài giảng",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "The classroom environment helps learners pay attention to lectures more easily.",
-                    "example_vi": "Môi trường lớp học giúp người học chú ý vào bài giảng dễ dàng hơn."
+                    "level": "B1, B2",
+                    "example_en": "Students pay attention to lectures more easily without home distractions.",
+                    "example_vi": "Học sinh chú ý vào bài giảng dễ dàng hơn khi không bị làm phiền ở nhà."
                   },
                   {
-                    "en": "less distracted by phones and games",
-                    "vi": "ít bị phân tâm bởi điện thoại và trò chơi",
+                    "en": "less distracted by",
+                    "vi": "ít bị phân tâm bởi",
                     "type": "adj.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "At school, students are less distracted by phones, games, or housework.",
-                    "example_vi": "Ở trường, học sinh ít bị phân tâm bởi điện thoại, trò chơi hoặc việc nhà."
+                    "example_vi": "Tại trường, học sinh ít bị phân tâm bởi điện thoại, trò chơi hoặc việc nhà."
                   },
                   {
                     "en": "maintain sharper concentration",
                     "vi": "duy trì sự tập trung cao độ",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "A structured academic setting helps students maintain sharper concentration.",
-                    "example_vi": "Một môi trường học thuật có tổ chức giúp học sinh duy trì sự tập trung cao độ."
+                    "example_en": "A structured academic setting enables learners to maintain sharper concentration.",
+                    "example_vi": "Không gian học thuật nghiêm túc giúp người học duy trì sự tập trung cao độ."
                   }
                 ]
               },
               {
-                "id": "adv_skills_habits",
-                "name": "THUẬN LỢI 03–05: KỸ NĂNG, QUAN HỆ & KỶ LUẬT",
-                "icon": "🤝",
-                "badge": "Advantages",
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: PHÁT TRIỂN KỸ NĂNG GIAO TIẾP VÀ LÀM VIỆC NHÓM",
+                "icon": "✅",
+                "badge": "Thuận lợi 03",
                 "items": [
                   {
-                    "en": "develop communication and teamwork skills",
-                    "vi": "phát triển kỹ năng giao tiếp và làm việc nhóm",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Group activities help students develop communication and teamwork skills.",
-                    "example_vi": "Các hoạt động nhóm giúp học sinh phát triển kỹ năng giao tiếp và làm việc nhóm."
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Class discussions help young learners build strong communication skills.",
+                    "example_vi": "Các hoạt động thảo luận trên lớp giúp học sinh xây dựng kỹ năng giao tiếp tốt."
                   },
                   {
-                    "en": "build better social relationships",
-                    "vi": "xây dựng các mối quan hệ xã hội tốt hơn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Meeting friends daily allows students to build better social relationships.",
-                    "example_vi": "Gặp gỡ bạn bè hằng ngày cho phép học sinh xây dựng các mối quan hệ xã hội tốt hơn."
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Group projects develop essential teamwork skills for future careers.",
+                    "example_vi": "Các dự án nhóm phát triển kỹ năng làm việc nhóm thiết yếu cho sự nghiệp tương lai."
                   },
                   {
-                    "en": "form organized and disciplined study habits",
-                    "vi": "hình thành thói quen học tập có tổ chức và kỷ luật",
+                    "en": "learn from one another",
+                    "vi": "học hỏi lẫn nhau",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
+                    "example_en": "Collaborative activities allow classmates to cooperate and learn from one another.",
+                    "example_vi": "Các hoạt động hợp tác tạo điều kiện để bạn học phối hợp và học hỏi lẫn nhau."
+                  },
+                  {
+                    "en": "public speaking confidence",
+                    "vi": "sự tự tin thuyết trình",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Presenting in front of the class builds valuable public speaking confidence.",
+                    "example_vi": "Thuyết trình trước lớp giúp rèn luyện sự tự tin nói trước đám đông."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: XÂY DỰNG CÁC MỐI QUAN HỆ XÃ HỘI TỐT HƠN",
+                "icon": "✅",
+                "badge": "Thuận lợi 04",
+                "items": [
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng mối quan hệ xã hội",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school helps students build better social relationships.",
+                    "example_vi": "Học trực tiếp tại trường giúp học sinh xây dựng các mối quan hệ xã hội tốt hơn."
+                  },
+                  {
+                    "en": "make new friends",
+                    "vi": "kết bạn mới",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Meeting classmates every day makes it easy to make new friends.",
+                    "example_vi": "Gặp gỡ bạn bè mỗi ngày giúp học sinh dễ dàng kết bạn mới."
+                  },
+                  {
+                    "en": "common interests",
+                    "vi": "sở thích chung",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "School clubs help students connect with peers who share common interests.",
+                    "example_vi": "Các câu lạc bộ trường học giúp học sinh kết nối với bạn bè có cùng sở thích."
+                  },
+                  {
+                    "en": "prevent social isolation",
+                    "vi": "ngăn ngừa sự cô lập xã hội",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Daily personal interactions help prevent social isolation among teenagers.",
+                    "example_vi": "Tương tác trực tiếp hằng ngày giúp ngăn ngừa cảm giác cô lập xã hội ở thanh thiếu niên."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: THÓI QUEN HỌC TẬP CÓ TỔ CHỨC VÀ KỶ LUẬT",
+                "icon": "✅",
+                "badge": "Thuận lợi 05",
+                "items": [
+                  {
+                    "en": "disciplined study habits",
+                    "vi": "thói quen học tập có kỷ luật",
+                    "type": "n.phr",
+                    "level": "B1, B2",
                     "example_en": "Attending school helps students form organized and disciplined study habits.",
                     "example_vi": "Học tại trường giúp học sinh hình thành thói quen học tập có tổ chức và kỷ luật."
                   },
                   {
-                    "en": "follow school timetables and rules",
-                    "vi": "tuân thủ thời khóa biểu và nội quy nhà trường",
+                    "en": "follow school timetables",
+                    "vi": "tuân thủ thời khóa biểu",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Following school timetables and rules teaches students to manage their time well.",
-                    "example_vi": "Tuân thủ thời khóa biểu và nội quy nhà trường dạy học sinh quản lý thời gian tốt."
+                    "level": "B1, B2",
+                    "example_en": "Following school timetables teaches learners to manage their time well.",
+                    "example_vi": "Việc tuân thủ thời khóa biểu giúp học sinh rèn luyện khả năng quản lý thời gian."
+                  },
+                  {
+                    "en": "responsible for learning",
+                    "vi": "có trách nhiệm với việc học",
+                    "type": "adj.phr",
+                    "level": "B1, B2",
+                    "example_en": "Clear school rules encourage students to be more responsible for their learning.",
+                    "example_vi": "Nội quy rõ ràng của nhà trường giúp học sinh có trách nhiệm hơn với việc học."
                   },
                   {
                     "en": "curb procrastination",
                     "vi": "ngăn chặn thói quen trì hoãn",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Regular classroom supervision helps curb procrastination among young learners.",
-                    "example_vi": "Sự giám sát thường xuyên trên lớp giúp ngăn chặn thói quen trì hoãn ở người học trẻ."
+                    "example_en": "Regular teacher supervision helps curb procrastination among learners.",
+                    "example_vi": "Sự giám sát thường xuyên của giáo viên giúp ngăn chặn thói quen trì hoãn."
                   }
                 ]
               },
               {
-                "id": "disadv_commute_flexibility",
-                "name": "BẤT LỢI 01–03: ĐI LẠI, LỊCH CỐ ĐỊNH & ÁP LỰC",
+                "id": "disadv_1",
+                "name": "BẤT LỢI 01: MẤT NHIỀU THỜI GIAN VÀ CHI PHÍ ĐI LẠI",
                 "icon": "⚠️",
-                "badge": "Disadvantages",
+                "badge": "Bất lợi 01",
                 "items": [
                   {
-                    "en": "spend time and money on commuting",
-                    "vi": "mất thời gian và chi phí cho việc đi lại",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Students living far away spend a lot of time and money on commuting.",
-                    "example_vi": "Học sinh sống xa trường mất nhiều thời gian và tiền bạc cho việc đi lại."
+                    "en": "daily commuting",
+                    "vi": "việc đi lại hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school requires students to spend time and money on daily commuting.",
+                    "example_vi": "Học trực tiếp tại trường khiến học sinh mất nhiều thời gian và chi phí đi lại hằng ngày."
                   },
                   {
-                    "en": "attend school on a fixed schedule",
-                    "vi": "có mặt tại trường theo lịch cố định",
+                    "en": "travel to school",
+                    "vi": "di chuyển đến trường",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Because learners attend school on a fixed schedule, they have less flexibility.",
-                    "example_vi": "Vì phải đến trường theo lịch cố định, người học có ít sự linh hoạt hơn."
-                  },
-                  {
-                    "en": "meet academic requirements",
-                    "vi": "đáp ứng các yêu cầu học tập",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Meeting strict academic requirements within a short time can cause stress.",
-                    "example_vi": "Đáp ứng các yêu cầu học tập trong thời gian ngắn có thể gây căng thẳng."
+                    "level": "B1, B2",
+                    "example_en": "Students who live far away have to travel to school for over an hour.",
+                    "example_vi": "Những học sinh sống xa trường phải di chuyển hơn một giờ đồng hồ."
                   },
                   {
                     "en": "rush-hour congestion",
                     "vi": "kẹt xe giờ cao điểm",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Daily rush-hour congestion drains students' energy before class even starts.",
-                    "example_vi": "Kẹt xe giờ cao điểm hằng ngày làm tiêu hao năng lượng của học sinh trước cả khi vào lớp."
+                    "example_en": "Rush-hour congestion drains students' energy before classes even begin.",
+                    "example_vi": "Kẹt xe giờ cao điểm làm tiêu hao sức lực của học sinh trước cả khi vào lớp."
+                  },
+                  {
+                    "en": "financial strain",
+                    "vi": "gánh nặng tài chính",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Ongoing fuel and transit fares can place a financial strain on families.",
+                    "example_vi": "Chi phí xăng xe và đi lại thường xuyên có thể tạo gánh nặng tài chính cho gia đình."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_2",
+                "name": "BẤT LỢI 02: ÍT LINH HOẠT VỀ THỜI GIAN VÀ ĐỊA ĐIỂM",
+                "icon": "⚠️",
+                "badge": "Bất lợi 02",
+                "items": [
+                  {
+                    "en": "less flexibility",
+                    "vi": "ít sự linh hoạt",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional schooling gives students less flexibility than online courses.",
+                    "example_vi": "Học tại trường mang lại ít sự linh hoạt hơn các khóa học trực tuyến."
+                  },
+                  {
+                    "en": "fixed schedule",
+                    "vi": "lịch học cố định",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students must attend classes on a fixed schedule every weekday.",
+                    "example_vi": "Học sinh phải có mặt tại trường theo lịch cố định các ngày trong tuần."
+                  },
+                  {
+                    "en": "arrange their studies",
+                    "vi": "sắp xếp việc học",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "It is difficult to arrange their studies around part-time work or personal plans.",
+                    "example_vi": "Khó sắp xếp việc học phù hợp với công việc làm thêm hoặc kế hoạch cá nhân."
+                  },
+                  {
+                    "en": "recorded lectures",
+                    "vi": "bài giảng ghi hình",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Absent students may miss key content without recorded lectures to review.",
+                    "example_vi": "Học sinh nghỉ học dễ bỏ lỡ kiến thức vì không có bài giảng ghi hình để xem lại."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_3",
+                "name": "BẤT LỢI 03: GÂY ÁP LỰC VÀ CĂNG THẲNG",
+                "icon": "⚠️",
+                "badge": "Bất lợi 03",
+                "items": [
+                  {
+                    "en": "cause pressure and stress",
+                    "vi": "gây áp lực và căng thẳng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Studying at school can cause pressure and stress for many students.",
+                    "example_vi": "Học trực tiếp tại trường có thể gây áp lực và căng thẳng cho nhiều học sinh."
+                  },
+                  {
+                    "en": "meet academic requirements",
+                    "vi": "đáp ứng các yêu cầu học tập",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learners must finish homework and meet academic requirements on tight schedules.",
+                    "example_vi": "Học sinh phải hoàn thành bài tập và đáp ứng các yêu cầu học tập trong thời hạn chặt."
+                  },
+                  {
+                    "en": "heavy workloads",
+                    "vi": "khối lượng bài tập lớn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Heavy workloads and regular exams can exhaust high school students.",
+                    "example_vi": "Khối lượng bài tập lớn và kiểm tra thường xuyên dễ khiến học sinh kiệt sức."
                   },
                   {
                     "en": "intense academic pressure",
                     "vi": "áp lực học thuật nặng nề",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Frequent examinations can create intense academic pressure for students.",
-                    "example_vi": "Các kỳ kiểm tra liên tục có thể tạo ra áp lực học thuật nặng nề cho học sinh."
+                    "example_en": "Intense academic pressure can negatively affect learners' mental well-being.",
+                    "example_vi": "Áp lực học thuật nặng nề có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần."
                   }
                 ]
               },
               {
-                "id": "disadv_pace_crowded",
-                "name": "BẤT LỢI 04–05: TỐC ĐỘ HỌC & LỚP ĐÔNG",
-                "icon": "📌",
-                "badge": "Disadvantages",
+                "id": "disadv_4",
+                "name": "BẤT LỢI 04: HẠN CHẾ HỌC THEO TỐC ĐỘ RIÊNG",
+                "icon": "⚠️",
+                "badge": "Bất lợi 04",
                 "items": [
                   {
                     "en": "learn at their own pace",
-                    "vi": "học theo tốc độ riêng của mình",
+                    "vi": "học theo tốc độ riêng",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Studying at school limits students' ability to learn at their own pace.",
-                    "example_vi": "Học tại trường hạn chế khả năng học theo tốc độ riêng của từng học sinh."
+                    "level": "B1, B2",
+                    "example_en": "Traditional classrooms limit students' ability to learn at their own pace.",
+                    "example_vi": "Lớp học truyền thống hạn chế khả năng học theo tốc độ riêng của từng học sinh."
                   },
                   {
                     "en": "follow a common pace",
                     "vi": "giảng dạy theo tiến độ chung",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Teachers have to follow a common pace, which can challenge slower learners.",
-                    "example_vi": "Giáo viên phải giảng dạy theo tiến độ chung, gây khó khăn cho học sinh tiếp thu chậm."
+                    "level": "B1, B2",
+                    "example_en": "Teachers usually have to follow a common pace to finish the syllabus.",
+                    "example_vi": "Giáo viên thường phải giảng dạy theo tiến độ chung để hoàn thành giáo trình."
                   },
                   {
-                    "en": "meet individual learning needs",
-                    "vi": "đáp ứng nhu cầu học tập riêng",
+                    "en": "slower learners",
+                    "vi": "học sinh tiếp thu chậm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Slower learners may not have enough time to understand complex lessons.",
+                    "example_vi": "Học sinh tiếp thu chậm có thể không có đủ thời gian để hiểu bài kỹ."
+                  },
+                  {
+                    "en": "fall behind",
+                    "vi": "bị tụt lại phía sau",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "In crowded classes, teachers struggle to meet individual learning needs.",
-                    "example_vi": "Trong lớp học đông, giáo viên khó đáp ứng nhu cầu học tập riêng của từng học sinh."
+                    "level": "B2",
+                    "example_en": "Students who miss a concept can quickly fall behind the rest of the class.",
+                    "example_vi": "Học sinh chưa kịp hiểu một kiến thức dễ nhanh chóng bị tụt lại phía sau cả lớp."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_5",
+                "name": "BẤT LỢI 05: KHÓ ĐÁP ỨNG NHU CẦU HỌC TẬP RIÊNG",
+                "icon": "⚠️",
+                "badge": "Bất lợi 05",
+                "items": [
+                  {
+                    "en": "individual learning needs",
+                    "vi": "nhu cầu học tập riêng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "In large classes, teachers struggle to meet individual learning needs.",
+                    "example_vi": "Trong lớp đông, giáo viên khó đáp ứng nhu cầu học tập riêng của từng học sinh."
+                  },
+                  {
+                    "en": "crowded classrooms",
+                    "vi": "lớp học đông",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Crowded classrooms leave little time for one-on-one explanations.",
+                    "example_vi": "Những lớp học đông khiến giáo viên có rất ít thời gian hướng dẫn riêng."
                   },
                   {
                     "en": "guide each student individually",
                     "vi": "hướng dẫn riêng cho từng học sinh",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Teachers rarely have enough time to guide each student individually.",
-                    "example_vi": "Giáo viên hiếm khi có đủ thời gian để hướng dẫn riêng cho từng học sinh."
+                    "level": "B1, B2",
+                    "example_en": "Teachers find it hard to guide each student individually during short lessons.",
+                    "example_vi": "Giáo viên khó dành đủ thời gian hướng dẫn riêng cho từng em trong tiết học ngắn."
                   },
                   {
-                    "en": "widen achievement gaps",
-                    "vi": "nới rộng khoảng cách thành tích",
-                    "type": "v.phr",
+                    "en": "tailored guidance",
+                    "vi": "hướng dẫn cá nhân hóa",
+                    "type": "n.phr",
                     "level": "B2",
-                    "example_en": "A lack of tailored guidance can widen achievement gaps within the same classroom.",
-                    "example_vi": "Thiếu hướng dẫn cá nhân hóa có thể nới rộng khoảng cách thành tích trong cùng một lớp học."
+                    "example_en": "A lack of tailored guidance can widen achievement gaps within the same class.",
+                    "example_vi": "Thiếu hướng dẫn cá nhân hóa có thể nới rộng khoảng cách trình độ trong cùng một lớp."
                   }
                 ]
               }
@@ -181975,218 +182839,554 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "cause_history_culture",
-                "name": "NGUYÊN NHÂN 01–03: LỊCH SỬ, VĂN HÓA & GIÁO DỤC",
+                "id": "cause_1",
+                "name": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
                 "icon": "🔍",
-                "badge": "Causes 01–03",
+                "badge": "Nguyên nhân 01",
                 "items": [
                   {
-                    "en": "historical sites / historical events / famous figures",
-                    "vi": "di tích lịch sử / sự kiện lịch sử / nhân vật nổi tiếng",
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People visit historical sites to learn about historical events and famous figures.",
-                    "example_vi": "Mọi người tham quan di tích để tìm hiểu về sự kiện lịch sử và nhân vật nổi tiếng."
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to learn more about the past.",
+                    "example_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về quá khứ."
                   },
                   {
-                    "en": "important periods / historical objects / textbooks",
-                    "vi": "giai đoạn quan trọng / hiện vật lịch sử / sách giáo khoa",
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Viewing historical objects helps people understand important periods better than textbooks alone.",
-                    "example_vi": "Quan sát hiện vật lịch sử giúp hiểu rõ các giai đoạn quan trọng hơn chỉ đọc sách giáo khoa."
+                    "level": "B1, B2",
+                    "example_en": "Many visitors want to learn about important historical events.",
+                    "example_vi": "Nhiều du khách muốn tìm hiểu về các sự kiện lịch sử quan trọng."
                   },
                   {
-                    "en": "experience different cultures / customs / architecture",
-                    "vi": "trải nghiệm văn hóa khác nhau / phong tục / kiến trúc",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Historical sites allow visitors to experience different cultures, customs, and architecture.",
-                    "example_vi": "Di tích lịch sử cho phép du khách trải nghiệm văn hóa, phong tục và kiến trúc khác nhau."
-                  },
-                  {
-                    "en": "lifestyles / cultural features / long-standing traditions",
-                    "vi": "lối sống / nét văn hóa đặc trưng / truyền thống lâu đời",
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Visitors can observe cultural features and learn about long-standing traditions.",
-                    "example_vi": "Du khách có thể quan sát nét văn hóa đặc trưng và tìm hiểu truyền thống lâu đời."
+                    "level": "B1, B2",
+                    "example_en": "Museums introduce famous figures who shaped national history.",
+                    "example_vi": "Bảo tàng giới thiệu những nhân vật nổi tiếng đã định hình lịch sử dân tộc."
                   },
                   {
-                    "en": "educational purposes / educational trips / observe directly",
-                    "vi": "mục đích giáo dục / chuyến tham quan giáo dục / quan sát trực tiếp",
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Schools organize educational trips so students can observe historical places directly.",
-                    "example_vi": "Nhà trường tổ chức chuyến tham quan giáo dục để học sinh quan sát trực tiếp."
+                    "level": "B1, B2",
+                    "example_en": "Tourists can discover important periods in a country's development.",
+                    "example_vi": "Du khách có thể khám phá những giai đoạn quan trọng trong quá trình phát triển của đất nước."
                   },
                   {
-                    "en": "practical activities / increase interest in learning",
-                    "vi": "hoạt động thực tế / tăng hứng thú học tập",
+                    "en": "historical objects",
+                    "vi": "hiện vật lịch sử",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Practical activities make lessons more engaging and increase students' interest in learning.",
-                    "example_vi": "Các hoạt động thực tế làm bài học thú vị và tăng hứng thú học tập."
+                    "example_en": "Visitors learn about the past through historical objects displayed at the site.",
+                    "example_vi": "Du khách tìm hiểu về quá khứ thông qua các hiện vật lịch sử được trưng bày tại di tích."
+                  },
+                  {
+                    "en": "textbooks",
+                    "vi": "sách giáo khoa",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Site visits help people understand history better instead of only reading textbooks.",
+                    "example_vi": "Các chuyến tham quan giúp mọi người hiểu lịch sử rõ hơn thay vì chỉ đọc sách giáo khoa."
                   }
                 ]
               },
               {
-                "id": "cause_relax_tourism",
-                "name": "NGUYÊN NHÂN 04–05: THƯ GIÃN, DU LỊCH & MẠNG XÃ HỘI",
-                "icon": "🧭",
-                "badge": "Causes 04–05",
+                "id": "cause_2",
+                "name": "NGUYÊN NHÂN 02: TRẢI NGHIỆM VĂN HÓA VÀ TRUYỀN THỐNG",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 02",
                 "items": [
                   {
-                    "en": "relax / enjoy new experiences / take a break from",
-                    "vi": "thư giãn / tận hưởng trải nghiệm mới / tạm rời xa",
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visiting historical sites helps people take a break from daily work and enjoy new experiences.",
-                    "example_vi": "Tham quan di tích giúp mọi người tạm rời xa công việc hằng ngày và tận hưởng trải nghiệm mới."
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to experience different cultures and traditions.",
+                    "example_vi": "Mọi người tham quan di tích lịch sử để trải nghiệm các nền văn hóa và truyền thống khác nhau."
                   },
                   {
-                    "en": "reduce stress / beautiful scenery / peaceful surroundings",
-                    "vi": "giảm căng thẳng / cảnh quan đẹp / không gian yên bình",
+                    "en": "customs",
+                    "vi": "phong tục",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Historical sites help visitors understand local customs from the past.",
+                    "example_vi": "Các di tích lịch sử giúp du khách hiểu rõ phong tục địa phương trong quá khứ."
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Many travellers admire the ancient architecture of temples and palaces.",
+                    "example_vi": "Nhiều du khách chiêm ngưỡng kiến trúc cổ kính của các đền đài và cung điện."
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Exhibitions show the daily lifestyles of people in earlier centuries.",
+                    "example_vi": "Các buổi trưng bày tái hiện lối sống hằng ngày của người dân trong những thế kỷ trước."
+                  },
+                  {
+                    "en": "cultural features",
+                    "vi": "nét văn hóa đặc trưng",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Beautiful scenery and peaceful surroundings help visitors relax and reduce stress.",
-                    "example_vi": "Cảnh quan đẹp và không gian yên bình giúp du khách thư giãn và giảm căng thẳng."
+                    "level": "B2",
+                    "example_en": "Visitors can observe unique cultural features of different regions.",
+                    "example_vi": "Du khách có thể quan sát những nét văn hóa đặc trưng của từng vùng miền."
+                  },
+                  {
+                    "en": "long-standing traditions",
+                    "vi": "truyền thống lâu đời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cultural activities allow tourists to learn about long-standing traditions.",
+                    "example_vi": "Các hoạt động văn hóa cho phép du khách tìm hiểu những truyền thống lâu đời."
+                  }
+                ]
+              },
+              {
+                "id": "cause_3",
+                "name": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 03",
+                "items": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools encourage students to visit historical landmarks every semester.",
+                    "example_vi": "Các trường học khuyến khích học sinh tham quan di tích lịch sử mỗi học kỳ."
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many school trips are organized for educational purposes.",
+                    "example_vi": "Nhiều chuyến đi của trường được tổ chức nhằm phục vụ mục đích giáo dục."
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Educational trips help students understand history lessons more easily.",
+                    "example_vi": "Những chuyến tham quan giáo dục giúp học sinh hiểu bài học lịch sử dễ dàng hơn."
+                  },
+                  {
+                    "en": "observe directly",
+                    "vi": "quan sát trực tiếp",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Students can observe historical places and objects directly during visits.",
+                    "example_vi": "Học sinh có thể quan sát trực tiếp các địa điểm và hiện vật lịch sử trong chuyến đi."
+                  },
+                  {
+                    "en": "practical activities",
+                    "vi": "hoạt động thực tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Practical activities make history lessons much more engaging.",
+                    "example_vi": "Các hoạt động thực tế khiến bài học lịch sử trở nên hấp dẫn hơn nhiều."
+                  },
+                  {
+                    "en": "increase interest in learning",
+                    "vi": "tăng hứng thú học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Hands-on visits help increase students' interest in learning.",
+                    "example_vi": "Những chuyến tham quan trực quan giúp tăng hứng thú học tập của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "cause_4",
+                "name": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 04",
+                "items": [
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many people visit historical sites to relax and enjoy new experiences.",
+                    "example_vi": "Nhiều người đến thăm di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới."
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Weekend trips help people take a break from daily work and studies.",
+                    "example_vi": "Các chuyến đi cuối tuần giúp mọi người tạm rời xa công việc và học tập hằng ngày."
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Visiting calm heritage sites helps workers reduce stress effectively.",
+                    "example_vi": "Tham quan các khu di sản yên tĩnh giúp người đi làm giảm căng thẳng hiệu quả."
+                  },
+                  {
+                    "en": "beautiful scenery",
+                    "vi": "cảnh quan đẹp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many ancient landmarks are located in areas with beautiful scenery.",
+                    "example_vi": "Nhiều di tích cổ nằm ở những khu vực có cảnh quan tuyệt đẹp."
+                  },
+                  {
+                    "en": "peaceful surroundings",
+                    "vi": "không gian yên bình",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Peaceful surroundings provide ideal places for rest and relaxation.",
+                    "example_vi": "Không gian yên bình mang lại địa điểm lý tưởng để nghỉ ngơi và thư giãn."
                   },
                   {
                     "en": "explore new places",
                     "vi": "khám phá những địa điểm mới",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visitors can take photos and explore new places with family or friends.",
-                    "example_vi": "Du khách có thể chụp ảnh và khám phá những địa điểm mới cùng gia đình hoặc bạn bè."
-                  },
-                  {
-                    "en": "tourism programs / social media / promote famous places",
-                    "vi": "chương trình du lịch / mạng xã hội / quảng bá địa điểm nổi tiếng",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Tourism programs and social media promote famous places to wider audiences.",
-                    "example_vi": "Các chương trình du lịch và mạng xã hội quảng bá những địa điểm nổi tiếng rộng rãi hơn."
-                  },
-                  {
-                    "en": "sightseeing tours / attractive travel programs",
-                    "vi": "các chuyến tham quan / chương trình du lịch hấp dẫn",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Travel companies attract visitors with sightseeing tours and attractive travel programs.",
-                    "example_vi": "Các công ty du lịch thu hút khách bằng các tour tham quan và chương trình du lịch hấp dẫn."
-                  },
-                  {
-                    "en": "reviews / visit in person",
-                    "vi": "đánh giá / trực tiếp đến tham quan",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Positive reviews on social media encourage people to visit historical sites in person.",
-                    "example_vi": "Những đánh giá tích cực trên mạng xã hội khuyến khích mọi người đến tham quan trực tiếp."
+                    "level": "B1, B2",
+                    "example_en": "Visitors enjoy taking photos and exploring new places with friends.",
+                    "example_vi": "Du khách thích chụp ảnh và khám phá những địa điểm mới cùng bạn bè."
                   }
                 ]
               },
               {
-                "id": "effect_youth",
-                "name": "ẢNH HƯỞNG TÍCH CỰC 01–03: KIẾN THỨC, TỰ HÀO DÂN TỘC & BẢO TỒN",
+                "id": "cause_5",
+                "name": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 05",
+                "items": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Tourism programs encourage both locals and foreigners to visit heritage sites.",
+                    "example_vi": "Các chương trình du lịch khuyến khích cả người dân địa phương và khách nước ngoài tham quan di sản."
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Photos and videos on social media help people discover famous landmarks.",
+                    "example_vi": "Hình ảnh và video trên mạng xã hội giúp mọi người biết đến nhiều di tích nổi tiếng."
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Travel companies actively promote famous places through online campaigns.",
+                    "example_vi": "Các công ty du lịch tích cực quảng bá những địa điểm nổi tiếng qua các chiến dịch trực tuyến."
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Sightseeing tours make visiting historical sites more convenient for families.",
+                    "example_vi": "Các chuyến tham quan giúp việc đi thăm di tích trở nên thuận tiện hơn cho các gia đình."
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Agencies offer attractive travel programs during national holidays.",
+                    "example_vi": "Các công ty du lịch tung ra nhiều chương trình du lịch hấp dẫn vào dịp lễ."
+                  },
+                  {
+                    "en": "visit in person",
+                    "vi": "trực tiếp đến tham quan",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Positive reviews inspire viewers to visit these historical sites in person.",
+                    "example_vi": "Những đánh giá tích cực khuyến khích người xem trực tiếp đến tham quan các di tích này."
+                  }
+                ]
+              },
+              {
+                "id": "effect_1",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 01: NÂNG CAO KIẾN THỨC LỊCH SỬ",
                 "icon": "✨",
-                "badge": "Positive Effects (Youth)",
+                "badge": "Ảnh hưởng tích cực 01",
                 "items": [
                   {
-                    "en": "historical knowledge / historical figures / textbook lessons",
-                    "vi": "kiến thức lịch sử / nhân vật lịch sử / bài học sách giáo khoa",
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Practical experiences improve young people's historical knowledge and textbook lessons.",
-                    "example_vi": "Trải nghiệm thực tế nâng cao kiến thức lịch sử và giúp hiểu bài học sách giáo khoa hơn."
+                    "level": "B1, B2",
+                    "example_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                    "example_vi": "Tham quan di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử."
                   },
                   {
-                    "en": "practical experiences / remember information",
-                    "vi": "trải nghiệm thực tế / ghi nhớ thông tin",
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Practical experiences help students remember historical information longer.",
-                    "example_vi": "Trải nghiệm thực tế giúp học sinh ghi nhớ thông tin lịch sử lâu hơn."
+                    "level": "B1, B2",
+                    "example_en": "Students learn more vividly about historical figures at local museums.",
+                    "example_vi": "Học sinh hiểu sinh động hơn về các nhân vật lịch sử tại bảo tàng địa phương."
                   },
                   {
-                    "en": "national pride / previous generations / victories and achievements",
-                    "vi": "lòng tự hào dân tộc / các thế hệ trước / chiến công và thành tựu",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Learning about the victories and achievements of previous generations builds national pride.",
-                    "example_vi": "Tìm hiểu chiến công và thành tựu của các thế hệ trước bồi đắp lòng tự hào dân tộc."
-                  },
-                  {
-                    "en": "sacrifices / contributions / traditional values",
-                    "vi": "sự hy sinh / những đóng góp / các giá trị truyền thống",
+                    "en": "practical experiences",
+                    "vi": "trải nghiệm thực tế",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Understanding past sacrifices and contributions inspires youth to protect traditional values.",
-                    "example_vi": "Thấu hiểu sự hy sinh và đóng góp của thế hệ trước truyền cảm hứng bảo vệ giá trị truyền thống."
+                    "example_en": "Practical experiences help young learners remember historical facts longer.",
+                    "example_vi": "Những trải nghiệm thực tế giúp người học trẻ ghi nhớ kiến thức lịch sử lâu hơn."
                   },
                   {
-                    "en": "raise awareness / cultural preservation / future generations",
-                    "vi": "nâng cao nhận thức / bảo tồn văn hóa / thế hệ tương lai",
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visits raise awareness of cultural preservation for future generations.",
-                    "example_vi": "Chuyến tham quan nâng cao nhận thức về bảo tồn văn hóa cho các thế hệ tương lai."
+                    "level": "B1, B2",
+                    "example_en": "Seeing real exhibits makes it easier to remember information.",
+                    "example_vi": "Quan sát hiện vật thật giúp việc ghi nhớ thông tin trở nên dễ dàng hơn."
                   },
                   {
-                    "en": "protect historical sites / cause damage / cultural heritage",
-                    "vi": "bảo vệ di tích lịch sử / gây hư hại / di sản văn hóa",
-                    "type": "v.phr",
+                    "en": "textbook lessons",
+                    "vi": "bài học trong sách giáo khoa",
+                    "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Young people learn to protect historical sites, avoid causing damage, and preserve cultural heritage.",
-                    "example_vi": "Giới trẻ học cách bảo vệ di tích, tránh gây hư hại và gìn giữ di sản văn hóa."
+                    "example_en": "Field trips help students understand their textbook lessons more deeply.",
+                    "example_vi": "Các chuyến thực tế giúp học sinh hiểu sâu hơn bài học trong sách giáo khoa."
                   }
                 ]
               },
               {
-                "id": "effect_society",
-                "name": "ẢNH HƯỞNG TÍCH CỰC 04–05: DU LỊCH, VIỆC LÀM & BẢN SẮC XÃ HỘI",
-                "icon": "🏛️",
-                "badge": "Positive Effects (Society)",
+                "id": "effect_2",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 02",
                 "items": [
                   {
-                    "en": "promote tourism / job opportunities / local businesses",
-                    "vi": "thúc đẩy du lịch / cơ hội việc làm / doanh nghiệp địa phương",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visiting historical sites promotes tourism and creates job opportunities for local businesses.",
-                    "example_vi": "Tham quan di tích thúc đẩy du lịch và tạo cơ hội việc làm cho doanh nghiệp địa phương."
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learning about national history helps young people develop a sense of national pride.",
+                    "example_vi": "Tìm hiểu lịch sử đất nước giúp giới trẻ phát triển lòng tự hào dân tộc."
                   },
                   {
-                    "en": "earn more money / transport services / tour guides",
-                    "vi": "kiếm thêm tiền / dịch vụ vận chuyển / hướng dẫn viên du lịch",
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Tourism boosts demand for hotels, transport services, and local tour guides.",
-                    "example_vi": "Du lịch tăng nhu cầu về khách sạn, dịch vụ vận chuyển và hướng dẫn viên du lịch."
+                    "level": "B1, B2",
+                    "example_en": "Monuments remind young citizens of the achievements of previous generations.",
+                    "example_vi": "Các tượng đài nhắc nhở thế hệ trẻ về thành tựu của các thế hệ trước."
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students feel proud when learning about past victories and achievements.",
+                    "example_vi": "Học sinh cảm thấy tự hào khi tìm hiểu về những chiến công và thành tựu trong quá khứ."
+                  },
+                  {
+                    "en": "sacrifices",
+                    "vi": "sự hy sinh",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Visits help young people understand the sacrifices made by their ancestors.",
+                    "example_vi": "Các chuyến tham quan giúp giới trẻ hiểu rõ sự hy sinh của cha ông đi trước."
+                  },
+                  {
+                    "en": "contributions",
+                    "vi": "những đóng góp",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Museums highlight the valuable contributions of national heroes.",
+                    "example_vi": "Bảo tàng tôn vinh những đóng góp quý giá của các vị anh hùng dân tộc."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young visitors become more aware of the need to protect traditional values.",
+                    "example_vi": "Người trẻ nâng cao ý thức về sự cần thiết phải gìn giữ các giá trị truyền thống."
+                  }
+                ]
+              },
+              {
+                "id": "effect_3",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC BẢO TỒN VĂN HÓA",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 03",
+                "items": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Historical visits raise young people's awareness of cultural preservation.",
+                    "example_vi": "Tham quan di tích nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa."
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cultural preservation is essential for protecting national identity.",
+                    "example_vi": "Bảo tồn văn hóa là điều thiết yếu để giữ gìn bản sắc dân tộc."
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "We need to protect ancient buildings for future generations.",
+                    "example_vi": "Chúng ta cần bảo vệ các công trình cổ cho các thế hệ tương lai."
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students learn how to protect historical sites during school trips.",
+                    "example_vi": "Học sinh học cách bảo vệ di tích lịch sử trong các chuyến tham quan."
+                  },
+                  {
+                    "en": "cause damage",
+                    "vi": "gây hư hại",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Visitors should avoid actions that cause damage to ancient structures.",
+                    "example_vi": "Du khách nên tránh những hành vi gây hư hại cho các công trình cổ."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young volunteers can join programs to protect cultural heritage.",
+                    "example_vi": "Các tình nguyện viên trẻ có thể tham gia chương trình bảo tồn di sản văn hóa."
+                  }
+                ]
+              },
+              {
+                "id": "effect_4",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO VIỆC LÀM",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 04",
+                "items": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Famous historical landmarks help promote tourism across the country.",
+                    "example_vi": "Các di tích lịch sử nổi tiếng giúp thúc đẩy du lịch trên cả nước."
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Growing visitor numbers create more job opportunities for local residents.",
+                    "example_vi": "Lượng du khách tăng cao tạo thêm nhiều cơ hội việc làm cho người dân địa phương."
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Local businesses earn more revenue when more tourists visit the area.",
+                    "example_vi": "Các doanh nghiệp địa phương tăng doanh thu khi có nhiều du khách ghé thăm."
+                  },
+                  {
+                    "en": "transport services",
+                    "vi": "dịch vụ vận chuyển",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Tourism activities increase the demand for hotels and transport services.",
+                    "example_vi": "Các hoạt động du lịch làm tăng nhu cầu về khách sạn và dịch vụ vận chuyển."
+                  },
+                  {
+                    "en": "tour guides",
+                    "vi": "hướng dẫn viên du lịch",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many young people work as tour guides at heritage destinations.",
+                    "example_vi": "Nhiều bạn trẻ làm việc với vai trò hướng dẫn viên du lịch tại các điểm di sản."
                   },
                   {
                     "en": "earn extra income",
                     "vi": "kiếm thêm thu nhập",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Local residents can earn extra income by selling souvenirs and providing visitor services.",
-                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ bán sản phẩm và dịch vụ cho du khách."
-                  },
+                    "example_en": "Local people can earn extra income by providing services for visitors.",
+                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập nhờ cung cấp dịch vụ cho du khách."
+                  }
+                ]
+              },
+              {
+                "id": "effect_5",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 05",
+                "items": [
                   {
-                    "en": "cultural identity / social connections / local traditions",
-                    "vi": "bản sắc văn hóa / sự gắn kết xã hội / truyền thống địa phương",
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Heritage visits help preserve cultural identity, local traditions, and social connections.",
-                    "example_vi": "Tham quan di sản giúp bảo tồn bản sắc văn hóa, truyền thống địa phương và gắn kết xã hội."
+                    "level": "B1, B2",
+                    "example_en": "Visiting historical sites helps preserve a nation's cultural identity.",
+                    "example_vi": "Tham quan di tích lịch sử góp phần bảo tồn bản sắc văn hóa dân tộc."
                   },
                   {
-                    "en": "pass something on to / younger generations / share experiences",
-                    "vi": "truyền lại cho / thế hệ trẻ / chia sẻ trải nghiệm",
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Community heritage events help strengthen social connections.",
+                    "example_vi": "Các sự kiện di sản cộng đồng giúp tăng cường sự gắn kết xã hội."
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Heritage visits help residents understand and value local traditions.",
+                    "example_vi": "Các chuyến tham quan di sản giúp người dân hiểu và trân trọng truyền thống địa phương."
+                  },
+                  {
+                    "en": "pass something on to",
+                    "vi": "truyền lại cho",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Historical sites pass cultural values on to younger generations as families share experiences together.",
-                    "example_vi": "Di tích lịch sử truyền lại giá trị văn hóa cho thế hệ trẻ khi gia đình cùng chia sẻ trải nghiệm."
+                    "example_en": "Historical sites help pass cultural values on to younger generations.",
+                    "example_vi": "Các di tích lịch sử giúp truyền lại những giá trị văn hóa cho thế hệ trẻ."
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "thế hệ trẻ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Preserving monuments keeps history alive for younger generations.",
+                    "example_vi": "Gìn giữ di tích giúp lịch sử sống mãi với thế hệ trẻ."
+                  },
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ trải nghiệm",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Group visits allow families and communities to learn and share experiences together.",
+                    "example_vi": "Những chuyến tham quan chung cho phép gia đình và cộng đồng cùng học hỏi, chia sẻ trải nghiệm."
                   }
                 ]
               }
@@ -195569,218 +196769,554 @@ const ESSAY_DATA = [
             ],
             "collocation_groups": [
               {
-                "id": "cause_history_culture",
-                "name": "NGUYÊN NHÂN 01–03: LỊCH SỬ, VĂN HÓA & GIÁO DỤC",
+                "id": "cause_1",
+                "name": "NGUYÊN NHÂN 01: TÌM HIỂU THÊM VỀ LỊCH SỬ",
                 "icon": "🔍",
-                "badge": "Causes 01–03",
+                "badge": "Nguyên nhân 01",
                 "items": [
                   {
-                    "en": "historical sites / historical events / famous figures",
-                    "vi": "di tích lịch sử / sự kiện lịch sử / nhân vật nổi tiếng",
+                    "en": "historical sites",
+                    "vi": "di tích lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People visit historical sites to learn about historical events and famous figures.",
-                    "example_vi": "Mọi người tham quan di tích để tìm hiểu về sự kiện lịch sử và nhân vật nổi tiếng."
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to learn more about the past.",
+                    "example_vi": "Mọi người đến thăm các di tích lịch sử để tìm hiểu thêm về quá khứ."
                   },
                   {
-                    "en": "important periods / historical objects / textbooks",
-                    "vi": "giai đoạn quan trọng / hiện vật lịch sử / sách giáo khoa",
+                    "en": "historical events",
+                    "vi": "sự kiện lịch sử",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Viewing historical objects helps people understand important periods better than textbooks alone.",
-                    "example_vi": "Quan sát hiện vật lịch sử giúp hiểu rõ các giai đoạn quan trọng hơn chỉ đọc sách giáo khoa."
+                    "level": "B1, B2",
+                    "example_en": "Many visitors want to learn about important historical events.",
+                    "example_vi": "Nhiều du khách muốn tìm hiểu về các sự kiện lịch sử quan trọng."
                   },
                   {
-                    "en": "experience different cultures / customs / architecture",
-                    "vi": "trải nghiệm văn hóa khác nhau / phong tục / kiến trúc",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Historical sites allow visitors to experience different cultures, customs, and architecture.",
-                    "example_vi": "Di tích lịch sử cho phép du khách trải nghiệm văn hóa, phong tục và kiến trúc khác nhau."
-                  },
-                  {
-                    "en": "lifestyles / cultural features / long-standing traditions",
-                    "vi": "lối sống / nét văn hóa đặc trưng / truyền thống lâu đời",
+                    "en": "famous figures",
+                    "vi": "nhân vật nổi tiếng",
                     "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Visitors can observe cultural features and learn about long-standing traditions.",
-                    "example_vi": "Du khách có thể quan sát nét văn hóa đặc trưng và tìm hiểu truyền thống lâu đời."
+                    "level": "B1, B2",
+                    "example_en": "Museums introduce famous figures who shaped national history.",
+                    "example_vi": "Bảo tàng giới thiệu những nhân vật nổi tiếng đã định hình lịch sử dân tộc."
                   },
                   {
-                    "en": "educational purposes / educational trips / observe directly",
-                    "vi": "mục đích giáo dục / chuyến tham quan giáo dục / quan sát trực tiếp",
+                    "en": "important periods",
+                    "vi": "những giai đoạn quan trọng",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Schools organize educational trips so students can observe historical places directly.",
-                    "example_vi": "Nhà trường tổ chức chuyến tham quan giáo dục để học sinh quan sát trực tiếp."
+                    "level": "B1, B2",
+                    "example_en": "Tourists can discover important periods in a country's development.",
+                    "example_vi": "Du khách có thể khám phá những giai đoạn quan trọng trong quá trình phát triển của đất nước."
                   },
                   {
-                    "en": "practical activities / increase interest in learning",
-                    "vi": "hoạt động thực tế / tăng hứng thú học tập",
+                    "en": "historical objects",
+                    "vi": "hiện vật lịch sử",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Practical activities make lessons more engaging and increase students' interest in learning.",
-                    "example_vi": "Các hoạt động thực tế làm bài học thú vị và tăng hứng thú học tập."
+                    "example_en": "Visitors learn about the past through historical objects displayed at the site.",
+                    "example_vi": "Du khách tìm hiểu về quá khứ thông qua các hiện vật lịch sử được trưng bày tại di tích."
+                  },
+                  {
+                    "en": "textbooks",
+                    "vi": "sách giáo khoa",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Site visits help people understand history better instead of only reading textbooks.",
+                    "example_vi": "Các chuyến tham quan giúp mọi người hiểu lịch sử rõ hơn thay vì chỉ đọc sách giáo khoa."
                   }
                 ]
               },
               {
-                "id": "cause_relax_tourism",
-                "name": "NGUYÊN NHÂN 04–05: THƯ GIÃN, DU LỊCH & MẠNG XÃ HỘI",
-                "icon": "🧭",
-                "badge": "Causes 04–05",
+                "id": "cause_2",
+                "name": "NGUYÊN NHÂN 02: TRẢI NGHIỆM VĂN HÓA VÀ TRUYỀN THỐNG",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 02",
                 "items": [
                   {
-                    "en": "relax / enjoy new experiences / take a break from",
-                    "vi": "thư giãn / tận hưởng trải nghiệm mới / tạm rời xa",
+                    "en": "experience different cultures",
+                    "vi": "trải nghiệm các nền văn hóa khác nhau",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visiting historical sites helps people take a break from daily work and enjoy new experiences.",
-                    "example_vi": "Tham quan di tích giúp mọi người tạm rời xa công việc hằng ngày và tận hưởng trải nghiệm mới."
+                    "level": "B1, B2",
+                    "example_en": "People visit historical sites to experience different cultures and traditions.",
+                    "example_vi": "Mọi người tham quan di tích lịch sử để trải nghiệm các nền văn hóa và truyền thống khác nhau."
                   },
                   {
-                    "en": "reduce stress / beautiful scenery / peaceful surroundings",
-                    "vi": "giảm căng thẳng / cảnh quan đẹp / không gian yên bình",
+                    "en": "customs",
+                    "vi": "phong tục",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Historical sites help visitors understand local customs from the past.",
+                    "example_vi": "Các di tích lịch sử giúp du khách hiểu rõ phong tục địa phương trong quá khứ."
+                  },
+                  {
+                    "en": "architecture",
+                    "vi": "kiến trúc",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Many travellers admire the ancient architecture of temples and palaces.",
+                    "example_vi": "Nhiều du khách chiêm ngưỡng kiến trúc cổ kính của các đền đài và cung điện."
+                  },
+                  {
+                    "en": "lifestyles",
+                    "vi": "lối sống",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Exhibitions show the daily lifestyles of people in earlier centuries.",
+                    "example_vi": "Các buổi trưng bày tái hiện lối sống hằng ngày của người dân trong những thế kỷ trước."
+                  },
+                  {
+                    "en": "cultural features",
+                    "vi": "nét văn hóa đặc trưng",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Beautiful scenery and peaceful surroundings help visitors relax and reduce stress.",
-                    "example_vi": "Cảnh quan đẹp và không gian yên bình giúp du khách thư giãn và giảm căng thẳng."
+                    "level": "B2",
+                    "example_en": "Visitors can observe unique cultural features of different regions.",
+                    "example_vi": "Du khách có thể quan sát những nét văn hóa đặc trưng của từng vùng miền."
+                  },
+                  {
+                    "en": "long-standing traditions",
+                    "vi": "truyền thống lâu đời",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cultural activities allow tourists to learn about long-standing traditions.",
+                    "example_vi": "Các hoạt động văn hóa cho phép du khách tìm hiểu những truyền thống lâu đời."
+                  }
+                ]
+              },
+              {
+                "id": "cause_3",
+                "name": "NGUYÊN NHÂN 03: NHÀ TRƯỜNG KHUYẾN KHÍCH VÌ MỤC ĐÍCH GIÁO DỤC",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 03",
+                "items": [
+                  {
+                    "en": "encourage students",
+                    "vi": "khuyến khích học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools encourage students to visit historical landmarks every semester.",
+                    "example_vi": "Các trường học khuyến khích học sinh tham quan di tích lịch sử mỗi học kỳ."
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many school trips are organized for educational purposes.",
+                    "example_vi": "Nhiều chuyến đi của trường được tổ chức nhằm phục vụ mục đích giáo dục."
+                  },
+                  {
+                    "en": "educational trips",
+                    "vi": "chuyến tham quan giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Educational trips help students understand history lessons more easily.",
+                    "example_vi": "Những chuyến tham quan giáo dục giúp học sinh hiểu bài học lịch sử dễ dàng hơn."
+                  },
+                  {
+                    "en": "observe directly",
+                    "vi": "quan sát trực tiếp",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Students can observe historical places and objects directly during visits.",
+                    "example_vi": "Học sinh có thể quan sát trực tiếp các địa điểm và hiện vật lịch sử trong chuyến đi."
+                  },
+                  {
+                    "en": "practical activities",
+                    "vi": "hoạt động thực tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Practical activities make history lessons much more engaging.",
+                    "example_vi": "Các hoạt động thực tế khiến bài học lịch sử trở nên hấp dẫn hơn nhiều."
+                  },
+                  {
+                    "en": "increase interest in learning",
+                    "vi": "tăng hứng thú học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Hands-on visits help increase students' interest in learning.",
+                    "example_vi": "Những chuyến tham quan trực quan giúp tăng hứng thú học tập của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "cause_4",
+                "name": "NGUYÊN NHÂN 04: THƯ GIÃN VÀ TẬN HƯỞNG TRẢI NGHIỆM MỚI",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 04",
+                "items": [
+                  {
+                    "en": "enjoy new experiences",
+                    "vi": "tận hưởng những trải nghiệm mới",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many people visit historical sites to relax and enjoy new experiences.",
+                    "example_vi": "Nhiều người đến thăm di tích lịch sử để thư giãn và tận hưởng những trải nghiệm mới."
+                  },
+                  {
+                    "en": "take a break from",
+                    "vi": "tạm rời xa",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Weekend trips help people take a break from daily work and studies.",
+                    "example_vi": "Các chuyến đi cuối tuần giúp mọi người tạm rời xa công việc và học tập hằng ngày."
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Visiting calm heritage sites helps workers reduce stress effectively.",
+                    "example_vi": "Tham quan các khu di sản yên tĩnh giúp người đi làm giảm căng thẳng hiệu quả."
+                  },
+                  {
+                    "en": "beautiful scenery",
+                    "vi": "cảnh quan đẹp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many ancient landmarks are located in areas with beautiful scenery.",
+                    "example_vi": "Nhiều di tích cổ nằm ở những khu vực có cảnh quan tuyệt đẹp."
+                  },
+                  {
+                    "en": "peaceful surroundings",
+                    "vi": "không gian yên bình",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Peaceful surroundings provide ideal places for rest and relaxation.",
+                    "example_vi": "Không gian yên bình mang lại địa điểm lý tưởng để nghỉ ngơi và thư giãn."
                   },
                   {
                     "en": "explore new places",
                     "vi": "khám phá những địa điểm mới",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visitors can take photos and explore new places with family or friends.",
-                    "example_vi": "Du khách có thể chụp ảnh và khám phá những địa điểm mới cùng gia đình hoặc bạn bè."
-                  },
-                  {
-                    "en": "tourism programs / social media / promote famous places",
-                    "vi": "chương trình du lịch / mạng xã hội / quảng bá địa điểm nổi tiếng",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Tourism programs and social media promote famous places to wider audiences.",
-                    "example_vi": "Các chương trình du lịch và mạng xã hội quảng bá những địa điểm nổi tiếng rộng rãi hơn."
-                  },
-                  {
-                    "en": "sightseeing tours / attractive travel programs",
-                    "vi": "các chuyến tham quan / chương trình du lịch hấp dẫn",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Travel companies attract visitors with sightseeing tours and attractive travel programs.",
-                    "example_vi": "Các công ty du lịch thu hút khách bằng các tour tham quan và chương trình du lịch hấp dẫn."
-                  },
-                  {
-                    "en": "reviews / visit in person",
-                    "vi": "đánh giá / trực tiếp đến tham quan",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Positive reviews on social media encourage people to visit historical sites in person.",
-                    "example_vi": "Những đánh giá tích cực trên mạng xã hội khuyến khích mọi người đến tham quan trực tiếp."
+                    "level": "B1, B2",
+                    "example_en": "Visitors enjoy taking photos and exploring new places with friends.",
+                    "example_vi": "Du khách thích chụp ảnh và khám phá những địa điểm mới cùng bạn bè."
                   }
                 ]
               },
               {
-                "id": "effect_youth",
-                "name": "ẢNH HƯỞNG TÍCH CỰC 01–03: KIẾN THỨC, TỰ HÀO DÂN TỘC & BẢO TỒN",
+                "id": "cause_5",
+                "name": "NGUYÊN NHÂN 05: CHƯƠNG TRÌNH DU LỊCH VÀ MẠNG XÃ HỘI",
+                "icon": "🔍",
+                "badge": "Nguyên nhân 05",
+                "items": [
+                  {
+                    "en": "tourism programs",
+                    "vi": "các chương trình du lịch",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Tourism programs encourage both locals and foreigners to visit heritage sites.",
+                    "example_vi": "Các chương trình du lịch khuyến khích cả người dân địa phương và khách nước ngoài tham quan di sản."
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Photos and videos on social media help people discover famous landmarks.",
+                    "example_vi": "Hình ảnh và video trên mạng xã hội giúp mọi người biết đến nhiều di tích nổi tiếng."
+                  },
+                  {
+                    "en": "promote famous places",
+                    "vi": "quảng bá địa điểm nổi tiếng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Travel companies actively promote famous places through online campaigns.",
+                    "example_vi": "Các công ty du lịch tích cực quảng bá những địa điểm nổi tiếng qua các chiến dịch trực tuyến."
+                  },
+                  {
+                    "en": "sightseeing tours",
+                    "vi": "các chuyến tham quan",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Sightseeing tours make visiting historical sites more convenient for families.",
+                    "example_vi": "Các chuyến tham quan giúp việc đi thăm di tích trở nên thuận tiện hơn cho các gia đình."
+                  },
+                  {
+                    "en": "attractive travel programs",
+                    "vi": "chương trình du lịch hấp dẫn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Agencies offer attractive travel programs during national holidays.",
+                    "example_vi": "Các công ty du lịch tung ra nhiều chương trình du lịch hấp dẫn vào dịp lễ."
+                  },
+                  {
+                    "en": "visit in person",
+                    "vi": "trực tiếp đến tham quan",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Positive reviews inspire viewers to visit these historical sites in person.",
+                    "example_vi": "Những đánh giá tích cực khuyến khích người xem trực tiếp đến tham quan các di tích này."
+                  }
+                ]
+              },
+              {
+                "id": "effect_1",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 01: NÂNG CAO KIẾN THỨC LỊCH SỬ",
                 "icon": "✨",
-                "badge": "Positive Effects (Youth)",
+                "badge": "Ảnh hưởng tích cực 01",
                 "items": [
                   {
-                    "en": "historical knowledge / historical figures / textbook lessons",
-                    "vi": "kiến thức lịch sử / nhân vật lịch sử / bài học sách giáo khoa",
+                    "en": "historical knowledge",
+                    "vi": "kiến thức lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Practical experiences improve young people's historical knowledge and textbook lessons.",
-                    "example_vi": "Trải nghiệm thực tế nâng cao kiến thức lịch sử và giúp hiểu bài học sách giáo khoa hơn."
+                    "level": "B1, B2",
+                    "example_en": "Visiting historical sites helps young people improve their historical knowledge.",
+                    "example_vi": "Tham quan di tích lịch sử giúp giới trẻ nâng cao kiến thức lịch sử."
                   },
                   {
-                    "en": "practical experiences / remember information",
-                    "vi": "trải nghiệm thực tế / ghi nhớ thông tin",
+                    "en": "historical figures",
+                    "vi": "nhân vật lịch sử",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Practical experiences help students remember historical information longer.",
-                    "example_vi": "Trải nghiệm thực tế giúp học sinh ghi nhớ thông tin lịch sử lâu hơn."
+                    "level": "B1, B2",
+                    "example_en": "Students learn more vividly about historical figures at local museums.",
+                    "example_vi": "Học sinh hiểu sinh động hơn về các nhân vật lịch sử tại bảo tàng địa phương."
                   },
                   {
-                    "en": "national pride / previous generations / victories and achievements",
-                    "vi": "lòng tự hào dân tộc / các thế hệ trước / chiến công và thành tựu",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Learning about the victories and achievements of previous generations builds national pride.",
-                    "example_vi": "Tìm hiểu chiến công và thành tựu của các thế hệ trước bồi đắp lòng tự hào dân tộc."
-                  },
-                  {
-                    "en": "sacrifices / contributions / traditional values",
-                    "vi": "sự hy sinh / những đóng góp / các giá trị truyền thống",
+                    "en": "practical experiences",
+                    "vi": "trải nghiệm thực tế",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Understanding past sacrifices and contributions inspires youth to protect traditional values.",
-                    "example_vi": "Thấu hiểu sự hy sinh và đóng góp của thế hệ trước truyền cảm hứng bảo vệ giá trị truyền thống."
+                    "example_en": "Practical experiences help young learners remember historical facts longer.",
+                    "example_vi": "Những trải nghiệm thực tế giúp người học trẻ ghi nhớ kiến thức lịch sử lâu hơn."
                   },
                   {
-                    "en": "raise awareness / cultural preservation / future generations",
-                    "vi": "nâng cao nhận thức / bảo tồn văn hóa / thế hệ tương lai",
+                    "en": "remember information",
+                    "vi": "ghi nhớ thông tin",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visits raise awareness of cultural preservation for future generations.",
-                    "example_vi": "Chuyến tham quan nâng cao nhận thức về bảo tồn văn hóa cho các thế hệ tương lai."
+                    "level": "B1, B2",
+                    "example_en": "Seeing real exhibits makes it easier to remember information.",
+                    "example_vi": "Quan sát hiện vật thật giúp việc ghi nhớ thông tin trở nên dễ dàng hơn."
                   },
                   {
-                    "en": "protect historical sites / cause damage / cultural heritage",
-                    "vi": "bảo vệ di tích lịch sử / gây hư hại / di sản văn hóa",
-                    "type": "v.phr",
+                    "en": "textbook lessons",
+                    "vi": "bài học trong sách giáo khoa",
+                    "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Young people learn to protect historical sites, avoid causing damage, and preserve cultural heritage.",
-                    "example_vi": "Giới trẻ học cách bảo vệ di tích, tránh gây hư hại và gìn giữ di sản văn hóa."
+                    "example_en": "Field trips help students understand their textbook lessons more deeply.",
+                    "example_vi": "Các chuyến thực tế giúp học sinh hiểu sâu hơn bài học trong sách giáo khoa."
                   }
                 ]
               },
               {
-                "id": "effect_society",
-                "name": "ẢNH HƯỞNG TÍCH CỰC 04–05: DU LỊCH, VIỆC LÀM & BẢN SẮC XÃ HỘI",
-                "icon": "🏛️",
-                "badge": "Positive Effects (Society)",
+                "id": "effect_2",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 02: PHÁT TRIỂN LÒNG TỰ HÀO DÂN TỘC",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 02",
                 "items": [
                   {
-                    "en": "promote tourism / job opportunities / local businesses",
-                    "vi": "thúc đẩy du lịch / cơ hội việc làm / doanh nghiệp địa phương",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Visiting historical sites promotes tourism and creates job opportunities for local businesses.",
-                    "example_vi": "Tham quan di tích thúc đẩy du lịch và tạo cơ hội việc làm cho doanh nghiệp địa phương."
+                    "en": "national pride",
+                    "vi": "lòng tự hào dân tộc",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learning about national history helps young people develop a sense of national pride.",
+                    "example_vi": "Tìm hiểu lịch sử đất nước giúp giới trẻ phát triển lòng tự hào dân tộc."
                   },
                   {
-                    "en": "earn more money / transport services / tour guides",
-                    "vi": "kiếm thêm tiền / dịch vụ vận chuyển / hướng dẫn viên du lịch",
+                    "en": "previous generations",
+                    "vi": "các thế hệ trước",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Tourism boosts demand for hotels, transport services, and local tour guides.",
-                    "example_vi": "Du lịch tăng nhu cầu về khách sạn, dịch vụ vận chuyển và hướng dẫn viên du lịch."
+                    "level": "B1, B2",
+                    "example_en": "Monuments remind young citizens of the achievements of previous generations.",
+                    "example_vi": "Các tượng đài nhắc nhở thế hệ trẻ về thành tựu của các thế hệ trước."
+                  },
+                  {
+                    "en": "victories and achievements",
+                    "vi": "chiến công và thành tựu",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students feel proud when learning about past victories and achievements.",
+                    "example_vi": "Học sinh cảm thấy tự hào khi tìm hiểu về những chiến công và thành tựu trong quá khứ."
+                  },
+                  {
+                    "en": "sacrifices",
+                    "vi": "sự hy sinh",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Visits help young people understand the sacrifices made by their ancestors.",
+                    "example_vi": "Các chuyến tham quan giúp giới trẻ hiểu rõ sự hy sinh của cha ông đi trước."
+                  },
+                  {
+                    "en": "contributions",
+                    "vi": "những đóng góp",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Museums highlight the valuable contributions of national heroes.",
+                    "example_vi": "Bảo tàng tôn vinh những đóng góp quý giá của các vị anh hùng dân tộc."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young visitors become more aware of the need to protect traditional values.",
+                    "example_vi": "Người trẻ nâng cao ý thức về sự cần thiết phải gìn giữ các giá trị truyền thống."
+                  }
+                ]
+              },
+              {
+                "id": "effect_3",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 03: NÂNG CAO NHẬN THỨC BẢO TỒN VĂN HÓA",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 03",
+                "items": [
+                  {
+                    "en": "raise awareness",
+                    "vi": "nâng cao nhận thức",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Historical visits raise young people's awareness of cultural preservation.",
+                    "example_vi": "Tham quan di tích nâng cao nhận thức của giới trẻ về việc bảo tồn văn hóa."
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cultural preservation is essential for protecting national identity.",
+                    "example_vi": "Bảo tồn văn hóa là điều thiết yếu để giữ gìn bản sắc dân tộc."
+                  },
+                  {
+                    "en": "future generations",
+                    "vi": "các thế hệ tương lai",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "We need to protect ancient buildings for future generations.",
+                    "example_vi": "Chúng ta cần bảo vệ các công trình cổ cho các thế hệ tương lai."
+                  },
+                  {
+                    "en": "protect historical sites",
+                    "vi": "bảo vệ di tích lịch sử",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students learn how to protect historical sites during school trips.",
+                    "example_vi": "Học sinh học cách bảo vệ di tích lịch sử trong các chuyến tham quan."
+                  },
+                  {
+                    "en": "cause damage",
+                    "vi": "gây hư hại",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Visitors should avoid actions that cause damage to ancient structures.",
+                    "example_vi": "Du khách nên tránh những hành vi gây hư hại cho các công trình cổ."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Young volunteers can join programs to protect cultural heritage.",
+                    "example_vi": "Các tình nguyện viên trẻ có thể tham gia chương trình bảo tồn di sản văn hóa."
+                  }
+                ]
+              },
+              {
+                "id": "effect_4",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 04: THÚC ĐẨY DU LỊCH VÀ TẠO VIỆC LÀM",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 04",
+                "items": [
+                  {
+                    "en": "promote tourism",
+                    "vi": "thúc đẩy du lịch",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Famous historical landmarks help promote tourism across the country.",
+                    "example_vi": "Các di tích lịch sử nổi tiếng giúp thúc đẩy du lịch trên cả nước."
+                  },
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Growing visitor numbers create more job opportunities for local residents.",
+                    "example_vi": "Lượng du khách tăng cao tạo thêm nhiều cơ hội việc làm cho người dân địa phương."
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Local businesses earn more revenue when more tourists visit the area.",
+                    "example_vi": "Các doanh nghiệp địa phương tăng doanh thu khi có nhiều du khách ghé thăm."
+                  },
+                  {
+                    "en": "transport services",
+                    "vi": "dịch vụ vận chuyển",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Tourism activities increase the demand for hotels and transport services.",
+                    "example_vi": "Các hoạt động du lịch làm tăng nhu cầu về khách sạn và dịch vụ vận chuyển."
+                  },
+                  {
+                    "en": "tour guides",
+                    "vi": "hướng dẫn viên du lịch",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many young people work as tour guides at heritage destinations.",
+                    "example_vi": "Nhiều bạn trẻ làm việc với vai trò hướng dẫn viên du lịch tại các điểm di sản."
                   },
                   {
                     "en": "earn extra income",
                     "vi": "kiếm thêm thu nhập",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Local residents can earn extra income by selling souvenirs and providing visitor services.",
-                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập từ bán sản phẩm và dịch vụ cho du khách."
-                  },
+                    "example_en": "Local people can earn extra income by providing services for visitors.",
+                    "example_vi": "Người dân địa phương có thể kiếm thêm thu nhập nhờ cung cấp dịch vụ cho du khách."
+                  }
+                ]
+              },
+              {
+                "id": "effect_5",
+                "name": "ẢNH HƯỞNG TÍCH CỰC 05: BẢO TỒN BẢN SẮC VĂN HÓA VÀ GẮN KẾT XÃ HỘI",
+                "icon": "✨",
+                "badge": "Ảnh hưởng tích cực 05",
+                "items": [
                   {
-                    "en": "cultural identity / social connections / local traditions",
-                    "vi": "bản sắc văn hóa / sự gắn kết xã hội / truyền thống địa phương",
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Heritage visits help preserve cultural identity, local traditions, and social connections.",
-                    "example_vi": "Tham quan di sản giúp bảo tồn bản sắc văn hóa, truyền thống địa phương và gắn kết xã hội."
+                    "level": "B1, B2",
+                    "example_en": "Visiting historical sites helps preserve a nation's cultural identity.",
+                    "example_vi": "Tham quan di tích lịch sử góp phần bảo tồn bản sắc văn hóa dân tộc."
                   },
                   {
-                    "en": "pass something on to / younger generations / share experiences",
-                    "vi": "truyền lại cho / thế hệ trẻ / chia sẻ trải nghiệm",
+                    "en": "social connections",
+                    "vi": "sự gắn kết xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Community heritage events help strengthen social connections.",
+                    "example_vi": "Các sự kiện di sản cộng đồng giúp tăng cường sự gắn kết xã hội."
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Heritage visits help residents understand and value local traditions.",
+                    "example_vi": "Các chuyến tham quan di sản giúp người dân hiểu và trân trọng truyền thống địa phương."
+                  },
+                  {
+                    "en": "pass something on to",
+                    "vi": "truyền lại cho",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Historical sites pass cultural values on to younger generations as families share experiences together.",
-                    "example_vi": "Di tích lịch sử truyền lại giá trị văn hóa cho thế hệ trẻ khi gia đình cùng chia sẻ trải nghiệm."
+                    "example_en": "Historical sites help pass cultural values on to younger generations.",
+                    "example_vi": "Các di tích lịch sử giúp truyền lại những giá trị văn hóa cho thế hệ trẻ."
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "thế hệ trẻ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Preserving monuments keeps history alive for younger generations.",
+                    "example_vi": "Gìn giữ di tích giúp lịch sử sống mãi với thế hệ trẻ."
+                  },
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ trải nghiệm",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Group visits allow families and communities to learn and share experiences together.",
+                    "example_vi": "Những chuyến tham quan chung cho phép gia đình và cộng đồng cùng học hỏi, chia sẻ trải nghiệm."
                   }
                 ]
               }
@@ -299704,7 +301240,7 @@ const ESSAY_DATA = [
             "collocation_groups": [
               {
                 "id": "view1_inspire",
-                "name": "VIEW 01: TRUYỀN CẢM HỨNG & TẠO ĐỘNG LỰC",
+                "name": "VIEW 01: TRUYỀN CẢM HỨNG VÀ TẠO ĐỘNG LỰC",
                 "icon": "🌟",
                 "badge": "View 1",
                 "items": [
@@ -299712,7 +301248,7 @@ const ESSAY_DATA = [
                     "en": "share personal success",
                     "vi": "chia sẻ thành công cá nhân",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Sharing personal success on social media can motivate many young people.",
                     "example_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo động lực cho nhiều người trẻ."
                   },
@@ -299720,41 +301256,65 @@ const ESSAY_DATA = [
                     "en": "inspire and motivate others",
                     "vi": "truyền cảm hứng và động lực cho người khác",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Positive posts can inspire and motivate others to pursue their goals.",
-                    "example_vi": "Các bài đăng tích cực có thể truyền cảm hứng và động lực cho người khác theo đuổi mục tiêu."
+                    "example_vi": "Những bài đăng tích cực có thể truyền cảm hứng và động lực cho người khác theo đuổi mục tiêu."
                   },
                   {
                     "en": "pursue one's goals",
                     "vi": "theo đuổi mục tiêu",
                     "type": "v.phr",
-                    "level": "B1",
+                    "level": "B1, B2",
                     "example_en": "Encouraging stories help people pursue their goals with confidence.",
                     "example_vi": "Những câu chuyện tích cực giúp mọi người tự tin theo đuổi mục tiêu."
                   },
                   {
-                    "en": "success stories / learn from experience",
-                    "vi": "những câu chuyện thành công / học hỏi từ kinh nghiệm",
+                    "en": "success stories",
+                    "vi": "những câu chuyện thành công",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "People can read success stories and learn from others' practical experience.",
-                    "example_vi": "Mọi người có thể đọc câu chuyện thành công và học hỏi từ kinh nghiệm thực tế của người khác."
+                    "level": "B1, B2",
+                    "example_en": "Success stories encourage students to work harder in their studies.",
+                    "example_vi": "Những câu chuyện thành công khuyến khích học sinh nỗ lực hơn trong học tập."
                   },
                   {
-                    "en": "personal achievements / overcome difficulties",
-                    "vi": "thành tựu cá nhân / vượt qua khó khăn",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Stories about personal achievements and overcoming difficulties encourage persistence.",
-                    "example_vi": "Những câu chuyện về thành tựu cá nhân và vượt qua khó khăn khuyến khích sự kiên trì."
+                    "en": "learn from experience",
+                    "vi": "học hỏi từ kinh nghiệm",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Readers can learn from the practical experience of successful individuals.",
+                    "example_vi": "Người đọc có thể học hỏi từ kinh nghiệm thực tế của những người thành công."
                   },
                   {
-                    "en": "persistence / develop one's potential",
-                    "vi": "sự kiên trì / phát triển tiềm năng",
+                    "en": "personal achievements",
+                    "vi": "thành tựu cá nhân",
                     "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Shared personal achievements help others believe more in their abilities.",
+                    "example_vi": "Những thành tựu cá nhân được chia sẻ giúp người khác tin tưởng hơn vào khả năng của mình."
+                  },
+                  {
+                    "en": "overcome difficulties",
+                    "vi": "vượt qua khó khăn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Stories about overcoming difficulties inspire people not to give up easily.",
+                    "example_vi": "Những câu chuyện vượt qua khó khăn truyền động lực để mọi người không dễ dàng bỏ cuộc."
+                  },
+                  {
+                    "en": "persistence",
+                    "vi": "sự kiên trì",
+                    "type": "n",
                     "level": "B2",
-                    "example_en": "Persistence helps learners explore their abilities and develop their potential.",
-                    "example_vi": "Sự kiên trì giúp người học khám phá năng lực và phát triển tiềm năng của bản thân."
+                    "example_en": "Shared milestones show that persistence can lead to positive results.",
+                    "example_vi": "Những cột mốc được chia sẻ cho thấy sự kiên trì có thể mang lại kết quả tích cực."
+                  },
+                  {
+                    "en": "develop one's potential",
+                    "vi": "phát triển tiềm năng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Motivating content encourages users to explore and develop their potential.",
+                    "example_vi": "Nội dung truyền cảm hứng khuyến khích người dùng khám phá và phát triển tiềm năng."
                   },
                   {
                     "en": "create connections",
@@ -299768,57 +301328,105 @@ const ESSAY_DATA = [
               },
               {
                 "id": "view2_pressure",
-                "name": "VIEW 02: SO SÁNH KHÔNG LÀNH MẠNH & ÁP LỰC XÃ HỘI",
+                "name": "VIEW 02: SO SÁNH KHÔNG LÀNH MẠNH VÀ ÁP LỰC XÃ HỘI",
                 "icon": "⚠️",
                 "badge": "View 2",
                 "items": [
                   {
-                    "en": "unhealthy comparisons / social pressure",
-                    "vi": "sự so sánh không lành mạnh / áp lực xã hội",
+                    "en": "unhealthy comparisons",
+                    "vi": "sự so sánh không lành mạnh",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Posting achievements online can create unhealthy comparisons and social pressure.",
-                    "example_vi": "Đăng tải thành tựu trên mạng có thể tạo ra sự so sánh không lành mạnh và áp lực xã hội."
+                    "level": "B1, B2",
+                    "example_en": "Posting achievements online can encourage unhealthy comparisons.",
+                    "example_vi": "Đăng tải thành tựu trên mạng có thể tạo ra sự so sánh không lành mạnh."
                   },
                   {
-                    "en": "feel inferior / feel pressured",
-                    "vi": "cảm thấy tự ti, thấp kém / cảm thấy bị áp lực",
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Success posts often create heavy social pressure for young adults.",
+                    "example_vi": "Các bài đăng về thành công thường tạo ra áp lực xã hội lớn cho người trẻ."
+                  },
+                  {
+                    "en": "feel inferior",
+                    "vi": "cảm thấy tự ti, thấp kém",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Comparing themselves with others can make users feel inferior and pressured.",
-                    "example_vi": "So sánh bản thân với người khác có thể khiến người dùng cảm thấy tự ti và bị áp lực."
+                    "level": "B1, B2",
+                    "example_en": "People may compare their lives with others' success and feel inferior.",
+                    "example_vi": "Mọi người có thể so sánh bản thân với thành công của người khác và cảm thấy tự ti."
+                  },
+                  {
+                    "en": "feel pressured",
+                    "vi": "cảm thấy bị áp lực",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Seeing peers' milestones makes some users feel pressured to achieve the same.",
+                    "example_vi": "Nhìn thấy thành tựu của bạn bè khiến một số người cảm thấy áp lực phải đạt được điều tương tự."
                   },
                   {
                     "en": "unrealistic standards",
                     "vi": "những tiêu chuẩn không thực tế",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Success posts can push people to meet unrealistic standards.",
-                    "example_vi": "Những bài đăng thành công có thể thúc ép mọi người đạt những tiêu chuẩn không thực tế."
+                    "example_en": "Social media can push people to meet unrealistic standards.",
+                    "example_vi": "Mạng xã hội có thể thúc ép mọi người chạy theo những tiêu chuẩn không thực tế."
                   },
                   {
-                    "en": "lose confidence / fall behind others",
-                    "vi": "mất tự tin / tụt lại phía sau người khác",
+                    "en": "lose confidence",
+                    "vi": "mất tự tin",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Some people lose confidence because they think they are falling behind others.",
-                    "example_vi": "Một số người mất tự tin vì cho rằng bản thân đang tụt lại phía sau người khác."
+                    "example_en": "Constant comparison can cause young people to lose confidence in themselves.",
+                    "example_vi": "Sự so sánh liên tục có thể khiến người trẻ mất tự tin vào bản thân."
                   },
                   {
-                    "en": "seek recognition / public image / others' approval",
-                    "vi": "tìm kiếm sự công nhận / hình ảnh cá nhân / sự công nhận của người khác",
+                    "en": "fall behind others",
+                    "vi": "tụt lại phía sau người khác",
                     "type": "v.phr",
                     "level": "B2",
-                    "example_en": "Focusing too much on public image and others' approval makes people seek recognition endlessly.",
-                    "example_vi": "Tập trung quá mức vào hình ảnh cá nhân và sự công nhận của người khác khiến người ta chạy theo sự công nhận."
+                    "example_en": "Some users feel anxious because they believe they are falling behind others.",
+                    "example_vi": "Một số người lo lắng vì cho rằng mình đang tụt lại phía sau người khác."
                   },
                   {
-                    "en": "mental health / anxiety and dissatisfaction",
-                    "vi": "sức khỏe tinh thần / sự lo âu và bất mãn",
+                    "en": "seek recognition",
+                    "vi": "tìm kiếm sự công nhận",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Some individuals seek recognition online instead of focusing on true goals.",
+                    "example_vi": "Một số người chạy theo sự công nhận trên mạng thay vì tập trung vào mục tiêu thực sự."
+                  },
+                  {
+                    "en": "public image",
+                    "vi": "hình ảnh cá nhân trước công chúng",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Frequent comparisons can cause anxiety and dissatisfaction and harm mental health.",
-                    "example_vi": "Sự so sánh thường xuyên có thể gây lo âu, bất mãn và ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                    "example_en": "People may focus too much on their public image on social media.",
+                    "example_vi": "Mọi người có thể tập trung quá mức vào hình ảnh cá nhân trên mạng xã hội."
+                  },
+                  {
+                    "en": "others' approval",
+                    "vi": "sự công nhận của người khác",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Chasing others' approval often distracts people from real life values.",
+                    "example_vi": "Chạy theo sự công nhận của người khác thường khiến ta quên đi giá trị thực của cuộc sống."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Frequent comparison can negatively affect people's mental health.",
+                    "example_vi": "Việc so sánh thường xuyên có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "anxiety and dissatisfaction",
+                    "vi": "sự lo âu và bất mãn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Constant social comparison can trigger anxiety and dissatisfaction.",
+                    "example_vi": "Sự so sánh liên tục có thể gây ra cảm giác lo âu và bất mãn."
                   }
                 ]
               }
@@ -305923,52 +307531,92 @@ const ESSAY_DATA = [
                 "badge": "View 1",
                 "items": [
                   {
-                    "en": "affordable / rental prices",
-                    "vi": "giá phải chăng / giá thuê",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Apartments often have more affordable purchase and rental prices.",
-                    "example_vi": "Căn hộ thường có giá mua và giá thuê hợp lý hơn."
+                    "en": "affordable",
+                    "vi": "có giá cả phải chăng",
+                    "type": "adj",
+                    "level": "B1, B2",
+                    "example_en": "Apartments are generally more affordable than private houses in big cities.",
+                    "example_vi": "Căn hộ thường có giá cả phải chăng hơn nhà riêng ở các thành phố lớn."
                   },
                   {
-                    "en": "central city areas / convenient location",
-                    "vi": "khu vực trung tâm thành phố / vị trí thuận tiện",
+                    "en": "rental prices",
+                    "vi": "giá thuê",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Apartments in central city areas offer a convenient location close to work.",
-                    "example_vi": "Căn hộ ở trung tâm thành phố có vị trí thuận tiện gần nơi làm việc."
+                    "level": "B1, B2",
+                    "example_en": "Apartments often have reasonable purchase and rental prices.",
+                    "example_vi": "Căn hộ thường có giá mua và giá thuê hợp lý."
                   },
                   {
-                    "en": "essential services / facilities",
-                    "vi": "dịch vụ thiết yếu / tiện ích, cơ sở vật chất",
+                    "en": "central city areas",
+                    "vi": "khu vực trung tâm thành phố",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Residents can access essential services and shared facilities such as gyms and pools.",
-                    "example_vi": "Cư dân dễ tiếp cận dịch vụ thiết yếu và tiện ích như phòng gym, hồ bơi."
+                    "level": "B2",
+                    "example_en": "Flats are much easier to afford in central city areas.",
+                    "example_vi": "Căn hộ dễ tiếp cận về giá hơn nhiều tại các khu vực trung tâm thành phố."
                   },
                   {
-                    "en": "security services / surveillance cameras",
-                    "vi": "dịch vụ an ninh / camera giám sát",
+                    "en": "convenient location",
+                    "vi": "vị trí thuận tiện",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Apartment buildings provide security services such as surveillance cameras and guards.",
-                    "example_vi": "Các khu chung cư cung cấp dịch vụ an ninh như camera giám sát và bảo vệ."
+                    "level": "B1, B2",
+                    "example_en": "A convenient location helps residents save daily travel time.",
+                    "example_vi": "Vị trí thuận tiện giúp cư dân tiết kiệm thời gian đi lại hằng ngày."
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Residents can easily access workplaces, schools, and essential services.",
+                    "example_vi": "Cư dân có thể dễ dàng tiếp cận nơi làm việc, trường học và các dịch vụ thiết yếu."
+                  },
+                  {
+                    "en": "facilities",
+                    "vi": "tiện ích, cơ sở vật chất",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Apartment buildings offer facilities such as gyms, pools, and supermarkets.",
+                    "example_vi": "Các khu chung cư cung cấp nhiều tiện ích như phòng gym, hồ bơi và siêu thị."
+                  },
+                  {
+                    "en": "security services",
+                    "vi": "dịch vụ an ninh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Residents benefit from round-the-clock security services and guards.",
+                    "example_vi": "Cư dân được hưởng các dịch vụ an ninh và đội ngũ bảo vệ."
+                  },
+                  {
+                    "en": "surveillance cameras",
+                    "vi": "camera giám sát",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Surveillance cameras help improve residents' safety in apartment buildings.",
+                    "example_vi": "Camera giám sát giúp tăng cường an toàn cho cư dân trong chung cư."
                   },
                   {
                     "en": "maintenance and repair",
                     "vi": "bảo trì và sửa chữa",
                     "type": "n.phr",
-                    "level": "B2",
+                    "level": "B1, B2",
                     "example_en": "Building management teams take care of the maintenance and repair of shared areas.",
-                    "example_vi": "Ban quản lý tòa nhà phụ trách bảo trì và sửa chữa các khu vực chung."
+                    "example_vi": "Ban quản lý tòa nhà phụ trách việc bảo trì và sửa chữa các khu vực chung."
                   },
                   {
-                    "en": "socialize / neighbours",
-                    "vi": "giao lưu, kết bạn / hàng xóm",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Living in an apartment gives residents opportunities to socialize with their neighbours.",
-                    "example_vi": "Sống trong chung cư tạo cơ hội cho cư dân giao lưu với hàng xóm."
+                    "en": "socialize",
+                    "vi": "giao lưu, kết bạn",
+                    "type": "v",
+                    "level": "B2",
+                    "example_en": "Apartment living gives residents opportunities to socialize in shared spaces.",
+                    "example_vi": "Sống trong chung cư tạo cơ hội cho cư dân giao lưu tại các không gian chung."
+                  },
+                  {
+                    "en": "neighbours",
+                    "vi": "hàng xóm",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Residents can build friendly relationships with their neighbours.",
+                    "example_vi": "Cư dân có thể xây dựng mối quan hệ thân thiện với hàng xóm."
                   }
                 ]
               },
@@ -305979,52 +307627,100 @@ const ESSAY_DATA = [
                 "badge": "View 2",
                 "items": [
                   {
-                    "en": "private house / living space",
-                    "vi": "nhà riêng / không gian sinh hoạt",
+                    "en": "private house",
+                    "vi": "nhà riêng",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Private houses typically provide more rooms and generous living space.",
+                    "level": "B1, B2",
+                    "example_en": "Living in a private house provides greater comfort and independence.",
+                    "example_vi": "Sống trong nhà riêng mang lại sự thoải mái và tự chủ cao hơn."
+                  },
+                  {
+                    "en": "living space",
+                    "vi": "không gian sinh hoạt",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Private houses typically offer more rooms and generous living space.",
                     "example_vi": "Nhà riêng thường có nhiều phòng và không gian sinh hoạt rộng rãi hơn."
                   },
                   {
-                    "en": "privacy / share common areas",
-                    "vi": "sự riêng tư / sử dụng chung các khu vực",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Residents enjoy greater privacy when they do not have to share common areas.",
-                    "example_vi": "Cư dân tận hưởng sự riêng tư cao hơn khi không phải dùng chung các khu vực sinh hoạt."
+                    "en": "privacy",
+                    "vi": "sự riêng tư",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Families can enjoy greater privacy in a separate house.",
+                    "example_vi": "Các gia đình có thể tận hưởng sự riêng tư cao hơn trong ngôi nhà riêng biệt."
                   },
                   {
-                    "en": "homeowners / decorate / renovation",
-                    "vi": "chủ nhà / trang trí / sự cải tạo, sửa chữa",
+                    "en": "share common areas",
+                    "vi": "sử dụng chung các khu vực",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "House residents do not have to share common areas like corridors or elevators.",
+                    "example_vi": "Cư dân nhà riêng không phải sử dụng chung các khu vực như hành lang hay thang máy."
+                  },
+                  {
+                    "en": "personal preferences",
+                    "vi": "sở thích cá nhân",
                     "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Homeowners can design rooms according to their personal preferences.",
+                    "example_vi": "Chủ nhà có thể thiết kế phòng ốc theo sở thích cá nhân."
+                  },
+                  {
+                    "en": "homeowners",
+                    "vi": "chủ nhà",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Homeowners enjoy full freedom over their property.",
+                    "example_vi": "Chủ nhà có toàn quyền tự do đối với ngôi nhà của mình."
+                  },
+                  {
+                    "en": "decorate",
+                    "vi": "trang trí",
+                    "type": "v",
+                    "level": "B1, B2",
+                    "example_en": "Families can freely decorate their home whenever they want.",
+                    "example_vi": "Các gia đình có thể tự do trang trí ngôi nhà bất cứ khi nào họ muốn."
+                  },
+                  {
+                    "en": "renovation",
+                    "vi": "sự cải tạo, sửa chữa",
+                    "type": "n",
                     "level": "B2",
                     "example_en": "Homeowners have full control over house decoration and renovation.",
-                    "example_vi": "Chủ nhà có toàn quyền quyết định cách trang trí và cải tạo ngôi nhà."
+                    "example_vi": "Chủ nhà có toàn quyền quyết định việc trang trí và cải tạo ngôi nhà."
                   },
                   {
-                    "en": "personal preferences / outdoor spaces",
-                    "vi": "sở thích cá nhân / không gian ngoài trời",
+                    "en": "outdoor spaces",
+                    "vi": "không gian ngoài trời",
                     "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Families can design outdoor spaces and gardens according to their personal preferences.",
-                    "example_vi": "Các gia đình có thể thiết kế không gian ngoài trời và sân vườn theo sở thích cá nhân."
+                    "level": "B1, B2",
+                    "example_en": "Gardens and outdoor spaces allow children to play safely.",
+                    "example_vi": "Sân vườn và không gian ngoài trời tạo điều kiện cho trẻ em vui chơi an toàn."
                   },
                   {
                     "en": "nearby households",
                     "vi": "các hộ gia đình lân cận",
                     "type": "n.phr",
                     "level": "B2",
-                    "example_en": "Living in a separate house helps avoid noise from nearby households.",
-                    "example_vi": "Sống trong nhà riêng giúp tránh tiếng ồn từ các hộ gia đình lân cận."
+                    "example_en": "Living in a private house reduces noise from nearby households.",
+                    "example_vi": "Sống trong nhà riêng giúp giảm tiếng ồn từ các hộ gia đình lân cận."
                   },
                   {
-                    "en": "keep pets / management rules",
-                    "vi": "nuôi thú cưng / quy định của ban quản lý",
+                    "en": "keep pets",
+                    "vi": "nuôi thú cưng",
                     "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Homeowners can keep pets without having to follow strict apartment management rules.",
-                    "example_vi": "Chủ nhà có thể nuôi thú cưng mà không phải tuân theo quy định chặt chẽ của ban quản lý chung cư."
+                    "level": "B2",
+                    "example_en": "Families can easily keep pets when living in a private house.",
+                    "example_vi": "Các gia đình có thể dễ dàng nuôi thú cưng khi sống trong nhà riêng."
+                  },
+                  {
+                    "en": "management rules",
+                    "vi": "quy định của ban quản lý",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Homeowners do not have to follow strict apartment management rules.",
+                    "example_vi": "Chủ nhà không phải tuân theo quá nhiều quy định của ban quản lý chung cư."
                   }
                 ]
               }
