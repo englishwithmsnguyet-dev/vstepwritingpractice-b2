@@ -11020,15 +11020,20 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
 
   // Class B212:
   // - Category 1 (TYPE 01): ALL topics have ALL steps (1..5) unlocked!
-  // - Category 2 (TYPE 02): ALL allowed topics (up to "CHỈ PHÂN TÍCH NGUYÊN NHÂN") have ALL steps (1..5) unlocked!
+  // - Category 2 (TYPE 02): ALL allowed topics (up to "CHỈ PHÂN TÍCH NGUYÊN NHÂN") have ALL steps (1..5) unlocked,
+  //   EXCEPT Topic #16 (Giới trẻ rời công ty để khởi nghiệp) & Topic #28 (Tội phạm mạng): Steps 1-3 unlocked, Steps 4 & 5 locked!
   // - Categories 3, 4: locked
   if (userClass === 'B212') {
     if (catId === 1 || String(catId) === '1') {
       return true; // All steps 1..5 unlocked for all topics in Category 1!
     }
     if (catId === 2 || String(catId) === '2') {
-      if (typeof isTopicAllowedForUser === 'function') {
-        return isTopicAllowedForUser(catId, topicId, topic);
+      if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
+        return false;
+      }
+      const tid = Number(topicId || (topic ? topic.id : 0));
+      if (tid === 16 || tid === 28) {
+        return stepKey !== 'write' && stepKey !== 'model';
       }
       return true;
     }
