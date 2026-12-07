@@ -44,6 +44,10 @@ i.fa, i.fa-solid, i.fa-regular, i.fa-brands {
               rgba(11, 15, 25, 0.84) !important;
   backdrop-filter: blur(12px) !important;
   -webkit-backdrop-filter: blur(12px) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  align-items: flex-start !important;
+  padding: 1rem !important;
 }
 
 .login-card-custom,
@@ -212,6 +216,94 @@ i.fa, i.fa-solid, i.fa-regular, i.fa-brands {
   transform: translateY(-2px) !important;
   box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45) !important;
   filter: brightness(1.06) !important;
+}
+
+/* Compact login card automatically on laptop / shorter screens so the submit button is always visible */
+@media (max-height: 860px) {
+  .login-card-custom,
+  [data-theme="dark"] .login-card-custom,
+  [data-theme="light"] .login-card-custom {
+    padding: 1.35rem 1.85rem 1.25rem 1.85rem !important;
+    border-radius: 22px !important;
+  }
+  .login-teacher-avatar-wrap {
+    margin-bottom: 0.55rem !important;
+  }
+  .login-teacher-halo {
+    width: 76px !important;
+    height: 76px !important;
+  }
+  .login-teacher-badge {
+    margin-top: 0.35rem !important;
+    font-size: 0.66rem !important;
+    padding: 0.18rem 0.7rem !important;
+  }
+  .login-brand-tag {
+    font-size: 0.85rem !important;
+    margin-bottom: 0.15rem !important;
+  }
+  .login-course-title {
+    font-size: 0.94rem !important;
+    margin-bottom: 0.45rem !important;
+  }
+  .login-title-custom,
+  [data-theme="dark"] .login-title-custom,
+  [data-theme="light"] .login-title-custom {
+    font-size: 1.28rem !important;
+    margin-bottom: 0.85rem !important;
+    line-height: 1.22 !important;
+  }
+  .input-group-custom {
+    margin-bottom: 0.65rem !important;
+  }
+  .input-group-custom label,
+  [data-theme="dark"] .input-group-custom label,
+  [data-theme="light"] .input-group-custom label {
+    font-size: 0.75rem !important;
+    margin-bottom: 0.25rem !important;
+  }
+  .input-group-custom input,
+  [data-theme="dark"] .input-group-custom input,
+  [data-theme="light"] .input-group-custom input {
+    padding: 0.62rem 0.95rem !important;
+    font-size: 0.92rem !important;
+  }
+  .btn-login-custom {
+    padding: 0.74rem !important;
+    font-size: 0.96rem !important;
+    margin-top: 0.25rem !important;
+  }
+  .login-footer-signature {
+    margin-top: 0.75rem !important;
+    padding-top: 0.65rem !important;
+    font-size: 0.78rem !important;
+  }
+}
+
+@media (max-height: 640px) {
+  .login-card-custom,
+  [data-theme="dark"] .login-card-custom,
+  [data-theme="light"] .login-card-custom {
+    padding: 1rem 1.5rem 0.95rem 1.5rem !important;
+  }
+  .login-teacher-halo {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .login-title-custom,
+  [data-theme="dark"] .login-title-custom,
+  [data-theme="light"] .login-title-custom {
+    font-size: 1.12rem !important;
+    margin-bottom: 0.65rem !important;
+  }
+  .input-group-custom {
+    margin-bottom: 0.5rem !important;
+  }
+  .input-group-custom input,
+  [data-theme="dark"] .input-group-custom input,
+  [data-theme="light"] .input-group-custom input {
+    padding: 0.52rem 0.85rem !important;
+  }
 }
 
 /* ==========================================================================
