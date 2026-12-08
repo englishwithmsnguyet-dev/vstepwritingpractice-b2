@@ -644,140 +644,783 @@
     if (modal) modal.classList.remove('active');
   };
 
-  const MASTER_ESSAY_OUTLINES = {
-    1: {
-      title: 'DẠNG 1: ADVANTAGES & DISADVANTAGES (LỢI ÍCH & TÁC HẠI)',
+  function detectMasterOutlineKey(catId, topic) {
+    if (catId === 3) return 'opinion';
+    if (catId === 4) return 'discussion';
+    if (catId === 1) {
+      if (topic) {
+        if (typeof getTopicSubtypeLabel === 'function') {
+          if (getTopicSubtypeLabel(topic, 1) === 'CHỈ PHÂN TÍCH THUẬN LỢI') return 'adv_only';
+        }
+        const p = (topic.prompt || '').toLowerCase();
+        if (topic.type === 'benefits_only' || ((p.includes('advantages of') || p.includes('benefits of') || p.includes('importance of')) && !p.includes('and disadvantages') && !p.includes('and drawbacks'))) {
+          return 'adv_only';
+        }
+      }
+      return 'adv_disadv';
+    }
+    if (catId === 2) {
+      if (topic && typeof getTopicSubtypeLabel === 'function') {
+        const sub = getTopicSubtypeLabel(topic, 2);
+        if (sub === 'NGUYÊN NHÂN & GIẢI PHÁP') return 'causes_solutions';
+        if (sub === 'NGUYÊN NHÂN & ẢNH HƯỞNG') return 'causes_effects';
+        if (sub === 'ẢNH HƯỞNG & GIẢI PHÁP') return 'effects_solutions';
+        if (sub === 'CHỈ PHÂN TÍCH NGUYÊN NHÂN') return 'causes_only';
+        if (sub === 'CHỈ PHÂN TÍCH ẢNH HƯỞNG') return 'effects_only';
+        if (sub === 'CHỈ PHÂN TÍCH GIẢI PHÁP') return 'solutions_only';
+      }
+      return 'causes_solutions';
+    }
+    return 'adv_disadv';
+  }
+
+  const MASTER_ESSAY_OUTLINES_B1 = {
+    adv_disadv: {
+      title: 'DẠNG 1 (B1): THUẬN LỢI & BẤT LỢI',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Thuận lợi – Thân bài 2: Bất lợi – Kết bài), tối thiểu <strong>250 từ</strong>. Chuẩn B1: mỗi thuận lợi/bất lợi gồm <strong>1 luận điểm + 1 luận cứ đầy đặn</strong> (tránh dùng mệnh đề quan hệ phức tạp).',
       blocks: [
         {
-          heading: '1. Introduction (Mở bài — 2 đến 3 câu)',
+          heading: '1. MỞ BÀI (INTRODUCTION)',
           items: [
-            'Giới thiệu chung về xu hướng/chủ đề: <span class="master-outline-phrase">In recent years, [Chủ đề] has become increasingly popular in modern society.</span>',
-            'Nêu khái quát hai mặt: <span class="master-outline-phrase">Although it brings several clear benefits, there are also some noticeable drawbacks.</span>',
-            'Câu định hướng bài viết: <span class="master-outline-phrase">This essay will discuss both the advantages and disadvantages of this trend.</span>'
+            'Giới thiệu chủ đề: <span class="master-outline-phrase">In recent years, [chủ đề] has become more common in modern society.</span>',
+            'Khẳng định 2 mặt lợi & hại: <span class="master-outline-phrase">Although it has some benefits, there are also some drawbacks.</span>',
+            'Mục đích bài viết: <span class="master-outline-phrase">This essay will discuss both its advantages and disadvantages.</span>'
           ]
         },
         {
-          heading: '2. Body Paragraph 1 — Advantages (Lợi ích — 5 đến 6 câu)',
+          heading: '2. THÂN BÀI 1 — THUẬN LỢI (ADVANTAGES)',
           items: [
-            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">On the one hand, [Chủ đề] offers several significant advantages.</span>',
-            'Lợi ích 1 + Giải thích/Ví dụ: <span class="master-outline-phrase">One major benefit is that ... This is because ... / For example, ...</span>',
-            'Lợi ích 2 + Giải thích: <span class="master-outline-phrase">Another important advantage is that ... As a result, ...</span>'
+            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">On the one hand, [chủ đề] has several advantages.</span>',
+            'Lợi ích 1: <span class="master-outline-phrase">One major benefit is that [lợi ích 1 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].',
+            'Lợi ích 2: <span class="master-outline-phrase">Another positive aspect is that [lợi ích 2 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].',
+            'Lợi ích 3: <span class="master-outline-phrase">A further good point is that [lợi ích 3 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].'
           ]
         },
         {
-          heading: '3. Body Paragraph 2 — Disadvantages (Tác hại/Hạn chế — 5 đến 6 câu)',
+          heading: '3. THÂN BÀI 2 — BẤT LỢI (DISADVANTAGES)',
           items: [
-            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">On the other hand, there are also some disadvantages that need to be considered.</span>',
-            'Hạn chế 1 + Giải thích/Ví dụ: <span class="master-outline-phrase">The first drawback is that ... For instance, ...</span>',
-            'Hạn chế 2 + Giải thích: <span class="master-outline-phrase">In addition, another concern is that ... Consequently, ...</span>'
+            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">On the other hand, there are also several disadvantages.</span>',
+            'Bất lợi 1: <span class="master-outline-phrase">One possible drawback is that [bất lợi 1 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].',
+            'Bất lợi 2: <span class="master-outline-phrase">Another negative aspect is that [bất lợi 2 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].',
+            'Bất lợi 3: <span class="master-outline-phrase">A further problem is that [bất lợi 3 – mệnh đề].</span> → [1 luận cứ giải thích / kết quả trọn vẹn].'
           ]
         },
         {
-          heading: '4. Conclusion (Kết bài — 2 câu)',
+          heading: '4. KẾT BÀI (CONCLUSION)',
           items: [
-            'Tóm tắt 2 mặt & khẳng định lại: <span class="master-outline-phrase">In conclusion, [Chủ đề] has both positive and negative effects.</span>',
-            'Khuyến nghị/Nhận định chung: <span class="master-outline-phrase">Therefore, people should make good use of its benefits while taking steps to minimize its drawbacks.</span>'
+            'Khẳng định lại 2 mặt: <span class="master-outline-phrase">In conclusion, [chủ đề] has both advantages and disadvantages.</span>',
+            'Nhận xét chung: <span class="master-outline-phrase">These points show that it has different effects on people’s lives.</span>',
+            'Câu chốt lời khuyên: <span class="master-outline-phrase">Therefore, it is important to consider both sides before making a decision.</span>'
           ]
         }
       ]
     },
-    2: {
-      title: 'DẠNG 2: CAUSES, EFFECTS & SOLUTIONS (NGUYÊN NHÂN – HỆ QUẢ – GIẢI PHÁP)',
+    adv_only: {
+      title: 'DẠNG 1 (B1): CHỈ PHÂN TÍCH THUẬN LỢI',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi đoạn thân bài triển khai <strong>1 luận điểm + 3 luận cứ</strong> (Lý giải → Chi tiết/Ví dụ → Kết quả).',
       blocks: [
         {
-          heading: '1. Introduction (Mở bài — 2 đến 3 câu)',
+          heading: '1. MỞ BÀI (INTRODUCTION)',
           items: [
-            'Giới thiệu vấn đề: <span class="master-outline-phrase">In recent years, [Vấn đề] has become a growing concern in many parts of the world.</span>',
-            'Nêu tác động chung: <span class="master-outline-phrase">This issue affects both individuals and society in various ways.</span>',
-            'Câu định hướng: <span class="master-outline-phrase">This essay will examine the main causes/effects of this problem and suggest some practical solutions.</span>'
+            'Dẫn dắt chủ đề: <span class="master-outline-phrase">In recent years, [chủ đề] has become more common in modern society.</span>',
+            'Góc nhìn tích cực: <span class="master-outline-phrase">Many people see this as a positive development.</span>',
+            'Mục đích bài viết: <span class="master-outline-phrase">This essay will discuss its main advantages.</span>'
           ]
         },
         {
-          heading: '2. Body Paragraph 1 — Causes / Effects (Nguyên nhân hoặc Hệ quả)',
+          heading: '2. THÂN BÀI 1 — LỢI ÍCH 1',
           items: [
-            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">There are several major reasons for [Vấn đề] / [Vấn đề] leads to several serious consequences.</span>',
-            'Ý 1 + Giải thích: <span class="master-outline-phrase">One primary cause/effect is that ... This is mainly because ...</span>',
-            'Ý 2 + Ví dụ: <span class="master-outline-phrase">Another significant factor/impact is that ... For example, ...</span>'
+            'Câu mở đoạn: <span class="master-outline-phrase">One main advantage is that [lợi ích 1 – mệnh đề].</span> → [Luận cứ 1: Lý giải] → [Luận cứ 2: Chi tiết/Ví dụ] → [Luận cứ 3: Kết quả].'
           ]
         },
         {
-          heading: '3. Body Paragraph 2 — Solutions / Effects (Giải pháp hoặc Hệ quả)',
+          heading: '3. THÂN BÀI 2 — LỢI ÍCH 2',
           items: [
-            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">To tackle this issue effectively, several practical measures should be taken.</span>',
-            'Giải pháp 1 (Chính phủ/Nhà trường): <span class="master-outline-phrase">Firstly, the government / schools should ... This would help ...</span>',
-            'Giải pháp 2 (Cá nhân/Gia đình): <span class="master-outline-phrase">Secondly, individuals also need to ... By doing so, ...</span>'
+            'Câu mở đoạn: <span class="master-outline-phrase">Another positive aspect is that [lợi ích 2 – mệnh đề].</span> → [Luận cứ 1: Lý giải] → [Luận cứ 2: Chi tiết/Ví dụ] → [Luận cứ 3: Kết quả].'
           ]
         },
         {
-          heading: '4. Conclusion (Kết bài — 2 câu)',
+          heading: '4. THÂN BÀI 3 — LỢI ÍCH 3',
           items: [
-            'Tóm tắt: <span class="master-outline-phrase">In conclusion, [Vấn đề] is caused by several factors and has serious impacts on society.</span>',
-            'Kêu gọi hành động: <span class="master-outline-phrase">However, if both authorities and individuals take timely action, this problem can be effectively reduced.</span>'
+            'Câu mở đoạn: <span class="master-outline-phrase">A further benefit is that [lợi ích 3 – mệnh đề].</span> → [Luận cứ 1: Lý giải] → [Luận cứ 2: Chi tiết/Ví dụ] → [Luận cứ 3: Kết quả].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Tóm tắt & khẳng định: <span class="master-outline-phrase">In conclusion, [chủ đề] offers several benefits. These advantages make it useful for many people. Overall, it is a positive development in modern society.</span>'
           ]
         }
       ]
     },
-    3: {
-      title: 'DẠNG 3: OPINION ESSAYS (ĐỒNG Ý HAY KHÔNG ĐỒNG Ý)',
+    causes_solutions: {
+      title: 'DẠNG 2 (B1): NGUYÊN NHÂN & GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Nguyên nhân – Thân bài 2: Giải pháp – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài triển khai 3 ý kèm luận cứ rõ ràng.',
       blocks: [
         {
-          heading: '1. Introduction (Mở bài — 2 đến 3 câu)',
+          heading: '1. MỞ BÀI (INTRODUCTION)',
           items: [
-            'Dẫn nhập chủ đề: <span class="master-outline-phrase">In recent years, the question of whether [Vấn đề] has attracted considerable attention.</span>',
-            'Nêu rõ quan điểm cá nhân: <span class="master-outline-phrase">From my perspective, I completely/partly agree (or disagree) with this opinion for several important reasons.</span>'
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will discuss its main causes and suggest possible solutions.</span>'
           ]
         },
         {
-          heading: '2. Body Paragraph 1 — Lý do ủng hộ quan điểm thứ nhất',
+          heading: '2. THÂN BÀI 1 — NGUYÊN NHÂN (CAUSES)',
           items: [
-            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">The first reason why I support this view is that ...</span>',
-            'Giải thích & Ví dụ cụ thể: <span class="master-outline-phrase">Specifically, ... For example, ... As a result, ...</span>'
+            'Câu chủ đề: <span class="master-outline-phrase">This problem can be caused by several factors.</span>',
+            'Nguyên nhân 1: <span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [luận cứ].',
+            'Nguyên nhân 2: <span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [luận cứ].',
+            'Nguyên nhân 3: <span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [luận cứ].'
           ]
         },
         {
-          heading: '3. Body Paragraph 2 — Lý do thứ hai (hoặc Nhượng bộ & Phản biện)',
+          heading: '3. THÂN BÀI 2 — GIẢI PHÁP (SOLUTIONS)',
           items: [
-            'Hướng 1 chiều (Hoàn toàn đồng ý/phản đối): <span class="master-outline-phrase">Another convincing reason is that ... Furthermore, ...</span>',
-            'Hướng cân bằng (Partly agree): <span class="master-outline-phrase">On the other hand, I also acknowledge that ... However, ...</span>'
+            'Câu chủ đề: <span class="master-outline-phrase">To solve this problem, several measures can be taken.</span>',
+            'Giải pháp 1: <span class="master-outline-phrase">One effective solution is to [giải pháp 1 – Vo].</span> → [luận cứ].',
+            'Giải pháp 2: <span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [luận cứ].',
+            'Giải pháp 3: <span class="master-outline-phrase">Finally, it is important to [giải pháp 3 – Vo].</span> → [luận cứ].'
           ]
         },
         {
-          heading: '4. Conclusion (Kết bài — 2 câu)',
+          heading: '4. KẾT BÀI (CONCLUSION)',
           items: [
-            'Khẳng định lại quan điểm: <span class="master-outline-phrase">In conclusion, for the reasons mentioned above, I firmly believe that ...</span>',
-            'Câu chốt: <span class="master-outline-phrase">It is important to maintain a balanced and practical approach to this issue.</span>'
+            'Khung kết bài: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.</span>'
           ]
         }
       ]
     },
-    4: {
-      title: 'DẠNG 4: DISCUSSION ESSAYS (THẢO LUẬN HAI QUAN ĐIỂM)',
+    causes_effects: {
+      title: 'DẠNG 2 (B1): NGUYÊN NHÂN & ẢNH HƯỞNG',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Nguyên nhân – Thân bài 2: Ảnh hưởng – Kết bài), tối thiểu <strong>250 từ</strong>.',
       blocks: [
         {
-          heading: '1. Introduction (Mở bài — 2 đến 3 câu)',
+          heading: '1. MỞ BÀI (INTRODUCTION)',
           items: [
-            'Paraphrase 2 luồng ý kiến: <span class="master-outline-phrase">Some people believe that [Quan điểm A], while others argue that [Quan điểm B].</span>',
-            'Câu định hướng & quan điểm: <span class="master-outline-phrase">This essay will discuss both perspectives before explaining why I lean towards [Quan điểm bạn chọn].</span>'
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will discuss its main causes and possible effects.</span>'
           ]
         },
         {
-          heading: '2. Body Paragraph 1 — Phân tích Quan điểm A',
+          heading: '2. THÂN BÀI 1 — NGUYÊN NHÂN (CAUSES)',
           items: [
-            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">On the one hand, there are understandable reasons why some people support [Quan điểm A].</span>',
-            'Lập luận 1 & 2: <span class="master-outline-phrase">Firstly, ... In addition, ... For instance, ...</span>'
+            'Câu chủ đề: <span class="master-outline-phrase">This problem can be caused by several factors.</span>',
+            'Nguyên nhân 1: <span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [luận cứ].',
+            'Nguyên nhân 2: <span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [luận cứ].',
+            'Nguyên nhân 3: <span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [luận cứ].'
           ]
         },
         {
-          heading: '3. Body Paragraph 2 — Phân tích Quan điểm B (+ Quan điểm cá nhân)',
+          heading: '3. THÂN BÀI 2 — ẢNH HƯỞNG (EFFECTS)',
           items: [
-            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">On the other hand, I agree with those who argue that [Quan điểm B].</span>',
-            'Lập luận 1 & 2: <span class="master-outline-phrase">The main reason is that ... Moreover, ... Therefore, ...</span>'
+            'Câu chủ đề: <span class="master-outline-phrase">This issue can lead to several negative effects.</span>',
+            'Ảnh hưởng 1: <span class="master-outline-phrase">One serious impact is that [ảnh hưởng 1 – mệnh đề].</span> → [luận cứ].',
+            'Ảnh hưởng 2: <span class="master-outline-phrase">Another consequence is that [ảnh hưởng 2 – mệnh đề].</span> → [luận cứ].',
+            'Ảnh hưởng 3: <span class="master-outline-phrase">A further problem is that [ảnh hưởng 3 – mệnh đề].</span> → [luận cứ].'
           ]
         },
         {
-          heading: '4. Conclusion (Kết bài — 2 câu)',
+          heading: '4. KẾT BÀI (CONCLUSION)',
           items: [
-            'Tóm tắt 2 quan điểm & chốt ý kiến cá nhân: <span class="master-outline-phrase">In conclusion, although both viewpoints have their own merits, I believe that [Quan điểm bạn chọn] is more reasonable/beneficial.</span>'
+            'Khung kết bài: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] has several causes and can lead to various negative effects. By understanding the causes and paying more attention to this problem, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.</span>'
+          ]
+        }
+      ]
+    },
+    effects_solutions: {
+      title: 'DẠNG 2 (B1): ẢNH HƯỞNG & GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Ảnh hưởng – Thân bài 2: Giải pháp – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will discuss its main effects and suggest possible solutions.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — ẢNH HƯỞNG (EFFECTS)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">This issue can lead to several negative effects.</span>',
+            'Ảnh hưởng 1: <span class="master-outline-phrase">One serious impact is that [ảnh hưởng 1 – mệnh đề].</span> → [luận cứ].',
+            'Ảnh hưởng 2: <span class="master-outline-phrase">Another consequence is that [ảnh hưởng 2 – mệnh đề].</span> → [luận cứ].',
+            'Ảnh hưởng 3: <span class="master-outline-phrase">A further problem is that [ảnh hưởng 3 – mệnh đề].</span> → [luận cứ].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — GIẢI PHÁP (SOLUTIONS)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">To solve this problem, several measures can be taken.</span>',
+            'Giải pháp 1: <span class="master-outline-phrase">One effective solution is to [giải pháp 1 – Vo].</span> → [luận cứ].',
+            'Giải pháp 2: <span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [luận cứ].',
+            'Giải pháp 3: <span class="master-outline-phrase">Finally, it is important to [giải pháp 3 – Vo].</span> → [luận cứ].'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khung kết bài: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] can lead to several negative effects and requires practical solutions. By applying suitable measures and paying more attention to this problem, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.</span>'
+          ]
+        }
+      ]
+    },
+    causes_only: {
+      title: 'DẠNG 2 (B1): CHỈ PHÂN TÍCH NGUYÊN NHÂN',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – 3 Thân bài riêng cho 3 nguyên nhân – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will discuss the main causes of this problem.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become increasingly common in many parts of the world. This trend has attracted considerable attention in modern society. This essay will discuss the main reasons for this trend.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — NGUYÊN NHÂN 1',
+          items: [
+            '<span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — NGUYÊN NHÂN 2',
+          items: [
+            '<span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — NGUYÊN NHÂN 3',
+          items: [
+            '<span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] is caused by several factors. By understanding these causes and taking appropriate action, people can help improve the situation in the future. These efforts can bring positive changes to both individuals and society.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] has become increasingly common for several reasons. By understanding these reasons, people can better understand the development of this trend. This trend may continue to affect different aspects of life in the future.</span>'
+          ]
+        }
+      ]
+    },
+    effects_only: {
+      title: 'DẠNG 2 (B1): CHỈ PHÂN TÍCH ẢNH HƯỞNG',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – 3 Thân bài riêng cho 3 ảnh hưởng – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will discuss its main negative effects.</span>',
+            'Xu hướng tích cực: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become an increasingly popular trend in many parts of the world. This trend has brought many benefits to both individuals and society. This essay will discuss its main positive effects.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — ẢNH HƯỞNG 1',
+          items: [
+            '<span class="master-outline-phrase">One major effect is that [ảnh hưởng 1 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — ẢNH HƯỞNG 2',
+          items: [
+            '<span class="master-outline-phrase">Another significant impact is that [ảnh hưởng 2 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — ẢNH HƯỞNG 3',
+          items: [
+            '<span class="master-outline-phrase">A further result is that [ảnh hưởng 3 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] can lead to several negative effects on both individuals and society. These effects can influence different areas of life. Therefore, it is important to pay more attention to this issue.</span>',
+            'Xu hướng tích cực: <span class="master-outline-phrase">In conclusion, [chủ đề – N/NP] can bring several positive effects to both individuals and society. These effects can have a positive impact on different areas of life. Therefore, it is important to recognize the benefits of this trend.</span>'
+          ]
+        }
+      ]
+    },
+    solutions_only: {
+      title: 'DẠNG 2 (B1): CHỈ PHÂN TÍCH GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – 3 Thân bài riêng cho 3 giải pháp – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Giải quyết vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề – N/NP] has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. This essay will suggest several practical solutions to this problem.</span>',
+            'Cải thiện / thúc đẩy lĩnh vực: <span class="master-outline-phrase">In today’s world, [chủ đề – N/NP] has become an important aspect of modern life. However, there are several ways to make improvements in this area. This essay will discuss several practical measures to achieve this goal.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — GIẢI PHÁP 1',
+          items: [
+            '<span class="master-outline-phrase">One effective solution is to [giải pháp 1 – Vo].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — GIẢI PHÁP 2',
+          items: [
+            '<span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — GIẢI PHÁP 3',
+          items: [
+            '<span class="master-outline-phrase">A further approach is to [giải pháp 3 – Vo].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Giải quyết vấn đề: <span class="master-outline-phrase">In conclusion, several practical solutions can help address this problem. By applying suitable measures, people can help improve the situation in the future. These efforts can bring positive changes to both individuals and society.</span>',
+            'Cải thiện lĩnh vực: <span class="master-outline-phrase">In conclusion, there are several practical ways to improve this area. By taking appropriate actions, individuals and society can achieve significant progress. These efforts can contribute to long-term development and bring lasting benefits to the community.</span>'
+          ]
+        }
+      ]
+    },
+    opinion: {
+      title: 'DẠNG 3 (B1): OPINION ESSAYS (TRÌNH BÀY QUAN ĐIỂM)',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Trình bày lập trường rõ ràng (Hoàn toàn đồng ý hoặc Hoàn toàn không đồng ý) với 3 lý do riêng biệt.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Giới thiệu vấn đề: <span class="master-outline-phrase">Nowadays, the idea that [quan điểm trong đề bài – mệnh đề] has become a common topic of discussion.</span>',
+            'Nêu quan điểm cá nhân: <span class="master-outline-phrase">From my perspective, I completely agree / disagree with this opinion for several important reasons.</span>',
+            'Định hướng bài viết: <span class="master-outline-phrase">This essay will present the main arguments supporting my viewpoint.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — LÝ DO 1',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">The first reason why I agree / disagree with this opinion is that [lý do 1 – mệnh đề].</span>',
+            'Phát triển 3–4 câu: Giải thích (<em>This is because... / In fact,...</em>) → Ví dụ (<em>For example,...</em>) → Kết quả (<em>As a result,... / Therefore,...</em>).'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — LÝ DO 2',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">Another important reason is that [lý do 2 – mệnh đề].</span>',
+            'Phát triển 3–4 câu bằng giải thích, ví dụ và kết quả cụ thể.'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — LÝ DO 3',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">A further reason supporting my viewpoint is that [lý do 3 – mệnh đề].</span>',
+            'Phát triển 3–4 câu nhấn mạnh tác động hoặc ý nghĩa của lý do cuối cùng.'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khẳng định lại quan điểm: <span class="master-outline-phrase">In conclusion, I strongly agree / disagree with the idea that [quan điểm trong đề bài – mệnh đề].</span>',
+            'Tổng kết lập luận: <span class="master-outline-phrase">The reasons above clearly explain why I support / oppose this viewpoint.</span>',
+            'Câu chốt lời khuyên: <span class="master-outline-phrase">Therefore, it is essential that [đối tượng] take this matter into consideration.</span>'
+          ]
+        }
+      ]
+    },
+    discussion: {
+      title: 'DẠNG 4 (B1): DISCUSSION ESSAYS (THẢO LUẬN 2 CHIỀU)',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Ý kiến 1 – Thân bài 2: Ý kiến 2 – Kết bài + Quan điểm cá nhân), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Dẫn nhập chủ đề: <span class="master-outline-phrase">Nowadays, [chủ đề] has become a common topic of discussion.</span>',
+            'Nêu 2 luồng quan điểm: <span class="master-outline-phrase">Some people believe that [ý kiến 1 – mệnh đề], while others argue that [ý kiến 2 – mệnh đề].</span>',
+            'Định hướng bài viết: <span class="master-outline-phrase">This essay will discuss both views and give my own opinion.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — PHÂN TÍCH Ý KIẾN 1',
+          items: [
+            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">On the one hand, it is argued that [ý kiến 1 – mệnh đề].</span>',
+            'Phát triển bằng các lập luận giải thích, ví dụ minh họa và kết quả cụ thể.'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — PHÂN TÍCH Ý KIẾN 2',
+          items: [
+            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">On the other hand, it is believed that [ý kiến 2 – mệnh đề].</span>',
+            'Phát triển quan điểm đối lập bằng lập luận, ví dụ và phân tích cân bằng.'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Tóm tắt 2 quan điểm: <span class="master-outline-phrase">In conclusion, both views have their own reasons.</span>',
+            'Nêu quan điểm cá nhân: <span class="master-outline-phrase">However, I believe that [quan điểm cá nhân – mệnh đề] because [lý do ngắn gọn – mệnh đề].</span>',
+            'Câu chốt: <span class="master-outline-phrase">Therefore, it is important that people consider both views carefully.</span>'
+          ]
+        }
+      ]
+    }
+  };
+
+  const MASTER_ESSAY_OUTLINES_B2 = {
+    adv_disadv: {
+      title: 'DẠNG 1 (B2): THUẬN LỢI & BẤT LỢI',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Advantages – Thân bài 2: Disadvantages – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài triển khai 2–3 luận điểm; mỗi luận điểm có <strong>2 luận cứ</strong> phân tích sâu sắc.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài chuẩn B2: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ / cụm danh từ] has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. This essay will examine both the advantages and disadvantages.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — ADVANTAGES (PHÂN TÍCH LỢI ÍCH)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">On the one hand, [chủ đề - danh từ / cụm danh từ] offers several advantages.</span>',
+            'Lợi ích 1: <span class="master-outline-phrase">One major benefit is that [lợi ích 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Lợi ích 2: <span class="master-outline-phrase">Another positive aspect is that [lợi ích 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Lợi ích 3: <span class="master-outline-phrase">A further advantage to consider is that [lợi ích 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — DISADVANTAGES (PHÂN TÍCH BẤT LỢI)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">On the other hand, there are some disadvantages that should be considered.</span>',
+            'Bất lợi 1: <span class="master-outline-phrase">One possible drawback is that [bất lợi 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Bất lợi 2: <span class="master-outline-phrase">Another negative aspect is that [bất lợi 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Bất lợi 3: <span class="master-outline-phrase">A further concern is that [bất lợi 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khung kết bài chuẩn B2: <span class="master-outline-phrase">In conclusion, [chủ đề - danh từ / cụm danh từ] has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.</span>'
+          ]
+        }
+      ]
+    },
+    adv_only: {
+      title: 'DẠNG 1 (B2): CHỈ PHÂN TÍCH THUẬN LỢI',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài phát triển sâu 1 lợi ích với <strong>3–4 luận cứ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài chuẩn B2: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ / cụm danh từ] has become increasingly prevalent in modern society. This has led to a range of benefits across different contexts. This essay will focus on the main advantages associated with it.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — LỢI ÍCH 1',
+          items: [
+            '<span class="master-outline-phrase">One major benefit is that [lợi ích 1 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3] → [Luận cứ 4].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — LỢI ÍCH 2',
+          items: [
+            '<span class="master-outline-phrase">Another positive aspect is that [lợi ích 2 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3] → [Luận cứ 4].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — LỢI ÍCH 3',
+          items: [
+            '<span class="master-outline-phrase">A further advantage is that [lợi ích 3 – mệnh đề].</span> → [Luận cứ 1] → [Luận cứ 2] → [Luận cứ 3] → [Luận cứ 4].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khung kết bài chuẩn B2: <span class="master-outline-phrase">In conclusion, [chủ đề - danh từ / cụm danh từ] offers several notable advantages. These benefits can have a positive influence on individuals and society in various ways. Overall, its positive contributions highlight the importance of [chủ đề - danh từ / cụm danh từ] in modern life.</span>'
+          ]
+        }
+      ]
+    },
+    causes_solutions: {
+      title: 'DẠNG 2 (B2): NGUYÊN NHÂN & GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Causes – Thân bài 2: Solutions – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi ý kèm 2 luận cứ rõ ràng.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. This essay will examine the main causes of this problem and propose practical solutions.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — CAUSES (NGUYÊN NHÂN)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">There are several factors that contribute to the development of this problem.</span>',
+            'Nguyên nhân 1: <span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Nguyên nhân 2: <span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Nguyên nhân 3: <span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — SOLUTIONS (GIẢI PHÁP)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">To address this problem, several practical solutions can be implemented.</span>',
+            'Giải pháp 1: <span class="master-outline-phrase">One effective solution is to [giải pháp 1 – Vo].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Giải pháp 2: <span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Giải pháp 3: <span class="master-outline-phrase">Finally, it is necessary to [giải pháp 3 – Vo].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Kết bài an toàn (khi ít thời gian): <span class="master-outline-phrase">In conclusion, [chủ đề] stems from several underlying factors and requires appropriate action. By tackling the main causes, it is possible to improve the current situation. This would help bring about positive changes in the long term.</span>',
+            'Kết bài ứng dụng (khi đủ thời gian): <span class="master-outline-phrase">In conclusion, [chủ đề] is primarily driven by [NN 1 - N/NP], [NN 2 - N/NP], and [NN 3 - N/NP]. To tackle this challenge, practical measures such as [GP 1 - V-ing], [GP 2 - V-ing], and [GP 3 - V-ing] should be implemented. These efforts would help improve the situation and bring about lasting benefits.</span>'
+          ]
+        }
+      ]
+    },
+    causes_effects: {
+      title: 'DẠNG 2 (B2): NGUYÊN NHÂN & ẢNH HƯỞNG',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Causes – Thân bài 2: Effects – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. This essay will examine the main causes of this problem and discuss its possible effects.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — CAUSES (NGUYÊN NHÂN)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">There are several factors that contribute to the development of this problem.</span>',
+            'Nguyên nhân 1: <span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Nguyên nhân 2: <span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Nguyên nhân 3: <span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — EFFECTS (ẢNH HƯỞNG)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">This situation can have several significant effects on individuals and society.</span>',
+            'Ảnh hưởng 1: <span class="master-outline-phrase">One negative effect is that [ảnh hưởng 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Ảnh hưởng 2: <span class="master-outline-phrase">Another serious impact is that [ảnh hưởng 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Ảnh hưởng 3: <span class="master-outline-phrase">A further consequence is that [ảnh hưởng 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Kết bài an toàn: <span class="master-outline-phrase">In conclusion, [chủ đề] stems from several underlying factors and can have negative effects on both individuals and society. Understanding these causes and their consequences is essential to addressing the problem effectively. Appropriate action can help improve the situation in the long term.</span>',
+            'Kết bài ứng dụng: <span class="master-outline-phrase">In conclusion, [chủ đề] is mainly caused by [NN 1], [NN 2], and [NN 3]. These factors can lead to several negative effects on individuals and society, including [AH 1], [AH 2], and [AH 3]. Understanding the link between these causes and their consequences is essential to addressing the problem in the long term.</span>'
+          ]
+        }
+      ]
+    },
+    effects_solutions: {
+      title: 'DẠNG 2 (B2): ẢNH HƯỞNG & GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Effects – Thân bài 2: Solutions – Kết bài), tối thiểu <strong>250 từ</strong>.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. This essay will examine the main effects of this problem and suggest possible solutions.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — EFFECTS (ẢNH HƯỞNG)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">This situation can have several significant effects on individuals and society.</span>',
+            'Ảnh hưởng 1: <span class="master-outline-phrase">One negative effect is that [ảnh hưởng 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Ảnh hưởng 2: <span class="master-outline-phrase">Another serious impact is that [ảnh hưởng 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Ảnh hưởng 3: <span class="master-outline-phrase">A further consequence is that [ảnh hưởng 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — SOLUTIONS (GIẢI PHÁP)',
+          items: [
+            'Câu chủ đề: <span class="master-outline-phrase">To address this problem, several practical solutions can be implemented.</span>',
+            'Giải pháp 1: <span class="master-outline-phrase">One effective solution is to [giải pháp 1 – Vo].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Giải pháp 2: <span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [luận cứ 1] → [luận cứ 2].',
+            'Giải pháp 3: <span class="master-outline-phrase">Finally, it is necessary to [giải pháp 3 – Vo].</span> → [luận cứ 1] → [luận cứ 2].'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Kết bài an toàn: <span class="master-outline-phrase">In conclusion, [chủ đề] can have several negative effects on individuals and society and requires practical solutions. Implementing appropriate measures is essential to addressing these consequences. This would help improve the situation in the long term.</span>',
+            'Kết bài ứng dụng: <span class="master-outline-phrase">In conclusion, [chủ đề] can lead to several negative consequences for both individuals and society, including [AH 1], [AH 2], and [AH 3]. To address these problems, practical measures such as [GP 1 - V-ing], [GP 2 - V-ing], and [GP 3 - V-ing] should be implemented. These efforts would help improve the situation and bring about positive changes in the long term.</span>'
+          ]
+        }
+      ]
+    },
+    causes_only: {
+      title: 'DẠNG 2 (B2): CHỈ PHÂN TÍCH NGUYÊN NHÂN',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài phân tích sâu 1 nguyên nhân với 3–4 luận cứ.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has attracted considerable attention due to its negative impact on individuals and society. This essay will examine the main causes of this problem.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become increasingly common in modern society. This trend has attracted considerable attention from the public. This essay will examine the main reasons behind this trend.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — NGUYÊN NHÂN 1',
+          items: [
+            '<span class="master-outline-phrase">One major cause is that [nguyên nhân 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — NGUYÊN NHÂN 2',
+          items: [
+            '<span class="master-outline-phrase">Another contributing factor is that [nguyên nhân 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — NGUYÊN NHÂN 3',
+          items: [
+            '<span class="master-outline-phrase">A further reason is that [nguyên nhân 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In conclusion, [chủ đề] can be attributed to several underlying factors. These causes help explain why this issue has become a serious concern for individuals and society. A clear understanding of these factors provides a better insight into the problem.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In conclusion, [chủ đề] can be explained by several underlying factors. These factors help clarify why this trend has emerged and become increasingly common. Understanding these reasons provides a clearer picture of this development.</span>'
+          ]
+        }
+      ]
+    },
+    effects_only: {
+      title: 'DẠNG 2 (B2): CHỈ PHÂN TÍCH ẢNH HƯỞNG',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài phân tích sâu 1 ảnh hưởng với 3–4 luận cứ.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. This essay will examine the main effects of this problem.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become increasingly common in modern society. This trend has attracted considerable attention from the public. This essay will examine the main effects of this trend.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — ẢNH HƯỞNG 1',
+          items: [
+            '<span class="master-outline-phrase">One major effect is that [ảnh hưởng 1 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — ẢNH HƯỞNG 2',
+          items: [
+            '<span class="master-outline-phrase">Another significant impact is that [ảnh hưởng 2 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — ẢNH HƯỞNG 3',
+          items: [
+            '<span class="master-outline-phrase">A further consequence is that [ảnh hưởng 3 – mệnh đề].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Vấn đề tiêu cực: <span class="master-outline-phrase">In conclusion, [chủ đề] can have several negative effects on both individuals and society. These consequences can affect various aspects of people\'s lives and should not be overlooked. Understanding these impacts provides a clearer picture of the seriousness of this issue.</span>',
+            'Xu hướng trung tính: <span class="master-outline-phrase">In conclusion, [chủ đề] can have several significant effects on individuals and society. These impacts can influence various aspects of people\'s lives in different ways. Understanding these effects provides a clearer picture of this development.</span>'
+          ]
+        }
+      ]
+    },
+    solutions_only: {
+      title: 'DẠNG 2 (B2): CHỈ PHÂN TÍCH GIẢI PHÁP',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Mỗi thân bài phân tích sâu 1 giải pháp với 3–4 luận cứ.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Giải quyết vấn đề tiêu cực: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. This essay will suggest several practical solutions to address this problem.</span>',
+            'Cải thiện / thúc đẩy phát triển: <span class="master-outline-phrase">In recent years, [chủ đề - danh từ/cụm danh từ] has become increasingly important in modern society. Achieving this goal requires appropriate measures and considerable effort. This essay will suggest several practical ways to achieve this goal.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — GIẢI PHÁP 1',
+          items: [
+            '<span class="master-outline-phrase">One effective step is to [giải pháp 1 – Vo].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — GIẢI PHÁP 2',
+          items: [
+            '<span class="master-outline-phrase">Another possible measure is to [giải pháp 2 – Vo].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — GIẢI PHÁP 3',
+          items: [
+            '<span class="master-outline-phrase">A further approach is to [giải pháp 3 – Vo].</span> → [luận cứ 1] → [luận cứ 2] → [luận cứ 3] → [luận cứ 4].'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Giải quyết vấn đề tiêu cực: <span class="master-outline-phrase">In conclusion, [chủ đề] can be addressed through several practical measures. Implementing these solutions can help reduce the negative effects of this problem and improve the current situation. Consistent efforts are essential to achieving long-term improvements.</span>',
+            'Cải thiện / thúc đẩy: <span class="master-outline-phrase">In conclusion, [chủ đề] can be [improved / promoted / protected / preserved] through several practical measures. These approaches can bring significant benefits to both individuals and society. Therefore, consistent efforts are essential to achieving long-term progress.</span>'
+          ]
+        }
+      ]
+    },
+    opinion: {
+      title: 'DẠNG 3 (B2): OPINION ESSAYS (TRÌNH BÀY QUAN ĐIỂM)',
+      rule: 'Bố cục chuẩn <strong>5 đoạn văn</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Thân bài 3 – Kết bài), tối thiểu <strong>250 từ</strong>. Trình bày lập trường rõ ràng (Hoàn toàn đồng ý hoặc Hoàn toàn không đồng ý) với 3 lý do phát triển sâu (4–6 câu mỗi thân bài).',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài chuẩn B2: <span class="master-outline-phrase">In recent years, the idea that [quan điểm trong đề bài – mệnh đề] has attracted considerable public attention and discussion. From my perspective, I completely agree / disagree with this opinion for several important reasons. This essay will present the main arguments supporting my viewpoint.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — LÝ DO 1',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">The first reason why I agree / disagree with this opinion is that [lý do 1 – mệnh đề].</span>',
+            'Phát triển 4–6 câu: Giải thích và làm rõ lý do bằng lập luận, ví dụ hoặc dẫn chứng thuyết phục.'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — LÝ DO 2',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">Another important reason is that [lý do 2 – mệnh đề].</span>',
+            'Phát triển 4–6 câu: Tiếp tục phân tích và mở rộng ý bằng giải thích hoặc ví dụ cụ thể.'
+          ]
+        },
+        {
+          heading: '4. THÂN BÀI 3 — LÝ DO 3',
+          items: [
+            'Câu mở đoạn: <span class="master-outline-phrase">A further reason supporting my viewpoint is that [lý do 3 – mệnh đề].</span>',
+            'Phát triển 4–6 câu: Phát triển lý do cuối cùng và nhấn mạnh tác động hoặc ý nghĩa của vấn đề.'
+          ]
+        },
+        {
+          heading: '5. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khung kết bài chuẩn B2: <span class="master-outline-phrase">In conclusion, I strongly agree / disagree with the idea that [quan điểm trong đề bài – mệnh đề]. The arguments presented above clearly explain why I support / oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.</span>'
+          ]
+        }
+      ]
+    },
+    discussion: {
+      title: 'DẠNG 4 (B2): DISCUSSION ESSAYS (THẢO LUẬN 2 CHIỀU)',
+      rule: 'Bố cục chuẩn <strong>4 đoạn văn</strong> (Mở bài – Thân bài 1: Ý kiến 1 – Thân bài 2: Ý kiến 2 – Kết bài + Quan điểm cá nhân), tối thiểu <strong>250 từ</strong>. Mỗi thân bài phân tích sâu khoảng 6–8 câu.',
+      blocks: [
+        {
+          heading: '1. MỞ BÀI (INTRODUCTION)',
+          items: [
+            'Khung mở bài chuẩn B2: <span class="master-outline-phrase">In recent years, [chủ đề] has become a subject of considerable debate. Some people believe that [ý kiến 1 – mệnh đề], while others argue that [ý kiến 2 – mệnh đề]. This essay will discuss both perspectives and present my personal viewpoint.</span>'
+          ]
+        },
+        {
+          heading: '2. THÂN BÀI 1 — PHÂN TÍCH Ý KIẾN 1',
+          items: [
+            'Câu chủ đề đoạn 1: <span class="master-outline-phrase">On the one hand, it is argued that [ý kiến 1 – mệnh đề].</span>',
+            'Phân tích và phát triển quan điểm thứ nhất bằng giải thích, ví dụ hoặc dẫn chứng phù hợp (khoảng 6–8 câu).'
+          ]
+        },
+        {
+          heading: '3. THÂN BÀI 2 — PHÂN TÍCH Ý KIẾN 2',
+          items: [
+            'Câu chủ đề đoạn 2: <span class="master-outline-phrase">On the other hand, it is believed that [ý kiến 2 – mệnh đề].</span>',
+            'Phân tích quan điểm đối lập bằng các lập luận và ví dụ phù hợp (khoảng 6–8 câu).'
+          ]
+        },
+        {
+          heading: '4. KẾT BÀI (CONCLUSION)',
+          items: [
+            'Khung kết bài chuẩn B2: <span class="master-outline-phrase">In conclusion, both sides of the argument present valid points. However, I personally believe that [quan điểm cá nhân – mệnh đề] because [lý do ngắn gọn – mệnh đề]. Therefore, people should carefully consider both perspectives before forming a final opinion.</span>'
           ]
         }
       ]
@@ -808,7 +1451,10 @@
     if (!modal || !bodyEl) return;
 
     const catId = (typeof currentCategory !== 'undefined' && currentCategory && currentCategory.id) ? currentCategory.id : 1;
-    const outline = MASTER_ESSAY_OUTLINES[catId] || MASTER_ESSAY_OUTLINES[1];
+    const topicObj = (typeof currentTopic !== 'undefined' && currentTopic) ? currentTopic : null;
+    const outlineKey = detectMasterOutlineKey(catId, topicObj);
+    const bank = PRO_IS_B2 ? MASTER_ESSAY_OUTLINES_B2 : MASTER_ESSAY_OUTLINES_B1;
+    const outline = bank[outlineKey] || bank.adv_disadv;
 
     if (titleEl) {
       titleEl.innerHTML = `<i class="fa-solid fa-graduation-cap" style="color: var(--accent-primary);"></i> ${outline.title}`;
@@ -816,8 +1462,8 @@
 
     bodyEl.innerHTML = `
       <div style="background: rgba(99, 102, 241, 0.08); border-left: 4px solid #6366f1; padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem; font-size: 0.86rem; line-height: 1.55;">
-        <strong><i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i> Quy tắc vàng viết Essay VSTEP (${PRO_LEVEL_LABEL}):</strong>
-        Chia bài thành đúng <strong>4 đoạn văn rõ ràng</strong> (Mở bài – Thân bài 1 – Thân bài 2 – Kết bài), tổng độ dài từ <strong>250 đến 320 từ</strong>, mỗi đoạn thân bài triển khai 2 luận điểm có giải thích hoặc ví dụ cụ thể.
+        <strong><i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i> Khung dàn ý chuẩn VSTEP (${PRO_LEVEL_LABEL} — Miss Nguyet):</strong>
+        ${outline.rule}
       </div>
       ${outline.blocks.map(b => `
         <div class="master-outline-block">
