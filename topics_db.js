@@ -331835,7 +331835,1809 @@ const ESSAY_DATA = [
         "title_vi": "Trẻ em có nên được phép sử dụng điện thoại ở trường học không?",
         "context": "Mobile phones have become an important part of everyday life and are widely used for communication, learning, and accessing information. As technology becomes more integrated into education, there is growing debate about whether students should be allowed to use mobile phones at school. Some people believe that mobile phones can support learning, improve safety, and help students organize their activities more effectively. Others argue that mobile phones distract students from their studies and reduce their concentration and academic performance.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Discuss Both Views]",
+        "context_vi": "Điện thoại di động đã trở thành một phần quan trọng trong đời sống hằng ngày và được sử dụng rộng rãi để liên lạc, học tập và tiếp cận thông tin. Khi công nghệ ngày càng gắn kết sâu hơn với giáo dục, ngày càng có nhiều tranh luận về việc học sinh có nên được phép sử dụng điện thoại ở trường hay không. Một số người tin rằng điện thoại có thể hỗ trợ học tập, nâng cao sự an toàn và giúp học sinh sắp xếp hoạt động hiệu quả hơn. Những người khác cho rằng điện thoại làm học sinh mất tập trung vào việc học và làm giảm sự tập trung cũng như kết quả học tập.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "whether students should be permitted to use mobile phones at school",
+            "vi": "liệu học sinh có nên được phép sử dụng điện thoại di động tại trường hay không"
+          },
+          {
+            "en": "allowing smartphones in classrooms versus banning them at school",
+            "vi": "cho phép dùng điện thoại thông minh trong lớp học so với việc cấm tại trường"
+          },
+          {
+            "en": "supporting active learning, quick communication, and effective time management",
+            "vi": "hỗ trợ học tập chủ động, liên lạc nhanh chóng và quản lý thời gian hiệu quả"
+          },
+          {
+            "en": "accessing online learning resources, educational applications, and digital calendars",
+            "vi": "tiếp cận tài nguyên học tập trực tuyến, ứng dụng giáo dục và lịch điện tử"
+          },
+          {
+            "en": "causing constant classroom distractions and lowering students' academic performance",
+            "vi": "gây mất tập trung liên tục trong lớp học và làm giảm kết quả học tập của học sinh"
+          },
+          {
+            "en": "leading to disciplinary problems, exam cheating, and privacy violations",
+            "vi": "dẫn đến các vấn đề kỷ luật, gian lận thi cử và xâm phạm quyền riêng tư"
+          },
+          {
+            "en": "striking a balance through clear school regulations and responsible phone use",
+            "vi": "tạo sự cân bằng thông qua quy định rõ ràng của nhà trường và sử dụng điện thoại có trách nhiệm"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 01: ĐIỆN THOẠI HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
+                "point_vi": "Điện thoại di động hỗ trợ học sinh trong quá trình học tập.",
+                "point_en": "Mobile phones support students in their learning process.",
+                "point_collocations": [
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể tìm kiếm thông tin và tài liệu học tập trên Internet. Các em có thể sử dụng từ điển trực tuyến để tra cứu từ mới. Điện thoại giúp học sinh hoàn thành một số bài tập và hoạt động học tập dễ dàng hơn.",
+                "evidence_en": "Students can search for information and learning materials on the Internet. They can use online dictionaries to look up new words. Mobile phones help students complete some exercises and learning activities more easily.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
+                    },
+                    {
+                      "en": "learning materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online dictionaries",
+                      "vi": "từ điển trực tuyến"
+                    },
+                    {
+                      "en": "look up new words",
+                      "vi": "tra cứu từ mới"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "active learning",
+                      "vi": "học tập chủ động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH VÀ ĐẢM BẢO AN TOÀN",
+                "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình và đảm bảo an toàn.",
+                "point_en": "Mobile phones help students communicate with their families and ensure their safety.",
+                "point_collocations": [
+                  {
+                    "en": "contact parents",
+                    "vi": "liên lạc với cha mẹ"
+                  },
+                  {
+                    "en": "ensure students' safety",
+                    "vi": "đảm bảo an toàn cho học sinh"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể gọi điện cho cha mẹ khi cần thiết. Cha mẹ có thể liên lạc với con khi có tình huống khẩn cấp. Điện thoại giúp học sinh cảm thấy an tâm hơn khi đi học hoặc tham gia các hoạt động ngoài trường.",
+                "evidence_en": "Students can call their parents when necessary. Parents can contact their children in emergencies. Mobile phones help students feel safer when going to school or taking part in activities outside school.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "call someone",
+                      "vi": "gọi điện cho ai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "contact parents",
+                      "vi": "liên lạc với cha mẹ"
+                    },
+                    {
+                      "en": "emergency situations",
+                      "vi": "tình huống khẩn cấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel safe",
+                      "vi": "cảm thấy an toàn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 03: GIÚP QUẢN LÝ THỜI GIAN VÀ HOẠT ĐỘNG CÁ NHÂN HIỆU QUẢ HƠN",
+                "point_vi": "Điện thoại giúp học sinh quản lý thời gian và các hoạt động cá nhân hiệu quả hơn.",
+                "point_en": "Mobile phones help students manage their time and personal activities more effectively.",
+                "point_collocations": [
+                  {
+                    "en": "manage time",
+                    "vi": "quản lý thời gian"
+                  },
+                  {
+                    "en": "personal activities",
+                    "vi": "hoạt động cá nhân"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể sử dụng lịch điện tử để ghi nhớ lịch học và bài tập. Các em có thể đặt báo thức để nhắc nhở bản thân về những nhiệm vụ quan trọng. Những công cụ này giúp học sinh sắp xếp công việc tốt hơn và tránh quên các nhiệm vụ.",
+                "evidence_en": "Students can use digital calendars to remember their class schedules and homework. They can set alarms to remind themselves of important tasks. These tools help students organize their work better and avoid forgetting tasks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital calendars",
+                      "vi": "lịch điện tử"
+                    },
+                    {
+                      "en": "class schedules",
+                      "vi": "lịch học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "set alarms",
+                      "vi": "đặt báo thức"
+                    },
+                    {
+                      "en": "remind someone of something",
+                      "vi": "nhắc nhở ai về điều gì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "organize tasks",
+                      "vi": "sắp xếp nhiệm vụ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 01: ĐIỆN THOẠI KHIẾN HỌC SINH MẤT TẬP TRUNG TRONG GIỜ HỌC",
+                "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
+                "point_en": "Mobile phones distract students during lessons.",
+                "point_collocations": [
+                  {
+                    "en": "distract students",
+                    "vi": "làm học sinh mất tập trung"
+                  },
+                  {
+                    "en": "interrupt learning",
+                    "vi": "làm gián đoạn việc học"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể dành thời gian chơi trò chơi hoặc xem video thay vì nghe giảng. Các thông báo từ mạng xã hội có thể làm gián đoạn quá trình học tập. Vì vậy, các em có thể không hiểu bài học và bỏ lỡ những thông tin quan trọng.",
+                "evidence_en": "Students may spend time playing games or watching videos instead of listening to teachers. Notifications from social media can interrupt their learning. As a result, they may not understand the lessons and miss important information.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "play games",
+                      "vi": "chơi trò chơi"
+                    },
+                    {
+                      "en": "watch videos",
+                      "vi": "xem video"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "notifications",
+                      "vi": "thông báo"
+                    },
+                    {
+                      "en": "social media",
+                      "vi": "mạng xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "miss important knowledge",
+                      "vi": "bỏ lỡ kiến thức quan trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 02: SỬ DỤNG ĐIỆN THOẠI QUÁ NHIỀU ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP",
+                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập.",
+                "point_en": "Excessive mobile phone use can negatively affect students' academic performance.",
+                "point_collocations": [
+                  {
+                    "en": "excessive phone use",
+                    "vi": "sử dụng điện thoại quá mức"
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể dành quá nhiều thời gian sử dụng điện thoại và ít thời gian học bài. Các em có thể không hoàn thành bài tập đúng hạn. Điều này có thể dẫn đến kết quả học tập kém hơn.",
+                "evidence_en": "Students may spend too much time using their phones and less time studying. They may not finish their homework on time. This can lead to poorer academic results.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend time doing something",
+                      "vi": "dành thời gian làm gì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "finish homework on time",
+                      "vi": "hoàn thành bài tập đúng hạn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 03: TẠO ĐIỀU KIỆN CHO CÁC HOẠT ĐỘNG KHÔNG PHÙ HỢP Ở TRƯỜNG",
+                "point_vi": "Điện thoại có thể tạo điều kiện cho học sinh tham gia các hoạt động không phù hợp ở trường.",
+                "point_en": "Mobile phones may encourage students to engage in inappropriate activities at school.",
+                "point_collocations": [
+                  {
+                    "en": "inappropriate activities",
+                    "vi": "các hoạt động không phù hợp"
+                  },
+                  {
+                    "en": "school environment",
+                    "vi": "môi trường học đường"
+                  }
+                ],
+                "evidence_vi": "Một số học sinh có thể sử dụng điện thoại để xem những nội dung không phù hợp với lứa tuổi. Các em có thể sử dụng điện thoại để quay phim hoặc chụp ảnh người khác mà không được phép. Những hành vi này có thể gây ảnh hưởng đến môi trường học đường.",
+                "evidence_en": "Some students may use their phones to watch content that is not suitable for their age. They may use their phones to record videos or take photos of others without permission. These behaviours can negatively affect the school environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "age-inappropriate content",
+                      "vi": "nội dung không phù hợp với độ tuổi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "take photos without permission",
+                      "vi": "chụp ảnh khi chưa được phép"
+                    },
+                    {
+                      "en": "record videos",
+                      "vi": "quay video"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "school environment",
+                      "vi": "môi trường học đường"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 01: ĐIỆN THOẠI HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
+                "point_vi": "Điện thoại di động hỗ trợ học sinh trong quá trình học tập.",
+                "point_en": "Mobile phones support students in their learning process.",
+                "point_collocations": [
+                  {
+                    "en": "online learning resources",
+                    "vi": "tài nguyên học tập trực tuyến"
+                  },
+                  {
+                    "en": "independent learners",
+                    "vi": "người học độc lập"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể tiếp cận nhiều nguồn tài liệu trực tuyến để mở rộng kiến thức ngoài sách giáo khoa. Các ứng dụng giáo dục giúp các em luyện tập ngoại ngữ, làm bài kiểm tra và củng cố kiến thức. Điện thoại cung cấp quyền truy cập nhanh vào thông tin, từ đó hỗ trợ học sinh giải quyết các vấn đề học tập. Việc sử dụng công nghệ phù hợp có thể khuyến khích học sinh chủ động và độc lập hơn trong học tập.",
+                "evidence_en": "Students can access various online learning resources to expand their knowledge beyond textbooks. Educational applications allow them to practise foreign languages, take tests and reinforce their knowledge. Mobile phones provide quick access to information, helping students deal with academic problems. Appropriate use of technology can encourage students to become more active and independent learners.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online learning resources",
+                      "vi": "tài nguyên học tập trực tuyến"
+                    },
+                    {
+                      "en": "expand one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "educational applications",
+                      "vi": "ứng dụng giáo dục"
+                    },
+                    {
+                      "en": "reinforce knowledge",
+                      "vi": "củng cố kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access information",
+                      "vi": "tiếp cận thông tin"
+                    },
+                    {
+                      "en": "solve academic problems",
+                      "vi": "giải quyết các vấn đề học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "active learning",
+                      "vi": "học tập chủ động"
+                    },
+                    {
+                      "en": "independent learners",
+                      "vi": "người học độc lập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH VÀ ĐẢM BẢO AN TOÀN",
+                "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình và đảm bảo an toàn.",
+                "point_en": "Mobile phones help students communicate with their families and ensure their safety.",
+                "point_collocations": [
+                  {
+                    "en": "quick communication",
+                    "vi": "liên lạc nhanh chóng"
+                  },
+                  {
+                    "en": "ensure students' safety",
+                    "vi": "đảm bảo an toàn cho học sinh"
+                  }
+                ],
+                "evidence_vi": "Điện thoại cho phép học sinh liên lạc nhanh chóng với cha mẹ khi gặp vấn đề về sức khỏe hoặc những tình huống bất ngờ. Phụ huynh có thể cập nhật tình hình của con khi các em tham gia những chuyến đi hoặc hoạt động ngoại khóa. Các chức năng định vị có thể giúp phụ huynh xác định vị trí của con trong những trường hợp cần thiết. Khả năng liên lạc nhanh chóng giúp phụ huynh yên tâm hơn về sự an toàn của con.",
+                "evidence_en": "Mobile phones allow students to contact their parents quickly when they experience health problems or unexpected situations. Parents can receive updates about their children when they take part in school trips or extracurricular activities. Location services can help parents identify their children's whereabouts when necessary. Quick communication helps parents feel more confident about their children's safety.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "health problems",
+                      "vi": "vấn đề sức khỏe"
+                    },
+                    {
+                      "en": "unexpected situations",
+                      "vi": "tình huống bất ngờ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "school trips",
+                      "vi": "chuyến đi của trường"
+                    },
+                    {
+                      "en": "extracurricular activities",
+                      "vi": "hoạt động ngoại khóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "location services",
+                      "vi": "dịch vụ định vị"
+                    },
+                    {
+                      "en": "identify someone's location",
+                      "vi": "xác định vị trí của ai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quick communication",
+                      "vi": "liên lạc nhanh chóng"
+                    },
+                    {
+                      "en": "ensure students' safety",
+                      "vi": "đảm bảo an toàn cho học sinh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 03: GIÚP QUẢN LÝ THỜI GIAN VÀ HOẠT ĐỘNG CÁ NHÂN HIỆU QUẢ HƠN",
+                "point_vi": "Điện thoại giúp học sinh quản lý thời gian và các hoạt động cá nhân hiệu quả hơn.",
+                "point_en": "Mobile phones help students manage their time and personal activities more effectively.",
+                "point_collocations": [
+                  {
+                    "en": "time-management applications",
+                    "vi": "ứng dụng quản lý thời gian"
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính tự giác"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng quản lý thời gian giúp học sinh lập kế hoạch học tập và sắp xếp lịch trình hằng ngày. Chức năng nhắc nhở giúp các em theo dõi thời hạn nộp bài và những nhiệm vụ quan trọng. Học sinh có thể sử dụng các ứng dụng ghi chú để lưu lại thông tin và nội dung bài học. Việc sử dụng những công cụ này có thể giúp các em phát triển kỹ năng quản lý thời gian và tính tự giác.",
+                "evidence_en": "Time-management applications help students plan their studies and organize their daily schedules. Reminder functions help them keep track of assignment deadlines and important tasks. Students can use note-taking applications to save information and lesson content. Using these tools can help them develop time-management skills and self-discipline.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "time-management applications",
+                      "vi": "ứng dụng quản lý thời gian"
+                    },
+                    {
+                      "en": "daily schedules",
+                      "vi": "lịch trình hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "assignment deadlines",
+                      "vi": "thời hạn nộp bài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "note-taking applications",
+                      "vi": "ứng dụng ghi chú"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "self-discipline",
+                      "vi": "tính tự giác"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 01: ĐIỆN THOẠI KHIẾN HỌC SINH MẤT TẬP TRUNG TRONG GIỜ HỌC",
+                "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
+                "point_en": "Mobile phones distract students during lessons.",
+                "point_collocations": [
+                  {
+                    "en": "constant notifications",
+                    "vi": "thông báo liên tục"
+                  },
+                  {
+                    "en": "lose concentration",
+                    "vi": "mất tập trung"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng giải trí và mạng xã hội có thể khiến học sinh chú ý đến điện thoại thay vì nội dung bài giảng. Những thông báo liên tục có thể làm gián đoạn sự tập trung và khiến các em khó theo dõi bài học. Việc thường xuyên kiểm tra điện thoại có thể làm giảm khả năng tiếp thu kiến thức trên lớp. Điều này có thể khiến học sinh bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi hoàn thành bài tập.",
+                "evidence_en": "Entertainment applications and social media can make students focus on their phones instead of lesson content. Constant notifications can interrupt their concentration and make it difficult for them to follow lessons. Frequently checking phones can reduce students' ability to absorb information in class. This may cause students to miss important knowledge and struggle to complete their assignments.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "lesson content",
+                      "vi": "nội dung bài giảng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "constant notifications",
+                      "vi": "thông báo liên tục"
+                    },
+                    {
+                      "en": "follow lessons",
+                      "vi": "theo dõi bài học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "absorb information",
+                      "vi": "tiếp thu thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "miss important knowledge",
+                      "vi": "bỏ lỡ kiến thức quan trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 02: SỬ DỤNG ĐIỆN THOẠI QUÁ NHIỀU ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP",
+                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập.",
+                "point_en": "Excessive mobile phone use can negatively affect students' academic performance.",
+                "point_collocations": [
+                  {
+                    "en": "delay homework",
+                    "vi": "trì hoãn bài tập"
+                  },
+                  {
+                    "en": "educational goals",
+                    "vi": "mục tiêu giáo dục"
+                  }
+                ],
+                "evidence_vi": "Việc sử dụng điện thoại thường xuyên có thể làm giảm thời gian học tập và ôn bài của học sinh. Một số học sinh có thể hình thành thói quen trì hoãn bài tập do dành quá nhiều thời gian cho các hoạt động giải trí trực tuyến. Việc thiếu thời gian ôn tập có thể khiến các em không nắm vững kiến thức và đạt kết quả thấp trong các kỳ thi. Về lâu dài, thói quen này có thể ảnh hưởng đến thành tích học tập và mục tiêu giáo dục của các em.",
+                "evidence_en": "Frequent phone use can reduce the time students spend studying and reviewing lessons. Some students may develop a habit of delaying homework because they spend too much time on online entertainment. A lack of revision time may prevent them from mastering knowledge and achieving good results in exams. In the long term, this habit can affect their academic performance and educational goals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "study and review lessons",
+                      "vi": "học và ôn bài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "delay homework",
+                      "vi": "trì hoãn bài tập"
+                    },
+                    {
+                      "en": "online entertainment",
+                      "vi": "giải trí trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "revision time",
+                      "vi": "thời gian ôn tập"
+                    },
+                    {
+                      "en": "master knowledge",
+                      "vi": "nắm vững kiến thức"
+                    },
+                    {
+                      "en": "achieve good results",
+                      "vi": "đạt kết quả tốt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    },
+                    {
+                      "en": "educational goals",
+                      "vi": "mục tiêu giáo dục"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 03: TẠO ĐIỀU KIỆN CHO CÁC HOẠT ĐỘNG KHÔNG PHÙ HỢP Ở TRƯỜNG",
+                "point_vi": "Điện thoại có thể tạo điều kiện cho học sinh tham gia các hoạt động không phù hợp ở trường.",
+                "point_en": "Mobile phones may encourage students to engage in inappropriate activities at school.",
+                "point_collocations": [
+                  {
+                    "en": "cheat in examinations",
+                    "vi": "gian lận trong các kỳ thi"
+                  },
+                  {
+                    "en": "disciplinary problems",
+                    "vi": "các vấn đề về kỷ luật"
+                  }
+                ],
+                "evidence_vi": "Học sinh có thể tiếp cận những nội dung độc hại hoặc không phù hợp với độ tuổi thông qua Internet. Một số em có thể sử dụng điện thoại để gian lận trong các bài kiểm tra và kỳ thi. Việc chụp ảnh hoặc quay video người khác khi chưa được phép có thể xâm phạm quyền riêng tư. Những hành vi này có thể gây ra các vấn đề về kỷ luật và ảnh hưởng tiêu cực đến môi trường học tập.",
+                "evidence_en": "Students may access harmful or age-inappropriate content through the Internet. Some students may use their phones to cheat in tests and examinations. Taking photos or recording videos of others without permission can violate their privacy. These behaviours can create disciplinary problems and negatively affect the learning environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harmful content",
+                      "vi": "nội dung độc hại"
+                    },
+                    {
+                      "en": "access online content",
+                      "vi": "tiếp cận nội dung trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cheat in examinations",
+                      "vi": "gian lận trong các kỳ thi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "violate someone's privacy",
+                      "vi": "xâm phạm quyền riêng tư"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "disciplinary problems",
+                      "vi": "các vấn đề về kỷ luật"
+                    },
+                    {
+                      "en": "learning environment",
+                      "vi": "môi trường học tập"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "learning materials",
+              "vi": "tài liệu học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "search for information",
+              "vi": "tìm kiếm thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "online dictionaries",
+              "vi": "từ điển trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "contact parents",
+              "vi": "liên lạc với cha mẹ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "call someone",
+              "vi": "gọi điện cho ai",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "emergency situations",
+              "vi": "tình huống khẩn cấp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "manage time",
+              "vi": "quản lý thời gian",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal activities",
+              "vi": "hoạt động cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital calendars",
+              "vi": "lịch điện tử",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "distract students",
+              "vi": "làm học sinh mất tập trung",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "play games",
+              "vi": "chơi trò chơi",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "watch videos",
+              "vi": "xem video",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "excessive phone use",
+              "vi": "sử dụng điện thoại quá mức",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "spend time doing something",
+              "vi": "dành thời gian làm gì",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "inappropriate activities",
+              "vi": "các hoạt động không phù hợp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "harmful content",
+              "vi": "nội dung độc hại",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "age-inappropriate content",
+              "vi": "nội dung không phù hợp với độ tuổi",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "reinforce",
+                "ipa": "/ˌriːɪnˈfɔːrs/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "củng cố",
+                "example_en": "Language apps help students reinforce knowledge after every lesson.",
+                "example_vi": "Các ứng dụng ngoại ngữ giúp học sinh củng cố kiến thức sau mỗi bài học.",
+                "word_family": [
+                  {
+                    "word": "reinforcement",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "independent",
+                "ipa": "/ˌɪndɪˈpendənt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "độc lập, tự chủ",
+                "example_en": "Good digital tools encourage students to become independent learners.",
+                "example_vi": "Các công cụ kỹ thuật số tốt khuyến khích học sinh trở thành người học độc lập.",
+                "word_family": [
+                  {
+                    "word": "independence",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "independently",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "emergency",
+                "ipa": "/ɪˈmɜːrdʒənsi/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tình huống khẩn cấp",
+                "example_en": "Mobile phones let students call their parents quickly in an emergency.",
+                "example_vi": "Điện thoại di động giúp học sinh gọi cha mẹ nhanh chóng trong tình huống khẩn cấp.",
+                "word_family": []
+              },
+              {
+                "word": "extracurricular",
+                "ipa": "/ˌekstrəkəˈrɪkjələr/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "ngoại khóa",
+                "example_en": "Parents stay informed when children join extracurricular activities.",
+                "example_vi": "Phụ huynh cập nhật được tình hình khi con tham gia hoạt động ngoại khóa.",
+                "word_family": []
+              },
+              {
+                "word": "whereabouts",
+                "ipa": "/ˈweərəbaʊts/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "vị trí, nơi ở hiện tại",
+                "example_en": "Location apps help parents check their children's whereabouts safely.",
+                "example_vi": "Ứng dụng định vị giúp phụ huynh kiểm tra vị trí của con một cách an toàn.",
+                "word_family": []
+              },
+              {
+                "word": "deadline",
+                "ipa": "/ˈdedlaɪn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thời hạn, hạn chót",
+                "example_en": "Digital reminders help students meet every homework deadline.",
+                "example_vi": "Nhắc nhở điện tử giúp học sinh kịp mọi thời hạn nộp bài tập.",
+                "word_family": []
+              },
+              {
+                "word": "self-discipline",
+                "ipa": "/ˌself ˈdɪsəplɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tính tự giác, kỷ luật bản thân",
+                "example_en": "Organizing daily schedules builds strong self-discipline among teenagers.",
+                "example_vi": "Sắp xếp lịch trình hằng ngày xây dựng tính tự giác vững vàng cho thanh thiếu niên.",
+                "word_family": [
+                  {
+                    "word": "self-disciplined",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "distract",
+                "ipa": "/dɪˈstrækt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "làm mất tập trung, phân tâm",
+                "example_en": "Message alerts easily distract students from their teacher's lecture.",
+                "example_vi": "Thông báo tin nhắn dễ làm học sinh mất tập trung khỏi bài giảng của giáo viên.",
+                "word_family": [
+                  {
+                    "word": "distraction",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "distracted",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "notification",
+                "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thông báo",
+                "example_en": "Constant social media notifications interrupt classroom concentration.",
+                "example_vi": "Thông báo mạng xã hội liên tục làm gián đoạn sự tập trung trong lớp.",
+                "word_family": [
+                  {
+                    "word": "notify",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "concentration",
+                "ipa": "/ˌkɒnsnˈtreɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tập trung",
+                "example_en": "Checking smartphones repeatedly breaks students' concentration quickly.",
+                "example_vi": "Kiểm tra điện thoại thông minh liên tục nhanh chóng phá vỡ sự tập trung của học sinh.",
+                "word_family": [
+                  {
+                    "word": "concentrate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "absorb",
+                "ipa": "/əbˈzɔːrb/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "tiếp thu",
+                "example_en": "Distracted learners struggle to absorb new information during class.",
+                "example_vi": "Người học bị phân tâm gặp khó khăn khi tiếp thu thông tin mới trong giờ học.",
+                "word_family": [
+                  {
+                    "word": "absorption",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "excessive",
+                "ipa": "/ɪkˈsesɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "quá mức",
+                "example_en": "Excessive phone use reduces revision time before major tests.",
+                "example_vi": "Sử dụng điện thoại quá mức làm giảm thời gian ôn tập trước các kỳ thi lớn.",
+                "word_family": [
+                  {
+                    "word": "excessively",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "revision",
+                "ipa": "/rɪˈvɪʒn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự ôn tập",
+                "example_en": "Insufficient revision time often leads to disappointing exam scores.",
+                "example_vi": "Thiếu thời gian ôn tập thường dẫn đến điểm thi đáng thất vọng.",
+                "word_family": [
+                  {
+                    "word": "revise",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "inappropriate",
+                "ipa": "/ˌɪnəˈprəʊpriət/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không phù hợp",
+                "example_en": "Schools must block inappropriate websites on campus networks.",
+                "example_vi": "Nhà trường phải chặn các trang web không phù hợp trên mạng nội bộ.",
+                "word_family": [
+                  {
+                    "word": "appropriate",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪvəsi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quyền riêng tư",
+                "example_en": "Filming classmates without permission violates their personal privacy.",
+                "example_vi": "Quay phim bạn cùng lớp khi chưa được phép xâm phạm quyền riêng tư cá nhân của họ.",
+                "word_family": [
+                  {
+                    "word": "private",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "disciplinary",
+                "ipa": "/ˌdɪsəˈplɪnəri/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về kỷ luật",
+                "example_en": "Cheating with phones creates serious disciplinary problems at school.",
+                "example_vi": "Gian lận bằng điện thoại gây ra các vấn đề kỷ luật nghiêm trọng ở trường.",
+                "word_family": [
+                  {
+                    "word": "discipline",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "view1_reason_1",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 01",
+                "theme": "Hỗ trợ quá trình học tập của học sinh",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can quickly download learning materials on their smartphones.",
+                    "example_vi": "Học sinh có thể nhanh chóng tải tài liệu học tập về điện thoại thông minh."
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Learners search for information online during group projects.",
+                    "example_vi": "Người học tìm kiếm thông tin trực tuyến trong các dự án nhóm."
+                  },
+                  {
+                    "en": "online dictionaries",
+                    "vi": "từ điển trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online dictionaries show both meanings and pronunciation immediately.",
+                    "example_vi": "Từ điển trực tuyến hiển thị ngay cả nghĩa lẫn cách phát âm."
+                  },
+                  {
+                    "en": "look up new words",
+                    "vi": "tra cứu từ mới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students use phone apps to look up new words in English lessons.",
+                    "example_vi": "Học sinh dùng ứng dụng điện thoại để tra cứu từ mới trong giờ tiếng Anh."
+                  },
+                  {
+                    "en": "educational applications",
+                    "vi": "ứng dụng giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Educational applications help teenagers practise vocabulary and grammar.",
+                    "example_vi": "Ứng dụng giáo dục giúp thanh thiếu niên luyện tập từ vựng và ngữ pháp."
+                  },
+                  {
+                    "en": "online learning resources",
+                    "vi": "tài nguyên học tập trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Smartphones connect learners to rich online learning resources.",
+                    "example_vi": "Điện thoại thông minh kết nối người học với nguồn tài nguyên học tập trực tuyến phong phú."
+                  },
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Mobile phones let students access information within seconds.",
+                    "example_vi": "Điện thoại di động cho phép học sinh tiếp cận thông tin trong vài giây."
+                  },
+                  {
+                    "en": "expand one's knowledge",
+                    "vi": "mở rộng kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Reading science articles online helps students expand their knowledge.",
+                    "example_vi": "Đọc các bài viết khoa học trực tuyến giúp học sinh mở rộng kiến thức."
+                  },
+                  {
+                    "en": "reinforce knowledge",
+                    "vi": "củng cố kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Short online quizzes reinforce knowledge after classroom lectures.",
+                    "example_vi": "Các bài kiểm tra ngắn trực tuyến củng cố kiến thức sau giờ giảng trên lớp."
+                  },
+                  {
+                    "en": "solve academic problems",
+                    "vi": "giải quyết các vấn đề học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Quick research helps learners solve academic problems independently.",
+                    "example_vi": "Tra cứu nhanh giúp người học tự giải quyết các vấn đề học tập."
+                  },
+                  {
+                    "en": "independent learners",
+                    "vi": "người học độc lập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Guided technology use turns students into confident independent learners.",
+                    "example_vi": "Sử dụng công nghệ có định hướng giúp học sinh trở thành người học độc lập tự tin."
+                  },
+                  {
+                    "en": "active learning",
+                    "vi": "học tập chủ động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Interactive classroom apps strongly encourage active learning.",
+                    "example_vi": "Các ứng dụng tương tác trong lớp học khuyến khích mạnh mẽ việc học tập chủ động."
+                  }
+                ]
+              },
+              {
+                "id": "view1_reason_2",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 02",
+                "theme": "Liên lạc với gia đình & đảm bảo an toàn",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "contact parents",
+                    "vi": "liên lạc với cha mẹ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can contact parents immediately after school ends.",
+                    "example_vi": "Học sinh có thể liên lạc với cha mẹ ngay khi tan học."
+                  },
+                  {
+                    "en": "call someone",
+                    "vi": "gọi điện cho ai",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teenagers can call their parents when the school bus is late.",
+                    "example_vi": "Thanh thiếu niên có thể gọi điện cho cha mẹ khi xe buýt trường bị trễ."
+                  },
+                  {
+                    "en": "emergency situations",
+                    "vi": "tình huống khẩn cấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mobile phones are vital during sudden emergency situations.",
+                    "example_vi": "Điện thoại di động rất quan trọng trong các tình huống khẩn cấp bất ngờ."
+                  },
+                  {
+                    "en": "feel safe",
+                    "vi": "cảm thấy an toàn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Carrying a phone helps young students feel safe on their way home.",
+                    "example_vi": "Mang theo điện thoại giúp học sinh nhỏ tuổi cảm thấy an toàn trên đường về nhà."
+                  },
+                  {
+                    "en": "unexpected situations",
+                    "vi": "tình huống bất ngờ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Families can react fast when unexpected situations occur at school.",
+                    "example_vi": "Gia đình có thể phản ứng nhanh khi các tình huống bất ngờ xảy ra ở trường."
+                  },
+                  {
+                    "en": "health problems",
+                    "vi": "vấn đề sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can reach parents quickly if sudden health problems happen.",
+                    "example_vi": "Học sinh có thể liên hệ cha mẹ nhanh chóng nếu xảy ra vấn đề sức khỏe đột ngột."
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Parents appreciate updates during evening extracurricular activities.",
+                    "example_vi": "Phụ huynh đánh giá cao việc được cập nhật trong các hoạt động ngoại khóa buổi tối."
+                  },
+                  {
+                    "en": "school trips",
+                    "vi": "chuyến đi của trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Phones help children stay in touch during outdoor school trips.",
+                    "example_vi": "Điện thoại giúp trẻ giữ liên lạc trong các chuyến đi ngoại khóa của trường."
+                  },
+                  {
+                    "en": "location services",
+                    "vi": "dịch vụ định vị",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Modern location services give parents extra peace of mind.",
+                    "example_vi": "Dịch vụ định vị hiện đại mang lại cho phụ huynh thêm sự yên tâm."
+                  },
+                  {
+                    "en": "identify someone's location",
+                    "vi": "xác định vị trí của ai",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "GPS features help parents identify their children's location quickly.",
+                    "example_vi": "Tính năng GPS giúp phụ huynh nhanh chóng xác định vị trí của con."
+                  },
+                  {
+                    "en": "quick communication",
+                    "vi": "liên lạc nhanh chóng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Quick communication reduces worry for both parents and students.",
+                    "example_vi": "Liên lạc nhanh chóng giảm bớt lo lắng cho cả phụ huynh và học sinh."
+                  },
+                  {
+                    "en": "ensure students' safety",
+                    "vi": "đảm bảo an toàn cho học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Allowing phones for emergencies helps ensure students' safety.",
+                    "example_vi": "Cho phép dùng điện thoại trong tình huống khẩn cấp giúp đảm bảo an toàn cho học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "view1_reason_3",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 03",
+                "theme": "Quản lý thời gian & hoạt động cá nhân hiệu quả",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "manage time",
+                    "vi": "quản lý thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Digital tools help busy high schoolers manage time effectively.",
+                    "example_vi": "Các công cụ số giúp học sinh trung học bận rộn quản lý thời gian hiệu quả."
+                  },
+                  {
+                    "en": "personal activities",
+                    "vi": "hoạt động cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students balance classes and personal activities with planning apps.",
+                    "example_vi": "Học sinh cân bằng giờ học và hoạt động cá nhân nhờ ứng dụng lập kế hoạch."
+                  },
+                  {
+                    "en": "digital calendars",
+                    "vi": "lịch điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital calendars display exam dates and project deadlines clearly.",
+                    "example_vi": "Lịch điện tử hiển thị rõ ngày thi và thời hạn dự án."
+                  },
+                  {
+                    "en": "class schedules",
+                    "vi": "lịch học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students check their updated class schedules right on their phones.",
+                    "example_vi": "Học sinh kiểm tra lịch học cập nhật ngay trên điện thoại."
+                  },
+                  {
+                    "en": "set alarms",
+                    "vi": "đặt báo thức",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teenagers set alarms so they never miss club meetings or tasks.",
+                    "example_vi": "Thanh thiếu niên đặt báo thức để không bao giờ bỏ lỡ buổi sinh hoạt hay nhiệm vụ."
+                  },
+                  {
+                    "en": "remind someone of something",
+                    "vi": "nhắc nhở ai về điều gì",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Phone alerts remind students of important assignments before class.",
+                    "example_vi": "Thông báo điện thoại nhắc nhở học sinh về bài tập quan trọng trước giờ học."
+                  },
+                  {
+                    "en": "organize tasks",
+                    "vi": "sắp xếp nhiệm vụ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "To-do apps help learners organize tasks in order of priority.",
+                    "example_vi": "Ứng dụng ghi việc giúp người học sắp xếp nhiệm vụ theo mức độ ưu tiên."
+                  },
+                  {
+                    "en": "time-management applications",
+                    "vi": "ứng dụng quản lý thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Time-management applications encourage disciplined study routines.",
+                    "example_vi": "Ứng dụng quản lý thời gian khuyến khích thói quen học tập kỷ luật."
+                  },
+                  {
+                    "en": "daily schedules",
+                    "vi": "lịch trình hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can adjust their daily schedules easily on a smartphone.",
+                    "example_vi": "Học sinh có thể điều chỉnh lịch trình hằng ngày dễ dàng trên điện thoại thông minh."
+                  },
+                  {
+                    "en": "assignment deadlines",
+                    "vi": "thời hạn nộp bài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Automatic alerts help learners track all assignment deadlines.",
+                    "example_vi": "Cảnh báo tự động giúp người học theo dõi mọi thời hạn nộp bài."
+                  },
+                  {
+                    "en": "note-taking applications",
+                    "vi": "ứng dụng ghi chú",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Note-taking applications let students save key formulas neatly.",
+                    "example_vi": "Ứng dụng ghi chú cho phép học sinh lưu lại các công thức quan trọng gọn gàng."
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính tự giác",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Planning tools gradually strengthen students' self-discipline.",
+                    "example_vi": "Các công cụ lập kế hoạch dần củng cố tính tự giác của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_1",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 01",
+                "theme": "Gây mất tập trung trong giờ học",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "distract students",
+                    "vi": "làm học sinh mất tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Smartphones easily distract students during quiet classroom lessons.",
+                    "example_vi": "Điện thoại thông minh dễ làm học sinh mất tập trung trong giờ học yên tĩnh."
+                  },
+                  {
+                    "en": "play games",
+                    "vi": "chơi trò chơi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some pupils secretly play games under their desks during class.",
+                    "example_vi": "Một số học sinh lén chơi trò chơi dưới gầm bàn trong giờ học."
+                  },
+                  {
+                    "en": "watch videos",
+                    "vi": "xem video",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students may watch videos instead of listening to teachers.",
+                    "example_vi": "Học sinh có thể xem video thay vì lắng nghe giáo viên."
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Checking social media pulls teenagers away from schoolwork.",
+                    "example_vi": "Kiểm tra mạng xã hội kéo thanh thiếu niên rời khỏi việc học."
+                  },
+                  {
+                    "en": "notifications",
+                    "vi": "thông báo",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Incoming notifications make learners glance at their screens repeatedly.",
+                    "example_vi": "Thông báo đến khiến người học liên tục liếc nhìn màn hình."
+                  },
+                  {
+                    "en": "interrupt learning",
+                    "vi": "làm gián đoạn việc học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Ringing phones and chat messages interrupt learning for the whole class.",
+                    "example_vi": "Tiếng chuông điện thoại và tin nhắn làm gián đoạn việc học của cả lớp."
+                  },
+                  {
+                    "en": "lesson content",
+                    "vi": "nội dung bài giảng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Distracted pupils fail to follow important lesson content.",
+                    "example_vi": "Học sinh mất tập trung không theo kịp nội dung bài giảng quan trọng."
+                  },
+                  {
+                    "en": "constant notifications",
+                    "vi": "thông báo liên tục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Constant notifications break students' focus every few minutes.",
+                    "example_vi": "Thông báo liên tục phá vỡ sự tập trung của học sinh mỗi vài phút."
+                  },
+                  {
+                    "en": "lose concentration",
+                    "vi": "mất tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Even a brief text message can cause students to lose concentration.",
+                    "example_vi": "Ngay cả một tin nhắn ngắn cũng có thể khiến học sinh mất tập trung."
+                  },
+                  {
+                    "en": "follow lessons",
+                    "vi": "theo dõi bài học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Without full attention, learners find it hard to follow lessons.",
+                    "example_vi": "Nếu không tập trung hoàn toàn, người học thấy khó theo dõi bài học."
+                  },
+                  {
+                    "en": "absorb information",
+                    "vi": "tiếp thu thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Frequent screen checking reduces students' ability to absorb information.",
+                    "example_vi": "Thường xuyên kiểm tra màn hình làm giảm khả năng tiếp thu thông tin của học sinh."
+                  },
+                  {
+                    "en": "miss important knowledge",
+                    "vi": "bỏ lỡ kiến thức quan trọng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Inattentive students often miss important knowledge before exams.",
+                    "example_vi": "Học sinh thiếu tập trung thường bỏ lỡ kiến thức quan trọng trước kỳ thi."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_2",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 02",
+                "theme": "Ảnh hưởng tiêu cực đến kết quả học tập",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "excessive phone use",
+                    "vi": "sử dụng điện thoại quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive phone use can harm students' grades over the school year.",
+                    "example_vi": "Sử dụng điện thoại quá mức có thể gây hại cho điểm số của học sinh suốt năm học."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Classroom distractions lower students' overall academic performance.",
+                    "example_vi": "Sự phân tâm trong lớp làm giảm kết quả học tập chung của học sinh."
+                  },
+                  {
+                    "en": "spend time doing something",
+                    "vi": "dành thời gian làm gì",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers spend too much time browsing short videos online.",
+                    "example_vi": "Nhiều thanh thiếu niên dành quá nhiều thời gian lướt video ngắn trực tuyến."
+                  },
+                  {
+                    "en": "study and review lessons",
+                    "vi": "học và ôn bài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Phone addiction leaves learners less time to study and review lessons.",
+                    "example_vi": "Nghiện điện thoại khiến người học có ít thời gian học và ôn bài hơn."
+                  },
+                  {
+                    "en": "finish homework on time",
+                    "vi": "hoàn thành bài tập đúng hạn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Distracted pupils often fail to finish homework on time.",
+                    "example_vi": "Học sinh mất tập trung thường không hoàn thành bài tập đúng hạn."
+                  },
+                  {
+                    "en": "delay homework",
+                    "vi": "trì hoãn bài tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online games encourage students to delay homework until late at night.",
+                    "example_vi": "Trò chơi trực tuyến khiến học sinh trì hoãn bài tập đến tận đêm khuya."
+                  },
+                  {
+                    "en": "online entertainment",
+                    "vi": "giải trí trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Too much online entertainment weakens daily study routines.",
+                    "example_vi": "Quá nhiều giải trí trực tuyến làm suy yếu thói quen học tập hằng ngày."
+                  },
+                  {
+                    "en": "revision time",
+                    "vi": "thời gian ôn tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Insufficient revision time leads to lower scores in final exams.",
+                    "example_vi": "Thiếu thời gian ôn tập dẫn đến điểm số thấp hơn trong kỳ thi cuối kỳ."
+                  },
+                  {
+                    "en": "master knowledge",
+                    "vi": "nắm vững kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Consistent practice is needed to master knowledge in every subject.",
+                    "example_vi": "Cần luyện tập đều đặn để nắm vững kiến thức ở mọi môn học."
+                  },
+                  {
+                    "en": "achieve good results",
+                    "vi": "đạt kết quả tốt",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Focused learners are far more likely to achieve good results.",
+                    "example_vi": "Người học tập trung có khả năng đạt kết quả tốt cao hơn nhiều."
+                  },
+                  {
+                    "en": "academic achievement",
+                    "vi": "thành tích học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Poor study habits negatively affect long-term academic achievement.",
+                    "example_vi": "Thói quen học tập kém ảnh hưởng tiêu cực đến thành tích học tập lâu dài."
+                  },
+                  {
+                    "en": "educational goals",
+                    "vi": "mục tiêu giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive screen time can prevent students from reaching educational goals.",
+                    "example_vi": "Thời gian dùng màn hình quá mức có thể ngăn học sinh đạt mục tiêu giáo dục."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_3",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 03",
+                "theme": "Nguy cơ tham gia các hoạt động không phù hợp ở trường",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "inappropriate activities",
+                    "vi": "các hoạt động không phù hợp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncontrolled phones can lead to inappropriate activities on campus.",
+                    "example_vi": "Điện thoại không được kiểm soát có thể dẫn đến các hoạt động không phù hợp trong trường."
+                  },
+                  {
+                    "en": "harmful content",
+                    "vi": "nội dung độc hại",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Children may accidentally view harmful content on the Internet.",
+                    "example_vi": "Trẻ em có thể vô tình xem phải nội dung độc hại trên Internet."
+                  },
+                  {
+                    "en": "age-inappropriate content",
+                    "vi": "nội dung không phù hợp với độ tuổi",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Schools worry about young learners viewing age-inappropriate content.",
+                    "example_vi": "Nhà trường lo ngại học sinh nhỏ tuổi xem nội dung không phù hợp với độ tuổi."
+                  },
+                  {
+                    "en": "access online content",
+                    "vi": "tiếp cận nội dung trực tuyến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Without supervision, students can access online content freely at school.",
+                    "example_vi": "Thiếu giám sát, học sinh có thể tự do tiếp cận nội dung trực tuyến ở trường."
+                  },
+                  {
+                    "en": "cheat in examinations",
+                    "vi": "gian lận trong các kỳ thi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some students hide smartphones to cheat in examinations.",
+                    "example_vi": "Một số học sinh giấu điện thoại thông minh để gian lận trong các kỳ thi."
+                  },
+                  {
+                    "en": "take photos without permission",
+                    "vi": "chụp ảnh khi chưa được phép",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students must never take photos without permission inside classrooms.",
+                    "example_vi": "Học sinh không bao giờ được chụp ảnh khi chưa được phép trong lớp học."
+                  },
+                  {
+                    "en": "record videos",
+                    "vi": "quay video",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Using phones to secretly record videos upsets teachers and classmates.",
+                    "example_vi": "Dùng điện thoại lén quay video làm giáo viên và bạn học khó chịu."
+                  },
+                  {
+                    "en": "violate someone's privacy",
+                    "vi": "xâm phạm quyền riêng tư",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Posting candid photos online can seriously violate someone's privacy.",
+                    "example_vi": "Đăng ảnh chụp lén lên mạng có thể xâm phạm nghiêm trọng quyền riêng tư của người khác."
+                  },
+                  {
+                    "en": "disciplinary problems",
+                    "vi": "các vấn đề về kỷ luật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Misuse of mobile phones creates frequent disciplinary problems for schools.",
+                    "example_vi": "Lạm dụng điện thoại di động tạo ra các vấn đề kỷ luật thường xuyên cho nhà trường."
+                  },
+                  {
+                    "en": "school environment",
+                    "vi": "môi trường học đường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Respectful phone rules protect a healthy school environment.",
+                    "example_vi": "Quy định sử dụng điện thoại có chừng mực bảo vệ môi trường học đường lành mạnh."
+                  },
+                  {
+                    "en": "learning environment",
+                    "vi": "môi trường học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Disruptive behaviour damages the learning environment for everyone.",
+                    "example_vi": "Hành vi gây rối làm tổn hại môi trường học tập của tất cả mọi người."
+                  },
+                  {
+                    "en": "school rules",
+                    "vi": "nội quy trường học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Clear school rules explain when students may use their devices.",
+                    "example_vi": "Nội quy trường học rõ ràng giải thích khi nào học sinh được dùng thiết bị."
+                  }
+                ]
+              },
+              {
+                "id": "general_mobile_school",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Mobile Phones at School",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "mobile phones",
+                    "vi": "điện thoại di động",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mobile phones are now common among secondary school students.",
+                    "example_vi": "Điện thoại di động hiện nay rất phổ biến trong học sinh trung học."
+                  },
+                  {
+                    "en": "smartphones",
+                    "vi": "điện thoại thông minh",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Smartphones combine communication, calendars, and study apps.",
+                    "example_vi": "Điện thoại thông minh kết hợp liên lạc, lịch và ứng dụng học tập."
+                  },
+                  {
+                    "en": "students at school",
+                    "vi": "học sinh tại trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Clear rules help guide students at school on proper device use.",
+                    "example_vi": "Quy định rõ ràng giúp hướng dẫn học sinh tại trường sử dụng thiết bị đúng cách."
+                  },
+                  {
+                    "en": "educational technology",
+                    "vi": "công nghệ giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Educational technology works best under teacher supervision.",
+                    "example_vi": "Công nghệ giáo dục phát huy hiệu quả nhất dưới sự giám sát của giáo viên."
+                  },
+                  {
+                    "en": "learning process",
+                    "vi": "quá trình học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Useful study apps can enhance the daily learning process.",
+                    "example_vi": "Các ứng dụng học tập hữu ích có thể nâng cao quá trình học tập hằng ngày."
+                  },
+                  {
+                    "en": "classroom activities",
+                    "vi": "các hoạt động trong lớp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Phones should only be used during approved classroom activities.",
+                    "example_vi": "Điện thoại chỉ nên được sử dụng trong các hoạt động lớp học được cho phép."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Responsible phone rules protect students' academic performance.",
+                    "example_vi": "Quy định dùng điện thoại có trách nhiệm bảo vệ kết quả học tập của học sinh."
+                  },
+                  {
+                    "en": "concentration",
+                    "vi": "sự tập trung",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Turning off phones during lectures protects student concentration.",
+                    "example_vi": "Tắt điện thoại trong giờ giảng bảo vệ sự tập trung của học sinh."
+                  },
+                  {
+                    "en": "learning outcomes",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Purposeful digital tools can support better learning outcomes.",
+                    "example_vi": "Các công cụ số có mục đích rõ ràng có thể hỗ trợ kết quả học tập tốt hơn."
+                  },
+                  {
+                    "en": "digital learning tools",
+                    "vi": "công cụ học tập kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teachers can turn smartphones into useful digital learning tools.",
+                    "example_vi": "Giáo viên có thể biến điện thoại thông minh thành công cụ học tập kỹ thuật số hữu ích."
+                  },
+                  {
+                    "en": "online resources",
+                    "vi": "tài nguyên trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online resources allow students to verify facts quickly.",
+                    "example_vi": "Tài nguyên trực tuyến cho phép học sinh kiểm chứng thông tin nhanh chóng."
+                  },
+                  {
+                    "en": "communication",
+                    "vi": "sự giao tiếp và liên lạc",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Mobile phones enable fast communication between parents and children.",
+                    "example_vi": "Điện thoại di động giúp giao tiếp và liên lạc nhanh giữa cha mẹ và con cái."
+                  },
+                  {
+                    "en": "personal safety",
+                    "vi": "sự an toàn cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many families buy phones mainly for their children's personal safety.",
+                    "example_vi": "Nhiều gia đình mua điện thoại chủ yếu vì sự an toàn cá nhân của con."
+                  },
+                  {
+                    "en": "school regulations",
+                    "vi": "quy định của nhà trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict school regulations prevent misuse during class hours.",
+                    "example_vi": "Quy định nghiêm ngặt của nhà trường ngăn chặn việc lạm dụng trong giờ học."
+                  },
+                  {
+                    "en": "use phones responsibly",
+                    "vi": "sử dụng điện thoại có trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Parents and teachers must teach teenagers to use phones responsibly.",
+                    "example_vi": "Cha mẹ và giáo viên phải dạy thanh thiếu niên sử dụng điện thoại có trách nhiệm."
+                  },
+                  {
+                    "en": "limit phone use",
+                    "vi": "hạn chế sử dụng điện thoại",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Schools should limit phone use to break times and approved tasks.",
+                    "example_vi": "Nhà trường nên hạn chế sử dụng điện thoại vào giờ ra chơi và nhiệm vụ được phép."
+                  },
+                  {
+                    "en": "educational purposes",
+                    "vi": "mục đích giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students may bring out phones strictly for educational purposes.",
+                    "example_vi": "Học sinh chỉ có thể lấy điện thoại ra cho các mục đích giáo dục."
+                  },
+                  {
+                    "en": "cause distractions",
+                    "vi": "gây mất tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Uncontrolled mobile devices cause distractions throughout the school day.",
+                    "example_vi": "Thiết bị di động không kiểm soát gây mất tập trung suốt ngày học."
+                  },
+                  {
+                    "en": "improve learning efficiency",
+                    "vi": "cải thiện hiệu quả học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online dictionaries and quiz apps can improve learning efficiency.",
+                    "example_vi": "Từ điển trực tuyến và ứng dụng trắc nghiệm có thể cải thiện hiệu quả học tập."
+                  },
+                  {
+                    "en": "maintain classroom discipline",
+                    "vi": "duy trì kỷ luật lớp học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Clear phone policies help teachers maintain classroom discipline.",
+                    "example_vi": "Chính sách điện thoại rõ ràng giúp giáo viên duy trì kỷ luật lớp học."
+                  },
+                  {
+                    "en": "strike a balance",
+                    "vi": "tạo sự cân bằng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools need to strike a balance between technology benefits and discipline.",
+                    "example_vi": "Nhà trường cần tạo sự cân bằng giữa lợi ích công nghệ và kỷ luật."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>whether students should be allowed to use mobile phones at school</strong> has become a common topic of discussion. Some people believe that <strong><em>students should be allowed to use mobile phones at school because these devices support learning, safety, and time management</em></strong>, while others argue that <strong><em>mobile phones distract students and negatively affect their studies and school environment</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\nOn the one hand, it is argued that <strong>students should be allowed to use mobile phones at school</strong>. First, mobile phones support students in their learning process because they can search for information on the Internet and use online dictionaries to look up new words. In addition, mobile phones help students communicate with their families and ensure their safety. Students can call their parents when necessary, and parents can contact their children in emergencies. Moreover, mobile phones help students manage their time and personal activities effectively by using digital calendars and setting alarms for important homework tasks.\n\nOn the other hand, it is believed that <strong>students should not be allowed to use mobile phones at school</strong>. The main reason is that mobile phones distract students during lessons when they play games, watch videos, or receive social media notifications. As a result, they may miss important information. Furthermore, excessive mobile phone use can negatively affect students' academic performance because they spend less time studying and may not finish homework on time. Finally, phones may encourage inappropriate activities at school, such as viewing unsuitable content or taking photos of others without permission.\n\nIn conclusion, both views have their own reasons. However, I believe that <strong><em>students should only be allowed to use mobile phones at school under clear school rules</em></strong> because <strong><em>this helps them enjoy learning and safety benefits while avoiding classroom distractions</em></strong>. Therefore, it is important that schools and parents work together to guide students to use phones responsibly.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc học sinh có nên được phép sử dụng điện thoại di động ở trường hay không</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>học sinh nên được phép sử dụng điện thoại ở trường vì thiết bị này hỗ trợ học tập, an toàn và quản lý thời gian</em></strong>, trong khi những người khác cho rằng <strong><em>điện thoại làm học sinh mất tập trung và ảnh hưởng tiêu cực đến việc học cũng như môi trường học đường</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\nMột mặt, nhiều người cho rằng <strong>học sinh nên được phép sử dụng điện thoại di động ở trường</strong>. Trước hết, điện thoại hỗ trợ học sinh trong quá trình học tập vì các em có thể tìm kiếm thông tin trên Internet và dùng từ điển trực tuyến để tra từ mới. Ngoài ra, điện thoại giúp học sinh liên lạc với gia đình và đảm bảo an toàn. Học sinh có thể gọi cha mẹ khi cần thiết và cha mẹ có thể liên lạc với con trong tình huống khẩn cấp. Hơn nữa, điện thoại giúp học sinh quản lý thời gian và hoạt động cá nhân hiệu quả nhờ lịch điện tử và báo thức nhắc nhở bài tập quan trọng.\n\nMặt khác, nhiều người tin rằng <strong>học sinh không nên được phép sử dụng điện thoại di động ở trường</strong>. Lý do chính là điện thoại làm học sinh mất tập trung trong giờ học khi các em chơi trò chơi, xem video hoặc nhận thông báo mạng xã hội. Kết quả là các em có thể bỏ lỡ thông tin quan trọng. Bên cạnh đó, sử dụng điện thoại quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập vì học sinh dành ít thời gian học bài hơn và có thể không hoàn thành bài tập đúng hạn. Cuối cùng, điện thoại có thể dẫn đến các hoạt động không phù hợp ở trường như xem nội dung không phù hợp lứa tuổi hoặc chụp ảnh người khác khi chưa được phép.\n\nTóm lại, cả hai quan điểm đều có lý do riêng. Tuy nhiên, tôi tin rằng <strong><em>học sinh chỉ nên được phép dùng điện thoại ở trường theo nội quy rõ ràng của nhà trường</em></strong> bởi vì <strong><em>điều này giúp các em tận dụng lợi ích học tập và an toàn đồng thời tránh mất tập trung trong lớp</em></strong>. Vì vậy, điều quan trọng là nhà trường và phụ huynh cần phối hợp để hướng dẫn học sinh sử dụng điện thoại có trách nhiệm.",
+          "sample_b2": "In recent years, <strong>whether students should be allowed to use mobile phones at school</strong> has become a subject of considerable debate. Some people believe that <strong><em>mobile phones should be permitted in schools as valuable tools for learning, personal safety, and time management</em></strong>, while others argue that <strong><em>smartphones cause serious distractions, lower academic performance, and create disciplinary problems</em></strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\nOn the one hand, it is argued that <strong>students should be allowed to use mobile phones at school for several practical reasons</strong>. First of all, mobile phones support the learning process by letting students access online learning resources, practise languages on educational applications, and reinforce their knowledge independently. In addition, quick communication ensures students' safety during health problems, unexpected situations, school trips, and extracurricular activities, while location services help parents check their children's whereabouts. Furthermore, time-management applications, reminder functions, and note-taking applications help learners track assignment deadlines, organize daily schedules, and build self-discipline.\n\nOn the other hand, it is believed that <strong>allowing mobile phones in schools brings serious drawbacks</strong>. To begin with, entertainment applications and constant social media notifications interrupt concentration, making it difficult for learners to follow lessons and absorb information in class. Moreover, excessive phone use reduces revision time and encourages students to delay homework for online entertainment, damaging their exam results and long-term educational goals. Finally, unrestricted phones may encourage inappropriate activities on campus, including accessing age-inappropriate content, cheating in examinations, and recording photos or videos without permission. These behaviours violate personal privacy and weaken classroom discipline.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>I personally believe that schools should strike a balance rather than imposing an absolute ban or allowing unlimited use</em></strong>. Students should be permitted to bring mobile phones strictly for emergencies and teacher-approved educational purposes, while keeping devices silent during regular instruction. Therefore, clear school regulations combined with responsible guidance from parents and teachers represent the most effective solution.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc học sinh có nên được phép sử dụng điện thoại di động ở trường hay không</strong> đã trở thành chủ đề tranh luận sâu rộng. Một số người tin rằng <strong><em>điện thoại di động nên được cho phép ở trường như công cụ hữu ích cho học tập, an toàn cá nhân và quản lý thời gian</em></strong>, trong khi những người khác cho rằng <strong><em>điện thoại thông minh gây mất tập trung nghiêm trọng, làm giảm kết quả học tập và tạo ra các vấn đề kỷ luật</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\nMột mặt, nhiều người lập luận rằng <strong>học sinh nên được phép sử dụng điện thoại di động ở trường vì nhiều lý do thực tế</strong>. Trước hết, điện thoại hỗ trợ quá trình học tập bằng cách giúp học sinh tiếp cận tài nguyên học tập trực tuyến, luyện tập ngoại ngữ trên ứng dụng giáo dục và tự củng cố kiến thức một cách độc lập. Ngoài ra, liên lạc nhanh chóng đảm bảo an toàn cho học sinh khi gặp vấn đề sức khỏe, tình huống bất ngờ, chuyến đi của trường hay hoạt động ngoại khóa, trong khi dịch vụ định vị giúp phụ huynh kiểm tra vị trí của con. Hơn nữa, ứng dụng quản lý thời gian, chức năng nhắc nhở và ứng dụng ghi chú giúp người học theo dõi thời hạn nộp bài, sắp xếp lịch trình hằng ngày và rèn luyện tính tự giác.\n\nMặt khác, nhiều người tin rằng <strong>việc cho phép dùng điện thoại ở trường mang lại những bất lợi nghiêm trọng</strong>. Trước tiên, các ứng dụng giải trí và thông báo mạng xã hội liên tục làm gián đoạn sự tập trung, khiến người học khó theo dõi bài giảng và tiếp thu thông tin trên lớp. Hơn nữa, sử dụng điện thoại quá mức làm giảm thời gian ôn tập và khiến học sinh trì hoãn bài tập vì giải trí trực tuyến, ảnh hưởng xấu đến kết quả thi cử và mục tiêu giáo dục lâu dài. Cuối cùng, điện thoại không được kiểm soát có thể thúc đẩy các hoạt động không phù hợp trong trường như tiếp cận nội dung không phù hợp lứa tuổi, gian lận thi cử và chụp ảnh hay quay video khi chưa được phép, làm xâm phạm quyền riêng tư và suy yếu kỷ luật lớp học.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những luận điểm xác đáng. Tuy nhiên, <strong><em>cá nhân tôi tin rằng nhà trường nên tạo sự cân bằng thay vì cấm tuyệt đối hoặc cho phép sử dụng không giới hạn</em></strong>. Học sinh nên được phép mang điện thoại phục vụ tình huống khẩn cấp và các mục đích giáo dục có giáo viên cho phép, đồng thời giữ thiết bị ở chế độ im lặng trong giờ giảng thông thường. Vì vậy, quy định rõ ràng của nhà trường kết hợp với sự hướng dẫn có trách nhiệm từ phụ huynh và giáo viên là giải pháp hiệu quả nhất.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Giáo dục & Thời đại",
+                "title": "Học sinh sử dụng điện thoại ở trường: Cấm tuyệt đối hay quản lý linh hoạt?",
+                "summary": "Phân tích hai luồng quan điểm về lợi ích hỗ trợ tra cứu, liên lạc khẩn cấp của điện thoại di động và nguy cơ gây mất tập trung, vi phạm kỷ luật trong lớp học.",
+                "url": "https://giaoducthoidai.vn/"
+              },
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Quy định sử dụng điện thoại di động trong trường học tại nhiều quốc gia",
+                "summary": "Tổng hợp kinh nghiệm thiết lập nội quy cho phép sử dụng điện thoại phục vụ mục đích học tập dưới sự giám sát của giáo viên nhằm bảo đảm kỷ luật và hiệu quả học tập.",
+                "url": "https://vnexpress.net/giao-duc"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO Education",
+                "title": "Smartphones in Schools: Balancing Digital Learning and Classroom Focus",
+                "summary": "Reviews evidence on how mobile phones can assist learning and family communication while highlighting distraction, privacy, and academic performance risks.",
+                "url": "https://www.unesco.org/en/digital-education"
+              },
+              {
+                "source": "OECD Education",
+                "title": "Managing Digital Distractions and Responsible Phone Use in Classrooms",
+                "summary": "Examines clear school regulations that allow purposeful educational use of digital devices while protecting student concentration and well-being.",
+                "url": "https://www.oecd.org/education/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 11,
