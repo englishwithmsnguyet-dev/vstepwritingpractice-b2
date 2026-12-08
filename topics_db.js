@@ -277108,806 +277108,289 @@ const ESSAY_DATA = [
         "title_en": "Replacing traditional dishes with fast food harms families and society.",
         "title_vi": "Thay thế món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội.",
         "paraphrases": [
-          "Supplanting authentic culinary heritage with commercial fast food inflicts severe cultural and domestic harm.",
-          "The replacement of home-cooked heritage meals by processed convenience food degrades familial bonds and social wellness.",
-          "Substituting traditional culinary traditions with junk food carries detrimental consequences for domestic intimacy and public health.",
-          "Abandoning ancestral culinary culture in favor of mass-market fast food undermines communal heritage and family solidarity."
+          {
+            "en": "Replacing traditional dishes with fast food has negative effects on families and society.",
+            "vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây ra những tác động tiêu cực cho gia đình và xã hội."
+          },
+          {
+            "en": "Substituting home-cooked traditional meals with fast food poses serious risks to family bonds and public health.",
+            "vi": "Thay thế bữa ăn truyền thống tự nấu bằng thức ăn nhanh đặt ra những nguy cơ nghiêm trọng cho sự gắn kết gia đình và sức khỏe cộng đồng."
+          },
+          {
+            "en": "unhealthy eating habits / diet-related diseases / obesity and heart disease",
+            "vi": "thói quen ăn uống không lành mạnh / các bệnh liên quan đến chế độ ăn uống / béo phì và bệnh tim"
+          },
+          {
+            "en": "weakening family relationships / losing opportunities for family communication",
+            "vi": "làm suy yếu mối quan hệ gia đình / mất đi cơ hội giao tiếp trong gia đình"
+          },
+          {
+            "en": "preserving traditional cuisine and cultural identity / passing down family recipes",
+            "vi": "bảo tồn ẩm thực truyền thống và bản sắc văn hóa / truyền lại công thức gia đình"
+          },
+          {
+            "en": "time-saving convenience for busy workers and students / online food delivery",
+            "vi": "sự tiện lợi tiết kiệm thời gian cho người đi làm và sinh viên bận rộn / giao đồ ăn trực tuyến"
+          },
+          {
+            "en": "moderate consumption and healthy food choices / balanced diet",
+            "vi": "tiêu thụ điều độ và lựa chọn thực phẩm lành mạnh / chế độ ăn uống cân bằng"
+          }
         ],
         "context": "Traditional dishes are often closely connected to a country's culture, family traditions, and way of life. However, in recent years, fast food has become increasingly popular because of its convenience, affordability, and availability. As a result, some people are replacing traditional meals with fast food in their daily lives. Some people believe that this trend can have negative consequences for both families and society.",
         "prompt": "Do you agree or disagree that replacing traditional dishes with fast food harms families and society? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Bữa cơm gia đình đang dần biến mất trong nhịp sống hiện đại: Mối đe dọa sự gắn kết",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/bua-com-gia-dinh-bien-mat-4641298.html",
-                "summary": "Khảo sát cho thấy thói quen gọi thức ăn nhanh ăn riêng lẻ làm giảm thời gian trò chuyện, chia sẻ giữa các thế hệ."
-              },
-              {
-                "title": "Bảo tồn văn hóa ẩm thực truyền thống trước làn sóng thức ăn nhanh phương Tây",
-                "source": "Báo Văn Hóa",
-                "url": "https://baovanhoa.vn/van-hoa/bao-ton-am-thuc-truyen-thong-post4120.html",
-                "summary": "Các chuyên gia văn hóa cảnh báo giới trẻ đang dần lãng quên hương vị cội nguồn và bản sắc dân tộc độc đáo."
-              },
-              {
-                "title": "Thức ăn nhanh và gánh nặng bệnh tật: Từ béo phì đến tim mạch trong xã hội hiện đại",
-                "source": "Dân Trí",
-                "url": "https://dantri.com.vn/suc-khoe/thuc-an-nhanh-ganh-nang-benh-tat-20231028.htm",
-                "summary": "Báo cáo y tế về sự gia tăng đột biến các bệnh mãn tính do tiêu thụ quá nhiều thực phẩm siêu chế biến chứa dầu mỡ xấu."
-              }
-            ],
-            "en": [
-              {
-                "title": "The Cultural and Health Cost of Fast Food Replacing Traditional Diets",
-                "source": "National Geographic",
-                "url": "https://www.nationalgeographic.com/culture/article/fast-food-displacement-traditional-cuisine",
-                "summary": "Examines how global fast-food conglomerates displace indigenous foodways, contributing to the loss of culinary rituals."
-              },
-              {
-                "title": "Why the Decline of Shared Family Meals Harms Child Development",
-                "source": "BBC Future",
-                "url": "https://www.bbc.com/future/article/family-dinners-psychology-child-development",
-                "summary": "Sociological evidence highlighting that home-cooked family dinners cultivate emotional security and lower behavioral disorders."
-              },
-              {
-                "title": "Dietary Transitions: Fast Food Proliferation and Cardiovascular Burden",
-                "source": "The Lancet",
-                "url": "https://www.thelancet.com/journals/lanpub/article/dietary-transitions-fast-food",
-                "summary": "Global epidemiological analysis establishing the causal link between ultra-processed Western diets and soaring healthcare expenditures."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Ẩm thực Truyền thống và Văn hóa Thức ăn nhanh (Traditional Cuisine vs Fast Food)",
-            "overview": "Từ vựng thảo luận về bản sắc văn hóa ẩm thực, sự gắn kết tình cảm gia đình và các tác động tiêu cực của đồ ăn nhanh tới sức khỏe cộng đồng.",
-            "single_words": [
-              {
-                "word": "cuisine",
-                "ipa": "/kwɪˈziːn/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "ẩm thực, phong cách nấu nướng đặc trưng",
-                "example_en": "Traditional Vietnamese cuisine emphasizes fresh herbs, balance, and nutritious broths.",
-                "example_vi": "Ẩm thực truyền thống Việt Nam nhấn mạnh các loại rau thơm tươi, sự cân bằng và nước dùng bổ dưỡng.",
-                "family": "culinary (adj)"
-              },
-              {
-                "word": "solidarity",
-                "ipa": "/ˌsɒl.ɪˈdær.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tình đoàn kết, sự gắn bó khăng khít",
-                "example_en": "Cooking meals together reinforces family solidarity and warmth.",
-                "example_vi": "Cùng nhau nấu các bữa ăn củng cố tình gắn bó và sự ấm áp trong gia đình.",
-                "family": "solidary (adj)"
-              },
-              {
-                "word": "erosion",
-                "ipa": "/ɪˈrəʊ.ʒən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự xói mòn, mai một",
-                "example_en": "The rapid spread of burger franchises leads to the erosion of local food culture.",
-                "example_vi": "Sự lan rộng nhanh chóng của chuỗi cửa hàng burger dẫn đến sự mai một văn hóa ẩm thực địa phương.",
-                "family": "erode (v)"
-              },
-              {
-                "word": "nutritious",
-                "ipa": "/njuːˈtrɪʃ.əs/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "bổ dưỡng, giàu dinh dưỡng",
-                "example_en": "Home-cooked meals provide nutritious ingredients without chemical additives.",
-                "example_vi": "Bữa ăn nấu tại nhà cung cấp nguyên liệu bổ dưỡng không chứa phụ gia hóa học.",
-                "family": "nutrition (n)"
-              },
-              {
-                "word": "heritage",
-                "ipa": "/ˈher.ɪ.tɪdʒ/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "di sản (văn hóa, tinh thần)",
-                "example_en": "Traditional recipes form an essential part of intangible cultural heritage.",
-                "example_vi": "Các công thức nấu ăn truyền thống tạo thành một phần thiết yếu của di sản văn hóa phi vật thể.",
-                "family": "inherit (v)"
-              },
-              {
-                "word": "detrimental",
-                "ipa": "/ˌdet.rɪˈmen.təl/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "có hại, gây bất lợi lớn",
-                "example_en": "Consuming fried fast food daily has a detrimental effect on cardiovascular health.",
-                "example_vi": "Ăn đồ ăn nhanh chiên rán hàng ngày có tác hại lớn đối với sức khỏe tim mạch.",
-                "family": "detriment (n)"
-              },
-              {
-                "word": "convenience",
-                "ipa": "/kənˈviː.ni.əns/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "sự tiện lợi",
-                "example_en": "Working parents often opt for the convenience of takeout pizzas.",
-                "example_vi": "Các bậc cha mẹ đi làm thường chọn sự tiện lợi của pizza mua mang về.",
-                "family": "convenient (adj)"
-              },
-              {
-                "word": "intimacy",
-                "ipa": "/ˈɪn.tɪ.mə.si/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự thân mật, gần gũi",
-                "example_en": "Family dining tables cultivate emotional intimacy among generations.",
-                "example_vi": "Bàn ăn gia đình nuôi dưỡng sự thân mật về mặt cảm xúc giữa các thế hệ.",
-                "family": "intimate (adj)"
-              },
-              {
-                "word": "displacement",
-                "ipa": "/dɪsˈpleɪs.mənt/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự thay thế, chiếm chỗ, dịch chuyển",
-                "example_en": "The displacement of home cooking by fast food raises public health concerns.",
-                "example_vi": "Sự thay thế nấu ăn tại nhà bằng thức ăn nhanh làm dấy lên những lo ngại về y tế công cộng.",
-                "family": "displace (v)"
-              },
-              {
-                "word": "chronic",
-                "ipa": "/ˈkrɒn.ɪk/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "mãn tính (bệnh tật)",
-                "example_en": "Diets heavy in saturated fat precipitate chronic diseases such as hypertension.",
-                "example_vi": "Chế độ ăn nhiều chất béo bão hòa làm phát sinh các bệnh mãn tính như cao huyết áp.",
-                "family": "chronically (adv)"
-              },
-              {
-                "word": "gather",
-                "ipa": "/ˈɡæð.ər/",
-                "pos": "verb",
-                "level": "B1",
-                "vi": "tụ họp, sum vầy",
-                "example_en": "Relatives gather around the hearth during lunar new year festivities.",
-                "example_vi": "Họ hàng quây quần sum vầy bên bếp lửa trong những ngày lễ Tết Nguyên Đán.",
-                "family": "gathering (n)"
-              },
-              {
-                "word": "preservative",
-                "ipa": "/prɪˈzɜː.və.tɪv/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chất bảo quản",
-                "example_en": "Industrial fast food relies heavily on artificial preservatives and sodium.",
-                "example_vi": "Thức ăn nhanh công nghiệp phụ thuộc nhiều vào các chất bảo quản nhân tạo và muối natri.",
-                "family": "preserve (v)"
-              },
-              {
-                "word": "identity",
-                "ipa": "/aɪˈden.tə.ti/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "bản sắc, danh tính",
-                "example_en": "Culinary traditions reinforce a society's unique national identity.",
-                "example_vi": "Truyền thống ẩm thực củng cố bản sắc dân tộc độc đáo của một xã hội.",
-                "family": "identify (v)"
-              },
-              {
-                "word": "ancestral",
-                "ipa": "/ænˈses.trəl/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "thuộc tổ tiên để lại",
-                "example_en": "Passing down ancestral culinary secrets strengthens family lineage.",
-                "example_vi": "Truyền lại những bí quyết ẩm thực của tổ tiên giúp củng cố dòng dõi gia đình.",
-                "family": "ancestor (n)"
-              },
-              {
-                "word": "substitute",
-                "ipa": "/ˈsʌb.stɪ.tʃuːt/",
-                "pos": "verb/noun",
-                "level": "B1",
-                "vi": "thay thế, vật thay thế",
-                "example_en": "Greasy fried chicken cannot substitute for a balanced home-cooked soup.",
-                "example_vi": "Gà rán nhiều dầu mỡ không thể thay thế cho một món canh nấu tại nhà cân bằng dinh dưỡng.",
-                "family": "substitution (n)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Rạn nứt Tình cảm & Mai một Văn hóa Gia đình",
-                "icon": "🍲",
-                "badge": "Family Bonding & Cultural Disconnection",
-                "items": [
-                  {
-                    "en": "undermine traditional family gatherings",
-                    "vi": "làm xói mòn các buổi sum họp gia đình truyền thống",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Eating takeout solo tends to undermine traditional family gatherings around dinner tables.",
-                    "example_vi": "Ăn đồ mua mang về một mình có xu hướng làm xói mòn những buổi sum họp gia đình truyền thống bên mâm cơm."
-                  },
-                  {
-                    "en": "erode culinary cultural heritage",
-                    "vi": "làm mai một di sản văn hóa ẩm thực",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Western franchises risk causing nations to erode culinary cultural heritage.",
-                    "example_vi": "Các chuỗi cửa hàng phương Tây có nguy cơ khiến các quốc gia làm mai một di sản văn hóa ẩm thực."
-                  },
-                  {
-                    "en": "weaken intergenerational emotional bonds",
-                    "vi": "làm suy yếu mối liên kết tình cảm giữa các thế hệ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Skipping home-cooked dinners can weaken intergenerational emotional bonds drastically.",
-                    "example_vi": "Bỏ qua các bữa tối nấu tại nhà có thể làm suy yếu mạnh mẽ mối gắn kết tình cảm giữa các thế hệ."
-                  },
-                  {
-                    "en": "share home-cooked meals together",
-                    "vi": "cùng nhau chia sẻ bữa cơm gia đình tự nấu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Parents and kids should share home-cooked meals together every evening.",
-                    "example_vi": "Cha mẹ và con cái nên cùng nhau chia sẻ các bữa cơm nấu tại nhà vào mỗi tối."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Gánh nặng Sức khỏe & Bệnh mãn tính trong Xã hội",
-                "icon": "🩺",
-                "badge": "Public Health Crisis & Chronic Disease Burden",
-                "items": [
-                  {
-                    "en": "precipitate alarming public health crises",
-                    "vi": "châm ngòi cho các cuộc khủng hoảng y tế công cộng đáng báo động",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "High consumption of processed fast foods precipitates alarming public health crises.",
-                    "example_vi": "Tiêu thụ nhiều thức ăn nhanh chế biến sẵn châm ngòi cho những cuộc khủng hoảng sức khỏe công cộng báo động."
-                  },
-                  {
-                    "en": "escalate nationwide healthcare expenditures",
-                    "vi": "làm leo thang các khoản chi phí chăm sóc y tế trên toàn quốc",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Treating diet-induced diabetes will escalate nationwide healthcare expenditures dramatically.",
-                    "example_vi": "Điều trị bệnh tiểu đường do ăn uống sẽ làm leo thang chi phí y tế trên toàn quốc một cách nghiêm trọng."
-                  },
-                  {
-                    "en": "consume excessive sodium and trans fats",
-                    "vi": "tiêu thụ lượng muối natri và chất béo chuyển hóa quá mức",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Fast-food consumers consume excessive sodium and trans fats without realizing it.",
-                    "example_vi": "Người tiêu thụ thức ăn nhanh nạp vào lượng muối và chất béo xấu quá mức mà không hay biết."
-                  },
-                  {
-                    "en": "suffer from serious lifestyle diseases",
-                    "vi": "mắc phải các bệnh nghiêm trọng liên quan đến lối sống",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Young people suffer from serious lifestyle diseases because of poor diet.",
-                    "example_vi": "Người trẻ mắc phải các căn bệnh lối sống nghiêm trọng do chế độ ăn uống kém lành mạnh."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: LÀM RẠN NỨT TÌNH CẢM GIA ĐÌNH VÀ BỮA CƠM ĐOÀN VIÊN",
-                "collocations": [
-                  {
-                    "en": "home-cooked meals",
-                    "vi": "bữa cơm nấu tại nhà"
-                  },
-                  {
-                    "en": "cherished communal space",
-                    "vi": "không gian sinh hoạt chung quý giá"
-                  },
-                  {
-                    "en": "intergenerational family bonds",
-                    "vi": "sự gắn kết gia đình nhiều thế hệ"
-                  },
-                  {
-                    "en": "traditional dinner tables",
-                    "vi": "bàn ăn truyền thống"
-                  },
-                  {
-                    "en": "decompress after workdays",
-                    "vi": "xả stress sau những ngày làm việc"
-                  },
-                  {
-                    "en": "displace domestic cooking",
-                    "vi": "thay thế việc nấu nướng tại gia"
-                  },
-                  {
-                    "en": "consume fragmented meals alone",
-                    "vi": "ăn những bữa ăn rời rạc một mình"
-                  },
-                  {
-                    "en": "communal dining",
-                    "vi": "việc ăn uống chung cùng nhau"
-                  },
-                  {
-                    "en": "weaken domestic intimacy",
-                    "vi": "làm suy yếu sự thân mật trong gia đình"
-                  },
-                  {
-                    "en": "estrange relatives",
-                    "vi": "làm xa cách người thân"
-                  }
-                ],
-                "point_vi": "Từ bỏ mâm cơm truyền thống làm mất đi không gian sinh hoạt chung quý báu gắn kết các thế hệ trong gia đình.",
-                "point_en": "Abandoning traditional home-cooked meals dissolves the cherished communal space that anchors intergenerational family bonds.",
-                "evidence_vi": "Bữa cơm gia đình truyền thống là dịp để các thành viên quây quần chia sẻ những buồn vui sau một ngày làm việc mệt mỏi. Khi chuyển sang ăn thức ăn nhanh riêng lẻ, mọi người thường ăn vội vã một mình trước màn hình điện thoại. Sự thiếu vắng những bữa cơm sum họp khiến tình cảm gia đình dần trở nên lạnh nhạt và xa cách.",
-                "evidence_en": "Traditional dinner tables serve as sanctums where family members gather to converse and decompress after exhausting workdays. When fast-food takeout displaces domestic cooking, individuals consume fragmented meals alone in front of digital devices. The disappearance of communal dining steadily weakens domestic intimacy and estranges relatives.",
+                "title": "LÝ DO ĐỒNG Ý 01: GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE CON NGƯỜI",
+                "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe của mọi người.",
+                "point_en": "Fast food can have negative effects on people's health.",
                 "point_collocations": [
                   {
-                    "en": "home-cooked meals",
-                    "vi": "bữa cơm nấu tại nhà"
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
                   },
                   {
-                    "en": "cherished communal space",
-                    "vi": "không gian sinh hoạt chung quý giá"
-                  },
-                  {
-                    "en": "intergenerational family bonds",
-                    "vi": "sự gắn kết gia đình nhiều thế hệ"
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe con người"
                   }
                 ],
+                "evidence_vi": "Thức ăn nhanh thường chứa quá nhiều chất béo, muối và đường. Ăn thức ăn nhanh thường xuyên có thể dẫn đến tăng cân. Mọi người có thể mắc các vấn đề sức khỏe như béo phì và bệnh tim.",
+                "evidence_en": "Fast food often contains too much fat, salt, and sugar. Eating fast food regularly can lead to weight gain. People may develop health problems such as obesity and heart disease.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "traditional dinner tables",
-                      "vi": "bàn ăn truyền thống"
+                      "en": "contain high levels of fat and sugar",
+                      "vi": "chứa hàm lượng chất béo và đường cao"
                     },
                     {
-                      "en": "decompress after workdays",
-                      "vi": "xả stress sau những ngày làm việc"
+                      "en": "high salt content",
+                      "vi": "hàm lượng muối cao"
                     }
                   ],
                   [
                     {
-                      "en": "displace domestic cooking",
-                      "vi": "thay thế việc nấu nướng tại gia"
+                      "en": "weight gain",
+                      "vi": "sự tăng cân"
                     },
                     {
-                      "en": "consume fragmented meals alone",
-                      "vi": "ăn những bữa ăn rời rạc một mình"
+                      "en": "gain weight",
+                      "vi": "tăng cân"
                     }
                   ],
                   [
                     {
-                      "en": "communal dining",
-                      "vi": "việc ăn uống chung cùng nhau"
+                      "en": "health problems",
+                      "vi": "vấn đề sức khỏe"
                     },
                     {
-                      "en": "weaken domestic intimacy",
-                      "vi": "làm suy yếu sự thân mật trong gia đình"
+                      "en": "obesity",
+                      "vi": "bệnh béo phì"
                     },
                     {
-                      "en": "estrange relatives",
-                      "vi": "làm xa cách người thân"
+                      "en": "heart disease",
+                      "vi": "bệnh tim"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe con người"
+                  },
+                  {
+                    "en": "contain high levels of fat and sugar",
+                    "vi": "chứa hàm lượng chất béo và đường cao"
+                  },
+                  {
+                    "en": "high salt content",
+                    "vi": "hàm lượng muối cao"
+                  },
+                  {
+                    "en": "weight gain",
+                    "vi": "sự tăng cân"
+                  },
+                  {
+                    "en": "gain weight",
+                    "vi": "tăng cân"
+                  },
+                  {
+                    "en": "health problems",
+                    "vi": "vấn đề sức khỏe"
+                  },
+                  {
+                    "en": "obesity",
+                    "vi": "bệnh béo phì"
+                  },
+                  {
+                    "en": "heart disease",
+                    "vi": "bệnh tim"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: GIA TĂNG NGUY CƠ BỆNH TẬT VÀ GÁNH NẶNG Y TẾ XÃ HỘI",
-                "collocations": [
-                  {
-                    "en": "saturated with trans-fats",
-                    "vi": "chứa đầy chất béo chuyển hóa"
-                  },
-                  {
-                    "en": "chemical preservatives",
-                    "vi": "chất bảo quản hóa học"
-                  },
-                  {
-                    "en": "metabolic disorders",
-                    "vi": "các rối loạn chuyển hóa"
-                  },
-                  {
-                    "en": "cardiovascular disease",
-                    "vi": "bệnh tim mạch"
-                  },
-                  {
-                    "en": "nutrient density",
-                    "vi": "mật độ dinh dưỡng cao"
-                  },
-                  {
-                    "en": "abundant herbs",
-                    "vi": "nhiều loại rau thơm"
-                  },
-                  {
-                    "en": "balanced mineral profiles",
-                    "vi": "hàm lượng khoáng chất cân bằng"
-                  },
-                  {
-                    "en": "refined sodium",
-                    "vi": "muối natri tinh chế"
-                  },
-                  {
-                    "en": "unprecedented hypertension",
-                    "vi": "huyết áp cao chưa từng có"
-                  },
-                  {
-                    "en": "adolescent diabetes",
-                    "vi": "tiểu đường ở lứa tuổi thanh thiếu niên"
-                  },
-                  {
-                    "en": "dietary chronic illnesses",
-                    "vi": "các bệnh mãn tính do chế độ ăn uống"
-                  },
-                  {
-                    "en": "public healthcare infrastructures",
-                    "vi": "cơ sở hạ tầng y tế công cộng"
-                  }
-                ],
-                "point_vi": "Thức ăn nhanh chứa nhiều dầu mỡ và chất bảo quản, là thủ phạm gây ra bùng nổ các bệnh tim mạch và tiểu đường.",
-                "point_en": "Fast foods saturated with trans-fats and chemical preservatives represent the primary catalyst for metabolic disorders and cardiovascular disease.",
-                "evidence_vi": "Ẩm thực truyền thống Việt Nam nổi tiếng với sự thanh đạm, kết hợp nhiều rau xanh và cân bằng âm dương tốt cho sức khỏe. Ngược lại, đồ ăn nhanh công nghiệp chứa hàm lượng natri và chất béo xấu khổng lồ dẫn đến béo phì và huyết áp cao. Sự gia tăng các bệnh nhân trẻ tuổi do chế độ ăn uống phương Tây đang làm quá tải hệ thống y tế công cộng.",
-                "evidence_en": "Traditional Vietnamese cuisine is celebrated for nutrient density, abundant herbs, and balanced mineral profiles. Conversely, industrial fast food is packed with refined sodium and artificial fats, driving unprecedented hypertension and adolescent diabetes. This proliferation of dietary chronic illnesses imposes immense fiscal burdens on public healthcare infrastructures.",
+                "title": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                "point_vi": "Việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu mối quan hệ gia đình.",
+                "point_en": "Replacing traditional meals with fast food can weaken family relationships.",
                 "point_collocations": [
                   {
-                    "en": "saturated with trans-fats",
-                    "vi": "chứa đầy chất béo chuyển hóa"
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống"
                   },
                   {
-                    "en": "chemical preservatives",
-                    "vi": "chất bảo quản hóa học"
-                  },
-                  {
-                    "en": "metabolic disorders",
-                    "vi": "các rối loạn chuyển hóa"
-                  },
-                  {
-                    "en": "cardiovascular disease",
-                    "vi": "bệnh tim mạch"
+                    "en": "weaken family relationships",
+                    "vi": "làm suy yếu mối quan hệ gia đình"
                   }
                 ],
+                "evidence_vi": "Các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau hơn. Cha mẹ và con cái có thể có ít cơ hội trò chuyện về cuộc sống hằng ngày. Các thành viên trong gia đình có thể trở nên ít gắn kết với nhau hơn.",
+                "evidence_en": "Family members may spend less time eating together. Parents and children may have fewer opportunities to talk about their daily lives. Family members may become less connected to one another.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "nutrient density",
-                      "vi": "mật độ dinh dưỡng cao"
+                      "en": "family members",
+                      "vi": "các thành viên gia đình"
                     },
                     {
-                      "en": "abundant herbs",
-                      "vi": "nhiều loại rau thơm"
-                    },
-                    {
-                      "en": "balanced mineral profiles",
-                      "vi": "hàm lượng khoáng chất cân bằng"
+                      "en": "eat together",
+                      "vi": "ăn cùng nhau"
                     }
                   ],
                   [
                     {
-                      "en": "refined sodium",
-                      "vi": "muối natri tinh chế"
-                    },
-                    {
-                      "en": "unprecedented hypertension",
-                      "vi": "huyết áp cao chưa từng có"
-                    },
-                    {
-                      "en": "adolescent diabetes",
-                      "vi": "tiểu đường ở lứa tuổi thanh thiếu niên"
+                      "en": "family communication",
+                      "vi": "sự giao tiếp trong gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "dietary chronic illnesses",
-                      "vi": "các bệnh mãn tính do chế độ ăn uống"
+                      "en": "feel connected",
+                      "vi": "cảm thấy gắn bó"
                     },
                     {
-                      "en": "public healthcare infrastructures",
-                      "vi": "cơ sở hạ tầng y tế công cộng"
+                      "en": "family bonds",
+                      "vi": "sự gắn kết gia đình"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống"
+                  },
+                  {
+                    "en": "weaken family relationships",
+                    "vi": "làm suy yếu mối quan hệ gia đình"
+                  },
+                  {
+                    "en": "family members",
+                    "vi": "các thành viên gia đình"
+                  },
+                  {
+                    "en": "eat together",
+                    "vi": "ăn cùng nhau"
+                  },
+                  {
+                    "en": "family communication",
+                    "vi": "sự giao tiếp trong gia đình"
+                  },
+                  {
+                    "en": "feel connected",
+                    "vi": "cảm thấy gắn bó"
+                  },
+                  {
+                    "en": "family bonds",
+                    "vi": "sự gắn kết gia đình"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: MAI MỘT BẢN SẮC VÀ DI SẢN VĂN HÓA ẨM THỰC",
-                "collocations": [
-                  {
-                    "en": "hegemony of franchises",
-                    "vi": "sự thống trị của các chuỗi nhượng quyền"
-                  },
-                  {
-                    "en": "indigenous culinary recipes",
-                    "vi": "công thức nấu ăn bản địa"
-                  },
-                  {
-                    "en": "historic cultural heritage",
-                    "vi": "di sản văn hóa lịch sử"
-                  },
-                  {
-                    "en": "heritage dishes",
-                    "vi": "các món ăn di sản"
-                  },
-                  {
-                    "en": "ancestral craftsmanship",
-                    "vi": "tay nghề thủ công của tổ tiên"
-                  },
-                  {
-                    "en": "patronize burger joints",
-                    "vi": "lui tới các quán bánh mì kẹp thịt"
-                  },
-                  {
-                    "en": "ancestral culinary savoir-faire",
-                    "vi": "bí quyết ẩm thực truyền đời của cha ông"
-                  },
-                  {
-                    "en": "vanish permanently",
-                    "vi": "biến mất vĩnh viễn"
-                  },
-                  {
-                    "en": "indigenous foodways",
-                    "vi": "văn hóa ẩm thực bản địa"
-                  },
-                  {
-                    "en": "cornerstone of national identity",
-                    "vi": "viên đá tảng của bản sắc dân tộc"
-                  }
-                ],
-                "point_vi": "Sự thống trị của thức ăn nhanh ngoại nhập làm xói mòn các công thức nấu ăn cổ truyền và giá trị văn hóa dân tộc.",
-                "point_en": "The hegemony of Western fast-food franchises erodes indigenous culinary recipes and historic cultural heritage.",
-                "evidence_vi": "Mỗi món ăn truyền thống như phở, bánh chưng hay nem rán đều chứa đựng triết lý nhân sinh và ký ức lịch sử của cha ông. Nếu giới trẻ chỉ thích ăn burger và gà rán, bí quyết nấu nướng gia truyền qua nhiều thế hệ sẽ đứng trước nguy cơ tuyệt diệt. Mất đi văn hóa ẩm thực đồng nghĩa với việc đánh mất một phần quan trọng của hồn cốt dân tộc.",
-                "evidence_en": "Heritage dishes embody cultural philosophies and ancestral craftsmanship perfected over millennia of domestic civilization. If younger generations exclusively patronize burger joints, ancestral culinary savoir-faire will vanish permanently into history. Surrendering indigenous foodways equates to forfeiting a vital cornerstone of national identity.",
+                "title": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa.",
+                "point_en": "Replacing traditional dishes with fast food can lead to the loss of cultural identity.",
                 "point_collocations": [
                   {
-                    "en": "hegemony of franchises",
-                    "vi": "sự thống trị của các chuỗi nhượng quyền"
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống"
                   },
                   {
-                    "en": "indigenous culinary recipes",
-                    "vi": "công thức nấu ăn bản địa"
-                  },
-                  {
-                    "en": "historic cultural heritage",
-                    "vi": "di sản văn hóa lịch sử"
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
                   }
                 ],
+                "evidence_vi": "Các món ăn truyền thống đại diện cho văn hóa và lịch sử của một quốc gia. Người trẻ có thể ít quan tâm đến ẩm thực truyền thống hơn. Các phương pháp nấu ăn và công thức gia đình truyền thống có thể dần biến mất.",
+                "evidence_en": "Traditional dishes represent a country's culture and history. Young people may become less interested in traditional food. Traditional cooking methods and family recipes may gradually disappear.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "heritage dishes",
-                      "vi": "các món ăn di sản"
-                    },
-                    {
-                      "en": "ancestral craftsmanship",
-                      "vi": "tay nghề thủ công của tổ tiên"
+                      "en": "reflect a country's history and culture",
+                      "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
                     }
                   ],
                   [
                     {
-                      "en": "patronize burger joints",
-                      "vi": "lui tới các quán bánh mì kẹp thịt"
+                      "en": "lose interest in",
+                      "vi": "mất hứng thú với"
                     },
                     {
-                      "en": "ancestral culinary savoir-faire",
-                      "vi": "bí quyết ẩm thực truyền đời của cha ông"
-                    },
-                    {
-                      "en": "vanish permanently",
-                      "vi": "biến mất vĩnh viễn"
+                      "en": "traditional cuisine",
+                      "vi": "ẩm thực truyền thống"
                     }
                   ],
                   [
                     {
-                      "en": "indigenous foodways",
-                      "vi": "văn hóa ẩm thực bản địa"
+                      "en": "cooking methods",
+                      "vi": "phương pháp nấu ăn"
                     },
                     {
-                      "en": "cornerstone of national identity",
-                      "vi": "viên đá tảng của bản sắc dân tộc"
+                      "en": "family recipes",
+                      "vi": "công thức nấu ăn gia đình"
+                    },
+                    {
+                      "en": "gradually disappear",
+                      "vi": "dần biến mất"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: TỔN THƯƠNG NGÀNH NÔNG NGHIỆP VÀ NỀN KINH TẾ ĐỊA PHƯƠNG",
+                ],
                 "collocations": [
                   {
-                    "en": "global fast-food conglomerates",
-                    "vi": "các tập đoàn thức ăn nhanh toàn cầu"
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống"
                   },
                   {
-                    "en": "depress domestic agriculture",
-                    "vi": "làm suy yếu nền nông nghiệp trong nước"
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
                   },
                   {
-                    "en": "farmers' livelihoods",
-                    "vi": "sinh kế của người nông dân"
+                    "en": "reflect a country's history and culture",
+                    "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
                   },
                   {
-                    "en": "frozen imported provisions",
-                    "vi": "nguồn thực phẩm đông lạnh nhập khẩu"
+                    "en": "lose interest in",
+                    "vi": "mất hứng thú với"
                   },
                   {
-                    "en": "indigenous farms",
-                    "vi": "các nông trại bản địa"
+                    "en": "traditional cuisine",
+                    "vi": "ẩm thực truyền thống"
                   },
                   {
-                    "en": "farmers markets",
-                    "vi": "chợ nông sản"
+                    "en": "cooking methods",
+                    "vi": "phương pháp nấu ăn"
                   },
                   {
-                    "en": "mom-and-pop eateries",
-                    "vi": "quán ăn gia đình truyền thống"
+                    "en": "family recipes",
+                    "vi": "công thức nấu ăn gia đình"
                   },
                   {
-                    "en": "economically unviable",
-                    "vi": "không còn khả thi về mặt kinh tế"
-                  },
-                  {
-                    "en": "capital profits are drained",
-                    "vi": "lợi nhuận nguồn vốn bị bòn rút ra nước ngoài"
-                  },
-                  {
-                    "en": "rural development",
-                    "vi": "phát triển nông thôn"
+                    "en": "gradually disappear",
+                    "vi": "dần biến mất"
                   }
-                ],
-                "point_vi": "Chuyển sang tiêu dùng thức ăn nhanh nhập khẩu làm suy yếu thị trường nông sản nội địa và các tiểu thương truyền thống.",
-                "point_en": "Shifting consumption to global fast-food conglomerates depresses domestic agriculture and undermines local farmers' livelihoods.",
-                "evidence_vi": "Các chuỗi nhà hàng quốc tế thường nhập khẩu nguyên liệu đông lạnh từ nước ngoài thay vì thu mua nông sản của nông dân địa phương. Điều này khiến các chợ truyền thống và quán ăn gia đình rơi vào cảnh ế ẩm và đứng trước nguy cơ phá sản. Nguồn lợi nhuận khổng lồ bị chuyển ra nước ngoài thay vì được tái đầu tư phát triển kinh tế cộng đồng.",
-                "evidence_en": "International franchises depend on frozen imported provisions rather than procuring fresh agricultural harvests from indigenous farms. This dynamic renders local farmers markets and mom-and-pop eateries economically unviable. Capital profits are drained into overseas corporate coffers instead of enriching domestic rural development.",
-                "point_collocations": [
-                  {
-                    "en": "global fast-food conglomerates",
-                    "vi": "các tập đoàn thức ăn nhanh toàn cầu"
-                  },
-                  {
-                    "en": "depress domestic agriculture",
-                    "vi": "làm suy yếu nền nông nghiệp trong nước"
-                  },
-                  {
-                    "en": "farmers' livelihoods",
-                    "vi": "sinh kế của người nông dân"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "frozen imported provisions",
-                      "vi": "nguồn thực phẩm đông lạnh nhập khẩu"
-                    },
-                    {
-                      "en": "indigenous farms",
-                      "vi": "các nông trại bản địa"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "farmers markets",
-                      "vi": "chợ nông sản"
-                    },
-                    {
-                      "en": "mom-and-pop eateries",
-                      "vi": "quán ăn gia đình truyền thống"
-                    },
-                    {
-                      "en": "economically unviable",
-                      "vi": "không còn khả thi về mặt kinh tế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "capital profits are drained",
-                      "vi": "lợi nhuận nguồn vốn bị bòn rút ra nước ngoài"
-                    },
-                    {
-                      "en": "rural development",
-                      "vi": "phát triển nông thôn"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: HÌNH THÀNH LỐI SỐNG HỐI HẢ VÀ THỰC DỤNG",
-                "collocations": [
-                  {
-                    "en": "culture of rapid consumption",
-                    "vi": "văn hóa tiêu dùng chớp nhoáng"
-                  },
-                  {
-                    "en": "transactional mentalities",
-                    "vi": "tâm lý thực dụng / mang tính giao dịch"
-                  },
-                  {
-                    "en": "mindful living",
-                    "vi": "lối sống chánh niệm / tận hưởng cuộc sống"
-                  },
-                  {
-                    "en": "culinary craftsmanship",
-                    "vi": "tay nghề nấu nướng tinh tế"
-                  },
-                  {
-                    "en": "altruistic joy",
-                    "vi": "niềm vui vị tha / vì người khác"
-                  },
-                  {
-                    "en": "nourishing loved ones",
-                    "vi": "chăm lo dinh dưỡng cho người thân yêu"
-                  },
-                  {
-                    "en": "short-term gratification",
-                    "vi": "sự thỏa mãn tức thì ngắn hạn"
-                  },
-                  {
-                    "en": "emotional detachment",
-                    "vi": "sự xa cách / thờ ơ về mặt cảm xúc"
-                  },
-                  {
-                    "en": "frantic culinary tempo",
-                    "vi": "nhịp độ ẩm thực hối hả"
-                  },
-                  {
-                    "en": "consumerist existence",
-                    "vi": "lối sống vị kỷ tiêu thụ"
-                  }
-                ],
-                "point_vi": "Thói quen ăn nhanh thúc đẩy tâm lý vội vã, làm suy giảm khả năng kiên nhẫn và thưởng thức cuộc sống của con người.",
-                "point_en": "The culture of rapid consumption fosters impatience and transactional mentalities, undermining mindful living and aesthetic appreciation.",
-                "evidence_vi": "Nấu một bữa cơm truyền thống dạy cho con người tính kiên nhẫn, sự tỉ mỉ và niềm vui từ việc chăm sóc người khác. Ngược lại, việc chỉ bấm nút chờ nhận đồ ăn nhanh nuôi dưỡng thói quen hưởng thụ tức thì và sự lười biếng. Sự vội vã trong ăn uống làm biến đổi sâu sắc lối sống và phong cách ứng xử của toàn xã hội.",
-                "evidence_en": "Preparing traditional meals cultivates patience, culinary craftsmanship, and the altruistic joy of nourishing loved ones. In stark contrast, instant food delivery feeds short-term gratification and emotional detachment. This frantic culinary tempo re-engineers modern human consciousness into an impatient, consumerist existence.",
-                "point_collocations": [
-                  {
-                    "en": "culture of rapid consumption",
-                    "vi": "văn hóa tiêu dùng chớp nhoáng"
-                  },
-                  {
-                    "en": "transactional mentalities",
-                    "vi": "tâm lý thực dụng / mang tính giao dịch"
-                  },
-                  {
-                    "en": "mindful living",
-                    "vi": "lối sống chánh niệm / tận hưởng cuộc sống"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "culinary craftsmanship",
-                      "vi": "tay nghề nấu nướng tinh tế"
-                    },
-                    {
-                      "en": "altruistic joy",
-                      "vi": "niềm vui vị tha / vì người khác"
-                    },
-                    {
-                      "en": "nourishing loved ones",
-                      "vi": "chăm lo dinh dưỡng cho người thân yêu"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "short-term gratification",
-                      "vi": "sự thỏa mãn tức thì ngắn hạn"
-                    },
-                    {
-                      "en": "emotional detachment",
-                      "vi": "sự xa cách / thờ ơ về mặt cảm xúc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "frantic culinary tempo",
-                      "vi": "nhịp độ ẩm thực hối hả"
-                    },
-                    {
-                      "en": "consumerist existence",
-                      "vi": "lối sống vị kỷ tiêu thụ"
-                    }
-                  ]
                 ]
               }
             ],
@@ -277916,526 +277399,4785 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: LÀM RẠN NỨT TÌNH CẢM GIA ĐÌNH VÀ BỮA CƠM ĐOÀN VIÊN",
+                "title": "LÝ DO ĐỒNG Ý 01: GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE CON NGƯỜI",
+                "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe của mọi người.",
+                "point_en": "Fast food can have negative effects on people's health.",
+                "point_collocations": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe con người"
+                  }
+                ],
+                "evidence_vi": "Nhiều sản phẩm thức ăn nhanh chứa hàm lượng cao chất béo bão hòa, muối và đường bổ sung. Những loại thức ăn này thường cung cấp ít chất dinh dưỡng thiết yếu hơn các bữa ăn tự nấu cân bằng. Việc tiêu thụ thường xuyên có thể làm tăng nguy cơ béo phì và các bệnh liên quan đến chế độ ăn uống. Thói quen ăn uống không lành mạnh có thể làm giảm chất lượng cuộc sống và tăng chi phí chăm sóc sức khỏe.",
+                "evidence_en": "Many fast food products contain high levels of saturated fat, salt, and added sugar. These foods often provide fewer essential nutrients than balanced home-cooked meals. Frequent consumption can increase the risk of obesity and other diet-related diseases. Poor eating habits can reduce people's quality of life and increase healthcare expenses.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "saturated fat",
+                      "vi": "chất béo bão hòa"
+                    },
+                    {
+                      "en": "added sugar",
+                      "vi": "đường bổ sung"
+                    },
+                    {
+                      "en": "contain high levels of fat and sugar",
+                      "vi": "chứa hàm lượng chất béo và đường cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential nutrients",
+                      "vi": "chất dinh dưỡng thiết yếu"
+                    },
+                    {
+                      "en": "home-cooked meals",
+                      "vi": "các bữa ăn tự nấu tại nhà"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase the risk of obesity",
+                      "vi": "làm tăng nguy cơ béo phì"
+                    },
+                    {
+                      "en": "diet-related diseases",
+                      "vi": "các bệnh liên quan đến chế độ ăn uống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unhealthy eating habits",
+                      "vi": "thói quen ăn uống không lành mạnh"
+                    },
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    },
+                    {
+                      "en": "healthcare expenses",
+                      "vi": "chi phí chăm sóc sức khỏe"
+                    }
+                  ]
+                ],
                 "collocations": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh"
+                  },
+                  {
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe con người"
+                  },
+                  {
+                    "en": "saturated fat",
+                    "vi": "chất béo bão hòa"
+                  },
+                  {
+                    "en": "added sugar",
+                    "vi": "đường bổ sung"
+                  },
+                  {
+                    "en": "contain high levels of fat and sugar",
+                    "vi": "chứa hàm lượng chất béo và đường cao"
+                  },
+                  {
+                    "en": "essential nutrients",
+                    "vi": "chất dinh dưỡng thiết yếu"
+                  },
                   {
                     "en": "home-cooked meals",
-                    "vi": "bữa cơm nấu tại nhà"
+                    "vi": "các bữa ăn tự nấu tại nhà"
                   },
                   {
-                    "en": "cherished communal space",
-                    "vi": "không gian sinh hoạt chung quý giá"
+                    "en": "increase the risk of obesity",
+                    "vi": "làm tăng nguy cơ béo phì"
                   },
                   {
-                    "en": "intergenerational family bonds",
-                    "vi": "sự gắn kết gia đình nhiều thế hệ"
+                    "en": "diet-related diseases",
+                    "vi": "các bệnh liên quan đến chế độ ăn uống"
                   },
                   {
-                    "en": "traditional dinner tables",
-                    "vi": "bàn ăn truyền thống"
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
                   },
                   {
-                    "en": "decompress after workdays",
-                    "vi": "xả stress sau những ngày làm việc"
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống"
                   },
                   {
-                    "en": "displace domestic cooking",
-                    "vi": "thay thế việc nấu nướng tại gia"
-                  },
-                  {
-                    "en": "consume fragmented meals alone",
-                    "vi": "ăn những bữa ăn rời rạc một mình"
-                  },
-                  {
-                    "en": "communal dining",
-                    "vi": "việc ăn uống chung cùng nhau"
-                  },
-                  {
-                    "en": "weaken domestic intimacy",
-                    "vi": "làm suy yếu sự thân mật trong gia đình"
-                  },
-                  {
-                    "en": "estrange relatives",
-                    "vi": "làm xa cách người thân"
+                    "en": "healthcare expenses",
+                    "vi": "chi phí chăm sóc sức khỏe"
                   }
-                ],
-                "point_vi": "Từ bỏ mâm cơm truyền thống làm mất đi không gian sinh hoạt chung quý báu gắn kết các thế hệ trong gia đình.",
-                "point_en": "Abandoning traditional home-cooked meals dissolves the cherished communal space that anchors intergenerational family bonds.",
-                "evidence_vi": "Bữa cơm gia đình truyền thống là dịp để các thành viên quây quần chia sẻ những buồn vui sau một ngày làm việc mệt mỏi. Khi chuyển sang ăn thức ăn nhanh riêng lẻ, mọi người thường ăn vội vã một mình trước màn hình điện thoại. Sự thiếu vắng những bữa cơm sum họp khiến tình cảm gia đình dần trở nên lạnh nhạt và xa cách.",
-                "evidence_en": "Traditional dinner tables serve as sanctums where family members gather to converse and decompress after exhausting workdays. When fast-food takeout displaces domestic cooking, individuals consume fragmented meals alone in front of digital devices. The disappearance of communal dining steadily weakens domestic intimacy and estranges relatives.",
-                "point_collocations": [
-                  {
-                    "en": "home-cooked meals",
-                    "vi": "bữa cơm nấu tại nhà"
-                  },
-                  {
-                    "en": "cherished communal space",
-                    "vi": "không gian sinh hoạt chung quý giá"
-                  },
-                  {
-                    "en": "intergenerational family bonds",
-                    "vi": "sự gắn kết gia đình nhiều thế hệ"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "traditional dinner tables",
-                      "vi": "bàn ăn truyền thống"
-                    },
-                    {
-                      "en": "decompress after workdays",
-                      "vi": "xả stress sau những ngày làm việc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "displace domestic cooking",
-                      "vi": "thay thế việc nấu nướng tại gia"
-                    },
-                    {
-                      "en": "consume fragmented meals alone",
-                      "vi": "ăn những bữa ăn rời rạc một mình"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "communal dining",
-                      "vi": "việc ăn uống chung cùng nhau"
-                    },
-                    {
-                      "en": "weaken domestic intimacy",
-                      "vi": "làm suy yếu sự thân mật trong gia đình"
-                    },
-                    {
-                      "en": "estrange relatives",
-                      "vi": "làm xa cách người thân"
-                    }
-                  ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIA TĂNG NGUY CƠ BỆNH TẬT VÀ GÁNH NẶNG Y TẾ XÃ HỘI",
-                "collocations": [
-                  {
-                    "en": "saturated with trans-fats",
-                    "vi": "chứa đầy chất béo chuyển hóa"
-                  },
-                  {
-                    "en": "chemical preservatives",
-                    "vi": "chất bảo quản hóa học"
-                  },
-                  {
-                    "en": "metabolic disorders",
-                    "vi": "các rối loạn chuyển hóa"
-                  },
-                  {
-                    "en": "cardiovascular disease",
-                    "vi": "bệnh tim mạch"
-                  },
-                  {
-                    "en": "nutrient density",
-                    "vi": "mật độ dinh dưỡng cao"
-                  },
-                  {
-                    "en": "abundant herbs",
-                    "vi": "nhiều loại rau thơm"
-                  },
-                  {
-                    "en": "balanced mineral profiles",
-                    "vi": "hàm lượng khoáng chất cân bằng"
-                  },
-                  {
-                    "en": "refined sodium",
-                    "vi": "muối natri tinh chế"
-                  },
-                  {
-                    "en": "unprecedented hypertension",
-                    "vi": "huyết áp cao chưa từng có"
-                  },
-                  {
-                    "en": "adolescent diabetes",
-                    "vi": "tiểu đường ở lứa tuổi thanh thiếu niên"
-                  },
-                  {
-                    "en": "dietary chronic illnesses",
-                    "vi": "các bệnh mãn tính do chế độ ăn uống"
-                  },
-                  {
-                    "en": "public healthcare infrastructures",
-                    "vi": "cơ sở hạ tầng y tế công cộng"
-                  }
-                ],
-                "point_vi": "Thức ăn nhanh chứa nhiều dầu mỡ và chất bảo quản, là thủ phạm gây ra bùng nổ các bệnh tim mạch và tiểu đường.",
-                "point_en": "Fast foods saturated with trans-fats and chemical preservatives represent the primary catalyst for metabolic disorders and cardiovascular disease.",
-                "evidence_vi": "Ẩm thực truyền thống Việt Nam nổi tiếng với sự thanh đạm, kết hợp nhiều rau xanh và cân bằng âm dương tốt cho sức khỏe. Ngược lại, đồ ăn nhanh công nghiệp chứa hàm lượng natri và chất béo xấu khổng lồ dẫn đến béo phì và huyết áp cao. Sự gia tăng các bệnh nhân trẻ tuổi do chế độ ăn uống phương Tây đang làm quá tải hệ thống y tế công cộng.",
-                "evidence_en": "Traditional Vietnamese cuisine is celebrated for nutrient density, abundant herbs, and balanced mineral profiles. Conversely, industrial fast food is packed with refined sodium and artificial fats, driving unprecedented hypertension and adolescent diabetes. This proliferation of dietary chronic illnesses imposes immense fiscal burdens on public healthcare infrastructures.",
+                "title": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                "point_vi": "Việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu mối quan hệ gia đình.",
+                "point_en": "Replacing traditional meals with fast food can weaken family relationships.",
                 "point_collocations": [
                   {
-                    "en": "saturated with trans-fats",
-                    "vi": "chứa đầy chất béo chuyển hóa"
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống"
                   },
                   {
-                    "en": "chemical preservatives",
-                    "vi": "chất bảo quản hóa học"
-                  },
-                  {
-                    "en": "metabolic disorders",
-                    "vi": "các rối loạn chuyển hóa"
-                  },
-                  {
-                    "en": "cardiovascular disease",
-                    "vi": "bệnh tim mạch"
+                    "en": "weaken family relationships",
+                    "vi": "làm suy yếu mối quan hệ gia đình"
                   }
                 ],
+                "evidence_vi": "Các bữa ăn gia đình truyền thống tạo cơ hội để các thành viên dành thời gian chất lượng bên nhau. Việc cùng nhau nấu nướng và chuẩn bị bữa ăn có thể củng cố tình cảm gia đình. Những bữa ăn gia đình thường xuyên cho phép cha mẹ và con cái chia sẻ trải nghiệm và thảo luận các vấn đề hằng ngày. Khi các thành viên hiếm khi ăn cùng nhau, họ có thể dần mất đi những cơ hội quan trọng để giao tiếp và kết nối tình cảm.",
+                "evidence_en": "Traditional family meals give family members opportunities to spend quality time together. Cooking and preparing meals together can strengthen family bonds. Regular family meals allow parents and children to share their experiences and discuss daily problems. When family members rarely eat together, they may gradually lose important opportunities for communication and emotional connection.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "nutrient density",
-                      "vi": "mật độ dinh dưỡng cao"
+                      "en": "traditional family meals",
+                      "vi": "các bữa ăn gia đình truyền thống"
                     },
                     {
-                      "en": "abundant herbs",
-                      "vi": "nhiều loại rau thơm"
-                    },
-                    {
-                      "en": "balanced mineral profiles",
-                      "vi": "hàm lượng khoáng chất cân bằng"
+                      "en": "spend quality time with family",
+                      "vi": "dành thời gian chất lượng cho gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "refined sodium",
-                      "vi": "muối natri tinh chế"
+                      "en": "prepare meals",
+                      "vi": "chuẩn bị bữa ăn"
                     },
                     {
-                      "en": "unprecedented hypertension",
-                      "vi": "huyết áp cao chưa từng có"
-                    },
-                    {
-                      "en": "adolescent diabetes",
-                      "vi": "tiểu đường ở lứa tuổi thanh thiếu niên"
+                      "en": "strengthen family bonds",
+                      "vi": "củng cố sự gắn kết gia đình"
                     }
                   ],
                   [
                     {
-                      "en": "dietary chronic illnesses",
-                      "vi": "các bệnh mãn tính do chế độ ăn uống"
+                      "en": "share daily experiences",
+                      "vi": "chia sẻ những trải nghiệm hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "family communication",
+                      "vi": "sự giao tiếp trong gia đình"
                     },
                     {
-                      "en": "public healthcare infrastructures",
-                      "vi": "cơ sở hạ tầng y tế công cộng"
+                      "en": "emotional connection",
+                      "vi": "sự kết nối tình cảm"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống"
+                  },
+                  {
+                    "en": "weaken family relationships",
+                    "vi": "làm suy yếu mối quan hệ gia đình"
+                  },
+                  {
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống"
+                  },
+                  {
+                    "en": "spend quality time with family",
+                    "vi": "dành thời gian chất lượng cho gia đình"
+                  },
+                  {
+                    "en": "prepare meals",
+                    "vi": "chuẩn bị bữa ăn"
+                  },
+                  {
+                    "en": "strengthen family bonds",
+                    "vi": "củng cố sự gắn kết gia đình"
+                  },
+                  {
+                    "en": "share daily experiences",
+                    "vi": "chia sẻ những trải nghiệm hằng ngày"
+                  },
+                  {
+                    "en": "family communication",
+                    "vi": "sự giao tiếp trong gia đình"
+                  },
+                  {
+                    "en": "emotional connection",
+                    "vi": "sự kết nối tình cảm"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: MAI MỘT BẢN SẮC VÀ DI SẢN VĂN HÓA ẨM THỰC",
-                "collocations": [
-                  {
-                    "en": "hegemony of franchises",
-                    "vi": "sự thống trị của các chuỗi nhượng quyền"
-                  },
-                  {
-                    "en": "indigenous culinary recipes",
-                    "vi": "công thức nấu ăn bản địa"
-                  },
-                  {
-                    "en": "historic cultural heritage",
-                    "vi": "di sản văn hóa lịch sử"
-                  },
-                  {
-                    "en": "heritage dishes",
-                    "vi": "các món ăn di sản"
-                  },
-                  {
-                    "en": "ancestral craftsmanship",
-                    "vi": "tay nghề thủ công của tổ tiên"
-                  },
-                  {
-                    "en": "patronize burger joints",
-                    "vi": "lui tới các quán bánh mì kẹp thịt"
-                  },
-                  {
-                    "en": "ancestral culinary savoir-faire",
-                    "vi": "bí quyết ẩm thực truyền đời của cha ông"
-                  },
-                  {
-                    "en": "vanish permanently",
-                    "vi": "biến mất vĩnh viễn"
-                  },
-                  {
-                    "en": "indigenous foodways",
-                    "vi": "văn hóa ẩm thực bản địa"
-                  },
-                  {
-                    "en": "cornerstone of national identity",
-                    "vi": "viên đá tảng của bản sắc dân tộc"
-                  }
-                ],
-                "point_vi": "Sự thống trị của thức ăn nhanh ngoại nhập làm xói mòn các công thức nấu ăn cổ truyền và giá trị văn hóa dân tộc.",
-                "point_en": "The hegemony of Western fast-food franchises erodes indigenous culinary recipes and historic cultural heritage.",
-                "evidence_vi": "Mỗi món ăn truyền thống như phở, bánh chưng hay nem rán đều chứa đựng triết lý nhân sinh và ký ức lịch sử của cha ông. Nếu giới trẻ chỉ thích ăn burger và gà rán, bí quyết nấu nướng gia truyền qua nhiều thế hệ sẽ đứng trước nguy cơ tuyệt diệt. Mất đi văn hóa ẩm thực đồng nghĩa với việc đánh mất một phần quan trọng của hồn cốt dân tộc.",
-                "evidence_en": "Heritage dishes embody cultural philosophies and ancestral craftsmanship perfected over millennia of domestic civilization. If younger generations exclusively patronize burger joints, ancestral culinary savoir-faire will vanish permanently into history. Surrendering indigenous foodways equates to forfeiting a vital cornerstone of national identity.",
+                "title": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa.",
+                "point_en": "Replacing traditional dishes with fast food can lead to the loss of cultural identity.",
                 "point_collocations": [
                   {
-                    "en": "hegemony of franchises",
-                    "vi": "sự thống trị của các chuỗi nhượng quyền"
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống"
                   },
                   {
-                    "en": "indigenous culinary recipes",
-                    "vi": "công thức nấu ăn bản địa"
-                  },
-                  {
-                    "en": "historic cultural heritage",
-                    "vi": "di sản văn hóa lịch sử"
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
                   }
                 ],
+                "evidence_vi": "Các món ăn truyền thống phản ánh lịch sử, phong tục và giá trị văn hóa của một quốc gia. Ăn các món truyền thống giúp thế hệ trẻ hiểu về di sản văn hóa của mình. Sự phổ biến ngày càng tăng của thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ đối với ẩm thực địa phương. Các công thức và phương pháp nấu ăn truyền thống có thể biến mất nếu các gia đình ngừng truyền lại chúng cho thế hệ trẻ.",
+                "evidence_en": "Traditional dishes reflect a country's history, customs, and cultural values. Eating traditional food helps younger generations understand their cultural heritage. The growing popularity of fast food may reduce young people's interest in local cuisine. Traditional recipes and cooking practices may disappear if families stop passing them down to younger generations.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "heritage dishes",
-                      "vi": "các món ăn di sản"
+                      "en": "customs and traditions",
+                      "vi": "phong tục và truyền thống"
                     },
                     {
-                      "en": "ancestral craftsmanship",
-                      "vi": "tay nghề thủ công của tổ tiên"
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
                     }
                   ],
                   [
                     {
-                      "en": "patronize burger joints",
-                      "vi": "lui tới các quán bánh mì kẹp thịt"
+                      "en": "younger generations",
+                      "vi": "các thế hệ trẻ"
                     },
                     {
-                      "en": "ancestral culinary savoir-faire",
-                      "vi": "bí quyết ẩm thực truyền đời của cha ông"
-                    },
-                    {
-                      "en": "vanish permanently",
-                      "vi": "biến mất vĩnh viễn"
+                      "en": "cultural heritage",
+                      "vi": "di sản văn hóa"
                     }
                   ],
                   [
                     {
-                      "en": "indigenous foodways",
-                      "vi": "văn hóa ẩm thực bản địa"
+                      "en": "local cuisine",
+                      "vi": "ẩm thực địa phương"
                     },
                     {
-                      "en": "cornerstone of national identity",
-                      "vi": "viên đá tảng của bản sắc dân tộc"
+                      "en": "lose interest in local food",
+                      "vi": "mất hứng thú với món ăn địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional recipes",
+                      "vi": "công thức nấu ăn truyền thống"
+                    },
+                    {
+                      "en": "cooking practices",
+                      "vi": "tập quán nấu ăn"
+                    },
+                    {
+                      "en": "pass traditional recipes down to younger generations",
+                      "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: TỔN THƯƠNG NGÀNH NÔNG NGHIỆP VÀ NỀN KINH TẾ ĐỊA PHƯƠNG",
+                ],
                 "collocations": [
                   {
-                    "en": "global fast-food conglomerates",
-                    "vi": "các tập đoàn thức ăn nhanh toàn cầu"
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống"
                   },
                   {
-                    "en": "depress domestic agriculture",
-                    "vi": "làm suy yếu nền nông nghiệp trong nước"
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
                   },
                   {
-                    "en": "farmers' livelihoods",
-                    "vi": "sinh kế của người nông dân"
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống"
                   },
                   {
-                    "en": "frozen imported provisions",
-                    "vi": "nguồn thực phẩm đông lạnh nhập khẩu"
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa"
                   },
                   {
-                    "en": "indigenous farms",
-                    "vi": "các nông trại bản địa"
+                    "en": "younger generations",
+                    "vi": "các thế hệ trẻ"
                   },
                   {
-                    "en": "farmers markets",
-                    "vi": "chợ nông sản"
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa"
                   },
                   {
-                    "en": "mom-and-pop eateries",
-                    "vi": "quán ăn gia đình truyền thống"
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương"
                   },
                   {
-                    "en": "economically unviable",
-                    "vi": "không còn khả thi về mặt kinh tế"
+                    "en": "lose interest in local food",
+                    "vi": "mất hứng thú với món ăn địa phương"
                   },
                   {
-                    "en": "capital profits are drained",
-                    "vi": "lợi nhuận nguồn vốn bị bòn rút ra nước ngoài"
+                    "en": "traditional recipes",
+                    "vi": "công thức nấu ăn truyền thống"
                   },
                   {
-                    "en": "rural development",
-                    "vi": "phát triển nông thôn"
+                    "en": "cooking practices",
+                    "vi": "tập quán nấu ăn"
+                  },
+                  {
+                    "en": "pass traditional recipes down to younger generations",
+                    "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
                   }
-                ],
-                "point_vi": "Chuyển sang tiêu dùng thức ăn nhanh nhập khẩu làm suy yếu thị trường nông sản nội địa và các tiểu thương truyền thống.",
-                "point_en": "Shifting consumption to global fast-food conglomerates depresses domestic agriculture and undermines local farmers' livelihoods.",
-                "evidence_vi": "Các chuỗi nhà hàng quốc tế thường nhập khẩu nguyên liệu đông lạnh từ nước ngoài thay vì thu mua nông sản của nông dân địa phương. Điều này khiến các chợ truyền thống và quán ăn gia đình rơi vào cảnh ế ẩm và đứng trước nguy cơ phá sản. Nguồn lợi nhuận khổng lồ bị chuyển ra nước ngoài thay vì được tái đầu tư phát triển kinh tế cộng đồng.",
-                "evidence_en": "International franchises depend on frozen imported provisions rather than procuring fresh agricultural harvests from indigenous farms. This dynamic renders local farmers markets and mom-and-pop eateries economically unviable. Capital profits are drained into overseas corporate coffers instead of enriching domestic rural development.",
-                "point_collocations": [
-                  {
-                    "en": "global fast-food conglomerates",
-                    "vi": "các tập đoàn thức ăn nhanh toàn cầu"
-                  },
-                  {
-                    "en": "depress domestic agriculture",
-                    "vi": "làm suy yếu nền nông nghiệp trong nước"
-                  },
-                  {
-                    "en": "farmers' livelihoods",
-                    "vi": "sinh kế của người nông dân"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "frozen imported provisions",
-                      "vi": "nguồn thực phẩm đông lạnh nhập khẩu"
-                    },
-                    {
-                      "en": "indigenous farms",
-                      "vi": "các nông trại bản địa"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "farmers markets",
-                      "vi": "chợ nông sản"
-                    },
-                    {
-                      "en": "mom-and-pop eateries",
-                      "vi": "quán ăn gia đình truyền thống"
-                    },
-                    {
-                      "en": "economically unviable",
-                      "vi": "không còn khả thi về mặt kinh tế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "capital profits are drained",
-                      "vi": "lợi nhuận nguồn vốn bị bòn rút ra nước ngoài"
-                    },
-                    {
-                      "en": "rural development",
-                      "vi": "phát triển nông thôn"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: HÌNH THÀNH LỐI SỐNG HỐI HẢ VÀ THỰC DỤNG",
-                "collocations": [
-                  {
-                    "en": "culture of rapid consumption",
-                    "vi": "văn hóa tiêu dùng chớp nhoáng"
-                  },
-                  {
-                    "en": "transactional mentalities",
-                    "vi": "tâm lý thực dụng / mang tính giao dịch"
-                  },
-                  {
-                    "en": "mindful living",
-                    "vi": "lối sống chánh niệm / tận hưởng cuộc sống"
-                  },
-                  {
-                    "en": "culinary craftsmanship",
-                    "vi": "tay nghề nấu nướng tinh tế"
-                  },
-                  {
-                    "en": "altruistic joy",
-                    "vi": "niềm vui vị tha / vì người khác"
-                  },
-                  {
-                    "en": "nourishing loved ones",
-                    "vi": "chăm lo dinh dưỡng cho người thân yêu"
-                  },
-                  {
-                    "en": "short-term gratification",
-                    "vi": "sự thỏa mãn tức thì ngắn hạn"
-                  },
-                  {
-                    "en": "emotional detachment",
-                    "vi": "sự xa cách / thờ ơ về mặt cảm xúc"
-                  },
-                  {
-                    "en": "frantic culinary tempo",
-                    "vi": "nhịp độ ẩm thực hối hả"
-                  },
-                  {
-                    "en": "consumerist existence",
-                    "vi": "lối sống vị kỷ tiêu thụ"
-                  }
-                ],
-                "point_vi": "Thói quen ăn nhanh thúc đẩy tâm lý vội vã, làm suy giảm khả năng kiên nhẫn và thưởng thức cuộc sống của con người.",
-                "point_en": "The culture of rapid consumption fosters impatience and transactional mentalities, undermining mindful living and aesthetic appreciation.",
-                "evidence_vi": "Nấu một bữa cơm truyền thống dạy cho con người tính kiên nhẫn, sự tỉ mỉ và niềm vui từ việc chăm sóc người khác. Ngược lại, việc chỉ bấm nút chờ nhận đồ ăn nhanh nuôi dưỡng thói quen hưởng thụ tức thì và sự lười biếng. Sự vội vã trong ăn uống làm biến đổi sâu sắc lối sống và phong cách ứng xử của toàn xã hội.",
-                "evidence_en": "Preparing traditional meals cultivates patience, culinary craftsmanship, and the altruistic joy of nourishing loved ones. In stark contrast, instant food delivery feeds short-term gratification and emotional detachment. This frantic culinary tempo re-engineers modern human consciousness into an impatient, consumerist existence.",
-                "point_collocations": [
-                  {
-                    "en": "culture of rapid consumption",
-                    "vi": "văn hóa tiêu dùng chớp nhoáng"
-                  },
-                  {
-                    "en": "transactional mentalities",
-                    "vi": "tâm lý thực dụng / mang tính giao dịch"
-                  },
-                  {
-                    "en": "mindful living",
-                    "vi": "lối sống chánh niệm / tận hưởng cuộc sống"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "culinary craftsmanship",
-                      "vi": "tay nghề nấu nướng tinh tế"
-                    },
-                    {
-                      "en": "altruistic joy",
-                      "vi": "niềm vui vị tha / vì người khác"
-                    },
-                    {
-                      "en": "nourishing loved ones",
-                      "vi": "chăm lo dinh dưỡng cho người thân yêu"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "short-term gratification",
-                      "vi": "sự thỏa mãn tức thì ngắn hạn"
-                    },
-                    {
-                      "en": "emotional detachment",
-                      "vi": "sự xa cách / thờ ơ về mặt cảm xúc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "frantic culinary tempo",
-                      "vi": "nhịp độ ẩm thực hối hả"
-                    },
-                    {
-                      "en": "consumerist existence",
-                      "vi": "lối sống vị kỷ tiêu thụ"
-                    }
-                  ]
                 ]
               }
             ],
             "drawbacks": []
           },
-          "sample_b1": "<p>In recent years, modern economic lifestyles and rapid urbanization have profoundly transformed everyday dietary patterns. Fast food chains offering inexpensive burgers, fried chicken, and takeout meals have rapidly expanded, causing many people to abandon traditional home-cooked meals. In my perspective, <strong>I wholeheartedly agree that replacing traditional dishes with fast food inflicts severe harm on both families and society</strong>.</p>\n<p>First and foremost, <strong>the decline of home-cooked meals undermines emotional intimacy and cohesion within the family unit</strong>. Traditionally, preparing and sharing dinner together provided an invaluable opportunity for parents and children to converse, share daily experiences, and bond after demanding work hours. In contrast, fast food encourages solitary eating habits, where family members often grab quick takeout and consume it separately in their bedrooms while staring at screens. Over time, the disappearance of shared dining rituals weakens intergenerational communication and creates an emotionally distant household environment.</p>\n<p>Furthermore, <strong>this widespread dietary shift causes the erosion of cultural heritage and triggers alarming public health complications across society</strong>. Traditional cuisine represents a nation's unique cultural identity, craftsmanship, and healthy reliance on fresh local vegetables. Displacing authentic dishes with mass-produced fast food causes future generations to lose touch with ancestral customs. Moreover, fast foods are notorious for containing excessive sodium, artificial preservatives, and unhealthy trans fats, which directly fuels the current epidemic of childhood obesity, hypertension, and cardiovascular diseases.</p>\n<p>In conclusion, <strong>I firmly believe that substituting traditional food with commercial fast food has detrimental consequences</strong>. To safeguard family harmony, preserve cultural identity, and maintain public health, households and educational institutions must actively champion the preservation of traditional home cooking.</p>",
-          "translation_b1": "<p>Trong những năm gần đây, lối sống kinh tế hiện đại và sự đô thị hóa nhanh chóng đã làm thay đổi sâu sắc các mô hình ăn uống hàng ngày. Các chuỗi thức ăn nhanh cung cấp burger giá rẻ, gà rán và các bữa ăn mang đi đã mở rộng nhanh chóng, khiến nhiều người từ bỏ các bữa cơm nấu tại nhà truyền thống. Theo góc nhìn của tôi, <strong>tôi hoàn toàn đồng ý rằng việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây ra những tác hại nghiêm trọng cho cả gia đình và xã hội</strong>.</p>\n<p>Trước hết, <strong>sự suy giảm của các bữa ăn nấu tại nhà làm xói mòn sự thân mật cảm xúc và sự gắn kết bên trong tế bào gia đình</strong>. Theo truyền thống, việc chuẩn bị và cùng nhau chia sẻ bữa tối mang lại cơ hội vô giá cho cha mẹ và con cái trò chuyện, chia sẻ trải nghiệm hàng ngày và gắn kết sau những giờ làm việc đòi hỏi cao. Ngược lại, thức ăn nhanh khuyến khích thói quen ăn uống đơn độc, nơi các thành viên gia đình thường cầm đồ ăn nhanh mua mang về và ăn riêng lẻ trong phòng ngủ trong khi dán mắt vào màn hình. Theo thời gian, sự biến mất của các nghi thức ăn uống chung làm suy yếu sự giao tiếp giữa các thế hệ và tạo ra một môi trường gia đình xa cách về mặt cảm xúc.</p>\n<p>Hơn nữa, <strong>sự chuyển dịch chế độ ăn uống lan rộng này gây ra sự mai một di sản văn hóa và châm ngòi cho các biến chứng y tế công cộng đáng báo động trong toàn xã hội</strong>. Ẩm thực truyền thống đại diện cho bản sắc văn hóa độc đáo, sự khéo léo và sự phụ thuộc lành mạnh vào các loại rau củ tươi của địa phương. Việc thay thế các món ăn chân chính bằng thức ăn nhanh sản xuất hàng loạt khiến các thế hệ tương lai mất kết nối với các phong tục của tổ tiên. Hơn nữa, thức ăn nhanh nổi tiếng là chứa quá nhiều natri, chất bảo quản nhân tạo và chất béo chuyển hóa không lành mạnh, điều này thúc đẩy trực tiếp đại dịch béo phì ở trẻ em, cao huyết áp và các bệnh tim mạch hiện nay.</p>\n<p>Tóm lại, <strong>tôi tin tưởng chắc chắn rằng việc thay thế thực phẩm truyền thống bằng thức ăn nhanh thương mại mang lại những hậu quả bất lợi</strong>. Để bảo vệ sự hòa thuận của gia đình, gìn giữ bản sắc văn hóa và duy trì sức khỏe cộng đồng, các hộ gia đình và tổ chức giáo dục phải tích cực cổ vũ cho việc bảo tồn việc nấu ăn truyền thống tại nhà.</p>",
-          "sample_b2": "<p>The relentless acceleration of contemporary life has catalyzed a profound culinary transition, with commercial fast food increasingly eclipsing authentic culinary traditions. While proponents celebrate convenience and economic accessibility, <strong>I unequivocally concur with the assertion that supplanting traditional dishes with fast food inflicts severe detrimental damage upon domestic cohesion and societal well-being</strong>.</p>\n<p>Primarily, <strong>the demise of the collective family meal dismantles the fundamental foundation of domestic intimacy and intergenerational solidarity</strong>. Historically, the communal preparation and consumption of ancestral cuisine functioned as a vital social anchor, offering a sacred forum for dialogue, emotional replenishment, and parental socialization. Conversely, the advent of ultra-processed convenience dining promotes atomized eating behaviors, wherein family members ingest pre-packaged meals rapidly and in isolation, tethered to digital screens. This fragmentation erodes interpersonal empathy, fractures parent-offspring communication channels, and precipitates an alienated domestic environment devoid of shared cultural rituals.</p>\n<p>Equally devastating is the reality that <strong>this gastronomic substitution systematically erodes intangible cultural heritage while imposing monumental burdens upon public health infrastructure</strong>. A civilization's culinary repertoire embodies centuries of botanical knowledge, ecological balance, and cultural pride. Abandoning indigenous foodways in favor of homogenized, multinational franchises leads to cultural amnesia and the extinction of domestic culinary craftsmanship. Furthermore, the physiological toll is catastrophic. Fast food formulations are deliberately saturated with hydrogenated trans fats, high-fructose corn syrup, and excessive sodium. This nutritional degradation fuels an unprecedented epidemic of pediatric obesity, type-2 diabetes, and cardiovascular failure, ultimately threatening the economic vitality and life expectancy of entire nations.</p>\n<p>To conclude, <strong>the substitution of traditional gastronomy with industrialized fast food represents a calamitous cultural and biological compromise</strong>. Preserving ancestral culinary rituals is therefore an imperative not merely for domestic harmony, but for the ecological resilience and physical survival of human societies.</p>",
-          "translation_b2": "<p>Sự tăng tốc không ngừng của cuộc sống đương đại đã xúc tác cho một sự chuyển đổi ẩm thực sâu sắc, với việc thức ăn nhanh thương mại ngày càng làm lu mờ các truyền thống ẩm thực chân chính. Trong khi những người ủng hộ tôn vinh sự tiện lợi và khả năng tiếp cận kinh tế, <strong>tôi dứt khoát tán thành nhận định rằng việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây ra những tổn hại bất lợi nghiêm trọng cho sự gắn kết gia đình và hạnh phúc của xã hội</strong>.</p>\n<p>Trước hết, <strong>sự biến mất của bữa ăn gia đình tập thể phá vỡ nền tảng căn bản của sự thân mật gia đình và tình đoàn kết liên thế hệ</strong>. Trong lịch sử, việc cùng nhau chuẩn bị và thưởng thức ẩm thực của tổ tiên đóng vai trò như một mỏ neo xã hội sống còn, mang lại một diễn đàn thiêng liêng để đối thoại, tái tạo cảm xúc và xã hội hóa vai trò làm cha mẹ. Ngược lại, sự ra đời của các bữa ăn tiện lợi siêu chế biến thúc đẩy các hành vi ăn uống bị phân mảnh, trong đó các thành viên gia đình nạp vào các bữa ăn đóng gói sẵn một cách nhanh chóng và cô lập, bị trói buộc vào màn hình kỹ thuật số. Sự phân mảnh này làm xói mòn sự đồng cảm giữa các cá nhân, làm rạn nứt các kênh giao tiếp giữa cha mẹ và con cái, và kết tủa một môi trường gia đình bị xa lánh, thiếu vắng các nghi thức văn hóa chung.</p>\n<p>Tàn phá không kém là thực tế rằng <strong>sự thay thế ẩm thực này làm xói mòn một cách có hệ thống di sản văn hóa phi vật thể đồng thời áp đặt những gánh nặng khổng lồ lên cơ sở hạ tầng y tế công cộng</strong>. Kho tàng ẩm thực của một nền văn minh là hiện thân của hàng thế kỷ kiến thức thực vật học, sự cân bằng sinh thái và niềm tự hào văn hóa. Việc từ bỏ các phương thức ẩm thực bản địa để ủng hộ các chuỗi nhượng quyền đa quốc gia bị đồng nhất hóa sẽ dẫn đến chứng mất trí nhớ văn hóa và sự tuyệt chủng của sự khéo léo trong ẩm thực gia đình. Hơn nữa, tổn thất về mặt sinh lý là một thảm họa. Các công thức thức ăn nhanh được cố tình bão hòa với chất béo chuyển hóa hydro hóa, xi-rô ngô hàm lượng đường cao và lượng natri quá mức. Sự suy thoái dinh dưỡng này thúc đẩy một đại dịch chưa từng có về bệnh béo phì ở trẻ em, bệnh tiểu đường loại 2 và suy tim mạch, cuối cùng đe dọa đến sức sống kinh tế và tuổi thọ của toàn bộ các quốc gia.</p>\n<p>Tóm lại, <strong>sự thay thế ẩm thực truyền thống bằng thức ăn nhanh công nghiệp hóa đại diện cho một sự thỏa hiệp tai hại về mặt văn hóa và sinh học</strong>. Do đó, việc gìn giữ các nghi thức ẩm thực của tổ tiên là một mệnh lệnh không chỉ vì sự hòa thuận trong gia đình, mà còn vì khả năng phục hồi sinh thái và sự tồn vong về mặt thể chất của các xã hội loài người.</p>"
+          "vocab": [
+            {
+              "en": "fast food",
+              "vi": "thức ăn nhanh"
+            },
+            {
+              "en": "traditional dishes",
+              "vi": "các món ăn truyền thống"
+            },
+            {
+              "en": "home-cooked meals",
+              "vi": "các bữa ăn tự nấu tại nhà"
+            },
+            {
+              "en": "unhealthy eating habits",
+              "vi": "thói quen ăn uống không lành mạnh"
+            },
+            {
+              "en": "a balanced diet",
+              "vi": "chế độ ăn uống cân bằng"
+            },
+            {
+              "en": "nutritional value",
+              "vi": "giá trị dinh dưỡng"
+            },
+            {
+              "en": "essential nutrients",
+              "vi": "chất dinh dưỡng thiết yếu"
+            },
+            {
+              "en": "saturated fat",
+              "vi": "chất béo bão hòa"
+            },
+            {
+              "en": "added sugar",
+              "vi": "đường bổ sung"
+            },
+            {
+              "en": "high salt content",
+              "vi": "hàm lượng muối cao"
+            },
+            {
+              "en": "excessive fat consumption",
+              "vi": "tiêu thụ quá nhiều chất béo"
+            },
+            {
+              "en": "gain weight",
+              "vi": "tăng cân"
+            },
+            {
+              "en": "weight gain",
+              "vi": "sự tăng cân"
+            },
+            {
+              "en": "obesity",
+              "vi": "bệnh béo phì"
+            },
+            {
+              "en": "heart disease",
+              "vi": "bệnh tim"
+            },
+            {
+              "en": "diet-related diseases",
+              "vi": "các bệnh liên quan đến chế độ ăn uống"
+            },
+            {
+              "en": "health problems",
+              "vi": "vấn đề sức khỏe"
+            },
+            {
+              "en": "affect people's health",
+              "vi": "ảnh hưởng đến sức khỏe con người"
+            },
+            {
+              "en": "increase the risk of",
+              "vi": "làm tăng nguy cơ"
+            },
+            {
+              "en": "healthcare expenses",
+              "vi": "chi phí chăm sóc sức khỏe"
+            },
+            {
+              "en": "quality of life",
+              "vi": "chất lượng cuộc sống"
+            },
+            {
+              "en": "contain high levels of fat and sugar",
+              "vi": "chứa hàm lượng chất béo và đường cao"
+            },
+            {
+              "en": "provide essential nutrients",
+              "vi": "cung cấp chất dinh dưỡng thiết yếu"
+            },
+            {
+              "en": "follow a balanced diet",
+              "vi": "duy trì chế độ ăn uống cân bằng"
+            },
+            {
+              "en": "suffer from health problems",
+              "vi": "gặp phải các vấn đề sức khỏe"
+            },
+            {
+              "en": "increase the risk of obesity",
+              "vi": "làm tăng nguy cơ béo phì"
+            },
+            {
+              "en": "lead to serious health problems",
+              "vi": "dẫn đến các vấn đề sức khỏe nghiêm trọng"
+            },
+            {
+              "en": "family relationships",
+              "vi": "các mối quan hệ gia đình"
+            },
+            {
+              "en": "family bonds",
+              "vi": "sự gắn kết gia đình"
+            },
+            {
+              "en": "family members",
+              "vi": "các thành viên gia đình"
+            },
+            {
+              "en": "family meals",
+              "vi": "các bữa ăn gia đình"
+            },
+            {
+              "en": "traditional family meals",
+              "vi": "các bữa ăn gia đình truyền thống"
+            },
+            {
+              "en": "family gatherings",
+              "vi": "những buổi sum họp gia đình"
+            },
+            {
+              "en": "quality time",
+              "vi": "thời gian chất lượng"
+            },
+            {
+              "en": "family time",
+              "vi": "thời gian dành cho gia đình"
+            },
+            {
+              "en": "family communication",
+              "vi": "sự giao tiếp trong gia đình"
+            },
+            {
+              "en": "emotional connection",
+              "vi": "sự kết nối tình cảm"
+            },
+            {
+              "en": "shared experiences",
+              "vi": "những trải nghiệm chung"
+            },
+            {
+              "en": "daily experiences",
+              "vi": "những trải nghiệm hằng ngày"
+            },
+            {
+              "en": "family traditions",
+              "vi": "truyền thống gia đình"
+            },
+            {
+              "en": "prepare meals",
+              "vi": "chuẩn bị bữa ăn"
+            },
+            {
+              "en": "cook together",
+              "vi": "cùng nhau nấu ăn"
+            },
+            {
+              "en": "eat together",
+              "vi": "ăn cùng nhau"
+            },
+            {
+              "en": "spend time together",
+              "vi": "dành thời gian bên nhau"
+            },
+            {
+              "en": "strengthen family bonds",
+              "vi": "củng cố sự gắn kết gia đình"
+            },
+            {
+              "en": "weaken family relationships",
+              "vi": "làm suy yếu mối quan hệ gia đình"
+            },
+            {
+              "en": "feel connected",
+              "vi": "cảm thấy gắn bó"
+            },
+            {
+              "en": "create family memories",
+              "vi": "tạo nên những kỷ niệm gia đình"
+            },
+            {
+              "en": "have meals together",
+              "vi": "dùng bữa cùng nhau"
+            },
+            {
+              "en": "spend quality time with family",
+              "vi": "dành thời gian chất lượng cho gia đình"
+            },
+            {
+              "en": "strengthen relationships between family members",
+              "vi": "củng cố mối quan hệ giữa các thành viên"
+            },
+            {
+              "en": "share daily experiences",
+              "vi": "chia sẻ những trải nghiệm hằng ngày"
+            },
+            {
+              "en": "improve family communication",
+              "vi": "cải thiện giao tiếp trong gia đình"
+            },
+            {
+              "en": "create a stronger emotional connection",
+              "vi": "tạo sự kết nối tình cảm bền chặt hơn"
+            },
+            {
+              "en": "traditional cuisine",
+              "vi": "ẩm thực truyền thống"
+            },
+            {
+              "en": "local cuisine",
+              "vi": "ẩm thực địa phương"
+            },
+            {
+              "en": "national cuisine",
+              "vi": "ẩm thực quốc gia"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa"
+            },
+            {
+              "en": "cultural heritage",
+              "vi": "di sản văn hóa"
+            },
+            {
+              "en": "national identity",
+              "vi": "bản sắc dân tộc"
+            },
+            {
+              "en": "cultural values",
+              "vi": "các giá trị văn hóa"
+            },
+            {
+              "en": "customs and traditions",
+              "vi": "phong tục và truyền thống"
+            },
+            {
+              "en": "traditional recipes",
+              "vi": "công thức nấu ăn truyền thống"
+            },
+            {
+              "en": "family recipes",
+              "vi": "công thức nấu ăn gia đình"
+            },
+            {
+              "en": "cooking methods",
+              "vi": "phương pháp nấu ăn"
+            },
+            {
+              "en": "cooking practices",
+              "vi": "tập quán nấu ăn"
+            },
+            {
+              "en": "local ingredients",
+              "vi": "nguyên liệu địa phương"
+            },
+            {
+              "en": "traditional ingredients",
+              "vi": "nguyên liệu truyền thống"
+            },
+            {
+              "en": "younger generations",
+              "vi": "các thế hệ trẻ"
+            },
+            {
+              "en": "preserve cultural heritage",
+              "vi": "bảo tồn di sản văn hóa"
+            },
+            {
+              "en": "maintain cultural identity",
+              "vi": "duy trì bản sắc văn hóa"
+            },
+            {
+              "en": "pass down traditions",
+              "vi": "truyền lại các truyền thống"
+            },
+            {
+              "en": "lose interest in",
+              "vi": "mất hứng thú với"
+            },
+            {
+              "en": "gradually disappear",
+              "vi": "dần biến mất"
+            },
+            {
+              "en": "cultural diversity",
+              "vi": "sự đa dạng văn hóa"
+            },
+            {
+              "en": "food culture",
+              "vi": "văn hóa ẩm thực"
+            },
+            {
+              "en": "preserve traditional cuisine",
+              "vi": "bảo tồn ẩm thực truyền thống"
+            },
+            {
+              "en": "protect cultural heritage",
+              "vi": "bảo vệ di sản văn hóa"
+            },
+            {
+              "en": "reflect a country's history and culture",
+              "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
+            },
+            {
+              "en": "pass traditional recipes down to younger generations",
+              "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
+            },
+            {
+              "en": "lose interest in local food",
+              "vi": "mất hứng thú với món ăn địa phương"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Agree: Replacing Traditional Dishes with Fast Food Harms Families & Society",
+            "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Sức khỏe – Gắn kết gia đình – Bản sắc văn hóa), phân tách từng thẻ rõ ràng để học viên tra cứu và áp dụng trực tiếp vào bài viết B1–B2.",
+            "single_words": [
+              {
+                "word": "nutrient",
+                "ipa": "/ˈnjuː.tri.ənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chất dinh dưỡng",
+                "example_en": "Home-cooked meals provide many essential nutrients for the body.",
+                "example_vi": "Bữa ăn tự nấu tại nhà cung cấp nhiều chất dinh dưỡng thiết yếu cho cơ thể.",
+                "family": "nutrition (n), nutritional value (n.phr), essential nutrients (n.phr)"
+              },
+              {
+                "word": "obesity",
+                "ipa": "/əʊˈbiː.sə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "bệnh béo phì",
+                "example_en": "Eating fast food regularly can increase the risk of obesity.",
+                "example_vi": "Ăn thức ăn nhanh thường xuyên có thể làm tăng nguy cơ béo phì.",
+                "family": "obese (adj)"
+              },
+              {
+                "word": "consumption",
+                "ipa": "/kənˈsʌmp.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự tiêu thụ",
+                "example_en": "Excessive fat consumption can lead to serious health problems.",
+                "example_vi": "Việc tiêu thụ quá nhiều chất béo có thể dẫn đến các vấn đề sức khỏe nghiêm trọng.",
+                "family": "consume (v), consumer (n)"
+              },
+              {
+                "word": "saturated",
+                "ipa": "/ˈsætʃ.ər.eɪ.tɪd/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "bão hòa (chất béo)",
+                "example_en": "Many fast food items contain high levels of saturated fat.",
+                "example_vi": "Nhiều món ăn nhanh chứa hàm lượng chất béo bão hòa cao.",
+                "family": "saturated fat (n.phr)"
+              },
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chi phí",
+                "example_en": "Poor eating habits can increase long-term healthcare expenses.",
+                "example_vi": "Thói quen ăn uống kém lành mạnh có thể làm tăng chi phí chăm sóc sức khỏe lâu dài.",
+                "family": "healthcare expenses (n.phr)"
+              },
+              {
+                "word": "bond",
+                "ipa": "/bɒnd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "mối gắn kết, tình cảm",
+                "example_en": "Cooking and eating together can strengthen family bonds.",
+                "example_vi": "Cùng nhau nấu nướng và ăn uống có thể củng cố sự gắn kết gia đình.",
+                "family": "family bonds (n.phr)"
+              },
+              {
+                "word": "gathering",
+                "ipa": "/ˈɡæð.ər.ɪŋ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "buổi sum họp, tụ họp",
+                "example_en": "Traditional meals play a central role in family gatherings.",
+                "example_vi": "Những bữa ăn truyền thống đóng vai trò trung tâm trong các buổi sum họp gia đình.",
+                "family": "gather (v), family gatherings (n.phr)"
+              },
+              {
+                "word": "communication",
+                "ipa": "/kəˌmjuː.nɪˈkeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự giao tiếp",
+                "example_en": "Regular meals at home improve family communication.",
+                "example_vi": "Những bữa cơm đều đặn tại nhà giúp cải thiện sự giao tiếp trong gia đình.",
+                "family": "communicate (v), family communication (n.phr)"
+              },
+              {
+                "word": "connection",
+                "ipa": "/kəˈnek.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự kết nối",
+                "example_en": "Shared dinners build a stronger emotional connection between parents and children.",
+                "example_vi": "Những bữa tối quây quần tạo nên sự kết nối tình cảm bền chặt hơn giữa cha mẹ và con cái.",
+                "family": "connect (v), connected (adj), emotional connection (n.phr)"
+              },
+              {
+                "word": "cuisine",
+                "ipa": "/kwɪˈziːn/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "ẩm thực",
+                "example_en": "Young people should learn to appreciate traditional local cuisine.",
+                "example_vi": "Người trẻ nên học cách trân trọng ẩm thực địa phương truyền thống.",
+                "family": "traditional cuisine (n.phr), local cuisine (n.phr)"
+              },
+              {
+                "word": "identity",
+                "ipa": "/aɪˈden.tə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "bản sắc",
+                "example_en": "National dishes help people maintain cultural identity.",
+                "example_vi": "Các món ăn dân tộc giúp con người duy trì bản sắc văn hóa.",
+                "family": "cultural identity (n.phr), national identity (n.phr)"
+              },
+              {
+                "word": "heritage",
+                "ipa": "/ˈher.ɪ.tɪdʒ/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "Eating traditional dishes helps younger generations understand their cultural heritage.",
+                "example_vi": "Ăn các món truyền thống giúp thế hệ trẻ hiểu về di sản văn hóa của mình.",
+                "family": "cultural heritage (n.phr)"
+              },
+              {
+                "word": "recipe",
+                "ipa": "/ˈres.ə.pi/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "công thức nấu ăn",
+                "example_en": "Grandparents often pass family recipes down to younger generations.",
+                "example_vi": "Ông bà thường truyền lại các công thức nấu ăn gia đình cho thế hệ trẻ.",
+                "family": "family recipes (n.phr), traditional recipes (n.phr)"
+              },
+              {
+                "word": "ingredient",
+                "ipa": "/ɪnˈɡriː.di.ənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "nguyên liệu",
+                "example_en": "Traditional meals often use fresh local ingredients.",
+                "example_vi": "Các bữa ăn truyền thống thường sử dụng nguyên liệu địa phương tươi ngon.",
+                "family": "local ingredients (n.phr), traditional ingredients (n.phr)"
+              },
+              {
+                "word": "preserve",
+                "ipa": "/prɪˈzɜːv/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "bảo tồn, gìn giữ",
+                "example_en": "Families play an important role in preserving traditional cuisine.",
+                "example_vi": "Các gia đình đóng vai trò quan trọng trong việc bảo tồn ẩm thực truyền thống.",
+                "family": "preservation (n), preserve cultural heritage (v.phr)"
+              },
+              {
+                "word": "diversity",
+                "ipa": "/daɪˈvɜː.sə.ti/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự đa dạng",
+                "example_en": "Local food traditions contribute to global cultural diversity.",
+                "example_vi": "Các truyền thống ẩm thực địa phương góp phần tạo nên sự đa dạng văn hóa toàn cầu.",
+                "family": "diverse (adj), cultural diversity (n.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_r1",
+                "name": "LÝ DO ĐỒNG Ý 01: TÁC HẠI CỦA THỨC ĂN NHANH ĐỐI VỚI SỨC KHỎE",
+                "icon": "🩺",
+                "badge": "Lý do 01",
+                "items": [
+                  {
+                    "en": "fast food",
+                    "vi": "thức ăn nhanh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Fast food can have negative effects on people's health.",
+                    "example_vi": "Thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe."
+                  },
+                  {
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional dishes are usually healthier than processed snacks.",
+                    "example_vi": "Các món ăn truyền thống thường lành mạnh hơn đồ ăn chế biến sẵn."
+                  },
+                  {
+                    "en": "home-cooked meals",
+                    "vi": "các bữa ăn tự nấu tại nhà",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Balanced home-cooked meals give the body more vitamins.",
+                    "example_vi": "Các bữa ăn tự nấu cân bằng cung cấp cho cơ thể nhiều vitamin hơn."
+                  },
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Unhealthy eating habits can reduce people's quality of life.",
+                    "example_vi": "Thói quen ăn uống không lành mạnh có thể làm giảm chất lượng cuộc sống."
+                  },
+                  {
+                    "en": "a balanced diet",
+                    "vi": "chế độ ăn uống cân bằng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "People should follow a balanced diet with vegetables and protein.",
+                    "example_vi": "Mọi người nên duy trì chế độ ăn uống cân bằng gồm rau xanh và đạm."
+                  },
+                  {
+                    "en": "nutritional value",
+                    "vi": "giá trị dinh dưỡng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Many fast food meals have low nutritional value.",
+                    "example_vi": "Nhiều bữa thức ăn nhanh có giá trị dinh dưỡng thấp."
+                  },
+                  {
+                    "en": "essential nutrients",
+                    "vi": "chất dinh dưỡng thiết yếu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fast food provides fewer essential nutrients than home-cooked food.",
+                    "example_vi": "Thức ăn nhanh cung cấp ít chất dinh dưỡng thiết yếu hơn món ăn tự nấu."
+                  },
+                  {
+                    "en": "saturated fat",
+                    "vi": "chất béo bão hòa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fried fast food often contains high levels of saturated fat.",
+                    "example_vi": "Thức ăn nhanh chiên rán thường chứa hàm lượng chất béo bão hòa cao."
+                  },
+                  {
+                    "en": "added sugar",
+                    "vi": "đường bổ sung",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Soft drinks and desserts contain too much added sugar.",
+                    "example_vi": "Nước ngọt và món tráng miệng chứa quá nhiều đường bổ sung."
+                  },
+                  {
+                    "en": "high salt content",
+                    "vi": "hàm lượng muối cao",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Processed burgers and fries have a high salt content.",
+                    "example_vi": "Bánh mì kẹp và khoai tây chiên chế biến sẵn có hàm lượng muối cao."
+                  },
+                  {
+                    "en": "excessive fat consumption",
+                    "vi": "tiêu thụ quá nhiều chất béo",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Excessive fat consumption can harm the heart over time.",
+                    "example_vi": "Tiêu thụ quá nhiều chất béo có thể gây hại cho tim theo thời gian."
+                  },
+                  {
+                    "en": "gain weight",
+                    "vi": "tăng cân",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "People easily gain weight when they eat fast food every day.",
+                    "example_vi": "Mọi người dễ tăng cân khi ăn thức ăn nhanh mỗi ngày."
+                  },
+                  {
+                    "en": "weight gain",
+                    "vi": "sự tăng cân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Eating fast food regularly can lead to rapid weight gain.",
+                    "example_vi": "Ăn thức ăn nhanh thường xuyên có thể dẫn đến tăng cân nhanh."
+                  },
+                  {
+                    "en": "obesity",
+                    "vi": "bệnh béo phì",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Frequent consumption can increase the risk of obesity.",
+                    "example_vi": "Việc tiêu thụ thường xuyên có thể làm tăng nguy cơ béo phì."
+                  },
+                  {
+                    "en": "heart disease",
+                    "vi": "bệnh tim",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "High fat and salt intake can cause obesity and heart disease.",
+                    "example_vi": "Tiêu thụ nhiều chất béo và muối có thể gây béo phì và bệnh tim."
+                  },
+                  {
+                    "en": "diet-related diseases",
+                    "vi": "các bệnh liên quan đến chế độ ăn uống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Poor diets raise the risk of diet-related diseases.",
+                    "example_vi": "Chế độ ăn kém làm tăng nguy cơ mắc các bệnh liên quan đến dinh dưỡng."
+                  },
+                  {
+                    "en": "health problems",
+                    "vi": "vấn đề sức khỏe",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many people suffer from health problems due to poor diets.",
+                    "example_vi": "Nhiều người gặp các vấn đề sức khỏe do chế độ ăn uống kém."
+                  },
+                  {
+                    "en": "affect people's health",
+                    "vi": "ảnh hưởng đến sức khỏe con người",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Unhealthy food choices can negatively affect people's health.",
+                    "example_vi": "Những lựa chọn thực phẩm kém lành mạnh có thể ảnh hưởng xấu đến sức khỏe."
+                  },
+                  {
+                    "en": "increase the risk of",
+                    "vi": "làm tăng nguy cơ",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Eating fast food often can increase the risk of obesity.",
+                    "example_vi": "Ăn thức ăn nhanh thường xuyên có thể làm tăng nguy cơ béo phì."
+                  },
+                  {
+                    "en": "healthcare expenses",
+                    "vi": "chi phí chăm sóc sức khỏe",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Chronic illnesses significantly increase family healthcare expenses.",
+                    "example_vi": "Các bệnh mãn tính làm tăng đáng kể chi phí chăm sóc sức khỏe của gia đình."
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Good nutrition improves energy levels and quality of life.",
+                    "example_vi": "Dinh dưỡng tốt giúp cải thiện năng lượng và chất lượng cuộc sống."
+                  },
+                  {
+                    "en": "contain high levels of fat and sugar",
+                    "vi": "chứa hàm lượng chất béo và đường cao",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Fast food items often contain high levels of fat and sugar.",
+                    "example_vi": "Các món ăn nhanh thường chứa hàm lượng chất béo và đường cao."
+                  },
+                  {
+                    "en": "provide essential nutrients",
+                    "vi": "cung cấp chất dinh dưỡng thiết yếu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Fresh traditional meals provide essential nutrients for growth.",
+                    "example_vi": "Bữa ăn truyền thống tươi ngon cung cấp các chất dinh dưỡng thiết yếu cho sự phát triển."
+                  },
+                  {
+                    "en": "follow a balanced diet",
+                    "vi": "duy trì chế độ ăn uống cân bằng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Doctors advise everyone to follow a balanced diet every day.",
+                    "example_vi": "Bác sĩ khuyên mọi người nên duy trì chế độ ăn uống cân bằng mỗi ngày."
+                  },
+                  {
+                    "en": "suffer from health problems",
+                    "vi": "gặp phải các vấn đề sức khỏe",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People eating too much junk food may suffer from health problems.",
+                    "example_vi": "Những người ăn quá nhiều đồ ăn vặt có thể gặp các vấn đề sức khỏe."
+                  },
+                  {
+                    "en": "increase the risk of obesity",
+                    "vi": "làm tăng nguy cơ béo phì",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Sugary drinks and fried meals increase the risk of obesity.",
+                    "example_vi": "Đồ uống có đường và món chiên làm tăng nguy cơ béo phì."
+                  },
+                  {
+                    "en": "lead to serious health problems",
+                    "vi": "dẫn đến các vấn đề sức khỏe nghiêm trọng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Long-term fast food consumption can lead to serious health problems.",
+                    "example_vi": "Tiêu thụ thức ăn nhanh lâu dài có thể dẫn đến các vấn đề sức khỏe nghiêm trọng."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r2",
+                "name": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                "icon": "👨‍👩‍👧‍👦",
+                "badge": "Lý do 02",
+                "items": [
+                  {
+                    "en": "family relationships",
+                    "vi": "các mối quan hệ gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Replacing home meals with fast food can weaken family relationships.",
+                    "example_vi": "Thay thế bữa ăn gia đình bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình."
+                  },
+                  {
+                    "en": "family bonds",
+                    "vi": "sự gắn kết gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cooking and preparing meals together can strengthen family bonds.",
+                    "example_vi": "Cùng nhau nấu nướng và chuẩn bị bữa ăn có thể củng cố sự gắn kết gia đình."
+                  },
+                  {
+                    "en": "family members",
+                    "vi": "các thành viên gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Family members may spend less time eating together.",
+                    "example_vi": "Các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau hơn."
+                  },
+                  {
+                    "en": "family meals",
+                    "vi": "các bữa ăn gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Regular family meals allow parents and children to talk freely.",
+                    "example_vi": "Những bữa ăn gia đình đều đặn cho phép cha mẹ và con cái trò chuyện thoải mái."
+                  },
+                  {
+                    "en": "traditional family meals",
+                    "vi": "các bữa ăn gia đình truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional family meals create warm moments at the end of the day.",
+                    "example_vi": "Các bữa ăn gia đình truyền thống tạo nên những khoảnh khắc ấm áp vào cuối ngày."
+                  },
+                  {
+                    "en": "family gatherings",
+                    "vi": "những buổi sum họp gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Home-cooked dishes are essential during weekend family gatherings.",
+                    "example_vi": "Món ăn tự nấu là phần không thể thiếu trong các buổi sum họp gia đình cuối tuần."
+                  },
+                  {
+                    "en": "quality time",
+                    "vi": "thời gian chất lượng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Shared meals give everyone valuable quality time together.",
+                    "example_vi": "Những bữa cơm chung mang lại cho mọi người khoảng thời gian chất lượng quý giá bên nhau."
+                  },
+                  {
+                    "en": "family time",
+                    "vi": "thời gian dành cho gia đình",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Busy schedules and fast food can reduce daily family time.",
+                    "example_vi": "Lịch trình bận rộn và thức ăn nhanh có thể làm giảm thời gian dành cho gia đình hằng ngày."
+                  },
+                  {
+                    "en": "family communication",
+                    "vi": "sự giao tiếp trong gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Eating together regularly helps improve family communication.",
+                    "example_vi": "Ăn cùng nhau thường xuyên giúp cải thiện sự giao tiếp trong gia đình."
+                  },
+                  {
+                    "en": "emotional connection",
+                    "vi": "sự kết nối tình cảm",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Families may lose opportunities for emotional connection when they rarely eat together.",
+                    "example_vi": "Gia đình có thể mất đi cơ hội kết nối tình cảm khi hiếm khi ăn cùng nhau."
+                  },
+                  {
+                    "en": "shared experiences",
+                    "vi": "những trải nghiệm chung",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cooking dinner builds meaningful shared experiences for children.",
+                    "example_vi": "Nấu bữa tối tạo nên những trải nghiệm chung ý nghĩa cho trẻ em."
+                  },
+                  {
+                    "en": "daily experiences",
+                    "vi": "những trải nghiệm hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "At dinner, parents and children can share their daily experiences.",
+                    "example_vi": "Trong bữa tối, cha mẹ và con cái có thể chia sẻ những trải nghiệm hằng ngày."
+                  },
+                  {
+                    "en": "family traditions",
+                    "vi": "truyền thống gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Weekend dinners help keep warm family traditions alive.",
+                    "example_vi": "Bữa tối cuối tuần giúp giữ gìn những truyền thống gia đình ấm áp."
+                  },
+                  {
+                    "en": "prepare meals",
+                    "vi": "chuẩn bị bữa ăn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Parents and children can prepare meals together on Sundays.",
+                    "example_vi": "Cha mẹ và con cái có thể cùng nhau chuẩn bị bữa ăn vào Chủ nhật."
+                  },
+                  {
+                    "en": "cook together",
+                    "vi": "cùng nhau nấu ăn",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "When relatives cook together, they laugh and talk more.",
+                    "example_vi": "Khi người thân cùng nhau nấu ăn, họ cười đùa và trò chuyện nhiều hơn."
+                  },
+                  {
+                    "en": "eat together",
+                    "vi": "ăn cùng nhau",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Families should try to eat together at least once a day.",
+                    "example_vi": "Các gia đình nên cố gắng ăn cùng nhau ít nhất một bữa mỗi ngày."
+                  },
+                  {
+                    "en": "spend time together",
+                    "vi": "dành thời gian bên nhau",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Dinner at home helps busy family members spend time together.",
+                    "example_vi": "Bữa tối tại nhà giúp các thành viên bận rộn dành thời gian bên nhau."
+                  },
+                  {
+                    "en": "strengthen family bonds",
+                    "vi": "củng cố sự gắn kết gia đình",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Regular home-cooked meals help strengthen family bonds.",
+                    "example_vi": "Những bữa cơm nhà đều đặn giúp củng cố sự gắn kết gia đình."
+                  },
+                  {
+                    "en": "weaken family relationships",
+                    "vi": "làm suy yếu mối quan hệ gia đình",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Eating alone with fast food can weaken family relationships.",
+                    "example_vi": "Ăn thức ăn nhanh một mình có thể làm suy yếu các mối quan hệ gia đình."
+                  },
+                  {
+                    "en": "feel connected",
+                    "vi": "cảm thấy gắn bó",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Children feel connected to their parents during warm family meals.",
+                    "example_vi": "Trẻ em cảm thấy gắn bó với cha mẹ trong những bữa cơm gia đình ấm cúng."
+                  },
+                  {
+                    "en": "create family memories",
+                    "vi": "tạo nên những kỷ niệm gia đình",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cooking holiday dishes helps create happy family memories.",
+                    "example_vi": "Nấu các món ăn ngày lễ giúp tạo nên những kỷ niệm gia đình hạnh phúc."
+                  },
+                  {
+                    "en": "have meals together",
+                    "vi": "dùng bữa cùng nhau",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Family members can have meals together and discuss daily problems.",
+                    "example_vi": "Các thành viên có thể dùng bữa cùng nhau và thảo luận các vấn đề hằng ngày."
+                  },
+                  {
+                    "en": "spend quality time with family",
+                    "vi": "dành thời gian chất lượng cho gia đình",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Dinner is a great chance to spend quality time with family.",
+                    "example_vi": "Bữa tối là cơ hội tuyệt vời để dành thời gian chất lượng cho gia đình."
+                  },
+                  {
+                    "en": "strengthen relationships between family members",
+                    "vi": "củng cố mối quan hệ giữa các thành viên",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Shared meals strengthen relationships between family members.",
+                    "example_vi": "Những bữa ăn chung củng cố mối quan hệ giữa các thành viên trong gia đình."
+                  },
+                  {
+                    "en": "share daily experiences",
+                    "vi": "chia sẻ những trải nghiệm hằng ngày",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Parents and kids can share daily experiences around the dinner table.",
+                    "example_vi": "Cha mẹ và con cái có thể chia sẻ trải nghiệm hằng ngày quanh bàn ăn tối."
+                  },
+                  {
+                    "en": "improve family communication",
+                    "vi": "cải thiện giao tiếp trong gia đình",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Regular talks during dinner help improve family communication.",
+                    "example_vi": "Những cuộc trò chuyện đều đặn trong bữa tối giúp cải thiện giao tiếp gia đình."
+                  },
+                  {
+                    "en": "create a stronger emotional connection",
+                    "vi": "tạo sự kết nối tình cảm bền chặt hơn",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Cooking together helps create a stronger emotional connection.",
+                    "example_vi": "Cùng nhau nấu nướng giúp tạo sự kết nối tình cảm bền chặt hơn."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r3",
+                "name": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                "icon": "🏮",
+                "badge": "Lý do 03",
+                "items": [
+                  {
+                    "en": "traditional cuisine",
+                    "vi": "ẩm thực truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools and families should help preserve traditional cuisine.",
+                    "example_vi": "Nhà trường và gia đình nên chung tay bảo tồn ẩm thực truyền thống."
+                  },
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Fast food may reduce young people's interest in local cuisine.",
+                    "example_vi": "Thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ với ẩm thực địa phương."
+                  },
+                  {
+                    "en": "national cuisine",
+                    "vi": "ẩm thực quốc gia",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "National cuisine is an important symbol of every country.",
+                    "example_vi": "Ẩm thực quốc gia là một biểu tượng quan trọng của mỗi đất nước."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Replacing traditional dishes with fast food threatens cultural identity.",
+                    "example_vi": "Thay thế món ăn truyền thống bằng thức ăn nhanh đe dọa bản sắc văn hóa."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Traditional food helps young people understand their cultural heritage.",
+                    "example_vi": "Món ăn truyền thống giúp giới trẻ hiểu về di sản văn hóa của mình."
+                  },
+                  {
+                    "en": "national identity",
+                    "vi": "bản sắc dân tộc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Local festivals and dishes strengthen national identity.",
+                    "example_vi": "Các lễ hội và món ăn địa phương củng cố bản sắc dân tộc."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Traditional dishes reflect a country's history, customs, and cultural values.",
+                    "example_vi": "Món ăn truyền thống phản ánh lịch sử, phong tục và giá trị văn hóa của một quốc gia."
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Festival foods teach children about national customs and traditions.",
+                    "example_vi": "Món ăn ngày lễ dạy trẻ em về phong tục và truyền thống dân tộc."
+                  },
+                  {
+                    "en": "traditional recipes",
+                    "vi": "công thức nấu ăn truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional recipes may disappear if families stop cooking them.",
+                    "example_vi": "Các công thức nấu ăn truyền thống có thể biến mất nếu gia đình ngừng nấu."
+                  },
+                  {
+                    "en": "family recipes",
+                    "vi": "công thức nấu ăn gia đình",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Many precious family recipes have been kept for generations.",
+                    "example_vi": "Nhiều công thức nấu ăn gia đình quý giá đã được lưu giữ qua nhiều thế hệ."
+                  },
+                  {
+                    "en": "cooking methods",
+                    "vi": "phương pháp nấu ăn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional cooking methods require patience and careful preparation.",
+                    "example_vi": "Các phương pháp nấu ăn truyền thống đòi hỏi sự kiên nhẫn và chuẩn bị tỉ mỉ."
+                  },
+                  {
+                    "en": "cooking practices",
+                    "vi": "tập quán nấu ăn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Old cooking practices may fade away without younger learners.",
+                    "example_vi": "Những tập quán nấu ăn xưa có thể phai nhạt nếu thiếu thế hệ trẻ tiếp nối."
+                  },
+                  {
+                    "en": "local ingredients",
+                    "vi": "nguyên liệu địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Regional dishes often use fresh herbs and local ingredients.",
+                    "example_vi": "Các món ăn vùng miền thường dùng rau thơm tươi và nguyên liệu địa phương."
+                  },
+                  {
+                    "en": "traditional ingredients",
+                    "vi": "nguyên liệu truyền thống",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Chefs use traditional ingredients to keep authentic flavors.",
+                    "example_vi": "Đầu bếp dùng nguyên liệu truyền thống để giữ trọn hương vị chuẩn."
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "các thế hệ trẻ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Parents should pass family recipes down to younger generations.",
+                    "example_vi": "Cha mẹ nên truyền lại công thức gia đình cho các thế hệ trẻ."
+                  },
+                  {
+                    "en": "preserve cultural heritage",
+                    "vi": "bảo tồn di sản văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teaching children local cooking helps preserve cultural heritage.",
+                    "example_vi": "Dạy trẻ nấu món ăn địa phương giúp bảo tồn di sản văn hóa."
+                  },
+                  {
+                    "en": "maintain cultural identity",
+                    "vi": "duy trì bản sắc văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Traditional food plays a vital role in maintaining cultural identity.",
+                    "example_vi": "Ẩm thực truyền thống đóng vai trò thiết yếu trong việc duy trì bản sắc văn hóa."
+                  },
+                  {
+                    "en": "pass down traditions",
+                    "vi": "truyền lại các truyền thống",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Older family members help pass down traditions through cooking.",
+                    "example_vi": "Người lớn tuổi trong gia đình giúp truyền lại các truyền thống qua việc nấu nướng."
+                  },
+                  {
+                    "en": "lose interest in",
+                    "vi": "mất hứng thú với",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Children may lose interest in local dishes if they only eat burgers.",
+                    "example_vi": "Trẻ em có thể mất hứng thú với món ăn địa phương nếu chỉ ăn bánh mì kẹp."
+                  },
+                  {
+                    "en": "gradually disappear",
+                    "vi": "dần biến mất",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Family recipes and cooking methods may gradually disappear.",
+                    "example_vi": "Công thức gia đình và phương pháp nấu ăn có thể dần biến mất."
+                  },
+                  {
+                    "en": "cultural diversity",
+                    "vi": "sự đa dạng văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Global fast food chains can reduce local cultural diversity.",
+                    "example_vi": "Các chuỗi thức ăn nhanh toàn cầu có thể làm giảm sự đa dạng văn hóa địa phương."
+                  },
+                  {
+                    "en": "food culture",
+                    "vi": "văn hóa ẩm thực",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Every region in Vietnam has a rich and unique food culture.",
+                    "example_vi": "Mỗi vùng miền ở Việt Nam đều có một nền văn hóa ẩm thực phong phú và độc đáo."
+                  },
+                  {
+                    "en": "preserve traditional cuisine",
+                    "vi": "bảo tồn ẩm thực truyền thống",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Communities should organize food festivals to preserve traditional cuisine.",
+                    "example_vi": "Cộng đồng nên tổ chức lễ hội ẩm thực để bảo tồn ẩm thực truyền thống."
+                  },
+                  {
+                    "en": "protect cultural heritage",
+                    "vi": "bảo vệ di sản văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Supporting local restaurants helps protect cultural heritage.",
+                    "example_vi": "Ủng hộ các nhà hàng địa phương giúp bảo vệ di sản văn hóa."
+                  },
+                  {
+                    "en": "reflect a country's history and culture",
+                    "vi": "phản ánh lịch sử và văn hóa của một quốc gia",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Traditional dishes clearly reflect a country's history and culture.",
+                    "example_vi": "Các món ăn truyền thống phản ánh rõ nét lịch sử và văn hóa của một quốc gia."
+                  },
+                  {
+                    "en": "pass traditional recipes down to younger generations",
+                    "vi": "truyền lại công thức truyền thống cho thế hệ trẻ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Families should pass traditional recipes down to younger generations.",
+                    "example_vi": "Các gia đình nên truyền lại công thức truyền thống cho thế hệ trẻ."
+                  },
+                  {
+                    "en": "lose interest in local food",
+                    "vi": "mất hứng thú với món ăn địa phương",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Heavy fast food marketing can make teenagers lose interest in local food.",
+                    "example_vi": "Quảng cáo thức ăn nhanh dày đặc có thể khiến thanh thiếu niên mất hứng thú với món ăn địa phương."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>fast food can have negative effects on people’s health</em>.</strong> First, fast food often contains too much fat, salt, and sugar compared to fresh home-cooked meals. In addition, eating fast food regularly can easily lead to weight gain for both children and adults. As a result, people may develop serious health problems such as obesity and heart disease over time.\n\n<strong>Another important reason is that <em>replacing traditional meals with fast food can weaken family relationships</em>.</strong> In fact, when people buy quick meals separately, family members may spend less time eating together at home. Moreover, parents and children may have fewer opportunities to talk about their daily lives around the dinner table. Therefore, family members may gradually become less connected to one another.\n\n<strong>A further reason supporting my viewpoint is that <em>replacing traditional dishes with fast food can lead to the loss of cultural identity</em>.</strong> This is because traditional dishes represent a country’s history, customs, and unique culture. Furthermore, if fast food becomes too popular, young people may become less interested in traditional food and local cuisine. Consequently, traditional cooking methods and precious family recipes may gradually disappear.\n\nIn conclusion, I strongly agree with the idea that <strong>replacing traditional dishes with fast food harms families and society</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that families and communities take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe con người</em>.</strong> Trước hết, thức ăn nhanh thường chứa quá nhiều chất béo, muối và đường so với những bữa ăn tự nấu tươi ngon tại nhà. Ngoài ra, ăn thức ăn nhanh thường xuyên có thể dễ dàng dẫn đến tăng cân ở cả trẻ em và người lớn. Kết quả là mọi người có thể mắc phải các vấn đề sức khỏe nghiêm trọng như béo phì và bệnh tim theo thời gian.\n\n<strong>Một lý do quan trọng khác là <em>việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình</em>.</strong> Trên thực tế, khi mọi người mua đồ ăn nhanh riêng lẻ, các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau tại nhà hơn. Hơn nữa, cha mẹ và con cái có thể có ít cơ hội trò chuyện về cuộc sống hằng ngày bên mâm cơm tối. Vì vậy, các thành viên trong gia đình có thể dần trở nên ít gắn kết với nhau hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa</em>.</strong> Điều này là bởi các món ăn truyền thống đại diện cho lịch sử, phong tục và nền văn hóa độc đáo của một quốc gia. Bên cạnh đó, nếu thức ăn nhanh trở nên quá phổ biến, người trẻ có thể ít quan tâm đến ẩm thực truyền thống và món ăn địa phương hơn. Do đó, các phương pháp nấu ăn truyền thống và công thức gia đình quý giá có thể dần biến mất.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các gia đình và cộng đồng cần cân nhắc kỹ lưỡng vấn đề này.",
+          "sample_b2": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a widely debated topic in modern life. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>fast food can have serious negative effects on public health</em>.</strong> Many fast food products contain high levels of saturated fat, salt, and added sugar. Compared with balanced home-cooked meals, these processed foods often provide fewer essential nutrients and much lower nutritional value. Frequent consumption can significantly increase the risk of obesity, heart disease, and other diet-related diseases. Over time, such unhealthy eating habits can reduce people’s quality of life and sharply increase healthcare expenses for both families and society.\n\n<strong>Secondly, <em>replacing traditional meals with fast food can weaken family relationships</em>.</strong> Traditional family meals give family members valuable opportunities to spend quality time together at the end of a busy day. In addition, cooking and preparing meals together at home can strengthen family bonds and create happy memories. Regular family meals also allow parents and children to share their daily experiences and discuss personal problems openly. When family members rarely eat together, they may gradually lose vital opportunities for family communication and emotional connection.\n\n<strong>Finally, <em>replacing traditional dishes with fast food can lead to the loss of cultural identity</em>.</strong> Traditional dishes clearly reflect a country’s history, customs, and long-standing cultural values. Eating local food helps younger generations appreciate and understand their national cultural heritage. However, the growing popularity of fast food may reduce young people’s interest in local cuisine and traditional ingredients. Consequently, precious family recipes and traditional cooking practices may gradually disappear if families stop passing them down to younger generations.\n\nIn conclusion, I strongly agree with the idea that <strong>replacing traditional dishes with fast food has harmful consequences for families and society</strong>. Its negative effects on health, family bonds, and cultural heritage clearly explain why I support this viewpoint. Therefore, families and communities should actively preserve home-cooked meals and traditional cuisine.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề được tranh luận rộng rãi trong đời sống hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>thức ăn nhanh có thể gây ra những tác động tiêu cực nghiêm trọng đến sức khỏe cộng đồng</em>.</strong> Nhiều sản phẩm thức ăn nhanh chứa hàm lượng cao chất béo bão hòa, muối và đường bổ sung. So với những bữa ăn tự nấu cân bằng tại nhà, các thực phẩm chế biến sẵn này thường cung cấp ít chất dinh dưỡng thiết yếu hơn và có giá trị dinh dưỡng thấp hơn nhiều. Việc tiêu thụ thường xuyên có thể làm tăng đáng kể nguy cơ béo phì, bệnh tim và các bệnh liên quan đến chế độ ăn uống. Về lâu dài, những thói quen ăn uống không lành mạnh này có thể làm giảm chất lượng cuộc sống và làm tăng mạnh chi phí chăm sóc sức khỏe cho cả gia đình và xã hội.\n\n<strong>Thứ hai, <em>việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình</em>.</strong> Các bữa ăn gia đình truyền thống mang đến cho các thành viên cơ hội quý giá để dành thời gian chất lượng bên nhau sau một ngày bận rộn. Ngoài ra, việc cùng nhau nấu nướng và chuẩn bị bữa ăn tại nhà có thể củng cố tình cảm gia đình và tạo nên những kỷ niệm đẹp. Những bữa cơm gia đình đều đặn cũng cho phép cha mẹ và con cái chia sẻ trải nghiệm hằng ngày và cởi mở thảo luận các vấn đề cá nhân. Khi các thành viên hiếm khi ăn cùng nhau, họ có thể dần đánh mất những cơ hội quan trọng để giao tiếp và kết nối tình cảm.\n\n<strong>Cuối cùng, <em>việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa</em>.</strong> Các món ăn truyền thống phản ánh rõ nét lịch sử, phong tục và những giá trị văn hóa lâu đời của một quốc gia. Ăn các món ăn địa phương giúp thế hệ trẻ trân trọng và thấu hiểu di sản văn hóa dân tộc. Tuy nhiên, sự phổ biến ngày càng tăng của thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ đối với ẩm thực địa phương và các nguyên liệu truyền thống. Do đó, những công thức gia đình quý giá và tập quán nấu ăn truyền thống có thể dần biến mất nếu các gia đình ngừng truyền lại chúng cho thế hệ trẻ.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh mang lại nhiều hệ quả tiêu cực cho gia đình và xã hội</strong>. Những tác động xấu đến sức khỏe, sự gắn kết gia đình và di sản văn hóa giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, các gia đình và cộng đồng nên chủ động gìn giữ những bữa cơm nhà và nền ẩm thực truyền thống.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Sức khỏe",
+                "title": "Tác hại của việc ăn đồ ăn nhanh thường xuyên đối với sức khỏe tim mạch",
+                "summary": "Phân tích hàm lượng chất béo bão hòa, muối và đường bổ sung trong thức ăn nhanh cùng nguy cơ béo phì, bệnh tim và giải pháp cân bằng dinh dưỡng.",
+                "url": "https://vnexpress.net/suc-khoe"
+              },
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Giữ gìn bữa cơm gia đình và văn hóa ẩm thực truyền thống thời hiện đại",
+                "summary": "Bàn về ý nghĩa gắn kết của bữa cơm nhà, vai trò của ẩm thực truyền thống trong việc giữ gìn bản sắc văn hóa và cách cân bằng giữa tiện lợi hiện đại với truyền thống.",
+                "url": "https://tuoitre.vn/van-hoa.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Health Organization (WHO)",
+                "title": "Healthy Diet: Limiting Fat, Salt, and Free Sugars",
+                "summary": "Provides evidence-based guidance on balanced nutrition, reducing saturated fats and added sugars, and preventing obesity and diet-related diseases.",
+                "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+              },
+              {
+                "source": "UNESCO Intangible Cultural Heritage",
+                "title": "Food Cultures, Traditional Recipes, and Shared Family Meals",
+                "summary": "Explores how traditional cuisine and family cooking practices reflect national heritage, strengthen social bonds, and pass cultural identity across generations.",
+                "url": "https://ich.unesco.org/"
+              }
+            ]
+          }
         },
-        "context_vi": "Các món ăn truyền thống thường gắn liền chặt chẽ với văn hóa, truyền thống gia đình và lối sống của một quốc gia. Tuy nhiên, trong những năm gần đây, thức ăn nhanh ngày càng trở nên phổ biến vì sự tiện lợi, giá cả phải chăng và tính sẵn có. Do đó, một số người đang thay thế các bữa ăn truyền thống bằng thức ăn nhanh trong cuộc sống hàng ngày. Một số người tin rằng xu hướng này có thể gây ra những hậu quả tiêu cực cho cả gia đình và xã hội.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "context_vi": "Các món ăn truyền thống thường gắn bó mật thiết với văn hóa, truyền thống gia đình và lối sống của một quốc gia. Tuy nhiên, trong những năm gần đây, thức ăn nhanh ngày càng trở nên phổ biến nhờ sự tiện lợi, giá cả phải chăng và dễ tiếp cận. Do đó, nhiều người đang dần thay thế các bữa ăn truyền thống bằng thức ăn nhanh trong cuộc sống hằng ngày. Một số người tin rằng xu hướng này có thể gây ra những hậu quả tiêu cực cho cả gia đình và xã hội.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE CON NGƯỜI",
+                    "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe của mọi người.",
+                    "point_en": "Fast food can have negative effects on people's health.",
+                    "point_collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe con người"
+                      }
+                    ],
+                    "evidence_vi": "Thức ăn nhanh thường chứa quá nhiều chất béo, muối và đường. Ăn thức ăn nhanh thường xuyên có thể dẫn đến tăng cân. Mọi người có thể mắc các vấn đề sức khỏe như béo phì và bệnh tim.",
+                    "evidence_en": "Fast food often contains too much fat, salt, and sugar. Eating fast food regularly can lead to weight gain. People may develop health problems such as obesity and heart disease.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "contain high levels of fat and sugar",
+                          "vi": "chứa hàm lượng chất béo và đường cao"
+                        },
+                        {
+                          "en": "high salt content",
+                          "vi": "hàm lượng muối cao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "weight gain",
+                          "vi": "sự tăng cân"
+                        },
+                        {
+                          "en": "gain weight",
+                          "vi": "tăng cân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "health problems",
+                          "vi": "vấn đề sức khỏe"
+                        },
+                        {
+                          "en": "obesity",
+                          "vi": "bệnh béo phì"
+                        },
+                        {
+                          "en": "heart disease",
+                          "vi": "bệnh tim"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe con người"
+                      },
+                      {
+                        "en": "contain high levels of fat and sugar",
+                        "vi": "chứa hàm lượng chất béo và đường cao"
+                      },
+                      {
+                        "en": "high salt content",
+                        "vi": "hàm lượng muối cao"
+                      },
+                      {
+                        "en": "weight gain",
+                        "vi": "sự tăng cân"
+                      },
+                      {
+                        "en": "gain weight",
+                        "vi": "tăng cân"
+                      },
+                      {
+                        "en": "health problems",
+                        "vi": "vấn đề sức khỏe"
+                      },
+                      {
+                        "en": "obesity",
+                        "vi": "bệnh béo phì"
+                      },
+                      {
+                        "en": "heart disease",
+                        "vi": "bệnh tim"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                    "point_vi": "Việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu mối quan hệ gia đình.",
+                    "point_en": "Replacing traditional meals with fast food can weaken family relationships.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống"
+                      },
+                      {
+                        "en": "weaken family relationships",
+                        "vi": "làm suy yếu mối quan hệ gia đình"
+                      }
+                    ],
+                    "evidence_vi": "Các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau hơn. Cha mẹ và con cái có thể có ít cơ hội trò chuyện về cuộc sống hằng ngày. Các thành viên trong gia đình có thể trở nên ít gắn kết với nhau hơn.",
+                    "evidence_en": "Family members may spend less time eating together. Parents and children may have fewer opportunities to talk about their daily lives. Family members may become less connected to one another.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family members",
+                          "vi": "các thành viên gia đình"
+                        },
+                        {
+                          "en": "eat together",
+                          "vi": "ăn cùng nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "family communication",
+                          "vi": "sự giao tiếp trong gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel connected",
+                          "vi": "cảm thấy gắn bó"
+                        },
+                        {
+                          "en": "family bonds",
+                          "vi": "sự gắn kết gia đình"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống"
+                      },
+                      {
+                        "en": "weaken family relationships",
+                        "vi": "làm suy yếu mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "family members",
+                        "vi": "các thành viên gia đình"
+                      },
+                      {
+                        "en": "eat together",
+                        "vi": "ăn cùng nhau"
+                      },
+                      {
+                        "en": "family communication",
+                        "vi": "sự giao tiếp trong gia đình"
+                      },
+                      {
+                        "en": "feel connected",
+                        "vi": "cảm thấy gắn bó"
+                      },
+                      {
+                        "en": "family bonds",
+                        "vi": "sự gắn kết gia đình"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                    "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa.",
+                    "point_en": "Replacing traditional dishes with fast food can lead to the loss of cultural identity.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống"
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các món ăn truyền thống đại diện cho văn hóa và lịch sử của một quốc gia. Người trẻ có thể ít quan tâm đến ẩm thực truyền thống hơn. Các phương pháp nấu ăn và công thức gia đình truyền thống có thể dần biến mất.",
+                    "evidence_en": "Traditional dishes represent a country's culture and history. Young people may become less interested in traditional food. Traditional cooking methods and family recipes may gradually disappear.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "reflect a country's history and culture",
+                          "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lose interest in",
+                          "vi": "mất hứng thú với"
+                        },
+                        {
+                          "en": "traditional cuisine",
+                          "vi": "ẩm thực truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cooking methods",
+                          "vi": "phương pháp nấu ăn"
+                        },
+                        {
+                          "en": "family recipes",
+                          "vi": "công thức nấu ăn gia đình"
+                        },
+                        {
+                          "en": "gradually disappear",
+                          "vi": "dần biến mất"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống"
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa"
+                      },
+                      {
+                        "en": "reflect a country's history and culture",
+                        "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
+                      },
+                      {
+                        "en": "lose interest in",
+                        "vi": "mất hứng thú với"
+                      },
+                      {
+                        "en": "traditional cuisine",
+                        "vi": "ẩm thực truyền thống"
+                      },
+                      {
+                        "en": "cooking methods",
+                        "vi": "phương pháp nấu ăn"
+                      },
+                      {
+                        "en": "family recipes",
+                        "vi": "công thức nấu ăn gia đình"
+                      },
+                      {
+                        "en": "gradually disappear",
+                        "vi": "dần biến mất"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE CON NGƯỜI",
+                    "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe của mọi người.",
+                    "point_en": "Fast food can have negative effects on people's health.",
+                    "point_collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe con người"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều sản phẩm thức ăn nhanh chứa hàm lượng cao chất béo bão hòa, muối và đường bổ sung. Những loại thức ăn này thường cung cấp ít chất dinh dưỡng thiết yếu hơn các bữa ăn tự nấu cân bằng. Việc tiêu thụ thường xuyên có thể làm tăng nguy cơ béo phì và các bệnh liên quan đến chế độ ăn uống. Thói quen ăn uống không lành mạnh có thể làm giảm chất lượng cuộc sống và tăng chi phí chăm sóc sức khỏe.",
+                    "evidence_en": "Many fast food products contain high levels of saturated fat, salt, and added sugar. These foods often provide fewer essential nutrients than balanced home-cooked meals. Frequent consumption can increase the risk of obesity and other diet-related diseases. Poor eating habits can reduce people's quality of life and increase healthcare expenses.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "saturated fat",
+                          "vi": "chất béo bão hòa"
+                        },
+                        {
+                          "en": "added sugar",
+                          "vi": "đường bổ sung"
+                        },
+                        {
+                          "en": "contain high levels of fat and sugar",
+                          "vi": "chứa hàm lượng chất béo và đường cao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential nutrients",
+                          "vi": "chất dinh dưỡng thiết yếu"
+                        },
+                        {
+                          "en": "home-cooked meals",
+                          "vi": "các bữa ăn tự nấu tại nhà"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase the risk of obesity",
+                          "vi": "làm tăng nguy cơ béo phì"
+                        },
+                        {
+                          "en": "diet-related diseases",
+                          "vi": "các bệnh liên quan đến chế độ ăn uống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "unhealthy eating habits",
+                          "vi": "thói quen ăn uống không lành mạnh"
+                        },
+                        {
+                          "en": "quality of life",
+                          "vi": "chất lượng cuộc sống"
+                        },
+                        {
+                          "en": "healthcare expenses",
+                          "vi": "chi phí chăm sóc sức khỏe"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe con người"
+                      },
+                      {
+                        "en": "saturated fat",
+                        "vi": "chất béo bão hòa"
+                      },
+                      {
+                        "en": "added sugar",
+                        "vi": "đường bổ sung"
+                      },
+                      {
+                        "en": "contain high levels of fat and sugar",
+                        "vi": "chứa hàm lượng chất béo và đường cao"
+                      },
+                      {
+                        "en": "essential nutrients",
+                        "vi": "chất dinh dưỡng thiết yếu"
+                      },
+                      {
+                        "en": "home-cooked meals",
+                        "vi": "các bữa ăn tự nấu tại nhà"
+                      },
+                      {
+                        "en": "increase the risk of obesity",
+                        "vi": "làm tăng nguy cơ béo phì"
+                      },
+                      {
+                        "en": "diet-related diseases",
+                        "vi": "các bệnh liên quan đến chế độ ăn uống"
+                      },
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "quality of life",
+                        "vi": "chất lượng cuộc sống"
+                      },
+                      {
+                        "en": "healthcare expenses",
+                        "vi": "chi phí chăm sóc sức khỏe"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                    "point_vi": "Việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu mối quan hệ gia đình.",
+                    "point_en": "Replacing traditional meals with fast food can weaken family relationships.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống"
+                      },
+                      {
+                        "en": "weaken family relationships",
+                        "vi": "làm suy yếu mối quan hệ gia đình"
+                      }
+                    ],
+                    "evidence_vi": "Các bữa ăn gia đình truyền thống tạo cơ hội để các thành viên dành thời gian chất lượng bên nhau. Việc cùng nhau nấu nướng và chuẩn bị bữa ăn có thể củng cố tình cảm gia đình. Những bữa ăn gia đình thường xuyên cho phép cha mẹ và con cái chia sẻ trải nghiệm và thảo luận các vấn đề hằng ngày. Khi các thành viên hiếm khi ăn cùng nhau, họ có thể dần mất đi những cơ hội quan trọng để giao tiếp và kết nối tình cảm.",
+                    "evidence_en": "Traditional family meals give family members opportunities to spend quality time together. Cooking and preparing meals together can strengthen family bonds. Regular family meals allow parents and children to share their experiences and discuss daily problems. When family members rarely eat together, they may gradually lose important opportunities for communication and emotional connection.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "traditional family meals",
+                          "vi": "các bữa ăn gia đình truyền thống"
+                        },
+                        {
+                          "en": "spend quality time with family",
+                          "vi": "dành thời gian chất lượng cho gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "prepare meals",
+                          "vi": "chuẩn bị bữa ăn"
+                        },
+                        {
+                          "en": "strengthen family bonds",
+                          "vi": "củng cố sự gắn kết gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "share daily experiences",
+                          "vi": "chia sẻ những trải nghiệm hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "family communication",
+                          "vi": "sự giao tiếp trong gia đình"
+                        },
+                        {
+                          "en": "emotional connection",
+                          "vi": "sự kết nối tình cảm"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống"
+                      },
+                      {
+                        "en": "weaken family relationships",
+                        "vi": "làm suy yếu mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống"
+                      },
+                      {
+                        "en": "spend quality time with family",
+                        "vi": "dành thời gian chất lượng cho gia đình"
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn"
+                      },
+                      {
+                        "en": "strengthen family bonds",
+                        "vi": "củng cố sự gắn kết gia đình"
+                      },
+                      {
+                        "en": "share daily experiences",
+                        "vi": "chia sẻ những trải nghiệm hằng ngày"
+                      },
+                      {
+                        "en": "family communication",
+                        "vi": "sự giao tiếp trong gia đình"
+                      },
+                      {
+                        "en": "emotional connection",
+                        "vi": "sự kết nối tình cảm"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                    "point_vi": "Việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa.",
+                    "point_en": "Replacing traditional dishes with fast food can lead to the loss of cultural identity.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống"
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các món ăn truyền thống phản ánh lịch sử, phong tục và giá trị văn hóa của một quốc gia. Ăn các món truyền thống giúp thế hệ trẻ hiểu về di sản văn hóa của mình. Sự phổ biến ngày càng tăng của thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ đối với ẩm thực địa phương. Các công thức và phương pháp nấu ăn truyền thống có thể biến mất nếu các gia đình ngừng truyền lại chúng cho thế hệ trẻ.",
+                    "evidence_en": "Traditional dishes reflect a country's history, customs, and cultural values. Eating traditional food helps younger generations understand their cultural heritage. The growing popularity of fast food may reduce young people's interest in local cuisine. Traditional recipes and cooking practices may disappear if families stop passing them down to younger generations.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "customs and traditions",
+                          "vi": "phong tục và truyền thống"
+                        },
+                        {
+                          "en": "cultural values",
+                          "vi": "các giá trị văn hóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "younger generations",
+                          "vi": "các thế hệ trẻ"
+                        },
+                        {
+                          "en": "cultural heritage",
+                          "vi": "di sản văn hóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "local cuisine",
+                          "vi": "ẩm thực địa phương"
+                        },
+                        {
+                          "en": "lose interest in local food",
+                          "vi": "mất hứng thú với món ăn địa phương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional recipes",
+                          "vi": "công thức nấu ăn truyền thống"
+                        },
+                        {
+                          "en": "cooking practices",
+                          "vi": "tập quán nấu ăn"
+                        },
+                        {
+                          "en": "pass traditional recipes down to younger generations",
+                          "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống"
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa"
+                      },
+                      {
+                        "en": "customs and traditions",
+                        "vi": "phong tục và truyền thống"
+                      },
+                      {
+                        "en": "cultural values",
+                        "vi": "các giá trị văn hóa"
+                      },
+                      {
+                        "en": "younger generations",
+                        "vi": "các thế hệ trẻ"
+                      },
+                      {
+                        "en": "cultural heritage",
+                        "vi": "di sản văn hóa"
+                      },
+                      {
+                        "en": "local cuisine",
+                        "vi": "ẩm thực địa phương"
+                      },
+                      {
+                        "en": "lose interest in local food",
+                        "vi": "mất hứng thú với món ăn địa phương"
+                      },
+                      {
+                        "en": "traditional recipes",
+                        "vi": "công thức nấu ăn truyền thống"
+                      },
+                      {
+                        "en": "cooking practices",
+                        "vi": "tập quán nấu ăn"
+                      },
+                      {
+                        "en": "pass traditional recipes down to younger generations",
+                        "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "fast food",
+                  "vi": "thức ăn nhanh"
+                },
+                {
+                  "en": "traditional dishes",
+                  "vi": "các món ăn truyền thống"
+                },
+                {
+                  "en": "home-cooked meals",
+                  "vi": "các bữa ăn tự nấu tại nhà"
+                },
+                {
+                  "en": "unhealthy eating habits",
+                  "vi": "thói quen ăn uống không lành mạnh"
+                },
+                {
+                  "en": "a balanced diet",
+                  "vi": "chế độ ăn uống cân bằng"
+                },
+                {
+                  "en": "nutritional value",
+                  "vi": "giá trị dinh dưỡng"
+                },
+                {
+                  "en": "essential nutrients",
+                  "vi": "chất dinh dưỡng thiết yếu"
+                },
+                {
+                  "en": "saturated fat",
+                  "vi": "chất béo bão hòa"
+                },
+                {
+                  "en": "added sugar",
+                  "vi": "đường bổ sung"
+                },
+                {
+                  "en": "high salt content",
+                  "vi": "hàm lượng muối cao"
+                },
+                {
+                  "en": "excessive fat consumption",
+                  "vi": "tiêu thụ quá nhiều chất béo"
+                },
+                {
+                  "en": "gain weight",
+                  "vi": "tăng cân"
+                },
+                {
+                  "en": "weight gain",
+                  "vi": "sự tăng cân"
+                },
+                {
+                  "en": "obesity",
+                  "vi": "bệnh béo phì"
+                },
+                {
+                  "en": "heart disease",
+                  "vi": "bệnh tim"
+                },
+                {
+                  "en": "diet-related diseases",
+                  "vi": "các bệnh liên quan đến chế độ ăn uống"
+                },
+                {
+                  "en": "health problems",
+                  "vi": "vấn đề sức khỏe"
+                },
+                {
+                  "en": "affect people's health",
+                  "vi": "ảnh hưởng đến sức khỏe con người"
+                },
+                {
+                  "en": "increase the risk of",
+                  "vi": "làm tăng nguy cơ"
+                },
+                {
+                  "en": "healthcare expenses",
+                  "vi": "chi phí chăm sóc sức khỏe"
+                },
+                {
+                  "en": "quality of life",
+                  "vi": "chất lượng cuộc sống"
+                },
+                {
+                  "en": "contain high levels of fat and sugar",
+                  "vi": "chứa hàm lượng chất béo và đường cao"
+                },
+                {
+                  "en": "provide essential nutrients",
+                  "vi": "cung cấp chất dinh dưỡng thiết yếu"
+                },
+                {
+                  "en": "follow a balanced diet",
+                  "vi": "duy trì chế độ ăn uống cân bằng"
+                },
+                {
+                  "en": "suffer from health problems",
+                  "vi": "gặp phải các vấn đề sức khỏe"
+                },
+                {
+                  "en": "increase the risk of obesity",
+                  "vi": "làm tăng nguy cơ béo phì"
+                },
+                {
+                  "en": "lead to serious health problems",
+                  "vi": "dẫn đến các vấn đề sức khỏe nghiêm trọng"
+                },
+                {
+                  "en": "family relationships",
+                  "vi": "các mối quan hệ gia đình"
+                },
+                {
+                  "en": "family bonds",
+                  "vi": "sự gắn kết gia đình"
+                },
+                {
+                  "en": "family members",
+                  "vi": "các thành viên gia đình"
+                },
+                {
+                  "en": "family meals",
+                  "vi": "các bữa ăn gia đình"
+                },
+                {
+                  "en": "traditional family meals",
+                  "vi": "các bữa ăn gia đình truyền thống"
+                },
+                {
+                  "en": "family gatherings",
+                  "vi": "những buổi sum họp gia đình"
+                },
+                {
+                  "en": "quality time",
+                  "vi": "thời gian chất lượng"
+                },
+                {
+                  "en": "family time",
+                  "vi": "thời gian dành cho gia đình"
+                },
+                {
+                  "en": "family communication",
+                  "vi": "sự giao tiếp trong gia đình"
+                },
+                {
+                  "en": "emotional connection",
+                  "vi": "sự kết nối tình cảm"
+                },
+                {
+                  "en": "shared experiences",
+                  "vi": "những trải nghiệm chung"
+                },
+                {
+                  "en": "daily experiences",
+                  "vi": "những trải nghiệm hằng ngày"
+                },
+                {
+                  "en": "family traditions",
+                  "vi": "truyền thống gia đình"
+                },
+                {
+                  "en": "prepare meals",
+                  "vi": "chuẩn bị bữa ăn"
+                },
+                {
+                  "en": "cook together",
+                  "vi": "cùng nhau nấu ăn"
+                },
+                {
+                  "en": "eat together",
+                  "vi": "ăn cùng nhau"
+                },
+                {
+                  "en": "spend time together",
+                  "vi": "dành thời gian bên nhau"
+                },
+                {
+                  "en": "strengthen family bonds",
+                  "vi": "củng cố sự gắn kết gia đình"
+                },
+                {
+                  "en": "weaken family relationships",
+                  "vi": "làm suy yếu mối quan hệ gia đình"
+                },
+                {
+                  "en": "feel connected",
+                  "vi": "cảm thấy gắn bó"
+                },
+                {
+                  "en": "create family memories",
+                  "vi": "tạo nên những kỷ niệm gia đình"
+                },
+                {
+                  "en": "have meals together",
+                  "vi": "dùng bữa cùng nhau"
+                },
+                {
+                  "en": "spend quality time with family",
+                  "vi": "dành thời gian chất lượng cho gia đình"
+                },
+                {
+                  "en": "strengthen relationships between family members",
+                  "vi": "củng cố mối quan hệ giữa các thành viên"
+                },
+                {
+                  "en": "share daily experiences",
+                  "vi": "chia sẻ những trải nghiệm hằng ngày"
+                },
+                {
+                  "en": "improve family communication",
+                  "vi": "cải thiện giao tiếp trong gia đình"
+                },
+                {
+                  "en": "create a stronger emotional connection",
+                  "vi": "tạo sự kết nối tình cảm bền chặt hơn"
+                },
+                {
+                  "en": "traditional cuisine",
+                  "vi": "ẩm thực truyền thống"
+                },
+                {
+                  "en": "local cuisine",
+                  "vi": "ẩm thực địa phương"
+                },
+                {
+                  "en": "national cuisine",
+                  "vi": "ẩm thực quốc gia"
+                },
+                {
+                  "en": "cultural identity",
+                  "vi": "bản sắc văn hóa"
+                },
+                {
+                  "en": "cultural heritage",
+                  "vi": "di sản văn hóa"
+                },
+                {
+                  "en": "national identity",
+                  "vi": "bản sắc dân tộc"
+                },
+                {
+                  "en": "cultural values",
+                  "vi": "các giá trị văn hóa"
+                },
+                {
+                  "en": "customs and traditions",
+                  "vi": "phong tục và truyền thống"
+                },
+                {
+                  "en": "traditional recipes",
+                  "vi": "công thức nấu ăn truyền thống"
+                },
+                {
+                  "en": "family recipes",
+                  "vi": "công thức nấu ăn gia đình"
+                },
+                {
+                  "en": "cooking methods",
+                  "vi": "phương pháp nấu ăn"
+                },
+                {
+                  "en": "cooking practices",
+                  "vi": "tập quán nấu ăn"
+                },
+                {
+                  "en": "local ingredients",
+                  "vi": "nguyên liệu địa phương"
+                },
+                {
+                  "en": "traditional ingredients",
+                  "vi": "nguyên liệu truyền thống"
+                },
+                {
+                  "en": "younger generations",
+                  "vi": "các thế hệ trẻ"
+                },
+                {
+                  "en": "preserve cultural heritage",
+                  "vi": "bảo tồn di sản văn hóa"
+                },
+                {
+                  "en": "maintain cultural identity",
+                  "vi": "duy trì bản sắc văn hóa"
+                },
+                {
+                  "en": "pass down traditions",
+                  "vi": "truyền lại các truyền thống"
+                },
+                {
+                  "en": "lose interest in",
+                  "vi": "mất hứng thú với"
+                },
+                {
+                  "en": "gradually disappear",
+                  "vi": "dần biến mất"
+                },
+                {
+                  "en": "cultural diversity",
+                  "vi": "sự đa dạng văn hóa"
+                },
+                {
+                  "en": "food culture",
+                  "vi": "văn hóa ẩm thực"
+                },
+                {
+                  "en": "preserve traditional cuisine",
+                  "vi": "bảo tồn ẩm thực truyền thống"
+                },
+                {
+                  "en": "protect cultural heritage",
+                  "vi": "bảo vệ di sản văn hóa"
+                },
+                {
+                  "en": "reflect a country's history and culture",
+                  "vi": "phản ánh lịch sử và văn hóa của một quốc gia"
+                },
+                {
+                  "en": "pass traditional recipes down to younger generations",
+                  "vi": "truyền lại công thức truyền thống cho thế hệ trẻ"
+                },
+                {
+                  "en": "lose interest in local food",
+                  "vi": "mất hứng thú với món ăn địa phương"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Agree: Replacing Traditional Dishes with Fast Food Harms Families & Society",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Sức khỏe – Gắn kết gia đình – Bản sắc văn hóa), phân tách từng thẻ rõ ràng để học viên tra cứu và áp dụng trực tiếp vào bài viết B1–B2.",
+                "single_words": [
+                  {
+                    "word": "nutrient",
+                    "ipa": "/ˈnjuː.tri.ənt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "chất dinh dưỡng",
+                    "example_en": "Home-cooked meals provide many essential nutrients for the body.",
+                    "example_vi": "Bữa ăn tự nấu tại nhà cung cấp nhiều chất dinh dưỡng thiết yếu cho cơ thể.",
+                    "family": "nutrition (n), nutritional value (n.phr), essential nutrients (n.phr)"
+                  },
+                  {
+                    "word": "obesity",
+                    "ipa": "/əʊˈbiː.sə.ti/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "bệnh béo phì",
+                    "example_en": "Eating fast food regularly can increase the risk of obesity.",
+                    "example_vi": "Ăn thức ăn nhanh thường xuyên có thể làm tăng nguy cơ béo phì.",
+                    "family": "obese (adj)"
+                  },
+                  {
+                    "word": "consumption",
+                    "ipa": "/kənˈsʌmp.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tiêu thụ",
+                    "example_en": "Excessive fat consumption can lead to serious health problems.",
+                    "example_vi": "Việc tiêu thụ quá nhiều chất béo có thể dẫn đến các vấn đề sức khỏe nghiêm trọng.",
+                    "family": "consume (v), consumer (n)"
+                  },
+                  {
+                    "word": "saturated",
+                    "ipa": "/ˈsætʃ.ər.eɪ.tɪd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "bão hòa (chất béo)",
+                    "example_en": "Many fast food items contain high levels of saturated fat.",
+                    "example_vi": "Nhiều món ăn nhanh chứa hàm lượng chất béo bão hòa cao.",
+                    "family": "saturated fat (n.phr)"
+                  },
+                  {
+                    "word": "expense",
+                    "ipa": "/ɪkˈspens/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "chi phí",
+                    "example_en": "Poor eating habits can increase long-term healthcare expenses.",
+                    "example_vi": "Thói quen ăn uống kém lành mạnh có thể làm tăng chi phí chăm sóc sức khỏe lâu dài.",
+                    "family": "healthcare expenses (n.phr)"
+                  },
+                  {
+                    "word": "bond",
+                    "ipa": "/bɒnd/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "mối gắn kết, tình cảm",
+                    "example_en": "Cooking and eating together can strengthen family bonds.",
+                    "example_vi": "Cùng nhau nấu nướng và ăn uống có thể củng cố sự gắn kết gia đình.",
+                    "family": "family bonds (n.phr)"
+                  },
+                  {
+                    "word": "gathering",
+                    "ipa": "/ˈɡæð.ər.ɪŋ/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "buổi sum họp, tụ họp",
+                    "example_en": "Traditional meals play a central role in family gatherings.",
+                    "example_vi": "Những bữa ăn truyền thống đóng vai trò trung tâm trong các buổi sum họp gia đình.",
+                    "family": "gather (v), family gatherings (n.phr)"
+                  },
+                  {
+                    "word": "communication",
+                    "ipa": "/kəˌmjuː.nɪˈkeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự giao tiếp",
+                    "example_en": "Regular meals at home improve family communication.",
+                    "example_vi": "Những bữa cơm đều đặn tại nhà giúp cải thiện sự giao tiếp trong gia đình.",
+                    "family": "communicate (v), family communication (n.phr)"
+                  },
+                  {
+                    "word": "connection",
+                    "ipa": "/kəˈnek.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự kết nối",
+                    "example_en": "Shared dinners build a stronger emotional connection between parents and children.",
+                    "example_vi": "Những bữa tối quây quần tạo nên sự kết nối tình cảm bền chặt hơn giữa cha mẹ và con cái.",
+                    "family": "connect (v), connected (adj), emotional connection (n.phr)"
+                  },
+                  {
+                    "word": "cuisine",
+                    "ipa": "/kwɪˈziːn/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "ẩm thực",
+                    "example_en": "Young people should learn to appreciate traditional local cuisine.",
+                    "example_vi": "Người trẻ nên học cách trân trọng ẩm thực địa phương truyền thống.",
+                    "family": "traditional cuisine (n.phr), local cuisine (n.phr)"
+                  },
+                  {
+                    "word": "identity",
+                    "ipa": "/aɪˈden.tə.ti/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "bản sắc",
+                    "example_en": "National dishes help people maintain cultural identity.",
+                    "example_vi": "Các món ăn dân tộc giúp con người duy trì bản sắc văn hóa.",
+                    "family": "cultural identity (n.phr), national identity (n.phr)"
+                  },
+                  {
+                    "word": "heritage",
+                    "ipa": "/ˈher.ɪ.tɪdʒ/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "di sản",
+                    "example_en": "Eating traditional dishes helps younger generations understand their cultural heritage.",
+                    "example_vi": "Ăn các món truyền thống giúp thế hệ trẻ hiểu về di sản văn hóa của mình.",
+                    "family": "cultural heritage (n.phr)"
+                  },
+                  {
+                    "word": "recipe",
+                    "ipa": "/ˈres.ə.pi/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "công thức nấu ăn",
+                    "example_en": "Grandparents often pass family recipes down to younger generations.",
+                    "example_vi": "Ông bà thường truyền lại các công thức nấu ăn gia đình cho thế hệ trẻ.",
+                    "family": "family recipes (n.phr), traditional recipes (n.phr)"
+                  },
+                  {
+                    "word": "ingredient",
+                    "ipa": "/ɪnˈɡriː.di.ənt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "nguyên liệu",
+                    "example_en": "Traditional meals often use fresh local ingredients.",
+                    "example_vi": "Các bữa ăn truyền thống thường sử dụng nguyên liệu địa phương tươi ngon.",
+                    "family": "local ingredients (n.phr), traditional ingredients (n.phr)"
+                  },
+                  {
+                    "word": "preserve",
+                    "ipa": "/prɪˈzɜːv/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "bảo tồn, gìn giữ",
+                    "example_en": "Families play an important role in preserving traditional cuisine.",
+                    "example_vi": "Các gia đình đóng vai trò quan trọng trong việc bảo tồn ẩm thực truyền thống.",
+                    "family": "preservation (n), preserve cultural heritage (v.phr)"
+                  },
+                  {
+                    "word": "diversity",
+                    "ipa": "/daɪˈvɜː.sə.ti/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự đa dạng",
+                    "example_en": "Local food traditions contribute to global cultural diversity.",
+                    "example_vi": "Các truyền thống ẩm thực địa phương góp phần tạo nên sự đa dạng văn hóa toàn cầu.",
+                    "family": "diverse (adj), cultural diversity (n.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_r1",
+                    "name": "LÝ DO ĐỒNG Ý 01: TÁC HẠI CỦA THỨC ĂN NHANH ĐỐI VỚI SỨC KHỎE",
+                    "icon": "🩺",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food can have negative effects on people's health.",
+                        "example_vi": "Thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe."
+                      },
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional dishes are usually healthier than processed snacks.",
+                        "example_vi": "Các món ăn truyền thống thường lành mạnh hơn đồ ăn chế biến sẵn."
+                      },
+                      {
+                        "en": "home-cooked meals",
+                        "vi": "các bữa ăn tự nấu tại nhà",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Balanced home-cooked meals give the body more vitamins.",
+                        "example_vi": "Các bữa ăn tự nấu cân bằng cung cấp cho cơ thể nhiều vitamin hơn."
+                      },
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Unhealthy eating habits can reduce people's quality of life.",
+                        "example_vi": "Thói quen ăn uống không lành mạnh có thể làm giảm chất lượng cuộc sống."
+                      },
+                      {
+                        "en": "a balanced diet",
+                        "vi": "chế độ ăn uống cân bằng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "People should follow a balanced diet with vegetables and protein.",
+                        "example_vi": "Mọi người nên duy trì chế độ ăn uống cân bằng gồm rau xanh và đạm."
+                      },
+                      {
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many fast food meals have low nutritional value.",
+                        "example_vi": "Nhiều bữa thức ăn nhanh có giá trị dinh dưỡng thấp."
+                      },
+                      {
+                        "en": "essential nutrients",
+                        "vi": "chất dinh dưỡng thiết yếu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Fast food provides fewer essential nutrients than home-cooked food.",
+                        "example_vi": "Thức ăn nhanh cung cấp ít chất dinh dưỡng thiết yếu hơn món ăn tự nấu."
+                      },
+                      {
+                        "en": "saturated fat",
+                        "vi": "chất béo bão hòa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Fried fast food often contains high levels of saturated fat.",
+                        "example_vi": "Thức ăn nhanh chiên rán thường chứa hàm lượng chất béo bão hòa cao."
+                      },
+                      {
+                        "en": "added sugar",
+                        "vi": "đường bổ sung",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Soft drinks and desserts contain too much added sugar.",
+                        "example_vi": "Nước ngọt và món tráng miệng chứa quá nhiều đường bổ sung."
+                      },
+                      {
+                        "en": "high salt content",
+                        "vi": "hàm lượng muối cao",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Processed burgers and fries have a high salt content.",
+                        "example_vi": "Bánh mì kẹp và khoai tây chiên chế biến sẵn có hàm lượng muối cao."
+                      },
+                      {
+                        "en": "excessive fat consumption",
+                        "vi": "tiêu thụ quá nhiều chất béo",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Excessive fat consumption can harm the heart over time.",
+                        "example_vi": "Tiêu thụ quá nhiều chất béo có thể gây hại cho tim theo thời gian."
+                      },
+                      {
+                        "en": "gain weight",
+                        "vi": "tăng cân",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "People easily gain weight when they eat fast food every day.",
+                        "example_vi": "Mọi người dễ tăng cân khi ăn thức ăn nhanh mỗi ngày."
+                      },
+                      {
+                        "en": "weight gain",
+                        "vi": "sự tăng cân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Eating fast food regularly can lead to rapid weight gain.",
+                        "example_vi": "Ăn thức ăn nhanh thường xuyên có thể dẫn đến tăng cân nhanh."
+                      },
+                      {
+                        "en": "obesity",
+                        "vi": "bệnh béo phì",
+                        "type": "n",
+                        "level": "B1, B2",
+                        "example_en": "Frequent consumption can increase the risk of obesity.",
+                        "example_vi": "Việc tiêu thụ thường xuyên có thể làm tăng nguy cơ béo phì."
+                      },
+                      {
+                        "en": "heart disease",
+                        "vi": "bệnh tim",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "High fat and salt intake can cause obesity and heart disease.",
+                        "example_vi": "Tiêu thụ nhiều chất béo và muối có thể gây béo phì và bệnh tim."
+                      },
+                      {
+                        "en": "diet-related diseases",
+                        "vi": "các bệnh liên quan đến chế độ ăn uống",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Poor diets raise the risk of diet-related diseases.",
+                        "example_vi": "Chế độ ăn kém làm tăng nguy cơ mắc các bệnh liên quan đến dinh dưỡng."
+                      },
+                      {
+                        "en": "health problems",
+                        "vi": "vấn đề sức khỏe",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many people suffer from health problems due to poor diets.",
+                        "example_vi": "Nhiều người gặp các vấn đề sức khỏe do chế độ ăn uống kém."
+                      },
+                      {
+                        "en": "affect people's health",
+                        "vi": "ảnh hưởng đến sức khỏe con người",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Unhealthy food choices can negatively affect people's health.",
+                        "example_vi": "Những lựa chọn thực phẩm kém lành mạnh có thể ảnh hưởng xấu đến sức khỏe."
+                      },
+                      {
+                        "en": "increase the risk of",
+                        "vi": "làm tăng nguy cơ",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Eating fast food often can increase the risk of obesity.",
+                        "example_vi": "Ăn thức ăn nhanh thường xuyên có thể làm tăng nguy cơ béo phì."
+                      },
+                      {
+                        "en": "healthcare expenses",
+                        "vi": "chi phí chăm sóc sức khỏe",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Chronic illnesses significantly increase family healthcare expenses.",
+                        "example_vi": "Các bệnh mãn tính làm tăng đáng kể chi phí chăm sóc sức khỏe của gia đình."
+                      },
+                      {
+                        "en": "quality of life",
+                        "vi": "chất lượng cuộc sống",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Good nutrition improves energy levels and quality of life.",
+                        "example_vi": "Dinh dưỡng tốt giúp cải thiện năng lượng và chất lượng cuộc sống."
+                      },
+                      {
+                        "en": "contain high levels of fat and sugar",
+                        "vi": "chứa hàm lượng chất béo và đường cao",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food items often contain high levels of fat and sugar.",
+                        "example_vi": "Các món ăn nhanh thường chứa hàm lượng chất béo và đường cao."
+                      },
+                      {
+                        "en": "provide essential nutrients",
+                        "vi": "cung cấp chất dinh dưỡng thiết yếu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Fresh traditional meals provide essential nutrients for growth.",
+                        "example_vi": "Bữa ăn truyền thống tươi ngon cung cấp các chất dinh dưỡng thiết yếu cho sự phát triển."
+                      },
+                      {
+                        "en": "follow a balanced diet",
+                        "vi": "duy trì chế độ ăn uống cân bằng",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Doctors advise everyone to follow a balanced diet every day.",
+                        "example_vi": "Bác sĩ khuyên mọi người nên duy trì chế độ ăn uống cân bằng mỗi ngày."
+                      },
+                      {
+                        "en": "suffer from health problems",
+                        "vi": "gặp phải các vấn đề sức khỏe",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "People eating too much junk food may suffer from health problems.",
+                        "example_vi": "Những người ăn quá nhiều đồ ăn vặt có thể gặp các vấn đề sức khỏe."
+                      },
+                      {
+                        "en": "increase the risk of obesity",
+                        "vi": "làm tăng nguy cơ béo phì",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Sugary drinks and fried meals increase the risk of obesity.",
+                        "example_vi": "Đồ uống có đường và món chiên làm tăng nguy cơ béo phì."
+                      },
+                      {
+                        "en": "lead to serious health problems",
+                        "vi": "dẫn đến các vấn đề sức khỏe nghiêm trọng",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Long-term fast food consumption can lead to serious health problems.",
+                        "example_vi": "Tiêu thụ thức ăn nhanh lâu dài có thể dẫn đến các vấn đề sức khỏe nghiêm trọng."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r2",
+                    "name": "LÝ DO ĐỒNG Ý 02: LÀM SUY YẾU MỐI QUAN HỆ GIA ĐÌNH",
+                    "icon": "👨‍👩‍👧‍👦",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Replacing home meals with fast food can weaken family relationships.",
+                        "example_vi": "Thay thế bữa ăn gia đình bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình."
+                      },
+                      {
+                        "en": "family bonds",
+                        "vi": "sự gắn kết gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Cooking and preparing meals together can strengthen family bonds.",
+                        "example_vi": "Cùng nhau nấu nướng và chuẩn bị bữa ăn có thể củng cố sự gắn kết gia đình."
+                      },
+                      {
+                        "en": "family members",
+                        "vi": "các thành viên gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Family members may spend less time eating together.",
+                        "example_vi": "Các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau hơn."
+                      },
+                      {
+                        "en": "family meals",
+                        "vi": "các bữa ăn gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Regular family meals allow parents and children to talk freely.",
+                        "example_vi": "Những bữa ăn gia đình đều đặn cho phép cha mẹ và con cái trò chuyện thoải mái."
+                      },
+                      {
+                        "en": "traditional family meals",
+                        "vi": "các bữa ăn gia đình truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional family meals create warm moments at the end of the day.",
+                        "example_vi": "Các bữa ăn gia đình truyền thống tạo nên những khoảnh khắc ấm áp vào cuối ngày."
+                      },
+                      {
+                        "en": "family gatherings",
+                        "vi": "những buổi sum họp gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Home-cooked dishes are essential during weekend family gatherings.",
+                        "example_vi": "Món ăn tự nấu là phần không thể thiếu trong các buổi sum họp gia đình cuối tuần."
+                      },
+                      {
+                        "en": "quality time",
+                        "vi": "thời gian chất lượng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Shared meals give everyone valuable quality time together.",
+                        "example_vi": "Những bữa cơm chung mang lại cho mọi người khoảng thời gian chất lượng quý giá bên nhau."
+                      },
+                      {
+                        "en": "family time",
+                        "vi": "thời gian dành cho gia đình",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Busy schedules and fast food can reduce daily family time.",
+                        "example_vi": "Lịch trình bận rộn và thức ăn nhanh có thể làm giảm thời gian dành cho gia đình hằng ngày."
+                      },
+                      {
+                        "en": "family communication",
+                        "vi": "sự giao tiếp trong gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Eating together regularly helps improve family communication.",
+                        "example_vi": "Ăn cùng nhau thường xuyên giúp cải thiện sự giao tiếp trong gia đình."
+                      },
+                      {
+                        "en": "emotional connection",
+                        "vi": "sự kết nối tình cảm",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Families may lose opportunities for emotional connection when they rarely eat together.",
+                        "example_vi": "Gia đình có thể mất đi cơ hội kết nối tình cảm khi hiếm khi ăn cùng nhau."
+                      },
+                      {
+                        "en": "shared experiences",
+                        "vi": "những trải nghiệm chung",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Cooking dinner builds meaningful shared experiences for children.",
+                        "example_vi": "Nấu bữa tối tạo nên những trải nghiệm chung ý nghĩa cho trẻ em."
+                      },
+                      {
+                        "en": "daily experiences",
+                        "vi": "những trải nghiệm hằng ngày",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "At dinner, parents and children can share their daily experiences.",
+                        "example_vi": "Trong bữa tối, cha mẹ và con cái có thể chia sẻ những trải nghiệm hằng ngày."
+                      },
+                      {
+                        "en": "family traditions",
+                        "vi": "truyền thống gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Weekend dinners help keep warm family traditions alive.",
+                        "example_vi": "Bữa tối cuối tuần giúp giữ gìn những truyền thống gia đình ấm áp."
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Parents and children can prepare meals together on Sundays.",
+                        "example_vi": "Cha mẹ và con cái có thể cùng nhau chuẩn bị bữa ăn vào Chủ nhật."
+                      },
+                      {
+                        "en": "cook together",
+                        "vi": "cùng nhau nấu ăn",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "When relatives cook together, they laugh and talk more.",
+                        "example_vi": "Khi người thân cùng nhau nấu ăn, họ cười đùa và trò chuyện nhiều hơn."
+                      },
+                      {
+                        "en": "eat together",
+                        "vi": "ăn cùng nhau",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Families should try to eat together at least once a day.",
+                        "example_vi": "Các gia đình nên cố gắng ăn cùng nhau ít nhất một bữa mỗi ngày."
+                      },
+                      {
+                        "en": "spend time together",
+                        "vi": "dành thời gian bên nhau",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Dinner at home helps busy family members spend time together.",
+                        "example_vi": "Bữa tối tại nhà giúp các thành viên bận rộn dành thời gian bên nhau."
+                      },
+                      {
+                        "en": "strengthen family bonds",
+                        "vi": "củng cố sự gắn kết gia đình",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Regular home-cooked meals help strengthen family bonds.",
+                        "example_vi": "Những bữa cơm nhà đều đặn giúp củng cố sự gắn kết gia đình."
+                      },
+                      {
+                        "en": "weaken family relationships",
+                        "vi": "làm suy yếu mối quan hệ gia đình",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Eating alone with fast food can weaken family relationships.",
+                        "example_vi": "Ăn thức ăn nhanh một mình có thể làm suy yếu các mối quan hệ gia đình."
+                      },
+                      {
+                        "en": "feel connected",
+                        "vi": "cảm thấy gắn bó",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Children feel connected to their parents during warm family meals.",
+                        "example_vi": "Trẻ em cảm thấy gắn bó với cha mẹ trong những bữa cơm gia đình ấm cúng."
+                      },
+                      {
+                        "en": "create family memories",
+                        "vi": "tạo nên những kỷ niệm gia đình",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Cooking holiday dishes helps create happy family memories.",
+                        "example_vi": "Nấu các món ăn ngày lễ giúp tạo nên những kỷ niệm gia đình hạnh phúc."
+                      },
+                      {
+                        "en": "have meals together",
+                        "vi": "dùng bữa cùng nhau",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Family members can have meals together and discuss daily problems.",
+                        "example_vi": "Các thành viên có thể dùng bữa cùng nhau và thảo luận các vấn đề hằng ngày."
+                      },
+                      {
+                        "en": "spend quality time with family",
+                        "vi": "dành thời gian chất lượng cho gia đình",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Dinner is a great chance to spend quality time with family.",
+                        "example_vi": "Bữa tối là cơ hội tuyệt vời để dành thời gian chất lượng cho gia đình."
+                      },
+                      {
+                        "en": "strengthen relationships between family members",
+                        "vi": "củng cố mối quan hệ giữa các thành viên",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Shared meals strengthen relationships between family members.",
+                        "example_vi": "Những bữa ăn chung củng cố mối quan hệ giữa các thành viên trong gia đình."
+                      },
+                      {
+                        "en": "share daily experiences",
+                        "vi": "chia sẻ những trải nghiệm hằng ngày",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Parents and kids can share daily experiences around the dinner table.",
+                        "example_vi": "Cha mẹ và con cái có thể chia sẻ trải nghiệm hằng ngày quanh bàn ăn tối."
+                      },
+                      {
+                        "en": "improve family communication",
+                        "vi": "cải thiện giao tiếp trong gia đình",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Regular talks during dinner help improve family communication.",
+                        "example_vi": "Những cuộc trò chuyện đều đặn trong bữa tối giúp cải thiện giao tiếp gia đình."
+                      },
+                      {
+                        "en": "create a stronger emotional connection",
+                        "vi": "tạo sự kết nối tình cảm bền chặt hơn",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Cooking together helps create a stronger emotional connection.",
+                        "example_vi": "Cùng nhau nấu nướng giúp tạo sự kết nối tình cảm bền chặt hơn."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r3",
+                    "name": "LÝ DO ĐỒNG Ý 03: DẪN ĐẾN SỰ MAI MỘT BẢN SẮC VĂN HÓA",
+                    "icon": "🏮",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "traditional cuisine",
+                        "vi": "ẩm thực truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Schools and families should help preserve traditional cuisine.",
+                        "example_vi": "Nhà trường và gia đình nên chung tay bảo tồn ẩm thực truyền thống."
+                      },
+                      {
+                        "en": "local cuisine",
+                        "vi": "ẩm thực địa phương",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food may reduce young people's interest in local cuisine.",
+                        "example_vi": "Thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ với ẩm thực địa phương."
+                      },
+                      {
+                        "en": "national cuisine",
+                        "vi": "ẩm thực quốc gia",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "National cuisine is an important symbol of every country.",
+                        "example_vi": "Ẩm thực quốc gia là một biểu tượng quan trọng của mỗi đất nước."
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Replacing traditional dishes with fast food threatens cultural identity.",
+                        "example_vi": "Thay thế món ăn truyền thống bằng thức ăn nhanh đe dọa bản sắc văn hóa."
+                      },
+                      {
+                        "en": "cultural heritage",
+                        "vi": "di sản văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Traditional food helps young people understand their cultural heritage.",
+                        "example_vi": "Món ăn truyền thống giúp giới trẻ hiểu về di sản văn hóa của mình."
+                      },
+                      {
+                        "en": "national identity",
+                        "vi": "bản sắc dân tộc",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Local festivals and dishes strengthen national identity.",
+                        "example_vi": "Các lễ hội và món ăn địa phương củng cố bản sắc dân tộc."
+                      },
+                      {
+                        "en": "cultural values",
+                        "vi": "các giá trị văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Traditional dishes reflect a country's history, customs, and cultural values.",
+                        "example_vi": "Món ăn truyền thống phản ánh lịch sử, phong tục và giá trị văn hóa của một quốc gia."
+                      },
+                      {
+                        "en": "customs and traditions",
+                        "vi": "phong tục và truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Festival foods teach children about national customs and traditions.",
+                        "example_vi": "Món ăn ngày lễ dạy trẻ em về phong tục và truyền thống dân tộc."
+                      },
+                      {
+                        "en": "traditional recipes",
+                        "vi": "công thức nấu ăn truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional recipes may disappear if families stop cooking them.",
+                        "example_vi": "Các công thức nấu ăn truyền thống có thể biến mất nếu gia đình ngừng nấu."
+                      },
+                      {
+                        "en": "family recipes",
+                        "vi": "công thức nấu ăn gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many precious family recipes have been kept for generations.",
+                        "example_vi": "Nhiều công thức nấu ăn gia đình quý giá đã được lưu giữ qua nhiều thế hệ."
+                      },
+                      {
+                        "en": "cooking methods",
+                        "vi": "phương pháp nấu ăn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional cooking methods require patience and careful preparation.",
+                        "example_vi": "Các phương pháp nấu ăn truyền thống đòi hỏi sự kiên nhẫn và chuẩn bị tỉ mỉ."
+                      },
+                      {
+                        "en": "cooking practices",
+                        "vi": "tập quán nấu ăn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Old cooking practices may fade away without younger learners.",
+                        "example_vi": "Những tập quán nấu ăn xưa có thể phai nhạt nếu thiếu thế hệ trẻ tiếp nối."
+                      },
+                      {
+                        "en": "local ingredients",
+                        "vi": "nguyên liệu địa phương",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Regional dishes often use fresh herbs and local ingredients.",
+                        "example_vi": "Các món ăn vùng miền thường dùng rau thơm tươi và nguyên liệu địa phương."
+                      },
+                      {
+                        "en": "traditional ingredients",
+                        "vi": "nguyên liệu truyền thống",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Chefs use traditional ingredients to keep authentic flavors.",
+                        "example_vi": "Đầu bếp dùng nguyên liệu truyền thống để giữ trọn hương vị chuẩn."
+                      },
+                      {
+                        "en": "younger generations",
+                        "vi": "các thế hệ trẻ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Parents should pass family recipes down to younger generations.",
+                        "example_vi": "Cha mẹ nên truyền lại công thức gia đình cho các thế hệ trẻ."
+                      },
+                      {
+                        "en": "preserve cultural heritage",
+                        "vi": "bảo tồn di sản văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teaching children local cooking helps preserve cultural heritage.",
+                        "example_vi": "Dạy trẻ nấu món ăn địa phương giúp bảo tồn di sản văn hóa."
+                      },
+                      {
+                        "en": "maintain cultural identity",
+                        "vi": "duy trì bản sắc văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Traditional food plays a vital role in maintaining cultural identity.",
+                        "example_vi": "Ẩm thực truyền thống đóng vai trò thiết yếu trong việc duy trì bản sắc văn hóa."
+                      },
+                      {
+                        "en": "pass down traditions",
+                        "vi": "truyền lại các truyền thống",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Older family members help pass down traditions through cooking.",
+                        "example_vi": "Người lớn tuổi trong gia đình giúp truyền lại các truyền thống qua việc nấu nướng."
+                      },
+                      {
+                        "en": "lose interest in",
+                        "vi": "mất hứng thú với",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Children may lose interest in local dishes if they only eat burgers.",
+                        "example_vi": "Trẻ em có thể mất hứng thú với món ăn địa phương nếu chỉ ăn bánh mì kẹp."
+                      },
+                      {
+                        "en": "gradually disappear",
+                        "vi": "dần biến mất",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Family recipes and cooking methods may gradually disappear.",
+                        "example_vi": "Công thức gia đình và phương pháp nấu ăn có thể dần biến mất."
+                      },
+                      {
+                        "en": "cultural diversity",
+                        "vi": "sự đa dạng văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Global fast food chains can reduce local cultural diversity.",
+                        "example_vi": "Các chuỗi thức ăn nhanh toàn cầu có thể làm giảm sự đa dạng văn hóa địa phương."
+                      },
+                      {
+                        "en": "food culture",
+                        "vi": "văn hóa ẩm thực",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Every region in Vietnam has a rich and unique food culture.",
+                        "example_vi": "Mỗi vùng miền ở Việt Nam đều có một nền văn hóa ẩm thực phong phú và độc đáo."
+                      },
+                      {
+                        "en": "preserve traditional cuisine",
+                        "vi": "bảo tồn ẩm thực truyền thống",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Communities should organize food festivals to preserve traditional cuisine.",
+                        "example_vi": "Cộng đồng nên tổ chức lễ hội ẩm thực để bảo tồn ẩm thực truyền thống."
+                      },
+                      {
+                        "en": "protect cultural heritage",
+                        "vi": "bảo vệ di sản văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Supporting local restaurants helps protect cultural heritage.",
+                        "example_vi": "Ủng hộ các nhà hàng địa phương giúp bảo vệ di sản văn hóa."
+                      },
+                      {
+                        "en": "reflect a country's history and culture",
+                        "vi": "phản ánh lịch sử và văn hóa của một quốc gia",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Traditional dishes clearly reflect a country's history and culture.",
+                        "example_vi": "Các món ăn truyền thống phản ánh rõ nét lịch sử và văn hóa của một quốc gia."
+                      },
+                      {
+                        "en": "pass traditional recipes down to younger generations",
+                        "vi": "truyền lại công thức truyền thống cho thế hệ trẻ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Families should pass traditional recipes down to younger generations.",
+                        "example_vi": "Các gia đình nên truyền lại công thức truyền thống cho thế hệ trẻ."
+                      },
+                      {
+                        "en": "lose interest in local food",
+                        "vi": "mất hứng thú với món ăn địa phương",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Heavy fast food marketing can make teenagers lose interest in local food.",
+                        "example_vi": "Quảng cáo thức ăn nhanh dày đặc có thể khiến thanh thiếu niên mất hứng thú với món ăn địa phương."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>fast food can have negative effects on people’s health</em>.</strong> First, fast food often contains too much fat, salt, and sugar compared to fresh home-cooked meals. In addition, eating fast food regularly can easily lead to weight gain for both children and adults. As a result, people may develop serious health problems such as obesity and heart disease over time.\n\n<strong>Another important reason is that <em>replacing traditional meals with fast food can weaken family relationships</em>.</strong> In fact, when people buy quick meals separately, family members may spend less time eating together at home. Moreover, parents and children may have fewer opportunities to talk about their daily lives around the dinner table. Therefore, family members may gradually become less connected to one another.\n\n<strong>A further reason supporting my viewpoint is that <em>replacing traditional dishes with fast food can lead to the loss of cultural identity</em>.</strong> This is because traditional dishes represent a country’s history, customs, and unique culture. Furthermore, if fast food becomes too popular, young people may become less interested in traditional food and local cuisine. Consequently, traditional cooking methods and precious family recipes may gradually disappear.\n\nIn conclusion, I strongly agree with the idea that <strong>replacing traditional dishes with fast food harms families and society</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that families and communities take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>thức ăn nhanh có thể gây ảnh hưởng tiêu cực đến sức khỏe con người</em>.</strong> Trước hết, thức ăn nhanh thường chứa quá nhiều chất béo, muối và đường so với những bữa ăn tự nấu tươi ngon tại nhà. Ngoài ra, ăn thức ăn nhanh thường xuyên có thể dễ dàng dẫn đến tăng cân ở cả trẻ em và người lớn. Kết quả là mọi người có thể mắc phải các vấn đề sức khỏe nghiêm trọng như béo phì và bệnh tim theo thời gian.\n\n<strong>Một lý do quan trọng khác là <em>việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình</em>.</strong> Trên thực tế, khi mọi người mua đồ ăn nhanh riêng lẻ, các thành viên trong gia đình có thể dành ít thời gian ăn cùng nhau tại nhà hơn. Hơn nữa, cha mẹ và con cái có thể có ít cơ hội trò chuyện về cuộc sống hằng ngày bên mâm cơm tối. Vì vậy, các thành viên trong gia đình có thể dần trở nên ít gắn kết với nhau hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa</em>.</strong> Điều này là bởi các món ăn truyền thống đại diện cho lịch sử, phong tục và nền văn hóa độc đáo của một quốc gia. Bên cạnh đó, nếu thức ăn nhanh trở nên quá phổ biến, người trẻ có thể ít quan tâm đến ẩm thực truyền thống và món ăn địa phương hơn. Do đó, các phương pháp nấu ăn truyền thống và công thức gia đình quý giá có thể dần biến mất.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các gia đình và cộng đồng cần cân nhắc kỹ lưỡng vấn đề này.",
+              "sample_b2": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a widely debated topic in modern life. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>fast food can have serious negative effects on public health</em>.</strong> Many fast food products contain high levels of saturated fat, salt, and added sugar. Compared with balanced home-cooked meals, these processed foods often provide fewer essential nutrients and much lower nutritional value. Frequent consumption can significantly increase the risk of obesity, heart disease, and other diet-related diseases. Over time, such unhealthy eating habits can reduce people’s quality of life and sharply increase healthcare expenses for both families and society.\n\n<strong>Secondly, <em>replacing traditional meals with fast food can weaken family relationships</em>.</strong> Traditional family meals give family members valuable opportunities to spend quality time together at the end of a busy day. In addition, cooking and preparing meals together at home can strengthen family bonds and create happy memories. Regular family meals also allow parents and children to share their daily experiences and discuss personal problems openly. When family members rarely eat together, they may gradually lose vital opportunities for family communication and emotional connection.\n\n<strong>Finally, <em>replacing traditional dishes with fast food can lead to the loss of cultural identity</em>.</strong> Traditional dishes clearly reflect a country’s history, customs, and long-standing cultural values. Eating local food helps younger generations appreciate and understand their national cultural heritage. However, the growing popularity of fast food may reduce young people’s interest in local cuisine and traditional ingredients. Consequently, precious family recipes and traditional cooking practices may gradually disappear if families stop passing them down to younger generations.\n\nIn conclusion, I strongly agree with the idea that <strong>replacing traditional dishes with fast food has harmful consequences for families and society</strong>. Its negative effects on health, family bonds, and cultural heritage clearly explain why I support this viewpoint. Therefore, families and communities should actively preserve home-cooked meals and traditional cuisine.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề được tranh luận rộng rãi trong đời sống hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>thức ăn nhanh có thể gây ra những tác động tiêu cực nghiêm trọng đến sức khỏe cộng đồng</em>.</strong> Nhiều sản phẩm thức ăn nhanh chứa hàm lượng cao chất béo bão hòa, muối và đường bổ sung. So với những bữa ăn tự nấu cân bằng tại nhà, các thực phẩm chế biến sẵn này thường cung cấp ít chất dinh dưỡng thiết yếu hơn và có giá trị dinh dưỡng thấp hơn nhiều. Việc tiêu thụ thường xuyên có thể làm tăng đáng kể nguy cơ béo phì, bệnh tim và các bệnh liên quan đến chế độ ăn uống. Về lâu dài, những thói quen ăn uống không lành mạnh này có thể làm giảm chất lượng cuộc sống và làm tăng mạnh chi phí chăm sóc sức khỏe cho cả gia đình và xã hội.\n\n<strong>Thứ hai, <em>việc thay thế các bữa ăn truyền thống bằng thức ăn nhanh có thể làm suy yếu các mối quan hệ gia đình</em>.</strong> Các bữa ăn gia đình truyền thống mang đến cho các thành viên cơ hội quý giá để dành thời gian chất lượng bên nhau sau một ngày bận rộn. Ngoài ra, việc cùng nhau nấu nướng và chuẩn bị bữa ăn tại nhà có thể củng cố tình cảm gia đình và tạo nên những kỷ niệm đẹp. Những bữa cơm gia đình đều đặn cũng cho phép cha mẹ và con cái chia sẻ trải nghiệm hằng ngày và cởi mở thảo luận các vấn đề cá nhân. Khi các thành viên hiếm khi ăn cùng nhau, họ có thể dần đánh mất những cơ hội quan trọng để giao tiếp và kết nối tình cảm.\n\n<strong>Cuối cùng, <em>việc thay thế các món ăn truyền thống bằng thức ăn nhanh có thể dẫn đến sự mai một bản sắc văn hóa</em>.</strong> Các món ăn truyền thống phản ánh rõ nét lịch sử, phong tục và những giá trị văn hóa lâu đời của một quốc gia. Ăn các món ăn địa phương giúp thế hệ trẻ trân trọng và thấu hiểu di sản văn hóa dân tộc. Tuy nhiên, sự phổ biến ngày càng tăng của thức ăn nhanh có thể làm giảm sự quan tâm của giới trẻ đối với ẩm thực địa phương và các nguyên liệu truyền thống. Do đó, những công thức gia đình quý giá và tập quán nấu ăn truyền thống có thể dần biến mất nếu các gia đình ngừng truyền lại chúng cho thế hệ trẻ.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh mang lại nhiều hệ quả tiêu cực cho gia đình và xã hội</strong>. Những tác động xấu đến sức khỏe, sự gắn kết gia đình và di sản văn hóa giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, các gia đình và cộng đồng nên chủ động gìn giữ những bữa cơm nhà và nền ẩm thực truyền thống.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress Sức khỏe",
+                    "title": "Tác hại của việc ăn đồ ăn nhanh thường xuyên đối với sức khỏe tim mạch",
+                    "summary": "Phân tích hàm lượng chất béo bão hòa, muối và đường bổ sung trong thức ăn nhanh cùng nguy cơ béo phì, bệnh tim và giải pháp cân bằng dinh dưỡng.",
+                    "url": "https://vnexpress.net/suc-khoe"
+                  },
+                  {
+                    "source": "Báo Tuổi Trẻ",
+                    "title": "Giữ gìn bữa cơm gia đình và văn hóa ẩm thực truyền thống thời hiện đại",
+                    "summary": "Bàn về ý nghĩa gắn kết của bữa cơm nhà, vai trò của ẩm thực truyền thống trong việc giữ gìn bản sắc văn hóa và cách cân bằng giữa tiện lợi hiện đại với truyền thống.",
+                    "url": "https://tuoitre.vn/van-hoa.htm"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "World Health Organization (WHO)",
+                    "title": "Healthy Diet: Limiting Fat, Salt, and Free Sugars",
+                    "summary": "Provides evidence-based guidance on balanced nutrition, reducing saturated fats and added sugars, and preventing obesity and diet-related diseases.",
+                    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+                  },
+                  {
+                    "source": "UNESCO Intangible Cultural Heritage",
+                    "title": "Food Cultures, Traditional Recipes, and Shared Family Meals",
+                    "summary": "Explores how traditional cuisine and family cooking practices reflect national heritage, strengthen social bonds, and pass cultural identity across generations.",
+                    "url": "https://ich.unesco.org/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: TIỆN LỢI VÀ TIẾT KIỆM THỜI GIAN CHO NGƯỜI BẬN RỘN",
+                    "point_vi": "Thức ăn nhanh mang lại sự tiện lợi và giúp những người bận rộn tiết kiệm thời gian.",
+                    "point_en": "Fast food offers convenience and saves time for busy people.",
+                    "point_collocations": [
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể mua thức ăn nhanh một cách nhanh chóng. Họ không cần dành nhiều thời gian nấu nướng. Họ có thể dễ dàng có bữa ăn trong những ngày làm việc bận rộn.",
+                    "evidence_en": "People can buy fast food quickly. They do not need to spend much time cooking. They can have meals easily during busy working days.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "convenient food",
+                          "vi": "thức ăn tiện lợi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce cooking time",
+                          "vi": "giảm thời gian nấu nướng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "busy schedule",
+                          "vi": "lịch trình bận rộn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      },
+                      {
+                        "en": "convenient food",
+                        "vi": "thức ăn tiện lợi"
+                      },
+                      {
+                        "en": "reduce cooking time",
+                        "vi": "giảm thời gian nấu nướng"
+                      },
+                      {
+                        "en": "busy schedule",
+                        "vi": "lịch trình bận rộn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: VẪN CÓ THỂ NẰM TRONG CHẾ ĐỘ ĂN CÂN BẰNG NẾU CHỌN LÀNH MẠNH",
+                    "point_vi": "Thức ăn nhanh vẫn có thể là một phần của chế độ ăn uống cân bằng nếu mọi người biết lựa chọn thực phẩm lành mạnh.",
+                    "point_en": "Fast food can be part of a balanced diet if people make healthy choices.",
+                    "point_collocations": [
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng"
+                      },
+                      {
+                        "en": "healthy choices",
+                        "vi": "những lựa chọn lành mạnh"
+                      }
+                    ],
+                    "evidence_vi": "Một số nhà hàng thức ăn nhanh cung cấp salad và gà nướng. Mọi người có thể chọn khẩu phần nhỏ hơn và ít đồ uống có đường hơn. Thỉnh thoảng ăn thức ăn nhanh không phải lúc nào cũng gây ra vấn đề sức khỏe.",
+                    "evidence_en": "Some fast food restaurants offer salads and grilled chicken. People can choose smaller portions and fewer sugary drinks. Eating fast food occasionally does not always cause health problems.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "vegetable salad",
+                          "vi": "salad rau"
+                        },
+                        {
+                          "en": "grilled chicken",
+                          "vi": "gà nướng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "smaller portions",
+                          "vi": "khẩu phần nhỏ hơn"
+                        },
+                        {
+                          "en": "sugary drinks",
+                          "vi": "đồ uống có đường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce health risks",
+                          "vi": "giảm nguy cơ sức khỏe"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng"
+                      },
+                      {
+                        "en": "healthy choices",
+                        "vi": "những lựa chọn lành mạnh"
+                      },
+                      {
+                        "en": "vegetable salad",
+                        "vi": "salad rau"
+                      },
+                      {
+                        "en": "grilled chicken",
+                        "vi": "gà nướng"
+                      },
+                      {
+                        "en": "smaller portions",
+                        "vi": "khẩu phần nhỏ hơn"
+                      },
+                      {
+                        "en": "sugary drinks",
+                        "vi": "đồ uống có đường"
+                      },
+                      {
+                        "en": "reduce health risks",
+                        "vi": "giảm nguy cơ sức khỏe"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: KHÔNG NHẤT THIẾT PHÁ HỦY GIA ĐÌNH HOẶC TRUYỀN THỐNG VĂN HÓA",
+                    "point_vi": "Thức ăn nhanh không nhất thiết phá hủy các mối quan hệ gia đình hoặc truyền thống văn hóa.",
+                    "point_en": "Fast food does not necessarily destroy family relationships or cultural traditions.",
+                    "point_collocations": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "cultural traditions",
+                        "vi": "truyền thống văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các gia đình vẫn có thể ăn những món truyền thống vào cuối tuần hoặc dịp đặc biệt. Cha mẹ có thể dạy con cái về các món ăn truyền thống tại nhà. Mọi người có thể thưởng thức thức ăn nhanh mà không quên truyền thống văn hóa.",
+                    "evidence_en": "Families can still have traditional meals at weekends or on special occasions. Parents can teach children about traditional dishes at home. People can enjoy fast food without forgetting their cultural traditions.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "special occasions",
+                          "vi": "những dịp đặc biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "introduce children to",
+                          "vi": "giới thiệu cho trẻ về"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "preserve cultural values",
+                          "vi": "bảo tồn các giá trị văn hóa"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "cultural traditions",
+                        "vi": "truyền thống văn hóa"
+                      },
+                      {
+                        "en": "special occasions",
+                        "vi": "những dịp đặc biệt"
+                      },
+                      {
+                        "en": "introduce children to",
+                        "vi": "giới thiệu cho trẻ về"
+                      },
+                      {
+                        "en": "preserve cultural values",
+                        "vi": "bảo tồn các giá trị văn hóa"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: TIỆN LỢI VÀ TIẾT KIỆM THỜI GIAN CHO NGƯỜI BẬN RỘN",
+                    "point_vi": "Thức ăn nhanh mang lại sự tiện lợi và giúp những người bận rộn tiết kiệm thời gian.",
+                    "point_en": "Fast food offers convenience and saves time for busy people.",
+                    "point_collocations": [
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      }
+                    ],
+                    "evidence_vi": "Thức ăn nhanh có mặt rộng rãi tại nhà hàng, trung tâm mua sắm và cửa hàng tiện lợi. Người lao động và sinh viên bận rộn có thể tiết kiệm thời gian vì không cần chuẩn bị những bữa ăn phức tạp. Dịch vụ giao đồ ăn trực tuyến cho phép mọi người đặt món mà không cần đến nhà hàng. Sự tiện lợi này có thể giúp mọi người quản lý lịch trình hằng ngày hiệu quả hơn.",
+                    "evidence_en": "Fast food is widely available in restaurants, shopping centres, and convenience stores. Busy workers and students can save time because they do not need to prepare complicated meals. Online food delivery services allow people to order meals without travelling to restaurants. This convenience can help people manage their daily schedules more effectively.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "widely available",
+                          "vi": "có mặt rộng rãi"
+                        },
+                        {
+                          "en": "convenience stores",
+                          "vi": "cửa hàng tiện lợi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "working adults",
+                          "vi": "người trưởng thành đi làm"
+                        },
+                        {
+                          "en": "prepare meals",
+                          "vi": "chuẩn bị bữa ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "online food delivery",
+                          "vi": "giao đồ ăn trực tuyến"
+                        },
+                        {
+                          "en": "order food online",
+                          "vi": "đặt đồ ăn trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "manage one's schedule",
+                          "vi": "quản lý lịch trình"
+                        },
+                        {
+                          "en": "time management",
+                          "vi": "quản lý thời gian"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      },
+                      {
+                        "en": "widely available",
+                        "vi": "có mặt rộng rãi"
+                      },
+                      {
+                        "en": "convenience stores",
+                        "vi": "cửa hàng tiện lợi"
+                      },
+                      {
+                        "en": "working adults",
+                        "vi": "người trưởng thành đi làm"
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn"
+                      },
+                      {
+                        "en": "online food delivery",
+                        "vi": "giao đồ ăn trực tuyến"
+                      },
+                      {
+                        "en": "order food online",
+                        "vi": "đặt đồ ăn trực tuyến"
+                      },
+                      {
+                        "en": "manage one's schedule",
+                        "vi": "quản lý lịch trình"
+                      },
+                      {
+                        "en": "time management",
+                        "vi": "quản lý thời gian"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: VẪN CÓ THỂ NẰM TRONG CHẾ ĐỘ ĂN CÂN BẰNG NẾU CHỌN LÀNH MẠNH",
+                    "point_vi": "Thức ăn nhanh vẫn có thể là một phần của chế độ ăn uống cân bằng nếu mọi người biết lựa chọn thực phẩm lành mạnh.",
+                    "point_en": "Fast food can be part of a balanced diet if people make healthy choices.",
+                    "point_collocations": [
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng"
+                      },
+                      {
+                        "en": "healthy choices",
+                        "vi": "những lựa chọn lành mạnh"
+                      }
+                    ],
+                    "evidence_vi": "Một số nhà hàng thức ăn nhanh cung cấp các lựa chọn lành mạnh hơn như salad rau và món nướng. Người tiêu dùng có thể kiểm soát lượng thức ăn bằng cách chọn khẩu phần nhỏ hơn và hạn chế các sản phẩm nhiều calo. Một chế độ ăn lành mạnh phụ thuộc vào thói quen ăn uống tổng thể chứ không chỉ một loại thực phẩm. Việc tiêu thụ ở mức độ vừa phải và lựa chọn thực phẩm cẩn thận có thể giảm tác động tiêu cực của thức ăn nhanh.",
+                    "evidence_en": "Some fast food restaurants provide healthier options, such as vegetable salads and grilled dishes. Consumers can control their food intake by choosing smaller portions and limiting high-calorie products. A healthy diet depends on people's overall eating habits rather than one type of food. Moderate consumption and careful food choices can reduce the negative effects of fast food.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "healthier options",
+                          "vi": "những lựa chọn lành mạnh hơn"
+                        },
+                        {
+                          "en": "vegetable salad",
+                          "vi": "salad rau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "control food intake",
+                          "vi": "kiểm soát lượng thức ăn tiêu thụ"
+                        },
+                        {
+                          "en": "smaller portions",
+                          "vi": "khẩu phần nhỏ hơn"
+                        },
+                        {
+                          "en": "high-calorie food",
+                          "vi": "thực phẩm nhiều calo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "healthy eating habits",
+                          "vi": "thói quen ăn uống lành mạnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "moderate consumption",
+                          "vi": "sự tiêu thụ ở mức vừa phải"
+                        },
+                        {
+                          "en": "food choices",
+                          "vi": "lựa chọn thực phẩm"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng"
+                      },
+                      {
+                        "en": "healthy choices",
+                        "vi": "những lựa chọn lành mạnh"
+                      },
+                      {
+                        "en": "healthier options",
+                        "vi": "những lựa chọn lành mạnh hơn"
+                      },
+                      {
+                        "en": "vegetable salad",
+                        "vi": "salad rau"
+                      },
+                      {
+                        "en": "control food intake",
+                        "vi": "kiểm soát lượng thức ăn tiêu thụ"
+                      },
+                      {
+                        "en": "smaller portions",
+                        "vi": "khẩu phần nhỏ hơn"
+                      },
+                      {
+                        "en": "high-calorie food",
+                        "vi": "thực phẩm nhiều calo"
+                      },
+                      {
+                        "en": "healthy eating habits",
+                        "vi": "thói quen ăn uống lành mạnh"
+                      },
+                      {
+                        "en": "moderate consumption",
+                        "vi": "sự tiêu thụ ở mức vừa phải"
+                      },
+                      {
+                        "en": "food choices",
+                        "vi": "lựa chọn thực phẩm"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: KHÔNG NHẤT THIẾT PHÁ HỦY GIA ĐÌNH HOẶC TRUYỀN THỐNG VĂN HÓA",
+                    "point_vi": "Thức ăn nhanh không nhất thiết phá hủy các mối quan hệ gia đình hoặc truyền thống văn hóa.",
+                    "point_en": "Fast food does not necessarily destroy family relationships or cultural traditions.",
+                    "point_collocations": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "cultural traditions",
+                        "vi": "truyền thống văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các gia đình có thể duy trì những bữa ăn chung thường xuyên ngay cả khi đôi lúc chọn thức ăn nhanh vì sự tiện lợi. Cha mẹ có thể giới thiệu công thức và phương pháp nấu ăn truyền thống cho con vào cuối tuần hoặc kỳ nghỉ. Bản sắc văn hóa phụ thuộc vào nhận thức và sự tôn trọng truyền thống của mọi người, chứ không đơn thuần vào lựa chọn thức ăn hằng ngày. Các gia đình có thể thưởng thức món ăn hiện đại trong khi vẫn tiếp tục tổ chức lễ hội truyền thống và chuẩn bị món ăn địa phương vào những dịp đặc biệt.",
+                    "evidence_en": "Families can maintain regular family meals even if they sometimes choose fast food for convenience. Parents can introduce traditional recipes and cooking methods to their children at weekends or during holidays. Cultural identity depends on people's awareness and respect for traditions, not simply their daily food choices. Families can enjoy modern food while continuing to celebrate traditional festivals and prepare local dishes on special occasions.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family meals",
+                          "vi": "các bữa ăn gia đình"
+                        },
+                        {
+                          "en": "maintain family traditions",
+                          "vi": "duy trì truyền thống gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional recipes",
+                          "vi": "công thức nấu ăn truyền thống"
+                        },
+                        {
+                          "en": "cooking methods",
+                          "vi": "phương pháp nấu ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "cultural awareness",
+                          "vi": "nhận thức về văn hóa"
+                        },
+                        {
+                          "en": "respect for traditions",
+                          "vi": "sự tôn trọng truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "celebrate traditional festivals",
+                          "vi": "tổ chức lễ hội truyền thống"
+                        },
+                        {
+                          "en": "special occasions",
+                          "vi": "những dịp đặc biệt"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình"
+                      },
+                      {
+                        "en": "cultural traditions",
+                        "vi": "truyền thống văn hóa"
+                      },
+                      {
+                        "en": "family meals",
+                        "vi": "các bữa ăn gia đình"
+                      },
+                      {
+                        "en": "maintain family traditions",
+                        "vi": "duy trì truyền thống gia đình"
+                      },
+                      {
+                        "en": "traditional recipes",
+                        "vi": "công thức nấu ăn truyền thống"
+                      },
+                      {
+                        "en": "cooking methods",
+                        "vi": "phương pháp nấu ăn"
+                      },
+                      {
+                        "en": "cultural awareness",
+                        "vi": "nhận thức về văn hóa"
+                      },
+                      {
+                        "en": "respect for traditions",
+                        "vi": "sự tôn trọng truyền thống"
+                      },
+                      {
+                        "en": "celebrate traditional festivals",
+                        "vi": "tổ chức lễ hội truyền thống"
+                      },
+                      {
+                        "en": "special occasions",
+                        "vi": "những dịp đặc biệt"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "convenience",
+                  "vi": "sự tiện lợi"
+                },
+                {
+                  "en": "convenient food",
+                  "vi": "thức ăn tiện lợi"
+                },
+                {
+                  "en": "busy lifestyle",
+                  "vi": "lối sống bận rộn"
+                },
+                {
+                  "en": "busy schedule",
+                  "vi": "lịch trình bận rộn"
+                },
+                {
+                  "en": "working adults",
+                  "vi": "người trưởng thành đi làm"
+                },
+                {
+                  "en": "office workers",
+                  "vi": "nhân viên văn phòng"
+                },
+                {
+                  "en": "university students",
+                  "vi": "sinh viên đại học"
+                },
+                {
+                  "en": "food delivery services",
+                  "vi": "dịch vụ giao đồ ăn"
+                },
+                {
+                  "en": "online food delivery",
+                  "vi": "giao đồ ăn trực tuyến"
+                },
+                {
+                  "en": "convenience stores",
+                  "vi": "cửa hàng tiện lợi"
+                },
+                {
+                  "en": "availability",
+                  "vi": "sự sẵn có"
+                },
+                {
+                  "en": "widely available",
+                  "vi": "có mặt rộng rãi"
+                },
+                {
+                  "en": "save time",
+                  "vi": "tiết kiệm thời gian"
+                },
+                {
+                  "en": "prepare meals",
+                  "vi": "chuẩn bị bữa ăn"
+                },
+                {
+                  "en": "cook from scratch",
+                  "vi": "tự nấu từ những nguyên liệu ban đầu"
+                },
+                {
+                  "en": "order food online",
+                  "vi": "đặt đồ ăn trực tuyến"
+                },
+                {
+                  "en": "meet daily needs",
+                  "vi": "đáp ứng nhu cầu hằng ngày"
+                },
+                {
+                  "en": "manage one's schedule",
+                  "vi": "quản lý lịch trình"
+                },
+                {
+                  "en": "time management",
+                  "vi": "quản lý thời gian"
+                },
+                {
+                  "en": "reduce cooking time",
+                  "vi": "giảm thời gian nấu nướng"
+                },
+                {
+                  "en": "healthy choices",
+                  "vi": "những lựa chọn lành mạnh"
+                },
+                {
+                  "en": "healthier options",
+                  "vi": "những lựa chọn lành mạnh hơn"
+                },
+                {
+                  "en": "balanced diet",
+                  "vi": "chế độ ăn uống cân bằng"
+                },
+                {
+                  "en": "healthy eating habits",
+                  "vi": "thói quen ăn uống lành mạnh"
+                },
+                {
+                  "en": "food choices",
+                  "vi": "lựa chọn thực phẩm"
+                },
+                {
+                  "en": "food intake",
+                  "vi": "lượng thực phẩm tiêu thụ"
+                },
+                {
+                  "en": "portion size",
+                  "vi": "kích cỡ khẩu phần"
+                },
+                {
+                  "en": "smaller portions",
+                  "vi": "khẩu phần nhỏ hơn"
+                },
+                {
+                  "en": "calorie intake",
+                  "vi": "lượng calo tiêu thụ"
+                },
+                {
+                  "en": "high-calorie food",
+                  "vi": "thực phẩm nhiều calo"
+                },
+                {
+                  "en": "sugary drinks",
+                  "vi": "đồ uống có đường"
+                },
+                {
+                  "en": "grilled chicken",
+                  "vi": "gà nướng"
+                },
+                {
+                  "en": "vegetable salad",
+                  "vi": "salad rau"
+                },
+                {
+                  "en": "fresh vegetables",
+                  "vi": "rau tươi"
+                },
+                {
+                  "en": "nutritional content",
+                  "vi": "hàm lượng dinh dưỡng"
+                },
+                {
+                  "en": "moderate consumption",
+                  "vi": "sự tiêu thụ ở mức vừa phải"
+                },
+                {
+                  "en": "consume in moderation",
+                  "vi": "tiêu thụ ở mức độ vừa phải"
+                },
+                {
+                  "en": "control food intake",
+                  "vi": "kiểm soát lượng thức ăn tiêu thụ"
+                },
+                {
+                  "en": "make informed choices",
+                  "vi": "đưa ra lựa chọn có hiểu biết"
+                },
+                {
+                  "en": "reduce health risks",
+                  "vi": "giảm nguy cơ sức khỏe"
+                },
+                {
+                  "en": "family relationships",
+                  "vi": "các mối quan hệ gia đình"
+                },
+                {
+                  "en": "family traditions",
+                  "vi": "truyền thống gia đình"
+                },
+                {
+                  "en": "cultural traditions",
+                  "vi": "truyền thống văn hóa"
+                },
+                {
+                  "en": "traditional festivals",
+                  "vi": "lễ hội truyền thống"
+                },
+                {
+                  "en": "special occasions",
+                  "vi": "những dịp đặc biệt"
+                },
+                {
+                  "en": "family gatherings",
+                  "vi": "những buổi sum họp gia đình"
+                },
+                {
+                  "en": "family meals",
+                  "vi": "các bữa ăn gia đình"
+                },
+                {
+                  "en": "traditional recipes",
+                  "vi": "công thức nấu ăn truyền thống"
+                },
+                {
+                  "en": "cooking methods",
+                  "vi": "phương pháp nấu ăn"
+                },
+                {
+                  "en": "cultural awareness",
+                  "vi": "nhận thức về văn hóa"
+                },
+                {
+                  "en": "respect for traditions",
+                  "vi": "sự tôn trọng truyền thống"
+                },
+                {
+                  "en": "cultural identity",
+                  "vi": "bản sắc văn hóa"
+                },
+                {
+                  "en": "modern lifestyle",
+                  "vi": "lối sống hiện đại"
+                },
+                {
+                  "en": "modern food",
+                  "vi": "thức ăn hiện đại"
+                },
+                {
+                  "en": "maintain family traditions",
+                  "vi": "duy trì truyền thống gia đình"
+                },
+                {
+                  "en": "preserve cultural values",
+                  "vi": "bảo tồn các giá trị văn hóa"
+                },
+                {
+                  "en": "celebrate traditional festivals",
+                  "vi": "tổ chức lễ hội truyền thống"
+                },
+                {
+                  "en": "introduce children to",
+                  "vi": "giới thiệu cho trẻ về"
+                },
+                {
+                  "en": "pass down family recipes",
+                  "vi": "truyền lại công thức gia đình"
+                },
+                {
+                  "en": "maintain close relationships",
+                  "vi": "duy trì các mối quan hệ thân thiết"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Disagree: Fast Food Does Not Necessarily Harm Families & Society",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Phản đối (Tiện lợi tiết kiệm thời gian – Chế độ ăn cân bằng nhờ chọn lựa thông minh – Không làm mất truyền thống gia đình & văn hóa).",
+                "single_words": [
+                  {
+                    "word": "convenience",
+                    "ipa": "/kənˈviː.ni.əns/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự tiện lợi",
+                    "example_en": "Fast food offers convenience and saves time for busy workers.",
+                    "example_vi": "Thức ăn nhanh mang lại sự tiện lợi và tiết kiệm thời gian cho người đi làm bận rộn.",
+                    "family": "convenient (adj), convenience stores (n.phr)"
+                  },
+                  {
+                    "word": "availability",
+                    "ipa": "/əˌveɪ.ləˈbɪl.ə.ti/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự sẵn có",
+                    "example_en": "The wide availability of quick meals helps busy office workers.",
+                    "example_vi": "Sự sẵn có rộng rãi của các bữa ăn nhanh giúp ích cho nhân viên văn phòng bận rộn.",
+                    "family": "available (adj), widely available (adj.phr)"
+                  },
+                  {
+                    "word": "delivery",
+                    "ipa": "/dɪˈlɪv.ər.i/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "dịch vụ giao hàng",
+                    "example_en": "Online food delivery allows people to order meals from home.",
+                    "example_vi": "Dịch vụ giao đồ ăn trực tuyến cho phép mọi người đặt bữa ăn ngay tại nhà.",
+                    "family": "deliver (v), food delivery services (n.phr)"
+                  },
+                  {
+                    "word": "schedule",
+                    "ipa": "/ˈʃedʒ.uːl/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "lịch trình",
+                    "example_en": "Quick meals help busy adults manage their daily schedules.",
+                    "example_vi": "Bữa ăn nhanh giúp người lớn bận rộn quản lý lịch trình hằng ngày.",
+                    "family": "busy schedule (n.phr), manage one's schedule (v.phr)"
+                  },
+                  {
+                    "word": "portion",
+                    "ipa": "/ˈpɔː.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "khẩu phần",
+                    "example_en": "People can control calories by choosing smaller portions.",
+                    "example_vi": "Mọi người có thể kiểm soát calo bằng cách chọn khẩu phần nhỏ hơn.",
+                    "family": "portion size (n.phr), smaller portions (n.phr)"
+                  },
+                  {
+                    "word": "intake",
+                    "ipa": "/ˈɪn.teɪk/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "lượng nạp vào, lượng tiêu thụ",
+                    "example_en": "Consumers should control their daily food and calorie intake.",
+                    "example_vi": "Người tiêu dùng nên kiểm soát lượng thức ăn và calo nạp vào hằng ngày.",
+                    "family": "food intake (n.phr), calorie intake (n.phr)"
+                  },
+                  {
+                    "word": "calorie",
+                    "ipa": "/ˈkæl.ər.i/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "calo (năng lượng thực phẩm)",
+                    "example_en": "Limiting high-calorie food helps people stay healthy.",
+                    "example_vi": "Hạn chế thực phẩm nhiều calo giúp mọi người giữ gìn sức khỏe.",
+                    "family": "high-calorie food (n.phr), calorie intake (n.phr)"
+                  },
+                  {
+                    "word": "grilled",
+                    "ipa": "/ɡrɪld/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "nướng (lành mạnh hơn chiên)",
+                    "example_en": "Many restaurants now serve vegetable salads and grilled chicken.",
+                    "example_vi": "Nhiều nhà hàng hiện nay phục vụ salad rau và gà nướng.",
+                    "family": "grill (v), grilled chicken (n.phr)"
+                  },
+                  {
+                    "word": "moderate",
+                    "ipa": "/ˈmɒd.ər.ət/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "vừa phải, điều độ",
+                    "example_en": "Moderate consumption reduces the negative effects of fast food.",
+                    "example_vi": "Tiêu thụ ở mức vừa phải giúp giảm các tác động tiêu cực của thức ăn nhanh.",
+                    "family": "moderation (n), consume in moderation (v.phr)"
+                  },
+                  {
+                    "word": "occasionally",
+                    "ipa": "/əˈkeɪ.ʒən.əl.i/",
+                    "pos": "adverb",
+                    "level": "B1, B2",
+                    "vi": "thỉnh thoảng",
+                    "example_en": "Eating fast food occasionally does not always cause health problems.",
+                    "example_vi": "Thỉnh thoảng ăn thức ăn nhanh không phải lúc nào cũng gây vấn đề sức khỏe.",
+                    "family": "occasion (n), special occasions (n.phr)"
+                  },
+                  {
+                    "word": "festival",
+                    "ipa": "/ˈfes.tɪ.vəl/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "lễ hội",
+                    "example_en": "Families continue to celebrate traditional festivals with local dishes.",
+                    "example_vi": "Các gia đình vẫn tiếp tục tổ chức lễ hội truyền thống với những món ăn địa phương.",
+                    "family": "traditional festivals (n.phr)"
+                  },
+                  {
+                    "word": "occasion",
+                    "ipa": "/əˈkeɪ.ʒən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "dịp (đặc biệt)",
+                    "example_en": "Relatives prepare traditional dishes together on special occasions.",
+                    "example_vi": "Người thân cùng nhau chuẩn bị các món ăn truyền thống vào những dịp đặc biệt.",
+                    "family": "special occasions (n.phr)"
+                  },
+                  {
+                    "word": "awareness",
+                    "ipa": "/əˈweə.nəs/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "nhận thức",
+                    "example_en": "Cultural identity depends strongly on people's cultural awareness.",
+                    "example_vi": "Bản sắc văn hóa phụ thuộc mạnh mẽ vào nhận thức văn hóa của con người.",
+                    "family": "aware (adj), cultural awareness (n.phr)"
+                  },
+                  {
+                    "word": "respect",
+                    "ipa": "/rɪˈspekt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự tôn trọng",
+                    "example_en": "Children should learn respect for family traditions from an early age.",
+                    "example_vi": "Trẻ em nên học sự tôn trọng đối với truyền thống gia đình từ nhỏ.",
+                    "family": "respect for traditions (n.phr)"
+                  },
+                  {
+                    "word": "informed",
+                    "ipa": "/ɪnˈfɔːmd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "có hiểu biết, sáng suốt",
+                    "example_en": "Reading nutrition labels helps buyers make informed choices.",
+                    "example_vi": "Đọc nhãn dinh dưỡng giúp người mua đưa ra những lựa chọn có hiểu biết.",
+                    "family": "make informed choices (v.phr)"
+                  },
+                  {
+                    "word": "lifestyle",
+                    "ipa": "/ˈlaɪf.staɪl/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "lối sống",
+                    "example_en": "Quick meals fit well into a fast-paced modern lifestyle.",
+                    "example_vi": "Những bữa ăn nhanh phù hợp với lối sống hiện đại bận rộn.",
+                    "family": "busy lifestyle (n.phr), modern lifestyle (n.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_r1",
+                    "name": "LÝ DO PHẢN ĐỐI 01: SỰ TIỆN LỢI VÀ TIẾT KIỆM THỜI GIAN CHO NGƯỜI BẬN RỘN",
+                    "icon": "⏱️",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi",
+                        "type": "n",
+                        "level": "B1, B2",
+                        "example_en": "Fast food offers great convenience for busy workers and students.",
+                        "example_vi": "Thức ăn nhanh mang lại sự tiện lợi lớn cho người đi làm và sinh viên bận rộn."
+                      },
+                      {
+                        "en": "convenient food",
+                        "vi": "thức ăn tiện lợi",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Convenient food helps workers eat quickly during short lunch breaks.",
+                        "example_vi": "Thức ăn tiện lợi giúp người lao động ăn nhanh trong giờ nghỉ trưa ngắn."
+                      },
+                      {
+                        "en": "busy lifestyle",
+                        "vi": "lối sống bận rộn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many urban residents have a busy lifestyle with little free time.",
+                        "example_vi": "Nhiều cư dân đô thị có lối sống bận rộn với ít thời gian rảnh."
+                      },
+                      {
+                        "en": "busy schedule",
+                        "vi": "lịch trình bận rộn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food helps students cope with a busy schedule.",
+                        "example_vi": "Thức ăn nhanh giúp sinh viên xoay xở với lịch trình bận rộn."
+                      },
+                      {
+                        "en": "working adults",
+                        "vi": "người trưởng thành đi làm",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Working adults often come home late after long shifts.",
+                        "example_vi": "Người trưởng thành đi làm thường về nhà muộn sau những ca làm dài."
+                      },
+                      {
+                        "en": "office workers",
+                        "vi": "nhân viên văn phòng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Office workers frequently order quick lunches near their workplaces.",
+                        "example_vi": "Nhân viên văn phòng thường đặt bữa trưa nhanh gần nơi làm việc."
+                      },
+                      {
+                        "en": "university students",
+                        "vi": "sinh viên đại học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "University students appreciate affordable and fast meals between classes.",
+                        "example_vi": "Sinh viên đại học thích các bữa ăn nhanh và hợp túi tiền giữa các tiết học."
+                      },
+                      {
+                        "en": "food delivery services",
+                        "vi": "dịch vụ giao đồ ăn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Food delivery services bring hot meals straight to people's doors.",
+                        "example_vi": "Dịch vụ giao đồ ăn mang bữa ăn nóng đến tận cửa nhà mọi người."
+                      },
+                      {
+                        "en": "online food delivery",
+                        "vi": "giao đồ ăn trực tuyến",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Online food delivery allows customers to eat without travelling to restaurants.",
+                        "example_vi": "Giao đồ ăn trực tuyến cho phép khách hàng ăn mà không cần đi đến nhà hàng."
+                      },
+                      {
+                        "en": "convenience stores",
+                        "vi": "cửa hàng tiện lợi",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food is widely available in restaurants and convenience stores.",
+                        "example_vi": "Thức ăn nhanh có mặt rộng rãi ở nhà hàng và cửa hàng tiện lợi."
+                      },
+                      {
+                        "en": "availability",
+                        "vi": "sự sẵn có",
+                        "type": "n",
+                        "level": "B2",
+                        "example_en": "Easy availability makes quick food practical during busy days.",
+                        "example_vi": "Sự sẵn có dễ dàng giúp thức ăn nhanh trở nên thiết thực vào những ngày bận rộn."
+                      },
+                      {
+                        "en": "widely available",
+                        "vi": "có mặt rộng rãi",
+                        "type": "adj.phr",
+                        "level": "B2",
+                        "example_en": "Ready-to-eat meals are widely available in shopping centres.",
+                        "example_vi": "Các bữa ăn chế biến sẵn có mặt rộng rãi tại các trung tâm mua sắm."
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Buying quick meals helps busy people save time every day.",
+                        "example_vi": "Mua bữa ăn nhanh giúp người bận rộn tiết kiệm thời gian mỗi ngày."
+                      },
+                      {
+                        "en": "prepare meals",
+                        "vi": "chuẩn bị bữa ăn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Tired workers sometimes lack energy to prepare meals after work.",
+                        "example_vi": "Người lao động mệt mỏi đôi khi không đủ sức chuẩn bị bữa ăn sau giờ làm."
+                      },
+                      {
+                        "en": "cook from scratch",
+                        "vi": "tự nấu từ những nguyên liệu ban đầu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Busy families do not always have time to cook from scratch.",
+                        "example_vi": "Các gia đình bận rộn không phải lúc nào cũng có thời gian tự nấu từ đầu."
+                      },
+                      {
+                        "en": "order food online",
+                        "vi": "đặt đồ ăn trực tuyến",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "People can order food online in just a few minutes.",
+                        "example_vi": "Mọi người có thể đặt đồ ăn trực tuyến chỉ trong vài phút."
+                      },
+                      {
+                        "en": "meet daily needs",
+                        "vi": "đáp ứng nhu cầu hằng ngày",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Quick dining options help busy people meet daily needs easily.",
+                        "example_vi": "Các lựa chọn ăn nhanh giúp người bận rộn dễ dàng đáp ứng nhu cầu hằng ngày."
+                      },
+                      {
+                        "en": "manage one's schedule",
+                        "vi": "quản lý lịch trình",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "This convenience helps people manage their daily schedules more effectively.",
+                        "example_vi": "Sự tiện lợi này giúp mọi người quản lý lịch trình hằng ngày hiệu quả hơn."
+                      },
+                      {
+                        "en": "time management",
+                        "vi": "quản lý thời gian",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Saving time on cooking supports better time management.",
+                        "example_vi": "Tiết kiệm thời gian nấu nướng hỗ trợ quản lý thời gian tốt hơn."
+                      },
+                      {
+                        "en": "reduce cooking time",
+                        "vi": "giảm thời gian nấu nướng",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Buying ready meals can greatly reduce cooking time on weekdays.",
+                        "example_vi": "Mua bữa ăn sẵn có thể giảm đáng kể thời gian nấu nướng vào các ngày trong tuần."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r2",
+                    "name": "LÝ DO PHẢN ĐỐI 02: LỰA CHỌN LÀNH MẠNH TRONG CHẾ ĐỘ ĂN CÂN BẰNG",
+                    "icon": "🥗",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "healthy choices",
+                        "vi": "những lựa chọn lành mạnh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food can fit into a balanced diet if people make healthy choices.",
+                        "example_vi": "Thức ăn nhanh có thể nằm trong chế độ ăn cân bằng nếu mọi người chọn lựa lành mạnh."
+                      },
+                      {
+                        "en": "healthier options",
+                        "vi": "những lựa chọn lành mạnh hơn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many fast food restaurants now provide healthier options on their menus.",
+                        "example_vi": "Nhiều nhà hàng thức ăn nhanh hiện nay cung cấp những lựa chọn lành mạnh hơn trong thực đơn."
+                      },
+                      {
+                        "en": "balanced diet",
+                        "vi": "chế độ ăn uống cân bằng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A balanced diet depends on overall eating habits rather than one meal.",
+                        "example_vi": "Chế độ ăn uống cân bằng phụ thuộc vào thói quen ăn uống tổng thể chứ không chỉ một bữa."
+                      },
+                      {
+                        "en": "healthy eating habits",
+                        "vi": "thói quen ăn uống lành mạnh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Healthy eating habits include eating vegetables and drinking plenty of water.",
+                        "example_vi": "Thói quen ăn uống lành mạnh bao gồm ăn rau và uống đủ nước."
+                      },
+                      {
+                        "en": "food choices",
+                        "vi": "lựa chọn thực phẩm",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Careful food choices help lower the negative effects of fast food.",
+                        "example_vi": "Lựa chọn thực phẩm cẩn thận giúp giảm tác động tiêu cực của thức ăn nhanh."
+                      },
+                      {
+                        "en": "food intake",
+                        "vi": "lượng thực phẩm tiêu thụ",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Consumers can control their food intake by ordering wisely.",
+                        "example_vi": "Người tiêu dùng có thể kiểm soát lượng thức ăn tiêu thụ bằng cách gọi món hợp lý."
+                      },
+                      {
+                        "en": "portion size",
+                        "vi": "kích cỡ khẩu phần",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Paying attention to portion size prevents overeating.",
+                        "example_vi": "Chú ý đến kích cỡ khẩu phần giúp tránh ăn quá mức."
+                      },
+                      {
+                        "en": "smaller portions",
+                        "vi": "khẩu phần nhỏ hơn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "People can choose smaller portions and fewer sugary drinks.",
+                        "example_vi": "Mọi người có thể chọn khẩu phần nhỏ hơn và ít đồ uống có đường hơn."
+                      },
+                      {
+                        "en": "calorie intake",
+                        "vi": "lượng calo tiêu thụ",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Checking menu labels helps diners manage their daily calorie intake.",
+                        "example_vi": "Kiểm tra thông tin thực đơn giúp thực khách kiểm soát lượng calo hằng ngày."
+                      },
+                      {
+                        "en": "high-calorie food",
+                        "vi": "thực phẩm nhiều calo",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Buyers should limit fried snacks and other high-calorie food.",
+                        "example_vi": "Người mua nên hạn chế đồ chiên và các thực phẩm nhiều calo khác."
+                      },
+                      {
+                        "en": "sugary drinks",
+                        "vi": "đồ uống có đường",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Choosing water instead of sugary drinks makes a meal much healthier.",
+                        "example_vi": "Chọn nước lọc thay vì đồ uống có đường giúp bữa ăn lành mạnh hơn nhiều."
+                      },
+                      {
+                        "en": "grilled chicken",
+                        "vi": "gà nướng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Some fast food outlets offer fresh salads and grilled chicken.",
+                        "example_vi": "Một số cửa hàng thức ăn nhanh phục vụ salad tươi và gà nướng."
+                      },
+                      {
+                        "en": "vegetable salad",
+                        "vi": "salad rau",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Ordering a vegetable salad adds fiber and vitamins to a quick lunch.",
+                        "example_vi": "Gọi thêm một phần salad rau giúp bổ sung chất xơ và vitamin cho bữa trưa nhanh."
+                      },
+                      {
+                        "en": "fresh vegetables",
+                        "vi": "rau tươi",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Sandwiches with fresh vegetables are a nutritious quick meal.",
+                        "example_vi": "Bánh mì kẹp rau tươi là một bữa ăn nhanh giàu dinh dưỡng."
+                      },
+                      {
+                        "en": "nutritional content",
+                        "vi": "hàm lượng dinh dưỡng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many chains now display the nutritional content of every dish.",
+                        "example_vi": "Nhiều chuỗi nhà hàng hiện nay công khai hàm lượng dinh dưỡng của từng món ăn."
+                      },
+                      {
+                        "en": "moderate consumption",
+                        "vi": "sự tiêu thụ ở mức vừa phải",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Moderate consumption of fast food does not usually harm health.",
+                        "example_vi": "Việc tiêu thụ thức ăn nhanh ở mức vừa phải thường không gây hại cho sức khỏe."
+                      },
+                      {
+                        "en": "consume in moderation",
+                        "vi": "tiêu thụ ở mức độ vừa phải",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "People can enjoy modern snacks safely if they consume them in moderation.",
+                        "example_vi": "Mọi người có thể thưởng thức đồ ăn hiện đại an toàn nếu tiêu thụ ở mức vừa phải."
+                      },
+                      {
+                        "en": "control food intake",
+                        "vi": "kiểm soát lượng thức ăn tiêu thụ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Smaller meal sets help customers control their food intake.",
+                        "example_vi": "Các phần ăn nhỏ giúp khách hàng kiểm soát lượng thức ăn tiêu thụ."
+                      },
+                      {
+                        "en": "make informed choices",
+                        "vi": "đưa ra lựa chọn có hiểu biết",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Nutritional information helps consumers make informed choices.",
+                        "example_vi": "Thông tin dinh dưỡng giúp người tiêu dùng đưa ra lựa chọn có hiểu biết."
+                      },
+                      {
+                        "en": "reduce health risks",
+                        "vi": "giảm nguy cơ sức khỏe",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Choosing grilled dishes and water helps reduce health risks.",
+                        "example_vi": "Chọn món nướng và nước lọc giúp giảm nguy cơ sức khỏe."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r3",
+                    "name": "LÝ DO PHẢN ĐỐI 03: KHÔNG PHÁ HỦY GIA ĐÌNH HAY TRUYỀN THỐNG VĂN HÓA",
+                    "icon": "🏡",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "family relationships",
+                        "vi": "các mối quan hệ gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Fast food does not necessarily destroy close family relationships.",
+                        "example_vi": "Thức ăn nhanh không nhất thiết phá hủy các mối quan hệ gia đình gắn bó."
+                      },
+                      {
+                        "en": "family traditions",
+                        "vi": "truyền thống gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Families can keep family traditions alive during weekend meals.",
+                        "example_vi": "Các gia đình có thể giữ gìn truyền thống gia đình qua những bữa ăn cuối tuần."
+                      },
+                      {
+                        "en": "cultural traditions",
+                        "vi": "truyền thống văn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "People can enjoy fast food without forgetting their cultural traditions.",
+                        "example_vi": "Mọi người có thể thưởng thức thức ăn nhanh mà không quên truyền thống văn hóa."
+                      },
+                      {
+                        "en": "traditional festivals",
+                        "vi": "lễ hội truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Families still prepare local dishes to celebrate traditional festivals.",
+                        "example_vi": "Các gia đình vẫn chuẩn bị món ăn địa phương để đón các lễ hội truyền thống."
+                      },
+                      {
+                        "en": "special occasions",
+                        "vi": "những dịp đặc biệt",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Relatives gather for traditional feasts on special occasions.",
+                        "example_vi": "Người thân quây quần bên mâm cơm truyền thống vào những dịp đặc biệt."
+                      },
+                      {
+                        "en": "family gatherings",
+                        "vi": "những buổi sum họp gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Family gatherings at holidays keep cultural customs strong.",
+                        "example_vi": "Các buổi sum họp gia đình vào ngày lễ giúp giữ vững phong tục văn hóa."
+                      },
+                      {
+                        "en": "family meals",
+                        "vi": "các bữa ăn gia đình",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Families can maintain regular family meals even during busy weeks.",
+                        "example_vi": "Các gia đình vẫn có thể duy trì bữa ăn chung đều đặn ngay cả trong tuần bận rộn."
+                      },
+                      {
+                        "en": "traditional recipes",
+                        "vi": "công thức nấu ăn truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Parents can teach traditional recipes to their children at weekends.",
+                        "example_vi": "Cha mẹ có thể dạy công thức nấu ăn truyền thống cho con vào cuối tuần."
+                      },
+                      {
+                        "en": "cooking methods",
+                        "vi": "phương pháp nấu ăn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Children can learn traditional cooking methods during family holidays.",
+                        "example_vi": "Trẻ em có thể học phương pháp nấu ăn truyền thống trong các kỳ nghỉ của gia đình."
+                      },
+                      {
+                        "en": "cultural awareness",
+                        "vi": "nhận thức về văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Cultural identity depends on cultural awareness rather than every daily meal.",
+                        "example_vi": "Bản sắc văn hóa phụ thuộc vào nhận thức văn hóa chứ không chỉ từng bữa ăn hằng ngày."
+                      },
+                      {
+                        "en": "respect for traditions",
+                        "vi": "sự tôn trọng truyền thống",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Respect for traditions helps preserve national heritage across generations.",
+                        "example_vi": "Sự tôn trọng truyền thống giúp bảo tồn di sản dân tộc qua nhiều thế hệ."
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Eating modern meals occasionally does not erase cultural identity.",
+                        "example_vi": "Thỉnh thoảng ăn món hiện đại không làm mất đi bản sắc văn hóa."
+                      },
+                      {
+                        "en": "modern lifestyle",
+                        "vi": "lối sống hiện đại",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Families can balance traditional values with a modern lifestyle.",
+                        "example_vi": "Các gia đình có thể cân bằng giá trị truyền thống với lối sống hiện đại."
+                      },
+                      {
+                        "en": "modern food",
+                        "vi": "thức ăn hiện đại",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "People can enjoy modern food while valuing local dishes.",
+                        "example_vi": "Mọi người có thể thưởng thức thức ăn hiện đại trong khi vẫn trân trọng món ăn địa phương."
+                      },
+                      {
+                        "en": "maintain family traditions",
+                        "vi": "duy trì truyền thống gia đình",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Sunday dinners help busy parents maintain family traditions.",
+                        "example_vi": "Bữa tối Chủ nhật giúp cha mẹ bận rộn duy trì truyền thống gia đình."
+                      },
+                      {
+                        "en": "preserve cultural values",
+                        "vi": "bảo tồn các giá trị văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Education and festivals help communities preserve cultural values.",
+                        "example_vi": "Giáo dục và lễ hội giúp cộng đồng bảo tồn các giá trị văn hóa."
+                      },
+                      {
+                        "en": "celebrate traditional festivals",
+                        "vi": "tổ chức lễ hội truyền thống",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Families continue to celebrate traditional festivals with local food.",
+                        "example_vi": "Các gia đình tiếp tục tổ chức lễ hội truyền thống cùng các món ăn địa phương."
+                      },
+                      {
+                        "en": "introduce children to",
+                        "vi": "giới thiệu cho trẻ về",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Parents can introduce children to traditional dishes at home.",
+                        "example_vi": "Cha mẹ có thể giới thiệu cho trẻ về các món ăn truyền thống tại nhà."
+                      },
+                      {
+                        "en": "pass down family recipes",
+                        "vi": "truyền lại công thức gia đình",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Cooking together on holidays helps pass down family recipes.",
+                        "example_vi": "Cùng nhau nấu ăn vào ngày lễ giúp truyền lại công thức gia đình."
+                      },
+                      {
+                        "en": "maintain close relationships",
+                        "vi": "duy trì các mối quan hệ thân thiết",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Families can maintain close relationships by talking and spending time together.",
+                        "example_vi": "Các gia đình có thể duy trì mối quan hệ thân thiết bằng cách trò chuyện và dành thời gian bên nhau."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>fast food offers convenience and saves time for busy people</em>.</strong> First, people can buy fast food quickly at many shops and restaurants in modern cities. In addition, they do not need to spend much time shopping for ingredients and cooking after work. As a result, they can have meals easily during busy working days and manage their time better.\n\n<strong>Another important reason is that <em>fast food can be part of a balanced diet if people make healthy choices</em>.</strong> In fact, some fast food restaurants today offer nutritious dishes such as vegetable salads and grilled chicken. Moreover, people can choose smaller portions and drink water instead of sugary drinks. Therefore, eating fast food occasionally does not always cause health problems.\n\n<strong>A further reason supporting my viewpoint is that <em>fast food does not necessarily destroy family relationships or cultural traditions</em>.</strong> This is because families can still have warm traditional meals at weekends or on special occasions. Furthermore, parents can teach children about traditional dishes and family recipes at home. Consequently, people can enjoy fast food for convenience without forgetting their cultural traditions.\n\nIn conclusion, I strongly disagree with the idea that <strong>replacing some traditional dishes with fast food always harms families and society</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that individuals and families make smart food choices and balance modern convenience with cultural traditions.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>thức ăn nhanh mang lại sự tiện lợi và tiết kiệm thời gian cho những người bận rộn</em>.</strong> Trước hết, mọi người có thể mua thức ăn nhanh một cách nhanh chóng tại nhiều cửa hàng và nhà hàng ở các thành phố hiện đại. Ngoài ra, họ không cần dành nhiều thời gian đi chợ mua nguyên liệu và nấu nướng sau giờ làm. Kết quả là họ có thể dễ dàng có bữa ăn trong những ngày làm việc bận rộn và quản lý thời gian tốt hơn.\n\n<strong>Một lý do quan trọng khác là <em>thức ăn nhanh vẫn có thể là một phần của chế độ ăn uống cân bằng nếu mọi người biết lựa chọn thực phẩm lành mạnh</em>.</strong> Trên thực tế, một số nhà hàng thức ăn nhanh ngày nay cung cấp các món bổ dưỡng như salad rau và gà nướng. Hơn nữa, mọi người có thể chọn khẩu phần nhỏ hơn và uống nước lọc thay vì đồ uống có đường. Vì vậy, thỉnh thoảng ăn thức ăn nhanh không phải lúc nào cũng gây ra vấn đề sức khỏe.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>thức ăn nhanh không nhất thiết phá hủy các mối quan hệ gia đình hay truyền thống văn hóa</em>.</strong> Điều này là bởi các gia đình vẫn có thể quây quần bên những bữa ăn truyền thống ấm cúng vào cuối tuần hoặc dịp đặc biệt. Bên cạnh đó, cha mẹ có thể dạy con cái về các món ăn truyền thống và công thức gia đình tại nhà. Do đó, mọi người có thể thưởng thức thức ăn nhanh vì sự tiện lợi mà không quên đi truyền thống văn hóa của mình.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>việc thay thế một số món ăn truyền thống bằng thức ăn nhanh luôn gây hại cho gia đình và xã hội</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là mỗi cá nhân và gia đình cần đưa ra lựa chọn thực phẩm thông minh và cân bằng giữa sự tiện lợi hiện đại với truyền thống văn hóa.",
+              "sample_b2": "Nowadays, the idea that <strong>replacing traditional dishes with fast food harms families and society</strong> has become a frequent topic of debate. From my perspective, I disagree with this view because choosing fast food sometimes does not necessarily harm health, family life, or culture when people make sensible choices. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>fast food offers valuable convenience and saves time for busy people</em>.</strong> Today, fast food is widely available in restaurants, shopping centres, and convenience stores across urban areas. Busy office workers and university students can save considerable time because they do not need to cook complicated meals from scratch every day. In addition, online food delivery services allow people to order meals easily without travelling to restaurants. As a result, this convenience helps modern individuals manage their daily schedules more effectively and devote more energy to work, study, and rest.\n\n<strong>Secondly, <em>fast food can be part of a balanced diet if people make healthy choices</em>.</strong> Many modern fast food restaurants now provide healthier options, such as fresh vegetable salads and grilled dishes. Consumers can also control their food intake by choosing smaller portions and limiting high-calorie products and sugary drinks. In fact, a healthy diet depends on people’s overall eating habits rather than one single type of food. Therefore, moderate consumption and careful food choices can effectively reduce the negative health risks of fast food.\n\n<strong>Finally, <em>fast food does not necessarily destroy family relationships or cultural traditions</em>.</strong> Families can still maintain regular family meals and close bonds even when they sometimes choose fast food for convenience. At weekends or during holidays, parents can introduce traditional recipes and cooking methods to their children at home. Moreover, cultural identity depends on people’s cultural awareness and respect for traditions rather than simply their daily food choices. Consequently, families can enjoy modern food while continuing to celebrate traditional festivals and prepare local dishes on special occasions.\n\nIn conclusion, I disagree with the idea that <strong>eating fast food instead of some traditional meals inevitably harms families and society</strong>. Its time-saving convenience, the availability of healthier options, and the ability to preserve traditions alongside modern habits clearly explain my position. Therefore, people should focus on moderation and informed choices instead of rejecting fast food altogether.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc thay thế các món ăn truyền thống bằng thức ăn nhanh gây hại cho gia đình và xã hội</strong> đã trở thành một chủ đề tranh luận thường xuyên. Theo quan điểm của tôi, tôi không đồng ý với góc nhìn này vì đôi khi chọn thức ăn nhanh không nhất thiết gây hại cho sức khỏe, đời sống gia đình hay văn hóa khi mọi người biết lựa chọn hợp lý. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>thức ăn nhanh mang lại sự tiện lợi thiết thực và giúp người bận rộn tiết kiệm thời gian</em>.</strong> Ngày nay, thức ăn nhanh có mặt rộng rãi tại các nhà hàng, trung tâm mua sắm và cửa hàng tiện lợi khắp các đô thị. Nhân viên văn phòng và sinh viên đại học bận rộn có thể tiết kiệm đáng kể thời gian vì không cần tự nấu những bữa ăn cầu kỳ từ đầu mỗi ngày. Ngoài ra, dịch vụ giao đồ ăn trực tuyến cho phép mọi người đặt bữa dễ dàng mà không cần di chuyển đến nhà hàng. Nhờ đó, sự tiện lợi này giúp con người hiện đại quản lý lịch trình hằng ngày hiệu quả hơn và dành nhiều năng lượng hơn cho công việc, học tập và nghỉ ngơi.\n\n<strong>Thứ hai, <em>thức ăn nhanh vẫn có thể là một phần của chế độ ăn uống cân bằng nếu mọi người biết lựa chọn thực phẩm lành mạnh</em>.</strong> Nhiều nhà hàng thức ăn nhanh hiện đại nay đã cung cấp các lựa chọn lành mạnh hơn như salad rau tươi và các món nướng. Người tiêu dùng cũng có thể kiểm soát lượng thức ăn tiêu thụ bằng cách chọn khẩu phần nhỏ hơn và hạn chế thực phẩm nhiều calo cũng như đồ uống có đường. Trên thực tế, một chế độ ăn lành mạnh phụ thuộc vào thói quen ăn uống tổng thể chứ không chỉ một loại thực phẩm đơn lẻ. Vì vậy, việc tiêu thụ điều độ và lựa chọn thực phẩm cẩn thận có thể giảm thiểu hiệu quả những rủi ro sức khỏe của thức ăn nhanh.\n\n<strong>Cuối cùng, <em>thức ăn nhanh không nhất thiết phá hủy các mối quan hệ gia đình hay truyền thống văn hóa</em>.</strong> Các gia đình vẫn có thể duy trì những bữa ăn chung đều đặn và sự gắn bó thân thiết ngay cả khi đôi lúc chọn thức ăn nhanh vì sự tiện lợi. Vào cuối tuần hoặc các kỳ nghỉ, cha mẹ có thể giới thiệu công thức và phương pháp nấu ăn truyền thống cho con tại nhà. Hơn nữa, bản sắc văn hóa phụ thuộc vào nhận thức văn hóa và sự tôn trọng truyền thống của con người chứ không đơn thuần vào lựa chọn thức ăn hằng ngày. Do đó, các gia đình có thể thưởng thức món ăn hiện đại trong khi vẫn tiếp tục tổ chức các lễ hội truyền thống và chuẩn bị món ăn địa phương vào những dịp đặc biệt.\n\nTóm lại, tôi không đồng ý với quan điểm cho rằng <strong>ăn thức ăn nhanh thay cho một số bữa ăn truyền thống chắc chắn gây hại cho gia đình và xã hội</strong>. Sự tiện lợi tiết kiệm thời gian, sự hiện diện của các lựa chọn lành mạnh hơn cùng khả năng gìn giữ truyền thống song song với lối sống hiện đại giải thích rõ lập trường của tôi. Vì vậy, mọi người nên chú trọng ăn uống điều độ và lựa chọn thông minh thay vì bài trừ hoàn toàn thức ăn nhanh.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress Sức khỏe",
+                    "title": "Tác hại của việc ăn đồ ăn nhanh thường xuyên đối với sức khỏe tim mạch",
+                    "summary": "Phân tích hàm lượng chất béo bão hòa, muối và đường bổ sung trong thức ăn nhanh cùng nguy cơ béo phì, bệnh tim và giải pháp cân bằng dinh dưỡng.",
+                    "url": "https://vnexpress.net/suc-khoe"
+                  },
+                  {
+                    "source": "Báo Tuổi Trẻ",
+                    "title": "Giữ gìn bữa cơm gia đình và văn hóa ẩm thực truyền thống thời hiện đại",
+                    "summary": "Bàn về ý nghĩa gắn kết của bữa cơm nhà, vai trò của ẩm thực truyền thống trong việc giữ gìn bản sắc văn hóa và cách cân bằng giữa tiện lợi hiện đại với truyền thống.",
+                    "url": "https://tuoitre.vn/van-hoa.htm"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "World Health Organization (WHO)",
+                    "title": "Healthy Diet: Limiting Fat, Salt, and Free Sugars",
+                    "summary": "Provides evidence-based guidance on balanced nutrition, reducing saturated fats and added sugars, and preventing obesity and diet-related diseases.",
+                    "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+                  },
+                  {
+                    "source": "UNESCO Intangible Cultural Heritage",
+                    "title": "Food Cultures, Traditional Recipes, and Shared Family Meals",
+                    "summary": "Explores how traditional cuisine and family cooking practices reflect national heritage, strengthen social bonds, and pass cultural identity across generations.",
+                    "url": "https://ich.unesco.org/"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 20,
