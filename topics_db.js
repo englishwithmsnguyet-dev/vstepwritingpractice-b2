@@ -87681,7 +87681,2175 @@ const ESSAY_DATA = [
         "title_vi": "Thanh toán không tiền mặt",
         "context": "In many countries, cashless payment has become increasingly common in daily life. People can pay for goods and services by using bank cards, mobile banking applications, e-wallets, or QR codes instead of cash. Some people believe that cashless payment brings many benefits, while others argue that it may also create several problems.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of cashless payment. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Tại nhiều quốc gia, thanh toán không dùng tiền mặt ngày càng trở nên phổ biến trong cuộc sống hằng ngày. Mọi người có thể thanh toán hàng hóa và dịch vụ bằng thẻ ngân hàng, ứng dụng ngân hàng di động, ví điện tử hoặc mã QR thay vì tiền mặt. Một số người tin rằng thanh toán không dùng tiền mặt mang lại nhiều lợi ích, trong khi những người khác lại cho rằng hình thức này cũng có thể gây ra nhiều vấn đề.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những lợi ích và bất lợi của việc thanh toán không dùng tiền mặt. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "cashless payment / digital payment methods / electronic payments",
+            "vi": "thanh toán không dùng tiền mặt / phương thức thanh toán số / thanh toán điện tử"
+          },
+          {
+            "en": "paying by bank card, mobile banking apps, e-wallets, or QR codes",
+            "vi": "thanh toán bằng thẻ ngân hàng, ứng dụng ngân hàng di động, ví điện tử hoặc mã QR"
+          },
+          {
+            "en": "faster and more convenient transactions / time-saving payments",
+            "vi": "các giao dịch nhanh chóng và thuận tiện hơn / thanh toán tiết kiệm thời gian"
+          },
+          {
+            "en": "better financial management / tracking daily income and expenses",
+            "vi": "quản lý tài chính tốt hơn / theo dõi thu nhập và chi tiêu hằng ngày"
+          },
+          {
+            "en": "heavy dependence on technology and Internet access",
+            "vi": "sự phụ thuộc lớn vào công nghệ và kết nối Internet"
+          },
+          {
+            "en": "online fraud, cybercrime, and phishing attacks",
+            "vi": "gian lận trực tuyến, tội phạm mạng và các cuộc tấn công lừa đảo"
+          },
+          {
+            "en": "overspending and personal data leaks",
+            "vi": "chi tiêu quá mức và rò rỉ dữ liệu cá nhân"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "mindmap_img_en": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIAO DỊCH NHANH CHÓNG VÀ THUẬN TIỆN HƠN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp các giao dịch diễn ra nhanh chóng và thuận tiện hơn.",
+                "point_en": "Cashless payment makes transactions faster and more convenient.",
+                "point_collocations": [
+                  {
+                    "en": "cashless payment",
+                    "vi": "thanh toán không dùng tiền mặt"
+                  },
+                  {
+                    "en": "make transactions faster",
+                    "vi": "giúp các giao dịch nhanh hơn"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể thanh toán bằng thẻ ngân hàng hoặc điện thoại di động mà không cần chuẩn bị tiền mặt hay chờ nhận tiền thừa.",
+                "evidence_en": "People can pay by bank card or mobile phone without preparing cash or waiting for change.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "bank card",
+                      "vi": "thẻ ngân hàng"
+                    },
+                    {
+                      "en": "prepare cash",
+                      "vi": "chuẩn bị tiền mặt"
+                    },
+                    {
+                      "en": "wait for change",
+                      "vi": "chờ nhận tiền thừa"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cashless payment",
+                    "vi": "thanh toán không dùng tiền mặt"
+                  },
+                  {
+                    "en": "make transactions faster",
+                    "vi": "giúp các giao dịch nhanh hơn"
+                  },
+                  {
+                    "en": "bank card",
+                    "vi": "thẻ ngân hàng"
+                  },
+                  {
+                    "en": "prepare cash",
+                    "vi": "chuẩn bị tiền mặt"
+                  },
+                  {
+                    "en": "wait for change",
+                    "vi": "chờ nhận tiền thừa"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KHẢ NĂNG QUẢN LÝ TÀI CHÍNH",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp cải thiện khả năng quản lý tài chính.",
+                "point_en": "Cashless payment improves financial management.",
+                "point_collocations": [
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng ngân hàng thường lưu lại lịch sử giao dịch, giúp mọi người dễ dàng theo dõi thu nhập và chi tiêu hằng ngày.",
+                "evidence_en": "Banking applications often record transaction histories, so people can easily track their daily income and expenses.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "banking applications",
+                      "vi": "ứng dụng ngân hàng"
+                    },
+                    {
+                      "en": "transaction history",
+                      "vi": "lịch sử giao dịch"
+                    },
+                    {
+                      "en": "daily income",
+                      "vi": "thu nhập hằng ngày"
+                    },
+                    {
+                      "en": "track expenses",
+                      "vi": "theo dõi chi tiêu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính"
+                  },
+                  {
+                    "en": "banking applications",
+                    "vi": "ứng dụng ngân hàng"
+                  },
+                  {
+                    "en": "transaction history",
+                    "vi": "lịch sử giao dịch"
+                  },
+                  {
+                    "en": "daily income",
+                    "vi": "thu nhập hằng ngày"
+                  },
+                  {
+                    "en": "track expenses",
+                    "vi": "theo dõi chi tiêu"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM NGUY CƠ MẤT TIỀN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp giảm nguy cơ mất tiền.",
+                "point_en": "Cashless payment reduces the risk of losing money.",
+                "point_collocations": [
+                  {
+                    "en": "reduce the risk",
+                    "vi": "giảm nguy cơ"
+                  }
+                ],
+                "evidence_vi": "Mọi người không cần mang theo nhiều tiền mặt khi ra ngoài, vì vậy họ có thể hạn chế nguy cơ bị mất tiền hoặc bị trộm cắp.",
+                "evidence_en": "People do not need to carry much cash when going out, so they can reduce the risk of losing money or becoming victims of theft.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "carry cash",
+                      "vi": "mang theo tiền mặt"
+                    },
+                    {
+                      "en": "victims of theft",
+                      "vi": "nạn nhân của trộm cắp"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce the risk",
+                    "vi": "giảm nguy cơ"
+                  },
+                  {
+                    "en": "carry cash",
+                    "vi": "mang theo tiền mặt"
+                  },
+                  {
+                    "en": "victims of theft",
+                    "vi": "nạn nhân của trộm cắp"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: MUA SẮM TRỰC TUYẾN DỄ DÀNG HƠN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp việc mua sắm trực tuyến trở nên dễ dàng hơn.",
+                "point_en": "Cashless payment makes online shopping easier.",
+                "point_collocations": [
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến"
+                  }
+                ],
+                "evidence_vi": "Người tiêu dùng có thể thanh toán trực tiếp qua ứng dụng ngân hàng hoặc ví điện tử mà không cần đến cửa hàng.",
+                "evidence_en": "Consumers can pay directly through banking applications or e-wallets without visiting stores.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "consumers",
+                      "vi": "người tiêu dùng"
+                    },
+                    {
+                      "en": "pay directly",
+                      "vi": "thanh toán trực tiếp"
+                    },
+                    {
+                      "en": "e-wallets",
+                      "vi": "ví điện tử"
+                    },
+                    {
+                      "en": "visit stores",
+                      "vi": "đến cửa hàng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến"
+                  },
+                  {
+                    "en": "consumers",
+                    "vi": "người tiêu dùng"
+                  },
+                  {
+                    "en": "pay directly",
+                    "vi": "thanh toán trực tiếp"
+                  },
+                  {
+                    "en": "e-wallets",
+                    "vi": "ví điện tử"
+                  },
+                  {
+                    "en": "visit stores",
+                    "vi": "đến cửa hàng"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Thanh toán không dùng tiền mặt góp phần thúc đẩy phát triển kinh tế.",
+                "point_en": "Cashless payment supports economic development.",
+                "point_collocations": [
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
+                  }
+                ],
+                "evidence_vi": "Hình thức thanh toán này giúp các doanh nghiệp thực hiện giao dịch nhanh hơn và phục vụ khách hàng hiệu quả hơn.",
+                "evidence_en": "This payment method helps businesses complete transactions faster and serve customers more effectively.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "businesses",
+                      "vi": "doanh nghiệp"
+                    },
+                    {
+                      "en": "complete transactions",
+                      "vi": "hoàn tất giao dịch"
+                    },
+                    {
+                      "en": "serve customers",
+                      "vi": "phục vụ khách hàng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
+                  },
+                  {
+                    "en": "businesses",
+                    "vi": "doanh nghiệp"
+                  },
+                  {
+                    "en": "complete transactions",
+                    "vi": "hoàn tất giao dịch"
+                  },
+                  {
+                    "en": "serve customers",
+                    "vi": "phục vụ khách hàng"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: PHỤ THUỘC NHIỀU VÀO CÔNG NGHỆ VÀ KẾT NỐI INTERNET",
+                "point_vi": "Thanh toán không dùng tiền mặt phụ thuộc nhiều vào công nghệ và kết nối Internet.",
+                "point_en": "Cashless payment depends heavily on technology and Internet access.",
+                "point_collocations": [
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào"
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet"
+                  }
+                ],
+                "evidence_vi": "Khi mất kết nối Internet, mất điện hoặc hệ thống ngân hàng gặp sự cố, mọi người có thể không thực hiện được các giao dịch thanh toán.",
+                "evidence_en": "When the Internet connection fails, the power goes out, or banking systems have problems, people may not be able to make payments.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "Internet connection",
+                      "vi": "kết nối Internet"
+                    },
+                    {
+                      "en": "power outage",
+                      "vi": "sự cố mất điện"
+                    },
+                    {
+                      "en": "banking systems",
+                      "vi": "hệ thống ngân hàng"
+                    },
+                    {
+                      "en": "make payments",
+                      "vi": "thực hiện thanh toán"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào"
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet"
+                  },
+                  {
+                    "en": "Internet connection",
+                    "vi": "kết nối Internet"
+                  },
+                  {
+                    "en": "power outage",
+                    "vi": "sự cố mất điện"
+                  },
+                  {
+                    "en": "banking systems",
+                    "vi": "hệ thống ngân hàng"
+                  },
+                  {
+                    "en": "make payments",
+                    "vi": "thực hiện thanh toán"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: TĂNG NGUY CƠ GIAN LẬN TRỰC TUYẾN VÀ TỘI PHẠM MẠNG",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến và tội phạm mạng.",
+                "point_en": "Cashless payment may increase the risk of online fraud and cybercrime.",
+                "point_collocations": [
+                  {
+                    "en": "online fraud",
+                    "vi": "gian lận trực tuyến"
+                  },
+                  {
+                    "en": "cybercrime",
+                    "vi": "tội phạm mạng"
+                  }
+                ],
+                "evidence_vi": "Tội phạm mạng có thể sử dụng các đường link giả mạo hoặc đánh cắp thông tin tài khoản để chiếm đoạt tiền của người dùng.",
+                "evidence_en": "Cybercriminals can use fake links or steal account information to take people's money.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cybercriminals",
+                      "vi": "tội phạm mạng"
+                    },
+                    {
+                      "en": "fake links",
+                      "vi": "đường link giả mạo"
+                    },
+                    {
+                      "en": "steal account information",
+                      "vi": "đánh cắp thông tin tài khoản"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "online fraud",
+                    "vi": "gian lận trực tuyến"
+                  },
+                  {
+                    "en": "cybercrime",
+                    "vi": "tội phạm mạng"
+                  },
+                  {
+                    "en": "cybercriminals",
+                    "vi": "tội phạm mạng"
+                  },
+                  {
+                    "en": "fake links",
+                    "vi": "đường link giả mạo"
+                  },
+                  {
+                    "en": "steal account information",
+                    "vi": "đánh cắp thông tin tài khoản"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GÂY KHÓ KHĂN CHO NGƯỜI CAO TUỔI",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể gây khó khăn cho người cao tuổi.",
+                "point_en": "Cashless payment may create difficulties for elderly people.",
+                "point_collocations": [
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
+                  }
+                ],
+                "evidence_vi": "Một số người lớn tuổi không quen sử dụng điện thoại thông minh và các ứng dụng ngân hàng, vì vậy họ có thể gặp khó khăn khi thanh toán.",
+                "evidence_en": "Some elderly people are not familiar with smartphones and banking applications, so they may find it difficult to make payments.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be familiar with",
+                      "vi": "quen thuộc với"
+                    },
+                    {
+                      "en": "smartphones",
+                      "vi": "điện thoại thông minh"
+                    },
+                    {
+                      "en": "banking applications",
+                      "vi": "ứng dụng ngân hàng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
+                  },
+                  {
+                    "en": "be familiar with",
+                    "vi": "quen thuộc với"
+                  },
+                  {
+                    "en": "smartphones",
+                    "vi": "điện thoại thông minh"
+                  },
+                  {
+                    "en": "banking applications",
+                    "vi": "ứng dụng ngân hàng"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: DẪN ĐẾN TÌNH TRẠNG CHI TIÊU QUÁ MỨC",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể dẫn đến tình trạng chi tiêu quá mức.",
+                "point_en": "Cashless payment can lead to overspending.",
+                "point_collocations": [
+                  {
+                    "en": "overspending",
+                    "vi": "chi tiêu quá mức"
+                  }
+                ],
+                "evidence_vi": "Khi sử dụng thẻ hoặc ví điện tử, mọi người không trực tiếp nhìn thấy số tiền mình đang chi tiêu, vì vậy họ có thể mua sắm thiếu kiểm soát.",
+                "evidence_en": "When using cards or e-wallets, people cannot physically see the money they spend, so they may shop without proper control.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "e-wallets",
+                      "vi": "ví điện tử"
+                    },
+                    {
+                      "en": "without proper control",
+                      "vi": "không có sự kiểm soát phù hợp"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "overspending",
+                    "vi": "chi tiêu quá mức"
+                  },
+                  {
+                    "en": "e-wallets",
+                    "vi": "ví điện tử"
+                  },
+                  {
+                    "en": "without proper control",
+                    "vi": "không có sự kiểm soát phù hợp"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: KHIẾN THÔNG TIN CÁ NHÂN GẶP RỦI RO",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể khiến thông tin cá nhân của mọi người gặp rủi ro.",
+                "point_en": "Cashless payment may put people's personal information at risk.",
+                "point_collocations": [
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
+                  },
+                  {
+                    "en": "put something at risk",
+                    "vi": "đặt điều gì vào tình trạng rủi ro"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng thanh toán thường lưu trữ thông tin cá nhân và dữ liệu giao dịch, vì vậy người dùng có thể đối mặt với nguy cơ bị lộ thông tin.",
+                "evidence_en": "Payment applications often store personal information and transaction data, so users may face the risk of information leaks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "transaction data",
+                      "vi": "dữ liệu giao dịch"
+                    },
+                    {
+                      "en": "information leaks",
+                      "vi": "rò rỉ thông tin"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
+                  },
+                  {
+                    "en": "put something at risk",
+                    "vi": "đặt điều gì vào tình trạng rủi ro"
+                  },
+                  {
+                    "en": "transaction data",
+                    "vi": "dữ liệu giao dịch"
+                  },
+                  {
+                    "en": "information leaks",
+                    "vi": "rò rỉ thông tin"
+                  }
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIAO DỊCH NHANH CHÓNG VÀ THUẬN TIỆN HƠN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp các giao dịch diễn ra nhanh chóng và thuận tiện hơn.",
+                "point_en": "Cashless payment makes transactions faster and more convenient.",
+                "point_collocations": [
+                  {
+                    "en": "cashless payment",
+                    "vi": "thanh toán không dùng tiền mặt"
+                  },
+                  {
+                    "en": "transactions",
+                    "vi": "các giao dịch"
+                  }
+                ],
+                "evidence_vi": "Khách hàng chỉ cần quét mã QR hoặc sử dụng thẻ để hoàn tất giao dịch trong vài giây. Hình thức này giúp tiết kiệm thời gian, đặc biệt tại siêu thị, nhà hàng và cửa hàng tiện lợi.",
+                "evidence_en": "Customers only need to scan a QR code or use a bank card to complete a transaction in seconds. This method saves time, especially at supermarkets, restaurants, and convenience stores.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "scan a QR code",
+                      "vi": "quét mã QR"
+                    },
+                    {
+                      "en": "bank card",
+                      "vi": "thẻ ngân hàng"
+                    },
+                    {
+                      "en": "complete a transaction",
+                      "vi": "hoàn tất giao dịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    },
+                    {
+                      "en": "convenience stores",
+                      "vi": "cửa hàng tiện lợi"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "cashless payment",
+                    "vi": "thanh toán không dùng tiền mặt"
+                  },
+                  {
+                    "en": "transactions",
+                    "vi": "các giao dịch"
+                  },
+                  {
+                    "en": "scan a QR code",
+                    "vi": "quét mã QR"
+                  },
+                  {
+                    "en": "bank card",
+                    "vi": "thẻ ngân hàng"
+                  },
+                  {
+                    "en": "complete a transaction",
+                    "vi": "hoàn tất giao dịch"
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  },
+                  {
+                    "en": "convenience stores",
+                    "vi": "cửa hàng tiện lợi"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KHẢ NĂNG QUẢN LÝ TÀI CHÍNH",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp cải thiện khả năng quản lý tài chính.",
+                "point_en": "Cashless payment improves financial management.",
+                "point_collocations": [
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể kiểm tra số tiền đã chi tiêu và xem lại các giao dịch trước đó. Những thông tin này giúp họ lập ngân sách và kiểm soát các khoản chi tiêu tốt hơn.",
+                "evidence_en": "Users can check their spending and review previous transactions. This information helps them create budgets and control their spending better.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "check their spending",
+                      "vi": "kiểm tra chi tiêu"
+                    },
+                    {
+                      "en": "previous transactions",
+                      "vi": "các giao dịch trước đó"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create a budget",
+                      "vi": "lập ngân sách"
+                    },
+                    {
+                      "en": "control spending",
+                      "vi": "kiểm soát chi tiêu"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính"
+                  },
+                  {
+                    "en": "check their spending",
+                    "vi": "kiểm tra chi tiêu"
+                  },
+                  {
+                    "en": "previous transactions",
+                    "vi": "các giao dịch trước đó"
+                  },
+                  {
+                    "en": "create a budget",
+                    "vi": "lập ngân sách"
+                  },
+                  {
+                    "en": "control spending",
+                    "vi": "kiểm soát chi tiêu"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM NGUY CƠ MẤT TIỀN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp giảm nguy cơ mất tiền.",
+                "point_en": "Cashless payment reduces the risk of losing money.",
+                "point_collocations": [
+                  {
+                    "en": "reduce the risk",
+                    "vi": "giảm nguy cơ"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể lưu trữ tiền trong tài khoản ngân hàng thay vì mang theo một lượng lớn tiền mặt. Họ cũng có thể khóa thẻ hoặc tài khoản ngay khi phát hiện dấu hiệu bất thường.",
+                "evidence_en": "Users can keep their money in bank accounts instead of carrying large amounts of cash. They can also block their cards or accounts immediately when they notice unusual activity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "bank account",
+                      "vi": "tài khoản ngân hàng"
+                    },
+                    {
+                      "en": "large amounts of cash",
+                      "vi": "số lượng tiền mặt lớn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "block a bank card",
+                      "vi": "khóa thẻ ngân hàng"
+                    },
+                    {
+                      "en": "unusual activity",
+                      "vi": "hoạt động bất thường"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce the risk",
+                    "vi": "giảm nguy cơ"
+                  },
+                  {
+                    "en": "bank account",
+                    "vi": "tài khoản ngân hàng"
+                  },
+                  {
+                    "en": "large amounts of cash",
+                    "vi": "số lượng tiền mặt lớn"
+                  },
+                  {
+                    "en": "block a bank card",
+                    "vi": "khóa thẻ ngân hàng"
+                  },
+                  {
+                    "en": "unusual activity",
+                    "vi": "hoạt động bất thường"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: MUA SẮM TRỰC TUYẾN DỄ DÀNG HƠN",
+                "point_vi": "Thanh toán không dùng tiền mặt giúp việc mua sắm trực tuyến trở nên dễ dàng hơn.",
+                "point_en": "Cashless payment makes online shopping easier.",
+                "point_collocations": [
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến"
+                  }
+                ],
+                "evidence_vi": "Họ có thể mua sắm và thanh toán bất cứ lúc nào mà không cần chuẩn bị tiền mặt. Hình thức thanh toán này cũng giúp quá trình đặt hàng và mua sắm trực tuyến diễn ra thuận tiện hơn.",
+                "evidence_en": "They can shop and make payments at any time without preparing cash. This payment method also makes online ordering and shopping more convenient.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make payments",
+                      "vi": "thực hiện thanh toán"
+                    },
+                    {
+                      "en": "prepare cash",
+                      "vi": "chuẩn bị tiền mặt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online ordering",
+                      "vi": "đặt hàng trực tuyến"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến"
+                  },
+                  {
+                    "en": "make payments",
+                    "vi": "thực hiện thanh toán"
+                  },
+                  {
+                    "en": "prepare cash",
+                    "vi": "chuẩn bị tiền mặt"
+                  },
+                  {
+                    "en": "online ordering",
+                    "vi": "đặt hàng trực tuyến"
+                  }
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Thanh toán không dùng tiền mặt góp phần thúc đẩy phát triển kinh tế.",
+                "point_en": "Cashless payment supports economic development.",
+                "point_collocations": [
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
+                  }
+                ],
+                "evidence_vi": "Các cửa hàng có thể xử lý nhiều giao dịch trong thời gian ngắn hơn và giảm thời gian chờ đợi của khách hàng. Việc sử dụng công nghệ thanh toán hiện đại cũng khuyến khích các doanh nghiệp chuyển đổi số và cải thiện hoạt động kinh doanh.",
+                "evidence_en": "Shops can process more transactions in less time and reduce customers' waiting time. The use of modern payment technology also encourages businesses to adopt digital transformation and improve their operations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "process transactions",
+                      "vi": "xử lý giao dịch"
+                    },
+                    {
+                      "en": "waiting time",
+                      "vi": "thời gian chờ đợi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "payment technology",
+                      "vi": "công nghệ thanh toán"
+                    },
+                    {
+                      "en": "digital transformation",
+                      "vi": "chuyển đổi số"
+                    },
+                    {
+                      "en": "business operations",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
+                  },
+                  {
+                    "en": "process transactions",
+                    "vi": "xử lý giao dịch"
+                  },
+                  {
+                    "en": "waiting time",
+                    "vi": "thời gian chờ đợi"
+                  },
+                  {
+                    "en": "payment technology",
+                    "vi": "công nghệ thanh toán"
+                  },
+                  {
+                    "en": "digital transformation",
+                    "vi": "chuyển đổi số"
+                  },
+                  {
+                    "en": "business operations",
+                    "vi": "hoạt động kinh doanh"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: PHỤ THUỘC NHIỀU VÀO CÔNG NGHỆ VÀ KẾT NỐI INTERNET",
+                "point_vi": "Thanh toán không dùng tiền mặt phụ thuộc nhiều vào công nghệ và kết nối Internet.",
+                "point_en": "Cashless payment depends heavily on technology and Internet access.",
+                "point_collocations": [
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào"
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng thanh toán có thể ngừng hoạt động khi xảy ra sự cố kỹ thuật. Điều này gây bất tiện cho khách hàng, đặc biệt khi họ không mang theo tiền mặt để thay thế.",
+                "evidence_en": "Payment applications may stop working during technical problems. This causes inconvenience for customers, especially when they do not carry cash as an alternative.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "technical problems",
+                      "vi": "sự cố kỹ thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cause inconvenience",
+                      "vi": "gây bất tiện"
+                    },
+                    {
+                      "en": "as an alternative",
+                      "vi": "như một phương án thay thế"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào"
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet"
+                  },
+                  {
+                    "en": "technical problems",
+                    "vi": "sự cố kỹ thuật"
+                  },
+                  {
+                    "en": "cause inconvenience",
+                    "vi": "gây bất tiện"
+                  },
+                  {
+                    "en": "as an alternative",
+                    "vi": "như một phương án thay thế"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: TĂNG NGUY CƠ GIAN LẬN TRỰC TUYẾN VÀ TỘI PHẠM MẠNG",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến và tội phạm mạng.",
+                "point_en": "Cashless payment may increase the risk of online fraud and cybercrime.",
+                "point_collocations": [
+                  {
+                    "en": "online fraud",
+                    "vi": "gian lận trực tuyến"
+                  },
+                  {
+                    "en": "cybercrime",
+                    "vi": "tội phạm mạng"
+                  }
+                ],
+                "evidence_vi": "Một số người có thể trở thành nạn nhân của các cuộc tấn công lừa đảo qua tin nhắn hoặc email giả mạo. Nếu thông tin đăng nhập bị đánh cắp, kẻ gian có thể truy cập tài khoản và thực hiện giao dịch trái phép.",
+                "evidence_en": "Some people may become victims of phishing attacks through fake messages or emails. If login details are stolen, criminals can access accounts and make unauthorized transactions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "phishing attacks",
+                      "vi": "các cuộc tấn công lừa đảo"
+                    },
+                    {
+                      "en": "fake messages or emails",
+                      "vi": "tin nhắn hoặc email giả mạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "login details",
+                      "vi": "thông tin đăng nhập"
+                    },
+                    {
+                      "en": "unauthorized transactions",
+                      "vi": "giao dịch trái phép"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "online fraud",
+                    "vi": "gian lận trực tuyến"
+                  },
+                  {
+                    "en": "cybercrime",
+                    "vi": "tội phạm mạng"
+                  },
+                  {
+                    "en": "phishing attacks",
+                    "vi": "các cuộc tấn công lừa đảo"
+                  },
+                  {
+                    "en": "fake messages or emails",
+                    "vi": "tin nhắn hoặc email giả mạo"
+                  },
+                  {
+                    "en": "login details",
+                    "vi": "thông tin đăng nhập"
+                  },
+                  {
+                    "en": "unauthorized transactions",
+                    "vi": "giao dịch trái phép"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GÂY KHÓ KHĂN CHO NGƯỜI CAO TUỔI",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể gây khó khăn cho người cao tuổi.",
+                "point_en": "Cashless payment may create difficulties for elderly people.",
+                "point_collocations": [
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
+                  }
+                ],
+                "evidence_vi": "Họ có thể gặp khó khăn khi tải ứng dụng, đăng nhập tài khoản hoặc quét mã QR. Điều này có thể khiến họ phải nhờ người khác hỗ trợ và làm giảm tính chủ động trong cuộc sống hằng ngày.",
+                "evidence_en": "They may have difficulty downloading applications, logging into accounts, or scanning QR codes. This may force them to ask others for help and reduce their independence in daily life.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "download applications",
+                      "vi": "tải ứng dụng"
+                    },
+                    {
+                      "en": "log into an account",
+                      "vi": "đăng nhập tài khoản"
+                    },
+                    {
+                      "en": "scan a QR code",
+                      "vi": "quét mã QR"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ask for help",
+                      "vi": "nhờ giúp đỡ"
+                    },
+                    {
+                      "en": "independence",
+                      "vi": "tính độc lập, tự chủ"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi"
+                  },
+                  {
+                    "en": "download applications",
+                    "vi": "tải ứng dụng"
+                  },
+                  {
+                    "en": "log into an account",
+                    "vi": "đăng nhập tài khoản"
+                  },
+                  {
+                    "en": "scan a QR code",
+                    "vi": "quét mã QR"
+                  },
+                  {
+                    "en": "ask for help",
+                    "vi": "nhờ giúp đỡ"
+                  },
+                  {
+                    "en": "independence",
+                    "vi": "tính độc lập, tự chủ"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: DẪN ĐẾN TÌNH TRẠNG CHI TIÊU QUÁ MỨC",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể dẫn đến tình trạng chi tiêu quá mức.",
+                "point_en": "Cashless payment can lead to overspending.",
+                "point_collocations": [
+                  {
+                    "en": "overspending",
+                    "vi": "chi tiêu quá mức"
+                  }
+                ],
+                "evidence_vi": "Việc thanh toán chỉ bằng một vài thao tác trên điện thoại khiến mọi người dễ mua hàng theo cảm xúc. Họ có thể chi tiêu nhiều hơn ngân sách và gặp khó khăn trong việc tiết kiệm tiền.",
+                "evidence_en": "Paying with just a few taps on a phone makes it easier for people to buy things impulsively. They may spend more than their budget and find it difficult to save money.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a few taps",
+                      "vi": "một vài thao tác chạm"
+                    },
+                    {
+                      "en": "buy things impulsively",
+                      "vi": "mua sắm bốc đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exceed one's budget",
+                      "vi": "vượt quá ngân sách"
+                    },
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "overspending",
+                    "vi": "chi tiêu quá mức"
+                  },
+                  {
+                    "en": "a few taps",
+                    "vi": "một vài thao tác chạm"
+                  },
+                  {
+                    "en": "buy things impulsively",
+                    "vi": "mua sắm bốc đồng"
+                  },
+                  {
+                    "en": "exceed one's budget",
+                    "vi": "vượt quá ngân sách"
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền"
+                  }
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: KHIẾN THÔNG TIN CÁ NHÂN GẶP RỦI RO",
+                "point_vi": "Thanh toán không dùng tiền mặt có thể khiến thông tin cá nhân của mọi người gặp rủi ro.",
+                "point_en": "Cashless payment may put people's personal information at risk.",
+                "point_collocations": [
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
+                  },
+                  {
+                    "en": "put something at risk",
+                    "vi": "đặt điều gì vào tình trạng rủi ro"
+                  }
+                ],
+                "evidence_vi": "Các công ty cung cấp dịch vụ thanh toán có thể thu thập thông tin về thói quen mua sắm và chi tiêu của khách hàng. Nếu hệ thống bảo mật không đủ mạnh, dữ liệu cá nhân có thể bị đánh cắp hoặc sử dụng sai mục đích.",
+                "evidence_en": "Payment service providers may collect information about customers' shopping and spending habits. If security systems are not strong enough, personal data may be stolen or misused.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "payment service providers",
+                      "vi": "nhà cung cấp dịch vụ thanh toán"
+                    },
+                    {
+                      "en": "spending habits",
+                      "vi": "thói quen chi tiêu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "security systems",
+                      "vi": "hệ thống bảo mật"
+                    },
+                    {
+                      "en": "misuse personal data",
+                      "vi": "sử dụng sai mục đích dữ liệu cá nhân"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
+                  },
+                  {
+                    "en": "put something at risk",
+                    "vi": "đặt điều gì vào tình trạng rủi ro"
+                  },
+                  {
+                    "en": "payment service providers",
+                    "vi": "nhà cung cấp dịch vụ thanh toán"
+                  },
+                  {
+                    "en": "spending habits",
+                    "vi": "thói quen chi tiêu"
+                  },
+                  {
+                    "en": "security systems",
+                    "vi": "hệ thống bảo mật"
+                  },
+                  {
+                    "en": "misuse personal data",
+                    "vi": "sử dụng sai mục đích dữ liệu cá nhân"
+                  }
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "cashless payment",
+              "vi": "thanh toán không dùng tiền mặt"
+            },
+            {
+              "en": "transactions",
+              "vi": "các giao dịch"
+            },
+            {
+              "en": "bank card",
+              "vi": "thẻ ngân hàng"
+            },
+            {
+              "en": "scan a QR code",
+              "vi": "quét mã QR"
+            },
+            {
+              "en": "complete a transaction",
+              "vi": "hoàn tất giao dịch"
+            },
+            {
+              "en": "financial management",
+              "vi": "quản lý tài chính"
+            },
+            {
+              "en": "banking applications",
+              "vi": "ứng dụng ngân hàng"
+            },
+            {
+              "en": "transaction history",
+              "vi": "lịch sử giao dịch"
+            },
+            {
+              "en": "track expenses",
+              "vi": "theo dõi chi tiêu"
+            },
+            {
+              "en": "create a budget",
+              "vi": "lập ngân sách"
+            },
+            {
+              "en": "control spending",
+              "vi": "kiểm soát chi tiêu"
+            },
+            {
+              "en": "carry cash",
+              "vi": "mang theo tiền mặt"
+            },
+            {
+              "en": "theft",
+              "vi": "hành vi trộm cắp"
+            },
+            {
+              "en": "block a bank card",
+              "vi": "khóa thẻ ngân hàng"
+            },
+            {
+              "en": "unusual activity",
+              "vi": "hoạt động bất thường"
+            },
+            {
+              "en": "e-wallets",
+              "vi": "ví điện tử"
+            },
+            {
+              "en": "online ordering",
+              "vi": "đặt hàng trực tuyến"
+            },
+            {
+              "en": "digital transformation",
+              "vi": "chuyển đổi số"
+            },
+            {
+              "en": "business operations",
+              "vi": "hoạt động kinh doanh"
+            },
+            {
+              "en": "depend heavily on",
+              "vi": "phụ thuộc nhiều vào"
+            },
+            {
+              "en": "power outage",
+              "vi": "sự cố mất điện"
+            },
+            {
+              "en": "technical problems",
+              "vi": "sự cố kỹ thuật"
+            },
+            {
+              "en": "online fraud",
+              "vi": "gian lận trực tuyến"
+            },
+            {
+              "en": "cybercrime",
+              "vi": "tội phạm mạng"
+            },
+            {
+              "en": "phishing attacks",
+              "vi": "các cuộc tấn công lừa đảo"
+            },
+            {
+              "en": "login details",
+              "vi": "thông tin đăng nhập"
+            },
+            {
+              "en": "unauthorized transactions",
+              "vi": "giao dịch trái phép"
+            },
+            {
+              "en": "elderly people",
+              "vi": "người cao tuổi"
+            },
+            {
+              "en": "overspending",
+              "vi": "chi tiêu quá mức"
+            },
+            {
+              "en": "buy things impulsively",
+              "vi": "mua sắm bốc đồng"
+            },
+            {
+              "en": "exceed one's budget",
+              "vi": "vượt quá ngân sách"
+            },
+            {
+              "en": "information leaks",
+              "vi": "rò rỉ thông tin"
+            },
+            {
+              "en": "payment service providers",
+              "vi": "nhà cung cấp dịch vụ thanh toán"
+            },
+            {
+              "en": "spending habits",
+              "vi": "thói quen chi tiêu"
+            },
+            {
+              "en": "misuse personal data",
+              "vi": "sử dụng sai mục đích dữ liệu cá nhân"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Advantages and Disadvantages of Cashless Payment (Lợi ích và bất lợi của thanh toán không dùng tiền mặt)",
+            "overview": "Hệ thống từ vựng học thuật và cụm từ theo đúng 10 luận điểm (5 Lợi ích – 5 Bất lợi) của chủ đề Thanh toán không tiền mặt, tách rõ từng nhóm và từng thẻ cụm từ để học viên tra cứu và ứng dụng ngay vào bài viết B1–B2.",
+            "single_words": [
+              {
+                "word": "transaction",
+                "ipa": "/trænˈzæk.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "giao dịch",
+                "example_en": "Cashless payment makes daily transactions faster and more convenient.",
+                "example_vi": "Thanh toán không tiền mặt giúp các giao dịch hằng ngày nhanh và thuận tiện hơn.",
+                "family": "transaction history (n.phr), transaction data (n.phr)"
+              },
+              {
+                "word": "cashless",
+                "ipa": "/ˈkæʃ.ləs/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "không dùng tiền mặt",
+                "example_en": "Cashless payment is widely accepted at supermarkets and restaurants.",
+                "example_vi": "Thanh toán không tiền mặt được chấp nhận rộng rãi tại siêu thị và nhà hàng.",
+                "family": "cash (n), cashless payment (n.phr)"
+              },
+              {
+                "word": "budget",
+                "ipa": "/ˈbʌdʒ.ɪt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "ngân sách",
+                "example_en": "Transaction records help users create monthly budgets easily.",
+                "example_vi": "Lịch sử giao dịch giúp người dùng lập ngân sách hằng tháng dễ dàng.",
+                "family": "create a budget (v.phr), exceed one's budget (v.phr)"
+              },
+              {
+                "word": "theft",
+                "ipa": "/θeft/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "hành vi trộm cắp",
+                "example_en": "Carrying less cash reduces the risk of becoming a victim of theft.",
+                "example_vi": "Mang ít tiền mặt hơn giúp giảm nguy cơ trở thành nạn nhân của trộm cắp.",
+                "family": "thief (n)"
+              },
+              {
+                "word": "consumer",
+                "ipa": "/kənˈsjuː.mər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "người tiêu dùng",
+                "example_en": "Consumers can pay directly through banking apps or e-wallets.",
+                "example_vi": "Người tiêu dùng có thể thanh toán trực tiếp qua ứng dụng ngân hàng hoặc ví điện tử.",
+                "family": "consume (v), consumption (n)"
+              },
+              {
+                "word": "e-wallet",
+                "ipa": "/ˈiːˌwɒl.ɪt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "ví điện tử",
+                "example_en": "Many young people use e-wallets to pay for online orders.",
+                "example_vi": "Nhiều bạn trẻ dùng ví điện tử để thanh toán cho các đơn hàng trực tuyến.",
+                "family": "digital wallet (n.phr)"
+              },
+              {
+                "word": "transformation",
+                "ipa": "/ˌtræns.fəˈmeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự chuyển đổi",
+                "example_en": "Modern payment technology encourages businesses to adopt digital transformation.",
+                "example_vi": "Công nghệ thanh toán hiện đại khuyến khích doanh nghiệp áp dụng chuyển đổi số.",
+                "family": "transform (v), digital transformation (n.phr)"
+              },
+              {
+                "word": "inconvenience",
+                "ipa": "/ˌɪn.kənˈviː.ni.əns/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự bất tiện",
+                "example_en": "Technical problems during payment can cause great inconvenience for customers.",
+                "example_vi": "Sự cố kỹ thuật khi thanh toán có thể gây bất tiện lớn cho khách hàng.",
+                "family": "inconvenient (adj), convenient (adj)"
+              },
+              {
+                "word": "alternative",
+                "ipa": "/ɒlˈtɜː.nə.tɪv/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "phương án thay thế",
+                "example_en": "Customers may face trouble without carrying cash as an alternative.",
+                "example_vi": "Khách hàng có thể gặp rắc rối nếu không mang tiền mặt như một phương án thay thế.",
+                "family": "as an alternative (phr)"
+              },
+              {
+                "word": "fraud",
+                "ipa": "/frɔːd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự gian lận, lừa đảo",
+                "example_en": "Cashless payment may increase the risk of online fraud.",
+                "example_vi": "Thanh toán không dùng tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến.",
+                "family": "online fraud (n.phr), fraudulent (adj)"
+              },
+              {
+                "word": "cybercrime",
+                "ipa": "/ˈsaɪ.bə.kraɪm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "tội phạm mạng",
+                "example_en": "Stronger security helps protect users from cybercrime.",
+                "example_vi": "Bảo mật mạnh hơn giúp bảo vệ người dùng khỏi tội phạm mạng.",
+                "family": "cybercriminal (n)"
+              },
+              {
+                "word": "unauthorized",
+                "ipa": "/ʌnˈɔː.θər.aɪzd/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "trái phép, không được phép",
+                "example_en": "Criminals can access stolen accounts and make unauthorized transactions.",
+                "example_vi": "Kẻ gian có thể truy cập tài khoản bị đánh cắp và thực hiện giao dịch trái phép.",
+                "family": "authorize (v), authorized (adj)"
+              },
+              {
+                "word": "independence",
+                "ipa": "/ˌɪn.dɪˈpen.dəns/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "tính độc lập, tự chủ",
+                "example_en": "Asking others for payment help can reduce elderly people's independence.",
+                "example_vi": "Việc phải nhờ người khác hỗ trợ thanh toán có thể làm giảm tính tự chủ của người cao tuổi.",
+                "family": "independent (adj), depend (v)"
+              },
+              {
+                "word": "overspending",
+                "ipa": "/ˌəʊ.vəˈspen.dɪŋ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự chi tiêu quá mức",
+                "example_en": "Using digital payments without tracking can easily lead to overspending.",
+                "example_vi": "Sử dụng thanh toán số mà không theo dõi có thể dễ dẫn đến chi tiêu quá mức.",
+                "family": "overspend (v)"
+              },
+              {
+                "word": "impulsively",
+                "ipa": "/ɪmˈpʌl.sɪv.li/",
+                "pos": "adverb",
+                "level": "B2",
+                "vi": "một cách bốc đồng, theo cảm xúc",
+                "example_en": "Quick phone payments make people buy things impulsively.",
+                "example_vi": "Thanh toán nhanh qua điện thoại khiến mọi người mua hàng một cách bốc đồng.",
+                "family": "impulsive (adj), impulse (n)"
+              },
+              {
+                "word": "misuse",
+                "ipa": "/ˌmɪsˈjuːz/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "sử dụng sai mục đích",
+                "example_en": "Weak security allows hackers to steal or misuse personal data.",
+                "example_vi": "Bảo mật yếu tạo điều kiện cho tin tặc đánh cắp hoặc sử dụng sai mục đích dữ liệu cá nhân.",
+                "family": "misuse personal data (v.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1",
+                "name": "LỢI ÍCH 01: GIAO DỊCH NHANH CHÓNG VÀ THUẬN TIỆN HƠN",
+                "icon": "⚡",
+                "badge": "Lợi ích 01",
+                "items": [
+                  {
+                    "en": "cashless payment",
+                    "vi": "thanh toán không dùng tiền mặt",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment makes transactions faster and more convenient.",
+                    "example_vi": "Thanh toán không dùng tiền mặt giúp các giao dịch nhanh và thuận tiện hơn."
+                  },
+                  {
+                    "en": "transactions",
+                    "vi": "các giao dịch",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Customers can finish transactions in just a few seconds.",
+                    "example_vi": "Khách hàng có thể hoàn tất các giao dịch chỉ trong vài giây."
+                  },
+                  {
+                    "en": "bank card",
+                    "vi": "thẻ ngân hàng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "People can pay by bank card or mobile phone easily.",
+                    "example_vi": "Mọi người có thể thanh toán dễ dàng bằng thẻ ngân hàng hoặc điện thoại."
+                  },
+                  {
+                    "en": "prepare cash",
+                    "vi": "chuẩn bị tiền mặt",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Shoppers can pay without preparing cash in advance.",
+                    "example_vi": "Người mua sắm có thể thanh toán mà không cần chuẩn bị tiền mặt trước."
+                  },
+                  {
+                    "en": "receive change",
+                    "vi": "nhận tiền thừa",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Customers do not need to wait to receive change at the counter.",
+                    "example_vi": "Khách hàng không cần chờ nhận tiền thừa tại quầy thu ngân."
+                  },
+                  {
+                    "en": "scan a QR code",
+                    "vi": "quét mã QR",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Customers only need to scan a QR code to pay quickly.",
+                    "example_vi": "Khách hàng chỉ cần quét mã QR để thanh toán nhanh chóng."
+                  },
+                  {
+                    "en": "complete a transaction",
+                    "vi": "hoàn tất giao dịch",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People can use a bank card to complete a transaction in seconds.",
+                    "example_vi": "Mọi người có thể dùng thẻ ngân hàng để hoàn tất giao dịch trong vài giây."
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "This payment method saves time at supermarkets and convenience stores.",
+                    "example_vi": "Phương thức thanh toán này giúp tiết kiệm thời gian tại siêu thị và cửa hàng tiện lợi."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2",
+                "name": "LỢI ÍCH 02: CẢI THIỆN KHẢ NĂNG QUẢN LÝ TÀI CHÍNH",
+                "icon": "📊",
+                "badge": "Lợi ích 02",
+                "items": [
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment improves personal financial management.",
+                    "example_vi": "Thanh toán không tiền mặt giúp cải thiện quản lý tài chính cá nhân."
+                  },
+                  {
+                    "en": "banking applications",
+                    "vi": "ứng dụng ngân hàng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Banking applications often record transaction histories automatically.",
+                    "example_vi": "Các ứng dụng ngân hàng thường tự động lưu lại lịch sử giao dịch."
+                  },
+                  {
+                    "en": "transaction history",
+                    "vi": "lịch sử giao dịch",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Users can check their transaction history on their phones anytime.",
+                    "example_vi": "Người dùng có thể kiểm tra lịch sử giao dịch trên điện thoại bất cứ lúc nào."
+                  },
+                  {
+                    "en": "track expenses",
+                    "vi": "theo dõi chi tiêu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Digital records help people track their daily income and expenses.",
+                    "example_vi": "Dữ liệu số giúp mọi người theo dõi thu nhập và chi tiêu hằng ngày."
+                  },
+                  {
+                    "en": "daily income",
+                    "vi": "thu nhập hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Small shop owners can monitor their daily income through banking apps.",
+                    "example_vi": "Chủ cửa hàng nhỏ có thể theo dõi thu nhập hằng ngày qua ứng dụng ngân hàng."
+                  },
+                  {
+                    "en": "create a budget",
+                    "vi": "lập ngân sách",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Spending data helps people create a clear monthly budget.",
+                    "example_vi": "Dữ liệu chi tiêu giúp mọi người lập ngân sách hằng tháng rõ ràng."
+                  },
+                  {
+                    "en": "control spending",
+                    "vi": "kiểm soát chi tiêu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Reviewing previous transactions helps users control their spending better.",
+                    "example_vi": "Xem lại các giao dịch trước đó giúp người dùng kiểm soát chi tiêu tốt hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3",
+                "name": "LỢI ÍCH 03: GIẢM NGUY CƠ MẤT TIỀN",
+                "icon": "🛡️",
+                "badge": "Lợi ích 03",
+                "items": [
+                  {
+                    "en": "reduce the risk",
+                    "vi": "giảm nguy cơ",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment reduces the risk of losing money.",
+                    "example_vi": "Thanh toán không tiền mặt giúp giảm nguy cơ mất tiền."
+                  },
+                  {
+                    "en": "carry cash",
+                    "vi": "mang theo tiền mặt",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "People do not need to carry much cash when going out.",
+                    "example_vi": "Mọi người không cần mang theo nhiều tiền mặt khi ra ngoài."
+                  },
+                  {
+                    "en": "theft",
+                    "vi": "hành vi trộm cắp",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Using bank cards helps people avoid becoming victims of theft.",
+                    "example_vi": "Dùng thẻ ngân hàng giúp mọi người tránh trở thành nạn nhân của trộm cắp."
+                  },
+                  {
+                    "en": "bank account",
+                    "vi": "tài khoản ngân hàng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Users can keep their money safely in bank accounts.",
+                    "example_vi": "Người dùng có thể giữ tiền an toàn trong tài khoản ngân hàng."
+                  },
+                  {
+                    "en": "large amounts of cash",
+                    "vi": "số lượng tiền mặt lớn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Carrying large amounts of cash in public places can be unsafe.",
+                    "example_vi": "Mang theo số lượng tiền mặt lớn ở nơi công cộng có thể không an toàn."
+                  },
+                  {
+                    "en": "block a bank card",
+                    "vi": "khóa thẻ ngân hàng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Users can block a bank card immediately through their mobile app.",
+                    "example_vi": "Người dùng có thể khóa thẻ ngân hàng ngay lập tức qua ứng dụng di động."
+                  },
+                  {
+                    "en": "unusual activity",
+                    "vi": "hoạt động bất thường",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Customers should lock their accounts when they notice unusual activity.",
+                    "example_vi": "Khách hàng nên khóa tài khoản khi phát hiện hoạt động bất thường."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4",
+                "name": "LỢI ÍCH 04: MUA SẮM TRỰC TUYẾN DỄ DÀNG HƠN",
+                "icon": "🛒",
+                "badge": "Lợi ích 04",
+                "items": [
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment makes online shopping much easier.",
+                    "example_vi": "Thanh toán không tiền mặt giúp việc mua sắm trực tuyến dễ dàng hơn nhiều."
+                  },
+                  {
+                    "en": "consumers",
+                    "vi": "người tiêu dùng",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Consumers can pay for online goods directly from home.",
+                    "example_vi": "Người tiêu dùng có thể thanh toán hàng hóa trực tuyến ngay tại nhà."
+                  },
+                  {
+                    "en": "e-wallets",
+                    "vi": "ví điện tử",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Many shoppers prefer paying through banking apps or e-wallets.",
+                    "example_vi": "Nhiều người mua sắm thích thanh toán qua ứng dụng ngân hàng hoặc ví điện tử."
+                  },
+                  {
+                    "en": "pay directly",
+                    "vi": "thanh toán trực tiếp",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Buyers can pay directly on shopping platforms in seconds.",
+                    "example_vi": "Người mua có thể thanh toán trực tiếp trên các sàn mua sắm trong vài giây."
+                  },
+                  {
+                    "en": "visit stores",
+                    "vi": "đến cửa hàng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "People can buy daily items without visiting physical stores.",
+                    "example_vi": "Mọi người có thể mua đồ dùng hằng ngày mà không cần đến cửa hàng."
+                  },
+                  {
+                    "en": "make payments",
+                    "vi": "thực hiện thanh toán",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Users can shop and make payments at any time of the day.",
+                    "example_vi": "Người dùng có thể mua sắm và thực hiện thanh toán vào bất cứ lúc nào trong ngày."
+                  },
+                  {
+                    "en": "online ordering",
+                    "vi": "đặt hàng trực tuyến",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cashless methods make online ordering faster and more convenient.",
+                    "example_vi": "Phương thức không tiền mặt giúp việc đặt hàng trực tuyến nhanh và tiện lợi hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5",
+                "name": "LỢI ÍCH 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "icon": "📈",
+                "badge": "Lợi ích 05",
+                "items": [
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment supports national economic development.",
+                    "example_vi": "Thanh toán không tiền mặt góp phần thúc đẩy phát triển kinh tế quốc gia."
+                  },
+                  {
+                    "en": "businesses",
+                    "vi": "doanh nghiệp",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Digital payments help businesses complete transactions faster.",
+                    "example_vi": "Thanh toán số giúp các doanh nghiệp hoàn tất giao dịch nhanh hơn."
+                  },
+                  {
+                    "en": "serve customers",
+                    "vi": "phục vụ khách hàng",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Fast payment systems help shops serve customers more effectively.",
+                    "example_vi": "Hệ thống thanh toán nhanh giúp cửa hàng phục vụ khách hàng hiệu quả hơn."
+                  },
+                  {
+                    "en": "process transactions",
+                    "vi": "xử lý giao dịch",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Supermarkets can process more transactions in less time.",
+                    "example_vi": "Siêu thị có thể xử lý nhiều giao dịch hơn trong thời gian ngắn hơn."
+                  },
+                  {
+                    "en": "waiting time",
+                    "vi": "thời gian chờ đợi",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "QR code payments reduce customers' waiting time at checkout.",
+                    "example_vi": "Thanh toán mã QR giúp giảm thời gian chờ đợi của khách hàng tại quầy."
+                  },
+                  {
+                    "en": "payment technology",
+                    "vi": "công nghệ thanh toán",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Modern payment technology helps shops run smoothly.",
+                    "example_vi": "Công nghệ thanh toán hiện đại giúp cửa hàng vận hành trơn tru."
+                  },
+                  {
+                    "en": "digital transformation",
+                    "vi": "chuyển đổi số",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cashless systems encourage companies to adopt digital transformation.",
+                    "example_vi": "Hệ thống không tiền mặt khuyến khích các công ty áp dụng chuyển đổi số."
+                  },
+                  {
+                    "en": "business operations",
+                    "vi": "hoạt động kinh doanh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "New technology helps enterprises improve their business operations.",
+                    "example_vi": "Công nghệ mới giúp doanh nghiệp cải thiện hoạt động kinh doanh."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_1",
+                "name": "BẤT LỢI 01: PHỤ THUỘC NHIỀU VÀO CÔNG NGHỆ VÀ INTERNET",
+                "icon": "📡",
+                "badge": "Bất lợi 01",
+                "items": [
+                  {
+                    "en": "depend heavily on",
+                    "vi": "phụ thuộc nhiều vào",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment depends heavily on technology and Internet access.",
+                    "example_vi": "Thanh toán không tiền mặt phụ thuộc nhiều vào công nghệ và kết nối Internet."
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Without stable Internet access, mobile payments cannot be completed.",
+                    "example_vi": "Nếu không có kết nối Internet ổn định, thanh toán di động không thể hoàn tất."
+                  },
+                  {
+                    "en": "power outage",
+                    "vi": "sự cố mất điện",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "During a power outage, card machines at shops stop working.",
+                    "example_vi": "Khi xảy ra sự cố mất điện, máy quẹt thẻ tại cửa hàng sẽ ngừng hoạt động."
+                  },
+                  {
+                    "en": "banking systems",
+                    "vi": "hệ thống ngân hàng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "When banking systems have problems, people may fail to make payments.",
+                    "example_vi": "Khi hệ thống ngân hàng gặp sự cố, mọi người có thể không thanh toán được."
+                  },
+                  {
+                    "en": "technical problems",
+                    "vi": "sự cố kỹ thuật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Payment applications may stop working during technical problems.",
+                    "example_vi": "Các ứng dụng thanh toán có thể ngừng hoạt động khi xảy ra sự cố kỹ thuật."
+                  },
+                  {
+                    "en": "cause inconvenience",
+                    "vi": "gây bất tiện",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "System errors cause inconvenience for busy shoppers.",
+                    "example_vi": "Lỗi hệ thống gây bất tiện cho những người mua sắm bận rộn."
+                  },
+                  {
+                    "en": "as an alternative",
+                    "vi": "như một phương án thay thế",
+                    "type": "phr",
+                    "level": "B2",
+                    "example_en": "Problems become worse when customers do not carry cash as an alternative.",
+                    "example_vi": "Vấn đề trở nên tệ hơn khi khách hàng không mang tiền mặt như một phương án thay thế."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_2",
+                "name": "BẤT LỢI 02: TĂNG NGUY CƠ GIAN LẬN TRỰC TUYẾN VÀ TỘI PHẠM MẠNG",
+                "icon": "🚨",
+                "badge": "Bất lợi 02",
+                "items": [
+                  {
+                    "en": "online fraud",
+                    "vi": "gian lận trực tuyến",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment may increase the risk of online fraud.",
+                    "example_vi": "Thanh toán không tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến."
+                  },
+                  {
+                    "en": "cybercrime",
+                    "vi": "tội phạm mạng",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Users should learn basic safety rules to avoid cybercrime.",
+                    "example_vi": "Người dùng nên học các quy tắc an toàn cơ bản để tránh tội phạm mạng."
+                  },
+                  {
+                    "en": "cybercriminals",
+                    "vi": "tội phạm mạng (kẻ gian)",
+                    "type": "n",
+                    "level": "B1",
+                    "example_en": "Cybercriminals can use fake links to steal account information.",
+                    "example_vi": "Tội phạm mạng có thể dùng đường link giả mạo để đánh cắp thông tin tài khoản."
+                  },
+                  {
+                    "en": "fake links",
+                    "vi": "đường link giả mạo",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People should never click on fake links sent by strangers.",
+                    "example_vi": "Mọi người không bao giờ nên bấm vào các đường link giả mạo do người lạ gửi."
+                  },
+                  {
+                    "en": "steal account information",
+                    "vi": "đánh cắp thông tin tài khoản",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Scammers try to steal account information to take people's money.",
+                    "example_vi": "Kẻ lừa đảo cố gắng đánh cắp thông tin tài khoản để chiếm đoạt tiền của người dùng."
+                  },
+                  {
+                    "en": "phishing attacks",
+                    "vi": "các cuộc tấn công lừa đảo",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Some people become victims of phishing attacks through fake emails.",
+                    "example_vi": "Một số người trở thành nạn nhân của các cuộc tấn công lừa đảo qua email giả mạo."
+                  },
+                  {
+                    "en": "login details",
+                    "vi": "thông tin đăng nhập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Users must keep their login details and passwords strictly private.",
+                    "example_vi": "Người dùng phải giữ bí mật tuyệt đối thông tin đăng nhập và mật khẩu."
+                  },
+                  {
+                    "en": "unauthorized transactions",
+                    "vi": "giao dịch trái phép",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Criminals can access stolen accounts and make unauthorized transactions.",
+                    "example_vi": "Kẻ gian có thể truy cập tài khoản bị đánh cắp và thực hiện các giao dịch trái phép."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_3",
+                "name": "BẤT LỢI 03: GÂY KHÓ KHĂN CHO NGƯỜI CAO TUỔI",
+                "icon": "👵",
+                "badge": "Bất lợi 03",
+                "items": [
+                  {
+                    "en": "elderly people",
+                    "vi": "người cao tuổi",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment may create difficulties for elderly people.",
+                    "example_vi": "Thanh toán không tiền mặt có thể gây khó khăn cho người cao tuổi."
+                  },
+                  {
+                    "en": "be familiar with",
+                    "vi": "quen thuộc với",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Some elderly people are not familiar with smartphones and banking apps.",
+                    "example_vi": "Một số người cao tuổi không quen sử dụng điện thoại thông minh và ứng dụng ngân hàng."
+                  },
+                  {
+                    "en": "smartphones",
+                    "vi": "điện thoại thông minh",
+                    "type": "n",
+                    "level": "B1",
+                    "example_en": "Many senior citizens still prefer cash over smartphones for daily shopping.",
+                    "example_vi": "Nhiều người lớn tuổi vẫn thích dùng tiền mặt hơn điện thoại thông minh khi đi chợ."
+                  },
+                  {
+                    "en": "download applications",
+                    "vi": "tải ứng dụng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Older users may have difficulty downloading applications on their phones.",
+                    "example_vi": "Người dùng lớn tuổi có thể gặp khó khăn khi tải ứng dụng về điện thoại."
+                  },
+                  {
+                    "en": "log into an account",
+                    "vi": "đăng nhập tài khoản",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Remembering passwords to log into an account can be hard for seniors.",
+                    "example_vi": "Ghi nhớ mật khẩu để đăng nhập tài khoản có thể khó khăn với người cao tuổi."
+                  },
+                  {
+                    "en": "ask for help",
+                    "vi": "nhờ giúp đỡ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Technology barriers may force elderly people to ask others for help.",
+                    "example_vi": "Rào cản công nghệ có thể buộc người cao tuổi phải nhờ người khác giúp đỡ."
+                  },
+                  {
+                    "en": "independence",
+                    "vi": "tính độc lập, tự chủ",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Relying on family members for payments can reduce seniors' independence.",
+                    "example_vi": "Phụ thuộc vào người thân khi thanh toán có thể làm giảm tính tự chủ của người cao tuổi."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_4",
+                "name": "BẤT LỢI 04: DẪN ĐẾN TÌNH TRẠNG CHI TIÊU QUÁ MỨC",
+                "icon": "💸",
+                "badge": "Bất lợi 04",
+                "items": [
+                  {
+                    "en": "overspending",
+                    "vi": "chi tiêu quá mức",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment can easily lead to overspending.",
+                    "example_vi": "Thanh toán không dùng tiền mặt có thể dễ dẫn đến chi tiêu quá mức."
+                  },
+                  {
+                    "en": "without proper control",
+                    "vi": "không có sự kiểm soát phù hợp",
+                    "type": "phr",
+                    "level": "B1",
+                    "example_en": "Without seeing physical cash, people may shop without proper control.",
+                    "example_vi": "Không nhìn thấy tiền mặt trực tiếp, mọi người có thể mua sắm thiếu kiểm soát."
+                  },
+                  {
+                    "en": "a few taps",
+                    "vi": "một vài thao tác chạm",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Paying with just a few taps on a phone feels effortless.",
+                    "example_vi": "Thanh toán chỉ với một vài thao tác chạm trên điện thoại tạo cảm giác rất dễ dàng."
+                  },
+                  {
+                    "en": "buy things impulsively",
+                    "vi": "mua sắm bốc đồng",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Easy mobile checkout makes people buy things impulsively.",
+                    "example_vi": "Thanh toán di động quá dễ dàng khiến mọi người mua sắm bốc đồng."
+                  },
+                  {
+                    "en": "exceed one's budget",
+                    "vi": "vượt quá ngân sách",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Careless card users may exceed their monthly budget quickly.",
+                    "example_vi": "Người dùng thẻ thiếu cẩn trọng có thể nhanh chóng vượt quá ngân sách hằng tháng."
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Frequent online spending makes it difficult for people to save money.",
+                    "example_vi": "Chi tiêu trực tuyến thường xuyên khiến mọi người khó tiết kiệm tiền."
+                  }
+                ]
+              },
+              {
+                "id": "disadv_5",
+                "name": "BẤT LỢI 05: KHIẾN THÔNG TIN CÁ NHÂN GẶP RỦI RO",
+                "icon": "🔐",
+                "badge": "Bất lợi 05",
+                "items": [
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cashless payment may put people's personal information at risk.",
+                    "example_vi": "Thanh toán không tiền mặt có thể đặt thông tin cá nhân vào tình trạng rủi ro."
+                  },
+                  {
+                    "en": "put something at risk",
+                    "vi": "đặt điều gì vào tình trạng rủi ro",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Weak app security can put users' financial details at risk.",
+                    "example_vi": "Bảo mật ứng dụng yếu có thể đặt thông tin tài chính của người dùng vào rủi ro."
+                  },
+                  {
+                    "en": "transaction data",
+                    "vi": "dữ liệu giao dịch",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Payment applications often store personal details and transaction data.",
+                    "example_vi": "Các ứng dụng thanh toán thường lưu trữ thông tin cá nhân và dữ liệu giao dịch."
+                  },
+                  {
+                    "en": "information leaks",
+                    "vi": "rò rỉ thông tin",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Online payment users may face the risk of information leaks.",
+                    "example_vi": "Người dùng thanh toán trực tuyến có thể đối mặt với nguy cơ rò rỉ thông tin."
+                  },
+                  {
+                    "en": "payment service providers",
+                    "vi": "nhà cung cấp dịch vụ thanh toán",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Payment service providers may collect information about shopping habits.",
+                    "example_vi": "Các nhà cung cấp dịch vụ thanh toán có thể thu thập thông tin về thói quen mua sắm."
+                  },
+                  {
+                    "en": "spending habits",
+                    "vi": "thói quen chi tiêu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Digital apps can record customers' daily shopping and spending habits.",
+                    "example_vi": "Ứng dụng số có thể ghi lại thói quen mua sắm và chi tiêu hằng ngày của khách hàng."
+                  },
+                  {
+                    "en": "security systems",
+                    "vi": "hệ thống bảo mật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Banks need strong security systems to protect customer data.",
+                    "example_vi": "Các ngân hàng cần hệ thống bảo mật mạnh để bảo vệ dữ liệu khách hàng."
+                  },
+                  {
+                    "en": "misuse personal data",
+                    "vi": "sử dụng sai mục đích dữ liệu cá nhân",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Without strong protection, criminals may steal or misuse personal data.",
+                    "example_vi": "Nếu không có biện pháp bảo vệ mạnh, kẻ xấu có thể đánh cắp hoặc sử dụng sai mục đích dữ liệu cá nhân."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>cashless payment</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, cashless payment has several advantages.</strong> One major benefit is that <strong><em>cashless payment makes transactions faster and more convenient</em></strong>. People can pay by bank card or mobile phone without preparing cash or waiting for change at shops and restaurants. Another positive aspect is that <strong><em>cashless payment improves financial management</em></strong>. Banking applications often record transaction histories, so people can easily track their daily income and expenses. A further good point is that <strong><em>cashless payment reduces the risk of losing money</em></strong>. People do not need to carry much cash when going out, so they can reduce the risk of losing money or becoming victims of theft.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>cashless payment depends heavily on technology and Internet access</em></strong>. When the Internet connection fails, the power goes out, or banking systems have problems, people may not be able to make payments. Another negative aspect is that <strong><em>cashless payment may increase the risk of online fraud and cybercrime</em></strong>. Cybercriminals can use fake links or steal account information to take people’s money. A further problem is that <strong><em>cashless payment may create difficulties for elderly people</em></strong>. Some elderly people are not familiar with smartphones and banking applications, so they may find it difficult to make payments in daily life.\n\nIn conclusion, <strong>cashless payment</strong> has both advantages and disadvantages. These points show that it has different effects on people’s lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>thanh toán không dùng tiền mặt</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù hình thức này có một số lợi ích, nhưng cũng tồn tại những hạn chế nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, thanh toán không dùng tiền mặt có nhiều lợi ích.</strong> Một lợi ích lớn là <strong><em>thanh toán không dùng tiền mặt giúp các giao dịch diễn ra nhanh chóng và thuận tiện hơn</em></strong>. Mọi người có thể thanh toán bằng thẻ ngân hàng hoặc điện thoại di động mà không cần chuẩn bị tiền mặt hay chờ nhận tiền thừa tại các cửa hàng và nhà hàng. Một khía cạnh tích cực khác là <strong><em>thanh toán không dùng tiền mặt giúp cải thiện khả năng quản lý tài chính</em></strong>. Các ứng dụng ngân hàng thường lưu lại lịch sử giao dịch, vì vậy mọi người có thể dễ dàng theo dõi thu nhập và chi tiêu hằng ngày. Một điểm tốt nữa là <strong><em>thanh toán không dùng tiền mặt giúp giảm nguy cơ mất tiền</em></strong>. Mọi người không cần mang theo nhiều tiền mặt khi ra ngoài, do đó họ có thể giảm nguy cơ mất tiền hoặc trở thành nạn nhân của trộm cắp.\n\n<strong>Mặt khác, cũng tồn tại một số bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>thanh toán không dùng tiền mặt phụ thuộc nhiều vào công nghệ và kết nối Internet</em></strong>. Khi kết nối Internet gặp trục trặc, mất điện hoặc hệ thống ngân hàng gặp sự cố, mọi người có thể không thực hiện được việc thanh toán. Một khía cạnh tiêu cực khác là <strong><em>thanh toán không dùng tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến và tội phạm mạng</em></strong>. Tội phạm mạng có thể sử dụng các đường link giả mạo hoặc đánh cắp thông tin tài khoản để chiếm đoạt tiền của người dùng. Một vấn đề nữa là <strong><em>thanh toán không dùng tiền mặt có thể gây khó khăn cho người cao tuổi</em></strong>. Một số người cao tuổi không quen sử dụng điện thoại thông minh và ứng dụng ngân hàng, vì vậy họ có thể gặp khó khăn khi thanh toán trong cuộc sống hằng ngày.\n\nTóm lại, <strong>thanh toán không dùng tiền mặt</strong> có cả lợi ích và bất lợi. Những điểm này cho thấy nó có những tác động khác nhau đến cuộc sống của con người. Vì vậy, điều quan trọng là phải cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>cashless payment</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, cashless payment offers several advantages.</strong> One major benefit is that <strong><em>cashless payment makes transactions faster and more convenient</em></strong>. Customers only need to scan a QR code or use a bank card to complete a transaction in seconds. As a result, this method saves time, especially at supermarkets, restaurants, and convenience stores. Another positive aspect is that <strong><em>cashless payment improves financial management</em></strong>. Users can check their spending and review previous transactions easily on mobile banking apps. Consequently, this information helps them create budgets and control their spending better. A further advantage to consider is that <strong><em>cashless payment reduces the risk of losing money</em></strong>. Users can keep their money safely in bank accounts instead of carrying large amounts of cash. Moreover, they can block their cards or accounts immediately when they notice unusual activity.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>cashless payment depends heavily on technology and Internet access</em></strong>. Payment applications may stop working during technical problems or power outages. Therefore, this causes inconvenience for customers, especially when they do not carry cash as an alternative. Another negative aspect is that <strong><em>cashless payment may increase the risk of online fraud and cybercrime</em></strong>. Some people may become victims of phishing attacks through fake messages or emails. If login details are stolen, criminals can access accounts and make unauthorized transactions. A further concern is that <strong><em>cashless payment may create difficulties for elderly people</em></strong>. They may have difficulty downloading applications, logging into accounts, or scanning QR codes. As a result, this may force them to ask others for help and reduce their independence in daily life.\n\nIn conclusion, <strong>cashless payment</strong> has both positive and negative aspects in modern life. While it offers clear benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>thanh toán không dùng tiền mặt</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù hình thức này mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ xem xét cả những lợi ích và bất lợi của nó.</strong>\n\n<strong>Một mặt, thanh toán không dùng tiền mặt mang lại nhiều lợi ích.</strong> Một lợi ích lớn là <strong><em>thanh toán không dùng tiền mặt giúp các giao dịch diễn ra nhanh chóng và thuận tiện hơn</em></strong>. Khách hàng chỉ cần quét mã QR hoặc sử dụng thẻ ngân hàng để hoàn tất giao dịch trong vài giây. Nhờ đó, phương thức này giúp tiết kiệm thời gian, đặc biệt tại siêu thị, nhà hàng và cửa hàng tiện lợi. Một khía cạnh tích cực khác là <strong><em>thanh toán không dùng tiền mặt giúp cải thiện khả năng quản lý tài chính</em></strong>. Người dùng có thể kiểm tra chi tiêu và xem lại các giao dịch trước đó dễ dàng trên ứng dụng ngân hàng di động. Do đó, những thông tin này giúp họ lập ngân sách và kiểm soát chi tiêu tốt hơn. Một lợi thế nữa cần cân nhắc là <strong><em>thanh toán không dùng tiền mặt giúp giảm nguy cơ mất tiền</em></strong>. Người dùng có thể cất giữ tiền an toàn trong tài khoản ngân hàng thay vì mang theo số lượng tiền mặt lớn. Hơn nữa, họ có thể khóa thẻ hoặc tài khoản ngay lập tức khi phát hiện hoạt động bất thường.\n\n<strong>Mặt khác, cũng có một số bất lợi cần xem xét.</strong> Một bất lợi có thể xảy ra là <strong><em>thanh toán không dùng tiền mặt phụ thuộc nhiều vào công nghệ và kết nối Internet</em></strong>. Các ứng dụng thanh toán có thể ngừng hoạt động khi xảy ra sự cố kỹ thuật hoặc mất điện. Vì vậy, điều này gây bất tiện cho khách hàng, đặc biệt khi họ không mang theo tiền mặt như một phương án thay thế. Một khía cạnh tiêu cực khác là <strong><em>thanh toán không dùng tiền mặt có thể làm tăng nguy cơ gian lận trực tuyến và tội phạm mạng</em></strong>. Một số người có thể trở thành nạn nhân của các cuộc tấn công lừa đảo qua tin nhắn hoặc email giả mạo. Nếu thông tin đăng nhập bị đánh cắp, kẻ gian có thể truy cập tài khoản và thực hiện giao dịch trái phép. Một mối lo ngại nữa là <strong><em>thanh toán không dùng tiền mặt có thể gây khó khăn cho người cao tuổi</em></strong>. Họ có thể gặp khó khăn khi tải ứng dụng, đăng nhập tài khoản hoặc quét mã QR. Kết quả là điều này có thể buộc họ phải nhờ người khác giúp đỡ và làm giảm tính tự chủ trong cuộc sống hằng ngày.\n\nTóm lại, <strong>thanh toán không dùng tiền mặt</strong> có cả mặt tích cực và tiêu cực trong cuộc sống hiện đại. Dù mang lại nhiều lợi ích rõ rệt, các hạn chế tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Điện tử Chính phủ",
+                "title": "Thanh toán không dùng tiền mặt tại Việt Nam tăng trưởng mạnh mẽ",
+                "summary": "Cập nhật xu hướng thanh toán qua mã QR, ngân hàng số, ví điện tử và các giải pháp đảm bảo an toàn, phòng chống lừa đảo trực tuyến tại Việt Nam.",
+                "url": "https://baochinhphu.vn/thanh-toan-khong-dung-tien-mat-tang-truong-manh-me-102240614110824521.htm"
+              },
+              {
+                "source": "VnExpress",
+                "title": "Lợi ích và rủi ro an ninh mạng khi thanh toán không tiền mặt",
+                "summary": "Phân tích ưu điểm về tốc độ, quản lý chi tiêu cá nhân cùng các cảnh báo về tấn công lừa đảo phishing, rò rỉ dữ liệu và hỗ trợ người cao tuổi tiếp cận ngân hàng số.",
+                "url": "https://vnexpress.net/chu-de/thanh-toan-khong-tien-mat-3328"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Bank",
+                "title": "Digital Payments and Financial Inclusion",
+                "summary": "Explores how digital and cashless payments improve transaction speed, support small businesses, enhance financial management, and require strong consumer protection.",
+                "url": "https://www.worldbank.org/en/topic/financialinclusion"
+              },
+              {
+                "source": "BBC News",
+                "title": "Going cashless: The benefits and challenges of digital money",
+                "summary": "Discusses the convenience and safety of cashless transactions alongside concerns over technical outages, online scams, overspending, and digital exclusion for elderly citizens.",
+                "url": "https://www.bbc.com/news/business"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 42,
