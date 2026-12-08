@@ -178041,7 +178041,2709 @@ const ESSAY_DATA = [
         "tags": "[Measures / Solutions]",
         "context": "Biodiversity plays a vital role in maintaining ecological balance and supporting life on Earth. A rich variety of plants, animals, and ecosystems contributes to food security, environmental sustainability, and economic development. However, biodiversity is increasingly threatened by human activities such as deforestation, pollution, urbanization, and climate change. As a result, maintaining biodiversity has become a major concern for governments, environmental organizations, and communities around the world.",
         "prompt": "Write an essay to an educated reader to suggest possible measures for maintaining biodiversity. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Đa dạng sinh học đóng vai trò thiết yếu trong việc duy trì cân bằng sinh thái và nuôi dưỡng sự sống trên Trái Đất. Sự phong phú của các loài thực vật, động vật và hệ sinh thái góp phần đảm bảo an ninh lương thực, phát triển bền vững về môi trường và tăng trưởng kinh tế. Tuy nhiên, đa dạng sinh học đang ngày càng bị đe dọa bởi các hoạt động của con người như phá rừng, ô nhiễm, đô thị hóa và biến đổi khí hậu. Do đó, việc duy trì đa dạng sinh học đã trở thành mối quan tâm hàng đầu của các chính phủ, tổ chức môi trường và cộng đồng trên toàn thế giới.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để đề xuất các biện pháp khả thi nhằm duy trì đa dạng sinh học. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "maintaining biodiversity / conserving biological diversity",
+            "vi": "duy trì đa dạng sinh học / bảo tồn sự đa dạng sinh học"
+          },
+          {
+            "en": "protecting wildlife and natural ecosystems",
+            "vi": "bảo vệ động vật hoang dã và các hệ sinh thái tự nhiên"
+          },
+          {
+            "en": "possible measures / practical solutions / effective actions",
+            "vi": "các biện pháp khả thi / giải pháp thiết thực / hành động hiệu quả"
+          },
+          {
+            "en": "strengthening wildlife protection laws / enforcing strict regulations",
+            "vi": "tăng cường luật bảo vệ động vật hoang dã / thực thi các quy định nghiêm ngặt"
+          },
+          {
+            "en": "establishing nature reserves and national parks / creating protected areas",
+            "vi": "thành lập khu bảo tồn thiên nhiên và vườn quốc gia / tạo các khu vực được bảo vệ"
+          },
+          {
+            "en": "promoting reforestation and habitat restoration / restoring damaged forests",
+            "vi": "đẩy mạnh trồng lại rừng và phục hồi môi trường sống / phục hồi rừng bị tàn phá"
+          },
+          {
+            "en": "raising public awareness of biodiversity conservation / encouraging eco-friendly habits",
+            "vi": "nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học / khuyến khích thói quen thân thiện với môi trường"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "mindmap_img_en": "",
+          "ideas_b1": {
+            "solutions": [
+              {
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG LUẬT PHÁP VÀ QUY ĐỊNH BẢO VỆ ĐỘNG VẬT HOANG DÃ",
+                "point_vi": "Chính phủ nên tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã.",
+                "point_en": "Governments should strengthen laws and regulations on wildlife protection.",
+                "point_collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt động vật trái phép. Các cơ quan chức năng cần kiểm soát hoạt động buôn bán động vật hoang dã. Những quy định nghiêm ngặt có thể ngăn chặn tình trạng săn bắt và khai thác động vật quá mức.",
+                "evidence_en": "Governments should impose strict penalties for illegal hunting. Authorities should control wildlife trading. Strict regulations can prevent excessive hunting and exploitation of animals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    },
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "authorities",
+                      "vi": "các cơ quan chức năng"
+                    },
+                    {
+                      "en": "control wildlife trading",
+                      "vi": "kiểm soát buôn bán động vật hoang dã"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định nghiêm ngặt"
+                    },
+                    {
+                      "en": "excessive hunting",
+                      "vi": "săn bắt quá mức"
+                    },
+                    {
+                      "en": "exploitation of animals",
+                      "vi": "khai thác động vật"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "authorities",
+                    "vi": "các cơ quan chức năng"
+                  },
+                  {
+                    "en": "control wildlife trading",
+                    "vi": "kiểm soát buôn bán động vật hoang dã"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định nghiêm ngặt"
+                  },
+                  {
+                    "en": "excessive hunting",
+                    "vi": "săn bắt quá mức"
+                  },
+                  {
+                    "en": "exploitation of animals",
+                    "vi": "khai thác động vật"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THÀNH LẬP THÊM KHU BẢO TỒN THIÊN NHIÊN VÀ VƯỜN QUỐC GIA",
+                "point_vi": "Chính phủ và cộng đồng nên thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia.",
+                "point_en": "Governments and communities should establish more nature reserves and national parks.",
+                "point_collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  }
+                ],
+                "evidence_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho nhiều loài động thực vật. Những khu vực này giúp hạn chế hoạt động săn bắt và khai thác tài nguyên trái phép. Việc bảo vệ các hệ sinh thái tự nhiên giúp duy trì sự đa dạng của các loài sinh vật.",
+                "evidence_en": "Nature reserves provide safe habitats for many plant and animal species. These areas help limit illegal hunting and resource exploitation. Protecting natural ecosystems helps maintain species diversity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nature reserves",
+                      "vi": "các khu bảo tồn thiên nhiên"
+                    },
+                    {
+                      "en": "safe habitats",
+                      "vi": "môi trường sống an toàn"
+                    },
+                    {
+                      "en": "plant and animal species",
+                      "vi": "các loài động thực vật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    },
+                    {
+                      "en": "resource exploitation",
+                      "vi": "khai thác tài nguyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural ecosystems",
+                      "vi": "các hệ sinh thái tự nhiên"
+                    },
+                    {
+                      "en": "maintain species diversity",
+                      "vi": "duy trì sự đa dạng của các loài"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "nature reserves",
+                    "vi": "các khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "safe habitats",
+                    "vi": "môi trường sống an toàn"
+                  },
+                  {
+                    "en": "plant and animal species",
+                    "vi": "các loài động thực vật"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "resource exploitation",
+                    "vi": "khai thác tài nguyên"
+                  },
+                  {
+                    "en": "natural ecosystems",
+                    "vi": "các hệ sinh thái tự nhiên"
+                  },
+                  {
+                    "en": "maintain species diversity",
+                    "vi": "duy trì sự đa dạng của các loài"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG LẠI RỪNG VÀ PHỤC HỒI MÔI TRƯỜNG SỐNG TỰ NHIÊN",
+                "point_vi": "Chính phủ và các tổ chức nên đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên.",
+                "point_en": "Governments and organizations should promote reforestation and habitat restoration.",
+                "point_collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  }
+                ],
+                "evidence_vi": "Trồng cây giúp tạo thêm môi trường sống cho nhiều loài động thực vật. Rừng cung cấp thức ăn và nơi trú ẩn cho nhiều loài động vật. Phục hồi những khu rừng bị tàn phá giúp hạn chế tình trạng suy giảm đa dạng sinh học.",
+                "evidence_en": "Planting trees helps create more habitats for many plant and animal species. Forests provide food and shelter for many animal species. Restoring damaged forests helps reduce biodiversity loss.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plant trees",
+                      "vi": "trồng cây"
+                    },
+                    {
+                      "en": "create more habitats",
+                      "vi": "tạo thêm môi trường sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide food and shelter",
+                      "vi": "cung cấp thức ăn và nơi trú ẩn"
+                    },
+                    {
+                      "en": "animal species",
+                      "vi": "các loài động vật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "damaged forests",
+                      "vi": "những khu rừng bị tàn phá"
+                    },
+                    {
+                      "en": "reduce biodiversity loss",
+                      "vi": "hạn chế suy giảm đa dạng sinh học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  },
+                  {
+                    "en": "plant trees",
+                    "vi": "trồng cây"
+                  },
+                  {
+                    "en": "create more habitats",
+                    "vi": "tạo thêm môi trường sống"
+                  },
+                  {
+                    "en": "provide food and shelter",
+                    "vi": "cung cấp thức ăn và nơi trú ẩn"
+                  },
+                  {
+                    "en": "animal species",
+                    "vi": "các loài động vật"
+                  },
+                  {
+                    "en": "damaged forests",
+                    "vi": "những khu rừng bị tàn phá"
+                  },
+                  {
+                    "en": "reduce biodiversity loss",
+                    "vi": "hạn chế suy giảm đa dạng sinh học"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG",
+                "point_vi": "Chính phủ và doanh nghiệp nên giảm thiểu ô nhiễm môi trường.",
+                "point_en": "Governments and businesses should reduce environmental pollution.",
+                "point_collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_vi": "Các nhà máy cần xử lý nước thải và khí thải trước khi thải ra môi trường. Người dân nên hạn chế sử dụng các sản phẩm nhựa dùng một lần. Những biện pháp này giúp bảo vệ nguồn nước, đất và môi trường sống của các loài sinh vật.",
+                "evidence_en": "Factories should treat wastewater and exhaust gases before releasing them into the environment. People should reduce the use of single-use plastic products. These measures help protect water, soil, and the habitats of living organisms.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "treat wastewater",
+                      "vi": "xử lý nước thải"
+                    },
+                    {
+                      "en": "exhaust gases",
+                      "vi": "khí thải"
+                    },
+                    {
+                      "en": "release into the environment",
+                      "vi": "thải ra môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "single-use plastic products",
+                      "vi": "sản phẩm nhựa dùng một lần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protect water and soil",
+                      "vi": "bảo vệ nguồn nước và đất"
+                    },
+                    {
+                      "en": "living organisms",
+                      "vi": "các loài sinh vật"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "treat wastewater",
+                    "vi": "xử lý nước thải"
+                  },
+                  {
+                    "en": "exhaust gases",
+                    "vi": "khí thải"
+                  },
+                  {
+                    "en": "release into the environment",
+                    "vi": "thải ra môi trường"
+                  },
+                  {
+                    "en": "single-use plastic products",
+                    "vi": "sản phẩm nhựa dùng một lần"
+                  },
+                  {
+                    "en": "protect water and soil",
+                    "vi": "bảo vệ nguồn nước và đất"
+                  },
+                  {
+                    "en": "living organisms",
+                    "vi": "các loài sinh vật"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VỀ BẢO TỒN ĐA DẠNG SINH HỌC",
+                "point_vi": "Các trường học và tổ chức môi trường nên nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học.",
+                "point_en": "Schools and environmental organizations should raise public awareness of biodiversity conservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  }
+                ],
+                "evidence_vi": "Các trường học nên tổ chức những buổi học và hoạt động ngoại khóa về bảo vệ môi trường. Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông về tầm quan trọng của đa dạng sinh học. Những hoạt động này giúp mọi người hình thành thói quen sống thân thiện với thiên nhiên.",
+                "evidence_en": "Schools should organize lessons and outdoor activities about environmental protection. Environmental organizations can organize media campaigns about the importance of biodiversity. These activities help people develop environmentally friendly habits.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor activities",
+                      "vi": "hoạt động ngoại khóa / ngoài trời"
+                    },
+                    {
+                      "en": "environmental protection",
+                      "vi": "bảo vệ môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "media campaigns",
+                      "vi": "chiến dịch truyền thông"
+                    },
+                    {
+                      "en": "importance of biodiversity",
+                      "vi": "tầm quan trọng của đa dạng sinh học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmentally friendly habits",
+                      "vi": "thói quen thân thiện với môi trường"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "hoạt động ngoại khóa / ngoài trời"
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường"
+                  },
+                  {
+                    "en": "media campaigns",
+                    "vi": "chiến dịch truyền thông"
+                  },
+                  {
+                    "en": "importance of biodiversity",
+                    "vi": "tầm quan trọng của đa dạng sinh học"
+                  },
+                  {
+                    "en": "environmentally friendly habits",
+                    "vi": "thói quen thân thiện với môi trường"
+                  }
+                ]
+              }
+            ],
+            "benefits": [
+              {
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG LUẬT PHÁP VÀ QUY ĐỊNH BẢO VỆ ĐỘNG VẬT HOANG DÃ",
+                "point_vi": "Chính phủ nên tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã.",
+                "point_en": "Governments should strengthen laws and regulations on wildlife protection.",
+                "point_collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt động vật trái phép. Các cơ quan chức năng cần kiểm soát hoạt động buôn bán động vật hoang dã. Những quy định nghiêm ngặt có thể ngăn chặn tình trạng săn bắt và khai thác động vật quá mức.",
+                "evidence_en": "Governments should impose strict penalties for illegal hunting. Authorities should control wildlife trading. Strict regulations can prevent excessive hunting and exploitation of animals.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    },
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "authorities",
+                      "vi": "các cơ quan chức năng"
+                    },
+                    {
+                      "en": "control wildlife trading",
+                      "vi": "kiểm soát buôn bán động vật hoang dã"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định nghiêm ngặt"
+                    },
+                    {
+                      "en": "excessive hunting",
+                      "vi": "săn bắt quá mức"
+                    },
+                    {
+                      "en": "exploitation of animals",
+                      "vi": "khai thác động vật"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "authorities",
+                    "vi": "các cơ quan chức năng"
+                  },
+                  {
+                    "en": "control wildlife trading",
+                    "vi": "kiểm soát buôn bán động vật hoang dã"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định nghiêm ngặt"
+                  },
+                  {
+                    "en": "excessive hunting",
+                    "vi": "săn bắt quá mức"
+                  },
+                  {
+                    "en": "exploitation of animals",
+                    "vi": "khai thác động vật"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THÀNH LẬP THÊM KHU BẢO TỒN THIÊN NHIÊN VÀ VƯỜN QUỐC GIA",
+                "point_vi": "Chính phủ và cộng đồng nên thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia.",
+                "point_en": "Governments and communities should establish more nature reserves and national parks.",
+                "point_collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  }
+                ],
+                "evidence_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho nhiều loài động thực vật. Những khu vực này giúp hạn chế hoạt động săn bắt và khai thác tài nguyên trái phép. Việc bảo vệ các hệ sinh thái tự nhiên giúp duy trì sự đa dạng của các loài sinh vật.",
+                "evidence_en": "Nature reserves provide safe habitats for many plant and animal species. These areas help limit illegal hunting and resource exploitation. Protecting natural ecosystems helps maintain species diversity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nature reserves",
+                      "vi": "các khu bảo tồn thiên nhiên"
+                    },
+                    {
+                      "en": "safe habitats",
+                      "vi": "môi trường sống an toàn"
+                    },
+                    {
+                      "en": "plant and animal species",
+                      "vi": "các loài động thực vật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    },
+                    {
+                      "en": "resource exploitation",
+                      "vi": "khai thác tài nguyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural ecosystems",
+                      "vi": "các hệ sinh thái tự nhiên"
+                    },
+                    {
+                      "en": "maintain species diversity",
+                      "vi": "duy trì sự đa dạng của các loài"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "nature reserves",
+                    "vi": "các khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "safe habitats",
+                    "vi": "môi trường sống an toàn"
+                  },
+                  {
+                    "en": "plant and animal species",
+                    "vi": "các loài động thực vật"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "resource exploitation",
+                    "vi": "khai thác tài nguyên"
+                  },
+                  {
+                    "en": "natural ecosystems",
+                    "vi": "các hệ sinh thái tự nhiên"
+                  },
+                  {
+                    "en": "maintain species diversity",
+                    "vi": "duy trì sự đa dạng của các loài"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG LẠI RỪNG VÀ PHỤC HỒI MÔI TRƯỜNG SỐNG TỰ NHIÊN",
+                "point_vi": "Chính phủ và các tổ chức nên đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên.",
+                "point_en": "Governments and organizations should promote reforestation and habitat restoration.",
+                "point_collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  }
+                ],
+                "evidence_vi": "Trồng cây giúp tạo thêm môi trường sống cho nhiều loài động thực vật. Rừng cung cấp thức ăn và nơi trú ẩn cho nhiều loài động vật. Phục hồi những khu rừng bị tàn phá giúp hạn chế tình trạng suy giảm đa dạng sinh học.",
+                "evidence_en": "Planting trees helps create more habitats for many plant and animal species. Forests provide food and shelter for many animal species. Restoring damaged forests helps reduce biodiversity loss.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plant trees",
+                      "vi": "trồng cây"
+                    },
+                    {
+                      "en": "create more habitats",
+                      "vi": "tạo thêm môi trường sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide food and shelter",
+                      "vi": "cung cấp thức ăn và nơi trú ẩn"
+                    },
+                    {
+                      "en": "animal species",
+                      "vi": "các loài động vật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "damaged forests",
+                      "vi": "những khu rừng bị tàn phá"
+                    },
+                    {
+                      "en": "reduce biodiversity loss",
+                      "vi": "hạn chế suy giảm đa dạng sinh học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  },
+                  {
+                    "en": "plant trees",
+                    "vi": "trồng cây"
+                  },
+                  {
+                    "en": "create more habitats",
+                    "vi": "tạo thêm môi trường sống"
+                  },
+                  {
+                    "en": "provide food and shelter",
+                    "vi": "cung cấp thức ăn và nơi trú ẩn"
+                  },
+                  {
+                    "en": "animal species",
+                    "vi": "các loài động vật"
+                  },
+                  {
+                    "en": "damaged forests",
+                    "vi": "những khu rừng bị tàn phá"
+                  },
+                  {
+                    "en": "reduce biodiversity loss",
+                    "vi": "hạn chế suy giảm đa dạng sinh học"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG",
+                "point_vi": "Chính phủ và doanh nghiệp nên giảm thiểu ô nhiễm môi trường.",
+                "point_en": "Governments and businesses should reduce environmental pollution.",
+                "point_collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_vi": "Các nhà máy cần xử lý nước thải và khí thải trước khi thải ra môi trường. Người dân nên hạn chế sử dụng các sản phẩm nhựa dùng một lần. Những biện pháp này giúp bảo vệ nguồn nước, đất và môi trường sống của các loài sinh vật.",
+                "evidence_en": "Factories should treat wastewater and exhaust gases before releasing them into the environment. People should reduce the use of single-use plastic products. These measures help protect water, soil, and the habitats of living organisms.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "treat wastewater",
+                      "vi": "xử lý nước thải"
+                    },
+                    {
+                      "en": "exhaust gases",
+                      "vi": "khí thải"
+                    },
+                    {
+                      "en": "release into the environment",
+                      "vi": "thải ra môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "single-use plastic products",
+                      "vi": "sản phẩm nhựa dùng một lần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protect water and soil",
+                      "vi": "bảo vệ nguồn nước và đất"
+                    },
+                    {
+                      "en": "living organisms",
+                      "vi": "các loài sinh vật"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "treat wastewater",
+                    "vi": "xử lý nước thải"
+                  },
+                  {
+                    "en": "exhaust gases",
+                    "vi": "khí thải"
+                  },
+                  {
+                    "en": "release into the environment",
+                    "vi": "thải ra môi trường"
+                  },
+                  {
+                    "en": "single-use plastic products",
+                    "vi": "sản phẩm nhựa dùng một lần"
+                  },
+                  {
+                    "en": "protect water and soil",
+                    "vi": "bảo vệ nguồn nước và đất"
+                  },
+                  {
+                    "en": "living organisms",
+                    "vi": "các loài sinh vật"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VỀ BẢO TỒN ĐA DẠNG SINH HỌC",
+                "point_vi": "Các trường học và tổ chức môi trường nên nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học.",
+                "point_en": "Schools and environmental organizations should raise public awareness of biodiversity conservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  }
+                ],
+                "evidence_vi": "Các trường học nên tổ chức những buổi học và hoạt động ngoại khóa về bảo vệ môi trường. Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông về tầm quan trọng của đa dạng sinh học. Những hoạt động này giúp mọi người hình thành thói quen sống thân thiện với thiên nhiên.",
+                "evidence_en": "Schools should organize lessons and outdoor activities about environmental protection. Environmental organizations can organize media campaigns about the importance of biodiversity. These activities help people develop environmentally friendly habits.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor activities",
+                      "vi": "hoạt động ngoại khóa / ngoài trời"
+                    },
+                    {
+                      "en": "environmental protection",
+                      "vi": "bảo vệ môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "media campaigns",
+                      "vi": "chiến dịch truyền thông"
+                    },
+                    {
+                      "en": "importance of biodiversity",
+                      "vi": "tầm quan trọng của đa dạng sinh học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmentally friendly habits",
+                      "vi": "thói quen thân thiện với môi trường"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "hoạt động ngoại khóa / ngoài trời"
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường"
+                  },
+                  {
+                    "en": "media campaigns",
+                    "vi": "chiến dịch truyền thông"
+                  },
+                  {
+                    "en": "importance of biodiversity",
+                    "vi": "tầm quan trọng của đa dạng sinh học"
+                  },
+                  {
+                    "en": "environmentally friendly habits",
+                    "vi": "thói quen thân thiện với môi trường"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "solutions": [
+              {
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG LUẬT PHÁP VÀ QUY ĐỊNH BẢO VỆ ĐỘNG VẬT HOANG DÃ",
+                "point_vi": "Chính phủ nên tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã.",
+                "point_en": "Governments should strengthen laws and regulations on wildlife protection.",
+                "point_collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt động vật trái phép. Các cơ quan chức năng cần tăng cường kiểm tra và xử lý hoạt động buôn bán động vật hoang dã. Những quy định chặt chẽ giúp bảo vệ các loài động vật có nguy cơ tuyệt chủng. Việc thực thi luật pháp hiệu quả cũng góp phần duy trì sự cân bằng của hệ sinh thái.",
+                "evidence_en": "Governments should impose strict penalties for illegal hunting. Authorities should increase inspections and take action against illegal wildlife trading. Strict regulations help protect endangered species. Effective law enforcement also helps maintain ecological balance.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    },
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase inspections",
+                      "vi": "tăng cường kiểm tra"
+                    },
+                    {
+                      "en": "take action against",
+                      "vi": "xử lý / có biện pháp đối với"
+                    },
+                    {
+                      "en": "illegal wildlife trading",
+                      "vi": "buôn bán động vật hoang dã trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định chặt chẽ"
+                    },
+                    {
+                      "en": "endangered species",
+                      "vi": "các loài có nguy cơ tuyệt chủng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "effective law enforcement",
+                      "vi": "việc thực thi luật pháp hiệu quả"
+                    },
+                    {
+                      "en": "maintain ecological balance",
+                      "vi": "duy trì cân bằng sinh thái"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "increase inspections",
+                    "vi": "tăng cường kiểm tra"
+                  },
+                  {
+                    "en": "take action against",
+                    "vi": "xử lý / có biện pháp đối với"
+                  },
+                  {
+                    "en": "illegal wildlife trading",
+                    "vi": "buôn bán động vật hoang dã trái phép"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định chặt chẽ"
+                  },
+                  {
+                    "en": "endangered species",
+                    "vi": "các loài có nguy cơ tuyệt chủng"
+                  },
+                  {
+                    "en": "effective law enforcement",
+                    "vi": "việc thực thi luật pháp hiệu quả"
+                  },
+                  {
+                    "en": "maintain ecological balance",
+                    "vi": "duy trì cân bằng sinh thái"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THÀNH LẬP THÊM KHU BẢO TỒN THIÊN NHIÊN VÀ VƯỜN QUỐC GIA",
+                "point_vi": "Chính phủ và cộng đồng nên thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia.",
+                "point_en": "Governments and communities should establish more nature reserves and national parks.",
+                "point_collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  }
+                ],
+                "evidence_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho những loài động thực vật quý hiếm. Chính quyền có thể kiểm soát tốt hơn các hoạt động săn bắt và khai thác tài nguyên trong những khu vực này. Các vườn quốc gia giúp bảo vệ rừng, nguồn nước và những hệ sinh thái tự nhiên. Những khu vực được bảo vệ cũng tạo điều kiện cho các loài sinh vật sinh trưởng và phát triển.",
+                "evidence_en": "Nature reserves provide safe habitats for rare plant and animal species. Local authorities can better control hunting and resource exploitation in these areas. National parks help protect forests, water resources, and natural ecosystems. Protected areas also allow different species to grow and develop.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "safe habitats",
+                      "vi": "môi trường sống an toàn"
+                    },
+                    {
+                      "en": "rare species",
+                      "vi": "các loài quý hiếm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local authorities",
+                      "vi": "chính quyền địa phương"
+                    },
+                    {
+                      "en": "resource exploitation",
+                      "vi": "khai thác tài nguyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "national parks",
+                      "vi": "vườn quốc gia"
+                    },
+                    {
+                      "en": "water resources",
+                      "vi": "nguồn nước"
+                    },
+                    {
+                      "en": "natural ecosystems",
+                      "vi": "hệ sinh thái tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protected areas",
+                      "vi": "khu vực được bảo vệ"
+                    },
+                    {
+                      "en": "grow and develop",
+                      "vi": "sinh trưởng và phát triển"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "safe habitats",
+                    "vi": "môi trường sống an toàn"
+                  },
+                  {
+                    "en": "rare species",
+                    "vi": "các loài quý hiếm"
+                  },
+                  {
+                    "en": "local authorities",
+                    "vi": "chính quyền địa phương"
+                  },
+                  {
+                    "en": "resource exploitation",
+                    "vi": "khai thác tài nguyên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "water resources",
+                    "vi": "nguồn nước"
+                  },
+                  {
+                    "en": "natural ecosystems",
+                    "vi": "hệ sinh thái tự nhiên"
+                  },
+                  {
+                    "en": "protected areas",
+                    "vi": "khu vực được bảo vệ"
+                  },
+                  {
+                    "en": "grow and develop",
+                    "vi": "sinh trưởng và phát triển"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG LẠI RỪNG VÀ PHỤC HỒI MÔI TRƯỜNG SỐNG TỰ NHIÊN",
+                "point_vi": "Chính phủ và các tổ chức nên đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên.",
+                "point_en": "Governments and organizations should promote reforestation and habitat restoration.",
+                "point_collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  }
+                ],
+                "evidence_vi": "Chính phủ có thể tổ chức các chương trình trồng cây tại những khu vực bị mất rừng. Rừng cung cấp thức ăn, nơi trú ẩn và điều kiện sinh sản cho nhiều loài động vật. Việc phục hồi rừng giúp cải thiện chất lượng đất và hạn chế xói mòn. Những khu rừng khỏe mạnh góp phần duy trì sự ổn định của hệ sinh thái và bảo vệ đa dạng sinh học.",
+                "evidence_en": "Governments can organize tree-planting programs in deforested areas. Forests provide food, shelter, and breeding conditions for many animal species. Forest restoration helps improve soil quality and reduce erosion. Healthy forests help maintain ecosystem stability and protect biodiversity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tree-planting programs",
+                      "vi": "chương trình trồng cây"
+                    },
+                    {
+                      "en": "deforested areas",
+                      "vi": "những khu vực bị mất rừng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide food and shelter",
+                      "vi": "cung cấp thức ăn và nơi trú ẩn"
+                    },
+                    {
+                      "en": "breeding conditions",
+                      "vi": "điều kiện sinh sản"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest restoration",
+                      "vi": "phục hồi rừng"
+                    },
+                    {
+                      "en": "soil quality",
+                      "vi": "chất lượng đất"
+                    },
+                    {
+                      "en": "reduce erosion",
+                      "vi": "hạn chế xói mòn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ecosystem stability",
+                      "vi": "sự ổn định của hệ sinh thái"
+                    },
+                    {
+                      "en": "protect biodiversity",
+                      "vi": "bảo vệ đa dạng sinh học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  },
+                  {
+                    "en": "tree-planting programs",
+                    "vi": "chương trình trồng cây"
+                  },
+                  {
+                    "en": "deforested areas",
+                    "vi": "những khu vực bị mất rừng"
+                  },
+                  {
+                    "en": "provide food and shelter",
+                    "vi": "cung cấp thức ăn và nơi trú ẩn"
+                  },
+                  {
+                    "en": "breeding conditions",
+                    "vi": "điều kiện sinh sản"
+                  },
+                  {
+                    "en": "forest restoration",
+                    "vi": "phục hồi rừng"
+                  },
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  },
+                  {
+                    "en": "reduce erosion",
+                    "vi": "hạn chế xói mòn"
+                  },
+                  {
+                    "en": "ecosystem stability",
+                    "vi": "sự ổn định của hệ sinh thái"
+                  },
+                  {
+                    "en": "protect biodiversity",
+                    "vi": "bảo vệ đa dạng sinh học"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG",
+                "point_vi": "Chính phủ và doanh nghiệp nên giảm thiểu ô nhiễm môi trường.",
+                "point_en": "Governments and businesses should reduce environmental pollution.",
+                "point_collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng những quy định nghiêm ngặt đối với hoạt động xả thải của các nhà máy. Các doanh nghiệp cần đầu tư vào công nghệ xử lý chất thải để giảm ô nhiễm môi trường. Người dân nên phân loại rác và hạn chế sử dụng túi nhựa trong sinh hoạt hằng ngày. Những hành động này giúp bảo vệ môi trường sống và giảm nguy cơ tuyệt chủng của nhiều loài sinh vật.",
+                "evidence_en": "Governments should introduce strict regulations on industrial waste disposal. Businesses should invest in waste treatment technology to reduce environmental pollution. People should sort their rubbish and reduce the use of plastic bags in daily life. These actions help protect natural habitats and reduce the risk of extinction for many species.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định nghiêm ngặt"
+                    },
+                    {
+                      "en": "industrial waste disposal",
+                      "vi": "xử lý chất thải công nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "waste treatment technology",
+                      "vi": "công nghệ xử lý chất thải"
+                    },
+                    {
+                      "en": "environmental pollution",
+                      "vi": "ô nhiễm môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sort rubbish",
+                      "vi": "phân loại rác"
+                    },
+                    {
+                      "en": "plastic bags",
+                      "vi": "túi nhựa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    },
+                    {
+                      "en": "risk of extinction",
+                      "vi": "nguy cơ tuyệt chủng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định nghiêm ngặt"
+                  },
+                  {
+                    "en": "industrial waste disposal",
+                    "vi": "xử lý chất thải công nghiệp"
+                  },
+                  {
+                    "en": "waste treatment technology",
+                    "vi": "công nghệ xử lý chất thải"
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "sort rubbish",
+                    "vi": "phân loại rác"
+                  },
+                  {
+                    "en": "plastic bags",
+                    "vi": "túi nhựa"
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên"
+                  },
+                  {
+                    "en": "risk of extinction",
+                    "vi": "nguy cơ tuyệt chủng"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VỀ BẢO TỒN ĐA DẠNG SINH HỌC",
+                "point_vi": "Các trường học và tổ chức môi trường nên nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học.",
+                "point_en": "Schools and environmental organizations should raise public awareness of biodiversity conservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  }
+                ],
+                "evidence_vi": "Các trường học nên đưa nội dung bảo tồn đa dạng sinh học vào chương trình giáo dục. Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông để cung cấp thông tin về các loài động thực vật đang bị đe dọa. Người dân nên tham gia các hoạt động tình nguyện như trồng cây và thu gom rác. Nhận thức tốt hơn có thể khuyến khích cộng đồng thay đổi hành vi và chủ động bảo vệ thiên nhiên.",
+                "evidence_en": "Schools should include biodiversity conservation in their educational programs. Environmental organizations can organize media campaigns to provide information about endangered plant and animal species. People should take part in volunteer activities such as planting trees and collecting rubbish. Greater awareness can encourage communities to change their behaviour and actively protect nature.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "biodiversity conservation",
+                      "vi": "bảo tồn đa dạng sinh học"
+                    },
+                    {
+                      "en": "educational programs",
+                      "vi": "chương trình giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "media campaigns",
+                      "vi": "chiến dịch truyền thông"
+                    },
+                    {
+                      "en": "endangered species",
+                      "vi": "các loài có nguy cơ tuyệt chủng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "volunteer activities",
+                      "vi": "hoạt động tình nguyện"
+                    },
+                    {
+                      "en": "planting trees",
+                      "vi": "trồng cây"
+                    },
+                    {
+                      "en": "collecting rubbish",
+                      "vi": "thu gom rác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "change their behaviour",
+                      "vi": "thay đổi hành vi"
+                    },
+                    {
+                      "en": "actively protect nature",
+                      "vi": "chủ động bảo vệ thiên nhiên"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "educational programs",
+                    "vi": "chương trình giáo dục"
+                  },
+                  {
+                    "en": "media campaigns",
+                    "vi": "chiến dịch truyền thông"
+                  },
+                  {
+                    "en": "endangered species",
+                    "vi": "các loài có nguy cơ tuyệt chủng"
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "hoạt động tình nguyện"
+                  },
+                  {
+                    "en": "planting trees",
+                    "vi": "trồng cây"
+                  },
+                  {
+                    "en": "collecting rubbish",
+                    "vi": "thu gom rác"
+                  },
+                  {
+                    "en": "change their behaviour",
+                    "vi": "thay đổi hành vi"
+                  },
+                  {
+                    "en": "actively protect nature",
+                    "vi": "chủ động bảo vệ thiên nhiên"
+                  }
+                ]
+              }
+            ],
+            "benefits": [
+              {
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG LUẬT PHÁP VÀ QUY ĐỊNH BẢO VỆ ĐỘNG VẬT HOANG DÃ",
+                "point_vi": "Chính phủ nên tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã.",
+                "point_en": "Governments should strengthen laws and regulations on wildlife protection.",
+                "point_collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt động vật trái phép. Các cơ quan chức năng cần tăng cường kiểm tra và xử lý hoạt động buôn bán động vật hoang dã. Những quy định chặt chẽ giúp bảo vệ các loài động vật có nguy cơ tuyệt chủng. Việc thực thi luật pháp hiệu quả cũng góp phần duy trì sự cân bằng của hệ sinh thái.",
+                "evidence_en": "Governments should impose strict penalties for illegal hunting. Authorities should increase inspections and take action against illegal wildlife trading. Strict regulations help protect endangered species. Effective law enforcement also helps maintain ecological balance.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    },
+                    {
+                      "en": "illegal hunting",
+                      "vi": "săn bắt trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase inspections",
+                      "vi": "tăng cường kiểm tra"
+                    },
+                    {
+                      "en": "take action against",
+                      "vi": "xử lý / có biện pháp đối với"
+                    },
+                    {
+                      "en": "illegal wildlife trading",
+                      "vi": "buôn bán động vật hoang dã trái phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định chặt chẽ"
+                    },
+                    {
+                      "en": "endangered species",
+                      "vi": "các loài có nguy cơ tuyệt chủng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "effective law enforcement",
+                      "vi": "việc thực thi luật pháp hiệu quả"
+                    },
+                    {
+                      "en": "maintain ecological balance",
+                      "vi": "duy trì cân bằng sinh thái"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định"
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã"
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc"
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép"
+                  },
+                  {
+                    "en": "increase inspections",
+                    "vi": "tăng cường kiểm tra"
+                  },
+                  {
+                    "en": "take action against",
+                    "vi": "xử lý / có biện pháp đối với"
+                  },
+                  {
+                    "en": "illegal wildlife trading",
+                    "vi": "buôn bán động vật hoang dã trái phép"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định chặt chẽ"
+                  },
+                  {
+                    "en": "endangered species",
+                    "vi": "các loài có nguy cơ tuyệt chủng"
+                  },
+                  {
+                    "en": "effective law enforcement",
+                    "vi": "việc thực thi luật pháp hiệu quả"
+                  },
+                  {
+                    "en": "maintain ecological balance",
+                    "vi": "duy trì cân bằng sinh thái"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THÀNH LẬP THÊM KHU BẢO TỒN THIÊN NHIÊN VÀ VƯỜN QUỐC GIA",
+                "point_vi": "Chính phủ và cộng đồng nên thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia.",
+                "point_en": "Governments and communities should establish more nature reserves and national parks.",
+                "point_collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  }
+                ],
+                "evidence_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho những loài động thực vật quý hiếm. Chính quyền có thể kiểm soát tốt hơn các hoạt động săn bắt và khai thác tài nguyên trong những khu vực này. Các vườn quốc gia giúp bảo vệ rừng, nguồn nước và những hệ sinh thái tự nhiên. Những khu vực được bảo vệ cũng tạo điều kiện cho các loài sinh vật sinh trưởng và phát triển.",
+                "evidence_en": "Nature reserves provide safe habitats for rare plant and animal species. Local authorities can better control hunting and resource exploitation in these areas. National parks help protect forests, water resources, and natural ecosystems. Protected areas also allow different species to grow and develop.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "safe habitats",
+                      "vi": "môi trường sống an toàn"
+                    },
+                    {
+                      "en": "rare species",
+                      "vi": "các loài quý hiếm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local authorities",
+                      "vi": "chính quyền địa phương"
+                    },
+                    {
+                      "en": "resource exploitation",
+                      "vi": "khai thác tài nguyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "national parks",
+                      "vi": "vườn quốc gia"
+                    },
+                    {
+                      "en": "water resources",
+                      "vi": "nguồn nước"
+                    },
+                    {
+                      "en": "natural ecosystems",
+                      "vi": "hệ sinh thái tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protected areas",
+                      "vi": "khu vực được bảo vệ"
+                    },
+                    {
+                      "en": "grow and develop",
+                      "vi": "sinh trưởng và phát triển"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "safe habitats",
+                    "vi": "môi trường sống an toàn"
+                  },
+                  {
+                    "en": "rare species",
+                    "vi": "các loài quý hiếm"
+                  },
+                  {
+                    "en": "local authorities",
+                    "vi": "chính quyền địa phương"
+                  },
+                  {
+                    "en": "resource exploitation",
+                    "vi": "khai thác tài nguyên"
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia"
+                  },
+                  {
+                    "en": "water resources",
+                    "vi": "nguồn nước"
+                  },
+                  {
+                    "en": "natural ecosystems",
+                    "vi": "hệ sinh thái tự nhiên"
+                  },
+                  {
+                    "en": "protected areas",
+                    "vi": "khu vực được bảo vệ"
+                  },
+                  {
+                    "en": "grow and develop",
+                    "vi": "sinh trưởng và phát triển"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG LẠI RỪNG VÀ PHỤC HỒI MÔI TRƯỜNG SỐNG TỰ NHIÊN",
+                "point_vi": "Chính phủ và các tổ chức nên đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên.",
+                "point_en": "Governments and organizations should promote reforestation and habitat restoration.",
+                "point_collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  }
+                ],
+                "evidence_vi": "Chính phủ có thể tổ chức các chương trình trồng cây tại những khu vực bị mất rừng. Rừng cung cấp thức ăn, nơi trú ẩn và điều kiện sinh sản cho nhiều loài động vật. Việc phục hồi rừng giúp cải thiện chất lượng đất và hạn chế xói mòn. Những khu rừng khỏe mạnh góp phần duy trì sự ổn định của hệ sinh thái và bảo vệ đa dạng sinh học.",
+                "evidence_en": "Governments can organize tree-planting programs in deforested areas. Forests provide food, shelter, and breeding conditions for many animal species. Forest restoration helps improve soil quality and reduce erosion. Healthy forests help maintain ecosystem stability and protect biodiversity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tree-planting programs",
+                      "vi": "chương trình trồng cây"
+                    },
+                    {
+                      "en": "deforested areas",
+                      "vi": "những khu vực bị mất rừng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide food and shelter",
+                      "vi": "cung cấp thức ăn và nơi trú ẩn"
+                    },
+                    {
+                      "en": "breeding conditions",
+                      "vi": "điều kiện sinh sản"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest restoration",
+                      "vi": "phục hồi rừng"
+                    },
+                    {
+                      "en": "soil quality",
+                      "vi": "chất lượng đất"
+                    },
+                    {
+                      "en": "reduce erosion",
+                      "vi": "hạn chế xói mòn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ecosystem stability",
+                      "vi": "sự ổn định của hệ sinh thái"
+                    },
+                    {
+                      "en": "protect biodiversity",
+                      "vi": "bảo vệ đa dạng sinh học"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "promote reforestation",
+                    "vi": "đẩy mạnh trồng lại rừng"
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống"
+                  },
+                  {
+                    "en": "tree-planting programs",
+                    "vi": "chương trình trồng cây"
+                  },
+                  {
+                    "en": "deforested areas",
+                    "vi": "những khu vực bị mất rừng"
+                  },
+                  {
+                    "en": "provide food and shelter",
+                    "vi": "cung cấp thức ăn và nơi trú ẩn"
+                  },
+                  {
+                    "en": "breeding conditions",
+                    "vi": "điều kiện sinh sản"
+                  },
+                  {
+                    "en": "forest restoration",
+                    "vi": "phục hồi rừng"
+                  },
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  },
+                  {
+                    "en": "reduce erosion",
+                    "vi": "hạn chế xói mòn"
+                  },
+                  {
+                    "en": "ecosystem stability",
+                    "vi": "sự ổn định của hệ sinh thái"
+                  },
+                  {
+                    "en": "protect biodiversity",
+                    "vi": "bảo vệ đa dạng sinh học"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG",
+                "point_vi": "Chính phủ và doanh nghiệp nên giảm thiểu ô nhiễm môi trường.",
+                "point_en": "Governments and businesses should reduce environmental pollution.",
+                "point_collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_vi": "Chính phủ cần áp dụng những quy định nghiêm ngặt đối với hoạt động xả thải của các nhà máy. Các doanh nghiệp cần đầu tư vào công nghệ xử lý chất thải để giảm ô nhiễm môi trường. Người dân nên phân loại rác và hạn chế sử dụng túi nhựa trong sinh hoạt hằng ngày. Những hành động này giúp bảo vệ môi trường sống và giảm nguy cơ tuyệt chủng của nhiều loài sinh vật.",
+                "evidence_en": "Governments should introduce strict regulations on industrial waste disposal. Businesses should invest in waste treatment technology to reduce environmental pollution. People should sort their rubbish and reduce the use of plastic bags in daily life. These actions help protect natural habitats and reduce the risk of extinction for many species.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "strict regulations",
+                      "vi": "những quy định nghiêm ngặt"
+                    },
+                    {
+                      "en": "industrial waste disposal",
+                      "vi": "xử lý chất thải công nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "waste treatment technology",
+                      "vi": "công nghệ xử lý chất thải"
+                    },
+                    {
+                      "en": "environmental pollution",
+                      "vi": "ô nhiễm môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sort rubbish",
+                      "vi": "phân loại rác"
+                    },
+                    {
+                      "en": "plastic bags",
+                      "vi": "túi nhựa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    },
+                    {
+                      "en": "risk of extinction",
+                      "vi": "nguy cơ tuyệt chủng"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "reduce environmental pollution",
+                    "vi": "giảm thiểu ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "những quy định nghiêm ngặt"
+                  },
+                  {
+                    "en": "industrial waste disposal",
+                    "vi": "xử lý chất thải công nghiệp"
+                  },
+                  {
+                    "en": "waste treatment technology",
+                    "vi": "công nghệ xử lý chất thải"
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường"
+                  },
+                  {
+                    "en": "sort rubbish",
+                    "vi": "phân loại rác"
+                  },
+                  {
+                    "en": "plastic bags",
+                    "vi": "túi nhựa"
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên"
+                  },
+                  {
+                    "en": "risk of extinction",
+                    "vi": "nguy cơ tuyệt chủng"
+                  }
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VỀ BẢO TỒN ĐA DẠNG SINH HỌC",
+                "point_vi": "Các trường học và tổ chức môi trường nên nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học.",
+                "point_en": "Schools and environmental organizations should raise public awareness of biodiversity conservation.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  }
+                ],
+                "evidence_vi": "Các trường học nên đưa nội dung bảo tồn đa dạng sinh học vào chương trình giáo dục. Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông để cung cấp thông tin về các loài động thực vật đang bị đe dọa. Người dân nên tham gia các hoạt động tình nguyện như trồng cây và thu gom rác. Nhận thức tốt hơn có thể khuyến khích cộng đồng thay đổi hành vi và chủ động bảo vệ thiên nhiên.",
+                "evidence_en": "Schools should include biodiversity conservation in their educational programs. Environmental organizations can organize media campaigns to provide information about endangered plant and animal species. People should take part in volunteer activities such as planting trees and collecting rubbish. Greater awareness can encourage communities to change their behaviour and actively protect nature.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "biodiversity conservation",
+                      "vi": "bảo tồn đa dạng sinh học"
+                    },
+                    {
+                      "en": "educational programs",
+                      "vi": "chương trình giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "media campaigns",
+                      "vi": "chiến dịch truyền thông"
+                    },
+                    {
+                      "en": "endangered species",
+                      "vi": "các loài có nguy cơ tuyệt chủng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "volunteer activities",
+                      "vi": "hoạt động tình nguyện"
+                    },
+                    {
+                      "en": "planting trees",
+                      "vi": "trồng cây"
+                    },
+                    {
+                      "en": "collecting rubbish",
+                      "vi": "thu gom rác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "change their behaviour",
+                      "vi": "thay đổi hành vi"
+                    },
+                    {
+                      "en": "actively protect nature",
+                      "vi": "chủ động bảo vệ thiên nhiên"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học"
+                  },
+                  {
+                    "en": "educational programs",
+                    "vi": "chương trình giáo dục"
+                  },
+                  {
+                    "en": "media campaigns",
+                    "vi": "chiến dịch truyền thông"
+                  },
+                  {
+                    "en": "endangered species",
+                    "vi": "các loài có nguy cơ tuyệt chủng"
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "hoạt động tình nguyện"
+                  },
+                  {
+                    "en": "planting trees",
+                    "vi": "trồng cây"
+                  },
+                  {
+                    "en": "collecting rubbish",
+                    "vi": "thu gom rác"
+                  },
+                  {
+                    "en": "change their behaviour",
+                    "vi": "thay đổi hành vi"
+                  },
+                  {
+                    "en": "actively protect nature",
+                    "vi": "chủ động bảo vệ thiên nhiên"
+                  }
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "strengthen laws and regulations",
+              "vi": "tăng cường luật pháp và quy định"
+            },
+            {
+              "en": "wildlife protection",
+              "vi": "bảo vệ động vật hoang dã"
+            },
+            {
+              "en": "impose strict penalties",
+              "vi": "áp dụng hình phạt nghiêm khắc"
+            },
+            {
+              "en": "illegal hunting",
+              "vi": "săn bắt trái phép"
+            },
+            {
+              "en": "wildlife trading",
+              "vi": "buôn bán động vật hoang dã"
+            },
+            {
+              "en": "endangered species",
+              "vi": "các loài có nguy cơ tuyệt chủng"
+            },
+            {
+              "en": "ecological balance",
+              "vi": "cân bằng sinh thái"
+            },
+            {
+              "en": "establish nature reserves",
+              "vi": "thành lập khu bảo tồn thiên nhiên"
+            },
+            {
+              "en": "national parks",
+              "vi": "vườn quốc gia"
+            },
+            {
+              "en": "safe habitats",
+              "vi": "môi trường sống an toàn"
+            },
+            {
+              "en": "rare species",
+              "vi": "các loài quý hiếm"
+            },
+            {
+              "en": "resource exploitation",
+              "vi": "khai thác tài nguyên"
+            },
+            {
+              "en": "species diversity",
+              "vi": "sự đa dạng của các loài"
+            },
+            {
+              "en": "protected areas",
+              "vi": "khu vực được bảo vệ"
+            },
+            {
+              "en": "reforestation",
+              "vi": "trồng lại rừng"
+            },
+            {
+              "en": "habitat restoration",
+              "vi": "phục hồi môi trường sống"
+            },
+            {
+              "en": "deforested areas",
+              "vi": "những khu vực bị mất rừng"
+            },
+            {
+              "en": "provide food and shelter",
+              "vi": "cung cấp thức ăn và nơi trú ẩn"
+            },
+            {
+              "en": "breeding conditions",
+              "vi": "điều kiện sinh sản"
+            },
+            {
+              "en": "soil erosion",
+              "vi": "xói mòn đất"
+            },
+            {
+              "en": "ecosystem stability",
+              "vi": "sự ổn định của hệ sinh thái"
+            },
+            {
+              "en": "environmental pollution",
+              "vi": "ô nhiễm môi trường"
+            },
+            {
+              "en": "treat wastewater",
+              "vi": "xử lý nước thải"
+            },
+            {
+              "en": "exhaust gases",
+              "vi": "khí thải"
+            },
+            {
+              "en": "single-use plastic products",
+              "vi": "sản phẩm nhựa dùng một lần"
+            },
+            {
+              "en": "industrial waste disposal",
+              "vi": "xử lý chất thải công nghiệp"
+            },
+            {
+              "en": "waste treatment technology",
+              "vi": "công nghệ xử lý chất thải"
+            },
+            {
+              "en": "sort rubbish",
+              "vi": "phân loại rác"
+            },
+            {
+              "en": "risk of extinction",
+              "vi": "nguy cơ tuyệt chủng"
+            },
+            {
+              "en": "raise public awareness",
+              "vi": "nâng cao nhận thức cộng đồng"
+            },
+            {
+              "en": "biodiversity conservation",
+              "vi": "bảo tồn đa dạng sinh học"
+            },
+            {
+              "en": "environmental protection",
+              "vi": "bảo vệ môi trường"
+            },
+            {
+              "en": "media campaigns",
+              "vi": "chiến dịch truyền thông"
+            },
+            {
+              "en": "volunteer activities",
+              "vi": "hoạt động tình nguyện"
+            },
+            {
+              "en": "environmentally friendly habits",
+              "vi": "thói quen thân thiện với môi trường"
+            },
+            {
+              "en": "actively protect nature",
+              "vi": "chủ động bảo vệ thiên nhiên"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Measures for Maintaining Biodiversity (Các biện pháp duy trì đa dạng sinh học)",
+            "overview": "Hệ thống từ vựng học thuật và cụm từ ăn điểm cho chủ đề Bảo tồn đa dạng sinh học (Dạng 02 – Chỉ Giải pháp), phân tách rõ ràng theo 5 giải pháp trọng tâm (Luật pháp – Khu bảo tồn – Trồng rừng – Giảm ô nhiễm – Nâng cao nhận thức) giúp học viên diễn đạt mạch lạc từ B1 lên B2.",
+            "single_words": [
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "đa dạng sinh học",
+                "example_en": "Protecting forests is essential for maintaining biodiversity.",
+                "example_vi": "Bảo vệ rừng là điều thiết yếu để duy trì đa dạng sinh học.",
+                "family": "biodiversity loss (n.phr), biodiversity conservation (n.phr)"
+              },
+              {
+                "word": "wildlife",
+                "ipa": "/ˈwaɪld.laɪf/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "động vật hoang dã",
+                "example_en": "Governments should pass stronger laws for wildlife protection.",
+                "example_vi": "Chính phủ nên ban hành luật mạnh hơn để bảo vệ động vật hoang dã.",
+                "family": "wildlife protection (n.phr), wildlife trading (n.phr)"
+              },
+              {
+                "word": "habitat",
+                "ipa": "/ˈhæb.ɪ.tæt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "môi trường sống tự nhiên",
+                "example_en": "Nature reserves provide safe habitats for many animal species.",
+                "example_vi": "Các khu bảo tồn thiên nhiên cung cấp môi trường sống an toàn cho nhiều loài động vật.",
+                "family": "natural habitat (n.phr), habitat restoration (n.phr)"
+              },
+              {
+                "word": "ecosystem",
+                "ipa": "/ˈiː.kəʊˌsɪs.təm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "hệ sinh thái",
+                "example_en": "Protecting natural ecosystems helps maintain species diversity.",
+                "example_vi": "Bảo vệ các hệ sinh thái tự nhiên giúp duy trì sự đa dạng loài.",
+                "family": "ecosystem stability (n.phr), ecological (adj)"
+              },
+              {
+                "word": "penalty",
+                "ipa": "/ˈpen.əl.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "hình phạt",
+                "example_en": "Governments should impose strict penalties for illegal hunting.",
+                "example_vi": "Chính phủ nên áp dụng hình phạt nghiêm khắc đối với săn bắt trái phép.",
+                "family": "penalize (v)"
+              },
+              {
+                "word": "exploitation",
+                "ipa": "/ˌek.splɔɪˈteɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự khai thác (quá mức)",
+                "example_en": "Strict regulations can prevent excessive hunting and exploitation of animals.",
+                "example_vi": "Những quy định nghiêm ngặt có thể ngăn chặn việc săn bắt và khai thác động vật quá mức.",
+                "family": "exploit (v), resource exploitation (n.phr)"
+              },
+              {
+                "word": "enforcement",
+                "ipa": "/ɪnˈfɔːs.mənt/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự thực thi (pháp luật)",
+                "example_en": "Effective law enforcement helps maintain ecological balance.",
+                "example_vi": "Việc thực thi luật pháp hiệu quả giúp duy trì cân bằng sinh thái.",
+                "family": "enforce (v), law enforcement (n.phr)"
+              },
+              {
+                "word": "inspection",
+                "ipa": "/ɪnˈspek.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự kiểm tra, thanh tra",
+                "example_en": "Authorities should increase inspections against illegal wildlife trading.",
+                "example_vi": "Các cơ quan chức năng nên tăng cường kiểm tra hoạt động buôn bán động vật hoang dã trái phép.",
+                "family": "inspect (v), inspector (n)"
+              },
+              {
+                "word": "reforestation",
+                "ipa": "/ˌriː.fɒr.ɪˈsteɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "việc trồng lại rừng",
+                "example_en": "Governments should promote reforestation in damaged forest areas.",
+                "example_vi": "Chính phủ nên đẩy mạnh việc trồng lại rừng tại các khu vực rừng bị tàn phá.",
+                "family": "reforest (v), deforestation (n), deforested (adj)"
+              },
+              {
+                "word": "restoration",
+                "ipa": "/ˌres.təˈreɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự phục hồi",
+                "example_en": "Forest restoration helps improve soil quality and reduce erosion.",
+                "example_vi": "Việc phục hồi rừng giúp cải thiện chất lượng đất và hạn chế xói mòn.",
+                "family": "restore (v), habitat restoration (n.phr)"
+              },
+              {
+                "word": "erosion",
+                "ipa": "/ɪˈrəʊ.ʒən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự xói mòn",
+                "example_en": "Planting trees can effectively prevent soil erosion.",
+                "example_vi": "Trồng cây có thể ngăn chặn hiệu quả tình trạng xói mòn đất.",
+                "family": "erode (v), soil erosion (n.phr)"
+              },
+              {
+                "word": "shelter",
+                "ipa": "/ˈʃel.tər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "nơi trú ẩn",
+                "example_en": "Forests provide food and shelter for many animal species.",
+                "example_vi": "Rừng cung cấp thức ăn và nơi trú ẩn cho nhiều loài động vật.",
+                "family": "provide shelter (v.phr)"
+              },
+              {
+                "word": "wastewater",
+                "ipa": "/ˈweɪstˌwɔː.tər/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "nước thải",
+                "example_en": "Factories should treat wastewater before releasing it into rivers.",
+                "example_vi": "Các nhà máy nên xử lý nước thải trước khi thải ra sông.",
+                "family": "waste treatment (n.phr)"
+              },
+              {
+                "word": "extinction",
+                "ipa": "/ɪkˈstɪŋk.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự tuyệt chủng",
+                "example_en": "Reducing pollution helps lower the risk of extinction for many species.",
+                "example_vi": "Giảm ô nhiễm giúp hạ thấp nguy cơ tuyệt chủng của nhiều loài sinh vật.",
+                "family": "extinct (adj), risk of extinction (n.phr)"
+              },
+              {
+                "word": "conservation",
+                "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự bảo tồn",
+                "example_en": "Schools should raise awareness of biodiversity conservation.",
+                "example_vi": "Các trường học nên nâng cao nhận thức về bảo tồn đa dạng sinh học.",
+                "family": "conserve (v), biodiversity conservation (n.phr)"
+              },
+              {
+                "word": "campaign",
+                "ipa": "/kæmˈpeɪn/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "chiến dịch",
+                "example_en": "Environmental organizations can launch media campaigns about nature protection.",
+                "example_vi": "Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông về bảo vệ thiên nhiên.",
+                "family": "media campaign (n.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "solution_1",
+                "name": "GIẢI PHÁP 01: TĂNG CƯỜNG LUẬT PHÁP BẢO VỆ ĐỘNG VẬT HOANG DÃ",
+                "icon": "⚖️",
+                "badge": "Giải pháp 01",
+                "items": [
+                  {
+                    "en": "strengthen laws and regulations",
+                    "vi": "tăng cường luật pháp và các quy định",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Governments should strengthen laws and regulations on wildlife protection.",
+                    "example_vi": "Chính phủ nên tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã."
+                  },
+                  {
+                    "en": "wildlife protection",
+                    "vi": "bảo vệ động vật hoang dã",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Strict policies play an important role in wildlife protection.",
+                    "example_vi": "Các chính sách nghiêm ngặt đóng vai trò quan trọng trong việc bảo vệ động vật hoang dã."
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Governments should impose strict penalties for illegal hunting.",
+                    "example_vi": "Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt trái phép."
+                  },
+                  {
+                    "en": "illegal hunting",
+                    "vi": "săn bắt trái phép",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Strong fines can stop illegal hunting in forest areas.",
+                    "example_vi": "Mức phạt nặng có thể ngăn chặn nạn săn bắt trái phép tại các vùng rừng."
+                  },
+                  {
+                    "en": "wildlife trading",
+                    "vi": "buôn bán động vật hoang dã",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Authorities should control wildlife trading strictly.",
+                    "example_vi": "Các cơ quan chức năng cần kiểm soát chặt chẽ hoạt động buôn bán động vật hoang dã."
+                  },
+                  {
+                    "en": "excessive hunting and exploitation",
+                    "vi": "săn bắt và khai thác quá mức",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Strict regulations can prevent excessive hunting and exploitation of animals.",
+                    "example_vi": "Những quy định nghiêm ngặt có thể ngăn chặn tình trạng săn bắt và khai thác động vật quá mức."
+                  },
+                  {
+                    "en": "increase inspections",
+                    "vi": "tăng cường kiểm tra, thanh tra",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Authorities should increase inspections and take action against illegal wildlife trading.",
+                    "example_vi": "Các cơ quan chức năng nên tăng cường kiểm tra và xử lý hoạt động buôn bán động vật hoang dã trái phép."
+                  },
+                  {
+                    "en": "endangered species",
+                    "vi": "các loài có nguy cơ tuyệt chủng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Strict regulations help protect endangered species.",
+                    "example_vi": "Những quy định chặt chẽ giúp bảo vệ các loài động vật có nguy cơ tuyệt chủng."
+                  },
+                  {
+                    "en": "effective law enforcement",
+                    "vi": "việc thực thi luật pháp hiệu quả",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Effective law enforcement also helps maintain ecological balance.",
+                    "example_vi": "Việc thực thi luật pháp hiệu quả cũng góp phần duy trì sự cân bằng sinh thái."
+                  },
+                  {
+                    "en": "ecological balance",
+                    "vi": "cân bằng sinh thái",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Every animal species contributes to ecological balance.",
+                    "example_vi": "Mỗi loài động vật đều góp phần tạo nên sự cân bằng sinh thái."
+                  }
+                ]
+              },
+              {
+                "id": "solution_2",
+                "name": "GIẢI PHÁP 02: THÀNH LẬP KHU BẢO TỒN THIÊN NHIÊN VÀ VƯỜN QUỐC GIA",
+                "icon": "🏞️",
+                "badge": "Giải pháp 02",
+                "items": [
+                  {
+                    "en": "establish nature reserves",
+                    "vi": "thành lập khu bảo tồn thiên nhiên",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Governments and communities should establish more nature reserves.",
+                    "example_vi": "Chính phủ và cộng đồng nên thành lập thêm các khu bảo tồn thiên nhiên."
+                  },
+                  {
+                    "en": "national parks",
+                    "vi": "vườn quốc gia",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "National parks help protect forests, water resources, and natural ecosystems.",
+                    "example_vi": "Các vườn quốc gia giúp bảo vệ rừng, nguồn nước và những hệ sinh thái tự nhiên."
+                  },
+                  {
+                    "en": "safe habitats",
+                    "vi": "môi trường sống an toàn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Nature reserves provide safe habitats for many plant and animal species.",
+                    "example_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho nhiều loài động thực vật."
+                  },
+                  {
+                    "en": "rare species",
+                    "vi": "các loài quý hiếm",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Nature reserves provide safe habitats for rare plant and animal species.",
+                    "example_vi": "Các khu bảo tồn cung cấp môi trường sống an toàn cho các loài động thực vật quý hiếm."
+                  },
+                  {
+                    "en": "resource exploitation",
+                    "vi": "khai thác tài nguyên",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "These areas help limit illegal hunting and resource exploitation.",
+                    "example_vi": "Những khu vực này giúp hạn chế săn bắt và khai thác tài nguyên trái phép."
+                  },
+                  {
+                    "en": "natural ecosystems",
+                    "vi": "các hệ sinh thái tự nhiên",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Protecting natural ecosystems helps maintain species diversity.",
+                    "example_vi": "Việc bảo vệ các hệ sinh thái tự nhiên giúp duy trì sự đa dạng loài."
+                  },
+                  {
+                    "en": "species diversity",
+                    "vi": "sự đa dạng của các loài",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Protected forests play a key role in preserving species diversity.",
+                    "example_vi": "Những khu rừng được bảo vệ đóng vai trò then chốt trong việc gìn giữ sự đa dạng loài."
+                  },
+                  {
+                    "en": "protected areas",
+                    "vi": "khu vực được bảo vệ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Protected areas also allow different species to grow and develop.",
+                    "example_vi": "Những khu vực được bảo vệ cũng tạo điều kiện cho các loài sinh vật sinh trưởng và phát triển."
+                  },
+                  {
+                    "en": "water resources",
+                    "vi": "nguồn nước",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "National parks help protect forests and clean water resources.",
+                    "example_vi": "Các vườn quốc gia giúp bảo vệ rừng và các nguồn nước sạch."
+                  }
+                ]
+              },
+              {
+                "id": "solution_3",
+                "name": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG LẠI RỪNG VÀ PHỤC HỒI MÔI TRƯỜNG SỐNG",
+                "icon": "🌳",
+                "badge": "Giải pháp 03",
+                "items": [
+                  {
+                    "en": "reforestation",
+                    "vi": "trồng lại rừng",
+                    "type": "n",
+                    "level": "B1, B2",
+                    "example_en": "Governments and organizations should promote reforestation.",
+                    "example_vi": "Chính phủ và các tổ chức nên đẩy mạnh hoạt động trồng lại rừng."
+                  },
+                  {
+                    "en": "habitat restoration",
+                    "vi": "phục hồi môi trường sống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Habitat restoration is essential for protecting wild animals.",
+                    "example_vi": "Phục hồi môi trường sống là điều thiết yếu để bảo vệ động vật hoang dã."
+                  },
+                  {
+                    "en": "plant trees",
+                    "vi": "trồng cây",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Planting trees helps create more habitats for many plant and animal species.",
+                    "example_vi": "Trồng cây giúp tạo thêm môi trường sống cho nhiều loài động thực vật."
+                  },
+                  {
+                    "en": "deforested areas",
+                    "vi": "những khu vực bị mất rừng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Governments can organize tree-planting programs in deforested areas.",
+                    "example_vi": "Chính phủ có thể tổ chức các chương trình trồng cây tại những khu vực bị mất rừng."
+                  },
+                  {
+                    "en": "provide food and shelter",
+                    "vi": "cung cấp thức ăn và nơi trú ẩn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Forests provide food and shelter for many animal species.",
+                    "example_vi": "Rừng cung cấp thức ăn và nơi trú ẩn cho nhiều loài động vật."
+                  },
+                  {
+                    "en": "breeding conditions",
+                    "vi": "điều kiện sinh sản",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Forests provide food, shelter, and breeding conditions for many animal species.",
+                    "example_vi": "Rừng cung cấp thức ăn, nơi trú ẩn và điều kiện sinh sản cho nhiều loài động vật."
+                  },
+                  {
+                    "en": "reduce biodiversity loss",
+                    "vi": "hạn chế tình trạng suy giảm đa dạng sinh học",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Restoring damaged forests helps reduce biodiversity loss.",
+                    "example_vi": "Phục hồi những khu rừng bị tàn phá giúp hạn chế tình trạng suy giảm đa dạng sinh học."
+                  },
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Forest restoration helps improve soil quality and reduce erosion.",
+                    "example_vi": "Việc phục hồi rừng giúp cải thiện chất lượng đất và hạn chế xói mòn."
+                  },
+                  {
+                    "en": "soil erosion",
+                    "vi": "xói mòn đất",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Tree roots hold soil together and prevent soil erosion.",
+                    "example_vi": "Rễ cây giữ đất chắc chắn và ngăn ngừa xói mòn đất."
+                  },
+                  {
+                    "en": "ecosystem stability",
+                    "vi": "sự ổn định của hệ sinh thái",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Healthy forests help maintain ecosystem stability and protect biodiversity.",
+                    "example_vi": "Những khu rừng khỏe mạnh góp phần duy trì sự ổn định của hệ sinh thái và bảo vệ đa dạng sinh học."
+                  }
+                ]
+              },
+              {
+                "id": "solution_4",
+                "name": "GIẢI PHÁP 04: GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG",
+                "icon": "♻️",
+                "badge": "Giải pháp 04",
+                "items": [
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Governments and businesses should reduce environmental pollution.",
+                    "example_vi": "Chính phủ và doanh nghiệp nên giảm thiểu ô nhiễm môi trường."
+                  },
+                  {
+                    "en": "treat wastewater",
+                    "vi": "xử lý nước thải",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Factories should treat wastewater before releasing it into rivers.",
+                    "example_vi": "Các nhà máy cần xử lý nước thải trước khi thải ra sông."
+                  },
+                  {
+                    "en": "exhaust gases",
+                    "vi": "khí thải",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Factories should treat wastewater and exhaust gases before releasing them into the environment.",
+                    "example_vi": "Các nhà máy cần xử lý nước thải và khí thải trước khi thải ra môi trường."
+                  },
+                  {
+                    "en": "single-use plastic products",
+                    "vi": "sản phẩm nhựa dùng một lần",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "People should reduce the use of single-use plastic products.",
+                    "example_vi": "Người dân nên hạn chế sử dụng các sản phẩm nhựa dùng một lần."
+                  },
+                  {
+                    "en": "living organisms",
+                    "vi": "các loài sinh vật",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "These measures help protect water, soil, and the habitats of living organisms.",
+                    "example_vi": "Những biện pháp này giúp bảo vệ nguồn nước, đất và môi trường sống của các loài sinh vật."
+                  },
+                  {
+                    "en": "industrial waste disposal",
+                    "vi": "xử lý chất thải công nghiệp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Governments should introduce strict regulations on industrial waste disposal.",
+                    "example_vi": "Chính phủ cần áp dụng những quy định nghiêm ngặt đối với hoạt động xả thải của các nhà máy."
+                  },
+                  {
+                    "en": "waste treatment technology",
+                    "vi": "công nghệ xử lý chất thải",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Businesses should invest in waste treatment technology to reduce environmental pollution.",
+                    "example_vi": "Các doanh nghiệp cần đầu tư vào công nghệ xử lý chất thải để giảm ô nhiễm môi trường."
+                  },
+                  {
+                    "en": "sort rubbish",
+                    "vi": "phân loại rác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "People should sort their rubbish and reduce the use of plastic bags in daily life.",
+                    "example_vi": "Người dân nên phân loại rác và hạn chế sử dụng túi nhựa trong sinh hoạt hằng ngày."
+                  },
+                  {
+                    "en": "risk of extinction",
+                    "vi": "nguy cơ tuyệt chủng",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "These actions help protect natural habitats and reduce the risk of extinction for many species.",
+                    "example_vi": "Những hành động này giúp bảo vệ môi trường sống tự nhiên và giảm nguy cơ tuyệt chủng của nhiều loài sinh vật."
+                  }
+                ]
+              },
+              {
+                "id": "solution_5",
+                "name": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VỀ BẢO TỒN ĐA DẠNG SINH HỌC",
+                "icon": "📢",
+                "badge": "Giải pháp 05",
+                "items": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools and environmental organizations should raise public awareness of biodiversity conservation.",
+                    "example_vi": "Các trường học và tổ chức môi trường nên nâng cao nhận thức cộng đồng về bảo tồn đa dạng sinh học."
+                  },
+                  {
+                    "en": "biodiversity conservation",
+                    "vi": "bảo tồn đa dạng sinh học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools should include biodiversity conservation in their educational programs.",
+                    "example_vi": "Các trường học nên đưa nội dung bảo tồn đa dạng sinh học vào chương trình giáo dục."
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Schools should organize lessons and outdoor activities about environmental protection.",
+                    "example_vi": "Các trường học nên tổ chức các buổi học và hoạt động ngoại khóa về bảo vệ môi trường."
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "hoạt động ngoại khóa / ngoài trời",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Outdoor activities help students appreciate nature from an early age.",
+                    "example_vi": "Các hoạt động ngoài trời giúp học sinh biết trân trọng thiên nhiên từ sớm."
+                  },
+                  {
+                    "en": "media campaigns",
+                    "vi": "chiến dịch truyền thông",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Environmental organizations can organize media campaigns about the importance of biodiversity.",
+                    "example_vi": "Các tổ chức môi trường có thể tổ chức chiến dịch truyền thông về tầm quan trọng của đa dạng sinh học."
+                  },
+                  {
+                    "en": "educational programs",
+                    "vi": "chương trình giáo dục",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Educational programs can teach young learners how to protect wild animals.",
+                    "example_vi": "Các chương trình giáo dục có thể dạy học sinh cách bảo vệ động vật hoang dã."
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "hoạt động tình nguyện",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "People should take part in volunteer activities such as planting trees and collecting rubbish.",
+                    "example_vi": "Người dân nên tham gia các hoạt động tình nguyện như trồng cây và thu gom rác."
+                  },
+                  {
+                    "en": "environmentally friendly habits",
+                    "vi": "thói quen thân thiện với môi trường",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "These activities help people develop environmentally friendly habits.",
+                    "example_vi": "Những hoạt động này giúp mọi người hình thành thói quen sống thân thiện với thiên nhiên."
+                  },
+                  {
+                    "en": "actively protect nature",
+                    "vi": "chủ động bảo vệ thiên nhiên",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Greater awareness can encourage communities to change their behaviour and actively protect nature.",
+                    "example_vi": "Nhận thức tốt hơn có thể khuyến khích cộng đồng thay đổi hành vi và chủ động bảo vệ thiên nhiên."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>maintaining biodiversity</strong> has become a growing concern in many parts of the world. It has had a profound impact on both individuals and society. <strong>This essay will suggest several practical solutions to address this issue effectively.</strong>\n\nOne effective solution is to <strong><em>strengthen laws and regulations on wildlife protection</em></strong>. Governments should impose strict penalties for illegal hunting, such as heavy fines and prison sentences, to stop people from harming wild animals. In addition, authorities should control wildlife trading at local markets and across national borders. As a result, strict regulations can prevent excessive hunting and exploitation of animals in many natural areas.\n\nAnother possible measure is to <strong><em>establish more nature reserves and national parks</em></strong>. Nature reserves provide safe habitats for many plant and animal species away from human construction and farming. Moreover, these areas help limit illegal hunting and resource exploitation through regular forest patrols. For example, national parks protect rare birds, mammals, and ancient trees in their natural environment. Therefore, protecting natural ecosystems helps maintain species diversity for future generations.\n\nA further approach is to <strong><em>promote reforestation and habitat restoration</em></strong>. Planting trees on empty hills and damaged land helps create more habitats for many plant and animal species. Furthermore, forests provide food and shelter for many animal species throughout the year. Local schools and communities can also join tree-planting programs to make green areas larger. Consequently, restoring damaged forests helps reduce biodiversity loss effectively.\n\nIn conclusion, several practical measures can be taken to <strong>maintain biodiversity</strong>. Implementing these solutions is essential to improve the situation in the future. With appropriate action from both individuals and authorities, biodiversity loss can be significantly reduced over time.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc duy trì đa dạng sinh học</strong> đã trở thành một mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra tác động sâu sắc đến cả cá nhân và xã hội. <strong>Bài luận này sẽ đề xuất một số giải pháp thiết thực để giải quyết vấn đề này một cách hiệu quả.</strong>\n\nMột giải pháp hiệu quả là <strong><em>tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã</em></strong>. Chính phủ cần áp dụng hình phạt nghiêm khắc đối với hành vi săn bắt trái phép, chẳng hạn như phạt tiền nặng và phạt tù, để ngăn chặn con người làm hại động vật hoang dã. Ngoài ra, các cơ quan chức năng cần kiểm soát hoạt động buôn bán động vật hoang dã tại các chợ địa phương và qua biên giới quốc gia. Nhờ đó, những quy định nghiêm ngặt có thể ngăn chặn tình trạng săn bắt và khai thác động vật quá mức ở nhiều khu vực tự nhiên.\n\nMột biện pháp khả thi khác là <strong><em>thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia</em></strong>. Các khu bảo tồn cung cấp môi trường sống an toàn cho nhiều loài động thực vật, tránh xa hoạt động xây dựng và canh tác của con người. Hơn nữa, những khu vực này giúp hạn chế săn bắt và khai thác tài nguyên trái phép thông qua việc tuần tra rừng thường xuyên. Chẳng hạn, các vườn quốc gia bảo vệ nhiều loài chim quý, động vật có vú và cây cổ thụ trong môi trường tự nhiên của chúng. Vì vậy, việc bảo vệ các hệ sinh thái tự nhiên giúp duy trì sự đa dạng của các loài sinh vật cho thế hệ tương lai.\n\nMột hướng tiếp cận nữa là <strong><em>đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên</em></strong>. Trồng cây trên những ngọn đồi trống và vùng đất bị hư hại giúp tạo thêm môi trường sống cho nhiều loài động thực vật. Bên cạnh đó, rừng cung cấp thức ăn và nơi trú ẩn cho nhiều loài động vật suốt cả năm. Các trường học và cộng đồng địa phương cũng có thể tham gia các chương trình trồng cây để mở rộng mảng xanh. Do đó, phục hồi những khu rừng bị tàn phá giúp hạn chế tình trạng suy giảm đa dạng sinh học một cách hiệu quả.\n\nTóm lại, nhiều biện pháp thiết thực có thể được thực hiện để <strong>duy trì đa dạng sinh học</strong>. Việc triển khai các giải pháp này là điều cần thiết để cải thiện tình hình trong tương lai. Với hành động phù hợp từ cả cá nhân và chính quyền, tình trạng suy giảm đa dạng sinh học có thể được giảm thiểu đáng kể theo thời gian.",
+          "sample_b2": "In recent years, <strong>maintaining biodiversity</strong> has become increasingly important in modern society. Achieving this goal requires appropriate measures and considerable effort. <strong>This essay will suggest several practical ways to achieve this goal.</strong>\n\nOne effective step is to <strong><em>strengthen laws and regulations on wildlife protection</em></strong>. First, governments should impose strict penalties, including heavy fines and imprisonment, for illegal hunting. In addition, authorities should increase inspections at borders and markets and take strong action against illegal wildlife trading. Moreover, strict regulations help protect endangered species from sudden population decline. As a result, effective law enforcement also helps maintain ecological balance across natural habitats.\n\nAnother possible measure is to <strong><em>establish more nature reserves and national parks</em></strong>. Nature reserves provide safe habitats for rare plant and animal species far from rapid urbanization and industrial activities. Furthermore, local authorities can better control hunting and resource exploitation in these areas through modern monitoring systems and forest rangers. National parks also help protect forests, water resources, and natural ecosystems from human destruction. Consequently, protected areas allow different species to grow and develop safely over the long term.\n\nA further approach is to <strong><em>promote reforestation and habitat restoration</em></strong>. Governments and environmental organizations can organize large-scale tree-planting programs in deforested areas with active support from local communities. In fact, forests provide essential food, shelter, and safe breeding conditions for many animal species. In addition, forest restoration helps improve soil quality, retain clean water, and reduce erosion on hills and riverbanks. Therefore, healthy forests help maintain ecosystem stability and protect biodiversity for future generations.\n\nIn conclusion, <strong>biodiversity</strong> can be maintained through several practical measures. These approaches can bring significant benefits to both individuals and society. Therefore, consistent efforts from governments, organizations, and citizens are essential to achieving long-term progress.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc duy trì đa dạng sinh học</strong> đã trở nên ngày càng quan trọng trong xã hội hiện đại. Để đạt được mục tiêu này đòi hỏi các biện pháp phù hợp và nhiều nỗ lực đáng kể. <strong>Bài luận này sẽ đề xuất một số cách làm thiết thực nhằm đạt được mục tiêu này.</strong>\n\nMột bước đi hiệu quả là <strong><em>tăng cường luật pháp và các quy định về bảo vệ động vật hoang dã</em></strong>. Trước hết, chính phủ cần áp dụng hình phạt nghiêm khắc, bao gồm phạt tiền nặng và phạt tù, đối với hành vi săn bắt trái phép. Ngoài ra, các cơ quan chức năng cần tăng cường kiểm tra tại biên giới và chợ địa phương, đồng thời xử lý mạnh tay hoạt động buôn bán động vật hoang dã trái phép. Hơn nữa, những quy định chặt chẽ giúp bảo vệ các loài có nguy cơ tuyệt chủng khỏi sự suy giảm số lượng đột ngột. Nhờ đó, việc thực thi luật pháp hiệu quả cũng góp phần duy trì cân bằng sinh thái trên khắp các môi trường sống tự nhiên.\n\nMột biện pháp khả thi khác là <strong><em>thành lập thêm các khu bảo tồn thiên nhiên và vườn quốc gia</em></strong>. Các khu bảo tồn cung cấp môi trường sống an toàn cho những loài động thực vật quý hiếm, tránh xa tốc độ đô thị hóa nhanh và hoạt động công nghiệp. Bên cạnh đó, chính quyền địa phương có thể kiểm soát tốt hơn các hoạt động săn bắt và khai thác tài nguyên tại những khu vực này thông qua hệ thống giám sát hiện đại và lực lượng kiểm lâm. Các vườn quốc gia cũng giúp bảo vệ rừng, nguồn nước và những hệ sinh thái tự nhiên khỏi sự tàn phá của con người. Do đó, các khu vực được bảo vệ tạo điều kiện cho nhiều loài sinh vật sinh trưởng và phát triển an toàn về lâu dài.\n\nMột hướng tiếp cận nữa là <strong><em>đẩy mạnh hoạt động trồng lại rừng và phục hồi môi trường sống tự nhiên</em></strong>. Chính phủ và các tổ chức môi trường có thể tổ chức những chương trình trồng cây quy mô lớn tại các khu vực bị mất rừng với sự tham gia tích cực của cộng đồng địa phương. Trên thực tế, rừng cung cấp nguồn thức ăn thiết yếu, nơi trú ẩn và điều kiện sinh sản an toàn cho nhiều loài động vật. Ngoài ra, việc phục hồi rừng giúp cải thiện chất lượng đất, giữ nguồn nước sạch và hạn chế xói mòn ở vùng đồi núi và bờ sông. Vì vậy, những khu rừng khỏe mạnh góp phần duy trì sự ổn định của hệ sinh thái và bảo vệ đa dạng sinh học cho các thế hệ tương lai.\n\nTóm lại, <strong>đa dạng sinh học</strong> có thể được duy trì thông qua nhiều biện pháp thiết thực. Những hướng tiếp cận này có thể mang lại lợi ích to lớn cho cả cá nhân và xã hội. Vì vậy, những nỗ lực bền bỉ từ chính phủ, các tổ chức và người dân là điều thiết yếu để đạt được tiến bộ lâu dài.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Điện tử Chính phủ",
+                "title": "Chiến lược quốc gia về đa dạng sinh học đến năm 2030, tầm nhìn đến năm 2050",
+                "summary": "Tổng hợp các nhóm giải pháp trọng tâm của Việt Nam về mở rộng khu bảo tồn thiên nhiên, phục hồi rừng, ngăn chặn buôn bán động vật hoang dã và nâng cao nhận thức cộng đồng.",
+                "url": "https://baochinhphu.vn/phe-duyet-chien-luoc-quoc-gia-ve-da-dang-sinh-hoc-den-nam-2030-tam-nhin-den-nam-2050-102220129104843699.htm"
+              },
+              {
+                "source": "WWF Việt Nam",
+                "title": "Bảo tồn đa dạng sinh học và các loài hoang dã nguy cấp tại Việt Nam",
+                "summary": "Phân tích vai trò của vườn quốc gia, tuần tra rừng, trồng phục hồi sinh cảnh và giảm rác thải nhựa trong bảo vệ hệ sinh thái tự nhiên.",
+                "url": "https://vietnam.wwf.org.panda.org/our_work/wildlife/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UN Environment Programme (UNEP)",
+                "title": "Why does biodiversity matter and how can we protect it?",
+                "summary": "Explains practical global measures to protect biodiversity, including stronger wildlife laws, protected areas, ecosystem restoration, pollution reduction, and public education.",
+                "url": "https://www.unep.org/un-biodiversity-conference-cop-15/why-does-biodiversity-matter"
+              },
+              {
+                "source": "WWF Global",
+                "title": "What is biodiversity and how can we conserve it?",
+                "summary": "Highlights core conservation solutions such as establishing nature reserves, restoring forests, tackling illegal wildlife trade, and encouraging sustainable daily habits.",
+                "url": "https://www.worldwildlife.org/pages/what-is-biodiversity"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 27,
