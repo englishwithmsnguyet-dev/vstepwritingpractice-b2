@@ -277811,774 +277811,273 @@ const ESSAY_DATA = [
         "title_en": "Teachers should be responsible for choosing lesson content.",
         "title_vi": "Giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học.",
         "paraphrases": [
-          "Educators should be granted the professional autonomy to determine classroom instructional materials.",
-          "Entrusting teachers with the responsibility of designing lesson content optimizes pedagogical effectiveness.",
-          "Classroom instructors are best positioned to select syllabus topics tailored to their students' unique needs.",
-          "Granting pedagogical discretion to teachers significantly elevates student engagement and learning outcomes."
+          {
+            "en": "Teachers ought to take responsibility for selecting lesson content.",
+            "vi": "Giáo viên nên đảm nhận trách nhiệm lựa chọn nội dung bài học."
+          },
+          {
+            "en": "Lesson content should be decided by teachers.",
+            "vi": "Nội dung bài học nên do giáo viên quyết định."
+          },
+          {
+            "en": "Teachers should have the authority to choose teaching materials and classroom topics.",
+            "vi": "Giáo viên nên có quyền lựa chọn tài liệu giảng dạy và các chủ đề trên lớp."
+          },
+          {
+            "en": "understanding students' learning needs, language levels, and personal interests",
+            "vi": "hiểu nhu cầu học tập, trình độ ngôn ngữ và sở thích cá nhân của học sinh"
+          },
+          {
+            "en": "adapting lesson content to different learning contexts and available resources",
+            "vi": "điều chỉnh nội dung bài học theo các bối cảnh học tập và nguồn lực sẵn có khác nhau"
+          },
+          {
+            "en": "following a national curriculum to ensure educational consistency and standards",
+            "vi": "tuân theo chương trình giáo dục quốc gia để đảm bảo tính nhất quán và tiêu chuẩn giáo dục"
+          },
+          {
+            "en": "preventing heavy teacher workloads and knowledge gaps for standardized examinations",
+            "vi": "tránh quá tải công việc cho giáo viên và khoảng trống kiến thức cho các kỳ thi chuẩn hóa"
+          }
         ],
         "context": "Teachers play an important role in planning and delivering lessons to meet students' learning needs. While many education systems provide official curricula and textbooks, teachers often have some flexibility in selecting materials, activities, and topics for their classes. Some people believe that teachers should be responsible for choosing lesson content because they understand their students best and can adapt lessons to different learning contexts.",
         "prompt": "Do you agree or disagree that teachers should be responsible for choosing lesson content? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Trao quyền tự chủ cho giáo viên trong việc lựa chọn ngữ liệu giảng dạy",
-                "source": "Báo Giáo dục & Thời đại",
-                "url": "https://giaoducthoidai.vn/trao-quyen-tu-chu-cho-giao-vien-post641289.html",
-                "summary": "Khẳng định trao quyền tự chủ giúp người thầy phát huy tối đa tính sáng tạo và điều chỉnh kiến thức phù hợp năng lực học trò."
-              },
-              {
-                "title": "Đổi mới giáo dục: Để giáo viên chủ động thiết kế bài giảng linh hoạt",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/doi-moi-giao-duc-de-giao-vien-chu-dong-4621980.html",
-                "summary": "Phân tích lợi ích khi thầy cô được linh hoạt chọn lọc ví dụ thực tế địa phương thay vì dạy dập khuôn theo sách giáo khoa."
-              },
-              {
-                "title": "Giáo viên cần linh hoạt chọn bài học phù hợp với từng đối tượng học sinh",
-                "source": "Tuổi Trẻ",
-                "url": "https://tuoitre.vn/giao-vien-linh-hoat-chon-bai-hoc-20230918.htm",
-                "summary": "Khảo sát cho thấy các lớp học có nội dung tùy biến theo sở thích học sinh đạt tỷ lệ tiếp thu bài cao hơn rõ rệt."
-              }
-            ],
-            "en": [
-              {
-                "title": "The Power of Teacher Autonomy in Curriculum Design",
-                "source": "Edutopia",
-                "url": "https://www.edutopia.org/article/teacher-autonomy-curriculum-design",
-                "summary": "Explains how instructional freedom empowers educators to adapt teaching materials to diverse learning paces and cultural contexts."
-              },
-              {
-                "title": "Why Teachers Know Best When It Comes to Classroom Content",
-                "source": "The Guardian",
-                "url": "https://www.theguardian.com/education/teacher-autonomy-curriculum",
-                "summary": "Argues that centralized curricula often stifle innovation, whereas teacher-led content curation boosts student enthusiasm."
-              },
-              {
-                "title": "Empowering Educators: Professional Discretion in Lesson Planning",
-                "source": "ASCD",
-                "url": "https://www.ascd.org/el/articles/professional-discretion-lesson-planning",
-                "summary": "Educational research showing that granting lesson autonomy improves teacher retention and optimizes differentiated learning."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Quyền Tự chủ Sư phạm của Giáo viên (Teacher Autonomy & Lesson Planning)",
-            "overview": "Từ vựng thảo luận về quyền tự chủ nghề nghiệp, cá nhân hóa học tập (differentiated instruction) và khả năng thích ứng giáo trình theo nhu cầu học sinh.",
-            "single_words": [
-              {
-                "word": "autonomy",
-                "ipa": "/ɔːˈtɒn.ə.mi/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự tự chủ, quyền độc lập quyết định",
-                "example_en": "Granting teachers greater curricular autonomy fosters classroom innovation.",
-                "example_vi": "Trao quyền tự chủ chương trình lớn hơn cho giáo viên sẽ thúc đẩy đổi mới lớp học.",
-                "family": "autonomous (adj)"
-              },
-              {
-                "word": "tailor",
-                "ipa": "/ˈteɪ.lər/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "điều chỉnh, may đo cho phù hợp",
-                "example_en": "Instructors tailor learning activities to match individual student abilities.",
-                "example_vi": "Giáo viên điều chỉnh các hoạt động học tập để phù hợp với năng lực từng học sinh.",
-                "family": "tailored (adj)"
-              },
-              {
-                "word": "differentiate",
-                "ipa": "/ˌdɪf.əˈren.ʃi.eɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "phân hóa, tạo sự khác biệt",
-                "example_en": "Skilled teachers differentiate their lesson content for gifted and struggling pupils.",
-                "example_vi": "Giáo viên giỏi phân hóa nội dung bài học cho học sinh năng khiếu và học sinh còn chậm.",
-                "family": "differentiation (n)"
-              },
-              {
-                "word": "discretion",
-                "ipa": "/dɪˈskreʃ.ən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự tùy ý quyết định, quyền quyết định",
-                "example_en": "Educators should use professional discretion when choosing supplementary reading.",
-                "example_vi": "Nhà giáo dục nên sử dụng quyền tự quyết chuyên môn khi lựa chọn tài liệu đọc bổ trợ.",
-                "family": "discretionary (adj)"
-              },
-              {
-                "word": "rigid",
-                "ipa": "/ˈrɪdʒ.ɪd/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "cứng nhắc, thiếu linh hoạt",
-                "example_en": "A rigid centralized syllabus often dampens students' genuine curiosity.",
-                "example_vi": "Một đề cương tập trung cứng nhắc thường làm giảm sự tò mò thực sự của học sinh.",
-                "family": "rigidity (n)"
-              },
-              {
-                "word": "engagement",
-                "ipa": "/ɪnˈɡeɪdʒ.mənt/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự tham gia tích cực, gắn kết",
-                "example_en": "Customized lesson content significantly improves student engagement.",
-                "example_vi": "Nội dung bài học được tùy biến giúp cải thiện đáng kể sự gắn kết của học sinh.",
-                "family": "engage (v), engaged (adj)"
-              },
-              {
-                "word": "relevant",
-                "ipa": "/ˈrel.ə.vənt/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "có liên quan, thiết thực",
-                "example_en": "Teachers incorporate locally relevant examples into daily lectures.",
-                "example_vi": "Giáo viên lồng ghép các ví dụ thực tế liên quan ở địa phương vào bài giảng hàng ngày.",
-                "family": "relevance (n)"
-              },
-              {
-                "word": "competence",
-                "ipa": "/ˈkɒm.pɪ.təns/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "năng lực, khả năng chuyên môn",
-                "example_en": "Certified educators have the professional competence to curate quality materials.",
-                "example_vi": "Các giáo viên có chứng chỉ sở hữu năng lực chuyên môn để tuyển chọn tài liệu chất lượng.",
-                "family": "competent (adj)"
-              },
-              {
-                "word": "stimulate",
-                "ipa": "/ˈstɪm.jə.leɪt/",
-                "pos": "verb",
-                "level": "B1",
-                "vi": "kích thích, khơi dậy",
-                "example_en": "Fascinating historical stories stimulate students' desire to learn.",
-                "example_vi": "Những câu chuyện lịch sử hấp dẫn kích thích khao khát học tập của học sinh.",
-                "family": "stimulation (n)"
-              },
-              {
-                "word": "accommodate",
-                "ipa": "/əˈkɒm.ə.deɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "đáp ứng, điều chỉnh để thích ứng",
-                "example_en": "Teachers modify reading passages to accommodate diverse learning styles.",
-                "example_vi": "Giáo viên sửa đổi các đoạn văn đọc để đáp ứng các phong cách học tập khác nhau.",
-                "family": "accommodation (n)"
-              },
-              {
-                "word": "responsive",
-                "ipa": "/rɪˈspɒn.sɪv/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "phản ứng nhanh nhạy, đáp ứng tốt",
-                "example_en": "Instruction becomes responsive when educators adapt content dynamically.",
-                "example_vi": "Việc giảng dạy trở nên nhanh nhạy khi nhà giáo dục điều chỉnh nội dung linh hoạt.",
-                "family": "respond (v)"
-              },
-              {
-                "word": "flexibility",
-                "ipa": "/ˌflek.səˈbɪl.ə.ti/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "sự linh hoạt",
-                "example_en": "Curricular flexibility allows teachers to introduce recent scientific breakthroughs.",
-                "example_vi": "Sự linh hoạt trong chương trình cho phép giáo viên giới thiệu các đột phá khoa học gần đây.",
-                "family": "flexible (adj)"
-              },
-              {
-                "word": "standardize",
-                "ipa": "/ˈstæn.də.daɪz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "chuẩn hóa",
-                "example_en": "Standardizing every single lesson plan can stifle pedagogical creativity.",
-                "example_vi": "Chuẩn hóa từng giáo án đơn lẻ có thể bóp nghẹt sự sáng tạo sư phạm.",
-                "family": "standardization (n)"
-              },
-              {
-                "word": "motivation",
-                "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "động lực học tập",
-                "example_en": "Relatable topics increase student motivation during oral presentations.",
-                "example_vi": "Các chủ đề gần gũi làm tăng động lực của học sinh trong các bài thuyết trình nói.",
-                "family": "motivate (v)"
-              },
-              {
-                "word": "empowerment",
-                "ipa": "/ɪmˈpaʊə.mənt/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự trao quyền, sự tiếp thêm tự tin",
-                "example_en": "Teacher empowerment directly translates into superior student achievements.",
-                "example_vi": "Sự trao quyền cho giáo viên chuyển hóa trực tiếp thành thành tích học tập vượt trội của trò.",
-                "family": "empower (v)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Cá nhân hóa Giảng dạy & Năng lực Học sinh",
-                "icon": "🎯",
-                "badge": "Differentiated Instruction & Student Needs",
-                "items": [
-                  {
-                    "en": "cater to diverse learning paces",
-                    "vi": "phục vụ các tốc độ tiếp thu học tập đa dạng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Teachers choose varied texts to cater to diverse learning paces effectively.",
-                    "example_vi": "Giáo viên lựa chọn văn bản đa dạng để phục vụ các tốc độ tiếp thu học tập hiệu quả."
-                  },
-                  {
-                    "en": "implement differentiated instructional strategies",
-                    "vi": "thực hiện các chiến lược giảng dạy phân hóa năng lực",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Autonomy enables educators to implement differentiated instructional strategies easily.",
-                    "example_vi": "Sự tự chủ cho phép nhà giáo dục thực hiện các chiến lược dạy học phân hóa dễ dàng."
-                  },
-                  {
-                    "en": "gauge student comprehension accurately",
-                    "vi": "đo lường mức độ thấu hiểu của học sinh một cách chính xác",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Frontline teachers gauge student comprehension accurately through daily interactions.",
-                    "example_vi": "Giáo viên trực tiếp đứng lớp đo lường mức độ hiểu bài của học sinh qua tương tác hàng ngày."
-                  },
-                  {
-                    "en": "adapt lessons for weak students",
-                    "vi": "điều chỉnh bài học cho học sinh yếu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Instructors adapt lessons for weak students so no one is left behind.",
-                    "example_vi": "Giáo viên điều chỉnh bài giảng cho học sinh yếu để không ai bị bỏ lại phía sau."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Tính Thực tế & Hứng thú Học đường",
-                "icon": "💡",
-                "badge": "Real-world Relevance & Learner Engagement",
-                "items": [
-                  {
-                    "en": "incorporate locally relevant issues",
-                    "vi": "lồng ghép các vấn đề thiết thực tại địa phương",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Teachers incorporate locally relevant issues to make geography lessons fascinating.",
-                    "example_vi": "Giáo viên lồng ghép các vấn đề địa phương để làm bài học địa lý thêm cuốn hút."
-                  },
-                  {
-                    "en": "spark genuine intellectual curiosity",
-                    "vi": "khơi gợi sự tò mò trí tuệ thực thụ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Timely debates selected by teachers spark genuine intellectual curiosity in teenagers.",
-                    "example_vi": "Những chủ đề tranh luận mang tính thời sự do thầy cô chọn khơi gợi trí tò mò của học trò."
-                  },
-                  {
-                    "en": "foster an interactive learning environment",
-                    "vi": "xây dựng một môi trường học tập giàu tính tương tác",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Engaging classroom content helps foster an interactive learning environment.",
-                    "example_vi": "Nội dung học tập lôi cuốn giúp xây dựng một môi trường học tập giàu tính tương tác."
-                  },
-                  {
-                    "en": "boost student interest in learning",
-                    "vi": "thúc đẩy niềm yêu thích học tập của học sinh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Fun materials boost student interest in learning foreign languages.",
-                    "example_vi": "Tài liệu học thú vị thúc đẩy niềm yêu thích học ngoại ngữ của học sinh."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: ĐIỀU CHỈNH BÀI DẠY PHÙ HỢP VỚI NĂNG LỰC TỪNG LỚP HỌC",
-                "collocations": [
-                  {
-                    "en": "firsthand diagnostic awareness",
-                    "vi": "nhận thức chẩn đoán trực tiếp"
-                  },
-                  {
-                    "en": "proficiency levels",
-                    "vi": "mức độ năng lực / trình độ"
-                  },
-                  {
-                    "en": "tailored content selection",
-                    "vi": "việc lựa chọn nội dung bài học được điều chỉnh riêng"
-                  },
-                  {
-                    "en": "monolithic state syllabus",
-                    "vi": "chương trình nhà nước cứng nhắc / cồng kềnh"
-                  },
-                  {
-                    "en": "diverse learning curves",
-                    "vi": "đường cong học tập đa dạng"
-                  },
-                  {
-                    "en": "mixed-ability classrooms",
-                    "vi": "lớp học với học sinh có trình độ không đồng đều"
-                  },
-                  {
-                    "en": "condense redundant modules",
-                    "vi": "cô đọng những học phần thừa thãi"
-                  },
-                  {
-                    "en": "enriching supplemental materials",
-                    "vi": "tài liệu bổ trợ làm phong phú bài học"
-                  },
-                  {
-                    "en": "struggling students receive scaffolding",
-                    "vi": "học sinh yếu nhận được sự nâng đỡ / hướng dẫn"
-                  },
-                  {
-                    "en": "advanced learners remain stimulated",
-                    "vi": "học sinh giỏi tiếp tục được kích thích tư duy"
-                  }
-                ],
-                "point_vi": "Giáo viên trực tiếp đứng lớp là người hiểu rõ nhất trình độ và tốc độ tiếp thu của học sinh để điều chỉnh nội dung.",
-                "point_en": "Classroom teachers possess firsthand diagnostic awareness of their pupils' proficiency levels, allowing tailored content selection.",
-                "evidence_vi": "Một chương trình khung cứng nhắc từ bộ giáo dục không thể phù hợp hoàn hảo cho cả học sinh giỏi và học sinh yếu. Khi được quyền tự chủ, giáo viên có thể giảm bớt các phần lý thuyết rườm rà hoặc bổ sung các bài tập nâng cao phù hợp. Sự linh hoạt này giúp không học sinh nào bị bỏ lại phía sau hoặc cảm thấy chán nản.",
-                "evidence_en": "A monolithic state syllabus cannot cater effectively to diverse learning curves across mixed-ability classrooms. When granted autonomy, educators can condense redundant theoretical modules and introduce enriching supplemental materials. This agility ensures struggling students receive scaffolding while advanced learners remain stimulated.",
+                "title": "LÝ DO ĐỒNG Ý 01: GIÁO VIÊN HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                "point_vi": "Giáo viên hiểu nhu cầu học tập và năng lực của học sinh nên có thể lựa chọn nội dung bài học phù hợp.",
+                "point_en": "Teachers understand their students' learning needs and abilities.",
                 "point_collocations": [
                   {
-                    "en": "firsthand diagnostic awareness",
-                    "vi": "nhận thức chẩn đoán trực tiếp"
+                    "en": "students' learning needs",
+                    "vi": "nhu cầu học tập của học sinh"
                   },
                   {
-                    "en": "proficiency levels",
-                    "vi": "mức độ năng lực / trình độ"
-                  },
-                  {
-                    "en": "tailored content selection",
-                    "vi": "việc lựa chọn nội dung bài học được điều chỉnh riêng"
+                    "en": "students' abilities",
+                    "vi": "năng lực của học sinh"
                   }
                 ],
+                "evidence_vi": "Giáo viên biết trình độ tiếng Anh của học sinh. Họ có thể lựa chọn bài học dựa trên sở thích và năng lực của học sinh. Học sinh có thể hiểu bài dễ dàng hơn khi nội dung phù hợp với trình độ của mình.",
+                "evidence_en": "Teachers know their students' English levels. They can choose lessons based on students' interests and abilities. Students can understand lessons more easily when the content matches their levels.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "monolithic state syllabus",
-                      "vi": "chương trình nhà nước cứng nhắc / cồng kềnh"
+                      "en": "language levels",
+                      "vi": "trình độ ngôn ngữ"
                     },
                     {
-                      "en": "diverse learning curves",
-                      "vi": "đường cong học tập đa dạng"
-                    },
-                    {
-                      "en": "mixed-ability classrooms",
-                      "vi": "lớp học với học sinh có trình độ không đồng đều"
+                      "en": "English proficiency",
+                      "vi": "trình độ tiếng Anh"
                     }
                   ],
                   [
                     {
-                      "en": "condense redundant modules",
-                      "vi": "cô đọng những học phần thừa thãi"
+                      "en": "personal interests",
+                      "vi": "sở thích cá nhân"
                     },
                     {
-                      "en": "enriching supplemental materials",
-                      "vi": "tài liệu bổ trợ làm phong phú bài học"
+                      "en": "match students' interests and abilities",
+                      "vi": "phù hợp với sở thích và năng lực của học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "struggling students receive scaffolding",
-                      "vi": "học sinh yếu nhận được sự nâng đỡ / hướng dẫn"
-                    },
-                    {
-                      "en": "advanced learners remain stimulated",
-                      "vi": "học sinh giỏi tiếp tục được kích thích tư duy"
+                      "en": "suitable lesson content",
+                      "vi": "nội dung bài học phù hợp"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "students' learning needs",
+                    "vi": "nhu cầu học tập của học sinh"
+                  },
+                  {
+                    "en": "students' abilities",
+                    "vi": "năng lực của học sinh"
+                  },
+                  {
+                    "en": "language levels",
+                    "vi": "trình độ ngôn ngữ"
+                  },
+                  {
+                    "en": "English proficiency",
+                    "vi": "trình độ tiếng Anh"
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "match students' interests and abilities",
+                    "vi": "phù hợp với sở thích và năng lực của học sinh"
+                  },
+                  {
+                    "en": "suitable lesson content",
+                    "vi": "nội dung bài học phù hợp"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: CẬP NHẬT KIẾN THỨC VÀ SỰ KIỆN THỜI SỰ MỚI NHẤT",
-                "collocations": [
-                  {
-                    "en": "curricular autonomy",
-                    "vi": "sự tự chủ về chương trình giảng dạy"
-                  },
-                  {
-                    "en": "contemporary news events",
-                    "vi": "các sự kiện thời sự đương đại"
-                  },
-                  {
-                    "en": "daily classroom lectures",
-                    "vi": "các bài giảng hàng ngày trên lớp"
-                  },
-                  {
-                    "en": "multi-year revision cycles",
-                    "vi": "chu kỳ chỉnh sửa kéo dài nhiều năm"
-                  },
-                  {
-                    "en": "thematic case studies outdated",
-                    "vi": "các bài học tình huống chủ đề bị lỗi thời"
-                  },
-                  {
-                    "en": "recent breakthroughs",
-                    "vi": "những đột phá gần đây"
-                  },
-                  {
-                    "en": "comprehension tasks",
-                    "vi": "các bài tập đọc hiểu"
-                  },
-                  {
-                    "en": "contextualize language instruction",
-                    "vi": "đặt việc dạy ngôn ngữ vào bối cảnh thực tế"
-                  },
-                  {
-                    "en": "current geopolitical realities",
-                    "vi": "thực tế địa chính trị hiện tại"
-                  },
-                  {
-                    "en": "spark analytical inquiry",
-                    "vi": "thổi bùng sự tìm tòi phân tích"
-                  }
-                ],
-                "point_vi": "Quyền lựa chọn nội dung cho phép giáo viên đưa các vấn đề thực tiễn nóng hổi vào bài học thay vì chỉ dựa vào sách cũ.",
-                "point_en": "Curricular autonomy empowers instructors to integrate contemporary news events and societal debates into daily classroom lectures.",
-                "evidence_vi": "Sách giáo khoa thường mất nhiều năm để tái bản nên khó theo kịp các biến đổi nhanh chóng về khoa học và công nghệ. Giáo viên chủ động có thể lấy các bài báo về trí tuệ nhân tạo, biến đổi khí hậu hay dịch bệnh để làm đề tài thảo luận. Những bài học mang tính thời sự cao sẽ kích thích sự tò mò và phản biện của học sinh.",
-                "evidence_en": "Print textbooks undergo multi-year revision cycles, rendering their thematic case studies outdated rapidly. Autonomous teachers seamlessly incorporate recent breakthroughs in artificial intelligence or environmental sustainability into comprehension tasks. Contextualizing language instruction within current geopolitical realities sparks passionate debate and analytical inquiry.",
+                "title": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG PHÙ HỢP VỚI BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                "point_vi": "Giáo viên có thể điều chỉnh nội dung bài học để phù hợp với những bối cảnh học tập khác nhau.",
+                "point_en": "Teachers can adapt lesson content to different learning contexts.",
                 "point_collocations": [
                   {
-                    "en": "curricular autonomy",
-                    "vi": "sự tự chủ về chương trình giảng dạy"
+                    "en": "adapt lesson content",
+                    "vi": "điều chỉnh nội dung bài học"
                   },
                   {
-                    "en": "contemporary news events",
-                    "vi": "các sự kiện thời sự đương đại"
-                  },
-                  {
-                    "en": "daily classroom lectures",
-                    "vi": "các bài giảng hàng ngày trên lớp"
+                    "en": "learning context",
+                    "vi": "bối cảnh học tập"
                   }
                 ],
+                "evidence_vi": "Học sinh ở những trường khác nhau có thể có điều kiện học tập khác nhau. Giáo viên có thể lựa chọn tài liệu dựa trên cơ sở vật chất sẵn có trong lớp học. Họ có thể thay đổi hoạt động khi học sinh gặp khó khăn trong việc hiểu bài.",
+                "evidence_en": "Students in different schools may have different learning conditions. Teachers can choose materials based on the facilities available in their classrooms. They can change activities when students have difficulty understanding a lesson.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "multi-year revision cycles",
-                      "vi": "chu kỳ chỉnh sửa kéo dài nhiều năm"
-                    },
-                    {
-                      "en": "thematic case studies outdated",
-                      "vi": "các bài học tình huống chủ đề bị lỗi thời"
+                      "en": "learning conditions",
+                      "vi": "điều kiện học tập"
                     }
                   ],
                   [
                     {
-                      "en": "recent breakthroughs",
-                      "vi": "những đột phá gần đây"
+                      "en": "educational facilities",
+                      "vi": "cơ sở vật chất giáo dục"
                     },
                     {
-                      "en": "comprehension tasks",
-                      "vi": "các bài tập đọc hiểu"
+                      "en": "available resources",
+                      "vi": "nguồn lực sẵn có"
                     }
                   ],
                   [
                     {
-                      "en": "contextualize language instruction",
-                      "vi": "đặt việc dạy ngôn ngữ vào bối cảnh thực tế"
+                      "en": "modify teaching activities",
+                      "vi": "điều chỉnh hoạt động giảng dạy"
                     },
                     {
-                      "en": "current geopolitical realities",
-                      "vi": "thực tế địa chính trị hiện tại"
-                    },
-                    {
-                      "en": "spark analytical inquiry",
-                      "vi": "thổi bùng sự tìm tòi phân tích"
+                      "en": "deal with learning difficulties",
+                      "vi": "xử lý những khó khăn trong học tập"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt lesson content",
+                    "vi": "điều chỉnh nội dung bài học"
+                  },
+                  {
+                    "en": "learning context",
+                    "vi": "bối cảnh học tập"
+                  },
+                  {
+                    "en": "learning conditions",
+                    "vi": "điều kiện học tập"
+                  },
+                  {
+                    "en": "educational facilities",
+                    "vi": "cơ sở vật chất giáo dục"
+                  },
+                  {
+                    "en": "available resources",
+                    "vi": "nguồn lực sẵn có"
+                  },
+                  {
+                    "en": "modify teaching activities",
+                    "vi": "điều chỉnh hoạt động giảng dạy"
+                  },
+                  {
+                    "en": "deal with learning difficulties",
+                    "vi": "xử lý những khó khăn trong học tập"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: PHÙ HỢP VỚI ĐẶC THÙ VĂN HÓA VÀ ĐỊA PHƯƠNG",
-                "collocations": [
-                  {
-                    "en": "teacher-led content curation",
-                    "vi": "việc tuyển chọn nội dung do giáo viên dẫn dắt"
-                  },
-                  {
-                    "en": "regional socioeconomic realities",
-                    "vi": "thực tế kinh tế xã hội vùng miền"
-                  },
-                  {
-                    "en": "local cultural contexts",
-                    "vi": "bối cảnh văn hóa địa phương"
-                  },
-                  {
-                    "en": "rural farming districts",
-                    "vi": "các vùng nông thôn làm nông nghiệp"
-                  },
-                  {
-                    "en": "prosperous cosmopolitan cities",
-                    "vi": "các thành phố quốc tế thịnh vượng"
-                  },
-                  {
-                    "en": "traditional folklore",
-                    "vi": "văn học dân gian truyền thống"
-                  },
-                  {
-                    "en": "communicative concepts",
-                    "vi": "các khái niệm giao tiếp"
-                  },
-                  {
-                    "en": "grounding curriculum in everyday landscapes",
-                    "vi": "gắn chương trình học vào bối cảnh đời sống hàng ngày"
-                  },
-                  {
-                    "en": "personal resonance",
-                    "vi": "sự đồng cảm sâu sắc của cá nhân"
-                  }
-                ],
-                "point_vi": "Tự chủ nội dung giúp giáo viên lồng ghép các yếu tố văn hóa địa phương, giúp bài học trở nên gần gũi và thiết thực.",
-                "point_en": "Teacher-led content curation enables the incorporation of regional socioeconomic realities and local cultural contexts into teaching.",
-                "evidence_vi": "Nhu cầu học tập của học sinh vùng núi hay nông thôn rất khác so với học sinh ở các đại đô thị hiện đại. Giáo viên bản địa có thể sử dụng các ví dụ về nghề thủ công, nông sản hay lễ hội truyền thống địa phương để làm ngữ liệu. Bài học gần gũi với cuộc sống giúp các em cảm nhận được tính ứng dụng thực tiễn của kiến thức.",
-                "evidence_en": "Educational necessities in rural farming districts diverge fundamentally from those in prosperous cosmopolitan cities. Local teachers can leverage regional agricultural issues or traditional folklore to illustrate grammatical and communicative concepts meaningfully. Grounding curriculum in familiar everyday landscapes enhances personal resonance and comprehension dramatically.",
+                "title": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                "point_vi": "Giáo viên có thể làm cho bài học trở nên thú vị và thu hút học sinh hơn.",
+                "point_en": "Teachers can make lessons more interesting and engaging.",
                 "point_collocations": [
                   {
-                    "en": "teacher-led content curation",
-                    "vi": "việc tuyển chọn nội dung do giáo viên dẫn dắt"
+                    "en": "make lessons more interesting",
+                    "vi": "làm cho bài học thú vị hơn"
                   },
                   {
-                    "en": "regional socioeconomic realities",
-                    "vi": "thực tế kinh tế xã hội vùng miền"
-                  },
-                  {
-                    "en": "local cultural contexts",
-                    "vi": "bối cảnh văn hóa địa phương"
+                    "en": "engaging lessons",
+                    "vi": "những bài học thu hút"
                   }
                 ],
+                "evidence_vi": "Giáo viên có thể chọn những chủ đề thú vị liên quan đến cuộc sống hằng ngày của học sinh. Họ có thể sử dụng trò chơi, video và hoạt động nhóm trong giờ học. Học sinh có thể tham gia tích cực hơn khi các em yêu thích bài học.",
+                "evidence_en": "Teachers can choose interesting topics related to students' daily lives. They can use games, videos, and group activities during lessons. Students may participate more actively when they enjoy the lessons.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "rural farming districts",
-                      "vi": "các vùng nông thôn làm nông nghiệp"
+                      "en": "interesting topics",
+                      "vi": "các chủ đề thú vị"
                     },
                     {
-                      "en": "prosperous cosmopolitan cities",
-                      "vi": "các thành phố quốc tế thịnh vượng"
+                      "en": "real-life topics",
+                      "vi": "các chủ đề thực tế"
                     }
                   ],
                   [
                     {
-                      "en": "traditional folklore",
-                      "vi": "văn học dân gian truyền thống"
+                      "en": "classroom games",
+                      "vi": "trò chơi trong lớp học"
                     },
                     {
-                      "en": "communicative concepts",
-                      "vi": "các khái niệm giao tiếp"
+                      "en": "educational videos",
+                      "vi": "video giáo dục"
+                    },
+                    {
+                      "en": "group activities",
+                      "vi": "hoạt động nhóm"
                     }
                   ],
                   [
                     {
-                      "en": "grounding curriculum in everyday landscapes",
-                      "vi": "gắn chương trình học vào bối cảnh đời sống hàng ngày"
-                    },
-                    {
-                      "en": "personal resonance",
-                      "vi": "sự đồng cảm sâu sắc của cá nhân"
+                      "en": "active participation",
+                      "vi": "sự tham gia tích cực"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: TĂNG CƯỜNG HỨNG THÚ VÀ ĐỘNG LỰC HỌC TẬP CỦA HỌC SINH",
+                ],
                 "collocations": [
                   {
-                    "en": "align lesson themes with",
-                    "vi": "kết nối chủ đề bài học với"
+                    "en": "make lessons more interesting",
+                    "vi": "làm cho bài học thú vị hơn"
                   },
                   {
-                    "en": "personal passions",
-                    "vi": "đam mê cá nhân"
+                    "en": "engaging lessons",
+                    "vi": "những bài học thu hút"
                   },
                   {
-                    "en": "academic motivation",
-                    "vi": "động lực học tập"
+                    "en": "interesting topics",
+                    "vi": "các chủ đề thú vị"
                   },
                   {
-                    "en": "discursive essay writing",
-                    "vi": "kỹ năng viết bài luận nghị luận"
+                    "en": "real-life topics",
+                    "vi": "các chủ đề thực tế"
                   },
                   {
-                    "en": "cinematic masterpieces",
-                    "vi": "các kiệt tác điện ảnh"
+                    "en": "classroom games",
+                    "vi": "trò chơi trong lớp học"
                   },
                   {
-                    "en": "transcend lifeless drills",
-                    "vi": "vượt ra khỏi các bài tập nhàm chán"
+                    "en": "educational videos",
+                    "vi": "video giáo dục"
                   },
                   {
-                    "en": "vibrant laboratories of discovery",
-                    "vi": "không gian khám phá sôi động"
+                    "en": "group activities",
+                    "vi": "hoạt động nhóm"
                   },
                   {
-                    "en": "heightened diligence",
-                    "vi": "sự chăm chỉ được nâng cao"
-                  },
-                  {
-                    "en": "superior retention",
-                    "vi": "khả năng ghi nhớ vượt trội"
+                    "en": "active participation",
+                    "vi": "sự tham gia tích cực"
                   }
-                ],
-                "point_vi": "Khi bài học được thiết kế xoay quanh sở thích của học sinh, sự hào hứng và mức độ gắn kết với lớp học sẽ tăng vọt.",
-                "point_en": "Aligning lesson themes with students' personal passions exponentially elevates classroom engagement and academic motivation.",
-                "evidence_vi": "Một giáo viên linh hoạt có thể dạy kỹ năng viết luận thông qua việc phân tích âm nhạc, điện ảnh hay thể thao mà học sinh đang say mê. Việc thoát ly khỏi các bài đọc nhàm chán giúp biến giờ học thành không gian khám phá sôi nổi. Học sinh học tập chăm chỉ và nhớ bài lâu hơn khi các em cảm thấy tiếng nói của mình được lắng nghe.",
-                "evidence_en": "A perceptive educator can teach discursive essay writing by examining contemporary music trends, cinematic masterpieces, or athletic rivalries. Transcending lifeless textbook drills turns classrooms into vibrant laboratories of intellectual discovery. Learners demonstrate heightened diligence and superior retention when lessons validate their genuine interests.",
-                "point_collocations": [
-                  {
-                    "en": "align lesson themes with",
-                    "vi": "kết nối chủ đề bài học với"
-                  },
-                  {
-                    "en": "personal passions",
-                    "vi": "đam mê cá nhân"
-                  },
-                  {
-                    "en": "academic motivation",
-                    "vi": "động lực học tập"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "discursive essay writing",
-                      "vi": "kỹ năng viết bài luận nghị luận"
-                    },
-                    {
-                      "en": "cinematic masterpieces",
-                      "vi": "các kiệt tác điện ảnh"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "transcend lifeless drills",
-                      "vi": "vượt ra khỏi các bài tập nhàm chán"
-                    },
-                    {
-                      "en": "vibrant laboratories of discovery",
-                      "vi": "không gian khám phá sôi động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "heightened diligence",
-                      "vi": "sự chăm chỉ được nâng cao"
-                    },
-                    {
-                      "en": "superior retention",
-                      "vi": "khả năng ghi nhớ vượt trội"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: PHÁT HUY TÍNH CHUYÊN NGHIỆP VÀ SỰ SÁNG TẠO CỦA NHÀ GIÁO",
-                "collocations": [
-                  {
-                    "en": "conferring pedagogical autonomy",
-                    "vi": "việc trao quyền tự chủ sư phạm"
-                  },
-                  {
-                    "en": "professional pride",
-                    "vi": "lòng tự hào nghề nghiệp"
-                  },
-                  {
-                    "en": "instructional innovation",
-                    "vi": "sự đổi mới trong giảng dạy"
-                  },
-                  {
-                    "en": "robotic conduits",
-                    "vi": "công cụ truyền đạt máy móc"
-                  },
-                  {
-                    "en": "psychological burnout",
-                    "vi": "sự kiệt sức về mặt tâm lý"
-                  },
-                  {
-                    "en": "career demoralization",
-                    "vi": "sự suy sụp tinh thần nghề nghiệp"
-                  },
-                  {
-                    "en": "curricular authorship",
-                    "vi": "quyền tự chủ sáng tạo chương trình"
-                  },
-                  {
-                    "en": "dynamic learning simulations",
-                    "vi": "các mô phỏng học tập sinh động"
-                  },
-                  {
-                    "en": "professional empowerment",
-                    "vi": "sự trao quyền chuyên môn"
-                  },
-                  {
-                    "en": "transformative classroom climate",
-                    "vi": "bầu không khí lớp học đầy tính chuyển hóa"
-                  }
-                ],
-                "point_vi": "Trao quyền cho giáo viên giúp khơi dậy lòng nhiệt huyết nghề nghiệp và thúc đẩy những đổi mới phương pháp giảng dạy.",
-                "point_en": "Conferring pedagogical autonomy fosters deep professional pride and stimulates continuous instructional innovation.",
-                "evidence_vi": "Nếu chỉ bị coi là những người truyền đạt máy móc theo kịch bản có sẵn, giáo viên sẽ nhanh chóng cảm thấy kiệt sức và mất lửa nghề. Khi được tin tưởng giao quyền quyết định nội dung, thầy cô sẽ không ngừng tìm tòi các tài liệu hay và sáng tạo trò chơi học tập. Tinh thần cống hiến đầy nhiệt huyết này sẽ truyền cảm hứng mạnh mẽ đến từng thế hệ học trò.",
-                "evidence_en": "Treating educators as mere robotic conduits for rigid scripts induces psychological burnout and career demoralization. Conversely, when trusted with curricular authorship, teachers relentlessly craft innovative projects and dynamic learning simulations. This professional empowerment re-energizes teachers, creating an inspiring and transformative classroom climate.",
-                "point_collocations": [
-                  {
-                    "en": "conferring pedagogical autonomy",
-                    "vi": "việc trao quyền tự chủ sư phạm"
-                  },
-                  {
-                    "en": "professional pride",
-                    "vi": "lòng tự hào nghề nghiệp"
-                  },
-                  {
-                    "en": "instructional innovation",
-                    "vi": "sự đổi mới trong giảng dạy"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "robotic conduits",
-                      "vi": "công cụ truyền đạt máy móc"
-                    },
-                    {
-                      "en": "psychological burnout",
-                      "vi": "sự kiệt sức về mặt tâm lý"
-                    },
-                    {
-                      "en": "career demoralization",
-                      "vi": "sự suy sụp tinh thần nghề nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "curricular authorship",
-                      "vi": "quyền tự chủ sáng tạo chương trình"
-                    },
-                    {
-                      "en": "dynamic learning simulations",
-                      "vi": "các mô phỏng học tập sinh động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "professional empowerment",
-                      "vi": "sự trao quyền chuyên môn"
-                    },
-                    {
-                      "en": "transformative classroom climate",
-                      "vi": "bầu không khí lớp học đầy tính chuyển hóa"
-                    }
-                  ]
                 ]
               }
             ],
@@ -278587,494 +278086,5161 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: ĐIỀU CHỈNH BÀI DẠY PHÙ HỢP VỚI NĂNG LỰC TỪNG LỚP HỌC",
-                "collocations": [
-                  {
-                    "en": "firsthand diagnostic awareness",
-                    "vi": "nhận thức chẩn đoán trực tiếp"
-                  },
-                  {
-                    "en": "proficiency levels",
-                    "vi": "mức độ năng lực / trình độ"
-                  },
-                  {
-                    "en": "tailored content selection",
-                    "vi": "việc lựa chọn nội dung bài học được điều chỉnh riêng"
-                  },
-                  {
-                    "en": "monolithic state syllabus",
-                    "vi": "chương trình nhà nước cứng nhắc / cồng kềnh"
-                  },
-                  {
-                    "en": "diverse learning curves",
-                    "vi": "đường cong học tập đa dạng"
-                  },
-                  {
-                    "en": "mixed-ability classrooms",
-                    "vi": "lớp học với học sinh có trình độ không đồng đều"
-                  },
-                  {
-                    "en": "condense redundant modules",
-                    "vi": "cô đọng những học phần thừa thãi"
-                  },
-                  {
-                    "en": "enriching supplemental materials",
-                    "vi": "tài liệu bổ trợ làm phong phú bài học"
-                  },
-                  {
-                    "en": "struggling students receive scaffolding",
-                    "vi": "học sinh yếu nhận được sự nâng đỡ / hướng dẫn"
-                  },
-                  {
-                    "en": "advanced learners remain stimulated",
-                    "vi": "học sinh giỏi tiếp tục được kích thích tư duy"
-                  }
-                ],
-                "point_vi": "Giáo viên trực tiếp đứng lớp là người hiểu rõ nhất trình độ và tốc độ tiếp thu của học sinh để điều chỉnh nội dung.",
-                "point_en": "Classroom teachers possess firsthand diagnostic awareness of their pupils' proficiency levels, allowing tailored content selection.",
-                "evidence_vi": "Một chương trình khung cứng nhắc từ bộ giáo dục không thể phù hợp hoàn hảo cho cả học sinh giỏi và học sinh yếu. Khi được quyền tự chủ, giáo viên có thể giảm bớt các phần lý thuyết rườm rà hoặc bổ sung các bài tập nâng cao phù hợp. Sự linh hoạt này giúp không học sinh nào bị bỏ lại phía sau hoặc cảm thấy chán nản.",
-                "evidence_en": "A monolithic state syllabus cannot cater effectively to diverse learning curves across mixed-ability classrooms. When granted autonomy, educators can condense redundant theoretical modules and introduce enriching supplemental materials. This agility ensures struggling students receive scaffolding while advanced learners remain stimulated.",
+                "title": "LÝ DO ĐỒNG Ý 01: GIÁO VIÊN HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                "point_vi": "Giáo viên hiểu nhu cầu học tập và năng lực của học sinh nên có thể lựa chọn nội dung bài học phù hợp.",
+                "point_en": "Teachers understand their students' learning needs and abilities.",
                 "point_collocations": [
                   {
-                    "en": "firsthand diagnostic awareness",
-                    "vi": "nhận thức chẩn đoán trực tiếp"
+                    "en": "understand students' learning needs",
+                    "vi": "hiểu nhu cầu học tập của học sinh"
                   },
                   {
-                    "en": "proficiency levels",
-                    "vi": "mức độ năng lực / trình độ"
-                  },
-                  {
-                    "en": "tailored content selection",
-                    "vi": "việc lựa chọn nội dung bài học được điều chỉnh riêng"
+                    "en": "students' abilities",
+                    "vi": "năng lực của học sinh"
                   }
                 ],
+                "evidence_vi": "Giáo viên có thể xác định điểm mạnh và điểm yếu của học sinh thông qua các hoạt động trên lớp và bài đánh giá hằng ngày. Họ có thể lựa chọn tài liệu phù hợp dựa trên trình độ ngôn ngữ, sở thích và mục tiêu học tập của học sinh. Nội dung bài học phù hợp có thể giúp học sinh hiểu những khái niệm khó và tiến bộ tốt hơn. Học sinh có thể có thêm động lực khi bài học phù hợp với sở thích cá nhân và nhu cầu học tập.",
+                "evidence_en": "Teachers can identify students' strengths and weaknesses through daily classroom activities and assessments. They can select appropriate materials based on students' language levels, interests, and learning goals. Suitable lesson content can help students understand difficult concepts and make better progress. Students may become more motivated when lessons match their personal interests and learning needs.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "monolithic state syllabus",
-                      "vi": "chương trình nhà nước cứng nhắc / cồng kềnh"
+                      "en": "identify students' strengths and weaknesses",
+                      "vi": "xác định điểm mạnh và điểm yếu của học sinh"
                     },
                     {
-                      "en": "diverse learning curves",
-                      "vi": "đường cong học tập đa dạng"
+                      "en": "classroom activities",
+                      "vi": "hoạt động trên lớp"
                     },
                     {
-                      "en": "mixed-ability classrooms",
-                      "vi": "lớp học với học sinh có trình độ không đồng đều"
+                      "en": "student assessment",
+                      "vi": "việc đánh giá học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "condense redundant modules",
-                      "vi": "cô đọng những học phần thừa thãi"
+                      "en": "select appropriate learning materials",
+                      "vi": "lựa chọn tài liệu học tập phù hợp"
                     },
                     {
-                      "en": "enriching supplemental materials",
-                      "vi": "tài liệu bổ trợ làm phong phú bài học"
+                      "en": "learning goals",
+                      "vi": "mục tiêu học tập"
                     }
                   ],
                   [
                     {
-                      "en": "struggling students receive scaffolding",
-                      "vi": "học sinh yếu nhận được sự nâng đỡ / hướng dẫn"
+                      "en": "suitable lesson content",
+                      "vi": "nội dung bài học phù hợp"
                     },
                     {
-                      "en": "advanced learners remain stimulated",
-                      "vi": "học sinh giỏi tiếp tục được kích thích tư duy"
+                      "en": "improve students' learning progress",
+                      "vi": "cải thiện sự tiến bộ trong học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase students' learning motivation",
+                      "vi": "tăng động lực học tập của học sinh"
+                    },
+                    {
+                      "en": "personal interests",
+                      "vi": "sở thích cá nhân"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "understand students' learning needs",
+                    "vi": "hiểu nhu cầu học tập của học sinh"
+                  },
+                  {
+                    "en": "students' abilities",
+                    "vi": "năng lực của học sinh"
+                  },
+                  {
+                    "en": "identify students' strengths and weaknesses",
+                    "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+                  },
+                  {
+                    "en": "classroom activities",
+                    "vi": "hoạt động trên lớp"
+                  },
+                  {
+                    "en": "student assessment",
+                    "vi": "việc đánh giá học sinh"
+                  },
+                  {
+                    "en": "select appropriate learning materials",
+                    "vi": "lựa chọn tài liệu học tập phù hợp"
+                  },
+                  {
+                    "en": "learning goals",
+                    "vi": "mục tiêu học tập"
+                  },
+                  {
+                    "en": "suitable lesson content",
+                    "vi": "nội dung bài học phù hợp"
+                  },
+                  {
+                    "en": "improve students' learning progress",
+                    "vi": "cải thiện sự tiến bộ trong học tập"
+                  },
+                  {
+                    "en": "increase students' learning motivation",
+                    "vi": "tăng động lực học tập của học sinh"
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: CẬP NHẬT KIẾN THỨC VÀ SỰ KIỆN THỜI SỰ MỚI NHẤT",
-                "collocations": [
-                  {
-                    "en": "curricular autonomy",
-                    "vi": "sự tự chủ về chương trình giảng dạy"
-                  },
-                  {
-                    "en": "contemporary news events",
-                    "vi": "các sự kiện thời sự đương đại"
-                  },
-                  {
-                    "en": "daily classroom lectures",
-                    "vi": "các bài giảng hàng ngày trên lớp"
-                  },
-                  {
-                    "en": "multi-year revision cycles",
-                    "vi": "chu kỳ chỉnh sửa kéo dài nhiều năm"
-                  },
-                  {
-                    "en": "thematic case studies outdated",
-                    "vi": "các bài học tình huống chủ đề bị lỗi thời"
-                  },
-                  {
-                    "en": "recent breakthroughs",
-                    "vi": "những đột phá gần đây"
-                  },
-                  {
-                    "en": "comprehension tasks",
-                    "vi": "các bài tập đọc hiểu"
-                  },
-                  {
-                    "en": "contextualize language instruction",
-                    "vi": "đặt việc dạy ngôn ngữ vào bối cảnh thực tế"
-                  },
-                  {
-                    "en": "current geopolitical realities",
-                    "vi": "thực tế địa chính trị hiện tại"
-                  },
-                  {
-                    "en": "spark analytical inquiry",
-                    "vi": "thổi bùng sự tìm tòi phân tích"
-                  }
-                ],
-                "point_vi": "Quyền lựa chọn nội dung cho phép giáo viên đưa các vấn đề thực tiễn nóng hổi vào bài học thay vì chỉ dựa vào sách cũ.",
-                "point_en": "Curricular autonomy empowers instructors to integrate contemporary news events and societal debates into daily classroom lectures.",
-                "evidence_vi": "Sách giáo khoa thường mất nhiều năm để tái bản nên khó theo kịp các biến đổi nhanh chóng về khoa học và công nghệ. Giáo viên chủ động có thể lấy các bài báo về trí tuệ nhân tạo, biến đổi khí hậu hay dịch bệnh để làm đề tài thảo luận. Những bài học mang tính thời sự cao sẽ kích thích sự tò mò và phản biện của học sinh.",
-                "evidence_en": "Print textbooks undergo multi-year revision cycles, rendering their thematic case studies outdated rapidly. Autonomous teachers seamlessly incorporate recent breakthroughs in artificial intelligence or environmental sustainability into comprehension tasks. Contextualizing language instruction within current geopolitical realities sparks passionate debate and analytical inquiry.",
+                "title": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG PHÙ HỢP VỚI BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                "point_vi": "Giáo viên có thể điều chỉnh nội dung bài học để phù hợp với những bối cảnh học tập khác nhau.",
+                "point_en": "Teachers can adapt lesson content to different learning contexts.",
                 "point_collocations": [
                   {
-                    "en": "curricular autonomy",
-                    "vi": "sự tự chủ về chương trình giảng dạy"
-                  },
-                  {
-                    "en": "contemporary news events",
-                    "vi": "các sự kiện thời sự đương đại"
-                  },
-                  {
-                    "en": "daily classroom lectures",
-                    "vi": "các bài giảng hàng ngày trên lớp"
+                    "en": "adapt lessons to different learning contexts",
+                    "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
                   }
                 ],
+                "evidence_vi": "Các trường có thể có cơ sở vật chất, tài nguyên giảng dạy và điều kiện lớp học khác nhau. Giáo viên có thể lựa chọn tài liệu phù hợp dựa trên văn hóa địa phương, hoàn cảnh xã hội và nguồn lực sẵn có. Họ có thể điều chỉnh chủ đề bài học và hoạt động trên lớp khi học sinh gặp khó khăn trong học tập. Việc lập kế hoạch bài học linh hoạt cho phép giáo viên ứng phó với những tình huống bất ngờ trong lớp và nâng cao hiệu quả giảng dạy.",
+                "evidence_en": "Schools may have different facilities, teaching resources, and classroom conditions. Teachers can select suitable materials based on local cultures, social backgrounds, and available resources. They can modify lesson topics and classroom activities when students face learning difficulties. Flexible lesson planning allows teachers to respond to unexpected classroom situations and improve teaching effectiveness.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "multi-year revision cycles",
-                      "vi": "chu kỳ chỉnh sửa kéo dài nhiều năm"
+                      "en": "teaching resources",
+                      "vi": "nguồn tài nguyên giảng dạy"
                     },
                     {
-                      "en": "thematic case studies outdated",
-                      "vi": "các bài học tình huống chủ đề bị lỗi thời"
+                      "en": "classroom conditions",
+                      "vi": "điều kiện lớp học"
                     }
                   ],
                   [
                     {
-                      "en": "recent breakthroughs",
-                      "vi": "những đột phá gần đây"
+                      "en": "local culture",
+                      "vi": "văn hóa địa phương"
                     },
                     {
-                      "en": "comprehension tasks",
-                      "vi": "các bài tập đọc hiểu"
+                      "en": "social background",
+                      "vi": "hoàn cảnh xã hội"
+                    },
+                    {
+                      "en": "make use of available resources",
+                      "vi": "tận dụng nguồn lực sẵn có"
                     }
                   ],
                   [
                     {
-                      "en": "contextualize language instruction",
-                      "vi": "đặt việc dạy ngôn ngữ vào bối cảnh thực tế"
+                      "en": "modify lesson content",
+                      "vi": "điều chỉnh nội dung bài học"
                     },
                     {
-                      "en": "current geopolitical realities",
-                      "vi": "thực tế địa chính trị hiện tại"
+                      "en": "learning difficulties",
+                      "vi": "khó khăn trong học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "flexible lesson planning",
+                      "vi": "việc lập kế hoạch bài học linh hoạt"
                     },
                     {
-                      "en": "spark analytical inquiry",
-                      "vi": "thổi bùng sự tìm tòi phân tích"
+                      "en": "unexpected situations",
+                      "vi": "những tình huống bất ngờ"
+                    },
+                    {
+                      "en": "improve teaching effectiveness",
+                      "vi": "nâng cao hiệu quả giảng dạy"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "adapt lessons to different learning contexts",
+                    "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
+                  },
+                  {
+                    "en": "teaching resources",
+                    "vi": "nguồn tài nguyên giảng dạy"
+                  },
+                  {
+                    "en": "classroom conditions",
+                    "vi": "điều kiện lớp học"
+                  },
+                  {
+                    "en": "local culture",
+                    "vi": "văn hóa địa phương"
+                  },
+                  {
+                    "en": "social background",
+                    "vi": "hoàn cảnh xã hội"
+                  },
+                  {
+                    "en": "make use of available resources",
+                    "vi": "tận dụng nguồn lực sẵn có"
+                  },
+                  {
+                    "en": "modify lesson content",
+                    "vi": "điều chỉnh nội dung bài học"
+                  },
+                  {
+                    "en": "learning difficulties",
+                    "vi": "khó khăn trong học tập"
+                  },
+                  {
+                    "en": "flexible lesson planning",
+                    "vi": "việc lập kế hoạch bài học linh hoạt"
+                  },
+                  {
+                    "en": "unexpected situations",
+                    "vi": "những tình huống bất ngờ"
+                  },
+                  {
+                    "en": "improve teaching effectiveness",
+                    "vi": "nâng cao hiệu quả giảng dạy"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: PHÙ HỢP VỚI ĐẶC THÙ VĂN HÓA VÀ ĐỊA PHƯƠNG",
-                "collocations": [
-                  {
-                    "en": "teacher-led content curation",
-                    "vi": "việc tuyển chọn nội dung do giáo viên dẫn dắt"
-                  },
-                  {
-                    "en": "regional socioeconomic realities",
-                    "vi": "thực tế kinh tế xã hội vùng miền"
-                  },
-                  {
-                    "en": "local cultural contexts",
-                    "vi": "bối cảnh văn hóa địa phương"
-                  },
-                  {
-                    "en": "rural farming districts",
-                    "vi": "các vùng nông thôn làm nông nghiệp"
-                  },
-                  {
-                    "en": "prosperous cosmopolitan cities",
-                    "vi": "các thành phố quốc tế thịnh vượng"
-                  },
-                  {
-                    "en": "traditional folklore",
-                    "vi": "văn học dân gian truyền thống"
-                  },
-                  {
-                    "en": "communicative concepts",
-                    "vi": "các khái niệm giao tiếp"
-                  },
-                  {
-                    "en": "grounding curriculum in everyday landscapes",
-                    "vi": "gắn chương trình học vào bối cảnh đời sống hàng ngày"
-                  },
-                  {
-                    "en": "personal resonance",
-                    "vi": "sự đồng cảm sâu sắc của cá nhân"
-                  }
-                ],
-                "point_vi": "Tự chủ nội dung giúp giáo viên lồng ghép các yếu tố văn hóa địa phương, giúp bài học trở nên gần gũi và thiết thực.",
-                "point_en": "Teacher-led content curation enables the incorporation of regional socioeconomic realities and local cultural contexts into teaching.",
-                "evidence_vi": "Nhu cầu học tập của học sinh vùng núi hay nông thôn rất khác so với học sinh ở các đại đô thị hiện đại. Giáo viên bản địa có thể sử dụng các ví dụ về nghề thủ công, nông sản hay lễ hội truyền thống địa phương để làm ngữ liệu. Bài học gần gũi với cuộc sống giúp các em cảm nhận được tính ứng dụng thực tiễn của kiến thức.",
-                "evidence_en": "Educational necessities in rural farming districts diverge fundamentally from those in prosperous cosmopolitan cities. Local teachers can leverage regional agricultural issues or traditional folklore to illustrate grammatical and communicative concepts meaningfully. Grounding curriculum in familiar everyday landscapes enhances personal resonance and comprehension dramatically.",
+                "title": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                "point_vi": "Giáo viên có thể làm cho bài học trở nên thú vị và thu hút học sinh hơn.",
+                "point_en": "Teachers can make lessons more interesting and engaging.",
                 "point_collocations": [
                   {
-                    "en": "teacher-led content curation",
-                    "vi": "việc tuyển chọn nội dung do giáo viên dẫn dắt"
+                    "en": "make lessons more interesting",
+                    "vi": "làm cho bài học thú vị hơn"
                   },
                   {
-                    "en": "regional socioeconomic realities",
-                    "vi": "thực tế kinh tế xã hội vùng miền"
-                  },
-                  {
-                    "en": "local cultural contexts",
-                    "vi": "bối cảnh văn hóa địa phương"
+                    "en": "engaging lessons",
+                    "vi": "những bài học thu hút"
                   }
                 ],
+                "evidence_vi": "Giáo viên có thể lựa chọn các chủ đề thực tế và tài liệu thú vị để thu hút sự chú ý của học sinh. Họ có thể đưa trò chơi, video, thảo luận và dự án nhóm vào bài học. Các hoạt động thú vị có thể khuyến khích học sinh giao tiếp và tham gia tích cực hơn. Sự tham gia tích cực có thể cải thiện khả năng hiểu bài và giúp học sinh ghi nhớ kiến thức mới hiệu quả hơn.",
+                "evidence_en": "Teachers can select real-life topics and interesting materials to attract students' attention. They can include games, videos, discussions, and group projects in their lessons. Interesting activities can encourage students to communicate and participate more actively. Active participation can improve students' understanding and help them remember new knowledge more effectively.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "rural farming districts",
-                      "vi": "các vùng nông thôn làm nông nghiệp"
+                      "en": "real-life topics",
+                      "vi": "các chủ đề thực tế"
                     },
                     {
-                      "en": "prosperous cosmopolitan cities",
-                      "vi": "các thành phố quốc tế thịnh vượng"
+                      "en": "attract students' attention",
+                      "vi": "thu hút sự chú ý của học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "traditional folklore",
-                      "vi": "văn học dân gian truyền thống"
+                      "en": "classroom discussions",
+                      "vi": "các buổi thảo luận trên lớp"
                     },
                     {
-                      "en": "communicative concepts",
-                      "vi": "các khái niệm giao tiếp"
+                      "en": "group projects",
+                      "vi": "dự án nhóm"
                     }
                   ],
                   [
                     {
-                      "en": "grounding curriculum in everyday landscapes",
-                      "vi": "gắn chương trình học vào bối cảnh đời sống hàng ngày"
+                      "en": "encourage active participation",
+                      "vi": "khuyến khích sự tham gia tích cực"
                     },
                     {
-                      "en": "personal resonance",
-                      "vi": "sự đồng cảm sâu sắc của cá nhân"
+                      "en": "increase classroom interaction",
+                      "vi": "tăng sự tương tác trong lớp học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve understanding",
+                      "vi": "cải thiện khả năng hiểu"
+                    },
+                    {
+                      "en": "improve knowledge retention",
+                      "vi": "cải thiện khả năng ghi nhớ kiến thức"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: TĂNG CƯỜNG HỨNG THÚ VÀ ĐỘNG LỰC HỌC TẬP CỦA HỌC SINH",
+                ],
                 "collocations": [
                   {
-                    "en": "align lesson themes with",
-                    "vi": "kết nối chủ đề bài học với"
+                    "en": "make lessons more interesting",
+                    "vi": "làm cho bài học thú vị hơn"
                   },
                   {
-                    "en": "personal passions",
-                    "vi": "đam mê cá nhân"
+                    "en": "engaging lessons",
+                    "vi": "những bài học thu hút"
                   },
                   {
-                    "en": "academic motivation",
-                    "vi": "động lực học tập"
+                    "en": "real-life topics",
+                    "vi": "các chủ đề thực tế"
                   },
                   {
-                    "en": "discursive essay writing",
-                    "vi": "kỹ năng viết bài luận nghị luận"
+                    "en": "attract students' attention",
+                    "vi": "thu hút sự chú ý của học sinh"
                   },
                   {
-                    "en": "cinematic masterpieces",
-                    "vi": "các kiệt tác điện ảnh"
+                    "en": "classroom discussions",
+                    "vi": "các buổi thảo luận trên lớp"
                   },
                   {
-                    "en": "transcend lifeless drills",
-                    "vi": "vượt ra khỏi các bài tập nhàm chán"
+                    "en": "group projects",
+                    "vi": "dự án nhóm"
                   },
                   {
-                    "en": "vibrant laboratories of discovery",
-                    "vi": "không gian khám phá sôi động"
+                    "en": "encourage active participation",
+                    "vi": "khuyến khích sự tham gia tích cực"
                   },
                   {
-                    "en": "heightened diligence",
-                    "vi": "sự chăm chỉ được nâng cao"
+                    "en": "increase classroom interaction",
+                    "vi": "tăng sự tương tác trong lớp học"
                   },
                   {
-                    "en": "superior retention",
-                    "vi": "khả năng ghi nhớ vượt trội"
+                    "en": "improve understanding",
+                    "vi": "cải thiện khả năng hiểu"
+                  },
+                  {
+                    "en": "improve knowledge retention",
+                    "vi": "cải thiện khả năng ghi nhớ kiến thức"
                   }
-                ],
-                "point_vi": "Khi bài học được thiết kế xoay quanh sở thích của học sinh, sự hào hứng và mức độ gắn kết với lớp học sẽ tăng vọt.",
-                "point_en": "Aligning lesson themes with students' personal passions exponentially elevates classroom engagement and academic motivation.",
-                "evidence_vi": "Một giáo viên linh hoạt có thể dạy kỹ năng viết luận thông qua việc phân tích âm nhạc, điện ảnh hay thể thao mà học sinh đang say mê. Việc thoát ly khỏi các bài đọc nhàm chán giúp biến giờ học thành không gian khám phá sôi nổi. Học sinh học tập chăm chỉ và nhớ bài lâu hơn khi các em cảm thấy tiếng nói của mình được lắng nghe.",
-                "evidence_en": "A perceptive educator can teach discursive essay writing by examining contemporary music trends, cinematic masterpieces, or athletic rivalries. Transcending lifeless textbook drills turns classrooms into vibrant laboratories of intellectual discovery. Learners demonstrate heightened diligence and superior retention when lessons validate their genuine interests.",
-                "point_collocations": [
-                  {
-                    "en": "align lesson themes with",
-                    "vi": "kết nối chủ đề bài học với"
-                  },
-                  {
-                    "en": "personal passions",
-                    "vi": "đam mê cá nhân"
-                  },
-                  {
-                    "en": "academic motivation",
-                    "vi": "động lực học tập"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "discursive essay writing",
-                      "vi": "kỹ năng viết bài luận nghị luận"
-                    },
-                    {
-                      "en": "cinematic masterpieces",
-                      "vi": "các kiệt tác điện ảnh"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "transcend lifeless drills",
-                      "vi": "vượt ra khỏi các bài tập nhàm chán"
-                    },
-                    {
-                      "en": "vibrant laboratories of discovery",
-                      "vi": "không gian khám phá sôi động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "heightened diligence",
-                      "vi": "sự chăm chỉ được nâng cao"
-                    },
-                    {
-                      "en": "superior retention",
-                      "vi": "khả năng ghi nhớ vượt trội"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: PHÁT HUY TÍNH CHUYÊN NGHIỆP VÀ SỰ SÁNG TẠO CỦA NHÀ GIÁO",
-                "collocations": [
-                  {
-                    "en": "conferring pedagogical autonomy",
-                    "vi": "việc trao quyền tự chủ sư phạm"
-                  },
-                  {
-                    "en": "professional pride",
-                    "vi": "lòng tự hào nghề nghiệp"
-                  },
-                  {
-                    "en": "instructional innovation",
-                    "vi": "sự đổi mới trong giảng dạy"
-                  },
-                  {
-                    "en": "robotic conduits",
-                    "vi": "công cụ truyền đạt máy móc"
-                  },
-                  {
-                    "en": "psychological burnout",
-                    "vi": "sự kiệt sức về mặt tâm lý"
-                  },
-                  {
-                    "en": "career demoralization",
-                    "vi": "sự suy sụp tinh thần nghề nghiệp"
-                  },
-                  {
-                    "en": "curricular authorship",
-                    "vi": "quyền tự chủ sáng tạo chương trình"
-                  },
-                  {
-                    "en": "dynamic learning simulations",
-                    "vi": "các mô phỏng học tập sinh động"
-                  },
-                  {
-                    "en": "professional empowerment",
-                    "vi": "sự trao quyền chuyên môn"
-                  },
-                  {
-                    "en": "transformative classroom climate",
-                    "vi": "bầu không khí lớp học đầy tính chuyển hóa"
-                  }
-                ],
-                "point_vi": "Trao quyền cho giáo viên giúp khơi dậy lòng nhiệt huyết nghề nghiệp và thúc đẩy những đổi mới phương pháp giảng dạy.",
-                "point_en": "Conferring pedagogical autonomy fosters deep professional pride and stimulates continuous instructional innovation.",
-                "evidence_vi": "Nếu chỉ bị coi là những người truyền đạt máy móc theo kịch bản có sẵn, giáo viên sẽ nhanh chóng cảm thấy kiệt sức và mất lửa nghề. Khi được tin tưởng giao quyền quyết định nội dung, thầy cô sẽ không ngừng tìm tòi các tài liệu hay và sáng tạo trò chơi học tập. Tinh thần cống hiến đầy nhiệt huyết này sẽ truyền cảm hứng mạnh mẽ đến từng thế hệ học trò.",
-                "evidence_en": "Treating educators as mere robotic conduits for rigid scripts induces psychological burnout and career demoralization. Conversely, when trusted with curricular authorship, teachers relentlessly craft innovative projects and dynamic learning simulations. This professional empowerment re-energizes teachers, creating an inspiring and transformative classroom climate.",
-                "point_collocations": [
-                  {
-                    "en": "conferring pedagogical autonomy",
-                    "vi": "việc trao quyền tự chủ sư phạm"
-                  },
-                  {
-                    "en": "professional pride",
-                    "vi": "lòng tự hào nghề nghiệp"
-                  },
-                  {
-                    "en": "instructional innovation",
-                    "vi": "sự đổi mới trong giảng dạy"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "robotic conduits",
-                      "vi": "công cụ truyền đạt máy móc"
-                    },
-                    {
-                      "en": "psychological burnout",
-                      "vi": "sự kiệt sức về mặt tâm lý"
-                    },
-                    {
-                      "en": "career demoralization",
-                      "vi": "sự suy sụp tinh thần nghề nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "curricular authorship",
-                      "vi": "quyền tự chủ sáng tạo chương trình"
-                    },
-                    {
-                      "en": "dynamic learning simulations",
-                      "vi": "các mô phỏng học tập sinh động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "professional empowerment",
-                      "vi": "sự trao quyền chuyên môn"
-                    },
-                    {
-                      "en": "transformative classroom climate",
-                      "vi": "bầu không khí lớp học đầy tính chuyển hóa"
-                    }
-                  ]
                 ]
               }
             ],
             "drawbacks": []
           },
-          "sample_b1": "<p>In modern educational debates, the balance between centralized curriculum control and classroom flexibility is a subject of frequent discussion. While education ministries often establish nationwide standardized syllabi, <strong>I strongly agree that teachers should be given the primary responsibility for choosing lesson content</strong> for their classrooms.</p>\n<p>The foremost rationale is that <strong>frontline educators possess direct insight into their students' unique abilities and academic difficulties</strong>. Every class contains a diverse range of learners with different speeds of comprehension. Centralized textbook authors cannot possibly anticipate the specific hurdles faced by students in particular schools or rural areas. When teachers have the freedom to select instructional materials, they can simplify difficult concepts for struggling students and introduce advanced texts for gifted pupils, ensuring that no child is neglected.</p>\n<p>Furthermore, <strong>granting teachers autonomy over lesson topics significantly enhances classroom engagement through relatable, real-world materials</strong>. Standardized printed textbooks often take several years to undergo revision, meaning that examples can quickly become outdated and monotonous. An enthusiastic teacher, however, can integrate breaking news, recent environmental dilemmas, or popular local achievements into daily exercises. By connecting academic knowledge with lively real-life context, teachers can ignite genuine curiosity and motivate students to participate eagerly.</p>\n<p>In conclusion, <strong>I firmly believe that empowering teachers to select lesson content is essential for quality education</strong>. By personalizing instruction to suit student abilities and keeping classroom topics fresh and relevant, autonomous educators can maximize learning outcomes and inspire long-term academic success.</p>",
-          "translation_b1": "<p>Trong các cuộc thảo luận giáo dục hiện đại, sự cân bằng giữa việc kiểm soát chương trình tập trung và tính linh hoạt trong lớp học là một chủ đề thường xuyên được bàn luận. Mặc dù các bộ giáo dục thường thiết lập các khung chương trình chuẩn hóa trên toàn quốc, <strong>tôi hoàn toàn đồng ý rằng giáo viên nên được trao trách nhiệm chính trong việc lựa chọn nội dung bài học</strong> cho lớp học của mình.</p>\n<p>Lý do hàng đầu là <strong>các nhà giáo trực tiếp đứng lớp sở hữu sự thấu hiểu trực tiếp về năng lực độc nhất và những khó khăn học tập của học trò</strong>. Mỗi lớp học đều chứa đựng nhiều đối tượng người học đa dạng với tốc độ tiếp thu khác nhau. Những tác giả viết sách giáo khoa ở trung ương không thể lường trước được các chướng ngại vật cụ thể mà học sinh tại các trường học hoặc vùng nông thôn cụ thể phải đối mặt. Khi giáo viên có quyền tự do lựa chọn tài liệu giảng dạy, họ có thể đơn giản hóa các khái niệm khó cho học sinh yếu và đưa vào các văn bản nâng cao cho học sinh khá giỏi, đảm bảo không có đứa trẻ nào bị bỏ quên.</p>\n<p>Hơn nữa, <strong>việc trao quyền tự chủ cho giáo viên đối với các chủ đề bài học giúp nâng cao đáng kể sự gắn kết trong lớp học thông qua các tài liệu thực tế và gần gũi</strong>. Sách giáo khoa in ấn chuẩn hóa thường mất nhiều năm để tái bản, đồng nghĩa với việc các ví dụ có thể nhanh chóng trở nên cũ kỹ và đơn điệu. Tuy nhiên, một giáo viên nhiệt huyết có thể lồng ghép tin tức thời sự nóng hổi, các vấn đề nan giải về môi trường gần đây hoặc những thành tựu địa phương phổ biến vào bài tập hàng ngày. Bằng cách kết nối kiến thức học thuật với bối cảnh đời sống sinh động, thầy cô có thể khơi dậy sự tò mò thực sự và thúc đẩy học sinh tham gia hào hứng.</p>\n<p>Tóm lại, <strong>tôi tin tưởng vững chắc rằng việc trao quyền cho giáo viên lựa chọn nội dung bài học là điều thiết yếu đối với một nền giáo dục chất lượng</strong>. Bằng cách cá nhân hóa việc giảng dạy để phù hợp với năng lực học sinh và giữ cho các chủ đề lớp học luôn tươi mới, thiết thực, những nhà giáo dục tự chủ có thể tối đa hóa kết quả học tập và truyền cảm hứng cho sự thành công học đường lâu dài.</p>",
-          "sample_b2": "<p>The extent to which educational authorities should regulate instructional curricula remains a central controversy within modern pedagogical governance. While standardized frameworks are traditionally deployed to enforce national parity, <strong>I unequivocally maintain that professional educators should exercise primary discretion in curating classroom lesson content</strong>.</p>\n<p>First and foremost, <strong>instructional autonomy empowers teachers to orchestrate nuanced, differentiated learning tailored to heterogeneous student cohorts</strong>. Standardized syllabi designed by centralized bureaucrats invariably suffer from structural rigidity, assuming an idealized median learner that rarely exists in practice. Frontline practitioners, by contrast, possess diagnostic familiarity with their students' cognitive predispositions, language proficiencies, and socioeconomic realities. Endowing teachers with content discretion allows them to calibrate pedagogical scaffolding with precision, implementing remedial modules for disadvantaged learners while presenting challenging enrichment materials to gifted cohorts, thereby preventing both frustration and apathy.</p>\n<p>Equally critical is the reality that <strong>teacher-curated curricula foster intellectual vibrancy by bridging theoretical tenets with emergent real-world issues</strong>. Physical textbooks, constrained by prolonged editorial cycles, are inherently ill-equipped to capture fluid global developments. A proficient educator granted curricular discretion can dynamically integrate contemporary geopolitical debates, revolutionary scientific breakthroughs, and localized community controversies into their instructional units. This responsive pedagogy transforms static rote-learning into active critical inquiry, stimulating deep cognitive engagement and demonstrating the immediate applicability of knowledge.</p>\n<p>To conclude, <strong>investing teachers with the autonomy to dictate lesson materials constitutes a profound pedagogical imperative</strong>. By facilitating customized instructional differentiation and infusing classroom discourse with timely relevance, empowered educators are best positioned to cultivate resilient, intellectually inquisitive scholars.</p>",
-          "translation_b2": "<p>Mức độ mà các cơ quan giáo dục nên kiểm soát chương trình giảng dạy vẫn là một tranh cãi trọng tâm trong quản trị sư phạm hiện đại. Trong khi các khuôn khổ chuẩn hóa theo truyền thống được triển khai nhằm thực thi sự đồng đều trên toàn quốc, <strong>tôi dứt khoát bảo vệ quan điểm rằng các nhà giáo dục chuyên nghiệp nên thực hiện quyền tự quyết chính trong việc tuyển chọn nội dung bài học trên lớp</strong>.</p>\n<p>Trước hết, <strong>sự tự chủ trong giảng dạy trao quyền cho giáo viên điều phối việc học tập phân hóa tinh tế phù hợp với các nhóm học sinh không đồng nhất</strong>. Các đề cương chuẩn hóa do các quan chức trung ương thiết kế luôn luôn mắc phải sự cứng nhắc về mặt cấu trúc, giả định một người học trung bình lý tưởng vốn hiếm khi tồn tại trong thực tế. Ngược lại, những người trực tiếp đứng lớp sở hữu sự quen thuộc mang tính chẩn đoán đối với khuynh hướng nhận thức, trình độ ngôn ngữ và thực tế kinh tế xã hội của học sinh. Việc trao cho giáo viên quyền quyết định nội dung cho phép họ hiệu chỉnh sự nâng đỡ sư phạm một cách chuẩn xác, triển khai các bài học củng cố cho học sinh có hoàn cảnh khó khăn đồng thời đưa ra các học liệu nâng cao đầy thử thách cho nhóm học sinh năng khiếu, từ đó ngăn ngừa cả sự chán nản lẫn sự thờ ơ.</p>\n<p>Quan trọng không kém là thực tế rằng <strong>chương trình giảng dạy do giáo viên tuyển chọn thúc đẩy sự sống động về mặt trí tuệ bằng cách kết nối các nguyên lý lý thuyết với các vấn đề thực tế mới nổi</strong>. Sách giáo khoa in ấn, bị hạn chế bởi chu kỳ biên tập kéo dài, về bản chất không thể nắm bắt kịp thời các diễn biến toàn cầu luôn biến động. Một nhà giáo dục thành thạo được trao quyền tự quyết chương trình có thể tích hợp một cách linh hoạt các cuộc tranh luận địa chính trị đương đại, các đột phá khoa học mang tính cách mạng và các tranh luận cộng đồng tại địa phương vào bài học. Phương pháp sư phạm nhạy bén này biến việc học vẹt tĩnh tại thành sự tra vấn phản biện tích cực, kích thích sự gắn kết nhận thức sâu sắc và chứng minh tính ứng dụng tức thì của tri thức.</p>\n<p>Tóm lại, <strong>việc trao cho giáo viên quyền tự chủ quyết định tài liệu bài học cấu thành một mệnh lệnh sư phạm sâu sắc</strong>. Bằng cách tạo điều kiện cho sự phân hóa giảng dạy tùy biến và truyền vào diễn ngôn lớp học tính thiết thực kịp thời, những nhà giáo được trao quyền là những người ở vị thế tốt nhất để nuôi dưỡng những học giả kiên cường và giàu tinh thần học hỏi.</p>"
+          "vocab": [
+            {
+              "en": "students' learning needs",
+              "vi": "nhu cầu học tập của học sinh"
+            },
+            {
+              "en": "students' abilities",
+              "vi": "năng lực của học sinh"
+            },
+            {
+              "en": "language levels",
+              "vi": "trình độ ngôn ngữ"
+            },
+            {
+              "en": "English proficiency",
+              "vi": "trình độ tiếng Anh"
+            },
+            {
+              "en": "learning goals",
+              "vi": "mục tiêu học tập"
+            },
+            {
+              "en": "learning objectives",
+              "vi": "mục tiêu bài học"
+            },
+            {
+              "en": "personal interests",
+              "vi": "sở thích cá nhân"
+            },
+            {
+              "en": "individual needs",
+              "vi": "nhu cầu cá nhân"
+            },
+            {
+              "en": "individual differences",
+              "vi": "sự khác biệt cá nhân"
+            },
+            {
+              "en": "students' strengths",
+              "vi": "điểm mạnh của học sinh"
+            },
+            {
+              "en": "students' weaknesses",
+              "vi": "điểm yếu của học sinh"
+            },
+            {
+              "en": "learning difficulties",
+              "vi": "khó khăn trong học tập"
+            },
+            {
+              "en": "classroom activities",
+              "vi": "hoạt động trên lớp"
+            },
+            {
+              "en": "student assessment",
+              "vi": "việc đánh giá học sinh"
+            },
+            {
+              "en": "appropriate materials",
+              "vi": "tài liệu phù hợp"
+            },
+            {
+              "en": "suitable lesson content",
+              "vi": "nội dung bài học phù hợp"
+            },
+            {
+              "en": "learning progress",
+              "vi": "sự tiến bộ trong học tập"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập"
+            },
+            {
+              "en": "learning motivation",
+              "vi": "động lực học tập"
+            },
+            {
+              "en": "learning outcomes",
+              "vi": "kết quả học tập"
+            },
+            {
+              "en": "identify students' needs",
+              "vi": "xác định nhu cầu của học sinh"
+            },
+            {
+              "en": "match students' abilities",
+              "vi": "phù hợp với năng lực học sinh"
+            },
+            {
+              "en": "understand students' learning needs",
+              "vi": "hiểu nhu cầu học tập của học sinh"
+            },
+            {
+              "en": "identify students' strengths and weaknesses",
+              "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+            },
+            {
+              "en": "assess students' language levels",
+              "vi": "đánh giá trình độ ngôn ngữ của học sinh"
+            },
+            {
+              "en": "select appropriate learning materials",
+              "vi": "lựa chọn tài liệu học tập phù hợp"
+            },
+            {
+              "en": "meet students' individual needs",
+              "vi": "đáp ứng nhu cầu riêng của học sinh"
+            },
+            {
+              "en": "match students' interests and abilities",
+              "vi": "phù hợp với sở thích và năng lực của học sinh"
+            },
+            {
+              "en": "improve students' learning progress",
+              "vi": "cải thiện sự tiến bộ trong học tập"
+            },
+            {
+              "en": "increase students' learning motivation",
+              "vi": "tăng động lực học tập của học sinh"
+            },
+            {
+              "en": "learning context",
+              "vi": "bối cảnh học tập"
+            },
+            {
+              "en": "teaching context",
+              "vi": "bối cảnh giảng dạy"
+            },
+            {
+              "en": "different learning environments",
+              "vi": "các môi trường học tập khác nhau"
+            },
+            {
+              "en": "classroom conditions",
+              "vi": "điều kiện lớp học"
+            },
+            {
+              "en": "learning conditions",
+              "vi": "điều kiện học tập"
+            },
+            {
+              "en": "teaching resources",
+              "vi": "nguồn tài nguyên giảng dạy"
+            },
+            {
+              "en": "teaching materials",
+              "vi": "tài liệu giảng dạy"
+            },
+            {
+              "en": "educational facilities",
+              "vi": "cơ sở vật chất giáo dục"
+            },
+            {
+              "en": "available resources",
+              "vi": "nguồn lực sẵn có"
+            },
+            {
+              "en": "local culture",
+              "vi": "văn hóa địa phương"
+            },
+            {
+              "en": "social background",
+              "vi": "hoàn cảnh xã hội"
+            },
+            {
+              "en": "local needs",
+              "vi": "nhu cầu địa phương"
+            },
+            {
+              "en": "classroom situation",
+              "vi": "tình huống lớp học"
+            },
+            {
+              "en": "unexpected situations",
+              "vi": "những tình huống bất ngờ"
+            },
+            {
+              "en": "flexible lesson planning",
+              "vi": "việc lập kế hoạch bài học linh hoạt"
+            },
+            {
+              "en": "lesson adaptation",
+              "vi": "sự điều chỉnh bài học"
+            },
+            {
+              "en": "adapt lesson content",
+              "vi": "điều chỉnh nội dung bài học"
+            },
+            {
+              "en": "modify teaching activities",
+              "vi": "điều chỉnh hoạt động giảng dạy"
+            },
+            {
+              "en": "adjust teaching methods",
+              "vi": "điều chỉnh phương pháp giảng dạy"
+            },
+            {
+              "en": "limited resources",
+              "vi": "nguồn lực hạn chế"
+            },
+            {
+              "en": "teaching effectiveness",
+              "vi": "hiệu quả giảng dạy"
+            },
+            {
+              "en": "respond to students' needs",
+              "vi": "đáp ứng nhu cầu của học sinh"
+            },
+            {
+              "en": "adapt lessons to different learning contexts",
+              "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
+            },
+            {
+              "en": "make use of available resources",
+              "vi": "tận dụng nguồn lực sẵn có"
+            },
+            {
+              "en": "respond to classroom situations",
+              "vi": "ứng phó với các tình huống trong lớp học"
+            },
+            {
+              "en": "modify lesson content",
+              "vi": "điều chỉnh nội dung bài học"
+            },
+            {
+              "en": "adjust teaching activities",
+              "vi": "điều chỉnh hoạt động giảng dạy"
+            },
+            {
+              "en": "deal with learning difficulties",
+              "vi": "xử lý những khó khăn trong học tập"
+            },
+            {
+              "en": "create a flexible learning environment",
+              "vi": "tạo môi trường học tập linh hoạt"
+            },
+            {
+              "en": "improve teaching effectiveness",
+              "vi": "nâng cao hiệu quả giảng dạy"
+            },
+            {
+              "en": "interesting topics",
+              "vi": "các chủ đề thú vị"
+            },
+            {
+              "en": "real-life topics",
+              "vi": "các chủ đề thực tế"
+            },
+            {
+              "en": "engaging lessons",
+              "vi": "những bài học thu hút"
+            },
+            {
+              "en": "attractive materials",
+              "vi": "tài liệu hấp dẫn"
+            },
+            {
+              "en": "educational videos",
+              "vi": "video giáo dục"
+            },
+            {
+              "en": "interactive activities",
+              "vi": "các hoạt động tương tác"
+            },
+            {
+              "en": "classroom games",
+              "vi": "trò chơi trong lớp học"
+            },
+            {
+              "en": "group activities",
+              "vi": "hoạt động nhóm"
+            },
+            {
+              "en": "group projects",
+              "vi": "dự án nhóm"
+            },
+            {
+              "en": "classroom discussions",
+              "vi": "các buổi thảo luận trên lớp"
+            },
+            {
+              "en": "student engagement",
+              "vi": "mức độ tham gia của học sinh"
+            },
+            {
+              "en": "active participation",
+              "vi": "sự tham gia tích cực"
+            },
+            {
+              "en": "students' attention",
+              "vi": "sự chú ý của học sinh"
+            },
+            {
+              "en": "classroom interaction",
+              "vi": "sự tương tác trong lớp học"
+            },
+            {
+              "en": "learning experience",
+              "vi": "trải nghiệm học tập"
+            },
+            {
+              "en": "knowledge retention",
+              "vi": "khả năng ghi nhớ kiến thức"
+            },
+            {
+              "en": "improve understanding",
+              "vi": "cải thiện khả năng hiểu"
+            },
+            {
+              "en": "attract students' attention",
+              "vi": "thu hút sự chú ý của học sinh"
+            },
+            {
+              "en": "encourage participation",
+              "vi": "khuyến khích sự tham gia"
+            },
+            {
+              "en": "maintain students' interest",
+              "vi": "duy trì sự hứng thú của học sinh"
+            },
+            {
+              "en": "make lessons more interesting",
+              "vi": "làm cho bài học thú vị hơn"
+            },
+            {
+              "en": "encourage active participation",
+              "vi": "khuyến khích sự tham gia tích cực"
+            },
+            {
+              "en": "increase classroom interaction",
+              "vi": "tăng sự tương tác trong lớp học"
+            },
+            {
+              "en": "use interactive teaching activities",
+              "vi": "sử dụng các hoạt động giảng dạy tương tác"
+            },
+            {
+              "en": "improve knowledge retention",
+              "vi": "cải thiện khả năng ghi nhớ kiến thức"
+            },
+            {
+              "en": "create an enjoyable learning experience",
+              "vi": "tạo trải nghiệm học tập thú vị"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Agree: Teachers Should Be Responsible for Choosing Lesson Content",
+            "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Hiểu nhu cầu & năng lực học sinh – Linh hoạt theo bối cảnh lớp học – Làm bài học thú vị và thu hút hơn).",
+            "single_words": [
+              {
+                "word": "proficiency",
+                "ipa": "/prəˈfɪʃ.ən.si/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "trình độ thông thạo",
+                "example_en": "Teachers select materials based on students' English proficiency.",
+                "example_vi": "Giáo viên lựa chọn tài liệu dựa trên trình độ tiếng Anh của học sinh.",
+                "family": "proficient (adj), English proficiency (n.phr)"
+              },
+              {
+                "word": "assessment",
+                "ipa": "/əˈses.mənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "việc đánh giá",
+                "example_en": "Daily student assessment helps teachers identify learning difficulties.",
+                "example_vi": "Đánh giá học sinh hằng ngày giúp giáo viên xác định khó khăn học tập.",
+                "family": "assess (v), student assessment (n.phr)"
+              },
+              {
+                "word": "objective",
+                "ipa": "/əbˈdʒek.tɪv/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "mục tiêu",
+                "example_en": "Clear learning objectives guide teachers in selecting useful materials.",
+                "example_vi": "Mục tiêu bài học rõ ràng định hướng giáo viên chọn tài liệu hữu ích.",
+                "family": "learning objectives (n.phr)"
+              },
+              {
+                "word": "appropriate",
+                "ipa": "/əˈprəʊ.pri.ət/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "phù hợp, thích hợp",
+                "example_en": "Teachers choose appropriate materials for each age group.",
+                "example_vi": "Giáo viên lựa chọn tài liệu phù hợp cho từng nhóm tuổi.",
+                "family": "appropriate materials (n.phr)"
+              },
+              {
+                "word": "progress",
+                "ipa": "/ˈprəʊ.ɡres/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tiến bộ",
+                "example_en": "Suitable lesson content improves students' learning progress.",
+                "example_vi": "Nội dung bài học phù hợp giúp cải thiện sự tiến bộ trong học tập của học sinh.",
+                "family": "learning progress (n.phr)"
+              },
+              {
+                "word": "context",
+                "ipa": "/ˈkɒn.tekst/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "bối cảnh",
+                "example_en": "Teachers can adapt lessons to different learning contexts.",
+                "example_vi": "Giáo viên có thể điều chỉnh bài học cho các bối cảnh học tập khác nhau.",
+                "family": "learning context (n.phr), teaching context (n.phr)"
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪl.ə.ti/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cơ sở vật chất",
+                "example_en": "Schools in urban and rural areas may have different educational facilities.",
+                "example_vi": "Các trường ở thành thị và nông thôn có thể có cơ sở vật chất giáo dục khác nhau.",
+                "family": "educational facilities (n.phr)"
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "verb",
+                "level": "B1, B2",
+                "vi": "điều chỉnh cho phù hợp",
+                "example_en": "Experienced educators adapt lesson content to local needs.",
+                "example_vi": "Nhà giáo dục giàu kinh nghiệm điều chỉnh nội dung bài học theo nhu cầu địa phương.",
+                "family": "adaptation (n), lesson adaptation (n.phr)"
+              },
+              {
+                "word": "modify",
+                "ipa": "/ˈmɒd.ɪ.faɪ/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "điều chỉnh, sửa đổi",
+                "example_en": "Teachers can modify teaching activities when students feel confused.",
+                "example_vi": "Giáo viên có thể điều chỉnh hoạt động giảng dạy khi học sinh cảm thấy bối rối.",
+                "family": "modification (n), modify lesson content (v.phr)"
+              },
+              {
+                "word": "flexible",
+                "ipa": "/ˈflek.sə.bəl/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "linh hoạt",
+                "example_en": "Flexible lesson planning helps teachers handle unexpected situations.",
+                "example_vi": "Lập kế hoạch bài học linh hoạt giúp giáo viên xử lý các tình huống bất ngờ.",
+                "family": "flexibility (n), flexible lesson planning (n.phr)"
+              },
+              {
+                "word": "effectiveness",
+                "ipa": "/ɪˈfek.tɪv.nəs/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "tính hiệu quả",
+                "example_en": "Timely adjustments greatly improve overall teaching effectiveness.",
+                "example_vi": "Sự điều chỉnh kịp thời giúp nâng cao đáng kể hiệu quả giảng dạy chung.",
+                "family": "effective (adj), teaching effectiveness (n.phr)"
+              },
+              {
+                "word": "engaging",
+                "ipa": "/ɪnˈɡeɪ.dʒɪŋ/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "thu hút, lôi cuốn",
+                "example_en": "Real-life examples make classes much more engaging for teenagers.",
+                "example_vi": "Ví dụ thực tế làm cho lớp học thu hút thanh thiếu niên hơn nhiều.",
+                "family": "engage (v), student engagement (n.phr)"
+              },
+              {
+                "word": "interactive",
+                "ipa": "/ˌɪn.tərˈæk.tɪv/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "có tính tương tác",
+                "example_en": "Teachers use interactive activities to encourage classroom communication.",
+                "example_vi": "Giáo viên sử dụng các hoạt động tương tác để khuyến khích giao tiếp trong lớp.",
+                "family": "interact (v), classroom interaction (n.phr)"
+              },
+              {
+                "word": "attention",
+                "ipa": "/əˈten.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự chú ý",
+                "example_en": "Short videos and games quickly attract students' attention.",
+                "example_vi": "Video ngắn và trò chơi nhanh chóng thu hút sự chú ý của học sinh.",
+                "family": "attract students' attention (v.phr)"
+              },
+              {
+                "word": "retention",
+                "ipa": "/rɪˈten.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "khả năng ghi nhớ, lưu giữ",
+                "example_en": "Active participation leads to much stronger knowledge retention.",
+                "example_vi": "Sự tham gia tích cực dẫn đến khả năng ghi nhớ kiến thức tốt hơn nhiều.",
+                "family": "retain (v), knowledge retention (n.phr)"
+              },
+              {
+                "word": "enjoyable",
+                "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "thú vị, vui vẻ",
+                "example_en": "Group projects create an enjoyable learning experience for students.",
+                "example_vi": "Dự án nhóm tạo ra trải nghiệm học tập thú vị cho học sinh.",
+                "family": "enjoy (v), enjoyable learning experience (n.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_r1",
+                "name": "LÝ DO ĐỒNG Ý 01: HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                "icon": "🎯",
+                "badge": "Lý do 01",
+                "items": [
+                  {
+                    "en": "students' learning needs",
+                    "vi": "nhu cầu học tập của học sinh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers understand their students' learning needs very well.",
+                    "example_vi": "Giáo viên hiểu rất rõ nhu cầu học tập của học sinh mình."
+                  },
+                  {
+                    "en": "students' abilities",
+                    "vi": "năng lực của học sinh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Lessons should be selected based on students' abilities.",
+                    "example_vi": "Bài học nên được chọn dựa trên năng lực của học sinh."
+                  },
+                  {
+                    "en": "language levels",
+                    "vi": "trình độ ngôn ngữ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers choose texts suited to students' language levels.",
+                    "example_vi": "Giáo viên chọn bài đọc phù hợp với trình độ ngôn ngữ của học sinh."
+                  },
+                  {
+                    "en": "English proficiency",
+                    "vi": "trình độ tiếng Anh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Classes often include learners with varying English proficiency.",
+                    "example_vi": "Lớp học thường gồm các học viên có trình độ tiếng Anh khác nhau."
+                  },
+                  {
+                    "en": "learning goals",
+                    "vi": "mục tiêu học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Materials should support students' long-term learning goals.",
+                    "example_vi": "Tài liệu nên hỗ trợ các mục tiêu học tập dài hạn của học sinh."
+                  },
+                  {
+                    "en": "learning objectives",
+                    "vi": "mục tiêu bài học",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Every lesson focuses on clear and measurable learning objectives.",
+                    "example_vi": "Mỗi bài học tập trung vào các mục tiêu bài học rõ ràng và đo lường được."
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students feel more excited when topics match their personal interests.",
+                    "example_vi": "Học sinh hào hứng hơn khi chủ đề phù hợp với sở thích cá nhân."
+                  },
+                  {
+                    "en": "individual needs",
+                    "vi": "nhu cầu cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Flexible content helps educators address individual needs.",
+                    "example_vi": "Nội dung linh hoạt giúp nhà giáo dục đáp ứng nhu cầu cá nhân."
+                  },
+                  {
+                    "en": "individual differences",
+                    "vi": "sự khác biệt cá nhân",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Good teachers pay attention to individual differences in the classroom.",
+                    "example_vi": "Giáo viên giỏi chú ý đến sự khác biệt cá nhân trong lớp học."
+                  },
+                  {
+                    "en": "students' strengths",
+                    "vi": "điểm mạnh của học sinh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Classroom tasks help teachers recognize students' strengths.",
+                    "example_vi": "Hoạt động lớp học giúp giáo viên nhận ra điểm mạnh của học sinh."
+                  },
+                  {
+                    "en": "students' weaknesses",
+                    "vi": "điểm yếu của học sinh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Targeted exercises help learners overcome students' weaknesses.",
+                    "example_vi": "Bài tập trọng tâm giúp người học khắc phục các điểm yếu."
+                  },
+                  {
+                    "en": "learning difficulties",
+                    "vi": "khó khăn trong học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can adjust explanations when students face learning difficulties.",
+                    "example_vi": "Giáo viên có thể điều chỉnh lời giải thích khi học sinh gặp khó khăn học tập."
+                  },
+                  {
+                    "en": "classroom activities",
+                    "vi": "hoạt động trên lớp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Daily classroom activities reveal how well students understand lessons.",
+                    "example_vi": "Các hoạt động hằng ngày trên lớp cho thấy học sinh hiểu bài đến đâu."
+                  },
+                  {
+                    "en": "student assessment",
+                    "vi": "việc đánh giá học sinh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Regular student assessment provides valuable feedback for lesson planning.",
+                    "example_vi": "Đánh giá học sinh thường xuyên mang lại thông tin hữu ích cho việc soạn bài."
+                  },
+                  {
+                    "en": "appropriate materials",
+                    "vi": "tài liệu phù hợp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can select appropriate materials for beginners and advanced learners.",
+                    "example_vi": "Giáo viên có thể chọn tài liệu phù hợp cho cả người mới và học sinh khá giỏi."
+                  },
+                  {
+                    "en": "suitable lesson content",
+                    "vi": "nội dung bài học phù hợp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Suitable lesson content helps learners understand difficult concepts.",
+                    "example_vi": "Nội dung bài học phù hợp giúp người học hiểu các khái niệm khó."
+                  },
+                  {
+                    "en": "learning progress",
+                    "vi": "sự tiến bộ trong học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Well-chosen topics support steady learning progress.",
+                    "example_vi": "Các chủ đề được chọn khéo léo hỗ trợ sự tiến bộ học tập ổn định."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Tailored instruction often improves students' academic performance.",
+                    "example_vi": "Giảng dạy sát năng lực thường giúp cải thiện kết quả học tập của học sinh."
+                  },
+                  {
+                    "en": "learning motivation",
+                    "vi": "động lực học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Relevant materials strongly boost students' learning motivation.",
+                    "example_vi": "Tài liệu sát thực tế giúp tăng mạnh động lực học tập của học sinh."
+                  },
+                  {
+                    "en": "learning outcomes",
+                    "vi": "kết quả học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Matching lessons to learners' needs leads to better learning outcomes.",
+                    "example_vi": "Chọn bài học đúng nhu cầu người học mang lại kết quả học tập tốt hơn."
+                  },
+                  {
+                    "en": "identify students' needs",
+                    "vi": "xác định nhu cầu của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Daily interaction helps teachers identify students' needs accurately.",
+                    "example_vi": "Tương tác hằng ngày giúp giáo viên xác định chính xác nhu cầu của học sinh."
+                  },
+                  {
+                    "en": "match students' abilities",
+                    "vi": "phù hợp với năng lực học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Tasks should match students' abilities so nobody feels left behind.",
+                    "example_vi": "Nhiệm vụ nên phù hợp với năng lực học sinh để không ai bị tụt lại."
+                  },
+                  {
+                    "en": "understand students' learning needs",
+                    "vi": "hiểu nhu cầu học tập của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers understand students' learning needs better than external planners.",
+                    "example_vi": "Giáo viên hiểu nhu cầu học tập của học sinh rõ hơn người soạn chương trình bên ngoài."
+                  },
+                  {
+                    "en": "identify students' strengths and weaknesses",
+                    "vi": "xác định điểm mạnh và điểm yếu của học sinh",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Quizzes help teachers identify students' strengths and weaknesses.",
+                    "example_vi": "Các bài kiểm tra nhỏ giúp giáo viên xác định điểm mạnh và điểm yếu của học sinh."
+                  },
+                  {
+                    "en": "assess students' language levels",
+                    "vi": "đánh giá trình độ ngôn ngữ của học sinh",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teachers assess students' language levels at the start of every term.",
+                    "example_vi": "Giáo viên đánh giá trình độ ngôn ngữ của học sinh vào đầu mỗi học kỳ."
+                  },
+                  {
+                    "en": "select appropriate learning materials",
+                    "vi": "lựa chọn tài liệu học tập phù hợp",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Instructors select appropriate learning materials for each class.",
+                    "example_vi": "Giảng viên lựa chọn tài liệu học tập phù hợp cho từng lớp."
+                  },
+                  {
+                    "en": "meet students' individual needs",
+                    "vi": "đáp ứng nhu cầu riêng của học sinh",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Custom lessons help teachers meet students' individual needs.",
+                    "example_vi": "Bài học tùy chỉnh giúp giáo viên đáp ứng nhu cầu riêng của học sinh."
+                  },
+                  {
+                    "en": "match students' interests and abilities",
+                    "vi": "phù hợp với sở thích và năng lực của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Lessons work best when they match students' interests and abilities.",
+                    "example_vi": "Bài học đạt hiệu quả cao nhất khi phù hợp với sở thích và năng lực của học sinh."
+                  },
+                  {
+                    "en": "improve students' learning progress",
+                    "vi": "cải thiện sự tiến bộ trong học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Clear, level-appropriate tasks improve students' learning progress.",
+                    "example_vi": "Các bài tập rõ ràng, đúng trình độ giúp cải thiện sự tiến bộ học tập của học sinh."
+                  },
+                  {
+                    "en": "increase students' learning motivation",
+                    "vi": "tăng động lực học tập của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Relevant topics immediately increase students' learning motivation.",
+                    "example_vi": "Những chủ đề gần gũi lập tức làm tăng động lực học tập của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r2",
+                "name": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG THEO BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                "icon": "🔄",
+                "badge": "Lý do 02",
+                "items": [
+                  {
+                    "en": "learning context",
+                    "vi": "bối cảnh học tập",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Every school operates in a unique learning context.",
+                    "example_vi": "Mỗi trường học hoạt động trong một bối cảnh học tập riêng."
+                  },
+                  {
+                    "en": "teaching context",
+                    "vi": "bối cảnh giảng dạy",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Teachers adapt activities to suit their specific teaching context.",
+                    "example_vi": "Giáo viên điều chỉnh hoạt động để phù hợp với bối cảnh giảng dạy cụ thể."
+                  },
+                  {
+                    "en": "different learning environments",
+                    "vi": "các môi trường học tập khác nhau",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Rigid textbooks rarely fit all different learning environments.",
+                    "example_vi": "Sách giáo khoa cứng nhắc hiếm khi phù hợp với mọi môi trường học tập khác nhau."
+                  },
+                  {
+                    "en": "classroom conditions",
+                    "vi": "điều kiện lớp học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Class size and classroom conditions vary greatly between schools.",
+                    "example_vi": "Sĩ số và điều kiện lớp học khác nhau rất nhiều giữa các trường."
+                  },
+                  {
+                    "en": "learning conditions",
+                    "vi": "điều kiện học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students in remote areas may face different learning conditions.",
+                    "example_vi": "Học sinh ở vùng xa có thể có điều kiện học tập khác biệt."
+                  },
+                  {
+                    "en": "teaching resources",
+                    "vi": "nguồn tài nguyên giảng dạy",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers choose activities based on available teaching resources.",
+                    "example_vi": "Giáo viên chọn hoạt động dựa trên nguồn tài nguyên giảng dạy sẵn có."
+                  },
+                  {
+                    "en": "teaching materials",
+                    "vi": "tài liệu giảng dạy",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Educators can update teaching materials whenever needed.",
+                    "example_vi": "Nhà giáo dục có thể cập nhật tài liệu giảng dạy bất cứ khi nào cần."
+                  },
+                  {
+                    "en": "educational facilities",
+                    "vi": "cơ sở vật chất giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Not all schools share the same modern educational facilities.",
+                    "example_vi": "Không phải mọi trường học đều có cơ sở vật chất giáo dục hiện đại như nhau."
+                  },
+                  {
+                    "en": "available resources",
+                    "vi": "nguồn lực sẵn có",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Good teachers plan lessons around their available resources.",
+                    "example_vi": "Giáo viên giỏi lập kế hoạch bài học xoay quanh nguồn lực sẵn có."
+                  },
+                  {
+                    "en": "local culture",
+                    "vi": "văn hóa địa phương",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Adding examples from local culture makes lessons easier to relate to.",
+                    "example_vi": "Đưa ví dụ từ văn hóa địa phương giúp bài học gần gũi, dễ liên hệ hơn."
+                  },
+                  {
+                    "en": "social background",
+                    "vi": "hoàn cảnh xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Teachers consider students' social background when picking topics.",
+                    "example_vi": "Giáo viên cân nhắc hoàn cảnh xã hội của học sinh khi chọn chủ đề."
+                  },
+                  {
+                    "en": "local needs",
+                    "vi": "nhu cầu địa phương",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Flexible content allows schools to address practical local needs.",
+                    "example_vi": "Nội dung linh hoạt cho phép nhà trường đáp ứng nhu cầu thực tế của địa phương."
+                  },
+                  {
+                    "en": "classroom situation",
+                    "vi": "tình huống lớp học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can quickly adjust tasks to any classroom situation.",
+                    "example_vi": "Giáo viên có thể nhanh chóng điều chỉnh bài tập theo tình huống lớp học."
+                  },
+                  {
+                    "en": "unexpected situations",
+                    "vi": "những tình huống bất ngờ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Flexible planning helps instructors respond to unexpected situations.",
+                    "example_vi": "Lập kế hoạch linh hoạt giúp giảng viên ứng phó với những tình huống bất ngờ."
+                  },
+                  {
+                    "en": "flexible lesson planning",
+                    "vi": "việc lập kế hoạch bài học linh hoạt",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Flexible lesson planning improves overall teaching effectiveness.",
+                    "example_vi": "Lập kế hoạch bài học linh hoạt nâng cao hiệu quả giảng dạy chung."
+                  },
+                  {
+                    "en": "lesson adaptation",
+                    "vi": "sự điều chỉnh bài học",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Thoughtful lesson adaptation helps struggling students keep up.",
+                    "example_vi": "Sự điều chỉnh bài học hợp lý giúp học sinh yếu theo kịp lớp."
+                  },
+                  {
+                    "en": "adapt lesson content",
+                    "vi": "điều chỉnh nội dung bài học",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers should have freedom to adapt lesson content when necessary.",
+                    "example_vi": "Giáo viên nên có quyền điều chỉnh nội dung bài học khi cần thiết."
+                  },
+                  {
+                    "en": "modify teaching activities",
+                    "vi": "điều chỉnh hoạt động giảng dạy",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Instructors can modify teaching activities during a difficult lesson.",
+                    "example_vi": "Giảng viên có thể điều chỉnh hoạt động giảng dạy trong một tiết học khó."
+                  },
+                  {
+                    "en": "adjust teaching methods",
+                    "vi": "điều chỉnh phương pháp giảng dạy",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Effective teachers adjust teaching methods to fit every class.",
+                    "example_vi": "Giáo viên hiệu quả điều chỉnh phương pháp giảng dạy cho phù hợp từng lớp."
+                  },
+                  {
+                    "en": "limited resources",
+                    "vi": "nguồn lực hạn chế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Creative teachers still teach well even with limited resources.",
+                    "example_vi": "Giáo viên sáng tạo vẫn dạy tốt ngay cả khi nguồn lực hạn chế."
+                  },
+                  {
+                    "en": "teaching effectiveness",
+                    "vi": "hiệu quả giảng dạy",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Adapting content directly enhances classroom teaching effectiveness.",
+                    "example_vi": "Điều chỉnh nội dung nâng cao trực tiếp hiệu quả giảng dạy trên lớp."
+                  },
+                  {
+                    "en": "respond to students' needs",
+                    "vi": "đáp ứng nhu cầu của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Autonomy helps teachers respond to students' needs immediately.",
+                    "example_vi": "Quyền chủ động giúp giáo viên đáp ứng ngay nhu cầu của học sinh."
+                  },
+                  {
+                    "en": "adapt lessons to different learning contexts",
+                    "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teachers can adapt lessons to different learning contexts smoothly.",
+                    "example_vi": "Giáo viên có thể điều chỉnh bài học cho nhiều bối cảnh học tập khác nhau một cách trôi chảy."
+                  },
+                  {
+                    "en": "make use of available resources",
+                    "vi": "tận dụng nguồn lực sẵn có",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Local teachers know how to make use of available resources effectively.",
+                    "example_vi": "Giáo viên địa phương biết cách tận dụng hiệu quả nguồn lực sẵn có."
+                  },
+                  {
+                    "en": "respond to classroom situations",
+                    "vi": "ứng phó với các tình huống trong lớp học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Flexible content helps educators respond to classroom situations quickly.",
+                    "example_vi": "Nội dung linh hoạt giúp nhà giáo dục ứng phó nhanh với các tình huống trong lớp."
+                  },
+                  {
+                    "en": "modify lesson content",
+                    "vi": "điều chỉnh nội dung bài học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teachers can modify lesson content when students struggle with a topic.",
+                    "example_vi": "Giáo viên có thể điều chỉnh nội dung bài học khi học sinh gặp khó ở một chủ đề."
+                  },
+                  {
+                    "en": "adjust teaching activities",
+                    "vi": "điều chỉnh hoạt động giảng dạy",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Instructors adjust teaching activities if time runs short.",
+                    "example_vi": "Giảng viên điều chỉnh hoạt động giảng dạy nếu thời gian không đủ."
+                  },
+                  {
+                    "en": "deal with learning difficulties",
+                    "vi": "xử lý những khó khăn trong học tập",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Extra examples help teachers deal with learning difficulties promptly.",
+                    "example_vi": "Ví dụ bổ sung giúp giáo viên xử lý kịp thời các khó khăn học tập."
+                  },
+                  {
+                    "en": "create a flexible learning environment",
+                    "vi": "tạo môi trường học tập linh hoạt",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teacher choice helps create a flexible learning environment.",
+                    "example_vi": "Sự chủ động của giáo viên giúp tạo môi trường học tập linh hoạt."
+                  },
+                  {
+                    "en": "improve teaching effectiveness",
+                    "vi": "nâng cao hiệu quả giảng dạy",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Tailored materials significantly improve teaching effectiveness.",
+                    "example_vi": "Tài liệu phù hợp nâng cao đáng kể hiệu quả giảng dạy."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r3",
+                "name": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                "icon": "✨",
+                "badge": "Lý do 03",
+                "items": [
+                  {
+                    "en": "interesting topics",
+                    "vi": "các chủ đề thú vị",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can pick interesting topics related to daily life.",
+                    "example_vi": "Giáo viên có thể chọn các chủ đề thú vị gắn với đời sống hằng ngày."
+                  },
+                  {
+                    "en": "real-life topics",
+                    "vi": "các chủ đề thực tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Real-life topics help students see the practical value of lessons.",
+                    "example_vi": "Các chủ đề thực tế giúp học sinh thấy giá trị ứng dụng của bài học."
+                  },
+                  {
+                    "en": "engaging lessons",
+                    "vi": "những bài học thu hút",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Creative content turns ordinary classes into engaging lessons.",
+                    "example_vi": "Nội dung sáng tạo biến giờ học bình thường thành những bài học thu hút."
+                  },
+                  {
+                    "en": "attractive materials",
+                    "vi": "tài liệu hấp dẫn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Pictures and stories serve as attractive materials for young learners.",
+                    "example_vi": "Tranh ảnh và câu chuyện là những tài liệu hấp dẫn cho học sinh nhỏ tuổi."
+                  },
+                  {
+                    "en": "educational videos",
+                    "vi": "video giáo dục",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Short educational videos make complex ideas easy to visualize.",
+                    "example_vi": "Video giáo dục ngắn giúp các ý tưởng phức tạp trở nên dễ hình dung."
+                  },
+                  {
+                    "en": "interactive activities",
+                    "vi": "các hoạt động tương tác",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Interactive activities encourage students to speak and cooperate.",
+                    "example_vi": "Các hoạt động tương tác khuyến khích học sinh giao tiếp và hợp tác."
+                  },
+                  {
+                    "en": "classroom games",
+                    "vi": "trò chơi trong lớp học",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Classroom games make vocabulary review fun and memorable.",
+                    "example_vi": "Trò chơi trong lớp học giúp việc ôn từ vựng vui vẻ và dễ nhớ."
+                  },
+                  {
+                    "en": "group activities",
+                    "vi": "hoạt động nhóm",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Group activities help shy learners share ideas comfortably.",
+                    "example_vi": "Hoạt động nhóm giúp học sinh nhút nhát chia sẻ ý kiến thoải mái hơn."
+                  },
+                  {
+                    "en": "group projects",
+                    "vi": "dự án nhóm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can include discussions and group projects in their lessons.",
+                    "example_vi": "Giáo viên có thể đưa thảo luận và dự án nhóm vào bài học."
+                  },
+                  {
+                    "en": "classroom discussions",
+                    "vi": "các buổi thảo luận trên lớp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Open classroom discussions stimulate critical thinking.",
+                    "example_vi": "Các buổi thảo luận cởi mở trên lớp kích thích tư duy phản biện."
+                  },
+                  {
+                    "en": "student engagement",
+                    "vi": "mức độ tham gia của học sinh",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Relevant materials lead to much higher student engagement.",
+                    "example_vi": "Tài liệu phù hợp mang lại mức độ tham gia cao hơn nhiều từ học sinh."
+                  },
+                  {
+                    "en": "active participation",
+                    "vi": "sự tham gia tích cực",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Active participation helps learners remember new knowledge longer.",
+                    "example_vi": "Sự tham gia tích cực giúp người học ghi nhớ kiến thức mới lâu hơn."
+                  },
+                  {
+                    "en": "students' attention",
+                    "vi": "sự chú ý của học sinh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Modern examples easily capture students' attention.",
+                    "example_vi": "Các ví dụ hiện đại dễ dàng thu hút sự chú ý của học sinh."
+                  },
+                  {
+                    "en": "classroom interaction",
+                    "vi": "sự tương tác trong lớp học",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Fun tasks naturally increase classroom interaction.",
+                    "example_vi": "Các hoạt động thú vị tự nhiên làm tăng sự tương tác trong lớp học."
+                  },
+                  {
+                    "en": "learning experience",
+                    "vi": "trải nghiệm học tập",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Varied lessons create a positive learning experience for all students.",
+                    "example_vi": "Bài học đa dạng tạo ra trải nghiệm học tập tích cực cho mọi học sinh."
+                  },
+                  {
+                    "en": "knowledge retention",
+                    "vi": "khả năng ghi nhớ kiến thức",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Hands-on practice greatly improves knowledge retention.",
+                    "example_vi": "Thực hành trực tiếp cải thiện đáng kể khả năng ghi nhớ kiến thức."
+                  },
+                  {
+                    "en": "improve understanding",
+                    "vi": "cải thiện khả năng hiểu",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Visual aids and real examples help improve understanding.",
+                    "example_vi": "Học liệu trực quan và ví dụ thực tế giúp cải thiện khả năng hiểu bài."
+                  },
+                  {
+                    "en": "attract students' attention",
+                    "vi": "thu hút sự chú ý của học sinh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers select lively materials to attract students' attention.",
+                    "example_vi": "Giáo viên lựa chọn tài liệu sinh động để thu hút sự chú ý của học sinh."
+                  },
+                  {
+                    "en": "encourage participation",
+                    "vi": "khuyến khích sự tham gia",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Interesting questions encourage participation from the whole class.",
+                    "example_vi": "Những câu hỏi thú vị khuyến khích sự tham gia của cả lớp."
+                  },
+                  {
+                    "en": "maintain students' interest",
+                    "vi": "duy trì sự hứng thú của học sinh",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Changing activities regularly helps maintain students' interest.",
+                    "example_vi": "Thay đổi hoạt động đều đặn giúp duy trì sự hứng thú của học sinh."
+                  },
+                  {
+                    "en": "make lessons more interesting",
+                    "vi": "làm cho bài học thú vị hơn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Freedom to choose topics helps teachers make lessons more interesting.",
+                    "example_vi": "Tự do chọn chủ đề giúp giáo viên làm cho bài học thú vị hơn."
+                  },
+                  {
+                    "en": "encourage active participation",
+                    "vi": "khuyến khích sự tham gia tích cực",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Pair work and games encourage active participation during class.",
+                    "example_vi": "Làm việc theo cặp và trò chơi khuyến khích sự tham gia tích cực trong giờ học."
+                  },
+                  {
+                    "en": "increase classroom interaction",
+                    "vi": "tăng sự tương tác trong lớp học",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Group debates effectively increase classroom interaction.",
+                    "example_vi": "Tranh luận nhóm làm tăng hiệu quả sự tương tác trong lớp học."
+                  },
+                  {
+                    "en": "use interactive teaching activities",
+                    "vi": "sử dụng các hoạt động giảng dạy tương tác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Teachers should use interactive teaching activities to keep lessons lively.",
+                    "example_vi": "Giáo viên nên sử dụng các hoạt động giảng dạy tương tác để tiết học luôn sinh động."
+                  },
+                  {
+                    "en": "improve knowledge retention",
+                    "vi": "cải thiện khả năng ghi nhớ kiến thức",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Practical discussions help improve knowledge retention.",
+                    "example_vi": "Các buổi thảo luận thực tế giúp cải thiện khả năng ghi nhớ kiến thức."
+                  },
+                  {
+                    "en": "create an enjoyable learning experience",
+                    "vi": "tạo trải nghiệm học tập thú vị",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Engaging content helps create an enjoyable learning experience.",
+                    "example_vi": "Nội dung lôi cuốn giúp tạo trải nghiệm học tập thú vị."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>teachers understand their students’ learning needs and abilities</em>.</strong> First, teachers know their students’ English levels well through daily classroom work and regular exercises. In addition, they can choose lessons based on students’ personal interests and abilities. As a result, students can understand lessons more easily and make steady progress when the content matches their levels.\n\n<strong>Another important reason is that <em>teachers can adapt lesson content to different learning contexts</em>.</strong> In fact, students in different schools in urban and rural areas often have very different learning conditions. Moreover, teachers can choose suitable materials based on the facilities and resources available in their classrooms. Therefore, they can quickly change activities when students have difficulty understanding a lesson.\n\n<strong>A further reason supporting my viewpoint is that <em>teachers can make lessons more interesting and engaging</em>.</strong> This is because teachers can select interesting topics connected to students’ daily lives. Furthermore, they can include classroom games, educational videos, and group activities during lessons. Consequently, students may participate more actively and enjoy learning much more.\n\nIn conclusion, I strongly agree with the idea that <strong>teachers should be responsible for choosing lesson content</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and education authorities take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>giáo viên hiểu nhu cầu học tập và năng lực của học sinh</em>.</strong> Trước hết, giáo viên nắm rõ trình độ tiếng Anh của học sinh qua hoạt động hằng ngày trên lớp. Ngoài ra, họ có thể lựa chọn bài học dựa trên sở thích cá nhân và năng lực của học sinh. Kết quả là học sinh có thể hiểu bài dễ dàng hơn khi nội dung phù hợp với trình độ của mình.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên có thể điều chỉnh nội dung bài học để phù hợp với các bối cảnh học tập khác nhau</em>.</strong> Trên thực tế, học sinh ở các trường khác nhau thường có điều kiện học tập rất khác nhau. Hơn nữa, giáo viên có thể chọn tài liệu phù hợp dựa trên cơ sở vật chất và nguồn lực sẵn có trong lớp học. Vì vậy, họ có thể nhanh chóng thay đổi hoạt động khi học sinh gặp khó khăn trong việc hiểu bài.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giáo viên có thể làm cho bài học trở nên thú vị và thu hút hơn</em>.</strong> Điều này là bởi giáo viên có thể chọn những chủ đề thú vị gắn với đời sống hằng ngày của học sinh. Bên cạnh đó, họ có thể đưa trò chơi lớp học, video giáo dục và hoạt động nhóm vào tiết học. Do đó, học sinh có thể tham gia tích cực hơn và yêu thích việc học hơn nhiều.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường và các cơ quan quản lý giáo dục cần cân nhắc kỹ lưỡng vấn đề này.",
+          "sample_b2": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has attracted widespread discussion in modern education. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>teachers understand their students’ learning needs and abilities better than anyone else</em>.</strong> Through daily classroom activities and regular student assessments, teachers can accurately identify students’ strengths and weaknesses. Based on this direct insight, they can select appropriate materials tailored to students’ language levels, personal interests, and learning goals. Suitable lesson content helps learners grasp difficult concepts and make steady academic progress. Moreover, students become far more motivated when lessons directly match their interests and individual needs.\n\n<strong>Secondly, <em>teachers can adapt lesson content to different learning contexts</em>.</strong> Schools in different areas often have varying educational facilities, teaching resources, and classroom conditions. With content flexibility, teachers can select relevant materials based on local culture, social backgrounds, and available resources. They can also modify lesson topics and teaching activities promptly whenever students face learning difficulties. As a result, flexible lesson planning enables educators to respond to unexpected classroom situations and greatly improve teaching effectiveness.\n\n<strong>Finally, <em>teachers can make lessons more interesting and engaging</em>.</strong> They can select real-life topics and attractive materials to capture students’ attention from the beginning of class. By integrating classroom games, educational videos, open discussions, and group projects, teachers turn routine lessons into interactive learning experiences. Such engaging activities encourage students to communicate and participate more actively in class. Consequently, active participation deepens students’ understanding and significantly improves long-term knowledge retention.\n\nIn conclusion, I strongly agree with the idea that <strong>teachers should take responsibility for choosing lesson content</strong>. Their deep knowledge of students’ needs, adaptability to classroom contexts, and ability to create engaging lessons clearly explain why I support this approach. Therefore, schools should trust teachers with greater flexibility in selecting materials for their classes.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã thu hút nhiều cuộc thảo luận rộng rãi trong giáo dục hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên hiểu nhu cầu học tập và năng lực của học sinh rõ hơn bất kỳ ai</em>.</strong> Thông qua các hoạt động hằng ngày trên lớp và việc đánh giá học sinh thường xuyên, giáo viên có thể xác định chính xác điểm mạnh và điểm yếu của học sinh. Dựa trên hiểu biết trực tiếp này, họ có thể lựa chọn tài liệu phù hợp với trình độ ngôn ngữ, sở thích cá nhân và mục tiêu học tập của từng em. Nội dung bài học phù hợp giúp người học nắm bắt các khái niệm khó và tiến bộ học tập ổn định. Hơn nữa, học sinh có động lực cao hơn nhiều khi bài học đáp ứng trực tiếp sở thích và nhu cầu riêng của mình.\n\n<strong>Thứ hai, <em>giáo viên có thể điều chỉnh nội dung bài học cho phù hợp với các bối cảnh học tập khác nhau</em>.</strong> Các trường học ở những khu vực khác nhau thường có cơ sở vật chất giáo dục, tài nguyên giảng dạy và điều kiện lớp học khác biệt. Nhờ sự linh hoạt về nội dung, giáo viên có thể chọn tài liệu phù hợp dựa trên văn hóa địa phương, hoàn cảnh xã hội và nguồn lực sẵn có. Họ cũng có thể kịp thời điều chỉnh chủ đề bài học và hoạt động giảng dạy mỗi khi học sinh gặp khó khăn. Nhờ đó, lập kế hoạch bài học linh hoạt giúp nhà giáo dục ứng phó với tình huống bất ngờ trên lớp và nâng cao rõ rệt hiệu quả giảng dạy.\n\n<strong>Cuối cùng, <em>giáo viên có thể làm cho bài học trở nên thú vị và thu hút hơn</em>.</strong> Họ có thể chọn các chủ đề thực tế và tài liệu hấp dẫn để thu hút sự chú ý của học sinh ngay từ đầu giờ. Bằng cách kết hợp trò chơi lớp học, video giáo dục, thảo luận mở và dự án nhóm, giáo viên biến các tiết học quen thuộc thành những trải nghiệm học tập giàu tương tác. Các hoạt động lôi cuốn này khuyến khích học sinh giao tiếp và tham gia tích cực hơn trên lớp. Do đó, sự tham gia tích cực giúp đào sâu mức độ hiểu bài và cải thiện đáng kể khả năng ghi nhớ kiến thức lâu dài.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong>. Sự thấu hiểu nhu cầu học sinh, khả năng thích ứng với bối cảnh lớp học và tạo nên bài học thu hút giải thích rõ vì sao tôi ủng hộ cách tiếp cận này. Vì vậy, nhà trường nên trao cho giáo viên sự linh hoạt lớn hơn trong việc lựa chọn tài liệu cho lớp học của mình.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Giáo dục & Thời đại",
+                "title": "Trao quyền chủ động chuyên môn cho giáo viên trong xây dựng kế hoạch bài dạy",
+                "summary": "Phân tích lợi ích của việc giáo viên linh hoạt chọn ngữ liệu, hoạt động phù hợp với năng lực học sinh và bối cảnh địa phương trên nền tảng chương trình chuẩn.",
+                "url": "https://giaoducthoidai.vn/"
+              },
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Cân bằng giữa khung chương trình quốc gia và sự sáng tạo của giáo viên",
+                "summary": "Bàn về vai trò của chuẩn kiến thức kỹ năng chung trong đảm bảo công bằng thi cử, đồng thời giảm tải áp lực soạn giáo án cho giáo viên.",
+                "url": "https://vnexpress.net/giao-duc"
+              }
+            ],
+            "en": [
+              {
+                "source": "OECD Education",
+                "title": "Teacher Autonomy and Curriculum Flexibility in Modern Schools",
+                "summary": "Examines how balancing teacher autonomy in choosing lesson content with national curriculum standards improves student engagement while safeguarding educational consistency.",
+                "url": "https://www.oecd.org/education/"
+              },
+              {
+                "source": "UNESCO Education",
+                "title": "Curriculum Design, Teaching Quality, and Supporting Teachers",
+                "summary": "Highlights the importance of clear national learning objectives alongside flexible classroom adaptation and manageable teacher workloads.",
+                "url": "https://www.unesco.org/en/education"
+              }
+            ]
+          }
         },
-        "context_vi": "Giáo viên đóng vai trò quan trọng trong việc lập kế hoạch và giảng dạy các bài học để đáp ứng nhu cầu học tập của học sinh. Mặc dù nhiều hệ thống giáo dục cung cấp chương trình giảng dạy chính thức và sách giáo khoa, giáo viên thường có một số sự linh hoạt trong việc lựa chọn tài liệu, hoạt động và chủ đề cho lớp học của họ. Một số người tin rằng giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học vì họ hiểu học sinh của mình nhất và có thể điều chỉnh bài học cho phù hợp với các bối cảnh học tập khác nhau.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "context_vi": "Giáo viên đóng vai trò quan trọng trong việc lập kế hoạch và triển khai bài giảng nhằm đáp ứng nhu cầu học tập của học sinh. Dù nhiều hệ thống giáo dục cung cấp khung chương trình và sách giáo khoa chính thức, giáo viên thường có sự linh hoạt nhất định trong việc chọn tài liệu, hoạt động và chủ đề cho lớp học. Một số người tin rằng giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học vì họ hiểu học sinh nhất và có thể điều chỉnh bài học theo nhiều bối cảnh khác nhau.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÁO VIÊN HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                    "point_vi": "Giáo viên hiểu nhu cầu học tập và năng lực của học sinh nên có thể lựa chọn nội dung bài học phù hợp.",
+                    "point_en": "Teachers understand their students' learning needs and abilities.",
+                    "point_collocations": [
+                      {
+                        "en": "students' learning needs",
+                        "vi": "nhu cầu học tập của học sinh"
+                      },
+                      {
+                        "en": "students' abilities",
+                        "vi": "năng lực của học sinh"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên biết trình độ tiếng Anh của học sinh. Họ có thể lựa chọn bài học dựa trên sở thích và năng lực của học sinh. Học sinh có thể hiểu bài dễ dàng hơn khi nội dung phù hợp với trình độ của mình.",
+                    "evidence_en": "Teachers know their students' English levels. They can choose lessons based on students' interests and abilities. Students can understand lessons more easily when the content matches their levels.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "language levels",
+                          "vi": "trình độ ngôn ngữ"
+                        },
+                        {
+                          "en": "English proficiency",
+                          "vi": "trình độ tiếng Anh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal interests",
+                          "vi": "sở thích cá nhân"
+                        },
+                        {
+                          "en": "match students' interests and abilities",
+                          "vi": "phù hợp với sở thích và năng lực của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "suitable lesson content",
+                          "vi": "nội dung bài học phù hợp"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "students' learning needs",
+                        "vi": "nhu cầu học tập của học sinh"
+                      },
+                      {
+                        "en": "students' abilities",
+                        "vi": "năng lực của học sinh"
+                      },
+                      {
+                        "en": "language levels",
+                        "vi": "trình độ ngôn ngữ"
+                      },
+                      {
+                        "en": "English proficiency",
+                        "vi": "trình độ tiếng Anh"
+                      },
+                      {
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
+                      },
+                      {
+                        "en": "match students' interests and abilities",
+                        "vi": "phù hợp với sở thích và năng lực của học sinh"
+                      },
+                      {
+                        "en": "suitable lesson content",
+                        "vi": "nội dung bài học phù hợp"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG PHÙ HỢP VỚI BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                    "point_vi": "Giáo viên có thể điều chỉnh nội dung bài học để phù hợp với những bối cảnh học tập khác nhau.",
+                    "point_en": "Teachers can adapt lesson content to different learning contexts.",
+                    "point_collocations": [
+                      {
+                        "en": "adapt lesson content",
+                        "vi": "điều chỉnh nội dung bài học"
+                      },
+                      {
+                        "en": "learning context",
+                        "vi": "bối cảnh học tập"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh ở những trường khác nhau có thể có điều kiện học tập khác nhau. Giáo viên có thể lựa chọn tài liệu dựa trên cơ sở vật chất sẵn có trong lớp học. Họ có thể thay đổi hoạt động khi học sinh gặp khó khăn trong việc hiểu bài.",
+                    "evidence_en": "Students in different schools may have different learning conditions. Teachers can choose materials based on the facilities available in their classrooms. They can change activities when students have difficulty understanding a lesson.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "learning conditions",
+                          "vi": "điều kiện học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "educational facilities",
+                          "vi": "cơ sở vật chất giáo dục"
+                        },
+                        {
+                          "en": "available resources",
+                          "vi": "nguồn lực sẵn có"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "modify teaching activities",
+                          "vi": "điều chỉnh hoạt động giảng dạy"
+                        },
+                        {
+                          "en": "deal with learning difficulties",
+                          "vi": "xử lý những khó khăn trong học tập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "adapt lesson content",
+                        "vi": "điều chỉnh nội dung bài học"
+                      },
+                      {
+                        "en": "learning context",
+                        "vi": "bối cảnh học tập"
+                      },
+                      {
+                        "en": "learning conditions",
+                        "vi": "điều kiện học tập"
+                      },
+                      {
+                        "en": "educational facilities",
+                        "vi": "cơ sở vật chất giáo dục"
+                      },
+                      {
+                        "en": "available resources",
+                        "vi": "nguồn lực sẵn có"
+                      },
+                      {
+                        "en": "modify teaching activities",
+                        "vi": "điều chỉnh hoạt động giảng dạy"
+                      },
+                      {
+                        "en": "deal with learning difficulties",
+                        "vi": "xử lý những khó khăn trong học tập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                    "point_vi": "Giáo viên có thể làm cho bài học trở nên thú vị và thu hút học sinh hơn.",
+                    "point_en": "Teachers can make lessons more interesting and engaging.",
+                    "point_collocations": [
+                      {
+                        "en": "make lessons more interesting",
+                        "vi": "làm cho bài học thú vị hơn"
+                      },
+                      {
+                        "en": "engaging lessons",
+                        "vi": "những bài học thu hút"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể chọn những chủ đề thú vị liên quan đến cuộc sống hằng ngày của học sinh. Họ có thể sử dụng trò chơi, video và hoạt động nhóm trong giờ học. Học sinh có thể tham gia tích cực hơn khi các em yêu thích bài học.",
+                    "evidence_en": "Teachers can choose interesting topics related to students' daily lives. They can use games, videos, and group activities during lessons. Students may participate more actively when they enjoy the lessons.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "interesting topics",
+                          "vi": "các chủ đề thú vị"
+                        },
+                        {
+                          "en": "real-life topics",
+                          "vi": "các chủ đề thực tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom games",
+                          "vi": "trò chơi trong lớp học"
+                        },
+                        {
+                          "en": "educational videos",
+                          "vi": "video giáo dục"
+                        },
+                        {
+                          "en": "group activities",
+                          "vi": "hoạt động nhóm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active participation",
+                          "vi": "sự tham gia tích cực"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "make lessons more interesting",
+                        "vi": "làm cho bài học thú vị hơn"
+                      },
+                      {
+                        "en": "engaging lessons",
+                        "vi": "những bài học thu hút"
+                      },
+                      {
+                        "en": "interesting topics",
+                        "vi": "các chủ đề thú vị"
+                      },
+                      {
+                        "en": "real-life topics",
+                        "vi": "các chủ đề thực tế"
+                      },
+                      {
+                        "en": "classroom games",
+                        "vi": "trò chơi trong lớp học"
+                      },
+                      {
+                        "en": "educational videos",
+                        "vi": "video giáo dục"
+                      },
+                      {
+                        "en": "group activities",
+                        "vi": "hoạt động nhóm"
+                      },
+                      {
+                        "en": "active participation",
+                        "vi": "sự tham gia tích cực"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÁO VIÊN HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                    "point_vi": "Giáo viên hiểu nhu cầu học tập và năng lực của học sinh nên có thể lựa chọn nội dung bài học phù hợp.",
+                    "point_en": "Teachers understand their students' learning needs and abilities.",
+                    "point_collocations": [
+                      {
+                        "en": "understand students' learning needs",
+                        "vi": "hiểu nhu cầu học tập của học sinh"
+                      },
+                      {
+                        "en": "students' abilities",
+                        "vi": "năng lực của học sinh"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể xác định điểm mạnh và điểm yếu của học sinh thông qua các hoạt động trên lớp và bài đánh giá hằng ngày. Họ có thể lựa chọn tài liệu phù hợp dựa trên trình độ ngôn ngữ, sở thích và mục tiêu học tập của học sinh. Nội dung bài học phù hợp có thể giúp học sinh hiểu những khái niệm khó và tiến bộ tốt hơn. Học sinh có thể có thêm động lực khi bài học phù hợp với sở thích cá nhân và nhu cầu học tập.",
+                    "evidence_en": "Teachers can identify students' strengths and weaknesses through daily classroom activities and assessments. They can select appropriate materials based on students' language levels, interests, and learning goals. Suitable lesson content can help students understand difficult concepts and make better progress. Students may become more motivated when lessons match their personal interests and learning needs.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "identify students' strengths and weaknesses",
+                          "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+                        },
+                        {
+                          "en": "classroom activities",
+                          "vi": "hoạt động trên lớp"
+                        },
+                        {
+                          "en": "student assessment",
+                          "vi": "việc đánh giá học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "select appropriate learning materials",
+                          "vi": "lựa chọn tài liệu học tập phù hợp"
+                        },
+                        {
+                          "en": "learning goals",
+                          "vi": "mục tiêu học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "suitable lesson content",
+                          "vi": "nội dung bài học phù hợp"
+                        },
+                        {
+                          "en": "improve students' learning progress",
+                          "vi": "cải thiện sự tiến bộ trong học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase students' learning motivation",
+                          "vi": "tăng động lực học tập của học sinh"
+                        },
+                        {
+                          "en": "personal interests",
+                          "vi": "sở thích cá nhân"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "understand students' learning needs",
+                        "vi": "hiểu nhu cầu học tập của học sinh"
+                      },
+                      {
+                        "en": "students' abilities",
+                        "vi": "năng lực của học sinh"
+                      },
+                      {
+                        "en": "identify students' strengths and weaknesses",
+                        "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "hoạt động trên lớp"
+                      },
+                      {
+                        "en": "student assessment",
+                        "vi": "việc đánh giá học sinh"
+                      },
+                      {
+                        "en": "select appropriate learning materials",
+                        "vi": "lựa chọn tài liệu học tập phù hợp"
+                      },
+                      {
+                        "en": "learning goals",
+                        "vi": "mục tiêu học tập"
+                      },
+                      {
+                        "en": "suitable lesson content",
+                        "vi": "nội dung bài học phù hợp"
+                      },
+                      {
+                        "en": "improve students' learning progress",
+                        "vi": "cải thiện sự tiến bộ trong học tập"
+                      },
+                      {
+                        "en": "increase students' learning motivation",
+                        "vi": "tăng động lực học tập của học sinh"
+                      },
+                      {
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG PHÙ HỢP VỚI BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                    "point_vi": "Giáo viên có thể điều chỉnh nội dung bài học để phù hợp với những bối cảnh học tập khác nhau.",
+                    "point_en": "Teachers can adapt lesson content to different learning contexts.",
+                    "point_collocations": [
+                      {
+                        "en": "adapt lessons to different learning contexts",
+                        "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
+                      }
+                    ],
+                    "evidence_vi": "Các trường có thể có cơ sở vật chất, tài nguyên giảng dạy và điều kiện lớp học khác nhau. Giáo viên có thể lựa chọn tài liệu phù hợp dựa trên văn hóa địa phương, hoàn cảnh xã hội và nguồn lực sẵn có. Họ có thể điều chỉnh chủ đề bài học và hoạt động trên lớp khi học sinh gặp khó khăn trong học tập. Việc lập kế hoạch bài học linh hoạt cho phép giáo viên ứng phó với những tình huống bất ngờ trong lớp và nâng cao hiệu quả giảng dạy.",
+                    "evidence_en": "Schools may have different facilities, teaching resources, and classroom conditions. Teachers can select suitable materials based on local cultures, social backgrounds, and available resources. They can modify lesson topics and classroom activities when students face learning difficulties. Flexible lesson planning allows teachers to respond to unexpected classroom situations and improve teaching effectiveness.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "teaching resources",
+                          "vi": "nguồn tài nguyên giảng dạy"
+                        },
+                        {
+                          "en": "classroom conditions",
+                          "vi": "điều kiện lớp học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "local culture",
+                          "vi": "văn hóa địa phương"
+                        },
+                        {
+                          "en": "social background",
+                          "vi": "hoàn cảnh xã hội"
+                        },
+                        {
+                          "en": "make use of available resources",
+                          "vi": "tận dụng nguồn lực sẵn có"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "modify lesson content",
+                          "vi": "điều chỉnh nội dung bài học"
+                        },
+                        {
+                          "en": "learning difficulties",
+                          "vi": "khó khăn trong học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "flexible lesson planning",
+                          "vi": "việc lập kế hoạch bài học linh hoạt"
+                        },
+                        {
+                          "en": "unexpected situations",
+                          "vi": "những tình huống bất ngờ"
+                        },
+                        {
+                          "en": "improve teaching effectiveness",
+                          "vi": "nâng cao hiệu quả giảng dạy"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "adapt lessons to different learning contexts",
+                        "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
+                      },
+                      {
+                        "en": "teaching resources",
+                        "vi": "nguồn tài nguyên giảng dạy"
+                      },
+                      {
+                        "en": "classroom conditions",
+                        "vi": "điều kiện lớp học"
+                      },
+                      {
+                        "en": "local culture",
+                        "vi": "văn hóa địa phương"
+                      },
+                      {
+                        "en": "social background",
+                        "vi": "hoàn cảnh xã hội"
+                      },
+                      {
+                        "en": "make use of available resources",
+                        "vi": "tận dụng nguồn lực sẵn có"
+                      },
+                      {
+                        "en": "modify lesson content",
+                        "vi": "điều chỉnh nội dung bài học"
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập"
+                      },
+                      {
+                        "en": "flexible lesson planning",
+                        "vi": "việc lập kế hoạch bài học linh hoạt"
+                      },
+                      {
+                        "en": "unexpected situations",
+                        "vi": "những tình huống bất ngờ"
+                      },
+                      {
+                        "en": "improve teaching effectiveness",
+                        "vi": "nâng cao hiệu quả giảng dạy"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                    "point_vi": "Giáo viên có thể làm cho bài học trở nên thú vị và thu hút học sinh hơn.",
+                    "point_en": "Teachers can make lessons more interesting and engaging.",
+                    "point_collocations": [
+                      {
+                        "en": "make lessons more interesting",
+                        "vi": "làm cho bài học thú vị hơn"
+                      },
+                      {
+                        "en": "engaging lessons",
+                        "vi": "những bài học thu hút"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể lựa chọn các chủ đề thực tế và tài liệu thú vị để thu hút sự chú ý của học sinh. Họ có thể đưa trò chơi, video, thảo luận và dự án nhóm vào bài học. Các hoạt động thú vị có thể khuyến khích học sinh giao tiếp và tham gia tích cực hơn. Sự tham gia tích cực có thể cải thiện khả năng hiểu bài và giúp học sinh ghi nhớ kiến thức mới hiệu quả hơn.",
+                    "evidence_en": "Teachers can select real-life topics and interesting materials to attract students' attention. They can include games, videos, discussions, and group projects in their lessons. Interesting activities can encourage students to communicate and participate more actively. Active participation can improve students' understanding and help them remember new knowledge more effectively.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "real-life topics",
+                          "vi": "các chủ đề thực tế"
+                        },
+                        {
+                          "en": "attract students' attention",
+                          "vi": "thu hút sự chú ý của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom discussions",
+                          "vi": "các buổi thảo luận trên lớp"
+                        },
+                        {
+                          "en": "group projects",
+                          "vi": "dự án nhóm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encourage active participation",
+                          "vi": "khuyến khích sự tham gia tích cực"
+                        },
+                        {
+                          "en": "increase classroom interaction",
+                          "vi": "tăng sự tương tác trong lớp học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "improve understanding",
+                          "vi": "cải thiện khả năng hiểu"
+                        },
+                        {
+                          "en": "improve knowledge retention",
+                          "vi": "cải thiện khả năng ghi nhớ kiến thức"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "make lessons more interesting",
+                        "vi": "làm cho bài học thú vị hơn"
+                      },
+                      {
+                        "en": "engaging lessons",
+                        "vi": "những bài học thu hút"
+                      },
+                      {
+                        "en": "real-life topics",
+                        "vi": "các chủ đề thực tế"
+                      },
+                      {
+                        "en": "attract students' attention",
+                        "vi": "thu hút sự chú ý của học sinh"
+                      },
+                      {
+                        "en": "classroom discussions",
+                        "vi": "các buổi thảo luận trên lớp"
+                      },
+                      {
+                        "en": "group projects",
+                        "vi": "dự án nhóm"
+                      },
+                      {
+                        "en": "encourage active participation",
+                        "vi": "khuyến khích sự tham gia tích cực"
+                      },
+                      {
+                        "en": "increase classroom interaction",
+                        "vi": "tăng sự tương tác trong lớp học"
+                      },
+                      {
+                        "en": "improve understanding",
+                        "vi": "cải thiện khả năng hiểu"
+                      },
+                      {
+                        "en": "improve knowledge retention",
+                        "vi": "cải thiện khả năng ghi nhớ kiến thức"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "students' learning needs",
+                  "vi": "nhu cầu học tập của học sinh"
+                },
+                {
+                  "en": "students' abilities",
+                  "vi": "năng lực của học sinh"
+                },
+                {
+                  "en": "language levels",
+                  "vi": "trình độ ngôn ngữ"
+                },
+                {
+                  "en": "English proficiency",
+                  "vi": "trình độ tiếng Anh"
+                },
+                {
+                  "en": "learning goals",
+                  "vi": "mục tiêu học tập"
+                },
+                {
+                  "en": "learning objectives",
+                  "vi": "mục tiêu bài học"
+                },
+                {
+                  "en": "personal interests",
+                  "vi": "sở thích cá nhân"
+                },
+                {
+                  "en": "individual needs",
+                  "vi": "nhu cầu cá nhân"
+                },
+                {
+                  "en": "individual differences",
+                  "vi": "sự khác biệt cá nhân"
+                },
+                {
+                  "en": "students' strengths",
+                  "vi": "điểm mạnh của học sinh"
+                },
+                {
+                  "en": "students' weaknesses",
+                  "vi": "điểm yếu của học sinh"
+                },
+                {
+                  "en": "learning difficulties",
+                  "vi": "khó khăn trong học tập"
+                },
+                {
+                  "en": "classroom activities",
+                  "vi": "hoạt động trên lớp"
+                },
+                {
+                  "en": "student assessment",
+                  "vi": "việc đánh giá học sinh"
+                },
+                {
+                  "en": "appropriate materials",
+                  "vi": "tài liệu phù hợp"
+                },
+                {
+                  "en": "suitable lesson content",
+                  "vi": "nội dung bài học phù hợp"
+                },
+                {
+                  "en": "learning progress",
+                  "vi": "sự tiến bộ trong học tập"
+                },
+                {
+                  "en": "academic performance",
+                  "vi": "kết quả học tập"
+                },
+                {
+                  "en": "learning motivation",
+                  "vi": "động lực học tập"
+                },
+                {
+                  "en": "learning outcomes",
+                  "vi": "kết quả học tập"
+                },
+                {
+                  "en": "identify students' needs",
+                  "vi": "xác định nhu cầu của học sinh"
+                },
+                {
+                  "en": "match students' abilities",
+                  "vi": "phù hợp với năng lực học sinh"
+                },
+                {
+                  "en": "understand students' learning needs",
+                  "vi": "hiểu nhu cầu học tập của học sinh"
+                },
+                {
+                  "en": "identify students' strengths and weaknesses",
+                  "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+                },
+                {
+                  "en": "assess students' language levels",
+                  "vi": "đánh giá trình độ ngôn ngữ của học sinh"
+                },
+                {
+                  "en": "select appropriate learning materials",
+                  "vi": "lựa chọn tài liệu học tập phù hợp"
+                },
+                {
+                  "en": "meet students' individual needs",
+                  "vi": "đáp ứng nhu cầu riêng của học sinh"
+                },
+                {
+                  "en": "match students' interests and abilities",
+                  "vi": "phù hợp với sở thích và năng lực của học sinh"
+                },
+                {
+                  "en": "improve students' learning progress",
+                  "vi": "cải thiện sự tiến bộ trong học tập"
+                },
+                {
+                  "en": "increase students' learning motivation",
+                  "vi": "tăng động lực học tập của học sinh"
+                },
+                {
+                  "en": "learning context",
+                  "vi": "bối cảnh học tập"
+                },
+                {
+                  "en": "teaching context",
+                  "vi": "bối cảnh giảng dạy"
+                },
+                {
+                  "en": "different learning environments",
+                  "vi": "các môi trường học tập khác nhau"
+                },
+                {
+                  "en": "classroom conditions",
+                  "vi": "điều kiện lớp học"
+                },
+                {
+                  "en": "learning conditions",
+                  "vi": "điều kiện học tập"
+                },
+                {
+                  "en": "teaching resources",
+                  "vi": "nguồn tài nguyên giảng dạy"
+                },
+                {
+                  "en": "teaching materials",
+                  "vi": "tài liệu giảng dạy"
+                },
+                {
+                  "en": "educational facilities",
+                  "vi": "cơ sở vật chất giáo dục"
+                },
+                {
+                  "en": "available resources",
+                  "vi": "nguồn lực sẵn có"
+                },
+                {
+                  "en": "local culture",
+                  "vi": "văn hóa địa phương"
+                },
+                {
+                  "en": "social background",
+                  "vi": "hoàn cảnh xã hội"
+                },
+                {
+                  "en": "local needs",
+                  "vi": "nhu cầu địa phương"
+                },
+                {
+                  "en": "classroom situation",
+                  "vi": "tình huống lớp học"
+                },
+                {
+                  "en": "unexpected situations",
+                  "vi": "những tình huống bất ngờ"
+                },
+                {
+                  "en": "flexible lesson planning",
+                  "vi": "việc lập kế hoạch bài học linh hoạt"
+                },
+                {
+                  "en": "lesson adaptation",
+                  "vi": "sự điều chỉnh bài học"
+                },
+                {
+                  "en": "adapt lesson content",
+                  "vi": "điều chỉnh nội dung bài học"
+                },
+                {
+                  "en": "modify teaching activities",
+                  "vi": "điều chỉnh hoạt động giảng dạy"
+                },
+                {
+                  "en": "adjust teaching methods",
+                  "vi": "điều chỉnh phương pháp giảng dạy"
+                },
+                {
+                  "en": "limited resources",
+                  "vi": "nguồn lực hạn chế"
+                },
+                {
+                  "en": "teaching effectiveness",
+                  "vi": "hiệu quả giảng dạy"
+                },
+                {
+                  "en": "respond to students' needs",
+                  "vi": "đáp ứng nhu cầu của học sinh"
+                },
+                {
+                  "en": "adapt lessons to different learning contexts",
+                  "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau"
+                },
+                {
+                  "en": "make use of available resources",
+                  "vi": "tận dụng nguồn lực sẵn có"
+                },
+                {
+                  "en": "respond to classroom situations",
+                  "vi": "ứng phó với các tình huống trong lớp học"
+                },
+                {
+                  "en": "modify lesson content",
+                  "vi": "điều chỉnh nội dung bài học"
+                },
+                {
+                  "en": "adjust teaching activities",
+                  "vi": "điều chỉnh hoạt động giảng dạy"
+                },
+                {
+                  "en": "deal with learning difficulties",
+                  "vi": "xử lý những khó khăn trong học tập"
+                },
+                {
+                  "en": "create a flexible learning environment",
+                  "vi": "tạo môi trường học tập linh hoạt"
+                },
+                {
+                  "en": "improve teaching effectiveness",
+                  "vi": "nâng cao hiệu quả giảng dạy"
+                },
+                {
+                  "en": "interesting topics",
+                  "vi": "các chủ đề thú vị"
+                },
+                {
+                  "en": "real-life topics",
+                  "vi": "các chủ đề thực tế"
+                },
+                {
+                  "en": "engaging lessons",
+                  "vi": "những bài học thu hút"
+                },
+                {
+                  "en": "attractive materials",
+                  "vi": "tài liệu hấp dẫn"
+                },
+                {
+                  "en": "educational videos",
+                  "vi": "video giáo dục"
+                },
+                {
+                  "en": "interactive activities",
+                  "vi": "các hoạt động tương tác"
+                },
+                {
+                  "en": "classroom games",
+                  "vi": "trò chơi trong lớp học"
+                },
+                {
+                  "en": "group activities",
+                  "vi": "hoạt động nhóm"
+                },
+                {
+                  "en": "group projects",
+                  "vi": "dự án nhóm"
+                },
+                {
+                  "en": "classroom discussions",
+                  "vi": "các buổi thảo luận trên lớp"
+                },
+                {
+                  "en": "student engagement",
+                  "vi": "mức độ tham gia của học sinh"
+                },
+                {
+                  "en": "active participation",
+                  "vi": "sự tham gia tích cực"
+                },
+                {
+                  "en": "students' attention",
+                  "vi": "sự chú ý của học sinh"
+                },
+                {
+                  "en": "classroom interaction",
+                  "vi": "sự tương tác trong lớp học"
+                },
+                {
+                  "en": "learning experience",
+                  "vi": "trải nghiệm học tập"
+                },
+                {
+                  "en": "knowledge retention",
+                  "vi": "khả năng ghi nhớ kiến thức"
+                },
+                {
+                  "en": "improve understanding",
+                  "vi": "cải thiện khả năng hiểu"
+                },
+                {
+                  "en": "attract students' attention",
+                  "vi": "thu hút sự chú ý của học sinh"
+                },
+                {
+                  "en": "encourage participation",
+                  "vi": "khuyến khích sự tham gia"
+                },
+                {
+                  "en": "maintain students' interest",
+                  "vi": "duy trì sự hứng thú của học sinh"
+                },
+                {
+                  "en": "make lessons more interesting",
+                  "vi": "làm cho bài học thú vị hơn"
+                },
+                {
+                  "en": "encourage active participation",
+                  "vi": "khuyến khích sự tham gia tích cực"
+                },
+                {
+                  "en": "increase classroom interaction",
+                  "vi": "tăng sự tương tác trong lớp học"
+                },
+                {
+                  "en": "use interactive teaching activities",
+                  "vi": "sử dụng các hoạt động giảng dạy tương tác"
+                },
+                {
+                  "en": "improve knowledge retention",
+                  "vi": "cải thiện khả năng ghi nhớ kiến thức"
+                },
+                {
+                  "en": "create an enjoyable learning experience",
+                  "vi": "tạo trải nghiệm học tập thú vị"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Agree: Teachers Should Be Responsible for Choosing Lesson Content",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Hiểu nhu cầu & năng lực học sinh – Linh hoạt theo bối cảnh lớp học – Làm bài học thú vị và thu hút hơn).",
+                "single_words": [
+                  {
+                    "word": "proficiency",
+                    "ipa": "/prəˈfɪʃ.ən.si/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "trình độ thông thạo",
+                    "example_en": "Teachers select materials based on students' English proficiency.",
+                    "example_vi": "Giáo viên lựa chọn tài liệu dựa trên trình độ tiếng Anh của học sinh.",
+                    "family": "proficient (adj), English proficiency (n.phr)"
+                  },
+                  {
+                    "word": "assessment",
+                    "ipa": "/əˈses.mənt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "việc đánh giá",
+                    "example_en": "Daily student assessment helps teachers identify learning difficulties.",
+                    "example_vi": "Đánh giá học sinh hằng ngày giúp giáo viên xác định khó khăn học tập.",
+                    "family": "assess (v), student assessment (n.phr)"
+                  },
+                  {
+                    "word": "objective",
+                    "ipa": "/əbˈdʒek.tɪv/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "mục tiêu",
+                    "example_en": "Clear learning objectives guide teachers in selecting useful materials.",
+                    "example_vi": "Mục tiêu bài học rõ ràng định hướng giáo viên chọn tài liệu hữu ích.",
+                    "family": "learning objectives (n.phr)"
+                  },
+                  {
+                    "word": "appropriate",
+                    "ipa": "/əˈprəʊ.pri.ət/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "phù hợp, thích hợp",
+                    "example_en": "Teachers choose appropriate materials for each age group.",
+                    "example_vi": "Giáo viên lựa chọn tài liệu phù hợp cho từng nhóm tuổi.",
+                    "family": "appropriate materials (n.phr)"
+                  },
+                  {
+                    "word": "progress",
+                    "ipa": "/ˈprəʊ.ɡres/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự tiến bộ",
+                    "example_en": "Suitable lesson content improves students' learning progress.",
+                    "example_vi": "Nội dung bài học phù hợp giúp cải thiện sự tiến bộ trong học tập của học sinh.",
+                    "family": "learning progress (n.phr)"
+                  },
+                  {
+                    "word": "context",
+                    "ipa": "/ˈkɒn.tekst/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "bối cảnh",
+                    "example_en": "Teachers can adapt lessons to different learning contexts.",
+                    "example_vi": "Giáo viên có thể điều chỉnh bài học cho các bối cảnh học tập khác nhau.",
+                    "family": "learning context (n.phr), teaching context (n.phr)"
+                  },
+                  {
+                    "word": "facility",
+                    "ipa": "/fəˈsɪl.ə.ti/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "cơ sở vật chất",
+                    "example_en": "Schools in urban and rural areas may have different educational facilities.",
+                    "example_vi": "Các trường ở thành thị và nông thôn có thể có cơ sở vật chất giáo dục khác nhau.",
+                    "family": "educational facilities (n.phr)"
+                  },
+                  {
+                    "word": "adapt",
+                    "ipa": "/əˈdæpt/",
+                    "pos": "verb",
+                    "level": "B1, B2",
+                    "vi": "điều chỉnh cho phù hợp",
+                    "example_en": "Experienced educators adapt lesson content to local needs.",
+                    "example_vi": "Nhà giáo dục giàu kinh nghiệm điều chỉnh nội dung bài học theo nhu cầu địa phương.",
+                    "family": "adaptation (n), lesson adaptation (n.phr)"
+                  },
+                  {
+                    "word": "modify",
+                    "ipa": "/ˈmɒd.ɪ.faɪ/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "điều chỉnh, sửa đổi",
+                    "example_en": "Teachers can modify teaching activities when students feel confused.",
+                    "example_vi": "Giáo viên có thể điều chỉnh hoạt động giảng dạy khi học sinh cảm thấy bối rối.",
+                    "family": "modification (n), modify lesson content (v.phr)"
+                  },
+                  {
+                    "word": "flexible",
+                    "ipa": "/ˈflek.sə.bəl/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "linh hoạt",
+                    "example_en": "Flexible lesson planning helps teachers handle unexpected situations.",
+                    "example_vi": "Lập kế hoạch bài học linh hoạt giúp giáo viên xử lý các tình huống bất ngờ.",
+                    "family": "flexibility (n), flexible lesson planning (n.phr)"
+                  },
+                  {
+                    "word": "effectiveness",
+                    "ipa": "/ɪˈfek.tɪv.nəs/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "tính hiệu quả",
+                    "example_en": "Timely adjustments greatly improve overall teaching effectiveness.",
+                    "example_vi": "Sự điều chỉnh kịp thời giúp nâng cao đáng kể hiệu quả giảng dạy chung.",
+                    "family": "effective (adj), teaching effectiveness (n.phr)"
+                  },
+                  {
+                    "word": "engaging",
+                    "ipa": "/ɪnˈɡeɪ.dʒɪŋ/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "thu hút, lôi cuốn",
+                    "example_en": "Real-life examples make classes much more engaging for teenagers.",
+                    "example_vi": "Ví dụ thực tế làm cho lớp học thu hút thanh thiếu niên hơn nhiều.",
+                    "family": "engage (v), student engagement (n.phr)"
+                  },
+                  {
+                    "word": "interactive",
+                    "ipa": "/ˌɪn.tərˈæk.tɪv/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "có tính tương tác",
+                    "example_en": "Teachers use interactive activities to encourage classroom communication.",
+                    "example_vi": "Giáo viên sử dụng các hoạt động tương tác để khuyến khích giao tiếp trong lớp.",
+                    "family": "interact (v), classroom interaction (n.phr)"
+                  },
+                  {
+                    "word": "attention",
+                    "ipa": "/əˈten.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự chú ý",
+                    "example_en": "Short videos and games quickly attract students' attention.",
+                    "example_vi": "Video ngắn và trò chơi nhanh chóng thu hút sự chú ý của học sinh.",
+                    "family": "attract students' attention (v.phr)"
+                  },
+                  {
+                    "word": "retention",
+                    "ipa": "/rɪˈten.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "khả năng ghi nhớ, lưu giữ",
+                    "example_en": "Active participation leads to much stronger knowledge retention.",
+                    "example_vi": "Sự tham gia tích cực dẫn đến khả năng ghi nhớ kiến thức tốt hơn nhiều.",
+                    "family": "retain (v), knowledge retention (n.phr)"
+                  },
+                  {
+                    "word": "enjoyable",
+                    "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "thú vị, vui vẻ",
+                    "example_en": "Group projects create an enjoyable learning experience for students.",
+                    "example_vi": "Dự án nhóm tạo ra trải nghiệm học tập thú vị cho học sinh.",
+                    "family": "enjoy (v), enjoyable learning experience (n.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_r1",
+                    "name": "LÝ DO ĐỒNG Ý 01: HIỂU NHU CẦU HỌC TẬP VÀ NĂNG LỰC CỦA HỌC SINH",
+                    "icon": "🎯",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "students' learning needs",
+                        "vi": "nhu cầu học tập của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers understand their students' learning needs very well.",
+                        "example_vi": "Giáo viên hiểu rất rõ nhu cầu học tập của học sinh mình."
+                      },
+                      {
+                        "en": "students' abilities",
+                        "vi": "năng lực của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Lessons should be selected based on students' abilities.",
+                        "example_vi": "Bài học nên được chọn dựa trên năng lực của học sinh."
+                      },
+                      {
+                        "en": "language levels",
+                        "vi": "trình độ ngôn ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers choose texts suited to students' language levels.",
+                        "example_vi": "Giáo viên chọn bài đọc phù hợp với trình độ ngôn ngữ của học sinh."
+                      },
+                      {
+                        "en": "English proficiency",
+                        "vi": "trình độ tiếng Anh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Classes often include learners with varying English proficiency.",
+                        "example_vi": "Lớp học thường gồm các học viên có trình độ tiếng Anh khác nhau."
+                      },
+                      {
+                        "en": "learning goals",
+                        "vi": "mục tiêu học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Materials should support students' long-term learning goals.",
+                        "example_vi": "Tài liệu nên hỗ trợ các mục tiêu học tập dài hạn của học sinh."
+                      },
+                      {
+                        "en": "learning objectives",
+                        "vi": "mục tiêu bài học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Every lesson focuses on clear and measurable learning objectives.",
+                        "example_vi": "Mỗi bài học tập trung vào các mục tiêu bài học rõ ràng và đo lường được."
+                      },
+                      {
+                        "en": "personal interests",
+                        "vi": "sở thích cá nhân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students feel more excited when topics match their personal interests.",
+                        "example_vi": "Học sinh hào hứng hơn khi chủ đề phù hợp với sở thích cá nhân."
+                      },
+                      {
+                        "en": "individual needs",
+                        "vi": "nhu cầu cá nhân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Flexible content helps educators address individual needs.",
+                        "example_vi": "Nội dung linh hoạt giúp nhà giáo dục đáp ứng nhu cầu cá nhân."
+                      },
+                      {
+                        "en": "individual differences",
+                        "vi": "sự khác biệt cá nhân",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Good teachers pay attention to individual differences in the classroom.",
+                        "example_vi": "Giáo viên giỏi chú ý đến sự khác biệt cá nhân trong lớp học."
+                      },
+                      {
+                        "en": "students' strengths",
+                        "vi": "điểm mạnh của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Classroom tasks help teachers recognize students' strengths.",
+                        "example_vi": "Hoạt động lớp học giúp giáo viên nhận ra điểm mạnh của học sinh."
+                      },
+                      {
+                        "en": "students' weaknesses",
+                        "vi": "điểm yếu của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Targeted exercises help learners overcome students' weaknesses.",
+                        "example_vi": "Bài tập trọng tâm giúp người học khắc phục các điểm yếu."
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can adjust explanations when students face learning difficulties.",
+                        "example_vi": "Giáo viên có thể điều chỉnh lời giải thích khi học sinh gặp khó khăn học tập."
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "hoạt động trên lớp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Daily classroom activities reveal how well students understand lessons.",
+                        "example_vi": "Các hoạt động hằng ngày trên lớp cho thấy học sinh hiểu bài đến đâu."
+                      },
+                      {
+                        "en": "student assessment",
+                        "vi": "việc đánh giá học sinh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Regular student assessment provides valuable feedback for lesson planning.",
+                        "example_vi": "Đánh giá học sinh thường xuyên mang lại thông tin hữu ích cho việc soạn bài."
+                      },
+                      {
+                        "en": "appropriate materials",
+                        "vi": "tài liệu phù hợp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can select appropriate materials for beginners and advanced learners.",
+                        "example_vi": "Giáo viên có thể chọn tài liệu phù hợp cho cả người mới và học sinh khá giỏi."
+                      },
+                      {
+                        "en": "suitable lesson content",
+                        "vi": "nội dung bài học phù hợp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Suitable lesson content helps learners understand difficult concepts.",
+                        "example_vi": "Nội dung bài học phù hợp giúp người học hiểu các khái niệm khó."
+                      },
+                      {
+                        "en": "learning progress",
+                        "vi": "sự tiến bộ trong học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Well-chosen topics support steady learning progress.",
+                        "example_vi": "Các chủ đề được chọn khéo léo hỗ trợ sự tiến bộ học tập ổn định."
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Tailored instruction often improves students' academic performance.",
+                        "example_vi": "Giảng dạy sát năng lực thường giúp cải thiện kết quả học tập của học sinh."
+                      },
+                      {
+                        "en": "learning motivation",
+                        "vi": "động lực học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Relevant materials strongly boost students' learning motivation.",
+                        "example_vi": "Tài liệu sát thực tế giúp tăng mạnh động lực học tập của học sinh."
+                      },
+                      {
+                        "en": "learning outcomes",
+                        "vi": "kết quả học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Matching lessons to learners' needs leads to better learning outcomes.",
+                        "example_vi": "Chọn bài học đúng nhu cầu người học mang lại kết quả học tập tốt hơn."
+                      },
+                      {
+                        "en": "identify students' needs",
+                        "vi": "xác định nhu cầu của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Daily interaction helps teachers identify students' needs accurately.",
+                        "example_vi": "Tương tác hằng ngày giúp giáo viên xác định chính xác nhu cầu của học sinh."
+                      },
+                      {
+                        "en": "match students' abilities",
+                        "vi": "phù hợp với năng lực học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Tasks should match students' abilities so nobody feels left behind.",
+                        "example_vi": "Nhiệm vụ nên phù hợp với năng lực học sinh để không ai bị tụt lại."
+                      },
+                      {
+                        "en": "understand students' learning needs",
+                        "vi": "hiểu nhu cầu học tập của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers understand students' learning needs better than external planners.",
+                        "example_vi": "Giáo viên hiểu nhu cầu học tập của học sinh rõ hơn người soạn chương trình bên ngoài."
+                      },
+                      {
+                        "en": "identify students' strengths and weaknesses",
+                        "vi": "xác định điểm mạnh và điểm yếu của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Quizzes help teachers identify students' strengths and weaknesses.",
+                        "example_vi": "Các bài kiểm tra nhỏ giúp giáo viên xác định điểm mạnh và điểm yếu của học sinh."
+                      },
+                      {
+                        "en": "assess students' language levels",
+                        "vi": "đánh giá trình độ ngôn ngữ của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers assess students' language levels at the start of every term.",
+                        "example_vi": "Giáo viên đánh giá trình độ ngôn ngữ của học sinh vào đầu mỗi học kỳ."
+                      },
+                      {
+                        "en": "select appropriate learning materials",
+                        "vi": "lựa chọn tài liệu học tập phù hợp",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Instructors select appropriate learning materials for each class.",
+                        "example_vi": "Giảng viên lựa chọn tài liệu học tập phù hợp cho từng lớp."
+                      },
+                      {
+                        "en": "meet students' individual needs",
+                        "vi": "đáp ứng nhu cầu riêng của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Custom lessons help teachers meet students' individual needs.",
+                        "example_vi": "Bài học tùy chỉnh giúp giáo viên đáp ứng nhu cầu riêng của học sinh."
+                      },
+                      {
+                        "en": "match students' interests and abilities",
+                        "vi": "phù hợp với sở thích và năng lực của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Lessons work best when they match students' interests and abilities.",
+                        "example_vi": "Bài học đạt hiệu quả cao nhất khi phù hợp với sở thích và năng lực của học sinh."
+                      },
+                      {
+                        "en": "improve students' learning progress",
+                        "vi": "cải thiện sự tiến bộ trong học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Clear, level-appropriate tasks improve students' learning progress.",
+                        "example_vi": "Các bài tập rõ ràng, đúng trình độ giúp cải thiện sự tiến bộ học tập của học sinh."
+                      },
+                      {
+                        "en": "increase students' learning motivation",
+                        "vi": "tăng động lực học tập của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Relevant topics immediately increase students' learning motivation.",
+                        "example_vi": "Những chủ đề gần gũi lập tức làm tăng động lực học tập của học sinh."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r2",
+                    "name": "LÝ DO ĐỒNG Ý 02: ĐIỀU CHỈNH NỘI DUNG THEO BỐI CẢNH HỌC TẬP KHÁC NHAU",
+                    "icon": "🔄",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "learning context",
+                        "vi": "bối cảnh học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Every school operates in a unique learning context.",
+                        "example_vi": "Mỗi trường học hoạt động trong một bối cảnh học tập riêng."
+                      },
+                      {
+                        "en": "teaching context",
+                        "vi": "bối cảnh giảng dạy",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Teachers adapt activities to suit their specific teaching context.",
+                        "example_vi": "Giáo viên điều chỉnh hoạt động để phù hợp với bối cảnh giảng dạy cụ thể."
+                      },
+                      {
+                        "en": "different learning environments",
+                        "vi": "các môi trường học tập khác nhau",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Rigid textbooks rarely fit all different learning environments.",
+                        "example_vi": "Sách giáo khoa cứng nhắc hiếm khi phù hợp với mọi môi trường học tập khác nhau."
+                      },
+                      {
+                        "en": "classroom conditions",
+                        "vi": "điều kiện lớp học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Class size and classroom conditions vary greatly between schools.",
+                        "example_vi": "Sĩ số và điều kiện lớp học khác nhau rất nhiều giữa các trường."
+                      },
+                      {
+                        "en": "learning conditions",
+                        "vi": "điều kiện học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students in remote areas may face different learning conditions.",
+                        "example_vi": "Học sinh ở vùng xa có thể có điều kiện học tập khác biệt."
+                      },
+                      {
+                        "en": "teaching resources",
+                        "vi": "nguồn tài nguyên giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers choose activities based on available teaching resources.",
+                        "example_vi": "Giáo viên chọn hoạt động dựa trên nguồn tài nguyên giảng dạy sẵn có."
+                      },
+                      {
+                        "en": "teaching materials",
+                        "vi": "tài liệu giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Educators can update teaching materials whenever needed.",
+                        "example_vi": "Nhà giáo dục có thể cập nhật tài liệu giảng dạy bất cứ khi nào cần."
+                      },
+                      {
+                        "en": "educational facilities",
+                        "vi": "cơ sở vật chất giáo dục",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Not all schools share the same modern educational facilities.",
+                        "example_vi": "Không phải mọi trường học đều có cơ sở vật chất giáo dục hiện đại như nhau."
+                      },
+                      {
+                        "en": "available resources",
+                        "vi": "nguồn lực sẵn có",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Good teachers plan lessons around their available resources.",
+                        "example_vi": "Giáo viên giỏi lập kế hoạch bài học xoay quanh nguồn lực sẵn có."
+                      },
+                      {
+                        "en": "local culture",
+                        "vi": "văn hóa địa phương",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Adding examples from local culture makes lessons easier to relate to.",
+                        "example_vi": "Đưa ví dụ từ văn hóa địa phương giúp bài học gần gũi, dễ liên hệ hơn."
+                      },
+                      {
+                        "en": "social background",
+                        "vi": "hoàn cảnh xã hội",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Teachers consider students' social background when picking topics.",
+                        "example_vi": "Giáo viên cân nhắc hoàn cảnh xã hội của học sinh khi chọn chủ đề."
+                      },
+                      {
+                        "en": "local needs",
+                        "vi": "nhu cầu địa phương",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Flexible content allows schools to address practical local needs.",
+                        "example_vi": "Nội dung linh hoạt cho phép nhà trường đáp ứng nhu cầu thực tế của địa phương."
+                      },
+                      {
+                        "en": "classroom situation",
+                        "vi": "tình huống lớp học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can quickly adjust tasks to any classroom situation.",
+                        "example_vi": "Giáo viên có thể nhanh chóng điều chỉnh bài tập theo tình huống lớp học."
+                      },
+                      {
+                        "en": "unexpected situations",
+                        "vi": "những tình huống bất ngờ",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Flexible planning helps instructors respond to unexpected situations.",
+                        "example_vi": "Lập kế hoạch linh hoạt giúp giảng viên ứng phó với những tình huống bất ngờ."
+                      },
+                      {
+                        "en": "flexible lesson planning",
+                        "vi": "việc lập kế hoạch bài học linh hoạt",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Flexible lesson planning improves overall teaching effectiveness.",
+                        "example_vi": "Lập kế hoạch bài học linh hoạt nâng cao hiệu quả giảng dạy chung."
+                      },
+                      {
+                        "en": "lesson adaptation",
+                        "vi": "sự điều chỉnh bài học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Thoughtful lesson adaptation helps struggling students keep up.",
+                        "example_vi": "Sự điều chỉnh bài học hợp lý giúp học sinh yếu theo kịp lớp."
+                      },
+                      {
+                        "en": "adapt lesson content",
+                        "vi": "điều chỉnh nội dung bài học",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers should have freedom to adapt lesson content when necessary.",
+                        "example_vi": "Giáo viên nên có quyền điều chỉnh nội dung bài học khi cần thiết."
+                      },
+                      {
+                        "en": "modify teaching activities",
+                        "vi": "điều chỉnh hoạt động giảng dạy",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Instructors can modify teaching activities during a difficult lesson.",
+                        "example_vi": "Giảng viên có thể điều chỉnh hoạt động giảng dạy trong một tiết học khó."
+                      },
+                      {
+                        "en": "adjust teaching methods",
+                        "vi": "điều chỉnh phương pháp giảng dạy",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Effective teachers adjust teaching methods to fit every class.",
+                        "example_vi": "Giáo viên hiệu quả điều chỉnh phương pháp giảng dạy cho phù hợp từng lớp."
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Creative teachers still teach well even with limited resources.",
+                        "example_vi": "Giáo viên sáng tạo vẫn dạy tốt ngay cả khi nguồn lực hạn chế."
+                      },
+                      {
+                        "en": "teaching effectiveness",
+                        "vi": "hiệu quả giảng dạy",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Adapting content directly enhances classroom teaching effectiveness.",
+                        "example_vi": "Điều chỉnh nội dung nâng cao trực tiếp hiệu quả giảng dạy trên lớp."
+                      },
+                      {
+                        "en": "respond to students' needs",
+                        "vi": "đáp ứng nhu cầu của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Autonomy helps teachers respond to students' needs immediately.",
+                        "example_vi": "Quyền chủ động giúp giáo viên đáp ứng ngay nhu cầu của học sinh."
+                      },
+                      {
+                        "en": "adapt lessons to different learning contexts",
+                        "vi": "điều chỉnh bài học cho các bối cảnh học tập khác nhau",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers can adapt lessons to different learning contexts smoothly.",
+                        "example_vi": "Giáo viên có thể điều chỉnh bài học cho nhiều bối cảnh học tập khác nhau một cách trôi chảy."
+                      },
+                      {
+                        "en": "make use of available resources",
+                        "vi": "tận dụng nguồn lực sẵn có",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Local teachers know how to make use of available resources effectively.",
+                        "example_vi": "Giáo viên địa phương biết cách tận dụng hiệu quả nguồn lực sẵn có."
+                      },
+                      {
+                        "en": "respond to classroom situations",
+                        "vi": "ứng phó với các tình huống trong lớp học",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Flexible content helps educators respond to classroom situations quickly.",
+                        "example_vi": "Nội dung linh hoạt giúp nhà giáo dục ứng phó nhanh với các tình huống trong lớp."
+                      },
+                      {
+                        "en": "modify lesson content",
+                        "vi": "điều chỉnh nội dung bài học",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers can modify lesson content when students struggle with a topic.",
+                        "example_vi": "Giáo viên có thể điều chỉnh nội dung bài học khi học sinh gặp khó ở một chủ đề."
+                      },
+                      {
+                        "en": "adjust teaching activities",
+                        "vi": "điều chỉnh hoạt động giảng dạy",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Instructors adjust teaching activities if time runs short.",
+                        "example_vi": "Giảng viên điều chỉnh hoạt động giảng dạy nếu thời gian không đủ."
+                      },
+                      {
+                        "en": "deal with learning difficulties",
+                        "vi": "xử lý những khó khăn trong học tập",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Extra examples help teachers deal with learning difficulties promptly.",
+                        "example_vi": "Ví dụ bổ sung giúp giáo viên xử lý kịp thời các khó khăn học tập."
+                      },
+                      {
+                        "en": "create a flexible learning environment",
+                        "vi": "tạo môi trường học tập linh hoạt",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teacher choice helps create a flexible learning environment.",
+                        "example_vi": "Sự chủ động của giáo viên giúp tạo môi trường học tập linh hoạt."
+                      },
+                      {
+                        "en": "improve teaching effectiveness",
+                        "vi": "nâng cao hiệu quả giảng dạy",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Tailored materials significantly improve teaching effectiveness.",
+                        "example_vi": "Tài liệu phù hợp nâng cao đáng kể hiệu quả giảng dạy."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r3",
+                    "name": "LÝ DO ĐỒNG Ý 03: LÀM BÀI HỌC THÚ VỊ VÀ THU HÚT HỌC SINH HƠN",
+                    "icon": "✨",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "interesting topics",
+                        "vi": "các chủ đề thú vị",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can pick interesting topics related to daily life.",
+                        "example_vi": "Giáo viên có thể chọn các chủ đề thú vị gắn với đời sống hằng ngày."
+                      },
+                      {
+                        "en": "real-life topics",
+                        "vi": "các chủ đề thực tế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Real-life topics help students see the practical value of lessons.",
+                        "example_vi": "Các chủ đề thực tế giúp học sinh thấy giá trị ứng dụng của bài học."
+                      },
+                      {
+                        "en": "engaging lessons",
+                        "vi": "những bài học thu hút",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Creative content turns ordinary classes into engaging lessons.",
+                        "example_vi": "Nội dung sáng tạo biến giờ học bình thường thành những bài học thu hút."
+                      },
+                      {
+                        "en": "attractive materials",
+                        "vi": "tài liệu hấp dẫn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Pictures and stories serve as attractive materials for young learners.",
+                        "example_vi": "Tranh ảnh và câu chuyện là những tài liệu hấp dẫn cho học sinh nhỏ tuổi."
+                      },
+                      {
+                        "en": "educational videos",
+                        "vi": "video giáo dục",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Short educational videos make complex ideas easy to visualize.",
+                        "example_vi": "Video giáo dục ngắn giúp các ý tưởng phức tạp trở nên dễ hình dung."
+                      },
+                      {
+                        "en": "interactive activities",
+                        "vi": "các hoạt động tương tác",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Interactive activities encourage students to speak and cooperate.",
+                        "example_vi": "Các hoạt động tương tác khuyến khích học sinh giao tiếp và hợp tác."
+                      },
+                      {
+                        "en": "classroom games",
+                        "vi": "trò chơi trong lớp học",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Classroom games make vocabulary review fun and memorable.",
+                        "example_vi": "Trò chơi trong lớp học giúp việc ôn từ vựng vui vẻ và dễ nhớ."
+                      },
+                      {
+                        "en": "group activities",
+                        "vi": "hoạt động nhóm",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Group activities help shy learners share ideas comfortably.",
+                        "example_vi": "Hoạt động nhóm giúp học sinh nhút nhát chia sẻ ý kiến thoải mái hơn."
+                      },
+                      {
+                        "en": "group projects",
+                        "vi": "dự án nhóm",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can include discussions and group projects in their lessons.",
+                        "example_vi": "Giáo viên có thể đưa thảo luận và dự án nhóm vào bài học."
+                      },
+                      {
+                        "en": "classroom discussions",
+                        "vi": "các buổi thảo luận trên lớp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Open classroom discussions stimulate critical thinking.",
+                        "example_vi": "Các buổi thảo luận cởi mở trên lớp kích thích tư duy phản biện."
+                      },
+                      {
+                        "en": "student engagement",
+                        "vi": "mức độ tham gia của học sinh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Relevant materials lead to much higher student engagement.",
+                        "example_vi": "Tài liệu phù hợp mang lại mức độ tham gia cao hơn nhiều từ học sinh."
+                      },
+                      {
+                        "en": "active participation",
+                        "vi": "sự tham gia tích cực",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Active participation helps learners remember new knowledge longer.",
+                        "example_vi": "Sự tham gia tích cực giúp người học ghi nhớ kiến thức mới lâu hơn."
+                      },
+                      {
+                        "en": "students' attention",
+                        "vi": "sự chú ý của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Modern examples easily capture students' attention.",
+                        "example_vi": "Các ví dụ hiện đại dễ dàng thu hút sự chú ý của học sinh."
+                      },
+                      {
+                        "en": "classroom interaction",
+                        "vi": "sự tương tác trong lớp học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Fun tasks naturally increase classroom interaction.",
+                        "example_vi": "Các hoạt động thú vị tự nhiên làm tăng sự tương tác trong lớp học."
+                      },
+                      {
+                        "en": "learning experience",
+                        "vi": "trải nghiệm học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Varied lessons create a positive learning experience for all students.",
+                        "example_vi": "Bài học đa dạng tạo ra trải nghiệm học tập tích cực cho mọi học sinh."
+                      },
+                      {
+                        "en": "knowledge retention",
+                        "vi": "khả năng ghi nhớ kiến thức",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Hands-on practice greatly improves knowledge retention.",
+                        "example_vi": "Thực hành trực tiếp cải thiện đáng kể khả năng ghi nhớ kiến thức."
+                      },
+                      {
+                        "en": "improve understanding",
+                        "vi": "cải thiện khả năng hiểu",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Visual aids and real examples help improve understanding.",
+                        "example_vi": "Học liệu trực quan và ví dụ thực tế giúp cải thiện khả năng hiểu bài."
+                      },
+                      {
+                        "en": "attract students' attention",
+                        "vi": "thu hút sự chú ý của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers select lively materials to attract students' attention.",
+                        "example_vi": "Giáo viên lựa chọn tài liệu sinh động để thu hút sự chú ý của học sinh."
+                      },
+                      {
+                        "en": "encourage participation",
+                        "vi": "khuyến khích sự tham gia",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Interesting questions encourage participation from the whole class.",
+                        "example_vi": "Những câu hỏi thú vị khuyến khích sự tham gia của cả lớp."
+                      },
+                      {
+                        "en": "maintain students' interest",
+                        "vi": "duy trì sự hứng thú của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Changing activities regularly helps maintain students' interest.",
+                        "example_vi": "Thay đổi hoạt động đều đặn giúp duy trì sự hứng thú của học sinh."
+                      },
+                      {
+                        "en": "make lessons more interesting",
+                        "vi": "làm cho bài học thú vị hơn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Freedom to choose topics helps teachers make lessons more interesting.",
+                        "example_vi": "Tự do chọn chủ đề giúp giáo viên làm cho bài học thú vị hơn."
+                      },
+                      {
+                        "en": "encourage active participation",
+                        "vi": "khuyến khích sự tham gia tích cực",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Pair work and games encourage active participation during class.",
+                        "example_vi": "Làm việc theo cặp và trò chơi khuyến khích sự tham gia tích cực trong giờ học."
+                      },
+                      {
+                        "en": "increase classroom interaction",
+                        "vi": "tăng sự tương tác trong lớp học",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Group debates effectively increase classroom interaction.",
+                        "example_vi": "Tranh luận nhóm làm tăng hiệu quả sự tương tác trong lớp học."
+                      },
+                      {
+                        "en": "use interactive teaching activities",
+                        "vi": "sử dụng các hoạt động giảng dạy tương tác",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers should use interactive teaching activities to keep lessons lively.",
+                        "example_vi": "Giáo viên nên sử dụng các hoạt động giảng dạy tương tác để tiết học luôn sinh động."
+                      },
+                      {
+                        "en": "improve knowledge retention",
+                        "vi": "cải thiện khả năng ghi nhớ kiến thức",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Practical discussions help improve knowledge retention.",
+                        "example_vi": "Các buổi thảo luận thực tế giúp cải thiện khả năng ghi nhớ kiến thức."
+                      },
+                      {
+                        "en": "create an enjoyable learning experience",
+                        "vi": "tạo trải nghiệm học tập thú vị",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Engaging content helps create an enjoyable learning experience.",
+                        "example_vi": "Nội dung lôi cuốn giúp tạo trải nghiệm học tập thú vị."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>teachers understand their students’ learning needs and abilities</em>.</strong> First, teachers know their students’ English levels well through daily classroom work and regular exercises. In addition, they can choose lessons based on students’ personal interests and abilities. As a result, students can understand lessons more easily and make steady progress when the content matches their levels.\n\n<strong>Another important reason is that <em>teachers can adapt lesson content to different learning contexts</em>.</strong> In fact, students in different schools in urban and rural areas often have very different learning conditions. Moreover, teachers can choose suitable materials based on the facilities and resources available in their classrooms. Therefore, they can quickly change activities when students have difficulty understanding a lesson.\n\n<strong>A further reason supporting my viewpoint is that <em>teachers can make lessons more interesting and engaging</em>.</strong> This is because teachers can select interesting topics connected to students’ daily lives. Furthermore, they can include classroom games, educational videos, and group activities during lessons. Consequently, students may participate more actively and enjoy learning much more.\n\nIn conclusion, I strongly agree with the idea that <strong>teachers should be responsible for choosing lesson content</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and education authorities take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>giáo viên hiểu nhu cầu học tập và năng lực của học sinh</em>.</strong> Trước hết, giáo viên nắm rõ trình độ tiếng Anh của học sinh qua hoạt động hằng ngày trên lớp. Ngoài ra, họ có thể lựa chọn bài học dựa trên sở thích cá nhân và năng lực của học sinh. Kết quả là học sinh có thể hiểu bài dễ dàng hơn khi nội dung phù hợp với trình độ của mình.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên có thể điều chỉnh nội dung bài học để phù hợp với các bối cảnh học tập khác nhau</em>.</strong> Trên thực tế, học sinh ở các trường khác nhau thường có điều kiện học tập rất khác nhau. Hơn nữa, giáo viên có thể chọn tài liệu phù hợp dựa trên cơ sở vật chất và nguồn lực sẵn có trong lớp học. Vì vậy, họ có thể nhanh chóng thay đổi hoạt động khi học sinh gặp khó khăn trong việc hiểu bài.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giáo viên có thể làm cho bài học trở nên thú vị và thu hút hơn</em>.</strong> Điều này là bởi giáo viên có thể chọn những chủ đề thú vị gắn với đời sống hằng ngày của học sinh. Bên cạnh đó, họ có thể đưa trò chơi lớp học, video giáo dục và hoạt động nhóm vào tiết học. Do đó, học sinh có thể tham gia tích cực hơn và yêu thích việc học hơn nhiều.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường và các cơ quan quản lý giáo dục cần cân nhắc kỹ lưỡng vấn đề này.",
+              "sample_b2": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has attracted widespread discussion in modern education. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>teachers understand their students’ learning needs and abilities better than anyone else</em>.</strong> Through daily classroom activities and regular student assessments, teachers can accurately identify students’ strengths and weaknesses. Based on this direct insight, they can select appropriate materials tailored to students’ language levels, personal interests, and learning goals. Suitable lesson content helps learners grasp difficult concepts and make steady academic progress. Moreover, students become far more motivated when lessons directly match their interests and individual needs.\n\n<strong>Secondly, <em>teachers can adapt lesson content to different learning contexts</em>.</strong> Schools in different areas often have varying educational facilities, teaching resources, and classroom conditions. With content flexibility, teachers can select relevant materials based on local culture, social backgrounds, and available resources. They can also modify lesson topics and teaching activities promptly whenever students face learning difficulties. As a result, flexible lesson planning enables educators to respond to unexpected classroom situations and greatly improve teaching effectiveness.\n\n<strong>Finally, <em>teachers can make lessons more interesting and engaging</em>.</strong> They can select real-life topics and attractive materials to capture students’ attention from the beginning of class. By integrating classroom games, educational videos, open discussions, and group projects, teachers turn routine lessons into interactive learning experiences. Such engaging activities encourage students to communicate and participate more actively in class. Consequently, active participation deepens students’ understanding and significantly improves long-term knowledge retention.\n\nIn conclusion, I strongly agree with the idea that <strong>teachers should take responsibility for choosing lesson content</strong>. Their deep knowledge of students’ needs, adaptability to classroom contexts, and ability to create engaging lessons clearly explain why I support this approach. Therefore, schools should trust teachers with greater flexibility in selecting materials for their classes.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã thu hút nhiều cuộc thảo luận rộng rãi trong giáo dục hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên hiểu nhu cầu học tập và năng lực của học sinh rõ hơn bất kỳ ai</em>.</strong> Thông qua các hoạt động hằng ngày trên lớp và việc đánh giá học sinh thường xuyên, giáo viên có thể xác định chính xác điểm mạnh và điểm yếu của học sinh. Dựa trên hiểu biết trực tiếp này, họ có thể lựa chọn tài liệu phù hợp với trình độ ngôn ngữ, sở thích cá nhân và mục tiêu học tập của từng em. Nội dung bài học phù hợp giúp người học nắm bắt các khái niệm khó và tiến bộ học tập ổn định. Hơn nữa, học sinh có động lực cao hơn nhiều khi bài học đáp ứng trực tiếp sở thích và nhu cầu riêng của mình.\n\n<strong>Thứ hai, <em>giáo viên có thể điều chỉnh nội dung bài học cho phù hợp với các bối cảnh học tập khác nhau</em>.</strong> Các trường học ở những khu vực khác nhau thường có cơ sở vật chất giáo dục, tài nguyên giảng dạy và điều kiện lớp học khác biệt. Nhờ sự linh hoạt về nội dung, giáo viên có thể chọn tài liệu phù hợp dựa trên văn hóa địa phương, hoàn cảnh xã hội và nguồn lực sẵn có. Họ cũng có thể kịp thời điều chỉnh chủ đề bài học và hoạt động giảng dạy mỗi khi học sinh gặp khó khăn. Nhờ đó, lập kế hoạch bài học linh hoạt giúp nhà giáo dục ứng phó với tình huống bất ngờ trên lớp và nâng cao rõ rệt hiệu quả giảng dạy.\n\n<strong>Cuối cùng, <em>giáo viên có thể làm cho bài học trở nên thú vị và thu hút hơn</em>.</strong> Họ có thể chọn các chủ đề thực tế và tài liệu hấp dẫn để thu hút sự chú ý của học sinh ngay từ đầu giờ. Bằng cách kết hợp trò chơi lớp học, video giáo dục, thảo luận mở và dự án nhóm, giáo viên biến các tiết học quen thuộc thành những trải nghiệm học tập giàu tương tác. Các hoạt động lôi cuốn này khuyến khích học sinh giao tiếp và tham gia tích cực hơn trên lớp. Do đó, sự tham gia tích cực giúp đào sâu mức độ hiểu bài và cải thiện đáng kể khả năng ghi nhớ kiến thức lâu dài.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong>. Sự thấu hiểu nhu cầu học sinh, khả năng thích ứng với bối cảnh lớp học và tạo nên bài học thu hút giải thích rõ vì sao tôi ủng hộ cách tiếp cận này. Vì vậy, nhà trường nên trao cho giáo viên sự linh hoạt lớn hơn trong việc lựa chọn tài liệu cho lớp học của mình.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Trao quyền chủ động chuyên môn cho giáo viên trong xây dựng kế hoạch bài dạy",
+                    "summary": "Phân tích lợi ích của việc giáo viên linh hoạt chọn ngữ liệu, hoạt động phù hợp với năng lực học sinh và bối cảnh địa phương trên nền tảng chương trình chuẩn.",
+                    "url": "https://giaoducthoidai.vn/"
+                  },
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Cân bằng giữa khung chương trình quốc gia và sự sáng tạo của giáo viên",
+                    "summary": "Bàn về vai trò của chuẩn kiến thức kỹ năng chung trong đảm bảo công bằng thi cử, đồng thời giảm tải áp lực soạn giáo án cho giáo viên.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "OECD Education",
+                    "title": "Teacher Autonomy and Curriculum Flexibility in Modern Schools",
+                    "summary": "Examines how balancing teacher autonomy in choosing lesson content with national curriculum standards improves student engagement while safeguarding educational consistency.",
+                    "url": "https://www.oecd.org/education/"
+                  },
+                  {
+                    "source": "UNESCO Education",
+                    "title": "Curriculum Design, Teaching Quality, and Supporting Teachers",
+                    "summary": "Highlights the importance of clear national learning objectives alongside flexible classroom adaptation and manageable teacher workloads.",
+                    "url": "https://www.unesco.org/en/education"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: CHƯƠNG TRÌNH HỌC CHUẨN BẢO ĐẢM TÍNH NHẤT QUÁN TRONG GIÁO DỤC",
+                    "point_vi": "Một chương trình học thống nhất giúp bảo đảm tính nhất quán trong giáo dục.",
+                    "point_en": "A standard curriculum ensures consistency in education.",
+                    "point_collocations": [
+                      {
+                        "en": "standard curriculum",
+                        "vi": "chương trình học chuẩn"
+                      },
+                      {
+                        "en": "educational consistency",
+                        "vi": "tính nhất quán trong giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh ở các trường khác nhau có thể học cùng một kiến thức cơ bản. Họ có thể chuẩn bị cho các kỳ thi quan trọng hiệu quả hơn. Các trường có thể duy trì những tiêu chuẩn giáo dục tương đồng.",
+                    "evidence_en": "Students in different schools can learn the same basic knowledge. They can prepare for important examinations more effectively. Schools can maintain similar educational standards.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "basic knowledge",
+                          "vi": "kiến thức cơ bản"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "examination preparation",
+                          "vi": "việc chuẩn bị cho kỳ thi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "maintain educational standards",
+                          "vi": "duy trì các tiêu chuẩn giáo dục"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "standard curriculum",
+                        "vi": "chương trình học chuẩn"
+                      },
+                      {
+                        "en": "educational consistency",
+                        "vi": "tính nhất quán trong giáo dục"
+                      },
+                      {
+                        "en": "basic knowledge",
+                        "vi": "kiến thức cơ bản"
+                      },
+                      {
+                        "en": "examination preparation",
+                        "vi": "việc chuẩn bị cho kỳ thi"
+                      },
+                      {
+                        "en": "maintain educational standards",
+                        "vi": "duy trì các tiêu chuẩn giáo dục"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO VIÊN CÓ THỂ THIẾU THỜI GIAN VÀ NGUỒN LỰC TỰ SOẠN TOÀN BỘ NỘI DUNG",
+                    "point_vi": "Giáo viên có thể không có đủ thời gian và nguồn lực để tự xây dựng toàn bộ nội dung bài học.",
+                    "point_en": "Teachers may lack sufficient time and resources to develop all lesson content independently.",
+                    "point_collocations": [
+                      {
+                        "en": "develop lesson materials independently",
+                        "vi": "tự xây dựng tài liệu bài học"
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế"
+                      }
+                    ],
+                    "evidence_vi": "Việc chuẩn bị tài liệu bài học tốn nhiều thời gian. Giáo viên có nhiều trách nhiệm khác như chấm bài kiểm tra và quản lý lớp học. Một số trường không có đủ tài nguyên giảng dạy.",
+                    "evidence_en": "Preparing lesson materials takes a lot of time. Teachers have many other responsibilities, such as marking tests and managing classes. Some schools do not have enough teaching resources.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "lesson preparation",
+                          "vi": "việc chuẩn bị bài học"
+                        },
+                        {
+                          "en": "lesson materials",
+                          "vi": "tài liệu bài học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "marking tests",
+                          "vi": "chấm bài kiểm tra"
+                        },
+                        {
+                          "en": "classroom management",
+                          "vi": "quản lý lớp học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "have limited teaching resources",
+                          "vi": "có nguồn lực giảng dạy hạn chế"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "develop lesson materials independently",
+                        "vi": "tự xây dựng tài liệu bài học"
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế"
+                      },
+                      {
+                        "en": "lesson preparation",
+                        "vi": "việc chuẩn bị bài học"
+                      },
+                      {
+                        "en": "lesson materials",
+                        "vi": "tài liệu bài học"
+                      },
+                      {
+                        "en": "marking tests",
+                        "vi": "chấm bài kiểm tra"
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học"
+                      },
+                      {
+                        "en": "have limited teaching resources",
+                        "vi": "có nguồn lực giảng dạy hạn chế"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: MỘT SỐ NỘI DUNG TỰ CHỌN CÓ THỂ KHÔNG ĐÁP ỨNG YÊU CẦU CHÍNH THỨC",
+                    "point_vi": "Một số nội dung bài học do giáo viên tự lựa chọn có thể không đáp ứng các yêu cầu giáo dục chính thức.",
+                    "point_en": "Some lesson content may not meet official educational requirements.",
+                    "point_collocations": [
+                      {
+                        "en": "official requirements",
+                        "vi": "các yêu cầu chính thức"
+                      },
+                      {
+                        "en": "educational requirements",
+                        "vi": "các yêu cầu giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Một số giáo viên có thể chọn chủ đề nằm ngoài chương trình học chính thức. Học sinh có thể bỏ lỡ kiến thức và kỹ năng quan trọng. Họ có thể gặp khó khăn khi tham gia các kỳ thi chuẩn hóa.",
+                    "evidence_en": "Some teachers may choose topics outside the official curriculum. Students may miss important knowledge and skills. They may have difficulties when taking standardized examinations.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "official curriculum",
+                          "vi": "chương trình học chính thức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "required knowledge",
+                          "vi": "kiến thức bắt buộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "standardized examinations",
+                          "vi": "các kỳ thi chuẩn hóa"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "official requirements",
+                        "vi": "các yêu cầu chính thức"
+                      },
+                      {
+                        "en": "educational requirements",
+                        "vi": "các yêu cầu giáo dục"
+                      },
+                      {
+                        "en": "official curriculum",
+                        "vi": "chương trình học chính thức"
+                      },
+                      {
+                        "en": "required knowledge",
+                        "vi": "kiến thức bắt buộc"
+                      },
+                      {
+                        "en": "standardized examinations",
+                        "vi": "các kỳ thi chuẩn hóa"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: CHƯƠNG TRÌNH HỌC CHUẨN BẢO ĐẢM TÍNH NHẤT QUÁN TRONG GIÁO DỤC",
+                    "point_vi": "Một chương trình học thống nhất giúp bảo đảm tính nhất quán trong giáo dục.",
+                    "point_en": "A standard curriculum ensures consistency in education.",
+                    "point_collocations": [
+                      {
+                        "en": "standard curriculum",
+                        "vi": "chương trình học chuẩn"
+                      },
+                      {
+                        "en": "maintain consistency",
+                        "vi": "duy trì tính nhất quán"
+                      }
+                    ],
+                    "evidence_vi": "Chương trình giáo dục quốc gia cung cấp mục tiêu học tập rõ ràng và kiến thức thiết yếu cho học sinh ở từng cấp học. Nội dung bài học được chuẩn hóa giúp học sinh ở các trường khác nhau nhận được cơ hội giáo dục tương đồng. Chương trình học chung cho phép học sinh chuẩn bị cho các kỳ thi quốc gia với kiến thức và kỹ năng nhất quán. Cơ quan quản lý giáo dục có thể giám sát chất lượng giảng dạy dễ dàng hơn khi các trường tuân theo những tiêu chuẩn học tập chung.",
+                    "evidence_en": "A national curriculum provides clear learning objectives and essential knowledge for students at each educational level. Standardized lesson content helps students in different schools receive similar educational opportunities. A common curriculum allows students to prepare for national examinations with consistent knowledge and skills. Educational authorities can monitor teaching quality more easily when schools follow common learning standards.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "national curriculum",
+                          "vi": "chương trình giáo dục quốc gia"
+                        },
+                        {
+                          "en": "learning objectives",
+                          "vi": "mục tiêu học tập"
+                        },
+                        {
+                          "en": "essential knowledge",
+                          "vi": "kiến thức thiết yếu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "standardized lesson content",
+                          "vi": "nội dung bài học được chuẩn hóa"
+                        },
+                        {
+                          "en": "equal educational opportunities",
+                          "vi": "cơ hội giáo dục bình đẳng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "common curriculum",
+                          "vi": "chương trình học chung"
+                        },
+                        {
+                          "en": "national examinations",
+                          "vi": "các kỳ thi quốc gia"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "educational authorities",
+                          "vi": "cơ quan quản lý giáo dục"
+                        },
+                        {
+                          "en": "monitor teaching quality",
+                          "vi": "giám sát chất lượng giảng dạy"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "standard curriculum",
+                        "vi": "chương trình học chuẩn"
+                      },
+                      {
+                        "en": "maintain consistency",
+                        "vi": "duy trì tính nhất quán"
+                      },
+                      {
+                        "en": "national curriculum",
+                        "vi": "chương trình giáo dục quốc gia"
+                      },
+                      {
+                        "en": "learning objectives",
+                        "vi": "mục tiêu học tập"
+                      },
+                      {
+                        "en": "essential knowledge",
+                        "vi": "kiến thức thiết yếu"
+                      },
+                      {
+                        "en": "standardized lesson content",
+                        "vi": "nội dung bài học được chuẩn hóa"
+                      },
+                      {
+                        "en": "equal educational opportunities",
+                        "vi": "cơ hội giáo dục bình đẳng"
+                      },
+                      {
+                        "en": "common curriculum",
+                        "vi": "chương trình học chung"
+                      },
+                      {
+                        "en": "national examinations",
+                        "vi": "các kỳ thi quốc gia"
+                      },
+                      {
+                        "en": "educational authorities",
+                        "vi": "cơ quan quản lý giáo dục"
+                      },
+                      {
+                        "en": "monitor teaching quality",
+                        "vi": "giám sát chất lượng giảng dạy"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO VIÊN CÓ THỂ THIẾU THỜI GIAN VÀ NGUỒN LỰC TỰ SOẠN TOÀN BỘ NỘI DUNG",
+                    "point_vi": "Giáo viên có thể không có đủ thời gian và nguồn lực để tự xây dựng toàn bộ nội dung bài học.",
+                    "point_en": "Teachers may lack sufficient time and resources to develop all lesson content independently.",
+                    "point_collocations": [
+                      {
+                        "en": "develop lesson materials independently",
+                        "vi": "tự xây dựng tài liệu bài học"
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế"
+                      }
+                    ],
+                    "evidence_vi": "Việc thiết kế nội dung bài học phù hợp đòi hỏi nhiều thời gian và nỗ lực chuyên môn. Giáo viên đã có những trách nhiệm như giảng dạy, đánh giá, quản lý lớp học và công việc hành chính. Một số trường có ngân sách, công nghệ và tài liệu giáo dục hạn chế. Khối lượng công việc chuẩn bị quá lớn có thể làm tăng áp lực công việc và giảm thời gian dành cho việc hỗ trợ trực tiếp học sinh.",
+                    "evidence_en": "Designing suitable lesson content requires considerable time and professional effort. Teachers already have responsibilities such as lesson delivery, assessment, classroom management, and administrative tasks. Some schools have limited budgets, technology, and educational materials. Excessive preparation work may increase teachers' workload and reduce the time available for direct student support.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "professional effort",
+                          "vi": "nỗ lực chuyên môn"
+                        },
+                        {
+                          "en": "spend considerable time preparing lessons",
+                          "vi": "dành nhiều thời gian chuẩn bị bài học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lesson delivery",
+                          "vi": "việc triển khai bài giảng"
+                        },
+                        {
+                          "en": "classroom management",
+                          "vi": "quản lý lớp học"
+                        },
+                        {
+                          "en": "administrative tasks",
+                          "vi": "công việc hành chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "limited budget",
+                          "vi": "ngân sách hạn chế"
+                        },
+                        {
+                          "en": "educational technology",
+                          "vi": "công nghệ giáo dục"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase teachers' workload",
+                          "vi": "tăng khối lượng công việc của giáo viên"
+                        },
+                        {
+                          "en": "direct student support",
+                          "vi": "sự hỗ trợ trực tiếp cho học sinh"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "develop lesson materials independently",
+                        "vi": "tự xây dựng tài liệu bài học"
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế"
+                      },
+                      {
+                        "en": "professional effort",
+                        "vi": "nỗ lực chuyên môn"
+                      },
+                      {
+                        "en": "spend considerable time preparing lessons",
+                        "vi": "dành nhiều thời gian chuẩn bị bài học"
+                      },
+                      {
+                        "en": "lesson delivery",
+                        "vi": "việc triển khai bài giảng"
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học"
+                      },
+                      {
+                        "en": "administrative tasks",
+                        "vi": "công việc hành chính"
+                      },
+                      {
+                        "en": "limited budget",
+                        "vi": "ngân sách hạn chế"
+                      },
+                      {
+                        "en": "educational technology",
+                        "vi": "công nghệ giáo dục"
+                      },
+                      {
+                        "en": "increase teachers' workload",
+                        "vi": "tăng khối lượng công việc của giáo viên"
+                      },
+                      {
+                        "en": "direct student support",
+                        "vi": "sự hỗ trợ trực tiếp cho học sinh"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: MỘT SỐ NỘI DUNG TỰ CHỌN CÓ THỂ KHÔNG ĐÁP ỨNG YÊU CẦU CHÍNH THỨC",
+                    "point_vi": "Một số nội dung bài học do giáo viên tự lựa chọn có thể không đáp ứng các yêu cầu giáo dục chính thức.",
+                    "point_en": "Some lesson content may not meet official educational requirements.",
+                    "point_collocations": [
+                      {
+                        "en": "meet official curriculum requirements",
+                        "vi": "đáp ứng yêu cầu của chương trình học chính thức"
+                      }
+                    ],
+                    "evidence_vi": "Một số giáo viên có thể lựa chọn tài liệu dựa trên sở thích cá nhân thay vì mục tiêu học tập chính thức. Những chủ đề quan trọng và kiến thức bắt buộc có thể không được chú trọng đầy đủ. Sự khác biệt về nội dung bài học có thể tạo ra khoảng trống kiến thức giữa các lớp. Học sinh có thể chuẩn bị kém hơn cho các kỳ thi chuẩn hóa và những yêu cầu giáo dục trong tương lai.",
+                    "evidence_en": "Some teachers may select materials based on personal preferences rather than official learning objectives. Important topics and required knowledge may receive insufficient attention. Differences in lesson content may create gaps in students' knowledge across different classes. Students may be less prepared for standardized examinations and future educational requirements.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "personal preferences",
+                          "vi": "sở thích cá nhân"
+                        },
+                        {
+                          "en": "learning objectives",
+                          "vi": "mục tiêu học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential topics",
+                          "vi": "các chủ đề thiết yếu"
+                        },
+                        {
+                          "en": "required knowledge",
+                          "vi": "kiến thức bắt buộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "knowledge gaps",
+                          "vi": "khoảng trống kiến thức"
+                        },
+                        {
+                          "en": "inconsistent lesson content",
+                          "vi": "nội dung bài học thiếu nhất quán"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "standardized examinations",
+                          "vi": "các kỳ thi chuẩn hóa"
+                        },
+                        {
+                          "en": "educational requirements",
+                          "vi": "các yêu cầu giáo dục"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "meet official curriculum requirements",
+                        "vi": "đáp ứng yêu cầu của chương trình học chính thức"
+                      },
+                      {
+                        "en": "personal preferences",
+                        "vi": "sở thích cá nhân"
+                      },
+                      {
+                        "en": "learning objectives",
+                        "vi": "mục tiêu học tập"
+                      },
+                      {
+                        "en": "essential topics",
+                        "vi": "các chủ đề thiết yếu"
+                      },
+                      {
+                        "en": "required knowledge",
+                        "vi": "kiến thức bắt buộc"
+                      },
+                      {
+                        "en": "knowledge gaps",
+                        "vi": "khoảng trống kiến thức"
+                      },
+                      {
+                        "en": "inconsistent lesson content",
+                        "vi": "nội dung bài học thiếu nhất quán"
+                      },
+                      {
+                        "en": "standardized examinations",
+                        "vi": "các kỳ thi chuẩn hóa"
+                      },
+                      {
+                        "en": "educational requirements",
+                        "vi": "các yêu cầu giáo dục"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "standard curriculum",
+                  "vi": "chương trình học chuẩn"
+                },
+                {
+                  "en": "national curriculum",
+                  "vi": "chương trình giáo dục quốc gia"
+                },
+                {
+                  "en": "official curriculum",
+                  "vi": "chương trình học chính thức"
+                },
+                {
+                  "en": "common curriculum",
+                  "vi": "chương trình học chung"
+                },
+                {
+                  "en": "standardized lesson content",
+                  "vi": "nội dung bài học được chuẩn hóa"
+                },
+                {
+                  "en": "educational standards",
+                  "vi": "các tiêu chuẩn giáo dục"
+                },
+                {
+                  "en": "learning objectives",
+                  "vi": "mục tiêu học tập"
+                },
+                {
+                  "en": "essential knowledge",
+                  "vi": "kiến thức thiết yếu"
+                },
+                {
+                  "en": "basic knowledge",
+                  "vi": "kiến thức cơ bản"
+                },
+                {
+                  "en": "educational level",
+                  "vi": "cấp học"
+                },
+                {
+                  "en": "educational consistency",
+                  "vi": "tính nhất quán trong giáo dục"
+                },
+                {
+                  "en": "equal educational opportunities",
+                  "vi": "cơ hội giáo dục bình đẳng"
+                },
+                {
+                  "en": "national examinations",
+                  "vi": "các kỳ thi quốc gia"
+                },
+                {
+                  "en": "examination preparation",
+                  "vi": "việc chuẩn bị cho kỳ thi"
+                },
+                {
+                  "en": "teaching quality",
+                  "vi": "chất lượng giảng dạy"
+                },
+                {
+                  "en": "quality control",
+                  "vi": "kiểm soát chất lượng"
+                },
+                {
+                  "en": "educational authorities",
+                  "vi": "cơ quan quản lý giáo dục"
+                },
+                {
+                  "en": "academic standards",
+                  "vi": "tiêu chuẩn học thuật"
+                },
+                {
+                  "en": "follow the curriculum",
+                  "vi": "tuân theo chương trình học"
+                },
+                {
+                  "en": "maintain consistency",
+                  "vi": "duy trì tính nhất quán"
+                },
+                {
+                  "en": "follow a national curriculum",
+                  "vi": "tuân theo chương trình giáo dục quốc gia"
+                },
+                {
+                  "en": "provide consistent learning objectives",
+                  "vi": "cung cấp các mục tiêu học tập nhất quán"
+                },
+                {
+                  "en": "maintain educational standards",
+                  "vi": "duy trì các tiêu chuẩn giáo dục"
+                },
+                {
+                  "en": "ensure equal learning opportunities",
+                  "vi": "bảo đảm cơ hội học tập bình đẳng"
+                },
+                {
+                  "en": "prepare students for national examinations",
+                  "vi": "chuẩn bị cho học sinh các kỳ thi quốc gia"
+                },
+                {
+                  "en": "maintain consistency across schools",
+                  "vi": "duy trì tính nhất quán giữa các trường"
+                },
+                {
+                  "en": "monitor teaching quality",
+                  "vi": "giám sát chất lượng giảng dạy"
+                },
+                {
+                  "en": "lesson preparation",
+                  "vi": "việc chuẩn bị bài học"
+                },
+                {
+                  "en": "lesson planning",
+                  "vi": "việc lập kế hoạch bài học"
+                },
+                {
+                  "en": "lesson materials",
+                  "vi": "tài liệu bài học"
+                },
+                {
+                  "en": "teaching materials",
+                  "vi": "tài liệu giảng dạy"
+                },
+                {
+                  "en": "lesson development",
+                  "vi": "việc xây dựng bài học"
+                },
+                {
+                  "en": "professional effort",
+                  "vi": "nỗ lực chuyên môn"
+                },
+                {
+                  "en": "workload",
+                  "vi": "khối lượng công việc"
+                },
+                {
+                  "en": "heavy workload",
+                  "vi": "khối lượng công việc lớn"
+                },
+                {
+                  "en": "administrative tasks",
+                  "vi": "công việc hành chính"
+                },
+                {
+                  "en": "classroom management",
+                  "vi": "quản lý lớp học"
+                },
+                {
+                  "en": "lesson delivery",
+                  "vi": "việc triển khai bài giảng"
+                },
+                {
+                  "en": "student assessment",
+                  "vi": "đánh giá học sinh"
+                },
+                {
+                  "en": "marking tests",
+                  "vi": "chấm bài kiểm tra"
+                },
+                {
+                  "en": "teaching responsibilities",
+                  "vi": "trách nhiệm giảng dạy"
+                },
+                {
+                  "en": "limited resources",
+                  "vi": "nguồn lực hạn chế"
+                },
+                {
+                  "en": "limited budget",
+                  "vi": "ngân sách hạn chế"
+                },
+                {
+                  "en": "educational technology",
+                  "vi": "công nghệ giáo dục"
+                },
+                {
+                  "en": "preparation time",
+                  "vi": "thời gian chuẩn bị"
+                },
+                {
+                  "en": "direct student support",
+                  "vi": "sự hỗ trợ trực tiếp cho học sinh"
+                },
+                {
+                  "en": "time management",
+                  "vi": "quản lý thời gian"
+                },
+                {
+                  "en": "increase teachers' workload",
+                  "vi": "tăng khối lượng công việc của giáo viên"
+                },
+                {
+                  "en": "spend considerable time preparing lessons",
+                  "vi": "dành nhiều thời gian chuẩn bị bài học"
+                },
+                {
+                  "en": "develop lesson materials independently",
+                  "vi": "tự xây dựng tài liệu bài học"
+                },
+                {
+                  "en": "deal with administrative tasks",
+                  "vi": "xử lý công việc hành chính"
+                },
+                {
+                  "en": "face a heavy workload",
+                  "vi": "đối mặt với khối lượng công việc lớn"
+                },
+                {
+                  "en": "have limited teaching resources",
+                  "vi": "có nguồn lực giảng dạy hạn chế"
+                },
+                {
+                  "en": "reduce preparation time",
+                  "vi": "giảm thời gian chuẩn bị"
+                },
+                {
+                  "en": "provide direct support to students",
+                  "vi": "hỗ trợ trực tiếp cho học sinh"
+                },
+                {
+                  "en": "manage teaching responsibilities",
+                  "vi": "quản lý các trách nhiệm giảng dạy"
+                },
+                {
+                  "en": "official requirements",
+                  "vi": "các yêu cầu chính thức"
+                },
+                {
+                  "en": "educational requirements",
+                  "vi": "các yêu cầu giáo dục"
+                },
+                {
+                  "en": "curriculum requirements",
+                  "vi": "yêu cầu của chương trình học"
+                },
+                {
+                  "en": "required knowledge",
+                  "vi": "kiến thức bắt buộc"
+                },
+                {
+                  "en": "essential topics",
+                  "vi": "các chủ đề thiết yếu"
+                },
+                {
+                  "en": "personal preferences",
+                  "vi": "sở thích cá nhân"
+                },
+                {
+                  "en": "teaching priorities",
+                  "vi": "những ưu tiên giảng dạy"
+                },
+                {
+                  "en": "curriculum coverage",
+                  "vi": "mức độ bao quát chương trình"
+                },
+                {
+                  "en": "knowledge gaps",
+                  "vi": "khoảng trống kiến thức"
+                },
+                {
+                  "en": "learning gaps",
+                  "vi": "khoảng trống trong học tập"
+                },
+                {
+                  "en": "inconsistent lesson content",
+                  "vi": "nội dung bài học thiếu nhất quán"
+                },
+                {
+                  "en": "standardized examinations",
+                  "vi": "các kỳ thi chuẩn hóa"
+                },
+                {
+                  "en": "examination requirements",
+                  "vi": "yêu cầu của kỳ thi"
+                },
+                {
+                  "en": "academic requirements",
+                  "vi": "yêu cầu học thuật"
+                },
+                {
+                  "en": "educational outcomes",
+                  "vi": "kết quả giáo dục"
+                },
+                {
+                  "en": "meet official standards",
+                  "vi": "đáp ứng tiêu chuẩn chính thức"
+                },
+                {
+                  "en": "cover essential content",
+                  "vi": "bao quát nội dung thiết yếu"
+                },
+                {
+                  "en": "follow educational guidelines",
+                  "vi": "tuân theo hướng dẫn giáo dục"
+                },
+                {
+                  "en": "fall behind academically",
+                  "vi": "tụt hậu trong học tập"
+                },
+                {
+                  "en": "prepare for examinations",
+                  "vi": "chuẩn bị cho các kỳ thi"
+                },
+                {
+                  "en": "meet official curriculum requirements",
+                  "vi": "đáp ứng yêu cầu của chương trình học chính thức"
+                },
+                {
+                  "en": "cover all essential topics",
+                  "vi": "bao quát tất cả các chủ đề thiết yếu"
+                },
+                {
+                  "en": "leave gaps in students' knowledge",
+                  "vi": "tạo ra khoảng trống trong kiến thức của học sinh"
+                },
+                {
+                  "en": "fail to meet learning objectives",
+                  "vi": "không đáp ứng mục tiêu học tập"
+                },
+                {
+                  "en": "prepare students for standardized examinations",
+                  "vi": "chuẩn bị cho học sinh các kỳ thi chuẩn hóa"
+                },
+                {
+                  "en": "maintain consistent lesson content",
+                  "vi": "duy trì nội dung bài học nhất quán"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Disagree: Teachers Should Not Have Full Responsibility for Choosing Lesson Content",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Phản đối (Tính nhất quán từ chương trình chuẩn – Áp lực thời gian & nguồn lực của giáo viên – Nguy cơ bỏ sót kiến thức chuẩn cho kỳ thi).",
+                "single_words": [
+                  {
+                    "word": "curriculum",
+                    "ipa": "/kəˈrɪk.jə.ləm/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "chương trình học",
+                    "example_en": "A standard curriculum ensures consistency across all schools.",
+                    "example_vi": "Một chương trình học chuẩn bảo đảm tính nhất quán giữa tất cả các trường.",
+                    "family": "national curriculum (n.phr), official curriculum (n.phr)"
+                  },
+                  {
+                    "word": "consistency",
+                    "ipa": "/kənˈsɪs.tən.si/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "tính nhất quán",
+                    "example_en": "Following shared guidelines helps maintain educational consistency.",
+                    "example_vi": "Tuân theo hướng dẫn chung giúp duy trì tính nhất quán trong giáo dục.",
+                    "family": "consistent (adj), inconsistent (adj)"
+                  },
+                  {
+                    "word": "standardized",
+                    "ipa": "/ˈstæn.də.daɪzd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "được chuẩn hóa",
+                    "example_en": "Standardized lesson content helps students prepare for national tests.",
+                    "example_vi": "Nội dung bài học được chuẩn hóa giúp học sinh chuẩn bị cho kỳ thi quốc gia.",
+                    "family": "standard (n), standardized examinations (n.phr)"
+                  },
+                  {
+                    "word": "authority",
+                    "ipa": "/ɔːˈθɒr.ə.ti/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "cơ quan có thẩm quyền",
+                    "example_en": "Educational authorities monitor teaching quality across the country.",
+                    "example_vi": "Cơ quan quản lý giáo dục giám sát chất lượng giảng dạy trên toàn quốc.",
+                    "family": "educational authorities (n.phr)"
+                  },
+                  {
+                    "word": "monitor",
+                    "ipa": "/ˈmɒn.ɪ.tər/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "giám sát, theo dõi",
+                    "example_en": "Common standards make it easier to monitor teaching quality.",
+                    "example_vi": "Các tiêu chuẩn chung giúp việc giám sát chất lượng giảng dạy dễ dàng hơn.",
+                    "family": "monitor teaching quality (v.phr)"
+                  },
+                  {
+                    "word": "workload",
+                    "ipa": "/ˈwɜːk.ləʊd/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "khối lượng công việc",
+                    "example_en": "Designing all materials alone can greatly increase teachers' workload.",
+                    "example_vi": "Tự thiết kế toàn bộ tài liệu có thể làm tăng mạnh khối lượng công việc của giáo viên.",
+                    "family": "heavy workload (n.phr)"
+                  },
+                  {
+                    "word": "administrative",
+                    "ipa": "/ədˈmɪn.ɪ.strə.tɪv/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "thuộc về hành chính",
+                    "example_en": "Teachers already spend hours dealing with administrative tasks.",
+                    "example_vi": "Giáo viên vốn đã dành nhiều giờ xử lý các công việc hành chính.",
+                    "family": "administration (n), administrative tasks (n.phr)"
+                  },
+                  {
+                    "word": "independently",
+                    "ipa": "/ˌɪn.dɪˈpen.dənt.li/",
+                    "pos": "adverb",
+                    "level": "B1, B2",
+                    "vi": "một cách độc lập, tự mình",
+                    "example_en": "Few teachers have enough time to build all lessons independently.",
+                    "example_vi": "Hiếm giáo viên nào có đủ thời gian để tự xây dựng toàn bộ bài học.",
+                    "family": "independent (adj)"
+                  },
+                  {
+                    "word": "delivery",
+                    "ipa": "/dɪˈlɪv.ər.i/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "việc truyền đạt, triển khai",
+                    "example_en": "Official materials let teachers focus more energy on lesson delivery.",
+                    "example_vi": "Tài liệu chính thức giúp giáo viên tập trung nhiều sức lực hơn vào việc giảng bài.",
+                    "family": "deliver (v), lesson delivery (n.phr)"
+                  },
+                  {
+                    "word": "excessive",
+                    "ipa": "/ekˈses.ɪv/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "quá mức",
+                    "example_en": "Excessive preparation work leaves less time for direct student support.",
+                    "example_vi": "Công việc chuẩn bị quá mức khiến thời gian hỗ trợ trực tiếp học sinh bị thu hẹp.",
+                    "family": "excess (n)"
+                  },
+                  {
+                    "word": "preference",
+                    "ipa": "/ˈpref.ər.əns/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sở thích, sự ưu tiên cá nhân",
+                    "example_en": "Some teachers might choose topics based on personal preferences.",
+                    "example_vi": "Một số giáo viên có thể chọn chủ đề dựa trên sở thích cá nhân.",
+                    "family": "prefer (v), personal preferences (n.phr)"
+                  },
+                  {
+                    "word": "priority",
+                    "ipa": "/praɪˈɒr.ə.ti/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự ưu tiên",
+                    "example_en": "Different teaching priorities can cause uneven coverage across classes.",
+                    "example_vi": "Những ưu tiên giảng dạy khác nhau có thể gây ra sự chênh lệch kiến thức giữa các lớp.",
+                    "family": "prioritize (v), teaching priorities (n.phr)"
+                  },
+                  {
+                    "word": "coverage",
+                    "ipa": "/ˈkʌv.ər.ɪdʒ/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "mức độ bao quát",
+                    "example_en": "A national syllabus guarantees full curriculum coverage for every student.",
+                    "example_vi": "Khung chương trình quốc gia đảm bảo mức độ bao quát chương trình đầy đủ cho mọi học sinh.",
+                    "family": "cover (v), curriculum coverage (n.phr)"
+                  },
+                  {
+                    "word": "gap",
+                    "ipa": "/ɡæp/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "khoảng trống, sự chênh lệch",
+                    "example_en": "Inconsistent lesson content can leave serious knowledge gaps.",
+                    "example_vi": "Nội dung bài học thiếu nhất quán có thể để lại những khoảng trống kiến thức nghiêm trọng.",
+                    "family": "knowledge gaps (n.phr), learning gaps (n.phr)"
+                  },
+                  {
+                    "word": "guideline",
+                    "ipa": "/ˈɡaɪd.laɪn/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "hướng dẫn, nguyên tắc chỉ đạo",
+                    "example_en": "Schools should follow clear educational guidelines set by experts.",
+                    "example_vi": "Nhà trường nên tuân theo các hướng dẫn giáo dục rõ ràng do chuyên gia ban hành.",
+                    "family": "follow educational guidelines (v.phr)"
+                  },
+                  {
+                    "word": "insufficient",
+                    "ipa": "/ˌɪn.səˈfɪʃ.ənt/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "không đủ, thiếu",
+                    "example_en": "Essential topics may receive insufficient attention without a shared plan.",
+                    "example_vi": "Các chủ đề thiết yếu có thể không được chú trọng đầy đủ nếu thiếu kế hoạch chung.",
+                    "family": "sufficient (adj)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_r1",
+                    "name": "LÝ DO PHẢN ĐỐI 01: CHƯƠNG TRÌNH HỌC CHUẨN BẢO ĐẢM TÍNH NHẤT QUÁN",
+                    "icon": "📋",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "standard curriculum",
+                        "vi": "chương trình học chuẩn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A standard curriculum ensures consistency in education.",
+                        "example_vi": "Một chương trình học chuẩn bảo đảm tính nhất quán trong giáo dục."
+                      },
+                      {
+                        "en": "national curriculum",
+                        "vi": "chương trình giáo dục quốc gia",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A national curriculum sets clear goals for every grade.",
+                        "example_vi": "Chương trình giáo dục quốc gia đặt ra mục tiêu rõ ràng cho từng khối lớp."
+                      },
+                      {
+                        "en": "official curriculum",
+                        "vi": "chương trình học chính thức",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Schools rely on the official curriculum to organize exams fairly.",
+                        "example_vi": "Nhà trường dựa vào chương trình học chính thức để tổ chức thi cử công bằng."
+                      },
+                      {
+                        "en": "common curriculum",
+                        "vi": "chương trình học chung",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A common curriculum helps students transfer between schools smoothly.",
+                        "example_vi": "Chương trình học chung giúp học sinh chuyển trường thuận lợi."
+                      },
+                      {
+                        "en": "standardized lesson content",
+                        "vi": "nội dung bài học được chuẩn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Standardized lesson content ensures similar opportunities across regions.",
+                        "example_vi": "Nội dung bài học được chuẩn hóa đảm bảo cơ hội tương đồng giữa các vùng miền."
+                      },
+                      {
+                        "en": "educational standards",
+                        "vi": "các tiêu chuẩn giáo dục",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Shared guidelines help schools maintain high educational standards.",
+                        "example_vi": "Hướng dẫn chung giúp các trường duy trì tiêu chuẩn giáo dục cao."
+                      },
+                      {
+                        "en": "learning objectives",
+                        "vi": "mục tiêu học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A unified syllabus provides clear learning objectives for each level.",
+                        "example_vi": "Chương trình thống nhất cung cấp mục tiêu học tập rõ ràng cho từng cấp."
+                      },
+                      {
+                        "en": "essential knowledge",
+                        "vi": "kiến thức thiết yếu",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Every student should acquire essential knowledge in core subjects.",
+                        "example_vi": "Mọi học sinh cần nắm vững kiến thức thiết yếu ở các môn cốt lõi."
+                      },
+                      {
+                        "en": "basic knowledge",
+                        "vi": "kiến thức cơ bản",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Students in different schools can learn the same basic knowledge.",
+                        "example_vi": "Học sinh ở các trường khác nhau có thể học cùng một nền tảng kiến thức cơ bản."
+                      },
+                      {
+                        "en": "educational level",
+                        "vi": "cấp học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "National guidelines define clear targets for each educational level.",
+                        "example_vi": "Hướng dẫn quốc gia xác định rõ mục tiêu cho từng cấp học."
+                      },
+                      {
+                        "en": "educational consistency",
+                        "vi": "tính nhất quán trong giáo dục",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Centralized frameworks protect nationwide educational consistency.",
+                        "example_vi": "Khung chương trình tập trung bảo vệ tính nhất quán giáo dục trên cả nước."
+                      },
+                      {
+                        "en": "equal educational opportunities",
+                        "vi": "cơ hội giáo dục bình đẳng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Common textbooks help provide equal educational opportunities.",
+                        "example_vi": "Sách giáo khoa chung giúp mang lại cơ hội giáo dục bình đẳng."
+                      },
+                      {
+                        "en": "national examinations",
+                        "vi": "các kỳ thi quốc gia",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students need consistent skills to succeed in national examinations.",
+                        "example_vi": "Học sinh cần kỹ năng nhất quán để đạt kết quả tốt trong các kỳ thi quốc gia."
+                      },
+                      {
+                        "en": "examination preparation",
+                        "vi": "việc chuẩn bị cho kỳ thi",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "A clear syllabus supports effective examination preparation.",
+                        "example_vi": "Chương trình rõ ràng hỗ trợ hiệu quả việc chuẩn bị cho kỳ thi."
+                      },
+                      {
+                        "en": "teaching quality",
+                        "vi": "chất lượng giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Authorities can monitor teaching quality more fairly with shared goals.",
+                        "example_vi": "Cơ quan quản lý có thể giám sát chất lượng giảng dạy công bằng hơn nhờ mục tiêu chung."
+                      },
+                      {
+                        "en": "quality control",
+                        "vi": "kiểm soát chất lượng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Standard curricula play a key role in educational quality control.",
+                        "example_vi": "Chương trình chuẩn đóng vai trò then chốt trong việc kiểm soát chất lượng giáo dục."
+                      },
+                      {
+                        "en": "educational authorities",
+                        "vi": "cơ quan quản lý giáo dục",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Educational authorities update national programs with input from experts.",
+                        "example_vi": "Cơ quan quản lý giáo dục cập nhật chương trình quốc gia cùng các chuyên gia."
+                      },
+                      {
+                        "en": "academic standards",
+                        "vi": "tiêu chuẩn học thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Unified assessments help uphold strong academic standards.",
+                        "example_vi": "Đánh giá thống nhất giúp giữ vững các tiêu chuẩn học thuật cao."
+                      },
+                      {
+                        "en": "follow the curriculum",
+                        "vi": "tuân theo chương trình học",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers should follow the curriculum while adapting classroom methods.",
+                        "example_vi": "Giáo viên nên tuân theo chương trình học đồng thời linh hoạt phương pháp dạy."
+                      },
+                      {
+                        "en": "maintain consistency",
+                        "vi": "duy trì tính nhất quán",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Shared guidelines help schools maintain consistency nationwide.",
+                        "example_vi": "Hướng dẫn chung giúp các trường duy trì tính nhất quán trên toàn quốc."
+                      },
+                      {
+                        "en": "follow a national curriculum",
+                        "vi": "tuân theo chương trình giáo dục quốc gia",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Public schools follow a national curriculum to guarantee fairness.",
+                        "example_vi": "Trường công lập tuân theo chương trình giáo dục quốc gia để đảm bảo công bằng."
+                      },
+                      {
+                        "en": "provide consistent learning objectives",
+                        "vi": "cung cấp các mục tiêu học tập nhất quán",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Official frameworks provide consistent learning objectives for every class.",
+                        "example_vi": "Khung chính thức cung cấp mục tiêu học tập nhất quán cho mọi lớp học."
+                      },
+                      {
+                        "en": "maintain educational standards",
+                        "vi": "duy trì các tiêu chuẩn giáo dục",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Common rules help schools maintain educational standards.",
+                        "example_vi": "Quy định chung giúp nhà trường duy trì các tiêu chuẩn giáo dục."
+                      },
+                      {
+                        "en": "ensure equal learning opportunities",
+                        "vi": "bảo đảm cơ hội học tập bình đẳng",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Standardized syllabi ensure equal learning opportunities for all regions.",
+                        "example_vi": "Chương trình chuẩn hóa bảo đảm cơ hội học tập bình đẳng giữa các vùng miền."
+                      },
+                      {
+                        "en": "prepare students for national examinations",
+                        "vi": "chuẩn bị cho học sinh các kỳ thi quốc gia",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "A shared curriculum helps prepare students for national examinations.",
+                        "example_vi": "Chương trình chung giúp chuẩn bị cho học sinh tham gia các kỳ thi quốc gia."
+                      },
+                      {
+                        "en": "maintain consistency across schools",
+                        "vi": "duy trì tính nhất quán giữa các trường",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Clear standards maintain consistency across schools in big cities and rural areas.",
+                        "example_vi": "Tiêu chuẩn rõ ràng duy trì tính nhất quán giữa các trường ở thành thị và nông thôn."
+                      },
+                      {
+                        "en": "monitor teaching quality",
+                        "vi": "giám sát chất lượng giảng dạy",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Shared benchmarks allow inspectors to monitor teaching quality easily.",
+                        "example_vi": "Thước đo chung cho phép thanh tra giám sát chất lượng giảng dạy dễ dàng."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r2",
+                    "name": "LÝ DO PHẢN ĐỐI 02: THIẾU THỜI GIAN VÀ NGUỒN LỰC TỰ SOẠN TOÀN BỘ NỘI DUNG",
+                    "icon": "⏳",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "lesson preparation",
+                        "vi": "việc chuẩn bị bài học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Thorough lesson preparation already takes many hours each week.",
+                        "example_vi": "Việc chuẩn bị bài học kỹ lưỡng vốn đã tốn nhiều giờ mỗi tuần."
+                      },
+                      {
+                        "en": "lesson planning",
+                        "vi": "việc lập kế hoạch bài học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Official textbooks save teachers valuable time in lesson planning.",
+                        "example_vi": "Sách giáo khoa chính thức giúp giáo viên tiết kiệm thời gian quý giá khi soạn bài."
+                      },
+                      {
+                        "en": "lesson materials",
+                        "vi": "tài liệu bài học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Creating accurate lesson materials requires expert teamwork.",
+                        "example_vi": "Xây dựng tài liệu bài học chuẩn xác đòi hỏi sự phối hợp của nhiều chuyên gia."
+                      },
+                      {
+                        "en": "teaching materials",
+                        "vi": "tài liệu giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Some schools do not have enough modern teaching materials.",
+                        "example_vi": "Một số trường không có đủ tài liệu giảng dạy hiện đại."
+                      },
+                      {
+                        "en": "lesson development",
+                        "vi": "việc xây dựng bài học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Full lesson development demands specialized training and research.",
+                        "example_vi": "Xây dựng toàn bộ bài học đòi hỏi đào tạo chuyên sâu và nghiên cứu."
+                      },
+                      {
+                        "en": "professional effort",
+                        "vi": "nỗ lực chuyên môn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Designing reliable content takes considerable time and professional effort.",
+                        "example_vi": "Thiết kế nội dung đáng tin cậy đòi hỏi nhiều thời gian và nỗ lực chuyên môn."
+                      },
+                      {
+                        "en": "workload",
+                        "vi": "khối lượng công việc",
+                        "type": "n",
+                        "level": "B1, B2",
+                        "example_en": "Writing entire syllabi alone adds heavily to teachers' workload.",
+                        "example_vi": "Tự viết toàn bộ chương trình làm tăng nặng khối lượng công việc của giáo viên."
+                      },
+                      {
+                        "en": "heavy workload",
+                        "vi": "khối lượng công việc lớn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many teachers already struggle with a heavy workload every term.",
+                        "example_vi": "Nhiều giáo viên vốn đã vất vả với khối lượng công việc lớn mỗi học kỳ."
+                      },
+                      {
+                        "en": "administrative tasks",
+                        "vi": "công việc hành chính",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Teachers must handle attendance reports and other administrative tasks.",
+                        "example_vi": "Giáo viên phải xử lý báo cáo điểm danh và các công việc hành chính khác."
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Classroom management takes significant energy in large classes.",
+                        "example_vi": "Quản lý lớp học tốn nhiều năng lượng trong các lớp đông học sinh."
+                      },
+                      {
+                        "en": "lesson delivery",
+                        "vi": "việc triển khai bài giảng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Educators need time to focus on engaging lesson delivery.",
+                        "example_vi": "Giáo viên cần thời gian tập trung vào việc triển khai bài giảng sinh động."
+                      },
+                      {
+                        "en": "student assessment",
+                        "vi": "đánh giá học sinh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Ongoing student assessment requires careful grading and feedback.",
+                        "example_vi": "Đánh giá học sinh liên tục đòi hỏi chấm bài và nhận xét cẩn thận."
+                      },
+                      {
+                        "en": "marking tests",
+                        "vi": "chấm bài kiểm tra",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Teachers spend many evenings marking tests and homework.",
+                        "example_vi": "Giáo viên dành nhiều buổi tối để chấm bài kiểm tra và bài tập về nhà."
+                      },
+                      {
+                        "en": "teaching responsibilities",
+                        "vi": "trách nhiệm giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Educators already balance numerous daily teaching responsibilities.",
+                        "example_vi": "Giáo viên vốn đã phải cân bằng rất nhiều trách nhiệm giảng dạy hằng ngày."
+                      },
+                      {
+                        "en": "limited resources",
+                        "vi": "nguồn lực hạn chế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Rural schools often operate with very limited resources.",
+                        "example_vi": "Các trường nông thôn thường hoạt động với nguồn lực rất hạn chế."
+                      },
+                      {
+                        "en": "limited budget",
+                        "vi": "ngân sách hạn chế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A limited budget makes buying extra reference books difficult.",
+                        "example_vi": "Ngân sách hạn chế khiến việc mua thêm sách tham khảo trở nên khó khăn."
+                      },
+                      {
+                        "en": "educational technology",
+                        "vi": "công nghệ giáo dục",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Not every school can afford advanced educational technology.",
+                        "example_vi": "Không phải trường nào cũng đủ kinh phí trang bị công nghệ giáo dục tiên tiến."
+                      },
+                      {
+                        "en": "preparation time",
+                        "vi": "thời gian chuẩn bị",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Ready-made curricula greatly reduce teachers' preparation time.",
+                        "example_vi": "Chương trình soạn sẵn giúp giảm đáng kể thời gian chuẩn bị của giáo viên."
+                      },
+                      {
+                        "en": "direct student support",
+                        "vi": "sự hỗ trợ trực tiếp cho học sinh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Overwork leaves less time for direct student support after class.",
+                        "example_vi": "Làm việc quá sức khiến thời gian hỗ trợ trực tiếp học sinh sau giờ học bị giảm."
+                      },
+                      {
+                        "en": "time management",
+                        "vi": "quản lý thời gian",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Excessive material writing makes daily time management harder.",
+                        "example_vi": "Việc tự soạn quá nhiều tài liệu khiến quản lý thời gian hằng ngày khó khăn hơn."
+                      },
+                      {
+                        "en": "increase teachers' workload",
+                        "vi": "tăng khối lượng công việc của giáo viên",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Full content responsibility would sharply increase teachers' workload.",
+                        "example_vi": "Gánh toàn bộ trách nhiệm chọn nội dung sẽ làm tăng mạnh khối lượng công việc của giáo viên."
+                      },
+                      {
+                        "en": "spend considerable time preparing lessons",
+                        "vi": "dành nhiều thời gian chuẩn bị bài học",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers already spend considerable time preparing lessons every week.",
+                        "example_vi": "Giáo viên vốn đã dành nhiều thời gian chuẩn bị bài học mỗi tuần."
+                      },
+                      {
+                        "en": "develop lesson materials independently",
+                        "vi": "tự xây dựng tài liệu bài học",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Few educators can develop lesson materials independently for every grade.",
+                        "example_vi": "Ít giáo viên có thể tự xây dựng tài liệu bài học cho mọi khối lớp."
+                      },
+                      {
+                        "en": "deal with administrative tasks",
+                        "vi": "xử lý công việc hành chính",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "School staff also deal with administrative tasks and parent meetings.",
+                        "example_vi": "Giáo viên còn phải xử lý công việc hành chính và họp phụ huynh."
+                      },
+                      {
+                        "en": "face a heavy workload",
+                        "vi": "đối mặt với khối lượng công việc lớn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Without shared textbooks, teachers would face a heavy workload.",
+                        "example_vi": "Nếu không có sách giáo khoa chung, giáo viên sẽ đối mặt với khối lượng công việc lớn."
+                      },
+                      {
+                        "en": "have limited teaching resources",
+                        "vi": "có nguồn lực giảng dạy hạn chế",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many local schools still have limited teaching resources.",
+                        "example_vi": "Nhiều trường địa phương vẫn có nguồn lực giảng dạy hạn chế."
+                      },
+                      {
+                        "en": "reduce preparation time",
+                        "vi": "giảm thời gian chuẩn bị",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Standardized materials help reduce preparation time for busy teachers.",
+                        "example_vi": "Tài liệu chuẩn hóa giúp giảm thời gian chuẩn bị cho giáo viên bận rộn."
+                      },
+                      {
+                        "en": "provide direct support to students",
+                        "vi": "hỗ trợ trực tiếp cho học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Less paperwork lets teachers provide direct support to students.",
+                        "example_vi": "Ít việc giấy tờ hơn giúp giáo viên hỗ trợ trực tiếp cho học sinh."
+                      },
+                      {
+                        "en": "manage teaching responsibilities",
+                        "vi": "quản lý các trách nhiệm giảng dạy",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Official guides help teachers manage teaching responsibilities effectively.",
+                        "example_vi": "Tài liệu hướng dẫn chính thức giúp giáo viên quản lý hiệu quả các trách nhiệm giảng dạy."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r3",
+                    "name": "LÝ DO PHẢN ĐỐI 03: NỘI DUNG TỰ CHỌN CÓ THỂ KHÔNG ĐÁP ỨNG YÊU CẦU CHÍNH THỨC",
+                    "icon": "⚠️",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "official requirements",
+                        "vi": "các yêu cầu chính thức",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Self-selected lessons may not always meet official requirements.",
+                        "example_vi": "Bài học tự chọn có thể không phải lúc nào cũng đáp ứng các yêu cầu chính thức."
+                      },
+                      {
+                        "en": "educational requirements",
+                        "vi": "các yêu cầu giáo dục",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students must fulfill key educational requirements before graduation.",
+                        "example_vi": "Học sinh phải hoàn thành các yêu cầu giáo dục quan trọng trước khi tốt nghiệp."
+                      },
+                      {
+                        "en": "curriculum requirements",
+                        "vi": "yêu cầu của chương trình học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Teachers need guidance to satisfy national curriculum requirements.",
+                        "example_vi": "Giáo viên cần hướng dẫn để đáp ứng yêu cầu của chương trình học quốc gia."
+                      },
+                      {
+                        "en": "required knowledge",
+                        "vi": "kiến thức bắt buộc",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Skipping official units can leave out required knowledge.",
+                        "example_vi": "Bỏ qua các bài chính thức có thể làm thiếu hụt kiến thức bắt buộc."
+                      },
+                      {
+                        "en": "essential topics",
+                        "vi": "các chủ đề thiết yếu",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Every class needs to cover all essential topics before final exams.",
+                        "example_vi": "Mọi lớp học cần bao quát tất cả các chủ đề thiết yếu trước kỳ thi cuối kỳ."
+                      },
+                      {
+                        "en": "personal preferences",
+                        "vi": "sở thích cá nhân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Some teachers might choose topics based on personal preferences.",
+                        "example_vi": "Một số giáo viên có thể chọn chủ đề dựa trên sở thích cá nhân."
+                      },
+                      {
+                        "en": "teaching priorities",
+                        "vi": "những ưu tiên giảng dạy",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Different teaching priorities can create uneven progress across classes.",
+                        "example_vi": "Những ưu tiên giảng dạy khác nhau có thể tạo ra tiến độ không đồng đều giữa các lớp."
+                      },
+                      {
+                        "en": "curriculum coverage",
+                        "vi": "mức độ bao quát chương trình",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Schools must ensure consistent curriculum coverage across all grades.",
+                        "example_vi": "Nhà trường phải đảm bảo mức độ bao quát chương trình nhất quán ở mọi khối."
+                      },
+                      {
+                        "en": "knowledge gaps",
+                        "vi": "khoảng trống kiến thức",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Missing core topics can cause serious knowledge gaps later.",
+                        "example_vi": "Bỏ sót chủ đề cốt lõi có thể gây ra khoảng trống kiến thức nghiêm trọng sau này."
+                      },
+                      {
+                        "en": "learning gaps",
+                        "vi": "khoảng trống trong học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Unregulated lesson choices may widen learning gaps between students.",
+                        "example_vi": "Việc chọn bài không theo chuẩn có thể nới rộng khoảng trống học tập giữa học sinh."
+                      },
+                      {
+                        "en": "inconsistent lesson content",
+                        "vi": "nội dung bài học thiếu nhất quán",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Inconsistent lesson content makes fair school-wide testing difficult.",
+                        "example_vi": "Nội dung bài học thiếu nhất quán khiến việc kiểm tra công bằng toàn trường gặp khó."
+                      },
+                      {
+                        "en": "standardized examinations",
+                        "vi": "các kỳ thi chuẩn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students may struggle in standardized examinations without core knowledge.",
+                        "example_vi": "Học sinh có thể gặp khó trong các kỳ thi chuẩn hóa nếu thiếu kiến thức cốt lõi."
+                      },
+                      {
+                        "en": "examination requirements",
+                        "vi": "yêu cầu của kỳ thi",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Official textbooks are designed closely around examination requirements.",
+                        "example_vi": "Sách giáo khoa chính thức được thiết kế bám sát yêu cầu của kỳ thi."
+                      },
+                      {
+                        "en": "academic requirements",
+                        "vi": "yêu cầu học thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Learners need structured study to meet university academic requirements.",
+                        "example_vi": "Người học cần lộ trình bài bản để đáp ứng yêu cầu học thuật đại học."
+                      },
+                      {
+                        "en": "educational outcomes",
+                        "vi": "kết quả giáo dục",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Uneven content can negatively affect overall educational outcomes.",
+                        "example_vi": "Nội dung không đồng đều có thể ảnh hưởng xấu đến kết quả giáo dục chung."
+                      },
+                      {
+                        "en": "meet official standards",
+                        "vi": "đáp ứng tiêu chuẩn chính thức",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Cooperation with schools ensures lessons meet official standards.",
+                        "example_vi": "Phối hợp với nhà trường đảm bảo bài học đáp ứng tiêu chuẩn chính thức."
+                      },
+                      {
+                        "en": "cover essential content",
+                        "vi": "bao quát nội dung thiết yếu",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "A shared syllabus helps every teacher cover essential content on time.",
+                        "example_vi": "Chương trình chung giúp mọi giáo viên bao quát nội dung thiết yếu đúng tiến độ."
+                      },
+                      {
+                        "en": "follow educational guidelines",
+                        "vi": "tuân theo hướng dẫn giáo dục",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers should follow educational guidelines set by the ministry.",
+                        "example_vi": "Giáo viên nên tuân theo các hướng dẫn giáo dục do bộ ban hành."
+                      },
+                      {
+                        "en": "fall behind academically",
+                        "vi": "tụt hậu trong học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Students missing basic lessons may quickly fall behind academically.",
+                        "example_vi": "Học sinh bỏ lỡ bài cơ bản có thể nhanh chóng tụt hậu trong học tập."
+                      },
+                      {
+                        "en": "prepare for examinations",
+                        "vi": "chuẩn bị cho các kỳ thi",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Consistent lessons help students prepare for examinations with confidence.",
+                        "example_vi": "Bài học nhất quán giúp học sinh tự tin chuẩn bị cho các kỳ thi."
+                      },
+                      {
+                        "en": "meet official curriculum requirements",
+                        "vi": "đáp ứng yêu cầu của chương trình học chính thức",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "All lesson plans should meet official curriculum requirements.",
+                        "example_vi": "Mọi giáo án cần đáp ứng yêu cầu của chương trình học chính thức."
+                      },
+                      {
+                        "en": "cover all essential topics",
+                        "vi": "bao quát tất cả các chủ đề thiết yếu",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Structured curricula ensure classes cover all essential topics.",
+                        "example_vi": "Chương trình có cấu trúc đảm bảo các lớp bao quát mọi chủ đề thiết yếu."
+                      },
+                      {
+                        "en": "leave gaps in students' knowledge",
+                        "vi": "tạo ra khoảng trống trong kiến thức của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Choosing topics freely may leave gaps in students' knowledge.",
+                        "example_vi": "Tự do chọn chủ đề có thể tạo ra khoảng trống trong kiến thức của học sinh."
+                      },
+                      {
+                        "en": "fail to meet learning objectives",
+                        "vi": "không đáp ứng mục tiêu học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Unplanned materials can easily fail to meet learning objectives.",
+                        "example_vi": "Tài liệu thiếu định hướng dễ không đáp ứng mục tiêu học tập."
+                      },
+                      {
+                        "en": "prepare students for standardized examinations",
+                        "vi": "chuẩn bị cho học sinh các kỳ thi chuẩn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "National guidelines prepare students for standardized examinations fairly.",
+                        "example_vi": "Hướng dẫn quốc gia chuẩn bị công bằng cho học sinh tham gia các kỳ thi chuẩn hóa."
+                      },
+                      {
+                        "en": "maintain consistent lesson content",
+                        "vi": "duy trì nội dung bài học nhất quán",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Working with schools helps teachers maintain consistent lesson content.",
+                        "example_vi": "Phối hợp với nhà trường giúp giáo viên duy trì nội dung bài học nhất quán."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has become a common topic of discussion. From my perspective, I disagree with giving teachers full responsibility for choosing all lesson content, because they need to follow an official curriculum and cooperate with schools. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>a standard curriculum ensures consistency in education</em>.</strong> First, students in different schools can learn the same basic knowledge across the country. In addition, they can prepare for important examinations much more effectively. As a result, schools can maintain similar educational standards for every learner.\n\n<strong>Another important reason is that <em>teachers may lack sufficient time and resources to develop all lesson content independently</em>.</strong> In fact, preparing accurate lesson materials takes a great deal of time every week. Moreover, teachers already have many other responsibilities, such as marking tests and managing classes, while some schools do not have enough teaching resources. Therefore, expecting teachers to build all content alone creates heavy pressure.\n\n<strong>A further reason supporting my viewpoint is that <em>some lesson content may not meet official educational requirements</em>.</strong> This is because some teachers may choose topics outside the official curriculum. Furthermore, students may miss important core knowledge and skills during the school year. Consequently, they may face serious difficulties when taking standardized examinations.\n\nIn conclusion, I strongly disagree with the idea that <strong>teachers should have full responsibility for choosing lesson content</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that teachers follow national guidelines and work closely with schools.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi không đồng ý việc giao toàn quyền lựa chọn toàn bộ nội dung bài học cho giáo viên, bởi họ cần tuân theo chương trình chính thức và phối hợp với nhà trường. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>một chương trình học chuẩn bảo đảm tính nhất quán trong giáo dục</em>.</strong> Trước hết, học sinh ở các trường khác nhau có thể học cùng một nền tảng kiến thức cơ bản trên cả nước. Ngoài ra, các em có thể chuẩn bị cho những kỳ thi quan trọng hiệu quả hơn nhiều. Kết quả là các trường có thể duy trì những tiêu chuẩn giáo dục tương đồng cho mọi người học.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên có thể thiếu đủ thời gian và nguồn lực để tự xây dựng toàn bộ nội dung bài học</em>.</strong> Trên thực tế, việc chuẩn bị tài liệu bài học chuẩn xác tốn rất nhiều thời gian mỗi tuần. Hơn nữa, giáo viên vốn đã có nhiều trách nhiệm khác như chấm bài kiểm tra và quản lý lớp học, trong khi một số trường không có đủ tài nguyên giảng dạy. Vì vậy, đòi hỏi giáo viên tự xây dựng toàn bộ nội dung sẽ tạo ra áp lực nặng nề.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>một số nội dung bài học tự chọn có thể không đáp ứng các yêu cầu giáo dục chính thức</em>.</strong> Điều này là bởi một số giáo viên có thể chọn chủ đề nằm ngoài chương trình học chính thức. Bên cạnh đó, học sinh có thể bỏ lỡ những kiến thức và kỹ năng cốt lõi quan trọng trong năm học. Do đó, các em có thể gặp khó khăn nghiêm trọng khi tham gia các kỳ thi chuẩn hóa.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>giáo viên nên có toàn quyền quyết định nội dung bài học</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là giáo viên cần tuân theo hướng dẫn quốc gia và phối hợp chặt chẽ với nhà trường.",
+              "sample_b2": "Nowadays, the idea that <strong>teachers should be responsible for choosing lesson content</strong> has sparked considerable debate in education. From my perspective, I disagree with giving teachers full control over lesson content, as they should work within an official curriculum and cooperate with schools rather than deciding everything independently. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>a standard curriculum ensures consistency in education</em>.</strong> A national curriculum provides clear learning objectives and essential knowledge for students at each educational level. Standardized lesson content also helps students in different schools receive equal educational opportunities regardless of location. In addition, a common curriculum allows students to prepare for national examinations with consistent knowledge and skills. Educational authorities can also monitor teaching quality far more easily when schools follow shared learning standards.\n\n<strong>Secondly, <em>teachers may lack sufficient time and resources to develop all lesson content independently</em>.</strong> Designing suitable lesson content requires considerable time, research, and professional effort. In reality, teachers already manage heavy daily responsibilities, including lesson delivery, student assessment, classroom management, and administrative tasks. Moreover, many schools face limited budgets, educational technology, and teaching materials. Excessive preparation work can therefore increase teachers’ workload and sharply reduce the time available for direct student support.\n\n<strong>Finally, <em>some teacher-selected lesson content may not meet official educational requirements</em>.</strong> Without clear shared guidelines, some teachers may choose materials based on personal preferences rather than official learning objectives. As a result, essential topics and required knowledge may receive insufficient attention during the school year. Differences in lesson content can create serious knowledge gaps across classes, leaving students less prepared for standardized examinations and future academic requirements.\n\nIn conclusion, I strongly disagree with the idea that <strong>teachers alone should be fully responsible for choosing lesson content</strong>. Ensuring educational consistency, preventing excessive teacher workloads, and meeting official examination standards all require a shared national curriculum. Therefore, teachers should adapt classroom methods creatively while still following official curriculum guidelines.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>giáo viên nên chịu trách nhiệm lựa chọn nội dung bài học</strong> đã làm dấy lên nhiều tranh luận đáng chú ý trong giáo dục. Theo quan điểm của tôi, tôi không đồng ý việc trao toàn quyền kiểm soát nội dung bài học cho giáo viên, vì họ nên giảng dạy trong khuôn khổ chương trình chính thức và phối hợp cùng nhà trường thay vì tự quyết định mọi thứ. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>một chương trình học chuẩn bảo đảm tính nhất quán trong giáo dục</em>.</strong> Chương trình giáo dục quốc gia cung cấp mục tiêu học tập rõ ràng và kiến thức thiết yếu cho học sinh ở từng cấp học. Nội dung bài học được chuẩn hóa cũng giúp học sinh ở các trường khác nhau nhận được cơ hội giáo dục bình đẳng bất kể địa phương. Ngoài ra, chương trình chung cho phép học sinh chuẩn bị cho các kỳ thi quốc gia với kiến thức và kỹ năng nhất quán. Các cơ quan quản lý giáo dục cũng có thể giám sát chất lượng giảng dạy dễ dàng hơn nhiều khi các trường tuân theo tiêu chuẩn học tập chung.\n\n<strong>Thứ hai, <em>giáo viên có thể không có đủ thời gian và nguồn lực để tự xây dựng toàn bộ nội dung bài học</em>.</strong> Thiết kế nội dung bài học phù hợp đòi hỏi rất nhiều thời gian, nghiên cứu và nỗ lực chuyên môn. Trên thực tế, giáo viên vốn đã phải gánh vác khối lượng trách nhiệm hằng ngày lớn như triển khai bài giảng, đánh giá học sinh, quản lý lớp học và công việc hành chính. Hơn nữa, nhiều trường học còn hạn chế về ngân sách, công nghệ giáo dục và tài liệu giảng dạy. Công việc chuẩn bị quá mức do đó có thể làm tăng khối lượng công việc của giáo viên và thu hẹp thời gian hỗ trợ trực tiếp cho học sinh.\n\n<strong>Cuối cùng, <em>một số nội dung bài học do giáo viên tự chọn có thể không đáp ứng các yêu cầu giáo dục chính thức</em>.</strong> Nếu thiếu hướng dẫn chung rõ ràng, một số giáo viên có thể chọn tài liệu theo sở thích cá nhân thay vì mục tiêu học tập chính thức. Hệ quả là các chủ đề thiết yếu và kiến thức bắt buộc có thể không được chú trọng đầy đủ trong năm học. Sự chênh lệch nội dung bài học có thể tạo ra khoảng trống kiến thức nghiêm trọng giữa các lớp, khiến học sinh chuẩn bị kém hơn cho các kỳ thi chuẩn hóa và yêu cầu học thuật tương lai.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>một mình giáo viên nên chịu toàn bộ trách nhiệm chọn nội dung bài học</strong>. Bảo đảm tính nhất quán giáo dục, tránh quá tải cho giáo viên và đáp ứng yêu cầu thi cử chính thức đều đòi hỏi một chương trình quốc gia chung. Vì vậy, giáo viên nên sáng tạo trong phương pháp giảng dạy nhưng vẫn tuân thủ khung chương trình chính thức.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Trao quyền chủ động chuyên môn cho giáo viên trong xây dựng kế hoạch bài dạy",
+                    "summary": "Phân tích lợi ích của việc giáo viên linh hoạt chọn ngữ liệu, hoạt động phù hợp với năng lực học sinh và bối cảnh địa phương trên nền tảng chương trình chuẩn.",
+                    "url": "https://giaoducthoidai.vn/"
+                  },
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Cân bằng giữa khung chương trình quốc gia và sự sáng tạo của giáo viên",
+                    "summary": "Bàn về vai trò của chuẩn kiến thức kỹ năng chung trong đảm bảo công bằng thi cử, đồng thời giảm tải áp lực soạn giáo án cho giáo viên.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "OECD Education",
+                    "title": "Teacher Autonomy and Curriculum Flexibility in Modern Schools",
+                    "summary": "Examines how balancing teacher autonomy in choosing lesson content with national curriculum standards improves student engagement while safeguarding educational consistency.",
+                    "url": "https://www.oecd.org/education/"
+                  },
+                  {
+                    "source": "UNESCO Education",
+                    "title": "Curriculum Design, Teaching Quality, and Supporting Teachers",
+                    "summary": "Highlights the importance of clear national learning objectives alongside flexible classroom adaptation and manageable teacher workloads.",
+                    "url": "https://www.unesco.org/en/education"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 18,
