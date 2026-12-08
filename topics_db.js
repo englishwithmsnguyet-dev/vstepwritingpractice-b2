@@ -258720,879 +258720,160 @@ const ESSAY_DATA = [
         "title_vi": "Vấn đề ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ.",
         "paraphrases": [
           {
-            "en": "Resolving atmospheric pollution lies solely within governmental capacity",
-            "vi": "Giải quyết ô nhiễm không khí chỉ nằm trong năng lực của chính phủ"
+            "en": "Only governments can solve air pollution.",
+            "vi": "Chỉ có chính phủ mới có thể giải quyết vấn đề ô nhiễm không khí."
           },
           {
-            "en": "Tackling air quality degradation requires joint societal efforts beyond state action",
-            "vi": "Xử lý suy giảm chất lượng không khí đòi hỏi nỗ lực chung của xã hội vượt ngoài hành động của nhà nước"
+            "en": "Only governments have the authority to effectively address air pollution.",
+            "vi": "Chỉ chính phủ mới có thẩm quyền giải quyết ô nhiễm không khí một cách hiệu quả."
           },
           {
-            "en": "Environmental remediation cannot be achieved exclusively by state authorities",
-            "vi": "Khắc phục môi trường không thể đạt được độc quyền bởi các nhà chức trách nhà nước"
+            "en": "Air pollution can be effectively reduced only through government action.",
+            "vi": "Ô nhiễm không khí chỉ có thể được giảm thiểu hiệu quả thông qua hành động của chính phủ."
           },
           {
-            "en": "Combating airborne pollutants necessitates individual and corporate responsibility",
-            "vi": "Chống lại các chất gây ô nhiễm không khí đòi hỏi trách nhiệm của cá nhân và doanh nghiệp"
+            "en": "creating strict emission standards, investing in clean energy, and coordinating national action plans",
+            "vi": "ban hành tiêu chuẩn khí thải nghiêm ngặt, đầu tư vào năng lượng sạch và điều phối kế hoạch hành động quốc gia"
+          },
+          {
+            "en": "changing individual daily habits to save electricity and use environmentally friendly transport",
+            "vi": "thay đổi thói quen hằng ngày của cá nhân để tiết kiệm điện và dùng phương tiện thân thiện môi trường"
+          },
+          {
+            "en": "encouraging businesses to treat industrial emissions and adopt renewable energy",
+            "vi": "khuyến khích doanh nghiệp xử lý khí thải công nghiệp và sử dụng năng lượng tái tạo"
+          },
+          {
+            "en": "raising public awareness and promoting community participation alongside government policies",
+            "vi": "nâng cao nhận thức cộng đồng và thúc đẩy sự tham gia của người dân bên cạnh chính sách chính phủ"
           }
         ],
         "context": "Air pollution has become one of the most serious environmental challenges facing many countries. Emissions from vehicles, factories, power plants, and other human activities have significantly reduced air quality and affected public health. While governments play an important role in creating environmental policies and regulations, some people believe that air pollution can only be solved by governments.",
         "prompt": "Do you agree or disagree with the view that air pollution can only be solved by governments? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "VnExpress",
-                "title": "Ô nhiễm không khí tại các đô thị lớn và trách nhiệm của cộng đồng",
-                "summary": "Phân tích nguồn phát thải từ hàng triệu xe máy và hoạt động xây dựng, kêu gọi người dân thay đổi thói quen di chuyển xanh.",
-                "url": "https://vnexpress.net/o-nhiem-khong-khi-tai-cac-do-thi-lon-4356789.html"
-              },
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Không thể chỉ trông chờ vào chính quyền để có bầu không khí sạch",
-                "summary": "Ý thức tiết kiệm điện, phân loại rác và sử dụng phương tiện công cộng của mỗi người dân là nhân tố cốt lõi cải thiện chất lượng không khí.",
-                "url": "https://tuoitre.vn/khong-the-chi-trong-cho-vao-chinh-quyen-20230615103456789.htm"
-              },
-              {
-                "source": "Báo Dân Trí",
-                "title": "Doanh nghiệp chuyển đổi xanh vì mục tiêu giảm phát thải ròng",
-                "summary": "Các tập đoàn sản xuất đầu tư hàng triệu USD vào công nghệ lọc khí thải công nghiệp và năng lượng tái tạo nhằm giảm thiểu ô nhiễm.",
-                "url": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-chuyen-doi-xanh-20230819142345678.htm"
-              }
-            ],
-            "en": [
-              {
-                "source": "United Nations Environment Programme",
-                "title": "Air Pollution: A Global Crisis Requiring Collective Action",
-                "summary": "UNEP assessment emphasizing that legislation alone fails without community behavioral changes and private sector clean tech investments.",
-                "url": "https://www.unep.org/interactive/air-pollution-action/"
-              },
-              {
-                "source": "World Health Organization",
-                "title": "Ambient Air Quality Guidelines and Citizen Engagement",
-                "summary": "WHO guidelines highlighting the indispensable role of individual green transport choices in reducing lethal fine particulate matter.",
-                "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health"
-              },
-              {
-                "source": "The Guardian",
-                "title": "Why Clean Air Is Everyone’s Responsibility, Not Just the State’s",
-                "summary": "Investigative report showing how grassroots cycling initiatives and corporate emission cuts drive faster environmental recovery than policy alone.",
-                "url": "https://www.theguardian.com/environment/2023/may/10/clean-air-citizen-action-government-policy"
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Air Pollution and Collective Responsibility (Ô nhiễm không khí và Trách nhiệm cộng đồng)",
-            "overview": "Từ vựng học thuật VSTEP về chính sách môi trường, giảm thiểu phát thải carbon và trách nhiệm liên đới của công dân và doanh nghiệp.",
-            "single_words": [
-              {
-                "word": "remediation",
-                "ipa": "/rɪˌmiː.diˈeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự khắc phục, xử lý ô nhiễm",
-                "example_en": "Environmental remediation requires substantial investments.",
-                "example_vi": "Khắc phục môi trường đòi hỏi những khoản đầu tư đáng kể.",
-                "family": "remedy (v/n)"
-              },
-              {
-                "word": "legislation",
-                "ipa": "/ˌledʒ.ɪˈsleɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "pháp luật, đạo luật",
-                "example_en": "Governments can pass legislation to limit industrial emissions.",
-                "example_vi": "Chính phủ có thể ban hành luật để giới hạn khí thải công nghiệp.",
-                "family": "legislative (adj), legislate (v)"
-              },
-              {
-                "word": "particulate",
-                "ipa": "/pɑːˈtɪk.jʊ.lət/",
-                "pos": "adj/noun",
-                "level": "B2",
-                "vi": "hạt bụi mịn",
-                "example_en": "Fine particulate matter poses grave respiratory dangers.",
-                "example_vi": "Bụi mịn đặt ra những mối nguy hiểm nghiêm trọng cho đường hô hấp.",
-                "family": ""
-              },
-              {
-                "word": "collective",
-                "ipa": "/kəˈlek.tɪv/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "mang tính tập thể, chung",
-                "example_en": "Combating smog demands collective civic participation.",
-                "example_vi": "Chống khói bụi đòi hỏi sự tham gia tập thể của người dân.",
-                "family": "collectively (adv)"
-              },
-              {
-                "word": "corporate",
-                "ipa": "/ˈkɔː.pər.ət/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "thuộc doanh nghiệp, công ty",
-                "example_en": "Corporate polluters must adopt green manufacturing protocols.",
-                "example_vi": "Các doanh nghiệp gây ô nhiễm phải áp dụng quy trình sản xuất xanh.",
-                "family": "corporation (n)"
-              },
-              {
-                "word": "combustion",
-                "ipa": "/kəmˈbʌs.tʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự đốt cháy nhiên liệu",
-                "example_en": "The combustion of fossil fuels discharges lethal carbon gases.",
-                "example_vi": "Việc đốt nhiên liệu hóa thạch thải ra các loại khí carbon chết người.",
-                "family": "combustible (adj)"
-              },
-              {
-                "word": "enforce",
-                "ipa": "/ɪnˈfɔːs/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "thực thi, cưỡng chế thi hành",
-                "example_en": "Authorities must enforce stringent environmental standards.",
-                "example_vi": "Chính quyền phải thực thi các tiêu chuẩn môi trường nghiêm ngặt.",
-                "family": "enforcement (n)"
-              },
-              {
-                "word": "subsidize",
-                "ipa": "/ˈsʌb.sɪ.daɪz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "trợ giá, trợ cấp",
-                "example_en": "Ministers subsidize electric vehicle adoption.",
-                "example_vi": "Các bộ trưởng trợ giá việc sử dụng xe điện.",
-                "family": "subsidy (n)"
-              },
-              {
-                "word": "grassroots",
-                "ipa": "/ˈɡrɑːs.ruːts/",
-                "pos": "adj/noun",
-                "level": "B2",
-                "vi": "từ cơ sở, từ cấp quần chúng",
-                "example_en": "Grassroots environmental initiatives inspire thousands of residents.",
-                "example_vi": "Các sáng kiến môi trường từ cơ sở truyền cảm hứng cho hàng ngàn người dân.",
-                "family": ""
-              },
-              {
-                "word": "indispensable",
-                "ipa": "/ˌɪn.dɪˈspen.sə.bəl/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "không thể thiếu được",
-                "example_en": "Citizen cooperation is indispensable to city-wide clean air.",
-                "example_vi": "Sự hợp tác của người dân là điều không thể thiếu để có không khí sạch toàn thành phố.",
-                "family": ""
-              },
-              {
-                "word": "sustainable",
-                "ipa": "/səˈsteɪ.nə.bəl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "bền vững",
-                "example_en": "Sustainable transit habits reduce urban smog significantly.",
-                "example_vi": "Thói quen đi lại bền vững làm giảm đáng kể khói bụi đô thị.",
-                "family": "sustainability (n)"
-              },
-              {
-                "word": "hazardous",
-                "ipa": "/ˈhæz.ə.dəs/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "nguy hiểm, độc hại",
-                "example_en": "Factory chimneys release hazardous chemical vapours daily.",
-                "example_vi": "Ống khói nhà máy thải ra hơi hóa chất độc hại mỗi ngày.",
-                "family": "hazard (n)"
-              },
-              {
-                "word": "incentive",
-                "ipa": "/ɪnˈsen.tɪv/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "động lực, chính sách khuyến khích",
-                "example_en": "Financial incentives motivate homeowners to install solar roofs.",
-                "example_vi": "Các khuyến khích tài chính thúc đẩy chủ nhà lắp đặt mái nhà năng lượng mặt trời.",
-                "family": ""
-              },
-              {
-                "word": "conserve",
-                "ipa": "/kənˈsɜːv/",
-                "pos": "verb",
-                "level": "B1, B2",
-                "vi": "tiết kiệm, bảo tồn",
-                "example_en": "Conserving electrical energy lowers coal-plant emissions.",
-                "example_vi": "Tiết kiệm năng lượng điện làm giảm phát thải từ các nhà máy điện than.",
-                "family": "conservation (n)"
-              },
-              {
-                "word": "pollutant",
-                "ipa": "/pəˈluː.tənt/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "chất gây ô nhiễm",
-                "example_en": "Vehicle exhausts discharge airborne pollutants into city streets.",
-                "example_vi": "Ống xả xe cộ thải các chất gây ô nhiễm không khí vào đường phố.",
-                "family": "pollute (v), pollution (n)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Trách nhiệm Cá nhân & Lối sống Xanh",
-                "icon": "🚲",
-                "badge": "Individual Action",
-                "items": [
-                  {
-                    "en": "adopt eco-friendly commuting habits",
-                    "vi": "áp dụng thói quen đi lại thân thiện môi trường",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Citizens should adopt eco-friendly commuting habits such as cycling.",
-                    "example_vi": "Người dân nên áp dụng thói quen đi lại xanh như đi xe đạp."
-                  },
-                  {
-                    "en": "reduce personal carbon footprint",
-                    "vi": "giảm thiểu dấu chân carbon cá nhân",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Conserving electricity helps reduce personal carbon footprints.",
-                    "example_vi": "Tiết kiệm điện giúp giảm thiểu dấu chân carbon cá nhân."
-                  },
-                  {
-                    "en": "switch to public transportation",
-                    "vi": "chuyển sang sử dụng phương tiện công cộng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Commuters should switch to public transportation to ease urban smog.",
-                    "example_vi": "Người đi làm nên chuyển sang xe buýt để giảm khói bụi đô thị."
-                  },
-                  {
-                    "en": "raise community environmental awareness",
-                    "vi": "nâng cao nhận thức môi trường cộng đồng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Schools help raise community environmental awareness effectively.",
-                    "example_vi": "Trường học giúp nâng cao nhận thức môi trường của cộng đồng hiệu quả."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Trách nhiệm Doanh nghiệp & Chính sách Nhà nước",
-                "icon": "🏭",
-                "badge": "Corporate & State",
-                "items": [
-                  {
-                    "en": "install industrial emission filters",
-                    "vi": "lắp đặt hệ thống lọc khí thải công nghiệp",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Factories must install industrial emission filters before venting gas.",
-                    "example_vi": "Các nhà máy phải lắp đặt hệ thống lọc khí thải trước khi xả khí."
-                  },
-                  {
-                    "en": "invest in renewable energy technologies",
-                    "vi": "đầu tư vào công nghệ năng lượng tái tạo",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Corporations must invest in renewable energy technologies.",
-                    "example_vi": "Các tập đoàn phải đầu tư vào các công nghệ năng lượng tái tạo."
-                  },
-                  {
-                    "en": "enforce strict environmental regulations",
-                    "vi": "thực thi các quy định môi trường nghiêm ngặt",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Authorities must enforce strict environmental regulations on polluters.",
-                    "example_vi": "Nhà chức trách phải thực thi các quy định môi trường nghiêm ngặt đối với bên gây ô nhiễm."
-                  },
-                  {
-                    "en": "shift toward sustainable manufacturing",
-                    "vi": "chuyển đổi hướng tới sản xuất bền vững",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Enterprises should shift toward sustainable manufacturing processes.",
-                    "example_vi": "Doanh nghiệp nên chuyển đổi sang các quy trình sản xuất bền vững."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: SỨC MẠNH TỪ Ý THỨC VÀ LỰA CHỌN CỦA TỪNG CÁ NHÂN",
-                "collocations": [
-                  {
-                    "en": "individual consumer choices",
-                    "vi": "lựa chọn tiêu dùng cá nhân"
-                  },
-                  {
-                    "en": "daily behavioral habits",
-                    "vi": "thói quen hành vi hàng ngày"
-                  },
-                  {
-                    "en": "exert a direct impact on",
-                    "vi": "tạo ra tác động trực tiếp lên"
-                  },
-                  {
-                    "en": "mitigate routine carbon emissions",
-                    "vi": "cắt giảm khí thải carbon thường nhật"
-                  },
-                  {
-                    "en": "stringent government statutes",
-                    "vi": "các quy chế / đạo luật chính phủ nghiêm khắc"
-                  },
-                  {
-                    "en": "atmospheric quality",
-                    "vi": "chất lượng khí quyển"
-                  },
-                  {
-                    "en": "persist with private combustion",
-                    "vi": "tiếp tục đốt nhiên liệu xe cá nhân"
-                  },
-                  {
-                    "en": "ride public transit",
-                    "vi": "sử dụng phương tiện công cộng"
-                  },
-                  {
-                    "en": "conserve electricity",
-                    "vi": "tiết kiệm điện năng"
-                  },
-                  {
-                    "en": "aggregate carbon outputs",
-                    "vi": "tổng lượng phát thải carbon"
-                  },
-                  {
-                    "en": "environmental stewardship",
-                    "vi": "tinh thần trách nhiệm với môi trường"
-                  },
-                  {
-                    "en": "irreplaceable cornerstone",
-                    "vi": "viên đá tảng không thể thay thế"
-                  },
-                  {
-                    "en": "ecological renewal",
-                    "vi": "sự tái tạo sinh thái"
-                  }
-                ],
-                "point_vi": "Hành vi tiêu dùng và thói quen sinh hoạt của người dân đóng vai trò trực tiếp trong việc giảm lượng phát thải hàng ngày.",
-                "point_en": "Individual consumer choices and daily behavioral habits exert a direct impact on mitigating routine carbon emissions.",
-                "evidence_vi": "Dù chính phủ có ban hành luật nghiêm khắc đến đâu, chất lượng không khí không thể cải thiện nếu người dân vẫn xả rác và đi xe máy riêng. Việc chủ động đi xe đạp, dùng phương tiện công cộng và tiết kiệm điện của hàng triệu công dân sẽ tạo ra sự thay đổi vĩ đại. Ý thức tự giác của mỗi người là chìa khóa then chốt cho một bầu trời trong lành.",
-                "evidence_en": "Regardless of stringent government statutes, atmospheric quality cannot recover if citizens persist with private vehicle combustion and open burning. When millions willingly walk, ride public transit, and conserve electricity, aggregate carbon outputs drop drastically. Individual environmental stewardship represents an irreplaceable cornerstone of ecological renewal.",
+                "title": "LÝ DO ĐỒNG Ý 01: CHÍNH PHỦ CÓ QUYỀN BAN HÀNH VÀ THỰC THI LUẬT MÔI TRƯỜNG",
+                "point_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường.",
+                "point_en": "Governments have the power to create and enforce environmental laws.",
                 "point_collocations": [
                   {
-                    "en": "individual consumer choices",
-                    "vi": "lựa chọn tiêu dùng cá nhân"
+                    "en": "environmental laws",
+                    "vi": "luật bảo vệ môi trường"
                   },
                   {
-                    "en": "daily behavioral habits",
-                    "vi": "thói quen hành vi hàng ngày"
-                  },
-                  {
-                    "en": "exert a direct impact on",
-                    "vi": "tạo ra tác động trực tiếp lên"
-                  },
-                  {
-                    "en": "mitigate routine carbon emissions",
-                    "vi": "cắt giảm khí thải carbon thường nhật"
+                    "en": "make laws",
+                    "vi": "ban hành luật"
                   }
                 ],
+                "evidence_vi": "Chính phủ có thể ban hành luật để kiểm soát lượng khí thải từ các nhà máy. Họ có thể xử phạt những công ty gây ô nhiễm môi trường. Những quy định này giúp các doanh nghiệp có trách nhiệm hơn với môi trường.",
+                "evidence_en": "Governments can make laws to control emissions from factories. They can punish companies that cause environmental pollution. These regulations make businesses more responsible for the environment.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "stringent government statutes",
-                      "vi": "các quy chế / đạo luật chính phủ nghiêm khắc"
+                      "en": "make laws",
+                      "vi": "ban hành luật"
                     },
                     {
-                      "en": "atmospheric quality",
-                      "vi": "chất lượng khí quyển"
-                    },
-                    {
-                      "en": "persist with private combustion",
-                      "vi": "tiếp tục đốt nhiên liệu xe cá nhân"
+                      "en": "control emissions",
+                      "vi": "kiểm soát khí thải"
                     }
                   ],
                   [
                     {
-                      "en": "ride public transit",
-                      "vi": "sử dụng phương tiện công cộng"
-                    },
-                    {
-                      "en": "conserve electricity",
-                      "vi": "tiết kiệm điện năng"
-                    },
-                    {
-                      "en": "aggregate carbon outputs",
-                      "vi": "tổng lượng phát thải carbon"
+                      "en": "punish companies",
+                      "vi": "xử phạt các công ty"
                     }
                   ],
                   [
                     {
-                      "en": "environmental stewardship",
-                      "vi": "tinh thần trách nhiệm với môi trường"
-                    },
-                    {
-                      "en": "irreplaceable cornerstone",
-                      "vi": "viên đá tảng không thể thay thế"
-                    },
-                    {
-                      "en": "ecological renewal",
-                      "vi": "sự tái tạo sinh thái"
+                      "en": "environmental regulations",
+                      "vi": "quy định về môi trường"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: TRÁCH NHIỆM VÀ SỰ ĐỔI MỚI CỦA CÁC TẬP ĐOÀN CÔNG NGHIỆP",
-                "collocations": [
-                  {
-                    "en": "private industrial enterprises",
-                    "vi": "các doanh nghiệp công nghiệp tư nhân"
-                  },
-                  {
-                    "en": "capital resources",
-                    "vi": "nguồn lực tài chính / vốn"
-                  },
-                  {
-                    "en": "decarbonize manufacturing processes",
-                    "vi": "khử carbon trong quy trình sản xuất"
-                  },
-                  {
-                    "en": "commercial sector",
-                    "vi": "khu vực thương mại / tư nhân"
-                  },
-                  {
-                    "en": "photovoltaic panels",
-                    "vi": "tấm pin năng lượng mặt trời"
-                  },
-                  {
-                    "en": "filtration systems",
-                    "vi": "hệ thống màng lọc"
-                  },
-                  {
-                    "en": "voluntary net-zero commitments",
-                    "vi": "cam kết phát thải ròng bằng 0 tự nguyện"
-                  },
-                  {
-                    "en": "industrial effluents",
-                    "vi": "chất thải công nghiệp"
-                  },
-                  {
-                    "en": "bureaucratic compulsion",
-                    "vi": "sự ép buộc mang tính quan liêu"
-                  },
-                  {
-                    "en": "corporate innovation",
-                    "vi": "sự đổi mới của doanh nghiệp"
-                  },
-                  {
-                    "en": "green transitions",
-                    "vi": "quá trình chuyển dịch xanh"
-                  },
-                  {
-                    "en": "legislative mandates",
-                    "vi": "các mệnh lệnh lập pháp"
-                  }
-                ],
-                "point_vi": "Các doanh nghiệp tư nhân nắm giữ công nghệ và nguồn lực để xanh hóa quy trình sản xuất và vận hành.",
-                "point_en": "Private industrial enterprises possess the technological patents and capital resources needed to decarbonize manufacturing processes.",
-                "evidence_vi": "Khu vực tư nhân là nơi phát minh ra pin xe điện, năng lượng mặt trời và hệ thống lọc bụi hiện đại. Khi các tập đoàn tự nguyện cam kết trung hòa carbon, lượng khí thải công nghiệp sẽ giảm mạnh mà không cần cưỡng chế. Đổi mới sáng tạo từ doanh nghiệp thúc đẩy sự chuyển dịch năng lượng nhanh hơn các đạo luật hành chính.",
-                "evidence_en": "The commercial sector actively engineers electric batteries, photovoltaic panels, and cutting-edge industrial filtration systems. When corporations embrace voluntary net-zero sustainability commitments, industrial effluents decline far more rapidly than via bureaucratic compulsion. Corporate innovation drives green transitions far faster than legislative mandates alone.",
+                "title": "LÝ DO ĐỒNG Ý 02: CHÍNH PHỦ CÓ THỂ ĐẦU TƯ VÀO DỰ ÁN QUY MÔ LỚN VÀ NĂNG LƯỢNG SẠCH",
+                "point_vi": "Chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch.",
+                "point_en": "Governments can invest in large-scale environmental projects and clean energy.",
                 "point_collocations": [
                   {
-                    "en": "private industrial enterprises",
-                    "vi": "các doanh nghiệp công nghiệp tư nhân"
+                    "en": "invest in",
+                    "vi": "đầu tư vào"
                   },
                   {
-                    "en": "capital resources",
-                    "vi": "nguồn lực tài chính / vốn"
-                  },
-                  {
-                    "en": "decarbonize manufacturing processes",
-                    "vi": "khử carbon trong quy trình sản xuất"
+                    "en": "clean energy",
+                    "vi": "năng lượng sạch"
                   }
                 ],
+                "evidence_vi": "Chính phủ có thể xây dựng hệ thống giao thông công cộng tốt hơn. Họ có thể đầu tư vào năng lượng mặt trời và năng lượng gió. Những dự án này giúp giảm việc sử dụng nhiên liệu gây ô nhiễm.",
+                "evidence_en": "Governments can build better public transport systems. They can invest in solar and wind energy. These projects help reduce the use of polluting fuels.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "commercial sector",
-                      "vi": "khu vực thương mại / tư nhân"
-                    },
-                    {
-                      "en": "photovoltaic panels",
-                      "vi": "tấm pin năng lượng mặt trời"
-                    },
-                    {
-                      "en": "filtration systems",
-                      "vi": "hệ thống màng lọc"
+                      "en": "public transport systems",
+                      "vi": "hệ thống giao thông công cộng"
                     }
                   ],
                   [
                     {
-                      "en": "voluntary net-zero commitments",
-                      "vi": "cam kết phát thải ròng bằng 0 tự nguyện"
+                      "en": "solar energy",
+                      "vi": "năng lượng mặt trời"
                     },
                     {
-                      "en": "industrial effluents",
-                      "vi": "chất thải công nghiệp"
-                    },
-                    {
-                      "en": "bureaucratic compulsion",
-                      "vi": "sự ép buộc mang tính quan liêu"
+                      "en": "wind energy",
+                      "vi": "năng lượng gió"
                     }
                   ],
                   [
                     {
-                      "en": "corporate innovation",
-                      "vi": "sự đổi mới của doanh nghiệp"
-                    },
-                    {
-                      "en": "green transitions",
-                      "vi": "quá trình chuyển dịch xanh"
-                    },
-                    {
-                      "en": "legislative mandates",
-                      "vi": "các mệnh lệnh lập pháp"
+                      "en": "polluting fuels",
+                      "vi": "nhiên liệu gây ô nhiễm"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: VAI TRÒ GIÁM SÁT VÀ LAN TỎA CỦA CÁC TỔ CHỨC CỘNG ĐỒNG",
-                "collocations": [
-                  {
-                    "en": "non-governmental organizations",
-                    "vi": "các tổ chức phi chính phủ (NGO)"
-                  },
-                  {
-                    "en": "grassroots advocacy movements",
-                    "vi": "các phong trào vận động quần chúng"
-                  },
-                  {
-                    "en": "independent monitoring",
-                    "vi": "sự giám sát độc lập"
-                  },
-                  {
-                    "en": "environmental mobilization",
-                    "vi": "sự huy động hành động vì môi trường"
-                  },
-                  {
-                    "en": "transparent air-quality indices",
-                    "vi": "chỉ số chất lượng không khí minh bạch"
-                  },
-                  {
-                    "en": "corporate polluters",
-                    "vi": "những kẻ gây ô nhiễm doanh nghiệp"
-                  },
-                  {
-                    "en": "clandestine contamination",
-                    "vi": "hành vi xả thải lén lút"
-                  },
-                  {
-                    "en": "tree-planting drives",
-                    "vi": "chiến dịch trồng cây xanh"
-                  },
-                  {
-                    "en": "public health campaigns",
-                    "vi": "chiến dịch sức khỏe cộng đồng"
-                  },
-                  {
-                    "en": "grassroots scrutiny",
-                    "vi": "sự giám sát từ quần chúng / nhân dân"
-                  },
-                  {
-                    "en": "relentless social pressure",
-                    "vi": "áp lực xã hội không ngừng nghỉ"
-                  },
-                  {
-                    "en": "adopt decisive measures",
-                    "vi": "áp dụng các biện pháp quyết liệt"
-                  }
-                ],
-                "point_vi": "Các tổ chức phi chính phủ và phong trào xã hội tạo ra áp lực thúc đẩy hành động thực chất vì môi trường.",
-                "point_en": "Non-governmental organizations and grassroots advocacy movements provide vital independent monitoring and environmental mobilization.",
-                "evidence_vi": "Các nhóm môi trường đóng vai trò công khai số liệu ô nhiễm thực tế và vạch trần các hành vi xả thải lén lút. Họ tổ chức các chiến dịch trồng cây, nhặt rác và tuyên truyền kiến thức bảo vệ sức khỏe cho người dân. Tiếng nói từ cộng đồng là động lực buộc các nhà máy và chính quyền phải hành động quyết liệt hơn.",
-                "evidence_en": "Civil environmental groups publish transparent air-quality indices and expose corporate polluters engaging in clandestine contamination. They coordinate tree-planting drives, community cleanups, and public health campaigns. Grassroots scrutiny exerts relentless social pressure, compelling industrialists and policymakers to adopt decisive measures.",
+                "title": "LÝ DO ĐỒNG Ý 03: CHÍNH PHỦ CÓ THỂ ĐIỀU PHỐI NỖ LỰC TRÊN PHẠM VI QUỐC GIA",
+                "point_vi": "Chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí.",
+                "point_en": "Governments can coordinate national efforts to deal with air pollution.",
                 "point_collocations": [
                   {
-                    "en": "non-governmental organizations",
-                    "vi": "các tổ chức phi chính phủ (NGO)"
+                    "en": "coordinate efforts",
+                    "vi": "phối hợp các nỗ lực"
                   },
                   {
-                    "en": "grassroots advocacy movements",
-                    "vi": "các phong trào vận động quần chúng"
-                  },
-                  {
-                    "en": "independent monitoring",
-                    "vi": "sự giám sát độc lập"
-                  },
-                  {
-                    "en": "environmental mobilization",
-                    "vi": "sự huy động hành động vì môi trường"
+                    "en": "address a problem",
+                    "vi": "giải quyết một vấn đề"
                   }
                 ],
+                "evidence_vi": "Chính phủ có thể phối hợp với các địa phương để kiểm soát ô nhiễm. Họ có thể tổ chức các chiến dịch bảo vệ môi trường trên toàn quốc. Những hoạt động này giúp nhiều người cùng tham gia bảo vệ không khí sạch.",
+                "evidence_en": "Governments can work with local authorities to control pollution. They can organize environmental campaigns across the country. These activities encourage more people to help protect clean air.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "transparent air-quality indices",
-                      "vi": "chỉ số chất lượng không khí minh bạch"
+                      "en": "work with",
+                      "vi": "phối hợp với"
                     },
                     {
-                      "en": "corporate polluters",
-                      "vi": "những kẻ gây ô nhiễm doanh nghiệp"
-                    },
-                    {
-                      "en": "clandestine contamination",
-                      "vi": "hành vi xả thải lén lút"
+                      "en": "local authorities",
+                      "vi": "chính quyền địa phương"
                     }
                   ],
                   [
                     {
-                      "en": "tree-planting drives",
-                      "vi": "chiến dịch trồng cây xanh"
-                    },
-                    {
-                      "en": "public health campaigns",
-                      "vi": "chiến dịch sức khỏe cộng đồng"
+                      "en": "environmental campaigns",
+                      "vi": "chiến dịch môi trường"
                     }
                   ],
                   [
                     {
-                      "en": "grassroots scrutiny",
-                      "vi": "sự giám sát từ quần chúng / nhân dân"
-                    },
-                    {
-                      "en": "relentless social pressure",
-                      "vi": "áp lực xã hội không ngừng nghỉ"
-                    },
-                    {
-                      "en": "adopt decisive measures",
-                      "vi": "áp dụng các biện pháp quyết liệt"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: HỢP TÁC TOÀN CẦU VÀ CHUYỂN GIAO CÔNG NGHỆ QUỐC TẾ",
-                "collocations": [
-                  {
-                    "en": "atmospheric currents",
-                    "vi": "các luồng gió / dòng khí quyển"
-                  },
-                  {
-                    "en": "ignore national boundaries",
-                    "vi": "không có ranh giới quốc gia"
-                  },
-                  {
-                    "en": "multilateral cross-border alliances",
-                    "vi": "các liên minh xuyên biên giới đa phương"
-                  },
-                  {
-                    "en": "technological sharing",
-                    "vi": "chia sẻ công nghệ"
-                  },
-                  {
-                    "en": "transboundary particulate clouds",
-                    "vi": "các đám mây bụi mịn xuyên biên giới"
-                  },
-                  {
-                    "en": "choke the airspace",
-                    "vi": "làm nghẹt thở không phận"
-                  },
-                  {
-                    "en": "neighboring sovereign nations",
-                    "vi": "các quốc gia láng giềng có chủ quyền"
-                  },
-                  {
-                    "en": "act in isolation",
-                    "vi": "hành động một cách đơn độc"
-                  },
-                  {
-                    "en": "transboundary contamination",
-                    "vi": "sự ô nhiễm xuyên biên giới"
-                  },
-                  {
-                    "en": "global treaty compliance",
-                    "vi": "sự tuân thủ các điều ước quốc tế"
-                  },
-                  {
-                    "en": "clean-tech transfers",
-                    "vi": "chuyển giao công nghệ sạch"
-                  },
-                  {
-                    "en": "indispensable prerequisites",
-                    "vi": "điều kiện tiên quyết không thể thiếu"
-                  }
-                ],
-                "point_vi": "Ô nhiễm không khí không có biên giới quốc gia, đòi hỏi sự chung tay của toàn thể cộng đồng quốc tế.",
-                "point_en": "Atmospheric currents ignore national boundaries, requiring multilateral cross-border alliances and technological sharing.",
-                "evidence_vi": "Khói bụi và bão cát từ một quốc gia có thể bay qua đại dương và gây hại cho bầu trời của các nước láng giềng. Do đó, một chính phủ đơn lẻ không thể tự mình giải quyết được bài toán ô nhiễm xuyên biên giới này. Các hiệp định khí hậu quốc tế và việc chuyển giao công nghệ sạch từ các nước phát triển là điều bắt buộc.",
-                "evidence_en": "Transboundary particulate clouds frequently cross oceans to choke the airspace of neighboring sovereign nations. Consequently, no single state government acting in isolation can resolve widespread transboundary contamination. Global treaty compliance and clean-tech transfers from developed economies remain indispensable prerequisites.",
-                "point_collocations": [
-                  {
-                    "en": "atmospheric currents",
-                    "vi": "các luồng gió / dòng khí quyển"
-                  },
-                  {
-                    "en": "ignore national boundaries",
-                    "vi": "không có ranh giới quốc gia"
-                  },
-                  {
-                    "en": "multilateral cross-border alliances",
-                    "vi": "các liên minh xuyên biên giới đa phương"
-                  },
-                  {
-                    "en": "technological sharing",
-                    "vi": "chia sẻ công nghệ"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "transboundary particulate clouds",
-                      "vi": "các đám mây bụi mịn xuyên biên giới"
-                    },
-                    {
-                      "en": "choke the airspace",
-                      "vi": "làm nghẹt thở không phận"
-                    },
-                    {
-                      "en": "neighboring sovereign nations",
-                      "vi": "các quốc gia láng giềng có chủ quyền"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "act in isolation",
-                      "vi": "hành động một cách đơn độc"
-                    },
-                    {
-                      "en": "transboundary contamination",
-                      "vi": "sự ô nhiễm xuyên biên giới"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "global treaty compliance",
-                      "vi": "sự tuân thủ các điều ước quốc tế"
-                    },
-                    {
-                      "en": "clean-tech transfers",
-                      "vi": "chuyển giao công nghệ sạch"
-                    },
-                    {
-                      "en": "indispensable prerequisites",
-                      "vi": "điều kiện tiên quyết không thể thiếu"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: SỰ ĐỒNG HÀNH VÀ CAM KẾT CỦA CÁC CƠ SỞ GIÁO DỤC",
-                "collocations": [
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  },
-                  {
-                    "en": "environmental awareness",
-                    "vi": "nhận thức về môi trường"
-                  },
-                  {
-                    "en": "green technological breakthroughs",
-                    "vi": "những đột phá công nghệ xanh"
-                  },
-                  {
-                    "en": "instill eco-consciousness",
-                    "vi": "truyền thụ ý thức sinh thái"
-                  },
-                  {
-                    "en": "sustainable lifestyle habits",
-                    "vi": "thói quen lối sống bền vững"
-                  },
-                  {
-                    "en": "university laboratories",
-                    "vi": "các phòng thí nghiệm đại học"
-                  },
-                  {
-                    "en": "carbon capture solutions",
-                    "vi": "các giải pháp thu giữ khí carbon"
-                  },
-                  {
-                    "en": "sustainable fuels",
-                    "vi": "nhiên liệu bền vững"
-                  },
-                  {
-                    "en": "integrated partnership",
-                    "vi": "mối quan hệ đối tác tích hợp / chặt chẽ"
-                  },
-                  {
-                    "en": "governance, commerce, academia",
-                    "vi": "chính quyền, thương mại, giới học thuật"
-                  },
-                  {
-                    "en": "civil society",
-                    "vi": "xã hội dân sự"
-                  }
-                ],
-                "point_vi": "Trường học và các viện nghiên cứu là cái nôi ươm mầm tri thức xanh và thế hệ công dân có trách nhiệm sinh thái.",
-                "point_en": "Educational institutions and research universities cultivate environmental awareness and nurture green technological breakthroughs.",
-                "evidence_vi": "Giáo dục thế hệ trẻ về bảo vệ môi trường từ bậc mầm non sẽ tạo ra những thói quen sống xanh bền vững suốt đời. Đồng thời, các nhà khoa học tại các trường đại học đang miệt mài nghiên cứu vật liệu thu giữ carbon mới. Giải quyết ô nhiễm chỉ thành công khi có sự kết hợp chặt chẽ giữa chính phủ, doanh nghiệp, trường học và người dân.",
-                "evidence_en": "Instilling eco-consciousness in young students fosters lifelong sustainable lifestyle habits. Simultaneously, university laboratories relentlessly invent next-generation carbon capture solutions and sustainable fuels. Overcoming pollution demands an integrated partnership connecting governance, commerce, academia, and civil society.",
-                "point_collocations": [
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  },
-                  {
-                    "en": "environmental awareness",
-                    "vi": "nhận thức về môi trường"
-                  },
-                  {
-                    "en": "green technological breakthroughs",
-                    "vi": "những đột phá công nghệ xanh"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "instill eco-consciousness",
-                      "vi": "truyền thụ ý thức sinh thái"
-                    },
-                    {
-                      "en": "sustainable lifestyle habits",
-                      "vi": "thói quen lối sống bền vững"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "university laboratories",
-                      "vi": "các phòng thí nghiệm đại học"
-                    },
-                    {
-                      "en": "carbon capture solutions",
-                      "vi": "các giải pháp thu giữ khí carbon"
-                    },
-                    {
-                      "en": "sustainable fuels",
-                      "vi": "nhiên liệu bền vững"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "integrated partnership",
-                      "vi": "mối quan hệ đối tác tích hợp / chặt chẽ"
-                    },
-                    {
-                      "en": "governance, commerce, academia",
-                      "vi": "chính quyền, thương mại, giới học thuật"
-                    },
-                    {
-                      "en": "civil society",
-                      "vi": "xã hội dân sự"
+                      "en": "protect clean air",
+                      "vi": "bảo vệ không khí sạch"
                     }
                   ]
                 ]
@@ -259603,576 +258884,158 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: SỨC MẠNH TỪ Ý THỨC VÀ LỰA CHỌN CỦA TỪNG CÁ NHÂN",
-                "collocations": [
-                  {
-                    "en": "individual consumer choices",
-                    "vi": "lựa chọn tiêu dùng cá nhân"
-                  },
-                  {
-                    "en": "daily behavioral habits",
-                    "vi": "thói quen hành vi hàng ngày"
-                  },
-                  {
-                    "en": "exert a direct impact on",
-                    "vi": "tạo ra tác động trực tiếp lên"
-                  },
-                  {
-                    "en": "mitigate routine carbon emissions",
-                    "vi": "cắt giảm khí thải carbon thường nhật"
-                  },
-                  {
-                    "en": "stringent government statutes",
-                    "vi": "các quy chế / đạo luật chính phủ nghiêm khắc"
-                  },
-                  {
-                    "en": "atmospheric quality",
-                    "vi": "chất lượng khí quyển"
-                  },
-                  {
-                    "en": "persist with private combustion",
-                    "vi": "tiếp tục đốt nhiên liệu xe cá nhân"
-                  },
-                  {
-                    "en": "ride public transit",
-                    "vi": "sử dụng phương tiện công cộng"
-                  },
-                  {
-                    "en": "conserve electricity",
-                    "vi": "tiết kiệm điện năng"
-                  },
-                  {
-                    "en": "aggregate carbon outputs",
-                    "vi": "tổng lượng phát thải carbon"
-                  },
-                  {
-                    "en": "environmental stewardship",
-                    "vi": "tinh thần trách nhiệm với môi trường"
-                  },
-                  {
-                    "en": "irreplaceable cornerstone",
-                    "vi": "viên đá tảng không thể thay thế"
-                  },
-                  {
-                    "en": "ecological renewal",
-                    "vi": "sự tái tạo sinh thái"
-                  }
-                ],
-                "point_vi": "Hành vi tiêu dùng và thói quen sinh hoạt của người dân đóng vai trò trực tiếp trong việc giảm lượng phát thải hàng ngày.",
-                "point_en": "Individual consumer choices and daily behavioral habits exert a direct impact on mitigating routine carbon emissions.",
-                "evidence_vi": "Dù chính phủ có ban hành luật nghiêm khắc đến đâu, chất lượng không khí không thể cải thiện nếu người dân vẫn xả rác và đi xe máy riêng. Việc chủ động đi xe đạp, dùng phương tiện công cộng và tiết kiệm điện của hàng triệu công dân sẽ tạo ra sự thay đổi vĩ đại. Ý thức tự giác của mỗi người là chìa khóa then chốt cho một bầu trời trong lành.",
-                "evidence_en": "Regardless of stringent government statutes, atmospheric quality cannot recover if citizens persist with private vehicle combustion and open burning. When millions willingly walk, ride public transit, and conserve electricity, aggregate carbon outputs drop drastically. Individual environmental stewardship represents an irreplaceable cornerstone of ecological renewal.",
+                "title": "LÝ DO ĐỒNG Ý 01: CHÍNH PHỦ CÓ QUYỀN BAN HÀNH VÀ THỰC THI LUẬT MÔI TRƯỜNG",
+                "point_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường.",
+                "point_en": "Governments have the power to create and enforce environmental laws.",
                 "point_collocations": [
                   {
-                    "en": "individual consumer choices",
-                    "vi": "lựa chọn tiêu dùng cá nhân"
+                    "en": "environmental laws",
+                    "vi": "luật bảo vệ môi trường"
                   },
                   {
-                    "en": "daily behavioral habits",
-                    "vi": "thói quen hành vi hàng ngày"
-                  },
-                  {
-                    "en": "exert a direct impact on",
-                    "vi": "tạo ra tác động trực tiếp lên"
-                  },
-                  {
-                    "en": "mitigate routine carbon emissions",
-                    "vi": "cắt giảm khí thải carbon thường nhật"
+                    "en": "strict regulations",
+                    "vi": "các quy định nghiêm ngặt"
                   }
                 ],
+                "evidence_vi": "Chính phủ có thể thiết lập các tiêu chuẩn nghiêm ngặt về khí thải đối với các ngành công nghiệp. Họ có thể tiến hành kiểm tra thường xuyên để đảm bảo các doanh nghiệp tuân thủ quy định môi trường. Các công ty vi phạm có thể bị phạt tiền hoặc buộc phải ngừng hoạt động. Những biện pháp này giúp kiểm soát các nguồn ô nhiễm trên quy mô lớn.",
+                "evidence_en": "Governments can establish strict emission standards for industrial sectors. They can carry out regular inspections to ensure that businesses follow environmental regulations. Companies that break these rules may face financial penalties or be forced to stop operating. These measures help control pollution sources on a large scale.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "stringent government statutes",
-                      "vi": "các quy chế / đạo luật chính phủ nghiêm khắc"
+                      "en": "emission standards",
+                      "vi": "tiêu chuẩn khí thải"
                     },
                     {
-                      "en": "atmospheric quality",
-                      "vi": "chất lượng khí quyển"
-                    },
-                    {
-                      "en": "persist with private combustion",
-                      "vi": "tiếp tục đốt nhiên liệu xe cá nhân"
+                      "en": "industrial sectors",
+                      "vi": "các ngành công nghiệp"
                     }
                   ],
                   [
                     {
-                      "en": "ride public transit",
-                      "vi": "sử dụng phương tiện công cộng"
+                      "en": "regular inspections",
+                      "vi": "các cuộc kiểm tra thường xuyên"
                     },
                     {
-                      "en": "conserve electricity",
-                      "vi": "tiết kiệm điện năng"
-                    },
-                    {
-                      "en": "aggregate carbon outputs",
-                      "vi": "tổng lượng phát thải carbon"
+                      "en": "follow regulations",
+                      "vi": "tuân thủ quy định"
                     }
                   ],
                   [
                     {
-                      "en": "environmental stewardship",
-                      "vi": "tinh thần trách nhiệm với môi trường"
-                    },
+                      "en": "financial penalties",
+                      "vi": "hình phạt tài chính"
+                    }
+                  ],
+                  [
                     {
-                      "en": "irreplaceable cornerstone",
-                      "vi": "viên đá tảng không thể thay thế"
-                    },
-                    {
-                      "en": "ecological renewal",
-                      "vi": "sự tái tạo sinh thái"
+                      "en": "pollution sources",
+                      "vi": "các nguồn gây ô nhiễm"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: TRÁCH NHIỆM VÀ SỰ ĐỔI MỚI CỦA CÁC TẬP ĐOÀN CÔNG NGHIỆP",
-                "collocations": [
-                  {
-                    "en": "private industrial enterprises",
-                    "vi": "các doanh nghiệp công nghiệp tư nhân"
-                  },
-                  {
-                    "en": "capital resources",
-                    "vi": "nguồn lực tài chính / vốn"
-                  },
-                  {
-                    "en": "decarbonize manufacturing processes",
-                    "vi": "khử carbon trong quy trình sản xuất"
-                  },
-                  {
-                    "en": "commercial sector",
-                    "vi": "khu vực thương mại / tư nhân"
-                  },
-                  {
-                    "en": "photovoltaic panels",
-                    "vi": "tấm pin năng lượng mặt trời"
-                  },
-                  {
-                    "en": "filtration systems",
-                    "vi": "hệ thống màng lọc"
-                  },
-                  {
-                    "en": "voluntary net-zero commitments",
-                    "vi": "cam kết phát thải ròng bằng 0 tự nguyện"
-                  },
-                  {
-                    "en": "industrial effluents",
-                    "vi": "chất thải công nghiệp"
-                  },
-                  {
-                    "en": "bureaucratic compulsion",
-                    "vi": "sự ép buộc mang tính quan liêu"
-                  },
-                  {
-                    "en": "corporate innovation",
-                    "vi": "sự đổi mới của doanh nghiệp"
-                  },
-                  {
-                    "en": "green transitions",
-                    "vi": "quá trình chuyển dịch xanh"
-                  },
-                  {
-                    "en": "legislative mandates",
-                    "vi": "các mệnh lệnh lập pháp"
-                  }
-                ],
-                "point_vi": "Các doanh nghiệp tư nhân nắm giữ công nghệ và nguồn lực để xanh hóa quy trình sản xuất và vận hành.",
-                "point_en": "Private industrial enterprises possess the technological patents and capital resources needed to decarbonize manufacturing processes.",
-                "evidence_vi": "Khu vực tư nhân là nơi phát minh ra pin xe điện, năng lượng mặt trời và hệ thống lọc bụi hiện đại. Khi các tập đoàn tự nguyện cam kết trung hòa carbon, lượng khí thải công nghiệp sẽ giảm mạnh mà không cần cưỡng chế. Đổi mới sáng tạo từ doanh nghiệp thúc đẩy sự chuyển dịch năng lượng nhanh hơn các đạo luật hành chính.",
-                "evidence_en": "The commercial sector actively engineers electric batteries, photovoltaic panels, and cutting-edge industrial filtration systems. When corporations embrace voluntary net-zero sustainability commitments, industrial effluents decline far more rapidly than via bureaucratic compulsion. Corporate innovation drives green transitions far faster than legislative mandates alone.",
+                "title": "LÝ DO ĐỒNG Ý 02: CHÍNH PHỦ CÓ THỂ ĐẦU TƯ VÀO DỰ ÁN QUY MÔ LỚN VÀ NĂNG LƯỢNG SẠCH",
+                "point_vi": "Chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch.",
+                "point_en": "Governments can invest in large-scale environmental projects and clean energy.",
                 "point_collocations": [
                   {
-                    "en": "private industrial enterprises",
-                    "vi": "các doanh nghiệp công nghiệp tư nhân"
+                    "en": "large-scale projects",
+                    "vi": "dự án quy mô lớn"
                   },
                   {
-                    "en": "capital resources",
-                    "vi": "nguồn lực tài chính / vốn"
-                  },
-                  {
-                    "en": "decarbonize manufacturing processes",
-                    "vi": "khử carbon trong quy trình sản xuất"
+                    "en": "renewable energy sources",
+                    "vi": "nguồn năng lượng tái tạo"
                   }
                 ],
+                "evidence_vi": "Chính phủ có nguồn ngân sách và khả năng huy động vốn để triển khai các dự án môi trường quy mô lớn. Họ có thể phát triển hệ thống giao thông công cộng để giảm số lượng phương tiện cá nhân trên đường. Họ có thể hỗ trợ việc phát triển và sử dụng các nguồn năng lượng tái tạo. Những khoản đầu tư dài hạn này có thể giúp giảm lượng khí thải gây ô nhiễm trên diện rộng.",
+                "evidence_en": "Governments have the financial resources and ability to mobilize funds for large-scale environmental projects. They can develop public transport systems to reduce the number of private vehicles on the roads. They can support the development and use of renewable energy sources. These long-term investments can help reduce air pollutant emissions on a large scale.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "commercial sector",
-                      "vi": "khu vực thương mại / tư nhân"
+                      "en": "financial resources",
+                      "vi": "nguồn lực tài chính"
                     },
                     {
-                      "en": "photovoltaic panels",
-                      "vi": "tấm pin năng lượng mặt trời"
-                    },
-                    {
-                      "en": "filtration systems",
-                      "vi": "hệ thống màng lọc"
+                      "en": "mobilize funds",
+                      "vi": "huy động vốn"
                     }
                   ],
                   [
                     {
-                      "en": "voluntary net-zero commitments",
-                      "vi": "cam kết phát thải ròng bằng 0 tự nguyện"
+                      "en": "public transport systems",
+                      "vi": "hệ thống giao thông công cộng"
                     },
                     {
-                      "en": "industrial effluents",
-                      "vi": "chất thải công nghiệp"
-                    },
-                    {
-                      "en": "bureaucratic compulsion",
-                      "vi": "sự ép buộc mang tính quan liêu"
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "corporate innovation",
-                      "vi": "sự đổi mới của doanh nghiệp"
-                    },
+                      "en": "renewable energy sources",
+                      "vi": "nguồn năng lượng tái tạo"
+                    }
+                  ],
+                  [
                     {
-                      "en": "green transitions",
-                      "vi": "quá trình chuyển dịch xanh"
-                    },
-                    {
-                      "en": "legislative mandates",
-                      "vi": "các mệnh lệnh lập pháp"
+                      "en": "long-term investments",
+                      "vi": "các khoản đầu tư dài hạn"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: VAI TRÒ GIÁM SÁT VÀ LAN TỎA CỦA CÁC TỔ CHỨC CỘNG ĐỒNG",
-                "collocations": [
-                  {
-                    "en": "non-governmental organizations",
-                    "vi": "các tổ chức phi chính phủ (NGO)"
-                  },
-                  {
-                    "en": "grassroots advocacy movements",
-                    "vi": "các phong trào vận động quần chúng"
-                  },
-                  {
-                    "en": "independent monitoring",
-                    "vi": "sự giám sát độc lập"
-                  },
-                  {
-                    "en": "environmental mobilization",
-                    "vi": "sự huy động hành động vì môi trường"
-                  },
-                  {
-                    "en": "transparent air-quality indices",
-                    "vi": "chỉ số chất lượng không khí minh bạch"
-                  },
-                  {
-                    "en": "corporate polluters",
-                    "vi": "những kẻ gây ô nhiễm doanh nghiệp"
-                  },
-                  {
-                    "en": "clandestine contamination",
-                    "vi": "hành vi xả thải lén lút"
-                  },
-                  {
-                    "en": "tree-planting drives",
-                    "vi": "chiến dịch trồng cây xanh"
-                  },
-                  {
-                    "en": "public health campaigns",
-                    "vi": "chiến dịch sức khỏe cộng đồng"
-                  },
-                  {
-                    "en": "grassroots scrutiny",
-                    "vi": "sự giám sát từ quần chúng / nhân dân"
-                  },
-                  {
-                    "en": "relentless social pressure",
-                    "vi": "áp lực xã hội không ngừng nghỉ"
-                  },
-                  {
-                    "en": "adopt decisive measures",
-                    "vi": "áp dụng các biện pháp quyết liệt"
-                  }
-                ],
-                "point_vi": "Các tổ chức phi chính phủ và phong trào xã hội tạo ra áp lực thúc đẩy hành động thực chất vì môi trường.",
-                "point_en": "Non-governmental organizations and grassroots advocacy movements provide vital independent monitoring and environmental mobilization.",
-                "evidence_vi": "Các nhóm môi trường đóng vai trò công khai số liệu ô nhiễm thực tế và vạch trần các hành vi xả thải lén lút. Họ tổ chức các chiến dịch trồng cây, nhặt rác và tuyên truyền kiến thức bảo vệ sức khỏe cho người dân. Tiếng nói từ cộng đồng là động lực buộc các nhà máy và chính quyền phải hành động quyết liệt hơn.",
-                "evidence_en": "Civil environmental groups publish transparent air-quality indices and expose corporate polluters engaging in clandestine contamination. They coordinate tree-planting drives, community cleanups, and public health campaigns. Grassroots scrutiny exerts relentless social pressure, compelling industrialists and policymakers to adopt decisive measures.",
+                "title": "LÝ DO ĐỒNG Ý 03: CHÍNH PHỦ CÓ THỂ ĐIỀU PHỐI NỖ LỰC TRÊN PHẠM VI QUỐC GIA",
+                "point_vi": "Chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí.",
+                "point_en": "Governments can coordinate national efforts to deal with air pollution.",
                 "point_collocations": [
                   {
-                    "en": "non-governmental organizations",
-                    "vi": "các tổ chức phi chính phủ (NGO)"
+                    "en": "coordinate efforts",
+                    "vi": "phối hợp các nỗ lực"
                   },
                   {
-                    "en": "grassroots advocacy movements",
-                    "vi": "các phong trào vận động quần chúng"
-                  },
-                  {
-                    "en": "independent monitoring",
-                    "vi": "sự giám sát độc lập"
-                  },
-                  {
-                    "en": "environmental mobilization",
-                    "vi": "sự huy động hành động vì môi trường"
+                    "en": "consistent measures",
+                    "vi": "các biện pháp đồng bộ"
                   }
                 ],
+                "evidence_vi": "Ô nhiễm không khí có thể ảnh hưởng đến nhiều khu vực, vì vậy cần có sự phối hợp giữa các địa phương và cơ quan chức năng. Chính phủ có thể xây dựng các kế hoạch hành động thống nhất để giải quyết những nguồn gây ô nhiễm liên vùng. Họ có thể kết hợp nguồn lực và chuyên môn của nhiều cơ quan để giải quyết vấn đề hiệu quả hơn. Sự phối hợp này giúp tránh các biện pháp riêng lẻ và thiếu đồng bộ giữa các địa phương.",
+                "evidence_en": "Air pollution can affect many areas, so cooperation between local authorities and government agencies is necessary. Governments can develop coordinated action plans to address pollution sources across different regions. They can combine the resources and expertise of different agencies to address the problem more effectively. This cooperation helps prevent isolated and inconsistent measures among local authorities.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "transparent air-quality indices",
-                      "vi": "chỉ số chất lượng không khí minh bạch"
+                      "en": "local authorities",
+                      "vi": "chính quyền địa phương"
                     },
                     {
-                      "en": "corporate polluters",
-                      "vi": "những kẻ gây ô nhiễm doanh nghiệp"
-                    },
-                    {
-                      "en": "clandestine contamination",
-                      "vi": "hành vi xả thải lén lút"
+                      "en": "government agencies",
+                      "vi": "các cơ quan chính phủ"
                     }
                   ],
                   [
                     {
-                      "en": "tree-planting drives",
-                      "vi": "chiến dịch trồng cây xanh"
+                      "en": "action plans",
+                      "vi": "kế hoạch hành động"
                     },
                     {
-                      "en": "public health campaigns",
-                      "vi": "chiến dịch sức khỏe cộng đồng"
+                      "en": "pollution sources",
+                      "vi": "nguồn gây ô nhiễm"
                     }
                   ],
                   [
                     {
-                      "en": "grassroots scrutiny",
-                      "vi": "sự giám sát từ quần chúng / nhân dân"
+                      "en": "combine resources",
+                      "vi": "kết hợp nguồn lực"
                     },
                     {
-                      "en": "relentless social pressure",
-                      "vi": "áp lực xã hội không ngừng nghỉ"
-                    },
-                    {
-                      "en": "adopt decisive measures",
-                      "vi": "áp dụng các biện pháp quyết liệt"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: HỢP TÁC TOÀN CẦU VÀ CHUYỂN GIAO CÔNG NGHỆ QUỐC TẾ",
-                "collocations": [
-                  {
-                    "en": "atmospheric currents",
-                    "vi": "các luồng gió / dòng khí quyển"
-                  },
-                  {
-                    "en": "ignore national boundaries",
-                    "vi": "không có ranh giới quốc gia"
-                  },
-                  {
-                    "en": "multilateral cross-border alliances",
-                    "vi": "các liên minh xuyên biên giới đa phương"
-                  },
-                  {
-                    "en": "technological sharing",
-                    "vi": "chia sẻ công nghệ"
-                  },
-                  {
-                    "en": "transboundary particulate clouds",
-                    "vi": "các đám mây bụi mịn xuyên biên giới"
-                  },
-                  {
-                    "en": "choke the airspace",
-                    "vi": "làm nghẹt thở không phận"
-                  },
-                  {
-                    "en": "neighboring sovereign nations",
-                    "vi": "các quốc gia láng giềng có chủ quyền"
-                  },
-                  {
-                    "en": "act in isolation",
-                    "vi": "hành động một cách đơn độc"
-                  },
-                  {
-                    "en": "transboundary contamination",
-                    "vi": "sự ô nhiễm xuyên biên giới"
-                  },
-                  {
-                    "en": "global treaty compliance",
-                    "vi": "sự tuân thủ các điều ước quốc tế"
-                  },
-                  {
-                    "en": "clean-tech transfers",
-                    "vi": "chuyển giao công nghệ sạch"
-                  },
-                  {
-                    "en": "indispensable prerequisites",
-                    "vi": "điều kiện tiên quyết không thể thiếu"
-                  }
-                ],
-                "point_vi": "Ô nhiễm không khí không có biên giới quốc gia, đòi hỏi sự chung tay của toàn thể cộng đồng quốc tế.",
-                "point_en": "Atmospheric currents ignore national boundaries, requiring multilateral cross-border alliances and technological sharing.",
-                "evidence_vi": "Khói bụi và bão cát từ một quốc gia có thể bay qua đại dương và gây hại cho bầu trời của các nước láng giềng. Do đó, một chính phủ đơn lẻ không thể tự mình giải quyết được bài toán ô nhiễm xuyên biên giới này. Các hiệp định khí hậu quốc tế và việc chuyển giao công nghệ sạch từ các nước phát triển là điều bắt buộc.",
-                "evidence_en": "Transboundary particulate clouds frequently cross oceans to choke the airspace of neighboring sovereign nations. Consequently, no single state government acting in isolation can resolve widespread transboundary contamination. Global treaty compliance and clean-tech transfers from developed economies remain indispensable prerequisites.",
-                "point_collocations": [
-                  {
-                    "en": "atmospheric currents",
-                    "vi": "các luồng gió / dòng khí quyển"
-                  },
-                  {
-                    "en": "ignore national boundaries",
-                    "vi": "không có ranh giới quốc gia"
-                  },
-                  {
-                    "en": "multilateral cross-border alliances",
-                    "vi": "các liên minh xuyên biên giới đa phương"
-                  },
-                  {
-                    "en": "technological sharing",
-                    "vi": "chia sẻ công nghệ"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "transboundary particulate clouds",
-                      "vi": "các đám mây bụi mịn xuyên biên giới"
-                    },
-                    {
-                      "en": "choke the airspace",
-                      "vi": "làm nghẹt thở không phận"
-                    },
-                    {
-                      "en": "neighboring sovereign nations",
-                      "vi": "các quốc gia láng giềng có chủ quyền"
+                      "en": "professional expertise",
+                      "vi": "chuyên môn"
                     }
                   ],
                   [
                     {
-                      "en": "act in isolation",
-                      "vi": "hành động một cách đơn độc"
-                    },
-                    {
-                      "en": "transboundary contamination",
-                      "vi": "sự ô nhiễm xuyên biên giới"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "global treaty compliance",
-                      "vi": "sự tuân thủ các điều ước quốc tế"
-                    },
-                    {
-                      "en": "clean-tech transfers",
-                      "vi": "chuyển giao công nghệ sạch"
-                    },
-                    {
-                      "en": "indispensable prerequisites",
-                      "vi": "điều kiện tiên quyết không thể thiếu"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: SỰ ĐỒNG HÀNH VÀ CAM KẾT CỦA CÁC CƠ SỞ GIÁO DỤC",
-                "collocations": [
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  },
-                  {
-                    "en": "environmental awareness",
-                    "vi": "nhận thức về môi trường"
-                  },
-                  {
-                    "en": "green technological breakthroughs",
-                    "vi": "những đột phá công nghệ xanh"
-                  },
-                  {
-                    "en": "instill eco-consciousness",
-                    "vi": "truyền thụ ý thức sinh thái"
-                  },
-                  {
-                    "en": "sustainable lifestyle habits",
-                    "vi": "thói quen lối sống bền vững"
-                  },
-                  {
-                    "en": "university laboratories",
-                    "vi": "các phòng thí nghiệm đại học"
-                  },
-                  {
-                    "en": "carbon capture solutions",
-                    "vi": "các giải pháp thu giữ khí carbon"
-                  },
-                  {
-                    "en": "sustainable fuels",
-                    "vi": "nhiên liệu bền vững"
-                  },
-                  {
-                    "en": "integrated partnership",
-                    "vi": "mối quan hệ đối tác tích hợp / chặt chẽ"
-                  },
-                  {
-                    "en": "governance, commerce, academia",
-                    "vi": "chính quyền, thương mại, giới học thuật"
-                  },
-                  {
-                    "en": "civil society",
-                    "vi": "xã hội dân sự"
-                  }
-                ],
-                "point_vi": "Trường học và các viện nghiên cứu là cái nôi ươm mầm tri thức xanh và thế hệ công dân có trách nhiệm sinh thái.",
-                "point_en": "Educational institutions and research universities cultivate environmental awareness and nurture green technological breakthroughs.",
-                "evidence_vi": "Giáo dục thế hệ trẻ về bảo vệ môi trường từ bậc mầm non sẽ tạo ra những thói quen sống xanh bền vững suốt đời. Đồng thời, các nhà khoa học tại các trường đại học đang miệt mài nghiên cứu vật liệu thu giữ carbon mới. Giải quyết ô nhiễm chỉ thành công khi có sự kết hợp chặt chẽ giữa chính phủ, doanh nghiệp, trường học và người dân.",
-                "evidence_en": "Instilling eco-consciousness in young students fosters lifelong sustainable lifestyle habits. Simultaneously, university laboratories relentlessly invent next-generation carbon capture solutions and sustainable fuels. Overcoming pollution demands an integrated partnership connecting governance, commerce, academia, and civil society.",
-                "point_collocations": [
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  },
-                  {
-                    "en": "environmental awareness",
-                    "vi": "nhận thức về môi trường"
-                  },
-                  {
-                    "en": "green technological breakthroughs",
-                    "vi": "những đột phá công nghệ xanh"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "instill eco-consciousness",
-                      "vi": "truyền thụ ý thức sinh thái"
-                    },
-                    {
-                      "en": "sustainable lifestyle habits",
-                      "vi": "thói quen lối sống bền vững"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "university laboratories",
-                      "vi": "các phòng thí nghiệm đại học"
-                    },
-                    {
-                      "en": "carbon capture solutions",
-                      "vi": "các giải pháp thu giữ khí carbon"
-                    },
-                    {
-                      "en": "sustainable fuels",
-                      "vi": "nhiên liệu bền vững"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "integrated partnership",
-                      "vi": "mối quan hệ đối tác tích hợp / chặt chẽ"
-                    },
-                    {
-                      "en": "governance, commerce, academia",
-                      "vi": "chính quyền, thương mại, giới học thuật"
-                    },
-                    {
-                      "en": "civil society",
-                      "vi": "xã hội dân sự"
+                      "en": "consistent measures",
+                      "vi": "các biện pháp đồng bộ"
                     }
                   ]
                 ]
@@ -260180,13 +259043,3234 @@ const ESSAY_DATA = [
             ],
             "drawbacks": []
           },
-          "sample_b1": "In recent years, air pollution has become one of the most critical environmental challenges threatening human health and natural ecosystems. While some people believe that this problem can only be resolved by governments, <strong>I strongly disagree with this opinion.</strong> In my view, tackling air pollution requires the collective efforts of individual citizens, private enterprises, and community organizations alongside state regulations.\n\nFirst and foremost, <strong>individual citizens have an enormous direct impact on the air quality of their cities.</strong> A massive proportion of harmful urban smog is produced by millions of private motorbikes and cars on the roads every day. If individuals actively choose to walk, cycle, or use public buses for their daily commute, vehicular exhaust fumes will decrease significantly. Furthermore, by conserving electricity and avoiding the burning of household waste, ordinary people directly reduce the burden on fossil-fuel power plants.\n\nIn addition, <strong>manufacturing companies and business corporations must share the responsibility of cleaning the air.</strong> Industrial factories emit huge quantities of toxic chemical smoke into the atmosphere during production. Therefore, companies should voluntarily invest in modern emission filters and transition to green energy sources such as solar and wind power. Without the proactive cooperation of businesses, government laws cannot prevent industrial pollution effectively.\n\nFinally, <strong>community action and grassroots environmental campaigns are essential for sustainable change.</strong> Schools and local groups can organize tree-planting activities to absorb carbon dioxide and educate young generations about environmental protection. When communities unite to demand clean practices and adopt green lifestyles, real transformation happens much faster than waiting for state legislation alone.\n\nIn conclusion, <strong>I firmly believe that air pollution cannot be solved by governments alone.</strong> Only through the combined dedication of individual citizens, responsible companies, and official authorities can we truly secure clean and healthy air for future generations.",
-          "translation_b1": "Trong những năm gần đây, ô nhiễm không khí đã trở thành một trong những thách thức môi trường cấp bách nhất đe dọa sức khỏe con người và các hệ sinh thái tự nhiên. Mặc dù một số người tin rằng vấn đề này chỉ có thể được giải quyết bởi chính phủ, <strong>tôi hoàn toàn không đồng ý với quan điểm này.</strong> Theo góc nhìn của tôi, việc xử lý ô nhiễm không khí đòi hỏi nỗ lực tập thể của từng cá nhân người dân, các doanh nghiệp tư nhân và các tổ chức cộng đồng song song cùng các quy định của nhà nước.\n\nTrước hết và quan trọng nhất, <strong>từng cá nhân người dân có tác động trực tiếp to lớn đối với chất lượng không khí của thành phố mình.</strong> Một tỷ lệ khổng lồ khói bụi độc hại tại đô thị được sinh ra bởi hàng triệu xe máy và ô tô cá nhân lưu thông trên đường mỗi ngày. Nếu mỗi cá nhân chủ động lựa chọn đi bộ, đi xe đạp hoặc sử dụng xe buýt công cộng cho việc đi lại hàng ngày, lượng khói xả phương tiện sẽ giảm đi đáng kể. Hơn nữa, bằng việc tiết kiệm điện và tránh đốt rác thải sinh hoạt, người dân bình thường trực tiếp làm giảm gánh nặng lên các nhà máy nhiệt điện đốt nhiên liệu hóa thạch.\n\nThêm vào đó, <strong>các công ty sản xuất và các tập đoàn kinh doanh phải cùng chia sẻ trách nhiệm làm sạch bầu không khí.</strong> Các nhà máy công nghiệp thải ra một lượng khổng lồ khói hóa chất độc hại vào khí quyển trong quá trình sản xuất. Do đó, các công ty nên tự nguyện đầu tư vào các hệ thống lọc khí thải hiện đại và chuyển đổi sang các nguồn năng lượng xanh như điện mặt trời và năng lượng gió. Nếu thiếu sự hợp tác chủ động từ các doanh nghiệp, luật pháp của chính phủ không thể ngăn chặn ô nhiễm công nghiệp một cách hiệu quả.\n\nCuối cùng, <strong>hành động cộng đồng và các chiến dịch môi trường cơ sở là yếu tố cốt lõi cho sự thay đổi bền vững.</strong> Các trường học và các hội nhóm địa phương có thể tổ chức hoạt động trồng cây xanh để hấp thụ khí carbon dioxide và giáo dục thế hệ trẻ về bảo vệ môi trường. Khi các cộng đồng đoàn kết để đòi hỏi thực hành sản xuất sạch và áp dụng lối sống xanh, sự chuyển hóa thực sự sẽ diễn ra nhanh hơn nhiều so với việc chỉ thụ động chờ đợi luật pháp của nhà nước.\n\nTóm lại, <strong>tôi kiên quyết tin rằng ô nhiễm không khí không thể chỉ được giải quyết bởi riêng chính phủ.</strong> Chỉ thông qua sự cống hiến kết hợp của các cá nhân, các công ty có trách nhiệm và các nhà chức trách nhà nước, chúng ta mới có thể thực sự bảo đảm bầu không khí trong lành cho các thế hệ tương lai.",
-          "sample_b2": "In an era defined by accelerating climate instability and urban atmospheric degradation, air quality has emerged as a premier public health crisis. While a prevalent view posits that the resolution of air pollution falls strictly within the purview of governmental authorities, <strong>I unequivocally reject this assertion.</strong> Although centralized legislation is indispensable, effectively mitigating airborne contaminants necessitates synergistic collaboration involving individual accountability, corporate green transformation, and civic mobilization.\n\nTo begin with, <strong>aggregate consumer habits and individualized commuting choices decisively dictate urban emission trajectories.</strong> A substantial proportion of fine particulate matter (PM2.5) and toxic nitrogen oxides originates from the ubiquitous operation of personal combustion-engine vehicles. When citizens conscientiously transition to active mobility—such as walking and cycling—or utilize mass transit systems, vehicular emissions diminish precipitously. Furthermore, household energy conservation directly mitigates the operational load on coal-fired power stations. Therefore, without voluntary grassroots behavioral shifts, no state decree can realistically eliminate urban smog.\n\nEqually significant is <strong>the moral and operational obligation of the industrial sector to decarbonize manufacturing protocols.</strong> Commercial enterprises, manufacturing plants, and logistics networks generate an immense fraction of atmospheric pollutants. Corporate social responsibility dictates that business leaders proactively deploy cutting-edge emission scrubbing apparatuses and invest heavily in sustainable energy infrastructure. Relying solely on governmental inspectors is inherently flawed, as corporate entities often exploit regulatory loopholes. True environmental progress occurs only when businesses pioneer sustainable practices as intrinsic corporate ethos rather than grudging statutory compliance.\n\nFinally, <strong>civil society engagement and grassroots activism constitute the vital catalyst for environmental breakthroughs.</strong> Grassroots tree-planting campaigns in residential districts sequester carbon and filter airborne particulates at a local level. More importantly, educated communities exert immense economic pressure on commercial polluters through ethical consumerism and boycotts. These localized interventions provide granular enforcement and moral momentum that centralized bureaucracies are incapable of achieving independently.\n\nIn conclusion, <strong>I firmly reaffirm that combating air pollution extends far beyond governmental capabilities alone.</strong> Achieving pristine atmospheric standards demands a unified tri-partite alliance encompassing conscientious citizens, progressive corporations, and forward-thinking governments.",
-          "translation_b2": "Trong một kỷ nguyên được định hình bởi sự bất ổn khí hậu ngày càng gia tăng và sự suy thoái bầu khí quyển đô thị, chất lượng không khí đã trở thành một cuộc khủng hoảng sức khỏe cộng đồng hàng đầu. Mặc dù có quan điểm phổ biến cho rằng việc giải quyết ô nhiễm không khí hoàn toàn thuộc phạm vi thẩm quyền của các cơ quan chính phủ, <strong>tôi kiên quyết bác bỏ nhận định này.</strong> Dù luật pháp tập trung là điều không thể thiếu, nhưng việc giảm thiểu hiệu quả các chất gây ô nhiễm không khí đòi hỏi sự hợp tác hiệp đồng bao gồm trách nhiệm cá nhân, sự chuyển đổi xanh của doanh nghiệp và sự vận động của toàn xã hội.\n\nTrước hết, <strong>các thói quen tiêu dùng tổng hợp và những lựa chọn đi lại của từng cá nhân định đoạt dứt khoát quỹ đạo phát thải của đô thị.</strong> Một tỷ lệ đáng kể bụi mịn (PM2.5) và các oxit nitơ độc hại bắt nguồn từ sự vận hành phổ biến của các phương tiện cá nhân sử dụng động cơ đốt trong. Khi người dân có ý thức chuyển sang các hình thức di chuyển tích cực—chẳng hạn như đi bộ và đi xe đạp—hoặc sử dụng các hệ thống giao thông công cộng, lượng khí thải phương tiện sẽ sụt giảm rõ rệt. Hơn nữa, việc bảo tồn năng lượng trong sinh hoạt gia đình trực tiếp làm giảm tải vận hành lên các nhà máy nhiệt điện đốt than. Do đó, nếu thiếu những chuyển biến hành vi tự nguyện từ cấp cơ sở, không sắc lệnh nào của nhà nước có thể loại bỏ khói bụi đô thị một cách thực tế.\n\nÝ nghĩa không kém là <strong>nghĩa vụ đạo đức và vận hành của khu vực công nghiệp trong việc khử carbon cho các quy trình sản xuất.</strong> Các doanh nghiệp thương mại, nhà máy sản xuất và mạng lưới vận tải tạo ra một tỷ trọng khổng lồ các chất gây ô nhiễm khí quyển. Trách nhiệm xã hội của doanh nghiệp đòi hỏi các nhà lãnh đạo kinh doanh phải chủ động triển khai các thiết bị lọc giữ khí thải tối tân và đầu tư mạnh mẽ vào cơ sở hạ tầng năng lượng bền vững. Việc chỉ phụ thuộc vào các thanh tra của chính phủ vốn dĩ có nhiều khiếm khuyết, vì các tổ chức doanh nghiệp thường tìm cách lách các kẽ hở pháp lý. Sự tiến bộ môi trường thực sự chỉ xuất hiện khi các doanh nghiệp tiên phong thực hành các giải pháp bền vững như một giá trị cốt lõi nội tại thay vì chỉ miễn cưỡng tuân thủ luật định.\n\nCuối cùng, <strong>sự tham gia của xã hội dân sự và các hoạt động từ cấp cơ sở tạo nên chất xúc tác sống còn cho các bước đột phá về môi trường.</strong> Các chiến dịch trồng cây tại các khu dân cư giúp cô lập carbon và lọc các hạt bụi lơ lửng trong không khí ở cấp độ địa phương. Quan trọng hơn, các cộng đồng có hiểu biết sẽ tạo ra áp lực kinh tế to lớn lên các đơn vị gây ô nhiễm thông qua hoạt động tiêu dùng có đạo đức và tẩy chay sản phẩm bẩn. Những can thiệp mang tính địa phương này mang lại việc thực thi chi tiết đến từng ngõ ngách và động lực đạo đức mà bộ máy hành chính tập quyền không thể tự mình đạt được.\n\nTóm lại, <strong>tôi tái khẳng định một cách vững chắc rằng việc chống lại ô nhiễm không khí vượt xa khả năng của riêng chính phủ.</strong> Để đạt được những tiêu chuẩn khí quyển trong lành đòi hỏi một liên minh ba bên thống nhất bao gồm những công dân có lương tri, các tập đoàn tiến bộ và các chính phủ có tầm nhìn xa."
+          "vocab": [
+            {
+              "en": "environmental laws",
+              "vi": "luật bảo vệ môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "make laws",
+              "vi": "ban hành luật",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "control emissions",
+              "vi": "kiểm soát khí thải",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "punish companies",
+              "vi": "xử phạt các công ty",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "environmental regulations",
+              "vi": "quy định về môi trường",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "emission standards",
+              "vi": "tiêu chuẩn khí thải",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "invest in",
+              "vi": "đầu tư vào",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "public transport systems",
+              "vi": "hệ thống giao thông công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "solar energy",
+              "vi": "năng lượng mặt trời",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "wind energy",
+              "vi": "năng lượng gió",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "clean energy",
+              "vi": "năng lượng sạch",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "polluting fuels",
+              "vi": "nhiên liệu gây ô nhiễm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local authorities",
+              "vi": "chính quyền địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "work with",
+              "vi": "phối hợp với",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "environmental campaigns",
+              "vi": "chiến dịch môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "protect clean air",
+              "vi": "bảo vệ không khí sạch",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "government agencies",
+              "vi": "các cơ quan chính phủ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "coordinate efforts",
+              "vi": "phối hợp các nỗ lực",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "enforce",
+                "ipa": "/ɪnˈfɔːrs/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thực thi, thi hành",
+                "example_en": "Only governments have the legal power to enforce environmental laws.",
+                "example_vi": "Chỉ có chính phủ mới có quyền lực pháp lý để thực thi luật bảo vệ môi trường.",
+                "word_family": [
+                  {
+                    "word": "enforcement",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "emission",
+                "ipa": "/ɪˈmɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khí thải, sự thải khí",
+                "example_en": "Strict laws help reduce harmful emissions from heavy factories.",
+                "example_vi": "Luật nghiêm ngặt giúp giảm khí thải độc hại từ các nhà máy lớn.",
+                "word_family": [
+                  {
+                    "word": "emit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "regulation",
+                "ipa": "/ˌreɡjuˈleɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quy định",
+                "example_en": "Every factory must follow national environmental regulations.",
+                "example_vi": "Mọi nhà máy đều phải tuân thủ quy định về môi trường quốc gia.",
+                "word_family": [
+                  {
+                    "word": "regulate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "inspection",
+                "ipa": "/ɪnˈspekʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cuộc thanh tra, kiểm tra",
+                "example_en": "Authorities carry out regular inspections at industrial zones.",
+                "example_vi": "Cơ quan chức năng tiến hành kiểm tra thường xuyên tại các khu công nghiệp.",
+                "word_family": [
+                  {
+                    "word": "inspect",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "inspector",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "penalty",
+                "ipa": "/ˈpenəlti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "hình phạt, khoản phạt",
+                "example_en": "Heavy financial penalties discourage companies from polluting the air.",
+                "example_vi": "Hình phạt tài chính nặng nề ngăn các công ty gây ô nhiễm không khí.",
+                "word_family": [
+                  {
+                    "word": "penalize",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "industrial",
+                "ipa": "/ɪnˈdʌstriəl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "thuộc về công nghiệp",
+                "example_en": "Strict standards control smoke across all industrial sectors.",
+                "example_vi": "Tiêu chuẩn nghiêm ngặt kiểm soát khói thải trên toàn bộ các ngành công nghiệp.",
+                "word_family": [
+                  {
+                    "word": "industry",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "invest",
+                "ipa": "/ɪnˈvest/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "đầu tư",
+                "example_en": "Governments should invest heavily in solar and wind power.",
+                "example_vi": "Chính phủ nên đầu tư mạnh vào năng lượng mặt trời và năng lượng gió.",
+                "word_family": [
+                  {
+                    "word": "investment",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "investor",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "mobilize",
+                "ipa": "/ˈməʊbəlaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "huy động",
+                "example_en": "National governments can mobilize funds for major clean energy plants.",
+                "example_vi": "Chính phủ quốc gia có thể huy động vốn cho các nhà máy năng lượng sạch lớn.",
+                "word_family": [
+                  {
+                    "word": "mobilization",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "renewable",
+                "ipa": "/rɪˈnjuːəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "có thể tái tạo",
+                "example_en": "Switching to renewable energy reduces dependence on coal and oil.",
+                "example_vi": "Chuyển sang năng lượng tái tạo giảm sự phụ thuộc vào than đá và dầu mỏ.",
+                "word_family": [
+                  {
+                    "word": "renew",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "vehicle",
+                "ipa": "/ˈviːəkl/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phương tiện giao thông",
+                "example_en": "Modern metros reduce the number of private vehicles on city roads.",
+                "example_vi": "Tàu điện hiện đại giảm số lượng phương tiện cá nhân trên đường phố.",
+                "word_family": []
+              },
+              {
+                "word": "coordinate",
+                "ipa": "/kəʊˈɔːrdɪneɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "điều phối, phối hợp",
+                "example_en": "Governments can coordinate national plans across different provinces.",
+                "example_vi": "Chính phủ có thể điều phối các kế hoạch quốc gia giữa nhiều tỉnh thành.",
+                "word_family": [
+                  {
+                    "word": "coordination",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "coordinated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "authority",
+                "ipa": "/ɔːˈθɒrəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cơ quan chức năng, chính quyền",
+                "example_en": "Local authorities monitor air quality in crowded districts.",
+                "example_vi": "Chính quyền địa phương theo dõi chất lượng không khí tại các quận đông dân.",
+                "word_family": []
+              },
+              {
+                "word": "agency",
+                "ipa": "/ˈeɪdʒənsi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cơ quan, đơn vị",
+                "example_en": "Government agencies share data to identify major pollution sources.",
+                "example_vi": "Các cơ quan chính phủ chia sẻ dữ liệu để xác định các nguồn gây ô nhiễm chính.",
+                "word_family": []
+              },
+              {
+                "word": "campaign",
+                "ipa": "/kæmˈpeɪn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chiến dịch",
+                "example_en": "National campaigns encourage citizens to protect clean air.",
+                "example_vi": "Các chiến dịch toàn quốc khuyến khích người dân bảo vệ không khí sạch.",
+                "word_family": []
+              },
+              {
+                "word": "expertise",
+                "ipa": "/ˌekspɜːrˈtiːz/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chuyên môn, kiến thức chuyên sâu",
+                "example_en": "Combining resources and expertise produces faster environmental results.",
+                "example_vi": "Kết hợp nguồn lực và chuyên môn mang lại kết quả môi trường nhanh hơn.",
+                "word_family": [
+                  {
+                    "word": "expert",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "consistent",
+                "ipa": "/kənˈsɪstənt/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đồng bộ, nhất quán",
+                "example_en": "National policies ensure consistent measures across every region.",
+                "example_vi": "Chính sách quốc gia bảo đảm các biện pháp đồng bộ trên mọi vùng miền.",
+                "word_family": [
+                  {
+                    "word": "consistency",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "inconsistent",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_reason_1",
+                "badge": "LÝ DO ĐỒNG Ý 01",
+                "theme": "Ban hành & thực thi luật bảo vệ môi trường",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "environmental laws",
+                    "vi": "luật bảo vệ môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Governments have the power to create and enforce environmental laws.",
+                    "example_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường."
+                  },
+                  {
+                    "en": "make laws",
+                    "vi": "ban hành luật",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Governments can make laws to limit smoke from industrial areas.",
+                    "example_vi": "Chính phủ có thể ban hành luật để giới hạn khói thải từ khu công nghiệp."
+                  },
+                  {
+                    "en": "control emissions",
+                    "vi": "kiểm soát khí thải",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clear national rules help authorities control emissions effectively.",
+                    "example_vi": "Các quy định quốc gia rõ ràng giúp cơ quan chức năng kiểm soát khí thải hiệu quả."
+                  },
+                  {
+                    "en": "punish companies",
+                    "vi": "xử phạt các công ty",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Inspectors can punish companies for releasing toxic gases.",
+                    "example_vi": "Thanh tra có thể xử phạt các công ty vì thải khí độc hại."
+                  },
+                  {
+                    "en": "environmental regulations",
+                    "vi": "quy định về môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Businesses become more responsible under strict environmental regulations.",
+                    "example_vi": "Các doanh nghiệp trở nên có trách nhiệm hơn dưới các quy định nghiêm ngặt về môi trường."
+                  },
+                  {
+                    "en": "emission standards",
+                    "vi": "tiêu chuẩn khí thải",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Governments set strict emission standards for factories and vehicles.",
+                    "example_vi": "Chính phủ đặt ra tiêu chuẩn khí thải nghiêm ngặt cho nhà máy và xe cộ."
+                  },
+                  {
+                    "en": "industrial sectors",
+                    "vi": "các ngành công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clean production rules apply to all major industrial sectors.",
+                    "example_vi": "Quy tắc sản xuất sạch áp dụng cho tất cả các ngành công nghiệp lớn."
+                  },
+                  {
+                    "en": "strict regulations",
+                    "vi": "các quy định nghiêm ngặt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict regulations prevent factories from ignoring air safety rules.",
+                    "example_vi": "Các quy định nghiêm ngặt ngăn nhà máy phớt lờ quy tắc an toàn không khí."
+                  },
+                  {
+                    "en": "regular inspections",
+                    "vi": "các cuộc kiểm tra thường xuyên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Officials conduct regular inspections to check factory chimneys.",
+                    "example_vi": "Cán bộ tiến hành các cuộc kiểm tra thường xuyên để giám sát ống khói nhà máy."
+                  },
+                  {
+                    "en": "follow regulations",
+                    "vi": "tuân thủ quy định",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "All manufacturing plants are required to follow regulations strictly.",
+                    "example_vi": "Mọi nhà máy sản xuất đều bắt buộc phải tuân thủ quy định nghiêm túc."
+                  },
+                  {
+                    "en": "financial penalties",
+                    "vi": "hình phạt tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Violating companies may face heavy financial penalties.",
+                    "example_vi": "Các công ty vi phạm có thể đối mặt với hình phạt tài chính nặng nề."
+                  },
+                  {
+                    "en": "pollution sources",
+                    "vi": "các nguồn gây ô nhiễm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong laws help control major pollution sources on a large scale.",
+                    "example_vi": "Luật mạnh giúp kiểm soát các nguồn gây ô nhiễm chính trên quy mô lớn."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_2",
+                "badge": "LÝ DO ĐỒNG Ý 02",
+                "theme": "Đầu tư dự án môi trường quy mô lớn & năng lượng sạch",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "invest in",
+                    "vi": "đầu tư vào",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Governments can invest in clean buses and modern metro lines.",
+                    "example_vi": "Chính phủ có thể đầu tư vào xe buýt sạch và các tuyến tàu điện hiện đại."
+                  },
+                  {
+                    "en": "public transport systems",
+                    "vi": "hệ thống giao thông công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Reliable public transport systems encourage citizens to leave cars at home.",
+                    "example_vi": "Hệ thống giao thông công cộng đáng tin cậy khuyến khích người dân để ô tô ở nhà."
+                  },
+                  {
+                    "en": "solar energy",
+                    "vi": "năng lượng mặt trời",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sunny regions can generate clean electricity from solar energy.",
+                    "example_vi": "Các vùng nhiều nắng có thể tạo ra điện sạch từ năng lượng mặt trời."
+                  },
+                  {
+                    "en": "wind energy",
+                    "vi": "năng lượng gió",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Coastal provinces can invest in wind energy to replace coal.",
+                    "example_vi": "Các tỉnh ven biển có thể đầu tư vào năng lượng gió để thay thế than đá."
+                  },
+                  {
+                    "en": "clean energy",
+                    "vi": "năng lượng sạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Expanding clean energy reduces smoke from old power stations.",
+                    "example_vi": "Mở rộng năng lượng sạch làm giảm khói từ các nhà máy điện cũ."
+                  },
+                  {
+                    "en": "polluting fuels",
+                    "vi": "nhiên liệu gây ô nhiễm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Green power projects cut the national use of polluting fuels.",
+                    "example_vi": "Các dự án điện xanh cắt giảm việc sử dụng nhiên liệu gây ô nhiễm trên toàn quốc."
+                  },
+                  {
+                    "en": "financial resources",
+                    "vi": "nguồn lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Governments hold the financial resources needed for huge green projects.",
+                    "example_vi": "Chính phủ nắm giữ nguồn lực tài chính cần thiết cho các dự án xanh khổng lồ."
+                  },
+                  {
+                    "en": "mobilize funds",
+                    "vi": "huy động vốn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "National authorities can mobilize funds for urban railway networks.",
+                    "example_vi": "Cơ quan quốc gia có thể huy động vốn cho mạng lưới đường sắt đô thị."
+                  },
+                  {
+                    "en": "large-scale projects",
+                    "vi": "dự án quy mô lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Only governments can run large-scale projects for clean air.",
+                    "example_vi": "Chỉ chính phủ mới có thể triển khai các dự án quy mô lớn vì không khí sạch."
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Better trains reduce the number of private vehicles on busy roads.",
+                    "example_vi": "Tàu hỏa tốt hơn làm giảm số lượng phương tiện cá nhân trên các tuyến đường đông đúc."
+                  },
+                  {
+                    "en": "renewable energy sources",
+                    "vi": "nguồn năng lượng tái tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Public funding accelerates the shift to renewable energy sources.",
+                    "example_vi": "Ngân sách công đẩy nhanh quá trình chuyển sang nguồn năng lượng tái tạo."
+                  },
+                  {
+                    "en": "long-term investments",
+                    "vi": "các khoản đầu tư dài hạn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Long-term investments in green transit lower air pollution steadily.",
+                    "example_vi": "Các khoản đầu tư dài hạn vào giao thông xanh giảm ô nhiễm không khí bền vững."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_3",
+                "badge": "LÝ DO ĐỒNG Ý 03",
+                "theme": "Điều phối nỗ lực quốc gia giải quyết ô nhiễm không khí",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "local authorities",
+                    "vi": "chính quyền địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Central governments work closely with local authorities to monitor air.",
+                    "example_vi": "Chính phủ trung ương phối hợp chặt chẽ với chính quyền địa phương để giám sát không khí."
+                  },
+                  {
+                    "en": "work with",
+                    "vi": "phối hợp với",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Ministries can work with cities to reduce traffic smoke.",
+                    "example_vi": "Các bộ có thể phối hợp với các thành phố để giảm khói giao thông."
+                  },
+                  {
+                    "en": "environmental campaigns",
+                    "vi": "chiến dịch môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "National environmental campaigns inspire millions of citizens to act.",
+                    "example_vi": "Các chiến dịch môi trường toàn quốc truyền cảm hứng cho hàng triệu người dân hành động."
+                  },
+                  {
+                    "en": "protect clean air",
+                    "vi": "bảo vệ không khí sạch",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Coordinated programs encourage more people to protect clean air.",
+                    "example_vi": "Các chương trình đồng bộ khuyến khích nhiều người hơn cùng bảo vệ không khí sạch."
+                  },
+                  {
+                    "en": "government agencies",
+                    "vi": "các cơ quan chính phủ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Different government agencies share data to track air quality.",
+                    "example_vi": "Các cơ quan chính phủ khác nhau chia sẻ dữ liệu để theo dõi chất lượng không khí."
+                  },
+                  {
+                    "en": "coordinate efforts",
+                    "vi": "phối hợp các nỗ lực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "National leadership is required to coordinate efforts across provinces.",
+                    "example_vi": "Sự lãnh đạo ở cấp quốc gia là cần thiết để phối hợp các nỗ lực giữa các tỉnh."
+                  },
+                  {
+                    "en": "action plans",
+                    "vi": "kế hoạch hành động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Governments develop unified action plans for polluted regions.",
+                    "example_vi": "Chính phủ xây dựng kế hoạch hành động thống nhất cho các khu vực ô nhiễm."
+                  },
+                  {
+                    "en": "pollution sources",
+                    "vi": "nguồn gây ô nhiễm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Joint teams can tackle cross-border pollution sources faster.",
+                    "example_vi": "Các nhóm liên ngành có thể xử lý nguồn gây ô nhiễm liên vùng nhanh hơn."
+                  },
+                  {
+                    "en": "combine resources",
+                    "vi": "kết hợp nguồn lực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Public agencies can combine resources to clean urban air.",
+                    "example_vi": "Các cơ quan công lập có thể kết hợp nguồn lực để làm sạch không khí đô thị."
+                  },
+                  {
+                    "en": "professional expertise",
+                    "vi": "chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Scientists bring professional expertise to national air quality projects.",
+                    "example_vi": "Các nhà khoa học đóng góp chuyên môn cho các dự án chất lượng không khí quốc gia."
+                  },
+                  {
+                    "en": "consistent measures",
+                    "vi": "các biện pháp đồng bộ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "National coordination ensures consistent measures across every city.",
+                    "example_vi": "Sự điều phối quốc gia bảo đảm các biện pháp đồng bộ ở mọi thành phố."
+                  },
+                  {
+                    "en": "address a problem",
+                    "vi": "giải quyết một vấn đề",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Unified leadership helps countries address a problem more effectively.",
+                    "example_vi": "Sự điều hành thống nhất giúp các quốc gia giải quyết một vấn đề hiệu quả hơn."
+                  }
+                ]
+              },
+              {
+                "id": "general_air_pollution",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Air Pollution",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Air pollution is a serious problem in many crowded cities.",
+                    "example_vi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố đông đúc."
+                  },
+                  {
+                    "en": "air quality",
+                    "vi": "chất lượng không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Planting more trees helps improve urban air quality.",
+                    "example_vi": "Trồng thêm cây xanh giúp cải thiện chất lượng không khí đô thị."
+                  },
+                  {
+                    "en": "environmental problems",
+                    "vi": "các vấn đề môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Governments and citizens must cooperate to solve environmental problems.",
+                    "example_vi": "Chính phủ và người dân phải hợp tác để giải quyết các vấn đề môi trường."
+                  },
+                  {
+                    "en": "environmental protection",
+                    "vi": "bảo vệ môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools teach young students about environmental protection early.",
+                    "example_vi": "Các trường học dạy học sinh nhỏ tuổi về bảo vệ môi trường từ sớm."
+                  },
+                  {
+                    "en": "harmful substances",
+                    "vi": "các chất độc hại",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Factories must filter harmful substances before releasing smoke.",
+                    "example_vi": "Các nhà máy phải lọc bỏ các chất độc hại trước khi thải khói."
+                  },
+                  {
+                    "en": "vehicle emissions",
+                    "vi": "khí thải từ phương tiện giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Better public transport helps cut down daily vehicle emissions.",
+                    "example_vi": "Giao thông công cộng tốt hơn giúp cắt giảm khí thải từ phương tiện giao thông hằng ngày."
+                  },
+                  {
+                    "en": "industrial emissions",
+                    "vi": "khí thải công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict laws are needed to control heavy industrial emissions.",
+                    "example_vi": "Cần có luật nghiêm ngặt để kiểm soát khí thải công nghiệp nặng."
+                  },
+                  {
+                    "en": "factory smoke",
+                    "vi": "khói từ nhà máy",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Thick factory smoke lowers air quality in nearby towns.",
+                    "example_vi": "Khói dày đặc từ nhà máy làm giảm chất lượng không khí ở các thị trấn lân cận."
+                  },
+                  {
+                    "en": "power plants",
+                    "vi": "nhà máy điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Old coal power plants produce large amounts of polluted air.",
+                    "example_vi": "Các nhà máy điện than cũ tạo ra lượng lớn không khí ô nhiễm."
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Burning fossil fuels releases dangerous gases into the atmosphere.",
+                    "example_vi": "Việc đốt nhiên liệu hóa thạch thải ra các khí độc hại vào khí quyển."
+                  },
+                  {
+                    "en": "exhaust fumes",
+                    "vi": "khí thải từ động cơ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Heavy traffic fills city streets with harmful exhaust fumes.",
+                    "example_vi": "Giao thông đông đúc làm đường phố ngập tràn khí thải từ động cơ độc hại."
+                  },
+                  {
+                    "en": "respiratory diseases",
+                    "vi": "các bệnh về đường hô hấp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Dirty air increases the risk of serious respiratory diseases.",
+                    "example_vi": "Không khí bẩn làm tăng nguy cơ mắc các bệnh về đường hô hấp nghiêm trọng."
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Clean air is essential for protecting public health.",
+                    "example_vi": "Không khí sạch rất thiết yếu để bảo vệ sức khỏe cộng đồng."
+                  },
+                  {
+                    "en": "environmental policies",
+                    "vi": "chính sách môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Effective environmental policies encourage businesses to adopt green technology.",
+                    "example_vi": "Các chính sách môi trường hiệu quả khuyến khích doanh nghiệp áp dụng công nghệ xanh."
+                  },
+                  {
+                    "en": "environmental regulations",
+                    "vi": "quy định về môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "All factories must obey national environmental regulations.",
+                    "example_vi": "Tất cả nhà máy phải tuân thủ quy định về môi trường của quốc gia."
+                  },
+                  {
+                    "en": "reduce air pollution",
+                    "vi": "giảm ô nhiễm không khí",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Using electric buses can significantly reduce air pollution.",
+                    "example_vi": "Sử dụng xe buýt điện có thể giảm ô nhiễm không khí đáng kể."
+                  },
+                  {
+                    "en": "improve air quality",
+                    "vi": "cải thiện chất lượng không khí",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clean energy investments help improve air quality over time.",
+                    "example_vi": "Các khoản đầu tư vào năng lượng sạch giúp cải thiện chất lượng không khí theo thời gian."
+                  },
+                  {
+                    "en": "protect human health",
+                    "vi": "bảo vệ sức khỏe con người",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reducing toxic smoke is necessary to protect human health.",
+                    "example_vi": "Giảm khói độc là cần thiết để bảo vệ sức khỏe con người."
+                  },
+                  {
+                    "en": "work together",
+                    "vi": "cùng nhau hợp tác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Governments, companies, and citizens should work together for clean air.",
+                    "example_vi": "Chính phủ, công ty và người dân nên cùng nhau hợp tác vì không khí sạch."
+                  },
+                  {
+                    "en": "take responsibility for",
+                    "vi": "chịu trách nhiệm về",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Every sector must take responsibility for reducing harmful emissions.",
+                    "example_vi": "Mọi lĩnh vực đều phải chịu trách nhiệm về việc giảm khí thải độc hại."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>governments have the power to create and enforce environmental laws</em>.</strong> First, governments can make strict laws to control emissions from large factories and power plants. In addition, they can punish polluting companies with heavy fines. As a result, these regulations make businesses much more responsible for protecting the environment.\n\n<strong>Another important reason is that <em>governments can invest in large-scale environmental projects and clean energy</em>.</strong> Specifically, governments can build better public transport systems in crowded cities. Moreover, they can invest in solar and wind energy to produce cleaner electricity. Therefore, these big projects help reduce the use of polluting fuels across the whole country.\n\n<strong>A further reason supporting my viewpoint is that <em>governments can coordinate national efforts to deal with air pollution</em>.</strong> For example, governments can work closely with local authorities to control pollution in different cities. Furthermore, they can organize environmental campaigns across the country every year. Consequently, these activities encourage more people to join hands and help protect clean air.\n\nIn conclusion, I strongly agree with the idea that <strong>air pollution can only be solved by governments</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that governments take strong and immediate action to improve air quality.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường</em>.</strong> Trước hết, chính phủ có thể ban hành luật nghiêm ngặt để kiểm soát lượng khí thải từ các nhà máy lớn và nhà máy điện. Ngoài ra, họ có thể xử phạt các công ty gây ô nhiễm bằng những khoản phạt nặng. Kết quả là những quy định này giúp các doanh nghiệp có trách nhiệm hơn nhiều trong việc bảo vệ môi trường.\n\n<strong>Một lý do quan trọng khác là <em>chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch</em>.</strong> Cụ thể, chính phủ có thể xây dựng hệ thống giao thông công cộng tốt hơn tại các thành phố đông đúc. Hơn nữa, họ có thể đầu tư vào năng lượng mặt trời và năng lượng gió để sản xuất điện sạch hơn. Vì vậy, những dự án lớn này giúp giảm việc sử dụng nhiên liệu gây ô nhiễm trên toàn quốc.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí</em>.</strong> Chẳng hạn, chính phủ có thể phối hợp chặt chẽ với chính quyền địa phương để kiểm soát ô nhiễm ở nhiều thành phố khác nhau. Bên cạnh đó, họ có thể tổ chức các chiến dịch bảo vệ môi trường trên toàn quốc mỗi năm. Do đó, những hoạt động này khuyến khích nhiều người cùng chung tay bảo vệ không khí sạch.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là chính phủ cần có hành động mạnh mẽ và kịp thời để cải thiện chất lượng không khí.",
+          "sample_b2": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has attracted serious discussion worldwide. From my perspective, I strongly agree with this viewpoint because only national authorities possess the legal power, financial capacity, and nationwide coordination required to tackle air pollution on a large scale. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>governments have the power to create and enforce environmental laws</em>.</strong> Governments can establish strict emission standards for all major industrial sectors and power plants. They can also carry out regular inspections to ensure that businesses follow national environmental regulations strictly. Violating companies may face heavy financial penalties or even be forced to stop operating temporarily. Together, these binding measures help control major pollution sources on a large scale.\n\n<strong>Secondly, <em>governments can invest in large-scale environmental projects and clean energy</em>.</strong> Unlike individual citizens, governments possess the financial resources and ability to mobilize funds for major environmental infrastructure. They can develop modern public transport systems to sharply reduce the number of private vehicles on busy roads. In addition, they can support the development and widespread use of renewable energy sources such as solar and wind power. These long-term investments can significantly reduce air pollutant emissions across the country.\n\n<strong>Finally, <em>governments can coordinate national efforts to deal with air pollution</em>.</strong> Because air pollution easily spreads across many areas, close cooperation between local authorities and government agencies is absolutely necessary. Central governments can develop coordinated action plans to address pollution sources across different regions simultaneously. They can also combine the resources and professional expertise of multiple agencies to solve complex environmental challenges more effectively. This nationwide cooperation helps prevent isolated and inconsistent measures among local authorities.\n\nIn conclusion, I strongly agree with the idea that <strong>air pollution can only be solved by governments</strong>. Legal enforcement, large-scale green investments, and unified national coordination all depend on decisive state leadership. Therefore, governments must take primary responsibility for implementing strong environmental policies to protect public health.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã thu hút nhiều cuộc thảo luận nghiêm túc trên toàn cầu. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì chỉ cơ quan nhà nước mới có quyền lực pháp lý, năng lực tài chính và khả năng điều phối toàn quốc cần thiết để xử lý ô nhiễm không khí ở quy mô lớn. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường</em>.</strong> Chính phủ có thể thiết lập các tiêu chuẩn khí thải nghiêm ngặt đối với toàn bộ các ngành công nghiệp lớn và nhà máy điện. Họ cũng có thể tiến hành các cuộc kiểm tra thường xuyên để đảm bảo doanh nghiệp tuân thủ nghiêm túc quy định môi trường quốc gia. Các công ty vi phạm có thể phải chịu hình phạt tài chính nặng nề hoặc thậm chí bị buộc ngừng hoạt động tạm thời. Khi kết hợp lại, những biện pháp mang tính ràng buộc này giúp kiểm soát các nguồn gây ô nhiễm chính trên quy mô lớn.\n\n<strong>Thứ hai, <em>chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch</em>.</strong> Khác với từng công dân riêng lẻ, chính phủ có nguồn lực tài chính và khả năng huy động vốn cho các công trình hạ tầng môi trường lớn. Họ có thể phát triển hệ thống giao thông công cộng hiện đại để giảm mạnh số lượng phương tiện cá nhân trên các tuyến đường đông đúc. Ngoài ra, họ có thể hỗ trợ phát triển và phổ biến các nguồn năng lượng tái tạo như điện mặt trời và điện gió. Những khoản đầu tư dài hạn này có thể giảm đáng kể lượng khí thải gây ô nhiễm trên cả nước.\n\n<strong>Cuối cùng, <em>chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí</em>.</strong> Vì ô nhiễm không khí dễ dàng lan rộng sang nhiều khu vực, sự hợp tác chặt chẽ giữa chính quyền địa phương và các cơ quan chính phủ là hoàn toàn cần thiết. Chính phủ trung ương có thể xây dựng các kế hoạch hành động thống nhất để xử lý đồng thời các nguồn gây ô nhiễm liên vùng. Họ cũng có thể kết hợp nguồn lực và chuyên môn của nhiều cơ quan để giải quyết hiệu quả hơn các thách thức môi trường phức tạp. Sự phối hợp toàn quốc này giúp tránh các biện pháp riêng lẻ và thiếu đồng bộ giữa các địa phương.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Thực thi pháp luật, đầu tư xanh quy mô lớn và điều phối quốc gia thống nhất đều phụ thuộc vào sự lãnh đạo quyết liệt của nhà nước. Vì vậy, chính phủ phải chịu trách nhiệm chính trong việc triển khai các chính sách môi trường mạnh mẽ để bảo vệ sức khỏe cộng đồng.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Giải bài toán ô nhiễm không khí: Vai trò của Nhà nước, doanh nghiệp và người dân",
+                "summary": "Phân tích trách nhiệm ban hành tiêu chuẩn khí thải, đầu tư giao thông công cộng của chính phủ cùng sự chung tay của doanh nghiệp và thói quen xanh của cộng đồng.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Báo Tài nguyên & Môi trường",
+                "title": "Phối hợp liên vùng và chuyển đổi năng lượng sạch để cải thiện chất lượng không khí",
+                "summary": "Đánh giá hiệu quả của thanh tra định kỳ nhà máy, kế hoạch hành động liên tỉnh và các chiến dịch nâng cao nhận thức cộng đồng bảo vệ môi trường.",
+                "url": "https://baotainguyenmoitruong.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Health Organization (WHO)",
+                "title": "Air Pollution: Policies, Clean Energy, and Public Health",
+                "summary": "Explains how strict emission standards, clean energy investment, public transport expansion, and community participation work together to improve air quality.",
+                "url": "https://www.who.int/health-topics/air-pollution"
+              },
+              {
+                "source": "UNEP (UN Environment Programme)",
+                "title": "Actions on Air Quality: Governments, Industry, and Citizens",
+                "summary": "Reviews national air quality legislation, cleaner industrial production processes, and everyday citizen actions to reduce urban air pollution.",
+                "url": "https://www.unep.org/explore-topics/air"
+              }
+            ]
+          }
         },
-        "context_vi": "Tình trạng ô nhiễm không khí và biến đổi khí hậu đang trở thành vấn đề cấp bách mang tính toàn cầu, đe dọa sức khỏe của hàng tỷ người dân và làm suy thoái môi trường tự nhiên. Nhiều người cho rằng các giải pháp nhằm khắc phục ô nhiễm không khí đòi hỏi nguồn vốn khổng lồ và luật pháp nghiêm ngặt, do đó chỉ có chính phủ mới có thể giải quyết được vấn đề này. Tuy nhiên, các nhà hoạt động môi trường lại nhấn mạnh rằng sự tham gia của cá nhân và doanh nghiệp cũng đóng vai trò quyết định.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng vấn đề ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ? Hãy đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bố cục, Từ vựng và Ngữ pháp."
+        "context_vi": "Ô nhiễm không khí đã trở thành một trong những thách thức môi trường nghiêm trọng nhất mà nhiều quốc gia đang đối mặt. Khí thải từ phương tiện giao thông, nhà máy, nhà máy điện và các hoạt động khác của con người đã làm suy giảm đáng kể chất lượng không khí và ảnh hưởng tới sức khỏe cộng đồng. Mặc dù chính phủ đóng vai trò quan trọng trong việc xây dựng chính sách và quy định môi trường, một số người tin rằng ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: CHÍNH PHỦ CÓ QUYỀN BAN HÀNH VÀ THỰC THI LUẬT MÔI TRƯỜNG",
+                    "point_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường.",
+                    "point_en": "Governments have the power to create and enforce environmental laws.",
+                    "point_collocations": [
+                      {
+                        "en": "environmental laws",
+                        "vi": "luật bảo vệ môi trường"
+                      },
+                      {
+                        "en": "make laws",
+                        "vi": "ban hành luật"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể ban hành luật để kiểm soát lượng khí thải từ các nhà máy. Họ có thể xử phạt những công ty gây ô nhiễm môi trường. Những quy định này giúp các doanh nghiệp có trách nhiệm hơn với môi trường.",
+                    "evidence_en": "Governments can make laws to control emissions from factories. They can punish companies that cause environmental pollution. These regulations make businesses more responsible for the environment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "make laws",
+                          "vi": "ban hành luật"
+                        },
+                        {
+                          "en": "control emissions",
+                          "vi": "kiểm soát khí thải"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "punish companies",
+                          "vi": "xử phạt các công ty"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "environmental regulations",
+                          "vi": "quy định về môi trường"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CHÍNH PHỦ CÓ THỂ ĐẦU TƯ VÀO DỰ ÁN QUY MÔ LỚN VÀ NĂNG LƯỢNG SẠCH",
+                    "point_vi": "Chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch.",
+                    "point_en": "Governments can invest in large-scale environmental projects and clean energy.",
+                    "point_collocations": [
+                      {
+                        "en": "invest in",
+                        "vi": "đầu tư vào"
+                      },
+                      {
+                        "en": "clean energy",
+                        "vi": "năng lượng sạch"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể xây dựng hệ thống giao thông công cộng tốt hơn. Họ có thể đầu tư vào năng lượng mặt trời và năng lượng gió. Những dự án này giúp giảm việc sử dụng nhiên liệu gây ô nhiễm.",
+                    "evidence_en": "Governments can build better public transport systems. They can invest in solar and wind energy. These projects help reduce the use of polluting fuels.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "public transport systems",
+                          "vi": "hệ thống giao thông công cộng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "solar energy",
+                          "vi": "năng lượng mặt trời"
+                        },
+                        {
+                          "en": "wind energy",
+                          "vi": "năng lượng gió"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "polluting fuels",
+                          "vi": "nhiên liệu gây ô nhiễm"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CHÍNH PHỦ CÓ THỂ ĐIỀU PHỐI NỖ LỰC TRÊN PHẠM VI QUỐC GIA",
+                    "point_vi": "Chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí.",
+                    "point_en": "Governments can coordinate national efforts to deal with air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "coordinate efforts",
+                        "vi": "phối hợp các nỗ lực"
+                      },
+                      {
+                        "en": "address a problem",
+                        "vi": "giải quyết một vấn đề"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể phối hợp với các địa phương để kiểm soát ô nhiễm. Họ có thể tổ chức các chiến dịch bảo vệ môi trường trên toàn quốc. Những hoạt động này giúp nhiều người cùng tham gia bảo vệ không khí sạch.",
+                    "evidence_en": "Governments can work with local authorities to control pollution. They can organize environmental campaigns across the country. These activities encourage more people to help protect clean air.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "work with",
+                          "vi": "phối hợp với"
+                        },
+                        {
+                          "en": "local authorities",
+                          "vi": "chính quyền địa phương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "environmental campaigns",
+                          "vi": "chiến dịch môi trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "protect clean air",
+                          "vi": "bảo vệ không khí sạch"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: CHÍNH PHỦ CÓ QUYỀN BAN HÀNH VÀ THỰC THI LUẬT MÔI TRƯỜNG",
+                    "point_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường.",
+                    "point_en": "Governments have the power to create and enforce environmental laws.",
+                    "point_collocations": [
+                      {
+                        "en": "environmental laws",
+                        "vi": "luật bảo vệ môi trường"
+                      },
+                      {
+                        "en": "strict regulations",
+                        "vi": "các quy định nghiêm ngặt"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có thể thiết lập các tiêu chuẩn nghiêm ngặt về khí thải đối với các ngành công nghiệp. Họ có thể tiến hành kiểm tra thường xuyên để đảm bảo các doanh nghiệp tuân thủ quy định môi trường. Các công ty vi phạm có thể bị phạt tiền hoặc buộc phải ngừng hoạt động. Những biện pháp này giúp kiểm soát các nguồn ô nhiễm trên quy mô lớn.",
+                    "evidence_en": "Governments can establish strict emission standards for industrial sectors. They can carry out regular inspections to ensure that businesses follow environmental regulations. Companies that break these rules may face financial penalties or be forced to stop operating. These measures help control pollution sources on a large scale.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "emission standards",
+                          "vi": "tiêu chuẩn khí thải"
+                        },
+                        {
+                          "en": "industrial sectors",
+                          "vi": "các ngành công nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "regular inspections",
+                          "vi": "các cuộc kiểm tra thường xuyên"
+                        },
+                        {
+                          "en": "follow regulations",
+                          "vi": "tuân thủ quy định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "financial penalties",
+                          "vi": "hình phạt tài chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pollution sources",
+                          "vi": "các nguồn gây ô nhiễm"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CHÍNH PHỦ CÓ THỂ ĐẦU TƯ VÀO DỰ ÁN QUY MÔ LỚN VÀ NĂNG LƯỢNG SẠCH",
+                    "point_vi": "Chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch.",
+                    "point_en": "Governments can invest in large-scale environmental projects and clean energy.",
+                    "point_collocations": [
+                      {
+                        "en": "large-scale projects",
+                        "vi": "dự án quy mô lớn"
+                      },
+                      {
+                        "en": "renewable energy sources",
+                        "vi": "nguồn năng lượng tái tạo"
+                      }
+                    ],
+                    "evidence_vi": "Chính phủ có nguồn ngân sách và khả năng huy động vốn để triển khai các dự án môi trường quy mô lớn. Họ có thể phát triển hệ thống giao thông công cộng để giảm số lượng phương tiện cá nhân trên đường. Họ có thể hỗ trợ việc phát triển và sử dụng các nguồn năng lượng tái tạo. Những khoản đầu tư dài hạn này có thể giúp giảm lượng khí thải gây ô nhiễm trên diện rộng.",
+                    "evidence_en": "Governments have the financial resources and ability to mobilize funds for large-scale environmental projects. They can develop public transport systems to reduce the number of private vehicles on the roads. They can support the development and use of renewable energy sources. These long-term investments can help reduce air pollutant emissions on a large scale.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "financial resources",
+                          "vi": "nguồn lực tài chính"
+                        },
+                        {
+                          "en": "mobilize funds",
+                          "vi": "huy động vốn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "public transport systems",
+                          "vi": "hệ thống giao thông công cộng"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "renewable energy sources",
+                          "vi": "nguồn năng lượng tái tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "long-term investments",
+                          "vi": "các khoản đầu tư dài hạn"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CHÍNH PHỦ CÓ THỂ ĐIỀU PHỐI NỖ LỰC TRÊN PHẠM VI QUỐC GIA",
+                    "point_vi": "Chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí.",
+                    "point_en": "Governments can coordinate national efforts to deal with air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "coordinate efforts",
+                        "vi": "phối hợp các nỗ lực"
+                      },
+                      {
+                        "en": "consistent measures",
+                        "vi": "các biện pháp đồng bộ"
+                      }
+                    ],
+                    "evidence_vi": "Ô nhiễm không khí có thể ảnh hưởng đến nhiều khu vực, vì vậy cần có sự phối hợp giữa các địa phương và cơ quan chức năng. Chính phủ có thể xây dựng các kế hoạch hành động thống nhất để giải quyết những nguồn gây ô nhiễm liên vùng. Họ có thể kết hợp nguồn lực và chuyên môn của nhiều cơ quan để giải quyết vấn đề hiệu quả hơn. Sự phối hợp này giúp tránh các biện pháp riêng lẻ và thiếu đồng bộ giữa các địa phương.",
+                    "evidence_en": "Air pollution can affect many areas, so cooperation between local authorities and government agencies is necessary. Governments can develop coordinated action plans to address pollution sources across different regions. They can combine the resources and expertise of different agencies to address the problem more effectively. This cooperation helps prevent isolated and inconsistent measures among local authorities.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "local authorities",
+                          "vi": "chính quyền địa phương"
+                        },
+                        {
+                          "en": "government agencies",
+                          "vi": "các cơ quan chính phủ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "action plans",
+                          "vi": "kế hoạch hành động"
+                        },
+                        {
+                          "en": "pollution sources",
+                          "vi": "nguồn gây ô nhiễm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combine resources",
+                          "vi": "kết hợp nguồn lực"
+                        },
+                        {
+                          "en": "professional expertise",
+                          "vi": "chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "consistent measures",
+                          "vi": "các biện pháp đồng bộ"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "environmental laws",
+                  "vi": "luật bảo vệ môi trường",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "make laws",
+                  "vi": "ban hành luật",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "control emissions",
+                  "vi": "kiểm soát khí thải",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "punish companies",
+                  "vi": "xử phạt các công ty",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "environmental regulations",
+                  "vi": "quy định về môi trường",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "emission standards",
+                  "vi": "tiêu chuẩn khí thải",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "invest in",
+                  "vi": "đầu tư vào",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "public transport systems",
+                  "vi": "hệ thống giao thông công cộng",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "solar energy",
+                  "vi": "năng lượng mặt trời",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "wind energy",
+                  "vi": "năng lượng gió",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "clean energy",
+                  "vi": "năng lượng sạch",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "polluting fuels",
+                  "vi": "nhiên liệu gây ô nhiễm",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "local authorities",
+                  "vi": "chính quyền địa phương",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "work with",
+                  "vi": "phối hợp với",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "environmental campaigns",
+                  "vi": "chiến dịch môi trường",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "protect clean air",
+                  "vi": "bảo vệ không khí sạch",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "government agencies",
+                  "vi": "các cơ quan chính phủ",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "coordinate efforts",
+                  "vi": "phối hợp các nỗ lực",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "enforce",
+                    "ipa": "/ɪnˈfɔːrs/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "thực thi, thi hành",
+                    "example_en": "Only governments have the legal power to enforce environmental laws.",
+                    "example_vi": "Chỉ có chính phủ mới có quyền lực pháp lý để thực thi luật bảo vệ môi trường.",
+                    "word_family": [
+                      {
+                        "word": "enforcement",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "emission",
+                    "ipa": "/ɪˈmɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "khí thải, sự thải khí",
+                    "example_en": "Strict laws help reduce harmful emissions from heavy factories.",
+                    "example_vi": "Luật nghiêm ngặt giúp giảm khí thải độc hại từ các nhà máy lớn.",
+                    "word_family": [
+                      {
+                        "word": "emit",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "regulation",
+                    "ipa": "/ˌreɡjuˈleɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "quy định",
+                    "example_en": "Every factory must follow national environmental regulations.",
+                    "example_vi": "Mọi nhà máy đều phải tuân thủ quy định về môi trường quốc gia.",
+                    "word_family": [
+                      {
+                        "word": "regulate",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "inspection",
+                    "ipa": "/ɪnˈspekʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "cuộc thanh tra, kiểm tra",
+                    "example_en": "Authorities carry out regular inspections at industrial zones.",
+                    "example_vi": "Cơ quan chức năng tiến hành kiểm tra thường xuyên tại các khu công nghiệp.",
+                    "word_family": [
+                      {
+                        "word": "inspect",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "inspector",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "penalty",
+                    "ipa": "/ˈpenəlti/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "hình phạt, khoản phạt",
+                    "example_en": "Heavy financial penalties discourage companies from polluting the air.",
+                    "example_vi": "Hình phạt tài chính nặng nề ngăn các công ty gây ô nhiễm không khí.",
+                    "word_family": [
+                      {
+                        "word": "penalize",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "industrial",
+                    "ipa": "/ɪnˈdʌstriəl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "thuộc về công nghiệp",
+                    "example_en": "Strict standards control smoke across all industrial sectors.",
+                    "example_vi": "Tiêu chuẩn nghiêm ngặt kiểm soát khói thải trên toàn bộ các ngành công nghiệp.",
+                    "word_family": [
+                      {
+                        "word": "industry",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "invest",
+                    "ipa": "/ɪnˈvest/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "đầu tư",
+                    "example_en": "Governments should invest heavily in solar and wind power.",
+                    "example_vi": "Chính phủ nên đầu tư mạnh vào năng lượng mặt trời và năng lượng gió.",
+                    "word_family": [
+                      {
+                        "word": "investment",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "investor",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "mobilize",
+                    "ipa": "/ˈməʊbəlaɪz/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "huy động",
+                    "example_en": "National governments can mobilize funds for major clean energy plants.",
+                    "example_vi": "Chính phủ quốc gia có thể huy động vốn cho các nhà máy năng lượng sạch lớn.",
+                    "word_family": [
+                      {
+                        "word": "mobilization",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "renewable",
+                    "ipa": "/rɪˈnjuːəbl/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "có thể tái tạo",
+                    "example_en": "Switching to renewable energy reduces dependence on coal and oil.",
+                    "example_vi": "Chuyển sang năng lượng tái tạo giảm sự phụ thuộc vào than đá và dầu mỏ.",
+                    "word_family": [
+                      {
+                        "word": "renew",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "vehicle",
+                    "ipa": "/ˈviːəkl/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "phương tiện giao thông",
+                    "example_en": "Modern metros reduce the number of private vehicles on city roads.",
+                    "example_vi": "Tàu điện hiện đại giảm số lượng phương tiện cá nhân trên đường phố.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "coordinate",
+                    "ipa": "/kəʊˈɔːrdɪneɪt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "điều phối, phối hợp",
+                    "example_en": "Governments can coordinate national plans across different provinces.",
+                    "example_vi": "Chính phủ có thể điều phối các kế hoạch quốc gia giữa nhiều tỉnh thành.",
+                    "word_family": [
+                      {
+                        "word": "coordination",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "coordinated",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "authority",
+                    "ipa": "/ɔːˈθɒrəti/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "cơ quan chức năng, chính quyền",
+                    "example_en": "Local authorities monitor air quality in crowded districts.",
+                    "example_vi": "Chính quyền địa phương theo dõi chất lượng không khí tại các quận đông dân.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "agency",
+                    "ipa": "/ˈeɪdʒənsi/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "cơ quan, đơn vị",
+                    "example_en": "Government agencies share data to identify major pollution sources.",
+                    "example_vi": "Các cơ quan chính phủ chia sẻ dữ liệu để xác định các nguồn gây ô nhiễm chính.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "campaign",
+                    "ipa": "/kæmˈpeɪn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "chiến dịch",
+                    "example_en": "National campaigns encourage citizens to protect clean air.",
+                    "example_vi": "Các chiến dịch toàn quốc khuyến khích người dân bảo vệ không khí sạch.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "expertise",
+                    "ipa": "/ˌekspɜːrˈtiːz/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "chuyên môn, kiến thức chuyên sâu",
+                    "example_en": "Combining resources and expertise produces faster environmental results.",
+                    "example_vi": "Kết hợp nguồn lực và chuyên môn mang lại kết quả môi trường nhanh hơn.",
+                    "word_family": [
+                      {
+                        "word": "expert",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "consistent",
+                    "ipa": "/kənˈsɪstənt/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "đồng bộ, nhất quán",
+                    "example_en": "National policies ensure consistent measures across every region.",
+                    "example_vi": "Chính sách quốc gia bảo đảm các biện pháp đồng bộ trên mọi vùng miền.",
+                    "word_family": [
+                      {
+                        "word": "consistency",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "inconsistent",
+                        "pos": "adj"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_reason_1",
+                    "badge": "LÝ DO ĐỒNG Ý 01",
+                    "theme": "Ban hành & thực thi luật bảo vệ môi trường",
+                    "color": "blue",
+                    "cards": [
+                      {
+                        "en": "environmental laws",
+                        "vi": "luật bảo vệ môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Governments have the power to create and enforce environmental laws.",
+                        "example_vi": "Chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường."
+                      },
+                      {
+                        "en": "make laws",
+                        "vi": "ban hành luật",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Governments can make laws to limit smoke from industrial areas.",
+                        "example_vi": "Chính phủ có thể ban hành luật để giới hạn khói thải từ khu công nghiệp."
+                      },
+                      {
+                        "en": "control emissions",
+                        "vi": "kiểm soát khí thải",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Clear national rules help authorities control emissions effectively.",
+                        "example_vi": "Các quy định quốc gia rõ ràng giúp cơ quan chức năng kiểm soát khí thải hiệu quả."
+                      },
+                      {
+                        "en": "punish companies",
+                        "vi": "xử phạt các công ty",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Inspectors can punish companies for releasing toxic gases.",
+                        "example_vi": "Thanh tra có thể xử phạt các công ty vì thải khí độc hại."
+                      },
+                      {
+                        "en": "environmental regulations",
+                        "vi": "quy định về môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Businesses become more responsible under strict environmental regulations.",
+                        "example_vi": "Các doanh nghiệp trở nên có trách nhiệm hơn dưới các quy định nghiêm ngặt về môi trường."
+                      },
+                      {
+                        "en": "emission standards",
+                        "vi": "tiêu chuẩn khí thải",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Governments set strict emission standards for factories and vehicles.",
+                        "example_vi": "Chính phủ đặt ra tiêu chuẩn khí thải nghiêm ngặt cho nhà máy và xe cộ."
+                      },
+                      {
+                        "en": "industrial sectors",
+                        "vi": "các ngành công nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Clean production rules apply to all major industrial sectors.",
+                        "example_vi": "Quy tắc sản xuất sạch áp dụng cho tất cả các ngành công nghiệp lớn."
+                      },
+                      {
+                        "en": "strict regulations",
+                        "vi": "các quy định nghiêm ngặt",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strict regulations prevent factories from ignoring air safety rules.",
+                        "example_vi": "Các quy định nghiêm ngặt ngăn nhà máy phớt lờ quy tắc an toàn không khí."
+                      },
+                      {
+                        "en": "regular inspections",
+                        "vi": "các cuộc kiểm tra thường xuyên",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Officials conduct regular inspections to check factory chimneys.",
+                        "example_vi": "Cán bộ tiến hành các cuộc kiểm tra thường xuyên để giám sát ống khói nhà máy."
+                      },
+                      {
+                        "en": "follow regulations",
+                        "vi": "tuân thủ quy định",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "All manufacturing plants are required to follow regulations strictly.",
+                        "example_vi": "Mọi nhà máy sản xuất đều bắt buộc phải tuân thủ quy định nghiêm túc."
+                      },
+                      {
+                        "en": "financial penalties",
+                        "vi": "hình phạt tài chính",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Violating companies may face heavy financial penalties.",
+                        "example_vi": "Các công ty vi phạm có thể đối mặt với hình phạt tài chính nặng nề."
+                      },
+                      {
+                        "en": "pollution sources",
+                        "vi": "các nguồn gây ô nhiễm",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strong laws help control major pollution sources on a large scale.",
+                        "example_vi": "Luật mạnh giúp kiểm soát các nguồn gây ô nhiễm chính trên quy mô lớn."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_2",
+                    "badge": "LÝ DO ĐỒNG Ý 02",
+                    "theme": "Đầu tư dự án môi trường quy mô lớn & năng lượng sạch",
+                    "color": "purple",
+                    "cards": [
+                      {
+                        "en": "invest in",
+                        "vi": "đầu tư vào",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Governments can invest in clean buses and modern metro lines.",
+                        "example_vi": "Chính phủ có thể đầu tư vào xe buýt sạch và các tuyến tàu điện hiện đại."
+                      },
+                      {
+                        "en": "public transport systems",
+                        "vi": "hệ thống giao thông công cộng",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Reliable public transport systems encourage citizens to leave cars at home.",
+                        "example_vi": "Hệ thống giao thông công cộng đáng tin cậy khuyến khích người dân để ô tô ở nhà."
+                      },
+                      {
+                        "en": "solar energy",
+                        "vi": "năng lượng mặt trời",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Sunny regions can generate clean electricity from solar energy.",
+                        "example_vi": "Các vùng nhiều nắng có thể tạo ra điện sạch từ năng lượng mặt trời."
+                      },
+                      {
+                        "en": "wind energy",
+                        "vi": "năng lượng gió",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Coastal provinces can invest in wind energy to replace coal.",
+                        "example_vi": "Các tỉnh ven biển có thể đầu tư vào năng lượng gió để thay thế than đá."
+                      },
+                      {
+                        "en": "clean energy",
+                        "vi": "năng lượng sạch",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Expanding clean energy reduces smoke from old power stations.",
+                        "example_vi": "Mở rộng năng lượng sạch làm giảm khói từ các nhà máy điện cũ."
+                      },
+                      {
+                        "en": "polluting fuels",
+                        "vi": "nhiên liệu gây ô nhiễm",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Green power projects cut the national use of polluting fuels.",
+                        "example_vi": "Các dự án điện xanh cắt giảm việc sử dụng nhiên liệu gây ô nhiễm trên toàn quốc."
+                      },
+                      {
+                        "en": "financial resources",
+                        "vi": "nguồn lực tài chính",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Governments hold the financial resources needed for huge green projects.",
+                        "example_vi": "Chính phủ nắm giữ nguồn lực tài chính cần thiết cho các dự án xanh khổng lồ."
+                      },
+                      {
+                        "en": "mobilize funds",
+                        "vi": "huy động vốn",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "National authorities can mobilize funds for urban railway networks.",
+                        "example_vi": "Cơ quan quốc gia có thể huy động vốn cho mạng lưới đường sắt đô thị."
+                      },
+                      {
+                        "en": "large-scale projects",
+                        "vi": "dự án quy mô lớn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Only governments can run large-scale projects for clean air.",
+                        "example_vi": "Chỉ chính phủ mới có thể triển khai các dự án quy mô lớn vì không khí sạch."
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Better trains reduce the number of private vehicles on busy roads.",
+                        "example_vi": "Tàu hỏa tốt hơn làm giảm số lượng phương tiện cá nhân trên các tuyến đường đông đúc."
+                      },
+                      {
+                        "en": "renewable energy sources",
+                        "vi": "nguồn năng lượng tái tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Public funding accelerates the shift to renewable energy sources.",
+                        "example_vi": "Ngân sách công đẩy nhanh quá trình chuyển sang nguồn năng lượng tái tạo."
+                      },
+                      {
+                        "en": "long-term investments",
+                        "vi": "các khoản đầu tư dài hạn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Long-term investments in green transit lower air pollution steadily.",
+                        "example_vi": "Các khoản đầu tư dài hạn vào giao thông xanh giảm ô nhiễm không khí bền vững."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_3",
+                    "badge": "LÝ DO ĐỒNG Ý 03",
+                    "theme": "Điều phối nỗ lực quốc gia giải quyết ô nhiễm không khí",
+                    "color": "teal",
+                    "cards": [
+                      {
+                        "en": "local authorities",
+                        "vi": "chính quyền địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Central governments work closely with local authorities to monitor air.",
+                        "example_vi": "Chính phủ trung ương phối hợp chặt chẽ với chính quyền địa phương để giám sát không khí."
+                      },
+                      {
+                        "en": "work with",
+                        "vi": "phối hợp với",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Ministries can work with cities to reduce traffic smoke.",
+                        "example_vi": "Các bộ có thể phối hợp với các thành phố để giảm khói giao thông."
+                      },
+                      {
+                        "en": "environmental campaigns",
+                        "vi": "chiến dịch môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "National environmental campaigns inspire millions of citizens to act.",
+                        "example_vi": "Các chiến dịch môi trường toàn quốc truyền cảm hứng cho hàng triệu người dân hành động."
+                      },
+                      {
+                        "en": "protect clean air",
+                        "vi": "bảo vệ không khí sạch",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Coordinated programs encourage more people to protect clean air.",
+                        "example_vi": "Các chương trình đồng bộ khuyến khích nhiều người hơn cùng bảo vệ không khí sạch."
+                      },
+                      {
+                        "en": "government agencies",
+                        "vi": "các cơ quan chính phủ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Different government agencies share data to track air quality.",
+                        "example_vi": "Các cơ quan chính phủ khác nhau chia sẻ dữ liệu để theo dõi chất lượng không khí."
+                      },
+                      {
+                        "en": "coordinate efforts",
+                        "vi": "phối hợp các nỗ lực",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "National leadership is required to coordinate efforts across provinces.",
+                        "example_vi": "Sự lãnh đạo ở cấp quốc gia là cần thiết để phối hợp các nỗ lực giữa các tỉnh."
+                      },
+                      {
+                        "en": "action plans",
+                        "vi": "kế hoạch hành động",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Governments develop unified action plans for polluted regions.",
+                        "example_vi": "Chính phủ xây dựng kế hoạch hành động thống nhất cho các khu vực ô nhiễm."
+                      },
+                      {
+                        "en": "pollution sources",
+                        "vi": "nguồn gây ô nhiễm",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Joint teams can tackle cross-border pollution sources faster.",
+                        "example_vi": "Các nhóm liên ngành có thể xử lý nguồn gây ô nhiễm liên vùng nhanh hơn."
+                      },
+                      {
+                        "en": "combine resources",
+                        "vi": "kết hợp nguồn lực",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Public agencies can combine resources to clean urban air.",
+                        "example_vi": "Các cơ quan công lập có thể kết hợp nguồn lực để làm sạch không khí đô thị."
+                      },
+                      {
+                        "en": "professional expertise",
+                        "vi": "chuyên môn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Scientists bring professional expertise to national air quality projects.",
+                        "example_vi": "Các nhà khoa học đóng góp chuyên môn cho các dự án chất lượng không khí quốc gia."
+                      },
+                      {
+                        "en": "consistent measures",
+                        "vi": "các biện pháp đồng bộ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "National coordination ensures consistent measures across every city.",
+                        "example_vi": "Sự điều phối quốc gia bảo đảm các biện pháp đồng bộ ở mọi thành phố."
+                      },
+                      {
+                        "en": "address a problem",
+                        "vi": "giải quyết một vấn đề",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Unified leadership helps countries address a problem more effectively.",
+                        "example_vi": "Sự điều hành thống nhất giúp các quốc gia giải quyết một vấn đề hiệu quả hơn."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_air_pollution",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Air Pollution",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "air pollution",
+                        "vi": "ô nhiễm không khí",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Air pollution is a serious problem in many crowded cities.",
+                        "example_vi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố đông đúc."
+                      },
+                      {
+                        "en": "air quality",
+                        "vi": "chất lượng không khí",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Planting more trees helps improve urban air quality.",
+                        "example_vi": "Trồng thêm cây xanh giúp cải thiện chất lượng không khí đô thị."
+                      },
+                      {
+                        "en": "environmental problems",
+                        "vi": "các vấn đề môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Governments and citizens must cooperate to solve environmental problems.",
+                        "example_vi": "Chính phủ và người dân phải hợp tác để giải quyết các vấn đề môi trường."
+                      },
+                      {
+                        "en": "environmental protection",
+                        "vi": "bảo vệ môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Schools teach young students about environmental protection early.",
+                        "example_vi": "Các trường học dạy học sinh nhỏ tuổi về bảo vệ môi trường từ sớm."
+                      },
+                      {
+                        "en": "harmful substances",
+                        "vi": "các chất độc hại",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Factories must filter harmful substances before releasing smoke.",
+                        "example_vi": "Các nhà máy phải lọc bỏ các chất độc hại trước khi thải khói."
+                      },
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải từ phương tiện giao thông",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Better public transport helps cut down daily vehicle emissions.",
+                        "example_vi": "Giao thông công cộng tốt hơn giúp cắt giảm khí thải từ phương tiện giao thông hằng ngày."
+                      },
+                      {
+                        "en": "industrial emissions",
+                        "vi": "khí thải công nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strict laws are needed to control heavy industrial emissions.",
+                        "example_vi": "Cần có luật nghiêm ngặt để kiểm soát khí thải công nghiệp nặng."
+                      },
+                      {
+                        "en": "factory smoke",
+                        "vi": "khói từ nhà máy",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Thick factory smoke lowers air quality in nearby towns.",
+                        "example_vi": "Khói dày đặc từ nhà máy làm giảm chất lượng không khí ở các thị trấn lân cận."
+                      },
+                      {
+                        "en": "power plants",
+                        "vi": "nhà máy điện",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Old coal power plants produce large amounts of polluted air.",
+                        "example_vi": "Các nhà máy điện than cũ tạo ra lượng lớn không khí ô nhiễm."
+                      },
+                      {
+                        "en": "fossil fuels",
+                        "vi": "nhiên liệu hóa thạch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Burning fossil fuels releases dangerous gases into the atmosphere.",
+                        "example_vi": "Việc đốt nhiên liệu hóa thạch thải ra các khí độc hại vào khí quyển."
+                      },
+                      {
+                        "en": "exhaust fumes",
+                        "vi": "khí thải từ động cơ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Heavy traffic fills city streets with harmful exhaust fumes.",
+                        "example_vi": "Giao thông đông đúc làm đường phố ngập tràn khí thải từ động cơ độc hại."
+                      },
+                      {
+                        "en": "respiratory diseases",
+                        "vi": "các bệnh về đường hô hấp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Dirty air increases the risk of serious respiratory diseases.",
+                        "example_vi": "Không khí bẩn làm tăng nguy cơ mắc các bệnh về đường hô hấp nghiêm trọng."
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Clean air is essential for protecting public health.",
+                        "example_vi": "Không khí sạch rất thiết yếu để bảo vệ sức khỏe cộng đồng."
+                      },
+                      {
+                        "en": "environmental policies",
+                        "vi": "chính sách môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Effective environmental policies encourage businesses to adopt green technology.",
+                        "example_vi": "Các chính sách môi trường hiệu quả khuyến khích doanh nghiệp áp dụng công nghệ xanh."
+                      },
+                      {
+                        "en": "environmental regulations",
+                        "vi": "quy định về môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "All factories must obey national environmental regulations.",
+                        "example_vi": "Tất cả nhà máy phải tuân thủ quy định về môi trường của quốc gia."
+                      },
+                      {
+                        "en": "reduce air pollution",
+                        "vi": "giảm ô nhiễm không khí",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Using electric buses can significantly reduce air pollution.",
+                        "example_vi": "Sử dụng xe buýt điện có thể giảm ô nhiễm không khí đáng kể."
+                      },
+                      {
+                        "en": "improve air quality",
+                        "vi": "cải thiện chất lượng không khí",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Clean energy investments help improve air quality over time.",
+                        "example_vi": "Các khoản đầu tư vào năng lượng sạch giúp cải thiện chất lượng không khí theo thời gian."
+                      },
+                      {
+                        "en": "protect human health",
+                        "vi": "bảo vệ sức khỏe con người",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Reducing toxic smoke is necessary to protect human health.",
+                        "example_vi": "Giảm khói độc là cần thiết để bảo vệ sức khỏe con người."
+                      },
+                      {
+                        "en": "work together",
+                        "vi": "cùng nhau hợp tác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Governments, companies, and citizens should work together for clean air.",
+                        "example_vi": "Chính phủ, công ty và người dân nên cùng nhau hợp tác vì không khí sạch."
+                      },
+                      {
+                        "en": "take responsibility for",
+                        "vi": "chịu trách nhiệm về",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Every sector must take responsibility for reducing harmful emissions.",
+                        "example_vi": "Mọi lĩnh vực đều phải chịu trách nhiệm về việc giảm khí thải độc hại."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>governments have the power to create and enforce environmental laws</em>.</strong> First, governments can make strict laws to control emissions from large factories and power plants. In addition, they can punish polluting companies with heavy fines. As a result, these regulations make businesses much more responsible for protecting the environment.\n\n<strong>Another important reason is that <em>governments can invest in large-scale environmental projects and clean energy</em>.</strong> Specifically, governments can build better public transport systems in crowded cities. Moreover, they can invest in solar and wind energy to produce cleaner electricity. Therefore, these big projects help reduce the use of polluting fuels across the whole country.\n\n<strong>A further reason supporting my viewpoint is that <em>governments can coordinate national efforts to deal with air pollution</em>.</strong> For example, governments can work closely with local authorities to control pollution in different cities. Furthermore, they can organize environmental campaigns across the country every year. Consequently, these activities encourage more people to join hands and help protect clean air.\n\nIn conclusion, I strongly agree with the idea that <strong>air pollution can only be solved by governments</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that governments take strong and immediate action to improve air quality.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường</em>.</strong> Trước hết, chính phủ có thể ban hành luật nghiêm ngặt để kiểm soát lượng khí thải từ các nhà máy lớn và nhà máy điện. Ngoài ra, họ có thể xử phạt các công ty gây ô nhiễm bằng những khoản phạt nặng. Kết quả là những quy định này giúp các doanh nghiệp có trách nhiệm hơn nhiều trong việc bảo vệ môi trường.\n\n<strong>Một lý do quan trọng khác là <em>chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch</em>.</strong> Cụ thể, chính phủ có thể xây dựng hệ thống giao thông công cộng tốt hơn tại các thành phố đông đúc. Hơn nữa, họ có thể đầu tư vào năng lượng mặt trời và năng lượng gió để sản xuất điện sạch hơn. Vì vậy, những dự án lớn này giúp giảm việc sử dụng nhiên liệu gây ô nhiễm trên toàn quốc.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí</em>.</strong> Chẳng hạn, chính phủ có thể phối hợp chặt chẽ với chính quyền địa phương để kiểm soát ô nhiễm ở nhiều thành phố khác nhau. Bên cạnh đó, họ có thể tổ chức các chiến dịch bảo vệ môi trường trên toàn quốc mỗi năm. Do đó, những hoạt động này khuyến khích nhiều người cùng chung tay bảo vệ không khí sạch.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là chính phủ cần có hành động mạnh mẽ và kịp thời để cải thiện chất lượng không khí.",
+              "sample_b2": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has attracted serious discussion worldwide. From my perspective, I strongly agree with this viewpoint because only national authorities possess the legal power, financial capacity, and nationwide coordination required to tackle air pollution on a large scale. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>governments have the power to create and enforce environmental laws</em>.</strong> Governments can establish strict emission standards for all major industrial sectors and power plants. They can also carry out regular inspections to ensure that businesses follow national environmental regulations strictly. Violating companies may face heavy financial penalties or even be forced to stop operating temporarily. Together, these binding measures help control major pollution sources on a large scale.\n\n<strong>Secondly, <em>governments can invest in large-scale environmental projects and clean energy</em>.</strong> Unlike individual citizens, governments possess the financial resources and ability to mobilize funds for major environmental infrastructure. They can develop modern public transport systems to sharply reduce the number of private vehicles on busy roads. In addition, they can support the development and widespread use of renewable energy sources such as solar and wind power. These long-term investments can significantly reduce air pollutant emissions across the country.\n\n<strong>Finally, <em>governments can coordinate national efforts to deal with air pollution</em>.</strong> Because air pollution easily spreads across many areas, close cooperation between local authorities and government agencies is absolutely necessary. Central governments can develop coordinated action plans to address pollution sources across different regions simultaneously. They can also combine the resources and professional expertise of multiple agencies to solve complex environmental challenges more effectively. This nationwide cooperation helps prevent isolated and inconsistent measures among local authorities.\n\nIn conclusion, I strongly agree with the idea that <strong>air pollution can only be solved by governments</strong>. Legal enforcement, large-scale green investments, and unified national coordination all depend on decisive state leadership. Therefore, governments must take primary responsibility for implementing strong environmental policies to protect public health.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã thu hút nhiều cuộc thảo luận nghiêm túc trên toàn cầu. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì chỉ cơ quan nhà nước mới có quyền lực pháp lý, năng lực tài chính và khả năng điều phối toàn quốc cần thiết để xử lý ô nhiễm không khí ở quy mô lớn. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>chính phủ có quyền ban hành và thực thi các luật bảo vệ môi trường</em>.</strong> Chính phủ có thể thiết lập các tiêu chuẩn khí thải nghiêm ngặt đối với toàn bộ các ngành công nghiệp lớn và nhà máy điện. Họ cũng có thể tiến hành các cuộc kiểm tra thường xuyên để đảm bảo doanh nghiệp tuân thủ nghiêm túc quy định môi trường quốc gia. Các công ty vi phạm có thể phải chịu hình phạt tài chính nặng nề hoặc thậm chí bị buộc ngừng hoạt động tạm thời. Khi kết hợp lại, những biện pháp mang tính ràng buộc này giúp kiểm soát các nguồn gây ô nhiễm chính trên quy mô lớn.\n\n<strong>Thứ hai, <em>chính phủ có thể đầu tư vào các dự án môi trường quy mô lớn và năng lượng sạch</em>.</strong> Khác với từng công dân riêng lẻ, chính phủ có nguồn lực tài chính và khả năng huy động vốn cho các công trình hạ tầng môi trường lớn. Họ có thể phát triển hệ thống giao thông công cộng hiện đại để giảm mạnh số lượng phương tiện cá nhân trên các tuyến đường đông đúc. Ngoài ra, họ có thể hỗ trợ phát triển và phổ biến các nguồn năng lượng tái tạo như điện mặt trời và điện gió. Những khoản đầu tư dài hạn này có thể giảm đáng kể lượng khí thải gây ô nhiễm trên cả nước.\n\n<strong>Cuối cùng, <em>chính phủ có thể điều phối các nỗ lực trên phạm vi quốc gia để giải quyết ô nhiễm không khí</em>.</strong> Vì ô nhiễm không khí dễ dàng lan rộng sang nhiều khu vực, sự hợp tác chặt chẽ giữa chính quyền địa phương và các cơ quan chính phủ là hoàn toàn cần thiết. Chính phủ trung ương có thể xây dựng các kế hoạch hành động thống nhất để xử lý đồng thời các nguồn gây ô nhiễm liên vùng. Họ cũng có thể kết hợp nguồn lực và chuyên môn của nhiều cơ quan để giải quyết hiệu quả hơn các thách thức môi trường phức tạp. Sự phối hợp toàn quốc này giúp tránh các biện pháp riêng lẻ và thiếu đồng bộ giữa các địa phương.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Thực thi pháp luật, đầu tư xanh quy mô lớn và điều phối quốc gia thống nhất đều phụ thuộc vào sự lãnh đạo quyết liệt của nhà nước. Vì vậy, chính phủ phải chịu trách nhiệm chính trong việc triển khai các chính sách môi trường mạnh mẽ để bảo vệ sức khỏe cộng đồng.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Giải bài toán ô nhiễm không khí: Vai trò của Nhà nước, doanh nghiệp và người dân",
+                    "summary": "Phân tích trách nhiệm ban hành tiêu chuẩn khí thải, đầu tư giao thông công cộng của chính phủ cùng sự chung tay của doanh nghiệp và thói quen xanh của cộng đồng.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Báo Tài nguyên & Môi trường",
+                    "title": "Phối hợp liên vùng và chuyển đổi năng lượng sạch để cải thiện chất lượng không khí",
+                    "summary": "Đánh giá hiệu quả của thanh tra định kỳ nhà máy, kế hoạch hành động liên tỉnh và các chiến dịch nâng cao nhận thức cộng đồng bảo vệ môi trường.",
+                    "url": "https://baotainguyenmoitruong.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "World Health Organization (WHO)",
+                    "title": "Air Pollution: Policies, Clean Energy, and Public Health",
+                    "summary": "Explains how strict emission standards, clean energy investment, public transport expansion, and community participation work together to improve air quality.",
+                    "url": "https://www.who.int/health-topics/air-pollution"
+                  },
+                  {
+                    "source": "UNEP (UN Environment Programme)",
+                    "title": "Actions on Air Quality: Governments, Industry, and Citizens",
+                    "summary": "Reviews national air quality legislation, cleaner industrial production processes, and everyday citizen actions to reduce urban air pollution.",
+                    "url": "https://www.unep.org/explore-topics/air"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: CÁ NHÂN CÓ THỂ GIẢM Ô NHIỄM QUA HOẠT ĐỘNG HẰNG NGÀY",
+                    "point_vi": "Mỗi cá nhân có thể giảm ô nhiễm không khí thông qua các hoạt động hằng ngày.",
+                    "point_en": "Individuals can reduce air pollution through their daily activities.",
+                    "point_collocations": [
+                      {
+                        "en": "daily activities",
+                        "vi": "hoạt động hằng ngày"
+                      },
+                      {
+                        "en": "reduce emissions",
+                        "vi": "giảm khí thải"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể sử dụng xe buýt hoặc xe đạp thay vì xe máy và ô tô cá nhân. Họ có thể tiết kiệm điện và hạn chế sử dụng các thiết bị tiêu thụ nhiều năng lượng. Họ có thể trồng cây xanh để cải thiện chất lượng không khí.",
+                    "evidence_en": "People can use buses or bicycles instead of private motorbikes and cars. They can save electricity and limit the use of energy-consuming appliances. They can plant trees to improve air quality.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "public transport",
+                          "vi": "phương tiện giao thông công cộng"
+                        },
+                        {
+                          "en": "ride a bicycle",
+                          "vi": "đi xe đạp"
+                        },
+                        {
+                          "en": "private vehicles",
+                          "vi": "phương tiện cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "save electricity",
+                          "vi": "tiết kiệm điện"
+                        },
+                        {
+                          "en": "energy-consuming appliances",
+                          "vi": "thiết bị tiêu thụ năng lượng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "plant trees",
+                          "vi": "trồng cây"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: DOANH NGHIỆP VÀ NHÀ MÁY CŨNG CÓ TRÁCH NHIỆM KIỂM SOÁT Ô NHIỄM",
+                    "point_vi": "Các doanh nghiệp và nhà máy cũng có trách nhiệm kiểm soát ô nhiễm không khí.",
+                    "point_en": "Businesses and factories also have a responsibility to control air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "businesses and factories",
+                        "vi": "doanh nghiệp và nhà máy"
+                      },
+                      {
+                        "en": "production methods",
+                        "vi": "phương pháp sản xuất"
+                      }
+                    ],
+                    "evidence_vi": "Các nhà máy có thể sử dụng máy móc hiện đại để giảm lượng khí thải. Các công ty có thể sử dụng năng lượng sạch thay vì than đá và dầu mỏ. Doanh nghiệp có thể áp dụng các phương pháp sản xuất thân thiện với môi trường.",
+                    "evidence_en": "Factories can use modern machines to reduce emissions. Companies can use clean energy instead of coal and oil. Businesses can use environmentally friendly production methods.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "modern machines",
+                          "vi": "máy móc hiện đại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "clean energy",
+                          "vi": "năng lượng sạch"
+                        },
+                        {
+                          "en": "coal and oil",
+                          "vi": "than đá và dầu mỏ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "production methods",
+                          "vi": "phương pháp sản xuất"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: NHẬN THỨC CỘNG ĐỒNG VÀ SỰ THAM GIA CỦA NGƯỜI DÂN RẤT THIẾT YẾU",
+                    "point_vi": "Nhận thức của cộng đồng và sự tham gia của người dân đóng vai trò thiết yếu trong việc giảm ô nhiễm không khí.",
+                    "point_en": "Public awareness and community participation are essential for reducing air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "public awareness",
+                        "vi": "nhận thức cộng đồng"
+                      },
+                      {
+                        "en": "community participation",
+                        "vi": "sự tham gia của cộng đồng"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể tham gia các chiến dịch bảo vệ môi trường tại địa phương. Họ có thể nhắc nhở người thân và bạn bè hạn chế những hành động gây ô nhiễm. Các trường học có thể giáo dục học sinh về tầm quan trọng của việc bảo vệ môi trường.",
+                    "evidence_en": "People can take part in local environmental campaigns. They can remind their family members and friends to avoid activities that cause pollution. Schools can teach students about the importance of protecting the environment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "environmental campaigns",
+                          "vi": "chiến dịch bảo vệ môi trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "remind someone to do something",
+                          "vi": "nhắc nhở ai làm gì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "protect the environment",
+                          "vi": "bảo vệ môi trường"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: CÁ NHÂN CÓ THỂ GIẢM Ô NHIỄM QUA HOẠT ĐỘNG HẰNG NGÀY",
+                    "point_vi": "Mỗi cá nhân có thể giảm ô nhiễm không khí thông qua các hoạt động hằng ngày.",
+                    "point_en": "Individuals can reduce air pollution through their daily activities.",
+                    "point_collocations": [
+                      {
+                        "en": "environmentally friendly transport",
+                        "vi": "phương tiện giao thông thân thiện với môi trường"
+                      },
+                      {
+                        "en": "change one's habits",
+                        "vi": "thay đổi thói quen"
+                      }
+                    ],
+                    "evidence_vi": "Việc lựa chọn phương tiện giao thông thân thiện với môi trường giúp giảm lượng khí thải từ các phương tiện cá nhân. Sử dụng điện hợp lý giúp giảm nhu cầu sản xuất điện từ các nhà máy sử dụng nhiên liệu hóa thạch. Trồng và chăm sóc cây xanh có thể giúp hấp thụ một phần khí carbon dioxide và cải thiện môi trường sống. Khi nhiều cá nhân cùng thay đổi thói quen, những hành động nhỏ có thể tạo ra tác động tích cực đối với môi trường.",
+                    "evidence_en": "Choosing environmentally friendly transport helps reduce emissions from private vehicles. Using electricity wisely helps reduce the demand for power generated by fossil-fuel plants. Planting and maintaining trees can help absorb some carbon dioxide and improve the living environment. When many individuals change their habits, small actions can have a positive impact on the environment.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "environmentally friendly transport",
+                          "vi": "phương tiện giao thông thân thiện với môi trường"
+                        },
+                        {
+                          "en": "reduce emissions",
+                          "vi": "giảm khí thải"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fossil-fuel plants",
+                          "vi": "nhà máy sử dụng nhiên liệu hóa thạch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "absorb carbon dioxide",
+                          "vi": "hấp thụ khí carbon dioxide"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "change one's habits",
+                          "vi": "thay đổi thói quen"
+                        },
+                        {
+                          "en": "have a positive impact",
+                          "vi": "tạo ra tác động tích cực"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: DOANH NGHIỆP VÀ NHÀ MÁY CŨNG CÓ TRÁCH NHIỆM KIỂM SOÁT Ô NHIỄM",
+                    "point_vi": "Các doanh nghiệp và nhà máy cũng có trách nhiệm kiểm soát ô nhiễm không khí.",
+                    "point_en": "Businesses and factories also have a responsibility to control air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "treat emissions",
+                        "vi": "xử lý khí thải"
+                      },
+                      {
+                        "en": "sustainable development",
+                        "vi": "sự phát triển bền vững"
+                      }
+                    ],
+                    "evidence_vi": "Các doanh nghiệp có thể đầu tư vào công nghệ hiện đại để xử lý khí thải trước khi thải chúng ra môi trường. Các nhà máy có thể chuyển sang sử dụng năng lượng tái tạo để giảm sự phụ thuộc vào nhiên liệu hóa thạch. Các công ty có thể cải tiến quy trình sản xuất để giảm lượng chất thải và khí thải độc hại. Những thay đổi này giúp doanh nghiệp phát triển bền vững hơn mà không phụ thuộc hoàn toàn vào các biện pháp của chính phủ.",
+                    "evidence_en": "Businesses can invest in modern technology to treat emissions before releasing them into the environment. Factories can switch to renewable energy to reduce their dependence on fossil fuels. Companies can improve their production processes to reduce waste and harmful emissions. These changes help businesses operate more sustainably without relying entirely on government measures.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "invest in technology",
+                          "vi": "đầu tư vào công nghệ"
+                        },
+                        {
+                          "en": "treat emissions",
+                          "vi": "xử lý khí thải"
+                        },
+                        {
+                          "en": "release emissions",
+                          "vi": "thải khí thải"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "renewable energy",
+                          "vi": "năng lượng tái tạo"
+                        },
+                        {
+                          "en": "fossil fuels",
+                          "vi": "nhiên liệu hóa thạch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "production processes",
+                          "vi": "quy trình sản xuất"
+                        },
+                        {
+                          "en": "harmful emissions",
+                          "vi": "khí thải độc hại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sustainable development",
+                          "vi": "sự phát triển bền vững"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: NHẬN THỨC CỘNG ĐỒNG VÀ SỰ THAM GIA CỦA NGƯỜI DÂN RẤT THIẾT YẾU",
+                    "point_vi": "Nhận thức của cộng đồng và sự tham gia của người dân đóng vai trò thiết yếu trong việc giảm ô nhiễm không khí.",
+                    "point_en": "Public awareness and community participation are essential for reducing air pollution.",
+                    "point_collocations": [
+                      {
+                        "en": "raise public awareness",
+                        "vi": "nâng cao nhận thức cộng đồng"
+                      },
+                      {
+                        "en": "environmental responsibility",
+                        "vi": "trách nhiệm bảo vệ môi trường"
+                      }
+                    ],
+                    "evidence_vi": "Các chiến dịch truyền thông có thể nâng cao nhận thức của người dân về nguyên nhân và hậu quả của ô nhiễm không khí. Các tổ chức cộng đồng có thể vận động người dân thay đổi những thói quen gây hại cho môi trường. Các trường học và tổ chức xã hội có thể giáo dục thế hệ trẻ về trách nhiệm bảo vệ môi trường. Khi người dân hiểu rõ vấn đề và chủ động hành động, các chính sách của chính phủ sẽ có hiệu quả cao hơn.",
+                    "evidence_en": "Public awareness campaigns can educate people about the causes and consequences of air pollution. Community organizations can encourage residents to change habits that harm the environment. Schools and social organizations can educate younger generations about their responsibility to protect the environment. When people understand the problem and take action, government policies can become more effective.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "raise public awareness",
+                          "vi": "nâng cao nhận thức cộng đồng"
+                        },
+                        {
+                          "en": "causes and consequences",
+                          "vi": "nguyên nhân và hậu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "community organizations",
+                          "vi": "các tổ chức cộng đồng"
+                        },
+                        {
+                          "en": "encourage residents",
+                          "vi": "khuyến khích người dân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "environmental responsibility",
+                          "vi": "trách nhiệm bảo vệ môi trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "take action",
+                          "vi": "hành động"
+                        },
+                        {
+                          "en": "government policies",
+                          "vi": "các chính sách của chính phủ"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "daily activities",
+                  "vi": "hoạt động hằng ngày",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "public transport",
+                  "vi": "phương tiện giao thông công cộng",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "private vehicles",
+                  "vi": "phương tiện cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "ride a bicycle",
+                  "vi": "đi xe đạp",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "save electricity",
+                  "vi": "tiết kiệm điện",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "energy-consuming appliances",
+                  "vi": "thiết bị tiêu thụ năng lượng",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "businesses and factories",
+                  "vi": "doanh nghiệp và nhà máy",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "modern machines",
+                  "vi": "máy móc hiện đại",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "clean energy",
+                  "vi": "năng lượng sạch",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "coal and oil",
+                  "vi": "than đá và dầu mỏ",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "production methods",
+                  "vi": "phương pháp sản xuất",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "invest in technology",
+                  "vi": "đầu tư vào công nghệ",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "public awareness",
+                  "vi": "nhận thức cộng đồng",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "community participation",
+                  "vi": "sự tham gia của cộng đồng",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "environmental campaigns",
+                  "vi": "chiến dịch bảo vệ môi trường",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "remind someone to do something",
+                  "vi": "nhắc nhở ai làm gì",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "protect the environment",
+                  "vi": "bảo vệ môi trường",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "raise public awareness",
+                  "vi": "nâng cao nhận thức cộng đồng",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "individual",
+                    "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+                    "pos": "n / adj",
+                    "level": "B1",
+                    "vi": "cá nhân",
+                    "example_en": "Every individual can help cut air pollution through small daily habits.",
+                    "example_vi": "Mỗi cá nhân có thể giúp cắt giảm ô nhiễm không khí qua những thói quen nhỏ hằng ngày.",
+                    "word_family": [
+                      {
+                        "word": "individually",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "appliance",
+                    "ipa": "/əˈplaɪəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "thiết bị gia dụng",
+                    "example_en": "Turning off unused appliances saves electricity at home.",
+                    "example_vi": "Tắt các thiết bị không sử dụng giúp tiết kiệm điện tại nhà.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "absorb",
+                    "ipa": "/əbˈzɔːrb/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "hấp thụ",
+                    "example_en": "Green trees absorb carbon dioxide and keep city air fresher.",
+                    "example_vi": "Cây xanh hấp thụ khí carbon dioxide và giữ không khí thành phố trong lành hơn.",
+                    "word_family": [
+                      {
+                        "word": "absorption",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "habit",
+                    "ipa": "/ˈhæbɪt/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "thói quen",
+                    "example_en": "Changing daily travel habits reduces exhaust fumes from cars.",
+                    "example_vi": "Thay đổi thói quen đi lại hằng ngày làm giảm khí thải từ ô tô.",
+                    "word_family": [
+                      {
+                        "word": "habitual",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "impact",
+                    "ipa": "/ˈɪmpækt/",
+                    "pos": "n / v",
+                    "level": "B2",
+                    "vi": "tác động, ảnh hưởng",
+                    "example_en": "Millions of small actions create a huge positive impact on air quality.",
+                    "example_vi": "Hàng triệu hành động nhỏ tạo ra tác động tích cực to lớn đến chất lượng không khí.",
+                    "word_family": [
+                      {
+                        "word": "impactful",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "responsibility",
+                    "ipa": "/rɪˌspɒnsəˈbɪləti/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "trách nhiệm",
+                    "example_en": "Businesses share an important responsibility to protect clean air.",
+                    "example_vi": "Các doanh nghiệp cùng chia sẻ trách nhiệm quan trọng trong việc bảo vệ không khí sạch.",
+                    "word_family": [
+                      {
+                        "word": "responsible",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "responsibly",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "treat",
+                    "ipa": "/triːt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "xử lý (khí thải, chất thải)",
+                    "example_en": "Factories should treat harmful emissions before releasing them.",
+                    "example_vi": "Các nhà máy nên xử lý khí thải độc hại trước khi thải ra môi trường.",
+                    "word_family": [
+                      {
+                        "word": "treatment",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "release",
+                    "ipa": "/rɪˈliːs/",
+                    "pos": "v / n",
+                    "level": "B1",
+                    "vi": "thải ra, phát thải",
+                    "example_en": "Old machines often release thick smoke into the sky.",
+                    "example_vi": "Máy móc cũ thường thải ra khói dày đặc lên bầu trời.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "process",
+                    "ipa": "/ˈprəʊses/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "quy trình, quá trình",
+                    "example_en": "Companies can upgrade their production process to reduce waste.",
+                    "example_vi": "Các công ty có thể nâng cấp quy trình sản xuất để giảm chất thải.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "sustainably",
+                    "ipa": "/səˈsteɪnəbli/",
+                    "pos": "adv",
+                    "level": "B2",
+                    "vi": "một cách bền vững",
+                    "example_en": "Clean technology helps businesses operate sustainably for years.",
+                    "example_vi": "Công nghệ sạch giúp doanh nghiệp vận hành bền vững trong nhiều năm.",
+                    "word_family": [
+                      {
+                        "word": "sustainable",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "sustainability",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "awareness",
+                    "ipa": "/əˈweərnəs/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "nhận thức",
+                    "example_en": "Media programs raise public awareness about air pollution.",
+                    "example_vi": "Các chương trình truyền thông nâng cao nhận thức cộng đồng về ô nhiễm không khí.",
+                    "word_family": [
+                      {
+                        "word": "aware",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "participation",
+                    "ipa": "/pɑːrˌtɪsɪˈpeɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự tham gia",
+                    "example_en": "Active community participation makes green campaigns far more successful.",
+                    "example_vi": "Sự tham gia tích cực của cộng đồng giúp các chiến dịch xanh thành công hơn nhiều.",
+                    "word_family": [
+                      {
+                        "word": "participate",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "participant",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "remind",
+                    "ipa": "/rɪˈmaɪnd/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "nhắc nhở",
+                    "example_en": "Friends can remind one another to switch off lights and ride buses.",
+                    "example_vi": "Bạn bè có thể nhắc nhở nhau tắt đèn và đi xe buýt.",
+                    "word_family": [
+                      {
+                        "word": "reminder",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "consequence",
+                    "ipa": "/ˈkɒnsɪkwəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "hậu quả",
+                    "example_en": "Citizens must understand the health consequences of polluted air.",
+                    "example_vi": "Người dân cần hiểu rõ các hậu quả sức khỏe của không khí ô nhiễm.",
+                    "word_family": [
+                      {
+                        "word": "consequently",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "resident",
+                    "ipa": "/ˈrezɪdənt/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "cư dân, người dân",
+                    "example_en": "Local groups encourage residents to plant trees along neighborhood streets.",
+                    "example_vi": "Các nhóm địa phương khuyến khích cư dân trồng cây dọc theo đường phố khu dân cư.",
+                    "word_family": [
+                      {
+                        "word": "residential",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "policy",
+                    "ipa": "/ˈpɒləsi/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "chính sách",
+                    "example_en": "Government policies work much better with strong public support.",
+                    "example_vi": "Các chính sách của chính phủ hiệu quả hơn nhiều khi có sự ủng hộ mạnh mẽ của người dân.",
+                    "word_family": []
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_reason_1",
+                    "badge": "LÝ DO PHẢN ĐỐI 01",
+                    "theme": "Cá nhân giảm ô nhiễm qua hoạt động hằng ngày",
+                    "color": "rose",
+                    "cards": [
+                      {
+                        "en": "daily activities",
+                        "vi": "hoạt động hằng ngày",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Citizens can protect clean air through simple daily activities.",
+                        "example_vi": "Người dân có thể bảo vệ không khí sạch qua những hoạt động hằng ngày đơn giản."
+                      },
+                      {
+                        "en": "public transport",
+                        "vi": "phương tiện giao thông công cộng",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Taking public transport reduces exhaust fumes in busy cities.",
+                        "example_vi": "Sử dụng phương tiện giao thông công cộng giúp giảm khí thải ở các thành phố đông đúc."
+                      },
+                      {
+                        "en": "private vehicles",
+                        "vi": "phương tiện cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Limiting private vehicles cuts traffic smoke significantly.",
+                        "example_vi": "Hạn chế phương tiện cá nhân cắt giảm đáng kể khói xe giao thông."
+                      },
+                      {
+                        "en": "ride a bicycle",
+                        "vi": "đi xe đạp",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "People can ride a bicycle for short trips to school or work.",
+                        "example_vi": "Mọi người có thể đi xe đạp cho những quãng đường ngắn đến trường hoặc nơi làm việc."
+                      },
+                      {
+                        "en": "save electricity",
+                        "vi": "tiết kiệm điện",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Families can save electricity by turning off unused air conditioners.",
+                        "example_vi": "Các gia đình có thể tiết kiệm điện bằng cách tắt điều hòa khi không dùng."
+                      },
+                      {
+                        "en": "energy-consuming appliances",
+                        "vi": "thiết bị tiêu thụ năng lượng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Limiting energy-consuming appliances lowers power demand at home.",
+                        "example_vi": "Hạn chế các thiết bị tiêu thụ nhiều năng lượng làm giảm nhu cầu điện tại nhà."
+                      },
+                      {
+                        "en": "plant trees",
+                        "vi": "trồng cây",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Neighborhoods can plant trees to make city air cleaner.",
+                        "example_vi": "Các khu dân cư có thể trồng cây để giúp không khí thành phố sạch hơn."
+                      },
+                      {
+                        "en": "environmentally friendly transport",
+                        "vi": "phương tiện giao thông thân thiện với môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Choosing environmentally friendly transport lowers daily carbon emissions.",
+                        "example_vi": "Lựa chọn phương tiện giao thông thân thiện với môi trường làm giảm lượng khí thải hằng ngày."
+                      },
+                      {
+                        "en": "reduce emissions",
+                        "vi": "giảm khí thải",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Walking and cycling help individuals reduce emissions every day.",
+                        "example_vi": "Đi bộ và đạp xe giúp các cá nhân giảm khí thải mỗi ngày."
+                      },
+                      {
+                        "en": "fossil-fuel plants",
+                        "vi": "nhà máy sử dụng nhiên liệu hóa thạch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Saving power lowers electricity demand from fossil-fuel plants.",
+                        "example_vi": "Tiết kiệm điện làm giảm nhu cầu điện từ các nhà máy sử dụng nhiên liệu hóa thạch."
+                      },
+                      {
+                        "en": "absorb carbon dioxide",
+                        "vi": "hấp thụ khí carbon dioxide",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Healthy urban trees absorb carbon dioxide and cool the streets.",
+                        "example_vi": "Cây xanh đô thị khỏe mạnh hấp thụ khí carbon dioxide và làm mát đường phố."
+                      },
+                      {
+                        "en": "change one's habits",
+                        "vi": "thay đổi thói quen",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Clean air improves quickly when millions of people change their habits.",
+                        "example_vi": "Không khí cải thiện nhanh khi hàng triệu người thay đổi thói quen."
+                      },
+                      {
+                        "en": "have a positive impact",
+                        "vi": "tạo ra tác động tích cực",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Small daily green actions can have a positive impact on the environment.",
+                        "example_vi": "Những hành động xanh nhỏ hằng ngày có thể tạo ra tác động tích cực với môi trường."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_2",
+                    "badge": "LÝ DO PHẢN ĐỐI 02",
+                    "theme": "Trách nhiệm của doanh nghiệp & nhà máy",
+                    "color": "orange",
+                    "cards": [
+                      {
+                        "en": "businesses and factories",
+                        "vi": "doanh nghiệp và nhà máy",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Businesses and factories play a major role in reducing industrial smoke.",
+                        "example_vi": "Doanh nghiệp và nhà máy đóng vai trò lớn trong việc giảm khói công nghiệp."
+                      },
+                      {
+                        "en": "modern machines",
+                        "vi": "máy móc hiện đại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Factories can install modern machines to cut harmful smoke.",
+                        "example_vi": "Các nhà máy có thể lắp đặt máy móc hiện đại để cắt giảm khói độc."
+                      },
+                      {
+                        "en": "clean energy",
+                        "vi": "năng lượng sạch",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Companies should switch to clean energy for daily production.",
+                        "example_vi": "Các công ty nên chuyển sang năng lượng sạch cho sản xuất hằng ngày."
+                      },
+                      {
+                        "en": "coal and oil",
+                        "vi": "than đá và dầu mỏ",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Reducing coal and oil use lowers toxic factory emissions.",
+                        "example_vi": "Giảm sử dụng than đá và dầu mỏ làm giảm khí thải độc hại từ nhà máy."
+                      },
+                      {
+                        "en": "production methods",
+                        "vi": "phương pháp sản xuất",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Greener production methods prevent air pollution at the source.",
+                        "example_vi": "Các phương pháp sản xuất xanh hơn ngăn chặn ô nhiễm không khí ngay từ nguồn."
+                      },
+                      {
+                        "en": "invest in technology",
+                        "vi": "đầu tư vào công nghệ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Firms should invest in technology to filter dirty industrial gases.",
+                        "example_vi": "Các doanh nghiệp nên đầu tư vào công nghệ để lọc khí công nghiệp bẩn."
+                      },
+                      {
+                        "en": "treat emissions",
+                        "vi": "xử lý khí thải",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Responsible factories treat emissions properly before release.",
+                        "example_vi": "Các nhà máy có trách nhiệm xử lý khí thải đúng quy chuẩn trước khi thải ra."
+                      },
+                      {
+                        "en": "release emissions",
+                        "vi": "thải khí thải",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Plants must not release emissions directly without filtration.",
+                        "example_vi": "Các nhà máy không được thải khí thải trực tiếp khi chưa qua lọc."
+                      },
+                      {
+                        "en": "renewable energy",
+                        "vi": "năng lượng tái tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Using solar panels helps factories run on renewable energy.",
+                        "example_vi": "Sử dụng pin mặt trời giúp các nhà máy vận hành bằng năng lượng tái tạo."
+                      },
+                      {
+                        "en": "fossil fuels",
+                        "vi": "nhiên liệu hóa thạch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Businesses can cut their dependence on polluting fossil fuels.",
+                        "example_vi": "Doanh nghiệp có thể giảm sự phụ thuộc vào nhiên liệu hóa thạch gây ô nhiễm."
+                      },
+                      {
+                        "en": "production processes",
+                        "vi": "quy trình sản xuất",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Upgrading production processes saves energy and cuts toxic fumes.",
+                        "example_vi": "Cải tiến quy trình sản xuất giúp tiết kiệm năng lượng và giảm khí độc."
+                      },
+                      {
+                        "en": "harmful emissions",
+                        "vi": "khí thải độc hại",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Modern filters trap harmful emissions inside factory chimneys.",
+                        "example_vi": "Bộ lọc hiện đại giữ lại khí thải độc hại ngay bên trong ống khói nhà máy."
+                      },
+                      {
+                        "en": "sustainable development",
+                        "vi": "sự phát triển bền vững",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Eco-friendly factories support long-term sustainable development.",
+                        "example_vi": "Các nhà máy thân thiện môi trường hỗ trợ sự phát triển bền vững lâu dài."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_3",
+                    "badge": "LÝ DO PHẢN ĐỐI 03",
+                    "theme": "Nhận thức cộng đồng & sự tham gia của người dân",
+                    "color": "cyan",
+                    "cards": [
+                      {
+                        "en": "public awareness",
+                        "vi": "nhận thức cộng đồng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Higher public awareness motivates people to adopt greener lifestyles.",
+                        "example_vi": "Nhận thức cộng đồng cao hơn thúc đẩy mọi người áp dụng lối sống xanh hơn."
+                      },
+                      {
+                        "en": "community participation",
+                        "vi": "sự tham gia của cộng đồng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Community participation is essential for keeping local air clean.",
+                        "example_vi": "Sự tham gia của cộng đồng rất thiết yếu để giữ cho không khí địa phương trong lành."
+                      },
+                      {
+                        "en": "environmental campaigns",
+                        "vi": "chiến dịch bảo vệ môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Students love joining weekend environmental campaigns in their town.",
+                        "example_vi": "Học sinh rất thích tham gia các chiến dịch bảo vệ môi trường cuối tuần tại thị trấn."
+                      },
+                      {
+                        "en": "remind someone to do something",
+                        "vi": "nhắc nhở ai làm gì",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Parents can remind children to save power and avoid littering.",
+                        "example_vi": "Cha mẹ có thể nhắc nhở con cái tiết kiệm điện và không xả rác."
+                      },
+                      {
+                        "en": "protect the environment",
+                        "vi": "bảo vệ môi trường",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Schools teach young people how to protect the environment every day.",
+                        "example_vi": "Các trường học dạy người trẻ cách bảo vệ môi trường mỗi ngày."
+                      },
+                      {
+                        "en": "raise public awareness",
+                        "vi": "nâng cao nhận thức cộng đồng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Television and social media help raise public awareness quickly.",
+                        "example_vi": "Truyền hình và mạng xã hội giúp nâng cao nhận thức cộng đồng nhanh chóng."
+                      },
+                      {
+                        "en": "causes and consequences",
+                        "vi": "nguyên nhân và hậu quả",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Campaigns explain the causes and consequences of polluted air clearly.",
+                        "example_vi": "Các chiến dịch giải thích rõ nguyên nhân và hậu quả của không khí ô nhiễm."
+                      },
+                      {
+                        "en": "community organizations",
+                        "vi": "các tổ chức cộng đồng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Community organizations organize tree-planting days across neighborhoods.",
+                        "example_vi": "Các tổ chức cộng đồng tổ chức các ngày hội trồng cây khắp khu dân cư."
+                      },
+                      {
+                        "en": "encourage residents",
+                        "vi": "khuyến khích người dân",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Local leaders encourage residents to use public buses more often.",
+                        "example_vi": "Lãnh đạo địa phương khuyến khích người dân sử dụng xe buýt công cộng thường xuyên hơn."
+                      },
+                      {
+                        "en": "environmental responsibility",
+                        "vi": "trách nhiệm bảo vệ môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Education builds a lifelong sense of environmental responsibility.",
+                        "example_vi": "Giáo dục xây dựng ý thức trách nhiệm bảo vệ môi trường suốt đời."
+                      },
+                      {
+                        "en": "take action",
+                        "vi": "hành động",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Everyone needs to take action instead of waiting for the government.",
+                        "example_vi": "Mọi người đều cần hành động thay vì chỉ chờ đợi chính phủ."
+                      },
+                      {
+                        "en": "government policies",
+                        "vi": "các chính sách của chính phủ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Active citizen support makes government policies much more effective.",
+                        "example_vi": "Sự ủng hộ tích cực của người dân giúp các chính sách của chính phủ hiệu quả hơn nhiều."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_air_pollution",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Air Pollution",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "air pollution",
+                        "vi": "ô nhiễm không khí",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Air pollution is a serious problem in many crowded cities.",
+                        "example_vi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố đông đúc."
+                      },
+                      {
+                        "en": "air quality",
+                        "vi": "chất lượng không khí",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Planting more trees helps improve urban air quality.",
+                        "example_vi": "Trồng thêm cây xanh giúp cải thiện chất lượng không khí đô thị."
+                      },
+                      {
+                        "en": "environmental problems",
+                        "vi": "các vấn đề môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Governments and citizens must cooperate to solve environmental problems.",
+                        "example_vi": "Chính phủ và người dân phải hợp tác để giải quyết các vấn đề môi trường."
+                      },
+                      {
+                        "en": "environmental protection",
+                        "vi": "bảo vệ môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Schools teach young students about environmental protection early.",
+                        "example_vi": "Các trường học dạy học sinh nhỏ tuổi về bảo vệ môi trường từ sớm."
+                      },
+                      {
+                        "en": "harmful substances",
+                        "vi": "các chất độc hại",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Factories must filter harmful substances before releasing smoke.",
+                        "example_vi": "Các nhà máy phải lọc bỏ các chất độc hại trước khi thải khói."
+                      },
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải từ phương tiện giao thông",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Better public transport helps cut down daily vehicle emissions.",
+                        "example_vi": "Giao thông công cộng tốt hơn giúp cắt giảm khí thải từ phương tiện giao thông hằng ngày."
+                      },
+                      {
+                        "en": "industrial emissions",
+                        "vi": "khí thải công nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strict laws are needed to control heavy industrial emissions.",
+                        "example_vi": "Cần có luật nghiêm ngặt để kiểm soát khí thải công nghiệp nặng."
+                      },
+                      {
+                        "en": "factory smoke",
+                        "vi": "khói từ nhà máy",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Thick factory smoke lowers air quality in nearby towns.",
+                        "example_vi": "Khói dày đặc từ nhà máy làm giảm chất lượng không khí ở các thị trấn lân cận."
+                      },
+                      {
+                        "en": "power plants",
+                        "vi": "nhà máy điện",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Old coal power plants produce large amounts of polluted air.",
+                        "example_vi": "Các nhà máy điện than cũ tạo ra lượng lớn không khí ô nhiễm."
+                      },
+                      {
+                        "en": "fossil fuels",
+                        "vi": "nhiên liệu hóa thạch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Burning fossil fuels releases dangerous gases into the atmosphere.",
+                        "example_vi": "Việc đốt nhiên liệu hóa thạch thải ra các khí độc hại vào khí quyển."
+                      },
+                      {
+                        "en": "exhaust fumes",
+                        "vi": "khí thải từ động cơ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Heavy traffic fills city streets with harmful exhaust fumes.",
+                        "example_vi": "Giao thông đông đúc làm đường phố ngập tràn khí thải từ động cơ độc hại."
+                      },
+                      {
+                        "en": "respiratory diseases",
+                        "vi": "các bệnh về đường hô hấp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Dirty air increases the risk of serious respiratory diseases.",
+                        "example_vi": "Không khí bẩn làm tăng nguy cơ mắc các bệnh về đường hô hấp nghiêm trọng."
+                      },
+                      {
+                        "en": "public health",
+                        "vi": "sức khỏe cộng đồng",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Clean air is essential for protecting public health.",
+                        "example_vi": "Không khí sạch rất thiết yếu để bảo vệ sức khỏe cộng đồng."
+                      },
+                      {
+                        "en": "environmental policies",
+                        "vi": "chính sách môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Effective environmental policies encourage businesses to adopt green technology.",
+                        "example_vi": "Các chính sách môi trường hiệu quả khuyến khích doanh nghiệp áp dụng công nghệ xanh."
+                      },
+                      {
+                        "en": "environmental regulations",
+                        "vi": "quy định về môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "All factories must obey national environmental regulations.",
+                        "example_vi": "Tất cả nhà máy phải tuân thủ quy định về môi trường của quốc gia."
+                      },
+                      {
+                        "en": "reduce air pollution",
+                        "vi": "giảm ô nhiễm không khí",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Using electric buses can significantly reduce air pollution.",
+                        "example_vi": "Sử dụng xe buýt điện có thể giảm ô nhiễm không khí đáng kể."
+                      },
+                      {
+                        "en": "improve air quality",
+                        "vi": "cải thiện chất lượng không khí",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Clean energy investments help improve air quality over time.",
+                        "example_vi": "Các khoản đầu tư vào năng lượng sạch giúp cải thiện chất lượng không khí theo thời gian."
+                      },
+                      {
+                        "en": "protect human health",
+                        "vi": "bảo vệ sức khỏe con người",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Reducing toxic smoke is necessary to protect human health.",
+                        "example_vi": "Giảm khói độc là cần thiết để bảo vệ sức khỏe con người."
+                      },
+                      {
+                        "en": "work together",
+                        "vi": "cùng nhau hợp tác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Governments, companies, and citizens should work together for clean air.",
+                        "example_vi": "Chính phủ, công ty và người dân nên cùng nhau hợp tác vì không khí sạch."
+                      },
+                      {
+                        "en": "take responsibility for",
+                        "vi": "chịu trách nhiệm về",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Every sector must take responsibility for reducing harmful emissions.",
+                        "example_vi": "Mọi lĩnh vực đều phải chịu trách nhiệm về việc giảm khí thải độc hại."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons, because individuals, businesses, and communities also play key roles. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>individuals can reduce air pollution through their daily activities</em>.</strong> First, people can use buses or bicycles instead of private motorbikes and cars every day. In addition, they can save electricity and limit the use of energy-consuming appliances at home. As a result, they can also plant trees to improve air quality in their neighborhoods.\n\n<strong>Another important reason is that <em>businesses and factories also have a responsibility to control air pollution</em>.</strong> Specifically, factories can use modern machines to reduce harmful emissions during production. Moreover, companies can use clean energy instead of coal and oil. Therefore, businesses can adopt environmentally friendly production methods to protect the air.\n\n<strong>A further reason supporting my viewpoint is that <em>public awareness and community participation are essential for reducing air pollution</em>.</strong> For example, people can take part in local environmental campaigns regularly. Furthermore, they can remind their family members and friends to avoid polluting activities, while schools teach students about environmental protection. Consequently, everyone can work together effectively for cleaner air.\n\nIn conclusion, I strongly disagree with the idea that <strong>air pollution can only be solved by governments</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that governments, businesses, and citizens take responsibility together.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng, bởi mỗi cá nhân, doanh nghiệp và cộng đồng cũng đóng vai trò then chốt. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>mỗi cá nhân có thể giảm ô nhiễm không khí thông qua các hoạt động hằng ngày</em>.</strong> Trước hết, mọi người có thể sử dụng xe buýt hoặc xe đạp thay vì xe máy và ô tô cá nhân mỗi ngày. Ngoài ra, họ có thể tiết kiệm điện và hạn chế sử dụng các thiết bị tiêu thụ nhiều năng lượng tại nhà. Kết quả là họ cũng có thể trồng cây xanh để cải thiện chất lượng không khí tại khu dân cư của mình.\n\n<strong>Một lý do quan trọng khác là <em>các doanh nghiệp và nhà máy cũng có trách nhiệm kiểm soát ô nhiễm không khí</em>.</strong> Cụ thể, các nhà máy có thể sử dụng máy móc hiện đại để giảm khí thải độc hại trong quá trình sản xuất. Hơn nữa, các công ty có thể sử dụng năng lượng sạch thay vì than đá và dầu mỏ. Vì vậy, doanh nghiệp có thể áp dụng các phương pháp sản xuất thân thiện với môi trường để bảo vệ bầu không khí.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>nhận thức của cộng đồng và sự tham gia của người dân đóng vai trò thiết yếu trong việc giảm ô nhiễm không khí</em>.</strong> Chẳng hạn, mọi người có thể thường xuyên tham gia các chiến dịch bảo vệ môi trường tại địa phương. Bên cạnh đó, họ có thể nhắc nhở người thân và bạn bè tránh các hoạt động gây ô nhiễm, trong khi trường học giáo dục học sinh về bảo vệ môi trường. Do đó, tất cả mọi người có thể cùng nhau hợp tác hiệu quả vì bầu không khí trong lành hơn.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là chính phủ, doanh nghiệp và người dân cần cùng nhau chịu trách nhiệm.",
+              "sample_b2": "Nowadays, the idea that <strong>air pollution can only be solved by governments</strong> has sparked widespread debate. From my perspective, I strongly disagree with this viewpoint because tackling air pollution effectively requires joint responsibility from individuals, businesses, and local communities alongside government policies. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>individuals can reduce air pollution through their daily activities</em>.</strong> Choosing environmentally friendly transport, such as public buses or bicycles, directly helps reduce emissions from private vehicles. Using electricity wisely at home also lowers the demand for power from fossil-fuel plants. In addition, planting and maintaining green trees can absorb carbon dioxide and improve the local living environment. When millions of individuals change their daily habits, these small actions create a significant positive impact on air quality.\n\n<strong>Secondly, <em>businesses and factories also have a responsibility to control air pollution</em>.</strong> As major producers of industrial smoke, businesses can invest in modern technology to treat harmful emissions before releasing them into the air. Factories can also switch to renewable energy to sharply reduce their dependence on polluting fossil fuels. Moreover, companies can upgrade their production processes to minimize both waste and toxic gases. These proactive changes help businesses achieve sustainable development without relying entirely on government enforcement.\n\n<strong>Finally, <em>public awareness and community participation are essential for reducing air pollution</em>.</strong> Public awareness campaigns can educate citizens clearly about the causes and serious health consequences of dirty air. Community organizations can also encourage residents to replace harmful daily habits with greener alternatives. At the same time, schools and social organizations can teach younger generations about their environmental responsibility. When citizens truly understand the problem and take action willingly, government policies become far more effective.\n\nIn conclusion, I strongly disagree with the idea that <strong>air pollution can only be solved by governments</strong>. Everyday individual choices, responsible industrial practices, and active community engagement are all indispensable alongside state laws. Therefore, governments, companies, and citizens must work together to improve air quality and protect human health.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong> đã làm dấy lên nhiều tranh luận rộng rãi. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với góc nhìn này vì giải quyết hiệu quả ô nhiễm không khí đòi hỏi trách nhiệm chung từ cá nhân, doanh nghiệp và cộng đồng địa phương bên cạnh các chính sách của chính phủ. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>mỗi cá nhân có thể giảm ô nhiễm không khí thông qua các hoạt động hằng ngày</em>.</strong> Việc lựa chọn phương tiện giao thông thân thiện với môi trường như xe buýt công cộng hay xe đạp giúp giảm trực tiếp lượng khí thải từ phương tiện cá nhân. Sử dụng điện hợp lý tại nhà cũng làm giảm nhu cầu điện năng từ các nhà máy chạy bằng nhiên liệu hóa thạch. Ngoài ra, trồng và chăm sóc cây xanh có thể hấp thụ khí carbon dioxide và cải thiện môi trường sống địa phương. Khi hàng triệu cá nhân thay đổi thói quen hằng ngày, những hành động nhỏ này tạo ra tác động tích cực đáng kể lên chất lượng không khí.\n\n<strong>Thứ hai, <em>các doanh nghiệp và nhà máy cũng có trách nhiệm kiểm soát ô nhiễm không khí</em>.</strong> Là nguồn phát thải khói công nghiệp lớn, doanh nghiệp có thể đầu tư vào công nghệ hiện đại để xử lý khí thải độc hại trước khi thải ra không khí. Các nhà máy cũng có thể chuyển sang năng lượng tái tạo để giảm mạnh sự phụ thuộc vào nhiên liệu hóa thạch gây ô nhiễm. Hơn nữa, các công ty có thể nâng cấp quy trình sản xuất để giảm thiểu cả chất thải lẫn khí độc. Những thay đổi chủ động này giúp doanh nghiệp đạt được sự phát triển bền vững mà không phụ thuộc hoàn toàn vào sự chế tài của chính phủ.\n\n<strong>Cuối cùng, <em>nhận thức của cộng đồng và sự tham gia của người dân đóng vai trò thiết yếu trong việc giảm ô nhiễm không khí</em>.</strong> Các chiến dịch truyền thông có thể giáo dục người dân rõ ràng về nguyên nhân và hậu quả sức khỏe nghiêm trọng của không khí bẩn. Các tổ chức cộng đồng cũng có thể vận động cư dân thay thế những thói quen gây hại hằng ngày bằng các lựa chọn xanh hơn. Đồng thời, trường học và các tổ chức xã hội có thể giáo dục thế hệ trẻ về trách nhiệm bảo vệ môi trường. Khi người dân thực sự hiểu rõ vấn đề và tự nguyện hành động, các chính sách của chính phủ sẽ phát huy hiệu quả cao hơn rất nhiều.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>ô nhiễm không khí chỉ có thể được giải quyết bởi chính phủ</strong>. Lựa chọn hằng ngày của cá nhân, hoạt động sản xuất có trách nhiệm của doanh nghiệp và sự chung tay tích cực của cộng đồng đều không thể thiếu bên cạnh luật pháp nhà nước. Vì vậy, chính phủ, doanh nghiệp và người dân cần cùng nhau hợp tác để cải thiện chất lượng không khí và bảo vệ sức khỏe con người.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Giải bài toán ô nhiễm không khí: Vai trò của Nhà nước, doanh nghiệp và người dân",
+                    "summary": "Phân tích trách nhiệm ban hành tiêu chuẩn khí thải, đầu tư giao thông công cộng của chính phủ cùng sự chung tay của doanh nghiệp và thói quen xanh của cộng đồng.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Báo Tài nguyên & Môi trường",
+                    "title": "Phối hợp liên vùng và chuyển đổi năng lượng sạch để cải thiện chất lượng không khí",
+                    "summary": "Đánh giá hiệu quả của thanh tra định kỳ nhà máy, kế hoạch hành động liên tỉnh và các chiến dịch nâng cao nhận thức cộng đồng bảo vệ môi trường.",
+                    "url": "https://baotainguyenmoitruong.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "World Health Organization (WHO)",
+                    "title": "Air Pollution: Policies, Clean Energy, and Public Health",
+                    "summary": "Explains how strict emission standards, clean energy investment, public transport expansion, and community participation work together to improve air quality.",
+                    "url": "https://www.who.int/health-topics/air-pollution"
+                  },
+                  {
+                    "source": "UNEP (UN Environment Programme)",
+                    "title": "Actions on Air Quality: Governments, Industry, and Citizens",
+                    "summary": "Reviews national air quality legislation, cleaner industrial production processes, and everyday citizen actions to reduce urban air pollution.",
+                    "url": "https://www.unep.org/explore-topics/air"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 8,
