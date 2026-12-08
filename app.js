@@ -1490,6 +1490,13 @@ function switchStep(stepTarget, options) {
     return;
   }
 
+  // Anti-cheat Exam Lock: while actively writing in Step 4, block switching to any other step tab ("xem phao")
+  // Warns with required "ĐÃ RÕ" acknowledgment and locks account on 3rd violation
+  if (isExamModeActive() && targetKey !== 'write') {
+    handleCheatViolation('step_switch');
+    return;
+  }
+
   // Strict Sequential Step Gate: must finish Steps 1-2-3 before Step 4, and must submit Step 4 before Step 5
   if (typeof getSequentialStepGate === 'function') {
     const seqGate = getSequentialStepGate(targetKey, catId, topicId, currentTopic);
@@ -1500,16 +1507,6 @@ function switchStep(stepTarget, options) {
       showToast(`🔒 Chưa mở bước này! ${detail}`, 'warning');
       return;
     }
-  }
-  
-  // Anti-cheat Exam Lock: prevent leaving 'write' step during active exam without explicit exit confirmation
-  if (isExamModeActive() && targetKey !== 'write') {
-    isPromptingUser = true;
-    const confirmLeave = confirm("⚠️ PHÒNG THI ĐANG KHÓA CHẾ ĐỘ TẬP TRUNG:\n\nBạn không thể chuyển tab khi đang làm bài thi viết luận.\nBạn có muốn THOÁT PHÒNG THI hoàn toàn để quay lại xem tài liệu không?\n(Bài viết của bạn sẽ được tự động lưu lại vào Bản nháp)");
-    setTimeout(() => { isPromptingUser = false; }, 500);
-    if (!confirmLeave) return;
-    saveProgressAction(true);
-    stopTimer();
   }
 
   if (typeof currentStepKey !== 'undefined' && currentStepKey === 'trans' && targetKey !== 'trans') {
@@ -1525,7 +1522,7 @@ function switchStep(stepTarget, options) {
     if (targetKey === 'write' && !hasSubmitted) {
       if (tab.id !== 'ws-tab-write') {
         tab.classList.add('exam-locked');
-        tab.title = 'Phòng thi đang khóa: bấm để xác nhận thoát hoàn toàn';
+        tab.title = 'Đang ở Bước 04: không được chuyển sang tab khác để xem lại tài liệu (vi phạm 3 lần sẽ khóa tài khoản)';
       } else {
         tab.classList.remove('exam-locked');
       }
@@ -8112,6 +8109,7 @@ if (typeof window !== 'undefined' && window.addEventListener) {
  */
 function formatCheatReasonText(reason) {
   if (reason === 'paste') return 'Dán (Paste) nội dung ngoài';
+  if (reason === 'step_switch') return 'Cố tình chuyển sang tab bước khác để "xem phao" khi đang ở Bước 04';
   if (reason === 'window_blur') return 'Rời cửa sổ / chuyển ứng dụng khác';
   return 'Chuyển tab/rời phòng thi';
 }
@@ -8204,6 +8202,7 @@ function showAccountLockedModal(reason = 'tab_switch') {
   if (desc) {
     let reasonText = 'chuyển tab hoặc rời khỏi cửa sổ phòng thi';
     if (reason === 'paste') reasonText = 'dán (paste) nội dung từ bên ngoài';
+    else if (reason === 'step_switch') reasonText = 'cố tình chuyển sang tab cũ để "xem phao" khi đang ở Bước 04';
     desc.innerHTML = `
       <div style="font-size: 0.96rem; margin-bottom: 0.65rem; color: var(--text-primary);">
         Học viên: <strong>${escapeHtml(studentName)}</strong> ${studentClass ? `(Lớp: <strong>${escapeHtml(studentClass)}</strong>)` : ''}
@@ -8306,7 +8305,8 @@ function handleCheatViolation(reason) {
   }
   if (!isExamModeActive() || isPromptingUser) return;
   const now = Date.now();
-  if (now - lastCheatAlertTime < 2500) return; // Debounce alerts
+  const minDebounce = (reason === 'step_switch') ? 350 : 2500;
+  if (now - lastCheatAlertTime < minDebounce) return; // Debounce alerts
   lastCheatAlertTime = now;
   cheatViolationCount++;
   if (reason === 'paste') {
@@ -8347,16 +8347,27 @@ function handleCheatViolation(reason) {
     countBadge.style.borderColor = 'rgba(239, 68, 68, 0.35)';
   }
   if (title) {
-    title.textContent = cheatViolationCount === 1 
-      ? 'PHÁT HIỆN RỜI KHỎI PHÒNG THI!' 
-      : 'CẢNH BÁO VI PHẠM LẦN 02!';
+    if (reason === 'step_switch') {
+      title.textContent = cheatViolationCount === 1
+        ? 'CẢNH BÁO TẬP TRUNG VIẾT BÀI!'
+        : 'CẢNH BÁO VI PHẠM LẦN 02!';
+    } else {
+      title.textContent = cheatViolationCount === 1 
+        ? 'PHÁT HIỆN RỜI KHỎI PHÒNG THI!' 
+        : 'CẢNH BÁO VI PHẠM LẦN 02!';
+    }
     title.style.color = '#ef4444';
   }
 
   if (desc) {
-    let reasonText = (reason === 'paste')
-      ? 'Phòng thi KHÔNG CHO PHÉP DÁN (PASTE) nội dung từ bên ngoài. Vui lòng tự gõ bài viết để rèn luyện kỹ năng thực tế!'
-      : 'Hệ thống phát hiện bạn vừa chuyển tab hoặc rời khỏi cửa sổ phòng thi. Mọi vi phạm đều được ghi nhận vào kết quả làm bài.';
+    let reasonText = '';
+    if (reason === 'paste') {
+      reasonText = 'Phòng thi KHÔNG CHO PHÉP DÁN (PASTE) nội dung từ bên ngoài. Vui lòng tự gõ bài viết để rèn luyện kỹ năng thực tế!';
+    } else if (reason === 'step_switch') {
+      reasonText = '<div style="font-size: 0.98rem; color: var(--text-primary); font-weight: 700; margin-bottom: 0.35rem;">Khi đang ở BƯỚC 04, bạn cần HOÀN TOÀN TẬP TRUNG VIẾT BÀI, đừng chuyển sang tab cũ để "xem phao" nữa!</div>';
+    } else {
+      reasonText = 'Hệ thống phát hiện bạn vừa chuyển tab hoặc rời khỏi cửa sổ phòng thi. Mọi vi phạm đều được ghi nhận vào kết quả làm bài.';
+    }
     
     let penaltyWarning = (cheatViolationCount === 1)
       ? '<div style="margin-top: 0.75rem; color: #ef4444; font-weight: 700;">⚠️ CHÚ Ý: Nếu vi phạm đến LẦN 03, tài khoản sẽ bị TẠM KHÓA cho đến khi Giáo viên cho phép mở lại!</div>'
@@ -8367,9 +8378,13 @@ function handleCheatViolation(reason) {
 
   if (btnContinue) {
     btnContinue.style.display = 'block';
-    btnContinue.textContent = cheatViolationCount === 1
-      ? 'TÔI HIỂU VÀ TIẾP TỤC LÀM BÀI'
-      : 'TÔI CAM KẾT KHÔNG TÁI PHẠM VÀ TIẾP TỤC';
+    if (reason === 'step_switch') {
+      btnContinue.textContent = 'ĐÃ RÕ';
+    } else {
+      btnContinue.textContent = cheatViolationCount === 1
+        ? 'TÔI HIỂU VÀ TIẾP TỤC LÀM BÀI'
+        : 'TÔI CAM KẾT KHÔNG TÁI PHẠM VÀ TIẾP TỤC';
+    }
   }
   if (unlockBox) unlockBox.style.display = 'none';
 
@@ -8384,6 +8399,7 @@ function closeCheatWarningModal() {
   }
   const modal = document.getElementById('cheat-warning-modal');
   if (modal) modal.style.display = 'none';
+  lastCheatAlertTime = 0;
   const textarea = document.getElementById('essay-textarea');
   if (textarea) textarea.focus();
 }
