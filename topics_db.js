@@ -260194,825 +260194,248 @@ const ESSAY_DATA = [
         "title_vi": "Học sinh nên được khuyến khích theo học trường nghề để rèn kỹ năng thực tế.",
         "paraphrases": [
           {
-            "en": "Encouraging secondary graduates to pursue vocational training",
-            "vi": "Khuyến khích học sinh tốt nghiệp phổ thông theo học đào tạo nghề"
+            "en": "Students should be encouraged to attend vocational schools to acquire practical job skills.",
+            "vi": "Học sinh nên được khuyến khích theo học trường dạy nghề để trang bị các kỹ năng nghề nghiệp thực tế."
           },
           {
-            "en": "Choosing vocational education to acquire practical career skills",
-            "vi": "Lựa chọn giáo dục nghề nghiệp để tiếp thu kỹ năng nghề nghiệp thực tế"
+            "en": "It is important to encourage young people to pursue vocational education for job-related training.",
+            "vi": "Điều quan trọng là khuyến khích người trẻ theo đuổi giáo dục nghề nghiệp để được đào tạo gắn với công việc."
           },
           {
-            "en": "Prioritizing trade schools over traditional university pathways",
-            "vi": "Ưu tiên các trường dạy nghề hơn con đường đại học truyền thống"
+            "en": "Vocational schools should be promoted as a practical pathway to develop workplace skills.",
+            "vi": "Trường dạy nghề nên được thúc đẩy như một lộ trình thực tế để phát triển kỹ năng tại nơi làm việc."
           },
           {
-            "en": "Equipping young learners with market-aligned technical competencies",
-            "vi": "Trang bị cho người học trẻ năng lực kỹ thuật phù hợp nhu cầu thị trường"
+            "en": "traditional academic education / university programmes",
+            "vi": "giáo dục học thuật truyền thống / các chương trình đại học"
+          },
+          {
+            "en": "employment opportunities / entering the workforce earlier",
+            "vi": "cơ hội việc làm / tham gia lực lượng lao động sớm hơn"
+          },
+          {
+            "en": "reducing the financial burden / lower tuition fees",
+            "vi": "giảm gánh nặng tài chính / mức học phí thấp hơn"
+          },
+          {
+            "en": "freedom to choose an educational path based on interests and abilities",
+            "vi": "quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực"
           }
         ],
         "context": "In many countries, there is increasing concern that traditional academic education does not always provide students with the practical skills needed for the job market. As a result, some people believe that students should be encouraged to attend vocational schools, where they can develop job-related skills and gain hands-on experience in specific occupations.",
         "prompt": "Do you agree or disagree that students should be encouraged to go to vocational schools to learn job-related skills? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "VnExpress",
-                "title": "Học nghề - Lối đi ngắn dẫn tới cơ hội việc làm vững chắc",
-                "summary": "Thực tế tuyển dụng tại các khu công nghiệp cho thấy sinh viên tốt nghiệp trường nghề có tỷ lệ việc làm lên tới 90% ngay sau khi ra trường.",
-                "url": "https://vnexpress.net/hoc-nghe-loi-di-ngan-dan-toi-co-hoi-viec-lam-4423124.html"
-              },
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Cơn khát lao động có tay nghề cao trong kỷ nguyên công nghiệp mới",
-                "summary": "Doanh nghiệp sẵn sàng trả mức lương hấp dẫn cho thợ kỹ thuật lành nghề, thợ cơ khí chính xác và lập trình viên ứng dụng.",
-                "url": "https://tuoitre.vn/con-khat-lao-dong-co-tay-nghe-cao-20230419102345123.htm"
-              },
-              {
-                "source": "Báo Dân Trí",
-                "title": "Chọn học nghề để sớm tự lập và giảm gánh nặng tài chính",
-                "summary": "Thời gian đào tạo rút ngắn chỉ 2-3 năm với học phí hợp lý giúp người trẻ nhanh chóng tham gia thị trường lao động và nuôi sống bản thân.",
-                "url": "https://dantri.com.vn/giao-duc/chon-hoc-nghe-de-som-tu-lap-20230522112345890.htm"
-              }
-            ],
-            "en": [
-              {
-                "source": "UNESCO-UNEVOC",
-                "title": "Vocational Education and Training: Skills for the Future of Work",
-                "summary": "International policy brief emphasizing TVET as the premier engine for youth employment, technological upskilling, and industrial growth.",
-                "url": "https://unevoc.unesco.org/home/TVET+and+the+Future+of+Work"
-              },
-              {
-                "source": "World Bank",
-                "title": "Building Practical Skills for Economic Transformation",
-                "summary": "World Bank economic report showing that technical and vocational education bridges the critical disconnect between formal schooling and real-world employer needs.",
-                "url": "https://www.worldbank.org/en/topic/skillsdevelopment"
-              },
-              {
-                "source": "The Guardian",
-                "title": "Why Vocational Apprenticeships Are Becoming More Attractive Than University Degrees",
-                "summary": "Analysis of the escalating student debt crisis in higher education versus debt-free technical apprenticeships offering guaranteed employment.",
-                "url": "https://www.theguardian.com/education/2023/feb/06/apprenticeships-attractive-alternative-university-degrees"
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Vocational Schools & Technical Skills (Trường nghề & Kỹ năng thực tế)",
-            "overview": "Từ vựng học thuật VSTEP về giáo dục nghề nghiệp, kỹ năng thực hành, thị trường lao động và giải pháp đối phó thất nghiệp cử nhân.",
-            "single_words": [
-              {
-                "word": "vocational",
-                "ipa": "/vəʊˈkeɪ.ʃən.əl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "thuộc về học nghề, hướng nghiệp",
-                "example_en": "Vocational schools equip youths with practical trade skills.",
-                "example_vi": "Các trường nghề trang bị cho người trẻ những kỹ năng nghề thực tế.",
-                "family": "vocation (n)"
-              },
-              {
-                "word": "employability",
-                "ipa": "/ɪmˌplɔɪ.əˈbɪl.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "khả năng có được việc làm",
-                "example_en": "Hands-on internships enhance graduates' employability.",
-                "example_vi": "Các kỳ thực tập thực tế nâng cao khả năng có việc làm của sinh viên tốt nghiệp.",
-                "family": "employ (v), employee (n)"
-              },
-              {
-                "word": "apprenticeship",
-                "ipa": "/əˈpren.tɪs.ʃɪp/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "thời gian học việc, học nghề",
-                "example_en": "Technical apprenticeships combine paid work with classroom study.",
-                "example_vi": "Chương trình học nghề kết hợp công việc có trả lương với việc học trên lớp.",
-                "family": "apprentice (n)"
-              },
-              {
-                "word": "practical",
-                "ipa": "/ˈpræk.tɪ.kəl/",
-                "pos": "adj",
-                "level": "B1",
-                "vi": "thực tiễn, mang tính ứng dụng",
-                "example_en": "Trade colleges focus on practical competencies over abstract theory.",
-                "example_vi": "Trường nghề tập trung vào các năng lực thực tiễn hơn là lý thuyết trừu tượng.",
-                "family": "practically (adv), practice (n/v)"
-              },
-              {
-                "word": "disconnect",
-                "ipa": "/ˌdɪs.kəˈnekt/",
-                "pos": "noun/verb",
-                "level": "B2",
-                "vi": "sự ngắt kết nối, khoảng cách vênh",
-                "example_en": "There is a severe disconnect between university curricula and industry demands.",
-                "example_vi": "Có một khoảng cách vênh nghiêm trọng giữa giáo trình đại học và nhu cầu ngành công nghiệp.",
-                "family": ""
-              },
-              {
-                "word": "competence",
-                "ipa": "/ˈkɒm.pɪ.təns/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "năng lực chuyên môn",
-                "example_en": "Mechanical competence ensures rapid career advancement.",
-                "example_vi": "Năng lực cơ khí đảm bảo sự thăng tiến nghề nghiệp nhanh chóng.",
-                "family": "competent (adj)"
-              },
-              {
-                "word": "shortage",
-                "ipa": "/ˈʃɔː.tɪdʒ/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "sự thiếu hụt (nhân lực)",
-                "example_en": "Manufacturing hubs face an acute shortage of certified technicians.",
-                "example_vi": "Các trung tâm sản xuất đối mặt với sự thiếu hụt trầm trọng kỹ thuật viên có chứng chỉ.",
-                "family": "short (adj)"
-              },
-              {
-                "word": "tuition",
-                "ipa": "/tʃuːˈɪʃ.ən/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "học phí",
-                "example_en": "Affordable vocational tuition saves families from burdensome debts.",
-                "example_vi": "Học phí trường nghề phải chăng cứu các gia đình khỏi những khoản nợ nặng nề.",
-                "family": ""
-              },
-              {
-                "word": "specialized",
-                "ipa": "/ˈspeʃ.əl.aɪzd/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "chuyên môn hóa cao",
-                "example_en": "Welding and culinary arts require specialized manual dexterity.",
-                "example_vi": "Hàn cơ khí và nghệ thuật ẩm thực đòi hỏi sự khéo léo tay chân chuyên môn hóa cao.",
-                "family": "specialize (v), specialty (n)"
-              },
-              {
-                "word": "lucrative",
-                "ipa": "/ˈluː.krə.tɪv/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "sinh lợi cao, kiếm nhiều tiền",
-                "example_en": "Skilled electricians often command lucrative hourly rates.",
-                "example_vi": "Thợ điện lành nghề thường có mức thù lao theo giờ rất cao.",
-                "family": ""
-              },
-              {
-                "word": "curriculum",
-                "ipa": "/kəˈrɪk.jə.ləm/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "chương trình giảng dạy",
-                "example_en": "The trade school curriculum is updated with the latest machinery.",
-                "example_vi": "Chương trình trường nghề được cập nhật với các máy móc hiện đại nhất.",
-                "family": "curricular (adj)"
-              },
-              {
-                "word": "unemployment",
-                "ipa": "/ˌʌn.ɪmˈplɔɪ.mənt/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "tình trạng thất nghiệp",
-                "example_en": "Youth unemployment drops when technical schooling is emphasized.",
-                "example_vi": "Thất nghiệp trong giới trẻ giảm khi giáo dục kỹ thuật được chú trọng.",
-                "family": "unemployed (adj)"
-              },
-              {
-                "word": "qualification",
-                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "bằng cấp, chứng chỉ",
-                "example_en": "A professional trade qualification opens doors to immediate hiring.",
-                "example_vi": "Chứng chỉ nghề chuyên nghiệp mở ra cánh cửa được tuyển dụng ngay lập tức.",
-                "family": "qualify (v)"
-              },
-              {
-                "word": "credential",
-                "ipa": "/krɪˈden.ʃəl/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chứng chỉ chuyên môn",
-                "example_en": "Industry-recognized credentials hold great weight with hiring managers.",
-                "example_vi": "Các chứng chỉ được ngành công nghiệp công nhận có trọng lượng lớn với các nhà tuyển dụng.",
-                "family": ""
-              },
-              {
-                "word": "independence",
-                "ipa": "/ˌɪn.dɪˈpen.dəns/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "sự tự lập tài chính",
-                "example_en": "Starting work at twenty gives young adults financial independence.",
-                "example_vi": "Bắt đầu đi làm ở tuổi hai mươi mang lại cho người trẻ sự tự lập tài chính.",
-                "family": "independent (adj)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Cơ hội Việc làm & Nhu cầu Thị trường",
-                "icon": "🛠️",
-                "badge": "Market Demand",
-                "items": [
-                  {
-                    "en": "secure immediate employment",
-                    "vi": "đảm bảo có việc làm ngay lập tức",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Vocational graduates secure immediate employment in manufacturing.",
-                    "example_vi": "Sinh viên trường nghề đảm bảo có việc làm ngay trong ngành sản xuất."
-                  },
-                  {
-                    "en": "meet real labor market demands",
-                    "vi": "đáp ứng nhu cầu thực tế của thị trường lao động",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Trade schools meet real labor market demands accurately.",
-                    "example_vi": "Trường nghề đáp ứng chính xác nhu cầu thực tế của thị trường lao động."
-                  },
-                  {
-                    "en": "acquire hands-on technical skills",
-                    "vi": "tiếp thu các kỹ năng kỹ thuật thực hành",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Students acquire hands-on technical skills through workshop drills.",
-                    "example_vi": "Học sinh tiếp thu kỹ năng kỹ thuật thực hành qua các buổi xưởng."
-                  },
-                  {
-                    "en": "alleviate youth unemployment",
-                    "vi": "giảm bớt tình trạng thất nghiệp ở người trẻ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Promoting vocational pathways helps alleviate youth unemployment.",
-                    "example_vi": "Thúc đẩy các hướng đi học nghề giúp giảm bớt thất nghiệp ở người trẻ."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Tiết kiệm Thời gian & Tài chính",
-                "icon": "💰",
-                "badge": "Cost & Time",
-                "items": [
-                  {
-                    "en": "shorten the training duration",
-                    "vi": "rút ngắn thời gian đào tạo",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Vocational courses shorten the training duration to just two years.",
-                    "example_vi": "Các khóa học nghề rút ngắn thời gian đào tạo xuống chỉ còn hai năm."
-                  },
-                  {
-                    "en": "avoid heavy student loans",
-                    "vi": "tránh được những khoản nợ sinh viên nặng nề",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Apprentices avoid heavy student loans that burden university peers.",
-                    "example_vi": "Người học nghề tránh được các khoản nợ học phí đè nặng bạn bè đại học."
-                  },
-                  {
-                    "en": "attain financial independence early",
-                    "vi": "sớm đạt được sự tự lập về tài chính",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Working at age twenty allows youth to attain financial independence early.",
-                    "example_vi": "Đi làm ở tuổi hai mươi cho phép người trẻ sớm tự lập tài chính."
-                  },
-                  {
-                    "en": "earn a stable income",
-                    "vi": "kiếm được nguồn thu nhập ổn định",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Skilled technicians earn a stable income right after graduation.",
-                    "example_vi": "Thợ kỹ thuật lành nghề kiếm được thu nhập ổn định ngay sau khi tốt nghiệp."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: TRANG BỊ KỸ NĂNG THỰC HÀNH VÀ CƠ HỘI VIỆC LÀM CAO",
+                "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                "point_collocations": [
+                  {
+                    "en": "vocational schools",
+                    "vi": "trường dạy nghề"
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
+                  },
+                  {
+                    "en": "future jobs",
+                    "vi": "công việc trong tương lai"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo. Họ có thể tự tin hơn khi bắt đầu đi làm.",
+                "evidence_en": "Students can learn how to use professional tools and equipment. They can practise real tasks during their training. They can become more confident when they start working.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional tools and equipment",
+                      "vi": "công cụ và thiết bị chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practise real tasks",
+                      "vi": "thực hành các nhiệm vụ thực tế"
+                    },
+                    {
+                      "en": "during their training",
+                      "vi": "trong quá trình đào tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "become more confident",
+                      "vi": "trở nên tự tin hơn"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "vocational schools",
+                    "vi": "trường dạy nghề"
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
+                  },
+                  {
+                    "en": "future jobs",
+                    "vi": "công việc trong tương lai"
+                  },
+                  {
+                    "en": "professional tools and equipment",
+                    "vi": "công cụ và thiết bị chuyên môn"
+                  },
+                  {
+                    "en": "practise real tasks",
+                    "vi": "thực hành các nhiệm vụ thực tế"
+                  },
+                  {
+                    "en": "during their training",
+                    "vi": "trong quá trình đào tạo"
+                  },
+                  {
+                    "en": "become more confident",
+                    "vi": "trở nên tự tin hơn"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
+                "point_en": "Vocational education can improve students' employment opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "vocational education",
+                    "vi": "giáo dục nghề nghiệp"
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể học những kỹ năng mà nhà tuyển dụng cần. Họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể sau khi tốt nghiệp. Họ có thể tìm được việc làm nhanh hơn nhờ có kinh nghiệm thực hành.",
+                "evidence_en": "Students can learn skills that employers need. They can apply for jobs in specific industries after graduation. They may find jobs more quickly because they have practical experience.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "employers",
+                      "vi": "nhà tuyển dụng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply for jobs",
+                      "vi": "ứng tuyển công việc"
+                    },
+                    {
+                      "en": "specific industries",
+                      "vi": "những ngành nghề cụ thể"
+                    },
+                    {
+                      "en": "after graduation",
+                      "vi": "sau khi tốt nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical experience",
+                      "vi": "kinh nghiệm thực hành"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
                     "en": "vocational education",
-                    "vi": "giáo dục / đào tạo nghề"
+                    "vi": "giáo dục nghề nghiệp"
                   },
                   {
-                    "en": "hands-on technical skills",
-                    "vi": "kỹ năng kỹ thuật thực hành"
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "immediate employment readiness",
-                    "vi": "sự sẵn sàng làm việc ngay lập tức"
+                    "en": "employers",
+                    "vi": "nhà tuyển dụng"
                   },
                   {
-                    "en": "vocational academies",
-                    "vi": "các học viện / trường nghề"
+                    "en": "apply for jobs",
+                    "vi": "ứng tuyển công việc"
                   },
                   {
-                    "en": "industry partnership requirements",
-                    "vi": "yêu cầu hợp tác của doanh nghiệp"
+                    "en": "specific industries",
+                    "vi": "những ngành nghề cụ thể"
                   },
                   {
-                    "en": "bypass abstract theories",
-                    "vi": "bỏ qua các lý thuyết trừu tượng"
+                    "en": "after graduation",
+                    "vi": "sau khi tốt nghiệp"
                   },
                   {
-                    "en": "direct immersion",
-                    "vi": "sự đắm mình / cọ xát trực tiếp"
-                  },
-                  {
-                    "en": "professional workshops",
-                    "vi": "xưởng thực hành chuyên nghiệp"
-                  },
-                  {
-                    "en": "job-placement rates",
-                    "vi": "tỷ lệ xin được việc làm"
-                  },
-                  {
-                    "en": "university peers",
-                    "vi": "bạn bè đồng trang lứa học đại học"
+                    "en": "practical experience",
+                    "vi": "kinh nghiệm thực hành"
                   }
-                ],
-                "point_vi": "Đào tạo nghề trang bị các kỹ năng thực tiễn cao, giúp sinh viên tốt nghiệp có việc làm ngay lập tức.",
-                "point_en": "Vocational education imparts hands-on technical skills, granting graduates immediate employment readiness.",
-                "evidence_vi": "Các trường nghề tập trung đào tạo trực tiếp trên máy móc và dây chuyền theo đơn đặt hàng của doanh nghiệp. Sinh viên nghề không phải học các môn lý thuyết nặng nề mà được làm quen với môi trường làm việc thực tế từ sớm. Nhờ vậy, tỷ lệ sinh viên nghề ra trường có việc làm đúng chuyên môn thường vượt trội so với đại học.",
-                "evidence_en": "Vocational academies train students directly on modern machinery aligned with industry partnership requirements. Apprentices bypass overly abstract theories, gaining direct immersion in professional workshops. Consequently, vocational graduates often achieve superior job-placement rates compared to university peers.",
-                "point_collocations": [
-                  {
-                    "en": "vocational education",
-                    "vi": "giáo dục / đào tạo nghề"
-                  },
-                  {
-                    "en": "hands-on technical skills",
-                    "vi": "kỹ năng kỹ thuật thực hành"
-                  },
-                  {
-                    "en": "immediate employment readiness",
-                    "vi": "sự sẵn sàng làm việc ngay lập tức"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "vocational academies",
-                      "vi": "các học viện / trường nghề"
-                    },
-                    {
-                      "en": "industry partnership requirements",
-                      "vi": "yêu cầu hợp tác của doanh nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "bypass abstract theories",
-                      "vi": "bỏ qua các lý thuyết trừu tượng"
-                    },
-                    {
-                      "en": "direct immersion",
-                      "vi": "sự đắm mình / cọ xát trực tiếp"
-                    },
-                    {
-                      "en": "professional workshops",
-                      "vi": "xưởng thực hành chuyên nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "job-placement rates",
-                      "vi": "tỷ lệ xin được việc làm"
-                    },
-                    {
-                      "en": "university peers",
-                      "vi": "bạn bè đồng trang lứa học đại học"
-                    }
-                  ]
                 ]
               },
               {
-                "title": "LÝ DO 02: TIẾT KIỆM THỜI GIAN VÀ GIẢM BỚT GÁNH NẶNG TÀI CHÍNH",
+                "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
+                "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                "point_collocations": [
+                  {
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
+                  }
+                ],
+                "evidence_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học. Sinh viên có thể phải trả học phí thấp hơn. Họ có thể bắt đầu kiếm tiền sớm hơn.",
+                "evidence_en": "Vocational courses often take less time than university programmes. Students may pay lower tuition fees. They can start earning money earlier.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "vocational courses",
+                      "vi": "các khóa học nghề"
+                    },
+                    {
+                      "en": "university programmes",
+                      "vi": "chương trình đại học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lower tuition fees",
+                      "vi": "học phí thấp hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "start earning money",
+                      "vi": "bắt đầu kiếm tiền"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
-                    "en": "vocational pathways",
-                    "vi": "con đường học nghề"
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
                   },
                   {
-                    "en": "shorter study durations",
-                    "vi": "thời gian học tập ngắn hơn"
+                    "en": "vocational courses",
+                    "vi": "các khóa học nghề"
                   },
                   {
-                    "en": "lower tuition",
+                    "en": "university programmes",
+                    "vi": "chương trình đại học"
+                  },
+                  {
+                    "en": "lower tuition fees",
                     "vi": "học phí thấp hơn"
                   },
                   {
-                    "en": "traditional four-year degrees",
-                    "vi": "bằng đại học 4 năm truyền thống"
-                  },
-                  {
-                    "en": "achieve financial independence",
-                    "vi": "đạt được sự tự lập tài chính"
-                  },
-                  {
-                    "en": "conclude within two years",
-                    "vi": "hoàn thành trong vòng hai năm"
-                  },
-                  {
-                    "en": "affordable tuition",
-                    "vi": "học phí phải chăng"
-                  },
-                  {
-                    "en": "low-income households",
-                    "vi": "các hộ gia đình thu nhập thấp"
-                  },
-                  {
-                    "en": "crippling student debt",
-                    "vi": "nợ nần sinh viên nặng nề"
-                  },
-                  {
-                    "en": "saved capital",
-                    "vi": "nguồn vốn tiết kiệm được"
-                  },
-                  {
-                    "en": "distinct head start",
-                    "vi": "lợi thế xuất phát sớm rõ rệt"
+                    "en": "start earning money",
+                    "vi": "bắt đầu kiếm tiền"
                   }
-                ],
-                "point_vi": "Thời gian đào tạo nghề ngắn hơn và học phí thấp hơn đáng kể so với con đường đại học kéo dài 4 năm.",
-                "point_en": "Vocational pathways require substantially shorter study durations and lower tuition than traditional four-year degrees.",
-                "evidence_vi": "Học nghề chỉ kéo dài từ một đến hai năm, cho phép thanh niên gia nhập thị trường lao động và tự lập tài chính sớm. Chi phí học nghề phải chăng giúp các gia đình có hoàn cảnh khó khăn không phải gánh các khoản nợ học phí khổng lồ. Số tiền và thời gian tiết kiệm được tạo lợi thế xuất phát sớm cho người học nghề.",
-                "evidence_en": "Vocational courses conclude within one or two years, permitting youths to achieve financial independence early. Affordable tuition spares low-income households from incurring crippling student debt. The saved capital and early start endow vocational learners with a distinct head start in life.",
-                "point_collocations": [
-                  {
-                    "en": "vocational pathways",
-                    "vi": "con đường học nghề"
-                  },
-                  {
-                    "en": "shorter study durations",
-                    "vi": "thời gian học tập ngắn hơn"
-                  },
-                  {
-                    "en": "lower tuition",
-                    "vi": "học phí thấp hơn"
-                  },
-                  {
-                    "en": "traditional four-year degrees",
-                    "vi": "bằng đại học 4 năm truyền thống"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "achieve financial independence",
-                      "vi": "đạt được sự tự lập tài chính"
-                    },
-                    {
-                      "en": "conclude within two years",
-                      "vi": "hoàn thành trong vòng hai năm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "affordable tuition",
-                      "vi": "học phí phải chăng"
-                    },
-                    {
-                      "en": "low-income households",
-                      "vi": "các hộ gia đình thu nhập thấp"
-                    },
-                    {
-                      "en": "crippling student debt",
-                      "vi": "nợ nần sinh viên nặng nề"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "saved capital",
-                      "vi": "nguồn vốn tiết kiệm được"
-                    },
-                    {
-                      "en": "distinct head start",
-                      "vi": "lợi thế xuất phát sớm rõ rệt"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 03: ĐÁP ỨNG CƠN KHÁT THỢ LÀNH NGHỀ CỦA NỀN KINH TẾ",
-                "collocations": [
-                  {
-                    "en": "rectify the chronic shortage",
-                    "vi": "khắc phục tình trạng thiếu hụt kinh niên"
-                  },
-                  {
-                    "en": "skilled technicians",
-                    "vi": "kỹ thuật viên lành nghề / thợ tay nghề cao"
-                  },
-                  {
-                    "en": "boost industrial capacity",
-                    "vi": "thúc đẩy năng lực công nghiệp"
-                  },
-                  {
-                    "en": "confront the paradox",
-                    "vi": "đối mặt với nghịch lý"
-                  },
-                  {
-                    "en": "unemployed university graduates",
-                    "vi": "cử nhân đại học thất nghiệp"
-                  },
-                  {
-                    "en": "specialized manual technicians",
-                    "vi": "kỹ thuật viên tay nghề chuyên biệt"
-                  },
-                  {
-                    "en": "certified welders and electricians",
-                    "vi": "thợ hàn và thợ điện có chứng chỉ"
-                  },
-                  {
-                    "en": "command lucrative earnings",
-                    "vi": "kiếm được mức thu nhập béo bở"
-                  },
-                  {
-                    "en": "soaring market demand",
-                    "vi": "nhu cầu thị trường tăng vọt"
-                  },
-                  {
-                    "en": "guide students into vocational tracks",
-                    "vi": "định hướng học sinh vào luồng học nghề"
-                  },
-                  {
-                    "en": "workforce dynamics",
-                    "vi": "động lực / cán cân lực lượng lao động"
-                  }
-                ],
-                "point_vi": "Khuyến khích học nghề giúp giải quyết nghịch lý thừa thầy thiếu thợ và thúc đẩy phát triển công nghiệp.",
-                "point_en": "Encouraging vocational training rectifies the chronic shortage of skilled technicians and boosts national industrial capacity.",
-                "evidence_vi": "Nhiều quốc gia đang đối mặt với tình trạng hàng vạn cử nhân đại học thất nghiệp trong khi các nhà máy đỏ mắt tìm công nhân kỹ thuật. Thợ hàn, thợ điện và chuyên viên lập trình máy móc có mức lương rất cao nhờ nhu cầu tuyển dụng lớn. Phân luồng học sinh vào trường nghề giúp cân bằng cán cân cung cầu lao động của xã hội.",
-                "evidence_en": "Many economies confront the paradox of unemployed university graduates alongside severe shortages of specialized manual technicians. Certified welders, electricians, and CNC machinists command lucrative earnings due to soaring market demand. Guiding students into vocational tracks rebalances societal workforce dynamics effectively.",
-                "point_collocations": [
-                  {
-                    "en": "rectify the chronic shortage",
-                    "vi": "khắc phục tình trạng thiếu hụt kinh niên"
-                  },
-                  {
-                    "en": "skilled technicians",
-                    "vi": "kỹ thuật viên lành nghề / thợ tay nghề cao"
-                  },
-                  {
-                    "en": "boost industrial capacity",
-                    "vi": "thúc đẩy năng lực công nghiệp"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "confront the paradox",
-                      "vi": "đối mặt với nghịch lý"
-                    },
-                    {
-                      "en": "unemployed university graduates",
-                      "vi": "cử nhân đại học thất nghiệp"
-                    },
-                    {
-                      "en": "specialized manual technicians",
-                      "vi": "kỹ thuật viên tay nghề chuyên biệt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "certified welders and electricians",
-                      "vi": "thợ hàn và thợ điện có chứng chỉ"
-                    },
-                    {
-                      "en": "command lucrative earnings",
-                      "vi": "kiếm được mức thu nhập béo bở"
-                    },
-                    {
-                      "en": "soaring market demand",
-                      "vi": "nhu cầu thị trường tăng vọt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "guide students into vocational tracks",
-                      "vi": "định hướng học sinh vào luồng học nghề"
-                    },
-                    {
-                      "en": "workforce dynamics",
-                      "vi": "động lực / cán cân lực lượng lao động"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: PHÙ HỢP VỚI NĂNG KHIẾU VÀ SỞ THÍCH CỦA NHIỀU HỌC SINH",
-                "collocations": [
-                  {
-                    "en": "academic bookwork",
-                    "vi": "việc học hành sách vở học thuật"
-                  },
-                  {
-                    "en": "vocational schooling",
-                    "vi": "môi trường trường nghề"
-                  },
-                  {
-                    "en": "mechanically gifted youths",
-                    "vi": "thanh thiếu niên có năng khiếu cơ khí / kỹ thuật"
-                  },
-                  {
-                    "en": "pragmatic dispositions",
-                    "vi": "thiên hướng thực tế / thực hành"
-                  },
-                  {
-                    "en": "breed intense anxiety",
-                    "vi": "tạo ra sự lo âu căng thẳng"
-                  },
-                  {
-                    "en": "academic disengagement",
-                    "vi": "sự chán chường việc học sách vở"
-                  },
-                  {
-                    "en": "repair automotive engines",
-                    "vi": "sửa chữa động cơ ô tô"
-                  },
-                  {
-                    "en": "genuine fulfillment",
-                    "vi": "sự thỏa nguyện chân thật"
-                  },
-                  {
-                    "en": "harness personal aptitudes",
-                    "vi": "phát huy năng khiếu cá nhân"
-                  },
-                  {
-                    "en": "academic accolades",
-                    "vi": "bằng cấp / giải thưởng học thuật"
-                  }
-                ],
-                "point_vi": "Không phải ai cũng có thế mạnh về học thuật lý thuyết; trường nghề mở ra con đường tỏa sáng cho những ai yêu thích kỹ thuật và sáng tạo.",
-                "point_en": "Academic bookwork does not suit every learner; vocational schooling provides an ideal sanctuary for mechanically gifted youths.",
-                "evidence_vi": "Ép buộc những học sinh có năng khiếu thực hành phải thi vào đại học sẽ gây ra áp lực tâm lý và sự chán chường. Khi được tự tay sửa chữa động cơ, thiết kế thời trang hay làm bánh, các em tìm thấy niềm đam mê thật sự. Thành công trong cuộc sống đến từ việc phát huy đúng sở trường chứ không chỉ nhờ tấm bằng cử nhân.",
-                "evidence_en": "Pressuring students with pragmatic dispositions into ivory-tower universities breeds intense anxiety and academic disengagement. When repairing automotive engines, designing garments, or culinary crafting, these learners find genuine fulfillment. Authentic success springs from harnessing personal aptitudes rather than collecting academic accolades.",
-                "point_collocations": [
-                  {
-                    "en": "academic bookwork",
-                    "vi": "việc học hành sách vở học thuật"
-                  },
-                  {
-                    "en": "vocational schooling",
-                    "vi": "môi trường trường nghề"
-                  },
-                  {
-                    "en": "mechanically gifted youths",
-                    "vi": "thanh thiếu niên có năng khiếu cơ khí / kỹ thuật"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "pragmatic dispositions",
-                      "vi": "thiên hướng thực tế / thực hành"
-                    },
-                    {
-                      "en": "breed intense anxiety",
-                      "vi": "tạo ra sự lo âu căng thẳng"
-                    },
-                    {
-                      "en": "academic disengagement",
-                      "vi": "sự chán chường việc học sách vở"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "repair automotive engines",
-                      "vi": "sửa chữa động cơ ô tô"
-                    },
-                    {
-                      "en": "genuine fulfillment",
-                      "vi": "sự thỏa nguyện chân thật"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "harness personal aptitudes",
-                      "vi": "phát huy năng khiếu cá nhân"
-                    },
-                    {
-                      "en": "academic accolades",
-                      "vi": "bằng cấp / giải thưởng học thuật"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: CƠ HỘI KHỞI NGHIỆP VÀ TỰ LÀM CHỦ DỄ DÀNG",
-                "collocations": [
-                  {
-                    "en": "practical craft proficiencies",
-                    "vi": "sự thành thạo tay nghề thực tiễn"
-                  },
-                  {
-                    "en": "lay a solid foundation",
-                    "vi": "đặt nền tảng vững chắc"
-                  },
-                  {
-                    "en": "launch independent enterprises",
-                    "vi": "thành lập các doanh nghiệp độc lập"
-                  },
-                  {
-                    "en": "pastry chef",
-                    "vi": "đầu bếp làm bánh"
-                  },
-                  {
-                    "en": "inaugurate their own storefront",
-                    "vi": "khai trương cửa tiệm riêng"
-                  },
-                  {
-                    "en": "accumulate modest capital",
-                    "vi": "tích lũy số vốn vừa phải"
-                  },
-                  {
-                    "en": "intimately comprehend manual workflows",
-                    "vi": "thấu hiểu tường tận quy trình thủ công"
-                  },
-                  {
-                    "en": "unparalleled precision",
-                    "vi": "sự chính xác vô song"
-                  },
-                  {
-                    "en": "entrepreneurship",
-                    "vi": "tinh thần / con đường khởi nghiệp"
-                  },
-                  {
-                    "en": "tangible craft competencies",
-                    "vi": "năng lực tay nghề hữu hình"
-                  },
-                  {
-                    "en": "durable resilience",
-                    "vi": "sự kiên cường / bền vững lâu dài"
-                  }
-                ],
-                "point_vi": "Nắm vững tay nghề kỹ thuật tạo tiền đề thuận lợi cho sinh viên tự mở cơ sở kinh doanh độc lập.",
-                "point_en": "Mastering practical craft proficiencies lays a solid foundation for graduates to launch thriving independent enterprises.",
-                "evidence_vi": "Một người thợ sửa ô tô, thợ làm tóc hay đầu bếp giỏi hoàn toàn có thể tự mở cửa tiệm và tạo việc làm cho người khác sau vài năm tích lũy vốn. Họ là những người hiểu rõ quy trình kỹ thuật nên quản lý cơ sở kinh doanh rất chặt chẽ. Con đường khởi nghiệp từ nghề thực chiến thường ít rủi ro và bền vững hơn khởi nghiệp lý thuyết.",
-                "evidence_en": "A skilled car mechanic, hairstylist, or pastry chef can comfortably inaugurate their own storefront after accumulating modest capital. Because they intimately comprehend manual workflows, they oversee operations with unparalleled precision. Entrepreneurship rooted in tangible craft competencies entails minimal speculative risk and durable resilience.",
-                "point_collocations": [
-                  {
-                    "en": "practical craft proficiencies",
-                    "vi": "sự thành thạo tay nghề thực tiễn"
-                  },
-                  {
-                    "en": "lay a solid foundation",
-                    "vi": "đặt nền tảng vững chắc"
-                  },
-                  {
-                    "en": "launch independent enterprises",
-                    "vi": "thành lập các doanh nghiệp độc lập"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "pastry chef",
-                      "vi": "đầu bếp làm bánh"
-                    },
-                    {
-                      "en": "inaugurate their own storefront",
-                      "vi": "khai trương cửa tiệm riêng"
-                    },
-                    {
-                      "en": "accumulate modest capital",
-                      "vi": "tích lũy số vốn vừa phải"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "intimately comprehend manual workflows",
-                      "vi": "thấu hiểu tường tận quy trình thủ công"
-                    },
-                    {
-                      "en": "unparalleled precision",
-                      "vi": "sự chính xác vô song"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "entrepreneurship",
-                      "vi": "tinh thần / con đường khởi nghiệp"
-                    },
-                    {
-                      "en": "tangible craft competencies",
-                      "vi": "năng lực tay nghề hữu hình"
-                    },
-                    {
-                      "en": "durable resilience",
-                      "vi": "sự kiên cường / bền vững lâu dài"
-                    }
-                  ]
                 ]
               }
             ],
@@ -261021,534 +260444,2889 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: TRANG BỊ KỸ NĂNG THỰC HÀNH VÀ CƠ HỘI VIỆC LÀM CAO",
+                "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                "point_collocations": [
+                  {
+                    "en": "vocational schools",
+                    "vi": "trường dạy nghề"
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
+                  }
+                ],
+                "evidence_vi": "Sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động. Họ có thể thích nghi với môi trường làm việc trong tương lai dễ dàng hơn.",
+                "evidence_en": "Students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. They have opportunities to use professional tools and equipment regularly. They can practise workplace tasks before entering the job market. They can adapt to their future working environments more easily.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "practical training",
+                      "vi": "đào tạo thực hành"
+                    },
+                    {
+                      "en": "specific occupations",
+                      "vi": "những ngành nghề cụ thể"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional tools and equipment",
+                      "vi": "công cụ và thiết bị chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "workplace tasks",
+                      "vi": "các nhiệm vụ tại nơi làm việc"
+                    },
+                    {
+                      "en": "enter the job market",
+                      "vi": "tham gia thị trường lao động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "adapt to",
+                      "vi": "thích nghi với"
+                    },
+                    {
+                      "en": "working environments",
+                      "vi": "môi trường làm việc"
+                    }
+                  ]
+                ],
+                "collocations": [
+                  {
+                    "en": "vocational schools",
+                    "vi": "trường dạy nghề"
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành"
+                  },
+                  {
+                    "en": "practical training",
+                    "vi": "đào tạo thực hành"
+                  },
+                  {
+                    "en": "specific occupations",
+                    "vi": "những ngành nghề cụ thể"
+                  },
+                  {
+                    "en": "professional tools and equipment",
+                    "vi": "công cụ và thiết bị chuyên môn"
+                  },
+                  {
+                    "en": "workplace tasks",
+                    "vi": "các nhiệm vụ tại nơi làm việc"
+                  },
+                  {
+                    "en": "enter the job market",
+                    "vi": "tham gia thị trường lao động"
+                  },
+                  {
+                    "en": "adapt to",
+                    "vi": "thích nghi với"
+                  },
+                  {
+                    "en": "working environments",
+                    "vi": "môi trường làm việc"
+                  }
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
+                "point_en": "Vocational education can improve students' employment opportunities.",
+                "point_collocations": [
+                  {
+                    "en": "vocational education",
+                    "vi": "giáo dục nghề nghiệp"
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề. Kinh nghiệm thực hành có thể giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn. Họ có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn.",
+                "evidence_en": "Many companies need workers with specialized technical skills. Vocational qualifications can help students meet the requirements of certain occupations. Practical experience can make their job applications more attractive to employers. They can enter the workforce earlier and gain professional experience sooner.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "specialized technical skills",
+                      "vi": "kỹ năng chuyên môn và kỹ thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "vocational qualifications",
+                      "vi": "bằng cấp nghề"
+                    },
+                    {
+                      "en": "meet the requirements",
+                      "vi": "đáp ứng yêu cầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical experience",
+                      "vi": "kinh nghiệm thực hành"
+                    },
+                    {
+                      "en": "job applications",
+                      "vi": "hồ sơ xin việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "enter the workforce",
+                      "vi": "tham gia lực lượng lao động"
+                    },
+                    {
+                      "en": "professional experience",
+                      "vi": "kinh nghiệm chuyên môn"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
                     "en": "vocational education",
-                    "vi": "giáo dục / đào tạo nghề"
+                    "vi": "giáo dục nghề nghiệp"
                   },
                   {
-                    "en": "hands-on technical skills",
-                    "vi": "kỹ năng kỹ thuật thực hành"
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "immediate employment readiness",
-                    "vi": "sự sẵn sàng làm việc ngay lập tức"
+                    "en": "specialized technical skills",
+                    "vi": "kỹ năng chuyên môn và kỹ thuật"
                   },
                   {
-                    "en": "vocational academies",
-                    "vi": "các học viện / trường nghề"
+                    "en": "vocational qualifications",
+                    "vi": "bằng cấp nghề"
                   },
                   {
-                    "en": "industry partnership requirements",
-                    "vi": "yêu cầu hợp tác của doanh nghiệp"
+                    "en": "meet the requirements",
+                    "vi": "đáp ứng yêu cầu"
                   },
                   {
-                    "en": "bypass abstract theories",
-                    "vi": "bỏ qua các lý thuyết trừu tượng"
+                    "en": "practical experience",
+                    "vi": "kinh nghiệm thực hành"
                   },
                   {
-                    "en": "direct immersion",
-                    "vi": "sự đắm mình / cọ xát trực tiếp"
+                    "en": "job applications",
+                    "vi": "hồ sơ xin việc"
                   },
                   {
-                    "en": "professional workshops",
-                    "vi": "xưởng thực hành chuyên nghiệp"
+                    "en": "enter the workforce",
+                    "vi": "tham gia lực lượng lao động"
                   },
                   {
-                    "en": "job-placement rates",
-                    "vi": "tỷ lệ xin được việc làm"
-                  },
-                  {
-                    "en": "university peers",
-                    "vi": "bạn bè đồng trang lứa học đại học"
+                    "en": "professional experience",
+                    "vi": "kinh nghiệm chuyên môn"
                   }
-                ],
-                "point_vi": "Đào tạo nghề trang bị các kỹ năng thực tiễn cao, giúp sinh viên tốt nghiệp có việc làm ngay lập tức.",
-                "point_en": "Vocational education imparts hands-on technical skills, granting graduates immediate employment readiness.",
-                "evidence_vi": "Các trường nghề tập trung đào tạo trực tiếp trên máy móc và dây chuyền theo đơn đặt hàng của doanh nghiệp. Sinh viên nghề không phải học các môn lý thuyết nặng nề mà được làm quen với môi trường làm việc thực tế từ sớm. Nhờ vậy, tỷ lệ sinh viên nghề ra trường có việc làm đúng chuyên môn thường vượt trội so với đại học.",
-                "evidence_en": "Vocational academies train students directly on modern machinery aligned with industry partnership requirements. Apprentices bypass overly abstract theories, gaining direct immersion in professional workshops. Consequently, vocational graduates often achieve superior job-placement rates compared to university peers.",
-                "point_collocations": [
-                  {
-                    "en": "vocational education",
-                    "vi": "giáo dục / đào tạo nghề"
-                  },
-                  {
-                    "en": "hands-on technical skills",
-                    "vi": "kỹ năng kỹ thuật thực hành"
-                  },
-                  {
-                    "en": "immediate employment readiness",
-                    "vi": "sự sẵn sàng làm việc ngay lập tức"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "vocational academies",
-                      "vi": "các học viện / trường nghề"
-                    },
-                    {
-                      "en": "industry partnership requirements",
-                      "vi": "yêu cầu hợp tác của doanh nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "bypass abstract theories",
-                      "vi": "bỏ qua các lý thuyết trừu tượng"
-                    },
-                    {
-                      "en": "direct immersion",
-                      "vi": "sự đắm mình / cọ xát trực tiếp"
-                    },
-                    {
-                      "en": "professional workshops",
-                      "vi": "xưởng thực hành chuyên nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "job-placement rates",
-                      "vi": "tỷ lệ xin được việc làm"
-                    },
-                    {
-                      "en": "university peers",
-                      "vi": "bạn bè đồng trang lứa học đại học"
-                    }
-                  ]
                 ]
               },
               {
-                "title": "LÝ DO 02: TIẾT KIỆM THỜI GIAN VÀ GIẢM BỚT GÁNH NẶNG TÀI CHÍNH",
+                "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
+                "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                "point_collocations": [
+                  {
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
+                  }
+                ],
+                "evidence_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học truyền thống. Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình. Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật. Việc tham gia thị trường lao động sớm hơn giúp họ tự chủ tài chính sớm hơn.",
+                "evidence_en": "Many vocational programmes have shorter training periods than traditional university courses. Lower tuition fees can reduce the financial pressure on families. Students can avoid spending too many years on academic education. An earlier entry into the workforce allows them to become financially independent sooner.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "vocational programmes",
+                      "vi": "chương trình đào tạo nghề"
+                    },
+                    {
+                      "en": "training periods",
+                      "vi": "thời gian đào tạo"
+                    },
+                    {
+                      "en": "traditional university courses",
+                      "vi": "khóa học đại học truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lower tuition fees",
+                      "vi": "học phí thấp hơn"
+                    },
+                    {
+                      "en": "financial pressure",
+                      "vi": "áp lực tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic education",
+                      "vi": "giáo dục học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "entry into the workforce",
+                      "vi": "việc tham gia thị trường lao động"
+                    },
+                    {
+                      "en": "financially independent",
+                      "vi": "tự chủ tài chính"
+                    }
+                  ]
+                ],
                 "collocations": [
                   {
-                    "en": "vocational pathways",
-                    "vi": "con đường học nghề"
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính"
                   },
                   {
-                    "en": "shorter study durations",
-                    "vi": "thời gian học tập ngắn hơn"
+                    "en": "vocational programmes",
+                    "vi": "chương trình đào tạo nghề"
                   },
                   {
-                    "en": "lower tuition",
+                    "en": "training periods",
+                    "vi": "thời gian đào tạo"
+                  },
+                  {
+                    "en": "traditional university courses",
+                    "vi": "khóa học đại học truyền thống"
+                  },
+                  {
+                    "en": "lower tuition fees",
                     "vi": "học phí thấp hơn"
                   },
                   {
-                    "en": "traditional four-year degrees",
-                    "vi": "bằng đại học 4 năm truyền thống"
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
                   },
                   {
-                    "en": "achieve financial independence",
-                    "vi": "đạt được sự tự lập tài chính"
+                    "en": "academic education",
+                    "vi": "giáo dục học thuật"
                   },
                   {
-                    "en": "conclude within two years",
-                    "vi": "hoàn thành trong vòng hai năm"
+                    "en": "entry into the workforce",
+                    "vi": "việc tham gia thị trường lao động"
                   },
                   {
-                    "en": "affordable tuition",
-                    "vi": "học phí phải chăng"
-                  },
-                  {
-                    "en": "low-income households",
-                    "vi": "các hộ gia đình thu nhập thấp"
-                  },
-                  {
-                    "en": "crippling student debt",
-                    "vi": "nợ nần sinh viên nặng nề"
-                  },
-                  {
-                    "en": "saved capital",
-                    "vi": "nguồn vốn tiết kiệm được"
-                  },
-                  {
-                    "en": "distinct head start",
-                    "vi": "lợi thế xuất phát sớm rõ rệt"
+                    "en": "financially independent",
+                    "vi": "tự chủ tài chính"
                   }
-                ],
-                "point_vi": "Thời gian đào tạo nghề ngắn hơn và học phí thấp hơn đáng kể so với con đường đại học kéo dài 4 năm.",
-                "point_en": "Vocational pathways require substantially shorter study durations and lower tuition than traditional four-year degrees.",
-                "evidence_vi": "Học nghề chỉ kéo dài từ một đến hai năm, cho phép thanh niên gia nhập thị trường lao động và tự lập tài chính sớm. Chi phí học nghề phải chăng giúp các gia đình có hoàn cảnh khó khăn không phải gánh các khoản nợ học phí khổng lồ. Số tiền và thời gian tiết kiệm được tạo lợi thế xuất phát sớm cho người học nghề.",
-                "evidence_en": "Vocational courses conclude within one or two years, permitting youths to achieve financial independence early. Affordable tuition spares low-income households from incurring crippling student debt. The saved capital and early start endow vocational learners with a distinct head start in life.",
-                "point_collocations": [
-                  {
-                    "en": "vocational pathways",
-                    "vi": "con đường học nghề"
-                  },
-                  {
-                    "en": "shorter study durations",
-                    "vi": "thời gian học tập ngắn hơn"
-                  },
-                  {
-                    "en": "lower tuition",
-                    "vi": "học phí thấp hơn"
-                  },
-                  {
-                    "en": "traditional four-year degrees",
-                    "vi": "bằng đại học 4 năm truyền thống"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "achieve financial independence",
-                      "vi": "đạt được sự tự lập tài chính"
-                    },
-                    {
-                      "en": "conclude within two years",
-                      "vi": "hoàn thành trong vòng hai năm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "affordable tuition",
-                      "vi": "học phí phải chăng"
-                    },
-                    {
-                      "en": "low-income households",
-                      "vi": "các hộ gia đình thu nhập thấp"
-                    },
-                    {
-                      "en": "crippling student debt",
-                      "vi": "nợ nần sinh viên nặng nề"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "saved capital",
-                      "vi": "nguồn vốn tiết kiệm được"
-                    },
-                    {
-                      "en": "distinct head start",
-                      "vi": "lợi thế xuất phát sớm rõ rệt"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 03: ĐÁP ỨNG CƠN KHÁT THỢ LÀNH NGHỀ CỦA NỀN KINH TẾ",
-                "collocations": [
-                  {
-                    "en": "rectify the chronic shortage",
-                    "vi": "khắc phục tình trạng thiếu hụt kinh niên"
-                  },
-                  {
-                    "en": "skilled technicians",
-                    "vi": "kỹ thuật viên lành nghề / thợ tay nghề cao"
-                  },
-                  {
-                    "en": "boost industrial capacity",
-                    "vi": "thúc đẩy năng lực công nghiệp"
-                  },
-                  {
-                    "en": "confront the paradox",
-                    "vi": "đối mặt với nghịch lý"
-                  },
-                  {
-                    "en": "unemployed university graduates",
-                    "vi": "cử nhân đại học thất nghiệp"
-                  },
-                  {
-                    "en": "specialized manual technicians",
-                    "vi": "kỹ thuật viên tay nghề chuyên biệt"
-                  },
-                  {
-                    "en": "certified welders and electricians",
-                    "vi": "thợ hàn và thợ điện có chứng chỉ"
-                  },
-                  {
-                    "en": "command lucrative earnings",
-                    "vi": "kiếm được mức thu nhập béo bở"
-                  },
-                  {
-                    "en": "soaring market demand",
-                    "vi": "nhu cầu thị trường tăng vọt"
-                  },
-                  {
-                    "en": "guide students into vocational tracks",
-                    "vi": "định hướng học sinh vào luồng học nghề"
-                  },
-                  {
-                    "en": "workforce dynamics",
-                    "vi": "động lực / cán cân lực lượng lao động"
-                  }
-                ],
-                "point_vi": "Khuyến khích học nghề giúp giải quyết nghịch lý thừa thầy thiếu thợ và thúc đẩy phát triển công nghiệp.",
-                "point_en": "Encouraging vocational training rectifies the chronic shortage of skilled technicians and boosts national industrial capacity.",
-                "evidence_vi": "Nhiều quốc gia đang đối mặt với tình trạng hàng vạn cử nhân đại học thất nghiệp trong khi các nhà máy đỏ mắt tìm công nhân kỹ thuật. Thợ hàn, thợ điện và chuyên viên lập trình máy móc có mức lương rất cao nhờ nhu cầu tuyển dụng lớn. Phân luồng học sinh vào trường nghề giúp cân bằng cán cân cung cầu lao động của xã hội.",
-                "evidence_en": "Many economies confront the paradox of unemployed university graduates alongside severe shortages of specialized manual technicians. Certified welders, electricians, and CNC machinists command lucrative earnings due to soaring market demand. Guiding students into vocational tracks rebalances societal workforce dynamics effectively.",
-                "point_collocations": [
-                  {
-                    "en": "rectify the chronic shortage",
-                    "vi": "khắc phục tình trạng thiếu hụt kinh niên"
-                  },
-                  {
-                    "en": "skilled technicians",
-                    "vi": "kỹ thuật viên lành nghề / thợ tay nghề cao"
-                  },
-                  {
-                    "en": "boost industrial capacity",
-                    "vi": "thúc đẩy năng lực công nghiệp"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "confront the paradox",
-                      "vi": "đối mặt với nghịch lý"
-                    },
-                    {
-                      "en": "unemployed university graduates",
-                      "vi": "cử nhân đại học thất nghiệp"
-                    },
-                    {
-                      "en": "specialized manual technicians",
-                      "vi": "kỹ thuật viên tay nghề chuyên biệt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "certified welders and electricians",
-                      "vi": "thợ hàn và thợ điện có chứng chỉ"
-                    },
-                    {
-                      "en": "command lucrative earnings",
-                      "vi": "kiếm được mức thu nhập béo bở"
-                    },
-                    {
-                      "en": "soaring market demand",
-                      "vi": "nhu cầu thị trường tăng vọt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "guide students into vocational tracks",
-                      "vi": "định hướng học sinh vào luồng học nghề"
-                    },
-                    {
-                      "en": "workforce dynamics",
-                      "vi": "động lực / cán cân lực lượng lao động"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: PHÙ HỢP VỚI NĂNG KHIẾU VÀ SỞ THÍCH CỦA NHIỀU HỌC SINH",
-                "collocations": [
-                  {
-                    "en": "academic bookwork",
-                    "vi": "việc học hành sách vở học thuật"
-                  },
-                  {
-                    "en": "vocational schooling",
-                    "vi": "môi trường trường nghề"
-                  },
-                  {
-                    "en": "mechanically gifted youths",
-                    "vi": "thanh thiếu niên có năng khiếu cơ khí / kỹ thuật"
-                  },
-                  {
-                    "en": "pragmatic dispositions",
-                    "vi": "thiên hướng thực tế / thực hành"
-                  },
-                  {
-                    "en": "breed intense anxiety",
-                    "vi": "tạo ra sự lo âu căng thẳng"
-                  },
-                  {
-                    "en": "academic disengagement",
-                    "vi": "sự chán chường việc học sách vở"
-                  },
-                  {
-                    "en": "repair automotive engines",
-                    "vi": "sửa chữa động cơ ô tô"
-                  },
-                  {
-                    "en": "genuine fulfillment",
-                    "vi": "sự thỏa nguyện chân thật"
-                  },
-                  {
-                    "en": "harness personal aptitudes",
-                    "vi": "phát huy năng khiếu cá nhân"
-                  },
-                  {
-                    "en": "academic accolades",
-                    "vi": "bằng cấp / giải thưởng học thuật"
-                  }
-                ],
-                "point_vi": "Không phải ai cũng có thế mạnh về học thuật lý thuyết; trường nghề mở ra con đường tỏa sáng cho những ai yêu thích kỹ thuật và sáng tạo.",
-                "point_en": "Academic bookwork does not suit every learner; vocational schooling provides an ideal sanctuary for mechanically gifted youths.",
-                "evidence_vi": "Ép buộc những học sinh có năng khiếu thực hành phải thi vào đại học sẽ gây ra áp lực tâm lý và sự chán chường. Khi được tự tay sửa chữa động cơ, thiết kế thời trang hay làm bánh, các em tìm thấy niềm đam mê thật sự. Thành công trong cuộc sống đến từ việc phát huy đúng sở trường chứ không chỉ nhờ tấm bằng cử nhân.",
-                "evidence_en": "Pressuring students with pragmatic dispositions into ivory-tower universities breeds intense anxiety and academic disengagement. When repairing automotive engines, designing garments, or culinary crafting, these learners find genuine fulfillment. Authentic success springs from harnessing personal aptitudes rather than collecting academic accolades.",
-                "point_collocations": [
-                  {
-                    "en": "academic bookwork",
-                    "vi": "việc học hành sách vở học thuật"
-                  },
-                  {
-                    "en": "vocational schooling",
-                    "vi": "môi trường trường nghề"
-                  },
-                  {
-                    "en": "mechanically gifted youths",
-                    "vi": "thanh thiếu niên có năng khiếu cơ khí / kỹ thuật"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "pragmatic dispositions",
-                      "vi": "thiên hướng thực tế / thực hành"
-                    },
-                    {
-                      "en": "breed intense anxiety",
-                      "vi": "tạo ra sự lo âu căng thẳng"
-                    },
-                    {
-                      "en": "academic disengagement",
-                      "vi": "sự chán chường việc học sách vở"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "repair automotive engines",
-                      "vi": "sửa chữa động cơ ô tô"
-                    },
-                    {
-                      "en": "genuine fulfillment",
-                      "vi": "sự thỏa nguyện chân thật"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "harness personal aptitudes",
-                      "vi": "phát huy năng khiếu cá nhân"
-                    },
-                    {
-                      "en": "academic accolades",
-                      "vi": "bằng cấp / giải thưởng học thuật"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: CƠ HỘI KHỞI NGHIỆP VÀ TỰ LÀM CHỦ DỄ DÀNG",
-                "collocations": [
-                  {
-                    "en": "practical craft proficiencies",
-                    "vi": "sự thành thạo tay nghề thực tiễn"
-                  },
-                  {
-                    "en": "lay a solid foundation",
-                    "vi": "đặt nền tảng vững chắc"
-                  },
-                  {
-                    "en": "launch independent enterprises",
-                    "vi": "thành lập các doanh nghiệp độc lập"
-                  },
-                  {
-                    "en": "pastry chef",
-                    "vi": "đầu bếp làm bánh"
-                  },
-                  {
-                    "en": "inaugurate their own storefront",
-                    "vi": "khai trương cửa tiệm riêng"
-                  },
-                  {
-                    "en": "accumulate modest capital",
-                    "vi": "tích lũy số vốn vừa phải"
-                  },
-                  {
-                    "en": "intimately comprehend manual workflows",
-                    "vi": "thấu hiểu tường tận quy trình thủ công"
-                  },
-                  {
-                    "en": "unparalleled precision",
-                    "vi": "sự chính xác vô song"
-                  },
-                  {
-                    "en": "entrepreneurship",
-                    "vi": "tinh thần / con đường khởi nghiệp"
-                  },
-                  {
-                    "en": "tangible craft competencies",
-                    "vi": "năng lực tay nghề hữu hình"
-                  },
-                  {
-                    "en": "durable resilience",
-                    "vi": "sự kiên cường / bền vững lâu dài"
-                  }
-                ],
-                "point_vi": "Nắm vững tay nghề kỹ thuật tạo tiền đề thuận lợi cho sinh viên tự mở cơ sở kinh doanh độc lập.",
-                "point_en": "Mastering practical craft proficiencies lays a solid foundation for graduates to launch thriving independent enterprises.",
-                "evidence_vi": "Một người thợ sửa ô tô, thợ làm tóc hay đầu bếp giỏi hoàn toàn có thể tự mở cửa tiệm và tạo việc làm cho người khác sau vài năm tích lũy vốn. Họ là những người hiểu rõ quy trình kỹ thuật nên quản lý cơ sở kinh doanh rất chặt chẽ. Con đường khởi nghiệp từ nghề thực chiến thường ít rủi ro và bền vững hơn khởi nghiệp lý thuyết.",
-                "evidence_en": "A skilled car mechanic, hairstylist, or pastry chef can comfortably inaugurate their own storefront after accumulating modest capital. Because they intimately comprehend manual workflows, they oversee operations with unparalleled precision. Entrepreneurship rooted in tangible craft competencies entails minimal speculative risk and durable resilience.",
-                "point_collocations": [
-                  {
-                    "en": "practical craft proficiencies",
-                    "vi": "sự thành thạo tay nghề thực tiễn"
-                  },
-                  {
-                    "en": "lay a solid foundation",
-                    "vi": "đặt nền tảng vững chắc"
-                  },
-                  {
-                    "en": "launch independent enterprises",
-                    "vi": "thành lập các doanh nghiệp độc lập"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "pastry chef",
-                      "vi": "đầu bếp làm bánh"
-                    },
-                    {
-                      "en": "inaugurate their own storefront",
-                      "vi": "khai trương cửa tiệm riêng"
-                    },
-                    {
-                      "en": "accumulate modest capital",
-                      "vi": "tích lũy số vốn vừa phải"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "intimately comprehend manual workflows",
-                      "vi": "thấu hiểu tường tận quy trình thủ công"
-                    },
-                    {
-                      "en": "unparalleled precision",
-                      "vi": "sự chính xác vô song"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "entrepreneurship",
-                      "vi": "tinh thần / con đường khởi nghiệp"
-                    },
-                    {
-                      "en": "tangible craft competencies",
-                      "vi": "năng lực tay nghề hữu hình"
-                    },
-                    {
-                      "en": "durable resilience",
-                      "vi": "sự kiên cường / bền vững lâu dài"
-                    }
-                  ]
                 ]
               }
             ],
             "drawbacks": []
           },
-          "sample_b1": "In modern society, many high school graduates believe that entering university is the only pathway to achieving professional success. However, as graduate unemployment continues to rise, <strong>I completely agree that students should be actively encouraged to attend vocational schools to learn practical job-related skills.</strong> This choice provides immediate employment opportunities, saves considerable time and money, and fulfills societal demands.\n\nFirst of all, <strong>vocational schools prepare students with hands-on skills that match employers' requirements directly.</strong> Unlike traditional universities that focus on theoretical lectures, trade colleges train students in specific practical fields such as automobile engineering, hospitality, and electrical repair. As a result, vocational graduates can perform real-world tasks immediately upon finishing school. Companies frequently prefer hiring skilled trade workers because they require very little on-the-job training.\n\nFurthermore, <strong>choosing a vocational pathway significantly reduces the duration of education and saves families from heavy financial debt.</strong> Most trade programs last only two or three years and have substantially lower tuition fees than four-year university degrees. Consequently, young people can enter the labor market earlier, achieve financial independence, and begin earning a stable salary at a young age, while their university friends are still studying.\n\nFinally, <strong>promoting vocational education resolves the critical shortage of skilled laborers in our economy.</strong> Currently, our society has too many university graduates working in office jobs, leading to high unemployment, while technical industries desperately need certified workers. Encouraging high school students to pursue vocational careers creates a healthier and more balanced national workforce.\n\nIn conclusion, <strong>I strongly support the view that students should be encouraged to choose vocational schooling.</strong> This educational model not only benefits young individuals through fast employment and affordable training, but also drives economic progress nationwide.",
-          "translation_b1": "Trong xã hội hiện đại, nhiều học sinh tốt nghiệp trung học phổ thông tin rằng vào đại học là con đường duy nhất để đạt được thành công trong sự nghiệp. Tuy nhiên, khi tỷ lệ thất nghiệp của cử nhân đại học tiếp tục gia tăng, <strong>tôi hoàn toàn đồng ý rằng học sinh nên được tích cực khuyến khích theo học các trường nghề để rèn luyện kỹ năng thực tế liên quan đến công việc.</strong> Lựa chọn này mang lại cơ hội việc làm ngay lập tức, tiết kiệm thời gian và tiền bạc đáng kể, đồng thời đáp ứng tốt nhu cầu của xã hội.\n\nTrước hết, <strong>các trường nghề trang bị cho học sinh các kỹ năng thực hành phù hợp trực tiếp với yêu cầu của nhà tuyển dụng.</strong> Không giống như các trường đại học truyền thống vốn tập trung vào các bài giảng lý thuyết, các trường dạy nghề đào tạo sinh viên trong các lĩnh vực thực tiễn cụ thể như kỹ thuật ô tô, quản trị nhà hàng khách sạn và sửa chữa điện. Kết quả là, sinh viên trường nghề có thể thực hiện các nhiệm vụ đời thực ngay sau khi ra trường. Các công ty thường ưa chuộng tuyển dụng lao động có tay nghề vì họ đòi hỏi rất ít sự đào tạo lại trong quá trình làm việc.\n\nHơn nữa, <strong>lựa chọn con đường học nghề giúp rút ngắn đáng kể thời gian học tập và cứu các gia đình khỏi những khoản nợ tài chính nặng nề.</strong> Hầu hết các chương trình học nghề chỉ kéo dài hai hoặc ba năm và có mức học phí thấp hơn nhiều so với các chương trình đại học bốn năm. Nhờ đó, người trẻ có thể gia nhập thị trường lao động sớm hơn, tự lập về mặt tài chính và bắt đầu kiếm được mức lương ổn định từ khi còn trẻ, trong khi bạn bè học đại học vẫn đang mài đũng quần trên giảng đường.\n\nCuối cùng, <strong>thúc đẩy giáo dục nghề nghiệp giải quyết sự thiếu hụt nghiêm trọng lao động lành nghề trong nền kinh tế của chúng ta.</strong> Hiện nay, xã hội đang có quá nhiều cử nhân đại học làm công việc văn phòng, dẫn đến tình trạng thất nghiệp cao, trong khi các ngành kỹ thuật lại đang khao khát những người thợ có chứng chỉ. Khuyến khích học sinh phổ thông theo đuổi sự nghiệp trường nghề sẽ tạo ra một lực lượng lao động quốc gia lành mạnh và cân bằng hơn.\n\nTóm lại, <strong>tôi ủng hộ mạnh mẽ quan điểm cho rằng học sinh nên được khuyến khích lựa chọn học trường nghề.</strong> Mô hình giáo dục này không chỉ mang lại lợi ích cho cá nhân người trẻ thông qua việc có việc làm nhanh và chi phí đào tạo hợp lý, mà còn thúc đẩy sự tiến bộ kinh tế trên phạm vi toàn quốc.",
-          "sample_b2": "In contemporary education, a university degree has long been venerated as the premier gateway to middle-class prosperity. However, escalating graduate underemployment and pervasive degree inflation have called this conventional consensus into question. From my perspective, <strong>I emphatically agree that secondary school graduates should be strongly encouraged to pursue vocational education to cultivate market-aligned technical competencies.</strong> This trajectory provides distinct advantages in employability, financial freedom, and national economic productivity.\n\nChief among the benefits of vocational education is <strong>its unmatched capacity to bridge the chronic disconnect between abstract academia and industry requirements.</strong> While universities often emphasize esoteric theories that bear minimal relevance to daily commercial operations, vocational institutes design curricula in direct partnership with industrial enterprises. Through mandatory hands-on workshop drills and integrated paid apprenticeships, technical students master cutting-edge machinery, coding protocols, and precision crafts. Consequently, vocational alumni possess immediate operational readiness, making them highly coveted assets for hiring managers seeking to circumvent expensive onboarding re-training.\n\nFurthermore, <strong>vocational pathways afford young adults accelerated career progression while liberating them from catastrophic student loan debt.</strong> The four-to-six-year gestation period required for tertiary degrees frequently saddens graduates with substantial financial liabilities in an increasingly saturated corporate job market. In contrast, technical trainees complete compact two-year programs at modest expenditure, allowing them to enter the labor force during their formative twenties. This head start enables them to acquire professional seniority, command lucrative technical wages, and achieve homeownership far earlier than their university-educated peers.\n\nFinally, <strong>promoting vocational training rectifies severe structural imbalances within the national workforce.</strong> The societal prejudice prioritizing white-collar credentials over blue-collar expertise has produced an acute shortage of certified electricians, welders, and software technicians—the very backbone of industrial infrastructure. Encouraging youths to embrace vocational excellence rebalances human capital, revitalizes manufacturing capabilities, and fuels sustainable macroeconomic growth.\n\nIn conclusion, <strong>I unequivocally reaffirm that vocational education represents an indispensable and empowering educational avenue.</strong> Educational authorities must dismantle outdated stigmas surrounding technical crafts and actively guide youths toward technical academies to foster both individual fulfillment and collective prosperity.",
-          "translation_b2": "Trong nền giáo dục đương đại, tấm bằng đại học từ lâu đã được tôn sùng như cánh cổng hàng đầu dẫn tới sự thịnh vượng của tầng lớp trung lưu. Tuy nhiên, tình trạng cử nhân thất nghiệp ngày càng leo thang và hiện tượng lạm phát bằng cấp tràn lan đã đặt dấu hỏi lớn lên nhận định truyền thống này. Từ góc nhìn của tôi, <strong>tôi hoàn toàn đồng tình rằng học sinh tốt nghiệp phổ thông nên được khuyến khích mạnh mẽ theo đuổi giáo dục nghề nghiệp để trau dồi các năng lực kỹ thuật phù hợp với thị trường.</strong> Hướng đi này mang lại những ưu thế vượt trội về khả năng có việc làm, tự do tài chính và năng suất kinh tế quốc gia.\n\nLợi ích hàng đầu của giáo dục nghề nghiệp là <strong>năng lực vô song trong việc thu hẹp khoảng cách vênh kinh niên giữa học thuật trừu tượng và các yêu cầu của ngành công nghiệp.</strong> Trong khi các trường đại học thường nhấn mạnh vào các lý thuyết hàn lâm ít có tính ứng dụng vào các hoạt động thương mại hàng ngày, các cơ sở dạy nghề lại thiết kế chương trình học với sự hợp tác trực tiếp từ các doanh nghiệp công nghiệp. Thông qua các buổi thực hành tại xưởng bắt buộc và các kỳ học nghề có trả lương tích hợp, sinh viên kỹ thuật làm chủ máy móc tối tân, các giao thức lập trình và kỹ xảo chính xác. Do đó, người học nghề sở hữu sự sẵn sàng làm việc ngay lập tức, khiến họ trở thành nguồn nhân lực được săn đón bởi các nhà tuyển dụng muốn tránh chi phí đào tạo lại đắt đỏ.\n\nHơn nữa, <strong>các con đường học nghề mang lại cho người trẻ sự thăng tiến nghề nghiệp nhanh chóng đồng thời giải phóng họ khỏi gánh nặng nợ vay học phí thảm họa.</strong> Khoảng thời gian đào tạo kéo dài từ bốn đến sáu năm của bậc đại học thường đè nặng lên sinh viên tốt nghiệp những khoản nợ tài chính khổng lồ trong bối cảnh thị trường việc làm văn phòng đã bão hòa. Ngược lại, các học viên kỹ thuật hoàn thành các chương trình tinh gọn hai năm với chi phí khiêm tốn, cho phép họ gia nhập lực lượng lao động ngay trong những năm tháng tuổi hai mươi sung mãn. Khởi đầu sớm này giúp họ tích lũy thâm niên nghề nghiệp, đạt được mức lương kỹ thuật hấp dẫn và sớm mua được nhà trước bạn bè học đại học rất nhiều.\n\nCuối cùng, <strong>thúc đẩy đào tạo nghề giúp khắc phục sự mất cân bằng cơ cấu nghiêm trọng trong lực lượng lao động quốc gia.</strong> Định kiến xã hội ưu tiên bằng cấp cổ cồn trắng hơn năng lực cổ cồn xanh đã gây ra sự thiếu hụt trầm trọng thợ điện có chứng chỉ, thợ hàn và kỹ thuật viên phần mềm—vốn là xương sống của cơ sở hạ tầng công nghiệp. Khuyến khích giới trẻ đón nhận sự xuất sắc trong tay nghề sẽ tái cân bằng nguồn vốn con người, tiếp sinh lực cho năng lực sản xuất và thúc đẩy tăng trưởng kinh tế vĩ mô bền vững.\n\nTóm lại, <strong>tôi khẳng định một cách dứt khoát rằng giáo dục nghề nghiệp là một con đường giáo dục thiết yếu và đầy tiềm năng.</strong> Các nhà chức trách giáo dục phải dỡ bỏ những định kiến lỗi thời xung quanh các ngành nghề kỹ thuật và tích cực hướng dẫn thanh niên đến với các học viện kỹ thuật để nuôi dưỡng cả sự thành công của cá nhân lẫn sự thịnh vượng chung của xã hội."
+          "vocab": [
+            {
+              "en": "vocational schools",
+              "vi": "trường dạy nghề"
+            },
+            {
+              "en": "practical skills",
+              "vi": "kỹ năng thực hành"
+            },
+            {
+              "en": "professional tools and equipment",
+              "vi": "công cụ và thiết bị chuyên môn"
+            },
+            {
+              "en": "practise real tasks",
+              "vi": "thực hành các nhiệm vụ thực tế"
+            },
+            {
+              "en": "practical training",
+              "vi": "đào tạo thực hành"
+            },
+            {
+              "en": "specific occupations",
+              "vi": "những ngành nghề cụ thể"
+            },
+            {
+              "en": "workplace tasks",
+              "vi": "các nhiệm vụ tại nơi làm việc"
+            },
+            {
+              "en": "enter the job market",
+              "vi": "tham gia thị trường lao động"
+            },
+            {
+              "en": "adapt to working environments",
+              "vi": "thích nghi với môi trường làm việc"
+            },
+            {
+              "en": "vocational education",
+              "vi": "giáo dục nghề nghiệp"
+            },
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm"
+            },
+            {
+              "en": "apply for jobs",
+              "vi": "ứng tuyển công việc"
+            },
+            {
+              "en": "practical experience",
+              "vi": "kinh nghiệm thực hành"
+            },
+            {
+              "en": "specialized technical skills",
+              "vi": "kỹ năng chuyên môn và kỹ thuật"
+            },
+            {
+              "en": "vocational qualifications",
+              "vi": "bằng cấp nghề"
+            },
+            {
+              "en": "meet the requirements",
+              "vi": "đáp ứng yêu cầu"
+            },
+            {
+              "en": "job applications",
+              "vi": "hồ sơ xin việc"
+            },
+            {
+              "en": "enter the workforce",
+              "vi": "tham gia lực lượng lao động"
+            },
+            {
+              "en": "reduce the financial burden",
+              "vi": "giảm gánh nặng tài chính"
+            },
+            {
+              "en": "vocational courses",
+              "vi": "các khóa học nghề"
+            },
+            {
+              "en": "university programmes",
+              "vi": "chương trình đại học"
+            },
+            {
+              "en": "lower tuition fees",
+              "vi": "học phí thấp hơn"
+            },
+            {
+              "en": "start earning money",
+              "vi": "bắt đầu kiếm tiền"
+            },
+            {
+              "en": "shorter training periods",
+              "vi": "thời gian đào tạo ngắn hơn"
+            },
+            {
+              "en": "financial pressure",
+              "vi": "áp lực tài chính"
+            },
+            {
+              "en": "academic education",
+              "vi": "giáo dục học thuật"
+            },
+            {
+              "en": "financially independent",
+              "vi": "tự chủ tài chính"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Agree: Encouraging Students to Attend Vocational Schools (Đồng ý khuyến khích học trường nghề)",
+            "overview": "Kho từ vựng và cụm từ học thuật đầy đủ theo đúng 3 lý do Đồng ý (Kỹ năng thực hành – Cơ hội việc làm – Giảm gánh nặng tài chính), giúp học viên diễn đạt chuẩn B1–B2.",
+            "single_words": [
+              {
+                "word": "vocational",
+                "ipa": "/vəʊˈkeɪ.ʃən.əl/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "thuộc về nghề nghiệp, dạy nghề",
+                "example_en": "Vocational schools help students develop practical skills for their future jobs.",
+                "example_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai.",
+                "family": "vocational education (n.phr), vocational qualification (n.phr)"
+              },
+              {
+                "word": "practical",
+                "ipa": "/ˈpræk.tɪ.kəl/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "thực hành, thực tế",
+                "example_en": "Students receive practical training in specific occupations.",
+                "example_vi": "Sinh viên được đào tạo thực hành trong các ngành nghề cụ thể.",
+                "family": "practical skills (n.phr), practical experience (n.phr)"
+              },
+              {
+                "word": "equipment",
+                "ipa": "/ɪˈkwɪp.mənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thiết bị, trang bị",
+                "example_en": "Trainees learn how to use professional tools and equipment safely.",
+                "example_vi": "Học viên học cách sử dụng công cụ và thiết bị chuyên môn một cách an toàn.",
+                "family": "equip (v)"
+              },
+              {
+                "word": "occupation",
+                "ipa": "/ˌɒk.jəˈpeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "nghề nghiệp",
+                "example_en": "Vocational qualifications help students meet the requirements of certain occupations.",
+                "example_vi": "Bằng cấp nghề giúp sinh viên đáp ứng yêu cầu của một số ngành nghề.",
+                "family": "occupational (adj), specific occupations (n.phr)"
+              },
+              {
+                "word": "mechanic",
+                "ipa": "/məˈkæn.ɪk/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "thợ cơ khí (mechanics: ngành cơ khí)",
+                "example_en": "Students can study practical trades such as cooking, mechanics, and hairdressing.",
+                "example_vi": "Sinh viên có thể học các nghề thực tế như nấu ăn, cơ khí và làm tóc.",
+                "family": "mechanical (adj)"
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "verb",
+                "level": "B2",
+                "vi": "thích nghi",
+                "example_en": "Graduates can adapt to their future working environments more easily.",
+                "example_vi": "Sinh viên tốt nghiệp có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn.",
+                "family": "adapt to (v.phr), adaptable (adj)"
+              },
+              {
+                "word": "employment",
+                "ipa": "/ɪmˈplɔɪ.mənt/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "việc làm",
+                "example_en": "Vocational education can improve students' employment opportunities.",
+                "example_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội việc làm của sinh viên.",
+                "family": "employ (v), employer (n), employee (n)"
+              },
+              {
+                "word": "specialized",
+                "ipa": "/ˈspeʃ.əl.aɪzd/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "chuyên môn hóa, chuyên sâu",
+                "example_en": "Many companies need workers with specialized technical skills.",
+                "example_vi": "Nhiều công ty cần nhân viên có kỹ năng kỹ thuật chuyên môn.",
+                "family": "specialize (v), specialty (n)"
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "bằng cấp, chứng chỉ chuyên môn",
+                "example_en": "Vocational qualifications help young people apply for technical jobs.",
+                "example_vi": "Bằng cấp nghề giúp người trẻ ứng tuyển vào các công việc kỹ thuật.",
+                "family": "qualify (v), qualified (adj)"
+              },
+              {
+                "word": "requirement",
+                "ipa": "/rɪˈkwaɪə.mənt/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "yêu cầu, điều kiện",
+                "example_en": "Hands-on courses help learners meet the requirements of modern employers.",
+                "example_vi": "Các khóa học thực hành giúp người học đáp ứng yêu cầu của nhà tuyển dụng hiện đại.",
+                "family": "require (v), meet the requirements (v.phr)"
+              },
+              {
+                "word": "workforce",
+                "ipa": "/ˈwɜːk.fɔːs/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "lực lượng lao động",
+                "example_en": "Vocational graduates can enter the workforce earlier than university students.",
+                "example_vi": "Sinh viên tốt nghiệp trường nghề có thể tham gia lực lượng lao động sớm hơn sinh viên đại học.",
+                "family": "enter the workforce (v.phr)"
+              },
+              {
+                "word": "tuition",
+                "ipa": "/tjuːˈɪʃ.ən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "học phí",
+                "example_en": "Students at vocational schools often pay lower tuition fees.",
+                "example_vi": "Sinh viên trường nghề thường phải trả mức học phí thấp hơn.",
+                "family": "tuition fees (n.phr)"
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜː.dən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "gánh nặng",
+                "example_en": "Shorter training courses reduce the financial burden on families.",
+                "example_vi": "Các khóa đào tạo ngắn hơn giúp giảm gánh nặng tài chính cho gia đình.",
+                "family": "financial burden (n.phr)"
+              },
+              {
+                "word": "independent",
+                "ipa": "/ˌɪn.dɪˈpen.dənt/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "độc lập, tự chủ",
+                "example_en": "Starting work early allows young adults to become financially independent sooner.",
+                "example_vi": "Đi làm sớm cho phép người trẻ trở nên tự chủ tài chính sớm hơn.",
+                "family": "independence (n), financially independent (adj.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_r1",
+                "name": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                "icon": "🛠️",
+                "badge": "Lý do 01",
+                "items": [
+                  {
+                    "en": "vocational schools",
+                    "vi": "trường dạy nghề",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Vocational schools help students develop practical skills for their future jobs.",
+                    "example_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai."
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực hành",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Hands-on classes focus on teaching useful practical skills.",
+                    "example_vi": "Các lớp thực hành tập trung giảng dạy những kỹ năng thực tế hữu ích."
+                  },
+                  {
+                    "en": "professional tools and equipment",
+                    "vi": "công cụ và thiết bị chuyên môn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students learn how to use professional tools and equipment regularly.",
+                    "example_vi": "Sinh viên học cách sử dụng thường xuyên các công cụ và thiết bị chuyên môn."
+                  },
+                  {
+                    "en": "practise real tasks",
+                    "vi": "thực hành các nhiệm vụ thực tế",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Students can practise real tasks during their training.",
+                    "example_vi": "Sinh viên có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo."
+                  },
+                  {
+                    "en": "practical training",
+                    "vi": "đào tạo thực hành",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students receive practical training in specific occupations.",
+                    "example_vi": "Sinh viên được đào tạo thực hành trong các ngành nghề cụ thể."
+                  },
+                  {
+                    "en": "specific occupations",
+                    "vi": "những ngành nghề cụ thể",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Courses prepare learners for specific occupations such as cooking and mechanics.",
+                    "example_vi": "Các khóa học chuẩn bị cho người học những ngành nghề cụ thể như nấu ăn và cơ khí."
+                  },
+                  {
+                    "en": "workplace tasks",
+                    "vi": "các nhiệm vụ tại nơi làm việc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Learners can practise workplace tasks before entering the job market.",
+                    "example_vi": "Người học có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động."
+                  },
+                  {
+                    "en": "enter the job market",
+                    "vi": "tham gia thị trường lao động",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Practical training prepares students well before they enter the job market.",
+                    "example_vi": "Đào tạo thực hành giúp sinh viên chuẩn bị kỹ trước khi tham gia thị trường lao động."
+                  },
+                  {
+                    "en": "adapt to working environments",
+                    "vi": "thích nghi với môi trường làm việc",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Vocational graduates can adapt to their future working environments more easily.",
+                    "example_vi": "Sinh viên tốt nghiệp trường nghề có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r2",
+                "name": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                "icon": "💼",
+                "badge": "Lý do 02",
+                "items": [
+                  {
+                    "en": "vocational education",
+                    "vi": "giáo dục nghề nghiệp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Vocational education can improve students' employment opportunities.",
+                    "example_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Job-related skills open up wider employment opportunities for young people.",
+                    "example_vi": "Kỹ năng gắn liền với công việc mở ra nhiều cơ hội việc làm hơn cho người trẻ."
+                  },
+                  {
+                    "en": "apply for jobs",
+                    "vi": "ứng tuyển công việc",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Graduates can apply for jobs in specific industries right after graduation.",
+                    "example_vi": "Sinh viên tốt nghiệp có thể ứng tuyển công việc trong các ngành cụ thể ngay sau khi ra trường."
+                  },
+                  {
+                    "en": "practical experience",
+                    "vi": "kinh nghiệm thực hành",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students may find jobs more quickly because they have practical experience.",
+                    "example_vi": "Sinh viên có thể tìm việc nhanh hơn nhờ có kinh nghiệm thực hành."
+                  },
+                  {
+                    "en": "specialized technical skills",
+                    "vi": "kỹ năng chuyên môn và kỹ thuật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Many companies need workers with specialized technical skills.",
+                    "example_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật."
+                  },
+                  {
+                    "en": "vocational qualifications",
+                    "vi": "bằng cấp nghề",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Vocational qualifications can help students meet the requirements of certain occupations.",
+                    "example_vi": "Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề."
+                  },
+                  {
+                    "en": "meet the requirements",
+                    "vi": "đáp ứng yêu cầu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Trained workers can easily meet the requirements of industrial employers.",
+                    "example_vi": "Lao động qua đào tạo có thể dễ dàng đáp ứng yêu cầu của các doanh nghiệp."
+                  },
+                  {
+                    "en": "job applications",
+                    "vi": "hồ sơ xin việc",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Practical experience makes job applications more attractive to employers.",
+                    "example_vi": "Kinh nghiệm thực hành giúp hồ sơ xin việc thu hút nhà tuyển dụng hơn."
+                  },
+                  {
+                    "en": "enter the workforce",
+                    "vi": "tham gia lực lượng lao động",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Students can enter the workforce earlier and gain professional experience sooner.",
+                    "example_vi": "Sinh viên có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r3",
+                "name": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                "icon": "💰",
+                "badge": "Lý do 03",
+                "items": [
+                  {
+                    "en": "reduce the financial burden",
+                    "vi": "giảm gánh nặng tài chính",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Vocational schools can reduce the financial burden on students and their families.",
+                    "example_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình."
+                  },
+                  {
+                    "en": "vocational courses",
+                    "vi": "các khóa học nghề",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Vocational courses often take less time than university programmes.",
+                    "example_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học."
+                  },
+                  {
+                    "en": "university programmes",
+                    "vi": "chương trình đại học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Traditional university programmes usually last four or five years.",
+                    "example_vi": "Các chương trình đại học truyền thống thường kéo dài bốn hoặc năm năm."
+                  },
+                  {
+                    "en": "lower tuition fees",
+                    "vi": "học phí thấp hơn",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students at trade schools often pay lower tuition fees.",
+                    "example_vi": "Sinh viên trường nghề thường đóng mức học phí thấp hơn."
+                  },
+                  {
+                    "en": "start earning money",
+                    "vi": "bắt đầu kiếm tiền",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Because training is shorter, graduates can start earning money earlier.",
+                    "example_vi": "Nhờ thời gian đào tạo ngắn hơn, sinh viên tốt nghiệp có thể bắt đầu kiếm tiền sớm hơn."
+                  },
+                  {
+                    "en": "shorter training periods",
+                    "vi": "thời gian đào tạo ngắn hơn",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Many vocational programmes have shorter training periods than university courses.",
+                    "example_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học."
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Lower tuition fees can reduce the financial pressure on low-income families.",
+                    "example_vi": "Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình thu nhập thấp."
+                  },
+                  {
+                    "en": "academic education",
+                    "vi": "giáo dục học thuật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students can avoid spending too many years on academic education.",
+                    "example_vi": "Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật."
+                  },
+                  {
+                    "en": "financially independent",
+                    "vi": "tự chủ tài chính",
+                    "type": "adj.phr",
+                    "level": "B2",
+                    "example_en": "An earlier entry into the workforce allows young people to become financially independent sooner.",
+                    "example_vi": "Tham gia thị trường lao động sớm hơn giúp người trẻ tự chủ tài chính sớm hơn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>vocational schools help students develop practical skills for their future jobs</em>.</strong> First, students can learn how to use professional tools and equipment safely in modern workshops. In addition, they can practise real tasks during their training instead of only reading theory books. As a result, they can become much more confident when they start working after finishing school.\n\n<strong>Another important reason is that <em>vocational education can improve students’ employment opportunities</em>.</strong> In fact, students can learn useful hands-on skills needed by employers in many fields today. Moreover, they can apply for jobs in specific industries right after graduation. Therefore, they may find jobs more quickly because they already have strong practical experience.\n\n<strong>A further reason supporting my viewpoint is that <em>vocational schools can reduce the financial burden on students and their families</em>.</strong> This is because vocational courses often take less time than traditional university programmes. Furthermore, students usually pay lower tuition fees and spend less on living costs. Consequently, they can finish their training sooner and start earning money earlier to support themselves and their families.\n\nIn conclusion, I strongly agree with the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools, parents, and students take this educational option into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai</em>.</strong> Trước hết, sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn một cách an toàn tại xưởng thực hành hiện đại. Ngoài ra, họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo thay vì chỉ đọc sách lý thuyết. Kết quả là họ có thể tự tin hơn rất nhiều khi bắt đầu đi làm sau khi ra trường.\n\n<strong>Một lý do quan trọng khác là <em>giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên</em>.</strong> Trên thực tế, sinh viên có thể học được những kỹ năng thực hành hữu ích được nhà tuyển dụng cần đến trong nhiều lĩnh vực hiện nay. Hơn nữa, họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể ngay sau khi tốt nghiệp. Vì vậy, họ có thể tìm việc nhanh hơn vì đã có kinh nghiệm thực hành vững vàng.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình</em>.</strong> Điều này là bởi các khóa học nghề thường mất ít thời gian hơn so với các chương trình đại học truyền thống. Bên cạnh đó, sinh viên thường trả mức học phí thấp hơn và tốn ít chi phí sinh hoạt hơn. Do đó, họ có thể hoàn thành việc đào tạo sớm hơn và bắt đầu kiếm tiền sớm hơn để tự lo cho bản thân và gia đình.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường, phụ huynh và học sinh cần cân nhắc kỹ lưỡng lựa chọn giáo dục này.",
+          "sample_b2": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has attracted widespread discussion in modern society. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>vocational schools help students develop practical skills for their future jobs</em>.</strong> In vocational programmes, students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. In addition, they have regular opportunities to use professional tools and equipment under the guidance of experienced instructors. They can also practise real workplace tasks before entering the job market. As a result, vocational graduates can adapt to their future working environments more easily and perform their duties effectively from the beginning.\n\n<strong>Secondly, <em>vocational education can significantly improve students’ employment opportunities</em>.</strong> In today’s economy, many companies urgently need workers with specialized technical skills. Holding vocational qualifications can help students meet the practical requirements of certain occupations directly. Moreover, hands-on experience makes their job applications far more attractive to employers than pure theory alone. Consequently, graduates can enter the workforce earlier and gain valuable professional experience sooner than their peers in longer academic courses.\n\n<strong>Finally, <em>vocational schools can reduce the financial burden on students and their families</em>.</strong> Many vocational programmes have shorter training periods than traditional university courses, often lasting only one to two years. Furthermore, lower tuition fees significantly reduce the financial pressure on low-income and middle-income families. Students can also avoid spending too many years on academic education without clear career direction. Therefore, an earlier entry into the workforce allows young people to earn a steady income and become financially independent sooner.\n\nIn conclusion, I strongly agree with the idea that <strong>students should be encouraged to attend vocational schools to acquire job-related skills</strong>. The benefits of practical training, stronger employability, and lower education costs clearly explain why I support this pathway. Therefore, governments, schools, and parents should promote vocational education as a valuable choice for young learners.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng gắn liền với công việc</strong> đã thu hút nhiều cuộc thảo luận rộng rãi trong xã hội hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai</em>.</strong> Trong các chương trình dạy nghề, sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Ngoài ra, họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn dưới sự hướng dẫn của giảng viên giàu kinh nghiệm. Họ cũng có thể thực hành các nhiệm vụ thực tế tại nơi làm việc trước khi tham gia thị trường lao động. Nhờ đó, sinh viên tốt nghiệp trường nghề có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn và hoàn thành tốt nhiệm vụ ngay từ đầu.\n\n<strong>Thứ hai, <em>giáo dục nghề nghiệp có thể cải thiện đáng kể cơ hội việc làm của sinh viên</em>.</strong> Trong nền kinh tế hiện nay, nhiều công ty rất cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Sở hữu bằng cấp nghề giúp sinh viên đáp ứng trực tiếp yêu cầu thực tế của nhiều ngành nghề cụ thể. Hơn nữa, kinh nghiệm thực hành giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn nhiều so với chỉ có lý thuyết thuần túy. Do đó, sinh viên tốt nghiệp có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn quý giá sớm hơn bạn bè học các chương trình học thuật dài ngày.\n\n<strong>Cuối cùng, <em>trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình</em>.</strong> Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa đại học truyền thống, thường chỉ kéo dài từ một đến hai năm. Bên cạnh đó, mức học phí thấp hơn giúp giảm đáng kể áp lực tài chính cho các gia đình thu nhập thấp và trung bình. Sinh viên cũng có thể tránh dành quá nhiều năm cho giáo dục học thuật mà thiếu định hướng nghề nghiệp rõ ràng. Vì vậy, việc tham gia thị trường lao động sớm hơn cho phép người trẻ sớm có thu nhập ổn định và tự chủ tài chính.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường nghề để trang bị kỹ năng gắn với công việc</strong>. Những lợi ích về đào tạo thực hành, cơ hội việc làm cao hơn và chi phí học tập thấp hơn giải thích rõ ràng vì sao tôi ủng hộ hướng đi này. Vì vậy, chính phủ, nhà trường và phụ huynh nên thúc đẩy giáo dục nghề nghiệp như một lựa chọn giá trị cho người học trẻ.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Tuổi Trẻ",
+                "title": "Học nghề hay học đại học: Lựa chọn nào phù hợp cho người trẻ hiện nay?",
+                "summary": "Phân tích ưu thế thực hành, thời gian đào tạo ngắn, học phí thấp của trường nghề bên cạnh giá trị nền tảng kiến thức rộng và cơ hội nghề nghiệp đa dạng của giáo dục đại học.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              },
+              {
+                "source": "VnExpress",
+                "title": "Xu hướng phân luồng học sinh vào giáo dục nghề nghiệp tại Việt Nam",
+                "summary": "Bàn về nhu cầu nhân lực tay nghề cao của doanh nghiệp, cơ hội việc làm sau tốt nghiệp trường nghề và tầm quan trọng của việc tôn trọng năng lực, sở thích cá nhân của học sinh.",
+                "url": "https://vnexpress.net/giao-duc"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO-UNEVOC",
+                "title": "Why Technical and Vocational Education and Training (TVET) Matters",
+                "summary": "Explains how vocational training equips learners with practical workplace skills, strengthens employability, and supports economic growth alongside traditional academic study.",
+                "url": "https://unevoc.unesco.org/"
+              },
+              {
+                "source": "OECD Education",
+                "title": "Vocational Education and Training: Opportunities and Challenges",
+                "summary": "Examines the balance between job-specific vocational training and broad academic education for long-term career flexibility and lifelong learning.",
+                "url": "https://www.oecd.org/education/skills-beyond-school/"
+              }
+            ]
+          }
         },
-        "context_vi": "Trong xã hội ngày nay, bằng cấp đại học thường được xem là con đường duy nhất dẫn đến thành công sự nghiệp đối với đa số học sinh tốt nghiệp phổ thông. Tuy nhiên, tình trạng cử nhân thất nghiệp hoặc làm việc trái ngành ngày càng gia tăng, trong khi các ngành kỹ thuật và dịch vụ thực tế lại rơi vào cảnh thiếu hụt nhân lực tay nghề cao trầm trọng. Do đó, nhiều chuyên gia giáo dục cho rằng học sinh nên được khuyến khích theo học các trường nghề để rèn luyện kỹ năng thực tiễn đáp ứng nhu cầu thị trường.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm rằng học sinh nên được khuyến khích theo học trường nghề để rèn luyện các kỹ năng liên quan đến công việc? Hãy đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bố cục, Từ vựng và Ngữ pháp."
+        "context_vi": "Tại nhiều quốc gia, ngày càng có nhiều lo ngại rằng giáo dục học thuật truyền thống không phải lúc nào cũng trang bị cho sinh viên những kỹ năng thực hành cần thiết cho thị trường lao động. Do đó, một số người tin rằng học sinh nên được khuyến khích theo học tại các trường dạy nghề, nơi các em có thể phát triển kỹ năng gắn liền với công việc và tích lũy kinh nghiệm thực tế trong các ngành nghề cụ thể.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                    "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                    "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational schools",
+                        "vi": "trường dạy nghề"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
+                      },
+                      {
+                        "en": "future jobs",
+                        "vi": "công việc trong tương lai"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo. Họ có thể tự tin hơn khi bắt đầu đi làm.",
+                    "evidence_en": "Students can learn how to use professional tools and equipment. They can practise real tasks during their training. They can become more confident when they start working.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "professional tools and equipment",
+                          "vi": "công cụ và thiết bị chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practise real tasks",
+                          "vi": "thực hành các nhiệm vụ thực tế"
+                        },
+                        {
+                          "en": "during their training",
+                          "vi": "trong quá trình đào tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "become more confident",
+                          "vi": "trở nên tự tin hơn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational schools",
+                        "vi": "trường dạy nghề"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
+                      },
+                      {
+                        "en": "future jobs",
+                        "vi": "công việc trong tương lai"
+                      },
+                      {
+                        "en": "professional tools and equipment",
+                        "vi": "công cụ và thiết bị chuyên môn"
+                      },
+                      {
+                        "en": "practise real tasks",
+                        "vi": "thực hành các nhiệm vụ thực tế"
+                      },
+                      {
+                        "en": "during their training",
+                        "vi": "trong quá trình đào tạo"
+                      },
+                      {
+                        "en": "become more confident",
+                        "vi": "trở nên tự tin hơn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                    "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
+                    "point_en": "Vocational education can improve students' employment opportunities.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational education",
+                        "vi": "giáo dục nghề nghiệp"
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên có thể học những kỹ năng mà nhà tuyển dụng cần. Họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể sau khi tốt nghiệp. Họ có thể tìm được việc làm nhanh hơn nhờ có kinh nghiệm thực hành.",
+                    "evidence_en": "Students can learn skills that employers need. They can apply for jobs in specific industries after graduation. They may find jobs more quickly because they have practical experience.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "employers",
+                          "vi": "nhà tuyển dụng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "apply for jobs",
+                          "vi": "ứng tuyển công việc"
+                        },
+                        {
+                          "en": "specific industries",
+                          "vi": "những ngành nghề cụ thể"
+                        },
+                        {
+                          "en": "after graduation",
+                          "vi": "sau khi tốt nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practical experience",
+                          "vi": "kinh nghiệm thực hành"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational education",
+                        "vi": "giáo dục nghề nghiệp"
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm"
+                      },
+                      {
+                        "en": "employers",
+                        "vi": "nhà tuyển dụng"
+                      },
+                      {
+                        "en": "apply for jobs",
+                        "vi": "ứng tuyển công việc"
+                      },
+                      {
+                        "en": "specific industries",
+                        "vi": "những ngành nghề cụ thể"
+                      },
+                      {
+                        "en": "after graduation",
+                        "vi": "sau khi tốt nghiệp"
+                      },
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực hành"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                    "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
+                    "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
+                      }
+                    ],
+                    "evidence_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học. Sinh viên có thể phải trả học phí thấp hơn. Họ có thể bắt đầu kiếm tiền sớm hơn.",
+                    "evidence_en": "Vocational courses often take less time than university programmes. Students may pay lower tuition fees. They can start earning money earlier.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "vocational courses",
+                          "vi": "các khóa học nghề"
+                        },
+                        {
+                          "en": "university programmes",
+                          "vi": "chương trình đại học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lower tuition fees",
+                          "vi": "học phí thấp hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "start earning money",
+                          "vi": "bắt đầu kiếm tiền"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
+                      },
+                      {
+                        "en": "vocational courses",
+                        "vi": "các khóa học nghề"
+                      },
+                      {
+                        "en": "university programmes",
+                        "vi": "chương trình đại học"
+                      },
+                      {
+                        "en": "lower tuition fees",
+                        "vi": "học phí thấp hơn"
+                      },
+                      {
+                        "en": "start earning money",
+                        "vi": "bắt đầu kiếm tiền"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN CÁC KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                    "point_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cần thiết cho công việc trong tương lai.",
+                    "point_en": "Vocational schools help students develop practical skills for their future jobs.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational schools",
+                        "vi": "trường dạy nghề"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn. Họ có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động. Họ có thể thích nghi với môi trường làm việc trong tương lai dễ dàng hơn.",
+                    "evidence_en": "Students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. They have opportunities to use professional tools and equipment regularly. They can practise workplace tasks before entering the job market. They can adapt to their future working environments more easily.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "practical training",
+                          "vi": "đào tạo thực hành"
+                        },
+                        {
+                          "en": "specific occupations",
+                          "vi": "những ngành nghề cụ thể"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "professional tools and equipment",
+                          "vi": "công cụ và thiết bị chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "workplace tasks",
+                          "vi": "các nhiệm vụ tại nơi làm việc"
+                        },
+                        {
+                          "en": "enter the job market",
+                          "vi": "tham gia thị trường lao động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "adapt to",
+                          "vi": "thích nghi với"
+                        },
+                        {
+                          "en": "working environments",
+                          "vi": "môi trường làm việc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational schools",
+                        "vi": "trường dạy nghề"
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành"
+                      },
+                      {
+                        "en": "practical training",
+                        "vi": "đào tạo thực hành"
+                      },
+                      {
+                        "en": "specific occupations",
+                        "vi": "những ngành nghề cụ thể"
+                      },
+                      {
+                        "en": "professional tools and equipment",
+                        "vi": "công cụ và thiết bị chuyên môn"
+                      },
+                      {
+                        "en": "workplace tasks",
+                        "vi": "các nhiệm vụ tại nơi làm việc"
+                      },
+                      {
+                        "en": "enter the job market",
+                        "vi": "tham gia thị trường lao động"
+                      },
+                      {
+                        "en": "adapt to",
+                        "vi": "thích nghi với"
+                      },
+                      {
+                        "en": "working environments",
+                        "vi": "môi trường làm việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                    "point_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên.",
+                    "point_en": "Vocational education can improve students' employment opportunities.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational education",
+                        "vi": "giáo dục nghề nghiệp"
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề. Kinh nghiệm thực hành có thể giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn. Họ có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn.",
+                    "evidence_en": "Many companies need workers with specialized technical skills. Vocational qualifications can help students meet the requirements of certain occupations. Practical experience can make their job applications more attractive to employers. They can enter the workforce earlier and gain professional experience sooner.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "specialized technical skills",
+                          "vi": "kỹ năng chuyên môn và kỹ thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vocational qualifications",
+                          "vi": "bằng cấp nghề"
+                        },
+                        {
+                          "en": "meet the requirements",
+                          "vi": "đáp ứng yêu cầu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practical experience",
+                          "vi": "kinh nghiệm thực hành"
+                        },
+                        {
+                          "en": "job applications",
+                          "vi": "hồ sơ xin việc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "enter the workforce",
+                          "vi": "tham gia lực lượng lao động"
+                        },
+                        {
+                          "en": "professional experience",
+                          "vi": "kinh nghiệm chuyên môn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational education",
+                        "vi": "giáo dục nghề nghiệp"
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm"
+                      },
+                      {
+                        "en": "specialized technical skills",
+                        "vi": "kỹ năng chuyên môn và kỹ thuật"
+                      },
+                      {
+                        "en": "vocational qualifications",
+                        "vi": "bằng cấp nghề"
+                      },
+                      {
+                        "en": "meet the requirements",
+                        "vi": "đáp ứng yêu cầu"
+                      },
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực hành"
+                      },
+                      {
+                        "en": "job applications",
+                        "vi": "hồ sơ xin việc"
+                      },
+                      {
+                        "en": "enter the workforce",
+                        "vi": "tham gia lực lượng lao động"
+                      },
+                      {
+                        "en": "professional experience",
+                        "vi": "kinh nghiệm chuyên môn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                    "point_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình.",
+                    "point_en": "Vocational schools can reduce the financial burden on students and their families.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học truyền thống. Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình. Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật. Việc tham gia thị trường lao động sớm hơn giúp họ tự chủ tài chính sớm hơn.",
+                    "evidence_en": "Many vocational programmes have shorter training periods than traditional university courses. Lower tuition fees can reduce the financial pressure on families. Students can avoid spending too many years on academic education. An earlier entry into the workforce allows them to become financially independent sooner.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "vocational programmes",
+                          "vi": "chương trình đào tạo nghề"
+                        },
+                        {
+                          "en": "training periods",
+                          "vi": "thời gian đào tạo"
+                        },
+                        {
+                          "en": "traditional university courses",
+                          "vi": "khóa học đại học truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lower tuition fees",
+                          "vi": "học phí thấp hơn"
+                        },
+                        {
+                          "en": "financial pressure",
+                          "vi": "áp lực tài chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic education",
+                          "vi": "giáo dục học thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "entry into the workforce",
+                          "vi": "việc tham gia thị trường lao động"
+                        },
+                        {
+                          "en": "financially independent",
+                          "vi": "tự chủ tài chính"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính"
+                      },
+                      {
+                        "en": "vocational programmes",
+                        "vi": "chương trình đào tạo nghề"
+                      },
+                      {
+                        "en": "training periods",
+                        "vi": "thời gian đào tạo"
+                      },
+                      {
+                        "en": "traditional university courses",
+                        "vi": "khóa học đại học truyền thống"
+                      },
+                      {
+                        "en": "lower tuition fees",
+                        "vi": "học phí thấp hơn"
+                      },
+                      {
+                        "en": "financial pressure",
+                        "vi": "áp lực tài chính"
+                      },
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật"
+                      },
+                      {
+                        "en": "entry into the workforce",
+                        "vi": "việc tham gia thị trường lao động"
+                      },
+                      {
+                        "en": "financially independent",
+                        "vi": "tự chủ tài chính"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "vocational schools",
+                  "vi": "trường dạy nghề"
+                },
+                {
+                  "en": "practical skills",
+                  "vi": "kỹ năng thực hành"
+                },
+                {
+                  "en": "professional tools and equipment",
+                  "vi": "công cụ và thiết bị chuyên môn"
+                },
+                {
+                  "en": "practise real tasks",
+                  "vi": "thực hành các nhiệm vụ thực tế"
+                },
+                {
+                  "en": "practical training",
+                  "vi": "đào tạo thực hành"
+                },
+                {
+                  "en": "specific occupations",
+                  "vi": "những ngành nghề cụ thể"
+                },
+                {
+                  "en": "workplace tasks",
+                  "vi": "các nhiệm vụ tại nơi làm việc"
+                },
+                {
+                  "en": "enter the job market",
+                  "vi": "tham gia thị trường lao động"
+                },
+                {
+                  "en": "adapt to working environments",
+                  "vi": "thích nghi với môi trường làm việc"
+                },
+                {
+                  "en": "vocational education",
+                  "vi": "giáo dục nghề nghiệp"
+                },
+                {
+                  "en": "employment opportunities",
+                  "vi": "cơ hội việc làm"
+                },
+                {
+                  "en": "apply for jobs",
+                  "vi": "ứng tuyển công việc"
+                },
+                {
+                  "en": "practical experience",
+                  "vi": "kinh nghiệm thực hành"
+                },
+                {
+                  "en": "specialized technical skills",
+                  "vi": "kỹ năng chuyên môn và kỹ thuật"
+                },
+                {
+                  "en": "vocational qualifications",
+                  "vi": "bằng cấp nghề"
+                },
+                {
+                  "en": "meet the requirements",
+                  "vi": "đáp ứng yêu cầu"
+                },
+                {
+                  "en": "job applications",
+                  "vi": "hồ sơ xin việc"
+                },
+                {
+                  "en": "enter the workforce",
+                  "vi": "tham gia lực lượng lao động"
+                },
+                {
+                  "en": "reduce the financial burden",
+                  "vi": "giảm gánh nặng tài chính"
+                },
+                {
+                  "en": "vocational courses",
+                  "vi": "các khóa học nghề"
+                },
+                {
+                  "en": "university programmes",
+                  "vi": "chương trình đại học"
+                },
+                {
+                  "en": "lower tuition fees",
+                  "vi": "học phí thấp hơn"
+                },
+                {
+                  "en": "start earning money",
+                  "vi": "bắt đầu kiếm tiền"
+                },
+                {
+                  "en": "shorter training periods",
+                  "vi": "thời gian đào tạo ngắn hơn"
+                },
+                {
+                  "en": "financial pressure",
+                  "vi": "áp lực tài chính"
+                },
+                {
+                  "en": "academic education",
+                  "vi": "giáo dục học thuật"
+                },
+                {
+                  "en": "financially independent",
+                  "vi": "tự chủ tài chính"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Agree: Encouraging Students to Attend Vocational Schools (Đồng ý khuyến khích học trường nghề)",
+                "overview": "Kho từ vựng và cụm từ học thuật đầy đủ theo đúng 3 lý do Đồng ý (Kỹ năng thực hành – Cơ hội việc làm – Giảm gánh nặng tài chính), giúp học viên diễn đạt chuẩn B1–B2.",
+                "single_words": [
+                  {
+                    "word": "vocational",
+                    "ipa": "/vəʊˈkeɪ.ʃən.əl/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "thuộc về nghề nghiệp, dạy nghề",
+                    "example_en": "Vocational schools help students develop practical skills for their future jobs.",
+                    "example_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai.",
+                    "family": "vocational education (n.phr), vocational qualification (n.phr)"
+                  },
+                  {
+                    "word": "practical",
+                    "ipa": "/ˈpræk.tɪ.kəl/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "thực hành, thực tế",
+                    "example_en": "Students receive practical training in specific occupations.",
+                    "example_vi": "Sinh viên được đào tạo thực hành trong các ngành nghề cụ thể.",
+                    "family": "practical skills (n.phr), practical experience (n.phr)"
+                  },
+                  {
+                    "word": "equipment",
+                    "ipa": "/ɪˈkwɪp.mənt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "thiết bị, trang bị",
+                    "example_en": "Trainees learn how to use professional tools and equipment safely.",
+                    "example_vi": "Học viên học cách sử dụng công cụ và thiết bị chuyên môn một cách an toàn.",
+                    "family": "equip (v)"
+                  },
+                  {
+                    "word": "occupation",
+                    "ipa": "/ˌɒk.jəˈpeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "nghề nghiệp",
+                    "example_en": "Vocational qualifications help students meet the requirements of certain occupations.",
+                    "example_vi": "Bằng cấp nghề giúp sinh viên đáp ứng yêu cầu của một số ngành nghề.",
+                    "family": "occupational (adj), specific occupations (n.phr)"
+                  },
+                  {
+                    "word": "mechanic",
+                    "ipa": "/məˈkæn.ɪk/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "thợ cơ khí (mechanics: ngành cơ khí)",
+                    "example_en": "Students can study practical trades such as cooking, mechanics, and hairdressing.",
+                    "example_vi": "Sinh viên có thể học các nghề thực tế như nấu ăn, cơ khí và làm tóc.",
+                    "family": "mechanical (adj)"
+                  },
+                  {
+                    "word": "adapt",
+                    "ipa": "/əˈdæpt/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "thích nghi",
+                    "example_en": "Graduates can adapt to their future working environments more easily.",
+                    "example_vi": "Sinh viên tốt nghiệp có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn.",
+                    "family": "adapt to (v.phr), adaptable (adj)"
+                  },
+                  {
+                    "word": "employment",
+                    "ipa": "/ɪmˈplɔɪ.mənt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "việc làm",
+                    "example_en": "Vocational education can improve students' employment opportunities.",
+                    "example_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội việc làm của sinh viên.",
+                    "family": "employ (v), employer (n), employee (n)"
+                  },
+                  {
+                    "word": "specialized",
+                    "ipa": "/ˈspeʃ.əl.aɪzd/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "chuyên môn hóa, chuyên sâu",
+                    "example_en": "Many companies need workers with specialized technical skills.",
+                    "example_vi": "Nhiều công ty cần nhân viên có kỹ năng kỹ thuật chuyên môn.",
+                    "family": "specialize (v), specialty (n)"
+                  },
+                  {
+                    "word": "qualification",
+                    "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "bằng cấp, chứng chỉ chuyên môn",
+                    "example_en": "Vocational qualifications help young people apply for technical jobs.",
+                    "example_vi": "Bằng cấp nghề giúp người trẻ ứng tuyển vào các công việc kỹ thuật.",
+                    "family": "qualify (v), qualified (adj)"
+                  },
+                  {
+                    "word": "requirement",
+                    "ipa": "/rɪˈkwaɪə.mənt/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "yêu cầu, điều kiện",
+                    "example_en": "Hands-on courses help learners meet the requirements of modern employers.",
+                    "example_vi": "Các khóa học thực hành giúp người học đáp ứng yêu cầu của nhà tuyển dụng hiện đại.",
+                    "family": "require (v), meet the requirements (v.phr)"
+                  },
+                  {
+                    "word": "workforce",
+                    "ipa": "/ˈwɜːk.fɔːs/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "lực lượng lao động",
+                    "example_en": "Vocational graduates can enter the workforce earlier than university students.",
+                    "example_vi": "Sinh viên tốt nghiệp trường nghề có thể tham gia lực lượng lao động sớm hơn sinh viên đại học.",
+                    "family": "enter the workforce (v.phr)"
+                  },
+                  {
+                    "word": "tuition",
+                    "ipa": "/tjuːˈɪʃ.ən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "học phí",
+                    "example_en": "Students at vocational schools often pay lower tuition fees.",
+                    "example_vi": "Sinh viên trường nghề thường phải trả mức học phí thấp hơn.",
+                    "family": "tuition fees (n.phr)"
+                  },
+                  {
+                    "word": "burden",
+                    "ipa": "/ˈbɜː.dən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "gánh nặng",
+                    "example_en": "Shorter training courses reduce the financial burden on families.",
+                    "example_vi": "Các khóa đào tạo ngắn hơn giúp giảm gánh nặng tài chính cho gia đình.",
+                    "family": "financial burden (n.phr)"
+                  },
+                  {
+                    "word": "independent",
+                    "ipa": "/ˌɪn.dɪˈpen.dənt/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "độc lập, tự chủ",
+                    "example_en": "Starting work early allows young adults to become financially independent sooner.",
+                    "example_vi": "Đi làm sớm cho phép người trẻ trở nên tự chủ tài chính sớm hơn.",
+                    "family": "independence (n), financially independent (adj.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_r1",
+                    "name": "LÝ DO ĐỒNG Ý 01: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH CHO CÔNG VIỆC TƯƠNG LAI",
+                    "icon": "🛠️",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "vocational schools",
+                        "vi": "trường dạy nghề",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Vocational schools help students develop practical skills for their future jobs.",
+                        "example_vi": "Trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai."
+                      },
+                      {
+                        "en": "practical skills",
+                        "vi": "kỹ năng thực hành",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Hands-on classes focus on teaching useful practical skills.",
+                        "example_vi": "Các lớp thực hành tập trung giảng dạy những kỹ năng thực tế hữu ích."
+                      },
+                      {
+                        "en": "professional tools and equipment",
+                        "vi": "công cụ và thiết bị chuyên môn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students learn how to use professional tools and equipment regularly.",
+                        "example_vi": "Sinh viên học cách sử dụng thường xuyên các công cụ và thiết bị chuyên môn."
+                      },
+                      {
+                        "en": "practise real tasks",
+                        "vi": "thực hành các nhiệm vụ thực tế",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Students can practise real tasks during their training.",
+                        "example_vi": "Sinh viên có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo."
+                      },
+                      {
+                        "en": "practical training",
+                        "vi": "đào tạo thực hành",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Students receive practical training in specific occupations.",
+                        "example_vi": "Sinh viên được đào tạo thực hành trong các ngành nghề cụ thể."
+                      },
+                      {
+                        "en": "specific occupations",
+                        "vi": "những ngành nghề cụ thể",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Courses prepare learners for specific occupations such as cooking and mechanics.",
+                        "example_vi": "Các khóa học chuẩn bị cho người học những ngành nghề cụ thể như nấu ăn và cơ khí."
+                      },
+                      {
+                        "en": "workplace tasks",
+                        "vi": "các nhiệm vụ tại nơi làm việc",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Learners can practise workplace tasks before entering the job market.",
+                        "example_vi": "Người học có thể thực hành các nhiệm vụ tại nơi làm việc trước khi tham gia thị trường lao động."
+                      },
+                      {
+                        "en": "enter the job market",
+                        "vi": "tham gia thị trường lao động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Practical training prepares students well before they enter the job market.",
+                        "example_vi": "Đào tạo thực hành giúp sinh viên chuẩn bị kỹ trước khi tham gia thị trường lao động."
+                      },
+                      {
+                        "en": "adapt to working environments",
+                        "vi": "thích nghi với môi trường làm việc",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Vocational graduates can adapt to their future working environments more easily.",
+                        "example_vi": "Sinh viên tốt nghiệp trường nghề có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r2",
+                    "name": "LÝ DO ĐỒNG Ý 02: CẢI THIỆN CƠ HỘI TÌM KIẾM VIỆC LÀM",
+                    "icon": "💼",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "vocational education",
+                        "vi": "giáo dục nghề nghiệp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Vocational education can improve students' employment opportunities.",
+                        "example_vi": "Giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên."
+                      },
+                      {
+                        "en": "employment opportunities",
+                        "vi": "cơ hội việc làm",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Job-related skills open up wider employment opportunities for young people.",
+                        "example_vi": "Kỹ năng gắn liền với công việc mở ra nhiều cơ hội việc làm hơn cho người trẻ."
+                      },
+                      {
+                        "en": "apply for jobs",
+                        "vi": "ứng tuyển công việc",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Graduates can apply for jobs in specific industries right after graduation.",
+                        "example_vi": "Sinh viên tốt nghiệp có thể ứng tuyển công việc trong các ngành cụ thể ngay sau khi ra trường."
+                      },
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực hành",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students may find jobs more quickly because they have practical experience.",
+                        "example_vi": "Sinh viên có thể tìm việc nhanh hơn nhờ có kinh nghiệm thực hành."
+                      },
+                      {
+                        "en": "specialized technical skills",
+                        "vi": "kỹ năng chuyên môn và kỹ thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many companies need workers with specialized technical skills.",
+                        "example_vi": "Nhiều công ty cần nhân viên có kỹ năng chuyên môn và kỹ thuật."
+                      },
+                      {
+                        "en": "vocational qualifications",
+                        "vi": "bằng cấp nghề",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Vocational qualifications can help students meet the requirements of certain occupations.",
+                        "example_vi": "Bằng cấp nghề có thể giúp sinh viên đáp ứng yêu cầu của một số ngành nghề."
+                      },
+                      {
+                        "en": "meet the requirements",
+                        "vi": "đáp ứng yêu cầu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Trained workers can easily meet the requirements of industrial employers.",
+                        "example_vi": "Lao động qua đào tạo có thể dễ dàng đáp ứng yêu cầu của các doanh nghiệp."
+                      },
+                      {
+                        "en": "job applications",
+                        "vi": "hồ sơ xin việc",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Practical experience makes job applications more attractive to employers.",
+                        "example_vi": "Kinh nghiệm thực hành giúp hồ sơ xin việc thu hút nhà tuyển dụng hơn."
+                      },
+                      {
+                        "en": "enter the workforce",
+                        "vi": "tham gia lực lượng lao động",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Students can enter the workforce earlier and gain professional experience sooner.",
+                        "example_vi": "Sinh viên có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn sớm hơn."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r3",
+                    "name": "LÝ DO ĐỒNG Ý 03: GIẢM GÁNH NẶNG TÀI CHÍNH CHO SINH VIÊN VÀ GIA ĐÌNH",
+                    "icon": "💰",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "reduce the financial burden",
+                        "vi": "giảm gánh nặng tài chính",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Vocational schools can reduce the financial burden on students and their families.",
+                        "example_vi": "Trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình."
+                      },
+                      {
+                        "en": "vocational courses",
+                        "vi": "các khóa học nghề",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Vocational courses often take less time than university programmes.",
+                        "example_vi": "Các khóa học nghề thường mất ít thời gian hơn chương trình đại học."
+                      },
+                      {
+                        "en": "university programmes",
+                        "vi": "chương trình đại học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional university programmes usually last four or five years.",
+                        "example_vi": "Các chương trình đại học truyền thống thường kéo dài bốn hoặc năm năm."
+                      },
+                      {
+                        "en": "lower tuition fees",
+                        "vi": "học phí thấp hơn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students at trade schools often pay lower tuition fees.",
+                        "example_vi": "Sinh viên trường nghề thường đóng mức học phí thấp hơn."
+                      },
+                      {
+                        "en": "start earning money",
+                        "vi": "bắt đầu kiếm tiền",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Because training is shorter, graduates can start earning money earlier.",
+                        "example_vi": "Nhờ thời gian đào tạo ngắn hơn, sinh viên tốt nghiệp có thể bắt đầu kiếm tiền sớm hơn."
+                      },
+                      {
+                        "en": "shorter training periods",
+                        "vi": "thời gian đào tạo ngắn hơn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many vocational programmes have shorter training periods than university courses.",
+                        "example_vi": "Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa học đại học."
+                      },
+                      {
+                        "en": "financial pressure",
+                        "vi": "áp lực tài chính",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Lower tuition fees can reduce the financial pressure on low-income families.",
+                        "example_vi": "Học phí thấp hơn có thể giảm áp lực tài chính cho các gia đình thu nhập thấp."
+                      },
+                      {
+                        "en": "academic education",
+                        "vi": "giáo dục học thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Students can avoid spending too many years on academic education.",
+                        "example_vi": "Sinh viên có thể tránh dành quá nhiều năm cho giáo dục học thuật."
+                      },
+                      {
+                        "en": "financially independent",
+                        "vi": "tự chủ tài chính",
+                        "type": "adj.phr",
+                        "level": "B2",
+                        "example_en": "An earlier entry into the workforce allows young people to become financially independent sooner.",
+                        "example_vi": "Tham gia thị trường lao động sớm hơn giúp người trẻ tự chủ tài chính sớm hơn."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>vocational schools help students develop practical skills for their future jobs</em>.</strong> First, students can learn how to use professional tools and equipment safely in modern workshops. In addition, they can practise real tasks during their training instead of only reading theory books. As a result, they can become much more confident when they start working after finishing school.\n\n<strong>Another important reason is that <em>vocational education can improve students’ employment opportunities</em>.</strong> In fact, students can learn useful hands-on skills needed by employers in many fields today. Moreover, they can apply for jobs in specific industries right after graduation. Therefore, they may find jobs more quickly because they already have strong practical experience.\n\n<strong>A further reason supporting my viewpoint is that <em>vocational schools can reduce the financial burden on students and their families</em>.</strong> This is because vocational courses often take less time than traditional university programmes. Furthermore, students usually pay lower tuition fees and spend less on living costs. Consequently, they can finish their training sooner and start earning money earlier to support themselves and their families.\n\nIn conclusion, I strongly agree with the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools, parents, and students take this educational option into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai</em>.</strong> Trước hết, sinh viên có thể học cách sử dụng các công cụ và thiết bị chuyên môn một cách an toàn tại xưởng thực hành hiện đại. Ngoài ra, họ có thể thực hành các nhiệm vụ thực tế trong quá trình đào tạo thay vì chỉ đọc sách lý thuyết. Kết quả là họ có thể tự tin hơn rất nhiều khi bắt đầu đi làm sau khi ra trường.\n\n<strong>Một lý do quan trọng khác là <em>giáo dục nghề nghiệp có thể cải thiện cơ hội tìm kiếm việc làm của sinh viên</em>.</strong> Trên thực tế, sinh viên có thể học được những kỹ năng thực hành hữu ích được nhà tuyển dụng cần đến trong nhiều lĩnh vực hiện nay. Hơn nữa, họ có thể ứng tuyển vào các công việc trong những ngành nghề cụ thể ngay sau khi tốt nghiệp. Vì vậy, họ có thể tìm việc nhanh hơn vì đã có kinh nghiệm thực hành vững vàng.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình</em>.</strong> Điều này là bởi các khóa học nghề thường mất ít thời gian hơn so với các chương trình đại học truyền thống. Bên cạnh đó, sinh viên thường trả mức học phí thấp hơn và tốn ít chi phí sinh hoạt hơn. Do đó, họ có thể hoàn thành việc đào tạo sớm hơn và bắt đầu kiếm tiền sớm hơn để tự lo cho bản thân và gia đình.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường, phụ huynh và học sinh cần cân nhắc kỹ lưỡng lựa chọn giáo dục này.",
+              "sample_b2": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has attracted widespread discussion in modern society. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>vocational schools help students develop practical skills for their future jobs</em>.</strong> In vocational programmes, students receive practical training in specific occupations, such as cooking, mechanics, and hairdressing. In addition, they have regular opportunities to use professional tools and equipment under the guidance of experienced instructors. They can also practise real workplace tasks before entering the job market. As a result, vocational graduates can adapt to their future working environments more easily and perform their duties effectively from the beginning.\n\n<strong>Secondly, <em>vocational education can significantly improve students’ employment opportunities</em>.</strong> In today’s economy, many companies urgently need workers with specialized technical skills. Holding vocational qualifications can help students meet the practical requirements of certain occupations directly. Moreover, hands-on experience makes their job applications far more attractive to employers than pure theory alone. Consequently, graduates can enter the workforce earlier and gain valuable professional experience sooner than their peers in longer academic courses.\n\n<strong>Finally, <em>vocational schools can reduce the financial burden on students and their families</em>.</strong> Many vocational programmes have shorter training periods than traditional university courses, often lasting only one to two years. Furthermore, lower tuition fees significantly reduce the financial pressure on low-income and middle-income families. Students can also avoid spending too many years on academic education without clear career direction. Therefore, an earlier entry into the workforce allows young people to earn a steady income and become financially independent sooner.\n\nIn conclusion, I strongly agree with the idea that <strong>students should be encouraged to attend vocational schools to acquire job-related skills</strong>. The benefits of practical training, stronger employability, and lower education costs clearly explain why I support this pathway. Therefore, governments, schools, and parents should promote vocational education as a valuable choice for young learners.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng gắn liền với công việc</strong> đã thu hút nhiều cuộc thảo luận rộng rãi trong xã hội hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>trường dạy nghề giúp sinh viên phát triển các kỹ năng thực hành cho công việc tương lai</em>.</strong> Trong các chương trình dạy nghề, sinh viên được đào tạo thực hành trong những ngành nghề cụ thể như nấu ăn, cơ khí và làm tóc. Ngoài ra, họ có cơ hội thường xuyên sử dụng các công cụ và thiết bị chuyên môn dưới sự hướng dẫn của giảng viên giàu kinh nghiệm. Họ cũng có thể thực hành các nhiệm vụ thực tế tại nơi làm việc trước khi tham gia thị trường lao động. Nhờ đó, sinh viên tốt nghiệp trường nghề có thể thích nghi với môi trường làm việc tương lai dễ dàng hơn và hoàn thành tốt nhiệm vụ ngay từ đầu.\n\n<strong>Thứ hai, <em>giáo dục nghề nghiệp có thể cải thiện đáng kể cơ hội việc làm của sinh viên</em>.</strong> Trong nền kinh tế hiện nay, nhiều công ty rất cần nhân viên có kỹ năng chuyên môn và kỹ thuật. Sở hữu bằng cấp nghề giúp sinh viên đáp ứng trực tiếp yêu cầu thực tế của nhiều ngành nghề cụ thể. Hơn nữa, kinh nghiệm thực hành giúp hồ sơ xin việc của họ thu hút nhà tuyển dụng hơn nhiều so với chỉ có lý thuyết thuần túy. Do đó, sinh viên tốt nghiệp có thể tham gia lực lượng lao động sớm hơn và tích lũy kinh nghiệm chuyên môn quý giá sớm hơn bạn bè học các chương trình học thuật dài ngày.\n\n<strong>Cuối cùng, <em>trường dạy nghề có thể giảm gánh nặng tài chính cho sinh viên và gia đình</em>.</strong> Nhiều chương trình đào tạo nghề có thời gian học ngắn hơn các khóa đại học truyền thống, thường chỉ kéo dài từ một đến hai năm. Bên cạnh đó, mức học phí thấp hơn giúp giảm đáng kể áp lực tài chính cho các gia đình thu nhập thấp và trung bình. Sinh viên cũng có thể tránh dành quá nhiều năm cho giáo dục học thuật mà thiếu định hướng nghề nghiệp rõ ràng. Vì vậy, việc tham gia thị trường lao động sớm hơn cho phép người trẻ sớm có thu nhập ổn định và tự chủ tài chính.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường nghề để trang bị kỹ năng gắn với công việc</strong>. Những lợi ích về đào tạo thực hành, cơ hội việc làm cao hơn và chi phí học tập thấp hơn giải thích rõ ràng vì sao tôi ủng hộ hướng đi này. Vì vậy, chính phủ, nhà trường và phụ huynh nên thúc đẩy giáo dục nghề nghiệp như một lựa chọn giá trị cho người học trẻ.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Tuổi Trẻ",
+                    "title": "Học nghề hay học đại học: Lựa chọn nào phù hợp cho người trẻ hiện nay?",
+                    "summary": "Phân tích ưu thế thực hành, thời gian đào tạo ngắn, học phí thấp của trường nghề bên cạnh giá trị nền tảng kiến thức rộng và cơ hội nghề nghiệp đa dạng của giáo dục đại học.",
+                    "url": "https://tuoitre.vn/giao-duc.htm"
+                  },
+                  {
+                    "source": "VnExpress",
+                    "title": "Xu hướng phân luồng học sinh vào giáo dục nghề nghiệp tại Việt Nam",
+                    "summary": "Bàn về nhu cầu nhân lực tay nghề cao của doanh nghiệp, cơ hội việc làm sau tốt nghiệp trường nghề và tầm quan trọng của việc tôn trọng năng lực, sở thích cá nhân của học sinh.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "UNESCO-UNEVOC",
+                    "title": "Why Technical and Vocational Education and Training (TVET) Matters",
+                    "summary": "Explains how vocational training equips learners with practical workplace skills, strengthens employability, and supports economic growth alongside traditional academic study.",
+                    "url": "https://unevoc.unesco.org/"
+                  },
+                  {
+                    "source": "OECD Education",
+                    "title": "Vocational Education and Training: Opportunities and Challenges",
+                    "summary": "Examines the balance between job-specific vocational training and broad academic education for long-term career flexibility and lifelong learning.",
+                    "url": "https://www.oecd.org/education/skills-beyond-school/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC VÀ KỸ NĂNG RỘNG HƠN",
+                    "point_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn.",
+                    "point_en": "Traditional academic education provides students with broader knowledge and skills.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional academic education",
+                        "vi": "giáo dục học thuật truyền thống"
+                      },
+                      {
+                        "en": "broader knowledge and skills",
+                        "vi": "kiến thức và kỹ năng rộng hơn"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên có thể học nhiều môn khác nhau như khoa học, lịch sử và toán học. Họ có thể cải thiện tư duy phản biện và kỹ năng giải quyết vấn đề. Họ có thể sử dụng kiến thức này trong nhiều lĩnh vực của cuộc sống và công việc.",
+                    "evidence_en": "Students can learn about different subjects, such as science, history, and mathematics. They can improve their critical thinking and problem-solving skills. They can use this knowledge in different areas of life and work.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "different subjects",
+                          "vi": "nhiều môn học khác nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "critical thinking",
+                          "vi": "tư duy phản biện"
+                        },
+                        {
+                          "en": "problem-solving skills",
+                          "vi": "kỹ năng giải quyết vấn đề"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "different areas of life and work",
+                          "vi": "nhiều lĩnh vực của cuộc sống và công việc"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional academic education",
+                        "vi": "giáo dục học thuật truyền thống"
+                      },
+                      {
+                        "en": "broader knowledge and skills",
+                        "vi": "kiến thức và kỹ năng rộng hơn"
+                      },
+                      {
+                        "en": "different subjects",
+                        "vi": "nhiều môn học khác nhau"
+                      },
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề"
+                      },
+                      {
+                        "en": "different areas of life and work",
+                        "vi": "nhiều lĩnh vực của cuộc sống và công việc"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: BẰNG CẤP NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP TƯƠNG LAI",
+                    "point_vi": "Bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên.",
+                    "point_en": "A vocational qualification may limit students' future career choices.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational qualification",
+                        "vi": "bằng cấp nghề"
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên chủ yếu học các kỹ năng cho một nghề cụ thể. Họ có thể gặp khó khăn khi chuyển sang một nghề khác. Họ có thể cần học thêm để ứng tuyển vào một số vị trí chuyên môn.",
+                    "evidence_en": "Students mainly learn skills for one specific occupation. They may find it difficult to change to a different career. They may need more education to apply for some professional positions.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "one specific occupation",
+                          "vi": "một nghề cụ thể"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "change to a different career",
+                          "vi": "chuyển sang một nghề khác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "professional positions",
+                          "vi": "vị trí chuyên môn"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational qualification",
+                        "vi": "bằng cấp nghề"
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                      },
+                      {
+                        "en": "one specific occupation",
+                        "vi": "một nghề cụ thể"
+                      },
+                      {
+                        "en": "change to a different career",
+                        "vi": "chuyển sang một nghề khác"
+                      },
+                      {
+                        "en": "professional positions",
+                        "vi": "vị trí chuyên môn"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: SINH VIÊN NÊN TỰ DO CHỌN CON ĐƯỜNG HỌC TẬP THEO SỞ THÍCH VÀ NĂNG LỰC",
+                    "point_vi": "Sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân.",
+                    "point_en": "Students should have the freedom to choose an educational path based on their interests and abilities.",
+                    "point_collocations": [
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn"
+                      },
+                      {
+                        "en": "educational path",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "interests and abilities",
+                        "vi": "sở thích và năng lực"
+                      }
+                    ],
+                    "evidence_vi": "Một số sinh viên yêu thích các môn học thuật hơn là đào tạo thực hành. Họ có thể muốn trở thành bác sĩ, giáo viên hoặc nhà khoa học. Việc buộc họ theo học trường nghề có thể làm giảm động lực học tập.",
+                    "evidence_en": "Some students are interested in academic subjects rather than practical training. They may want to become doctors, teachers, or scientists. Forcing them to attend vocational schools may reduce their motivation to study.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "academic subjects",
+                          "vi": "các môn học thuật"
+                        },
+                        {
+                          "en": "practical training",
+                          "vi": "đào tạo thực hành"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "doctors, teachers, or scientists",
+                          "vi": "bác sĩ, giáo viên hoặc nhà khoa học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "motivation to study",
+                          "vi": "động lực học tập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn"
+                      },
+                      {
+                        "en": "educational path",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "interests and abilities",
+                        "vi": "sở thích và năng lực"
+                      },
+                      {
+                        "en": "academic subjects",
+                        "vi": "các môn học thuật"
+                      },
+                      {
+                        "en": "practical training",
+                        "vi": "đào tạo thực hành"
+                      },
+                      {
+                        "en": "doctors, teachers, or scientists",
+                        "vi": "bác sĩ, giáo viên hoặc nhà khoa học"
+                      },
+                      {
+                        "en": "motivation to study",
+                        "vi": "động lực học tập"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC VÀ KỸ NĂNG RỘNG HƠN",
+                    "point_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn.",
+                    "point_en": "Traditional academic education provides students with broader knowledge and skills.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional academic education",
+                        "vi": "giáo dục học thuật truyền thống"
+                      },
+                      {
+                        "en": "broader knowledge and skills",
+                        "vi": "kiến thức và kỹ năng rộng hơn"
+                      }
+                    ],
+                    "evidence_vi": "Các chương trình học thuật cung cấp kiến thức trong nhiều lĩnh vực thay vì chỉ tập trung vào một nghề cụ thể. Sinh viên có thể phát triển những kỹ năng quan trọng như tư duy phản biện, giao tiếp và nghiên cứu. Nền tảng giáo dục rộng giúp họ hiểu các vấn đề phức tạp trong xã hội. Những kỹ năng này có thể hỗ trợ sự phát triển nghề nghiệp của họ trong nhiều ngành khác nhau.",
+                    "evidence_en": "Academic programmes provide knowledge in various fields rather than focusing on one specific occupation. Students can develop important skills such as critical thinking, communication, and research. A broad educational background helps them understand complex issues in society. These skills can support their career development in different industries.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "academic programmes",
+                          "vi": "các chương trình học thuật"
+                        },
+                        {
+                          "en": "various fields",
+                          "vi": "nhiều lĩnh vực khác nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "critical thinking",
+                          "vi": "tư duy phản biện"
+                        },
+                        {
+                          "en": "communication and research",
+                          "vi": "giao tiếp và nghiên cứu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "broad educational background",
+                          "vi": "nền tảng giáo dục rộng"
+                        },
+                        {
+                          "en": "complex issues",
+                          "vi": "các vấn đề phức tạp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "career development",
+                          "vi": "sự phát triển nghề nghiệp"
+                        },
+                        {
+                          "en": "different industries",
+                          "vi": "nhiều ngành khác nhau"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "traditional academic education",
+                        "vi": "giáo dục học thuật truyền thống"
+                      },
+                      {
+                        "en": "broader knowledge and skills",
+                        "vi": "kiến thức và kỹ năng rộng hơn"
+                      },
+                      {
+                        "en": "academic programmes",
+                        "vi": "các chương trình học thuật"
+                      },
+                      {
+                        "en": "various fields",
+                        "vi": "nhiều lĩnh vực khác nhau"
+                      },
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "communication and research",
+                        "vi": "giao tiếp và nghiên cứu"
+                      },
+                      {
+                        "en": "broad educational background",
+                        "vi": "nền tảng giáo dục rộng"
+                      },
+                      {
+                        "en": "complex issues",
+                        "vi": "các vấn đề phức tạp"
+                      },
+                      {
+                        "en": "career development",
+                        "vi": "sự phát triển nghề nghiệp"
+                      },
+                      {
+                        "en": "different industries",
+                        "vi": "nhiều ngành khác nhau"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: BẰNG CẤP NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP TƯƠNG LAI",
+                    "point_vi": "Bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên.",
+                    "point_en": "A vocational qualification may limit students' future career choices.",
+                    "point_collocations": [
+                      {
+                        "en": "vocational qualification",
+                        "vi": "bằng cấp nghề"
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                      }
+                    ],
+                    "evidence_vi": "Các chương trình đào tạo nghề thường tập trung vào một phạm vi kỹ năng nghề nghiệp hạn chế. Sinh viên có thể thiếu bằng cấp học thuật cần thiết cho một số nghề chuyên môn. Việc chuyển đổi nghề nghiệp có thể đòi hỏi đào tạo bổ sung và chi phí phát sinh. Sự phát triển nghề nghiệp của họ có thể trở nên khó khăn hơn nếu nghề ban đầu không còn nhiều nhu cầu.",
+                    "evidence_en": "Vocational programmes usually focus on a limited range of occupational skills. Students may lack the academic qualifications for certain professional careers. Changing careers may require additional training and extra expenses. Their career development may become more difficult if their original occupation loses demand.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "limited range",
+                          "vi": "phạm vi hạn chế"
+                        },
+                        {
+                          "en": "occupational skills",
+                          "vi": "kỹ năng nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic qualifications",
+                          "vi": "bằng cấp học thuật"
+                        },
+                        {
+                          "en": "professional careers",
+                          "vi": "các nghề chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "additional training",
+                          "vi": "đào tạo bổ sung"
+                        },
+                        {
+                          "en": "extra expenses",
+                          "vi": "chi phí phát sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lose demand",
+                          "vi": "không còn nhiều nhu cầu / giảm nhu cầu"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "vocational qualification",
+                        "vi": "bằng cấp nghề"
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai"
+                      },
+                      {
+                        "en": "limited range",
+                        "vi": "phạm vi hạn chế"
+                      },
+                      {
+                        "en": "occupational skills",
+                        "vi": "kỹ năng nghề nghiệp"
+                      },
+                      {
+                        "en": "academic qualifications",
+                        "vi": "bằng cấp học thuật"
+                      },
+                      {
+                        "en": "professional careers",
+                        "vi": "các nghề chuyên môn"
+                      },
+                      {
+                        "en": "additional training",
+                        "vi": "đào tạo bổ sung"
+                      },
+                      {
+                        "en": "extra expenses",
+                        "vi": "chi phí phát sinh"
+                      },
+                      {
+                        "en": "lose demand",
+                        "vi": "không còn nhiều nhu cầu / giảm nhu cầu"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: SINH VIÊN NÊN TỰ DO CHỌN CON ĐƯỜNG HỌC TẬP THEO SỞ THÍCH VÀ NĂNG LỰC",
+                    "point_vi": "Sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân.",
+                    "point_en": "Students should have the freedom to choose an educational path based on their interests and abilities.",
+                    "point_collocations": [
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn"
+                      },
+                      {
+                        "en": "educational path",
+                        "vi": "con đường học tập"
+                      }
+                    ],
+                    "evidence_vi": "Sinh viên có sở thích, thế mạnh và mục tiêu nghề nghiệp dài hạn khác nhau. Một số ngành nghề yêu cầu bằng đại học và kiến thức học thuật chuyên sâu. Sinh viên có thể học tập tốt hơn khi được lựa chọn con đường học tập phù hợp với năng lực. Trao cho sinh viên quyền lựa chọn có thể nâng cao động lực và sự cam kết đối với việc học.",
+                    "evidence_en": "Students have different interests, strengths, and long-term career goals. Some professions require university degrees and extensive academic knowledge. Students may perform better when they can choose a learning path that matches their abilities. Giving students the freedom to choose can increase their motivation and commitment to education.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "long-term career goals",
+                          "vi": "mục tiêu nghề nghiệp dài hạn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "university degrees",
+                          "vi": "bằng đại học"
+                        },
+                        {
+                          "en": "extensive academic knowledge",
+                          "vi": "kiến thức học thuật chuyên sâu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learning path",
+                          "vi": "con đường học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "motivation and commitment",
+                          "vi": "động lực và sự cam kết"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn"
+                      },
+                      {
+                        "en": "educational path",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "long-term career goals",
+                        "vi": "mục tiêu nghề nghiệp dài hạn"
+                      },
+                      {
+                        "en": "university degrees",
+                        "vi": "bằng đại học"
+                      },
+                      {
+                        "en": "extensive academic knowledge",
+                        "vi": "kiến thức học thuật chuyên sâu"
+                      },
+                      {
+                        "en": "learning path",
+                        "vi": "con đường học tập"
+                      },
+                      {
+                        "en": "motivation and commitment",
+                        "vi": "động lực và sự cam kết"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "traditional academic education",
+                  "vi": "giáo dục học thuật truyền thống"
+                },
+                {
+                  "en": "broader knowledge and skills",
+                  "vi": "kiến thức và kỹ năng rộng hơn"
+                },
+                {
+                  "en": "critical thinking",
+                  "vi": "tư duy phản biện"
+                },
+                {
+                  "en": "problem-solving skills",
+                  "vi": "kỹ năng giải quyết vấn đề"
+                },
+                {
+                  "en": "academic programmes",
+                  "vi": "các chương trình học thuật"
+                },
+                {
+                  "en": "communication and research",
+                  "vi": "giao tiếp và nghiên cứu"
+                },
+                {
+                  "en": "broad educational background",
+                  "vi": "nền tảng giáo dục rộng"
+                },
+                {
+                  "en": "complex issues",
+                  "vi": "các vấn đề phức tạp"
+                },
+                {
+                  "en": "career development",
+                  "vi": "sự phát triển nghề nghiệp"
+                },
+                {
+                  "en": "vocational qualification",
+                  "vi": "bằng cấp nghề"
+                },
+                {
+                  "en": "future career choices",
+                  "vi": "lựa chọn nghề nghiệp trong tương lai"
+                },
+                {
+                  "en": "one specific occupation",
+                  "vi": "một nghề cụ thể"
+                },
+                {
+                  "en": "professional positions",
+                  "vi": "các vị trí chuyên môn"
+                },
+                {
+                  "en": "occupational skills",
+                  "vi": "kỹ năng nghề nghiệp"
+                },
+                {
+                  "en": "academic qualifications",
+                  "vi": "bằng cấp học thuật"
+                },
+                {
+                  "en": "additional training",
+                  "vi": "đào tạo bổ sung"
+                },
+                {
+                  "en": "extra expenses",
+                  "vi": "chi phí phát sinh"
+                },
+                {
+                  "en": "lose demand",
+                  "vi": "giảm nhu cầu / không còn nhiều nhu cầu"
+                },
+                {
+                  "en": "freedom to choose",
+                  "vi": "quyền tự do lựa chọn"
+                },
+                {
+                  "en": "educational path",
+                  "vi": "con đường học tập"
+                },
+                {
+                  "en": "interests and abilities",
+                  "vi": "sở thích và năng lực"
+                },
+                {
+                  "en": "academic subjects",
+                  "vi": "các môn học thuật"
+                },
+                {
+                  "en": "motivation to study",
+                  "vi": "động lực học tập"
+                },
+                {
+                  "en": "long-term career goals",
+                  "vi": "mục tiêu nghề nghiệp dài hạn"
+                },
+                {
+                  "en": "university degrees",
+                  "vi": "bằng đại học"
+                },
+                {
+                  "en": "extensive academic knowledge",
+                  "vi": "kiến thức học thuật chuyên sâu"
+                },
+                {
+                  "en": "commitment to education",
+                  "vi": "sự cam kết đối với việc học"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Disagree: Supporting Academic Education & Freedom of Choice (Phản đối việc chỉ khuyến khích trường nghề)",
+                "overview": "Kho từ vựng và cụm từ học thuật đầy đủ theo đúng 3 lý do Phản đối (Kiến thức rộng – Giới hạn lựa chọn nghề nghiệp – Tự do chọn con đường học tập), giúp học viên diễn đạt chuẩn B1–B2.",
+                "single_words": [
+                  {
+                    "word": "academic",
+                    "ipa": "/ˌæk.əˈdem.ɪk/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "thuộc về học thuật",
+                    "example_en": "Traditional academic education provides students with broader knowledge.",
+                    "example_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức rộng hơn.",
+                    "family": "academic education (n.phr), academic qualifications (n.phr)"
+                  },
+                  {
+                    "word": "broad",
+                    "ipa": "/brɔːd/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "rộng, toàn diện",
+                    "example_en": "A broad educational background helps students understand complex issues.",
+                    "example_vi": "Nền tảng giáo dục rộng giúp sinh viên hiểu các vấn đề phức tạp.",
+                    "family": "broader (adj), broaden (v)"
+                  },
+                  {
+                    "word": "critical",
+                    "ipa": "/ˈkrɪt.ɪ.kəl/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "phản biện, quan trọng",
+                    "example_en": "Academic study helps learners improve their critical thinking skills.",
+                    "example_vi": "Việc học thuật giúp người học cải thiện kỹ năng tư duy phản biện.",
+                    "family": "critical thinking (n.phr)"
+                  },
+                  {
+                    "word": "research",
+                    "ipa": "/rɪˈsɜːtʃ/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "nghiên cứu",
+                    "example_en": "University courses train students in communication and research.",
+                    "example_vi": "Các khóa học đại học rèn luyện cho sinh viên kỹ năng giao tiếp và nghiên cứu.",
+                    "family": "researcher (n)"
+                  },
+                  {
+                    "word": "complex",
+                    "ipa": "/ˈkɒm.pleks/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "phức tạp",
+                    "example_en": "Wide knowledge helps graduates analyze complex issues in society.",
+                    "example_vi": "Kiến thức rộng giúp sinh viên tốt nghiệp phân tích các vấn đề phức tạp trong xã hội.",
+                    "family": "complexity (n), complex issues (n.phr)"
+                  },
+                  {
+                    "word": "industry",
+                    "ipa": "/ˈɪn.də.stri/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "ngành công nghiệp, lĩnh vực",
+                    "example_en": "Transferable skills support career development across different industries.",
+                    "example_vi": "Kỹ năng linh hoạt hỗ trợ phát triển nghề nghiệp trong nhiều ngành khác nhau.",
+                    "family": "industrial (adj)"
+                  },
+                  {
+                    "word": "limit",
+                    "ipa": "/ˈlɪm.ɪt/",
+                    "pos": "verb",
+                    "level": "B1, B2",
+                    "vi": "hạn chế, giới hạn",
+                    "example_en": "A narrow vocational qualification may limit future career choices.",
+                    "example_vi": "Bằng cấp nghề hẹp có thể hạn chế các lựa chọn nghề nghiệp tương lai.",
+                    "family": "limited (adj), limitation (n)"
+                  },
+                  {
+                    "word": "additional",
+                    "ipa": "/əˈdɪʃ.ən.əl/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "bổ sung, thêm",
+                    "example_en": "Changing careers often requires additional training and time.",
+                    "example_vi": "Chuyển đổi nghề nghiệp thường đòi hỏi đào tạo bổ sung và thời gian.",
+                    "family": "addition (n), additional training (n.phr)"
+                  },
+                  {
+                    "word": "expense",
+                    "ipa": "/ɪkˈspens/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "chi phí",
+                    "example_en": "Retraining for a new field can lead to extra expenses.",
+                    "example_vi": "Đào tạo lại cho một lĩnh vực mới có thể dẫn đến chi phí phát sinh.",
+                    "family": "expensive (adj), extra expenses (n.phr)"
+                  },
+                  {
+                    "word": "demand",
+                    "ipa": "/dɪˈmɑːnd/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "nhu cầu (thị trường)",
+                    "example_en": "Career growth becomes harder if an occupation loses demand.",
+                    "example_vi": "Phát triển nghề nghiệp trở nên khó khăn hơn nếu một nghề giảm nhu cầu.",
+                    "family": "lose demand (v.phr), in high demand (phr)"
+                  },
+                  {
+                    "word": "profession",
+                    "ipa": "/prəˈfeʃ.ən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "nghề nghiệp chuyên môn",
+                    "example_en": "Many professions require university degrees and deep academic study.",
+                    "example_vi": "Nhiều ngành nghề yêu cầu bằng đại học và quá trình học thuật chuyên sâu.",
+                    "family": "professional (adj)"
+                  },
+                  {
+                    "word": "extensive",
+                    "ipa": "/ɪkˈsten.sɪv/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "chuyên sâu, rộng lớn",
+                    "example_en": "Doctors and scientists need extensive academic knowledge.",
+                    "example_vi": "Bác sĩ và nhà khoa học cần kiến thức học thuật chuyên sâu.",
+                    "family": "extend (v), extensive knowledge (n.phr)"
+                  },
+                  {
+                    "word": "motivation",
+                    "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "động lực",
+                    "example_en": "Forcing students into unwanted courses reduces their motivation to study.",
+                    "example_vi": "Ép sinh viên học các khóa không mong muốn sẽ làm giảm động lực học tập.",
+                    "family": "motivate (v), motivated (adj)"
+                  },
+                  {
+                    "word": "commitment",
+                    "ipa": "/kəˈmɪt.mənt/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự cam kết, gắn bó",
+                    "example_en": "Freedom of choice increases students' commitment to education.",
+                    "example_vi": "Sự tự do lựa chọn giúp nâng cao sự cam kết của sinh viên đối với việc học.",
+                    "family": "commit (v), committed (adj)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_r1",
+                    "name": "LÝ DO PHẢN ĐỐI 01: GIÁO DỤC HỌC THUẬT CUNG CẤP KIẾN THỨC VÀ KỸ NĂNG RỘNG HƠN",
+                    "icon": "📚",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "traditional academic education",
+                        "vi": "giáo dục học thuật truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Traditional academic education provides students with broader knowledge and skills.",
+                        "example_vi": "Giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn."
+                      },
+                      {
+                        "en": "broader knowledge and skills",
+                        "vi": "kiến thức và kỹ năng rộng hơn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Studying multiple subjects gives learners broader knowledge and skills.",
+                        "example_vi": "Học nhiều môn mang lại cho người học kiến thức và kỹ năng rộng hơn."
+                      },
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Academic courses help students improve their critical thinking.",
+                        "example_vi": "Các khóa học thuật giúp sinh viên cải thiện tư duy phản biện."
+                      },
+                      {
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Strong problem-solving skills are useful in both life and work.",
+                        "example_vi": "Kỹ năng giải quyết vấn đề tốt rất hữu ích trong cả cuộc sống và công việc."
+                      },
+                      {
+                        "en": "academic programmes",
+                        "vi": "các chương trình học thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Academic programmes provide knowledge in various fields.",
+                        "example_vi": "Các chương trình học thuật cung cấp kiến thức trong nhiều lĩnh vực khác nhau."
+                      },
+                      {
+                        "en": "communication and research",
+                        "vi": "giao tiếp và nghiên cứu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "University students develop skills such as communication and research.",
+                        "example_vi": "Sinh viên đại học phát triển các kỹ năng như giao tiếp và nghiên cứu."
+                      },
+                      {
+                        "en": "broad educational background",
+                        "vi": "nền tảng giáo dục rộng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "A broad educational background helps graduates understand complex issues.",
+                        "example_vi": "Nền tảng giáo dục rộng giúp sinh viên tốt nghiệp hiểu các vấn đề phức tạp."
+                      },
+                      {
+                        "en": "complex issues",
+                        "vi": "các vấn đề phức tạp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "General education prepares citizens to analyze complex issues in society.",
+                        "example_vi": "Giáo dục đại cương chuẩn bị cho công dân khả năng phân tích các vấn đề phức tạp trong xã hội."
+                      },
+                      {
+                        "en": "career development",
+                        "vi": "sự phát triển nghề nghiệp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Broad skills can support career development in different industries.",
+                        "example_vi": "Kỹ năng rộng có thể hỗ trợ sự phát triển nghề nghiệp trong nhiều ngành khác nhau."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r2",
+                    "name": "LÝ DO PHẢN ĐỐI 02: BẰNG CẤP NGHỀ CÓ THỂ HẠN CHẾ LỰA CHỌN NGHỀ NGHIỆP",
+                    "icon": "🚧",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "vocational qualification",
+                        "vi": "bằng cấp nghề",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A vocational qualification may limit students' future career choices.",
+                        "example_vi": "Bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên."
+                      },
+                      {
+                        "en": "future career choices",
+                        "vi": "lựa chọn nghề nghiệp trong tương lai",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Narrow training can reduce young people's future career choices.",
+                        "example_vi": "Đào tạo hẹp có thể thu hẹp các lựa chọn nghề nghiệp trong tương lai của người trẻ."
+                      },
+                      {
+                        "en": "one specific occupation",
+                        "vi": "một nghề cụ thể",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Trade school students mainly learn skills for one specific occupation.",
+                        "example_vi": "Sinh viên trường nghề chủ yếu học kỹ năng cho một nghề cụ thể."
+                      },
+                      {
+                        "en": "professional positions",
+                        "vi": "các vị trí chuyên môn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Workers may need more education to apply for some professional positions.",
+                        "example_vi": "Người lao động có thể cần học thêm để ứng tuyển vào một số vị trí chuyên môn."
+                      },
+                      {
+                        "en": "occupational skills",
+                        "vi": "kỹ năng nghề nghiệp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Vocational programmes usually focus on a limited range of occupational skills.",
+                        "example_vi": "Các chương trình đào tạo nghề thường tập trung vào một phạm vi kỹ năng nghề nghiệp hạn chế."
+                      },
+                      {
+                        "en": "academic qualifications",
+                        "vi": "bằng cấp học thuật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Some students may lack the academic qualifications for certain careers.",
+                        "example_vi": "Một số sinh viên có thể thiếu bằng cấp học thuật cho một số ngành nghề nhất định."
+                      },
+                      {
+                        "en": "additional training",
+                        "vi": "đào tạo bổ sung",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Changing careers often requires additional training and effort.",
+                        "example_vi": "Chuyển đổi nghề nghiệp thường đòi hỏi đào tạo bổ sung và nhiều nỗ lực."
+                      },
+                      {
+                        "en": "extra expenses",
+                        "vi": "chi phí phát sinh",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Returning to school later can create heavy extra expenses.",
+                        "example_vi": "Quay lại trường học sau này có thể tạo ra nhiều chi phí phát sinh."
+                      },
+                      {
+                        "en": "lose demand",
+                        "vi": "giảm nhu cầu / không còn nhiều nhu cầu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Workers face difficulties if their original occupation loses demand.",
+                        "example_vi": "Người lao động gặp khó khăn nếu nghề ban đầu không còn nhiều nhu cầu."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r3",
+                    "name": "LÝ DO PHẢN ĐỐI 03: QUYỀN TỰ DO LỰA CHỌN CON ĐƯỜNG HỌC TẬP",
+                    "icon": "🧭",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "freedom to choose",
+                        "vi": "quyền tự do lựa chọn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students should have the freedom to choose their own educational path.",
+                        "example_vi": "Sinh viên nên có quyền tự do lựa chọn con đường học tập của riêng mình."
+                      },
+                      {
+                        "en": "educational path",
+                        "vi": "con đường học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Each learner should pick an educational path based on personal strengths.",
+                        "example_vi": "Mỗi người học nên chọn con đường học tập dựa trên thế mạnh cá nhân."
+                      },
+                      {
+                        "en": "interests and abilities",
+                        "vi": "sở thích và năng lực",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Career decisions should match students' interests and abilities.",
+                        "example_vi": "Quyết định nghề nghiệp nên phù hợp với sở thích và năng lực của sinh viên."
+                      },
+                      {
+                        "en": "academic subjects",
+                        "vi": "các môn học thuật",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Some students are interested in academic subjects rather than practical training.",
+                        "example_vi": "Một số sinh viên yêu thích các môn học thuật hơn là đào tạo thực hành."
+                      },
+                      {
+                        "en": "motivation to study",
+                        "vi": "động lực học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Forcing students to attend vocational schools may reduce their motivation to study.",
+                        "example_vi": "Buộc học sinh vào trường nghề có thể làm giảm động lực học tập."
+                      },
+                      {
+                        "en": "long-term career goals",
+                        "vi": "mục tiêu nghề nghiệp dài hạn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Students have different interests, strengths, and long-term career goals.",
+                        "example_vi": "Sinh viên có sở thích, thế mạnh và mục tiêu nghề nghiệp dài hạn khác nhau."
+                      },
+                      {
+                        "en": "university degrees",
+                        "vi": "bằng đại học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Some professions require university degrees and extensive academic knowledge.",
+                        "example_vi": "Một số ngành nghề yêu cầu bằng đại học và kiến thức học thuật chuyên sâu."
+                      },
+                      {
+                        "en": "extensive academic knowledge",
+                        "vi": "kiến thức học thuật chuyên sâu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Fields such as medicine and law demand extensive academic knowledge.",
+                        "example_vi": "Các lĩnh vực như y khoa và luật đòi hỏi kiến thức học thuật chuyên sâu."
+                      },
+                      {
+                        "en": "commitment to education",
+                        "vi": "sự cam kết đối với việc học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Giving students the freedom to choose increases their commitment to education.",
+                        "example_vi": "Trao cho sinh viên quyền lựa chọn giúp nâng cao sự cam kết đối với việc học."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>traditional academic education provides students with broader knowledge and skills</em>.</strong> First, students can learn about different subjects, such as science, history, and mathematics, at school and university. In addition, they can improve their critical thinking and problem-solving skills through regular study. As a result, they can use this broad knowledge in many different areas of life and work.\n\n<strong>Another important reason is that <em>a vocational qualification may limit students’ future career choices</em>.</strong> In fact, vocational students mainly learn practical skills for one specific occupation. Moreover, they may find it difficult to change to a different career later in life. Therefore, they may still need more education and higher degrees to apply for some professional positions.\n\n<strong>A further reason supporting my viewpoint is that <em>students should have the freedom to choose an educational path based on their interests and abilities</em>.</strong> This is because some students are genuinely interested in academic subjects rather than practical training. For example, they may want to become doctors, teachers, or scientists in the future. Consequently, forcing them to attend vocational schools may reduce their motivation to study and harm their future development.\n\nIn conclusion, I strongly disagree with the idea that <strong>students should be encouraged to go to vocational schools instead of choosing academic education</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that schools and parents respect students’ individual choices and take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn</em>.</strong> Trước hết, sinh viên có thể học nhiều môn khác nhau như khoa học, lịch sử và toán học ở trường phổ thông và đại học. Ngoài ra, họ có thể cải thiện tư duy phản biện và kỹ năng giải quyết vấn đề thông qua việc học thường xuyên. Kết quả là họ có thể vận dụng nền tảng kiến thức rộng này trong nhiều lĩnh vực khác nhau của cuộc sống và công việc.\n\n<strong>Một lý do quan trọng khác là <em>bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên</em>.</strong> Trên thực tế, sinh viên trường nghề chủ yếu học kỹ năng thực hành cho một nghề cụ thể. Hơn nữa, họ có thể gặp khó khăn khi muốn chuyển sang một nghề khác sau này. Vì vậy, họ vẫn có thể cần học thêm và có bằng cấp cao hơn để ứng tuyển vào một số vị trí chuyên môn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân</em>.</strong> Điều này là bởi một số sinh viên thực sự yêu thích các môn học thuật hơn là đào tạo thực hành. Ví dụ, họ có thể muốn trở thành bác sĩ, giáo viên hoặc nhà khoa học trong tương lai. Do đó, việc buộc họ theo học trường nghề có thể làm giảm động lực học tập và ảnh hưởng xấu đến sự phát triển tương lai của họ.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề thay vì lựa chọn giáo dục học thuật</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là nhà trường và phụ huynh cần tôn trọng lựa chọn cá nhân của học sinh và cân nhắc kỹ lưỡng vấn đề này.",
+              "sample_b2": "Nowadays, the idea that <strong>students should be encouraged to go to vocational schools to learn job-related skills</strong> has sparked lively debate in education. From my perspective, I strongly disagree with pushing students toward vocational education over traditional academic study for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>traditional academic education provides students with broader knowledge and skills</em>.</strong> Academic programmes provide comprehensive knowledge in various fields rather than focusing narrowly on one specific occupation. Through university coursework, students can develop essential skills such as critical thinking, communication, and independent research. Moreover, a broad educational background helps young people understand complex social, economic, and scientific issues in modern society. Consequently, these transferable skills can support their long-term career development across many different industries.\n\n<strong>Secondly, <em>a vocational qualification may limit students’ future career choices</em>.</strong> Vocational programmes usually focus on a limited range of occupational skills for a single job. As a result, graduates may lack the academic qualifications required for certain professional careers or management positions. If they later decide to change careers, they often need additional training and face extra expenses. Furthermore, their career development may become much more difficult if their original occupation loses market demand due to automation or economic change.\n\n<strong>Finally, <em>students should have the freedom to choose an educational path based on their own interests and abilities</em>.</strong> Every student has different interests, personal strengths, and long-term career goals. Many vital professions, such as medicine, teaching, law, and scientific research, require university degrees and extensive academic knowledge. Students generally perform far better when they can follow a learning path well suited to their abilities. Therefore, giving students the freedom to choose can greatly increase their motivation and lasting commitment to education.\n\nIn conclusion, I strongly disagree with the idea that <strong>students should mainly be directed toward vocational schools</strong>. Because academic education offers broader skills, greater career flexibility, and essential pathways for professional careers, I oppose this one-sided view. Therefore, schools and parents should guide students fairly according to their individual talents and goals.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>học sinh nên được khuyến khích theo học trường dạy nghề để học các kỹ năng liên quan đến công việc</strong> đã làm dấy lên nhiều tranh luận sôi nổi trong giáo dục. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với việc hướng học sinh vào giáo dục nghề nghiệp thay cho học thuật truyền thống vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>giáo dục học thuật truyền thống cung cấp cho sinh viên kiến thức và kỹ năng rộng hơn</em>.</strong> Các chương trình học thuật mang đến kiến thức toàn diện trong nhiều lĩnh vực thay vì chỉ tập trung hẹp vào một nghề cụ thể. Thông qua chương trình đại học, sinh viên có thể phát triển những kỹ năng thiết yếu như tư duy phản biện, giao tiếp và nghiên cứu độc lập. Hơn nữa, một nền tảng giáo dục rộng giúp người trẻ hiểu rõ các vấn đề xã hội, kinh tế và khoa học phức tạp trong xã hội hiện đại. Nhờ đó, những kỹ năng linh hoạt này có thể hỗ trợ sự phát triển nghề nghiệp lâu dài của họ trong nhiều ngành khác nhau.\n\n<strong>Thứ hai, <em>bằng cấp nghề có thể hạn chế những lựa chọn nghề nghiệp trong tương lai của sinh viên</em>.</strong> Các chương trình đào tạo nghề thường chỉ tập trung vào một phạm vi kỹ năng nghề nghiệp hạn chế cho một công việc duy nhất. Hệ quả là người tốt nghiệp có thể thiếu bằng cấp học thuật cần thiết cho một số nghề chuyên môn hoặc vị trí quản lý. Nếu sau này muốn chuyển đổi nghề nghiệp, họ thường phải đào tạo bổ sung và gánh thêm chi phí phát sinh. Hơn nữa, sự phát triển nghề nghiệp của họ có thể trở nên khó khăn hơn nhiều nếu nghề ban đầu giảm nhu cầu thị trường do tự động hóa hoặc biến động kinh tế.\n\n<strong>Cuối cùng, <em>sinh viên nên có quyền tự do lựa chọn con đường học tập dựa trên sở thích và năng lực của bản thân</em>.</strong> Mỗi sinh viên đều có sở thích, thế mạnh cá nhân và mục tiêu nghề nghiệp dài hạn khác nhau. Nhiều ngành nghề thiết yếu như y khoa, giảng dạy, luật và nghiên cứu khoa học đòi hỏi bằng đại học và kiến thức học thuật chuyên sâu. Sinh viên thường đạt kết quả tốt hơn nhiều khi được theo đuổi lộ trình học tập phù hợp với năng lực của mình. Vì vậy, trao cho sinh viên quyền tự do lựa chọn có thể nâng cao mạnh mẽ động lực và sự cam kết lâu dài đối với việc học.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>học sinh nên chủ yếu được hướng vào các trường dạy nghề</strong>. Bởi vì giáo dục học thuật mang lại kỹ năng rộng hơn, sự linh hoạt nghề nghiệp cao hơn và lộ trình cần thiết cho các ngành chuyên môn, tôi phản đối góc nhìn một chiều này. Do đó, nhà trường và phụ huynh nên định hướng công bằng cho học sinh theo đúng năng khiếu và mục tiêu riêng của mỗi em.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Tuổi Trẻ",
+                    "title": "Học nghề hay học đại học: Lựa chọn nào phù hợp cho người trẻ hiện nay?",
+                    "summary": "Phân tích ưu thế thực hành, thời gian đào tạo ngắn, học phí thấp của trường nghề bên cạnh giá trị nền tảng kiến thức rộng và cơ hội nghề nghiệp đa dạng của giáo dục đại học.",
+                    "url": "https://tuoitre.vn/giao-duc.htm"
+                  },
+                  {
+                    "source": "VnExpress",
+                    "title": "Xu hướng phân luồng học sinh vào giáo dục nghề nghiệp tại Việt Nam",
+                    "summary": "Bàn về nhu cầu nhân lực tay nghề cao của doanh nghiệp, cơ hội việc làm sau tốt nghiệp trường nghề và tầm quan trọng của việc tôn trọng năng lực, sở thích cá nhân của học sinh.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "UNESCO-UNEVOC",
+                    "title": "Why Technical and Vocational Education and Training (TVET) Matters",
+                    "summary": "Explains how vocational training equips learners with practical workplace skills, strengthens employability, and supports economic growth alongside traditional academic study.",
+                    "url": "https://unevoc.unesco.org/"
+                  },
+                  {
+                    "source": "OECD Education",
+                    "title": "Vocational Education and Training: Opportunities and Challenges",
+                    "summary": "Examines the balance between job-specific vocational training and broad academic education for long-term career flexibility and lifelong learning.",
+                    "url": "https://www.oecd.org/education/skills-beyond-school/"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 9,
