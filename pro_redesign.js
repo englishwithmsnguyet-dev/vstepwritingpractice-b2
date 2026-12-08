@@ -2862,6 +2862,371 @@
 
     installModelEssayUpgrade();
     installTranslationProUpgrade();
+    installCatNewTopicAssistant();
+  }
+
+  // --------------------------------------------------------------------------
+  // 9. CAT ASSISTANT NEW-TOPIC ANNOUNCER (AUTO-DIFF + CURATED RECENT FEED)
+  // --------------------------------------------------------------------------
+  const CAT_NEW_TOPICS_RELEASE_ID = '2026-12-08-c2t26';
+  const CAT_RECENT_NEW_TOPICS = [
+    { catId: 2, topicId: 26, addedDate: '08/12/2026', badge: 'Mới nhất', isLatest: true },
+    { catId: 2, topicId: 40, addedDate: '06/12/2026', badge: 'Mới thêm', isLatest: false },
+    { catId: 4, topicId: 17, addedDate: '05/12/2026', badge: 'Mới thêm', isLatest: false },
+    { catId: 4, topicId: 9, addedDate: '05/12/2026', badge: 'Mới thêm', isLatest: false },
+    { catId: 1, topicId: 40, addedDate: '05/12/2026', badge: 'Mới thêm', isLatest: false },
+    { catId: 1, topicId: 39, addedDate: '05/12/2026', badge: 'Mới thêm', isLatest: false }
+  ];
+
+  const CAT_ROOM_TAG = PRO_IS_B2 ? 'b2' : 'b1';
+  const CAT_KNOWN_TOPICS_KEY = `vstep_cat_known_full_topics_${CAT_ROOM_TAG}_v1`;
+  const CAT_SEEN_RELEASE_KEY = `vstep_cat_seen_release_${CAT_ROOM_TAG}_v1`;
+  const CAT_TOASTED_SESSION_KEY = `vstep_cat_toasted_release_${CAT_ROOM_TAG}`;
+
+  function getCatShortLabel(catId) {
+    const map = {
+      1: 'Dạng 01',
+      2: 'Dạng 02',
+      3: 'Dạng 03',
+      4: 'Dạng 04'
+    };
+    return map[Number(catId)] || `Dạng 0${catId}`;
+  }
+
+  function isCatTopicAccessible(catId, topicId, topicObj) {
+    const loggedIn = Boolean(sessionStorage.getItem('current_user_name'));
+    if (!loggedIn) return true;
+    try {
+      if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) return false;
+      if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topicObj)) return false;
+    } catch (e) {}
+    return true;
+  }
+
+  function findTopicInEssayData(catId, topicId) {
+    if (typeof ESSAY_DATA === 'undefined' || !Array.isArray(ESSAY_DATA)) return null;
+    const cat = ESSAY_DATA.find(c => Number(c.id) === Number(catId));
+    if (!cat || !Array.isArray(cat.topics)) return null;
+    const topic = cat.topics.find(t => Number(t.id) === Number(topicId));
+    if (!topic || !topic.has_full_details) return null;
+    return { cat, topic };
+  }
+
+  function getAllCurrentFullTopicKeys() {
+    const keys = [];
+    if (typeof ESSAY_DATA === 'undefined' || !Array.isArray(ESSAY_DATA)) return keys;
+    ESSAY_DATA.forEach(cat => {
+      (cat.topics || []).forEach(t => {
+        if (t && t.has_full_details) keys.push(`${cat.id}_${t.id}`);
+      });
+    });
+    return keys;
+  }
+
+  function getCatNewTopicsState() {
+    const allKeys = getAllCurrentFullTopicKeys();
+    const seenRelease = localStorage.getItem(CAT_SEEN_RELEASE_KEY) || '';
+    let knownKeys = null;
+    try {
+      const raw = localStorage.getItem(CAT_KNOWN_TOPICS_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) knownKeys = new Set(parsed);
+      }
+    } catch (e) {}
+
+    const unreadMap = new Map();
+    const recentList = [];
+    const recentKeySet = new Set();
+
+    // 1. Auto-detected brand-new topics added since student's last saved snapshot
+    if (knownKeys) {
+      allKeys.forEach(key => {
+        if (!knownKeys.has(key)) {
+          const [cid, tid] = key.split('_').map(Number);
+          const found = findTopicInEssayData(cid, tid);
+          if (found && isCatTopicAccessible(cid, tid, found.topic)) {
+            const entry = {
+              key,
+              catId: cid,
+              topicId: tid,
+              title_en: found.topic.title_en || '',
+              title_vi: found.topic.title_vi || '',
+              addedDate: 'Vừa cập nhật',
+              badge: 'Vừa thêm',
+              isFresh: true
+            };
+            unreadMap.set(key, entry);
+          }
+        }
+      });
+    }
+
+    // 2. Curated recent feed (guarantees first-time visitors also see teacher's newest topics)
+    CAT_RECENT_NEW_TOPICS.forEach(item => {
+      const key = `${item.catId}_${item.topicId}`;
+      const found = findTopicInEssayData(item.catId, item.topicId);
+      if (!found || !isCatTopicAccessible(item.catId, item.topicId, found.topic)) return;
+      const isFresh = Boolean(unreadMap.has(key) || (item.isLatest && seenRelease !== CAT_NEW_TOPICS_RELEASE_ID));
+      const entry = {
+        key,
+        catId: item.catId,
+        topicId: item.topicId,
+        title_en: found.topic.title_en || '',
+        title_vi: found.topic.title_vi || '',
+        addedDate: item.addedDate || '',
+        badge: isFresh ? (item.badge || 'Mới nhất') : 'Gần đây',
+        isFresh
+      };
+      if (isFresh) unreadMap.set(key, entry);
+      recentList.push(entry);
+      recentKeySet.add(key);
+    });
+
+    // Include any auto-detected topics not yet in CAT_RECENT_NEW_TOPICS at the very top
+    const autoOnly = [];
+    unreadMap.forEach((entry, key) => {
+      if (!recentKeySet.has(key)) autoOnly.push(entry);
+    });
+
+    const unreadList = [...unreadMap.values()];
+    const fullRecent = [...autoOnly, ...recentList];
+    return { unreadList, recentList: fullRecent, allKeys };
+  }
+
+  function markCatNewTopicsSeen() {
+    try {
+      const allKeys = getAllCurrentFullTopicKeys();
+      localStorage.setItem(CAT_KNOWN_TOPICS_KEY, JSON.stringify(allKeys));
+      localStorage.setItem(CAT_SEEN_RELEASE_KEY, CAT_NEW_TOPICS_RELEASE_ID);
+    } catch (e) {}
+    refreshSidebarCatNewTopicAlert(false);
+  }
+
+  function closeCatNewTopicsModal() {
+    const existing = document.getElementById('cat-new-topics-overlay');
+    if (existing) existing.remove();
+  }
+
+  function openCatNewTopicsModal() {
+    closeCatNewTopicsModal();
+    const state = getCatNewTopicsState();
+    const unreadKeys = new Set(state.unreadList.map(x => x.key));
+    const freshItems = state.recentList.filter(x => unreadKeys.has(x.key));
+    const olderItems = state.recentList.filter(x => !unreadKeys.has(x.key));
+
+    const esc = typeof escapeHtml === 'function'
+      ? escapeHtml
+      : (s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'));
+
+    const renderItemCard = (item, isFresh) => `
+      <button type="button" class="cat-news-item ${isFresh ? 'is-fresh' : ''}" data-cat-id="${item.catId}" data-topic-id="${item.topicId}">
+        <div style="min-width: 0; flex: 1;">
+          <div class="cat-news-item-meta">
+            <span class="cat-news-cat-pill">${esc(getCatShortLabel(item.catId))} • Đề #${item.topicId}</span>
+            ${isFresh ? `<span class="cat-news-fresh-pill">✨ ${esc(item.badge || 'MỚI THÊM')}</span>` : ''}
+            ${item.addedDate ? `<span class="cat-news-date">${esc(item.addedDate)}</span>` : ''}
+          </div>
+          <div class="cat-news-item-en">${esc(item.title_en)}</div>
+          ${item.title_vi ? `<div class="cat-news-item-vi">${esc(item.title_vi)}</div>` : ''}
+        </div>
+        <span class="cat-news-go-btn">Luyện ngay →</span>
+      </button>
+    `;
+
+    let bodyHtml = '';
+    if (freshItems.length > 0) {
+      bodyHtml += `<div class="cat-news-section-label">🔔 Cô Nguyệt vừa thêm mới (${freshItems.length} đề)</div>`;
+      bodyHtml += freshItems.map(it => renderItemCard(it, true)).join('');
+    }
+    if (olderItems.length > 0) {
+      bodyHtml += `<div class="cat-news-section-label" style="${freshItems.length > 0 ? 'margin-top: 0.45rem;' : ''}">📚 Các đề mới cập nhật gần đây</div>`;
+      bodyHtml += olderItems.map(it => renderItemCard(it, false)).join('');
+    }
+    if (!bodyHtml) {
+      bodyHtml = `<div style="text-align:center; padding: 1.5rem 0.5rem; color: var(--text-secondary);">Meow~ Hiện chưa có đề mới nào cho lớp của bạn. Hãy tiếp tục luyện các đề đang mở nhé! 🐾</div>`;
+    }
+
+    const overlay = document.createElement('div');
+    overlay.id = 'cat-new-topics-overlay';
+    overlay.className = 'cat-news-overlay';
+    overlay.innerHTML = `
+      <div class="cat-news-modal" role="dialog" aria-modal="true" aria-label="Thông báo đề mới từ Mèo trợ lý">
+        <div class="cat-news-header">
+          <img src="cat_study_desk.png" alt="Mèo trợ lý" class="cat-news-avatar">
+          <div style="padding-right: 1.5rem;">
+            <h3 class="cat-news-title">🐾 MÈO TRỢ LÝ BÁO TIN VUI!</h3>
+            <p class="cat-news-subtitle">Cô Nguyệt vừa cập nhật đề luận mới đầy đủ 5 bước (Paraphrase, Từ vựng, Dịch câu & Bài mẫu chuẩn)!</p>
+          </div>
+          <button type="button" class="cat-news-close" id="cat-news-close-btn" title="Đóng">×</button>
+        </div>
+        <div class="cat-news-body">
+          ${bodyHtml}
+        </div>
+        <div class="cat-news-footer">
+          <span class="cat-news-footer-note">💡 Bấm trực tiếp vào đề để vào luyện ngay!</span>
+          <button type="button" class="cat-news-dismiss-btn" id="cat-news-dismiss-btn">✓ Đã xem, để sau nhé</button>
+        </div>
+      </div>
+    `;
+
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) {
+        markCatNewTopicsSeen();
+        closeCatNewTopicsModal();
+      }
+    });
+
+    document.body.appendChild(overlay);
+
+    const closeBtn = document.getElementById('cat-news-close-btn');
+    const dismissBtn = document.getElementById('cat-news-dismiss-btn');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => {
+        markCatNewTopicsSeen();
+        closeCatNewTopicsModal();
+      });
+    }
+    if (dismissBtn) {
+      dismissBtn.addEventListener('click', () => {
+        markCatNewTopicsSeen();
+        closeCatNewTopicsModal();
+      });
+    }
+
+    overlay.querySelectorAll('.cat-news-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cid = Number(btn.getAttribute('data-cat-id'));
+        const tid = Number(btn.getAttribute('data-topic-id'));
+        markCatNewTopicsSeen();
+        closeCatNewTopicsModal();
+        if (typeof closeMobileSidebar === 'function') closeMobileSidebar();
+        if (typeof startPractice === 'function') {
+          startPractice(cid, tid);
+        } else if (typeof switchCategory === 'function') {
+          switchCategory(cid);
+        }
+      });
+    });
+  }
+
+  function refreshSidebarCatNewTopicAlert(allowToast) {
+    const buddy = document.getElementById('sidebar-cat-buddy');
+    const bubble = document.getElementById('sidebar-cat-bubble');
+    const img = document.getElementById('sidebar-cat-img');
+    const hint = buddy ? buddy.querySelector('.sidebar-cat-hint') : null;
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    if (!buddy) return;
+
+    const state = getCatNewTopicsState();
+    const unread = state.unreadList;
+    const existingBadge = buddy.querySelector('.cat-new-badge');
+
+    if (unread.length > 0) {
+      buddy.classList.add('has-new-topic-alert');
+      if (mobileBtn) mobileBtn.classList.add('has-cat-alert');
+
+      const badgeText = unread.length === 1 ? '🔔 ĐỀ MỚI' : `🔔 ${unread.length} ĐỀ MỚI`;
+      if (existingBadge) {
+        existingBadge.textContent = badgeText;
+      } else {
+        const badgeEl = document.createElement('span');
+        badgeEl.className = 'cat-new-badge';
+        badgeEl.textContent = badgeText;
+        buddy.appendChild(badgeEl);
+      }
+
+      const first = unread[0];
+      if (bubble) {
+        if (unread.length === 1) {
+          bubble.textContent = `Meow! 🎉 Cô vừa thêm đề mới: "${first.title_en}" (${getCatShortLabel(first.catId)})! Bấm vào mèo để mở ngay nha! 🐾`;
+        } else {
+          bubble.textContent = `Meow! 🎉 Cô vừa thêm ${unread.length} đề mới (mới nhất: "${first.title_en}")! Bấm vào mèo để xem ngay nha! 🐾`;
+        }
+      }
+
+      if (hint) {
+        hint.innerHTML = `<button type="button" class="sidebar-cat-hint-btn" id="btn-cat-open-news">🔔 Xem ${unread.length} đề mới ngay!</button>`;
+        const openBtn = hint.querySelector('#btn-cat-open-news');
+        if (openBtn) {
+          openBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openCatNewTopicsModal();
+          });
+        }
+      }
+
+      if (allowToast && img) {
+        img.classList.remove('is-bouncing');
+        void img.offsetWidth;
+        img.classList.add('is-bouncing');
+      }
+
+      // Friendly one-time toast right after student enters workspace
+      const gateway = document.getElementById('access-gateway');
+      const isUnlocked = gateway && (gateway.classList.contains('hidden-gateway') || gateway.style.display === 'none');
+      const toastSig = `${CAT_NEW_TOPICS_RELEASE_ID}:${unread.map(u => u.key).join(',')}`;
+      if (allowToast && isUnlocked && sessionStorage.getItem(CAT_TOASTED_SESSION_KEY) !== toastSig) {
+        sessionStorage.setItem(CAT_TOASTED_SESSION_KEY, toastSig);
+        setTimeout(() => {
+          if (typeof showToast === 'function') {
+            const msg = unread.length === 1
+              ? `🐾 Mèo trợ lý: Cô Nguyệt vừa thêm đề mới "${first.title_en}" (${getCatShortLabel(first.catId)})! Bấm vào chú mèo bên trái để luyện ngay nhé!`
+              : `🐾 Mèo trợ lý: Cô Nguyệt vừa thêm ${unread.length} đề mới! Bấm vào chú mèo bên trái để xem ngay nhé!`;
+            showToast(msg, 'info');
+          }
+        }, 1200);
+      }
+    } else {
+      buddy.classList.remove('has-new-topic-alert');
+      if (mobileBtn) mobileBtn.classList.remove('has-cat-alert');
+      if (existingBadge) existingBadge.remove();
+
+      if (hint) {
+        hint.innerHTML = `✨ Bấm mèo cổ vũ • <button type="button" class="sidebar-cat-hint-btn" id="btn-cat-open-news">📢 Đề mới thêm</button>`;
+        const openBtn = hint.querySelector('#btn-cat-open-news');
+        if (openBtn) {
+          openBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openCatNewTopicsModal();
+          });
+        }
+      }
+    }
+  }
+
+  function installCatNewTopicAssistant() {
+    // Wrap pokeSidebarCat so clicking the cat while an unread alert is active opens the announcement modal
+    if (typeof window.pokeSidebarCat === 'function' && !window.__catNewsWrappedPoke) {
+      window.__catNewsWrappedPoke = true;
+      const origPoke = window.pokeSidebarCat;
+      window.pokeSidebarCat = function () {
+        const state = getCatNewTopicsState();
+        if (state.unreadList.length > 0) {
+          openCatNewTopicsModal();
+          return;
+        }
+        return origPoke.apply(this, arguments);
+      };
+    }
+
+    // Hook renderDashboard so right after login / dashboard return, the cat refreshes with student class permissions
+    if (typeof window.renderDashboard === 'function' && !window.__catNewsWrappedDash) {
+      window.__catNewsWrappedDash = true;
+      const origDash = window.renderDashboard;
+      window.renderDashboard = function () {
+        const res = origDash.apply(this, arguments);
+        try {
+          refreshSidebarCatNewTopicAlert(true);
+        } catch (e) {}
+        return res;
+      };
+    }
+
+    // Initial render
+    try {
+      refreshSidebarCatNewTopicAlert(false);
+    } catch (e) {}
   }
 
   // Expose helper for automated testing if needed
@@ -2870,7 +3235,9 @@
     updateEssayLiveChecklistAndGauge,
     updateWorkspaceProHeader,
     buildRichSentenceVocabHints,
-    diagnoseEssaySentence
+    diagnoseEssaySentence,
+    openCatNewTopicsModal,
+    refreshSidebarCatNewTopicAlert
   };
 
   // Boot cleanly
