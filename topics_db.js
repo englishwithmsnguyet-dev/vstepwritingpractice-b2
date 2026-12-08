@@ -263334,793 +263334,264 @@ const ESSAY_DATA = [
         "title_vi": "Tiếng Anh nên chỉ được dạy bởi giáo viên bản ngữ.",
         "paraphrases": [
           {
-            "en": "Restricting English instruction exclusively to native-speaking educators",
-            "vi": "Giới hạn việc giảng dạy tiếng Anh độc quyền cho giáo viên bản ngữ"
+            "en": "Only native English-speaking teachers should teach English.",
+            "vi": "Chỉ những giáo viên nói tiếng Anh bản ngữ mới nên giảng dạy tiếng Anh."
           },
           {
-            "en": "The proposition that only native English speakers should teach the language",
-            "vi": "Quan điểm cho rằng chỉ người nói tiếng Anh bản xứ mới nên dạy ngôn ngữ này"
+            "en": "Only native speakers should be responsible for teaching the English language.",
+            "vi": "Chỉ người bản ngữ mới nên đảm nhận việc giảng dạy tiếng Anh."
           },
           {
-            "en": "Overlooking the pedagogical strengths of qualified non-native English teachers",
-            "vi": "Bỏ qua những thế mạnh sư phạm của giáo viên tiếng Anh phi bản xứ có trình độ"
+            "en": "Native speakers are the most suitable teachers of English.",
+            "vi": "Người bản ngữ là những giáo viên tiếng Anh phù hợp nhất."
           },
           {
-            "en": "Employing both native and local instructors for balanced language acquisition",
-            "vi": "Sử dụng cả giáo viên bản ngữ và giáo viên bản địa để tiếp thu ngôn ngữ cân bằng"
+            "en": "authentic pronunciation, word stress, and natural spoken English",
+            "vi": "cách phát âm chuẩn tự nhiên, trọng âm từ và tiếng Anh nói tự nhiên"
+          },
+          {
+            "en": "understanding English-speaking cultures and avoiding cultural misunderstandings",
+            "vi": "hiểu văn hóa các nước nói tiếng Anh và tránh hiểu lầm văn hóa"
+          },
+          {
+            "en": "non-native teachers understanding students' learning difficulties and strategies",
+            "vi": "giáo viên không bản ngữ thấu hiểu khó khăn và chiến lược học tập của học sinh"
+          },
+          {
+            "en": "professional teaching qualifications, recruitment costs, and equal access to English education",
+            "vi": "bằng cấp chuyên môn giảng dạy, chi phí tuyển dụng và cơ hội tiếp cận giáo dục tiếng Anh bình đẳng"
           }
         ],
         "context": "English is one of the most widely taught and learned languages in the world. In many countries, English is taught by both native and non-native teachers, each of whom may bring different strengths to the classroom. However, some people believe that English should be taught only by native teachers because they have natural language ability and authentic pronunciation.",
         "prompt": "Do you agree or disagree that English should be taught only by native teachers? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "VnExpress",
-                "title": "Thực tế về hiệu quả dạy tiếng Anh của giáo viên bản ngữ và Việt Nam",
-                "summary": "Phân tích khoa học chỉ ra giáo viên Việt Nam có lợi thế vượt trội trong việc giải thích ngữ pháp và thấu hiểu những trở ngại phát âm của người học bản xứ.",
-                "url": "https://vnexpress.net/hieu-qua-day-tieng-anh-giao-vien-ban-ngu-va-viet-nam-4312456.html"
-              },
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Đừng thần thánh hóa giáo viên bản ngữ dạy tiếng Anh",
-                "summary": "Nhiều chuyên gia ngôn ngữ học cảnh báo việc chỉ tuyển người nước ngoài mà không xét tới bằng cấp sư phạm quốc tế TESOL/CELTA dễ dẫn đến lãng phí tiền bạc.",
-                "url": "https://tuoitre.vn/dung-than-thanh-hoa-giao-vien-ban-ngu-20230218091523456.htm"
-              },
-              {
-                "source": "Báo Dân Trí",
-                "title": "Mô hình kết hợp giáo viên bản ngữ và bản địa mang lại hiệu quả cao nhất",
-                "summary": "Học sinh tiểu học và trung học tiến bộ nhanh nhất khi được giáo viên bản địa củng cố ngữ pháp nền tảng và luyện phản xạ giao tiếp với giáo viên bản xứ.",
-                "url": "https://dantri.com.vn/giao-duc/mo-hinh-ket-hop-giao-vien-ban-ngu-va-ban-dia-20230612142345123.htm"
-              }
-            ],
-            "en": [
-              {
-                "source": "British Council",
-                "title": "Native and Non-Native English Teachers: Debunking the Myth",
-                "summary": "Research study debunking the 'native speaker fallacy', highlighting non-native teachers' deep linguistic empathy and structural mastery.",
-                "url": "https://www.teachingenglish.org.uk/article/native-and-non-native-english-teachers"
-              },
-              {
-                "source": "Cambridge University Press",
-                "title": "Pedagogical Competence versus Native Accent in Language Education",
-                "summary": "Applied linguistics journal analyzing why pedagogical training and pedagogical empathy outweigh native-speaker origin in pupil test outcomes.",
-                "url": "https://www.cambridge.org/core/journals/language-teaching/article/native-speaker-fallacy"
-              },
-              {
-                "source": "The Guardian",
-                "title": "Why Non-Native English Teachers Are Often Better at Explaining Grammar",
-                "summary": "Educational feature explaining how teachers who conquered English as a second language can anticipate student confusion far more intuitively.",
-                "url": "https://www.theguardian.com/education/2018/jan/17/non-native-english-teachers-grammar-advantages"
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Native vs Non-native English Teachers (Giáo viên bản ngữ và Giáo viên bản địa)",
-            "overview": "Từ vựng học thuật VSTEP về phương pháp giảng dạy ngôn ngữ, năng lực sư phạm, sự thấu cảm văn hóa và tiếp thu ngôn ngữ thứ hai.",
-            "single_words": [
-              {
-                "word": "pedagogy",
-                "ipa": "/ˈped.ə.ɡɒdʒ.i/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "phương pháp sư phạm",
-                "example_en": "Sound pedagogy is far more important than a teacher's passport.",
-                "example_vi": "Phương pháp sư phạm chuẩn xác quan trọng hơn hộ chiếu của giáo viên.",
-                "family": "pedagogical (adj)"
-              },
-              {
-                "word": "fallacy",
-                "ipa": "/ˈfæl.ə.si/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "ngụy biện, nhận định sai lầm",
-                "example_en": "The native-speaker fallacy assumes that all native speakers can teach.",
-                "example_vi": "Ngụy biện người bản xứ cho rằng mọi người bản ngữ đều có thể dạy học.",
-                "family": "fallacious (adj)"
-              },
-              {
-                "word": "proficiency",
-                "ipa": "/prəˈfɪʃ.ən.si/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "sự thành thạo ngôn ngữ",
-                "example_en": "Local educators possess remarkable academic English proficiency.",
-                "example_vi": "Các giáo viên bản địa sở hữu sự thành thạo tiếng Anh học thuật xuất sắc.",
-                "family": "proficient (adj)"
-              },
-              {
-                "word": "empathy",
-                "ipa": "/ˈem.pə.θi/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự thấu hiểu, đồng cảm",
-                "example_en": "Non-native teachers display deep empathy for learners' struggles.",
-                "example_vi": "Giáo viên phi bản ngữ thể hiện sự đồng cảm sâu sắc với khó khăn của người học.",
-                "family": "empathetic (adj)"
-              },
-              {
-                "word": "pronunciation",
-                "ipa": "/prəˌnʌn.siˈeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "sự phát âm",
-                "example_en": "Native speakers model authentic natural pronunciation.",
-                "example_vi": "Người bản xứ làm mẫu phát âm tự nhiên chuẩn xác.",
-                "family": "pronounce (v)"
-              },
-              {
-                "word": "curriculum",
-                "ipa": "/kəˈrɪk.jə.ləm/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "chương trình giảng dạy",
-                "example_en": "A bilingual teacher navigates national exam curricula expertly.",
-                "example_vi": "Giáo viên song ngữ xử lý chương trình thi quốc gia một cách thành thạo.",
-                "family": ""
-              },
-              {
-                "word": "intonation",
-                "ipa": "/ˌɪn.təˈneɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "ngữ điệu câu nói",
-                "example_en": "Listening to native speech trains natural rhythm and intonation.",
-                "example_vi": "Nghe người bản ngữ nói giúp rèn luyện nhịp điệu và ngữ điệu tự nhiên.",
-                "family": ""
-              },
-              {
-                "word": "systematic",
-                "ipa": "/ˌsɪs.təˈmæt.ɪk/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "có hệ thống, bài bản",
-                "example_en": "Local teachers provide systematic explanations of complex tenses.",
-                "example_vi": "Giáo viên bản địa đưa ra các giải thích có hệ thống về các thì phức tạp.",
-                "family": "system (n), systematically (adv)"
-              },
-              {
-                "word": "accessible",
-                "ipa": "/əkˈses.ə.bəl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "dễ tiếp cận, giá rẻ",
-                "example_en": "Hiring local instructors keeps language tuition fees accessible.",
-                "example_vi": "Thuê giáo viên bản địa giúp học phí ngoại ngữ ở mức dễ tiếp cận.",
-                "family": "accessibility (n)"
-              },
-              {
-                "word": "credential",
-                "ipa": "/krɪˈden.ʃəl/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chứng chỉ chuyên môn (TESOL/CELTA)",
-                "example_en": "Instructors must hold formal international teaching credentials.",
-                "example_vi": "Giáo viên phải sở hữu các chứng chỉ giảng dạy quốc tế chính quy.",
-                "family": ""
-              },
-              {
-                "word": "bilingual",
-                "ipa": "/baɪˈlɪŋ.ɡwəl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "song ngữ",
-                "example_en": "Bilingual instruction prevents misunderstandings during beginner levels.",
-                "example_vi": "Giảng dạy song ngữ ngăn ngừa sự hiểu lầm ở các cấp độ sơ cấp.",
-                "family": "bilingualism (n)"
-              },
-              {
-                "word": "linguistic",
-                "ipa": "/lɪŋˈɡwɪs.tɪk/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "thuộc về ngôn ngữ học",
-                "example_en": "Non-native teachers have studied the linguistic rules of English intensely.",
-                "example_vi": "Giáo viên phi bản ngữ đã nghiên cứu các quy tắc ngôn ngữ học của tiếng Anh kỹ lưỡng.",
-                "family": "linguistics (n)"
-              },
-              {
-                "word": "qualification",
-                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "bằng cấp chuyên ngành",
-                "example_en": "Pedagogical qualifications matter more than country of origin.",
-                "example_vi": "Bằng cấp sư phạm quan trọng hơn quốc gia xuất xứ.",
-                "family": "qualify (v)"
-              },
-              {
-                "word": "comprehension",
-                "ipa": "/ˌkɒm.prɪˈhen.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự thấu suốt, khả năng lĩnh hội",
-                "example_en": "Mother-tongue analogies accelerate grammatical comprehension.",
-                "example_vi": "Những so sánh với tiếng mẹ đẻ đẩy nhanh khả năng lĩnh hội ngữ pháp.",
-                "family": "comprehend (v)"
-              },
-              {
-                "word": "collaborate",
-                "ipa": "/kəˈlæb.ə.reɪt/",
-                "pos": "verb",
-                "level": "B1, B2",
-                "vi": "hợp tác giảng dạy",
-                "example_en": "Native and local teachers should collaborate to optimize learning.",
-                "example_vi": "Giáo viên bản ngữ và bản địa nên hợp tác để tối ưu hóa việc học.",
-                "family": "collaboration (n)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Thế mạnh Sư phạm & Ngữ pháp của Giáo viên Bản địa",
-                "icon": "📚",
-                "badge": "Pedagogy & Grammar",
-                "items": [
-                  {
-                    "en": "explain complex grammatical structures",
-                    "vi": "giải thích các cấu trúc ngữ pháp phức tạp",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Local teachers explain complex grammatical structures clearly.",
-                    "example_vi": "Giáo viên bản địa giải thích các cấu trúc ngữ pháp phức tạp rõ ràng."
-                  },
-                  {
-                    "en": "understand language acquisition struggles",
-                    "vi": "thấu hiểu khó khăn khi tiếp thu ngôn ngữ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Having learned English themselves, they understand language acquisition struggles.",
-                    "example_vi": "Từng tự học tiếng Anh, họ thấu hiểu khó khăn tiếp thu ngôn ngữ của học trò."
-                  },
-                  {
-                    "en": "possess formal pedagogical qualifications",
-                    "vi": "sở hữu bằng cấp sư phạm chính quy",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Teachers must possess formal pedagogical qualifications like CELTA.",
-                    "example_vi": "Giáo viên phải sở hữu bằng cấp sư phạm chính quy như CELTA."
-                  },
-                  {
-                    "en": "anticipate common pronunciation errors",
-                    "vi": "dự đoán trước các lỗi phát âm phổ biến",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Bilingual instructors anticipate common pronunciation errors easily.",
-                    "example_vi": "Giáo viên song ngữ dễ dàng dự đoán trước các lỗi phát âm phổ biến."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Lợi ích của Giáo viên Bản ngữ & Mô hình Kết hợp",
-                "icon": "🗣️",
-                "badge": "Native Nuance & Synergy",
-                "items": [
-                  {
-                    "en": "model authentic conversational nuance",
-                    "vi": "làm mẫu các sắc thái đàm thoại tự nhiên",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Native educators model authentic conversational nuance effortlessly.",
-                    "example_vi": "Giáo viên bản ngữ làm mẫu các sắc thái đàm thoại tự nhiên một cách dễ dàng."
-                  },
-                  {
-                    "en": "improve conversational listening reflexes",
-                    "vi": "cải thiện phản xạ nghe hiểu giao tiếp",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Regular chatting improves conversational listening reflexes.",
-                    "example_vi": "Nói chuyện thường xuyên cải thiện phản xạ nghe hiểu giao tiếp."
-                  },
-                  {
-                    "en": "adopt a complementary teaching model",
-                    "vi": "áp dụng mô hình giảng dạy bổ trợ lẫn nhau",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Language schools should adopt a complementary teaching model.",
-                    "example_vi": "Các trường ngoại ngữ nên áp dụng mô hình giảng dạy bổ trợ lẫn nhau."
-                  },
-                  {
-                    "en": "make language education affordable",
-                    "vi": "giúp giáo dục ngoại ngữ có chi phí hợp túi tiền",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Employing qualified local teachers makes language education affordable.",
-                    "example_vi": "Tuyển dụng giáo viên bản địa giỏi giúp chi phí học ngoại ngữ vừa túi tiền."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: GIÁO VIÊN BẢN ĐỊA THẤU HIỂU RÀO CẢN CỦA NGƯỜI HỌC",
-                "collocations": [
-                  {
-                    "en": "local bilingual educators",
-                    "vi": "các nhà giáo song ngữ bản địa"
-                  },
-                  {
-                    "en": "linguistic obstacles",
-                    "vi": "những rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "domestic learners",
-                    "vi": "người học trong nước"
-                  },
-                  {
-                    "en": "mother-tongue syntax",
-                    "vi": "cú pháp tiếng mẹ đẻ"
-                  },
-                  {
-                    "en": "demystify syntactic errors",
-                    "vi": "làm sáng tỏ các lỗi cú pháp"
-                  },
-                  {
-                    "en": "phonetic stumbling blocks",
-                    "vi": "những rào cản / trở ngại về ngữ âm"
-                  },
-                  {
-                    "en": "targeted remedies",
-                    "vi": "biện pháp khắc phục trúng đích"
-                  },
-                  {
-                    "en": "linguistic empathy",
-                    "vi": "sự đồng cảm ngôn ngữ học"
-                  },
-                  {
-                    "en": "pedagogical advantage",
-                    "vi": "lợi thế sư phạm"
-                  },
-                  {
-                    "en": "monolingual native speakers",
-                    "vi": "người bản xứ đơn ngữ"
-                  }
-                ],
-                "point_vi": "Giáo viên bản địa từng trải qua quá trình học tiếng Anh nên thấu hiểu sâu sắc những khó khăn đặc thù của học sinh.",
-                "point_en": "Local bilingual educators intimately comprehend the specific cognitive and linguistic obstacles faced by domestic learners.",
-                "evidence_vi": "Giáo viên cùng quốc tịch hiểu rõ sự khác biệt giữa ngữ pháp tiếng mẹ đẻ và tiếng Anh để giải thích cặn kẽ các lỗi sai phổ biến. Họ biết cách dự đoán những âm tiết khó phát âm và chỉ ra mẹo sửa lỗi chính xác. Sự đồng cảm về ngôn ngữ học này là điều mà giáo viên bản ngữ hiếm khi có được.",
-                "evidence_en": "Non-native teachers intimately recognize how mother-tongue syntax contrasts with English structures, demystifying prevalent syntactic errors clearly. They predict phonetic pronunciation stumbling blocks and provide targeted remedies. This linguistic empathy remains a pedagogical advantage rarely shared by monolingual native speakers.",
+                "title": "LÝ DO ĐỒNG Ý 01: TIẾP CẬN PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                "point_vi": "Giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên.",
+                "point_en": "Native teachers can provide students with authentic pronunciation and natural language use.",
                 "point_collocations": [
                   {
-                    "en": "local bilingual educators",
-                    "vi": "các nhà giáo song ngữ bản địa"
+                    "en": "native English-speaking teachers",
+                    "vi": "giáo viên nói tiếng Anh bản ngữ"
                   },
                   {
-                    "en": "linguistic obstacles",
-                    "vi": "những rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "domestic learners",
-                    "vi": "người học trong nước"
+                    "en": "authentic pronunciation",
+                    "vi": "cách phát âm tự nhiên, xác thực"
                   }
                 ],
+                "evidence_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh. Họ có thể học những cách diễn đạt tự nhiên được sử dụng trong giao tiếp hằng ngày. Họ có thể cải thiện kỹ năng nghe và nói.",
+                "evidence_en": "Students can learn the correct pronunciation of English words. They can learn natural expressions used in daily conversations. They can improve their listening and speaking skills.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "mother-tongue syntax",
-                      "vi": "cú pháp tiếng mẹ đẻ"
+                      "en": "correct pronunciation",
+                      "vi": "cách phát âm chính xác"
                     },
                     {
-                      "en": "demystify syntactic errors",
-                      "vi": "làm sáng tỏ các lỗi cú pháp"
+                      "en": "pronounce English words correctly",
+                      "vi": "phát âm các từ tiếng Anh chính xác"
                     }
                   ],
                   [
                     {
-                      "en": "phonetic stumbling blocks",
-                      "vi": "những rào cản / trở ngại về ngữ âm"
+                      "en": "use natural English expressions",
+                      "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
                     },
                     {
-                      "en": "targeted remedies",
-                      "vi": "biện pháp khắc phục trúng đích"
+                      "en": "daily conversations",
+                      "vi": "các cuộc hội thoại hằng ngày"
                     }
                   ],
                   [
                     {
-                      "en": "linguistic empathy",
-                      "vi": "sự đồng cảm ngôn ngữ học"
+                      "en": "listening comprehension",
+                      "vi": "khả năng nghe hiểu"
                     },
                     {
-                      "en": "pedagogical advantage",
-                      "vi": "lợi thế sư phạm"
-                    },
-                    {
-                      "en": "monolingual native speakers",
-                      "vi": "người bản xứ đơn ngữ"
+                      "en": "speaking fluency",
+                      "vi": "sự lưu loát khi nói"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "native English-speaking teachers",
+                    "vi": "giáo viên nói tiếng Anh bản ngữ"
+                  },
+                  {
+                    "en": "authentic pronunciation",
+                    "vi": "cách phát âm tự nhiên, xác thực"
+                  },
+                  {
+                    "en": "correct pronunciation",
+                    "vi": "cách phát âm chính xác"
+                  },
+                  {
+                    "en": "pronounce English words correctly",
+                    "vi": "phát âm các từ tiếng Anh chính xác"
+                  },
+                  {
+                    "en": "use natural English expressions",
+                    "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
+                  },
+                  {
+                    "en": "daily conversations",
+                    "vi": "các cuộc hội thoại hằng ngày"
+                  },
+                  {
+                    "en": "listening comprehension",
+                    "vi": "khả năng nghe hiểu"
+                  },
+                  {
+                    "en": "speaking fluency",
+                    "vi": "sự lưu loát khi nói"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: NĂNG LỰC SƯ PHẠM QUAN TRỌNG HƠN NƠI SINH RA",
-                "collocations": [
-                  {
-                    "en": "pedagogical expertise",
-                    "vi": "chuyên môn sư phạm"
-                  },
-                  {
-                    "en": "methodological competence",
-                    "vi": "năng lực phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "dictate teaching excellence",
-                    "vi": "quyết định chất lượng giảng dạy xuất sắc"
-                  },
-                  {
-                    "en": "native birthright",
-                    "vi": "nơi sinh / đặc quyền bản xứ"
-                  },
-                  {
-                    "en": "innate fluency",
-                    "vi": "sự trôi chảy bẩm sinh"
-                  },
-                  {
-                    "en": "articulate complex grammatical frameworks",
-                    "vi": "truyền đạt các cấu trúc ngữ pháp phức tạp"
-                  },
-                  {
-                    "en": "prestigious master's degrees",
-                    "vi": "bằng thạc sĩ danh giá"
-                  },
-                  {
-                    "en": "accredited credentials",
-                    "vi": "các chứng chỉ được công nhận"
-                  },
-                  {
-                    "en": "conflate nationality with efficacy",
-                    "vi": "đánh đồng quốc tịch với hiệu quả"
-                  },
-                  {
-                    "en": "discriminatory bias",
-                    "vi": "sự thiên vị mang tính phân biệt đối xử"
-                  }
-                ],
-                "point_vi": "Trình độ chuyên môn và phương pháp giảng dạy mới là yếu tố quyết định chất lượng giáo viên, chứ không phải màu da hay quốc tịch.",
-                "point_en": "Pedagogical expertise and methodological competence dictate teaching excellence rather than nationality or native birthright.",
-                "evidence_vi": "Là người bản ngữ chỉ đồng nghĩa với việc biết nói tiếng Anh từ nhỏ, không đồng nghĩa với việc có khả năng sư phạm để truyền đạt ngữ pháp phức tạp. Rất nhiều giáo viên bản địa sở hữu bằng thạc sĩ phương pháp giảng dạy và chứng chỉ quốc tế uy tín. Việc đánh đồng nguồn gốc xuất thân với chất lượng giảng dạy là một quan niệm sai lầm và phân biệt đối xử.",
-                "evidence_en": "Being a native speaker merely signifies innate fluency, not the professional capability to articulate complex grammatical frameworks to novices. Millions of local instructors possess prestigious master's degrees in TESOL and globally accredited credentials. Conflating nationality with pedagogical efficacy constitutes an irrational and discriminatory bias.",
+                "title": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                "point_vi": "Giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh.",
+                "point_en": "Native teachers can provide students with a better understanding of English-speaking cultures.",
                 "point_collocations": [
                   {
-                    "en": "pedagogical expertise",
-                    "vi": "chuyên môn sư phạm"
-                  },
-                  {
-                    "en": "methodological competence",
-                    "vi": "năng lực phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "dictate teaching excellence",
-                    "vi": "quyết định chất lượng giảng dạy xuất sắc"
-                  },
-                  {
-                    "en": "native birthright",
-                    "vi": "nơi sinh / đặc quyền bản xứ"
+                    "en": "learn about English-speaking cultures",
+                    "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
                   }
                 ],
+                "evidence_vi": "Học sinh có thể tìm hiểu phong tục và truyền thống của các quốc gia nói tiếng Anh. Họ có thể hiểu cách người bản ngữ giao tiếp trong những tình huống khác nhau. Họ có thể trở nên hứng thú hơn với việc học tiếng Anh.",
+                "evidence_en": "Students can learn about the customs and traditions of English-speaking countries. They can understand how native speakers communicate in different situations. They can become more interested in learning English.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "innate fluency",
-                      "vi": "sự trôi chảy bẩm sinh"
+                      "en": "customs and traditions",
+                      "vi": "phong tục và truyền thống"
                     },
                     {
-                      "en": "articulate complex grammatical frameworks",
-                      "vi": "truyền đạt các cấu trúc ngữ pháp phức tạp"
+                      "en": "English-speaking countries",
+                      "vi": "các quốc gia nói tiếng Anh"
                     }
                   ],
                   [
                     {
-                      "en": "prestigious master's degrees",
-                      "vi": "bằng thạc sĩ danh giá"
+                      "en": "native speakers",
+                      "vi": "người bản ngữ"
                     },
                     {
-                      "en": "accredited credentials",
-                      "vi": "các chứng chỉ được công nhận"
+                      "en": "communication styles",
+                      "vi": "phong cách giao tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "conflate nationality with efficacy",
-                      "vi": "đánh đồng quốc tịch với hiệu quả"
-                    },
-                    {
-                      "en": "discriminatory bias",
-                      "vi": "sự thiên vị mang tính phân biệt đối xử"
+                      "en": "increase students' interest in English",
+                      "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "learn about English-speaking cultures",
+                    "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống"
+                  },
+                  {
+                    "en": "English-speaking countries",
+                    "vi": "các quốc gia nói tiếng Anh"
+                  },
+                  {
+                    "en": "native speakers",
+                    "vi": "người bản ngữ"
+                  },
+                  {
+                    "en": "communication styles",
+                    "vi": "phong cách giao tiếp"
+                  },
+                  {
+                    "en": "increase students' interest in English",
+                    "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: ĐÓNG VAI TRÒ TẤM GƯƠNG THÀNH CÔNG VỀ HỌC NGOẠI NGỮ",
-                "collocations": [
-                  {
-                    "en": "relatable role models",
-                    "vi": "tấm gương gần gũi / truyền cảm hứng"
-                  },
-                  {
-                    "en": "non-native fluency",
-                    "vi": "sự lưu loát của người không bản xứ"
-                  },
-                  {
-                    "en": "entirely attainable",
-                    "vi": "hoàn toàn có thể đạt được"
-                  },
-                  {
-                    "en": "speak English eloquently",
-                    "vi": "nói tiếng Anh một cách lưu loát / hùng hồn"
-                  },
-                  {
-                    "en": "profound self-confidence",
-                    "vi": "sự tự tin sâu sắc"
-                  },
-                  {
-                    "en": "insecure learners",
-                    "vi": "những người học còn tự ti"
-                  },
-                  {
-                    "en": "personal mnemonics",
-                    "vi": "mẹo ghi nhớ cá nhân"
-                  },
-                  {
-                    "en": "exam survival tactics",
-                    "vi": "chiến thuật vượt qua các kỳ thi"
-                  },
-                  {
-                    "en": "inspirational kinship",
-                    "vi": "sự gắn kết truyền cảm hứng"
-                  },
-                  {
-                    "en": "foreign language acquisition",
-                    "vi": "sự tiếp thu ngoại ngữ"
-                  }
-                ],
-                "point_vi": "Giáo viên trong nước là minh chứng sống động truyền cảm hứng cho học sinh rằng việc làm chủ tiếng Anh hoàn toàn nằm trong tầm tay.",
-                "point_en": "Domestic language teachers serve as relatable role models proving that non-native fluency is entirely attainable through hard work.",
-                "evidence_vi": "Khi nhìn thấy một giáo viên cùng quê hương nói tiếng Anh lưu loát, học sinh cảm thấy tự tin và có thêm động lực học tập to lớn. Các thầy cô có thể chia sẻ các chiến lược tự học, cách ghi nhớ từ vựng và kinh nghiệm thi cử thực tế. Tấm gương từ giáo viên bản địa giúp xóa tan sự tự ti về rào cản ngoại ngữ của học trò.",
-                "evidence_en": "Witnessing a compatriot speak English eloquently instills profound self-confidence and ambitious motivation in insecure learners. Local teachers generously impart personal mnemonics, memorization tricks, and realistic exam survival tactics. This inspirational kinship dispels feelings of inadequacy regarding foreign language acquisition.",
+                "title": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                "point_vi": "Giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học.",
+                "point_en": "Native teachers can create an English-speaking environment in the classroom.",
                 "point_collocations": [
                   {
-                    "en": "relatable role models",
-                    "vi": "tấm gương gần gũi / truyền cảm hứng"
+                    "en": "English-speaking environment",
+                    "vi": "môi trường sử dụng tiếng Anh"
                   },
                   {
-                    "en": "non-native fluency",
-                    "vi": "sự lưu loát của người không bản xứ"
-                  },
-                  {
-                    "en": "entirely attainable",
-                    "vi": "hoàn toàn có thể đạt được"
+                    "en": "classroom environment",
+                    "vi": "môi trường lớp học"
                   }
                 ],
+                "evidence_vi": "Học sinh có nhiều cơ hội nói tiếng Anh hơn trong giờ học. Họ có thể luyện tập các cuộc hội thoại thực tế với người bản ngữ. Họ có thể trở nên tự tin hơn khi giao tiếp bằng tiếng Anh.",
+                "evidence_en": "Students have more opportunities to speak English during lessons. They can practise real conversations with native speakers. They may become more confident when communicating in English.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "speak English eloquently",
-                      "vi": "nói tiếng Anh một cách lưu loát / hùng hồn"
+                      "en": "communication opportunities",
+                      "vi": "cơ hội giao tiếp"
                     },
                     {
-                      "en": "profound self-confidence",
-                      "vi": "sự tự tin sâu sắc"
-                    },
-                    {
-                      "en": "insecure learners",
-                      "vi": "những người học còn tự ti"
+                      "en": "speaking practice",
+                      "vi": "luyện tập nói"
                     }
                   ],
                   [
                     {
-                      "en": "personal mnemonics",
-                      "vi": "mẹo ghi nhớ cá nhân"
-                    },
-                    {
-                      "en": "exam survival tactics",
-                      "vi": "chiến thuật vượt qua các kỳ thi"
+                      "en": "real-life conversations",
+                      "vi": "các cuộc hội thoại thực tế"
                     }
                   ],
                   [
                     {
-                      "en": "inspirational kinship",
-                      "vi": "sự gắn kết truyền cảm hứng"
+                      "en": "build speaking confidence",
+                      "vi": "xây dựng sự tự tin khi nói"
                     },
                     {
-                      "en": "foreign language acquisition",
-                      "vi": "sự tiếp thu ngoại ngữ"
+                      "en": "communicate in English",
+                      "vi": "giao tiếp bằng tiếng Anh"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: GIẢI PHÁP TÀI CHÍNH BẢO ĐẢM CÔNG BẰNG GIÁO DỤC",
+                ],
                 "collocations": [
                   {
-                    "en": "rely exclusively on expatriates",
-                    "vi": "dựa độc quyền vào chuyên gia nước ngoài"
+                    "en": "English-speaking environment",
+                    "vi": "môi trường sử dụng tiếng Anh"
                   },
                   {
-                    "en": "inflate tuition exponentially",
-                    "vi": "làm học phí tăng vọt theo cấp số nhân"
+                    "en": "classroom environment",
+                    "vi": "môi trường lớp học"
                   },
                   {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh có hoàn cảnh thiệt thòi"
+                    "en": "communication opportunities",
+                    "vi": "cơ hội giao tiếp"
                   },
                   {
-                    "en": "remunerate expatriate instructors",
-                    "vi": "trả lương cho giảng viên nước ngoài"
+                    "en": "speaking practice",
+                    "vi": "luyện tập nói"
                   },
                   {
-                    "en": "fiscal strain",
-                    "vi": "gánh nặng tài chính"
+                    "en": "real-life conversations",
+                    "vi": "các cuộc hội thoại thực tế"
                   },
                   {
-                    "en": "luxury goods",
-                    "vi": "mặt hàng xa xỉ"
+                    "en": "build speaking confidence",
+                    "vi": "xây dựng sự tự tin khi nói"
                   },
                   {
-                    "en": "wealthy urban elites",
-                    "vi": "tầng lớp thượng lưu giàu có ở đô thị"
-                  },
-                  {
-                    "en": "democratize education",
-                    "vi": "bình đẳng hóa / đại chúng hóa giáo dục"
-                  },
-                  {
-                    "en": "underprivileged communities",
-                    "vi": "các cộng đồng còn nhiều khó khăn"
+                    "en": "communicate in English",
+                    "vi": "giao tiếp bằng tiếng Anh"
                   }
-                ],
-                "point_vi": "Thuê độc quyền giáo viên bản ngữ làm chi phí học tập đắt đỏ và tước đoạt cơ hội học tiếng Anh của học sinh nghèo.",
-                "point_en": "Relying exclusively on native expatriates inflates tuition exponentially, depriving disadvantaged students of educational access.",
-                "evidence_vi": "Chi phí chi trả tiền lương, vé máy bay và nơi ở cho giáo viên ngoại quốc là gánh nặng tài chính khổng lồ cho các trường học. Điều này khiến học phí tăng cao, chỉ có gia đình khá giả ở thành phố lớn mới đủ khả năng chi trả. Sử dụng đội ngũ giáo viên trong nước giúp phổ cập tiếng Anh đến các vùng nông thôn với mức phí hợp lý.",
-                "evidence_en": "Remunerating expatriate instructors with housing allowances and round-trip airfares imposes enormous fiscal strain on schools. Consequently, courses become luxury goods accessible solely to wealthy urban elites. Utilizing qualified domestic teachers ensures English education is democratized across rural and underprivileged communities.",
-                "point_collocations": [
-                  {
-                    "en": "rely exclusively on expatriates",
-                    "vi": "dựa độc quyền vào chuyên gia nước ngoài"
-                  },
-                  {
-                    "en": "inflate tuition exponentially",
-                    "vi": "làm học phí tăng vọt theo cấp số nhân"
-                  },
-                  {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh có hoàn cảnh thiệt thòi"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "remunerate expatriate instructors",
-                      "vi": "trả lương cho giảng viên nước ngoài"
-                    },
-                    {
-                      "en": "fiscal strain",
-                      "vi": "gánh nặng tài chính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "luxury goods",
-                      "vi": "mặt hàng xa xỉ"
-                    },
-                    {
-                      "en": "wealthy urban elites",
-                      "vi": "tầng lớp thượng lưu giàu có ở đô thị"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "democratize education",
-                      "vi": "bình đẳng hóa / đại chúng hóa giáo dục"
-                    },
-                    {
-                      "en": "underprivileged communities",
-                      "vi": "các cộng đồng còn nhiều khó khăn"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: MÔ HÌNH DẠY HỌC BỔ TRỢ HỢP TÁC TOÀN DIỆN",
-                "collocations": [
-                  {
-                    "en": "co-teaching model",
-                    "vi": "mô hình cùng giảng dạy / đồng giảng dạy"
-                  },
-                  {
-                    "en": "grammatical depth",
-                    "vi": "chiều sâu về ngữ pháp"
-                  },
-                  {
-                    "en": "optimal educational outcomes",
-                    "vi": "kết quả giáo dục tối ưu nhất"
-                  },
-                  {
-                    "en": "instructional cohort",
-                    "vi": "đội ngũ giảng viên"
-                  },
-                  {
-                    "en": "complementary strengths",
-                    "vi": "thế mạnh bổ trợ lẫn nhau"
-                  },
-                  {
-                    "en": "elucidate formal syntax",
-                    "vi": "giải thích rõ ràng cú pháp trang trọng"
-                  },
-                  {
-                    "en": "academic reading comprehension",
-                    "vi": "đọc hiểu học thuật"
-                  },
-                  {
-                    "en": "authentic cadence",
-                    "vi": "ngữ điệu chuẩn xác tự nhiên"
-                  },
-                  {
-                    "en": "synergistic collaboration",
-                    "vi": "sự hợp tác mang tính hiệp đồng"
-                  },
-                  {
-                    "en": "holistic pedagogical paradigm",
-                    "vi": "mô hình sư phạm toàn diện"
-                  }
-                ],
-                "point_vi": "Mô hình phối hợp giữa giáo viên bản địa dạy ngữ pháp và giáo viên bản ngữ luyện giao tiếp mang lại hiệu quả tối ưu nhất.",
-                "point_en": "A co-teaching model pairing local teachers for grammatical depth with native teachers for pronunciation yields optimal educational outcomes.",
-                "evidence_vi": "Không có lực lượng giáo viên nào là hoàn hảo tuyệt đối; mỗi nhóm đều có những thế mạnh độc đáo riêng biệt. Giáo viên bản địa xuất sắc trong việc rèn luyện cấu trúc viết và đọc hiểu học thuật, trong khi giáo viên nước ngoài mang lại ngữ điệu tự nhiên. Sự kết hợp hài hòa này mới là chiến lược giáo dục ngoại ngữ thông minh và toàn diện.",
-                "evidence_en": "No single instructional cohort is flawless; each category offers distinctive complementary strengths. Local faculty excel at elucidating formal syntax and academic reading comprehension, whereas native counterparts offer authentic cadence and cultural colloquialisms. This synergistic collaboration embodies the most holistic pedagogical paradigm.",
-                "point_collocations": [
-                  {
-                    "en": "co-teaching model",
-                    "vi": "mô hình cùng giảng dạy / đồng giảng dạy"
-                  },
-                  {
-                    "en": "grammatical depth",
-                    "vi": "chiều sâu về ngữ pháp"
-                  },
-                  {
-                    "en": "optimal educational outcomes",
-                    "vi": "kết quả giáo dục tối ưu nhất"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "instructional cohort",
-                      "vi": "đội ngũ giảng viên"
-                    },
-                    {
-                      "en": "complementary strengths",
-                      "vi": "thế mạnh bổ trợ lẫn nhau"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "elucidate formal syntax",
-                      "vi": "giải thích rõ ràng cú pháp trang trọng"
-                    },
-                    {
-                      "en": "academic reading comprehension",
-                      "vi": "đọc hiểu học thuật"
-                    },
-                    {
-                      "en": "authentic cadence",
-                      "vi": "ngữ điệu chuẩn xác tự nhiên"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "synergistic collaboration",
-                      "vi": "sự hợp tác mang tính hiệp đồng"
-                    },
-                    {
-                      "en": "holistic pedagogical paradigm",
-                      "vi": "mô hình sư phạm toàn diện"
-                    }
-                  ]
                 ]
               }
             ],
@@ -264129,502 +263600,4837 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: GIÁO VIÊN BẢN ĐỊA THẤU HIỂU RÀO CẢN CỦA NGƯỜI HỌC",
-                "collocations": [
-                  {
-                    "en": "local bilingual educators",
-                    "vi": "các nhà giáo song ngữ bản địa"
-                  },
-                  {
-                    "en": "linguistic obstacles",
-                    "vi": "những rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "domestic learners",
-                    "vi": "người học trong nước"
-                  },
-                  {
-                    "en": "mother-tongue syntax",
-                    "vi": "cú pháp tiếng mẹ đẻ"
-                  },
-                  {
-                    "en": "demystify syntactic errors",
-                    "vi": "làm sáng tỏ các lỗi cú pháp"
-                  },
-                  {
-                    "en": "phonetic stumbling blocks",
-                    "vi": "những rào cản / trở ngại về ngữ âm"
-                  },
-                  {
-                    "en": "targeted remedies",
-                    "vi": "biện pháp khắc phục trúng đích"
-                  },
-                  {
-                    "en": "linguistic empathy",
-                    "vi": "sự đồng cảm ngôn ngữ học"
-                  },
-                  {
-                    "en": "pedagogical advantage",
-                    "vi": "lợi thế sư phạm"
-                  },
-                  {
-                    "en": "monolingual native speakers",
-                    "vi": "người bản xứ đơn ngữ"
-                  }
-                ],
-                "point_vi": "Giáo viên bản địa từng trải qua quá trình học tiếng Anh nên thấu hiểu sâu sắc những khó khăn đặc thù của học sinh.",
-                "point_en": "Local bilingual educators intimately comprehend the specific cognitive and linguistic obstacles faced by domestic learners.",
-                "evidence_vi": "Giáo viên cùng quốc tịch hiểu rõ sự khác biệt giữa ngữ pháp tiếng mẹ đẻ và tiếng Anh để giải thích cặn kẽ các lỗi sai phổ biến. Họ biết cách dự đoán những âm tiết khó phát âm và chỉ ra mẹo sửa lỗi chính xác. Sự đồng cảm về ngôn ngữ học này là điều mà giáo viên bản ngữ hiếm khi có được.",
-                "evidence_en": "Non-native teachers intimately recognize how mother-tongue syntax contrasts with English structures, demystifying prevalent syntactic errors clearly. They predict phonetic pronunciation stumbling blocks and provide targeted remedies. This linguistic empathy remains a pedagogical advantage rarely shared by monolingual native speakers.",
+                "title": "LÝ DO ĐỒNG Ý 01: TIẾP CẬN PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                "point_vi": "Giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên.",
+                "point_en": "Native teachers can provide students with authentic pronunciation and natural language use.",
                 "point_collocations": [
                   {
-                    "en": "local bilingual educators",
-                    "vi": "các nhà giáo song ngữ bản địa"
+                    "en": "authentic pronunciation",
+                    "vi": "cách phát âm tự nhiên, xác thực"
                   },
                   {
-                    "en": "linguistic obstacles",
-                    "vi": "những rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "domestic learners",
-                    "vi": "người học trong nước"
+                    "en": "natural spoken English",
+                    "vi": "tiếng Anh nói tự nhiên"
                   }
                 ],
+                "evidence_vi": "Giáo viên bản ngữ thường có sự am hiểu tự nhiên về cách phát âm, trọng âm và ngữ điệu tiếng Anh. Họ có thể giới thiệu các cách diễn đạt thông dụng, thành ngữ và ngôn ngữ thân mật trong giao tiếp hằng ngày. Học sinh có thể phát triển kỹ năng nghe tốt hơn thông qua việc thường xuyên tiếp xúc với tiếng Anh nói tự nhiên. Việc thường xuyên giao tiếp với người bản ngữ có thể giúp học sinh nói tự nhiên và tự tin hơn.",
+                "evidence_en": "Native teachers usually have a natural understanding of English pronunciation, stress, and intonation. They can introduce common expressions, idioms, and informal language used in everyday communication. Students can develop better listening skills through regular exposure to natural spoken English. Frequent communication with native speakers can help students speak more naturally and confidently.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "mother-tongue syntax",
-                      "vi": "cú pháp tiếng mẹ đẻ"
+                      "en": "word stress",
+                      "vi": "trọng âm từ"
                     },
                     {
-                      "en": "demystify syntactic errors",
-                      "vi": "làm sáng tỏ các lỗi cú pháp"
+                      "en": "intonation",
+                      "vi": "ngữ điệu"
                     }
                   ],
                   [
                     {
-                      "en": "phonetic stumbling blocks",
-                      "vi": "những rào cản / trở ngại về ngữ âm"
+                      "en": "common expressions",
+                      "vi": "cách diễn đạt thông dụng"
                     },
                     {
-                      "en": "targeted remedies",
-                      "vi": "biện pháp khắc phục trúng đích"
+                      "en": "idiomatic expressions",
+                      "vi": "cách diễn đạt mang tính thành ngữ"
+                    },
+                    {
+                      "en": "informal language",
+                      "vi": "ngôn ngữ thân mật"
                     }
                   ],
                   [
                     {
-                      "en": "linguistic empathy",
-                      "vi": "sự đồng cảm ngôn ngữ học"
+                      "en": "language exposure",
+                      "vi": "sự tiếp xúc với ngôn ngữ"
                     },
                     {
-                      "en": "pedagogical advantage",
-                      "vi": "lợi thế sư phạm"
+                      "en": "expose students to authentic spoken English",
+                      "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sound more natural",
+                      "vi": "nghe tự nhiên hơn"
                     },
                     {
-                      "en": "monolingual native speakers",
-                      "vi": "người bản xứ đơn ngữ"
+                      "en": "speak confidently",
+                      "vi": "nói một cách tự tin"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "authentic pronunciation",
+                    "vi": "cách phát âm tự nhiên, xác thực"
+                  },
+                  {
+                    "en": "natural spoken English",
+                    "vi": "tiếng Anh nói tự nhiên"
+                  },
+                  {
+                    "en": "word stress",
+                    "vi": "trọng âm từ"
+                  },
+                  {
+                    "en": "intonation",
+                    "vi": "ngữ điệu"
+                  },
+                  {
+                    "en": "common expressions",
+                    "vi": "cách diễn đạt thông dụng"
+                  },
+                  {
+                    "en": "idiomatic expressions",
+                    "vi": "cách diễn đạt mang tính thành ngữ"
+                  },
+                  {
+                    "en": "informal language",
+                    "vi": "ngôn ngữ thân mật"
+                  },
+                  {
+                    "en": "language exposure",
+                    "vi": "sự tiếp xúc với ngôn ngữ"
+                  },
+                  {
+                    "en": "expose students to authentic spoken English",
+                    "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+                  },
+                  {
+                    "en": "sound more natural",
+                    "vi": "nghe tự nhiên hơn"
+                  },
+                  {
+                    "en": "speak confidently",
+                    "vi": "nói một cách tự tin"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 02: NĂNG LỰC SƯ PHẠM QUAN TRỌNG HƠN NƠI SINH RA",
-                "collocations": [
-                  {
-                    "en": "pedagogical expertise",
-                    "vi": "chuyên môn sư phạm"
-                  },
-                  {
-                    "en": "methodological competence",
-                    "vi": "năng lực phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "dictate teaching excellence",
-                    "vi": "quyết định chất lượng giảng dạy xuất sắc"
-                  },
-                  {
-                    "en": "native birthright",
-                    "vi": "nơi sinh / đặc quyền bản xứ"
-                  },
-                  {
-                    "en": "innate fluency",
-                    "vi": "sự trôi chảy bẩm sinh"
-                  },
-                  {
-                    "en": "articulate complex grammatical frameworks",
-                    "vi": "truyền đạt các cấu trúc ngữ pháp phức tạp"
-                  },
-                  {
-                    "en": "prestigious master's degrees",
-                    "vi": "bằng thạc sĩ danh giá"
-                  },
-                  {
-                    "en": "accredited credentials",
-                    "vi": "các chứng chỉ được công nhận"
-                  },
-                  {
-                    "en": "conflate nationality with efficacy",
-                    "vi": "đánh đồng quốc tịch với hiệu quả"
-                  },
-                  {
-                    "en": "discriminatory bias",
-                    "vi": "sự thiên vị mang tính phân biệt đối xử"
-                  }
-                ],
-                "point_vi": "Trình độ chuyên môn và phương pháp giảng dạy mới là yếu tố quyết định chất lượng giáo viên, chứ không phải màu da hay quốc tịch.",
-                "point_en": "Pedagogical expertise and methodological competence dictate teaching excellence rather than nationality or native birthright.",
-                "evidence_vi": "Là người bản ngữ chỉ đồng nghĩa với việc biết nói tiếng Anh từ nhỏ, không đồng nghĩa với việc có khả năng sư phạm để truyền đạt ngữ pháp phức tạp. Rất nhiều giáo viên bản địa sở hữu bằng thạc sĩ phương pháp giảng dạy và chứng chỉ quốc tế uy tín. Việc đánh đồng nguồn gốc xuất thân với chất lượng giảng dạy là một quan niệm sai lầm và phân biệt đối xử.",
-                "evidence_en": "Being a native speaker merely signifies innate fluency, not the professional capability to articulate complex grammatical frameworks to novices. Millions of local instructors possess prestigious master's degrees in TESOL and globally accredited credentials. Conflating nationality with pedagogical efficacy constitutes an irrational and discriminatory bias.",
+                "title": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                "point_vi": "Giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh.",
+                "point_en": "Native teachers can provide students with a better understanding of English-speaking cultures.",
                 "point_collocations": [
                   {
-                    "en": "pedagogical expertise",
-                    "vi": "chuyên môn sư phạm"
-                  },
-                  {
-                    "en": "methodological competence",
-                    "vi": "năng lực phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "dictate teaching excellence",
-                    "vi": "quyết định chất lượng giảng dạy xuất sắc"
-                  },
-                  {
-                    "en": "native birthright",
-                    "vi": "nơi sinh / đặc quyền bản xứ"
+                    "en": "learn about English-speaking cultures",
+                    "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
                   }
                 ],
+                "evidence_vi": "Giáo viên bản ngữ có thể chia sẻ trải nghiệm cá nhân và nền tảng văn hóa của họ với học sinh. Học sinh có thể tìm hiểu phong tục xã hội, giá trị văn hóa và phong cách giao tiếp tại các quốc gia nói tiếng Anh. Họ có thể hiểu sự khác biệt văn hóa và tránh hiểu lầm trong giao tiếp quốc tế. Những bài học văn hóa thú vị có thể tăng động lực học tiếng Anh của học sinh.",
+                "evidence_en": "Native teachers can share their personal experiences and cultural backgrounds with students. Students can learn about social customs, cultural values, and communication styles in English-speaking countries. They can understand cultural differences and avoid misunderstandings in international communication. Interesting cultural lessons can increase students' motivation to learn English.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "innate fluency",
-                      "vi": "sự trôi chảy bẩm sinh"
+                      "en": "personal experiences",
+                      "vi": "trải nghiệm cá nhân"
                     },
                     {
-                      "en": "articulate complex grammatical frameworks",
-                      "vi": "truyền đạt các cấu trúc ngữ pháp phức tạp"
+                      "en": "cultural background",
+                      "vi": "nền tảng văn hóa"
                     }
                   ],
                   [
                     {
-                      "en": "prestigious master's degrees",
-                      "vi": "bằng thạc sĩ danh giá"
+                      "en": "social customs",
+                      "vi": "phong tục xã hội"
                     },
                     {
-                      "en": "accredited credentials",
-                      "vi": "các chứng chỉ được công nhận"
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    },
+                    {
+                      "en": "communication styles",
+                      "vi": "phong cách giao tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "conflate nationality with efficacy",
-                      "vi": "đánh đồng quốc tịch với hiệu quả"
+                      "en": "understand cultural differences",
+                      "vi": "hiểu sự khác biệt văn hóa"
                     },
                     {
-                      "en": "discriminatory bias",
-                      "vi": "sự thiên vị mang tính phân biệt đối xử"
+                      "en": "avoid cultural misunderstandings",
+                      "vi": "tránh những hiểu lầm về văn hóa"
+                    },
+                    {
+                      "en": "international communication",
+                      "vi": "giao tiếp quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase learning motivation",
+                      "vi": "tăng động lực học tập"
                     }
                   ]
+                ],
+                "collocations": [
+                  {
+                    "en": "learn about English-speaking cultures",
+                    "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                  },
+                  {
+                    "en": "personal experiences",
+                    "vi": "trải nghiệm cá nhân"
+                  },
+                  {
+                    "en": "cultural background",
+                    "vi": "nền tảng văn hóa"
+                  },
+                  {
+                    "en": "social customs",
+                    "vi": "phong tục xã hội"
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa"
+                  },
+                  {
+                    "en": "communication styles",
+                    "vi": "phong cách giao tiếp"
+                  },
+                  {
+                    "en": "understand cultural differences",
+                    "vi": "hiểu sự khác biệt văn hóa"
+                  },
+                  {
+                    "en": "avoid cultural misunderstandings",
+                    "vi": "tránh những hiểu lầm về văn hóa"
+                  },
+                  {
+                    "en": "international communication",
+                    "vi": "giao tiếp quốc tế"
+                  },
+                  {
+                    "en": "increase learning motivation",
+                    "vi": "tăng động lực học tập"
+                  }
                 ]
               },
               {
-                "title": "LÝ DO 03: ĐÓNG VAI TRÒ TẤM GƯƠNG THÀNH CÔNG VỀ HỌC NGOẠI NGỮ",
-                "collocations": [
-                  {
-                    "en": "relatable role models",
-                    "vi": "tấm gương gần gũi / truyền cảm hứng"
-                  },
-                  {
-                    "en": "non-native fluency",
-                    "vi": "sự lưu loát của người không bản xứ"
-                  },
-                  {
-                    "en": "entirely attainable",
-                    "vi": "hoàn toàn có thể đạt được"
-                  },
-                  {
-                    "en": "speak English eloquently",
-                    "vi": "nói tiếng Anh một cách lưu loát / hùng hồn"
-                  },
-                  {
-                    "en": "profound self-confidence",
-                    "vi": "sự tự tin sâu sắc"
-                  },
-                  {
-                    "en": "insecure learners",
-                    "vi": "những người học còn tự ti"
-                  },
-                  {
-                    "en": "personal mnemonics",
-                    "vi": "mẹo ghi nhớ cá nhân"
-                  },
-                  {
-                    "en": "exam survival tactics",
-                    "vi": "chiến thuật vượt qua các kỳ thi"
-                  },
-                  {
-                    "en": "inspirational kinship",
-                    "vi": "sự gắn kết truyền cảm hứng"
-                  },
-                  {
-                    "en": "foreign language acquisition",
-                    "vi": "sự tiếp thu ngoại ngữ"
-                  }
-                ],
-                "point_vi": "Giáo viên trong nước là minh chứng sống động truyền cảm hứng cho học sinh rằng việc làm chủ tiếng Anh hoàn toàn nằm trong tầm tay.",
-                "point_en": "Domestic language teachers serve as relatable role models proving that non-native fluency is entirely attainable through hard work.",
-                "evidence_vi": "Khi nhìn thấy một giáo viên cùng quê hương nói tiếng Anh lưu loát, học sinh cảm thấy tự tin và có thêm động lực học tập to lớn. Các thầy cô có thể chia sẻ các chiến lược tự học, cách ghi nhớ từ vựng và kinh nghiệm thi cử thực tế. Tấm gương từ giáo viên bản địa giúp xóa tan sự tự ti về rào cản ngoại ngữ của học trò.",
-                "evidence_en": "Witnessing a compatriot speak English eloquently instills profound self-confidence and ambitious motivation in insecure learners. Local teachers generously impart personal mnemonics, memorization tricks, and realistic exam survival tactics. This inspirational kinship dispels feelings of inadequacy regarding foreign language acquisition.",
+                "title": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                "point_vi": "Giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học.",
+                "point_en": "Native teachers can create an English-speaking environment in the classroom.",
                 "point_collocations": [
                   {
-                    "en": "relatable role models",
-                    "vi": "tấm gương gần gũi / truyền cảm hứng"
+                    "en": "English-speaking environment",
+                    "vi": "môi trường sử dụng tiếng Anh"
                   },
                   {
-                    "en": "non-native fluency",
-                    "vi": "sự lưu loát của người không bản xứ"
-                  },
-                  {
-                    "en": "entirely attainable",
-                    "vi": "hoàn toàn có thể đạt được"
+                    "en": "language environment",
+                    "vi": "môi trường ngôn ngữ"
                   }
                 ],
+                "evidence_vi": "Giáo viên bản ngữ có thể sử dụng tiếng Anh tự nhiên trong suốt các hoạt động trên lớp. Học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh thay vì phụ thuộc quá nhiều vào tiếng mẹ đẻ. Các buổi thảo luận và hoạt động đóng vai có thể giúp học sinh cải thiện kỹ năng giao tiếp. Môi trường sử dụng tiếng Anh có thể khuyến khích học sinh sử dụng tiếng Anh thường xuyên hơn trong cuộc sống hằng ngày.",
+                "evidence_en": "Native teachers can use English naturally throughout classroom activities. Students have regular opportunities to communicate in English instead of relying heavily on their first language. Classroom discussions and role-play activities can help students improve their communication skills. An English-speaking environment can encourage students to use English more frequently in their daily lives.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "speak English eloquently",
-                      "vi": "nói tiếng Anh một cách lưu loát / hùng hồn"
-                    },
-                    {
-                      "en": "profound self-confidence",
-                      "vi": "sự tự tin sâu sắc"
-                    },
-                    {
-                      "en": "insecure learners",
-                      "vi": "những người học còn tự ti"
+                      "en": "classroom activities",
+                      "vi": "các hoạt động trên lớp"
                     }
                   ],
                   [
                     {
-                      "en": "personal mnemonics",
-                      "vi": "mẹo ghi nhớ cá nhân"
+                      "en": "communicate in English",
+                      "vi": "giao tiếp bằng tiếng Anh"
                     },
                     {
-                      "en": "exam survival tactics",
-                      "vi": "chiến thuật vượt qua các kỳ thi"
+                      "en": "rely on one's first language",
+                      "vi": "phụ thuộc vào tiếng mẹ đẻ"
                     }
                   ],
                   [
                     {
-                      "en": "inspirational kinship",
-                      "vi": "sự gắn kết truyền cảm hứng"
+                      "en": "classroom discussions",
+                      "vi": "các buổi thảo luận trên lớp"
                     },
                     {
-                      "en": "foreign language acquisition",
-                      "vi": "sự tiếp thu ngoại ngữ"
+                      "en": "role-play activities",
+                      "vi": "các hoạt động đóng vai"
+                    },
+                    {
+                      "en": "improve communication skills",
+                      "vi": "cải thiện kỹ năng giao tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "use English regularly",
+                      "vi": "sử dụng tiếng Anh thường xuyên"
                     }
                   ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: GIẢI PHÁP TÀI CHÍNH BẢO ĐẢM CÔNG BẰNG GIÁO DỤC",
+                ],
                 "collocations": [
                   {
-                    "en": "rely exclusively on expatriates",
-                    "vi": "dựa độc quyền vào chuyên gia nước ngoài"
+                    "en": "English-speaking environment",
+                    "vi": "môi trường sử dụng tiếng Anh"
                   },
                   {
-                    "en": "inflate tuition exponentially",
-                    "vi": "làm học phí tăng vọt theo cấp số nhân"
+                    "en": "language environment",
+                    "vi": "môi trường ngôn ngữ"
                   },
                   {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh có hoàn cảnh thiệt thòi"
+                    "en": "classroom activities",
+                    "vi": "các hoạt động trên lớp"
                   },
                   {
-                    "en": "remunerate expatriate instructors",
-                    "vi": "trả lương cho giảng viên nước ngoài"
+                    "en": "communicate in English",
+                    "vi": "giao tiếp bằng tiếng Anh"
                   },
                   {
-                    "en": "fiscal strain",
-                    "vi": "gánh nặng tài chính"
+                    "en": "rely on one's first language",
+                    "vi": "phụ thuộc vào tiếng mẹ đẻ"
                   },
                   {
-                    "en": "luxury goods",
-                    "vi": "mặt hàng xa xỉ"
+                    "en": "classroom discussions",
+                    "vi": "các buổi thảo luận trên lớp"
                   },
                   {
-                    "en": "wealthy urban elites",
-                    "vi": "tầng lớp thượng lưu giàu có ở đô thị"
+                    "en": "role-play activities",
+                    "vi": "các hoạt động đóng vai"
                   },
                   {
-                    "en": "democratize education",
-                    "vi": "bình đẳng hóa / đại chúng hóa giáo dục"
+                    "en": "improve communication skills",
+                    "vi": "cải thiện kỹ năng giao tiếp"
                   },
                   {
-                    "en": "underprivileged communities",
-                    "vi": "các cộng đồng còn nhiều khó khăn"
+                    "en": "use English regularly",
+                    "vi": "sử dụng tiếng Anh thường xuyên"
                   }
-                ],
-                "point_vi": "Thuê độc quyền giáo viên bản ngữ làm chi phí học tập đắt đỏ và tước đoạt cơ hội học tiếng Anh của học sinh nghèo.",
-                "point_en": "Relying exclusively on native expatriates inflates tuition exponentially, depriving disadvantaged students of educational access.",
-                "evidence_vi": "Chi phí chi trả tiền lương, vé máy bay và nơi ở cho giáo viên ngoại quốc là gánh nặng tài chính khổng lồ cho các trường học. Điều này khiến học phí tăng cao, chỉ có gia đình khá giả ở thành phố lớn mới đủ khả năng chi trả. Sử dụng đội ngũ giáo viên trong nước giúp phổ cập tiếng Anh đến các vùng nông thôn với mức phí hợp lý.",
-                "evidence_en": "Remunerating expatriate instructors with housing allowances and round-trip airfares imposes enormous fiscal strain on schools. Consequently, courses become luxury goods accessible solely to wealthy urban elites. Utilizing qualified domestic teachers ensures English education is democratized across rural and underprivileged communities.",
-                "point_collocations": [
-                  {
-                    "en": "rely exclusively on expatriates",
-                    "vi": "dựa độc quyền vào chuyên gia nước ngoài"
-                  },
-                  {
-                    "en": "inflate tuition exponentially",
-                    "vi": "làm học phí tăng vọt theo cấp số nhân"
-                  },
-                  {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh có hoàn cảnh thiệt thòi"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "remunerate expatriate instructors",
-                      "vi": "trả lương cho giảng viên nước ngoài"
-                    },
-                    {
-                      "en": "fiscal strain",
-                      "vi": "gánh nặng tài chính"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "luxury goods",
-                      "vi": "mặt hàng xa xỉ"
-                    },
-                    {
-                      "en": "wealthy urban elites",
-                      "vi": "tầng lớp thượng lưu giàu có ở đô thị"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "democratize education",
-                      "vi": "bình đẳng hóa / đại chúng hóa giáo dục"
-                    },
-                    {
-                      "en": "underprivileged communities",
-                      "vi": "các cộng đồng còn nhiều khó khăn"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: MÔ HÌNH DẠY HỌC BỔ TRỢ HỢP TÁC TOÀN DIỆN",
-                "collocations": [
-                  {
-                    "en": "co-teaching model",
-                    "vi": "mô hình cùng giảng dạy / đồng giảng dạy"
-                  },
-                  {
-                    "en": "grammatical depth",
-                    "vi": "chiều sâu về ngữ pháp"
-                  },
-                  {
-                    "en": "optimal educational outcomes",
-                    "vi": "kết quả giáo dục tối ưu nhất"
-                  },
-                  {
-                    "en": "instructional cohort",
-                    "vi": "đội ngũ giảng viên"
-                  },
-                  {
-                    "en": "complementary strengths",
-                    "vi": "thế mạnh bổ trợ lẫn nhau"
-                  },
-                  {
-                    "en": "elucidate formal syntax",
-                    "vi": "giải thích rõ ràng cú pháp trang trọng"
-                  },
-                  {
-                    "en": "academic reading comprehension",
-                    "vi": "đọc hiểu học thuật"
-                  },
-                  {
-                    "en": "authentic cadence",
-                    "vi": "ngữ điệu chuẩn xác tự nhiên"
-                  },
-                  {
-                    "en": "synergistic collaboration",
-                    "vi": "sự hợp tác mang tính hiệp đồng"
-                  },
-                  {
-                    "en": "holistic pedagogical paradigm",
-                    "vi": "mô hình sư phạm toàn diện"
-                  }
-                ],
-                "point_vi": "Mô hình phối hợp giữa giáo viên bản địa dạy ngữ pháp và giáo viên bản ngữ luyện giao tiếp mang lại hiệu quả tối ưu nhất.",
-                "point_en": "A co-teaching model pairing local teachers for grammatical depth with native teachers for pronunciation yields optimal educational outcomes.",
-                "evidence_vi": "Không có lực lượng giáo viên nào là hoàn hảo tuyệt đối; mỗi nhóm đều có những thế mạnh độc đáo riêng biệt. Giáo viên bản địa xuất sắc trong việc rèn luyện cấu trúc viết và đọc hiểu học thuật, trong khi giáo viên nước ngoài mang lại ngữ điệu tự nhiên. Sự kết hợp hài hòa này mới là chiến lược giáo dục ngoại ngữ thông minh và toàn diện.",
-                "evidence_en": "No single instructional cohort is flawless; each category offers distinctive complementary strengths. Local faculty excel at elucidating formal syntax and academic reading comprehension, whereas native counterparts offer authentic cadence and cultural colloquialisms. This synergistic collaboration embodies the most holistic pedagogical paradigm.",
-                "point_collocations": [
-                  {
-                    "en": "co-teaching model",
-                    "vi": "mô hình cùng giảng dạy / đồng giảng dạy"
-                  },
-                  {
-                    "en": "grammatical depth",
-                    "vi": "chiều sâu về ngữ pháp"
-                  },
-                  {
-                    "en": "optimal educational outcomes",
-                    "vi": "kết quả giáo dục tối ưu nhất"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "instructional cohort",
-                      "vi": "đội ngũ giảng viên"
-                    },
-                    {
-                      "en": "complementary strengths",
-                      "vi": "thế mạnh bổ trợ lẫn nhau"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "elucidate formal syntax",
-                      "vi": "giải thích rõ ràng cú pháp trang trọng"
-                    },
-                    {
-                      "en": "academic reading comprehension",
-                      "vi": "đọc hiểu học thuật"
-                    },
-                    {
-                      "en": "authentic cadence",
-                      "vi": "ngữ điệu chuẩn xác tự nhiên"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "synergistic collaboration",
-                      "vi": "sự hợp tác mang tính hiệp đồng"
-                    },
-                    {
-                      "en": "holistic pedagogical paradigm",
-                      "vi": "mô hình sư phạm toàn diện"
-                    }
-                  ]
                 ]
               }
             ],
             "drawbacks": []
           },
-          "sample_b1": "In today's globalized world, English has become an indispensable international language for education, business, and travel. Because native speakers naturally possess accurate accents and fluent expressions, some people argue that English should only be taught by native teachers. <strong>However, I strongly disagree with this opinion.</strong> In my view, qualified non-native teachers possess unique teaching strengths, pedagogical expertise matters more than nationality, and a combined teaching model is far more practical.\n\nFirst of all, <strong>non-native teachers possess a deep understanding of the difficulties that students face when learning English.</strong> Because local educators learned English as a foreign language themselves, they know exactly which grammatical rules and pronunciation features cause confusion. When necessary, they can use the learners' mother tongue to explain complex tenses clearly. This ability helps students, especially beginners, build solid foundations without feeling overwhelmed.\n\nFurthermore, <strong>pedagogical qualifications and teaching methods are far more important than a teacher's place of birth.</strong> Being born in an English-speaking country does not automatically make someone an effective teacher. Without professional qualifications such as TESOL or CELTA, native speakers may struggle to manage classrooms or explain why certain grammatical rules exist. Conversely, trained local teachers who have studied language teaching for years can deliver well-structured and engaging lessons.\n\nFinally, <strong>relying exclusively on native speakers is unrealistic and extremely expensive for most schools.</strong> If language centers only hired foreign teachers, tuition fees would be unaffordable for lower-income families. Furthermore, rural schools would face severe teacher shortages. Utilizing qualified local teachers ensures that quality English education remains accessible and affordable to all members of society.\n\nIn conclusion, <strong>I completely reject the idea that English should only be taught by native teachers.</strong> Both native and non-native educators offer valuable strengths, and combining both groups provides the most effective learning experience for students.",
-          "translation_b1": "Trong thế giới toàn cầu hóa ngày nay, tiếng Anh đã trở thành một ngôn ngữ quốc tế không thể thiếu cho giáo dục, kinh doanh và du lịch. Bởi vì người bản ngữ đương nhiên sở hữu phát âm chuẩn xác và cách diễn đạt trôi chảy, một số người lập luận rằng tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ. <strong>Tuy nhiên, tôi hoàn toàn không đồng ý với quan điểm này.</strong> Theo góc nhìn của tôi, các giáo viên phi bản ngữ có trình độ sở hữu những thế mạnh giảng dạy độc đáo, năng lực sư phạm quan trọng hơn quốc tịch, và mô hình giảng dạy kết hợp mang tính thực tiễn cao hơn nhiều.\n\nTrước hết, <strong>giáo viên phi bản ngữ sở hữu sự thấu hiểu sâu sắc về những khó khăn mà học sinh gặp phải khi học tiếng Anh.</strong> Vì chính các giáo viên bản địa đã từng học tiếng Anh như một ngoại ngữ, họ biết chính xác những quy tắc ngữ pháp và đặc điểm phát âm nào dễ gây bối rối. Khi cần thiết, họ có thể sử dụng tiếng mẹ đẻ của người học để giải thích các thì phức tạp một cách rõ ràng. Khả năng này giúp học sinh, đặc biệt là những người mới bắt đầu, xây dựng nền tảng vững chắc mà không cảm thấy choáng ngợp.\n\nHơn nữa, <strong>bằng cấp sư phạm và phương pháp giảng dạy quan trọng hơn nhiều so với nơi sinh của một giáo viên.</strong> Việc sinh ra ở một quốc gia nói tiếng Anh không tự động biến một người trở thành giáo viên hiệu quả. Nếu thiếu các chứng chỉ chuyên môn như TESOL hoặc CELTA, người bản ngữ có thể gặp khó khăn trong việc quản lý lớp học hoặc giải thích lý do tại sao một số quy tắc ngữ pháp lại tồn tại. Ngược lại, các giáo viên bản địa được đào tạo bài bản, những người đã nghiên cứu phương pháp giảng dạy ngôn ngữ trong nhiều năm, có thể mang lại những bài học có cấu trúc chặt chẽ và lôi cuốn.\n\nCuối cùng, <strong>việc chỉ dựa vào người bản xứ là điều phi thực tế và cực kỳ tốn kém đối với hầu hết các trường học.</strong> Nếu các trung tâm ngoại ngữ chỉ thuê giáo viên nước ngoài, học phí sẽ trở nên quá đắt đỏ đối với các gia đình có thu nhập thấp hơn. Hơn nữa, các trường học ở nông thôn sẽ phải đối mặt với tình trạng thiếu hụt giáo viên trầm trọng. Việc sử dụng các giáo viên bản địa có trình độ đảm bảo rằng giáo dục tiếng Anh chất lượng vẫn luôn dễ tiếp cận và vừa túi tiền với mọi thành viên trong xã hội.\n\nTóm lại, <strong>tôi hoàn toàn bác bỏ ý kiến cho rằng tiếng Anh chỉ nên được dạy bởi giáo viên bản ngữ.</strong> Cả giáo viên bản ngữ lẫn giáo viên bản địa đều mang lại những thế mạnh quý báu, và việc kết hợp cả hai lực lượng sẽ mang lại trải nghiệm học tập hiệu quả nhất cho học sinh.",
-          "sample_b2": "In an increasingly interconnected global economy, the acquisition of English proficiency has become a prerequisite for international academic and professional advancement. A persistent belief in commercial language markets posits that English instruction should be restricted exclusively to native-speaking educators. <strong>I emphatically disagree with this assertion.</strong> Accredited pedagogical acumen, comparative linguistic insight, and socioeconomic accessibility demonstrate that qualified non-native educators are equally, if not more, essential to language education.\n\nTo begin with, <strong>non-native teachers possess profound comparative linguistic insights and intrinsic empathy derived from their own second-language acquisition journey.</strong> Having personally mastered English as a foreign tongue, local educators acutely comprehend the phonological and syntactic discrepancies between the learners' mother tongue and target language. Consequently, they can anticipate persistent errors, demystify convoluted grammatical taxonomies, and utilize strategic bilingual analogies to accelerate student comprehension. Conversely, monolingual native speakers frequently lack conscious awareness of formal grammar mechanics, making it difficult for them to articulate why certain linguistic patterns occur.\n\nFurthermore, <strong>contemporary applied linguistics has thoroughly dismantled the 'native speaker fallacy,' establishing that pedagogical certification transcends geographical origin.</strong> Fluency attained organically through childhood socialization does not inherently confer pedagogical expertise, curriculum design competence, or diagnostic assessment skills. An instructor holding an advanced degree in Teaching English to Speakers of Other Languages (TESOL) alongside structured classroom experience delivers substantially superior learning outcomes compared to an uncredentialed native speaker who relies purely on intuitive fluency. Professional pedagogy, rather than a foreign passport, must remain the gold standard of educator recruitment.\n\nFinally, <strong>an exclusive native-speaker doctrine is logistically unfeasible and economically exclusionary.</strong> Employing solely expatriate instructors inflates operational expenditures, compelling institutions to charge exorbitant tuition fees that disenfranchise lower-income and rural populations. Adopting a complementary dual-teaching paradigm—where proficient local educators instruct foundational grammar and academic writing while native instructors facilitate conversational fluency—maximizes instructional efficacy while ensuring equitable societal access.\n\nTo conclude, <strong>I unequivocally reaffirm that language instruction should never be monopolized by native speakers.</strong> True educational excellence thrives on pedagogical mastery and comparative linguistic empathy, both of which are exemplified by dedicated non-native professionals.",
-          "translation_b2": "Trong một nền kinh tế toàn cầu ngày càng kết nối chặt chẽ, việc đạt được sự thành thạo tiếng Anh đã trở thành điều kiện tiên quyết cho sự thăng tiến học thuật và nghề nghiệp quốc tế. Một niềm tin dai dẳng trên thị trường ngoại ngữ thương mại cho rằng việc giảng dạy tiếng Anh nên được giới hạn độc quyền cho các nhà giáo dục bản ngữ. <strong>Tôi kiên quyết không đồng ý với nhận định này.</strong> Năng lực sư phạm được kiểm định, sự hiểu biết ngôn ngữ học đối chiếu và khả năng tiếp cận kinh tế - xã hội chứng minh rằng các nhà giáo dục phi bản ngữ có trình độ cũng thiết yếu tương đương, nếu không muốn nói là vượt trội hơn, trong giáo dục ngôn ngữ.\n\nTrước hết, <strong>giáo viên phi bản ngữ sở hữu những hiểu biết ngôn ngữ học đối chiếu sâu sắc và sự thấu cảm nội tại xuất phát từ chính hành trình tiếp thu ngôn ngữ thứ hai của họ.</strong> Từng đích thân làm chủ tiếng Anh như một ngoại ngữ, các giáo viên bản địa thấu hiểu sâu sắc những điểm khác biệt về ngữ âm và cú pháp giữa tiếng mẹ đẻ của người học và ngôn ngữ mục tiêu. Do đó, họ có thể dự đoán trước các lỗi sai dai dẳng, làm sáng tỏ các hệ thống ngữ pháp phức tạp và sử dụng các so sánh song ngữ mang tính chiến lược để đẩy nhanh khả năng lĩnh hội của học sinh. Ngược lại, những người bản ngữ đơn ngữ thường thiếu nhận thức có ý thức về cơ chế ngữ pháp chính quy, khiến họ gặp khó khăn trong việc giải thích lý do tại sao một số khuôn mẫu ngôn ngữ nhất định lại xảy ra.\n\nHơn nữa, <strong>ngôn ngữ học ứng dụng đương đại đã hoàn toàn bác bỏ 'ngụy biện người bản xứ', khẳng định rằng chứng chỉ sư phạm vượt trội hơn nhiều so với nguồn gốc địa lý.</strong> Sự trôi chảy đạt được một cách tự nhiên thông qua quá trình hòa nhập xã hội thời thơ ấu không vốn dĩ ban tặng chuyên môn sư phạm, năng lực thiết kế chương trình hay kỹ năng đánh giá chẩn đoán. Một giảng viên có bằng cấp cao về Giảng dạy tiếng Anh cho người nói ngôn ngữ khác (TESOL) cùng với kinh nghiệm đứng lớp bài bản sẽ mang lại kết quả học tập vượt trội hơn nhiều so với một người bản ngữ không có bằng cấp chỉ dựa vào sự lưu loát mang tính trực giác. Phương pháp sư phạm chuyên nghiệp, chứ không phải hộ chiếu nước ngoài, phải luôn là tiêu chuẩn vàng trong việc tuyển dụng giáo viên.\n\nCuối cùng, <strong>một học thuyết độc quyền người bản xứ là bất khả thi về mặt hậu cần và mang tính bài trừ về mặt kinh tế.</strong> Việc chỉ sử dụng các giảng viên nước ngoài sẽ thổi phồng chi phí vận hành, buộc các tổ chức phải thu mức học phí cắt cổ khiến những người có thu nhập thấp và dân cư nông thôn bị tước đoạt cơ hội học tập. Việc áp dụng mô hình giảng dạy kép mang tính bổ trợ—nơi các giáo viên bản địa giỏi đảm nhiệm giảng dạy ngữ pháp nền tảng và viết học thuật trong khi giáo viên bản ngữ hỗ trợ sự trôi chảy trong giao tiếp—sẽ tối đa hóa hiệu quả giảng dạy đồng thời bảo đảm sự tiếp cận bình đẳng cho toàn xã hội.\n\nTóm lại, <strong>tôi tái khẳng định một cách dứt khoát rằng việc giảng dạy ngôn ngữ không bao giờ nên bị độc quyền bởi người bản ngữ.</strong> Sự xuất sắc thực sự trong giáo dục thăng hoa dựa trên sự tinh thông về sư phạm và sự thấu cảm ngôn ngữ đối chiếu, cả hai phẩm chất này đều được thể hiện mẫu mực bởi các chuyên gia phi bản ngữ tận tụy."
+          "vocab": [
+            {
+              "en": "native English-speaking teachers",
+              "vi": "giáo viên nói tiếng Anh bản ngữ"
+            },
+            {
+              "en": "native speakers",
+              "vi": "người bản ngữ"
+            },
+            {
+              "en": "authentic pronunciation",
+              "vi": "cách phát âm tự nhiên, xác thực"
+            },
+            {
+              "en": "natural pronunciation",
+              "vi": "cách phát âm tự nhiên"
+            },
+            {
+              "en": "correct pronunciation",
+              "vi": "cách phát âm chính xác"
+            },
+            {
+              "en": "English sounds",
+              "vi": "các âm trong tiếng Anh"
+            },
+            {
+              "en": "word stress",
+              "vi": "trọng âm từ"
+            },
+            {
+              "en": "sentence stress",
+              "vi": "trọng âm câu"
+            },
+            {
+              "en": "intonation",
+              "vi": "ngữ điệu"
+            },
+            {
+              "en": "spoken English",
+              "vi": "tiếng Anh nói"
+            },
+            {
+              "en": "natural spoken English",
+              "vi": "tiếng Anh nói tự nhiên"
+            },
+            {
+              "en": "everyday communication",
+              "vi": "giao tiếp hằng ngày"
+            },
+            {
+              "en": "daily conversations",
+              "vi": "các cuộc hội thoại hằng ngày"
+            },
+            {
+              "en": "common expressions",
+              "vi": "cách diễn đạt thông dụng"
+            },
+            {
+              "en": "informal language",
+              "vi": "ngôn ngữ thân mật"
+            },
+            {
+              "en": "idiomatic expressions",
+              "vi": "cách diễn đạt mang tính thành ngữ"
+            },
+            {
+              "en": "listening comprehension",
+              "vi": "khả năng nghe hiểu"
+            },
+            {
+              "en": "speaking fluency",
+              "vi": "sự lưu loát khi nói"
+            },
+            {
+              "en": "language exposure",
+              "vi": "sự tiếp xúc với ngôn ngữ"
+            },
+            {
+              "en": "sound more natural",
+              "vi": "nghe tự nhiên hơn"
+            },
+            {
+              "en": "speak confidently",
+              "vi": "nói một cách tự tin"
+            },
+            {
+              "en": "pronounce English words correctly",
+              "vi": "phát âm các từ tiếng Anh chính xác"
+            },
+            {
+              "en": "use natural English expressions",
+              "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
+            },
+            {
+              "en": "develop accurate pronunciation",
+              "vi": "phát triển khả năng phát âm chính xác"
+            },
+            {
+              "en": "improve listening comprehension",
+              "vi": "cải thiện khả năng nghe hiểu"
+            },
+            {
+              "en": "communicate fluently in English",
+              "vi": "giao tiếp lưu loát bằng tiếng Anh"
+            },
+            {
+              "en": "become familiar with natural speech",
+              "vi": "làm quen với cách nói tự nhiên"
+            },
+            {
+              "en": "expose students to authentic spoken English",
+              "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+            },
+            {
+              "en": "English-speaking countries",
+              "vi": "các quốc gia nói tiếng Anh"
+            },
+            {
+              "en": "cultural background",
+              "vi": "nền tảng văn hóa"
+            },
+            {
+              "en": "cultural knowledge",
+              "vi": "kiến thức văn hóa"
+            },
+            {
+              "en": "cultural differences",
+              "vi": "sự khác biệt văn hóa"
+            },
+            {
+              "en": "cultural values",
+              "vi": "các giá trị văn hóa"
+            },
+            {
+              "en": "customs and traditions",
+              "vi": "phong tục và truyền thống"
+            },
+            {
+              "en": "social customs",
+              "vi": "phong tục xã hội"
+            },
+            {
+              "en": "communication styles",
+              "vi": "phong cách giao tiếp"
+            },
+            {
+              "en": "social behaviour",
+              "vi": "hành vi xã hội"
+            },
+            {
+              "en": "cultural awareness",
+              "vi": "nhận thức văn hóa"
+            },
+            {
+              "en": "intercultural communication",
+              "vi": "giao tiếp liên văn hóa"
+            },
+            {
+              "en": "international communication",
+              "vi": "giao tiếp quốc tế"
+            },
+            {
+              "en": "cultural misunderstandings",
+              "vi": "những hiểu lầm về văn hóa"
+            },
+            {
+              "en": "personal experiences",
+              "vi": "trải nghiệm cá nhân"
+            },
+            {
+              "en": "real-life experiences",
+              "vi": "trải nghiệm thực tế"
+            },
+            {
+              "en": "share cultural knowledge",
+              "vi": "chia sẻ kiến thức văn hóa"
+            },
+            {
+              "en": "understand different cultures",
+              "vi": "hiểu các nền văn hóa khác nhau"
+            },
+            {
+              "en": "respect cultural differences",
+              "vi": "tôn trọng sự khác biệt văn hóa"
+            },
+            {
+              "en": "increase learning motivation",
+              "vi": "tăng động lực học tập"
+            },
+            {
+              "en": "develop global awareness",
+              "vi": "phát triển nhận thức toàn cầu"
+            },
+            {
+              "en": "learn about English-speaking cultures",
+              "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+            },
+            {
+              "en": "understand cultural differences",
+              "vi": "hiểu sự khác biệt văn hóa"
+            },
+            {
+              "en": "develop cultural awareness",
+              "vi": "phát triển nhận thức văn hóa"
+            },
+            {
+              "en": "share real-life experiences",
+              "vi": "chia sẻ trải nghiệm thực tế"
+            },
+            {
+              "en": "avoid cultural misunderstandings",
+              "vi": "tránh những hiểu lầm về văn hóa"
+            },
+            {
+              "en": "improve intercultural communication",
+              "vi": "cải thiện giao tiếp liên văn hóa"
+            },
+            {
+              "en": "increase students' interest in English",
+              "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
+            },
+            {
+              "en": "English-speaking environment",
+              "vi": "môi trường sử dụng tiếng Anh"
+            },
+            {
+              "en": "language environment",
+              "vi": "môi trường ngôn ngữ"
+            },
+            {
+              "en": "classroom environment",
+              "vi": "môi trường lớp học"
+            },
+            {
+              "en": "classroom activities",
+              "vi": "các hoạt động trên lớp"
+            },
+            {
+              "en": "classroom discussions",
+              "vi": "các buổi thảo luận trên lớp"
+            },
+            {
+              "en": "role-play activities",
+              "vi": "các hoạt động đóng vai"
+            },
+            {
+              "en": "real-life conversations",
+              "vi": "các cuộc hội thoại thực tế"
+            },
+            {
+              "en": "communication opportunities",
+              "vi": "cơ hội giao tiếp"
+            },
+            {
+              "en": "speaking practice",
+              "vi": "luyện tập nói"
+            },
+            {
+              "en": "oral communication",
+              "vi": "giao tiếp bằng lời nói"
+            },
+            {
+              "en": "classroom interaction",
+              "vi": "sự tương tác trong lớp học"
+            },
+            {
+              "en": "active participation",
+              "vi": "sự tham gia tích cực"
+            },
+            {
+              "en": "first language",
+              "vi": "ngôn ngữ thứ nhất / tiếng mẹ đẻ"
+            },
+            {
+              "en": "rely on one's first language",
+              "vi": "phụ thuộc vào tiếng mẹ đẻ"
+            },
+            {
+              "en": "communicate in English",
+              "vi": "giao tiếp bằng tiếng Anh"
+            },
+            {
+              "en": "use English regularly",
+              "vi": "sử dụng tiếng Anh thường xuyên"
+            },
+            {
+              "en": "improve communication skills",
+              "vi": "cải thiện kỹ năng giao tiếp"
+            },
+            {
+              "en": "build speaking confidence",
+              "vi": "xây dựng sự tự tin khi nói"
+            },
+            {
+              "en": "encourage participation",
+              "vi": "khuyến khích sự tham gia"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Agree: English Should Be Taught Only by Native Teachers",
+            "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Phát âm chuẩn & ngôn ngữ tự nhiên – Hiểu biết văn hóa – Môi trường giao tiếp tiếng Anh trong lớp học).",
+            "single_words": [
+              {
+                "word": "authentic",
+                "ipa": "/ɔːˈθen.tɪk/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "xác thực, chuẩn tự nhiên",
+                "example_en": "Native teachers expose students to authentic pronunciation every lesson.",
+                "example_vi": "Giáo viên bản ngữ giúp học sinh tiếp xúc với cách phát âm chuẩn tự nhiên trong mỗi tiết học.",
+                "family": "authentic pronunciation (n.phr)"
+              },
+              {
+                "word": "pronunciation",
+                "ipa": "/prəˌnʌn.siˈeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "cách phát âm",
+                "example_en": "Students can learn the correct pronunciation of English words.",
+                "example_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh.",
+                "family": "pronounce (v), natural pronunciation (n.phr)"
+              },
+              {
+                "word": "intonation",
+                "ipa": "/ˌɪn.təˈneɪ.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "ngữ điệu",
+                "example_en": "Native teachers naturally demonstrate English stress and intonation.",
+                "example_vi": "Giáo viên bản ngữ thể hiện một cách tự nhiên trọng âm và ngữ điệu tiếng Anh.",
+                "family": "word stress (n.phr), sentence stress (n.phr)"
+              },
+              {
+                "word": "idiomatic",
+                "ipa": "/ˌɪd.i.əˈmæt.ɪk/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "mang tính thành ngữ",
+                "example_en": "Learners can pick up common idiomatic expressions in class.",
+                "example_vi": "Người học có thể tiếp thu các cách diễn đạt thành ngữ phổ biến ngay trong lớp.",
+                "family": "idiom (n), idiomatic expressions (n.phr)"
+              },
+              {
+                "word": "fluency",
+                "ipa": "/ˈfluː.ən.si/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự lưu loát",
+                "example_en": "Regular speaking practice improves students' speaking fluency.",
+                "example_vi": "Luyện nói thường xuyên giúp cải thiện sự lưu loát khi nói của học sinh.",
+                "family": "fluent (adj), communicate fluently (v.phr)"
+              },
+              {
+                "word": "exposure",
+                "ipa": "/ɪkˈspəʊ.ʒər/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "sự tiếp xúc",
+                "example_en": "Daily language exposure helps students develop better listening skills.",
+                "example_vi": "Tiếp xúc ngôn ngữ hằng ngày giúp học sinh phát triển kỹ năng nghe tốt hơn.",
+                "family": "expose (v), language exposure (n.phr)"
+              },
+              {
+                "word": "comprehension",
+                "ipa": "/ˌkɒm.prɪˈhen.ʃən/",
+                "pos": "noun",
+                "level": "B2",
+                "vi": "khả năng hiểu",
+                "example_en": "Listening to native speakers improves listening comprehension.",
+                "example_vi": "Nghe người bản ngữ nói giúp cải thiện khả năng nghe hiểu.",
+                "family": "comprehend (v), listening comprehension (n.phr)"
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌs.təm/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "phong tục",
+                "example_en": "Students can learn about social customs in English-speaking countries.",
+                "example_vi": "Học sinh có thể tìm hiểu về phong tục xã hội ở các nước nói tiếng Anh.",
+                "family": "customs and traditions (n.phr), social customs (n.phr)"
+              },
+              {
+                "word": "intercultural",
+                "ipa": "/ˌɪn.təˈkʌl.tʃər.əl/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "liên văn hóa",
+                "example_en": "Cultural lessons help learners improve intercultural communication.",
+                "example_vi": "Các bài học văn hóa giúp người học cải thiện giao tiếp liên văn hóa.",
+                "family": "intercultural communication (n.phr)"
+              },
+              {
+                "word": "misunderstanding",
+                "ipa": "/ˌmɪs.ʌn.dəˈstæn.dɪŋ/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự hiểu lầm",
+                "example_en": "Cultural awareness helps speakers avoid cultural misunderstandings.",
+                "example_vi": "Nhận thức văn hóa giúp người nói tránh những hiểu lầm về văn hóa.",
+                "family": "misunderstand (v), cultural misunderstandings (n.phr)"
+              },
+              {
+                "word": "background",
+                "ipa": "/ˈbæk.ɡraʊnd/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "nền tảng, xuất thân",
+                "example_en": "Native teachers can share their cultural backgrounds with learners.",
+                "example_vi": "Giáo viên bản ngữ có thể chia sẻ nền tảng văn hóa của mình với học sinh.",
+                "family": "cultural background (n.phr)"
+              },
+              {
+                "word": "motivation",
+                "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "động lực",
+                "example_en": "Interesting cultural stories increase learning motivation in class.",
+                "example_vi": "Những câu chuyện văn hóa thú vị giúp tăng động lực học tập trong lớp.",
+                "family": "motivate (v), increase learning motivation (v.phr)"
+              },
+              {
+                "word": "interaction",
+                "ipa": "/ˌɪn.təˈræk.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tương tác",
+                "example_en": "Active classroom interaction helps students practise English naturally.",
+                "example_vi": "Sự tương tác tích cực trong lớp học giúp học sinh luyện tiếng Anh tự nhiên.",
+                "family": "interact (v), classroom interaction (n.phr)"
+              },
+              {
+                "word": "participation",
+                "ipa": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+                "pos": "noun",
+                "level": "B1, B2",
+                "vi": "sự tham gia",
+                "example_en": "Fun discussions encourage active participation from every learner.",
+                "example_vi": "Các buổi thảo luận thú vị khuyến khích sự tham gia tích cực của mọi học sinh.",
+                "family": "participate (v), active participation (n.phr)"
+              },
+              {
+                "word": "oral",
+                "ipa": "/ˈɔː.rəl/",
+                "pos": "adjective",
+                "level": "B2",
+                "vi": "bằng lời nói",
+                "example_en": "Role-play exercises strengthen students' oral communication skills.",
+                "example_vi": "Bài tập đóng vai giúp củng cố kỹ năng giao tiếp bằng lời nói của học sinh.",
+                "family": "oral communication (n.phr)"
+              },
+              {
+                "word": "confident",
+                "ipa": "/ˈkɒn.fɪ.dənt/",
+                "pos": "adjective",
+                "level": "B1, B2",
+                "vi": "tự tin",
+                "example_en": "Practising with native speakers helps learners feel more confident.",
+                "example_vi": "Luyện tập với người bản ngữ giúp người học cảm thấy tự tin hơn.",
+                "family": "confidence (n), speak confidently (v.phr)"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_r1",
+                "name": "LÝ DO ĐỒNG Ý 01: PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                "icon": "🗣️",
+                "badge": "Lý do 01",
+                "items": [
+                  {
+                    "en": "native English-speaking teachers",
+                    "vi": "giáo viên nói tiếng Anh bản ngữ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native English-speaking teachers provide authentic spoken models.",
+                    "example_vi": "Giáo viên nói tiếng Anh bản ngữ mang đến mẫu ngôn ngữ nói chuẩn tự nhiên."
+                  },
+                  {
+                    "en": "native speakers",
+                    "vi": "người bản ngữ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Frequent communication with native speakers boosts confidence.",
+                    "example_vi": "Giao tiếp thường xuyên với người bản ngữ giúp tăng sự tự tin."
+                  },
+                  {
+                    "en": "authentic pronunciation",
+                    "vi": "cách phát âm tự nhiên, xác thực",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Native teachers offer students authentic pronunciation from the start.",
+                    "example_vi": "Giáo viên bản ngữ mang lại cho học sinh cách phát âm tự nhiên ngay từ đầu."
+                  },
+                  {
+                    "en": "natural pronunciation",
+                    "vi": "cách phát âm tự nhiên",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Listening daily helps learners acquire natural pronunciation.",
+                    "example_vi": "Nghe hằng ngày giúp người học tiếp thu cách phát âm tự nhiên."
+                  },
+                  {
+                    "en": "correct pronunciation",
+                    "vi": "cách phát âm chính xác",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Students can learn the correct pronunciation of English words.",
+                    "example_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh."
+                  },
+                  {
+                    "en": "English sounds",
+                    "vi": "các âm trong tiếng Anh",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Beginners need clear guidance to produce difficult English sounds.",
+                    "example_vi": "Người mới học cần hướng dẫn rõ ràng để phát âm những âm tiếng Anh khó."
+                  },
+                  {
+                    "en": "word stress",
+                    "vi": "trọng âm từ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Correct word stress makes spoken English much easier to understand.",
+                    "example_vi": "Trọng âm từ chính xác giúp tiếng Anh nói dễ hiểu hơn nhiều."
+                  },
+                  {
+                    "en": "sentence stress",
+                    "vi": "trọng âm câu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Native teachers help learners notice natural sentence stress.",
+                    "example_vi": "Giáo viên bản ngữ giúp người học nhận ra trọng âm câu tự nhiên."
+                  },
+                  {
+                    "en": "intonation",
+                    "vi": "ngữ điệu",
+                    "type": "n",
+                    "level": "B2",
+                    "example_en": "Good intonation helps speakers express emotions accurately.",
+                    "example_vi": "Ngữ điệu tốt giúp người nói thể hiện cảm xúc một cách chính xác."
+                  },
+                  {
+                    "en": "spoken English",
+                    "vi": "tiếng Anh nói",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students improve quickly through daily practice with spoken English.",
+                    "example_vi": "Học sinh tiến bộ nhanh nhờ luyện tập hằng ngày với tiếng Anh nói."
+                  },
+                  {
+                    "en": "natural spoken English",
+                    "vi": "tiếng Anh nói tự nhiên",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Regular exposure to natural spoken English sharpens listening skills.",
+                    "example_vi": "Thường xuyên tiếp xúc với tiếng Anh nói tự nhiên giúp rèn sắc kỹ năng nghe."
+                  },
+                  {
+                    "en": "everyday communication",
+                    "vi": "giao tiếp hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native teachers share phrases used widely in everyday communication.",
+                    "example_vi": "Giáo viên bản ngữ chia sẻ những cụm từ dùng phổ biến trong giao tiếp hằng ngày."
+                  },
+                  {
+                    "en": "daily conversations",
+                    "vi": "các cuộc hội thoại hằng ngày",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Learners can pick up useful expressions for daily conversations.",
+                    "example_vi": "Người học có thể tiếp thu các cách diễn đạt hữu ích cho hội thoại hằng ngày."
+                  },
+                  {
+                    "en": "common expressions",
+                    "vi": "cách diễn đạt thông dụng",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Knowing common expressions helps students sound polite and natural.",
+                    "example_vi": "Biết các cách diễn đạt thông dụng giúp học sinh nói lịch sự và tự nhiên."
+                  },
+                  {
+                    "en": "informal language",
+                    "vi": "ngôn ngữ thân mật",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Textbooks rarely teach informal language used among friends.",
+                    "example_vi": "Sách giáo khoa hiếm khi dạy ngôn ngữ thân mật dùng giữa bạn bè."
+                  },
+                  {
+                    "en": "idiomatic expressions",
+                    "vi": "cách diễn đạt mang tính thành ngữ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Native speakers can explain idiomatic expressions clearly in context.",
+                    "example_vi": "Người bản ngữ có thể giải thích rõ các cách diễn đạt thành ngữ theo ngữ cảnh."
+                  },
+                  {
+                    "en": "listening comprehension",
+                    "vi": "khả năng nghe hiểu",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Regular listening to natural speech improves listening comprehension.",
+                    "example_vi": "Nghe giọng nói tự nhiên đều đặn giúp cải thiện khả năng nghe hiểu."
+                  },
+                  {
+                    "en": "speaking fluency",
+                    "vi": "sự lưu loát khi nói",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Weekly conversations with native teachers build speaking fluency.",
+                    "example_vi": "Các buổi trò chuyện hằng tuần với giáo viên bản ngữ xây dựng sự lưu loát khi nói."
+                  },
+                  {
+                    "en": "language exposure",
+                    "vi": "sự tiếp xúc với ngôn ngữ",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Early language exposure helps children acquire accents easily.",
+                    "example_vi": "Tiếp xúc ngôn ngữ sớm giúp trẻ tiếp thu ngữ âm dễ dàng."
+                  },
+                  {
+                    "en": "sound more natural",
+                    "vi": "nghe tự nhiên hơn",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Using everyday idioms helps learners sound more natural.",
+                    "example_vi": "Sử dụng thành ngữ đời sống giúp người học nói nghe tự nhiên hơn."
+                  },
+                  {
+                    "en": "speak confidently",
+                    "vi": "nói một cách tự tin",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Regular practice helps students speak confidently in public.",
+                    "example_vi": "Luyện tập đều đặn giúp học sinh nói tự tin trước đám đông."
+                  },
+                  {
+                    "en": "pronounce English words correctly",
+                    "vi": "phát âm các từ tiếng Anh chính xác",
+                    "type": "v.phr",
+                    "level": "B1",
+                    "example_en": "Native teachers guide learners to pronounce English words correctly.",
+                    "example_vi": "Giáo viên bản ngữ hướng dẫn học sinh phát âm các từ tiếng Anh chính xác."
+                  },
+                  {
+                    "en": "use natural English expressions",
+                    "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students learn how to use natural English expressions in real life.",
+                    "example_vi": "Học sinh học cách sử dụng các cách diễn đạt tiếng Anh tự nhiên trong đời sống."
+                  },
+                  {
+                    "en": "develop accurate pronunciation",
+                    "vi": "phát triển khả năng phát âm chính xác",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Young learners can develop accurate pronunciation through imitation.",
+                    "example_vi": "Người học nhỏ tuổi có thể phát triển phát âm chính xác qua việc bắt chước."
+                  },
+                  {
+                    "en": "improve listening comprehension",
+                    "vi": "cải thiện khả năng nghe hiểu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Daily dialogues with native speakers improve listening comprehension.",
+                    "example_vi": "Hội thoại hằng ngày với người bản ngữ giúp cải thiện khả năng nghe hiểu."
+                  },
+                  {
+                    "en": "communicate fluently in English",
+                    "vi": "giao tiếp lưu loát bằng tiếng Anh",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Consistent practice enables learners to communicate fluently in English.",
+                    "example_vi": "Luyện tập bền bỉ giúp người học giao tiếp lưu loát bằng tiếng Anh."
+                  },
+                  {
+                    "en": "become familiar with natural speech",
+                    "vi": "làm quen với cách nói tự nhiên",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Students quickly become familiar with natural speech speed and rhythm.",
+                    "example_vi": "Học sinh nhanh chóng làm quen với tốc độ và nhịp điệu nói tự nhiên."
+                  },
+                  {
+                    "en": "expose students to authentic spoken English",
+                    "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Native teachers expose students to authentic spoken English every day.",
+                    "example_vi": "Giáo viên bản ngữ giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên mỗi ngày."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r2",
+                "name": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                "icon": "🌍",
+                "badge": "Lý do 02",
+                "items": [
+                  {
+                    "en": "English-speaking countries",
+                    "vi": "các quốc gia nói tiếng Anh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students can learn about customs in English-speaking countries.",
+                    "example_vi": "Học sinh có thể tìm hiểu phong tục ở các quốc gia nói tiếng Anh."
+                  },
+                  {
+                    "en": "cultural background",
+                    "vi": "nền tảng văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Native teachers can share their cultural background with students.",
+                    "example_vi": "Giáo viên bản ngữ có thể chia sẻ nền tảng văn hóa của mình với học sinh."
+                  },
+                  {
+                    "en": "cultural knowledge",
+                    "vi": "kiến thức văn hóa",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Language lessons become richer with practical cultural knowledge.",
+                    "example_vi": "Bài học ngôn ngữ trở nên phong phú hơn nhờ kiến thức văn hóa thực tế."
+                  },
+                  {
+                    "en": "cultural differences",
+                    "vi": "sự khác biệt văn hóa",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Understanding cultural differences helps students communicate politely abroad.",
+                    "example_vi": "Hiểu sự khác biệt văn hóa giúp học sinh giao tiếp lịch sự khi ra nước ngoài."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students learn about social customs and cultural values in class.",
+                    "example_vi": "Học sinh tìm hiểu về phong tục xã hội và giá trị văn hóa ngay trên lớp."
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Lessons introduce holidays, customs, and traditions of Western countries.",
+                    "example_vi": "Bài học giới thiệu ngày lễ, phong tục và truyền thống của các nước phương Tây."
+                  },
+                  {
+                    "en": "social customs",
+                    "vi": "phong tục xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Knowing social customs helps travellers behave politely in new places.",
+                    "example_vi": "Hiểu phong tục xã hội giúp du khách cư xử lịch thiệp ở nơi mới."
+                  },
+                  {
+                    "en": "communication styles",
+                    "vi": "phong cách giao tiếp",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Students learn direct and polite communication styles from native teachers.",
+                    "example_vi": "Học sinh học phong cách giao tiếp trực tiếp và lịch sự từ giáo viên bản ngữ."
+                  },
+                  {
+                    "en": "social behaviour",
+                    "vi": "hành vi xã hội",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cultural discussions explain everyday social behaviour in Britain and America.",
+                    "example_vi": "Các buổi thảo luận văn hóa giải thích hành vi xã hội thường ngày ở Anh và Mỹ."
+                  },
+                  {
+                    "en": "cultural awareness",
+                    "vi": "nhận thức văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Strong cultural awareness prepares students for global careers.",
+                    "example_vi": "Nhận thức văn hóa vững vàng chuẩn bị cho học sinh sự nghiệp toàn cầu."
+                  },
+                  {
+                    "en": "intercultural communication",
+                    "vi": "giao tiếp liên văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Cultural insights greatly improve intercultural communication.",
+                    "example_vi": "Sự am hiểu văn hóa cải thiện đáng kể khả năng giao tiếp liên văn hóa."
+                  },
+                  {
+                    "en": "international communication",
+                    "vi": "giao tiếp quốc tế",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Learners can avoid misunderstandings in international communication.",
+                    "example_vi": "Người học có thể tránh hiểu lầm trong giao tiếp quốc tế."
+                  },
+                  {
+                    "en": "cultural misunderstandings",
+                    "vi": "những hiểu lầm về văn hóa",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Knowing polite expressions helps prevent cultural misunderstandings.",
+                    "example_vi": "Biết các cách diễn đạt lịch sự giúp tránh những hiểu lầm về văn hóa."
+                  },
+                  {
+                    "en": "personal experiences",
+                    "vi": "trải nghiệm cá nhân",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Teachers often share personal experiences from their home countries.",
+                    "example_vi": "Giáo viên thường chia sẻ trải nghiệm cá nhân từ quê hương của họ."
+                  },
+                  {
+                    "en": "real-life experiences",
+                    "vi": "trải nghiệm thực tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Real-life experiences make English lessons lively and memorable.",
+                    "example_vi": "Những trải nghiệm thực tế làm cho tiết học tiếng Anh sinh động và dễ nhớ."
+                  },
+                  {
+                    "en": "share cultural knowledge",
+                    "vi": "chia sẻ kiến thức văn hóa",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native teachers can share cultural knowledge through stories and photos.",
+                    "example_vi": "Giáo viên bản ngữ có thể chia sẻ kiến thức văn hóa qua câu chuyện và hình ảnh."
+                  },
+                  {
+                    "en": "understand different cultures",
+                    "vi": "hiểu các nền văn hóa khác nhau",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Learning a foreign language helps young people understand different cultures.",
+                    "example_vi": "Học ngoại ngữ giúp người trẻ hiểu các nền văn hóa khác nhau."
+                  },
+                  {
+                    "en": "respect cultural differences",
+                    "vi": "tôn trọng sự khác biệt văn hóa",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Cultural lessons teach students to respect cultural differences.",
+                    "example_vi": "Những bài học văn hóa dạy học sinh tôn trọng sự khác biệt văn hóa."
+                  },
+                  {
+                    "en": "increase learning motivation",
+                    "vi": "tăng động lực học tập",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Interesting cultural topics can increase learning motivation.",
+                    "example_vi": "Các chủ đề văn hóa thú vị có thể làm tăng động lực học tập."
+                  },
+                  {
+                    "en": "develop global awareness",
+                    "vi": "phát triển nhận thức toàn cầu",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Discussing world customs helps teenagers develop global awareness.",
+                    "example_vi": "Thảo luận về phong tục thế giới giúp thanh thiếu niên phát triển nhận thức toàn cầu."
+                  },
+                  {
+                    "en": "learn about English-speaking cultures",
+                    "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students enjoy learning about English-speaking cultures directly in class.",
+                    "example_vi": "Học sinh thích tìm hiểu trực tiếp văn hóa các nước nói tiếng Anh trên lớp."
+                  },
+                  {
+                    "en": "understand cultural differences",
+                    "vi": "hiểu sự khác biệt văn hóa",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Exposure to native teachers helps students understand cultural differences.",
+                    "example_vi": "Tiếp xúc với giáo viên bản ngữ giúp học sinh hiểu sự khác biệt văn hóa."
+                  },
+                  {
+                    "en": "develop cultural awareness",
+                    "vi": "phát triển nhận thức văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Cultural stories help young learners develop cultural awareness.",
+                    "example_vi": "Những câu chuyện văn hóa giúp người học trẻ phát triển nhận thức văn hóa."
+                  },
+                  {
+                    "en": "share real-life experiences",
+                    "vi": "chia sẻ trải nghiệm thực tế",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native teachers can share real-life experiences about daily life abroad.",
+                    "example_vi": "Giáo viên bản ngữ có thể chia sẻ trải nghiệm thực tế về đời sống nước ngoài."
+                  },
+                  {
+                    "en": "avoid cultural misunderstandings",
+                    "vi": "tránh những hiểu lầm về văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Learning local etiquette helps travellers avoid cultural misunderstandings.",
+                    "example_vi": "Học phép lịch sự địa phương giúp du khách tránh hiểu lầm văn hóa."
+                  },
+                  {
+                    "en": "improve intercultural communication",
+                    "vi": "cải thiện giao tiếp liên văn hóa",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Cultural lessons effectively improve intercultural communication.",
+                    "example_vi": "Các bài học văn hóa cải thiện hiệu quả giao tiếp liên văn hóa."
+                  },
+                  {
+                    "en": "increase students' interest in English",
+                    "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Lively cultural activities increase students' interest in English.",
+                    "example_vi": "Các hoạt động văn hóa sinh động tăng sự hứng thú của học sinh với tiếng Anh."
+                  }
+                ]
+              },
+              {
+                "id": "agree_r3",
+                "name": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                "icon": "🏫",
+                "badge": "Lý do 03",
+                "items": [
+                  {
+                    "en": "English-speaking environment",
+                    "vi": "môi trường sử dụng tiếng Anh",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native teachers create a natural English-speaking environment in class.",
+                    "example_vi": "Giáo viên bản ngữ tạo ra môi trường sử dụng tiếng Anh tự nhiên trong lớp."
+                  },
+                  {
+                    "en": "language environment",
+                    "vi": "môi trường ngôn ngữ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "A rich language environment accelerates speaking progress.",
+                    "example_vi": "Một môi trường ngôn ngữ phong phú giúp đẩy nhanh tiến bộ kỹ năng nói."
+                  },
+                  {
+                    "en": "classroom environment",
+                    "vi": "môi trường lớp học",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "An active classroom environment helps shy students speak up.",
+                    "example_vi": "Môi trường lớp học năng động giúp học sinh nhút nhát mạnh dạn phát biểu."
+                  },
+                  {
+                    "en": "classroom activities",
+                    "vi": "các hoạt động trên lớp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Native teachers use English throughout all classroom activities.",
+                    "example_vi": "Giáo viên bản ngữ sử dụng tiếng Anh trong suốt mọi hoạt động trên lớp."
+                  },
+                  {
+                    "en": "classroom discussions",
+                    "vi": "các buổi thảo luận trên lớp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Classroom discussions give students regular chances to express opinions.",
+                    "example_vi": "Các buổi thảo luận trên lớp mang lại cho học sinh cơ hội thường xuyên bày tỏ ý kiến."
+                  },
+                  {
+                    "en": "role-play activities",
+                    "vi": "các hoạt động đóng vai",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Role-play activities prepare students for real-world dialogues.",
+                    "example_vi": "Các hoạt động đóng vai chuẩn bị cho học sinh những cuộc đối thoại thực tế."
+                  },
+                  {
+                    "en": "real-life conversations",
+                    "vi": "các cuộc hội thoại thực tế",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students can practise real-life conversations directly with native speakers.",
+                    "example_vi": "Học sinh có thể luyện tập các cuộc hội thoại thực tế trực tiếp với người bản ngữ."
+                  },
+                  {
+                    "en": "communication opportunities",
+                    "vi": "cơ hội giao tiếp",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Speaking classes provide valuable communication opportunities every week.",
+                    "example_vi": "Lớp học nói mang lại nhiều cơ hội giao tiếp quý giá mỗi tuần."
+                  },
+                  {
+                    "en": "speaking practice",
+                    "vi": "luyện tập nói",
+                    "type": "n.phr",
+                    "level": "B1",
+                    "example_en": "Regular speaking practice helps learners overcome shyness.",
+                    "example_vi": "Luyện tập nói thường xuyên giúp người học vượt qua sự rụt rè."
+                  },
+                  {
+                    "en": "oral communication",
+                    "vi": "giao tiếp bằng lời nói",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Group projects strengthen students' oral communication skills.",
+                    "example_vi": "Dự án nhóm củng cố kỹ năng giao tiếp bằng lời nói của học sinh."
+                  },
+                  {
+                    "en": "classroom interaction",
+                    "vi": "sự tương tác trong lớp học",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "High classroom interaction keeps students engaged during lessons.",
+                    "example_vi": "Sự tương tác cao trong lớp giúp học sinh tập trung trong suốt buổi học."
+                  },
+                  {
+                    "en": "active participation",
+                    "vi": "sự tham gia tích cực",
+                    "type": "n.phr",
+                    "level": "B2",
+                    "example_en": "Games and pair work promote active participation from all learners.",
+                    "example_vi": "Trò chơi và làm việc theo cặp thúc đẩy sự tham gia tích cực của mọi học viên."
+                  },
+                  {
+                    "en": "first language",
+                    "vi": "ngôn ngữ thứ nhất / tiếng mẹ đẻ",
+                    "type": "n.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students speak more English when they avoid using their first language.",
+                    "example_vi": "Học sinh nói tiếng Anh nhiều hơn khi hạn chế dùng tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "rely on one's first language",
+                    "vi": "phụ thuộc vào tiếng mẹ đẻ",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Learners improve faster when they do not rely heavily on their first language.",
+                    "example_vi": "Người học tiến bộ nhanh hơn khi không phụ thuộc quá nhiều vào tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "communicate in English",
+                    "vi": "giao tiếp bằng tiếng Anh",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Students have regular opportunities to communicate in English in class.",
+                    "example_vi": "Học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh trên lớp."
+                  },
+                  {
+                    "en": "use English regularly",
+                    "vi": "sử dụng tiếng Anh thường xuyên",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "An immersive class encourages students to use English regularly.",
+                    "example_vi": "Lớp học hòa nhập khuyến khích học sinh sử dụng tiếng Anh thường xuyên."
+                  },
+                  {
+                    "en": "improve communication skills",
+                    "vi": "cải thiện kỹ năng giao tiếp",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Discussions and role-plays effectively improve communication skills.",
+                    "example_vi": "Thảo luận và đóng vai cải thiện hiệu quả kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "build speaking confidence",
+                    "vi": "xây dựng sự tự tin khi nói",
+                    "type": "v.phr",
+                    "level": "B1, B2",
+                    "example_en": "Friendly feedback helps learners build speaking confidence.",
+                    "example_vi": "Phản hồi thân thiện giúp người học xây dựng sự tự tin khi nói."
+                  },
+                  {
+                    "en": "encourage participation",
+                    "vi": "khuyến khích sự tham gia",
+                    "type": "v.phr",
+                    "level": "B2",
+                    "example_en": "Interactive tasks encourage participation from even quiet students.",
+                    "example_vi": "Các hoạt động tương tác khuyến khích sự tham gia của cả những học sinh trầm tính."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>native teachers can provide students with authentic pronunciation and natural language use</em>.</strong> First, students can learn the correct pronunciation of English words directly from native speakers. In addition, they can learn natural expressions for daily conversations instead of only formal textbook sentences. As a result, learners can significantly improve their listening and speaking skills.\n\n<strong>Another important reason is that <em>native teachers can provide students with a better understanding of English-speaking cultures</em>.</strong> In fact, students can learn about the customs and traditions of English-speaking countries through real stories in class. Moreover, they can understand how native speakers communicate politely in different situations. Therefore, students can become much more interested in learning English.\n\n<strong>A further reason supporting my viewpoint is that <em>native teachers can create an English-speaking environment in the classroom</em>.</strong> This is because students have more opportunities to speak English during lessons instead of using their first language. Furthermore, they can practise real-life conversations directly with native speakers every week. Consequently, they may become far more confident when communicating in English.\n\nIn conclusion, I strongly agree with the idea that <strong>English should be taught only by native English-speaking teachers</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and parents take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên</em>.</strong> Trước hết, học sinh có thể học cách phát âm chính xác các từ tiếng Anh trực tiếp từ người bản ngữ. Ngoài ra, họ có thể học những cách diễn đạt tự nhiên cho giao tiếp hằng ngày thay vì chỉ các câu trang trọng trong sách giáo khoa. Kết quả là người học có thể cải thiện đáng kể kỹ năng nghe và nói của mình.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh</em>.</strong> Trên thực tế, học sinh có thể tìm hiểu phong tục và truyền thống của các nước nói tiếng Anh qua những câu chuyện thật trên lớp. Hơn nữa, các em có thể hiểu cách người bản ngữ giao tiếp lịch sự trong những tình huống khác nhau. Vì vậy, học sinh có thể trở nên hứng thú hơn nhiều với việc học tiếng Anh.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học</em>.</strong> Điều này là bởi học sinh có nhiều cơ hội nói tiếng Anh hơn trong giờ học thay vì dùng tiếng mẹ đẻ. Bên cạnh đó, các em có thể luyện tập các cuộc hội thoại thực tế trực tiếp với người bản ngữ mỗi tuần. Do đó, học sinh có thể trở nên tự tin hơn rất nhiều khi giao tiếp bằng tiếng Anh.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường và phụ huynh cần cân nhắc kỹ lưỡng vấn đề này.",
+          "sample_b2": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has sparked considerable discussion in language education. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>native teachers can provide students with authentic pronunciation and natural language use</em>.</strong> Native teachers usually have a natural understanding of English pronunciation, word stress, and intonation. In addition, they can introduce common expressions, idiomatic expressions, and informal language for everyday communication. Through regular exposure to natural spoken English, students can develop much stronger listening comprehension. Consequently, frequent communication with native speakers helps learners sound more natural and speak confidently in real situations.\n\n<strong>Secondly, <em>native teachers can provide students with a better understanding of English-speaking cultures</em>.</strong> They can share their personal experiences and cultural backgrounds directly with students during lessons. Through these authentic insights, learners gain valuable knowledge of social customs, cultural values, and communication styles in English-speaking countries. This cultural awareness helps students understand cultural differences and avoid cultural misunderstandings in international communication. Furthermore, lively cultural lessons greatly increase students’ motivation to learn English.\n\n<strong>Finally, <em>native teachers can create an effective English-speaking environment in the classroom</em>.</strong> Native instructors use English naturally throughout all classroom activities, from warm-up games to group projects. Because of this language environment, students have regular opportunities to communicate in English instead of relying heavily on their first language. Interactive classroom discussions and role-play activities also help learners build speaking fluency and oral communication skills. As a result, an immersive English-speaking environment encourages students to use English more frequently in their daily lives.\n\nIn conclusion, I strongly agree with the idea that <strong>English should be taught exclusively by native English-speaking teachers</strong>. Their authentic pronunciation, deep cultural knowledge, and ability to create an immersive classroom clearly explain why I support this opinion. Therefore, educational institutions should prioritize native speakers to maximize students’ language progress.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã thu hút nhiều cuộc thảo luận sôi nổi trong giáo dục ngoại ngữ. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên</em>.</strong> Giáo viên bản ngữ thường có sự am hiểu tự nhiên về cách phát âm, trọng âm từ và ngữ điệu tiếng Anh. Ngoài ra, họ có thể giới thiệu các cách diễn đạt thông dụng, thành ngữ và ngôn ngữ thân mật dùng trong giao tiếp hằng ngày. Nhờ thường xuyên tiếp xúc với tiếng Anh nói tự nhiên, học sinh có thể phát triển khả năng nghe hiểu tốt hơn nhiều. Do đó, việc thường xuyên giao tiếp với người bản ngữ giúp người học nói nghe tự nhiên hơn và tự tin hơn trong các tình huống thực tế.\n\n<strong>Thứ hai, <em>giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh</em>.</strong> Họ có thể chia sẻ trực tiếp trải nghiệm cá nhân và nền tảng văn hóa của mình với học sinh trong giờ học. Qua những góc nhìn chân thực đó, người học tiếp thu kiến thức quý giá về phong tục xã hội, giá trị văn hóa và phong cách giao tiếp tại các nước nói tiếng Anh. Nhận thức văn hóa này giúp học sinh hiểu sự khác biệt văn hóa và tránh những hiểu lầm trong giao tiếp quốc tế. Hơn nữa, những bài học văn hóa sinh động làm tăng mạnh động lực học tiếng Anh của học sinh.\n\n<strong>Cuối cùng, <em>giáo viên bản ngữ có thể tạo ra một môi trường sử dụng tiếng Anh hiệu quả trong lớp học</em>.</strong> Giáo viên bản ngữ sử dụng tiếng Anh một cách tự nhiên xuyên suốt mọi hoạt động trên lớp, từ trò chơi khởi động đến dự án nhóm. Nhờ môi trường ngôn ngữ này, học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh thay vì phụ thuộc quá nhiều vào tiếng mẹ đẻ. Các buổi thảo luận trên lớp và hoạt động đóng vai cũng giúp người học nâng cao sự lưu loát và kỹ năng giao tiếp bằng lời nói. Kết quả là một môi trường tiếng Anh toàn diện khuyến khích học sinh sử dụng tiếng Anh thường xuyên hơn trong cuộc sống hằng ngày.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ</strong>. Cách phát âm chuẩn tự nhiên, kiến thức văn hóa sâu sắc và khả năng tạo môi trường lớp học tiếng Anh giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, các cơ sở giáo dục nên ưu tiên giáo viên bản ngữ để tối ưu hóa sự tiến bộ ngôn ngữ của học sinh.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Học tiếng Anh với giáo viên bản ngữ hay giáo viên Việt Nam hiệu quả hơn?",
+                "summary": "So sánh thế mạnh phát âm, phản xạ giao tiếp và văn hóa của giáo viên bản ngữ với ưu thế hiểu tâm lý, giải thích ngữ pháp rõ ràng và chi phí hợp lý của giáo viên Việt Nam.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Báo Giáo dục & Thời đại",
+                "title": "Nâng cao năng lực sư phạm và chuẩn hóa đội ngũ giáo viên tiếng Anh",
+                "summary": "Nhấn mạnh vai trò quyết định của phương pháp giảng dạy, chứng chỉ chuyên môn và công bằng tiếp cận tiếng Anh tại cả khu vực đô thị lẫn nông thôn.",
+                "url": "https://giaoducthoidai.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "British Council – TeachingEnglish",
+                "title": "Native and Non-Native English-Speaking Teachers in the Classroom",
+                "summary": "Discusses how both native and non-native teachers contribute complementary strengths, from authentic pronunciation and cultural insights to empathy and effective grammar strategies.",
+                "url": "https://www.teachingenglish.org.uk/"
+              },
+              {
+                "source": "Cambridge English",
+                "title": "What Makes an Effective English Language Teacher?",
+                "summary": "Highlights that professional qualifications, lesson design, classroom experience, and understanding learners' needs matter more than a teacher's native language background alone.",
+                "url": "https://www.cambridgeenglish.org/teaching-english/"
+              }
+            ]
+          }
         },
-        "context_vi": "Trong bối cảnh toàn cầu hóa, việc học tiếng Anh đã trở thành nhu cầu thiết yếu đối với học sinh và người đi làm ở nhiều quốc gia. Nhiều trung tâm ngoại ngữ và phụ huynh cho rằng giáo viên bản ngữ là lựa chọn tốt nhất để giảng dạy tiếng Anh vì họ sở hữu phát âm chuẩn xác và khả năng diễn đạt tự nhiên. Do đó, một số người cho rằng tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ. Tuy nhiên, quan điểm này đã gây ra nhiều tranh cãi về vai trò sư phạm của các giáo viên phi bản ngữ có trình độ chuyên môn cao.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm rằng tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ? Hãy đưa ra các lý do và ví dụ liên quan để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bố cục, Từ vựng và Ngữ pháp."
+        "context_vi": "Tiếng Anh là một trong những ngôn ngữ được giảng dạy và học tập rộng rãi nhất trên thế giới. Ở nhiều quốc gia, tiếng Anh được giảng dạy bởi cả giáo viên bản ngữ và giáo viên không bản ngữ, mỗi nhóm đều mang lại những thế mạnh riêng cho lớp học. Tuy nhiên, một số người tin rằng tiếng Anh chỉ nên được dạy bởi giáo viên bản ngữ vì họ có năng lực ngôn ngữ tự nhiên và cách phát âm chuẩn.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: TIẾP CẬN PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                    "point_vi": "Giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên.",
+                    "point_en": "Native teachers can provide students with authentic pronunciation and natural language use.",
+                    "point_collocations": [
+                      {
+                        "en": "native English-speaking teachers",
+                        "vi": "giáo viên nói tiếng Anh bản ngữ"
+                      },
+                      {
+                        "en": "authentic pronunciation",
+                        "vi": "cách phát âm tự nhiên, xác thực"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh. Họ có thể học những cách diễn đạt tự nhiên được sử dụng trong giao tiếp hằng ngày. Họ có thể cải thiện kỹ năng nghe và nói.",
+                    "evidence_en": "Students can learn the correct pronunciation of English words. They can learn natural expressions used in daily conversations. They can improve their listening and speaking skills.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "correct pronunciation",
+                          "vi": "cách phát âm chính xác"
+                        },
+                        {
+                          "en": "pronounce English words correctly",
+                          "vi": "phát âm các từ tiếng Anh chính xác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "use natural English expressions",
+                          "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
+                        },
+                        {
+                          "en": "daily conversations",
+                          "vi": "các cuộc hội thoại hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "listening comprehension",
+                          "vi": "khả năng nghe hiểu"
+                        },
+                        {
+                          "en": "speaking fluency",
+                          "vi": "sự lưu loát khi nói"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "native English-speaking teachers",
+                        "vi": "giáo viên nói tiếng Anh bản ngữ"
+                      },
+                      {
+                        "en": "authentic pronunciation",
+                        "vi": "cách phát âm tự nhiên, xác thực"
+                      },
+                      {
+                        "en": "correct pronunciation",
+                        "vi": "cách phát âm chính xác"
+                      },
+                      {
+                        "en": "pronounce English words correctly",
+                        "vi": "phát âm các từ tiếng Anh chính xác"
+                      },
+                      {
+                        "en": "use natural English expressions",
+                        "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
+                      },
+                      {
+                        "en": "daily conversations",
+                        "vi": "các cuộc hội thoại hằng ngày"
+                      },
+                      {
+                        "en": "listening comprehension",
+                        "vi": "khả năng nghe hiểu"
+                      },
+                      {
+                        "en": "speaking fluency",
+                        "vi": "sự lưu loát khi nói"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                    "point_vi": "Giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh.",
+                    "point_en": "Native teachers can provide students with a better understanding of English-speaking cultures.",
+                    "point_collocations": [
+                      {
+                        "en": "learn about English-speaking cultures",
+                        "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh có thể tìm hiểu phong tục và truyền thống của các quốc gia nói tiếng Anh. Họ có thể hiểu cách người bản ngữ giao tiếp trong những tình huống khác nhau. Họ có thể trở nên hứng thú hơn với việc học tiếng Anh.",
+                    "evidence_en": "Students can learn about the customs and traditions of English-speaking countries. They can understand how native speakers communicate in different situations. They can become more interested in learning English.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "customs and traditions",
+                          "vi": "phong tục và truyền thống"
+                        },
+                        {
+                          "en": "English-speaking countries",
+                          "vi": "các quốc gia nói tiếng Anh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "native speakers",
+                          "vi": "người bản ngữ"
+                        },
+                        {
+                          "en": "communication styles",
+                          "vi": "phong cách giao tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase students' interest in English",
+                          "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "learn about English-speaking cultures",
+                        "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                      },
+                      {
+                        "en": "customs and traditions",
+                        "vi": "phong tục và truyền thống"
+                      },
+                      {
+                        "en": "English-speaking countries",
+                        "vi": "các quốc gia nói tiếng Anh"
+                      },
+                      {
+                        "en": "native speakers",
+                        "vi": "người bản ngữ"
+                      },
+                      {
+                        "en": "communication styles",
+                        "vi": "phong cách giao tiếp"
+                      },
+                      {
+                        "en": "increase students' interest in English",
+                        "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                    "point_vi": "Giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học.",
+                    "point_en": "Native teachers can create an English-speaking environment in the classroom.",
+                    "point_collocations": [
+                      {
+                        "en": "English-speaking environment",
+                        "vi": "môi trường sử dụng tiếng Anh"
+                      },
+                      {
+                        "en": "classroom environment",
+                        "vi": "môi trường lớp học"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh có nhiều cơ hội nói tiếng Anh hơn trong giờ học. Họ có thể luyện tập các cuộc hội thoại thực tế với người bản ngữ. Họ có thể trở nên tự tin hơn khi giao tiếp bằng tiếng Anh.",
+                    "evidence_en": "Students have more opportunities to speak English during lessons. They can practise real conversations with native speakers. They may become more confident when communicating in English.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "communication opportunities",
+                          "vi": "cơ hội giao tiếp"
+                        },
+                        {
+                          "en": "speaking practice",
+                          "vi": "luyện tập nói"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "real-life conversations",
+                          "vi": "các cuộc hội thoại thực tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "build speaking confidence",
+                          "vi": "xây dựng sự tự tin khi nói"
+                        },
+                        {
+                          "en": "communicate in English",
+                          "vi": "giao tiếp bằng tiếng Anh"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "English-speaking environment",
+                        "vi": "môi trường sử dụng tiếng Anh"
+                      },
+                      {
+                        "en": "classroom environment",
+                        "vi": "môi trường lớp học"
+                      },
+                      {
+                        "en": "communication opportunities",
+                        "vi": "cơ hội giao tiếp"
+                      },
+                      {
+                        "en": "speaking practice",
+                        "vi": "luyện tập nói"
+                      },
+                      {
+                        "en": "real-life conversations",
+                        "vi": "các cuộc hội thoại thực tế"
+                      },
+                      {
+                        "en": "build speaking confidence",
+                        "vi": "xây dựng sự tự tin khi nói"
+                      },
+                      {
+                        "en": "communicate in English",
+                        "vi": "giao tiếp bằng tiếng Anh"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: TIẾP CẬN PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                    "point_vi": "Giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên.",
+                    "point_en": "Native teachers can provide students with authentic pronunciation and natural language use.",
+                    "point_collocations": [
+                      {
+                        "en": "authentic pronunciation",
+                        "vi": "cách phát âm tự nhiên, xác thực"
+                      },
+                      {
+                        "en": "natural spoken English",
+                        "vi": "tiếng Anh nói tự nhiên"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên bản ngữ thường có sự am hiểu tự nhiên về cách phát âm, trọng âm và ngữ điệu tiếng Anh. Họ có thể giới thiệu các cách diễn đạt thông dụng, thành ngữ và ngôn ngữ thân mật trong giao tiếp hằng ngày. Học sinh có thể phát triển kỹ năng nghe tốt hơn thông qua việc thường xuyên tiếp xúc với tiếng Anh nói tự nhiên. Việc thường xuyên giao tiếp với người bản ngữ có thể giúp học sinh nói tự nhiên và tự tin hơn.",
+                    "evidence_en": "Native teachers usually have a natural understanding of English pronunciation, stress, and intonation. They can introduce common expressions, idioms, and informal language used in everyday communication. Students can develop better listening skills through regular exposure to natural spoken English. Frequent communication with native speakers can help students speak more naturally and confidently.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "word stress",
+                          "vi": "trọng âm từ"
+                        },
+                        {
+                          "en": "intonation",
+                          "vi": "ngữ điệu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "common expressions",
+                          "vi": "cách diễn đạt thông dụng"
+                        },
+                        {
+                          "en": "idiomatic expressions",
+                          "vi": "cách diễn đạt mang tính thành ngữ"
+                        },
+                        {
+                          "en": "informal language",
+                          "vi": "ngôn ngữ thân mật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "language exposure",
+                          "vi": "sự tiếp xúc với ngôn ngữ"
+                        },
+                        {
+                          "en": "expose students to authentic spoken English",
+                          "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sound more natural",
+                          "vi": "nghe tự nhiên hơn"
+                        },
+                        {
+                          "en": "speak confidently",
+                          "vi": "nói một cách tự tin"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "authentic pronunciation",
+                        "vi": "cách phát âm tự nhiên, xác thực"
+                      },
+                      {
+                        "en": "natural spoken English",
+                        "vi": "tiếng Anh nói tự nhiên"
+                      },
+                      {
+                        "en": "word stress",
+                        "vi": "trọng âm từ"
+                      },
+                      {
+                        "en": "intonation",
+                        "vi": "ngữ điệu"
+                      },
+                      {
+                        "en": "common expressions",
+                        "vi": "cách diễn đạt thông dụng"
+                      },
+                      {
+                        "en": "idiomatic expressions",
+                        "vi": "cách diễn đạt mang tính thành ngữ"
+                      },
+                      {
+                        "en": "informal language",
+                        "vi": "ngôn ngữ thân mật"
+                      },
+                      {
+                        "en": "language exposure",
+                        "vi": "sự tiếp xúc với ngôn ngữ"
+                      },
+                      {
+                        "en": "expose students to authentic spoken English",
+                        "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+                      },
+                      {
+                        "en": "sound more natural",
+                        "vi": "nghe tự nhiên hơn"
+                      },
+                      {
+                        "en": "speak confidently",
+                        "vi": "nói một cách tự tin"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                    "point_vi": "Giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh.",
+                    "point_en": "Native teachers can provide students with a better understanding of English-speaking cultures.",
+                    "point_collocations": [
+                      {
+                        "en": "learn about English-speaking cultures",
+                        "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên bản ngữ có thể chia sẻ trải nghiệm cá nhân và nền tảng văn hóa của họ với học sinh. Học sinh có thể tìm hiểu phong tục xã hội, giá trị văn hóa và phong cách giao tiếp tại các quốc gia nói tiếng Anh. Họ có thể hiểu sự khác biệt văn hóa và tránh hiểu lầm trong giao tiếp quốc tế. Những bài học văn hóa thú vị có thể tăng động lực học tiếng Anh của học sinh.",
+                    "evidence_en": "Native teachers can share their personal experiences and cultural backgrounds with students. Students can learn about social customs, cultural values, and communication styles in English-speaking countries. They can understand cultural differences and avoid misunderstandings in international communication. Interesting cultural lessons can increase students' motivation to learn English.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "personal experiences",
+                          "vi": "trải nghiệm cá nhân"
+                        },
+                        {
+                          "en": "cultural background",
+                          "vi": "nền tảng văn hóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "social customs",
+                          "vi": "phong tục xã hội"
+                        },
+                        {
+                          "en": "cultural values",
+                          "vi": "các giá trị văn hóa"
+                        },
+                        {
+                          "en": "communication styles",
+                          "vi": "phong cách giao tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "understand cultural differences",
+                          "vi": "hiểu sự khác biệt văn hóa"
+                        },
+                        {
+                          "en": "avoid cultural misunderstandings",
+                          "vi": "tránh những hiểu lầm về văn hóa"
+                        },
+                        {
+                          "en": "international communication",
+                          "vi": "giao tiếp quốc tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "increase learning motivation",
+                          "vi": "tăng động lực học tập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "learn about English-speaking cultures",
+                        "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                      },
+                      {
+                        "en": "personal experiences",
+                        "vi": "trải nghiệm cá nhân"
+                      },
+                      {
+                        "en": "cultural background",
+                        "vi": "nền tảng văn hóa"
+                      },
+                      {
+                        "en": "social customs",
+                        "vi": "phong tục xã hội"
+                      },
+                      {
+                        "en": "cultural values",
+                        "vi": "các giá trị văn hóa"
+                      },
+                      {
+                        "en": "communication styles",
+                        "vi": "phong cách giao tiếp"
+                      },
+                      {
+                        "en": "understand cultural differences",
+                        "vi": "hiểu sự khác biệt văn hóa"
+                      },
+                      {
+                        "en": "avoid cultural misunderstandings",
+                        "vi": "tránh những hiểu lầm về văn hóa"
+                      },
+                      {
+                        "en": "international communication",
+                        "vi": "giao tiếp quốc tế"
+                      },
+                      {
+                        "en": "increase learning motivation",
+                        "vi": "tăng động lực học tập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                    "point_vi": "Giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học.",
+                    "point_en": "Native teachers can create an English-speaking environment in the classroom.",
+                    "point_collocations": [
+                      {
+                        "en": "English-speaking environment",
+                        "vi": "môi trường sử dụng tiếng Anh"
+                      },
+                      {
+                        "en": "language environment",
+                        "vi": "môi trường ngôn ngữ"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên bản ngữ có thể sử dụng tiếng Anh tự nhiên trong suốt các hoạt động trên lớp. Học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh thay vì phụ thuộc quá nhiều vào tiếng mẹ đẻ. Các buổi thảo luận và hoạt động đóng vai có thể giúp học sinh cải thiện kỹ năng giao tiếp. Môi trường sử dụng tiếng Anh có thể khuyến khích học sinh sử dụng tiếng Anh thường xuyên hơn trong cuộc sống hằng ngày.",
+                    "evidence_en": "Native teachers can use English naturally throughout classroom activities. Students have regular opportunities to communicate in English instead of relying heavily on their first language. Classroom discussions and role-play activities can help students improve their communication skills. An English-speaking environment can encourage students to use English more frequently in their daily lives.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "classroom activities",
+                          "vi": "các hoạt động trên lớp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "communicate in English",
+                          "vi": "giao tiếp bằng tiếng Anh"
+                        },
+                        {
+                          "en": "rely on one's first language",
+                          "vi": "phụ thuộc vào tiếng mẹ đẻ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom discussions",
+                          "vi": "các buổi thảo luận trên lớp"
+                        },
+                        {
+                          "en": "role-play activities",
+                          "vi": "các hoạt động đóng vai"
+                        },
+                        {
+                          "en": "improve communication skills",
+                          "vi": "cải thiện kỹ năng giao tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "use English regularly",
+                          "vi": "sử dụng tiếng Anh thường xuyên"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "English-speaking environment",
+                        "vi": "môi trường sử dụng tiếng Anh"
+                      },
+                      {
+                        "en": "language environment",
+                        "vi": "môi trường ngôn ngữ"
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "các hoạt động trên lớp"
+                      },
+                      {
+                        "en": "communicate in English",
+                        "vi": "giao tiếp bằng tiếng Anh"
+                      },
+                      {
+                        "en": "rely on one's first language",
+                        "vi": "phụ thuộc vào tiếng mẹ đẻ"
+                      },
+                      {
+                        "en": "classroom discussions",
+                        "vi": "các buổi thảo luận trên lớp"
+                      },
+                      {
+                        "en": "role-play activities",
+                        "vi": "các hoạt động đóng vai"
+                      },
+                      {
+                        "en": "improve communication skills",
+                        "vi": "cải thiện kỹ năng giao tiếp"
+                      },
+                      {
+                        "en": "use English regularly",
+                        "vi": "sử dụng tiếng Anh thường xuyên"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "native English-speaking teachers",
+                  "vi": "giáo viên nói tiếng Anh bản ngữ"
+                },
+                {
+                  "en": "native speakers",
+                  "vi": "người bản ngữ"
+                },
+                {
+                  "en": "authentic pronunciation",
+                  "vi": "cách phát âm tự nhiên, xác thực"
+                },
+                {
+                  "en": "natural pronunciation",
+                  "vi": "cách phát âm tự nhiên"
+                },
+                {
+                  "en": "correct pronunciation",
+                  "vi": "cách phát âm chính xác"
+                },
+                {
+                  "en": "English sounds",
+                  "vi": "các âm trong tiếng Anh"
+                },
+                {
+                  "en": "word stress",
+                  "vi": "trọng âm từ"
+                },
+                {
+                  "en": "sentence stress",
+                  "vi": "trọng âm câu"
+                },
+                {
+                  "en": "intonation",
+                  "vi": "ngữ điệu"
+                },
+                {
+                  "en": "spoken English",
+                  "vi": "tiếng Anh nói"
+                },
+                {
+                  "en": "natural spoken English",
+                  "vi": "tiếng Anh nói tự nhiên"
+                },
+                {
+                  "en": "everyday communication",
+                  "vi": "giao tiếp hằng ngày"
+                },
+                {
+                  "en": "daily conversations",
+                  "vi": "các cuộc hội thoại hằng ngày"
+                },
+                {
+                  "en": "common expressions",
+                  "vi": "cách diễn đạt thông dụng"
+                },
+                {
+                  "en": "informal language",
+                  "vi": "ngôn ngữ thân mật"
+                },
+                {
+                  "en": "idiomatic expressions",
+                  "vi": "cách diễn đạt mang tính thành ngữ"
+                },
+                {
+                  "en": "listening comprehension",
+                  "vi": "khả năng nghe hiểu"
+                },
+                {
+                  "en": "speaking fluency",
+                  "vi": "sự lưu loát khi nói"
+                },
+                {
+                  "en": "language exposure",
+                  "vi": "sự tiếp xúc với ngôn ngữ"
+                },
+                {
+                  "en": "sound more natural",
+                  "vi": "nghe tự nhiên hơn"
+                },
+                {
+                  "en": "speak confidently",
+                  "vi": "nói một cách tự tin"
+                },
+                {
+                  "en": "pronounce English words correctly",
+                  "vi": "phát âm các từ tiếng Anh chính xác"
+                },
+                {
+                  "en": "use natural English expressions",
+                  "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên"
+                },
+                {
+                  "en": "develop accurate pronunciation",
+                  "vi": "phát triển khả năng phát âm chính xác"
+                },
+                {
+                  "en": "improve listening comprehension",
+                  "vi": "cải thiện khả năng nghe hiểu"
+                },
+                {
+                  "en": "communicate fluently in English",
+                  "vi": "giao tiếp lưu loát bằng tiếng Anh"
+                },
+                {
+                  "en": "become familiar with natural speech",
+                  "vi": "làm quen với cách nói tự nhiên"
+                },
+                {
+                  "en": "expose students to authentic spoken English",
+                  "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên"
+                },
+                {
+                  "en": "English-speaking countries",
+                  "vi": "các quốc gia nói tiếng Anh"
+                },
+                {
+                  "en": "cultural background",
+                  "vi": "nền tảng văn hóa"
+                },
+                {
+                  "en": "cultural knowledge",
+                  "vi": "kiến thức văn hóa"
+                },
+                {
+                  "en": "cultural differences",
+                  "vi": "sự khác biệt văn hóa"
+                },
+                {
+                  "en": "cultural values",
+                  "vi": "các giá trị văn hóa"
+                },
+                {
+                  "en": "customs and traditions",
+                  "vi": "phong tục và truyền thống"
+                },
+                {
+                  "en": "social customs",
+                  "vi": "phong tục xã hội"
+                },
+                {
+                  "en": "communication styles",
+                  "vi": "phong cách giao tiếp"
+                },
+                {
+                  "en": "social behaviour",
+                  "vi": "hành vi xã hội"
+                },
+                {
+                  "en": "cultural awareness",
+                  "vi": "nhận thức văn hóa"
+                },
+                {
+                  "en": "intercultural communication",
+                  "vi": "giao tiếp liên văn hóa"
+                },
+                {
+                  "en": "international communication",
+                  "vi": "giao tiếp quốc tế"
+                },
+                {
+                  "en": "cultural misunderstandings",
+                  "vi": "những hiểu lầm về văn hóa"
+                },
+                {
+                  "en": "personal experiences",
+                  "vi": "trải nghiệm cá nhân"
+                },
+                {
+                  "en": "real-life experiences",
+                  "vi": "trải nghiệm thực tế"
+                },
+                {
+                  "en": "share cultural knowledge",
+                  "vi": "chia sẻ kiến thức văn hóa"
+                },
+                {
+                  "en": "understand different cultures",
+                  "vi": "hiểu các nền văn hóa khác nhau"
+                },
+                {
+                  "en": "respect cultural differences",
+                  "vi": "tôn trọng sự khác biệt văn hóa"
+                },
+                {
+                  "en": "increase learning motivation",
+                  "vi": "tăng động lực học tập"
+                },
+                {
+                  "en": "develop global awareness",
+                  "vi": "phát triển nhận thức toàn cầu"
+                },
+                {
+                  "en": "learn about English-speaking cultures",
+                  "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh"
+                },
+                {
+                  "en": "understand cultural differences",
+                  "vi": "hiểu sự khác biệt văn hóa"
+                },
+                {
+                  "en": "develop cultural awareness",
+                  "vi": "phát triển nhận thức văn hóa"
+                },
+                {
+                  "en": "share real-life experiences",
+                  "vi": "chia sẻ trải nghiệm thực tế"
+                },
+                {
+                  "en": "avoid cultural misunderstandings",
+                  "vi": "tránh những hiểu lầm về văn hóa"
+                },
+                {
+                  "en": "improve intercultural communication",
+                  "vi": "cải thiện giao tiếp liên văn hóa"
+                },
+                {
+                  "en": "increase students' interest in English",
+                  "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh"
+                },
+                {
+                  "en": "English-speaking environment",
+                  "vi": "môi trường sử dụng tiếng Anh"
+                },
+                {
+                  "en": "language environment",
+                  "vi": "môi trường ngôn ngữ"
+                },
+                {
+                  "en": "classroom environment",
+                  "vi": "môi trường lớp học"
+                },
+                {
+                  "en": "classroom activities",
+                  "vi": "các hoạt động trên lớp"
+                },
+                {
+                  "en": "classroom discussions",
+                  "vi": "các buổi thảo luận trên lớp"
+                },
+                {
+                  "en": "role-play activities",
+                  "vi": "các hoạt động đóng vai"
+                },
+                {
+                  "en": "real-life conversations",
+                  "vi": "các cuộc hội thoại thực tế"
+                },
+                {
+                  "en": "communication opportunities",
+                  "vi": "cơ hội giao tiếp"
+                },
+                {
+                  "en": "speaking practice",
+                  "vi": "luyện tập nói"
+                },
+                {
+                  "en": "oral communication",
+                  "vi": "giao tiếp bằng lời nói"
+                },
+                {
+                  "en": "classroom interaction",
+                  "vi": "sự tương tác trong lớp học"
+                },
+                {
+                  "en": "active participation",
+                  "vi": "sự tham gia tích cực"
+                },
+                {
+                  "en": "first language",
+                  "vi": "ngôn ngữ thứ nhất / tiếng mẹ đẻ"
+                },
+                {
+                  "en": "rely on one's first language",
+                  "vi": "phụ thuộc vào tiếng mẹ đẻ"
+                },
+                {
+                  "en": "communicate in English",
+                  "vi": "giao tiếp bằng tiếng Anh"
+                },
+                {
+                  "en": "use English regularly",
+                  "vi": "sử dụng tiếng Anh thường xuyên"
+                },
+                {
+                  "en": "improve communication skills",
+                  "vi": "cải thiện kỹ năng giao tiếp"
+                },
+                {
+                  "en": "build speaking confidence",
+                  "vi": "xây dựng sự tự tin khi nói"
+                },
+                {
+                  "en": "encourage participation",
+                  "vi": "khuyến khích sự tham gia"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Agree: English Should Be Taught Only by Native Teachers",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Đồng ý (Phát âm chuẩn & ngôn ngữ tự nhiên – Hiểu biết văn hóa – Môi trường giao tiếp tiếng Anh trong lớp học).",
+                "single_words": [
+                  {
+                    "word": "authentic",
+                    "ipa": "/ɔːˈθen.tɪk/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "xác thực, chuẩn tự nhiên",
+                    "example_en": "Native teachers expose students to authentic pronunciation every lesson.",
+                    "example_vi": "Giáo viên bản ngữ giúp học sinh tiếp xúc với cách phát âm chuẩn tự nhiên trong mỗi tiết học.",
+                    "family": "authentic pronunciation (n.phr)"
+                  },
+                  {
+                    "word": "pronunciation",
+                    "ipa": "/prəˌnʌn.siˈeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "cách phát âm",
+                    "example_en": "Students can learn the correct pronunciation of English words.",
+                    "example_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh.",
+                    "family": "pronounce (v), natural pronunciation (n.phr)"
+                  },
+                  {
+                    "word": "intonation",
+                    "ipa": "/ˌɪn.təˈneɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "ngữ điệu",
+                    "example_en": "Native teachers naturally demonstrate English stress and intonation.",
+                    "example_vi": "Giáo viên bản ngữ thể hiện một cách tự nhiên trọng âm và ngữ điệu tiếng Anh.",
+                    "family": "word stress (n.phr), sentence stress (n.phr)"
+                  },
+                  {
+                    "word": "idiomatic",
+                    "ipa": "/ˌɪd.i.əˈmæt.ɪk/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "mang tính thành ngữ",
+                    "example_en": "Learners can pick up common idiomatic expressions in class.",
+                    "example_vi": "Người học có thể tiếp thu các cách diễn đạt thành ngữ phổ biến ngay trong lớp.",
+                    "family": "idiom (n), idiomatic expressions (n.phr)"
+                  },
+                  {
+                    "word": "fluency",
+                    "ipa": "/ˈfluː.ən.si/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự lưu loát",
+                    "example_en": "Regular speaking practice improves students' speaking fluency.",
+                    "example_vi": "Luyện nói thường xuyên giúp cải thiện sự lưu loát khi nói của học sinh.",
+                    "family": "fluent (adj), communicate fluently (v.phr)"
+                  },
+                  {
+                    "word": "exposure",
+                    "ipa": "/ɪkˈspəʊ.ʒər/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tiếp xúc",
+                    "example_en": "Daily language exposure helps students develop better listening skills.",
+                    "example_vi": "Tiếp xúc ngôn ngữ hằng ngày giúp học sinh phát triển kỹ năng nghe tốt hơn.",
+                    "family": "expose (v), language exposure (n.phr)"
+                  },
+                  {
+                    "word": "comprehension",
+                    "ipa": "/ˌkɒm.prɪˈhen.ʃən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "khả năng hiểu",
+                    "example_en": "Listening to native speakers improves listening comprehension.",
+                    "example_vi": "Nghe người bản ngữ nói giúp cải thiện khả năng nghe hiểu.",
+                    "family": "comprehend (v), listening comprehension (n.phr)"
+                  },
+                  {
+                    "word": "custom",
+                    "ipa": "/ˈkʌs.təm/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "phong tục",
+                    "example_en": "Students can learn about social customs in English-speaking countries.",
+                    "example_vi": "Học sinh có thể tìm hiểu về phong tục xã hội ở các nước nói tiếng Anh.",
+                    "family": "customs and traditions (n.phr), social customs (n.phr)"
+                  },
+                  {
+                    "word": "intercultural",
+                    "ipa": "/ˌɪn.təˈkʌl.tʃər.əl/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "liên văn hóa",
+                    "example_en": "Cultural lessons help learners improve intercultural communication.",
+                    "example_vi": "Các bài học văn hóa giúp người học cải thiện giao tiếp liên văn hóa.",
+                    "family": "intercultural communication (n.phr)"
+                  },
+                  {
+                    "word": "misunderstanding",
+                    "ipa": "/ˌmɪs.ʌn.dəˈstæn.dɪŋ/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự hiểu lầm",
+                    "example_en": "Cultural awareness helps speakers avoid cultural misunderstandings.",
+                    "example_vi": "Nhận thức văn hóa giúp người nói tránh những hiểu lầm về văn hóa.",
+                    "family": "misunderstand (v), cultural misunderstandings (n.phr)"
+                  },
+                  {
+                    "word": "background",
+                    "ipa": "/ˈbæk.ɡraʊnd/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "nền tảng, xuất thân",
+                    "example_en": "Native teachers can share their cultural backgrounds with learners.",
+                    "example_vi": "Giáo viên bản ngữ có thể chia sẻ nền tảng văn hóa của mình với học sinh.",
+                    "family": "cultural background (n.phr)"
+                  },
+                  {
+                    "word": "motivation",
+                    "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "động lực",
+                    "example_en": "Interesting cultural stories increase learning motivation in class.",
+                    "example_vi": "Những câu chuyện văn hóa thú vị giúp tăng động lực học tập trong lớp.",
+                    "family": "motivate (v), increase learning motivation (v.phr)"
+                  },
+                  {
+                    "word": "interaction",
+                    "ipa": "/ˌɪn.təˈræk.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự tương tác",
+                    "example_en": "Active classroom interaction helps students practise English naturally.",
+                    "example_vi": "Sự tương tác tích cực trong lớp học giúp học sinh luyện tiếng Anh tự nhiên.",
+                    "family": "interact (v), classroom interaction (n.phr)"
+                  },
+                  {
+                    "word": "participation",
+                    "ipa": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "sự tham gia",
+                    "example_en": "Fun discussions encourage active participation from every learner.",
+                    "example_vi": "Các buổi thảo luận thú vị khuyến khích sự tham gia tích cực của mọi học sinh.",
+                    "family": "participate (v), active participation (n.phr)"
+                  },
+                  {
+                    "word": "oral",
+                    "ipa": "/ˈɔː.rəl/",
+                    "pos": "adjective",
+                    "level": "B2",
+                    "vi": "bằng lời nói",
+                    "example_en": "Role-play exercises strengthen students' oral communication skills.",
+                    "example_vi": "Bài tập đóng vai giúp củng cố kỹ năng giao tiếp bằng lời nói của học sinh.",
+                    "family": "oral communication (n.phr)"
+                  },
+                  {
+                    "word": "confident",
+                    "ipa": "/ˈkɒn.fɪ.dənt/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "tự tin",
+                    "example_en": "Practising with native speakers helps learners feel more confident.",
+                    "example_vi": "Luyện tập với người bản ngữ giúp người học cảm thấy tự tin hơn.",
+                    "family": "confidence (n), speak confidently (v.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_r1",
+                    "name": "LÝ DO ĐỒNG Ý 01: PHÁT ÂM CHUẨN VÀ NGÔN NGỮ TỰ NHIÊN",
+                    "icon": "🗣️",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "native English-speaking teachers",
+                        "vi": "giáo viên nói tiếng Anh bản ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native English-speaking teachers provide authentic spoken models.",
+                        "example_vi": "Giáo viên nói tiếng Anh bản ngữ mang đến mẫu ngôn ngữ nói chuẩn tự nhiên."
+                      },
+                      {
+                        "en": "native speakers",
+                        "vi": "người bản ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Frequent communication with native speakers boosts confidence.",
+                        "example_vi": "Giao tiếp thường xuyên với người bản ngữ giúp tăng sự tự tin."
+                      },
+                      {
+                        "en": "authentic pronunciation",
+                        "vi": "cách phát âm tự nhiên, xác thực",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Native teachers offer students authentic pronunciation from the start.",
+                        "example_vi": "Giáo viên bản ngữ mang lại cho học sinh cách phát âm tự nhiên ngay từ đầu."
+                      },
+                      {
+                        "en": "natural pronunciation",
+                        "vi": "cách phát âm tự nhiên",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Listening daily helps learners acquire natural pronunciation.",
+                        "example_vi": "Nghe hằng ngày giúp người học tiếp thu cách phát âm tự nhiên."
+                      },
+                      {
+                        "en": "correct pronunciation",
+                        "vi": "cách phát âm chính xác",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Students can learn the correct pronunciation of English words.",
+                        "example_vi": "Học sinh có thể học cách phát âm chính xác các từ tiếng Anh."
+                      },
+                      {
+                        "en": "English sounds",
+                        "vi": "các âm trong tiếng Anh",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Beginners need clear guidance to produce difficult English sounds.",
+                        "example_vi": "Người mới học cần hướng dẫn rõ ràng để phát âm những âm tiếng Anh khó."
+                      },
+                      {
+                        "en": "word stress",
+                        "vi": "trọng âm từ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Correct word stress makes spoken English much easier to understand.",
+                        "example_vi": "Trọng âm từ chính xác giúp tiếng Anh nói dễ hiểu hơn nhiều."
+                      },
+                      {
+                        "en": "sentence stress",
+                        "vi": "trọng âm câu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Native teachers help learners notice natural sentence stress.",
+                        "example_vi": "Giáo viên bản ngữ giúp người học nhận ra trọng âm câu tự nhiên."
+                      },
+                      {
+                        "en": "intonation",
+                        "vi": "ngữ điệu",
+                        "type": "n",
+                        "level": "B2",
+                        "example_en": "Good intonation helps speakers express emotions accurately.",
+                        "example_vi": "Ngữ điệu tốt giúp người nói thể hiện cảm xúc một cách chính xác."
+                      },
+                      {
+                        "en": "spoken English",
+                        "vi": "tiếng Anh nói",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students improve quickly through daily practice with spoken English.",
+                        "example_vi": "Học sinh tiến bộ nhanh nhờ luyện tập hằng ngày với tiếng Anh nói."
+                      },
+                      {
+                        "en": "natural spoken English",
+                        "vi": "tiếng Anh nói tự nhiên",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Regular exposure to natural spoken English sharpens listening skills.",
+                        "example_vi": "Thường xuyên tiếp xúc với tiếng Anh nói tự nhiên giúp rèn sắc kỹ năng nghe."
+                      },
+                      {
+                        "en": "everyday communication",
+                        "vi": "giao tiếp hằng ngày",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers share phrases used widely in everyday communication.",
+                        "example_vi": "Giáo viên bản ngữ chia sẻ những cụm từ dùng phổ biến trong giao tiếp hằng ngày."
+                      },
+                      {
+                        "en": "daily conversations",
+                        "vi": "các cuộc hội thoại hằng ngày",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Learners can pick up useful expressions for daily conversations.",
+                        "example_vi": "Người học có thể tiếp thu các cách diễn đạt hữu ích cho hội thoại hằng ngày."
+                      },
+                      {
+                        "en": "common expressions",
+                        "vi": "cách diễn đạt thông dụng",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Knowing common expressions helps students sound polite and natural.",
+                        "example_vi": "Biết các cách diễn đạt thông dụng giúp học sinh nói lịch sự và tự nhiên."
+                      },
+                      {
+                        "en": "informal language",
+                        "vi": "ngôn ngữ thân mật",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Textbooks rarely teach informal language used among friends.",
+                        "example_vi": "Sách giáo khoa hiếm khi dạy ngôn ngữ thân mật dùng giữa bạn bè."
+                      },
+                      {
+                        "en": "idiomatic expressions",
+                        "vi": "cách diễn đạt mang tính thành ngữ",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Native speakers can explain idiomatic expressions clearly in context.",
+                        "example_vi": "Người bản ngữ có thể giải thích rõ các cách diễn đạt thành ngữ theo ngữ cảnh."
+                      },
+                      {
+                        "en": "listening comprehension",
+                        "vi": "khả năng nghe hiểu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Regular listening to natural speech improves listening comprehension.",
+                        "example_vi": "Nghe giọng nói tự nhiên đều đặn giúp cải thiện khả năng nghe hiểu."
+                      },
+                      {
+                        "en": "speaking fluency",
+                        "vi": "sự lưu loát khi nói",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Weekly conversations with native teachers build speaking fluency.",
+                        "example_vi": "Các buổi trò chuyện hằng tuần với giáo viên bản ngữ xây dựng sự lưu loát khi nói."
+                      },
+                      {
+                        "en": "language exposure",
+                        "vi": "sự tiếp xúc với ngôn ngữ",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Early language exposure helps children acquire accents easily.",
+                        "example_vi": "Tiếp xúc ngôn ngữ sớm giúp trẻ tiếp thu ngữ âm dễ dàng."
+                      },
+                      {
+                        "en": "sound more natural",
+                        "vi": "nghe tự nhiên hơn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Using everyday idioms helps learners sound more natural.",
+                        "example_vi": "Sử dụng thành ngữ đời sống giúp người học nói nghe tự nhiên hơn."
+                      },
+                      {
+                        "en": "speak confidently",
+                        "vi": "nói một cách tự tin",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Regular practice helps students speak confidently in public.",
+                        "example_vi": "Luyện tập đều đặn giúp học sinh nói tự tin trước đám đông."
+                      },
+                      {
+                        "en": "pronounce English words correctly",
+                        "vi": "phát âm các từ tiếng Anh chính xác",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "Native teachers guide learners to pronounce English words correctly.",
+                        "example_vi": "Giáo viên bản ngữ hướng dẫn học sinh phát âm các từ tiếng Anh chính xác."
+                      },
+                      {
+                        "en": "use natural English expressions",
+                        "vi": "sử dụng cách diễn đạt tiếng Anh tự nhiên",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students learn how to use natural English expressions in real life.",
+                        "example_vi": "Học sinh học cách sử dụng các cách diễn đạt tiếng Anh tự nhiên trong đời sống."
+                      },
+                      {
+                        "en": "develop accurate pronunciation",
+                        "vi": "phát triển khả năng phát âm chính xác",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Young learners can develop accurate pronunciation through imitation.",
+                        "example_vi": "Người học nhỏ tuổi có thể phát triển phát âm chính xác qua việc bắt chước."
+                      },
+                      {
+                        "en": "improve listening comprehension",
+                        "vi": "cải thiện khả năng nghe hiểu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Daily dialogues with native speakers improve listening comprehension.",
+                        "example_vi": "Hội thoại hằng ngày với người bản ngữ giúp cải thiện khả năng nghe hiểu."
+                      },
+                      {
+                        "en": "communicate fluently in English",
+                        "vi": "giao tiếp lưu loát bằng tiếng Anh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Consistent practice enables learners to communicate fluently in English.",
+                        "example_vi": "Luyện tập bền bỉ giúp người học giao tiếp lưu loát bằng tiếng Anh."
+                      },
+                      {
+                        "en": "become familiar with natural speech",
+                        "vi": "làm quen với cách nói tự nhiên",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Students quickly become familiar with natural speech speed and rhythm.",
+                        "example_vi": "Học sinh nhanh chóng làm quen với tốc độ và nhịp điệu nói tự nhiên."
+                      },
+                      {
+                        "en": "expose students to authentic spoken English",
+                        "vi": "giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Native teachers expose students to authentic spoken English every day.",
+                        "example_vi": "Giáo viên bản ngữ giúp học sinh tiếp xúc với tiếng Anh nói tự nhiên mỗi ngày."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r2",
+                    "name": "LÝ DO ĐỒNG Ý 02: HIỂU RÕ HƠN VỀ VĂN HÓA CÁC QUỐC GIA NÓI TIẾNG ANH",
+                    "icon": "🌍",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "English-speaking countries",
+                        "vi": "các quốc gia nói tiếng Anh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students can learn about customs in English-speaking countries.",
+                        "example_vi": "Học sinh có thể tìm hiểu phong tục ở các quốc gia nói tiếng Anh."
+                      },
+                      {
+                        "en": "cultural background",
+                        "vi": "nền tảng văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Native teachers can share their cultural background with students.",
+                        "example_vi": "Giáo viên bản ngữ có thể chia sẻ nền tảng văn hóa của mình với học sinh."
+                      },
+                      {
+                        "en": "cultural knowledge",
+                        "vi": "kiến thức văn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Language lessons become richer with practical cultural knowledge.",
+                        "example_vi": "Bài học ngôn ngữ trở nên phong phú hơn nhờ kiến thức văn hóa thực tế."
+                      },
+                      {
+                        "en": "cultural differences",
+                        "vi": "sự khác biệt văn hóa",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Understanding cultural differences helps students communicate politely abroad.",
+                        "example_vi": "Hiểu sự khác biệt văn hóa giúp học sinh giao tiếp lịch sự khi ra nước ngoài."
+                      },
+                      {
+                        "en": "cultural values",
+                        "vi": "các giá trị văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Students learn about social customs and cultural values in class.",
+                        "example_vi": "Học sinh tìm hiểu về phong tục xã hội và giá trị văn hóa ngay trên lớp."
+                      },
+                      {
+                        "en": "customs and traditions",
+                        "vi": "phong tục và truyền thống",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Lessons introduce holidays, customs, and traditions of Western countries.",
+                        "example_vi": "Bài học giới thiệu ngày lễ, phong tục và truyền thống của các nước phương Tây."
+                      },
+                      {
+                        "en": "social customs",
+                        "vi": "phong tục xã hội",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Knowing social customs helps travellers behave politely in new places.",
+                        "example_vi": "Hiểu phong tục xã hội giúp du khách cư xử lịch thiệp ở nơi mới."
+                      },
+                      {
+                        "en": "communication styles",
+                        "vi": "phong cách giao tiếp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Students learn direct and polite communication styles from native teachers.",
+                        "example_vi": "Học sinh học phong cách giao tiếp trực tiếp và lịch sự từ giáo viên bản ngữ."
+                      },
+                      {
+                        "en": "social behaviour",
+                        "vi": "hành vi xã hội",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Cultural discussions explain everyday social behaviour in Britain and America.",
+                        "example_vi": "Các buổi thảo luận văn hóa giải thích hành vi xã hội thường ngày ở Anh và Mỹ."
+                      },
+                      {
+                        "en": "cultural awareness",
+                        "vi": "nhận thức văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Strong cultural awareness prepares students for global careers.",
+                        "example_vi": "Nhận thức văn hóa vững vàng chuẩn bị cho học sinh sự nghiệp toàn cầu."
+                      },
+                      {
+                        "en": "intercultural communication",
+                        "vi": "giao tiếp liên văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Cultural insights greatly improve intercultural communication.",
+                        "example_vi": "Sự am hiểu văn hóa cải thiện đáng kể khả năng giao tiếp liên văn hóa."
+                      },
+                      {
+                        "en": "international communication",
+                        "vi": "giao tiếp quốc tế",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Learners can avoid misunderstandings in international communication.",
+                        "example_vi": "Người học có thể tránh hiểu lầm trong giao tiếp quốc tế."
+                      },
+                      {
+                        "en": "cultural misunderstandings",
+                        "vi": "những hiểu lầm về văn hóa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Knowing polite expressions helps prevent cultural misunderstandings.",
+                        "example_vi": "Biết các cách diễn đạt lịch sự giúp tránh những hiểu lầm về văn hóa."
+                      },
+                      {
+                        "en": "personal experiences",
+                        "vi": "trải nghiệm cá nhân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers often share personal experiences from their home countries.",
+                        "example_vi": "Giáo viên thường chia sẻ trải nghiệm cá nhân từ quê hương của họ."
+                      },
+                      {
+                        "en": "real-life experiences",
+                        "vi": "trải nghiệm thực tế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Real-life experiences make English lessons lively and memorable.",
+                        "example_vi": "Những trải nghiệm thực tế làm cho tiết học tiếng Anh sinh động và dễ nhớ."
+                      },
+                      {
+                        "en": "share cultural knowledge",
+                        "vi": "chia sẻ kiến thức văn hóa",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers can share cultural knowledge through stories and photos.",
+                        "example_vi": "Giáo viên bản ngữ có thể chia sẻ kiến thức văn hóa qua câu chuyện và hình ảnh."
+                      },
+                      {
+                        "en": "understand different cultures",
+                        "vi": "hiểu các nền văn hóa khác nhau",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Learning a foreign language helps young people understand different cultures.",
+                        "example_vi": "Học ngoại ngữ giúp người trẻ hiểu các nền văn hóa khác nhau."
+                      },
+                      {
+                        "en": "respect cultural differences",
+                        "vi": "tôn trọng sự khác biệt văn hóa",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Cultural lessons teach students to respect cultural differences.",
+                        "example_vi": "Những bài học văn hóa dạy học sinh tôn trọng sự khác biệt văn hóa."
+                      },
+                      {
+                        "en": "increase learning motivation",
+                        "vi": "tăng động lực học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Interesting cultural topics can increase learning motivation.",
+                        "example_vi": "Các chủ đề văn hóa thú vị có thể làm tăng động lực học tập."
+                      },
+                      {
+                        "en": "develop global awareness",
+                        "vi": "phát triển nhận thức toàn cầu",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Discussing world customs helps teenagers develop global awareness.",
+                        "example_vi": "Thảo luận về phong tục thế giới giúp thanh thiếu niên phát triển nhận thức toàn cầu."
+                      },
+                      {
+                        "en": "learn about English-speaking cultures",
+                        "vi": "tìm hiểu về văn hóa các quốc gia nói tiếng Anh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students enjoy learning about English-speaking cultures directly in class.",
+                        "example_vi": "Học sinh thích tìm hiểu trực tiếp văn hóa các nước nói tiếng Anh trên lớp."
+                      },
+                      {
+                        "en": "understand cultural differences",
+                        "vi": "hiểu sự khác biệt văn hóa",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Exposure to native teachers helps students understand cultural differences.",
+                        "example_vi": "Tiếp xúc với giáo viên bản ngữ giúp học sinh hiểu sự khác biệt văn hóa."
+                      },
+                      {
+                        "en": "develop cultural awareness",
+                        "vi": "phát triển nhận thức văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Cultural stories help young learners develop cultural awareness.",
+                        "example_vi": "Những câu chuyện văn hóa giúp người học trẻ phát triển nhận thức văn hóa."
+                      },
+                      {
+                        "en": "share real-life experiences",
+                        "vi": "chia sẻ trải nghiệm thực tế",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers can share real-life experiences about daily life abroad.",
+                        "example_vi": "Giáo viên bản ngữ có thể chia sẻ trải nghiệm thực tế về đời sống nước ngoài."
+                      },
+                      {
+                        "en": "avoid cultural misunderstandings",
+                        "vi": "tránh những hiểu lầm về văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Learning local etiquette helps travellers avoid cultural misunderstandings.",
+                        "example_vi": "Học phép lịch sự địa phương giúp du khách tránh hiểu lầm văn hóa."
+                      },
+                      {
+                        "en": "improve intercultural communication",
+                        "vi": "cải thiện giao tiếp liên văn hóa",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Cultural lessons effectively improve intercultural communication.",
+                        "example_vi": "Các bài học văn hóa cải thiện hiệu quả giao tiếp liên văn hóa."
+                      },
+                      {
+                        "en": "increase students' interest in English",
+                        "vi": "tăng sự hứng thú của học sinh đối với tiếng Anh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Lively cultural activities increase students' interest in English.",
+                        "example_vi": "Các hoạt động văn hóa sinh động tăng sự hứng thú của học sinh với tiếng Anh."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_r3",
+                    "name": "LÝ DO ĐỒNG Ý 03: TẠO MÔI TRƯỜNG SỬ DỤNG TIẾNG ANH TRONG LỚP HỌC",
+                    "icon": "🏫",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "English-speaking environment",
+                        "vi": "môi trường sử dụng tiếng Anh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers create a natural English-speaking environment in class.",
+                        "example_vi": "Giáo viên bản ngữ tạo ra môi trường sử dụng tiếng Anh tự nhiên trong lớp."
+                      },
+                      {
+                        "en": "language environment",
+                        "vi": "môi trường ngôn ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "A rich language environment accelerates speaking progress.",
+                        "example_vi": "Một môi trường ngôn ngữ phong phú giúp đẩy nhanh tiến bộ kỹ năng nói."
+                      },
+                      {
+                        "en": "classroom environment",
+                        "vi": "môi trường lớp học",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "An active classroom environment helps shy students speak up.",
+                        "example_vi": "Môi trường lớp học năng động giúp học sinh nhút nhát mạnh dạn phát biểu."
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "các hoạt động trên lớp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers use English throughout all classroom activities.",
+                        "example_vi": "Giáo viên bản ngữ sử dụng tiếng Anh trong suốt mọi hoạt động trên lớp."
+                      },
+                      {
+                        "en": "classroom discussions",
+                        "vi": "các buổi thảo luận trên lớp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Classroom discussions give students regular chances to express opinions.",
+                        "example_vi": "Các buổi thảo luận trên lớp mang lại cho học sinh cơ hội thường xuyên bày tỏ ý kiến."
+                      },
+                      {
+                        "en": "role-play activities",
+                        "vi": "các hoạt động đóng vai",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Role-play activities prepare students for real-world dialogues.",
+                        "example_vi": "Các hoạt động đóng vai chuẩn bị cho học sinh những cuộc đối thoại thực tế."
+                      },
+                      {
+                        "en": "real-life conversations",
+                        "vi": "các cuộc hội thoại thực tế",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students can practise real-life conversations directly with native speakers.",
+                        "example_vi": "Học sinh có thể luyện tập các cuộc hội thoại thực tế trực tiếp với người bản ngữ."
+                      },
+                      {
+                        "en": "communication opportunities",
+                        "vi": "cơ hội giao tiếp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Speaking classes provide valuable communication opportunities every week.",
+                        "example_vi": "Lớp học nói mang lại nhiều cơ hội giao tiếp quý giá mỗi tuần."
+                      },
+                      {
+                        "en": "speaking practice",
+                        "vi": "luyện tập nói",
+                        "type": "n.phr",
+                        "level": "B1",
+                        "example_en": "Regular speaking practice helps learners overcome shyness.",
+                        "example_vi": "Luyện tập nói thường xuyên giúp người học vượt qua sự rụt rè."
+                      },
+                      {
+                        "en": "oral communication",
+                        "vi": "giao tiếp bằng lời nói",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Group projects strengthen students' oral communication skills.",
+                        "example_vi": "Dự án nhóm củng cố kỹ năng giao tiếp bằng lời nói của học sinh."
+                      },
+                      {
+                        "en": "classroom interaction",
+                        "vi": "sự tương tác trong lớp học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "High classroom interaction keeps students engaged during lessons.",
+                        "example_vi": "Sự tương tác cao trong lớp giúp học sinh tập trung trong suốt buổi học."
+                      },
+                      {
+                        "en": "active participation",
+                        "vi": "sự tham gia tích cực",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Games and pair work promote active participation from all learners.",
+                        "example_vi": "Trò chơi và làm việc theo cặp thúc đẩy sự tham gia tích cực của mọi học viên."
+                      },
+                      {
+                        "en": "first language",
+                        "vi": "ngôn ngữ thứ nhất / tiếng mẹ đẻ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students speak more English when they avoid using their first language.",
+                        "example_vi": "Học sinh nói tiếng Anh nhiều hơn khi hạn chế dùng tiếng mẹ đẻ."
+                      },
+                      {
+                        "en": "rely on one's first language",
+                        "vi": "phụ thuộc vào tiếng mẹ đẻ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Learners improve faster when they do not rely heavily on their first language.",
+                        "example_vi": "Người học tiến bộ nhanh hơn khi không phụ thuộc quá nhiều vào tiếng mẹ đẻ."
+                      },
+                      {
+                        "en": "communicate in English",
+                        "vi": "giao tiếp bằng tiếng Anh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students have regular opportunities to communicate in English in class.",
+                        "example_vi": "Học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh trên lớp."
+                      },
+                      {
+                        "en": "use English regularly",
+                        "vi": "sử dụng tiếng Anh thường xuyên",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "An immersive class encourages students to use English regularly.",
+                        "example_vi": "Lớp học hòa nhập khuyến khích học sinh sử dụng tiếng Anh thường xuyên."
+                      },
+                      {
+                        "en": "improve communication skills",
+                        "vi": "cải thiện kỹ năng giao tiếp",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Discussions and role-plays effectively improve communication skills.",
+                        "example_vi": "Thảo luận và đóng vai cải thiện hiệu quả kỹ năng giao tiếp."
+                      },
+                      {
+                        "en": "build speaking confidence",
+                        "vi": "xây dựng sự tự tin khi nói",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Friendly feedback helps learners build speaking confidence.",
+                        "example_vi": "Phản hồi thân thiện giúp người học xây dựng sự tự tin khi nói."
+                      },
+                      {
+                        "en": "encourage participation",
+                        "vi": "khuyến khích sự tham gia",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Interactive tasks encourage participation from even quiet students.",
+                        "example_vi": "Các hoạt động tương tác khuyến khích sự tham gia của cả những học sinh trầm tính."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>native teachers can provide students with authentic pronunciation and natural language use</em>.</strong> First, students can learn the correct pronunciation of English words directly from native speakers. In addition, they can learn natural expressions for daily conversations instead of only formal textbook sentences. As a result, learners can significantly improve their listening and speaking skills.\n\n<strong>Another important reason is that <em>native teachers can provide students with a better understanding of English-speaking cultures</em>.</strong> In fact, students can learn about the customs and traditions of English-speaking countries through real stories in class. Moreover, they can understand how native speakers communicate politely in different situations. Therefore, students can become much more interested in learning English.\n\n<strong>A further reason supporting my viewpoint is that <em>native teachers can create an English-speaking environment in the classroom</em>.</strong> This is because students have more opportunities to speak English during lessons instead of using their first language. Furthermore, they can practise real-life conversations directly with native speakers every week. Consequently, they may become far more confident when communicating in English.\n\nIn conclusion, I strongly agree with the idea that <strong>English should be taught only by native English-speaking teachers</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and parents take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên</em>.</strong> Trước hết, học sinh có thể học cách phát âm chính xác các từ tiếng Anh trực tiếp từ người bản ngữ. Ngoài ra, họ có thể học những cách diễn đạt tự nhiên cho giao tiếp hằng ngày thay vì chỉ các câu trang trọng trong sách giáo khoa. Kết quả là người học có thể cải thiện đáng kể kỹ năng nghe và nói của mình.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh</em>.</strong> Trên thực tế, học sinh có thể tìm hiểu phong tục và truyền thống của các nước nói tiếng Anh qua những câu chuyện thật trên lớp. Hơn nữa, các em có thể hiểu cách người bản ngữ giao tiếp lịch sự trong những tình huống khác nhau. Vì vậy, học sinh có thể trở nên hứng thú hơn nhiều với việc học tiếng Anh.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giáo viên bản ngữ có thể tạo ra môi trường sử dụng tiếng Anh trong lớp học</em>.</strong> Điều này là bởi học sinh có nhiều cơ hội nói tiếng Anh hơn trong giờ học thay vì dùng tiếng mẹ đẻ. Bên cạnh đó, các em có thể luyện tập các cuộc hội thoại thực tế trực tiếp với người bản ngữ mỗi tuần. Do đó, học sinh có thể trở nên tự tin hơn rất nhiều khi giao tiếp bằng tiếng Anh.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là nhà trường và phụ huynh cần cân nhắc kỹ lưỡng vấn đề này.",
+              "sample_b2": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has sparked considerable discussion in language education. From my perspective, I strongly agree with this viewpoint for several compelling reasons. <strong>This essay will present the main arguments supporting my opinion.</strong>\n\n<strong>First and foremost, <em>native teachers can provide students with authentic pronunciation and natural language use</em>.</strong> Native teachers usually have a natural understanding of English pronunciation, word stress, and intonation. In addition, they can introduce common expressions, idiomatic expressions, and informal language for everyday communication. Through regular exposure to natural spoken English, students can develop much stronger listening comprehension. Consequently, frequent communication with native speakers helps learners sound more natural and speak confidently in real situations.\n\n<strong>Secondly, <em>native teachers can provide students with a better understanding of English-speaking cultures</em>.</strong> They can share their personal experiences and cultural backgrounds directly with students during lessons. Through these authentic insights, learners gain valuable knowledge of social customs, cultural values, and communication styles in English-speaking countries. This cultural awareness helps students understand cultural differences and avoid cultural misunderstandings in international communication. Furthermore, lively cultural lessons greatly increase students’ motivation to learn English.\n\n<strong>Finally, <em>native teachers can create an effective English-speaking environment in the classroom</em>.</strong> Native instructors use English naturally throughout all classroom activities, from warm-up games to group projects. Because of this language environment, students have regular opportunities to communicate in English instead of relying heavily on their first language. Interactive classroom discussions and role-play activities also help learners build speaking fluency and oral communication skills. As a result, an immersive English-speaking environment encourages students to use English more frequently in their daily lives.\n\nIn conclusion, I strongly agree with the idea that <strong>English should be taught exclusively by native English-speaking teachers</strong>. Their authentic pronunciation, deep cultural knowledge, and ability to create an immersive classroom clearly explain why I support this opinion. Therefore, educational institutions should prioritize native speakers to maximize students’ language progress.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã thu hút nhiều cuộc thảo luận sôi nổi trong giáo dục ngoại ngữ. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì nhiều lý do thuyết phục. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ ý kiến của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên bản ngữ có thể giúp học sinh tiếp cận cách phát âm chuẩn và cách sử dụng ngôn ngữ tự nhiên</em>.</strong> Giáo viên bản ngữ thường có sự am hiểu tự nhiên về cách phát âm, trọng âm từ và ngữ điệu tiếng Anh. Ngoài ra, họ có thể giới thiệu các cách diễn đạt thông dụng, thành ngữ và ngôn ngữ thân mật dùng trong giao tiếp hằng ngày. Nhờ thường xuyên tiếp xúc với tiếng Anh nói tự nhiên, học sinh có thể phát triển khả năng nghe hiểu tốt hơn nhiều. Do đó, việc thường xuyên giao tiếp với người bản ngữ giúp người học nói nghe tự nhiên hơn và tự tin hơn trong các tình huống thực tế.\n\n<strong>Thứ hai, <em>giáo viên bản ngữ có thể giúp học sinh hiểu rõ hơn về văn hóa của các quốc gia nói tiếng Anh</em>.</strong> Họ có thể chia sẻ trực tiếp trải nghiệm cá nhân và nền tảng văn hóa của mình với học sinh trong giờ học. Qua những góc nhìn chân thực đó, người học tiếp thu kiến thức quý giá về phong tục xã hội, giá trị văn hóa và phong cách giao tiếp tại các nước nói tiếng Anh. Nhận thức văn hóa này giúp học sinh hiểu sự khác biệt văn hóa và tránh những hiểu lầm trong giao tiếp quốc tế. Hơn nữa, những bài học văn hóa sinh động làm tăng mạnh động lực học tiếng Anh của học sinh.\n\n<strong>Cuối cùng, <em>giáo viên bản ngữ có thể tạo ra một môi trường sử dụng tiếng Anh hiệu quả trong lớp học</em>.</strong> Giáo viên bản ngữ sử dụng tiếng Anh một cách tự nhiên xuyên suốt mọi hoạt động trên lớp, từ trò chơi khởi động đến dự án nhóm. Nhờ môi trường ngôn ngữ này, học sinh có cơ hội thường xuyên giao tiếp bằng tiếng Anh thay vì phụ thuộc quá nhiều vào tiếng mẹ đẻ. Các buổi thảo luận trên lớp và hoạt động đóng vai cũng giúp người học nâng cao sự lưu loát và kỹ năng giao tiếp bằng lời nói. Kết quả là một môi trường tiếng Anh toàn diện khuyến khích học sinh sử dụng tiếng Anh thường xuyên hơn trong cuộc sống hằng ngày.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ</strong>. Cách phát âm chuẩn tự nhiên, kiến thức văn hóa sâu sắc và khả năng tạo môi trường lớp học tiếng Anh giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, các cơ sở giáo dục nên ưu tiên giáo viên bản ngữ để tối ưu hóa sự tiến bộ ngôn ngữ của học sinh.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Học tiếng Anh với giáo viên bản ngữ hay giáo viên Việt Nam hiệu quả hơn?",
+                    "summary": "So sánh thế mạnh phát âm, phản xạ giao tiếp và văn hóa của giáo viên bản ngữ với ưu thế hiểu tâm lý, giải thích ngữ pháp rõ ràng và chi phí hợp lý của giáo viên Việt Nam.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  },
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Nâng cao năng lực sư phạm và chuẩn hóa đội ngũ giáo viên tiếng Anh",
+                    "summary": "Nhấn mạnh vai trò quyết định của phương pháp giảng dạy, chứng chỉ chuyên môn và công bằng tiếp cận tiếng Anh tại cả khu vực đô thị lẫn nông thôn.",
+                    "url": "https://giaoducthoidai.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "British Council – TeachingEnglish",
+                    "title": "Native and Non-Native English-Speaking Teachers in the Classroom",
+                    "summary": "Discusses how both native and non-native teachers contribute complementary strengths, from authentic pronunciation and cultural insights to empathy and effective grammar strategies.",
+                    "url": "https://www.teachingenglish.org.uk/"
+                  },
+                  {
+                    "source": "Cambridge English",
+                    "title": "What Makes an Effective English Language Teacher?",
+                    "summary": "Highlights that professional qualifications, lesson design, classroom experience, and understanding learners' needs matter more than a teacher's native language background alone.",
+                    "url": "https://www.cambridgeenglish.org/teaching-english/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN KHÔNG BẢN NGỮ HIỂU KHÓ KHĂN CỦA HỌC SINH TỐT HƠN",
+                    "point_vi": "Giáo viên không bản ngữ có thể hiểu những khó khăn của học sinh tốt hơn.",
+                    "point_en": "Non-native teachers can understand students' difficulties better.",
+                    "point_collocations": [
+                      {
+                        "en": "non-native English-speaking teachers",
+                        "vi": "giáo viên không phải người bản ngữ"
+                      },
+                      {
+                        "en": "understand students' learning difficulties",
+                        "vi": "hiểu những khó khăn học tập của học sinh"
+                      }
+                    ],
+                    "evidence_vi": "Họ cũng từng học tiếng Anh như một ngoại ngữ. Họ hiểu những vấn đề phổ biến về ngữ pháp và phát âm. Họ có thể đưa ra lời khuyên hữu ích cho học sinh trong quá trình học.",
+                    "evidence_en": "They have also learned English as a foreign language. They understand common grammar and pronunciation problems. They can give students useful advice in their learning process.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "foreign language learning",
+                          "vi": "việc học ngoại ngữ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "grammatical errors",
+                          "vi": "lỗi ngữ pháp"
+                        },
+                        {
+                          "en": "pronunciation problems",
+                          "vi": "vấn đề về phát âm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "provide useful feedback",
+                          "vi": "đưa ra phản hồi hữu ích"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "non-native English-speaking teachers",
+                        "vi": "giáo viên không phải người bản ngữ"
+                      },
+                      {
+                        "en": "understand students' learning difficulties",
+                        "vi": "hiểu những khó khăn học tập của học sinh"
+                      },
+                      {
+                        "en": "foreign language learning",
+                        "vi": "việc học ngoại ngữ"
+                      },
+                      {
+                        "en": "grammatical errors",
+                        "vi": "lỗi ngữ pháp"
+                      },
+                      {
+                        "en": "pronunciation problems",
+                        "vi": "vấn đề về phát âm"
+                      },
+                      {
+                        "en": "provide useful feedback",
+                        "vi": "đưa ra phản hồi hữu ích"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: NĂNG LỰC GIẢNG DẠY QUAN TRỌNG HƠN QUỐC TỊCH NGÔN NGỮ",
+                    "point_vi": "Năng lực giảng dạy quan trọng hơn việc giáo viên có phải người bản ngữ hay không.",
+                    "point_en": "Teaching ability is more important than native language ability.",
+                    "point_collocations": [
+                      {
+                        "en": "teaching ability",
+                        "vi": "năng lực giảng dạy"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên giỏi cần có kỹ năng giảng dạy chuyên môn. Họ nên biết cách giải thích những bài học khó một cách rõ ràng. Họ cần hiểu nhu cầu học tập của học sinh.",
+                    "evidence_en": "Good teachers need professional teaching skills. They should know how to explain difficult lessons clearly. They need to understand students' learning needs.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "possess strong teaching skills",
+                          "vi": "có kỹ năng giảng dạy tốt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "explain clearly",
+                          "vi": "giải thích rõ ràng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "students' learning needs",
+                          "vi": "nhu cầu học tập của học sinh"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "teaching ability",
+                        "vi": "năng lực giảng dạy"
+                      },
+                      {
+                        "en": "possess strong teaching skills",
+                        "vi": "có kỹ năng giảng dạy tốt"
+                      },
+                      {
+                        "en": "explain clearly",
+                        "vi": "giải thích rõ ràng"
+                      },
+                      {
+                        "en": "students' learning needs",
+                        "vi": "nhu cầu học tập của học sinh"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHỈ TUYỂN GIÁO VIÊN BẢN NGỮ GÂY KHÓ KHĂN TÀI CHÍNH VÀ GIÁO DỤC",
+                    "point_vi": "Chỉ tuyển dụng giáo viên bản ngữ có thể tạo ra khó khăn về tài chính và giáo dục.",
+                    "point_en": "Hiring only native teachers can create financial and educational difficulties.",
+                    "point_collocations": [
+                      {
+                        "en": "hire native speakers",
+                        "vi": "tuyển dụng người bản ngữ"
+                      },
+                      {
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên bản ngữ có thể yêu cầu mức lương cao hơn. Một số trường có thể không có đủ tiền để tuyển dụng họ. Học sinh ở vùng nông thôn có thể có ít cơ hội học với giáo viên tiếng Anh có trình độ hơn.",
+                    "evidence_en": "Native teachers may require higher salaries. Some schools may not have enough money to hire them. Students in rural areas may have fewer opportunities to learn from qualified English teachers.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "higher salaries",
+                          "vi": "mức lương cao hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "school budget",
+                          "vi": "ngân sách nhà trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rural areas",
+                          "vi": "khu vực nông thôn"
+                        },
+                        {
+                          "en": "qualified teachers",
+                          "vi": "giáo viên có trình độ"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "hire native speakers",
+                        "vi": "tuyển dụng người bản ngữ"
+                      },
+                      {
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
+                      },
+                      {
+                        "en": "higher salaries",
+                        "vi": "mức lương cao hơn"
+                      },
+                      {
+                        "en": "school budget",
+                        "vi": "ngân sách nhà trường"
+                      },
+                      {
+                        "en": "rural areas",
+                        "vi": "khu vực nông thôn"
+                      },
+                      {
+                        "en": "qualified teachers",
+                        "vi": "giáo viên có trình độ"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN KHÔNG BẢN NGỮ HIỂU KHÓ KHĂN CỦA HỌC SINH TỐT HƠN",
+                    "point_vi": "Giáo viên không bản ngữ có thể hiểu những khó khăn của học sinh tốt hơn.",
+                    "point_en": "Non-native teachers can understand students' difficulties better.",
+                    "point_collocations": [
+                      {
+                        "en": "non-native English-speaking teachers",
+                        "vi": "giáo viên không phải người bản ngữ"
+                      },
+                      {
+                        "en": "understand students' learning difficulties",
+                        "vi": "hiểu những khó khăn học tập của học sinh"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên không bản ngữ có kinh nghiệm cá nhân trong việc học tiếng Anh như ngôn ngữ thứ hai hoặc ngoại ngữ. Họ hiểu những khó khăn phổ biến về ngữ pháp, từ vựng, phát âm và nghe hiểu. Họ có thể dự đoán những lỗi thường gặp vì bản thân từng trải qua những vấn đề tương tự. Họ có thể đưa ra lời giải thích và chiến lược học tập phù hợp để giúp học sinh vượt qua những khó khăn này.",
+                    "evidence_en": "Non-native teachers have personal experience in learning English as a second or foreign language. They understand common difficulties with grammar, vocabulary, pronunciation, and listening comprehension. They can predict common mistakes because they have experienced similar problems themselves. They can provide suitable explanations and learning strategies to help students overcome these difficulties.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "personal experience",
+                          "vi": "kinh nghiệm cá nhân"
+                        },
+                        {
+                          "en": "second language acquisition",
+                          "vi": "quá trình tiếp thu ngôn ngữ thứ hai"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vocabulary difficulties",
+                          "vi": "khó khăn về từ vựng"
+                        },
+                        {
+                          "en": "listening comprehension",
+                          "vi": "khả năng nghe hiểu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "predict students' mistakes",
+                          "vi": "dự đoán lỗi của học sinh"
+                        },
+                        {
+                          "en": "experience similar problems",
+                          "vi": "trải qua những vấn đề tương tự"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "suitable explanations",
+                          "vi": "lời giải thích phù hợp"
+                        },
+                        {
+                          "en": "provide effective learning strategies",
+                          "vi": "cung cấp chiến lược học tập hiệu quả"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "non-native English-speaking teachers",
+                        "vi": "giáo viên không phải người bản ngữ"
+                      },
+                      {
+                        "en": "understand students' learning difficulties",
+                        "vi": "hiểu những khó khăn học tập của học sinh"
+                      },
+                      {
+                        "en": "personal experience",
+                        "vi": "kinh nghiệm cá nhân"
+                      },
+                      {
+                        "en": "second language acquisition",
+                        "vi": "quá trình tiếp thu ngôn ngữ thứ hai"
+                      },
+                      {
+                        "en": "vocabulary difficulties",
+                        "vi": "khó khăn về từ vựng"
+                      },
+                      {
+                        "en": "listening comprehension",
+                        "vi": "khả năng nghe hiểu"
+                      },
+                      {
+                        "en": "predict students' mistakes",
+                        "vi": "dự đoán lỗi của học sinh"
+                      },
+                      {
+                        "en": "experience similar problems",
+                        "vi": "trải qua những vấn đề tương tự"
+                      },
+                      {
+                        "en": "suitable explanations",
+                        "vi": "lời giải thích phù hợp"
+                      },
+                      {
+                        "en": "provide effective learning strategies",
+                        "vi": "cung cấp chiến lược học tập hiệu quả"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: NĂNG LỰC GIẢNG DẠY QUAN TRỌNG HƠN QUỐC TỊCH NGÔN NGỮ",
+                    "point_vi": "Năng lực giảng dạy quan trọng hơn việc giáo viên có phải người bản ngữ hay không.",
+                    "point_en": "Teaching ability is more important than native language ability.",
+                    "point_collocations": [
+                      {
+                        "en": "teaching ability",
+                        "vi": "năng lực giảng dạy"
+                      }
+                    ],
+                    "evidence_vi": "Việc giảng dạy ngôn ngữ hiệu quả đòi hỏi kiến thức chuyên môn và phương pháp giảng dạy phù hợp. Giáo viên có trình độ có thể thiết kế bài học dựa trên trình độ ngôn ngữ và nhu cầu học tập của học sinh. Họ có thể sử dụng các kỹ thuật giảng dạy khác nhau để giải thích những điểm ngữ pháp và từ vựng khó. Trình độ chuyên môn và kinh nghiệm đứng lớp của giáo viên có thể ảnh hưởng đến kết quả học tập nhiều hơn việc họ có phải người bản ngữ hay không.",
+                    "evidence_en": "Effective language teaching requires professional knowledge and appropriate teaching methods. Qualified teachers can design lessons based on students' language levels and learning needs. They can use different teaching techniques to explain difficult grammar and vocabulary points. A teacher's professional qualifications and classroom experience can have a greater impact on learning outcomes than native language status.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "professional knowledge",
+                          "vi": "kiến thức chuyên môn"
+                        },
+                        {
+                          "en": "apply appropriate teaching methods",
+                          "vi": "áp dụng phương pháp giảng dạy phù hợp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "qualified teachers",
+                          "vi": "giáo viên có trình độ"
+                        },
+                        {
+                          "en": "students' language levels",
+                          "vi": "trình độ ngôn ngữ của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "teaching techniques",
+                          "vi": "kỹ thuật giảng dạy"
+                        },
+                        {
+                          "en": "explain complex grammar points clearly",
+                          "vi": "giải thích rõ ràng các điểm ngữ pháp phức tạp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "teaching qualifications",
+                          "vi": "bằng cấp chuyên môn giảng dạy"
+                        },
+                        {
+                          "en": "classroom experience",
+                          "vi": "kinh nghiệm đứng lớp"
+                        },
+                        {
+                          "en": "learning outcomes",
+                          "vi": "kết quả học tập"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "teaching ability",
+                        "vi": "năng lực giảng dạy"
+                      },
+                      {
+                        "en": "professional knowledge",
+                        "vi": "kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "apply appropriate teaching methods",
+                        "vi": "áp dụng phương pháp giảng dạy phù hợp"
+                      },
+                      {
+                        "en": "qualified teachers",
+                        "vi": "giáo viên có trình độ"
+                      },
+                      {
+                        "en": "students' language levels",
+                        "vi": "trình độ ngôn ngữ của học sinh"
+                      },
+                      {
+                        "en": "teaching techniques",
+                        "vi": "kỹ thuật giảng dạy"
+                      },
+                      {
+                        "en": "explain complex grammar points clearly",
+                        "vi": "giải thích rõ ràng các điểm ngữ pháp phức tạp"
+                      },
+                      {
+                        "en": "teaching qualifications",
+                        "vi": "bằng cấp chuyên môn giảng dạy"
+                      },
+                      {
+                        "en": "classroom experience",
+                        "vi": "kinh nghiệm đứng lớp"
+                      },
+                      {
+                        "en": "learning outcomes",
+                        "vi": "kết quả học tập"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: CHỈ TUYỂN GIÁO VIÊN BẢN NGỮ GÂY KHÓ KHĂN TÀI CHÍNH VÀ GIÁO DỤC",
+                    "point_vi": "Chỉ tuyển dụng giáo viên bản ngữ có thể tạo ra khó khăn về tài chính và giáo dục.",
+                    "point_en": "Hiring only native teachers can create financial and educational difficulties.",
+                    "point_collocations": [
+                      {
+                        "en": "hire native speakers",
+                        "vi": "tuyển dụng người bản ngữ"
+                      },
+                      {
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
+                      }
+                    ],
+                    "evidence_vi": "Tuyển dụng giáo viên từ các quốc gia nói tiếng Anh có thể phát sinh chi phí tuyển dụng và sử dụng lao động cao hơn. Các trường ở những quốc gia đang phát triển có thể có ngân sách hạn chế dành cho giáo viên nước ngoài. Các trường nhỏ và cộng đồng nông thôn có thể gặp khó khăn trong việc thu hút giáo viên bản ngữ. Việc giới hạn tuyển dụng chỉ ở người bản ngữ có thể làm giảm số lượng giáo viên sẵn có và tạo ra sự bất bình đẳng trong tiếp cận giáo dục tiếng Anh.",
+                    "evidence_en": "Hiring teachers from English-speaking countries may involve higher recruitment and employment costs. Schools in developing countries may have limited budgets for international teachers. Smaller schools and rural communities may struggle to attract native teachers. Limiting recruitment to native speakers can reduce the number of available teachers and create unequal access to English education.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "recruitment costs",
+                          "vi": "chi phí tuyển dụng"
+                        },
+                        {
+                          "en": "employment costs",
+                          "vi": "chi phí sử dụng lao động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "developing countries",
+                          "vi": "các quốc gia đang phát triển"
+                        },
+                        {
+                          "en": "limited budget",
+                          "vi": "ngân sách hạn chế"
+                        },
+                        {
+                          "en": "international teachers",
+                          "vi": "giáo viên quốc tế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rural areas",
+                          "vi": "khu vực nông thôn"
+                        },
+                        {
+                          "en": "attract qualified teachers",
+                          "vi": "thu hút giáo viên có trình độ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce the number of available teachers",
+                          "vi": "giảm số lượng giáo viên sẵn có"
+                        },
+                        {
+                          "en": "educational inequality",
+                          "vi": "bất bình đẳng trong giáo dục"
+                        }
+                      ]
+                    ],
+                    "collocations": [
+                      {
+                        "en": "hire native speakers",
+                        "vi": "tuyển dụng người bản ngữ"
+                      },
+                      {
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính"
+                      },
+                      {
+                        "en": "recruitment costs",
+                        "vi": "chi phí tuyển dụng"
+                      },
+                      {
+                        "en": "employment costs",
+                        "vi": "chi phí sử dụng lao động"
+                      },
+                      {
+                        "en": "developing countries",
+                        "vi": "các quốc gia đang phát triển"
+                      },
+                      {
+                        "en": "limited budget",
+                        "vi": "ngân sách hạn chế"
+                      },
+                      {
+                        "en": "international teachers",
+                        "vi": "giáo viên quốc tế"
+                      },
+                      {
+                        "en": "rural areas",
+                        "vi": "khu vực nông thôn"
+                      },
+                      {
+                        "en": "attract qualified teachers",
+                        "vi": "thu hút giáo viên có trình độ"
+                      },
+                      {
+                        "en": "reduce the number of available teachers",
+                        "vi": "giảm số lượng giáo viên sẵn có"
+                      },
+                      {
+                        "en": "educational inequality",
+                        "vi": "bất bình đẳng trong giáo dục"
+                      }
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "non-native English-speaking teachers",
+                  "vi": "giáo viên không phải người bản ngữ"
+                },
+                {
+                  "en": "non-native speakers",
+                  "vi": "người không phải người bản ngữ"
+                },
+                {
+                  "en": "language learners",
+                  "vi": "người học ngôn ngữ"
+                },
+                {
+                  "en": "foreign language learning",
+                  "vi": "việc học ngoại ngữ"
+                },
+                {
+                  "en": "second language acquisition",
+                  "vi": "quá trình tiếp thu ngôn ngữ thứ hai"
+                },
+                {
+                  "en": "learning difficulties",
+                  "vi": "khó khăn trong học tập"
+                },
+                {
+                  "en": "common mistakes",
+                  "vi": "những lỗi thường gặp"
+                },
+                {
+                  "en": "grammatical errors",
+                  "vi": "lỗi ngữ pháp"
+                },
+                {
+                  "en": "pronunciation problems",
+                  "vi": "vấn đề về phát âm"
+                },
+                {
+                  "en": "vocabulary difficulties",
+                  "vi": "khó khăn về từ vựng"
+                },
+                {
+                  "en": "listening comprehension",
+                  "vi": "khả năng nghe hiểu"
+                },
+                {
+                  "en": "learning experience",
+                  "vi": "kinh nghiệm học tập"
+                },
+                {
+                  "en": "personal experience",
+                  "vi": "kinh nghiệm cá nhân"
+                },
+                {
+                  "en": "learning strategies",
+                  "vi": "chiến lược học tập"
+                },
+                {
+                  "en": "suitable explanations",
+                  "vi": "lời giải thích phù hợp"
+                },
+                {
+                  "en": "predict students' mistakes",
+                  "vi": "dự đoán lỗi của học sinh"
+                },
+                {
+                  "en": "overcome difficulties",
+                  "vi": "vượt qua khó khăn"
+                },
+                {
+                  "en": "identify learning problems",
+                  "vi": "xác định vấn đề trong học tập"
+                },
+                {
+                  "en": "provide useful feedback",
+                  "vi": "đưa ra phản hồi hữu ích"
+                },
+                {
+                  "en": "understand learners' needs",
+                  "vi": "hiểu nhu cầu của người học"
+                },
+                {
+                  "en": "understand students' learning difficulties",
+                  "vi": "hiểu những khó khăn học tập của học sinh"
+                },
+                {
+                  "en": "experience similar problems",
+                  "vi": "trải qua những vấn đề tương tự"
+                },
+                {
+                  "en": "identify common mistakes",
+                  "vi": "xác định những lỗi thường gặp"
+                },
+                {
+                  "en": "explain difficult grammar points",
+                  "vi": "giải thích những điểm ngữ pháp khó"
+                },
+                {
+                  "en": "provide effective learning strategies",
+                  "vi": "cung cấp chiến lược học tập hiệu quả"
+                },
+                {
+                  "en": "help students overcome language barriers",
+                  "vi": "giúp học sinh vượt qua rào cản ngôn ngữ"
+                },
+                {
+                  "en": "give clear explanations",
+                  "vi": "đưa ra lời giải thích rõ ràng"
+                },
+                {
+                  "en": "teaching ability",
+                  "vi": "năng lực giảng dạy"
+                },
+                {
+                  "en": "teaching skills",
+                  "vi": "kỹ năng giảng dạy"
+                },
+                {
+                  "en": "professional knowledge",
+                  "vi": "kiến thức chuyên môn"
+                },
+                {
+                  "en": "teaching qualifications",
+                  "vi": "bằng cấp chuyên môn giảng dạy"
+                },
+                {
+                  "en": "teaching experience",
+                  "vi": "kinh nghiệm giảng dạy"
+                },
+                {
+                  "en": "classroom experience",
+                  "vi": "kinh nghiệm đứng lớp"
+                },
+                {
+                  "en": "teaching methods",
+                  "vi": "phương pháp giảng dạy"
+                },
+                {
+                  "en": "teaching techniques",
+                  "vi": "kỹ thuật giảng dạy"
+                },
+                {
+                  "en": "effective teaching",
+                  "vi": "việc giảng dạy hiệu quả"
+                },
+                {
+                  "en": "qualified teachers",
+                  "vi": "giáo viên có trình độ"
+                },
+                {
+                  "en": "professional development",
+                  "vi": "sự phát triển chuyên môn"
+                },
+                {
+                  "en": "lesson planning",
+                  "vi": "việc lập kế hoạch bài học"
+                },
+                {
+                  "en": "lesson design",
+                  "vi": "thiết kế bài học"
+                },
+                {
+                  "en": "learning objectives",
+                  "vi": "mục tiêu học tập"
+                },
+                {
+                  "en": "students' language levels",
+                  "vi": "trình độ ngôn ngữ của học sinh"
+                },
+                {
+                  "en": "students' learning needs",
+                  "vi": "nhu cầu học tập của học sinh"
+                },
+                {
+                  "en": "learning outcomes",
+                  "vi": "kết quả học tập"
+                },
+                {
+                  "en": "explain clearly",
+                  "vi": "giải thích rõ ràng"
+                },
+                {
+                  "en": "deliver effective lessons",
+                  "vi": "thực hiện các bài giảng hiệu quả"
+                },
+                {
+                  "en": "assess students' progress",
+                  "vi": "đánh giá sự tiến bộ của học sinh"
+                },
+                {
+                  "en": "possess strong teaching skills",
+                  "vi": "có kỹ năng giảng dạy tốt"
+                },
+                {
+                  "en": "have professional teaching qualifications",
+                  "vi": "có bằng cấp chuyên môn giảng dạy"
+                },
+                {
+                  "en": "apply appropriate teaching methods",
+                  "vi": "áp dụng phương pháp giảng dạy phù hợp"
+                },
+                {
+                  "en": "design lessons effectively",
+                  "vi": "thiết kế bài học hiệu quả"
+                },
+                {
+                  "en": "meet students' learning needs",
+                  "vi": "đáp ứng nhu cầu học tập của học sinh"
+                },
+                {
+                  "en": "improve learning outcomes",
+                  "vi": "cải thiện kết quả học tập"
+                },
+                {
+                  "en": "explain complex grammar points clearly",
+                  "vi": "giải thích rõ ràng các điểm ngữ pháp phức tạp"
+                },
+                {
+                  "en": "recruitment",
+                  "vi": "sự tuyển dụng"
+                },
+                {
+                  "en": "recruitment costs",
+                  "vi": "chi phí tuyển dụng"
+                },
+                {
+                  "en": "employment costs",
+                  "vi": "chi phí sử dụng lao động"
+                },
+                {
+                  "en": "salary",
+                  "vi": "tiền lương"
+                },
+                {
+                  "en": "higher salaries",
+                  "vi": "mức lương cao hơn"
+                },
+                {
+                  "en": "financial difficulties",
+                  "vi": "khó khăn tài chính"
+                },
+                {
+                  "en": "financial resources",
+                  "vi": "nguồn lực tài chính"
+                },
+                {
+                  "en": "limited budget",
+                  "vi": "ngân sách hạn chế"
+                },
+                {
+                  "en": "school budget",
+                  "vi": "ngân sách nhà trường"
+                },
+                {
+                  "en": "international teachers",
+                  "vi": "giáo viên quốc tế"
+                },
+                {
+                  "en": "foreign teachers",
+                  "vi": "giáo viên nước ngoài"
+                },
+                {
+                  "en": "qualified teachers",
+                  "vi": "giáo viên có trình độ"
+                },
+                {
+                  "en": "rural areas",
+                  "vi": "khu vực nông thôn"
+                },
+                {
+                  "en": "remote communities",
+                  "vi": "cộng đồng ở vùng xa"
+                },
+                {
+                  "en": "developing countries",
+                  "vi": "các quốc gia đang phát triển"
+                },
+                {
+                  "en": "teacher shortage",
+                  "vi": "tình trạng thiếu giáo viên"
+                },
+                {
+                  "en": "available teachers",
+                  "vi": "giáo viên sẵn có"
+                },
+                {
+                  "en": "educational opportunities",
+                  "vi": "cơ hội giáo dục"
+                },
+                {
+                  "en": "equal access to education",
+                  "vi": "cơ hội tiếp cận giáo dục bình đẳng"
+                },
+                {
+                  "en": "educational inequality",
+                  "vi": "bất bình đẳng trong giáo dục"
+                },
+                {
+                  "en": "attract qualified teachers",
+                  "vi": "thu hút giáo viên có trình độ"
+                },
+                {
+                  "en": "hire native speakers",
+                  "vi": "tuyển dụng người bản ngữ"
+                },
+                {
+                  "en": "face financial difficulties",
+                  "vi": "đối mặt với khó khăn tài chính"
+                },
+                {
+                  "en": "have a limited education budget",
+                  "vi": "có ngân sách giáo dục hạn chế"
+                },
+                {
+                  "en": "increase recruitment costs",
+                  "vi": "làm tăng chi phí tuyển dụng"
+                },
+                {
+                  "en": "struggle to hire qualified teachers",
+                  "vi": "gặp khó khăn trong việc tuyển giáo viên có trình độ"
+                },
+                {
+                  "en": "reduce the number of available teachers",
+                  "vi": "giảm số lượng giáo viên sẵn có"
+                },
+                {
+                  "en": "provide equal educational opportunities",
+                  "vi": "cung cấp cơ hội giáo dục bình đẳng"
+                },
+                {
+                  "en": "improve access to English education",
+                  "vi": "cải thiện khả năng tiếp cận giáo dục tiếng Anh"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Disagree: English Should Not Be Taught Only by Native Teachers",
+                "overview": "Kho từ vựng và cụm từ đầy đủ 100% theo 3 lý do Phản đối (Giáo viên không bản ngữ thấu hiểu khó khăn học sinh – Năng lực sư phạm quan trọng hơn – Khó khăn tài chính & bất bình đẳng giáo dục).",
+                "single_words": [
+                  {
+                    "word": "acquisition",
+                    "ipa": "/ˌæk.wɪˈzɪʃ.ən/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "quá trình tiếp thu",
+                    "example_en": "Non-native teachers understand second language acquisition from experience.",
+                    "example_vi": "Giáo viên không bản ngữ hiểu rõ quá trình tiếp thu ngôn ngữ thứ hai từ trải nghiệm thực tế.",
+                    "family": "acquire (v), second language acquisition (n.phr)"
+                  },
+                  {
+                    "word": "predict",
+                    "ipa": "/prɪˈdɪkt/",
+                    "pos": "verb",
+                    "level": "B1, B2",
+                    "vi": "dự đoán",
+                    "example_en": "Experienced local teachers can easily predict students' common mistakes.",
+                    "example_vi": "Giáo viên địa phương giàu kinh nghiệm có thể dễ dàng dự đoán lỗi thường gặp của học sinh.",
+                    "family": "prediction (n), predict students' mistakes (v.phr)"
+                  },
+                  {
+                    "word": "strategy",
+                    "ipa": "/ˈstræt.ə.dʒi/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "chiến lược",
+                    "example_en": "Teachers share effective learning strategies to help students remember vocabulary.",
+                    "example_vi": "Giáo viên chia sẻ chiến lược học tập hiệu quả để giúp học sinh nhớ từ vựng.",
+                    "family": "strategic (adj), learning strategies (n.phr)"
+                  },
+                  {
+                    "word": "barrier",
+                    "ipa": "/ˈbær.i.ər/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "rào cản",
+                    "example_en": "Good guidance helps learners overcome language barriers faster.",
+                    "example_vi": "Sự hướng dẫn tốt giúp người học vượt qua rào cản ngôn ngữ nhanh hơn.",
+                    "family": "overcome language barriers (v.phr)"
+                  },
+                  {
+                    "word": "identify",
+                    "ipa": "/aɪˈden.tɪ.faɪ/",
+                    "pos": "verb",
+                    "level": "B1, B2",
+                    "vi": "xác định, nhận diện",
+                    "example_en": "Non-native teachers quickly identify common grammar mistakes.",
+                    "example_vi": "Giáo viên không bản ngữ nhanh chóng xác định các lỗi ngữ pháp thường gặp.",
+                    "family": "identification (n), identify learning problems (v.phr)"
+                  },
+                  {
+                    "word": "feedback",
+                    "ipa": "/ˈfiːd.bæk/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "phản hồi, nhận xét",
+                    "example_en": "Clear teachers provide useful feedback after every writing task.",
+                    "example_vi": "Giáo viên giỏi đưa ra phản hồi hữu ích sau mỗi bài viết.",
+                    "family": "provide useful feedback (v.phr)"
+                  },
+                  {
+                    "word": "qualified",
+                    "ipa": "/ˈkwɒl.ɪ.faɪd/",
+                    "pos": "adjective",
+                    "level": "B1, B2",
+                    "vi": "có trình độ, đủ chuyên môn",
+                    "example_en": "Qualified teachers design lessons based on students' language levels.",
+                    "example_vi": "Giáo viên có trình độ thiết kế bài học dựa trên trình độ ngôn ngữ của học sinh.",
+                    "family": "qualification (n), qualified teachers (n.phr)"
+                  },
+                  {
+                    "word": "technique",
+                    "ipa": "/tekˈniːk/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "kỹ thuật",
+                    "example_en": "Skilled teachers use different teaching techniques for grammar lessons.",
+                    "example_vi": "Giáo viên lành nghề sử dụng nhiều kỹ thuật giảng dạy khác nhau cho tiết ngữ pháp.",
+                    "family": "teaching techniques (n.phr)"
+                  },
+                  {
+                    "word": "objective",
+                    "ipa": "/əbˈdʒek.tɪv/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "mục tiêu",
+                    "example_en": "Careful lesson planning helps classes reach clear learning objectives.",
+                    "example_vi": "Lập kế hoạch bài học cẩn thận giúp lớp đạt được các mục tiêu học tập rõ ràng.",
+                    "family": "learning objectives (n.phr)"
+                  },
+                  {
+                    "word": "outcome",
+                    "ipa": "/ˈaʊt.kʌm/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "kết quả",
+                    "example_en": "Strong teaching skills have a direct impact on learning outcomes.",
+                    "example_vi": "Kỹ năng giảng dạy tốt tác động trực tiếp đến kết quả học tập.",
+                    "family": "learning outcomes (n.phr)"
+                  },
+                  {
+                    "word": "assess",
+                    "ipa": "/əˈses/",
+                    "pos": "verb",
+                    "level": "B2",
+                    "vi": "đánh giá",
+                    "example_en": "Teachers regularly assess students' progress through tests and assignments.",
+                    "example_vi": "Giáo viên thường xuyên đánh giá sự tiến bộ của học sinh qua bài kiểm tra và bài tập.",
+                    "family": "assessment (n), assess students' progress (v.phr)"
+                  },
+                  {
+                    "word": "recruitment",
+                    "ipa": "/rɪˈkruːt.mənt/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự tuyển dụng",
+                    "example_en": "Hiring foreign teachers often involves high recruitment costs.",
+                    "example_vi": "Tuyển dụng giáo viên nước ngoài thường phát sinh chi phí tuyển dụng cao.",
+                    "family": "recruit (v), recruitment costs (n.phr)"
+                  },
+                  {
+                    "word": "salary",
+                    "ipa": "/ˈsæl.ər.i/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "tiền lương",
+                    "example_en": "Native teachers often require higher salaries than local teachers.",
+                    "example_vi": "Giáo viên bản ngữ thường yêu cầu mức lương cao hơn giáo viên địa phương.",
+                    "family": "higher salaries (n.phr)"
+                  },
+                  {
+                    "word": "budget",
+                    "ipa": "/ˈbʌdʒ.ɪt/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "ngân sách",
+                    "example_en": "Many public schools operate on a limited budget.",
+                    "example_vi": "Nhiều trường công lập hoạt động với ngân sách hạn chế.",
+                    "family": "limited budget (n.phr), school budget (n.phr)"
+                  },
+                  {
+                    "word": "shortage",
+                    "ipa": "/ˈʃɔː.tɪdʒ/",
+                    "pos": "noun",
+                    "level": "B1, B2",
+                    "vi": "tình trạng thiếu hụt",
+                    "example_en": "Hiring only native speakers could create a severe teacher shortage.",
+                    "example_vi": "Chỉ tuyển người bản ngữ có thể gây ra tình trạng thiếu giáo viên trầm trọng.",
+                    "family": "teacher shortage (n.phr)"
+                  },
+                  {
+                    "word": "inequality",
+                    "ipa": "/ˌɪn.ɪˈkwɒl.ə.ti/",
+                    "pos": "noun",
+                    "level": "B2",
+                    "vi": "sự bất bình đẳng",
+                    "example_en": "Restrictive hiring policies can worsen educational inequality.",
+                    "example_vi": "Chính sách tuyển dụng hạn hẹp có thể làm gia tăng bất bình đẳng giáo dục.",
+                    "family": "equal (adj), educational inequality (n.phr)"
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_r1",
+                    "name": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN KHÔNG BẢN NGỮ HIỂU KHÓ KHĂN HỌC SINH TỐT HƠN",
+                    "icon": "🤝",
+                    "badge": "Lý do 01",
+                    "items": [
+                      {
+                        "en": "non-native English-speaking teachers",
+                        "vi": "giáo viên không phải người bản ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Non-native English-speaking teachers often relate closely to learners.",
+                        "example_vi": "Giáo viên không bản ngữ thường dễ đồng cảm với người học."
+                      },
+                      {
+                        "en": "non-native speakers",
+                        "vi": "người không phải người bản ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many non-native speakers achieve high fluency and teach very effectively.",
+                        "example_vi": "Nhiều người không phải bản ngữ đạt độ lưu loát cao và giảng dạy rất hiệu quả."
+                      },
+                      {
+                        "en": "language learners",
+                        "vi": "người học ngôn ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Local teachers were once language learners themselves.",
+                        "example_vi": "Giáo viên địa phương trước đây cũng từng là người học ngôn ngữ."
+                      },
+                      {
+                        "en": "foreign language learning",
+                        "vi": "việc học ngoại ngữ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Non-native teachers understand the real stages of foreign language learning.",
+                        "example_vi": "Giáo viên không bản ngữ hiểu rõ các giai đoạn thực tế của việc học ngoại ngữ."
+                      },
+                      {
+                        "en": "second language acquisition",
+                        "vi": "quá trình tiếp thu ngôn ngữ thứ hai",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Personal experience helps teachers guide second language acquisition.",
+                        "example_vi": "Kinh nghiệm cá nhân giúp giáo viên dẫn dắt quá trình tiếp thu ngôn ngữ thứ hai."
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Local teachers quickly recognize students' learning difficulties.",
+                        "example_vi": "Giáo viên địa phương nhanh chóng nhận ra khó khăn học tập của học sinh."
+                      },
+                      {
+                        "en": "common mistakes",
+                        "vi": "những lỗi thường gặp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers can predict common mistakes in writing and speaking.",
+                        "example_vi": "Giáo viên có thể dự đoán những lỗi thường gặp trong kỹ năng viết và nói."
+                      },
+                      {
+                        "en": "grammatical errors",
+                        "vi": "lỗi ngữ pháp",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Clear explanations help students fix repeated grammatical errors.",
+                        "example_vi": "Lời giải thích rõ ràng giúp học sinh sửa các lỗi ngữ pháp lặp lại."
+                      },
+                      {
+                        "en": "pronunciation problems",
+                        "vi": "vấn đề về phát âm",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Non-native teachers know the specific pronunciation problems of local learners.",
+                        "example_vi": "Giáo viên không bản ngữ nắm rõ các vấn đề phát âm đặc thù của học sinh trong nước."
+                      },
+                      {
+                        "en": "vocabulary difficulties",
+                        "vi": "khó khăn về từ vựng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Good teachers help students solve vocabulary difficulties step by step.",
+                        "example_vi": "Giáo viên giỏi giúp học sinh giải quyết khó khăn về từ vựng từng bước một."
+                      },
+                      {
+                        "en": "listening comprehension",
+                        "vi": "khả năng nghe hiểu",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Step-by-step practice supports students struggling with listening comprehension.",
+                        "example_vi": "Luyện tập từng bước hỗ trợ học sinh gặp khó khăn về nghe hiểu."
+                      },
+                      {
+                        "en": "learning experience",
+                        "vi": "kinh nghiệm học tập",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers share their own learning experience to inspire students.",
+                        "example_vi": "Giáo viên chia sẻ kinh nghiệm học tập của bản thân để truyền cảm hứng cho học sinh."
+                      },
+                      {
+                        "en": "personal experience",
+                        "vi": "kinh nghiệm cá nhân",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Personal experience makes local teachers patient and empathetic.",
+                        "example_vi": "Kinh nghiệm cá nhân giúp giáo viên địa phương kiên nhẫn và thấu hiểu."
+                      },
+                      {
+                        "en": "learning strategies",
+                        "vi": "chiến lược học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Non-native teachers offer practical learning strategies for exams.",
+                        "example_vi": "Giáo viên không bản ngữ cung cấp những chiến lược học tập thiết thực cho kỳ thi."
+                      },
+                      {
+                        "en": "suitable explanations",
+                        "vi": "lời giải thích phù hợp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "They provide suitable explanations matched to students' age and level.",
+                        "example_vi": "Họ đưa ra lời giải thích phù hợp với độ tuổi và trình độ của học sinh."
+                      },
+                      {
+                        "en": "predict students' mistakes",
+                        "vi": "dự đoán lỗi của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Experienced teachers can predict students' mistakes before exams.",
+                        "example_vi": "Giáo viên giàu kinh nghiệm có thể dự đoán lỗi của học sinh trước kỳ thi."
+                      },
+                      {
+                        "en": "overcome difficulties",
+                        "vi": "vượt qua khó khăn",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Useful study tips help learners overcome difficulties more quickly.",
+                        "example_vi": "Các mẹo học hữu ích giúp người học vượt qua khó khăn nhanh hơn."
+                      },
+                      {
+                        "en": "identify learning problems",
+                        "vi": "xác định vấn đề trong học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Teachers can quickly identify learning problems in large classes.",
+                        "example_vi": "Giáo viên có thể nhanh chóng xác định vấn đề học tập trong các lớp đông."
+                      },
+                      {
+                        "en": "provide useful feedback",
+                        "vi": "đưa ra phản hồi hữu ích",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Detailed corrections provide useful feedback for student improvement.",
+                        "example_vi": "Việc chấm sửa chi tiết mang lại phản hồi hữu ích cho sự tiến bộ của học sinh."
+                      },
+                      {
+                        "en": "understand learners' needs",
+                        "vi": "hiểu nhu cầu của người học",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Shared background helps teachers understand learners' needs clearly.",
+                        "example_vi": "Nền tảng chung giúp giáo viên hiểu rõ nhu cầu của người học."
+                      },
+                      {
+                        "en": "understand students' learning difficulties",
+                        "vi": "hiểu những khó khăn học tập của học sinh",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Non-native teachers understand students' learning difficulties deeply.",
+                        "example_vi": "Giáo viên không bản ngữ thấu hiểu sâu sắc những khó khăn học tập của học sinh."
+                      },
+                      {
+                        "en": "experience similar problems",
+                        "vi": "trải qua những vấn đề tương tự",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "They give practical advice because they experienced similar problems.",
+                        "example_vi": "Họ đưa ra lời khuyên thiết thực vì từng trải qua những vấn đề tương tự."
+                      },
+                      {
+                        "en": "identify common mistakes",
+                        "vi": "xác định những lỗi thường gặp",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Local instructors easily identify common mistakes in tense usage.",
+                        "example_vi": "Giáo viên địa phương dễ dàng xác định những lỗi thường gặp khi chia thì."
+                      },
+                      {
+                        "en": "explain difficult grammar points",
+                        "vi": "giải thích những điểm ngữ pháp khó",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Bilingual teachers can explain difficult grammar points clearly.",
+                        "example_vi": "Giáo viên song ngữ có thể giải thích rõ ràng các điểm ngữ pháp khó."
+                      },
+                      {
+                        "en": "provide effective learning strategies",
+                        "vi": "cung cấp chiến lược học tập hiệu quả",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Non-native educators provide effective learning strategies for beginners.",
+                        "example_vi": "Giáo viên không bản ngữ cung cấp chiến lược học tập hiệu quả cho người mới."
+                      },
+                      {
+                        "en": "help students overcome language barriers",
+                        "vi": "giúp học sinh vượt qua rào cản ngôn ngữ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Supportive teaching helps students overcome language barriers.",
+                        "example_vi": "Sự giảng dạy tận tâm giúp học sinh vượt qua rào cản ngôn ngữ."
+                      },
+                      {
+                        "en": "give clear explanations",
+                        "vi": "đưa ra lời giải thích rõ ràng",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Good teachers always give clear explanations with simple examples.",
+                        "example_vi": "Giáo viên giỏi luôn đưa ra lời giải thích rõ ràng kèm ví dụ đơn giản."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r2",
+                    "name": "LÝ DO PHẢN ĐỐI 02: NĂNG LỰC GIẢNG DẠY QUAN TRỌNG HƠN QUỐC TỊCH NGÔN NGỮ",
+                    "icon": "🎓",
+                    "badge": "Lý do 02",
+                    "items": [
+                      {
+                        "en": "teaching ability",
+                        "vi": "năng lực giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teaching ability is far more important than a teacher's nationality.",
+                        "example_vi": "Năng lực giảng dạy quan trọng hơn nhiều so với quốc tịch của giáo viên."
+                      },
+                      {
+                        "en": "teaching skills",
+                        "vi": "kỹ năng giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Effective educators need strong professional teaching skills.",
+                        "example_vi": "Nhà giáo dục hiệu quả cần có kỹ năng giảng dạy chuyên môn vững vàng."
+                      },
+                      {
+                        "en": "professional knowledge",
+                        "vi": "kiến thức chuyên môn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Language instruction requires deep professional knowledge.",
+                        "example_vi": "Việc giảng dạy ngôn ngữ đòi hỏi kiến thức chuyên môn sâu rộng."
+                      },
+                      {
+                        "en": "teaching qualifications",
+                        "vi": "bằng cấp chuyên môn giảng dạy",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Schools should prioritize recognized teaching qualifications when hiring.",
+                        "example_vi": "Nhà trường nên ưu tiên các bằng cấp chuyên môn giảng dạy uy tín khi tuyển dụng."
+                      },
+                      {
+                        "en": "teaching experience",
+                        "vi": "kinh nghiệm giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Years of teaching experience help teachers handle diverse classes.",
+                        "example_vi": "Nhiều năm kinh nghiệm giảng dạy giúp giáo viên xử lý các lớp học đa dạng."
+                      },
+                      {
+                        "en": "classroom experience",
+                        "vi": "kinh nghiệm đứng lớp",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Classroom experience has a major impact on student achievement.",
+                        "example_vi": "Kinh nghiệm đứng lớp có ảnh hưởng lớn đến thành tích của học sinh."
+                      },
+                      {
+                        "en": "teaching methods",
+                        "vi": "phương pháp giảng dạy",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Modern teaching methods make lessons engaging and effective.",
+                        "example_vi": "Phương pháp giảng dạy hiện đại giúp bài học hấp dẫn và hiệu quả."
+                      },
+                      {
+                        "en": "teaching techniques",
+                        "vi": "kỹ thuật giảng dạy",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Qualified teachers apply various teaching techniques for hard topics.",
+                        "example_vi": "Giáo viên có trình độ áp dụng nhiều kỹ thuật giảng dạy cho các nội dung khó."
+                      },
+                      {
+                        "en": "effective teaching",
+                        "vi": "việc giảng dạy hiệu quả",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Effective teaching depends on preparation and clear communication.",
+                        "example_vi": "Giảng dạy hiệu quả phụ thuộc vào sự chuẩn bị và khả năng truyền đạt rõ ràng."
+                      },
+                      {
+                        "en": "qualified teachers",
+                        "vi": "giáo viên có trình độ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Qualified teachers can design lessons for every level of learner.",
+                        "example_vi": "Giáo viên có trình độ có thể thiết kế bài học cho mọi trình độ người học."
+                      },
+                      {
+                        "en": "professional development",
+                        "vi": "sự phát triển chuyên môn",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Ongoing professional development keeps teachers' skills up to date.",
+                        "example_vi": "Phát triển chuyên môn liên tục giúp giáo viên luôn cập nhật kỹ năng."
+                      },
+                      {
+                        "en": "lesson planning",
+                        "vi": "việc lập kế hoạch bài học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Careful lesson planning ensures smooth and structured classes.",
+                        "example_vi": "Lập kế hoạch bài học cẩn thận đảm bảo giờ học trôi chảy và có cấu trúc."
+                      },
+                      {
+                        "en": "lesson design",
+                        "vi": "thiết kế bài học",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Good lesson design balances theory with communicative practice.",
+                        "example_vi": "Thiết kế bài học tốt cân bằng giữa lý thuyết và thực hành giao tiếp."
+                      },
+                      {
+                        "en": "learning objectives",
+                        "vi": "mục tiêu học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Every class should focus on clear learning objectives.",
+                        "example_vi": "Mỗi tiết học nên tập trung vào các mục tiêu học tập rõ ràng."
+                      },
+                      {
+                        "en": "students' language levels",
+                        "vi": "trình độ ngôn ngữ của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Teachers adjust activities to suit students' language levels.",
+                        "example_vi": "Giáo viên điều chỉnh hoạt động cho phù hợp với trình độ ngôn ngữ của học sinh."
+                      },
+                      {
+                        "en": "students' learning needs",
+                        "vi": "nhu cầu học tập của học sinh",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Good educators always pay attention to students' learning needs.",
+                        "example_vi": "Giáo viên giỏi luôn chú ý đến nhu cầu học tập của học sinh."
+                      },
+                      {
+                        "en": "learning outcomes",
+                        "vi": "kết quả học tập",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Professional training directly improves students' learning outcomes.",
+                        "example_vi": "Đào tạo sư phạm chuyên nghiệp giúp cải thiện trực tiếp kết quả học tập."
+                      },
+                      {
+                        "en": "explain clearly",
+                        "vi": "giải thích rõ ràng",
+                        "type": "v.phr",
+                        "level": "B1",
+                        "example_en": "A skilled teacher knows how to explain difficult lessons clearly.",
+                        "example_vi": "Một giáo viên giỏi biết cách giải thích các bài học khó thật rõ ràng."
+                      },
+                      {
+                        "en": "deliver effective lessons",
+                        "vi": "thực hiện các bài giảng hiệu quả",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Trained non-native teachers can deliver effective lessons consistently.",
+                        "example_vi": "Giáo viên không bản ngữ được đào tạo bài bản có thể giảng dạy hiệu quả ổn định."
+                      },
+                      {
+                        "en": "assess students' progress",
+                        "vi": "đánh giá sự tiến bộ của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Qualified teachers know how to assess students' progress accurately.",
+                        "example_vi": "Giáo viên có trình độ biết cách đánh giá chính xác sự tiến bộ của học sinh."
+                      },
+                      {
+                        "en": "possess strong teaching skills",
+                        "vi": "có kỹ năng giảng dạy tốt",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Not every native speaker possesses strong teaching skills.",
+                        "example_vi": "Không phải người bản ngữ nào cũng có kỹ năng giảng dạy tốt."
+                      },
+                      {
+                        "en": "have professional teaching qualifications",
+                        "vi": "có bằng cấp chuyên môn giảng dạy",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "English teachers should have professional teaching qualifications.",
+                        "example_vi": "Giáo viên tiếng Anh nên có bằng cấp chuyên môn giảng dạy."
+                      },
+                      {
+                        "en": "apply appropriate teaching methods",
+                        "vi": "áp dụng phương pháp giảng dạy phù hợp",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Effective teachers apply appropriate teaching methods for each age group.",
+                        "example_vi": "Giáo viên hiệu quả áp dụng phương pháp giảng dạy phù hợp với từng lứa tuổi."
+                      },
+                      {
+                        "en": "design lessons effectively",
+                        "vi": "thiết kế bài học hiệu quả",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Experienced instructors design lessons effectively for mixed-ability classes.",
+                        "example_vi": "Giảng viên giàu kinh nghiệm thiết kế bài học hiệu quả cho lớp nhiều trình độ."
+                      },
+                      {
+                        "en": "meet students' learning needs",
+                        "vi": "đáp ứng nhu cầu học tập của học sinh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Tailored materials help teachers meet students' learning needs.",
+                        "example_vi": "Tài liệu phù hợp giúp giáo viên đáp ứng nhu cầu học tập của học sinh."
+                      },
+                      {
+                        "en": "improve learning outcomes",
+                        "vi": "cải thiện kết quả học tập",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Strong classroom skills do much more to improve learning outcomes.",
+                        "example_vi": "Kỹ năng sư phạm vững vàng giúp cải thiện kết quả học tập hiệu quả hơn nhiều."
+                      },
+                      {
+                        "en": "explain complex grammar points clearly",
+                        "vi": "giải thích rõ ràng các điểm ngữ pháp phức tạp",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Trained teachers can explain complex grammar points clearly.",
+                        "example_vi": "Giáo viên qua đào tạo có thể giải thích rõ ràng các điểm ngữ pháp phức tạp."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_r3",
+                    "name": "LÝ DO PHẢN ĐỐI 03: KHÓ KHĂN TÀI CHÍNH VÀ BẤT BÌNH ĐẲNG GIÁO DỤC",
+                    "icon": "⚖️",
+                    "badge": "Lý do 03",
+                    "items": [
+                      {
+                        "en": "recruitment",
+                        "vi": "sự tuyển dụng",
+                        "type": "n",
+                        "level": "B2",
+                        "example_en": "Limiting recruitment to native speakers creates serious staffing issues.",
+                        "example_vi": "Giới hạn tuyển dụng chỉ ở người bản ngữ gây ra vấn đề nhân sự nghiêm trọng."
+                      },
+                      {
+                        "en": "recruitment costs",
+                        "vi": "chi phí tuyển dụng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Hiring overseas teachers involves high recruitment costs for schools.",
+                        "example_vi": "Tuyển giáo viên nước ngoài phát sinh chi phí tuyển dụng cao cho nhà trường."
+                      },
+                      {
+                        "en": "employment costs",
+                        "vi": "chi phí sử dụng lao động",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Visas, housing, and salaries raise total employment costs.",
+                        "example_vi": "Thị thực, nhà ở và tiền lương làm tăng tổng chi phí sử dụng lao động."
+                      },
+                      {
+                        "en": "salary",
+                        "vi": "tiền lương",
+                        "type": "n",
+                        "level": "B1, B2",
+                        "example_en": "Many small schools cannot afford a high foreign teacher salary.",
+                        "example_vi": "Nhiều trường nhỏ không đủ khả năng trả mức lương cao cho giáo viên nước ngoài."
+                      },
+                      {
+                        "en": "higher salaries",
+                        "vi": "mức lương cao hơn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Native teachers may require higher salaries than local staff.",
+                        "example_vi": "Giáo viên bản ngữ có thể yêu cầu mức lương cao hơn nhân sự địa phương."
+                      },
+                      {
+                        "en": "financial difficulties",
+                        "vi": "khó khăn tài chính",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Strict hiring rules can create financial difficulties for public schools.",
+                        "example_vi": "Quy định tuyển dụng khắt khe có thể gây khó khăn tài chính cho trường công lập."
+                      },
+                      {
+                        "en": "financial resources",
+                        "vi": "nguồn lực tài chính",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Many schools lack the financial resources to employ foreign staff.",
+                        "example_vi": "Nhiều trường thiếu nguồn lực tài chính để thuê nhân sự nước ngoài."
+                      },
+                      {
+                        "en": "limited budget",
+                        "vi": "ngân sách hạn chế",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Schools in developing countries often have a limited budget.",
+                        "example_vi": "Các trường ở quốc gia đang phát triển thường có ngân sách hạn chế."
+                      },
+                      {
+                        "en": "school budget",
+                        "vi": "ngân sách nhà trường",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Paying for international teachers can strain the school budget.",
+                        "example_vi": "Chi trả cho giáo viên quốc tế có thể gây áp lực lớn lên ngân sách nhà trường."
+                      },
+                      {
+                        "en": "international teachers",
+                        "vi": "giáo viên quốc tế",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Only wealthy schools can easily hire many international teachers.",
+                        "example_vi": "Chỉ những trường giàu có mới dễ dàng tuyển nhiều giáo viên quốc tế."
+                      },
+                      {
+                        "en": "foreign teachers",
+                        "vi": "giáo viên nước ngoài",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Public schools in small towns rarely have foreign teachers.",
+                        "example_vi": "Trường công lập ở thị trấn nhỏ hiếm khi có giáo viên nước ngoài."
+                      },
+                      {
+                        "en": "qualified teachers",
+                        "vi": "giáo viên có trình độ",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Every student deserves access to qualified teachers.",
+                        "example_vi": "Mọi học sinh đều xứng đáng được tiếp cận với giáo viên có trình độ."
+                      },
+                      {
+                        "en": "rural areas",
+                        "vi": "khu vực nông thôn",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Students in rural areas may have fewer chances to meet native speakers.",
+                        "example_vi": "Học sinh ở khu vực nông thôn có thể có ít cơ hội gặp người bản ngữ."
+                      },
+                      {
+                        "en": "remote communities",
+                        "vi": "cộng đồng ở vùng xa",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Remote communities depend heavily on dedicated local English teachers.",
+                        "example_vi": "Các cộng đồng vùng xa phụ thuộc rất nhiều vào giáo viên tiếng Anh địa phương tận tâm."
+                      },
+                      {
+                        "en": "developing countries",
+                        "vi": "các quốc gia đang phát triển",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Education budgets in developing countries must be spent wisely.",
+                        "example_vi": "Ngân sách giáo dục ở các nước đang phát triển cần được chi tiêu hợp lý."
+                      },
+                      {
+                        "en": "teacher shortage",
+                        "vi": "tình trạng thiếu giáo viên",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Excluding non-native educators would cause a nationwide teacher shortage.",
+                        "example_vi": "Loại trừ giáo viên không bản ngữ sẽ gây ra tình trạng thiếu giáo viên trên toàn quốc."
+                      },
+                      {
+                        "en": "available teachers",
+                        "vi": "giáo viên sẵn có",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Restrictive rules sharply reduce the number of available teachers.",
+                        "example_vi": "Quy định hạn chế làm giảm mạnh số lượng giáo viên sẵn có."
+                      },
+                      {
+                        "en": "educational opportunities",
+                        "vi": "cơ hội giáo dục",
+                        "type": "n.phr",
+                        "level": "B1, B2",
+                        "example_en": "Local teachers help provide fair educational opportunities for all children.",
+                        "example_vi": "Giáo viên địa phương giúp mang lại cơ hội giáo dục công bằng cho mọi trẻ em."
+                      },
+                      {
+                        "en": "equal access to education",
+                        "vi": "cơ hội tiếp cận giáo dục bình đẳng",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "Governments must ensure equal access to education across all regions.",
+                        "example_vi": "Chính phủ phải đảm bảo cơ hội tiếp cận giáo dục bình đẳng ở mọi vùng miền."
+                      },
+                      {
+                        "en": "educational inequality",
+                        "vi": "bất bình đẳng trong giáo dục",
+                        "type": "n.phr",
+                        "level": "B2",
+                        "example_en": "High tuition fees for native classes can increase educational inequality.",
+                        "example_vi": "Học phí cao cho lớp giáo viên bản ngữ có thể làm tăng bất bình đẳng giáo dục."
+                      },
+                      {
+                        "en": "attract qualified teachers",
+                        "vi": "thu hút giáo viên có trình độ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Rural schools often struggle to attract qualified teachers from abroad.",
+                        "example_vi": "Trường nông thôn thường gặp khó khăn trong việc thu hút giáo viên nước ngoài có trình độ."
+                      },
+                      {
+                        "en": "hire native speakers",
+                        "vi": "tuyển dụng người bản ngữ",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Some schools do not have enough money to hire native speakers.",
+                        "example_vi": "Một số trường không có đủ kinh phí để tuyển dụng người bản ngữ."
+                      },
+                      {
+                        "en": "face financial difficulties",
+                        "vi": "đối mặt với khó khăn tài chính",
+                        "type": "v.phr",
+                        "level": "B1, B2",
+                        "example_en": "Many institutions would face financial difficulties under a native-only policy.",
+                        "example_vi": "Nhiều cơ sở sẽ đối mặt với khó khăn tài chính nếu áp dụng chính sách chỉ tuyển người bản ngữ."
+                      },
+                      {
+                        "en": "have a limited education budget",
+                        "vi": "có ngân sách giáo dục hạn chế",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Local authorities often have a limited education budget.",
+                        "example_vi": "Chính quyền địa phương thường có ngân sách giáo dục hạn chế."
+                      },
+                      {
+                        "en": "increase recruitment costs",
+                        "vi": "làm tăng chi phí tuyển dụng",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Searching for teachers abroad can greatly increase recruitment costs.",
+                        "example_vi": "Tìm kiếm giáo viên ở nước ngoài có thể làm tăng mạnh chi phí tuyển dụng."
+                      },
+                      {
+                        "en": "struggle to hire qualified teachers",
+                        "vi": "gặp khó khăn trong việc tuyển giáo viên có trình độ",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Small schools struggle to hire qualified teachers from overseas.",
+                        "example_vi": "Các trường nhỏ gặp khó khăn khi tuyển giáo viên nước ngoài có trình độ."
+                      },
+                      {
+                        "en": "reduce the number of available teachers",
+                        "vi": "giảm số lượng giáo viên sẵn có",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Limiting recruitment to native speakers would reduce the number of available teachers.",
+                        "example_vi": "Giới hạn tuyển dụng chỉ ở người bản ngữ sẽ làm giảm số lượng giáo viên sẵn có."
+                      },
+                      {
+                        "en": "provide equal educational opportunities",
+                        "vi": "cung cấp cơ hội giáo dục bình đẳng",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Employing both local and native teachers helps provide equal educational opportunities.",
+                        "example_vi": "Sử dụng cả giáo viên bản địa và bản ngữ giúp mang lại cơ hội giáo dục bình đẳng."
+                      },
+                      {
+                        "en": "improve access to English education",
+                        "vi": "cải thiện khả năng tiếp cận giáo dục tiếng Anh",
+                        "type": "v.phr",
+                        "level": "B2",
+                        "example_en": "Training local teachers is the best way to improve access to English education.",
+                        "example_vi": "Đào tạo giáo viên địa phương là cách tốt nhất để cải thiện khả năng tiếp cận giáo dục tiếng Anh."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>non-native teachers can understand students’ difficulties better</em>.</strong> First, they have also learned English as a foreign language themselves. In addition, they clearly understand common grammar and pronunciation problems among local learners. As a result, they can give students very useful advice and clear explanations in their learning process.\n\n<strong>Another important reason is that <em>teaching ability is more important than native language ability</em>.</strong> In fact, good teachers need professional teaching skills and proper training to run a class well. Moreover, they should know how to explain difficult lessons clearly with simple examples. Therefore, understanding students’ learning needs matters much more than being a native speaker.\n\n<strong>A further reason supporting my viewpoint is that <em>hiring only native teachers can create financial and educational difficulties</em>.</strong> This is because native teachers often require higher salaries, so some schools may not have enough money to hire them. Furthermore, students in rural areas may have fewer opportunities to learn from qualified English teachers. Consequently, a native-only policy would limit access to English education for many learners.\n\nIn conclusion, I strongly disagree with the idea that <strong>English should be taught only by native English-speaking teachers</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that schools and education authorities value both qualified native and non-native teachers.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>giáo viên không bản ngữ có thể hiểu những khó khăn của học sinh tốt hơn</em>.</strong> Trước hết, bản thân họ cũng từng học tiếng Anh như một ngoại ngữ. Ngoài ra, họ hiểu rõ những vấn đề phổ biến về ngữ pháp và phát âm ở học sinh trong nước. Kết quả là họ có thể đưa ra cho học sinh những lời khuyên rất hữu ích và lời giải thích rõ ràng trong quá trình học.\n\n<strong>Một lý do quan trọng khác là <em>năng lực giảng dạy quan trọng hơn việc giáo viên có phải người bản ngữ hay không</em>.</strong> Trên thực tế, giáo viên giỏi cần kỹ năng giảng dạy chuyên môn và sự đào tạo bài bản để điều hành lớp học tốt. Hơn nữa, họ nên biết cách giải thích những bài học khó một cách rõ ràng với các ví dụ đơn giản. Vì vậy, việc hiểu nhu cầu học tập của học sinh quan trọng hơn nhiều so với việc là người bản ngữ.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>chỉ tuyển dụng giáo viên bản ngữ có thể tạo ra khó khăn về tài chính và giáo dục</em>.</strong> Điều này là bởi giáo viên bản ngữ thường yêu cầu mức lương cao hơn, nên một số trường có thể không đủ kinh phí để tuyển dụng họ. Bên cạnh đó, học sinh ở vùng nông thôn có thể có ít cơ hội học với giáo viên tiếng Anh có trình độ hơn. Do đó, chính sách chỉ tuyển người bản ngữ sẽ hạn chế cơ hội tiếp cận giáo dục tiếng Anh của nhiều người học.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là nhà trường và các cơ quan giáo dục cần trân trọng cả giáo viên bản ngữ lẫn giáo viên không bản ngữ có trình độ.",
+              "sample_b2": "Nowadays, the idea that <strong>English should be taught only by native English-speaking teachers</strong> has become a widely debated issue in education. From my perspective, I strongly disagree with this opinion because effective language teaching depends on professional expertise, empathy, and fair access rather than native language status alone. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>non-native teachers can understand students’ learning difficulties better</em>.</strong> Non-native teachers have direct personal experience in learning English as a second or foreign language. Because of this background, they clearly understand common difficulties with grammar, vocabulary, pronunciation, and listening comprehension. They can also predict common mistakes because they have experienced similar problems themselves. Consequently, they can provide suitable explanations and effective learning strategies to help students overcome language barriers more quickly.\n\n<strong>Secondly, <em>teaching ability is far more important than native language ability</em>.</strong> Effective language teaching requires solid professional knowledge, recognized teaching qualifications, and appropriate teaching methods. Qualified teachers can design lessons carefully based on students’ language levels and specific learning needs. In addition, they can apply different teaching techniques to explain complex grammar and vocabulary points clearly. Therefore, a teacher’s professional qualifications and classroom experience have a much greater impact on learning outcomes than native language status.\n\n<strong>Finally, <em>hiring only native teachers can create serious financial and educational difficulties</em>.</strong> Hiring teachers from English-speaking countries often involves higher recruitment and employment costs. Schools in developing countries usually have limited budgets for international teachers, while smaller schools and rural communities struggle to attract native speakers. As a result, limiting recruitment to native speakers would sharply reduce the number of available teachers and create severe educational inequality across regions.\n\nIn conclusion, I strongly disagree with the idea that <strong>English should be taught exclusively by native English-speaking teachers</strong>. Non-native teachers bring invaluable learning insight, strong teaching qualifications, and equal access to English education for all students. Therefore, schools should recruit teachers based on professional competence rather than nationality.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên nói tiếng Anh bản ngữ</strong> đã trở thành một vấn đề được tranh luận rộng rãi trong giáo dục. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này bởi việc giảng dạy ngôn ngữ hiệu quả phụ thuộc vào chuyên môn sư phạm, sự thấu hiểu và tính công bằng tiếp cận chứ không chỉ vào việc có phải người bản ngữ hay không. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên không bản ngữ có thể hiểu những khó khăn học tập của học sinh tốt hơn</em>.</strong> Giáo viên không bản ngữ có kinh nghiệm cá nhân trực tiếp trong việc học tiếng Anh như ngôn ngữ thứ hai hoặc ngoại ngữ. Nhờ nền tảng này, họ hiểu rõ những khó khăn phổ biến về ngữ pháp, từ vựng, phát âm và nghe hiểu. Họ cũng có thể dự đoán những lỗi thường gặp vì bản thân từng trải qua những vấn đề tương tự. Do đó, họ có thể đưa ra lời giải thích phù hợp và chiến lược học tập hiệu quả giúp học sinh vượt qua rào cản ngôn ngữ nhanh hơn.\n\n<strong>Thứ hai, <em>năng lực giảng dạy quan trọng hơn nhiều so với năng lực ngôn ngữ bản ngữ</em>.</strong> Giảng dạy ngôn ngữ hiệu quả đòi hỏi kiến thức chuyên môn vững chắc, bằng cấp sư phạm uy tín và phương pháp giảng dạy phù hợp. Giáo viên có trình độ có thể thiết kế bài học cẩn thận dựa trên trình độ ngôn ngữ và nhu cầu học tập cụ thể của học sinh. Ngoài ra, họ có thể áp dụng nhiều kỹ thuật giảng dạy khác nhau để giải thích rõ ràng các điểm ngữ pháp và từ vựng phức tạp. Vì vậy, trình độ chuyên môn và kinh nghiệm đứng lớp của giáo viên có tác động lớn hơn nhiều đến kết quả học tập so với việc họ có phải người bản ngữ hay không.\n\n<strong>Cuối cùng, <em>chỉ tuyển dụng giáo viên bản ngữ có thể tạo ra những khó khăn nghiêm trọng về tài chính và giáo dục</em>.</strong> Tuyển dụng giáo viên từ các quốc gia nói tiếng Anh thường kéo theo chi phí tuyển dụng và sử dụng lao động cao hơn. Các trường học ở những nước đang phát triển thường có ngân sách hạn chế cho giáo viên quốc tế, trong khi các trường nhỏ và cộng đồng nông thôn gặp nhiều khó khăn khi thu hút người bản ngữ. Kết quả là giới hạn tuyển dụng chỉ ở người bản ngữ sẽ làm giảm mạnh số lượng giáo viên sẵn có và tạo ra bất bình đẳng giáo dục nghiêm trọng giữa các vùng miền.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>tiếng Anh chỉ nên được giảng dạy bởi giáo viên bản ngữ</strong>. Giáo viên không bản ngữ mang lại sự thấu hiểu quý giá về quá trình học, năng lực sư phạm vững vàng và cơ hội tiếp cận giáo dục tiếng Anh bình đẳng cho mọi học sinh. Vì vậy, nhà trường nên tuyển chọn giáo viên dựa trên năng lực chuyên môn thay vì quốc tịch.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Học tiếng Anh với giáo viên bản ngữ hay giáo viên Việt Nam hiệu quả hơn?",
+                    "summary": "So sánh thế mạnh phát âm, phản xạ giao tiếp và văn hóa của giáo viên bản ngữ với ưu thế hiểu tâm lý, giải thích ngữ pháp rõ ràng và chi phí hợp lý của giáo viên Việt Nam.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  },
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Nâng cao năng lực sư phạm và chuẩn hóa đội ngũ giáo viên tiếng Anh",
+                    "summary": "Nhấn mạnh vai trò quyết định của phương pháp giảng dạy, chứng chỉ chuyên môn và công bằng tiếp cận tiếng Anh tại cả khu vực đô thị lẫn nông thôn.",
+                    "url": "https://giaoducthoidai.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "British Council – TeachingEnglish",
+                    "title": "Native and Non-Native English-Speaking Teachers in the Classroom",
+                    "summary": "Discusses how both native and non-native teachers contribute complementary strengths, from authentic pronunciation and cultural insights to empathy and effective grammar strategies.",
+                    "url": "https://www.teachingenglish.org.uk/"
+                  },
+                  {
+                    "source": "Cambridge English",
+                    "title": "What Makes an Effective English Language Teacher?",
+                    "summary": "Highlights that professional qualifications, lesson design, classroom experience, and understanding learners' needs matter more than a teacher's native language background alone.",
+                    "url": "https://www.cambridgeenglish.org/teaching-english/"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 10,
