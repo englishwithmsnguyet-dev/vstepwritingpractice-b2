@@ -290156,788 +290156,181 @@ const ESSAY_DATA = [
         "title_en": "There will be no role for teachers in the future classroom.",
         "title_vi": "Sẽ không còn vai trò của giáo viên trong lớp học tương lai.",
         "paraphrases": [
-          "Advanced educational technology and artificial intelligence will render human teachers completely obsolete in the future.",
-          "Classroom instructors will be entirely replaced by algorithmic learning systems and automated teaching platforms.",
-          "Human educators will remain an irreplaceable cornerstone of future schooling despite technological breakthroughs.",
-          "Automated digital instruction can never fully displace the moral guidance and emotional mentorship of human teachers."
+          {
+            "en": "Teachers will no longer play a role in future classrooms.",
+            "vi": "Giáo viên sẽ không còn đóng vai trò nào trong các lớp học tương lai."
+          },
+          {
+            "en": "The presence of teachers will become unnecessary in the classroom of the future.",
+            "vi": "Sự hiện diện của giáo viên sẽ trở nên không cần thiết trong lớp học tương lai."
+          },
+          {
+            "en": "Teachers will be completely replaced by technology in future education systems.",
+            "vi": "Giáo viên sẽ bị công nghệ thay thế hoàn toàn trong các hệ thống giáo dục tương lai."
+          },
+          {
+            "en": "providing easy access to digital knowledge and AI-powered personalized learning",
+            "vi": "cung cấp khả năng tiếp cận tri thức số dễ dàng và học tập cá nhân hóa bằng AI"
+          },
+          {
+            "en": "reducing educational costs and offering flexible online study schedules",
+            "vi": "giảm chi phí giáo dục và mang lại lịch học trực tuyến linh hoạt"
+          },
+          {
+            "en": "providing emotional support, personal guidance, and human interaction",
+            "vi": "cung cấp sự hỗ trợ tinh thần, hướng dẫn cá nhân và sự tương tác giữa con người"
+          },
+          {
+            "en": "developing students' critical thinking, social skills, and effective classroom management",
+            "vi": "phát triển tư duy phản biện, kỹ năng xã hội của học sinh và quản lý lớp học hiệu quả"
+          }
         ],
         "context": "Advances in technology have transformed the way people learn and access information. Online courses, educational apps, artificial intelligence, and digital learning platforms are becoming increasingly common in schools and universities. Because of these developments, some people believe that teachers will no longer be necessary in future classrooms, as technology will be able to provide all the instruction and support that students need.",
         "prompt": "Do you agree or disagree that there will be no role for teachers in the future classroom? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Trí tuệ nhân tạo không thể thay thế trái tim và ngọn lửa truyền cảm hứng của người thầy",
-                "source": "Giáo dục Việt Nam",
-                "url": "https://giaoduc.net.vn/ai-khong-the-thay-the-nguoi-thay-post236109.html",
-                "summary": "Khẳng định máy móc chỉ cung cấp dữ liệu, chỉ có người thầy mới giáo dục nhân cách, đạo đức và sự đồng cảm cho học sinh."
-              },
-              {
-                "title": "Thầy cô trong kỷ nguyên AI: Chuyển dịch từ người truyền đạt sang người dẫn dắt tâm hồn",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/thay-co-trong-ky-nguyen-ai-4652190.html",
-                "summary": "Phỏng vấn các chuyên gia giáo dục khẳng định công nghệ đóng vai trò trợ lý, giáo viên là người truyền cảm hứng."
-              },
-              {
-                "title": "Dù công nghệ hiện đại đến đâu, giáo dục chân chính vẫn bắt nguồn từ tình người",
-                "source": "Tuổi Trẻ",
-                "url": "https://tuoitre.vn/giao-duc-can-tinh-nguoi-thoi-ai-20231102.htm",
-                "summary": "Bài học từ việc học trực tuyến thời kỳ dịch bệnh chứng minh học sinh luôn khao khát sự tương tác trực tiếp với thầy cô."
-              }
-            ],
-            "en": [
-              {
-                "title": "AI and the Futures of Education: The Irreplaceable Role of Teachers",
-                "source": "UNESCO",
-                "url": "https://www.unesco.org/en/articles/ai-and-futures-education-teachers-role",
-                "summary": "UNESCO global policy framework emphasizing that automated tools must support, not replace, human educators."
-              },
-              {
-                "title": "Why Artificial Intelligence Will Never Truly Replace Human Teachers",
-                "source": "World Economic Forum",
-                "url": "https://www.weforum.org/agenda/ai-will-never-replace-human-teachers",
-                "summary": "Highlights that machines lack emotional intelligence, moral reasoning, and the pedagogical intuition needed to inspire youth."
-              },
-              {
-                "title": "Technology as a Co-Pilot: Transforming, Not Replacing the Educator",
-                "source": "Brookings Institution",
-                "url": "https://www.brookings.edu/articles/technology-co-pilot-education-teachers",
-                "summary": "Research demonstrating that high-tech classrooms perform best when guided by empathetic, highly trained human facilitators."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Vai trò Không thể Thay thế của Giáo viên trong Kỷ nguyên Số (Teachers & AI in Future Classrooms)",
-            "overview": "Từ vựng thảo luận về trí thông minh cảm xúc (EQ), sự dẫn dắt đạo đức, khả năng truyền cảm hứng và sự cộng hưởng giữa công nghệ và con người trong giáo dục.",
-            "single_words": [
-              {
-                "word": "irreplaceable",
-                "ipa": "/ˌɪr.ɪˈpleɪ.sə.bəl/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "không thể thay thế được",
-                "example_en": "Human empathy remains an irreplaceable element of holistic education.",
-                "example_vi": "Sự thấu cảm của con người vẫn là một yếu tố không thể thay thế của nền giáo dục toàn diện.",
-                "family": "replace (v), replaceable (adj)"
-              },
-              {
-                "word": "mentorship",
-                "ipa": "/ˈmen.tɔː.ʃɪp/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự cố vấn, sự dẫn dắt",
-                "example_en": "Compassionate mentorship from teachers helps troubled teenagers find their direction.",
-                "example_vi": "Sự dẫn dắt đầy thấu hiểu từ giáo viên giúp những thanh thiếu niên gặp khó khăn tìm thấy phương hướng.",
-                "family": "mentor (n/v)"
-              },
-              {
-                "word": "empathy",
-                "ipa": "/ˈem.pə.θi/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "lòng thấu cảm, sự đồng cảm sâu sắc",
-                "example_en": "Algorithms cannot express genuine empathy when a pupil suffers grief.",
-                "example_vi": "Các thuật toán không thể thể hiện sự thấu cảm thực sự khi một học sinh chịu đựng nỗi buồn.",
-                "family": "empathetic (adj)"
-              },
-              {
-                "word": "facilitator",
-                "ipa": "/fəˈsɪl.ɪ.teɪ.tər/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "người điều phối, người hướng dẫn hỗ trợ",
-                "example_en": "Future educators will transition from lecturers to insightful learning facilitators.",
-                "example_vi": "Các nhà giáo dục tương lai sẽ chuyển dịch từ người truyền thụ sang người điều phối học tập sâu sắc.",
-                "family": "facilitate (v)"
-              },
-              {
-                "word": "algorithm",
-                "ipa": "/ˈæl.ɡə.rɪ.ðəm/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "thuật toán máy tính",
-                "example_en": "An algorithm can score multiple-choice questions in milliseconds.",
-                "example_vi": "Một thuật toán có thể chấm các câu hỏi trắc nghiệm trong vài mili giây.",
-                "family": "algorithmic (adj)"
-              },
-              {
-                "word": "moral",
-                "ipa": "/ˈmɒr.əl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "thuộc đạo đức, luân lý",
-                "example_en": "Teachers instill crucial moral values such as honesty and integrity.",
-                "example_vi": "Thầy cô bồi dưỡng các giá trị đạo đức quan trọng như sự trung thực và chính trực.",
-                "family": "morality (n)"
-              },
-              {
-                "word": "inspire",
-                "ipa": "/ɪnˈspaɪər/",
-                "pos": "verb",
-                "level": "B1",
-                "vi": "truyền cảm hứng",
-                "example_en": "A passionate teacher can inspire a lifelong love for scientific inquiry.",
-                "example_vi": "Một người thầy đầy nhiệt huyết có thể truyền cảm hứng cho niềm đam mê nghiên cứu khoa học cả đời.",
-                "family": "inspiration (n), inspiring (adj)"
-              },
-              {
-                "word": "automated",
-                "ipa": "/ˈɔː.tə.meɪ.tɪd/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "được tự động hóa",
-                "example_en": "Automated tutoring systems can deliver customized drills efficiently.",
-                "example_vi": "Các hệ thống gia sư tự động hóa có thể cung cấp bài luyện tập tùy biến hiệu quả.",
-                "family": "automation (n), automate (v)"
-              },
-              {
-                "word": "discernment",
-                "ipa": "/dɪˈsɜːn.mənt/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "khả năng nhận thức sáng suốt, phân định đúng sai",
-                "example_en": "Students need critical discernment to evaluate online misinformation.",
-                "example_vi": "Học sinh cần khả năng phân định sáng suốt để đánh giá thông tin sai lệch trên mạng.",
-                "family": "discern (v)"
-              },
-              {
-                "word": "compassion",
-                "ipa": "/kəmˈpæʃ.ən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "lòng trắc ẩn, tình yêu thương",
-                "example_en": "Great educators lead their classrooms with patience and deep compassion.",
-                "example_vi": "Những nhà giáo vĩ đại dẫn dắt lớp học bằng sự kiên nhẫn và lòng trắc ẩn sâu sắc.",
-                "family": "compassionate (adj)"
-              },
-              {
-                "word": "obsolete",
-                "ipa": "/ˌɒb.səˈliːt/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "lỗi thời, bị đào thải",
-                "example_en": "It is a grave error to assume human educators will become obsolete.",
-                "example_vi": "Một sai lầm nghiêm trọng khi cho rằng các nhà giáo con người sẽ trở nên lỗi thời.",
-                "family": "obsolescence (n)"
-              },
-              {
-                "word": "interactive",
-                "ipa": "/ˌɪn.təˈræk.tɪv/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "có tính tương tác",
-                "example_en": "Interactive virtual reality tours make history lessons more immersive.",
-                "example_vi": "Các chuyến tham quan thực tế ảo tương tác làm cho các bài học lịch sử trở nên sống động hơn.",
-                "family": "interact (v)"
-              },
-              {
-                "word": "nuance",
-                "ipa": "/ˈnjuː.ɑːns/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sắc thái tinh tế",
-                "example_en": "Computer software cannot perceive emotional nuances in a child's voice.",
-                "example_vi": "Phần mềm máy tính không thể nhận thức được những sắc thái cảm xúc trong giọng nói của một đứa trẻ.",
-                "family": "nuanced (adj)"
-              },
-              {
-                "word": "substitute",
-                "ipa": "/ˈsʌb.stɪ.tʃuːt/",
-                "pos": "noun/verb",
-                "level": "B1",
-                "vi": "sự thay thế, thay thế cho",
-                "example_en": "Educational technology should serve as a partner, not a substitute for teachers.",
-                "example_vi": "Công nghệ giáo dục nên đóng vai trò như một người bạn đồng hành, không phải vật thay thế thầy cô.",
-                "family": "substitution (n)"
-              },
-              {
-                "word": "inculcate",
-                "ipa": "/ˈɪn.kʌl.keɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "khắc ghi, truyền thụ sâu sắc (phẩm chất, đạo đức)",
-                "example_en": "Educators inculcate civic responsibility and ethical standards in students.",
-                "example_vi": "Các nhà giáo dục khắc ghi trách nhiệm công dân và chuẩn mực đạo đức vào tâm thức học sinh.",
-                "family": "inculcation (n)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Trí tuệ Cảm xúc & Giáo dục Nhân cách Đạo đức",
-                "icon": "❤️",
-                "badge": "Emotional Intelligence & Character Formation",
-                "items": [
-                  {
-                    "en": "instill indispensable moral and civic values",
-                    "vi": "bồi dưỡng những giá trị đạo đức và trách nhiệm công dân thiết yếu",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Human educators instill indispensable moral and civic values through personal conduct.",
-                    "example_vi": "Các nhà giáo dục bồi dưỡng những giá trị đạo đức và công dân thiết yếu qua hành vi gương mẫu."
-                  },
-                  {
-                    "en": "provide compassionate psychological support",
-                    "vi": "cung cấp sự nâng đỡ tâm lý đầy lòng trắc ẩn",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Teachers provide compassionate psychological support during times of adolescent crisis.",
-                    "example_vi": "Thầy cô cung cấp sự nâng đỡ tâm lý đầy thấu hiểu trong những giai đoạn khủng hoảng tuổi trẻ."
-                  },
-                  {
-                    "en": "nurture critical thinking and ethical reasoning",
-                    "vi": "nuôi dưỡng tư duy phản biện và lập luận đạo đức",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Class debates nurture critical thinking and ethical reasoning beyond algorithmic answers.",
-                    "example_vi": "Các buổi tranh luận trên lớp nuôi dưỡng tư duy phản biện và lập luận đạo đức vượt ra ngoài máy móc."
-                  },
-                  {
-                    "en": "care for student feelings",
-                    "vi": "quan tâm đến cảm xúc của học sinh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Kind teachers always care for student feelings when they are sad.",
-                    "example_vi": "Những người thầy cô tốt bụng luôn quan tâm đến cảm xúc của học sinh khi các em buồn."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Sự Giới hạn của Máy tính & Vai trò Dẫn dắt của Thầy cô",
-                "icon": "🤖",
-                "badge": "Technological Limitations & Human Facilitation",
-                "items": [
-                  {
-                    "en": "serve as inspiring pedagogical facilitators",
-                    "vi": "đóng vai trò như những người điều phối sư phạm đầy cảm hứng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Educators will serve as inspiring pedagogical facilitators guiding artificial intelligence tools.",
-                    "example_vi": "Các nhà giáo sẽ đóng vai trò như những người điều phối sư phạm truyền cảm hứng định hướng các công cụ AI."
-                  },
-                  {
-                    "en": "lack emotional nuance and subjective intuition",
-                    "vi": "thiếu hụt sắc thái cảm xúc và trực giác chủ quan",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Digital software algorithms lack emotional nuance and subjective intuition completely.",
-                    "example_vi": "Các thuật toán phần mềm kỹ thuật số thiếu hụt hoàn toàn sắc thái cảm xúc và trực giác chủ quan."
-                  },
-                  {
-                    "en": "complement rather than usurp human educators",
-                    "vi": "bổ trợ chứ không thể chiếm đoạt / thay thế vị trí của nhà giáo",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Advanced software will complement rather than usurp human educators in future schools.",
-                    "example_vi": "Phần mềm tiên tiến sẽ bổ trợ chứ không thể thay thế các nhà giáo con người trong trường học tương lai."
-                  },
-                  {
-                    "en": "help students understand lessons",
-                    "vi": "giúp học sinh hiểu bài học",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Teachers patiently help students understand lessons with real examples.",
-                    "example_vi": "Thầy cô kiên nhẫn giúp học sinh hiểu bài học bằng những ví dụ thực tế."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: VAI TRÒ TRUYỀN CẢM HỨNG VÀ KẾT NỐI CẢM XÚC CON NGƯỜI",
-                "collocations": [
-                  {
-                    "en": "disseminate data algorithms",
-                    "vi": "phổ biến các thuật toán dữ liệu"
-                  },
-                  {
-                    "en": "human warmth and empathy",
-                    "vi": "sự ấm áp và thấu cảm giữa con người"
-                  },
-                  {
-                    "en": "moral inspiration",
-                    "vi": "nguồn cảm hứng đạo đức"
-                  },
-                  {
-                    "en": "sophisticated algorithm",
-                    "vi": "thuật toán tinh vi"
-                  },
-                  {
-                    "en": "perceive melancholy",
-                    "vi": "nhận ra sự buồn bã"
-                  },
-                  {
-                    "en": "compassionate comfort",
-                    "vi": "sự an ủi đầy trắc ẩn"
-                  },
-                  {
-                    "en": "empathetic educator",
-                    "vi": "nhà giáo dục giàu lòng thấu cảm"
-                  },
-                  {
-                    "en": "alter a pupil's destiny",
-                    "vi": "thay đổi vận mệnh của một học trò"
-                  },
-                  {
-                    "en": "human-to-human connection",
-                    "vi": "sự kết nối giữa người với người"
-                  },
-                  {
-                    "en": "sacred engine of motivation",
-                    "vi": "động cơ thiêng liêng thúc đẩy động lực"
-                  }
-                ],
-                "point_vi": "Trí tuệ nhân tạo có thể cung cấp dữ liệu nhưng không bao giờ có thể thay thế tình thương và sự truyền cảm hứng từ người thầy.",
-                "point_en": "Artificial intelligence can disseminate data algorithms but fundamentally lacks human warmth, empathy, and moral inspiration.",
-                "evidence_vi": "Một cỗ máy thông minh không thể nhận ra ánh mắt buồn rầu của một đứa trẻ đang gặp bất hạnh gia đình để vỗ về an ủi. Những lời động viên chân tình của thầy cô khi học trò thất bại có sức mạnh thay đổi cả số phận một con người. Mối quan hệ giữa thầy và trò là sợi dây thiêng liêng tạo nên động lực học tập đích thực.",
-                "evidence_en": "No sophisticated algorithm can perceive the melancholy in an abused child's eyes to deliver authentic compassionate comfort. An empathetic educator's spoken encouragement during demoralizing failures possesses the power to alter a pupil's destiny. This profound human-to-human connection remains the sacred engine of genuine lifelong motivation.",
+                "title": "LÝ DO ĐỒNG Ý 01: CÔNG NGHỆ GIÚP HỌC SINH DỄ DÀNG TIẾP CẬN KIẾN THỨC VÀ TÀI LIỆU HỌC TẬP",
+                "point_vi": "Công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập mà không cần sự hướng dẫn trực tiếp của giáo viên.",
+                "point_en": "Technology can provide students with easy access to knowledge and learning materials.",
                 "point_collocations": [
                   {
-                    "en": "disseminate data algorithms",
-                    "vi": "phổ biến các thuật toán dữ liệu"
+                    "en": "easy access to knowledge",
+                    "vi": "khả năng tiếp cận kiến thức dễ dàng"
                   },
                   {
-                    "en": "human warmth and empathy",
-                    "vi": "sự ấm áp và thấu cảm giữa con người"
-                  },
-                  {
-                    "en": "moral inspiration",
-                    "vi": "nguồn cảm hứng đạo đức"
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
                   }
                 ],
+                "evidence_vi": "Học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào. Các em có thể xem video giáo dục và tham gia các khóa học trực tuyến. Các em có thể học nhiều môn khác nhau mà không cần đến trường.",
+                "evidence_en": "Students can search for information on the Internet at any time. They can watch educational videos and attend online courses. They can study different subjects without going to school.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sophisticated algorithm",
-                      "vi": "thuật toán tinh vi"
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
                     },
                     {
-                      "en": "perceive melancholy",
-                      "vi": "nhận ra sự buồn bã"
-                    },
-                    {
-                      "en": "compassionate comfort",
-                      "vi": "sự an ủi đầy trắc ẩn"
+                      "en": "study at any time and from anywhere",
+                      "vi": "học bất cứ lúc nào và ở bất cứ đâu"
                     }
                   ],
                   [
                     {
-                      "en": "empathetic educator",
-                      "vi": "nhà giáo dục giàu lòng thấu cảm"
+                      "en": "attend online courses",
+                      "vi": "tham gia các khóa học trực tuyến"
                     },
                     {
-                      "en": "alter a pupil's destiny",
-                      "vi": "thay đổi vận mệnh của một học trò"
+                      "en": "watch recorded lessons",
+                      "vi": "xem các bài học được ghi hình"
                     }
                   ],
                   [
                     {
-                      "en": "human-to-human connection",
-                      "vi": "sự kết nối giữa người với người"
+                      "en": "explore different subjects",
+                      "vi": "khám phá các môn học khác nhau"
                     },
                     {
-                      "en": "sacred engine of motivation",
-                      "vi": "động cơ thiêng liêng thúc đẩy động lực"
+                      "en": "study independently",
+                      "vi": "tự học"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIÁO DỤC ĐẠO ĐỨC VÀ RÈN LUYỆN NHÂN CÁCH",
-                "collocations": [
-                  {
-                    "en": "moral instruction",
-                    "vi": "sự giáo dục đạo đức"
-                  },
-                  {
-                    "en": "character formation",
-                    "vi": "sự hình thành nhân cách"
-                  },
-                  {
-                    "en": "irreducible human mission",
-                    "vi": "sứ mệnh bất khả biến của con người"
-                  },
-                  {
-                    "en": "rote information retrieval",
-                    "vi": "sự truy xuất thông tin máy móc vẹt"
-                  },
-                  {
-                    "en": "ethical conscience",
-                    "vi": "lương tri đạo đức"
-                  },
-                  {
-                    "en": "civic responsibility",
-                    "vi": "trách nhiệm công dân"
-                  },
-                  {
-                    "en": "instill moral virtues",
-                    "vi": "truyền thụ các đức tính đạo đức"
-                  },
-                  {
-                    "en": "personal role-modeling",
-                    "vi": "sự làm gương của bản thân"
-                  },
-                  {
-                    "en": "probabilistic logic",
-                    "vi": "logic mang tính xác suất"
-                  },
-                  {
-                    "en": "blind to moral conscience",
-                    "vi": "hoàn toàn không có lương tâm đạo đức"
-                  }
-                ],
-                "point_vi": "Dạy làm người và rèn luyện đạo đức là sứ mệnh cao cả mà không một phần mềm máy tính nào có thể đảm đương.",
-                "point_en": "Moral instruction and character formation constitute an irreducible human mission that no software application can replicate.",
-                "evidence_vi": "Giáo dục không đơn thuần là nhồi nhét kiến thức mà là dạy học sinh cách sống trung thực, bao dung và có trách nhiệm với xã hội. Người thầy rèn giũa đạo đức cho học trò thông qua chính lối sống mẫu mực và các tình huống ứng xử thực tế hàng ngày. Máy móc chỉ có thể tính toán logic chứ không thể truyền thụ lương tri và lòng trắc ẩn.",
-                "evidence_en": "Education entails far more than rote information retrieval; it shapes ethical conscience, civic responsibility, and integrity. Teachers instill moral virtues primarily through personal role-modeling and guiding daily behavioral resolutions. Artificial machines calculate probabilistic logic but remain completely blind to moral conscience.",
+                "title": "LÝ DO ĐỒNG Ý 02: TRÍ TUỆ NHÂN TẠO CUNG CẤP TRẢI NGHIỆM HỌC TẬP CÁ NHÂN HÓA",
+                "point_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa cho từng học sinh.",
+                "point_en": "Artificial intelligence can provide personalized learning experiences.",
                 "point_collocations": [
                   {
-                    "en": "moral instruction",
-                    "vi": "sự giáo dục đạo đức"
+                    "en": "artificial intelligence (AI)",
+                    "vi": "trí tuệ nhân tạo"
                   },
                   {
-                    "en": "character formation",
-                    "vi": "sự hình thành nhân cách"
-                  },
-                  {
-                    "en": "irreducible human mission",
-                    "vi": "sứ mệnh bất khả biến của con người"
+                    "en": "provide personalized learning experiences",
+                    "vi": "cung cấp trải nghiệm học tập cá nhân hóa"
                   }
                 ],
+                "evidence_vi": "AI có thể xác định điểm yếu trong học tập của học sinh. Nó có thể cung cấp bài tập dựa trên trình độ ngôn ngữ của các em. Học sinh có thể nhận phản hồi ngay lập tức về câu trả lời của mình.",
+                "evidence_en": "AI can identify students' learning weaknesses. It can provide exercises based on their language levels. Students can receive immediate feedback on their answers.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "rote information retrieval",
-                      "vi": "sự truy xuất thông tin máy móc vẹt"
+                      "en": "identify weaknesses",
+                      "vi": "xác định điểm yếu"
                     },
                     {
-                      "en": "ethical conscience",
-                      "vi": "lương tri đạo đức"
-                    },
-                    {
-                      "en": "civic responsibility",
-                      "vi": "trách nhiệm công dân"
+                      "en": "learning weaknesses",
+                      "vi": "điểm yếu trong học tập"
                     }
                   ],
                   [
                     {
-                      "en": "instill moral virtues",
-                      "vi": "truyền thụ các đức tính đạo đức"
+                      "en": "practice exercises",
+                      "vi": "bài tập luyện tập"
                     },
                     {
-                      "en": "personal role-modeling",
-                      "vi": "sự làm gương của bản thân"
+                      "en": "adapt to students' learning levels",
+                      "vi": "điều chỉnh theo trình độ học tập của học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "probabilistic logic",
-                      "vi": "logic mang tính xác suất"
+                      "en": "immediate feedback",
+                      "vi": "phản hồi ngay lập tức"
                     },
                     {
-                      "en": "blind to moral conscience",
-                      "vi": "hoàn toàn không có lương tâm đạo đức"
+                      "en": "provide instant feedback",
+                      "vi": "cung cấp phản hồi tức thì"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: RÈN LUYỆN TƯ DUY PHẢN BIỆN VÀ KHẢ NĂNG SÁNG TẠO",
-                "collocations": [
-                  {
-                    "en": "orchestrate socratic debates",
-                    "vi": "điều phối các cuộc tranh luận theo phương pháp gợi mở"
-                  },
-                  {
-                    "en": "question assumptions",
-                    "vi": "đặt dấu hỏi cho các định kiến / giả định"
-                  },
-                  {
-                    "en": "exercise critical thinking",
-                    "vi": "thực hành tư duy phản biện"
-                  },
-                  {
-                    "en": "automated e-learning platforms",
-                    "vi": "nền tảng học trực tuyến tự động"
-                  },
-                  {
-                    "en": "rigid grading rubrics",
-                    "vi": "thang điểm chấm cứng nhắc"
-                  },
-                  {
-                    "en": "open-ended dilemmas",
-                    "vi": "những bài toán tình thế mở"
-                  },
-                  {
-                    "en": "nurture creative genius",
-                    "vi": "nuôi dưỡng tài năng sáng tạo"
-                  },
-                  {
-                    "en": "intellectual sparring",
-                    "vi": "sự cọ xát trí tuệ trực tiếp"
-                  },
-                  {
-                    "en": "vital crucible",
-                    "vi": "lò luyện / cái nôi quan trọng"
-                  },
-                  {
-                    "en": "original thinkers",
-                    "vi": "những nhà tư tưởng có tư duy nguyên bản"
-                  }
-                ],
-                "point_vi": "Giáo viên đóng vai trò điều phối các buổi thảo luận đa chiều, thúc đẩy học sinh tranh biện và phát triển tư duy độc lập.",
-                "point_en": "Human educators orchestrate nuanced socratic debates, challenging pupils to question assumptions and exercise critical thinking.",
-                "evidence_vi": "Các hệ thống học trực tuyến thường chỉ đưa ra các câu hỏi trắc nghiệm đúng sai mang tính máy móc. Chỉ có giáo viên con người mới có thể đặt ra các câu hỏi mở, phản bác các lập luận phi logic và khơi gợi ý tưởng sáng tạo. Sự tương tác trí tuệ trực tiếp này là cái nôi sản sinh ra những bộ óc đổi mới cho tương lai.",
-                "evidence_en": "Automated e-learning platforms are largely confined to binary multiple-choice metrics and rigid grading rubrics. Only dynamic human teachers formulate open-ended dilemmas, challenge flawed hypotheses, and nurture creative genius. This real-time intellectual sparring represents the vital crucible producing true original thinkers.",
+                "title": "LÝ DO ĐỒNG Ý 03: CÔNG NGHỆ GIẢM CHI PHÍ GIÁO DỤC VÀ GIÚP VIỆC HỌC LINH HOẠT HƠN",
+                "point_vi": "Công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn.",
+                "point_en": "Technology can reduce educational costs and make learning more flexible.",
                 "point_collocations": [
                   {
-                    "en": "orchestrate socratic debates",
-                    "vi": "điều phối các cuộc tranh luận theo phương pháp gợi mở"
+                    "en": "reduce educational costs",
+                    "vi": "giảm chi phí giáo dục"
                   },
                   {
-                    "en": "question assumptions",
-                    "vi": "đặt dấu hỏi cho các định kiến / giả định"
-                  },
-                  {
-                    "en": "exercise critical thinking",
-                    "vi": "thực hành tư duy phản biện"
+                    "en": "flexible learning",
+                    "vi": "học tập linh hoạt"
                   }
                 ],
+                "evidence_vi": "Học sinh không cần đến trường đối với một số bài học trực tuyến. Các em có thể tiết kiệm tiền đi lại và tài liệu in. Các em có thể lựa chọn thời gian học phù hợp.",
+                "evidence_en": "Students do not need to travel to school for some online lessons. They can save money on transport and printed materials. They can choose suitable times for studying.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "automated e-learning platforms",
-                      "vi": "nền tảng học trực tuyến tự động"
-                    },
-                    {
-                      "en": "rigid grading rubrics",
-                      "vi": "thang điểm chấm cứng nhắc"
+                      "en": "online education",
+                      "vi": "giáo dục trực tuyến"
                     }
                   ],
                   [
                     {
-                      "en": "open-ended dilemmas",
-                      "vi": "những bài toán tình thế mở"
+                      "en": "save money on transportation",
+                      "vi": "tiết kiệm tiền đi lại"
                     },
                     {
-                      "en": "nurture creative genius",
-                      "vi": "nuôi dưỡng tài năng sáng tạo"
+                      "en": "printed materials",
+                      "vi": "tài liệu in"
                     }
                   ],
                   [
                     {
-                      "en": "intellectual sparring",
-                      "vi": "sự cọ xát trí tuệ trực tiếp"
+                      "en": "study at convenient times",
+                      "vi": "học vào thời gian thuận tiện"
                     },
                     {
-                      "en": "vital crucible",
-                      "vi": "lò luyện / cái nôi quan trọng"
-                    },
-                    {
-                      "en": "original thinkers",
-                      "vi": "những nhà tư tưởng có tư duy nguyên bản"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: DUY TRÌ KỶ CƯƠNG VÀ KỸ NĂNG LÀM VIỆC NHÓM",
-                "collocations": [
-                  {
-                    "en": "teacher supervision",
-                    "vi": "sự giám sát của giáo viên"
-                  },
-                  {
-                    "en": "authoritative discipline",
-                    "vi": "kỷ luật mang tính uy quyền sư phạm"
-                  },
-                  {
-                    "en": "chronic procrastination",
-                    "vi": "thói quen trì hoãn kinh niên"
-                  },
-                  {
-                    "en": "remote schooling",
-                    "vi": "việc học từ xa"
-                  },
-                  {
-                    "en": "academic disengagement",
-                    "vi": "sự lơ là / chán chường việc học"
-                  },
-                  {
-                    "en": "coordinate interactive teamwork",
-                    "vi": "điều phối làm việc nhóm tương tác"
-                  },
-                  {
-                    "en": "mediate adolescent disputes",
-                    "vi": "hòa giải tranh chấp ở lứa tuổi thanh thiếu niên"
-                  },
-                  {
-                    "en": "social collaboration competencies",
-                    "vi": "năng lực hợp tác xã hội"
-                  },
-                  {
-                    "en": "miniature society",
-                    "vi": "xã hội thu nhỏ"
-                  },
-                  {
-                    "en": "human governance",
-                    "vi": "sự quản trị / dẫn dắt của con người"
-                  }
-                ],
-                "point_vi": "Không có sự quản lý và kỷ luật của giáo viên, hầu hết học sinh sẽ mất tập trung và rơi vào tình trạng trì hoãn.",
-                "point_en": "Bereft of direct teacher supervision and authoritative discipline, youth learning disintegrates into chronic procrastination.",
-                "evidence_vi": "Đại dịch COVID-19 đã chứng minh rằng khi học qua màn hình máy tính mà thiếu sự đốc thúc của thầy cô, hiệu quả học tập sụt giảm nghiêm trọng. Giáo viên tổ chức các hoạt động nhóm, giải quyết xung đột giữa học sinh và dạy các em kỹ năng hợp tác. Lớp học là một xã hội thu nhỏ cần sự dẫn dắt của người thầy để vận hành nền nếp.",
-                "evidence_en": "Remote schooling during the pandemic empirically demonstrated that unchaperoned digital learning triggers widespread academic disengagement. Human teachers coordinate interactive teamwork, mediate adolescent disputes, and impart social collaboration competencies. The physical classroom functions as a miniature society demanding human governance.",
-                "point_collocations": [
-                  {
-                    "en": "teacher supervision",
-                    "vi": "sự giám sát của giáo viên"
-                  },
-                  {
-                    "en": "authoritative discipline",
-                    "vi": "kỷ luật mang tính uy quyền sư phạm"
-                  },
-                  {
-                    "en": "chronic procrastination",
-                    "vi": "thói quen trì hoãn kinh niên"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "remote schooling",
-                      "vi": "việc học từ xa"
-                    },
-                    {
-                      "en": "academic disengagement",
-                      "vi": "sự lơ là / chán chường việc học"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "coordinate interactive teamwork",
-                      "vi": "điều phối làm việc nhóm tương tác"
-                    },
-                    {
-                      "en": "mediate adolescent disputes",
-                      "vi": "hòa giải tranh chấp ở lứa tuổi thanh thiếu niên"
-                    },
-                    {
-                      "en": "social collaboration competencies",
-                      "vi": "năng lực hợp tác xã hội"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "miniature society",
-                      "vi": "xã hội thu nhỏ"
-                    },
-                    {
-                      "en": "human governance",
-                      "vi": "sự quản trị / dẫn dắt của con người"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: CÔNG NGHỆ CHỈ LÀ CÔNG CỤ TRỢ GIẢNG ĐẮC LỰC",
-                "collocations": [
-                  {
-                    "en": "amplify instructional efficacy",
-                    "vi": "khuếch đại / nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "futuristic technology",
-                    "vi": "công nghệ tương lai"
-                  },
-                  {
-                    "en": "render teachers redundant",
-                    "vi": "khiến giáo viên trở nên thừa thãi"
-                  },
-                  {
-                    "en": "mundane administrative burdens",
-                    "vi": "gánh nặng hành chính tẻ nhạt"
-                  },
-                  {
-                    "en": "automated grading",
-                    "vi": "chấm điểm tự động"
-                  },
-                  {
-                    "en": "personalized mentors",
-                    "vi": "người cố vấn cá nhân hóa"
-                  },
-                  {
-                    "en": "developmental psychologists",
-                    "vi": "chuyên gia tâm lý phát triển"
-                  },
-                  {
-                    "en": "motivational coaches",
-                    "vi": "người huấn luyện truyền động lực"
-                  },
-                  {
-                    "en": "harmonious synergy",
-                    "vi": "sự kết hợp hiệp đồng hài hòa"
-                  },
-                  {
-                    "en": "emotional wisdom",
-                    "vi": "trí tuệ cảm xúc"
-                  }
-                ],
-                "point_vi": "Trong tương lai, công nghệ và trí tuệ nhân tạo sẽ nâng tầm người thầy chứ không thể tiêu diệt nghề giáo.",
-                "point_en": "Futuristic technology will amplify educators' instructional efficacy rather than rendering human teachers redundant.",
-                "evidence_vi": "AI sẽ giải phóng giáo viên khỏi các công việc hành chính như chấm bài, điểm danh và tìm kiếm ngữ liệu. Người thầy tương lai sẽ chuyển hóa thành người cố vấn, chuyên gia tâm lý và người đồng hành truyền cảm hứng cho học sinh. Sự kết hợp hoàn hảo giữa công nghệ hiện đại và trái tim người thầy sẽ tạo nên nền giáo dục lý tưởng.",
-                "evidence_en": "AI will gladly assume mundane administrative burdens like automated grading, record-keeping, and resource curation. This liberates future teachers to transform into personalized mentors, developmental psychologists, and motivational coaches. The harmonious synergy of artificial computational speed and human emotional wisdom defines the optimal classroom of tomorrow.",
-                "point_collocations": [
-                  {
-                    "en": "amplify instructional efficacy",
-                    "vi": "khuếch đại / nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "futuristic technology",
-                    "vi": "công nghệ tương lai"
-                  },
-                  {
-                    "en": "render teachers redundant",
-                    "vi": "khiến giáo viên trở nên thừa thãi"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "mundane administrative burdens",
-                      "vi": "gánh nặng hành chính tẻ nhạt"
-                    },
-                    {
-                      "en": "automated grading",
-                      "vi": "chấm điểm tự động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "personalized mentors",
-                      "vi": "người cố vấn cá nhân hóa"
-                    },
-                    {
-                      "en": "developmental psychologists",
-                      "vi": "chuyên gia tâm lý phát triển"
-                    },
-                    {
-                      "en": "motivational coaches",
-                      "vi": "người huấn luyện truyền động lực"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "harmonious synergy",
-                      "vi": "sự kết hợp hiệp đồng hài hòa"
-                    },
-                    {
-                      "en": "emotional wisdom",
-                      "vi": "trí tuệ cảm xúc"
+                      "en": "flexible schedules",
+                      "vi": "lịch trình linh hoạt"
                     }
                   ]
                 ]
@@ -290948,496 +290341,170 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: VAI TRÒ TRUYỀN CẢM HỨNG VÀ KẾT NỐI CẢM XÚC CON NGƯỜI",
-                "collocations": [
-                  {
-                    "en": "disseminate data algorithms",
-                    "vi": "phổ biến các thuật toán dữ liệu"
-                  },
-                  {
-                    "en": "human warmth and empathy",
-                    "vi": "sự ấm áp và thấu cảm giữa con người"
-                  },
-                  {
-                    "en": "moral inspiration",
-                    "vi": "nguồn cảm hứng đạo đức"
-                  },
-                  {
-                    "en": "sophisticated algorithm",
-                    "vi": "thuật toán tinh vi"
-                  },
-                  {
-                    "en": "perceive melancholy",
-                    "vi": "nhận ra sự buồn bã"
-                  },
-                  {
-                    "en": "compassionate comfort",
-                    "vi": "sự an ủi đầy trắc ẩn"
-                  },
-                  {
-                    "en": "empathetic educator",
-                    "vi": "nhà giáo dục giàu lòng thấu cảm"
-                  },
-                  {
-                    "en": "alter a pupil's destiny",
-                    "vi": "thay đổi vận mệnh của một học trò"
-                  },
-                  {
-                    "en": "human-to-human connection",
-                    "vi": "sự kết nối giữa người với người"
-                  },
-                  {
-                    "en": "sacred engine of motivation",
-                    "vi": "động cơ thiêng liêng thúc đẩy động lực"
-                  }
-                ],
-                "point_vi": "Trí tuệ nhân tạo có thể cung cấp dữ liệu nhưng không bao giờ có thể thay thế tình thương và sự truyền cảm hứng từ người thầy.",
-                "point_en": "Artificial intelligence can disseminate data algorithms but fundamentally lacks human warmth, empathy, and moral inspiration.",
-                "evidence_vi": "Một cỗ máy thông minh không thể nhận ra ánh mắt buồn rầu của một đứa trẻ đang gặp bất hạnh gia đình để vỗ về an ủi. Những lời động viên chân tình của thầy cô khi học trò thất bại có sức mạnh thay đổi cả số phận một con người. Mối quan hệ giữa thầy và trò là sợi dây thiêng liêng tạo nên động lực học tập đích thực.",
-                "evidence_en": "No sophisticated algorithm can perceive the melancholy in an abused child's eyes to deliver authentic compassionate comfort. An empathetic educator's spoken encouragement during demoralizing failures possesses the power to alter a pupil's destiny. This profound human-to-human connection remains the sacred engine of genuine lifelong motivation.",
+                "title": "LÝ DO ĐỒNG Ý 01: CÔNG NGHỆ GIÚP HỌC SINH DỄ DÀNG TIẾP CẬN KIẾN THỨC VÀ TÀI LIỆU HỌC TẬP",
+                "point_vi": "Công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập mà không cần sự hướng dẫn trực tiếp của giáo viên.",
+                "point_en": "Technology can provide students with easy access to knowledge and learning materials.",
                 "point_collocations": [
                   {
-                    "en": "disseminate data algorithms",
-                    "vi": "phổ biến các thuật toán dữ liệu"
+                    "en": "provide easy access to information",
+                    "vi": "cung cấp khả năng tiếp cận thông tin dễ dàng"
                   },
                   {
-                    "en": "human warmth and empathy",
-                    "vi": "sự ấm áp và thấu cảm giữa con người"
-                  },
-                  {
-                    "en": "moral inspiration",
-                    "vi": "nguồn cảm hứng đạo đức"
+                    "en": "educational materials",
+                    "vi": "tài liệu giáo dục"
                   }
                 ],
+                "evidence_vi": "Các nền tảng kỹ thuật số cung cấp khả năng tiếp cận nhiều tài liệu giáo dục từ các nguồn khác nhau. Học sinh có thể xem các bài giảng được ghi hình và truy cập khóa học trực tuyến bất cứ khi nào cần. Thư viện trực tuyến và các trang web giáo dục cho phép người học khám phá những môn học vượt ra ngoài sách giáo khoa. Việc tiếp cận thông tin dễ dàng này có thể làm giảm sự phụ thuộc của học sinh vào hình thức giảng dạy truyền thống trên lớp.",
+                "evidence_en": "Digital platforms provide access to a wide range of educational materials from different sources. Students can watch recorded lectures and access online courses whenever they need. Online libraries and educational websites allow learners to explore subjects beyond their school textbooks. This easy access to information may reduce students' dependence on traditional classroom instruction.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "sophisticated algorithm",
-                      "vi": "thuật toán tinh vi"
+                      "en": "digital learning platforms",
+                      "vi": "nền tảng học tập kỹ thuật số"
                     },
                     {
-                      "en": "perceive melancholy",
-                      "vi": "nhận ra sự buồn bã"
-                    },
-                    {
-                      "en": "compassionate comfort",
-                      "vi": "sự an ủi đầy trắc ẩn"
+                      "en": "a wide range of resources",
+                      "vi": "nhiều nguồn tài nguyên đa dạng"
                     }
                   ],
                   [
                     {
-                      "en": "empathetic educator",
-                      "vi": "nhà giáo dục giàu lòng thấu cảm"
+                      "en": "recorded lectures",
+                      "vi": "bài giảng được ghi hình"
                     },
                     {
-                      "en": "alter a pupil's destiny",
-                      "vi": "thay đổi vận mệnh của một học trò"
+                      "en": "online courses",
+                      "vi": "khóa học trực tuyến"
                     }
                   ],
                   [
                     {
-                      "en": "human-to-human connection",
-                      "vi": "sự kết nối giữa người với người"
+                      "en": "online libraries",
+                      "vi": "thư viện trực tuyến"
                     },
                     {
-                      "en": "sacred engine of motivation",
-                      "vi": "động cơ thiêng liêng thúc đẩy động lực"
+                      "en": "educational websites",
+                      "vi": "các trang web giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce dependence on classroom instruction",
+                      "vi": "giảm sự phụ thuộc vào việc giảng dạy trên lớp"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIÁO DỤC ĐẠO ĐỨC VÀ RÈN LUYỆN NHÂN CÁCH",
-                "collocations": [
-                  {
-                    "en": "moral instruction",
-                    "vi": "sự giáo dục đạo đức"
-                  },
-                  {
-                    "en": "character formation",
-                    "vi": "sự hình thành nhân cách"
-                  },
-                  {
-                    "en": "irreducible human mission",
-                    "vi": "sứ mệnh bất khả biến của con người"
-                  },
-                  {
-                    "en": "rote information retrieval",
-                    "vi": "sự truy xuất thông tin máy móc vẹt"
-                  },
-                  {
-                    "en": "ethical conscience",
-                    "vi": "lương tri đạo đức"
-                  },
-                  {
-                    "en": "civic responsibility",
-                    "vi": "trách nhiệm công dân"
-                  },
-                  {
-                    "en": "instill moral virtues",
-                    "vi": "truyền thụ các đức tính đạo đức"
-                  },
-                  {
-                    "en": "personal role-modeling",
-                    "vi": "sự làm gương của bản thân"
-                  },
-                  {
-                    "en": "probabilistic logic",
-                    "vi": "logic mang tính xác suất"
-                  },
-                  {
-                    "en": "blind to moral conscience",
-                    "vi": "hoàn toàn không có lương tâm đạo đức"
-                  }
-                ],
-                "point_vi": "Dạy làm người và rèn luyện đạo đức là sứ mệnh cao cả mà không một phần mềm máy tính nào có thể đảm đương.",
-                "point_en": "Moral instruction and character formation constitute an irreducible human mission that no software application can replicate.",
-                "evidence_vi": "Giáo dục không đơn thuần là nhồi nhét kiến thức mà là dạy học sinh cách sống trung thực, bao dung và có trách nhiệm với xã hội. Người thầy rèn giũa đạo đức cho học trò thông qua chính lối sống mẫu mực và các tình huống ứng xử thực tế hàng ngày. Máy móc chỉ có thể tính toán logic chứ không thể truyền thụ lương tri và lòng trắc ẩn.",
-                "evidence_en": "Education entails far more than rote information retrieval; it shapes ethical conscience, civic responsibility, and integrity. Teachers instill moral virtues primarily through personal role-modeling and guiding daily behavioral resolutions. Artificial machines calculate probabilistic logic but remain completely blind to moral conscience.",
+                "title": "LÝ DO ĐỒNG Ý 02: TRÍ TUỆ NHÂN TẠO CUNG CẤP TRẢI NGHIỆM HỌC TẬP CÁ NHÂN HÓA",
+                "point_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa cho từng học sinh.",
+                "point_en": "Artificial intelligence can provide personalized learning experiences.",
                 "point_collocations": [
                   {
-                    "en": "moral instruction",
-                    "vi": "sự giáo dục đạo đức"
+                    "en": "artificial intelligence (AI)",
+                    "vi": "trí tuệ nhân tạo"
                   },
                   {
-                    "en": "character formation",
-                    "vi": "sự hình thành nhân cách"
-                  },
-                  {
-                    "en": "irreducible human mission",
-                    "vi": "sứ mệnh bất khả biến của con người"
+                    "en": "personalized learning experiences",
+                    "vi": "trải nghiệm học tập cá nhân hóa"
                   }
                 ],
+                "evidence_vi": "Các hệ thống học tập sử dụng AI có thể phân tích kết quả học tập và xác định điểm mạnh, điểm yếu của học sinh. Những hệ thống này có thể đề xuất tài liệu học tập dựa trên năng lực và sự tiến bộ của từng cá nhân. Học sinh có thể nhận phản hồi và lời giải thích ngay lập tức khi mắc lỗi. Việc học tập được cá nhân hóa có thể giúp học sinh học theo tốc độ riêng và cải thiện kết quả học tập.",
+                "evidence_en": "AI-powered learning systems can analyze students' performance and identify their strengths and weaknesses. These systems can recommend learning materials based on individual abilities and progress. Students can receive instant feedback and explanations when they make mistakes. Personalized learning can help students study at their own pace and improve their academic performance.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "rote information retrieval",
-                      "vi": "sự truy xuất thông tin máy móc vẹt"
+                      "en": "AI-powered systems",
+                      "vi": "các hệ thống sử dụng AI"
                     },
                     {
-                      "en": "ethical conscience",
-                      "vi": "lương tri đạo đức"
-                    },
-                    {
-                      "en": "civic responsibility",
-                      "vi": "trách nhiệm công dân"
+                      "en": "identify students' strengths and weaknesses",
+                      "vi": "xác định điểm mạnh và điểm yếu của học sinh"
                     }
                   ],
                   [
                     {
-                      "en": "instill moral virtues",
-                      "vi": "truyền thụ các đức tính đạo đức"
+                      "en": "recommend suitable learning materials",
+                      "vi": "đề xuất tài liệu học tập phù hợp"
                     },
                     {
-                      "en": "personal role-modeling",
-                      "vi": "sự làm gương của bản thân"
+                      "en": "individual abilities",
+                      "vi": "năng lực cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "probabilistic logic",
-                      "vi": "logic mang tính xác suất"
+                      "en": "instant feedback",
+                      "vi": "phản hồi tức thì"
                     },
                     {
-                      "en": "blind to moral conscience",
-                      "vi": "hoàn toàn không có lương tâm đạo đức"
+                      "en": "automated assessment",
+                      "vi": "đánh giá tự động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study at one's own pace",
+                      "vi": "học theo tốc độ riêng"
+                    },
+                    {
+                      "en": "improve academic performance",
+                      "vi": "cải thiện kết quả học tập"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: RÈN LUYỆN TƯ DUY PHẢN BIỆN VÀ KHẢ NĂNG SÁNG TẠO",
-                "collocations": [
-                  {
-                    "en": "orchestrate socratic debates",
-                    "vi": "điều phối các cuộc tranh luận theo phương pháp gợi mở"
-                  },
-                  {
-                    "en": "question assumptions",
-                    "vi": "đặt dấu hỏi cho các định kiến / giả định"
-                  },
-                  {
-                    "en": "exercise critical thinking",
-                    "vi": "thực hành tư duy phản biện"
-                  },
-                  {
-                    "en": "automated e-learning platforms",
-                    "vi": "nền tảng học trực tuyến tự động"
-                  },
-                  {
-                    "en": "rigid grading rubrics",
-                    "vi": "thang điểm chấm cứng nhắc"
-                  },
-                  {
-                    "en": "open-ended dilemmas",
-                    "vi": "những bài toán tình thế mở"
-                  },
-                  {
-                    "en": "nurture creative genius",
-                    "vi": "nuôi dưỡng tài năng sáng tạo"
-                  },
-                  {
-                    "en": "intellectual sparring",
-                    "vi": "sự cọ xát trí tuệ trực tiếp"
-                  },
-                  {
-                    "en": "vital crucible",
-                    "vi": "lò luyện / cái nôi quan trọng"
-                  },
-                  {
-                    "en": "original thinkers",
-                    "vi": "những nhà tư tưởng có tư duy nguyên bản"
-                  }
-                ],
-                "point_vi": "Giáo viên đóng vai trò điều phối các buổi thảo luận đa chiều, thúc đẩy học sinh tranh biện và phát triển tư duy độc lập.",
-                "point_en": "Human educators orchestrate nuanced socratic debates, challenging pupils to question assumptions and exercise critical thinking.",
-                "evidence_vi": "Các hệ thống học trực tuyến thường chỉ đưa ra các câu hỏi trắc nghiệm đúng sai mang tính máy móc. Chỉ có giáo viên con người mới có thể đặt ra các câu hỏi mở, phản bác các lập luận phi logic và khơi gợi ý tưởng sáng tạo. Sự tương tác trí tuệ trực tiếp này là cái nôi sản sinh ra những bộ óc đổi mới cho tương lai.",
-                "evidence_en": "Automated e-learning platforms are largely confined to binary multiple-choice metrics and rigid grading rubrics. Only dynamic human teachers formulate open-ended dilemmas, challenge flawed hypotheses, and nurture creative genius. This real-time intellectual sparring represents the vital crucible producing true original thinkers.",
+                "title": "LÝ DO ĐỒNG Ý 03: CÔNG NGHỆ GIẢM CHI PHÍ GIÁO DỤC VÀ GIÚP VIỆC HỌC LINH HOẠT HƠN",
+                "point_vi": "Công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn.",
+                "point_en": "Technology can reduce educational costs and make learning more flexible.",
                 "point_collocations": [
                   {
-                    "en": "orchestrate socratic debates",
-                    "vi": "điều phối các cuộc tranh luận theo phương pháp gợi mở"
+                    "en": "reduce educational expenses",
+                    "vi": "giảm chi phí giáo dục"
                   },
                   {
-                    "en": "question assumptions",
-                    "vi": "đặt dấu hỏi cho các định kiến / giả định"
-                  },
-                  {
-                    "en": "exercise critical thinking",
-                    "vi": "thực hành tư duy phản biện"
+                    "en": "provide flexible learning schedules",
+                    "vi": "cung cấp lịch học linh hoạt"
                   }
                 ],
+                "evidence_vi": "Học trực tuyến có thể giảm các chi phí liên quan đến đi lại, sách giáo khoa in và cơ sở vật chất lớp học. Các trường có thể sử dụng tài liệu kỹ thuật số thay vì mua số lượng lớn tài liệu in. Học sinh có thể sắp xếp lịch học theo nhu cầu cá nhân. Các bài học được ghi hình cho phép người học ôn tập những chủ đề khó mà không cần tham gia các lớp học bổ sung.",
+                "evidence_en": "Online learning can reduce expenses related to transportation, printed textbooks, and classroom facilities. Schools can use digital materials instead of purchasing large numbers of printed resources. Students can arrange their study schedules according to their personal needs. Recorded lessons allow learners to review difficult topics without attending additional classes.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "automated e-learning platforms",
-                      "vi": "nền tảng học trực tuyến tự động"
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
                     },
                     {
-                      "en": "rigid grading rubrics",
-                      "vi": "thang điểm chấm cứng nhắc"
+                      "en": "classroom facilities",
+                      "vi": "cơ sở vật chất lớp học"
                     }
                   ],
                   [
                     {
-                      "en": "open-ended dilemmas",
-                      "vi": "những bài toán tình thế mở"
+                      "en": "replace printed materials with digital resources",
+                      "vi": "thay tài liệu in bằng tài nguyên kỹ thuật số"
                     },
                     {
-                      "en": "nurture creative genius",
-                      "vi": "nuôi dưỡng tài năng sáng tạo"
+                      "en": "printed textbooks",
+                      "vi": "sách giáo khoa in"
                     }
                   ],
                   [
                     {
-                      "en": "intellectual sparring",
-                      "vi": "sự cọ xát trí tuệ trực tiếp"
-                    },
-                    {
-                      "en": "vital crucible",
-                      "vi": "lò luyện / cái nôi quan trọng"
-                    },
-                    {
-                      "en": "original thinkers",
-                      "vi": "những nhà tư tưởng có tư duy nguyên bản"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 04: DUY TRÌ KỶ CƯƠNG VÀ KỸ NĂNG LÀM VIỆC NHÓM",
-                "collocations": [
-                  {
-                    "en": "teacher supervision",
-                    "vi": "sự giám sát của giáo viên"
-                  },
-                  {
-                    "en": "authoritative discipline",
-                    "vi": "kỷ luật mang tính uy quyền sư phạm"
-                  },
-                  {
-                    "en": "chronic procrastination",
-                    "vi": "thói quen trì hoãn kinh niên"
-                  },
-                  {
-                    "en": "remote schooling",
-                    "vi": "việc học từ xa"
-                  },
-                  {
-                    "en": "academic disengagement",
-                    "vi": "sự lơ là / chán chường việc học"
-                  },
-                  {
-                    "en": "coordinate interactive teamwork",
-                    "vi": "điều phối làm việc nhóm tương tác"
-                  },
-                  {
-                    "en": "mediate adolescent disputes",
-                    "vi": "hòa giải tranh chấp ở lứa tuổi thanh thiếu niên"
-                  },
-                  {
-                    "en": "social collaboration competencies",
-                    "vi": "năng lực hợp tác xã hội"
-                  },
-                  {
-                    "en": "miniature society",
-                    "vi": "xã hội thu nhỏ"
-                  },
-                  {
-                    "en": "human governance",
-                    "vi": "sự quản trị / dẫn dắt của con người"
-                  }
-                ],
-                "point_vi": "Không có sự quản lý và kỷ luật của giáo viên, hầu hết học sinh sẽ mất tập trung và rơi vào tình trạng trì hoãn.",
-                "point_en": "Bereft of direct teacher supervision and authoritative discipline, youth learning disintegrates into chronic procrastination.",
-                "evidence_vi": "Đại dịch COVID-19 đã chứng minh rằng khi học qua màn hình máy tính mà thiếu sự đốc thúc của thầy cô, hiệu quả học tập sụt giảm nghiêm trọng. Giáo viên tổ chức các hoạt động nhóm, giải quyết xung đột giữa học sinh và dạy các em kỹ năng hợp tác. Lớp học là một xã hội thu nhỏ cần sự dẫn dắt của người thầy để vận hành nền nếp.",
-                "evidence_en": "Remote schooling during the pandemic empirically demonstrated that unchaperoned digital learning triggers widespread academic disengagement. Human teachers coordinate interactive teamwork, mediate adolescent disputes, and impart social collaboration competencies. The physical classroom functions as a miniature society demanding human governance.",
-                "point_collocations": [
-                  {
-                    "en": "teacher supervision",
-                    "vi": "sự giám sát của giáo viên"
-                  },
-                  {
-                    "en": "authoritative discipline",
-                    "vi": "kỷ luật mang tính uy quyền sư phạm"
-                  },
-                  {
-                    "en": "chronic procrastination",
-                    "vi": "thói quen trì hoãn kinh niên"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "remote schooling",
-                      "vi": "việc học từ xa"
-                    },
-                    {
-                      "en": "academic disengagement",
-                      "vi": "sự lơ là / chán chường việc học"
+                      "en": "arrange study schedules",
+                      "vi": "sắp xếp lịch học"
                     }
                   ],
                   [
                     {
-                      "en": "coordinate interactive teamwork",
-                      "vi": "điều phối làm việc nhóm tương tác"
+                      "en": "review difficult lessons",
+                      "vi": "ôn tập những bài học khó"
                     },
                     {
-                      "en": "mediate adolescent disputes",
-                      "vi": "hòa giải tranh chấp ở lứa tuổi thanh thiếu niên"
-                    },
-                    {
-                      "en": "social collaboration competencies",
-                      "vi": "năng lực hợp tác xã hội"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "miniature society",
-                      "vi": "xã hội thu nhỏ"
-                    },
-                    {
-                      "en": "human governance",
-                      "vi": "sự quản trị / dẫn dắt của con người"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "LÝ DO 05: CÔNG NGHỆ CHỈ LÀ CÔNG CỤ TRỢ GIẢNG ĐẮC LỰC",
-                "collocations": [
-                  {
-                    "en": "amplify instructional efficacy",
-                    "vi": "khuếch đại / nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "futuristic technology",
-                    "vi": "công nghệ tương lai"
-                  },
-                  {
-                    "en": "render teachers redundant",
-                    "vi": "khiến giáo viên trở nên thừa thãi"
-                  },
-                  {
-                    "en": "mundane administrative burdens",
-                    "vi": "gánh nặng hành chính tẻ nhạt"
-                  },
-                  {
-                    "en": "automated grading",
-                    "vi": "chấm điểm tự động"
-                  },
-                  {
-                    "en": "personalized mentors",
-                    "vi": "người cố vấn cá nhân hóa"
-                  },
-                  {
-                    "en": "developmental psychologists",
-                    "vi": "chuyên gia tâm lý phát triển"
-                  },
-                  {
-                    "en": "motivational coaches",
-                    "vi": "người huấn luyện truyền động lực"
-                  },
-                  {
-                    "en": "harmonious synergy",
-                    "vi": "sự kết hợp hiệp đồng hài hòa"
-                  },
-                  {
-                    "en": "emotional wisdom",
-                    "vi": "trí tuệ cảm xúc"
-                  }
-                ],
-                "point_vi": "Trong tương lai, công nghệ và trí tuệ nhân tạo sẽ nâng tầm người thầy chứ không thể tiêu diệt nghề giáo.",
-                "point_en": "Futuristic technology will amplify educators' instructional efficacy rather than rendering human teachers redundant.",
-                "evidence_vi": "AI sẽ giải phóng giáo viên khỏi các công việc hành chính như chấm bài, điểm danh và tìm kiếm ngữ liệu. Người thầy tương lai sẽ chuyển hóa thành người cố vấn, chuyên gia tâm lý và người đồng hành truyền cảm hứng cho học sinh. Sự kết hợp hoàn hảo giữa công nghệ hiện đại và trái tim người thầy sẽ tạo nên nền giáo dục lý tưởng.",
-                "evidence_en": "AI will gladly assume mundane administrative burdens like automated grading, record-keeping, and resource curation. This liberates future teachers to transform into personalized mentors, developmental psychologists, and motivational coaches. The harmonious synergy of artificial computational speed and human emotional wisdom defines the optimal classroom of tomorrow.",
-                "point_collocations": [
-                  {
-                    "en": "amplify instructional efficacy",
-                    "vi": "khuếch đại / nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "futuristic technology",
-                    "vi": "công nghệ tương lai"
-                  },
-                  {
-                    "en": "render teachers redundant",
-                    "vi": "khiến giáo viên trở nên thừa thãi"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "mundane administrative burdens",
-                      "vi": "gánh nặng hành chính tẻ nhạt"
-                    },
-                    {
-                      "en": "automated grading",
-                      "vi": "chấm điểm tự động"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "personalized mentors",
-                      "vi": "người cố vấn cá nhân hóa"
-                    },
-                    {
-                      "en": "developmental psychologists",
-                      "vi": "chuyên gia tâm lý phát triển"
-                    },
-                    {
-                      "en": "motivational coaches",
-                      "vi": "người huấn luyện truyền động lực"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "harmonious synergy",
-                      "vi": "sự kết hợp hiệp đồng hài hòa"
-                    },
-                    {
-                      "en": "emotional wisdom",
-                      "vi": "trí tuệ cảm xúc"
+                      "en": "reduce the need for additional classes",
+                      "vi": "giảm nhu cầu tham gia các lớp học bổ sung"
                     }
                   ]
                 ]
@@ -291445,13 +290512,5352 @@ const ESSAY_DATA = [
             ],
             "drawbacks": []
           },
-          "sample_b1": "<p>The dramatic acceleration of technological innovation has profoundly disrupted traditional education. With the rise of artificial intelligence, automated tutoring programs, and interactive online platforms, some commentators speculate that teachers will become entirely redundant in future classrooms. In my opinion, <strong>I strongly disagree with the notion that there will be no role for teachers in the classroom of the future</strong>.</p>\n<p>First and foremost, <strong>machines completely lack emotional intelligence and the capacity to nurture students' moral character</strong>. While a computer program can deliver academic facts and grade multiple-choice quizzes instantaneously, it cannot discern when a child is feeling anxious, depressed, or demotivated. Only human educators possess the empathy, patience, and warmth required to comfort troubled pupils and inspire confidence. Furthermore, school is a vital environment for learning moral values such as honesty, respect, and compassion, which can only be instilled through the personal guidance and living example of dedicated teachers.</p>\n<p>Another crucial justification is that <strong>human teachers are indispensable facilitators who guide students to navigate digital information critically and safely</strong>. The modern Internet is flooded with misleading content, unverified claims, and addictive entertainment. Without adult supervision, young learners easily succumb to digital distractions or acquire distorted knowledge. Teachers act as indispensable mentors who train children in critical thinking, encourage collaborative team projects, and teach them how to evaluate online sources responsibly. Consequently, technology functions as an instructional aid rather than a substitute for human educators.</p>\n<p>In conclusion, <strong>I firmly reject the prediction that teachers will vanish from future classrooms</strong>. Although educational technology will continue to advance, the empathy, moral mentorship, and personal inspiration provided by human teachers will remain eternally irreplaceable.</p>",
-          "translation_b1": "<p>Sự tăng tốc đáng kinh ngạc của đổi mới công nghệ đã làm đảo lộn sâu sắc nền giáo dục truyền thống. Với sự trỗi dậy của trí tuệ nhân tạo, các chương trình gia sư tự động hóa và các nền tảng trực tuyến tương tác, một số nhà bình luận suy đoán rằng giáo viên sẽ trở nên hoàn toàn dư thừa trong các lớp học tương lai. Theo quan điểm của tôi, <strong>tôi kịch liệt không đồng tình với quan điểm cho rằng sẽ không còn vai trò của giáo viên trong lớp học của tương lai</strong>.</p>\n<p>Trước hết, <strong>máy móc hoàn toàn thiếu hụt trí thông minh cảm xúc và khả năng nuôi dưỡng nhân cách đạo đức của học sinh</strong>. Trong khi một chương trình máy tính có thể truyền đạt các dữ kiện học thuật và chấm các bài kiểm tra trắc nghiệm ngay lập tức, nó không thể nhận biết được khi nào một đứa trẻ đang cảm thấy lo âu, chán nản hay mất động lực. Chỉ có các nhà giáo con người mới sở hữu sự thấu cảm, kiên nhẫn và ấm áp cần thiết để an ủi những học trò gặp khó khăn và truyền sự tự tin. Hơn nữa, trường học là một môi trường sống còn để học tập các giá trị đạo đức như sự trung thực, tôn trọng và lòng trắc ẩn, những điều chỉ có thể được bồi dưỡng thông qua sự dẫn dắt cá nhân và tấm gương sống động của những người thầy tận tâm.</p>\n<p>Một lý do thuyết phục quan trọng khác là <strong>các nhà giáo con người là những người điều phối không thể thiếu, hướng dẫn học sinh điều hướng thông tin kỹ thuật số một cách phản biện và an toàn</strong>. Internet hiện đại ngập tràn nội dung gây hiểu lầm, các tuyên bố chưa được kiểm chứng và các phương tiện giải trí gây nghiện. Nếu không có sự giám sát của người lớn, những người học trẻ tuổi rất dễ bị khuất phục trước những phiền nhiễu kỹ thuật số hoặc tiếp nhận kiến thức bị bóp méo. Thầy cô đóng vai trò như những người cố vấn không thể thiếu, rèn luyện cho trẻ tư duy phản biện, khuyến khích các dự án nhóm hợp tác và dạy các em cách đánh giá các nguồn trực tuyến một cách có trách nhiệm. Do đó, công nghệ đóng vai trò như một công cụ hỗ trợ giảng dạy chứ không phải là vật thay thế cho các nhà giáo con người.</p>\n<p>Tóm lại, <strong>tôi kiên quyết bác bỏ dự đoán rằng giáo viên sẽ biến mất khỏi các lớp học tương lai</strong>. Mặc dù công nghệ giáo dục sẽ tiếp tục phát triển, sự thấu cảm, sự cố vấn đạo đức và nguồn cảm hứng cá nhân do các nhà giáo con người mang lại sẽ mãi mãi là điều không thể thay thế.</p>",
-          "sample_b2": "<p>The exponential ascendancy of artificial intelligence, adaptive algorithmic tutors, and immersive virtual environments has incited sweeping predictions regarding the obsolescence of traditional pedagogy. Certain technological determinists boldly contend that automated digital systems will entirely supplant human instructors in future classrooms. <strong>I unequivocally refute this assertion, maintaining that the fundamental essence of education relies upon irreplaceable human empathy, moral mentorship, and pedagogical facilitation</strong>.</p>\n<p>The primary rationale is that <strong>algorithmic machines are inherently devoid of emotional intelligence, pastoral care, and the capacity for ethical character formation</strong>. While machine-learning algorithms excel at diagnostic content delivery and automated assessments, they remain fundamentally blind to the psychological complexities and emotional vulnerability of developing minds. Genuine education transcends mere cognitive transmission; it is a profound psychosocial transaction. When a student grapples with domestic trauma, existential disillusionment, or moral dilemmas, an algorithm can offer only cold computational logic. Conversely, a compassionate human educator provides empathetic solace, models integrity, and instills quintessential human virtues such as courage, humility, and civic responsibility that no line of code can simulate.</p>\n<p>Furthermore, <strong>future educators will perform an indispensable role as high-order cognitive facilitators and orchestrators of dialectical inquiry</strong>. In an era where raw factual knowledge is instantly commodified by search algorithms, the true mandate of the school shifts toward critical discernment, creative problem-solving, and socio-constructivist collaboration. An AI platform cannot stimulate vibrant Socratic debates, challenge deep-seated biases, or kindle the profound intellectual epiphany that springs from authentic mentorship. Rather than displacing teachers, emerging technologies will liberate educators from mechanical administrative burdens, empowering them to focus singularly on high-level cognitive curation and interpersonal inspiration.</p>\n<p>In summary, <strong>the envisioned future classroom devoid of human educators is a dangerously flawed techno-utopian fantasy</strong>. While digital instruments will inevitably enrich pedagogical delivery, the human teacher remains the eternal moral compass and intellectual soul of the educational endeavor.</p>",
-          "translation_b2": "<p>Sự trỗi dậy theo cấp số nhân của trí tuệ nhân tạo, các gia sư thuật toán thích ứng và các môi trường ảo nhập vai đã châm ngòi cho những dự đoán sâu rộng về sự lỗi thời của phương pháp sư phạm truyền thống. Một số nhà tất định luận công nghệ táo bạo khẳng định rằng các hệ thống kỹ thuật số tự động hóa sẽ hoàn toàn thay thế các nhà giáo dục con người trong các lớp học tương lai. <strong>Tôi dứt khoát bác bỏ khẳng định này, bảo vệ quan điểm rằng bản chất căn bản của giáo dục dựa trên sự thấu cảm không thể thay thế của con người, sự dẫn dắt đạo đức và sự điều phối sư phạm</strong>.</p>\n<p>Lý do căn bản hàng đầu là <strong>các cỗ máy thuật toán về bản chất hoàn toàn thiếu hụt trí thông minh cảm xúc, sự chăm sóc tâm lý và khả năng định hình nhân cách đạo đức</strong>. Trong khi các thuật toán máy học vượt trội trong việc phân phối nội dung mang tính chẩn đoán và các đánh giá tự động, chúng vẫn hoàn toàn mù lòa trước những sự phức tạp về tâm lý và tính dễ bị tổn thương cảm xúc của những tâm hồn đang phát triển. Giáo dục chân chính vượt lên trên sự truyền thụ nhận thức đơn thuần; đó là một sự tương tác tâm lý xã hội sâu sắc. Khi một học sinh phải vật lộn với chấn thương gia đình, sự vỡ mộng hiện sinh hoặc những tình huống tiến thoái lưỡng nan về đạo đức, một thuật toán chỉ có thể đưa ra logic tính toán lạnh lùng. Ngược lại, một nhà giáo dục con người giàu lòng trắc ẩn sẽ mang lại sự an ủi đầy thấu hiểu, nêu gương chính trực và bồi đắp những đức tính tinh hoa của con người như lòng dũng cảm, sự khiêm nhường và trách nhiệm công dân mà không dòng mã lệnh nào có thể mô phỏng được.</p>\n<p>Hơn nữa, <strong>các nhà giáo dục tương lai sẽ thực hiện một vai trò không thể thiếu như những người điều phối nhận thức bậc cao và người tổ chức các cuộc tra vấn biện chứng</strong>. Trong một kỷ nguyên mà tri thức dữ kiện thô được thương mại hóa ngay lập tức bởi các thuật toán tìm kiếm, sứ mệnh thực sự của trường học chuyển dịch sang khả năng phân định phản biện, giải quyết vấn đề sáng tạo và hợp tác mang tính kiến tạo xã hội. Một nền tảng AI không thể kích thích các cuộc tranh luận Socrates sống động, thách thức các định kiến thâm căn cố đế, hay khơi dậy sự khai sáng trí tuệ sâu sắc bắt nguồn từ sự dẫn dắt chân thực. Thay vì thay thế giáo viên, các công nghệ mới nổi sẽ giải phóng các nhà giáo khỏi những gánh nặng hành chính mang tính cơ học, trao quyền cho họ tập trung duy nhất vào việc tuyển chọn nhận thức cấp cao và truyền cảm hứng giữa các cá nhân.</p>\n<p>Tóm lại, <strong>hình dung về lớp học tương lai thiếu vắng các nhà giáo con người là một ảo tưởng kỹ trị sai lầm nguy hại</strong>. Trong khi các công cụ kỹ thuật số chắc chắn sẽ làm phong phú thêm việc phân phối sư phạm, người thầy con người vẫn mãi là ngọn la bàn đạo đức vĩnh cửu và là linh hồn trí tuệ của nỗ lực giáo dục.</p>"
+          "vocab": [
+            {
+              "en": "technological advances",
+              "vi": "những tiến bộ công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "educational technology",
+              "vi": "công nghệ giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital technology",
+              "vi": "công nghệ kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital learning platforms",
+              "vi": "nền tảng học tập kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "online courses",
+              "vi": "khóa học trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "educational websites",
+              "vi": "các trang web giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "artificial intelligence (AI)",
+              "vi": "trí tuệ nhân tạo",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "AI-powered systems",
+              "vi": "các hệ thống sử dụng AI",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "personalized learning",
+              "vi": "học tập cá nhân hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "personalized learning experiences",
+              "vi": "trải nghiệm học tập cá nhân hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "individual learning needs",
+              "vi": "nhu cầu học tập cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "individual abilities",
+              "vi": "năng lực cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "educational costs",
+              "vi": "chi phí giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "learning expenses",
+              "vi": "chi phí học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "transportation costs",
+              "vi": "chi phí đi lại",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "printed materials",
+              "vi": "tài liệu in",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital materials",
+              "vi": "tài liệu kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "printed textbooks",
+              "vi": "sách giáo khoa in",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "platform",
+                "ipa": "/ˈplætfɔːrm/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "nền tảng trực tuyến",
+                "example_en": "Students use digital platforms to watch lessons and download exercises.",
+                "example_vi": "Học sinh sử dụng các nền tảng kỹ thuật số để xem bài giảng và tải bài tập.",
+                "word_family": [
+                  {
+                    "word": "platform-based",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "access",
+                "ipa": "/ˈækses/",
+                "pos": "n / v",
+                "level": "B1",
+                "vi": "khả năng tiếp cận; truy cập",
+                "example_en": "Technology provides easy access to useful knowledge worldwide.",
+                "example_vi": "Công nghệ cung cấp khả năng tiếp cận dễ dàng tới kiến thức hữu ích toàn cầu.",
+                "word_family": [
+                  {
+                    "word": "accessible",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "accessibility",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "digital",
+                "ipa": "/ˈdɪdʒɪtl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "kỹ thuật số",
+                "example_en": "Schools are using more digital materials instead of paper books.",
+                "example_vi": "Các trường học đang sử dụng nhiều tài liệu kỹ thuật số hơn thay cho sách giấy.",
+                "word_family": [
+                  {
+                    "word": "digitally",
+                    "pos": "adv"
+                  },
+                  {
+                    "word": "digitize",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "recorded",
+                "ipa": "/rɪˈkɔːrdɪd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "được ghi hình, ghi âm",
+                "example_en": "Learners can replay recorded lectures whenever they forget a rule.",
+                "example_vi": "Người học có thể xem lại các bài giảng được ghi hình bất cứ khi nào quên quy tắc.",
+                "word_family": [
+                  {
+                    "word": "record",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "recording",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "independently",
+                "ipa": "/ˌɪndɪˈpendəntli/",
+                "pos": "adv",
+                "level": "B1",
+                "vi": "một cách độc lập, tự chủ",
+                "example_en": "Online resources help students study independently at home.",
+                "example_vi": "Tài nguyên trực tuyến giúp học sinh tự học độc lập tại nhà.",
+                "word_family": [
+                  {
+                    "word": "independent",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "independence",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "dependence",
+                "ipa": "/dɪˈpendəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự phụ thuộc",
+                "example_en": "Online courses can reduce students' dependence on traditional classrooms.",
+                "example_vi": "Các khóa học trực tuyến có thể giảm sự phụ thuộc của học sinh vào lớp học truyền thống.",
+                "word_family": [
+                  {
+                    "word": "depend",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "dependent",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "personalized",
+                "ipa": "/ˈpɜːrsənəlaɪzd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "được cá nhân hóa",
+                "example_en": "AI software offers personalized learning plans for each student.",
+                "example_vi": "Phần mềm AI cung cấp kế hoạch học tập được cá nhân hóa cho từng học sinh.",
+                "word_family": [
+                  {
+                    "word": "personalize",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "personalization",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "analyze",
+                "ipa": "/ˈænəlaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phân tích",
+                "example_en": "Smart systems can analyze students' test scores very quickly.",
+                "example_vi": "Các hệ thống thông minh có thể phân tích điểm kiểm tra của học sinh rất nhanh.",
+                "word_family": [
+                  {
+                    "word": "analysis",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "analytical",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "weakness",
+                "ipa": "/ˈwiːknəs/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "điểm yếu",
+                "example_en": "AI tools help learners identify each weakness in their writing.",
+                "example_vi": "Các công cụ AI giúp người học xác định từng điểm yếu trong bài viết.",
+                "word_family": [
+                  {
+                    "word": "weak",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "weaken",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "feedback",
+                "ipa": "/ˈfiːdbæk/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phản hồi, nhận xét",
+                "example_en": "Students receive instant feedback right after submitting an online quiz.",
+                "example_vi": "Học sinh nhận được phản hồi tức thì ngay sau khi nộp bài kiểm tra trực tuyến.",
+                "word_family": []
+              },
+              {
+                "word": "automated",
+                "ipa": "/ˈɔːtəmeɪtɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "tự động hóa",
+                "example_en": "Automated assessment saves time and gives quick test results.",
+                "example_vi": "Đánh giá tự động tiết kiệm thời gian và cho kết quả kiểm tra nhanh chóng.",
+                "word_family": [
+                  {
+                    "word": "automate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "automation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "recommend",
+                "ipa": "/ˌrekəˈmend/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "đề xuất, gợi ý",
+                "example_en": "Learning apps recommend suitable reading passages for every level.",
+                "example_vi": "Các ứng dụng học tập đề xuất những bài đọc phù hợp cho từng trình độ.",
+                "word_family": [
+                  {
+                    "word": "recommendation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "pace",
+                "ipa": "/peɪs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tốc độ, nhịp độ",
+                "example_en": "Online courses allow learners to study at their own pace.",
+                "example_vi": "Các khóa học trực tuyến cho phép người học học theo tốc độ riêng.",
+                "word_family": []
+              },
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chi phí, khoản chi tiêu",
+                "example_en": "Online education lowers daily travel expenses for families.",
+                "example_vi": "Giáo dục trực tuyến làm giảm chi phí đi lại hằng ngày cho các gia đình.",
+                "word_family": [
+                  {
+                    "word": "expensive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "flexible",
+                "ipa": "/ˈfleksəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "linh hoạt",
+                "example_en": "Digital learning provides flexible schedules for busy students.",
+                "example_vi": "Học tập kỹ thuật số cung cấp lịch trình linh hoạt cho học sinh bận rộn.",
+                "word_family": [
+                  {
+                    "word": "flexibility",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "flexibly",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "schedule",
+                "ipa": "/ˈskedʒuːl/",
+                "pos": "n / v",
+                "level": "B1",
+                "vi": "lịch trình, thời khóa biểu",
+                "example_en": "Students can arrange their study schedules around personal needs.",
+                "example_vi": "Học sinh có thể sắp xếp lịch học xung quanh nhu cầu cá nhân.",
+                "word_family": [
+                  {
+                    "word": "scheduled",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_reason_1",
+                "badge": "LÝ DO ĐỒNG Ý 01",
+                "theme": "Tiếp cận kiến thức & tài liệu học tập dễ dàng",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Technological advances make knowledge available to almost everyone.",
+                    "example_vi": "Những tiến bộ công nghệ giúp kiến thức sẵn sàng cho hầu hết mọi người."
+                  },
+                  {
+                    "en": "educational technology",
+                    "vi": "công nghệ giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Educational technology gives students many ways to learn at home.",
+                    "example_vi": "Công nghệ giáo dục mang đến cho học sinh nhiều cách học tại nhà."
+                  },
+                  {
+                    "en": "digital technology",
+                    "vi": "công nghệ kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital technology connects learners to global sources of information.",
+                    "example_vi": "Công nghệ kỹ thuật số kết nối người học với các nguồn thông tin toàn cầu."
+                  },
+                  {
+                    "en": "digital learning platforms",
+                    "vi": "nền tảng học tập kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital learning platforms host thousands of structured lessons online.",
+                    "example_vi": "Các nền tảng học tập kỹ thuật số lưu trữ hàng nghìn bài học có hệ thống trực tuyến."
+                  },
+                  {
+                    "en": "online courses",
+                    "vi": "khóa học trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers take online courses to learn coding and languages.",
+                    "example_vi": "Nhiều thanh thiếu niên tham gia khóa học trực tuyến để học lập trình và ngoại ngữ."
+                  },
+                  {
+                    "en": "educational websites",
+                    "vi": "các trang web giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Educational websites explain difficult grammar points clearly.",
+                    "example_vi": "Các trang web giáo dục giải thích những điểm ngữ pháp khó một cách rõ ràng."
+                  },
+                  {
+                    "en": "online libraries",
+                    "vi": "thư viện trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online libraries give learners free access to academic books.",
+                    "example_vi": "Thư viện trực tuyến cho phép người học tiếp cận miễn phí sách học thuật."
+                  },
+                  {
+                    "en": "digital resources",
+                    "vi": "tài nguyên kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students can download digital resources on laptops and tablets.",
+                    "example_vi": "Học sinh có thể tải tài nguyên kỹ thuật số về máy tính xách tay và máy tính bảng."
+                  },
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The Internet offers free learning materials for almost every subject.",
+                    "example_vi": "Internet cung cấp tài liệu học tập miễn phí cho hầu hết mọi môn học."
+                  },
+                  {
+                    "en": "educational materials",
+                    "vi": "tài liệu giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital platforms gather educational materials from reliable experts.",
+                    "example_vi": "Các nền tảng số tập hợp tài liệu giáo dục từ những chuyên gia đáng tin cậy."
+                  },
+                  {
+                    "en": "access to information",
+                    "vi": "khả năng tiếp cận thông tin",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fast access to information helps students answer questions quickly.",
+                    "example_vi": "Khả năng tiếp cận thông tin nhanh chóng giúp học sinh giải đáp thắc mắc kịp thời."
+                  },
+                  {
+                    "en": "a wide range of resources",
+                    "vi": "nhiều nguồn tài nguyên đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online platforms offer a wide range of resources for self-study.",
+                    "example_vi": "Các nền tảng trực tuyến cung cấp nhiều nguồn tài nguyên đa dạng để tự học."
+                  },
+                  {
+                    "en": "recorded lectures",
+                    "vi": "bài giảng được ghi hình",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students can pause and replay recorded lectures at home.",
+                    "example_vi": "Học sinh có thể tạm dừng và xem lại các bài giảng được ghi hình tại nhà."
+                  },
+                  {
+                    "en": "online learning",
+                    "vi": "học tập trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online learning enables students to study without commuting.",
+                    "example_vi": "Học tập trực tuyến tạo điều kiện cho học sinh học mà không cần đi lại."
+                  },
+                  {
+                    "en": "distance learning",
+                    "vi": "học từ xa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Distance learning reaches students in remote mountain areas.",
+                    "example_vi": "Học từ xa tiếp cận được học sinh ở các vùng miền núi xa xôi."
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can search for information on the Internet at any time.",
+                    "example_vi": "Học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào."
+                  },
+                  {
+                    "en": "access learning materials",
+                    "vi": "tiếp cận tài liệu học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Learners can access learning materials from home using a phone.",
+                    "example_vi": "Người học có thể tiếp cận tài liệu học tập tại nhà bằng điện thoại."
+                  },
+                  {
+                    "en": "explore different subjects",
+                    "vi": "khám phá các môn học khác nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online libraries allow students to explore different subjects freely.",
+                    "example_vi": "Thư viện trực tuyến cho phép học sinh tự do khám phá các môn học khác nhau."
+                  },
+                  {
+                    "en": "study independently",
+                    "vi": "tự học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Digital lessons encourage students to study independently every day.",
+                    "example_vi": "Các bài học số khuyến khích học sinh tự học mỗi ngày."
+                  },
+                  {
+                    "en": "reduce dependence on",
+                    "vi": "giảm sự phụ thuộc vào",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Easy access to videos can reduce dependence on in-person lectures.",
+                    "example_vi": "Việc tiếp cận video dễ dàng có thể giảm sự phụ thuộc vào bài giảng trực tiếp."
+                  },
+                  {
+                    "en": "provide easy access to information",
+                    "vi": "cung cấp khả năng tiếp cận thông tin dễ dàng",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Modern technology can provide easy access to information for learners.",
+                    "example_vi": "Công nghệ hiện đại có thể cung cấp khả năng tiếp cận thông tin dễ dàng cho người học."
+                  },
+                  {
+                    "en": "access educational resources online",
+                    "vi": "tiếp cận tài nguyên giáo dục trực tuyến",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Students can access educational resources online in just seconds.",
+                    "example_vi": "Học sinh có thể tiếp cận tài nguyên giáo dục trực tuyến chỉ trong vài giây."
+                  },
+                  {
+                    "en": "study at any time and from anywhere",
+                    "vi": "học bất cứ lúc nào và ở bất cứ đâu",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "With an Internet connection, learners can study at any time and from anywhere.",
+                    "example_vi": "Với kết nối Internet, người học có thể học bất cứ lúc nào và ở bất cứ đâu."
+                  },
+                  {
+                    "en": "attend online courses",
+                    "vi": "tham gia các khóa học trực tuyến",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "High school students often attend online courses after class.",
+                    "example_vi": "Học sinh trung học thường tham gia các khóa học trực tuyến sau giờ học."
+                  },
+                  {
+                    "en": "watch recorded lessons",
+                    "vi": "xem các bài học được ghi hình",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Learners can watch recorded lessons again before exams.",
+                    "example_vi": "Người học có thể xem lại các bài học được ghi hình trước kỳ thi."
+                  },
+                  {
+                    "en": "explore a wide range of subjects",
+                    "vi": "khám phá nhiều môn học đa dạng",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Online websites help students explore a wide range of subjects.",
+                    "example_vi": "Các trang web trực tuyến giúp học sinh khám phá nhiều môn học đa dạng."
+                  },
+                  {
+                    "en": "reduce dependence on classroom instruction",
+                    "vi": "giảm sự phụ thuộc vào việc giảng dạy trên lớp",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Rich digital libraries reduce dependence on classroom instruction.",
+                    "example_vi": "Thư viện số phong phú làm giảm sự phụ thuộc vào việc giảng dạy trên lớp."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_2",
+                "badge": "LÝ DO ĐỒNG Ý 02",
+                "theme": "Trí tuệ nhân tạo & trải nghiệm học tập cá nhân hóa",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "artificial intelligence (AI)",
+                    "vi": "trí tuệ nhân tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Artificial intelligence is changing how students practise at home.",
+                    "example_vi": "Trí tuệ nhân tạo đang thay đổi cách học sinh luyện tập tại nhà."
+                  },
+                  {
+                    "en": "AI-powered systems",
+                    "vi": "các hệ thống sử dụng AI",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "AI-powered systems track each student's answers automatically.",
+                    "example_vi": "Các hệ thống sử dụng AI tự động theo dõi câu trả lời của từng học sinh."
+                  },
+                  {
+                    "en": "personalized learning",
+                    "vi": "học tập cá nhân hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Personalized learning matches exercises to every learner's speed.",
+                    "example_vi": "Học tập cá nhân hóa điều chỉnh bài tập phù hợp với tốc độ của từng người học."
+                  },
+                  {
+                    "en": "personalized learning experiences",
+                    "vi": "trải nghiệm học tập cá nhân hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Smart apps create personalized learning experiences for students.",
+                    "example_vi": "Các ứng dụng thông minh tạo ra trải nghiệm học tập cá nhân hóa cho học sinh."
+                  },
+                  {
+                    "en": "individual learning needs",
+                    "vi": "nhu cầu học tập cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital software adapts quickly to individual learning needs.",
+                    "example_vi": "Phần mềm kỹ thuật số thích ứng nhanh chóng với nhu cầu học tập cá nhân."
+                  },
+                  {
+                    "en": "individual abilities",
+                    "vi": "năng lực cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tasks should be selected according to individual abilities.",
+                    "example_vi": "Nhiệm vụ nên được lựa chọn dựa trên năng lực cá nhân."
+                  },
+                  {
+                    "en": "learning progress",
+                    "vi": "sự tiến bộ trong học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can check their learning progress on a daily chart.",
+                    "example_vi": "Học sinh có thể kiểm tra sự tiến bộ trong học tập qua biểu đồ hằng ngày."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Regular AI practice can improve students' academic performance.",
+                    "example_vi": "Việc luyện tập thường xuyên với AI có thể cải thiện kết quả học tập của học sinh."
+                  },
+                  {
+                    "en": "learning weaknesses",
+                    "vi": "điểm yếu trong học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "AI tools quickly detect learning weaknesses in grammar.",
+                    "example_vi": "Công cụ AI nhanh chóng phát hiện điểm yếu trong học tập về ngữ pháp."
+                  },
+                  {
+                    "en": "learning strengths",
+                    "vi": "điểm mạnh trong học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Smart platforms highlight students' learning strengths clearly.",
+                    "example_vi": "Các nền tảng thông minh làm nổi bật rõ ràng điểm mạnh trong học tập của học sinh."
+                  },
+                  {
+                    "en": "learning difficulties",
+                    "vi": "khó khăn trong học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Extra online hints help students overcome learning difficulties.",
+                    "example_vi": "Các gợi ý trực tuyến bổ sung giúp học sinh vượt qua khó khăn trong học tập."
+                  },
+                  {
+                    "en": "learning pace",
+                    "vi": "tốc độ học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Every student has a different learning pace in class.",
+                    "example_vi": "Mỗi học sinh có một tốc độ học tập khác nhau trong lớp."
+                  },
+                  {
+                    "en": "instant feedback",
+                    "vi": "phản hồi tức thì",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Learners receive instant feedback when they finish a task.",
+                    "example_vi": "Người học nhận phản hồi tức thì khi hoàn thành một bài tập."
+                  },
+                  {
+                    "en": "immediate feedback",
+                    "vi": "phản hồi ngay lập tức",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Immediate feedback helps students correct errors right away.",
+                    "example_vi": "Phản hồi ngay lập tức giúp học sinh sửa lỗi ngay lập tức."
+                  },
+                  {
+                    "en": "automated assessment",
+                    "vi": "đánh giá tự động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Automated assessment grades hundreds of exercises in seconds.",
+                    "example_vi": "Đánh giá tự động chấm hàng trăm bài tập trong vài giây."
+                  },
+                  {
+                    "en": "learning recommendations",
+                    "vi": "các đề xuất học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "AI systems send useful learning recommendations after each quiz.",
+                    "example_vi": "Hệ thống AI gửi các đề xuất học tập hữu ích sau mỗi bài kiểm tra."
+                  },
+                  {
+                    "en": "practice exercises",
+                    "vi": "bài tập luyện tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Apps generate extra practice exercises for difficult topics.",
+                    "example_vi": "Các ứng dụng tạo thêm bài tập luyện tập cho những chủ đề khó."
+                  },
+                  {
+                    "en": "identify weaknesses",
+                    "vi": "xác định điểm yếu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Smart tools identify weaknesses faster than manual grading.",
+                    "example_vi": "Các công cụ thông minh xác định điểm yếu nhanh hơn chấm bài thủ công."
+                  },
+                  {
+                    "en": "analyze students' performance",
+                    "vi": "phân tích kết quả học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "AI-powered platforms analyze students' performance with high accuracy.",
+                    "example_vi": "Các nền tảng AI phân tích kết quả học tập của học sinh với độ chính xác cao."
+                  },
+                  {
+                    "en": "recommend suitable materials",
+                    "vi": "đề xuất tài liệu phù hợp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "The program can recommend suitable materials for each level.",
+                    "example_vi": "Chương trình có thể đề xuất tài liệu phù hợp cho từng trình độ."
+                  },
+                  {
+                    "en": "study at one's own pace",
+                    "vi": "học theo tốc độ riêng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Personalized courses let learners study at their own pace.",
+                    "example_vi": "Các khóa học cá nhân hóa cho phép người học học theo tốc độ riêng."
+                  },
+                  {
+                    "en": "provide personalized learning experiences",
+                    "vi": "cung cấp trải nghiệm học tập cá nhân hóa",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Artificial intelligence can provide personalized learning experiences for students.",
+                    "example_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập cá nhân hóa cho học sinh."
+                  },
+                  {
+                    "en": "identify students' strengths and weaknesses",
+                    "vi": "xác định điểm mạnh và điểm yếu của học sinh",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "AI systems can identify students' strengths and weaknesses clearly.",
+                    "example_vi": "Hệ thống AI có thể xác định rõ điểm mạnh và điểm yếu của học sinh."
+                  },
+                  {
+                    "en": "analyze individual learning progress",
+                    "vi": "phân tích sự tiến bộ học tập của từng cá nhân",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Digital tools analyze individual learning progress every week.",
+                    "example_vi": "Các công cụ số phân tích sự tiến bộ học tập của từng cá nhân hằng tuần."
+                  },
+                  {
+                    "en": "provide instant feedback",
+                    "vi": "cung cấp phản hồi tức thì",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Automated systems provide instant feedback on student answers.",
+                    "example_vi": "Hệ thống tự động cung cấp phản hồi tức thì về câu trả lời của học sinh."
+                  },
+                  {
+                    "en": "recommend suitable learning materials",
+                    "vi": "đề xuất tài liệu học tập phù hợp",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "AI apps recommend suitable learning materials based on test scores.",
+                    "example_vi": "Các ứng dụng AI đề xuất tài liệu học tập phù hợp dựa trên điểm kiểm tra."
+                  },
+                  {
+                    "en": "adapt to students' learning levels",
+                    "vi": "điều chỉnh theo trình độ học tập của học sinh",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Smart exercises adapt to students' learning levels automatically.",
+                    "example_vi": "Bài tập thông minh tự động điều chỉnh theo trình độ học tập của học sinh."
+                  },
+                  {
+                    "en": "improve academic performance",
+                    "vi": "cải thiện kết quả học tập",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Targeted practice can steadily improve academic performance.",
+                    "example_vi": "Việc luyện tập đúng trọng tâm có thể cải thiện đều đặn kết quả học tập."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_3",
+                "badge": "LÝ DO ĐỒNG Ý 03",
+                "theme": "Giảm chi phí giáo dục & tăng tính linh hoạt",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "educational costs",
+                    "vi": "chi phí giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online lessons can lower educational costs for many families.",
+                    "example_vi": "Các bài học trực tuyến có thể giảm chi phí giáo dục cho nhiều gia đình."
+                  },
+                  {
+                    "en": "learning expenses",
+                    "vi": "chi phí học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital books help students reduce monthly learning expenses.",
+                    "example_vi": "Sách kỹ thuật số giúp học sinh giảm chi phí học tập hằng tháng."
+                  },
+                  {
+                    "en": "transportation costs",
+                    "vi": "chi phí đi lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Studying at home eliminates daily transportation costs.",
+                    "example_vi": "Học tại nhà loại bỏ hoàn toàn chi phí đi lại hằng ngày."
+                  },
+                  {
+                    "en": "printed materials",
+                    "vi": "tài liệu in",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students spend less money on printed materials when using tablets.",
+                    "example_vi": "Học sinh tốn ít tiền hơn cho tài liệu in khi sử dụng máy tính bảng."
+                  },
+                  {
+                    "en": "digital materials",
+                    "vi": "tài liệu kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital materials are easy to update and share with learners.",
+                    "example_vi": "Tài liệu kỹ thuật số dễ dàng cập nhật và chia sẻ với người học."
+                  },
+                  {
+                    "en": "printed textbooks",
+                    "vi": "sách giáo khoa in",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools no longer need to buy large stocks of printed textbooks.",
+                    "example_vi": "Các trường không còn cần mua số lượng lớn sách giáo khoa in."
+                  },
+                  {
+                    "en": "classroom facilities",
+                    "vi": "cơ sở vật chất lớp học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Virtual classes reduce spending on physical classroom facilities.",
+                    "example_vi": "Lớp học ảo giúp giảm chi tiêu cho cơ sở vật chất lớp học thực tế."
+                  },
+                  {
+                    "en": "online education",
+                    "vi": "giáo dục trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online education makes quality courses far more affordable.",
+                    "example_vi": "Giáo dục trực tuyến làm cho các khóa học chất lượng có chi phí hợp lý hơn nhiều."
+                  },
+                  {
+                    "en": "flexible learning",
+                    "vi": "học tập linh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Flexible learning suits both full-time students and working adults.",
+                    "example_vi": "Học tập linh hoạt phù hợp với cả học sinh toàn thời gian và người đi làm."
+                  },
+                  {
+                    "en": "flexible schedules",
+                    "vi": "lịch trình linh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital courses give learners flexible schedules throughout the week.",
+                    "example_vi": "Các khóa học số mang lại cho người học lịch trình linh hoạt suốt cả tuần."
+                  },
+                  {
+                    "en": "study schedules",
+                    "vi": "lịch học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can organize their study schedules around family time.",
+                    "example_vi": "Học sinh có thể sắp xếp lịch học phù hợp với thời gian gia đình."
+                  },
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Lower tuition opens learning opportunities for low-income families.",
+                    "example_vi": "Học phí thấp hơn mở ra cơ hội học tập cho các gia đình thu nhập thấp."
+                  },
+                  {
+                    "en": "additional classes",
+                    "vi": "các lớp học bổ sung",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Recorded videos reduce the need to pay for additional classes.",
+                    "example_vi": "Video ghi hình giúp giảm nhu cầu trả tiền cho các lớp học bổ sung."
+                  },
+                  {
+                    "en": "review lessons",
+                    "vi": "ôn tập bài học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can review lessons at night whenever they feel ready.",
+                    "example_vi": "Học sinh có thể ôn tập bài học vào buổi tối bất cứ khi nào sẵn sàng."
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families can save money on bus tickets and printed books.",
+                    "example_vi": "Các gia đình có thể tiết kiệm tiền vé xe buýt và sách in."
+                  },
+                  {
+                    "en": "reduce educational expenses",
+                    "vi": "giảm chi phí giáo dục",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Digital schools can significantly reduce educational expenses.",
+                    "example_vi": "Các trường học số có thể giảm đáng kể chi phí giáo dục."
+                  },
+                  {
+                    "en": "arrange study schedules",
+                    "vi": "sắp xếp lịch học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online students can arrange study schedules to fit personal needs.",
+                    "example_vi": "Học sinh trực tuyến có thể sắp xếp lịch học phù hợp với nhu cầu cá nhân."
+                  },
+                  {
+                    "en": "learn at a convenient time",
+                    "vi": "học vào thời gian thuận tiện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Recorded classes let learners learn at a convenient time.",
+                    "example_vi": "Các lớp học được ghi hình giúp người học học vào thời gian thuận tiện."
+                  },
+                  {
+                    "en": "access recorded lessons",
+                    "vi": "truy cập các bài học được ghi hình",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students can access recorded lessons to revise complex ideas.",
+                    "example_vi": "Học sinh có thể truy cập các bài học được ghi hình để ôn lại những ý khó."
+                  },
+                  {
+                    "en": "reduce the cost of education",
+                    "vi": "giảm chi phí giáo dục",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Online platforms help reduce the cost of education for everyone.",
+                    "example_vi": "Các nền tảng trực tuyến giúp giảm chi phí giáo dục cho mọi người."
+                  },
+                  {
+                    "en": "save money on transportation",
+                    "vi": "tiết kiệm tiền đi lại",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Learners can save money on transportation by studying online.",
+                    "example_vi": "Người học có thể tiết kiệm tiền đi lại bằng cách học trực tuyến."
+                  },
+                  {
+                    "en": "replace printed materials with digital resources",
+                    "vi": "thay tài liệu in bằng tài nguyên kỹ thuật số",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Schools can replace printed materials with digital resources to cut costs.",
+                    "example_vi": "Các trường có thể thay tài liệu in bằng tài nguyên kỹ thuật số để cắt giảm chi phí."
+                  },
+                  {
+                    "en": "provide flexible learning schedules",
+                    "vi": "cung cấp lịch học linh hoạt",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Online courses provide flexible learning schedules for busy learners.",
+                    "example_vi": "Các khóa học trực tuyến cung cấp lịch học linh hoạt cho người học bận rộn."
+                  },
+                  {
+                    "en": "study at convenient times",
+                    "vi": "học vào thời gian thuận tiện",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Digital courses allow students to study at convenient times.",
+                    "example_vi": "Các khóa học số cho phép học sinh học vào thời gian thuận tiện."
+                  },
+                  {
+                    "en": "review difficult lessons",
+                    "vi": "ôn tập những bài học khó",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B1",
+                    "example_en": "Recorded videos make it easy to review difficult lessons at home.",
+                    "example_vi": "Video ghi hình giúp việc ôn tập những bài học khó tại nhà trở nên dễ dàng."
+                  },
+                  {
+                    "en": "reduce the need for additional classes",
+                    "vi": "giảm nhu cầu tham gia các lớp học bổ sung",
+                    "type": "Cụm dùng trực tiếp",
+                    "level": "B2",
+                    "example_en": "Clear online explanations reduce the need for additional classes.",
+                    "example_vi": "Những lời giải thích trực tuyến rõ ràng làm giảm nhu cầu tham gia các lớp học bổ sung."
+                  }
+                ]
+              },
+              {
+                "id": "general_tech",
+                "badge": "TỪ VỰNG CHUNG 01",
+                "theme": "Công nghệ và giáo dục (Technology & Education)",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Technological advances have changed modern education rapidly.",
+                    "example_vi": "Những tiến bộ công nghệ đã thay đổi giáo dục hiện đại nhanh chóng."
+                  },
+                  {
+                    "en": "educational technology",
+                    "vi": "công nghệ giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools use educational technology to support daily lessons.",
+                    "example_vi": "Các trường học sử dụng công nghệ giáo dục để hỗ trợ bài học hằng ngày."
+                  },
+                  {
+                    "en": "digital learning",
+                    "vi": "học tập kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital learning allows students to study from home easily.",
+                    "example_vi": "Học tập kỹ thuật số cho phép học sinh học tại nhà dễ dàng."
+                  },
+                  {
+                    "en": "online education",
+                    "vi": "giáo dục trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online education has become very popular in recent years.",
+                    "example_vi": "Giáo dục trực tuyến đã trở nên rất phổ biến trong những năm gần đây."
+                  },
+                  {
+                    "en": "digital learning platforms",
+                    "vi": "nền tảng học tập kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital learning platforms offer lessons for learners of all ages.",
+                    "example_vi": "Các nền tảng học tập kỹ thuật số cung cấp bài học cho người học ở mọi lứa tuổi."
+                  },
+                  {
+                    "en": "artificial intelligence (AI)",
+                    "vi": "trí tuệ nhân tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Artificial intelligence can help students practise English grammar.",
+                    "example_vi": "Trí tuệ nhân tạo có thể giúp học sinh luyện tập ngữ pháp tiếng Anh."
+                  },
+                  {
+                    "en": "educational apps",
+                    "vi": "ứng dụng giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many students download educational apps on their smartphones.",
+                    "example_vi": "Nhiều học sinh tải các ứng dụng giáo dục về điện thoại thông minh."
+                  },
+                  {
+                    "en": "online courses",
+                    "vi": "khóa học trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Learners can attend online courses from top universities.",
+                    "example_vi": "Người học có thể tham gia các khóa học trực tuyến từ những trường đại học hàng đầu."
+                  },
+                  {
+                    "en": "virtual classrooms",
+                    "vi": "lớp học ảo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students meet their instructors in virtual classrooms every week.",
+                    "example_vi": "Học sinh gặp gỡ giảng viên trong các lớp học ảo mỗi tuần."
+                  },
+                  {
+                    "en": "online learning tools",
+                    "vi": "công cụ học tập trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online learning tools make self-study much more convenient.",
+                    "example_vi": "Các công cụ học tập trực tuyến giúp việc tự học thuận tiện hơn nhiều."
+                  },
+                  {
+                    "en": "digital resources",
+                    "vi": "tài nguyên kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Schools are replacing paper books with digital resources.",
+                    "example_vi": "Các trường học đang thay thế sách giấy bằng tài nguyên kỹ thuật số."
+                  },
+                  {
+                    "en": "automated learning systems",
+                    "vi": "hệ thống học tập tự động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Automated learning systems can check student exercises immediately.",
+                    "example_vi": "Các hệ thống học tập tự động có thể chấm bài tập của học sinh ngay lập tức."
+                  },
+                  {
+                    "en": "AI-powered tools",
+                    "vi": "công cụ sử dụng AI",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "AI-powered tools can suggest extra practice for weak areas.",
+                    "example_vi": "Các công cụ sử dụng AI có thể gợi ý bài luyện tập thêm cho những phần còn yếu."
+                  },
+                  {
+                    "en": "virtual learning environment",
+                    "vi": "môi trường học tập ảo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A virtual learning environment gives students access to videos and quizzes.",
+                    "example_vi": "Một môi trường học tập ảo giúp học sinh tiếp cận video và bài kiểm tra."
+                  },
+                  {
+                    "en": "remote learning",
+                    "vi": "học tập từ xa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Remote learning helps students in rural areas access quality lessons.",
+                    "example_vi": "Học tập từ xa giúp học sinh ở vùng nông thôn tiếp cận những bài học chất lượng."
+                  },
+                  {
+                    "en": "traditional classroom",
+                    "vi": "lớp học truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A traditional classroom encourages direct interaction among students.",
+                    "example_vi": "Một lớp học truyền thống khuyến khích sự tương tác trực tiếp giữa học sinh."
+                  },
+                  {
+                    "en": "face-to-face instruction",
+                    "vi": "giảng dạy trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many young learners still benefit greatly from face-to-face instruction.",
+                    "example_vi": "Nhiều học sinh nhỏ tuổi vẫn nhận được nhiều lợi ích từ việc giảng dạy trực tiếp."
+                  },
+                  {
+                    "en": "classroom instruction",
+                    "vi": "hoạt động giảng dạy trên lớp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital videos can supplement regular classroom instruction.",
+                    "example_vi": "Video kỹ thuật số có thể bổ trợ cho hoạt động giảng dạy trên lớp."
+                  },
+                  {
+                    "en": "digital transformation",
+                    "vi": "chuyển đổi số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital transformation is reshaping schools across the world.",
+                    "example_vi": "Chuyển đổi số đang định hình lại các trường học trên khắp thế giới."
+                  },
+                  {
+                    "en": "future education",
+                    "vi": "giáo dục trong tương lai",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Both teachers and technology will shape future education.",
+                    "example_vi": "Cả giáo viên và công nghệ đều sẽ định hình giáo dục trong tương lai."
+                  }
+                ]
+              },
+              {
+                "id": "general_teacher",
+                "badge": "TỪ VỰNG CHUNG 02",
+                "theme": "Vai trò của giáo viên (Teachers' Roles)",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "teachers' roles",
+                    "vi": "vai trò của giáo viên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Teachers' roles go far beyond sharing basic information.",
+                    "example_vi": "Vai trò của giáo viên vượt xa việc chỉ chia sẻ thông tin cơ bản."
+                  },
+                  {
+                    "en": "teaching profession",
+                    "vi": "nghề giảng dạy",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The teaching profession requires empathy, patience, and strong expertise.",
+                    "example_vi": "Nghề giảng dạy đòi hỏi sự đồng cảm, kiên nhẫn và chuyên môn vững vàng."
+                  },
+                  {
+                    "en": "professional guidance",
+                    "vi": "sự hướng dẫn chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students need professional guidance to select reliable study materials.",
+                    "example_vi": "Học sinh cần sự hướng dẫn chuyên môn để chọn tài liệu học tập đáng tin cậy."
+                  },
+                  {
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Teachers offer emotional support during stressful exam periods.",
+                    "example_vi": "Giáo viên mang lại sự hỗ trợ tinh thần trong những giai đoạn thi cử căng thẳng."
+                  },
+                  {
+                    "en": "personal guidance",
+                    "vi": "sự hướng dẫn cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Personal guidance helps learners overcome study difficulties.",
+                    "example_vi": "Sự hướng dẫn cá nhân giúp người học vượt qua khó khăn trong học tập."
+                  },
+                  {
+                    "en": "classroom interaction",
+                    "vi": "sự tương tác trong lớp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Active classroom interaction keeps students engaged in lessons.",
+                    "example_vi": "Sự tương tác tích cực trong lớp giúp học sinh hứng thú với bài học."
+                  },
+                  {
+                    "en": "student assessment",
+                    "vi": "việc đánh giá học sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fair student assessment requires careful observation of class work.",
+                    "example_vi": "Việc đánh giá học sinh công bằng đòi hỏi sự quan sát cẩn thận quá trình học trên lớp."
+                  },
+                  {
+                    "en": "classroom management",
+                    "vi": "quản lý lớp học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Effective classroom management helps every learner stay focused.",
+                    "example_vi": "Quản lý lớp học hiệu quả giúp mọi người học duy trì sự tập trung."
+                  },
+                  {
+                    "en": "learning facilitation",
+                    "vi": "sự hỗ trợ, tạo điều kiện học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Modern teaching focuses strongly on active learning facilitation.",
+                    "example_vi": "Giảng dạy hiện đại chú trọng mạnh mẽ vào sự hỗ trợ và tạo điều kiện học tập tích cực."
+                  },
+                  {
+                    "en": "educational guidance",
+                    "vi": "sự hướng dẫn giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young learners rely on educational guidance to build good study habits.",
+                    "example_vi": "Học sinh nhỏ tuổi dựa vào sự hướng dẫn giáo dục để xây dựng thói quen học tập tốt."
+                  },
+                  {
+                    "en": "teaching effectiveness",
+                    "vi": "hiệu quả giảng dạy",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Technology can improve teaching effectiveness when used carefully.",
+                    "example_vi": "Công nghệ có thể nâng cao hiệu quả giảng dạy khi được sử dụng hợp lý."
+                  },
+                  {
+                    "en": "learning support",
+                    "vi": "sự hỗ trợ học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Timely learning support helps weaker students catch up quickly.",
+                    "example_vi": "Sự hỗ trợ học tập kịp thời giúp học sinh yếu hơn bắt kịp nhanh chóng."
+                  },
+                  {
+                    "en": "teacher-student relationships",
+                    "vi": "mối quan hệ giáo viên – học sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong teacher-student relationships inspire students to work harder.",
+                    "example_vi": "Mối quan hệ giáo viên – học sinh bền chặt truyền cảm hứng để học sinh nỗ lực hơn."
+                  },
+                  {
+                    "en": "academic development",
+                    "vi": "sự phát triển học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teachers monitor students' academic development throughout the year.",
+                    "example_vi": "Giáo viên theo dõi sự phát triển học thuật của học sinh trong suốt năm học."
+                  },
+                  {
+                    "en": "personal development",
+                    "vi": "sự phát triển cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "School activities contribute greatly to students' personal development.",
+                    "example_vi": "Các hoạt động ở trường đóng góp rất lớn vào sự phát triển cá nhân của học sinh."
+                  },
+                  {
+                    "en": "social development",
+                    "vi": "sự phát triển xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teamwork in class supports children's healthy social development.",
+                    "example_vi": "Làm việc nhóm trên lớp hỗ trợ sự phát triển xã hội lành mạnh của trẻ em."
+                  },
+                  {
+                    "en": "human interaction",
+                    "vi": "sự tương tác giữa con người",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Machines cannot replace genuine human interaction in the classroom.",
+                    "example_vi": "Máy móc không thể thay thế sự tương tác chân thực giữa con người trong lớp học."
+                  },
+                  {
+                    "en": "individual attention",
+                    "vi": "sự quan tâm dành cho từng cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Struggling students benefit enormously from individual attention.",
+                    "example_vi": "Những học sinh gặp khó khăn được hưởng lợi rất nhiều từ sự quan tâm dành cho từng cá nhân."
+                  },
+                  {
+                    "en": "professional judgment",
+                    "vi": "khả năng đánh giá chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teachers use professional judgment to adjust lessons in real time.",
+                    "example_vi": "Giáo viên sử dụng khả năng đánh giá chuyên môn để điều chỉnh bài học kịp thời."
+                  },
+                  {
+                    "en": "learning facilitator",
+                    "vi": "người hỗ trợ, điều phối việc học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "In future classrooms, the teacher will act as a learning facilitator.",
+                    "example_vi": "Trong lớp học tương lai, giáo viên sẽ đóng vai trò là người hỗ trợ và điều phối việc học."
+                  }
+                ]
+              },
+              {
+                "id": "general_cause_effect",
+                "badge": "TỪ VỰNG CHUNG 03",
+                "theme": "Cấu trúc diễn đạt nguyên nhân và kết quả (Cause & Effect)",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "have a positive impact on",
+                    "vi": "có tác động tích cực đến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Supportive teachers have a positive impact on students' confidence.",
+                    "example_vi": "Giáo viên tận tâm có tác động tích cực đến sự tự tin của học sinh."
+                  },
+                  {
+                    "en": "have a negative effect on",
+                    "vi": "có ảnh hưởng tiêu cực đến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Lack of human guidance can have a negative effect on young learners.",
+                    "example_vi": "Thiếu sự hướng dẫn của con người có thể có ảnh hưởng tiêu cực đến học sinh nhỏ tuổi."
+                  },
+                  {
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers play an important role in shaping students' character.",
+                    "example_vi": "Giáo viên đóng vai trò quan trọng trong việc hình thành nhân cách của học sinh."
+                  },
+                  {
+                    "en": "contribute to",
+                    "vi": "góp phần vào",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Group discussions contribute to stronger communication skills.",
+                    "example_vi": "Các buổi thảo luận nhóm góp phần tạo nên kỹ năng giao tiếp vững chắc hơn."
+                  },
+                  {
+                    "en": "lead to",
+                    "vi": "dẫn đến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Personalized practice can lead to faster academic progress.",
+                    "example_vi": "Việc luyện tập cá nhân hóa có thể dẫn đến sự tiến bộ học thuật nhanh hơn."
+                  },
+                  {
+                    "en": "result in",
+                    "vi": "dẫn đến",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Poor classroom management may result in lower student focus.",
+                    "example_vi": "Quản lý lớp học kém có thể dẫn đến mức độ tập trung của học sinh thấp hơn."
+                  },
+                  {
+                    "en": "help students develop",
+                    "vi": "giúp học sinh phát triển",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Classroom projects help students develop practical teamwork skills.",
+                    "example_vi": "Các dự án trên lớp giúp học sinh phát triển kỹ năng làm việc nhóm thực tế."
+                  },
+                  {
+                    "en": "enable students to",
+                    "vi": "tạo điều kiện cho học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online libraries enable students to explore topics beyond textbooks.",
+                    "example_vi": "Thư viện trực tuyến tạo điều kiện cho học sinh khám phá các chủ đề vượt ngoài sách giáo khoa."
+                  },
+                  {
+                    "en": "provide students with",
+                    "vi": "cung cấp cho học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Digital platforms provide students with convenient study materials.",
+                    "example_vi": "Các nền tảng kỹ thuật số cung cấp cho học sinh tài liệu học tập thuận tiện."
+                  },
+                  {
+                    "en": "improve the quality of",
+                    "vi": "cải thiện chất lượng của",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Combining teachers and technology can improve the quality of education.",
+                    "example_vi": "Kết hợp giáo viên và công nghệ có thể cải thiện chất lượng giáo dục."
+                  },
+                  {
+                    "en": "meet students' learning needs",
+                    "vi": "đáp ứng nhu cầu học tập của học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Adaptive software can help meet students' learning needs effectively.",
+                    "example_vi": "Phần mềm thích ứng có thể giúp đáp ứng nhu cầu học tập của học sinh hiệu quả."
+                  },
+                  {
+                    "en": "support students' development",
+                    "vi": "hỗ trợ sự phát triển của học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers support students' development both academically and emotionally.",
+                    "example_vi": "Giáo viên hỗ trợ sự phát triển của học sinh cả về học thuật lẫn tinh thần."
+                  },
+                  {
+                    "en": "improve learning outcomes",
+                    "vi": "cải thiện kết quả học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Immediate feedback and clear explanations improve learning outcomes.",
+                    "example_vi": "Phản hồi tức thì và lời giải thích rõ ràng giúp cải thiện kết quả học tập."
+                  },
+                  {
+                    "en": "encourage active participation",
+                    "vi": "khuyến khích sự tham gia tích cực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Engaging questions encourage active participation during class.",
+                    "example_vi": "Những câu hỏi thú vị khuyến khích sự tham gia tích cực trong giờ học."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>technology can provide students with easy access to knowledge and learning materials</em>.</strong> First, students can search for information on the Internet at any time without waiting for a class. In addition, they can watch educational videos and attend online courses from home. As a result, they can study different subjects independently without going to school every day.\n\n<strong>Another important reason is that <em>artificial intelligence can provide personalized learning experiences</em>.</strong> Specifically, AI can quickly identify students' learning weaknesses after each test. Moreover, it can provide suitable practice exercises based on their language levels and personal needs. Therefore, students can receive immediate feedback on their answers and correct their mistakes right away.\n\n<strong>A further reason supporting my viewpoint is that <em>technology can reduce educational costs and make learning more flexible</em>.</strong> For instance, students do not need to travel to school for some online lessons. Furthermore, they can save money on transport and printed materials every month. Consequently, they can choose suitable times for studying and manage their schedules much more easily.\n\nIn conclusion, I strongly agree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and education systems invest wisely in modern learning technology.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập</em>.</strong> Trước hết, học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào mà không cần chờ đến giờ học. Ngoài ra, các em có thể xem video giáo dục và tham gia các khóa học trực tuyến ngay tại nhà. Kết quả là các em có thể tự học nhiều môn khác nhau mà không cần đến trường mỗi ngày.\n\n<strong>Một lý do quan trọng khác là <em>trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa</em>.</strong> Cụ thể, AI có thể nhanh chóng xác định điểm yếu trong học tập của học sinh sau mỗi bài kiểm tra. Hơn nữa, nó có thể cung cấp các bài tập luyện tập phù hợp dựa trên trình độ ngôn ngữ và nhu cầu cá nhân của các em. Vì vậy, học sinh có thể nhận phản hồi ngay lập tức về câu trả lời của mình và sửa lỗi ngay lập tức.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn</em>.</strong> Chẳng hạn, học sinh không cần đến trường đối với một số bài học trực tuyến. Bên cạnh đó, các em có thể tiết kiệm tiền đi lại và tài liệu in hằng tháng. Do đó, các em có thể lựa chọn thời gian học phù hợp và sắp xếp lịch học dễ dàng hơn nhiều.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các trường học và hệ thống giáo dục cần đầu tư khôn ngoan vào công nghệ học tập hiện đại.",
+          "sample_b2": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has sparked considerable debate in modern education. From my perspective, I strongly agree with this viewpoint because rapid advances in digital platforms and artificial intelligence can replace traditional classroom instruction effectively. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>technology can provide students with easy access to knowledge and learning materials</em>.</strong> Digital platforms provide access to a wide range of educational materials from different reliable sources around the world. Students can watch recorded lectures and access online courses whenever they need clear explanations. In addition, online libraries and educational websites allow learners to explore subjects far beyond their school textbooks. This easy access to information may steadily reduce students' dependence on traditional classroom instruction.\n\n<strong>Secondly, <em>artificial intelligence can provide personalized learning experiences</em>.</strong> AI-powered learning systems can analyze students' performance accurately and identify their strengths and weaknesses. Based on this data, these systems can recommend suitable learning materials according to individual abilities and progress. Furthermore, students can receive instant feedback and clear explanations right after they make mistakes. Personalized learning can therefore help students study at their own pace and steadily improve their academic performance.\n\n<strong>Finally, <em>technology can reduce educational costs and make learning more flexible</em>.</strong> Online learning can significantly reduce expenses related to transportation, printed textbooks, and classroom facilities. Schools can also replace printed materials with digital resources instead of purchasing large numbers of paper books every year. At the same time, students can arrange their study schedules according to their personal needs. Recorded lessons even allow learners to review difficult topics repeatedly without attending additional classes.\n\nIn conclusion, I strongly agree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. Easy access to digital knowledge, AI-driven personalized learning, and lower, more flexible educational costs all show how technology can take over teaching tasks. Therefore, education systems should embrace digital transformation to prepare learners for future education.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã làm dấy lên nhiều tranh luận đáng chú ý trong giáo dục hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì những tiến bộ nhanh chóng của nền tảng kỹ thuật số và trí tuệ nhân tạo có thể thay thế hiệu quả hoạt động giảng dạy truyền thống trên lớp. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập</em>.</strong> Các nền tảng kỹ thuật số cung cấp khả năng tiếp cận nhiều tài liệu giáo dục từ các nguồn đáng tin cậy khác nhau trên toàn thế giới. Học sinh có thể xem các bài giảng được ghi hình và truy cập khóa học trực tuyến bất cứ khi nào cần lời giải thích rõ ràng. Ngoài ra, thư viện trực tuyến và các trang web giáo dục cho phép người học khám phá những môn học vượt xa sách giáo khoa ở trường. Việc tiếp cận thông tin dễ dàng này có thể làm giảm dần sự phụ thuộc của học sinh vào hình thức giảng dạy truyền thống trên lớp.\n\n<strong>Thứ hai, <em>trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa</em>.</strong> Các hệ thống học tập sử dụng AI có thể phân tích kết quả học tập chính xác và xác định điểm mạnh, điểm yếu của học sinh. Dựa trên dữ liệu này, những hệ thống này có thể đề xuất tài liệu học tập phù hợp theo năng lực và sự tiến bộ của từng cá nhân. Hơn nữa, học sinh có thể nhận phản hồi tức thì và lời giải thích rõ ràng ngay sau khi mắc lỗi. Việc học tập được cá nhân hóa vì vậy có thể giúp học sinh học theo tốc độ riêng và cải thiện đều đặn kết quả học tập.\n\n<strong>Cuối cùng, <em>công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn</em>.</strong> Học trực tuyến có thể giảm đáng kể các chi phí liên quan đến đi lại, sách giáo khoa in và cơ sở vật chất lớp học. Các trường cũng có thể thay thế tài liệu in bằng tài nguyên kỹ thuật số thay vì mua số lượng lớn sách giấy mỗi năm. Đồng thời, học sinh có thể sắp xếp lịch học theo nhu cầu cá nhân. Các bài học được ghi hình thậm chí cho phép người học ôn tập nhiều lần những chủ đề khó mà không cần tham gia các lớp học bổ sung.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Khả năng tiếp cận tri thức số dễ dàng, học tập cá nhân hóa bằng AI cùng chi phí giáo dục thấp và linh hoạt hơn đều cho thấy công nghệ có thể đảm nhận nhiệm vụ giảng dạy. Vì vậy, các hệ thống giáo dục nên đón nhận chuyển đổi số để chuẩn bị cho người học hướng tới giáo dục trong tương lai.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "Báo Giáo dục & Thời đại",
+                "title": "Trí tuệ nhân tạo trong lớp học tương lai: Công cụ hỗ trợ hay người thay thế giáo viên?",
+                "summary": "Phân tích vai trò của AI và nền tảng học tập số trong cá nhân hóa bài học, đồng thời khẳng định vai trò không thể thay thế của giáo viên về cảm xúc, đạo đức và kỹ năng xã hội.",
+                "url": "https://giaoducthoidai.vn/"
+              },
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Công nghệ giáo dục thay đổi lớp học hiện đại như thế nào?",
+                "summary": "Đánh giá lợi ích của khóa học trực tuyến, tài liệu số trong việc tiết kiệm chi phí, linh hoạt lịch học và vai trò điều phối, truyền cảm hứng của người thầy.",
+                "url": "https://vnexpress.net/giao-duc"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO Education",
+                "title": "Artificial Intelligence and the Future of Teaching and Learning",
+                "summary": "Explores how digital platforms and AI-powered tools can expand access to knowledge and personalized practice while underscoring the indispensable human role of teachers in classrooms.",
+                "url": "https://www.unesco.org/en/digital-education/artificial-intelligence"
+              },
+              {
+                "source": "OECD Education",
+                "title": "Digital Education Outlook: Technology, Teachers, and Student Development",
+                "summary": "Examines how educational technology supports flexible learning and automated feedback, alongside why human interaction, emotional guidance, and classroom management remain vital.",
+                "url": "https://www.oecd.org/education/"
+              }
+            ]
+          }
         },
-        "context_vi": "Những tiến bộ trong công nghệ đã biến đổi cách mọi người học tập và tiếp cận thông tin. Các khóa học trực tuyến, ứng dụng giáo dục, trí tuệ nhân tạo và các nền tảng học tập kỹ thuật số đang ngày càng trở nên phổ biến trong các trường học và trường đại học. Do những phát triển này, một số người tin rằng giáo viên sẽ không còn cần thiết trong các lớp học tương lai, vì công nghệ sẽ có thể cung cấp tất cả các hướng dẫn và sự hỗ trợ mà học sinh cần.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng sẽ không còn vai trò của giáo viên trong lớp học tương lai? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "context_vi": "Những tiến bộ công nghệ đã thay đổi cách con người học tập và tiếp cận thông tin. Các khóa học trực tuyến, ứng dụng giáo dục, trí tuệ nhân tạo và nền tảng học tập kỹ thuật số ngày càng trở nên phổ biến trong trường học và đại học. Vì những phát triển này, một số người tin rằng giáo viên sẽ không còn cần thiết trong các lớp học tương lai vì công nghệ có thể cung cấp toàn bộ sự hướng dẫn và hỗ trợ mà học sinh cần.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng sẽ không còn vai trò của giáo viên trong lớp học tương lai? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp. (Lưu ý: Với đề này, hướng Phản đối / Disagree có tính thuyết phục cao hơn vì công nghệ có thể hỗ trợ truyền tải kiến thức nhưng chưa thể thay thế hoàn toàn vai trò hướng dẫn, tương tác và phát triển toàn diện của giáo viên.)",
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: CÔNG NGHỆ GIÚP HỌC SINH DỄ DÀNG TIẾP CẬN KIẾN THỨC VÀ TÀI LIỆU HỌC TẬP",
+                    "point_vi": "Công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập mà không cần sự hướng dẫn trực tiếp của giáo viên.",
+                    "point_en": "Technology can provide students with easy access to knowledge and learning materials.",
+                    "point_collocations": [
+                      {
+                        "en": "easy access to knowledge",
+                        "vi": "khả năng tiếp cận kiến thức dễ dàng"
+                      },
+                      {
+                        "en": "learning materials",
+                        "vi": "tài liệu học tập"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào. Các em có thể xem video giáo dục và tham gia các khóa học trực tuyến. Các em có thể học nhiều môn khác nhau mà không cần đến trường.",
+                    "evidence_en": "Students can search for information on the Internet at any time. They can watch educational videos and attend online courses. They can study different subjects without going to school.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "search for information",
+                          "vi": "tìm kiếm thông tin"
+                        },
+                        {
+                          "en": "study at any time and from anywhere",
+                          "vi": "học bất cứ lúc nào và ở bất cứ đâu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "attend online courses",
+                          "vi": "tham gia các khóa học trực tuyến"
+                        },
+                        {
+                          "en": "watch recorded lessons",
+                          "vi": "xem các bài học được ghi hình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "explore different subjects",
+                          "vi": "khám phá các môn học khác nhau"
+                        },
+                        {
+                          "en": "study independently",
+                          "vi": "tự học"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: TRÍ TUỆ NHÂN TẠO CUNG CẤP TRẢI NGHIỆM HỌC TẬP CÁ NHÂN HÓA",
+                    "point_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa cho từng học sinh.",
+                    "point_en": "Artificial intelligence can provide personalized learning experiences.",
+                    "point_collocations": [
+                      {
+                        "en": "artificial intelligence (AI)",
+                        "vi": "trí tuệ nhân tạo"
+                      },
+                      {
+                        "en": "provide personalized learning experiences",
+                        "vi": "cung cấp trải nghiệm học tập cá nhân hóa"
+                      }
+                    ],
+                    "evidence_vi": "AI có thể xác định điểm yếu trong học tập của học sinh. Nó có thể cung cấp bài tập dựa trên trình độ ngôn ngữ của các em. Học sinh có thể nhận phản hồi ngay lập tức về câu trả lời của mình.",
+                    "evidence_en": "AI can identify students' learning weaknesses. It can provide exercises based on their language levels. Students can receive immediate feedback on their answers.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "identify weaknesses",
+                          "vi": "xác định điểm yếu"
+                        },
+                        {
+                          "en": "learning weaknesses",
+                          "vi": "điểm yếu trong học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "practice exercises",
+                          "vi": "bài tập luyện tập"
+                        },
+                        {
+                          "en": "adapt to students' learning levels",
+                          "vi": "điều chỉnh theo trình độ học tập của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "immediate feedback",
+                          "vi": "phản hồi ngay lập tức"
+                        },
+                        {
+                          "en": "provide instant feedback",
+                          "vi": "cung cấp phản hồi tức thì"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CÔNG NGHỆ GIẢM CHI PHÍ GIÁO DỤC VÀ GIÚP VIỆC HỌC LINH HOẠT HƠN",
+                    "point_vi": "Công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn.",
+                    "point_en": "Technology can reduce educational costs and make learning more flexible.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce educational costs",
+                        "vi": "giảm chi phí giáo dục"
+                      },
+                      {
+                        "en": "flexible learning",
+                        "vi": "học tập linh hoạt"
+                      }
+                    ],
+                    "evidence_vi": "Học sinh không cần đến trường đối với một số bài học trực tuyến. Các em có thể tiết kiệm tiền đi lại và tài liệu in. Các em có thể lựa chọn thời gian học phù hợp.",
+                    "evidence_en": "Students do not need to travel to school for some online lessons. They can save money on transport and printed materials. They can choose suitable times for studying.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "online education",
+                          "vi": "giáo dục trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "save money on transportation",
+                          "vi": "tiết kiệm tiền đi lại"
+                        },
+                        {
+                          "en": "printed materials",
+                          "vi": "tài liệu in"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "study at convenient times",
+                          "vi": "học vào thời gian thuận tiện"
+                        },
+                        {
+                          "en": "flexible schedules",
+                          "vi": "lịch trình linh hoạt"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: CÔNG NGHỆ GIÚP HỌC SINH DỄ DÀNG TIẾP CẬN KIẾN THỨC VÀ TÀI LIỆU HỌC TẬP",
+                    "point_vi": "Công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập mà không cần sự hướng dẫn trực tiếp của giáo viên.",
+                    "point_en": "Technology can provide students with easy access to knowledge and learning materials.",
+                    "point_collocations": [
+                      {
+                        "en": "provide easy access to information",
+                        "vi": "cung cấp khả năng tiếp cận thông tin dễ dàng"
+                      },
+                      {
+                        "en": "educational materials",
+                        "vi": "tài liệu giáo dục"
+                      }
+                    ],
+                    "evidence_vi": "Các nền tảng kỹ thuật số cung cấp khả năng tiếp cận nhiều tài liệu giáo dục từ các nguồn khác nhau. Học sinh có thể xem các bài giảng được ghi hình và truy cập khóa học trực tuyến bất cứ khi nào cần. Thư viện trực tuyến và các trang web giáo dục cho phép người học khám phá những môn học vượt ra ngoài sách giáo khoa. Việc tiếp cận thông tin dễ dàng này có thể làm giảm sự phụ thuộc của học sinh vào hình thức giảng dạy truyền thống trên lớp.",
+                    "evidence_en": "Digital platforms provide access to a wide range of educational materials from different sources. Students can watch recorded lectures and access online courses whenever they need. Online libraries and educational websites allow learners to explore subjects beyond their school textbooks. This easy access to information may reduce students' dependence on traditional classroom instruction.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "digital learning platforms",
+                          "vi": "nền tảng học tập kỹ thuật số"
+                        },
+                        {
+                          "en": "a wide range of resources",
+                          "vi": "nhiều nguồn tài nguyên đa dạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "recorded lectures",
+                          "vi": "bài giảng được ghi hình"
+                        },
+                        {
+                          "en": "online courses",
+                          "vi": "khóa học trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "online libraries",
+                          "vi": "thư viện trực tuyến"
+                        },
+                        {
+                          "en": "educational websites",
+                          "vi": "các trang web giáo dục"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "reduce dependence on classroom instruction",
+                          "vi": "giảm sự phụ thuộc vào việc giảng dạy trên lớp"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: TRÍ TUỆ NHÂN TẠO CUNG CẤP TRẢI NGHIỆM HỌC TẬP CÁ NHÂN HÓA",
+                    "point_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa cho từng học sinh.",
+                    "point_en": "Artificial intelligence can provide personalized learning experiences.",
+                    "point_collocations": [
+                      {
+                        "en": "artificial intelligence (AI)",
+                        "vi": "trí tuệ nhân tạo"
+                      },
+                      {
+                        "en": "personalized learning experiences",
+                        "vi": "trải nghiệm học tập cá nhân hóa"
+                      }
+                    ],
+                    "evidence_vi": "Các hệ thống học tập sử dụng AI có thể phân tích kết quả học tập và xác định điểm mạnh, điểm yếu của học sinh. Những hệ thống này có thể đề xuất tài liệu học tập dựa trên năng lực và sự tiến bộ của từng cá nhân. Học sinh có thể nhận phản hồi và lời giải thích ngay lập tức khi mắc lỗi. Việc học tập được cá nhân hóa có thể giúp học sinh học theo tốc độ riêng và cải thiện kết quả học tập.",
+                    "evidence_en": "AI-powered learning systems can analyze students' performance and identify their strengths and weaknesses. These systems can recommend learning materials based on individual abilities and progress. Students can receive instant feedback and explanations when they make mistakes. Personalized learning can help students study at their own pace and improve their academic performance.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "AI-powered systems",
+                          "vi": "các hệ thống sử dụng AI"
+                        },
+                        {
+                          "en": "identify students' strengths and weaknesses",
+                          "vi": "xác định điểm mạnh và điểm yếu của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "recommend suitable learning materials",
+                          "vi": "đề xuất tài liệu học tập phù hợp"
+                        },
+                        {
+                          "en": "individual abilities",
+                          "vi": "năng lực cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "instant feedback",
+                          "vi": "phản hồi tức thì"
+                        },
+                        {
+                          "en": "automated assessment",
+                          "vi": "đánh giá tự động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "study at one's own pace",
+                          "vi": "học theo tốc độ riêng"
+                        },
+                        {
+                          "en": "improve academic performance",
+                          "vi": "cải thiện kết quả học tập"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CÔNG NGHỆ GIẢM CHI PHÍ GIÁO DỤC VÀ GIÚP VIỆC HỌC LINH HOẠT HƠN",
+                    "point_vi": "Công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn.",
+                    "point_en": "Technology can reduce educational costs and make learning more flexible.",
+                    "point_collocations": [
+                      {
+                        "en": "reduce educational expenses",
+                        "vi": "giảm chi phí giáo dục"
+                      },
+                      {
+                        "en": "provide flexible learning schedules",
+                        "vi": "cung cấp lịch học linh hoạt"
+                      }
+                    ],
+                    "evidence_vi": "Học trực tuyến có thể giảm các chi phí liên quan đến đi lại, sách giáo khoa in và cơ sở vật chất lớp học. Các trường có thể sử dụng tài liệu kỹ thuật số thay vì mua số lượng lớn tài liệu in. Học sinh có thể sắp xếp lịch học theo nhu cầu cá nhân. Các bài học được ghi hình cho phép người học ôn tập những chủ đề khó mà không cần tham gia các lớp học bổ sung.",
+                    "evidence_en": "Online learning can reduce expenses related to transportation, printed textbooks, and classroom facilities. Schools can use digital materials instead of purchasing large numbers of printed resources. Students can arrange their study schedules according to their personal needs. Recorded lessons allow learners to review difficult topics without attending additional classes.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "transportation costs",
+                          "vi": "chi phí đi lại"
+                        },
+                        {
+                          "en": "classroom facilities",
+                          "vi": "cơ sở vật chất lớp học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "replace printed materials with digital resources",
+                          "vi": "thay tài liệu in bằng tài nguyên kỹ thuật số"
+                        },
+                        {
+                          "en": "printed textbooks",
+                          "vi": "sách giáo khoa in"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "arrange study schedules",
+                          "vi": "sắp xếp lịch học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "review difficult lessons",
+                          "vi": "ôn tập những bài học khó"
+                        },
+                        {
+                          "en": "reduce the need for additional classes",
+                          "vi": "giảm nhu cầu tham gia các lớp học bổ sung"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "technological advances",
+                  "vi": "những tiến bộ công nghệ",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "educational technology",
+                  "vi": "công nghệ giáo dục",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "digital technology",
+                  "vi": "công nghệ kỹ thuật số",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "digital learning platforms",
+                  "vi": "nền tảng học tập kỹ thuật số",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "online courses",
+                  "vi": "khóa học trực tuyến",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "educational websites",
+                  "vi": "các trang web giáo dục",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "artificial intelligence (AI)",
+                  "vi": "trí tuệ nhân tạo",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "AI-powered systems",
+                  "vi": "các hệ thống sử dụng AI",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "personalized learning",
+                  "vi": "học tập cá nhân hóa",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "personalized learning experiences",
+                  "vi": "trải nghiệm học tập cá nhân hóa",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "individual learning needs",
+                  "vi": "nhu cầu học tập cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "individual abilities",
+                  "vi": "năng lực cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "educational costs",
+                  "vi": "chi phí giáo dục",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "learning expenses",
+                  "vi": "chi phí học tập",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "transportation costs",
+                  "vi": "chi phí đi lại",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "printed materials",
+                  "vi": "tài liệu in",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "digital materials",
+                  "vi": "tài liệu kỹ thuật số",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "printed textbooks",
+                  "vi": "sách giáo khoa in",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "platform",
+                    "ipa": "/ˈplætfɔːrm/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "nền tảng trực tuyến",
+                    "example_en": "Students use digital platforms to watch lessons and download exercises.",
+                    "example_vi": "Học sinh sử dụng các nền tảng kỹ thuật số để xem bài giảng và tải bài tập.",
+                    "word_family": [
+                      {
+                        "word": "platform-based",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "access",
+                    "ipa": "/ˈækses/",
+                    "pos": "n / v",
+                    "level": "B1",
+                    "vi": "khả năng tiếp cận; truy cập",
+                    "example_en": "Technology provides easy access to useful knowledge worldwide.",
+                    "example_vi": "Công nghệ cung cấp khả năng tiếp cận dễ dàng tới kiến thức hữu ích toàn cầu.",
+                    "word_family": [
+                      {
+                        "word": "accessible",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "accessibility",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "digital",
+                    "ipa": "/ˈdɪdʒɪtl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "kỹ thuật số",
+                    "example_en": "Schools are using more digital materials instead of paper books.",
+                    "example_vi": "Các trường học đang sử dụng nhiều tài liệu kỹ thuật số hơn thay cho sách giấy.",
+                    "word_family": [
+                      {
+                        "word": "digitally",
+                        "pos": "adv"
+                      },
+                      {
+                        "word": "digitize",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recorded",
+                    "ipa": "/rɪˈkɔːrdɪd/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "được ghi hình, ghi âm",
+                    "example_en": "Learners can replay recorded lectures whenever they forget a rule.",
+                    "example_vi": "Người học có thể xem lại các bài giảng được ghi hình bất cứ khi nào quên quy tắc.",
+                    "word_family": [
+                      {
+                        "word": "record",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "recording",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "independently",
+                    "ipa": "/ˌɪndɪˈpendəntli/",
+                    "pos": "adv",
+                    "level": "B1",
+                    "vi": "một cách độc lập, tự chủ",
+                    "example_en": "Online resources help students study independently at home.",
+                    "example_vi": "Tài nguyên trực tuyến giúp học sinh tự học độc lập tại nhà.",
+                    "word_family": [
+                      {
+                        "word": "independent",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "independence",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "dependence",
+                    "ipa": "/dɪˈpendəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự phụ thuộc",
+                    "example_en": "Online courses can reduce students' dependence on traditional classrooms.",
+                    "example_vi": "Các khóa học trực tuyến có thể giảm sự phụ thuộc của học sinh vào lớp học truyền thống.",
+                    "word_family": [
+                      {
+                        "word": "depend",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "dependent",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "personalized",
+                    "ipa": "/ˈpɜːrsənəlaɪzd/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "được cá nhân hóa",
+                    "example_en": "AI software offers personalized learning plans for each student.",
+                    "example_vi": "Phần mềm AI cung cấp kế hoạch học tập được cá nhân hóa cho từng học sinh.",
+                    "word_family": [
+                      {
+                        "word": "personalize",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "personalization",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "analyze",
+                    "ipa": "/ˈænəlaɪz/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "phân tích",
+                    "example_en": "Smart systems can analyze students' test scores very quickly.",
+                    "example_vi": "Các hệ thống thông minh có thể phân tích điểm kiểm tra của học sinh rất nhanh.",
+                    "word_family": [
+                      {
+                        "word": "analysis",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "analytical",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "weakness",
+                    "ipa": "/ˈwiːknəs/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "điểm yếu",
+                    "example_en": "AI tools help learners identify each weakness in their writing.",
+                    "example_vi": "Các công cụ AI giúp người học xác định từng điểm yếu trong bài viết.",
+                    "word_family": [
+                      {
+                        "word": "weak",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "weaken",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "feedback",
+                    "ipa": "/ˈfiːdbæk/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "phản hồi, nhận xét",
+                    "example_en": "Students receive instant feedback right after submitting an online quiz.",
+                    "example_vi": "Học sinh nhận được phản hồi tức thì ngay sau khi nộp bài kiểm tra trực tuyến.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "automated",
+                    "ipa": "/ˈɔːtəmeɪtɪd/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "tự động hóa",
+                    "example_en": "Automated assessment saves time and gives quick test results.",
+                    "example_vi": "Đánh giá tự động tiết kiệm thời gian và cho kết quả kiểm tra nhanh chóng.",
+                    "word_family": [
+                      {
+                        "word": "automate",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "automation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recommend",
+                    "ipa": "/ˌrekəˈmend/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "đề xuất, gợi ý",
+                    "example_en": "Learning apps recommend suitable reading passages for every level.",
+                    "example_vi": "Các ứng dụng học tập đề xuất những bài đọc phù hợp cho từng trình độ.",
+                    "word_family": [
+                      {
+                        "word": "recommendation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "pace",
+                    "ipa": "/peɪs/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "tốc độ, nhịp độ",
+                    "example_en": "Online courses allow learners to study at their own pace.",
+                    "example_vi": "Các khóa học trực tuyến cho phép người học học theo tốc độ riêng.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "expense",
+                    "ipa": "/ɪkˈspens/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "chi phí, khoản chi tiêu",
+                    "example_en": "Online education lowers daily travel expenses for families.",
+                    "example_vi": "Giáo dục trực tuyến làm giảm chi phí đi lại hằng ngày cho các gia đình.",
+                    "word_family": [
+                      {
+                        "word": "expensive",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "flexible",
+                    "ipa": "/ˈfleksəbl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "linh hoạt",
+                    "example_en": "Digital learning provides flexible schedules for busy students.",
+                    "example_vi": "Học tập kỹ thuật số cung cấp lịch trình linh hoạt cho học sinh bận rộn.",
+                    "word_family": [
+                      {
+                        "word": "flexibility",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "flexibly",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "schedule",
+                    "ipa": "/ˈskedʒuːl/",
+                    "pos": "n / v",
+                    "level": "B1",
+                    "vi": "lịch trình, thời khóa biểu",
+                    "example_en": "Students can arrange their study schedules around personal needs.",
+                    "example_vi": "Học sinh có thể sắp xếp lịch học xung quanh nhu cầu cá nhân.",
+                    "word_family": [
+                      {
+                        "word": "scheduled",
+                        "pos": "adj"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_reason_1",
+                    "badge": "LÝ DO ĐỒNG Ý 01",
+                    "theme": "Tiếp cận kiến thức & tài liệu học tập dễ dàng",
+                    "color": "blue",
+                    "cards": [
+                      {
+                        "en": "technological advances",
+                        "vi": "những tiến bộ công nghệ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Technological advances make knowledge available to almost everyone.",
+                        "example_vi": "Những tiến bộ công nghệ giúp kiến thức sẵn sàng cho hầu hết mọi người."
+                      },
+                      {
+                        "en": "educational technology",
+                        "vi": "công nghệ giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Educational technology gives students many ways to learn at home.",
+                        "example_vi": "Công nghệ giáo dục mang đến cho học sinh nhiều cách học tại nhà."
+                      },
+                      {
+                        "en": "digital technology",
+                        "vi": "công nghệ kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital technology connects learners to global sources of information.",
+                        "example_vi": "Công nghệ kỹ thuật số kết nối người học với các nguồn thông tin toàn cầu."
+                      },
+                      {
+                        "en": "digital learning platforms",
+                        "vi": "nền tảng học tập kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital learning platforms host thousands of structured lessons online.",
+                        "example_vi": "Các nền tảng học tập kỹ thuật số lưu trữ hàng nghìn bài học có hệ thống trực tuyến."
+                      },
+                      {
+                        "en": "online courses",
+                        "vi": "khóa học trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many teenagers take online courses to learn coding and languages.",
+                        "example_vi": "Nhiều thanh thiếu niên tham gia khóa học trực tuyến để học lập trình và ngoại ngữ."
+                      },
+                      {
+                        "en": "educational websites",
+                        "vi": "các trang web giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Educational websites explain difficult grammar points clearly.",
+                        "example_vi": "Các trang web giáo dục giải thích những điểm ngữ pháp khó một cách rõ ràng."
+                      },
+                      {
+                        "en": "online libraries",
+                        "vi": "thư viện trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online libraries give learners free access to academic books.",
+                        "example_vi": "Thư viện trực tuyến cho phép người học tiếp cận miễn phí sách học thuật."
+                      },
+                      {
+                        "en": "digital resources",
+                        "vi": "tài nguyên kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students can download digital resources on laptops and tablets.",
+                        "example_vi": "Học sinh có thể tải tài nguyên kỹ thuật số về máy tính xách tay và máy tính bảng."
+                      },
+                      {
+                        "en": "learning materials",
+                        "vi": "tài liệu học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "The Internet offers free learning materials for almost every subject.",
+                        "example_vi": "Internet cung cấp tài liệu học tập miễn phí cho hầu hết mọi môn học."
+                      },
+                      {
+                        "en": "educational materials",
+                        "vi": "tài liệu giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital platforms gather educational materials from reliable experts.",
+                        "example_vi": "Các nền tảng số tập hợp tài liệu giáo dục từ những chuyên gia đáng tin cậy."
+                      },
+                      {
+                        "en": "access to information",
+                        "vi": "khả năng tiếp cận thông tin",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Fast access to information helps students answer questions quickly.",
+                        "example_vi": "Khả năng tiếp cận thông tin nhanh chóng giúp học sinh giải đáp thắc mắc kịp thời."
+                      },
+                      {
+                        "en": "a wide range of resources",
+                        "vi": "nhiều nguồn tài nguyên đa dạng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Online platforms offer a wide range of resources for self-study.",
+                        "example_vi": "Các nền tảng trực tuyến cung cấp nhiều nguồn tài nguyên đa dạng để tự học."
+                      },
+                      {
+                        "en": "recorded lectures",
+                        "vi": "bài giảng được ghi hình",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students can pause and replay recorded lectures at home.",
+                        "example_vi": "Học sinh có thể tạm dừng và xem lại các bài giảng được ghi hình tại nhà."
+                      },
+                      {
+                        "en": "online learning",
+                        "vi": "học tập trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online learning enables students to study without commuting.",
+                        "example_vi": "Học tập trực tuyến tạo điều kiện cho học sinh học mà không cần đi lại."
+                      },
+                      {
+                        "en": "distance learning",
+                        "vi": "học từ xa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Distance learning reaches students in remote mountain areas.",
+                        "example_vi": "Học từ xa tiếp cận được học sinh ở các vùng miền núi xa xôi."
+                      },
+                      {
+                        "en": "search for information",
+                        "vi": "tìm kiếm thông tin",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Students can search for information on the Internet at any time.",
+                        "example_vi": "Học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào."
+                      },
+                      {
+                        "en": "access learning materials",
+                        "vi": "tiếp cận tài liệu học tập",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Learners can access learning materials from home using a phone.",
+                        "example_vi": "Người học có thể tiếp cận tài liệu học tập tại nhà bằng điện thoại."
+                      },
+                      {
+                        "en": "explore different subjects",
+                        "vi": "khám phá các môn học khác nhau",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Online libraries allow students to explore different subjects freely.",
+                        "example_vi": "Thư viện trực tuyến cho phép học sinh tự do khám phá các môn học khác nhau."
+                      },
+                      {
+                        "en": "study independently",
+                        "vi": "tự học",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Digital lessons encourage students to study independently every day.",
+                        "example_vi": "Các bài học số khuyến khích học sinh tự học mỗi ngày."
+                      },
+                      {
+                        "en": "reduce dependence on",
+                        "vi": "giảm sự phụ thuộc vào",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Easy access to videos can reduce dependence on in-person lectures.",
+                        "example_vi": "Việc tiếp cận video dễ dàng có thể giảm sự phụ thuộc vào bài giảng trực tiếp."
+                      },
+                      {
+                        "en": "provide easy access to information",
+                        "vi": "cung cấp khả năng tiếp cận thông tin dễ dàng",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Modern technology can provide easy access to information for learners.",
+                        "example_vi": "Công nghệ hiện đại có thể cung cấp khả năng tiếp cận thông tin dễ dàng cho người học."
+                      },
+                      {
+                        "en": "access educational resources online",
+                        "vi": "tiếp cận tài nguyên giáo dục trực tuyến",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Students can access educational resources online in just seconds.",
+                        "example_vi": "Học sinh có thể tiếp cận tài nguyên giáo dục trực tuyến chỉ trong vài giây."
+                      },
+                      {
+                        "en": "study at any time and from anywhere",
+                        "vi": "học bất cứ lúc nào và ở bất cứ đâu",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "With an Internet connection, learners can study at any time and from anywhere.",
+                        "example_vi": "Với kết nối Internet, người học có thể học bất cứ lúc nào và ở bất cứ đâu."
+                      },
+                      {
+                        "en": "attend online courses",
+                        "vi": "tham gia các khóa học trực tuyến",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "High school students often attend online courses after class.",
+                        "example_vi": "Học sinh trung học thường tham gia các khóa học trực tuyến sau giờ học."
+                      },
+                      {
+                        "en": "watch recorded lessons",
+                        "vi": "xem các bài học được ghi hình",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Learners can watch recorded lessons again before exams.",
+                        "example_vi": "Người học có thể xem lại các bài học được ghi hình trước kỳ thi."
+                      },
+                      {
+                        "en": "explore a wide range of subjects",
+                        "vi": "khám phá nhiều môn học đa dạng",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Online websites help students explore a wide range of subjects.",
+                        "example_vi": "Các trang web trực tuyến giúp học sinh khám phá nhiều môn học đa dạng."
+                      },
+                      {
+                        "en": "reduce dependence on classroom instruction",
+                        "vi": "giảm sự phụ thuộc vào việc giảng dạy trên lớp",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Rich digital libraries reduce dependence on classroom instruction.",
+                        "example_vi": "Thư viện số phong phú làm giảm sự phụ thuộc vào việc giảng dạy trên lớp."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_2",
+                    "badge": "LÝ DO ĐỒNG Ý 02",
+                    "theme": "Trí tuệ nhân tạo & trải nghiệm học tập cá nhân hóa",
+                    "color": "purple",
+                    "cards": [
+                      {
+                        "en": "artificial intelligence (AI)",
+                        "vi": "trí tuệ nhân tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence is changing how students practise at home.",
+                        "example_vi": "Trí tuệ nhân tạo đang thay đổi cách học sinh luyện tập tại nhà."
+                      },
+                      {
+                        "en": "AI-powered systems",
+                        "vi": "các hệ thống sử dụng AI",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "AI-powered systems track each student's answers automatically.",
+                        "example_vi": "Các hệ thống sử dụng AI tự động theo dõi câu trả lời của từng học sinh."
+                      },
+                      {
+                        "en": "personalized learning",
+                        "vi": "học tập cá nhân hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Personalized learning matches exercises to every learner's speed.",
+                        "example_vi": "Học tập cá nhân hóa điều chỉnh bài tập phù hợp với tốc độ của từng người học."
+                      },
+                      {
+                        "en": "personalized learning experiences",
+                        "vi": "trải nghiệm học tập cá nhân hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Smart apps create personalized learning experiences for students.",
+                        "example_vi": "Các ứng dụng thông minh tạo ra trải nghiệm học tập cá nhân hóa cho học sinh."
+                      },
+                      {
+                        "en": "individual learning needs",
+                        "vi": "nhu cầu học tập cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital software adapts quickly to individual learning needs.",
+                        "example_vi": "Phần mềm kỹ thuật số thích ứng nhanh chóng với nhu cầu học tập cá nhân."
+                      },
+                      {
+                        "en": "individual abilities",
+                        "vi": "năng lực cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Tasks should be selected according to individual abilities.",
+                        "example_vi": "Nhiệm vụ nên được lựa chọn dựa trên năng lực cá nhân."
+                      },
+                      {
+                        "en": "learning progress",
+                        "vi": "sự tiến bộ trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Students can check their learning progress on a daily chart.",
+                        "example_vi": "Học sinh có thể kiểm tra sự tiến bộ trong học tập qua biểu đồ hằng ngày."
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Regular AI practice can improve students' academic performance.",
+                        "example_vi": "Việc luyện tập thường xuyên với AI có thể cải thiện kết quả học tập của học sinh."
+                      },
+                      {
+                        "en": "learning weaknesses",
+                        "vi": "điểm yếu trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "AI tools quickly detect learning weaknesses in grammar.",
+                        "example_vi": "Công cụ AI nhanh chóng phát hiện điểm yếu trong học tập về ngữ pháp."
+                      },
+                      {
+                        "en": "learning strengths",
+                        "vi": "điểm mạnh trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Smart platforms highlight students' learning strengths clearly.",
+                        "example_vi": "Các nền tảng thông minh làm nổi bật rõ ràng điểm mạnh trong học tập của học sinh."
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Extra online hints help students overcome learning difficulties.",
+                        "example_vi": "Các gợi ý trực tuyến bổ sung giúp học sinh vượt qua khó khăn trong học tập."
+                      },
+                      {
+                        "en": "learning pace",
+                        "vi": "tốc độ học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Every student has a different learning pace in class.",
+                        "example_vi": "Mỗi học sinh có một tốc độ học tập khác nhau trong lớp."
+                      },
+                      {
+                        "en": "instant feedback",
+                        "vi": "phản hồi tức thì",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Learners receive instant feedback when they finish a task.",
+                        "example_vi": "Người học nhận phản hồi tức thì khi hoàn thành một bài tập."
+                      },
+                      {
+                        "en": "immediate feedback",
+                        "vi": "phản hồi ngay lập tức",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Immediate feedback helps students correct errors right away.",
+                        "example_vi": "Phản hồi ngay lập tức giúp học sinh sửa lỗi ngay lập tức."
+                      },
+                      {
+                        "en": "automated assessment",
+                        "vi": "đánh giá tự động",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Automated assessment grades hundreds of exercises in seconds.",
+                        "example_vi": "Đánh giá tự động chấm hàng trăm bài tập trong vài giây."
+                      },
+                      {
+                        "en": "learning recommendations",
+                        "vi": "các đề xuất học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "AI systems send useful learning recommendations after each quiz.",
+                        "example_vi": "Hệ thống AI gửi các đề xuất học tập hữu ích sau mỗi bài kiểm tra."
+                      },
+                      {
+                        "en": "practice exercises",
+                        "vi": "bài tập luyện tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Apps generate extra practice exercises for difficult topics.",
+                        "example_vi": "Các ứng dụng tạo thêm bài tập luyện tập cho những chủ đề khó."
+                      },
+                      {
+                        "en": "identify weaknesses",
+                        "vi": "xác định điểm yếu",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Smart tools identify weaknesses faster than manual grading.",
+                        "example_vi": "Các công cụ thông minh xác định điểm yếu nhanh hơn chấm bài thủ công."
+                      },
+                      {
+                        "en": "analyze students' performance",
+                        "vi": "phân tích kết quả học tập",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "AI-powered platforms analyze students' performance with high accuracy.",
+                        "example_vi": "Các nền tảng AI phân tích kết quả học tập của học sinh với độ chính xác cao."
+                      },
+                      {
+                        "en": "recommend suitable materials",
+                        "vi": "đề xuất tài liệu phù hợp",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "The program can recommend suitable materials for each level.",
+                        "example_vi": "Chương trình có thể đề xuất tài liệu phù hợp cho từng trình độ."
+                      },
+                      {
+                        "en": "study at one's own pace",
+                        "vi": "học theo tốc độ riêng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Personalized courses let learners study at their own pace.",
+                        "example_vi": "Các khóa học cá nhân hóa cho phép người học học theo tốc độ riêng."
+                      },
+                      {
+                        "en": "provide personalized learning experiences",
+                        "vi": "cung cấp trải nghiệm học tập cá nhân hóa",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Artificial intelligence can provide personalized learning experiences for students.",
+                        "example_vi": "Trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập cá nhân hóa cho học sinh."
+                      },
+                      {
+                        "en": "identify students' strengths and weaknesses",
+                        "vi": "xác định điểm mạnh và điểm yếu của học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "AI systems can identify students' strengths and weaknesses clearly.",
+                        "example_vi": "Hệ thống AI có thể xác định rõ điểm mạnh và điểm yếu của học sinh."
+                      },
+                      {
+                        "en": "analyze individual learning progress",
+                        "vi": "phân tích sự tiến bộ học tập của từng cá nhân",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Digital tools analyze individual learning progress every week.",
+                        "example_vi": "Các công cụ số phân tích sự tiến bộ học tập của từng cá nhân hằng tuần."
+                      },
+                      {
+                        "en": "provide instant feedback",
+                        "vi": "cung cấp phản hồi tức thì",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Automated systems provide instant feedback on student answers.",
+                        "example_vi": "Hệ thống tự động cung cấp phản hồi tức thì về câu trả lời của học sinh."
+                      },
+                      {
+                        "en": "recommend suitable learning materials",
+                        "vi": "đề xuất tài liệu học tập phù hợp",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "AI apps recommend suitable learning materials based on test scores.",
+                        "example_vi": "Các ứng dụng AI đề xuất tài liệu học tập phù hợp dựa trên điểm kiểm tra."
+                      },
+                      {
+                        "en": "adapt to students' learning levels",
+                        "vi": "điều chỉnh theo trình độ học tập của học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Smart exercises adapt to students' learning levels automatically.",
+                        "example_vi": "Bài tập thông minh tự động điều chỉnh theo trình độ học tập của học sinh."
+                      },
+                      {
+                        "en": "improve academic performance",
+                        "vi": "cải thiện kết quả học tập",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Targeted practice can steadily improve academic performance.",
+                        "example_vi": "Việc luyện tập đúng trọng tâm có thể cải thiện đều đặn kết quả học tập."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_3",
+                    "badge": "LÝ DO ĐỒNG Ý 03",
+                    "theme": "Giảm chi phí giáo dục & tăng tính linh hoạt",
+                    "color": "teal",
+                    "cards": [
+                      {
+                        "en": "educational costs",
+                        "vi": "chi phí giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online lessons can lower educational costs for many families.",
+                        "example_vi": "Các bài học trực tuyến có thể giảm chi phí giáo dục cho nhiều gia đình."
+                      },
+                      {
+                        "en": "learning expenses",
+                        "vi": "chi phí học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital books help students reduce monthly learning expenses.",
+                        "example_vi": "Sách kỹ thuật số giúp học sinh giảm chi phí học tập hằng tháng."
+                      },
+                      {
+                        "en": "transportation costs",
+                        "vi": "chi phí đi lại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Studying at home eliminates daily transportation costs.",
+                        "example_vi": "Học tại nhà loại bỏ hoàn toàn chi phí đi lại hằng ngày."
+                      },
+                      {
+                        "en": "printed materials",
+                        "vi": "tài liệu in",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Students spend less money on printed materials when using tablets.",
+                        "example_vi": "Học sinh tốn ít tiền hơn cho tài liệu in khi sử dụng máy tính bảng."
+                      },
+                      {
+                        "en": "digital materials",
+                        "vi": "tài liệu kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital materials are easy to update and share with learners.",
+                        "example_vi": "Tài liệu kỹ thuật số dễ dàng cập nhật và chia sẻ với người học."
+                      },
+                      {
+                        "en": "printed textbooks",
+                        "vi": "sách giáo khoa in",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Schools no longer need to buy large stocks of printed textbooks.",
+                        "example_vi": "Các trường không còn cần mua số lượng lớn sách giáo khoa in."
+                      },
+                      {
+                        "en": "classroom facilities",
+                        "vi": "cơ sở vật chất lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Virtual classes reduce spending on physical classroom facilities.",
+                        "example_vi": "Lớp học ảo giúp giảm chi tiêu cho cơ sở vật chất lớp học thực tế."
+                      },
+                      {
+                        "en": "online education",
+                        "vi": "giáo dục trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online education makes quality courses far more affordable.",
+                        "example_vi": "Giáo dục trực tuyến làm cho các khóa học chất lượng có chi phí hợp lý hơn nhiều."
+                      },
+                      {
+                        "en": "flexible learning",
+                        "vi": "học tập linh hoạt",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Flexible learning suits both full-time students and working adults.",
+                        "example_vi": "Học tập linh hoạt phù hợp với cả học sinh toàn thời gian và người đi làm."
+                      },
+                      {
+                        "en": "flexible schedules",
+                        "vi": "lịch trình linh hoạt",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital courses give learners flexible schedules throughout the week.",
+                        "example_vi": "Các khóa học số mang lại cho người học lịch trình linh hoạt suốt cả tuần."
+                      },
+                      {
+                        "en": "study schedules",
+                        "vi": "lịch học",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Students can organize their study schedules around family time.",
+                        "example_vi": "Học sinh có thể sắp xếp lịch học phù hợp với thời gian gia đình."
+                      },
+                      {
+                        "en": "learning opportunities",
+                        "vi": "cơ hội học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Lower tuition opens learning opportunities for low-income families.",
+                        "example_vi": "Học phí thấp hơn mở ra cơ hội học tập cho các gia đình thu nhập thấp."
+                      },
+                      {
+                        "en": "additional classes",
+                        "vi": "các lớp học bổ sung",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Recorded videos reduce the need to pay for additional classes.",
+                        "example_vi": "Video ghi hình giúp giảm nhu cầu trả tiền cho các lớp học bổ sung."
+                      },
+                      {
+                        "en": "review lessons",
+                        "vi": "ôn tập bài học",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Students can review lessons at night whenever they feel ready.",
+                        "example_vi": "Học sinh có thể ôn tập bài học vào buổi tối bất cứ khi nào sẵn sàng."
+                      },
+                      {
+                        "en": "save money",
+                        "vi": "tiết kiệm tiền",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Families can save money on bus tickets and printed books.",
+                        "example_vi": "Các gia đình có thể tiết kiệm tiền vé xe buýt và sách in."
+                      },
+                      {
+                        "en": "reduce educational expenses",
+                        "vi": "giảm chi phí giáo dục",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Digital schools can significantly reduce educational expenses.",
+                        "example_vi": "Các trường học số có thể giảm đáng kể chi phí giáo dục."
+                      },
+                      {
+                        "en": "arrange study schedules",
+                        "vi": "sắp xếp lịch học",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Online students can arrange study schedules to fit personal needs.",
+                        "example_vi": "Học sinh trực tuyến có thể sắp xếp lịch học phù hợp với nhu cầu cá nhân."
+                      },
+                      {
+                        "en": "learn at a convenient time",
+                        "vi": "học vào thời gian thuận tiện",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Recorded classes let learners learn at a convenient time.",
+                        "example_vi": "Các lớp học được ghi hình giúp người học học vào thời gian thuận tiện."
+                      },
+                      {
+                        "en": "access recorded lessons",
+                        "vi": "truy cập các bài học được ghi hình",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Students can access recorded lessons to revise complex ideas.",
+                        "example_vi": "Học sinh có thể truy cập các bài học được ghi hình để ôn lại những ý khó."
+                      },
+                      {
+                        "en": "reduce the cost of education",
+                        "vi": "giảm chi phí giáo dục",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Online platforms help reduce the cost of education for everyone.",
+                        "example_vi": "Các nền tảng trực tuyến giúp giảm chi phí giáo dục cho mọi người."
+                      },
+                      {
+                        "en": "save money on transportation",
+                        "vi": "tiết kiệm tiền đi lại",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Learners can save money on transportation by studying online.",
+                        "example_vi": "Người học có thể tiết kiệm tiền đi lại bằng cách học trực tuyến."
+                      },
+                      {
+                        "en": "replace printed materials with digital resources",
+                        "vi": "thay tài liệu in bằng tài nguyên kỹ thuật số",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Schools can replace printed materials with digital resources to cut costs.",
+                        "example_vi": "Các trường có thể thay tài liệu in bằng tài nguyên kỹ thuật số để cắt giảm chi phí."
+                      },
+                      {
+                        "en": "provide flexible learning schedules",
+                        "vi": "cung cấp lịch học linh hoạt",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Online courses provide flexible learning schedules for busy learners.",
+                        "example_vi": "Các khóa học trực tuyến cung cấp lịch học linh hoạt cho người học bận rộn."
+                      },
+                      {
+                        "en": "study at convenient times",
+                        "vi": "học vào thời gian thuận tiện",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Digital courses allow students to study at convenient times.",
+                        "example_vi": "Các khóa học số cho phép học sinh học vào thời gian thuận tiện."
+                      },
+                      {
+                        "en": "review difficult lessons",
+                        "vi": "ôn tập những bài học khó",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Recorded videos make it easy to review difficult lessons at home.",
+                        "example_vi": "Video ghi hình giúp việc ôn tập những bài học khó tại nhà trở nên dễ dàng."
+                      },
+                      {
+                        "en": "reduce the need for additional classes",
+                        "vi": "giảm nhu cầu tham gia các lớp học bổ sung",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Clear online explanations reduce the need for additional classes.",
+                        "example_vi": "Những lời giải thích trực tuyến rõ ràng làm giảm nhu cầu tham gia các lớp học bổ sung."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_tech",
+                    "badge": "TỪ VỰNG CHUNG 01",
+                    "theme": "Công nghệ và giáo dục (Technology & Education)",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "technological advances",
+                        "vi": "những tiến bộ công nghệ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Technological advances have changed modern education rapidly.",
+                        "example_vi": "Những tiến bộ công nghệ đã thay đổi giáo dục hiện đại nhanh chóng."
+                      },
+                      {
+                        "en": "educational technology",
+                        "vi": "công nghệ giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Schools use educational technology to support daily lessons.",
+                        "example_vi": "Các trường học sử dụng công nghệ giáo dục để hỗ trợ bài học hằng ngày."
+                      },
+                      {
+                        "en": "digital learning",
+                        "vi": "học tập kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital learning allows students to study from home easily.",
+                        "example_vi": "Học tập kỹ thuật số cho phép học sinh học tại nhà dễ dàng."
+                      },
+                      {
+                        "en": "online education",
+                        "vi": "giáo dục trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online education has become very popular in recent years.",
+                        "example_vi": "Giáo dục trực tuyến đã trở nên rất phổ biến trong những năm gần đây."
+                      },
+                      {
+                        "en": "digital learning platforms",
+                        "vi": "nền tảng học tập kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital learning platforms offer lessons for learners of all ages.",
+                        "example_vi": "Các nền tảng học tập kỹ thuật số cung cấp bài học cho người học ở mọi lứa tuổi."
+                      },
+                      {
+                        "en": "artificial intelligence (AI)",
+                        "vi": "trí tuệ nhân tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help students practise English grammar.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp học sinh luyện tập ngữ pháp tiếng Anh."
+                      },
+                      {
+                        "en": "educational apps",
+                        "vi": "ứng dụng giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many students download educational apps on their smartphones.",
+                        "example_vi": "Nhiều học sinh tải các ứng dụng giáo dục về điện thoại thông minh."
+                      },
+                      {
+                        "en": "online courses",
+                        "vi": "khóa học trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Learners can attend online courses from top universities.",
+                        "example_vi": "Người học có thể tham gia các khóa học trực tuyến từ những trường đại học hàng đầu."
+                      },
+                      {
+                        "en": "virtual classrooms",
+                        "vi": "lớp học ảo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students meet their instructors in virtual classrooms every week.",
+                        "example_vi": "Học sinh gặp gỡ giảng viên trong các lớp học ảo mỗi tuần."
+                      },
+                      {
+                        "en": "online learning tools",
+                        "vi": "công cụ học tập trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online learning tools make self-study much more convenient.",
+                        "example_vi": "Các công cụ học tập trực tuyến giúp việc tự học thuận tiện hơn nhiều."
+                      },
+                      {
+                        "en": "digital resources",
+                        "vi": "tài nguyên kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Schools are replacing paper books with digital resources.",
+                        "example_vi": "Các trường học đang thay thế sách giấy bằng tài nguyên kỹ thuật số."
+                      },
+                      {
+                        "en": "automated learning systems",
+                        "vi": "hệ thống học tập tự động",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Automated learning systems can check student exercises immediately.",
+                        "example_vi": "Các hệ thống học tập tự động có thể chấm bài tập của học sinh ngay lập tức."
+                      },
+                      {
+                        "en": "AI-powered tools",
+                        "vi": "công cụ sử dụng AI",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "AI-powered tools can suggest extra practice for weak areas.",
+                        "example_vi": "Các công cụ sử dụng AI có thể gợi ý bài luyện tập thêm cho những phần còn yếu."
+                      },
+                      {
+                        "en": "virtual learning environment",
+                        "vi": "môi trường học tập ảo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "A virtual learning environment gives students access to videos and quizzes.",
+                        "example_vi": "Một môi trường học tập ảo giúp học sinh tiếp cận video và bài kiểm tra."
+                      },
+                      {
+                        "en": "remote learning",
+                        "vi": "học tập từ xa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Remote learning helps students in rural areas access quality lessons.",
+                        "example_vi": "Học tập từ xa giúp học sinh ở vùng nông thôn tiếp cận những bài học chất lượng."
+                      },
+                      {
+                        "en": "traditional classroom",
+                        "vi": "lớp học truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A traditional classroom encourages direct interaction among students.",
+                        "example_vi": "Một lớp học truyền thống khuyến khích sự tương tác trực tiếp giữa học sinh."
+                      },
+                      {
+                        "en": "face-to-face instruction",
+                        "vi": "giảng dạy trực tiếp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Many young learners still benefit greatly from face-to-face instruction.",
+                        "example_vi": "Nhiều học sinh nhỏ tuổi vẫn nhận được nhiều lợi ích từ việc giảng dạy trực tiếp."
+                      },
+                      {
+                        "en": "classroom instruction",
+                        "vi": "hoạt động giảng dạy trên lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital videos can supplement regular classroom instruction.",
+                        "example_vi": "Video kỹ thuật số có thể bổ trợ cho hoạt động giảng dạy trên lớp."
+                      },
+                      {
+                        "en": "digital transformation",
+                        "vi": "chuyển đổi số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital transformation is reshaping schools across the world.",
+                        "example_vi": "Chuyển đổi số đang định hình lại các trường học trên khắp thế giới."
+                      },
+                      {
+                        "en": "future education",
+                        "vi": "giáo dục trong tương lai",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Both teachers and technology will shape future education.",
+                        "example_vi": "Cả giáo viên và công nghệ đều sẽ định hình giáo dục trong tương lai."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_teacher",
+                    "badge": "TỪ VỰNG CHUNG 02",
+                    "theme": "Vai trò của giáo viên (Teachers' Roles)",
+                    "color": "emerald",
+                    "cards": [
+                      {
+                        "en": "teachers' roles",
+                        "vi": "vai trò của giáo viên",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers' roles go far beyond sharing basic information.",
+                        "example_vi": "Vai trò của giáo viên vượt xa việc chỉ chia sẻ thông tin cơ bản."
+                      },
+                      {
+                        "en": "teaching profession",
+                        "vi": "nghề giảng dạy",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "The teaching profession requires empathy, patience, and strong expertise.",
+                        "example_vi": "Nghề giảng dạy đòi hỏi sự đồng cảm, kiên nhẫn và chuyên môn vững vàng."
+                      },
+                      {
+                        "en": "professional guidance",
+                        "vi": "sự hướng dẫn chuyên môn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students need professional guidance to select reliable study materials.",
+                        "example_vi": "Học sinh cần sự hướng dẫn chuyên môn để chọn tài liệu học tập đáng tin cậy."
+                      },
+                      {
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ tinh thần",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers offer emotional support during stressful exam periods.",
+                        "example_vi": "Giáo viên mang lại sự hỗ trợ tinh thần trong những giai đoạn thi cử căng thẳng."
+                      },
+                      {
+                        "en": "personal guidance",
+                        "vi": "sự hướng dẫn cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Personal guidance helps learners overcome study difficulties.",
+                        "example_vi": "Sự hướng dẫn cá nhân giúp người học vượt qua khó khăn trong học tập."
+                      },
+                      {
+                        "en": "classroom interaction",
+                        "vi": "sự tương tác trong lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Active classroom interaction keeps students engaged in lessons.",
+                        "example_vi": "Sự tương tác tích cực trong lớp giúp học sinh hứng thú với bài học."
+                      },
+                      {
+                        "en": "student assessment",
+                        "vi": "việc đánh giá học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fair student assessment requires careful observation of class work.",
+                        "example_vi": "Việc đánh giá học sinh công bằng đòi hỏi sự quan sát cẩn thận quá trình học trên lớp."
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Effective classroom management helps every learner stay focused.",
+                        "example_vi": "Quản lý lớp học hiệu quả giúp mọi người học duy trì sự tập trung."
+                      },
+                      {
+                        "en": "learning facilitation",
+                        "vi": "sự hỗ trợ, tạo điều kiện học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Modern teaching focuses strongly on active learning facilitation.",
+                        "example_vi": "Giảng dạy hiện đại chú trọng mạnh mẽ vào sự hỗ trợ và tạo điều kiện học tập tích cực."
+                      },
+                      {
+                        "en": "educational guidance",
+                        "vi": "sự hướng dẫn giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Young learners rely on educational guidance to build good study habits.",
+                        "example_vi": "Học sinh nhỏ tuổi dựa vào sự hướng dẫn giáo dục để xây dựng thói quen học tập tốt."
+                      },
+                      {
+                        "en": "teaching effectiveness",
+                        "vi": "hiệu quả giảng dạy",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Technology can improve teaching effectiveness when used carefully.",
+                        "example_vi": "Công nghệ có thể nâng cao hiệu quả giảng dạy khi được sử dụng hợp lý."
+                      },
+                      {
+                        "en": "learning support",
+                        "vi": "sự hỗ trợ học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Timely learning support helps weaker students catch up quickly.",
+                        "example_vi": "Sự hỗ trợ học tập kịp thời giúp học sinh yếu hơn bắt kịp nhanh chóng."
+                      },
+                      {
+                        "en": "teacher-student relationships",
+                        "vi": "mối quan hệ giáo viên – học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strong teacher-student relationships inspire students to work harder.",
+                        "example_vi": "Mối quan hệ giáo viên – học sinh bền chặt truyền cảm hứng để học sinh nỗ lực hơn."
+                      },
+                      {
+                        "en": "academic development",
+                        "vi": "sự phát triển học thuật",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers monitor students' academic development throughout the year.",
+                        "example_vi": "Giáo viên theo dõi sự phát triển học thuật của học sinh trong suốt năm học."
+                      },
+                      {
+                        "en": "personal development",
+                        "vi": "sự phát triển cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "School activities contribute greatly to students' personal development.",
+                        "example_vi": "Các hoạt động ở trường đóng góp rất lớn vào sự phát triển cá nhân của học sinh."
+                      },
+                      {
+                        "en": "social development",
+                        "vi": "sự phát triển xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teamwork in class supports children's healthy social development.",
+                        "example_vi": "Làm việc nhóm trên lớp hỗ trợ sự phát triển xã hội lành mạnh của trẻ em."
+                      },
+                      {
+                        "en": "human interaction",
+                        "vi": "sự tương tác giữa con người",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Machines cannot replace genuine human interaction in the classroom.",
+                        "example_vi": "Máy móc không thể thay thế sự tương tác chân thực giữa con người trong lớp học."
+                      },
+                      {
+                        "en": "individual attention",
+                        "vi": "sự quan tâm dành cho từng cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Struggling students benefit enormously from individual attention.",
+                        "example_vi": "Những học sinh gặp khó khăn được hưởng lợi rất nhiều từ sự quan tâm dành cho từng cá nhân."
+                      },
+                      {
+                        "en": "professional judgment",
+                        "vi": "khả năng đánh giá chuyên môn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers use professional judgment to adjust lessons in real time.",
+                        "example_vi": "Giáo viên sử dụng khả năng đánh giá chuyên môn để điều chỉnh bài học kịp thời."
+                      },
+                      {
+                        "en": "learning facilitator",
+                        "vi": "người hỗ trợ, điều phối việc học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "In future classrooms, the teacher will act as a learning facilitator.",
+                        "example_vi": "Trong lớp học tương lai, giáo viên sẽ đóng vai trò là người hỗ trợ và điều phối việc học."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_cause_effect",
+                    "badge": "TỪ VỰNG CHUNG 03",
+                    "theme": "Cấu trúc diễn đạt nguyên nhân và kết quả (Cause & Effect)",
+                    "color": "amber",
+                    "cards": [
+                      {
+                        "en": "have a positive impact on",
+                        "vi": "có tác động tích cực đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Supportive teachers have a positive impact on students' confidence.",
+                        "example_vi": "Giáo viên tận tâm có tác động tích cực đến sự tự tin của học sinh."
+                      },
+                      {
+                        "en": "have a negative effect on",
+                        "vi": "có ảnh hưởng tiêu cực đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Lack of human guidance can have a negative effect on young learners.",
+                        "example_vi": "Thiếu sự hướng dẫn của con người có thể có ảnh hưởng tiêu cực đến học sinh nhỏ tuổi."
+                      },
+                      {
+                        "en": "play an important role in",
+                        "vi": "đóng vai trò quan trọng trong",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Teachers play an important role in shaping students' character.",
+                        "example_vi": "Giáo viên đóng vai trò quan trọng trong việc hình thành nhân cách của học sinh."
+                      },
+                      {
+                        "en": "contribute to",
+                        "vi": "góp phần vào",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Group discussions contribute to stronger communication skills.",
+                        "example_vi": "Các buổi thảo luận nhóm góp phần tạo nên kỹ năng giao tiếp vững chắc hơn."
+                      },
+                      {
+                        "en": "lead to",
+                        "vi": "dẫn đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Personalized practice can lead to faster academic progress.",
+                        "example_vi": "Việc luyện tập cá nhân hóa có thể dẫn đến sự tiến bộ học thuật nhanh hơn."
+                      },
+                      {
+                        "en": "result in",
+                        "vi": "dẫn đến",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Poor classroom management may result in lower student focus.",
+                        "example_vi": "Quản lý lớp học kém có thể dẫn đến mức độ tập trung của học sinh thấp hơn."
+                      },
+                      {
+                        "en": "help students develop",
+                        "vi": "giúp học sinh phát triển",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Classroom projects help students develop practical teamwork skills.",
+                        "example_vi": "Các dự án trên lớp giúp học sinh phát triển kỹ năng làm việc nhóm thực tế."
+                      },
+                      {
+                        "en": "enable students to",
+                        "vi": "tạo điều kiện cho học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Online libraries enable students to explore topics beyond textbooks.",
+                        "example_vi": "Thư viện trực tuyến tạo điều kiện cho học sinh khám phá các chủ đề vượt ngoài sách giáo khoa."
+                      },
+                      {
+                        "en": "provide students with",
+                        "vi": "cung cấp cho học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Digital platforms provide students with convenient study materials.",
+                        "example_vi": "Các nền tảng kỹ thuật số cung cấp cho học sinh tài liệu học tập thuận tiện."
+                      },
+                      {
+                        "en": "improve the quality of",
+                        "vi": "cải thiện chất lượng của",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Combining teachers and technology can improve the quality of education.",
+                        "example_vi": "Kết hợp giáo viên và công nghệ có thể cải thiện chất lượng giáo dục."
+                      },
+                      {
+                        "en": "meet students' learning needs",
+                        "vi": "đáp ứng nhu cầu học tập của học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Adaptive software can help meet students' learning needs effectively.",
+                        "example_vi": "Phần mềm thích ứng có thể giúp đáp ứng nhu cầu học tập của học sinh hiệu quả."
+                      },
+                      {
+                        "en": "support students' development",
+                        "vi": "hỗ trợ sự phát triển của học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Teachers support students' development both academically and emotionally.",
+                        "example_vi": "Giáo viên hỗ trợ sự phát triển của học sinh cả về học thuật lẫn tinh thần."
+                      },
+                      {
+                        "en": "improve learning outcomes",
+                        "vi": "cải thiện kết quả học tập",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Immediate feedback and clear explanations improve learning outcomes.",
+                        "example_vi": "Phản hồi tức thì và lời giải thích rõ ràng giúp cải thiện kết quả học tập."
+                      },
+                      {
+                        "en": "encourage active participation",
+                        "vi": "khuyến khích sự tham gia tích cực",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Engaging questions encourage active participation during class.",
+                        "example_vi": "Những câu hỏi thú vị khuyến khích sự tham gia tích cực trong giờ học."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>technology can provide students with easy access to knowledge and learning materials</em>.</strong> First, students can search for information on the Internet at any time without waiting for a class. In addition, they can watch educational videos and attend online courses from home. As a result, they can study different subjects independently without going to school every day.\n\n<strong>Another important reason is that <em>artificial intelligence can provide personalized learning experiences</em>.</strong> Specifically, AI can quickly identify students' learning weaknesses after each test. Moreover, it can provide suitable practice exercises based on their language levels and personal needs. Therefore, students can receive immediate feedback on their answers and correct their mistakes right away.\n\n<strong>A further reason supporting my viewpoint is that <em>technology can reduce educational costs and make learning more flexible</em>.</strong> For instance, students do not need to travel to school for some online lessons. Furthermore, they can save money on transport and printed materials every month. Consequently, they can choose suitable times for studying and manage their schedules much more easily.\n\nIn conclusion, I strongly agree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that schools and education systems invest wisely in modern learning technology.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập</em>.</strong> Trước hết, học sinh có thể tìm kiếm thông tin trên Internet bất cứ lúc nào mà không cần chờ đến giờ học. Ngoài ra, các em có thể xem video giáo dục và tham gia các khóa học trực tuyến ngay tại nhà. Kết quả là các em có thể tự học nhiều môn khác nhau mà không cần đến trường mỗi ngày.\n\n<strong>Một lý do quan trọng khác là <em>trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa</em>.</strong> Cụ thể, AI có thể nhanh chóng xác định điểm yếu trong học tập của học sinh sau mỗi bài kiểm tra. Hơn nữa, nó có thể cung cấp các bài tập luyện tập phù hợp dựa trên trình độ ngôn ngữ và nhu cầu cá nhân của các em. Vì vậy, học sinh có thể nhận phản hồi ngay lập tức về câu trả lời của mình và sửa lỗi ngay lập tức.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn</em>.</strong> Chẳng hạn, học sinh không cần đến trường đối với một số bài học trực tuyến. Bên cạnh đó, các em có thể tiết kiệm tiền đi lại và tài liệu in hằng tháng. Do đó, các em có thể lựa chọn thời gian học phù hợp và sắp xếp lịch học dễ dàng hơn nhiều.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các trường học và hệ thống giáo dục cần đầu tư khôn ngoan vào công nghệ học tập hiện đại.",
+              "sample_b2": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has sparked considerable debate in modern education. From my perspective, I strongly agree with this viewpoint because rapid advances in digital platforms and artificial intelligence can replace traditional classroom instruction effectively. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>technology can provide students with easy access to knowledge and learning materials</em>.</strong> Digital platforms provide access to a wide range of educational materials from different reliable sources around the world. Students can watch recorded lectures and access online courses whenever they need clear explanations. In addition, online libraries and educational websites allow learners to explore subjects far beyond their school textbooks. This easy access to information may steadily reduce students' dependence on traditional classroom instruction.\n\n<strong>Secondly, <em>artificial intelligence can provide personalized learning experiences</em>.</strong> AI-powered learning systems can analyze students' performance accurately and identify their strengths and weaknesses. Based on this data, these systems can recommend suitable learning materials according to individual abilities and progress. Furthermore, students can receive instant feedback and clear explanations right after they make mistakes. Personalized learning can therefore help students study at their own pace and steadily improve their academic performance.\n\n<strong>Finally, <em>technology can reduce educational costs and make learning more flexible</em>.</strong> Online learning can significantly reduce expenses related to transportation, printed textbooks, and classroom facilities. Schools can also replace printed materials with digital resources instead of purchasing large numbers of paper books every year. At the same time, students can arrange their study schedules according to their personal needs. Recorded lessons even allow learners to review difficult topics repeatedly without attending additional classes.\n\nIn conclusion, I strongly agree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. Easy access to digital knowledge, AI-driven personalized learning, and lower, more flexible educational costs all show how technology can take over teaching tasks. Therefore, education systems should embrace digital transformation to prepare learners for future education.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã làm dấy lên nhiều tranh luận đáng chú ý trong giáo dục hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì những tiến bộ nhanh chóng của nền tảng kỹ thuật số và trí tuệ nhân tạo có thể thay thế hiệu quả hoạt động giảng dạy truyền thống trên lớp. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>công nghệ có thể giúp học sinh dễ dàng tiếp cận kiến thức và tài liệu học tập</em>.</strong> Các nền tảng kỹ thuật số cung cấp khả năng tiếp cận nhiều tài liệu giáo dục từ các nguồn đáng tin cậy khác nhau trên toàn thế giới. Học sinh có thể xem các bài giảng được ghi hình và truy cập khóa học trực tuyến bất cứ khi nào cần lời giải thích rõ ràng. Ngoài ra, thư viện trực tuyến và các trang web giáo dục cho phép người học khám phá những môn học vượt xa sách giáo khoa ở trường. Việc tiếp cận thông tin dễ dàng này có thể làm giảm dần sự phụ thuộc của học sinh vào hình thức giảng dạy truyền thống trên lớp.\n\n<strong>Thứ hai, <em>trí tuệ nhân tạo có thể cung cấp trải nghiệm học tập được cá nhân hóa</em>.</strong> Các hệ thống học tập sử dụng AI có thể phân tích kết quả học tập chính xác và xác định điểm mạnh, điểm yếu của học sinh. Dựa trên dữ liệu này, những hệ thống này có thể đề xuất tài liệu học tập phù hợp theo năng lực và sự tiến bộ của từng cá nhân. Hơn nữa, học sinh có thể nhận phản hồi tức thì và lời giải thích rõ ràng ngay sau khi mắc lỗi. Việc học tập được cá nhân hóa vì vậy có thể giúp học sinh học theo tốc độ riêng và cải thiện đều đặn kết quả học tập.\n\n<strong>Cuối cùng, <em>công nghệ có thể giảm chi phí giáo dục và giúp việc học trở nên linh hoạt hơn</em>.</strong> Học trực tuyến có thể giảm đáng kể các chi phí liên quan đến đi lại, sách giáo khoa in và cơ sở vật chất lớp học. Các trường cũng có thể thay thế tài liệu in bằng tài nguyên kỹ thuật số thay vì mua số lượng lớn sách giấy mỗi năm. Đồng thời, học sinh có thể sắp xếp lịch học theo nhu cầu cá nhân. Các bài học được ghi hình thậm chí cho phép người học ôn tập nhiều lần những chủ đề khó mà không cần tham gia các lớp học bổ sung.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Khả năng tiếp cận tri thức số dễ dàng, học tập cá nhân hóa bằng AI cùng chi phí giáo dục thấp và linh hoạt hơn đều cho thấy công nghệ có thể đảm nhận nhiệm vụ giảng dạy. Vì vậy, các hệ thống giáo dục nên đón nhận chuyển đổi số để chuẩn bị cho người học hướng tới giáo dục trong tương lai.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Trí tuệ nhân tạo trong lớp học tương lai: Công cụ hỗ trợ hay người thay thế giáo viên?",
+                    "summary": "Phân tích vai trò của AI và nền tảng học tập số trong cá nhân hóa bài học, đồng thời khẳng định vai trò không thể thay thế của giáo viên về cảm xúc, đạo đức và kỹ năng xã hội.",
+                    "url": "https://giaoducthoidai.vn/"
+                  },
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Công nghệ giáo dục thay đổi lớp học hiện đại như thế nào?",
+                    "summary": "Đánh giá lợi ích của khóa học trực tuyến, tài liệu số trong việc tiết kiệm chi phí, linh hoạt lịch học và vai trò điều phối, truyền cảm hứng của người thầy.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "UNESCO Education",
+                    "title": "Artificial Intelligence and the Future of Teaching and Learning",
+                    "summary": "Explores how digital platforms and AI-powered tools can expand access to knowledge and personalized practice while underscoring the indispensable human role of teachers in classrooms.",
+                    "url": "https://www.unesco.org/en/digital-education/artificial-intelligence"
+                  },
+                  {
+                    "source": "OECD Education",
+                    "title": "Digital Education Outlook: Technology, Teachers, and Student Development",
+                    "summary": "Examines how educational technology supports flexible learning and automated feedback, alongside why human interaction, emotional guidance, and classroom management remain vital.",
+                    "url": "https://www.oecd.org/education/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE – KHUYÊN DÙNG)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN CUNG CẤP SỰ HỖ TRỢ CẢM XÚC VÀ HƯỚNG DẪN CÁ NHÂN",
+                    "point_vi": "Giáo viên cung cấp sự hỗ trợ về mặt cảm xúc và hướng dẫn cá nhân cho học sinh.",
+                    "point_en": "Teachers provide emotional support and personal guidance.",
+                    "point_collocations": [
+                      {
+                        "en": "provide emotional support",
+                        "vi": "cung cấp sự hỗ trợ tinh thần"
+                      },
+                      {
+                        "en": "offer personal guidance",
+                        "vi": "đưa ra sự hướng dẫn cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể động viên học sinh khi các em cảm thấy nản lòng. Họ có thể hiểu cảm xúc và những vấn đề cá nhân của học sinh. Học sinh có thể nhận lời khuyên và sự hỗ trợ khi gặp khó khăn.",
+                    "evidence_en": "Teachers can encourage students when they feel discouraged. They can understand students' feelings and personal problems. Students can receive advice and support when they face difficulties.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "encourage students to overcome difficulties",
+                          "vi": "động viên học sinh vượt qua khó khăn"
+                        },
+                        {
+                          "en": "encouragement",
+                          "vi": "sự động viên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "understand students' personal problems",
+                          "vi": "hiểu những vấn đề cá nhân của học sinh"
+                        },
+                        {
+                          "en": "personal problems",
+                          "vi": "vấn đề cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learning difficulties",
+                          "vi": "khó khăn trong học tập"
+                        },
+                        {
+                          "en": "guidance",
+                          "vi": "sự hướng dẫn"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO VIÊN PHÁT TRIỂN TƯ DUY PHẢN BIỆN VÀ KỸ NĂNG XÃ HỘI",
+                    "point_vi": "Giáo viên giúp học sinh phát triển tư duy phản biện và các kỹ năng xã hội.",
+                    "point_en": "Teachers develop students' critical thinking and social skills.",
+                    "point_collocations": [
+                      {
+                        "en": "develop critical thinking skills",
+                        "vi": "phát triển kỹ năng tư duy phản biện"
+                      },
+                      {
+                        "en": "develop essential social skills",
+                        "vi": "phát triển những kỹ năng xã hội thiết yếu"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể khuyến khích học sinh đặt câu hỏi và bày tỏ ý kiến. Họ có thể tổ chức các buổi thảo luận nhóm và hoạt động làm việc nhóm. Học sinh có thể học cách giao tiếp và hợp tác với người khác.",
+                    "evidence_en": "Teachers can encourage students to ask questions and express their opinions. They can organize group discussions and teamwork activities. Students can learn how to communicate and cooperate with others.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "encourage students to express their opinions",
+                          "vi": "khuyến khích học sinh bày tỏ ý kiến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "organize classroom discussions",
+                          "vi": "tổ chức các buổi thảo luận trên lớp"
+                        },
+                        {
+                          "en": "group activities",
+                          "vi": "hoạt động nhóm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "communication skills",
+                          "vi": "kỹ năng giao tiếp"
+                        },
+                        {
+                          "en": "promote teamwork and cooperation",
+                          "vi": "thúc đẩy làm việc nhóm và hợp tác"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: GIÁO VIÊN THEO DÕI TIẾN BỘ VÀ QUẢN LÝ HOẠT ĐỘNG LỚP HỌC HIỆU QUẢ",
+                    "point_vi": "Giáo viên có thể theo dõi sự tiến bộ của học sinh và quản lý các hoạt động trong lớp một cách hiệu quả.",
+                    "point_en": "Teachers can monitor students' progress and manage classroom activities effectively.",
+                    "point_collocations": [
+                      {
+                        "en": "monitor students' progress",
+                        "vi": "theo dõi sự tiến bộ của học sinh"
+                      },
+                      {
+                        "en": "manage classroom activities effectively",
+                        "vi": "quản lý hoạt động trong lớp hiệu quả"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể kiểm tra mức độ hiểu bài của học sinh trong giờ học. Họ có thể giải thích những điểm khó khi học sinh mắc lỗi. Họ có thể quản lý các hoạt động trong lớp và giúp học sinh tập trung.",
+                    "evidence_en": "Teachers can check students' understanding during lessons. They can explain difficult points when students make mistakes. They can manage classroom activities and keep students focused.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "assess students' understanding",
+                          "vi": "đánh giá mức độ hiểu bài của học sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "explain difficult concepts",
+                          "vi": "giải thích các khái niệm khó"
+                        },
+                        {
+                          "en": "provide immediate explanations",
+                          "vi": "đưa ra lời giải thích ngay lập tức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom activities",
+                          "vi": "các hoạt động trên lớp"
+                        },
+                        {
+                          "en": "keep students focused",
+                          "vi": "giúp học sinh tập trung"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: GIÁO VIÊN CUNG CẤP SỰ HỖ TRỢ CẢM XÚC VÀ HƯỚNG DẪN CÁ NHÂN",
+                    "point_vi": "Giáo viên cung cấp sự hỗ trợ về mặt cảm xúc và hướng dẫn cá nhân cho học sinh.",
+                    "point_en": "Teachers provide emotional support and personal guidance.",
+                    "point_collocations": [
+                      {
+                        "en": "provide emotional support",
+                        "vi": "cung cấp sự hỗ trợ tinh thần"
+                      },
+                      {
+                        "en": "personal guidance",
+                        "vi": "sự hướng dẫn cá nhân"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể nhận ra những thay đổi trong cảm xúc và hành vi của học sinh thông qua tương tác hằng ngày trên lớp. Họ có thể động viên và hỗ trợ tinh thần khi học sinh gặp căng thẳng hoặc mất động lực. Giao tiếp trực tiếp cho phép giáo viên hiểu hoàn cảnh và những mối quan tâm riêng của học sinh. Mối quan hệ hỗ trợ với giáo viên có thể giúp học sinh phát triển sự tự tin và thái độ tích cực đối với việc học.",
+                    "evidence_en": "Teachers can recognize changes in students' emotions and behavior through daily classroom interaction. They can provide encouragement and emotional support when students experience stress or lose motivation. Personal communication allows teachers to understand students' individual circumstances and concerns. A supportive relationship with teachers can help students develop confidence and a positive attitude towards learning.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "recognize emotional changes",
+                          "vi": "nhận ra những thay đổi về cảm xúc"
+                        },
+                        {
+                          "en": "classroom interaction",
+                          "vi": "sự tương tác trong lớp học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "stress and anxiety",
+                          "vi": "căng thẳng và lo âu"
+                        },
+                        {
+                          "en": "lack of motivation",
+                          "vi": "sự thiếu động lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal communication",
+                          "vi": "giao tiếp trực tiếp"
+                        },
+                        {
+                          "en": "individual circumstances",
+                          "vi": "hoàn cảnh cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "build students' self-confidence",
+                          "vi": "xây dựng sự tự tin cho học sinh"
+                        },
+                        {
+                          "en": "develop a positive attitude towards learning",
+                          "vi": "phát triển thái độ tích cực đối với việc học"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: GIÁO VIÊN PHÁT TRIỂN TƯ DUY PHẢN BIỆN VÀ KỸ NĂNG XÃ HỘI",
+                    "point_vi": "Giáo viên giúp học sinh phát triển tư duy phản biện và các kỹ năng xã hội.",
+                    "point_en": "Teachers develop students' critical thinking and social skills.",
+                    "point_collocations": [
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện"
+                      },
+                      {
+                        "en": "social skills",
+                        "vi": "kỹ năng xã hội"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể đặt những câu hỏi mang tính thử thách và khuyến khích học sinh phân tích các quan điểm khác nhau. Các buổi thảo luận trên lớp giúp học sinh phát triển tư duy phản biện và kỹ năng giải quyết vấn đề. Các dự án nhóm tạo cơ hội rèn luyện kỹ năng làm việc nhóm, giao tiếp và giải quyết xung đột. Những kỹ năng xã hội này rất quan trọng đối với sự nghiệp và các mối quan hệ trong tương lai của học sinh.",
+                    "evidence_en": "Teachers can ask challenging questions and encourage students to analyze different viewpoints. Classroom discussions help students develop critical thinking and problem-solving skills. Group projects provide opportunities to practise teamwork, communication, and conflict resolution. These social skills are important for students' future careers and relationships.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "challenging questions",
+                          "vi": "những câu hỏi mang tính thử thách"
+                        },
+                        {
+                          "en": "different viewpoints",
+                          "vi": "các quan điểm khác nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom discussions",
+                          "vi": "các buổi thảo luận trên lớp"
+                        },
+                        {
+                          "en": "problem-solving skills",
+                          "vi": "kỹ năng giải quyết vấn đề"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "group projects",
+                          "vi": "các dự án nhóm"
+                        },
+                        {
+                          "en": "conflict resolution",
+                          "vi": "giải quyết xung đột"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "future careers",
+                          "vi": "sự nghiệp trong tương lai"
+                        },
+                        {
+                          "en": "interpersonal relationships",
+                          "vi": "các mối quan hệ giữa người với người"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: GIÁO VIÊN THEO DÕI TIẾN BỘ VÀ QUẢN LÝ HOẠT ĐỘNG LỚP HỌC HIỆU QUẢ",
+                    "point_vi": "Giáo viên có thể theo dõi sự tiến bộ của học sinh và quản lý các hoạt động trong lớp một cách hiệu quả.",
+                    "point_en": "Teachers can monitor students' progress and manage classroom activities effectively.",
+                    "point_collocations": [
+                      {
+                        "en": "monitor students' learning progress",
+                        "vi": "theo dõi sự tiến bộ học tập của học sinh"
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học"
+                      }
+                    ],
+                    "evidence_vi": "Giáo viên có thể quan sát kết quả học tập và xác định các vấn đề học tập trong các hoạt động trên lớp. Họ có thể giải thích ngay lập tức khi học sinh hiểu sai những khái niệm khó. Giáo viên có thể quản lý hành vi trong lớp và duy trì môi trường học tập hiệu quả. Họ có thể điều chỉnh phương pháp giảng dạy theo sự tiến bộ của học sinh và tình hình lớp học.",
+                    "evidence_en": "Teachers can observe students' performance and identify learning problems during classroom activities. They can provide immediate clarification when students misunderstand difficult concepts. Teachers can manage classroom behavior and maintain a productive learning environment. They can adjust teaching methods according to students' progress and classroom situations.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "observe students' performance",
+                          "vi": "quan sát kết quả học tập"
+                        },
+                        {
+                          "en": "identify learning problems",
+                          "vi": "xác định vấn đề học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "immediate clarification",
+                          "vi": "sự giải thích ngay lập tức"
+                        },
+                        {
+                          "en": "explain difficult concepts",
+                          "vi": "giải thích các khái niệm khó"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "classroom behavior",
+                          "vi": "hành vi trong lớp học"
+                        },
+                        {
+                          "en": "create a productive learning environment",
+                          "vi": "tạo môi trường học tập hiệu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "adjust teaching methods when necessary",
+                          "vi": "điều chỉnh phương pháp giảng dạy khi cần thiết"
+                        },
+                        {
+                          "en": "classroom situations",
+                          "vi": "tình huống trong lớp học"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "emotional support",
+                  "vi": "sự hỗ trợ về mặt cảm xúc",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "personal guidance",
+                  "vi": "sự hướng dẫn cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "emotional well-being",
+                  "vi": "sức khỏe tinh thần",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "mental well-being",
+                  "vi": "trạng thái tinh thần khỏe mạnh",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "personal problems",
+                  "vi": "vấn đề cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "individual circumstances",
+                  "vi": "hoàn cảnh cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "critical thinking",
+                  "vi": "tư duy phản biện",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "creative thinking",
+                  "vi": "tư duy sáng tạo",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "problem-solving skills",
+                  "vi": "kỹ năng giải quyết vấn đề",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "social skills",
+                  "vi": "kỹ năng xã hội",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "communication skills",
+                  "vi": "kỹ năng giao tiếp",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "interpersonal skills",
+                  "vi": "kỹ năng giao tiếp giữa các cá nhân",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "students' progress",
+                  "vi": "sự tiến bộ của học sinh",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "learning progress",
+                  "vi": "tiến độ học tập",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "academic performance",
+                  "vi": "kết quả học tập",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "classroom management",
+                  "vi": "quản lý lớp học",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "classroom behavior",
+                  "vi": "hành vi trong lớp học",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "classroom activities",
+                  "vi": "các hoạt động trên lớp",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "emotional",
+                    "ipa": "/ɪˈməʊʃənl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "thuộc về cảm xúc, tinh thần",
+                    "example_en": "Teachers provide warm emotional support during difficult times.",
+                    "example_vi": "Giáo viên mang đến sự hỗ trợ tinh thần ấm áp trong những lúc khó khăn.",
+                    "word_family": [
+                      {
+                        "word": "emotion",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "emotionally",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "guidance",
+                    "ipa": "/ˈɡaɪdns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự hướng dẫn, định hướng",
+                    "example_en": "Young students need personal guidance to make wise study choices.",
+                    "example_vi": "Học sinh nhỏ tuổi cần sự hướng dẫn cá nhân để đưa ra lựa chọn học tập đúng đắn.",
+                    "word_family": [
+                      {
+                        "word": "guide",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "encourage",
+                    "ipa": "/ɪnˈkʌrɪdʒ/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "động viên, khuyến khích",
+                    "example_en": "Kind teachers encourage students to keep trying after mistakes.",
+                    "example_vi": "Giáo viên tận tâm động viên học sinh tiếp tục cố gắng sau khi mắc lỗi.",
+                    "word_family": [
+                      {
+                        "word": "encouragement",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "encouraging",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "motivation",
+                    "ipa": "/ˌməʊtɪˈveɪʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "động lực",
+                    "example_en": "Daily encouragement restores students' motivation to study hard.",
+                    "example_vi": "Sự động viên hằng ngày khôi phục động lực học tập chăm chỉ của học sinh.",
+                    "word_family": [
+                      {
+                        "word": "motivate",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "motivated",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "circumstance",
+                    "ipa": "/ˈsɜːrkəmstæns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "hoàn cảnh, tình huống",
+                    "example_en": "Direct communication helps teachers understand students' personal circumstances.",
+                    "example_vi": "Giao tiếp trực tiếp giúp giáo viên hiểu hoàn cảnh cá nhân của học sinh.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "confidence",
+                    "ipa": "/ˈkɒnfɪdəns/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sự tự tin",
+                    "example_en": "Supportive teachers help shy learners build strong self-confidence.",
+                    "example_vi": "Giáo viên tận tâm giúp học sinh rụt rè xây dựng sự tự tin vững vàng.",
+                    "word_family": [
+                      {
+                        "word": "confident",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "confidently",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "interaction",
+                    "ipa": "/ˌɪntərˈækʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự tương tác",
+                    "example_en": "Classroom interaction makes lessons lively and meaningful.",
+                    "example_vi": "Sự tương tác trong lớp học làm cho bài học sinh động và ý nghĩa.",
+                    "word_family": [
+                      {
+                        "word": "interact",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "interactive",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "viewpoint",
+                    "ipa": "/ˈvjuːpɔɪnt/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "quan điểm, góc nhìn",
+                    "example_en": "Group discussions teach students to respect different viewpoints.",
+                    "example_vi": "Các buổi thảo luận nhóm dạy học sinh tôn trọng những quan điểm khác nhau.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "cooperate",
+                    "ipa": "/kəʊˈɒpəreɪt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "hợp tác",
+                    "example_en": "Students learn to cooperate smoothly during group projects.",
+                    "example_vi": "Học sinh học cách hợp tác nhịp nhàng trong các dự án nhóm.",
+                    "word_family": [
+                      {
+                        "word": "cooperation",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "cooperative",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "collaboration",
+                    "ipa": "/kəˌlæbəˈreɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự cộng tác",
+                    "example_en": "Effective collaboration is essential for future careers.",
+                    "example_vi": "Sự cộng tác hiệu quả rất thiết yếu cho sự nghiệp trong tương lai.",
+                    "word_family": [
+                      {
+                        "word": "collaborate",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "collaborative",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "resolution",
+                    "ipa": "/ˌrezəˈluːʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự giải quyết",
+                    "example_en": "Team tasks give learners practice in peaceful conflict resolution.",
+                    "example_vi": "Nhiệm vụ nhóm tạo cơ hội để người học rèn luyện giải quyết xung đột ôn hòa.",
+                    "word_family": [
+                      {
+                        "word": "resolve",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "monitor",
+                    "ipa": "/ˈmɒnɪtər/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "theo dõi, giám sát",
+                    "example_en": "Teachers carefully monitor students' progress throughout every term.",
+                    "example_vi": "Giáo viên theo dõi cẩn thận sự tiến bộ của học sinh suốt từng học kỳ.",
+                    "word_family": [
+                      {
+                        "word": "monitoring",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "observe",
+                    "ipa": "/əbˈzɜːrv/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "quan sát",
+                    "example_en": "Teachers can observe student behavior directly in the classroom.",
+                    "example_vi": "Giáo viên có thể quan sát trực tiếp hành vi của học sinh trong lớp học.",
+                    "word_family": [
+                      {
+                        "word": "observation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "clarification",
+                    "ipa": "/ˌklærəfɪˈkeɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự giải thích làm rõ",
+                    "example_en": "Teachers offer immediate clarification when students misunderstand a rule.",
+                    "example_vi": "Giáo viên đưa ra sự giải thích ngay lập tức khi học sinh hiểu sai quy tắc.",
+                    "word_family": [
+                      {
+                        "word": "clarify",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "clear",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "discipline",
+                    "ipa": "/ˈdɪsəplɪn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "kỷ luật",
+                    "example_en": "Maintaining classroom discipline keeps everyone focused on learning.",
+                    "example_vi": "Duy trì kỷ luật lớp học giúp mọi người tập trung vào việc học.",
+                    "word_family": [
+                      {
+                        "word": "disciplined",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "adjust",
+                    "ipa": "/əˈdʒʌst/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "điều chỉnh",
+                    "example_en": "Experienced teachers adjust teaching methods to match class progress.",
+                    "example_vi": "Giáo viên giàu kinh nghiệm điều chỉnh phương pháp giảng dạy theo tiến độ lớp học.",
+                    "word_family": [
+                      {
+                        "word": "adjustment",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "adjustable",
+                        "pos": "adj"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_reason_1",
+                    "badge": "LÝ DO PHẢN ĐỐI 01",
+                    "theme": "Hỗ trợ cảm xúc & hướng dẫn cá nhân cho học sinh",
+                    "color": "rose",
+                    "cards": [
+                      {
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ về mặt cảm xúc",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Computers cannot replace the emotional support of a caring teacher.",
+                        "example_vi": "Máy tính không thể thay thế sự hỗ trợ về mặt cảm xúc của một giáo viên tận tâm."
+                      },
+                      {
+                        "en": "personal guidance",
+                        "vi": "sự hướng dẫn cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Students rely on personal guidance when choosing career paths.",
+                        "example_vi": "Học sinh dựa vào sự hướng dẫn cá nhân khi lựa chọn định hướng nghề nghiệp."
+                      },
+                      {
+                        "en": "emotional well-being",
+                        "vi": "sức khỏe tinh thần",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Caring teachers protect students' emotional well-being at school.",
+                        "example_vi": "Giáo viên tận tâm bảo vệ sức khỏe tinh thần của học sinh ở trường."
+                      },
+                      {
+                        "en": "mental well-being",
+                        "vi": "trạng thái tinh thần khỏe mạnh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "A warm classroom supports learners' mental well-being.",
+                        "example_vi": "Một lớp học ấm áp hỗ trợ trạng thái tinh thần khỏe mạnh của người học."
+                      },
+                      {
+                        "en": "personal problems",
+                        "vi": "vấn đề cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers can listen patiently to students' personal problems.",
+                        "example_vi": "Giáo viên có thể kiên nhẫn lắng nghe những vấn đề cá nhân của học sinh."
+                      },
+                      {
+                        "en": "individual circumstances",
+                        "vi": "hoàn cảnh cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Human teachers understand students' individual circumstances deeply.",
+                        "example_vi": "Giáo viên con người hiểu sâu sắc hoàn cảnh cá nhân của học sinh."
+                      },
+                      {
+                        "en": "personal concerns",
+                        "vi": "những mối quan tâm cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Direct conversations reveal students' personal concerns clearly.",
+                        "example_vi": "Những cuộc trò chuyện trực tiếp bộc lộ rõ những mối quan tâm cá nhân của học sinh."
+                      },
+                      {
+                        "en": "stress and anxiety",
+                        "vi": "căng thẳng và lo âu",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers help students manage stress and anxiety before exams.",
+                        "example_vi": "Giáo viên giúp học sinh vượt qua căng thẳng và lo âu trước kỳ thi."
+                      },
+                      {
+                        "en": "lack of motivation",
+                        "vi": "sự thiếu động lực",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Kind words from a teacher can solve a lack of motivation.",
+                        "example_vi": "Những lời động viên từ giáo viên có thể giải quyết sự thiếu động lực."
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers guide students patiently through learning difficulties.",
+                        "example_vi": "Giáo viên kiên nhẫn hướng dẫn học sinh vượt qua khó khăn trong học tập."
+                      },
+                      {
+                        "en": "positive attitude",
+                        "vi": "thái độ tích cực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Encouragement builds a positive attitude towards school.",
+                        "example_vi": "Sự động viên xây dựng thái độ tích cực đối với trường học."
+                      },
+                      {
+                        "en": "self-confidence",
+                        "vi": "sự tự tin",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Praise from teachers strengthens students' self-confidence.",
+                        "example_vi": "Lời khen từ giáo viên củng cố sự tự tin của học sinh."
+                      },
+                      {
+                        "en": "teacher-student relationships",
+                        "vi": "mối quan hệ giáo viên – học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Healthy teacher-student relationships create trust in the classroom.",
+                        "example_vi": "Mối quan hệ giáo viên – học sinh lành mạnh tạo dựng niềm tin trong lớp học."
+                      },
+                      {
+                        "en": "personal communication",
+                        "vi": "giao tiếp trực tiếp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Personal communication helps teachers notice hidden worries.",
+                        "example_vi": "Giao tiếp trực tiếp giúp giáo viên nhận ra những lo lắng thầm kín."
+                      },
+                      {
+                        "en": "classroom interaction",
+                        "vi": "sự tương tác trong lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Daily classroom interaction builds empathy between teachers and learners.",
+                        "example_vi": "Sự tương tác hằng ngày trong lớp học xây dựng sự đồng cảm giữa thầy và trò."
+                      },
+                      {
+                        "en": "encouragement",
+                        "vi": "sự động viên",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Timely encouragement helps discouraged students keep going.",
+                        "example_vi": "Sự động viên kịp thời giúp những học sinh nản lòng tiếp tục cố gắng."
+                      },
+                      {
+                        "en": "guidance",
+                        "vi": "sự hướng dẫn",
+                        "type": "Danh từ",
+                        "level": "B2",
+                        "example_en": "Young people need human guidance as well as academic facts.",
+                        "example_vi": "Người trẻ cần sự hướng dẫn của con người bên cạnh kiến thức học thuật."
+                      },
+                      {
+                        "en": "recognize emotional changes",
+                        "vi": "nhận ra những thay đổi về cảm xúc",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Teachers can recognize emotional changes through body language.",
+                        "example_vi": "Giáo viên có thể nhận ra những thay đổi về cảm xúc qua ngôn ngữ cơ thể."
+                      },
+                      {
+                        "en": "provide emotional support",
+                        "vi": "cung cấp sự hỗ trợ tinh thần",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Teachers provide emotional support when students feel stressed.",
+                        "example_vi": "Giáo viên cung cấp sự hỗ trợ tinh thần khi học sinh cảm thấy căng thẳng."
+                      },
+                      {
+                        "en": "build students' confidence",
+                        "vi": "xây dựng sự tự tin cho học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Supportive feedback helps build students' confidence every day.",
+                        "example_vi": "Phản hồi mang tính khích lệ giúp xây dựng sự tự tin cho học sinh mỗi ngày."
+                      },
+                      {
+                        "en": "motivate learners",
+                        "vi": "tạo động lực cho người học",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Inspiring teachers motivate learners to reach ambitious goals.",
+                        "example_vi": "Những giáo viên truyền cảm hứng tạo động lực cho người học đạt mục tiêu lớn."
+                      },
+                      {
+                        "en": "understand students' personal problems",
+                        "vi": "hiểu những vấn đề cá nhân của học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Teachers can understand students' personal problems far better than machines.",
+                        "example_vi": "Giáo viên có thể hiểu những vấn đề cá nhân của học sinh tốt hơn máy móc rất nhiều."
+                      },
+                      {
+                        "en": "offer personal guidance",
+                        "vi": "đưa ra sự hướng dẫn cá nhân",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Experienced educators offer personal guidance tailored to each student.",
+                        "example_vi": "Các nhà giáo dục giàu kinh nghiệm đưa ra sự hướng dẫn cá nhân phù hợp với từng em."
+                      },
+                      {
+                        "en": "encourage students to overcome difficulties",
+                        "vi": "động viên học sinh vượt qua khó khăn",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Teachers encourage students to overcome difficulties with patience.",
+                        "example_vi": "Giáo viên kiên nhẫn động viên học sinh vượt qua khó khăn."
+                      },
+                      {
+                        "en": "build students' self-confidence",
+                        "vi": "xây dựng sự tự tin cho học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Classroom praise can build students' self-confidence steadily.",
+                        "example_vi": "Lời khen trên lớp có thể xây dựng sự tự tin cho học sinh một cách bền vững."
+                      },
+                      {
+                        "en": "maintain positive teacher-student relationships",
+                        "vi": "duy trì mối quan hệ tích cực giữa giáo viên và học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Schools should maintain positive teacher-student relationships in the digital age.",
+                        "example_vi": "Các trường nên duy trì mối quan hệ tích cực giữa giáo viên và học sinh trong thời đại số."
+                      },
+                      {
+                        "en": "develop a positive attitude towards learning",
+                        "vi": "phát triển thái độ tích cực đối với việc học",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Warm mentorship helps students develop a positive attitude towards learning.",
+                        "example_vi": "Sự dìu dắt ấm áp giúp học sinh phát triển thái độ tích cực đối với việc học."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_2",
+                    "badge": "LÝ DO PHẢN ĐỐI 02",
+                    "theme": "Phát triển tư duy phản biện & kỹ năng xã hội",
+                    "color": "orange",
+                    "cards": [
+                      {
+                        "en": "critical thinking",
+                        "vi": "tư duy phản biện",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Open classroom debates sharpen students' critical thinking.",
+                        "example_vi": "Các buổi tranh luận cởi mở trên lớp rèn giũa tư duy phản biện của học sinh."
+                      },
+                      {
+                        "en": "creative thinking",
+                        "vi": "tư duy sáng tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers design open tasks to inspire creative thinking.",
+                        "example_vi": "Giáo viên thiết kế nhiệm vụ mở để khơi gợi tư duy sáng tạo."
+                      },
+                      {
+                        "en": "problem-solving skills",
+                        "vi": "kỹ năng giải quyết vấn đề",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Real-life case studies strengthen students' problem-solving skills.",
+                        "example_vi": "Các tình huống thực tế củng cố kỹ năng giải quyết vấn đề của học sinh."
+                      },
+                      {
+                        "en": "social skills",
+                        "vi": "kỹ năng xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Face-to-face classrooms help children build vital social skills.",
+                        "example_vi": "Lớp học trực tiếp giúp trẻ xây dựng các kỹ năng xã hội quan trọng."
+                      },
+                      {
+                        "en": "communication skills",
+                        "vi": "kỹ năng giao tiếp",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Presenting ideas in class improves students' communication skills.",
+                        "example_vi": "Trình bày ý tưởng trên lớp cải thiện kỹ năng giao tiếp của học sinh."
+                      },
+                      {
+                        "en": "interpersonal skills",
+                        "vi": "kỹ năng giao tiếp giữa các cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Group activities train essential interpersonal skills for work.",
+                        "example_vi": "Hoạt động nhóm rèn luyện kỹ năng giao tiếp giữa các cá nhân thiết yếu cho công việc."
+                      },
+                      {
+                        "en": "teamwork",
+                        "vi": "làm việc nhóm",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers organize projects to practise effective teamwork.",
+                        "example_vi": "Giáo viên tổ chức dự án để rèn luyện kỹ năng làm việc nhóm hiệu quả."
+                      },
+                      {
+                        "en": "cooperation",
+                        "vi": "sự hợp tác",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Classroom games encourage cooperation among classmates.",
+                        "example_vi": "Các trò chơi trên lớp khuyến khích sự hợp tác giữa bạn cùng lớp."
+                      },
+                      {
+                        "en": "collaboration",
+                        "vi": "sự cộng tác",
+                        "type": "Danh từ",
+                        "level": "B2",
+                        "example_en": "Guided group work teaches respectful collaboration.",
+                        "example_vi": "Làm việc nhóm có hướng dẫn dạy cách cộng tác tôn trọng lẫn nhau."
+                      },
+                      {
+                        "en": "conflict resolution",
+                        "vi": "giải quyết xung đột",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers guide students in fair conflict resolution during teamwork.",
+                        "example_vi": "Giáo viên hướng dẫn học sinh giải quyết xung đột công bằng khi làm việc nhóm."
+                      },
+                      {
+                        "en": "classroom discussions",
+                        "vi": "các buổi thảo luận trên lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Classroom discussions allow students to hear diverse ideas.",
+                        "example_vi": "Các buổi thảo luận trên lớp cho phép học sinh lắng nghe nhiều ý tưởng đa dạng."
+                      },
+                      {
+                        "en": "group projects",
+                        "vi": "các dự án nhóm",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Group projects help learners share tasks and responsibilities.",
+                        "example_vi": "Các dự án nhóm giúp người học chia sẻ nhiệm vụ và trách nhiệm."
+                      },
+                      {
+                        "en": "group activities",
+                        "vi": "hoạt động nhóm",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Regular group activities make lessons lively and interactive.",
+                        "example_vi": "Các hoạt động nhóm thường xuyên làm cho bài học sinh động và có tính tương tác."
+                      },
+                      {
+                        "en": "different viewpoints",
+                        "vi": "các quan điểm khác nhau",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers encourage learners to compare different viewpoints carefully.",
+                        "example_vi": "Giáo viên khuyến khích người học so sánh cẩn thận các quan điểm khác nhau."
+                      },
+                      {
+                        "en": "challenging questions",
+                        "vi": "những câu hỏi mang tính thử thách",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Asking challenging questions pushes students to think deeply.",
+                        "example_vi": "Đặt những câu hỏi mang tính thử thách thúc đẩy học sinh suy nghĩ sâu sắc."
+                      },
+                      {
+                        "en": "express opinions",
+                        "vi": "bày tỏ ý kiến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Students feel safe to express opinions in a respectful class.",
+                        "example_vi": "Học sinh cảm thấy an toàn khi bày tỏ ý kiến trong một lớp học tôn trọng lẫn nhau."
+                      },
+                      {
+                        "en": "exchange ideas",
+                        "vi": "trao đổi ý tưởng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Learners exchange ideas freely during pair work.",
+                        "example_vi": "Người học tự do trao đổi ý tưởng khi làm việc theo cặp."
+                      },
+                      {
+                        "en": "analyze information",
+                        "vi": "phân tích thông tin",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Teachers train students to analyze information before accepting it.",
+                        "example_vi": "Giáo viên rèn luyện cho học sinh cách phân tích thông tin trước khi tiếp nhận."
+                      },
+                      {
+                        "en": "make decisions",
+                        "vi": "đưa ra quyết định",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Group debates teach young people to make decisions thoughtfully.",
+                        "example_vi": "Tranh luận nhóm dạy người trẻ đưa ra quyết định một cách chín chắn."
+                      },
+                      {
+                        "en": "future careers",
+                        "vi": "sự nghiệp trong tương lai",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Strong communication skills are vital for students' future careers.",
+                        "example_vi": "Kỹ năng giao tiếp vững chắc rất quan trọng cho sự nghiệp trong tương lai của học sinh."
+                      },
+                      {
+                        "en": "interpersonal relationships",
+                        "vi": "các mối quan hệ giữa người với người",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Good social skills support healthy interpersonal relationships.",
+                        "example_vi": "Kỹ năng xã hội tốt hỗ trợ các mối quan hệ giữa người với người lành mạnh."
+                      },
+                      {
+                        "en": "develop critical thinking skills",
+                        "vi": "phát triển kỹ năng tư duy phản biện",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Teachers help learners develop critical thinking skills through debate.",
+                        "example_vi": "Giáo viên giúp người học phát triển kỹ năng tư duy phản biện qua tranh luận."
+                      },
+                      {
+                        "en": "improve problem-solving abilities",
+                        "vi": "cải thiện khả năng giải quyết vấn đề",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Real classroom discussions improve problem-solving abilities.",
+                        "example_vi": "Các buổi thảo luận thực tế trên lớp cải thiện khả năng giải quyết vấn đề."
+                      },
+                      {
+                        "en": "encourage students to express their opinions",
+                        "vi": "khuyến khích học sinh bày tỏ ý kiến",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Teachers encourage students to express their opinions confidently.",
+                        "example_vi": "Giáo viên khuyến khích học sinh tự tin bày tỏ ý kiến."
+                      },
+                      {
+                        "en": "organize classroom discussions",
+                        "vi": "tổ chức các buổi thảo luận trên lớp",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Educators organize classroom discussions on real-world issues.",
+                        "example_vi": "Giáo viên tổ chức các buổi thảo luận trên lớp về các vấn đề thực tế."
+                      },
+                      {
+                        "en": "promote teamwork and cooperation",
+                        "vi": "thúc đẩy làm việc nhóm và hợp tác",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Group tasks promote teamwork and cooperation among peers.",
+                        "example_vi": "Nhiệm vụ nhóm thúc đẩy làm việc nhóm và hợp tác giữa các bạn học."
+                      },
+                      {
+                        "en": "exchange ideas with classmates",
+                        "vi": "trao đổi ý tưởng với bạn cùng lớp",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Students learn more when they exchange ideas with classmates.",
+                        "example_vi": "Học sinh học được nhiều hơn khi trao đổi ý tưởng với bạn cùng lớp."
+                      },
+                      {
+                        "en": "develop essential social skills",
+                        "vi": "phát triển những kỹ năng xã hội thiết yếu",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "School communities help children develop essential social skills.",
+                        "example_vi": "Môi trường trường học giúp trẻ phát triển những kỹ năng xã hội thiết yếu."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_3",
+                    "badge": "LÝ DO PHẢN ĐỐI 03",
+                    "theme": "Theo dõi tiến bộ & quản lý hoạt động lớp học hiệu quả",
+                    "color": "cyan",
+                    "cards": [
+                      {
+                        "en": "students' progress",
+                        "vi": "sự tiến bộ của học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers follow students' progress closely every week.",
+                        "example_vi": "Giáo viên theo sát sự tiến bộ của học sinh mỗi tuần."
+                      },
+                      {
+                        "en": "learning progress",
+                        "vi": "tiến độ học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Regular class checks show each student's learning progress.",
+                        "example_vi": "Các buổi kiểm tra thường xuyên trên lớp cho thấy tiến độ học tập của từng em."
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Close supervision helps improve students' academic performance.",
+                        "example_vi": "Sự giám sát sát sao giúp cải thiện kết quả học tập của học sinh."
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Good classroom management prevents distractions during lessons.",
+                        "example_vi": "Quản lý lớp học tốt ngăn chặn sự xao nhãng trong giờ học."
+                      },
+                      {
+                        "en": "classroom behavior",
+                        "vi": "hành vi trong lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers guide students towards respectful classroom behavior.",
+                        "example_vi": "Giáo viên hướng dẫn học sinh hướng tới hành vi tôn trọng trong lớp học."
+                      },
+                      {
+                        "en": "classroom activities",
+                        "vi": "các hoạt động trên lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers coordinate classroom activities smoothly from start to finish.",
+                        "example_vi": "Giáo viên điều phối các hoạt động trên lớp trôi chảy từ đầu đến cuối."
+                      },
+                      {
+                        "en": "learning problems",
+                        "vi": "các vấn đề học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Early observation helps teachers solve learning problems quickly.",
+                        "example_vi": "Quan sát sớm giúp giáo viên giải quyết các vấn đề học tập nhanh chóng."
+                      },
+                      {
+                        "en": "learning difficulties",
+                        "vi": "khó khăn trong học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers adapt exercises when learners face learning difficulties.",
+                        "example_vi": "Giáo viên điều chỉnh bài tập khi người học gặp khó khăn trong học tập."
+                      },
+                      {
+                        "en": "students' understanding",
+                        "vi": "mức độ hiểu bài của học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Short oral questions check students' understanding immediately.",
+                        "example_vi": "Những câu hỏi miệng ngắn kiểm tra mức độ hiểu bài của học sinh ngay lập tức."
+                      },
+                      {
+                        "en": "immediate clarification",
+                        "vi": "sự giải thích ngay lập tức",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers offer immediate clarification for confusing grammar rules.",
+                        "example_vi": "Giáo viên đưa ra sự giải thích ngay lập tức cho các quy tắc ngữ pháp dễ nhầm lẫn."
+                      },
+                      {
+                        "en": "instant feedback",
+                        "vi": "phản hồi tức thì",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers give meaningful instant feedback during speaking practice.",
+                        "example_vi": "Giáo viên đưa ra phản hồi tức thì đầy ý nghĩa trong giờ luyện nói."
+                      },
+                      {
+                        "en": "teaching methods",
+                        "vi": "phương pháp giảng dạy",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Flexible teaching methods keep every learner involved.",
+                        "example_vi": "Phương pháp giảng dạy linh hoạt giúp mọi người học đều tham gia."
+                      },
+                      {
+                        "en": "classroom situations",
+                        "vi": "tình huống trong lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers respond wisely to unexpected classroom situations.",
+                        "example_vi": "Giáo viên ứng xử khéo léo trước các tình huống bất ngờ trong lớp học."
+                      },
+                      {
+                        "en": "productive learning environment",
+                        "vi": "môi trường học tập hiệu quả",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Clear rules maintain a productive learning environment for all.",
+                        "example_vi": "Quy tắc rõ ràng duy trì môi trường học tập hiệu quả cho tất cả mọi người."
+                      },
+                      {
+                        "en": "student engagement",
+                        "vi": "mức độ tham gia của học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Human energy boosts student engagement throughout the lesson.",
+                        "example_vi": "Năng lượng của con người nâng cao mức độ tham gia của học sinh trong suốt giờ học."
+                      },
+                      {
+                        "en": "learning performance",
+                        "vi": "kết quả học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Consistent guidance strengthens students' learning performance.",
+                        "example_vi": "Sự hướng dẫn nhất quán củng cố kết quả học tập của học sinh."
+                      },
+                      {
+                        "en": "monitor students' progress",
+                        "vi": "theo dõi sự tiến bộ của học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Teachers monitor students' progress through both tests and daily work.",
+                        "example_vi": "Giáo viên theo dõi sự tiến bộ của học sinh qua cả bài kiểm tra và bài học hằng ngày."
+                      },
+                      {
+                        "en": "observe students' performance",
+                        "vi": "quan sát kết quả học tập",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Teachers observe students' performance directly during class tasks.",
+                        "example_vi": "Giáo viên trực tiếp quan sát kết quả học tập của học sinh trong các hoạt động lớp."
+                      },
+                      {
+                        "en": "identify learning problems",
+                        "vi": "xác định vấn đề học tập",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Experienced teachers identify learning problems at an early stage.",
+                        "example_vi": "Giáo viên giàu kinh nghiệm xác định vấn đề học tập ngay từ giai đoạn sớm."
+                      },
+                      {
+                        "en": "explain difficult concepts",
+                        "vi": "giải thích các khái niệm khó",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Teachers use simple examples to explain difficult concepts clearly.",
+                        "example_vi": "Giáo viên dùng ví dụ đơn giản để giải thích rõ các khái niệm khó."
+                      },
+                      {
+                        "en": "maintain classroom discipline",
+                        "vi": "duy trì kỷ luật lớp học",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Teachers maintain classroom discipline so every student can study well.",
+                        "example_vi": "Giáo viên duy trì kỷ luật lớp học để mọi học sinh có thể học tốt."
+                      },
+                      {
+                        "en": "keep students focused",
+                        "vi": "giúp học sinh tập trung",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Interactive questions keep students focused on the lesson.",
+                        "example_vi": "Những câu hỏi tương tác giúp học sinh tập trung vào bài học."
+                      },
+                      {
+                        "en": "adjust teaching methods",
+                        "vi": "điều chỉnh phương pháp giảng dạy",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Teachers adjust teaching methods when a topic seems too difficult.",
+                        "example_vi": "Giáo viên điều chỉnh phương pháp giảng dạy khi một chủ đề có vẻ quá khó."
+                      },
+                      {
+                        "en": "monitor students' learning progress",
+                        "vi": "theo dõi sự tiến bộ học tập của học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Educators monitor students' learning progress throughout the school year.",
+                        "example_vi": "Nhà giáo dục theo dõi sự tiến bộ học tập của học sinh suốt năm học."
+                      },
+                      {
+                        "en": "assess students' understanding",
+                        "vi": "đánh giá mức độ hiểu bài của học sinh",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Teachers assess students' understanding through questions and discussions.",
+                        "example_vi": "Giáo viên đánh giá mức độ hiểu bài của học sinh qua câu hỏi và thảo luận."
+                      },
+                      {
+                        "en": "identify learning difficulties",
+                        "vi": "xác định khó khăn trong học tập",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Daily observation helps teachers identify learning difficulties quickly.",
+                        "example_vi": "Quan sát hằng ngày giúp giáo viên nhanh chóng xác định khó khăn trong học tập."
+                      },
+                      {
+                        "en": "provide immediate explanations",
+                        "vi": "đưa ra lời giải thích ngay lập tức",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B1",
+                        "example_en": "Teachers provide immediate explanations when students look confused.",
+                        "example_vi": "Giáo viên đưa ra lời giải thích ngay lập tức khi học sinh tỏ ra bối rối."
+                      },
+                      {
+                        "en": "manage classroom activities effectively",
+                        "vi": "quản lý hoạt động trong lớp hiệu quả",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Skilled teachers manage classroom activities effectively every day.",
+                        "example_vi": "Giáo viên giàu kỹ năng quản lý hoạt động trong lớp hiệu quả mỗi ngày."
+                      },
+                      {
+                        "en": "create a productive learning environment",
+                        "vi": "tạo môi trường học tập hiệu quả",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Good teachers create a productive learning environment for all learners.",
+                        "example_vi": "Giáo viên giỏi tạo môi trường học tập hiệu quả cho mọi người học."
+                      },
+                      {
+                        "en": "adjust teaching methods when necessary",
+                        "vi": "điều chỉnh phương pháp giảng dạy khi cần thiết",
+                        "type": "Cụm dùng trực tiếp",
+                        "level": "B2",
+                        "example_en": "Teachers can adjust teaching methods when necessary during a lesson.",
+                        "example_vi": "Giáo viên có thể điều chỉnh phương pháp giảng dạy khi cần thiết ngay trong giờ học."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_tech",
+                    "badge": "TỪ VỰNG CHUNG 01",
+                    "theme": "Công nghệ và giáo dục (Technology & Education)",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "technological advances",
+                        "vi": "những tiến bộ công nghệ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Technological advances have changed modern education rapidly.",
+                        "example_vi": "Những tiến bộ công nghệ đã thay đổi giáo dục hiện đại nhanh chóng."
+                      },
+                      {
+                        "en": "educational technology",
+                        "vi": "công nghệ giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Schools use educational technology to support daily lessons.",
+                        "example_vi": "Các trường học sử dụng công nghệ giáo dục để hỗ trợ bài học hằng ngày."
+                      },
+                      {
+                        "en": "digital learning",
+                        "vi": "học tập kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Digital learning allows students to study from home easily.",
+                        "example_vi": "Học tập kỹ thuật số cho phép học sinh học tại nhà dễ dàng."
+                      },
+                      {
+                        "en": "online education",
+                        "vi": "giáo dục trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online education has become very popular in recent years.",
+                        "example_vi": "Giáo dục trực tuyến đã trở nên rất phổ biến trong những năm gần đây."
+                      },
+                      {
+                        "en": "digital learning platforms",
+                        "vi": "nền tảng học tập kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital learning platforms offer lessons for learners of all ages.",
+                        "example_vi": "Các nền tảng học tập kỹ thuật số cung cấp bài học cho người học ở mọi lứa tuổi."
+                      },
+                      {
+                        "en": "artificial intelligence (AI)",
+                        "vi": "trí tuệ nhân tạo",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Artificial intelligence can help students practise English grammar.",
+                        "example_vi": "Trí tuệ nhân tạo có thể giúp học sinh luyện tập ngữ pháp tiếng Anh."
+                      },
+                      {
+                        "en": "educational apps",
+                        "vi": "ứng dụng giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many students download educational apps on their smartphones.",
+                        "example_vi": "Nhiều học sinh tải các ứng dụng giáo dục về điện thoại thông minh."
+                      },
+                      {
+                        "en": "online courses",
+                        "vi": "khóa học trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Learners can attend online courses from top universities.",
+                        "example_vi": "Người học có thể tham gia các khóa học trực tuyến từ những trường đại học hàng đầu."
+                      },
+                      {
+                        "en": "virtual classrooms",
+                        "vi": "lớp học ảo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students meet their instructors in virtual classrooms every week.",
+                        "example_vi": "Học sinh gặp gỡ giảng viên trong các lớp học ảo mỗi tuần."
+                      },
+                      {
+                        "en": "online learning tools",
+                        "vi": "công cụ học tập trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online learning tools make self-study much more convenient.",
+                        "example_vi": "Các công cụ học tập trực tuyến giúp việc tự học thuận tiện hơn nhiều."
+                      },
+                      {
+                        "en": "digital resources",
+                        "vi": "tài nguyên kỹ thuật số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Schools are replacing paper books with digital resources.",
+                        "example_vi": "Các trường học đang thay thế sách giấy bằng tài nguyên kỹ thuật số."
+                      },
+                      {
+                        "en": "automated learning systems",
+                        "vi": "hệ thống học tập tự động",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Automated learning systems can check student exercises immediately.",
+                        "example_vi": "Các hệ thống học tập tự động có thể chấm bài tập của học sinh ngay lập tức."
+                      },
+                      {
+                        "en": "AI-powered tools",
+                        "vi": "công cụ sử dụng AI",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "AI-powered tools can suggest extra practice for weak areas.",
+                        "example_vi": "Các công cụ sử dụng AI có thể gợi ý bài luyện tập thêm cho những phần còn yếu."
+                      },
+                      {
+                        "en": "virtual learning environment",
+                        "vi": "môi trường học tập ảo",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "A virtual learning environment gives students access to videos and quizzes.",
+                        "example_vi": "Một môi trường học tập ảo giúp học sinh tiếp cận video và bài kiểm tra."
+                      },
+                      {
+                        "en": "remote learning",
+                        "vi": "học tập từ xa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Remote learning helps students in rural areas access quality lessons.",
+                        "example_vi": "Học tập từ xa giúp học sinh ở vùng nông thôn tiếp cận những bài học chất lượng."
+                      },
+                      {
+                        "en": "traditional classroom",
+                        "vi": "lớp học truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A traditional classroom encourages direct interaction among students.",
+                        "example_vi": "Một lớp học truyền thống khuyến khích sự tương tác trực tiếp giữa học sinh."
+                      },
+                      {
+                        "en": "face-to-face instruction",
+                        "vi": "giảng dạy trực tiếp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Many young learners still benefit greatly from face-to-face instruction.",
+                        "example_vi": "Nhiều học sinh nhỏ tuổi vẫn nhận được nhiều lợi ích từ việc giảng dạy trực tiếp."
+                      },
+                      {
+                        "en": "classroom instruction",
+                        "vi": "hoạt động giảng dạy trên lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital videos can supplement regular classroom instruction.",
+                        "example_vi": "Video kỹ thuật số có thể bổ trợ cho hoạt động giảng dạy trên lớp."
+                      },
+                      {
+                        "en": "digital transformation",
+                        "vi": "chuyển đổi số",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Digital transformation is reshaping schools across the world.",
+                        "example_vi": "Chuyển đổi số đang định hình lại các trường học trên khắp thế giới."
+                      },
+                      {
+                        "en": "future education",
+                        "vi": "giáo dục trong tương lai",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Both teachers and technology will shape future education.",
+                        "example_vi": "Cả giáo viên và công nghệ đều sẽ định hình giáo dục trong tương lai."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_teacher",
+                    "badge": "TỪ VỰNG CHUNG 02",
+                    "theme": "Vai trò của giáo viên (Teachers' Roles)",
+                    "color": "emerald",
+                    "cards": [
+                      {
+                        "en": "teachers' roles",
+                        "vi": "vai trò của giáo viên",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers' roles go far beyond sharing basic information.",
+                        "example_vi": "Vai trò của giáo viên vượt xa việc chỉ chia sẻ thông tin cơ bản."
+                      },
+                      {
+                        "en": "teaching profession",
+                        "vi": "nghề giảng dạy",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "The teaching profession requires empathy, patience, and strong expertise.",
+                        "example_vi": "Nghề giảng dạy đòi hỏi sự đồng cảm, kiên nhẫn và chuyên môn vững vàng."
+                      },
+                      {
+                        "en": "professional guidance",
+                        "vi": "sự hướng dẫn chuyên môn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students need professional guidance to select reliable study materials.",
+                        "example_vi": "Học sinh cần sự hướng dẫn chuyên môn để chọn tài liệu học tập đáng tin cậy."
+                      },
+                      {
+                        "en": "emotional support",
+                        "vi": "sự hỗ trợ tinh thần",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Teachers offer emotional support during stressful exam periods.",
+                        "example_vi": "Giáo viên mang lại sự hỗ trợ tinh thần trong những giai đoạn thi cử căng thẳng."
+                      },
+                      {
+                        "en": "personal guidance",
+                        "vi": "sự hướng dẫn cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Personal guidance helps learners overcome study difficulties.",
+                        "example_vi": "Sự hướng dẫn cá nhân giúp người học vượt qua khó khăn trong học tập."
+                      },
+                      {
+                        "en": "classroom interaction",
+                        "vi": "sự tương tác trong lớp",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Active classroom interaction keeps students engaged in lessons.",
+                        "example_vi": "Sự tương tác tích cực trong lớp giúp học sinh hứng thú với bài học."
+                      },
+                      {
+                        "en": "student assessment",
+                        "vi": "việc đánh giá học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fair student assessment requires careful observation of class work.",
+                        "example_vi": "Việc đánh giá học sinh công bằng đòi hỏi sự quan sát cẩn thận quá trình học trên lớp."
+                      },
+                      {
+                        "en": "classroom management",
+                        "vi": "quản lý lớp học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Effective classroom management helps every learner stay focused.",
+                        "example_vi": "Quản lý lớp học hiệu quả giúp mọi người học duy trì sự tập trung."
+                      },
+                      {
+                        "en": "learning facilitation",
+                        "vi": "sự hỗ trợ, tạo điều kiện học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Modern teaching focuses strongly on active learning facilitation.",
+                        "example_vi": "Giảng dạy hiện đại chú trọng mạnh mẽ vào sự hỗ trợ và tạo điều kiện học tập tích cực."
+                      },
+                      {
+                        "en": "educational guidance",
+                        "vi": "sự hướng dẫn giáo dục",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Young learners rely on educational guidance to build good study habits.",
+                        "example_vi": "Học sinh nhỏ tuổi dựa vào sự hướng dẫn giáo dục để xây dựng thói quen học tập tốt."
+                      },
+                      {
+                        "en": "teaching effectiveness",
+                        "vi": "hiệu quả giảng dạy",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Technology can improve teaching effectiveness when used carefully.",
+                        "example_vi": "Công nghệ có thể nâng cao hiệu quả giảng dạy khi được sử dụng hợp lý."
+                      },
+                      {
+                        "en": "learning support",
+                        "vi": "sự hỗ trợ học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Timely learning support helps weaker students catch up quickly.",
+                        "example_vi": "Sự hỗ trợ học tập kịp thời giúp học sinh yếu hơn bắt kịp nhanh chóng."
+                      },
+                      {
+                        "en": "teacher-student relationships",
+                        "vi": "mối quan hệ giáo viên – học sinh",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Strong teacher-student relationships inspire students to work harder.",
+                        "example_vi": "Mối quan hệ giáo viên – học sinh bền chặt truyền cảm hứng để học sinh nỗ lực hơn."
+                      },
+                      {
+                        "en": "academic development",
+                        "vi": "sự phát triển học thuật",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers monitor students' academic development throughout the year.",
+                        "example_vi": "Giáo viên theo dõi sự phát triển học thuật của học sinh trong suốt năm học."
+                      },
+                      {
+                        "en": "personal development",
+                        "vi": "sự phát triển cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "School activities contribute greatly to students' personal development.",
+                        "example_vi": "Các hoạt động ở trường đóng góp rất lớn vào sự phát triển cá nhân của học sinh."
+                      },
+                      {
+                        "en": "social development",
+                        "vi": "sự phát triển xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teamwork in class supports children's healthy social development.",
+                        "example_vi": "Làm việc nhóm trên lớp hỗ trợ sự phát triển xã hội lành mạnh của trẻ em."
+                      },
+                      {
+                        "en": "human interaction",
+                        "vi": "sự tương tác giữa con người",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Machines cannot replace genuine human interaction in the classroom.",
+                        "example_vi": "Máy móc không thể thay thế sự tương tác chân thực giữa con người trong lớp học."
+                      },
+                      {
+                        "en": "individual attention",
+                        "vi": "sự quan tâm dành cho từng cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Struggling students benefit enormously from individual attention.",
+                        "example_vi": "Những học sinh gặp khó khăn được hưởng lợi rất nhiều từ sự quan tâm dành cho từng cá nhân."
+                      },
+                      {
+                        "en": "professional judgment",
+                        "vi": "khả năng đánh giá chuyên môn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Teachers use professional judgment to adjust lessons in real time.",
+                        "example_vi": "Giáo viên sử dụng khả năng đánh giá chuyên môn để điều chỉnh bài học kịp thời."
+                      },
+                      {
+                        "en": "learning facilitator",
+                        "vi": "người hỗ trợ, điều phối việc học",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "In future classrooms, the teacher will act as a learning facilitator.",
+                        "example_vi": "Trong lớp học tương lai, giáo viên sẽ đóng vai trò là người hỗ trợ và điều phối việc học."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_cause_effect",
+                    "badge": "TỪ VỰNG CHUNG 03",
+                    "theme": "Cấu trúc diễn đạt nguyên nhân và kết quả (Cause & Effect)",
+                    "color": "amber",
+                    "cards": [
+                      {
+                        "en": "have a positive impact on",
+                        "vi": "có tác động tích cực đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Supportive teachers have a positive impact on students' confidence.",
+                        "example_vi": "Giáo viên tận tâm có tác động tích cực đến sự tự tin của học sinh."
+                      },
+                      {
+                        "en": "have a negative effect on",
+                        "vi": "có ảnh hưởng tiêu cực đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Lack of human guidance can have a negative effect on young learners.",
+                        "example_vi": "Thiếu sự hướng dẫn của con người có thể có ảnh hưởng tiêu cực đến học sinh nhỏ tuổi."
+                      },
+                      {
+                        "en": "play an important role in",
+                        "vi": "đóng vai trò quan trọng trong",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Teachers play an important role in shaping students' character.",
+                        "example_vi": "Giáo viên đóng vai trò quan trọng trong việc hình thành nhân cách của học sinh."
+                      },
+                      {
+                        "en": "contribute to",
+                        "vi": "góp phần vào",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Group discussions contribute to stronger communication skills.",
+                        "example_vi": "Các buổi thảo luận nhóm góp phần tạo nên kỹ năng giao tiếp vững chắc hơn."
+                      },
+                      {
+                        "en": "lead to",
+                        "vi": "dẫn đến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Personalized practice can lead to faster academic progress.",
+                        "example_vi": "Việc luyện tập cá nhân hóa có thể dẫn đến sự tiến bộ học thuật nhanh hơn."
+                      },
+                      {
+                        "en": "result in",
+                        "vi": "dẫn đến",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Poor classroom management may result in lower student focus.",
+                        "example_vi": "Quản lý lớp học kém có thể dẫn đến mức độ tập trung của học sinh thấp hơn."
+                      },
+                      {
+                        "en": "help students develop",
+                        "vi": "giúp học sinh phát triển",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Classroom projects help students develop practical teamwork skills.",
+                        "example_vi": "Các dự án trên lớp giúp học sinh phát triển kỹ năng làm việc nhóm thực tế."
+                      },
+                      {
+                        "en": "enable students to",
+                        "vi": "tạo điều kiện cho học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Online libraries enable students to explore topics beyond textbooks.",
+                        "example_vi": "Thư viện trực tuyến tạo điều kiện cho học sinh khám phá các chủ đề vượt ngoài sách giáo khoa."
+                      },
+                      {
+                        "en": "provide students with",
+                        "vi": "cung cấp cho học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Digital platforms provide students with convenient study materials.",
+                        "example_vi": "Các nền tảng kỹ thuật số cung cấp cho học sinh tài liệu học tập thuận tiện."
+                      },
+                      {
+                        "en": "improve the quality of",
+                        "vi": "cải thiện chất lượng của",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Combining teachers and technology can improve the quality of education.",
+                        "example_vi": "Kết hợp giáo viên và công nghệ có thể cải thiện chất lượng giáo dục."
+                      },
+                      {
+                        "en": "meet students' learning needs",
+                        "vi": "đáp ứng nhu cầu học tập của học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Adaptive software can help meet students' learning needs effectively.",
+                        "example_vi": "Phần mềm thích ứng có thể giúp đáp ứng nhu cầu học tập của học sinh hiệu quả."
+                      },
+                      {
+                        "en": "support students' development",
+                        "vi": "hỗ trợ sự phát triển của học sinh",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Teachers support students' development both academically and emotionally.",
+                        "example_vi": "Giáo viên hỗ trợ sự phát triển của học sinh cả về học thuật lẫn tinh thần."
+                      },
+                      {
+                        "en": "improve learning outcomes",
+                        "vi": "cải thiện kết quả học tập",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Immediate feedback and clear explanations improve learning outcomes.",
+                        "example_vi": "Phản hồi tức thì và lời giải thích rõ ràng giúp cải thiện kết quả học tập."
+                      },
+                      {
+                        "en": "encourage active participation",
+                        "vi": "khuyến khích sự tham gia tích cực",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Engaging questions encourage active participation during class.",
+                        "example_vi": "Những câu hỏi thú vị khuyến khích sự tham gia tích cực trong giờ học."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons, because teachers will continue to play an important role in future classrooms. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>teachers provide emotional support and personal guidance</em>.</strong> First, teachers can encourage students when they feel discouraged or stressed about studying. In addition, they can understand students' feelings and personal problems far better than machines. As a result, students can receive warm advice and support when they face difficulties.\n\n<strong>Another important reason is that <em>teachers develop students' critical thinking and social skills</em>.</strong> Specifically, teachers can encourage students to ask questions and express their opinions freely in class. Moreover, they can organize group discussions and teamwork activities every week. Therefore, students can learn how to communicate and cooperate effectively with others in daily life.\n\n<strong>A further reason supporting my viewpoint is that <em>teachers can monitor students' progress and manage classroom activities effectively</em>.</strong> For example, teachers can check students' understanding directly during lessons. Furthermore, they can explain difficult points immediately when students make mistakes. Consequently, they can manage classroom activities well and keep students focused on learning.\n\nIn conclusion, I strongly disagree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that schools combine modern technology with the irreplaceable role of teachers.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng, bởi giáo viên sẽ tiếp tục đóng vai trò quan trọng trong các lớp học tương lai. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>giáo viên cung cấp sự hỗ trợ về mặt cảm xúc và hướng dẫn cá nhân</em>.</strong> Trước hết, giáo viên có thể động viên học sinh khi các em cảm thấy nản lòng hoặc căng thẳng trong việc học. Ngoài ra, họ có thể hiểu cảm xúc và những vấn đề cá nhân của học sinh tốt hơn máy móc rất nhiều. Kết quả là học sinh có thể nhận được lời khuyên ấm áp và sự hỗ trợ khi gặp khó khăn.\n\n<strong>Một lý do quan trọng khác là <em>giáo viên giúp học sinh phát triển tư duy phản biện và các kỹ năng xã hội</em>.</strong> Cụ thể, giáo viên có thể khuyến khích học sinh đặt câu hỏi và tự do bày tỏ ý kiến trong lớp. Hơn nữa, họ có thể tổ chức các buổi thảo luận nhóm và hoạt động làm việc nhóm hằng tuần. Vì vậy, học sinh có thể học cách giao tiếp và hợp tác hiệu quả với người khác trong cuộc sống hằng ngày.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giáo viên có thể theo dõi sự tiến bộ của học sinh và quản lý các hoạt động trong lớp một cách hiệu quả</em>.</strong> Chẳng hạn, giáo viên có thể kiểm tra trực tiếp mức độ hiểu bài của học sinh trong giờ học. Bên cạnh đó, họ có thể giải thích ngay những điểm khó khi học sinh mắc lỗi. Do đó, họ có thể quản lý tốt các hoạt động trong lớp và giúp học sinh tập trung vào việc học.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là các trường học cần kết hợp công nghệ hiện đại với vai trò không thể thay thế của giáo viên.",
+              "sample_b2": "Nowadays, the idea that <strong>there will be no role for teachers in the future classroom</strong> has sparked considerable debate in modern education. From my perspective, I strongly disagree with this viewpoint because technology can support knowledge delivery, yet teachers will continue to play an essential role in guiding, interacting with, and supporting students' holistic development. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>teachers provide emotional support and personal guidance</em>.</strong> Through daily classroom interaction, teachers can recognize subtle changes in students' emotions and behavior. They can provide timely encouragement and emotional support when students experience stress or lose motivation. Moreover, personal communication allows teachers to understand students' individual circumstances and personal concerns. A supportive relationship with teachers can therefore help students build self-confidence and develop a positive attitude towards learning.\n\n<strong>Secondly, <em>teachers develop students' critical thinking and social skills</em>.</strong> In face-to-face classrooms, teachers can ask challenging questions and encourage students to analyze different viewpoints carefully. Active classroom discussions also help students develop critical thinking and problem-solving skills. In addition, group projects provide valuable opportunities to practise teamwork, communication, and conflict resolution. These essential social skills are deeply important for students' future careers and interpersonal relationships.\n\n<strong>Finally, <em>teachers can monitor students' progress and manage classroom activities effectively</em>.</strong> Teachers can observe students' performance directly and identify learning problems during classroom activities. They can also provide immediate clarification whenever students misunderstand difficult concepts. Furthermore, teachers can manage classroom behavior, maintain classroom discipline, and create a productive learning environment. Most importantly, they can adjust teaching methods according to students' progress and real classroom situations.\n\nIn conclusion, I strongly disagree with the idea that <strong>there will be no role for teachers in the future classroom</strong>. Emotional mentorship, critical thinking and social development, and active classroom management all require human interaction and professional judgment. Therefore, future education should use technology as a supportive tool while valuing teachers as indispensable learning facilitators.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong> đã làm dấy lên nhiều tranh luận đáng chú ý trong giáo dục hiện đại. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với góc nhìn này vì công nghệ có thể hỗ trợ việc truyền tải kiến thức, nhưng giáo viên sẽ tiếp tục đóng vai trò thiết yếu trong việc hướng dẫn, tương tác và hỗ trợ sự phát triển toàn diện của học sinh. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>giáo viên cung cấp sự hỗ trợ về mặt cảm xúc và hướng dẫn cá nhân</em>.</strong> Thông qua tương tác hằng ngày trên lớp, giáo viên có thể nhận ra những thay đổi tinh tế trong cảm xúc và hành vi của học sinh. Họ có thể động viên kịp thời và hỗ trợ tinh thần khi học sinh gặp căng thẳng hoặc mất động lực. Hơn nữa, giao tiếp trực tiếp cho phép giáo viên hiểu hoàn cảnh cá nhân và những mối quan tâm riêng của học sinh. Mối quan hệ hỗ trợ với giáo viên vì vậy có thể giúp học sinh xây dựng sự tự tin và phát triển thái độ tích cực đối với việc học.\n\n<strong>Thứ hai, <em>giáo viên giúp học sinh phát triển tư duy phản biện và các kỹ năng xã hội</em>.</strong> Trong lớp học trực tiếp, giáo viên có thể đặt những câu hỏi mang tính thử thách và khuyến khích học sinh phân tích cẩn thận các quan điểm khác nhau. Các buổi thảo luận sôi nổi trên lớp cũng giúp học sinh phát triển tư duy phản biện và kỹ năng giải quyết vấn đề. Ngoài ra, các dự án nhóm mang lại cơ hội quý giá để rèn luyện kỹ năng làm việc nhóm, giao tiếp và giải quyết xung đột. Những kỹ năng xã hội thiết yếu này vô cùng quan trọng đối với sự nghiệp tương lai và các mối quan hệ giữa người với người của học sinh.\n\n<strong>Cuối cùng, <em>giáo viên có thể theo dõi sự tiến bộ của học sinh và quản lý các hoạt động trong lớp một cách hiệu quả</em>.</strong> Giáo viên có thể trực tiếp quan sát kết quả học tập và xác định các vấn đề học tập trong các hoạt động trên lớp. Họ cũng có thể đưa ra sự giải thích ngay lập tức bất cứ khi nào học sinh hiểu sai những khái niệm khó. Hơn nữa, giáo viên có thể quản lý hành vi trong lớp, duy trì kỷ luật lớp học và tạo môi trường học tập hiệu quả. Quan trọng nhất, họ có thể điều chỉnh phương pháp giảng dạy theo sự tiến bộ của học sinh và tình hình thực tế của lớp học.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>sẽ không còn vai trò của giáo viên trong lớp học tương lai</strong>. Sự đồng hành tinh thần, phát triển tư duy phản biện và kỹ năng xã hội cùng việc quản lý lớp học chủ động đều đòi hỏi sự tương tác giữa con người và khả năng đánh giá chuyên môn. Vì vậy, giáo dục tương lai nên sử dụng công nghệ như một công cụ hỗ trợ đồng thời trân trọng giáo viên như những người điều phối việc học không thể thay thế.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "Báo Giáo dục & Thời đại",
+                    "title": "Trí tuệ nhân tạo trong lớp học tương lai: Công cụ hỗ trợ hay người thay thế giáo viên?",
+                    "summary": "Phân tích vai trò của AI và nền tảng học tập số trong cá nhân hóa bài học, đồng thời khẳng định vai trò không thể thay thế của giáo viên về cảm xúc, đạo đức và kỹ năng xã hội.",
+                    "url": "https://giaoducthoidai.vn/"
+                  },
+                  {
+                    "source": "VnExpress Giáo dục",
+                    "title": "Công nghệ giáo dục thay đổi lớp học hiện đại như thế nào?",
+                    "summary": "Đánh giá lợi ích của khóa học trực tuyến, tài liệu số trong việc tiết kiệm chi phí, linh hoạt lịch học và vai trò điều phối, truyền cảm hứng của người thầy.",
+                    "url": "https://vnexpress.net/giao-duc"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "UNESCO Education",
+                    "title": "Artificial Intelligence and the Future of Teaching and Learning",
+                    "summary": "Explores how digital platforms and AI-powered tools can expand access to knowledge and personalized practice while underscoring the indispensable human role of teachers in classrooms.",
+                    "url": "https://www.unesco.org/en/digital-education/artificial-intelligence"
+                  },
+                  {
+                    "source": "OECD Education",
+                    "title": "Digital Education Outlook: Technology, Teachers, and Student Development",
+                    "summary": "Examines how educational technology supports flexible learning and automated feedback, alongside why human interaction, emotional guidance, and classroom management remain vital.",
+                    "url": "https://www.oecd.org/education/"
+                  }
+                ]
+              }
+            }
+          }
+        ]
       },
       {
         "id": 21,
