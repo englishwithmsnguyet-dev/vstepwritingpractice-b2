@@ -303,14 +303,19 @@ function switchScreen(screenName) {
     return;
   }
   // Anti-cheat Exam Lock
+  let leftStep4ToHome = false;
   if (isExamModeActive() && screenName !== 'workspace') {
     isPromptingUser = true;
-    const confirmLeave = confirm("⚠️ BẠN ĐANG TRONG PHÒNG THI VIẾT BÀI LUẬN:\n\nBạn có chắc chắn muốn THOÁT PHÒNG THI để rời đi không?\n(Tiến độ viết bài của bạn sẽ được tự động lưu lại vào Bản nháp)");
+    const confirmLeave = confirm("⚠️ BẠN ĐANG TRONG BƯỚC 04 (PHÒNG VIẾT BÀI LUẬN):\n\nBạn có chắc chắn muốn thoát về Trang chủ không?\n(Bài viết sẽ được tự động lưu vào Bản nháp.\nLƯU Ý: Sau khi về, nếu quay lại viết mà bạn còn chuyển tab trong lúc viết nữa sẽ bị KHOÁ TÀI KHOẢN!)");
     setTimeout(() => { isPromptingUser = false; }, 500);
     if (!confirmLeave) return; // cancel navigation
     saveProgressAction(true);
     stopTimer();
     isDirty = false;
+    leftStep4ToHome = true;
+    if (typeof saveStudentViolationState === 'function') {
+      saveStudentViolationState({ leftFromStep4: true, topicTitle: (currentTopic && currentTopic.title_en) || '' });
+    }
   } else if (currentScreen === 'workspace' && screenName !== 'workspace') {
     // Hide active workspace editor panels if we leave workspace
     if (isDirty) {
@@ -353,6 +358,11 @@ function switchScreen(screenName) {
   if (screenName === 'dashboard') {
     links[0].classList.add('active');
     document.getElementById('page-header-title').innerText = 'PHÒNG VIẾT LUẬN B2';
+    if (typeof renderDashboardExamWarningBanner === 'function') renderDashboardExamWarningBanner();
+    if (leftStep4ToHome) {
+      const countTag = cheatViolationCount > 0 ? ` (đã ghi nhận ${cheatViolationCount}/3 lần vi phạm)` : '';
+      showToast(`⚠️ Bạn vừa về Trang chủ từ BƯỚC 04${countTag}. Lưu ý: Nếu chuyển tab trong lúc viết nữa sẽ bị KHOÁ TÀI KHOẢN!`, 'warning');
+    }
     document.getElementById('global-search-container').style.display = 'block';
     renderDashboard();
   } else if (screenName === 'history') {
@@ -527,6 +537,9 @@ function switchCategory(catId) {
 
 // --- Render Dashboard ---
 function renderDashboard() {
+  if (typeof renderDashboardExamWarningBanner === 'function') {
+    renderDashboardExamWarningBanner();
+  }
   const container = document.getElementById('featured-topics-container');
   container.innerHTML = '';
 
@@ -1202,11 +1215,14 @@ function startPractice(catId, topicId) {
   // Reset Timer state
   resetTimer();
   
-  // Reset VSTEP evaluation state
+  // Reset VSTEP evaluation state (preserve anti-cheat violation counter across returns until submitted or unlocked)
   hasSubmitted = false;
-  cheatViolationCount = 0;
-  cheatTabSwitchCount = 0;
-  cheatPasteCount = 0;
+  const persistedViolations = (typeof loadStudentViolationState === 'function')
+    ? loadStudentViolationState()
+    : { count: 0, tabSwitches: 0, pastes: 0 };
+  cheatViolationCount = persistedViolations.count || 0;
+  cheatTabSwitchCount = persistedViolations.tabSwitches || 0;
+  cheatPasteCount = persistedViolations.pastes || 0;
   currentEvaluationData = null;
   document.getElementById('step3-editor-view').style.display = 'flex';
   document.getElementById('step3-evaluation-view').style.display = 'none';
@@ -6557,6 +6573,9 @@ function submitEssay(forceSubmit = false) {
         cheatCount: cheatViolationCount
       });
     }
+    if (typeof clearStudentViolationState === 'function') {
+      clearStudentViolationState();
+    }
   } catch (e) {}
 
   renderStep3VstepEvaluation({
@@ -8119,6 +8138,117 @@ function getStudentLockKey(studentName) {
   return `vstep_lock_${norm}`;
 }
 
+function getStudentViolationKey(studentName) {
+  const norm = normalizeVietnameseName(studentName || sessionStorage.getItem('current_user_name') || 'unknown');
+  return `vstep_violations_${norm}`;
+}
+
+function loadStudentViolationState() {
+  const studentName = sessionStorage.getItem('current_user_name') || '';
+  const studentClass = (sessionStorage.getItem('current_user_class') || '').toUpperCase();
+  if (!studentName || studentClass === 'GV' || studentClass === 'TEACHER' || studentClass === 'ADMIN' ||
+      (typeof checkIsTeacher === 'function' && checkIsTeacher(studentName, studentClass, ''))) {
+    return { count: 0, tabSwitches: 0, pastes: 0, leftFromStep4: false, topicTitle: '' };
+  }
+  try {
+    const raw = localStorage.getItem(getStudentViolationKey(studentName));
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        count: Number(parsed.count) || 0,
+        tabSwitches: Number(parsed.tabSwitches) || 0,
+        pastes: Number(parsed.pastes) || 0,
+        leftFromStep4: Boolean(parsed.leftFromStep4),
+        topicTitle: parsed.topicTitle || ''
+      };
+    }
+  } catch (e) {}
+  return { count: 0, tabSwitches: 0, pastes: 0, leftFromStep4: false, topicTitle: '' };
+}
+
+function saveStudentViolationState(extra = {}) {
+  const studentName = sessionStorage.getItem('current_user_name') || '';
+  const studentClass = (sessionStorage.getItem('current_user_class') || '').toUpperCase();
+  if (!studentName || studentClass === 'GV' || studentClass === 'TEACHER' || studentClass === 'ADMIN' ||
+      (typeof checkIsTeacher === 'function' && checkIsTeacher(studentName, studentClass, ''))) {
+    return;
+  }
+  const prev = loadStudentViolationState();
+  const next = {
+    count: Math.max(prev.count, cheatViolationCount),
+    tabSwitches: Math.max(prev.tabSwitches, cheatTabSwitchCount),
+    pastes: Math.max(prev.pastes, cheatPasteCount),
+    leftFromStep4: extra.leftFromStep4 !== undefined ? Boolean(extra.leftFromStep4) : prev.leftFromStep4,
+    topicTitle: extra.topicTitle !== undefined ? extra.topicTitle : (prev.topicTitle || (currentTopic ? (currentTopic.title_en || '') : '')),
+    updatedAt: new Date().toISOString()
+  };
+  try {
+    localStorage.setItem(getStudentViolationKey(studentName), JSON.stringify(next));
+  } catch (e) {}
+}
+
+function clearStudentViolationState() {
+  const studentName = sessionStorage.getItem('current_user_name') || localStorage.getItem('vstep_locked_student_name') || '';
+  if (studentName) {
+    try {
+      localStorage.removeItem(getStudentViolationKey(studentName));
+    } catch (e) {}
+  }
+  cheatViolationCount = 0;
+  cheatTabSwitchCount = 0;
+  cheatPasteCount = 0;
+  renderDashboardExamWarningBanner();
+}
+
+function renderDashboardExamWarningBanner() {
+  const banner = document.getElementById('dashboard-exam-warning-banner');
+  if (!banner) return;
+  const state = loadStudentViolationState();
+  if (!state.leftFromStep4 && state.count <= 0) {
+    banner.style.display = 'none';
+    banner.innerHTML = '';
+    return;
+  }
+  const remaining = Math.max(1, 3 - state.count);
+  const countInfo = state.count > 0
+    ? `<strong style="color: #dc2626;">Hệ thống đã ghi nhận ${state.count}/3 lần vi phạm</strong> (chỉ còn <strong>${remaining} lần</strong> trước khi bị khóa tài khoản).`
+    : `Bản nháp của bạn đã được tự động lưu lại an toàn.`;
+  banner.style.display = 'block';
+  banner.innerHTML = `
+    <div style="margin-bottom: 1.25rem; padding: 1rem 1.25rem; background: rgba(239, 68, 68, 0.09); border: 1.5px solid rgba(239, 68, 68, 0.45); border-left: 5px solid #dc2626; border-radius: 12px; display: flex; align-items: flex-start; gap: 0.85rem; box-shadow: 0 4px 14px rgba(239, 68, 68, 0.1);">
+      <div style="font-size: 1.55rem; line-height: 1; flex-shrink: 0;">⚠️</div>
+      <div style="flex: 1; font-size: 0.92rem; line-height: 1.6; color: var(--text-primary);">
+        <div style="font-weight: 800; color: #dc2626; font-size: 0.98rem; margin-bottom: 0.25rem;">
+          CẢNH BÁO TỪ PHÒNG VIẾT BƯỚC 04${state.count > 0 ? ` (ĐÃ VI PHẠM ${state.count}/3)` : ''}
+        </div>
+        <div>
+          Bạn vừa quay về <strong>Trang chủ</strong> khi đang viết bài ở <strong>BƯỚC 04</strong>${state.topicTitle ? ` (đề <em>${escapeHtml(state.topicTitle)}</em>)` : ''}. ${countInfo}
+        </div>
+        <div style="margin-top: 0.35rem; font-weight: 800; color: #b91c1c;">
+          🚨 LƯU Ý: Khi quay lại viết bài, nếu bạn tiếp tục chuyển tab trong lúc viết nữa sẽ bị KHOÁ TÀI KHOẢN!
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function returnHomeFromExamWarning() {
+  if (isCurrentStudentLocked()) return;
+  const topicTitle = (currentTopic && currentTopic.title_en) || '';
+  saveProgressAction(true);
+  stopTimer();
+  isDirty = false;
+  saveStudentViolationState({ leftFromStep4: true, topicTitle });
+  const modal = document.getElementById('cheat-warning-modal');
+  if (modal) modal.style.display = 'none';
+  lastCheatAlertTime = 0;
+  currentStepKey = 'read';
+  switchScreen('dashboard');
+  renderDashboardExamWarningBanner();
+  const countTag = cheatViolationCount > 0 ? ` (đã ghi nhận ${cheatViolationCount}/3 lần vi phạm)` : '';
+  showToast(`⚠️ Bạn vừa về Trang chủ từ BƯỚC 04${countTag}. Lưu ý: Nếu chuyển tab trong lúc viết nữa sẽ bị KHOÁ TÀI KHOẢN!`, 'warning');
+}
+
 function isCurrentStudentLocked() {
   const studentName = sessionStorage.getItem('current_user_name');
   if (!studentName) return false;
@@ -8217,6 +8347,8 @@ function showAccountLockedModal(reason = 'tab_switch') {
   }
 
   if (btnContinue) btnContinue.style.display = 'none';
+  const btnHome = document.getElementById('cheat-btn-home');
+  if (btnHome) btnHome.style.display = 'none';
   if (unlockBox) unlockBox.style.display = 'block';
   if (unlockMsg) unlockMsg.style.display = 'none';
   if (unlockInput) {
@@ -8258,8 +8390,8 @@ function teacherUnlockAccount() {
   localStorage.removeItem('vstep_locked_student_class');
   sessionStorage.removeItem('vstep_session_locked');
 
-  // Reset violation count
-  cheatViolationCount = 0;
+  // Reset violation count & dashboard warning banner
+  clearStudentViolationState();
 
   if (msgEl) {
     msgEl.className = 'teacher-unlock-msg success';
@@ -8315,6 +8447,7 @@ function handleCheatViolation(reason) {
     cheatTabSwitchCount++;
   }
   sessionTracking.totalCheats++;
+  saveStudentViolationState();
 
   if (cheatViolationCount >= 3) {
     lockCurrentAccount(reason);
@@ -8386,6 +8519,8 @@ function handleCheatViolation(reason) {
         : 'TÔI CAM KẾT KHÔNG TÁI PHẠM VÀ TIẾP TỤC';
     }
   }
+  const btnHome = document.getElementById('cheat-btn-home');
+  if (btnHome) btnHome.style.display = 'block';
   if (unlockBox) unlockBox.style.display = 'none';
 
   if (modal) {

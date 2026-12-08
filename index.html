@@ -164,6 +164,7 @@
 
       <!-- SCREEN 1: DASHBOARD -->
       <section id="screen-dashboard" class="screen active">
+        <div id="dashboard-exam-warning-banner" style="display: none;"></div>
         <div class="welcome-banner">
           <div class="welcome-text">
             <h2>Luyện Viết Luận VSTEP B2 Level</h2>
@@ -388,6 +389,9 @@
                 </span>
               </div>
               <div class="workspace-action-right">
+                <button type="button" class="btn-action-home" onclick="switchScreen('dashboard')" title="Quay về Trang chủ" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.45rem 0.85rem;border-radius:8px;border:1px solid var(--panel-border);background:var(--bg-secondary,#f8fafc);color:var(--text-primary);font-size:0.8rem;font-weight:700;cursor:pointer;">
+                  <i class="fa-solid fa-house" style="color: var(--accent-primary);"></i> VỀ TRANG CHỦ
+                </button>
                 <button type="button" class="btn-action-save" onclick="saveProgressAction()" title="Lưu lại tiến độ làm bài hiện tại">
                   <i class="fa-solid fa-floppy-disk"></i> LƯU TIẾN ĐỘ
                 </button>
@@ -819,6 +823,9 @@
       <button id="cheat-btn-continue" class="btn btn-primary" style="width: 100%; background: #ef4444; border-color: #ef4444; font-weight: 700; padding: 0.75rem;" onclick="closeCheatWarningModal()">
         TÔI HIỂU VÀ TIẾP TỤC LÀM BÀI
       </button>
+      <button id="cheat-btn-home" type="button" class="btn btn-secondary" style="width: 100%; margin-top: 0.6rem; font-weight: 700; padding: 0.68rem; border: 1.5px solid var(--panel-border); background: var(--bg-secondary, #f8fafc); color: var(--text-primary);" onclick="returnHomeFromExamWarning()">
+        🏠 VỀ TRANG CHỦ
+      </button>
 
       <!-- Teacher Unlock Section (Displayed when Violation 3 / Locked Account) -->
       <div id="teacher-unlock-container" class="teacher-unlock-box" style="display: none;">
@@ -960,7 +967,7 @@
   <!-- Interactive Vocabulary Practice Studio (Step 2 Typing & Cloze) -->
   <script src="vocab_practice.js?v=1"></script>
   <!-- Application Logic -->
-  <script src="app.js?v=194"></script>
+  <script src="app.js?v=195"></script>
   <script src="vstep_ai_grader.js?v=163"></script>
   <!-- Professional Redesign Module (Synced with Writing Letters UI) -->
   <script src="pro_redesign.js?v=15"></script>
