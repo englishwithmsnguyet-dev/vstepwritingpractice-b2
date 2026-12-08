@@ -330433,7 +330433,1870 @@ const ESSAY_DATA = [
         "title_vi": "Ngành du lịch mang lại lợi ích hay gây hại cho cộng đồng địa phương?",
         "context": "Tourism has become one of the world's largest industries and plays an important role in the development of many countries and regions. It attracts millions of visitors each year and can significantly influence local communities. Some people believe that tourism creates jobs, boosts local economies, and promotes cultural exchange between different groups of people. Others argue that tourism can lead to overcrowding, environmental pollution, and the loss of local traditions and cultural identity.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Discuss Both Views]",
+        "context_vi": "Du lịch đã trở thành một trong những ngành công nghiệp lớn nhất thế giới và đóng vai trò quan trọng trong sự phát triển của nhiều quốc gia và khu vực. Ngành này thu hút hàng triệu du khách mỗi năm và có thể tác động mạnh mẽ đến cộng đồng địa phương. Một số người tin rằng du lịch tạo việc làm, thúc đẩy kinh tế địa phương và tăng cường giao lưu văn hóa. Những người khác cho rằng du lịch có thể dẫn đến quá tải, ô nhiễm môi trường và làm mai một truyền thống cùng bản sắc văn hóa địa phương.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp. (Định hướng quan điểm cá nhân: Du lịch mang lại nhiều lợi ích hơn bất lợi nếu được quản lý hợp lý và phát triển bền vững – kiểm soát số lượng khách tại điểm quá tải, áp dụng biện pháp thân thiện môi trường, và khuyến khích cộng đồng bảo tồn phong tục truyền thống.)",
+        "paraphrases": [
+          {
+            "en": "whether tourism benefits or harms local communities",
+            "vi": "liệu ngành du lịch mang lại lợi ích hay gây hại cho cộng đồng địa phương"
+          },
+          {
+            "en": "the positive and negative impacts of the tourism industry on host regions",
+            "vi": "những tác động tích cực và tiêu cực của ngành du lịch đối với các khu vực đón khách"
+          },
+          {
+            "en": "creating employment opportunities, boosting local economies, and improving living standards",
+            "vi": "tạo cơ hội việc làm, thúc đẩy kinh tế địa phương và cải thiện mức sống"
+          },
+          {
+            "en": "promoting cultural exchange, mutual respect, and mutual understanding",
+            "vi": "thúc đẩy giao lưu văn hóa, sự tôn trọng và thấu hiểu lẫn nhau"
+          },
+          {
+            "en": "causing peak-season overcrowding, traffic congestion, and pressure on local infrastructure",
+            "vi": "gây quá tải mùa cao điểm, ùn tắc giao thông và áp lực lên cơ sở hạ tầng địa phương"
+          },
+          {
+            "en": "generating tourist waste, damaging natural habitats, and weakening local cultural identity",
+            "vi": "tạo rác thải du lịch, phá hủy môi trường sống tự nhiên và làm suy yếu bản sắc văn hóa địa phương"
+          },
+          {
+            "en": "managing tourism sustainably to protect the environment and preserve cultural heritage",
+            "vi": "quản lý du lịch bền vững để bảo vệ môi trường và bảo tồn di sản văn hóa"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 01: DU LỊCH TẠO RA NHIỀU CƠ HỘI VIỆC LÀM CHO NGƯỜI DÂN ĐỊA PHƯƠNG",
+                "point_vi": "Du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương.",
+                "point_en": "Tourism creates numerous employment opportunities for local people.",
+                "point_collocations": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "local residents",
+                    "vi": "người dân địa phương"
+                  }
+                ],
+                "evidence_vi": "Các khách sạn và nhà hàng cần tuyển nhân viên để phục vụ khách du lịch. Người dân có thể làm hướng dẫn viên du lịch hoặc tài xế. Nhờ đó, họ có thể kiếm thu nhập và cải thiện cuộc sống.",
+                "evidence_en": "Hotels and restaurants need to hire staff to serve tourists. Local people can work as tour guides or drivers. As a result, they can earn money and improve their lives.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hire staff",
+                      "vi": "tuyển nhân viên"
+                    },
+                    {
+                      "en": "serve tourists",
+                      "vi": "phục vụ khách du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tour guides",
+                      "vi": "hướng dẫn viên du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "earn an income",
+                      "vi": "kiếm thu nhập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 02: DU LỊCH THÚC ĐẨY NỀN KINH TẾ ĐỊA PHƯƠNG",
+                "point_vi": "Du lịch thúc đẩy nền kinh tế địa phương.",
+                "point_en": "Tourism boosts local economies.",
+                "point_collocations": [
+                  {
+                    "en": "boost the local economy",
+                    "vi": "thúc đẩy kinh tế địa phương"
+                  },
+                  {
+                    "en": "tourist spending",
+                    "vi": "chi tiêu của khách du lịch"
+                  }
+                ],
+                "evidence_vi": "Khách du lịch thường chi tiền cho khách sạn, nhà hàng và các hoạt động giải trí. Các cửa hàng và doanh nghiệp địa phương có thể bán được nhiều sản phẩm hơn. Nhờ đó, người dân và địa phương có thể kiếm được nhiều tiền hơn.",
+                "evidence_en": "Tourists often spend money on hotels, restaurants and entertainment activities. Local shops and businesses can sell more products. As a result, local people and communities can earn more money.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourist spending",
+                      "vi": "chi tiêu của khách du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local businesses",
+                      "vi": "doanh nghiệp địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "economic development",
+                      "vi": "phát triển kinh tế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 03: DU LỊCH THÚC ĐẨY GIAO LƯU VĂN HÓA",
+                "point_vi": "Du lịch thúc đẩy giao lưu văn hóa giữa người dân địa phương và du khách quốc tế.",
+                "point_en": "Tourism promotes cultural exchange between local people and international visitors.",
+                "point_collocations": [
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa"
+                  },
+                  {
+                    "en": "foreign visitors",
+                    "vi": "du khách nước ngoài"
+                  }
+                ],
+                "evidence_vi": "Du khách có thể tìm hiểu phong tục và truyền thống của địa phương. Người dân địa phương có thể giới thiệu văn hóa và lối sống của mình với du khách nước ngoài. Những hoạt động này giúp mọi người hiểu và tôn trọng các nền văn hóa khác nhau.",
+                "evidence_en": "Tourists can learn about local customs and traditions. Local people can introduce their culture and lifestyle to foreign visitors. These activities help people understand and respect different cultures.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local customs",
+                      "vi": "phong tục địa phương"
+                    },
+                    {
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lifestyle",
+                      "vi": "lối sống"
+                    },
+                    {
+                      "en": "foreign visitors",
+                      "vi": "du khách nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mutual respect",
+                      "vi": "sự tôn trọng lẫn nhau"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 01: DU LỊCH QUÁ MỨC GÂY QUÁ TẢI TẠI ĐIỂM ĐẾN NỔI TIẾNG",
+                "point_vi": "Du lịch quá mức có thể gây quá tải tại các điểm đến nổi tiếng.",
+                "point_en": "Excessive tourism can lead to overcrowding at popular destinations.",
+                "point_collocations": [
+                  {
+                    "en": "excessive tourism",
+                    "vi": "du lịch quá mức"
+                  },
+                  {
+                    "en": "overcrowding",
+                    "vi": "tình trạng quá đông đúc"
+                  }
+                ],
+                "evidence_vi": "Các điểm du lịch nổi tiếng có thể trở nên đông đúc vào mùa cao điểm. Du khách có thể phải xếp hàng lâu khi tham quan các địa điểm nổi tiếng. Người dân địa phương có thể gặp khó khăn khi di chuyển và sinh hoạt hằng ngày.",
+                "evidence_en": "Popular tourist destinations can become crowded during peak seasons. Tourists may have to wait in long queues when visiting famous attractions. Local residents may have difficulties travelling and carrying out their daily activities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "popular destinations",
+                      "vi": "điểm đến nổi tiếng"
+                    },
+                    {
+                      "en": "peak seasons",
+                      "vi": "mùa cao điểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcrowding",
+                      "vi": "tình trạng quá đông đúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily activities",
+                      "vi": "hoạt động hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 02: HOẠT ĐỘNG DU LỊCH GÂY Ô NHIỄM VÀ TỔN HẠI MÔI TRƯỜNG",
+                "point_vi": "Hoạt động du lịch có thể gây ô nhiễm và làm tổn hại môi trường.",
+                "point_en": "Tourism activities can cause pollution and damage the environment.",
+                "point_collocations": [
+                  {
+                    "en": "tourism activities",
+                    "vi": "các hoạt động du lịch"
+                  },
+                  {
+                    "en": "environmental damage",
+                    "vi": "thiệt hại môi trường"
+                  }
+                ],
+                "evidence_vi": "Du khách có thể vứt rác tại bãi biển, công viên và các điểm tham quan. Các phương tiện vận chuyển khách du lịch có thể thải ra khí gây ô nhiễm. Những hoạt động này có thể làm ô nhiễm môi trường và ảnh hưởng đến động vật hoang dã.",
+                "evidence_en": "Tourists may leave rubbish on beaches, in parks and at tourist attractions. Tourist transport vehicles can release polluting gases. These activities can pollute the environment and affect wildlife.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "leave rubbish",
+                      "vi": "vứt rác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tourist transport vehicles",
+                      "vi": "phương tiện vận chuyển khách du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "wildlife",
+                      "vi": "động vật hoang dã"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 03: DU LỊCH QUÁ MỨC LÀM MAI MỘT TRUYỀN THỐNG VÀ BẢN SẮC VĂN HÓA",
+                "point_vi": "Du lịch quá mức có thể làm mai một truyền thống và bản sắc văn hóa địa phương.",
+                "point_en": "Excessive tourism can lead to the loss of local traditions and cultural identity.",
+                "point_collocations": [
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương"
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  }
+                ],
+                "evidence_vi": "Một số người dân có thể thay đổi phong tục để đáp ứng sở thích của khách du lịch. Các hoạt động truyền thống có thể dần trở thành những màn biểu diễn phục vụ du khách. Thế hệ trẻ có thể ít quan tâm hơn đến các phong tục và giá trị văn hóa của địa phương.",
+                "evidence_en": "Some local people may change their customs to meet tourists' preferences. Traditional activities may gradually become performances for tourists. Younger generations may become less interested in local customs and cultural values.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourists' preferences",
+                      "vi": "sở thích của khách du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional activities",
+                      "vi": "hoạt động truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "younger generations",
+                      "vi": "thế hệ trẻ"
+                    },
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 01: DU LỊCH TẠO RA NHIỀU CƠ HỘI VIỆC LÀM CHO NGƯỜI DÂN ĐỊA PHƯƠNG",
+                "point_vi": "Du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương.",
+                "point_en": "Tourism creates numerous employment opportunities for local people.",
+                "point_collocations": [
+                  {
+                    "en": "tourism services",
+                    "vi": "dịch vụ du lịch"
+                  },
+                  {
+                    "en": "improve living standards",
+                    "vi": "cải thiện mức sống"
+                  }
+                ],
+                "evidence_vi": "Sự phát triển của ngành du lịch làm tăng nhu cầu tuyển dụng trong các lĩnh vực như khách sạn, nhà hàng và vận tải. Người dân địa phương có thể tìm được việc làm trong các dịch vụ du lịch như hướng dẫn tham quan và tổ chức tour. Du lịch cũng tạo cơ hội cho người dân phát triển các hoạt động kinh doanh nhỏ như bán đồ lưu niệm và đặc sản địa phương. Những nguồn thu nhập này có thể giúp cải thiện mức sống và giảm tình trạng thất nghiệp tại địa phương.",
+                "evidence_en": "The growth of tourism increases the demand for workers in sectors such as hotels, restaurants and transportation. Local residents can find jobs in tourism services such as sightseeing guidance and tour organization. Tourism also creates opportunities for local people to develop small businesses, such as selling souvenirs and local specialties. These sources of income can improve living standards and reduce unemployment in local areas.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tourism services",
+                      "vi": "dịch vụ du lịch"
+                    },
+                    {
+                      "en": "sightseeing guidance",
+                      "vi": "hướng dẫn tham quan"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "small businesses",
+                      "vi": "doanh nghiệp nhỏ"
+                    },
+                    {
+                      "en": "souvenirs",
+                      "vi": "đồ lưu niệm"
+                    },
+                    {
+                      "en": "local specialties",
+                      "vi": "đặc sản địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve living standards",
+                      "vi": "cải thiện mức sống"
+                    },
+                    {
+                      "en": "reduce unemployment",
+                      "vi": "giảm thất nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 02: DU LỊCH THÚC ĐẨY NỀN KINH TẾ ĐỊA PHƯƠNG",
+                "point_vi": "Du lịch thúc đẩy nền kinh tế địa phương.",
+                "point_en": "Tourism boosts local economies.",
+                "point_collocations": [
+                  {
+                    "en": "generate revenue",
+                    "vi": "tạo ra doanh thu"
+                  },
+                  {
+                    "en": "tax revenue",
+                    "vi": "nguồn thu thuế"
+                  }
+                ],
+                "evidence_vi": "Chi tiêu của khách du lịch mang lại nguồn doanh thu đáng kể cho các doanh nghiệp địa phương. Nhu cầu về dịch vụ lưu trú, ăn uống và vận chuyển giúp thúc đẩy hoạt động kinh doanh trong khu vực. Chính quyền địa phương có thể thu được nhiều thuế hơn từ các hoạt động kinh doanh du lịch. Nguồn thu này có thể được sử dụng để cải thiện cơ sở hạ tầng và các dịch vụ công cộng.",
+                "evidence_en": "Tourist spending generates significant revenue for local businesses. Demand for accommodation, food and transportation services stimulates business activities in the region. Local authorities can collect more tax revenue from tourism-related businesses. This revenue can be used to improve infrastructure and public services.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourist spending",
+                      "vi": "chi tiêu của khách du lịch"
+                    },
+                    {
+                      "en": "generate revenue",
+                      "vi": "tạo ra doanh thu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "accommodation services",
+                      "vi": "dịch vụ lưu trú"
+                    },
+                    {
+                      "en": "stimulate business activities",
+                      "vi": "thúc đẩy hoạt động kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "tax revenue",
+                      "vi": "nguồn thu thuế"
+                    },
+                    {
+                      "en": "tourism-related businesses",
+                      "vi": "doanh nghiệp liên quan đến du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "infrastructure",
+                      "vi": "cơ sở hạ tầng"
+                    },
+                    {
+                      "en": "public services",
+                      "vi": "dịch vụ công cộng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 1 – LÝ DO 03: DU LỊCH THÚC ĐẨY GIAO LƯU VĂN HÓA",
+                "point_vi": "Du lịch thúc đẩy giao lưu văn hóa giữa người dân địa phương và du khách quốc tế.",
+                "point_en": "Tourism promotes cultural exchange between local people and international visitors.",
+                "point_collocations": [
+                  {
+                    "en": "cultural interactions",
+                    "vi": "sự giao lưu văn hóa"
+                  },
+                  {
+                    "en": "mutual understanding",
+                    "vi": "sự thấu hiểu lẫn nhau"
+                  }
+                ],
+                "evidence_vi": "Du lịch tạo cơ hội để du khách tiếp xúc trực tiếp với phong tục, truyền thống và lối sống của cộng đồng địa phương. Người dân địa phương có thể chia sẻ kiến thức về lịch sử, ẩm thực và các giá trị văn hóa của quê hương. Những cuộc giao lưu này giúp giảm sự khác biệt và hiểu lầm giữa các nhóm văn hóa. Nhờ đó, mọi người có thể phát triển sự tôn trọng và hiểu biết lẫn nhau.",
+                "evidence_en": "Tourism gives visitors opportunities to experience the customs, traditions and lifestyles of local communities. Local residents can share knowledge about the history, cuisine and cultural values of their hometowns. These interactions help reduce differences and misunderstandings between cultural groups. As a result, people can develop mutual respect and understanding.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local cuisine",
+                      "vi": "ẩm thực địa phương"
+                    },
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural differences",
+                      "vi": "sự khác biệt văn hóa"
+                    },
+                    {
+                      "en": "misunderstandings",
+                      "vi": "những hiểu lầm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mutual respect",
+                      "vi": "sự tôn trọng lẫn nhau"
+                    },
+                    {
+                      "en": "mutual understanding",
+                      "vi": "sự thấu hiểu lẫn nhau"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 01: DU LỊCH QUÁ MỨC GÂY QUÁ TẢI TẠI ĐIỂM ĐẾN NỔI TIẾNG",
+                "point_vi": "Du lịch quá mức có thể gây quá tải tại các điểm đến nổi tiếng.",
+                "point_en": "Excessive tourism can lead to overcrowding at popular destinations.",
+                "point_collocations": [
+                  {
+                    "en": "exceed the capacity",
+                    "vi": "vượt quá khả năng đáp ứng"
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống"
+                  }
+                ],
+                "evidence_vi": "Lượng khách du lịch quá lớn có thể vượt quá khả năng phục vụ của cơ sở hạ tầng địa phương. Tình trạng đông đúc có thể gây ùn tắc giao thông và làm quá tải các dịch vụ công cộng. Người dân địa phương có thể mất nhiều thời gian hơn để di chuyển hoặc tiếp cận các tiện ích thiết yếu. Những bất tiện này có thể làm giảm chất lượng cuộc sống của cộng đồng địa phương.",
+                "evidence_en": "Excessive tourist numbers can exceed the capacity of local infrastructure. Overcrowding can cause traffic congestion and put pressure on public services. Local residents may spend more time travelling or accessing essential facilities. These inconveniences can reduce the quality of life in local communities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourist numbers",
+                      "vi": "số lượng khách du lịch"
+                    },
+                    {
+                      "en": "exceed the capacity",
+                      "vi": "vượt quá khả năng đáp ứng"
+                    },
+                    {
+                      "en": "local infrastructure",
+                      "vi": "cơ sở hạ tầng địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traffic congestion",
+                      "vi": "ùn tắc giao thông"
+                    },
+                    {
+                      "en": "public services",
+                      "vi": "dịch vụ công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential facilities",
+                      "vi": "các tiện ích thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 02: HOẠT ĐỘNG DU LỊCH GÂY Ô NHIỄM VÀ TỔN HẠI MÔI TRƯỜNG",
+                "point_vi": "Hoạt động du lịch có thể gây ô nhiễm và làm tổn hại môi trường.",
+                "point_en": "Tourism activities can cause pollution and damage the environment.",
+                "point_collocations": [
+                  {
+                    "en": "carbon emissions",
+                    "vi": "khí thải carbon"
+                  },
+                  {
+                    "en": "biodiversity",
+                    "vi": "đa dạng sinh học"
+                  }
+                ],
+                "evidence_vi": "Lượng rác thải lớn từ khách du lịch có thể gây ô nhiễm đất và nguồn nước tại các điểm đến. Hoạt động vận chuyển và lưu trú làm tăng mức tiêu thụ năng lượng và lượng khí thải carbon. Việc xây dựng khách sạn và khu nghỉ dưỡng có thể phá hủy môi trường sống tự nhiên của một số loài động vật. Nếu không được kiểm soát, những tác động này có thể làm suy giảm tài nguyên thiên nhiên và đa dạng sinh học.",
+                "evidence_en": "Large amounts of tourist waste can pollute the soil and water sources at destinations. Transportation and accommodation activities increase energy consumption and carbon emissions. The construction of hotels and resorts can destroy the natural habitats of some animal species. If left uncontrolled, these impacts can damage natural resources and biodiversity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourist waste",
+                      "vi": "rác thải du lịch"
+                    },
+                    {
+                      "en": "soil pollution",
+                      "vi": "ô nhiễm đất"
+                    },
+                    {
+                      "en": "water sources",
+                      "vi": "nguồn nước"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "energy consumption",
+                      "vi": "mức tiêu thụ năng lượng"
+                    },
+                    {
+                      "en": "carbon emissions",
+                      "vi": "khí thải carbon"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "hotels and resorts",
+                      "vi": "khách sạn và khu nghỉ dưỡng"
+                    },
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural resources",
+                      "vi": "tài nguyên thiên nhiên"
+                    },
+                    {
+                      "en": "biodiversity",
+                      "vi": "đa dạng sinh học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "QUAN ĐIỂM 2 – LÝ DO 03: DU LỊCH QUÁ MỨC LÀM MAI MỘT TRUYỀN THỐNG VÀ BẢN SẮC VĂN HÓA",
+                "point_vi": "Du lịch quá mức có thể làm mai một truyền thống và bản sắc văn hóa địa phương.",
+                "point_en": "Excessive tourism can lead to the loss of local traditions and cultural identity.",
+                "point_collocations": [
+                  {
+                    "en": "commercialize cultural activities",
+                    "vi": "thương mại hóa các hoạt động văn hóa"
+                  },
+                  {
+                    "en": "weaken cultural identity",
+                    "vi": "làm suy yếu bản sắc văn hóa"
+                  }
+                ],
+                "evidence_vi": "Một số cộng đồng có thể điều chỉnh hoặc đơn giản hóa phong tục truyền thống để phù hợp với nhu cầu của khách du lịch. Các hoạt động văn hóa có thể bị thương mại hóa và mất đi ý nghĩa ban đầu. Việc quá chú trọng vào những sản phẩm phục vụ du khách có thể làm giảm sự quan tâm đến các giá trị văn hóa bản địa. Về lâu dài, những thay đổi này có thể làm suy yếu bản sắc văn hóa và khiến một số truyền thống dần biến mất.",
+                "evidence_en": "Some communities may adapt or simplify traditional customs to meet tourists' demands. Cultural activities may become commercialized and lose their original meaning. Focusing too much on tourist-oriented products may reduce interest in local cultural values. In the long term, these changes can weaken cultural identity and cause some traditions to gradually disappear.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "adapt customs",
+                      "vi": "điều chỉnh phong tục"
+                    },
+                    {
+                      "en": "tourists' demands",
+                      "vi": "nhu cầu của khách du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "commercialize cultural activities",
+                      "vi": "thương mại hóa các hoạt động văn hóa"
+                    },
+                    {
+                      "en": "original meaning",
+                      "vi": "ý nghĩa ban đầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local cultural values",
+                      "vi": "các giá trị văn hóa bản địa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "weaken cultural identity",
+                      "vi": "làm suy yếu bản sắc văn hóa"
+                    },
+                    {
+                      "en": "traditional heritage",
+                      "vi": "di sản truyền thống"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local residents",
+              "vi": "người dân địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "hire staff",
+              "vi": "tuyển nhân viên",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "boost the local economy",
+              "vi": "thúc đẩy kinh tế địa phương",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "tourist spending",
+              "vi": "chi tiêu của khách du lịch",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local businesses",
+              "vi": "doanh nghiệp địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural exchange",
+              "vi": "giao lưu văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local customs",
+              "vi": "phong tục địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local traditions",
+              "vi": "truyền thống địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "excessive tourism",
+              "vi": "du lịch quá mức",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "popular destinations",
+              "vi": "điểm đến nổi tiếng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "peak seasons",
+              "vi": "mùa cao điểm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "tourism activities",
+              "vi": "các hoạt động du lịch",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "tourist waste",
+              "vi": "rác thải du lịch",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "leave rubbish",
+              "vi": "vứt rác",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "local traditions",
+              "vi": "truyền thống địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local customs",
+              "vi": "phong tục địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "specialty",
+                "ipa": "/ˈspeʃəlti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "đặc sản",
+                "example_en": "Local residents earn extra income by selling regional specialties.",
+                "example_vi": "Người dân địa phương kiếm thêm thu nhập nhờ bán đặc sản vùng miền.",
+                "word_family": [
+                  {
+                    "word": "special",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "unemployment",
+                "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tình trạng thất nghiệp",
+                "example_en": "New hotels and tour services help reduce local unemployment.",
+                "example_vi": "Các khách sạn và dịch vụ tour mới giúp giảm thất nghiệp tại địa phương.",
+                "word_family": [
+                  {
+                    "word": "employ",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "employment",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "revenue",
+                "ipa": "/ˈrevənjuː/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "doanh thu, nguồn thu",
+                "example_en": "Tax revenue from tourism helps cities upgrade roads and parks.",
+                "example_vi": "Nguồn thu thuế từ du lịch giúp các thành phố nâng cấp đường sá và công viên.",
+                "word_family": []
+              },
+              {
+                "word": "stimulate",
+                "ipa": "/ˈstɪmjuleɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thúc đẩy, kích thích",
+                "example_en": "Visitor spending stimulates local shops, restaurants, and markets.",
+                "example_vi": "Chi tiêu của du khách thúc đẩy các cửa hàng, nhà hàng và chợ địa phương.",
+                "word_family": [
+                  {
+                    "word": "stimulation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "infrastructure",
+                "ipa": "/ˈɪnfrəstrʌktʃər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cơ sở hạ tầng",
+                "example_en": "Tourism profits often fund better transport infrastructure for residents.",
+                "example_vi": "Lợi nhuận du lịch thường tài trợ cho cơ sở hạ tầng giao thông tốt hơn cho cư dân.",
+                "word_family": []
+              },
+              {
+                "word": "cuisine",
+                "ipa": "/kwɪˈziːn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "ẩm thực",
+                "example_en": "International tourists enjoy discovering authentic Vietnamese cuisine.",
+                "example_vi": "Du khách quốc tế thích khám phá ẩm thực Việt Nam chính gốc.",
+                "word_family": []
+              },
+              {
+                "word": "mutual",
+                "ipa": "/ˈmjuːtʃuəl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "lẫn nhau",
+                "example_en": "Cultural exchange builds mutual respect between locals and visitors.",
+                "example_vi": "Giao lưu văn hóa xây dựng sự tôn trọng lẫn nhau giữa người dân và du khách.",
+                "word_family": [
+                  {
+                    "word": "mutually",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "overcrowding",
+                "ipa": "/ˌəʊvərˈkraʊdɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tình trạng quá tải, quá đông đúc",
+                "example_en": "Overcrowding during summer holidays makes old towns hard to navigate.",
+                "example_vi": "Tình trạng quá đông đúc vào kỳ nghỉ hè khiến phố cổ khó di chuyển.",
+                "word_family": [
+                  {
+                    "word": "overcrowded",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "capacity",
+                "ipa": "/kəˈpæsəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sức chứa, khả năng đáp ứng",
+                "example_en": "Peak-season arrivals often exceed the capacity of small island roads.",
+                "example_vi": "Lượng khách mùa cao điểm thường vượt quá sức chứa của đường sá trên đảo nhỏ.",
+                "word_family": []
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪləti/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tiện ích, cơ sở vật chất",
+                "example_en": "Crowded tourist towns put pressure on water and health facilities.",
+                "example_vi": "Các thị trấn du lịch đông đúc gây áp lực lên tiện ích nước sạch và y tế.",
+                "word_family": []
+              },
+              {
+                "word": "consumption",
+                "ipa": "/kənˈsʌmpʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tiêu thụ",
+                "example_en": "Large resorts increase local water and energy consumption dramatically.",
+                "example_vi": "Các khu nghỉ dưỡng lớn làm tăng mạnh mức tiêu thụ nước và năng lượng địa phương.",
+                "word_family": [
+                  {
+                    "word": "consume",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "habitat",
+                "ipa": "/ˈhæbɪtæt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "môi trường sống tự nhiên",
+                "example_en": "Building coastal hotels can destroy natural habitats for sea birds.",
+                "example_vi": "Xây dựng khách sạn ven biển có thể phá hủy môi trường sống tự nhiên của chim biển.",
+                "word_family": []
+              },
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪəʊdaɪˈvɜːrsəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "đa dạng sinh học",
+                "example_en": "Uncontrolled tourism threatens forest ecosystems and biodiversity.",
+                "example_vi": "Du lịch thiếu kiểm soát đe dọa hệ sinh thái rừng và đa dạng sinh học.",
+                "word_family": []
+              },
+              {
+                "word": "commercialize",
+                "ipa": "/kəˈmɜːrʃəlaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thương mại hóa",
+                "example_en": "Mass tourism may commercialize sacred local festivals.",
+                "example_vi": "Du lịch đại chúng có thể thương mại hóa các lễ hội thiêng liêng của địa phương.",
+                "word_family": [
+                  {
+                    "word": "commercialization",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "commercial",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "weaken",
+                "ipa": "/ˈwiːkən/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "làm suy yếu",
+                "example_en": "Simplifying old rituals can gradually weaken local cultural identity.",
+                "example_vi": "Đơn giản hóa các nghi lễ cũ có thể dần làm suy yếu bản sắc văn hóa địa phương.",
+                "word_family": [
+                  {
+                    "word": "weak",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "weakness",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "sustainable",
+                "ipa": "/səˈsteɪnəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "bền vững",
+                "example_en": "Sustainable tourism protects nature while supporting local incomes.",
+                "example_vi": "Du lịch bền vững bảo vệ thiên nhiên đồng thời hỗ trợ thu nhập địa phương.",
+                "word_family": [
+                  {
+                    "word": "sustainably",
+                    "pos": "adv"
+                  },
+                  {
+                    "word": "sustainability",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "view1_reason_1",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 01",
+                "theme": "Tạo cơ hội việc làm cho người dân địa phương",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourism creates numerous employment opportunities for local residents.",
+                    "example_vi": "Du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương."
+                  },
+                  {
+                    "en": "local residents",
+                    "vi": "người dân địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local residents benefit when new resorts hire workers nearby.",
+                    "example_vi": "Người dân địa phương hưởng lợi khi các khu nghỉ dưỡng mới tuyển lao động gần nhà."
+                  },
+                  {
+                    "en": "hire staff",
+                    "vi": "tuyển nhân viên",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Hotels and restaurants need to hire staff during busy travel seasons.",
+                    "example_vi": "Các khách sạn và nhà hàng cần tuyển nhân viên trong mùa du lịch cao điểm."
+                  },
+                  {
+                    "en": "serve tourists",
+                    "vi": "phục vụ khách du lịch",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Thousands of local workers are trained to serve tourists professionally.",
+                    "example_vi": "Hàng nghìn lao động địa phương được đào tạo để phục vụ khách du lịch chuyên nghiệp."
+                  },
+                  {
+                    "en": "tour guides",
+                    "vi": "hướng dẫn viên du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Young people with good English can work as tour guides.",
+                    "example_vi": "Người trẻ giỏi tiếng Anh có thể làm hướng dẫn viên du lịch."
+                  },
+                  {
+                    "en": "tourism services",
+                    "vi": "dịch vụ du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Growing visitor arrivals expand jobs across tourism services.",
+                    "example_vi": "Lượng khách tăng mở rộng việc làm trong các dịch vụ du lịch."
+                  },
+                  {
+                    "en": "sightseeing guidance",
+                    "vi": "hướng dẫn tham quan",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Local experts earn stable wages from sightseeing guidance.",
+                    "example_vi": "Các chuyên gia địa phương kiếm thu nhập ổn định từ hướng dẫn tham quan."
+                  },
+                  {
+                    "en": "small businesses",
+                    "vi": "doanh nghiệp nhỏ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Families open small businesses near beaches and heritage sites.",
+                    "example_vi": "Các gia đình mở doanh nghiệp nhỏ gần bãi biển và khu di sản."
+                  },
+                  {
+                    "en": "souvenirs",
+                    "vi": "đồ lưu niệm",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Artisans sell handmade souvenirs to international travellers.",
+                    "example_vi": "Nghệ nhân bán đồ lưu niệm thủ công cho du khách quốc tế."
+                  },
+                  {
+                    "en": "local specialties",
+                    "vi": "đặc sản địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourists love buying local specialties as gifts for relatives.",
+                    "example_vi": "Du khách rất thích mua đặc sản địa phương làm quà cho người thân."
+                  },
+                  {
+                    "en": "earn an income",
+                    "vi": "kiếm thu nhập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tourism helps rural families earn an income without leaving home.",
+                    "example_vi": "Du lịch giúp các gia đình nông thôn kiếm thu nhập mà không cần rời quê."
+                  },
+                  {
+                    "en": "improve living standards",
+                    "vi": "cải thiện mức sống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Steady tourism jobs improve living standards in developing towns.",
+                    "example_vi": "Việc làm du lịch ổn định cải thiện mức sống ở các thị trấn đang phát triển."
+                  },
+                  {
+                    "en": "reduce unemployment",
+                    "vi": "giảm thất nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Expanding hospitality sectors can significantly reduce unemployment.",
+                    "example_vi": "Mở rộng ngành dịch vụ lưu trú có thể giảm thất nghiệp đáng kể."
+                  }
+                ]
+              },
+              {
+                "id": "view1_reason_2",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 02",
+                "theme": "Thúc đẩy nền kinh tế địa phương",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "boost the local economy",
+                    "vi": "thúc đẩy kinh tế địa phương",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Festivals and beach resorts boost the local economy throughout the year.",
+                    "example_vi": "Các lễ hội và khu nghỉ dưỡng biển thúc đẩy kinh tế địa phương suốt năm."
+                  },
+                  {
+                    "en": "tourist spending",
+                    "vi": "chi tiêu của khách du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourist spending supports cafes, markets, and transport operators.",
+                    "example_vi": "Chi tiêu của khách du lịch hỗ trợ quán cà phê, chợ và đơn vị vận tải."
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local businesses sell far more goods during holiday months.",
+                    "example_vi": "Các doanh nghiệp địa phương bán được nhiều hàng hóa hơn nhiều trong tháng nghỉ lễ."
+                  },
+                  {
+                    "en": "generate revenue",
+                    "vi": "tạo ra doanh thu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Popular attractions generate revenue for the entire province.",
+                    "example_vi": "Các điểm tham quan nổi tiếng tạo ra doanh thu cho cả tỉnh."
+                  },
+                  {
+                    "en": "accommodation services",
+                    "vi": "dịch vụ lưu trú",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High demand for accommodation services encourages homestay growth.",
+                    "example_vi": "Nhu cầu cao về dịch vụ lưu trú khuyến khích sự phát triển của homestay."
+                  },
+                  {
+                    "en": "transportation services",
+                    "vi": "dịch vụ vận chuyển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Buses, taxis, and boats prosper from stronger transportation services.",
+                    "example_vi": "Xe buýt, taxi và tàu thuyền phát đạt nhờ dịch vụ vận chuyển tăng trưởng."
+                  },
+                  {
+                    "en": "stimulate business activities",
+                    "vi": "thúc đẩy hoạt động kinh doanh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Rising visitor numbers stimulate business activities across the region.",
+                    "example_vi": "Lượng khách tăng lên thúc đẩy hoạt động kinh doanh trên toàn khu vực."
+                  },
+                  {
+                    "en": "tax revenue",
+                    "vi": "nguồn thu thuế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cities collect valuable tax revenue from hotels and tour agencies.",
+                    "example_vi": "Các thành phố thu được nguồn thu thuế quý giá từ khách sạn và công ty lữ hành."
+                  },
+                  {
+                    "en": "tourism-related businesses",
+                    "vi": "doanh nghiệp liên quan đến du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourism-related businesses contribute heavily to municipal budgets.",
+                    "example_vi": "Các doanh nghiệp liên quan đến du lịch đóng góp lớn cho ngân sách địa phương."
+                  },
+                  {
+                    "en": "local authorities",
+                    "vi": "chính quyền địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local authorities reinvest tourism taxes into parks and schools.",
+                    "example_vi": "Chính quyền địa phương tái đầu tư thuế du lịch vào công viên và trường học."
+                  },
+                  {
+                    "en": "infrastructure",
+                    "vi": "cơ sở hạ tầng",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Better airports and highways upgrade regional infrastructure.",
+                    "example_vi": "Sân bay và đường cao tốc tốt hơn nâng cấp cơ sở hạ tầng khu vực."
+                  },
+                  {
+                    "en": "public services",
+                    "vi": "dịch vụ công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Higher local income funds cleaner public services for residents.",
+                    "example_vi": "Thu nhập địa phương cao hơn tài trợ cho dịch vụ công cộng sạch đẹp hơn."
+                  },
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourism is a key driver of economic development in coastal regions.",
+                    "example_vi": "Du lịch là động lực chính của sự phát triển kinh tế tại các vùng ven biển."
+                  }
+                ]
+              },
+              {
+                "id": "view1_reason_3",
+                "badge": "QUAN ĐIỂM 1 – LÝ DO 03",
+                "theme": "Thúc đẩy giao lưu văn hóa & thấu hiểu lẫn nhau",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "International travel encourages meaningful cultural exchange.",
+                    "example_vi": "Du lịch quốc tế khuyến khích sự giao lưu văn hóa đầy ý nghĩa."
+                  },
+                  {
+                    "en": "local customs",
+                    "vi": "phong tục địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourists enjoy learning about traditional local customs firsthand.",
+                    "example_vi": "Du khách thích trực tiếp tìm hiểu các phong tục địa phương truyền thống."
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Visitor interest can inspire pride in local traditions.",
+                    "example_vi": "Sự quan tâm của du khách có thể khơi dậy niềm tự hào về truyền thống địa phương."
+                  },
+                  {
+                    "en": "lifestyle",
+                    "vi": "lối sống",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Homestays let foreign visitors experience a peaceful rural lifestyle.",
+                    "example_vi": "Homestay giúp du khách nước ngoài trải nghiệm lối sống nông thôn yên bình."
+                  },
+                  {
+                    "en": "foreign visitors",
+                    "vi": "du khách nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local people proudly introduce folk music to foreign visitors.",
+                    "example_vi": "Người dân địa phương tự hào giới thiệu âm nhạc dân gian với du khách nước ngoài."
+                  },
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travellers gain deeper insight by talking with local communities.",
+                    "example_vi": "Du khách có cái nhìn sâu sắc hơn khi trò chuyện với cộng đồng địa phương."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Guided tours explain the history and cultural values of ancient towns.",
+                    "example_vi": "Các tour có hướng dẫn giải thích lịch sử và các giá trị văn hóa của phố cổ."
+                  },
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cooking classes introduce foreign travellers to authentic local cuisine.",
+                    "example_vi": "Các lớp học nấu ăn giới thiệu ẩm thực địa phương chính gốc cho du khách nước ngoài."
+                  },
+                  {
+                    "en": "cultural interactions",
+                    "vi": "sự giao lưu văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Friendly cultural interactions broaden people's views of the world.",
+                    "example_vi": "Sự giao lưu văn hóa thân thiện mở rộng góc nhìn của mọi người về thế giới."
+                  },
+                  {
+                    "en": "cultural differences",
+                    "vi": "sự khác biệt văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Meeting people in person helps bridge cultural differences naturally.",
+                    "example_vi": "Gặp gỡ trực tiếp giúp thu hẹp sự khác biệt văn hóa một cách tự nhiên."
+                  },
+                  {
+                    "en": "misunderstandings",
+                    "vi": "những hiểu lầm",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Direct dialogue reduces stereotypes and misunderstandings between nations.",
+                    "example_vi": "Đối thoại trực tiếp làm giảm định kiến và những hiểu lầm giữa các dân tộc."
+                  },
+                  {
+                    "en": "mutual respect",
+                    "vi": "sự tôn trọng lẫn nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Learning about another culture fosters genuine mutual respect.",
+                    "example_vi": "Tìm hiểu một nền văn hóa khác nuôi dưỡng sự tôn trọng lẫn nhau chân thành."
+                  },
+                  {
+                    "en": "mutual understanding",
+                    "vi": "sự thấu hiểu lẫn nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cultural tourism builds lasting mutual understanding worldwide.",
+                    "example_vi": "Du lịch văn hóa xây dựng sự thấu hiểu lẫn nhau bền lâu trên toàn cầu."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_1",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 01",
+                "theme": "Gây quá tải tại các điểm đến nổi tiếng",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "excessive tourism",
+                    "vi": "du lịch quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive tourism puts severe stress on small heritage cities.",
+                    "example_vi": "Du lịch quá mức gây áp lực nghiêm trọng lên các thành phố di sản nhỏ."
+                  },
+                  {
+                    "en": "popular destinations",
+                    "vi": "điểm đến nổi tiếng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Popular destinations often struggle with huge holiday crowds.",
+                    "example_vi": "Các điểm đến nổi tiếng thường chật vật với đám đông kỳ nghỉ khổng lồ."
+                  },
+                  {
+                    "en": "peak seasons",
+                    "vi": "mùa cao điểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Hotels and beaches fill up completely during peak seasons.",
+                    "example_vi": "Khách sạn và bãi biển chật kín hoàn toàn trong mùa cao điểm."
+                  },
+                  {
+                    "en": "overcrowding",
+                    "vi": "tình trạng quá đông đúc",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Overcrowding ruins the peaceful atmosphere of historic sites.",
+                    "example_vi": "Tình trạng quá đông đúc phá vỡ bầu không khí yên bình của các di tích lịch sử."
+                  },
+                  {
+                    "en": "tourist numbers",
+                    "vi": "số lượng khách du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Authorities should monitor daily tourist numbers at fragile sites.",
+                    "example_vi": "Cơ quan chức năng nên kiểm soát số lượng khách du lịch hằng ngày tại điểm dễ tổn thương."
+                  },
+                  {
+                    "en": "local infrastructure",
+                    "vi": "cơ sở hạ tầng địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncontrolled visitor growth strains local infrastructure heavily.",
+                    "example_vi": "Lượng khách tăng không kiểm soát gây áp lực nặng lên cơ sở hạ tầng địa phương."
+                  },
+                  {
+                    "en": "exceed the capacity",
+                    "vi": "vượt quá khả năng đáp ứng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Holiday crowds can easily exceed the capacity of town roads.",
+                    "example_vi": "Đám đông dịp lễ có thể dễ dàng vượt quá khả năng đáp ứng của đường phố thị trấn."
+                  },
+                  {
+                    "en": "traffic congestion",
+                    "vi": "ùn tắc giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tour buses often trigger severe traffic congestion in old centres.",
+                    "example_vi": "Xe buýt du lịch thường gây ùn tắc giao thông nghiêm trọng ở trung tâm phố cổ."
+                  },
+                  {
+                    "en": "public services",
+                    "vi": "dịch vụ công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Overcrowding puts extra pressure on hospitals and public services.",
+                    "example_vi": "Tình trạng quá đông đúc gây thêm áp lực lên bệnh viện và dịch vụ công cộng."
+                  },
+                  {
+                    "en": "essential facilities",
+                    "vi": "các tiện ích thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Residents wait longer to reach markets and other essential facilities.",
+                    "example_vi": "Người dân phải chờ lâu hơn để tiếp cận chợ và các tiện ích thiết yếu khác."
+                  },
+                  {
+                    "en": "daily activities",
+                    "vi": "hoạt động hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Blocked streets disrupt local people's daily activities.",
+                    "example_vi": "Đường phố bị tắc nghẽn làm gián đoạn hoạt động hằng ngày của người dân."
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Constant noise and crowds reduce residents' quality of life.",
+                    "example_vi": "Tiếng ồn và đám đông liên tục làm giảm chất lượng cuộc sống của cư dân."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_2",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 02",
+                "theme": "Gây ô nhiễm & làm tổn hại môi trường",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "tourism activities",
+                    "vi": "các hoạt động du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Careless tourism activities can harm delicate beaches and forests.",
+                    "example_vi": "Các hoạt động du lịch thiếu ý thức có thể gây hại cho bãi biển và khu rừng nhạy cảm."
+                  },
+                  {
+                    "en": "tourist waste",
+                    "vi": "rác thải du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Plastic bottles make up a huge share of coastal tourist waste.",
+                    "example_vi": "Chai nhựa chiếm tỷ lệ lớn trong rác thải du lịch ven biển."
+                  },
+                  {
+                    "en": "leave rubbish",
+                    "vi": "vứt rác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some careless visitors leave rubbish in parks and mountain trails.",
+                    "example_vi": "Một số du khách thiếu ý thức vứt rác trong công viên và đường mòn núi."
+                  },
+                  {
+                    "en": "soil pollution",
+                    "vi": "ô nhiễm đất",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncollected garbage causes serious soil pollution around campsites.",
+                    "example_vi": "Rác thải không được thu gom gây ô nhiễm đất nghiêm trọng quanh khu cắm trại."
+                  },
+                  {
+                    "en": "water pollution",
+                    "vi": "ô nhiễm nước",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Untreated hotel wastewater leads to coastal water pollution.",
+                    "example_vi": "Nước thải khách sạn chưa qua xử lý dẫn đến ô nhiễm nước ven biển."
+                  },
+                  {
+                    "en": "water sources",
+                    "vi": "nguồn nước",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy tourist waste can contaminate local rivers and water sources.",
+                    "example_vi": "Rác thải du lịch lớn có thể làm ô nhiễm sông ngòi và nguồn nước địa phương."
+                  },
+                  {
+                    "en": "tourist transport vehicles",
+                    "vi": "phương tiện vận chuyển khách du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Planes and tourist transport vehicles emit large volumes of fumes.",
+                    "example_vi": "Máy bay và phương tiện vận chuyển khách du lịch thải ra lượng khí lớn."
+                  },
+                  {
+                    "en": "energy consumption",
+                    "vi": "mức tiêu thụ năng lượng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Luxury resorts drive up local electricity and energy consumption.",
+                    "example_vi": "Các khu nghỉ dưỡng sang trọng làm tăng mạnh mức tiêu thụ điện và năng lượng."
+                  },
+                  {
+                    "en": "carbon emissions",
+                    "vi": "khí thải carbon",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Frequent holiday flights add heavily to global carbon emissions.",
+                    "example_vi": "Các chuyến bay du lịch thường xuyên làm tăng mạnh khí thải carbon toàn cầu."
+                  },
+                  {
+                    "en": "hotels and resorts",
+                    "vi": "khách sạn và khu nghỉ dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rapid construction of hotels and resorts clears green coastal land.",
+                    "example_vi": "Việc xây dựng ồ ạt khách sạn và khu nghỉ dưỡng xóa bỏ đất xanh ven biển."
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unplanned building projects destroy natural habitats of wild species.",
+                    "example_vi": "Các dự án xây dựng thiếu quy hoạch phá hủy môi trường sống tự nhiên của loài hoang dã."
+                  },
+                  {
+                    "en": "wildlife",
+                    "vi": "động vật hoang dã",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Noise and litter disturb birds and marine wildlife near resorts.",
+                    "example_vi": "Tiếng ồn và rác thải làm xáo trộn chim chóc và động vật hoang dã biển quanh khu nghỉ dưỡng."
+                  },
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mass tourism can overuse fresh water and other natural resources.",
+                    "example_vi": "Du lịch đại chúng có thể khai thác quá mức nước ngọt và tài nguyên thiên nhiên khác."
+                  },
+                  {
+                    "en": "biodiversity",
+                    "vi": "đa dạng sinh học",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Coral reef damage reduces marine biodiversity rapidly.",
+                    "example_vi": "Thiệt hại rạn san hô làm suy giảm đa dạng sinh học biển nhanh chóng."
+                  },
+                  {
+                    "en": "environmental damage",
+                    "vi": "thiệt hại môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict green rules are needed to limit environmental damage.",
+                    "example_vi": "Cần có quy định xanh nghiêm ngặt để hạn chế thiệt hại môi trường."
+                  }
+                ]
+              },
+              {
+                "id": "view2_reason_3",
+                "badge": "QUAN ĐIỂM 2 – LÝ DO 03",
+                "theme": "Làm mai một truyền thống & bản sắc văn hóa địa phương",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Uncontrolled tourism may slowly erase fragile local traditions.",
+                    "example_vi": "Du lịch thiếu kiểm soát có thể dần xóa mờ các truyền thống địa phương mong manh."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Communities must protect their unique cultural identity from commercial pressure.",
+                    "example_vi": "Cộng đồng cần bảo vệ bản sắc văn hóa độc đáo trước áp lực thương mại."
+                  },
+                  {
+                    "en": "local customs",
+                    "vi": "phong tục địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some villages alter local customs to entertain foreign tour groups.",
+                    "example_vi": "Một số ngôi làng thay đổi phong tục địa phương để phục vụ các đoàn khách nước ngoài."
+                  },
+                  {
+                    "en": "tourists' preferences",
+                    "vi": "sở thích của khách du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Changing traditional meals to fit tourists' preferences can alter authentic tastes.",
+                    "example_vi": "Thay đổi món truyền thống theo sở thích của khách du lịch có thể làm biến đổi hương vị gốc."
+                  },
+                  {
+                    "en": "traditional activities",
+                    "vi": "hoạt động truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sacred traditional activities may turn into paid stage shows.",
+                    "example_vi": "Các hoạt động truyền thống thiêng liêng có thể biến thành tiết mục biểu diễn bán vé."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Focusing only on profit can make residents overlook cultural values.",
+                    "example_vi": "Chỉ tập trung vào lợi nhuận có thể khiến cư dân lơ là các giá trị văn hóa."
+                  },
+                  {
+                    "en": "younger generations",
+                    "vi": "thế hệ trẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Younger generations may lose interest in ancient local crafts.",
+                    "example_vi": "Thế hệ trẻ có thể mất hứng thú với các nghề thủ công địa phương cổ truyền."
+                  },
+                  {
+                    "en": "adapt customs",
+                    "vi": "điều chỉnh phong tục",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Some towns adapt customs too much just to attract more visitors.",
+                    "example_vi": "Một số thị trấn điều chỉnh phong tục quá mức chỉ để thu hút thêm khách."
+                  },
+                  {
+                    "en": "tourists' demands",
+                    "vi": "nhu cầu của khách du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Always following tourists' demands can change a village's authentic character.",
+                    "example_vi": "Luôn chạy theo nhu cầu của khách du lịch có thể làm thay đổi nét nguyên bản của làng quê."
+                  },
+                  {
+                    "en": "commercialize cultural activities",
+                    "vi": "thương mại hóa các hoạt động văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Mass tourism can commercialize cultural activities for quick profit.",
+                    "example_vi": "Du lịch đại chúng có thể thương mại hóa các hoạt động văn hóa để kiếm lợi nhanh."
+                  },
+                  {
+                    "en": "original meaning",
+                    "vi": "ý nghĩa ban đầu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Staged festivals often lose their deep original meaning.",
+                    "example_vi": "Các lễ hội được dàn dựng thường đánh mất ý nghĩa ban đầu sâu sắc."
+                  },
+                  {
+                    "en": "local cultural values",
+                    "vi": "các giá trị văn hóa bản địa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourism education helps preserve authentic local cultural values.",
+                    "example_vi": "Giáo dục du lịch giúp gìn giữ các giá trị văn hóa bản địa đích thực."
+                  },
+                  {
+                    "en": "weaken cultural identity",
+                    "vi": "làm suy yếu bản sắc văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Over-commercialization can weaken cultural identity over decades.",
+                    "example_vi": "Thương mại hóa quá mức có thể làm suy yếu bản sắc văn hóa qua nhiều thập kỷ."
+                  },
+                  {
+                    "en": "traditional heritage",
+                    "vi": "di sản truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Responsible policies protect traditional heritage for future citizens.",
+                    "example_vi": "Chính sách có trách nhiệm bảo vệ di sản truyền thống cho công dân tương lai."
+                  }
+                ]
+              },
+              {
+                "id": "general_tourism",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Tourism",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "tourism industry",
+                    "vi": "ngành du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The tourism industry plays a vital role in national growth.",
+                    "example_vi": "Ngành du lịch đóng vai trò thiết yếu trong tăng trưởng quốc gia."
+                  },
+                  {
+                    "en": "international tourists",
+                    "vi": "khách du lịch quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Vietnam welcomes millions of international tourists every year.",
+                    "example_vi": "Việt Nam đón hàng triệu khách du lịch quốc tế mỗi năm."
+                  },
+                  {
+                    "en": "domestic tourists",
+                    "vi": "khách du lịch trong nước",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Domestic tourists also support hotels and restaurants year-round.",
+                    "example_vi": "Khách du lịch trong nước cũng hỗ trợ khách sạn và nhà hàng quanh năm."
+                  },
+                  {
+                    "en": "tourist attractions",
+                    "vi": "các điểm tham quan du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local authorities must maintain clean and safe tourist attractions.",
+                    "example_vi": "Chính quyền địa phương cần duy trì các điểm tham quan du lịch sạch đẹp và an toàn."
+                  },
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourism policies should listen closely to local communities.",
+                    "example_vi": "Các chính sách du lịch nên lắng nghe sát sao cộng đồng địa phương."
+                  },
+                  {
+                    "en": "tourism development",
+                    "vi": "sự phát triển du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Well-planned tourism development brings lasting prosperity.",
+                    "example_vi": "Sự phát triển du lịch có quy hoạch tốt mang lại sự thịnh vượng bền vững."
+                  },
+                  {
+                    "en": "economic growth",
+                    "vi": "tăng trưởng kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Hospitality and travel contribute strongly to regional economic growth.",
+                    "example_vi": "Dịch vụ lưu trú và lữ hành đóng góp mạnh mẽ cho tăng trưởng kinh tế khu vực."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Expanding eco-tours creates green employment opportunities.",
+                    "example_vi": "Mở rộng du lịch sinh thái tạo ra các cơ hội việc làm xanh."
+                  },
+                  {
+                    "en": "local economy",
+                    "vi": "nền kinh tế địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Visitor spending strengthens every sector of the local economy.",
+                    "example_vi": "Chi tiêu của du khách củng cố mọi lĩnh vực của nền kinh tế địa phương."
+                  },
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Respectful travel opens doors to rich cultural exchange.",
+                    "example_vi": "Du lịch tôn trọng văn hóa mở ra cánh cửa cho giao lưu văn hóa phong phú."
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Strict waste rules help prevent tourism-related environmental pollution.",
+                    "example_vi": "Quy định rác thải nghiêm ngặt giúp ngăn chặn ô nhiễm môi trường do du lịch."
+                  },
+                  {
+                    "en": "overcrowding",
+                    "vi": "tình trạng quá đông đúc",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Booking limits can reduce peak-season overcrowding effectively.",
+                    "example_vi": "Giới hạn đặt chỗ có thể giảm tình trạng quá đông đúc mùa cao điểm hiệu quả."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Authentic festivals keep a region's cultural identity strong.",
+                    "example_vi": "Các lễ hội đích thực giữ cho bản sắc văn hóa của một vùng vững mạnh."
+                  },
+                  {
+                    "en": "local traditions",
+                    "vi": "truyền thống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourists should be encouraged to respect local traditions.",
+                    "example_vi": "Du khách nên được khuyến khích tôn trọng truyền thống địa phương."
+                  },
+                  {
+                    "en": "sustainable tourism",
+                    "vi": "du lịch bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Sustainable tourism balances economic gains with environmental care.",
+                    "example_vi": "Du lịch bền vững cân bằng lợi ích kinh tế với việc chăm sóc môi trường."
+                  },
+                  {
+                    "en": "responsible tourism",
+                    "vi": "du lịch có trách nhiệm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Responsible tourism minimizes rubbish and supports local craftspeople.",
+                    "example_vi": "Du lịch có trách nhiệm giảm thiểu rác thải và ủng hộ nghệ nhân địa phương."
+                  },
+                  {
+                    "en": "protect the environment",
+                    "vi": "bảo vệ môi trường",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tour operators must adopt green practices to protect the environment.",
+                    "example_vi": "Các công ty lữ hành phải áp dụng biện pháp xanh để bảo vệ môi trường."
+                  },
+                  {
+                    "en": "preserve cultural heritage",
+                    "vi": "bảo tồn di sản văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Tourism income can fund museums and preserve cultural heritage.",
+                    "example_vi": "Thu nhập từ du lịch có thể tài trợ cho bảo tàng và bảo tồn di sản văn hóa."
+                  },
+                  {
+                    "en": "attract foreign visitors",
+                    "vi": "thu hút du khách nước ngoài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clean beaches and rich cuisine attract foreign visitors every year.",
+                    "example_vi": "Bãi biển sạch đẹp và ẩm thực phong phú thu hút du khách nước ngoài mỗi năm."
+                  },
+                  {
+                    "en": "improve local infrastructure",
+                    "vi": "cải thiện cơ sở hạ tầng địa phương",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Authorities use tourism revenue to improve local infrastructure.",
+                    "example_vi": "Chính quyền dùng doanh thu du lịch để cải thiện cơ sở hạ tầng địa phương."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>the impacts of tourism on local communities</strong> have become a common topic of discussion. Some people believe that <strong><em>tourism brings major benefits by creating jobs, boosting local economies, and promoting cultural exchange</em></strong>, while others argue that <strong><em>tourism causes overcrowding, environmental pollution, and the loss of local traditions</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\nOn the one hand, it is argued that <strong>tourism brings many positive impacts to local communities</strong>. First, tourism creates numerous employment opportunities for local people because hotels and restaurants hire staff, and residents can work as tour guides or drivers to earn money. In addition, tourism boosts local economies since tourists spend money on accommodation, food, and local shops. Moreover, tourism promotes cultural exchange because visitors learn about local customs and traditions, while residents introduce their lifestyle to foreign visitors and build mutual respect.\n\nOn the other hand, it is believed that <strong>tourism can also harm local communities</strong>. The main reason is that excessive tourism leads to overcrowding at popular destinations during peak seasons, making daily travel difficult for residents. Furthermore, tourism activities can cause pollution when visitors leave rubbish on beaches and tourist vehicles release polluting gases, damaging wildlife. Finally, excessive tourism may weaken cultural identity as some local customs become mere performances for tourists and younger generations lose interest in traditional values.\n\nIn conclusion, both views have their own reasons. However, I believe that <strong><em>tourism brings more benefits than disadvantages, provided that it is properly managed and developed sustainably</em></strong>. Therefore, local authorities should control tourist numbers at crowded destinations, tourism businesses should adopt eco-friendly measures, and communities should preserve their traditional customs and cultural values.",
+          "translation_b1": "Trong những năm gần đây, <strong>những tác động của ngành du lịch đối với cộng đồng địa phương</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>du lịch mang lại lợi ích lớn nhờ tạo việc làm, thúc đẩy kinh tế địa phương và tăng cường giao lưu văn hóa</em></strong>, trong khi những người khác cho rằng <strong><em>du lịch gây quá tải, ô nhiễm môi trường và làm mai một truyền thống địa phương</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\nMột mặt, nhiều người cho rằng <strong>du lịch mang lại nhiều tác động tích cực cho cộng đồng địa phương</strong>. Trước hết, du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương vì các khách sạn và nhà hàng cần tuyển nhân viên, còn người dân có thể làm hướng dẫn viên du lịch hoặc tài xế để kiếm thu nhập. Ngoài ra, du lịch thúc đẩy kinh tế địa phương vì khách du lịch chi tiền cho lưu trú, ăn uống và các cửa hàng địa phương. Hơn nữa, du lịch thúc đẩy giao lưu văn hóa vì du khách tìm hiểu phong tục truyền thống địa phương, còn người dân giới thiệu lối sống của mình với du khách nước ngoài và xây dựng sự tôn trọng lẫn nhau.\n\nMặt khác, nhiều người tin rằng <strong>du lịch cũng có thể gây hại cho cộng đồng địa phương</strong>. Lý do chính là du lịch quá mức dẫn đến quá tải tại các điểm đến nổi tiếng vào mùa cao điểm, khiến việc đi lại hằng ngày của người dân trở nên khó khăn. Bên cạnh đó, hoạt động du lịch có thể gây ô nhiễm khi du khách vứt rác tại bãi biển và phương tiện du lịch thải khí độc, ảnh hưởng đến động vật hoang dã. Cuối cùng, du lịch quá mức có thể làm suy yếu bản sắc văn hóa khi một số phong tục địa phương chỉ còn là màn biểu diễn phục vụ du khách và thế hệ trẻ giảm sự quan tâm đến các giá trị truyền thống.\n\nTóm lại, cả hai quan điểm đều có lý do riêng. Tuy nhiên, tôi tin rằng <strong><em>du lịch mang lại nhiều lợi ích hơn bất lợi, với điều kiện ngành này được quản lý hợp lý và phát triển bền vững</em></strong>. Vì vậy, chính quyền địa phương nên kiểm soát số lượng khách tại những điểm đông đúc, các doanh nghiệp du lịch cần áp dụng biện pháp thân thiện với môi trường, và cộng đồng cần gìn giữ phong tục truyền thống cùng các giá trị văn hóa.",
+          "sample_b2": "In recent years, <strong>the impacts of tourism on local communities</strong> have become a subject of considerable debate. Some people believe that <strong><em>tourism delivers vital economic growth, employment opportunities, and cultural exchange</em></strong>, while others argue that <strong><em>excessive tourism triggers overcrowding, environmental damage, and the erosion of local cultural identity</em></strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\nOn the one hand, it is argued that <strong>tourism creates substantial economic and social benefits for host regions</strong>. First of all, the growth of tourism increases demand for workers across hotels, restaurants, sightseeing guidance, and small businesses selling souvenirs and local specialties, thereby improving living standards and reducing unemployment. In addition, tourist spending generates significant revenue for local businesses and supplies higher tax revenue for local authorities to upgrade infrastructure and public services. Furthermore, direct cultural interactions allow residents to share their history, cuisine, and cultural values with foreign visitors, reducing misunderstandings and nurturing mutual respect.\n\nOn the other hand, it is believed that <strong>uncontrolled tourism can seriously harm local communities</strong>. To begin with, excessive tourist numbers can exceed the capacity of local infrastructure, causing severe traffic congestion, straining public services, and reducing residents' quality of life. Moreover, large volumes of tourist waste pollute soil and water sources, while rising transport emissions and resort construction destroy natural habitats and damage biodiversity. Finally, adapting or commercializing traditional customs solely to meet tourists' demands can strip cultural activities of their original meaning and gradually weaken local cultural identity.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>in my opinion, tourism brings more benefits than disadvantages, provided that it is properly managed and developed sustainably</em></strong>. Specifically, local authorities should control tourist numbers at frequently overcrowded destinations, tourism businesses should adopt environmentally friendly measures to cut waste and pollution, and local communities should be actively encouraged to preserve their traditional customs and cultural values.",
+          "translation_b2": "Trong những năm gần đây, <strong>những tác động của ngành du lịch đối với cộng đồng địa phương</strong> đã trở thành chủ đề tranh luận sâu rộng. Một số người tin rằng <strong><em>du lịch mang lại tăng trưởng kinh tế thiết yếu, cơ hội việc làm và giao lưu văn hóa</em></strong>, trong khi những người khác cho rằng <strong><em>du lịch quá mức gây ra tình trạng quá tải, thiệt hại môi trường và xói mòn bản sắc văn hóa địa phương</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\nMột mặt, nhiều người lập luận rằng <strong>du lịch mang lại lợi ích kinh tế và xã hội to lớn cho các vùng đón khách</strong>. Trước hết, sự phát triển của ngành du lịch làm tăng nhu cầu lao động trong khách sạn, nhà hàng, hướng dẫn tham quan và các doanh nghiệp nhỏ bán đồ lưu niệm hay đặc sản địa phương, từ đó cải thiện mức sống và giảm thất nghiệp. Ngoài ra, chi tiêu của khách du lịch mang lại nguồn doanh thu đáng kể cho doanh nghiệp địa phương và nguồn thu thuế cao hơn giúp chính quyền nâng cấp cơ sở hạ tầng và dịch vụ công cộng. Hơn nữa, sự giao lưu văn hóa trực tiếp cho phép người dân chia sẻ lịch sử, ẩm thực và giá trị văn hóa với du khách nước ngoài, giảm hiểu lầm và nuôi dưỡng sự tôn trọng lẫn nhau.\n\nMặt khác, nhiều người tin rằng <strong>du lịch thiếu kiểm soát có thể gây tổn hại nghiêm trọng cho cộng đồng địa phương</strong>. Trước tiên, lượng khách du lịch quá lớn có thể vượt quá khả năng đáp ứng của cơ sở hạ tầng địa phương, gây ùn tắc giao thông nghiêm trọng, tạo áp lực lên dịch vụ công cộng và làm giảm chất lượng cuộc sống của cư dân. Hơn nữa, lượng lớn rác thải du lịch gây ô nhiễm đất và nguồn nước, trong khi khí thải vận chuyển tăng cao và việc xây dựng khu nghỉ dưỡng phá hủy môi trường sống tự nhiên, làm suy giảm đa dạng sinh học. Cuối cùng, việc điều chỉnh hay thương mại hóa phong tục truyền thống chỉ để đáp ứng nhu cầu du khách có thể làm hoạt động văn hóa mất đi ý nghĩa ban đầu và dần làm suy yếu bản sắc văn hóa địa phương.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những luận điểm xác đáng. Tuy nhiên, <strong><em>theo tôi, du lịch mang lại nhiều lợi ích hơn bất lợi, với điều kiện ngành này được quản lý hợp lý và phát triển bền vững</em></strong>. Cụ thể, chính quyền địa phương cần kiểm soát số lượng khách du lịch tại những điểm đến thường xuyên quá tải, các doanh nghiệp du lịch cần áp dụng biện pháp thân thiện môi trường để giảm rác thải và ô nhiễm, và cộng đồng địa phương cần được tích cực khuyến khích bảo tồn phong tục truyền thống cùng các giá trị văn hóa.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Du lịch",
+                "title": "Phát triển du lịch bền vững: Cân bằng giữa tăng trưởng kinh tế và bảo vệ môi trường",
+                "summary": "Phân tích lợi ích tạo việc làm, tăng thu nhập địa phương của ngành du lịch và các giải pháp kiểm soát quá tải, rác thải và thương mại hóa văn hóa.",
+                "url": "https://vnexpress.net/du-lich"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Giữ gìn bản sắc văn hóa bản địa trong làn sóng phát triển du lịch đại chúng",
+                "summary": "Nêu thực trạng mai một phong tục truyền thống tại một số điểm đến nổi tiếng và vai trò của cộng đồng địa phương trong bảo tồn di sản.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UN Tourism (UNWTO)",
+                "title": "Sustainable Tourism Development: Economic Growth, Culture, and Environment",
+                "summary": "Explains how well-managed tourism generates jobs, tax revenue, and cultural exchange while calling for responsible practices to prevent overcrowding and pollution.",
+                "url": "https://www.unwto.org/sustainable-development"
+              },
+              {
+                "source": "National Geographic",
+                "title": "Overtourism and How Local Communities Protect Natural and Cultural Heritage",
+                "summary": "Examines the pressures of excessive tourist numbers on local infrastructure, wildlife habitats, and traditional customs, alongside community-led solutions.",
+                "url": "https://www.nationalgeographic.com/travel/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 8,
