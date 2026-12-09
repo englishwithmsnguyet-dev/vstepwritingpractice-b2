@@ -355934,7 +355934,1188 @@ const ESSAY_DATA = [
         "title_vi": "Học đại học so với đi làm ngay sau khi tốt nghiệp trung học?",
         "context": "After completing high school, young people often face an important decision about their future. Some people believe that attending university or college is the best option because it provides specialized knowledge, academic qualifications, and better career opportunities in the long term. Others argue that starting a job immediately after high school is more beneficial because it allows young people to gain practical experience and become financially independent at an earlier age.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Sau khi hoàn thành bậc trung học phổ thông, người trẻ thường phải đối mặt với một quyết định quan trọng về tương lai của mình. Một số người tin rằng theo học đại học hoặc cao đẳng là lựa chọn tốt nhất vì mang lại kiến thức chuyên môn, bằng cấp học thuật và cơ hội nghề nghiệp tốt hơn về lâu dài. Những người khác lại cho rằng bắt đầu đi làm ngay sau khi tốt nghiệp trung học mang lại nhiều lợi ích hơn vì giúp người trẻ tích lũy kinh nghiệm thực tế và độc lập tài chính ở độ tuổi sớm hơn.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Attending university or college prepares young people with specialized knowledge and recognized qualifications.",
+            "vi": "Theo học đại học hoặc cao đẳng trang bị cho người trẻ kiến thức chuyên môn và bằng cấp được công nhận."
+          },
+          {
+            "en": "Entering the workforce immediately after high school offers early practical experience and financial independence.",
+            "vi": "Gia nhập lực lượng lao động ngay sau trung học mang lại kinh nghiệm thực tế sớm và sự độc lập về tài chính."
+          },
+          {
+            "en": "providing in-depth knowledge, theoretical foundations, critical thinking, and research skills",
+            "vi": "cung cấp kiến thức chuyên sâu, nền tảng lý thuyết, tư duy phản biện và kỹ năng nghiên cứu"
+          },
+          {
+            "en": "building professional networks, joining internship programmes, and improving long-term promotion prospects",
+            "vi": "xây dựng mạng lưới quan hệ nghề nghiệp, tham gia thực tập và nâng cao triển vọng thăng tiến dài hạn"
+          },
+          {
+            "en": "developing workplace skills, earning a salary early, and reducing families' financial burden",
+            "vi": "phát triển kỹ năng làm việc, kiếm lương sớm và giảm gánh nặng tài chính cho gia đình"
+          },
+          {
+            "en": "saving money, managing personal finances, and building a professional record through accumulated experience",
+            "vi": "tiết kiệm tiền, quản lý tài chính cá nhân và xây dựng hồ sơ nghề nghiệp qua kinh nghiệm tích lũy"
+          },
+          {
+            "en": "prioritizing a strong educational background to access better professional positions in the long term",
+            "vi": "ưu tiên nền tảng học vấn vững chắc để tiếp cận các vị trí chuyên môn tốt hơn về lâu dài"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: THEO HỌC ĐẠI HỌC HOẶC CAO ĐẲNG LÀ LỰA CHỌN TỐT NHẤT",
+                "point_en": "Attending university or college offers many long-term benefits because it helps young people gain specialized knowledge and prepare better for their future careers.",
+                "point_vi": "Theo học đại học hoặc cao đẳng mang lại nhiều lợi ích lâu dài vì giúp người trẻ tích lũy kiến thức chuyên môn và chuẩn bị tốt hơn cho sự nghiệp tương lai.",
+                "point_collocations": [
+                  {
+                    "en": "specialized knowledge",
+                    "vi": "kiến thức chuyên môn"
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Students can gain specialized knowledge in their chosen fields. University or college degrees give young people an advantage when looking for jobs. Many jobs require applicants to have professional qualifications. Students have opportunities to meet friends and build useful relationships for the future. University education gives young people more opportunities for career development and better salaries in the future.",
+                "evidence_vi": "Sinh viên có thể tiếp thu kiến thức chuyên môn trong lĩnh vực mà mình yêu thích. Bằng cấp đại học hoặc cao đẳng giúp người trẻ có thêm lợi thế khi tìm việc. Nhiều công việc yêu cầu ứng viên phải có bằng cấp chuyên môn. Sinh viên có cơ hội gặp gỡ bạn bè và xây dựng các mối quan hệ có ích cho tương lai. Việc học đại học giúp người trẻ có nhiều cơ hội phát triển nghề nghiệp và nhận mức lương tốt hơn trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "specialized knowledge",
+                      "vi": "kiến thức chuyên môn"
+                    },
+                    {
+                      "en": "chosen field",
+                      "vi": "lĩnh vực đã chọn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic qualifications",
+                      "vi": "bằng cấp học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional qualifications",
+                      "vi": "bằng cấp chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "build professional networks",
+                      "vi": "xây dựng mạng lưới quan hệ nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career development",
+                      "vi": "phát triển nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: BẮT ĐẦU ĐI LÀM NGAY SAU KHI TỐT NGHIỆP TRUNG HỌC MANG LẠI NHIỀU LỢI ÍCH HƠN",
+                "point_en": "Starting work immediately after high school helps young people gain practical experience, develop workplace skills and become financially independent earlier.",
+                "point_vi": "Bắt đầu đi làm ngay sau khi tốt nghiệp trung học giúp người trẻ tích lũy kinh nghiệm thực tế, phát triển kỹ năng làm việc và trở nên độc lập về tài chính sớm hơn.",
+                "point_collocations": [
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế"
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính"
+                  }
+                ],
+                "evidence_en": "Young people can gain work experience at an early age. They can learn necessary skills such as communication and teamwork. Young people can earn money to cover their living expenses. They can pay for their own expenses and become less dependent on their families. Starting work early helps them understand their interests and career goals better.",
+                "evidence_vi": "Người trẻ có thể tích lũy kinh nghiệm làm việc ngay từ sớm. Họ có thể học được các kỹ năng cần thiết như giao tiếp và làm việc nhóm. Người trẻ có thể kiếm tiền để trang trải chi phí sinh hoạt. Họ có thể tự chi trả các khoản chi tiêu và giảm sự phụ thuộc vào gia đình. Việc đi làm sớm giúp họ hiểu rõ hơn về sở thích và định hướng nghề nghiệp của bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work experience",
+                      "vi": "kinh nghiệm làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "earn money",
+                      "vi": "kiếm tiền"
+                    },
+                    {
+                      "en": "cover living expenses",
+                      "vi": "trang trải chi phí sinh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "depend on one's family",
+                      "vi": "phụ thuộc vào gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career goals",
+                      "vi": "mục tiêu nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: ATTENDING UNIVERSITY OR COLLEGE IS THE BEST OPTION",
+                "point_en": "Attending university or college offers many long-term benefits because it helps young people gain specialized knowledge and prepare better for their future careers.",
+                "point_vi": "Theo học đại học hoặc cao đẳng mang lại nhiều lợi ích lâu dài vì giúp người trẻ tích lũy kiến thức chuyên môn và chuẩn bị tốt hơn cho sự nghiệp tương lai.",
+                "point_collocations": [
+                  {
+                    "en": "in-depth knowledge",
+                    "vi": "kiến thức chuyên sâu"
+                  },
+                  {
+                    "en": "long-term career prospects",
+                    "vi": "triển vọng nghề nghiệp dài hạn"
+                  }
+                ],
+                "evidence_en": "University programmes provide in-depth knowledge and essential theoretical foundations for different career fields. Students can develop critical thinking, research and problem-solving skills through academic activities. Recognized qualifications help candidates meet recruitment requirements in many professional fields. University environments allow students to build networks with lecturers, classmates and industry professionals. Internship programmes allow students to apply their knowledge in real working environments. Qualifications and specialized knowledge can help young people access better job positions and enjoy better promotion prospects in the long term.",
+                "evidence_vi": "Các chương trình đại học cung cấp kiến thức chuyên sâu và nền tảng lý thuyết cần thiết cho từng lĩnh vực nghề nghiệp. Sinh viên có thể phát triển tư duy phản biện, kỹ năng nghiên cứu và khả năng giải quyết vấn đề thông qua các hoạt động học thuật. Bằng cấp được công nhận giúp ứng viên đáp ứng yêu cầu tuyển dụng trong nhiều ngành nghề chuyên môn. Môi trường đại học tạo cơ hội để sinh viên xây dựng mạng lưới quan hệ với giảng viên, bạn bè và các chuyên gia trong ngành. Các chương trình thực tập giúp sinh viên áp dụng kiến thức đã học vào môi trường làm việc thực tế. Bằng cấp và kiến thức chuyên môn có thể giúp người trẻ tiếp cận những vị trí công việc tốt hơn và có triển vọng thăng tiến trong dài hạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "in-depth knowledge",
+                      "vi": "kiến thức chuyên sâu"
+                    },
+                    {
+                      "en": "theoretical foundations",
+                      "vi": "nền tảng lý thuyết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "critical thinking",
+                      "vi": "tư duy phản biện"
+                    },
+                    {
+                      "en": "research skills",
+                      "vi": "kỹ năng nghiên cứu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recognized qualifications",
+                      "vi": "bằng cấp được công nhận"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "build professional networks",
+                      "vi": "xây dựng mạng lưới quan hệ nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "internship programmes",
+                      "vi": "các chương trình thực tập"
+                    },
+                    {
+                      "en": "real working environments",
+                      "vi": "môi trường làm việc thực tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "promotion prospects",
+                      "vi": "triển vọng thăng tiến"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: STARTING A JOB IMMEDIATELY AFTER HIGH SCHOOL IS MORE BENEFICIAL",
+                "point_en": "Starting work immediately after high school helps young people gain practical experience, develop workplace skills and become financially independent earlier.",
+                "point_vi": "Bắt đầu đi làm ngay sau khi tốt nghiệp trung học giúp người trẻ tích lũy kinh nghiệm thực tế, phát triển kỹ năng làm việc và trở nên độc lập về tài chính sớm hơn.",
+                "point_collocations": [
+                  {
+                    "en": "workplace skills",
+                    "vi": "kỹ năng làm việc"
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính"
+                  }
+                ],
+                "evidence_en": "Starting work after graduation allows young people to experience professional environments and understand how workplaces operate. They can develop practical skills such as communicating with customers, solving problems and managing time. Earning a salary early allows young people to cover their personal expenses and reduce their families' financial burden. They can start saving money and develop good financial management habits at a young age. Practical work experience helps them understand their strengths, interests and suitable career fields. Starting work early allows them to build a professional record and develop their careers through accumulated experience.",
+                "evidence_vi": "Làm việc ngay sau khi tốt nghiệp giúp người trẻ tiếp xúc trực tiếp với môi trường chuyên nghiệp và hiểu rõ cách một công việc vận hành. Họ có thể phát triển các kỹ năng thực tế như giao tiếp với khách hàng, giải quyết vấn đề và quản lý thời gian. Việc nhận lương sớm giúp người trẻ chủ động trang trải chi phí cá nhân và giảm gánh nặng tài chính cho gia đình. Họ có thể bắt đầu tiết kiệm tiền và xây dựng thói quen quản lý tài chính từ khi còn trẻ. Kinh nghiệm làm việc thực tế giúp họ hiểu rõ điểm mạnh, sở thích và những lĩnh vực phù hợp với bản thân. Việc đi làm sớm giúp họ xây dựng hồ sơ nghề nghiệp và có cơ hội phát triển trong công việc thông qua kinh nghiệm tích lũy.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional environment",
+                      "vi": "môi trường chuyên nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "practical skills",
+                      "vi": "kỹ năng thực tế"
+                    },
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "earn a salary",
+                      "vi": "kiếm được tiền lương"
+                    },
+                    {
+                      "en": "financial burden",
+                      "vi": "gánh nặng tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    },
+                    {
+                      "en": "manage personal finances",
+                      "vi": "quản lý tài chính cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gain practical experience",
+                      "vi": "tích lũy kinh nghiệm thực tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "build a professional record",
+                      "vi": "xây dựng hồ sơ nghề nghiệp"
+                    },
+                    {
+                      "en": "accumulate experience",
+                      "vi": "tích lũy kinh nghiệm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "attend university",
+              "vi": "theo học đại học",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "attend college",
+              "vi": "theo học cao đẳng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "higher education",
+              "vi": "giáo dục đại học",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "university programmes",
+              "vi": "các chương trình đại học",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "specialized knowledge",
+              "vi": "kiến thức chuyên môn",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "in-depth knowledge",
+              "vi": "kiến thức chuyên sâu",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "theoretical foundations",
+              "vi": "nền tảng lý thuyết",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "academic qualifications",
+              "vi": "bằng cấp học thuật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "professional qualifications",
+              "vi": "bằng cấp chuyên môn",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "start a job",
+              "vi": "bắt đầu một công việc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "enter the workforce",
+              "vi": "tham gia lực lượng lao động",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "gain practical experience",
+              "vi": "tích lũy kinh nghiệm thực tế",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "work experience",
+              "vi": "kinh nghiệm làm việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "professional environment",
+              "vi": "môi trường chuyên nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "workplace skills",
+              "vi": "kỹ năng làm việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "practical skills",
+              "vi": "kỹ năng thực tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "communication skills",
+              "vi": "kỹ năng giao tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "teamwork skills",
+              "vi": "kỹ năng làm việc nhóm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "specialized",
+                "ipa": "/ˈspeʃəlaɪzd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "chuyên môn, chuyên sâu",
+                "example_en": "University degrees provide specialized knowledge for technical jobs.",
+                "example_vi": "Bằng đại học cung cấp kiến thức chuyên môn cho các công việc kỹ thuật.",
+                "word_family": [
+                  {
+                    "word": "specialize",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "specialist",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bằng cấp, chứng chỉ chuyên môn",
+                "example_en": "Many companies require recognized qualifications for senior roles.",
+                "example_vi": "Nhiều công ty yêu cầu bằng cấp được công nhận cho các vị trí cấp cao.",
+                "word_family": [
+                  {
+                    "word": "qualify",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "qualified",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "theoretical",
+                "ipa": "/ˌθɪəˈretɪkl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về lý thuyết",
+                "example_en": "Academic courses build strong theoretical foundations in science.",
+                "example_vi": "Các khóa học học thuật xây dựng nền tảng lý thuyết vững chắc về khoa học.",
+                "word_family": [
+                  {
+                    "word": "theory",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "applicant",
+                "ipa": "/ˈæplɪkənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "ứng viên, người nộp đơn",
+                "example_en": "Employers often prefer applicants with formal university degrees.",
+                "example_vi": "Nhà tuyển dụng thường ưu tiên các ứng viên có bằng đại học chính quy.",
+                "word_family": [
+                  {
+                    "word": "apply",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "application",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "recruitment",
+                "ipa": "/rɪˈkruːtmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tuyển dụng",
+                "example_en": "A recognized degree helps graduates meet strict recruitment standards.",
+                "example_vi": "Một tấm bằng được công nhận giúp sinh viên đáp ứng tiêu chuẩn tuyển dụng nghiêm ngặt.",
+                "word_family": [
+                  {
+                    "word": "recruit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "lecturer",
+                "ipa": "/ˈlektʃərər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "giảng viên đại học",
+                "example_en": "Students can seek valuable career advice from experienced lecturers.",
+                "example_vi": "Sinh viên có thể tìm lời khuyên nghề nghiệp quý giá từ các giảng viên giàu kinh nghiệm.",
+                "word_family": [
+                  {
+                    "word": "lecture",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "internship",
+                "ipa": "/ˈɪntɜːnʃɪp/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "kỳ thực tập, chương trình thực tập",
+                "example_en": "Summer internships allow undergraduates to practise workplace skills.",
+                "example_vi": "Các kỳ thực tập mùa hè cho phép sinh viên thực hành kỹ năng làm việc.",
+                "word_family": [
+                  {
+                    "word": "intern",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "promotion",
+                "ipa": "/prəˈməʊʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự thăng tiến, thăng chức",
+                "example_en": "Higher qualifications often improve long-term promotion prospects.",
+                "example_vi": "Bằng cấp cao hơn thường cải thiện triển vọng thăng tiến dài hạn.",
+                "word_family": [
+                  {
+                    "word": "promote",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "workforce",
+                "ipa": "/ˈwɜːkfɔːs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "lực lượng lao động",
+                "example_en": "Some high school leavers enter the workforce immediately to earn income.",
+                "example_vi": "Một số học sinh tốt nghiệp trung học tham gia lực lượng lao động ngay để kiếm thu nhập.",
+                "word_family": []
+              },
+              {
+                "word": "operate",
+                "ipa": "/ˈɒpəreɪt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "vận hành, hoạt động",
+                "example_en": "Working early helps young employees understand how real businesses operate.",
+                "example_vi": "Đi làm sớm giúp nhân viên trẻ hiểu cách các doanh nghiệp thực tế vận hành.",
+                "word_family": [
+                  {
+                    "word": "operation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "salary",
+                "ipa": "/ˈsæləri/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tiền lương",
+                "example_en": "Earning a regular salary helps young adults pay their living costs.",
+                "example_vi": "Kiếm tiền lương đều đặn giúp người trẻ chi trả chi phí sinh hoạt.",
+                "word_family": []
+              },
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chi phí, khoản chi tiêu",
+                "example_en": "Working graduates can cover their personal expenses independently.",
+                "example_vi": "Người trẻ đi làm có thể tự trang trải các chi phí cá nhân một cách độc lập.",
+                "word_family": [
+                  {
+                    "word": "expensive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜːdn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "gánh nặng",
+                "example_en": "Financial independence reduces the economic burden on parents.",
+                "example_vi": "Sự độc lập tài chính giúp giảm gánh nặng kinh tế cho cha mẹ.",
+                "word_family": []
+              },
+              {
+                "word": "independent",
+                "ipa": "/ˌɪndɪˈpendənt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "độc lập, tự chủ",
+                "example_en": "Starting a job early helps young people become financially independent.",
+                "example_vi": "Bắt đầu đi làm sớm giúp người trẻ trở nên độc lập về tài chính.",
+                "word_family": [
+                  {
+                    "word": "independence",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "independently",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "accumulate",
+                "ipa": "/əˈkjuːmjəleɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "tích lũy",
+                "example_en": "Early workers can accumulate valuable experience over several years.",
+                "example_vi": "Những người đi làm sớm có thể tích lũy kinh nghiệm quý giá qua nhiều năm.",
+                "word_family": [
+                  {
+                    "word": "accumulation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "accumulated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "prioritize",
+                "ipa": "/praɪˈɒrətaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "ưu tiên",
+                "example_en": "Many families encourage teenagers to prioritize higher education first.",
+                "example_vi": "Nhiều gia đình khuyến khích thanh thiếu niên ưu tiên giáo dục đại học trước.",
+                "word_family": [
+                  {
+                    "word": "priority",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "university_college_education",
+                "badge": "VIEW 01 – GIÁO DỤC ĐẠI HỌC & CAO ĐẲNG",
+                "theme": "University and college education – Giáo dục đại học và cao đẳng",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "attend university",
+                    "vi": "theo học đại học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many high school graduates choose to attend university for specialized training.",
+                    "example_vi": "Nhiều học sinh tốt nghiệp trung học chọn theo học đại học để được đào tạo chuyên sâu."
+                  },
+                  {
+                    "en": "attend college",
+                    "vi": "theo học cao đẳng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can attend college to gain practical and academic qualifications.",
+                    "example_vi": "Học sinh có thể theo học cao đẳng để có bằng cấp thực tế và học thuật."
+                  },
+                  {
+                    "en": "higher education",
+                    "vi": "giáo dục đại học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Higher education prepares young people for demanding professional careers.",
+                    "example_vi": "Giáo dục đại học chuẩn bị cho người trẻ bước vào những nghề nghiệp chuyên môn đòi hỏi cao."
+                  },
+                  {
+                    "en": "university programmes",
+                    "vi": "các chương trình đại học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "University programmes offer structured courses in diverse disciplines.",
+                    "example_vi": "Các chương trình đại học cung cấp những khóa học bài bản trong nhiều ngành khác nhau."
+                  },
+                  {
+                    "en": "specialized knowledge",
+                    "vi": "kiến thức chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Medical and engineering jobs require deep specialized knowledge.",
+                    "example_vi": "Các công việc ngành y và kỹ thuật đòi hỏi kiến thức chuyên môn sâu rộng."
+                  },
+                  {
+                    "en": "in-depth knowledge",
+                    "vi": "kiến thức chuyên sâu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Degree courses provide students with in-depth knowledge of their fields.",
+                    "example_vi": "Các khóa học đại học cung cấp cho sinh viên kiến thức chuyên sâu về lĩnh vực của mình."
+                  },
+                  {
+                    "en": "theoretical foundations",
+                    "vi": "nền tảng lý thuyết",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong theoretical foundations help graduates adapt to new technologies.",
+                    "example_vi": "Nền tảng lý thuyết vững chắc giúp sinh viên tốt nghiệp thích nghi với công nghệ mới."
+                  },
+                  {
+                    "en": "academic qualifications",
+                    "vi": "bằng cấp học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Academic qualifications give young job seekers a competitive advantage.",
+                    "example_vi": "Bằng cấp học thuật mang lại cho người tìm việc trẻ lợi thế cạnh tranh."
+                  },
+                  {
+                    "en": "professional qualifications",
+                    "vi": "bằng cấp chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many skilled professions require official professional qualifications.",
+                    "example_vi": "Nhiều ngành nghề đòi hỏi tay nghề cao yêu cầu bằng cấp chuyên môn chính thức."
+                  },
+                  {
+                    "en": "recognized qualifications",
+                    "vi": "bằng cấp được công nhận",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Recognized qualifications help candidates pass initial recruitment checks.",
+                    "example_vi": "Bằng cấp được công nhận giúp ứng viên vượt qua vòng sàng lọc tuyển dụng ban đầu."
+                  },
+                  {
+                    "en": "chosen field",
+                    "vi": "lĩnh vực đã chọn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students study focused subjects in their chosen field at university.",
+                    "example_vi": "Sinh viên học các môn chuyên sâu trong lĩnh vực đã chọn ở trường đại học."
+                  },
+                  {
+                    "en": "academic activities",
+                    "vi": "các hoạt động học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Seminars and research papers are valuable academic activities.",
+                    "example_vi": "Hội thảo và bài nghiên cứu là những hoạt động học thuật giá trị."
+                  },
+                  {
+                    "en": "critical thinking",
+                    "vi": "tư duy phản biện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "University debates help students strengthen their critical thinking.",
+                    "example_vi": "Các buổi tranh luận ở đại học giúp sinh viên củng cố tư duy phản biện."
+                  },
+                  {
+                    "en": "research skills",
+                    "vi": "kỹ năng nghiên cứu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Writing essays and projects develops essential research skills.",
+                    "example_vi": "Viết tiểu luận và làm dự án phát triển những kỹ năng nghiên cứu thiết yếu."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Group coursework sharpens students' analytical and problem-solving skills.",
+                    "example_vi": "Bài tập nhóm rèn sắc kỹ năng phân tích và giải quyết vấn đề của sinh viên."
+                  },
+                  {
+                    "en": "internship programmes",
+                    "vi": "các chương trình thực tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "University internship programmes connect students with leading companies.",
+                    "example_vi": "Các chương trình thực tập đại học kết nối sinh viên với những công ty hàng đầu."
+                  },
+                  {
+                    "en": "apply knowledge",
+                    "vi": "áp dụng kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Interns can apply knowledge from lectures to real workplace projects.",
+                    "example_vi": "Thực tập sinh có thể áp dụng kiến thức từ bài giảng vào các dự án thực tế."
+                  },
+                  {
+                    "en": "real working environments",
+                    "vi": "môi trường làm việc thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Internships expose undergraduates to real working environments before graduation.",
+                    "example_vi": "Kỳ thực tập giúp sinh viên tiếp xúc môi trường làm việc thực tế trước khi tốt nghiệp."
+                  },
+                  {
+                    "en": "build professional networks",
+                    "vi": "xây dựng mạng lưới quan hệ nghề nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Campus events help students build professional networks with industry experts.",
+                    "example_vi": "Các sự kiện trong trường giúp sinh viên xây dựng mạng lưới quan hệ nghề nghiệp với chuyên gia."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Higher education creates stronger foundations for future career development.",
+                    "example_vi": "Giáo dục đại học tạo nền tảng vững chắc hơn cho sự phát triển nghề nghiệp tương lai."
+                  },
+                  {
+                    "en": "promotion prospects",
+                    "vi": "triển vọng thăng tiến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Degrees often improve employees' promotion prospects in large organizations.",
+                    "example_vi": "Bằng cấp thường cải thiện triển vọng thăng tiến của nhân viên tại các tổ chức lớn."
+                  },
+                  {
+                    "en": "long-term career prospects",
+                    "vi": "triển vọng nghề nghiệp dài hạn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "University qualifications strengthen young people's long-term career prospects.",
+                    "example_vi": "Bằng cấp đại học củng cố triển vọng nghề nghiệp dài hạn của người trẻ."
+                  }
+                ]
+              },
+              {
+                "id": "starting_work_after_high_school",
+                "badge": "VIEW 02 – ĐI LÀM NGAY SAU THPT",
+                "theme": "Starting work after high school – Đi làm sau khi tốt nghiệp trung học",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "start a job",
+                    "vi": "bắt đầu một công việc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some teenagers prefer to start a job immediately after high school.",
+                    "example_vi": "Một số thanh thiếu niên thích bắt đầu một công việc ngay sau khi tốt nghiệp trung học."
+                  },
+                  {
+                    "en": "enter the workforce",
+                    "vi": "tham gia lực lượng lao động",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Young people can enter the workforce earlier and earn steady wages.",
+                    "example_vi": "Người trẻ có thể tham gia lực lượng lao động sớm hơn và kiếm thu nhập ổn định."
+                  },
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Working full-time allows school leavers to gain practical experience quickly.",
+                    "example_vi": "Làm việc toàn thời gian cho phép học sinh ra trường tích lũy kinh nghiệm thực tế nhanh chóng."
+                  },
+                  {
+                    "en": "work experience",
+                    "vi": "kinh nghiệm làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Early work experience helps young people understand daily business tasks.",
+                    "example_vi": "Kinh nghiệm làm việc sớm giúp người trẻ hiểu các nhiệm vụ công việc hằng ngày."
+                  },
+                  {
+                    "en": "professional environment",
+                    "vi": "môi trường chuyên nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "New employees learn workplace rules inside a professional environment.",
+                    "example_vi": "Nhân viên mới học các quy tắc công sở trong một môi trường chuyên nghiệp."
+                  },
+                  {
+                    "en": "workplace skills",
+                    "vi": "kỹ năng làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Real jobs help young adults build practical workplace skills rapidly.",
+                    "example_vi": "Công việc thực tế giúp người trẻ xây dựng nhanh kỹ năng làm việc thiết thực."
+                  },
+                  {
+                    "en": "practical skills",
+                    "vi": "kỹ năng thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Employers greatly value practical skills alongside formal education.",
+                    "example_vi": "Nhà tuyển dụng đánh giá cao kỹ năng thực tế bên cạnh học vấn chính quy."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Working in service jobs improves young people's communication skills.",
+                    "example_vi": "Làm việc trong ngành dịch vụ cải thiện kỹ năng giao tiếp của người trẻ."
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Collaborating with colleagues develops strong teamwork skills.",
+                    "example_vi": "Phối hợp cùng đồng nghiệp phát triển kỹ năng làm việc nhóm vững vàng."
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Meeting daily work deadlines trains effective time management.",
+                    "example_vi": "Đáp ứng các hạn chót công việc hằng ngày rèn luyện quản lý thời gian hiệu quả."
+                  },
+                  {
+                    "en": "solve problems",
+                    "vi": "giải quyết vấn đề",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young workers learn to solve problems calmly under pressure.",
+                    "example_vi": "Nhân viên trẻ học cách giải quyết vấn đề bình tĩnh dưới áp lực."
+                  },
+                  {
+                    "en": "deal with customers",
+                    "vi": "xử lý công việc với khách hàng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Retail and office roles teach staff how to deal with customers politely.",
+                    "example_vi": "Công việc bán lẻ và văn phòng dạy nhân viên cách xử lý công việc với khách hàng lịch sự."
+                  },
+                  {
+                    "en": "earn a salary",
+                    "vi": "kiếm được tiền lương",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Starting work at eighteen lets young people earn a salary sooner.",
+                    "example_vi": "Đi làm ở tuổi mười tám giúp người trẻ kiếm được tiền lương sớm hơn."
+                  },
+                  {
+                    "en": "earn money",
+                    "vi": "kiếm tiền",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young adults can earn money to pay for food, rent, and transport.",
+                    "example_vi": "Người trẻ có thể kiếm tiền để chi trả ăn uống, tiền nhà và đi lại."
+                  },
+                  {
+                    "en": "cover living expenses",
+                    "vi": "trang trải chi phí sinh hoạt",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A steady income enables young workers to cover living expenses.",
+                    "example_vi": "Thu nhập ổn định giúp người lao động trẻ trang trải chi phí sinh hoạt."
+                  },
+                  {
+                    "en": "personal expenses",
+                    "vi": "chi phí cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Paying for personal expenses builds maturity and responsibility.",
+                    "example_vi": "Tự chi trả chi phí cá nhân xây dựng sự trưởng thành và tinh thần trách nhiệm."
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Working after high school accelerates financial independence.",
+                    "example_vi": "Đi làm sau trung học giúp đẩy nhanh sự độc lập về tài chính."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Earning money early reduces the financial burden on low-income families.",
+                    "example_vi": "Kiếm tiền sớm làm giảm gánh nặng tài chính cho các gia đình thu nhập thấp."
+                  },
+                  {
+                    "en": "depend on one's family",
+                    "vi": "phụ thuộc vào gia đình",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young employees no longer need to depend on their families for daily spending.",
+                    "example_vi": "Nhân viên trẻ không còn phải phụ thuộc vào gia đình cho chi tiêu hằng ngày."
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Working early gives people more years to save money for future plans.",
+                    "example_vi": "Đi làm sớm mang lại nhiều năm hơn để tiết kiệm tiền cho các kế hoạch tương lai."
+                  },
+                  {
+                    "en": "manage personal finances",
+                    "vi": "quản lý tài chính cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Receiving a monthly wage teaches youth how to manage personal finances.",
+                    "example_vi": "Nhận lương hằng tháng dạy người trẻ cách quản lý tài chính cá nhân."
+                  },
+                  {
+                    "en": "build a professional record",
+                    "vi": "xây dựng hồ sơ nghề nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Continuous employment helps young workers build a professional record.",
+                    "example_vi": "Làm việc liên tục giúp người lao động trẻ xây dựng hồ sơ nghề nghiệp."
+                  },
+                  {
+                    "en": "accumulate experience",
+                    "vi": "tích lũy kinh nghiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Employees can advance in their careers as they accumulate experience.",
+                    "example_vi": "Nhân viên có thể thăng tiến trong sự nghiệp khi họ tích lũy kinh nghiệm."
+                  },
+                  {
+                    "en": "career goals",
+                    "vi": "mục tiêu nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Trying real jobs helps young adults clarify their career goals.",
+                    "example_vi": "Thử sức với công việc thực tế giúp người trẻ xác định rõ mục tiêu nghề nghiệp."
+                  }
+                ]
+              },
+              {
+                "id": "university_work_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "I believe that...",
+                    "vi": "Tôi tin rằng...",
+                    "type": "Cấu trúc câu",
+                    "level": "B1",
+                    "example_en": "I believe that attending university is a better choice for most young people.",
+                    "example_vi": "Tôi tin rằng theo học đại học là lựa chọn tốt hơn cho phần lớn người trẻ."
+                  },
+                  {
+                    "en": "In my opinion,...",
+                    "vi": "Theo ý kiến của tôi,...",
+                    "type": "Cấu trúc câu",
+                    "level": "B1",
+                    "example_en": "In my opinion, young people should prioritize higher education first.",
+                    "example_vi": "Theo ý kiến của tôi, người trẻ nên ưu tiên giáo dục đại học trước."
+                  },
+                  {
+                    "en": "a better choice for most young people",
+                    "vi": "lựa chọn tốt hơn đối với phần lớn người trẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Going to university remains a better choice for most young people.",
+                    "example_vi": "Đi học đại học vẫn là lựa chọn tốt hơn đối với phần lớn người trẻ."
+                  },
+                  {
+                    "en": "prioritize higher education",
+                    "vi": "ưu tiên giáo dục đại học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "High school graduates should prioritize higher education before starting work.",
+                    "example_vi": "Học sinh tốt nghiệp trung học nên ưu tiên giáo dục đại học trước khi đi làm."
+                  },
+                  {
+                    "en": "gain specialized knowledge",
+                    "vi": "tiếp thu kiến thức chuyên môn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "College courses help learners gain specialized knowledge systematically.",
+                    "example_vi": "Các khóa cao đẳng giúp người học tiếp thu kiến thức chuyên môn có hệ thống."
+                  },
+                  {
+                    "en": "have more job opportunities",
+                    "vi": "có nhiều cơ hội việc làm hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "University graduates usually have more job opportunities in big cities.",
+                    "example_vi": "Sinh viên tốt nghiệp đại học thường có nhiều cơ hội việc làm hơn ở các thành phố lớn."
+                  },
+                  {
+                    "en": "find a good job",
+                    "vi": "tìm được công việc tốt",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Relevant degrees make it easier to find a good job after graduation.",
+                    "example_vi": "Bằng cấp phù hợp giúp dễ tìm được công việc tốt hơn sau khi ra trường."
+                  },
+                  {
+                    "en": "a strong educational background",
+                    "vi": "nền tảng học vấn vững chắc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A strong educational background supports long-term career stability.",
+                    "example_vi": "Nền tảng học vấn vững chắc hỗ trợ sự ổn định nghề nghiệp lâu dài."
+                  },
+                  {
+                    "en": "practical experience and income",
+                    "vi": "kinh nghiệm thực tế và thu nhập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Starting work early offers immediate practical experience and income.",
+                    "example_vi": "Đi làm sớm mang lại kinh nghiệm thực tế và thu nhập ngay lập tức."
+                  },
+                  {
+                    "en": "access professional positions",
+                    "vi": "tiếp cận các vị trí chuyên môn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Formal degrees allow candidates to access professional positions in key industries.",
+                    "example_vi": "Bằng cấp chính quy cho phép ứng viên tiếp cận các vị trí chuyên môn ở ngành trọng điểm."
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài",
+                    "type": "Cụm trạng từ",
+                    "level": "B2",
+                    "example_en": "Investing in university study pays off significantly in the long term.",
+                    "example_vi": "Đầu tư cho việc học đại học mang lại giá trị lớn về lâu dài."
+                  },
+                  {
+                    "en": "career prospects",
+                    "vi": "triển vọng nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Higher qualifications generally lead to stronger career prospects.",
+                    "example_vi": "Bằng cấp cao hơn nhìn chung mang lại triển vọng nghề nghiệp tốt hơn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>whether young people should attend university or start work immediately after high school</strong> has become a common topic of discussion. Some people believe that <strong><em>attending university or college is the best option for long-term success</em></strong>, while others argue that <strong><em>starting a job right after high school brings more practical benefits</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>attending university or college offers many long-term benefits because it helps young people gain specialized knowledge and prepare better for their future careers</em>.</strong> First, students can gain specialized knowledge in their chosen fields. Second, university or college degrees give young people an advantage when looking for jobs. In addition, many jobs require applicants to have professional qualifications. Moreover, students have opportunities to meet friends and build useful relationships for the future. Finally, university education gives young people more opportunities for career development and better salaries in the future.\n\n<strong>On the other hand, it is believed that <em>starting work immediately after high school helps young people gain practical experience, develop workplace skills, and become financially independent earlier</em>.</strong> First, young people can gain work experience at an early age. Second, they can learn necessary skills such as communication and teamwork. In addition, young people can earn money to cover their living expenses. Moreover, they can pay for their own expenses and become less dependent on their families. Finally, starting work early helps them understand their interests and career goals better.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that attending university or college is a better choice for most young people</em></strong>. <strong><em>This is because higher education gives them specialized knowledge and more opportunities to find good jobs in the future.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>việc người trẻ nên theo học đại học hay đi làm ngay sau khi tốt nghiệp trung học</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>theo học đại học hoặc cao đẳng là lựa chọn tốt nhất cho thành công lâu dài</em></strong>, trong khi những người khác lại cho rằng <strong><em>bắt đầu đi làm ngay sau trung học mang lại nhiều lợi ích thực tế hơn</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>theo học đại học hoặc cao đẳng mang lại nhiều lợi ích lâu dài vì giúp người trẻ tích lũy kiến thức chuyên môn và chuẩn bị tốt hơn cho sự nghiệp tương lai</em>.</strong> Trước hết, sinh viên có thể tiếp thu kiến thức chuyên môn trong lĩnh vực mà mình yêu thích. Thứ hai, bằng cấp đại học hoặc cao đẳng giúp người trẻ có thêm lợi thế khi tìm việc. Ngoài ra, nhiều công việc yêu cầu ứng viên phải có bằng cấp chuyên môn. Hơn nữa, sinh viên có cơ hội gặp gỡ bạn bè và xây dựng các mối quan hệ có ích cho tương lai. Cuối cùng, việc học đại học giúp người trẻ có nhiều cơ hội phát triển nghề nghiệp và nhận mức lương tốt hơn trong tương lai.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>bắt đầu đi làm ngay sau khi tốt nghiệp trung học giúp người trẻ tích lũy kinh nghiệm thực tế, phát triển kỹ năng làm việc và trở nên độc lập về tài chính sớm hơn</em>.</strong> Trước hết, người trẻ có thể tích lũy kinh nghiệm làm việc ngay từ sớm. Thứ hai, họ có thể học được các kỹ năng cần thiết như giao tiếp và làm việc nhóm. Ngoài ra, người trẻ có thể kiếm tiền để trang trải chi phí sinh hoạt. Hơn nữa, họ có thể tự chi trả các khoản chi tiêu và giảm sự phụ thuộc vào gia đình. Cuối cùng, việc đi làm sớm giúp họ hiểu rõ hơn về sở thích và định hướng nghề nghiệp của bản thân.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng theo học đại học hoặc cao đẳng là lựa chọn tốt hơn đối với phần lớn người trẻ</em></strong>. <strong><em>Bởi vì giáo dục đại học giúp họ có kiến thức chuyên môn và nhiều cơ hội tìm được công việc tốt trong tương lai.</em></strong>",
+          "sample_b2": "Nowadays, <strong>whether high school graduates should attend university or enter the workforce immediately</strong> has generated widespread debate. While some people believe that <strong><em>higher education offers stronger qualifications and long-term career opportunities</em></strong>, others argue that <strong><em>starting work right away provides valuable experience and early financial independence</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>attending university or college offers many long-term benefits because it helps young people gain specialized knowledge and prepare better for their future careers</em>.</strong> University programmes provide in-depth knowledge and essential theoretical foundations across diverse career fields. Through academic activities, students also develop critical thinking, research, and problem-solving skills. Moreover, recognized qualifications help candidates meet strict recruitment requirements in many professional sectors. University environments further allow undergraduates to build meaningful networks with lecturers, classmates, and industry professionals. In addition, internship programmes enable students to apply their academic knowledge in real working environments. Consequently, qualifications and specialized knowledge help young people access better job positions and enjoy stronger promotion prospects in the long term.\n\n<strong>On the other hand, <em>starting work immediately after high school helps young people gain practical experience, develop workplace skills, and become financially independent earlier</em>.</strong> Entering employment straight after graduation allows young people to experience professional environments and understand how workplaces operate. Through daily responsibilities, they quickly build practical skills such as communicating with customers, solving problems, and managing time effectively. Earning a salary early also enables them to cover personal expenses and reduce their families' financial burden. Furthermore, they can begin saving money and cultivating sound financial management habits at a young age. Real work experience helps them identify their personal strengths, interests, and suitable career fields. Over time, starting work early allows them to build a solid professional record and advance through accumulated experience.\n\nIn conclusion, both pathways provide distinct advantages for young adults. <strong><em>In my opinion, young people should prioritize attending university or college before starting their careers.</em></strong> <strong><em>Although starting work early provides practical experience and income, a strong educational background can help them access more professional positions and enjoy better career prospects in the long term.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>việc học sinh tốt nghiệp trung học nên theo học đại học hay gia nhập lực lượng lao động ngay lập tức</strong> đã tạo ra nhiều tranh luận rộng rãi. Trong khi một số người tin rằng <strong><em>giáo dục đại học mang lại bằng cấp vững chắc và cơ hội nghề nghiệp dài hạn</em></strong>, những người khác lại lập luận rằng <strong><em>đi làm ngay mang lại kinh nghiệm quý giá và sự độc lập tài chính sớm</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>theo học đại học hoặc cao đẳng mang lại nhiều lợi ích lâu dài vì giúp người trẻ tích lũy kiến thức chuyên môn và chuẩn bị tốt hơn cho sự nghiệp tương lai</em>.</strong> Các chương trình đại học cung cấp kiến thức chuyên sâu và nền tảng lý thuyết cần thiết cho nhiều lĩnh vực nghề nghiệp khác nhau. Thông qua các hoạt động học thuật, sinh viên cũng phát triển tư duy phản biện, kỹ năng nghiên cứu và giải quyết vấn đề. Hơn nữa, bằng cấp được công nhận giúp ứng viên đáp ứng yêu cầu tuyển dụng nghiêm ngặt trong nhiều ngành nghề chuyên môn. Môi trường đại học còn cho phép sinh viên xây dựng mạng lưới quan hệ ý nghĩa với giảng viên, bạn bè và các chuyên gia trong ngành. Ngoài ra, các chương trình thực tập giúp sinh viên áp dụng kiến thức học thuật vào môi trường làm việc thực tế. Nhờ đó, bằng cấp và kiến thức chuyên môn giúp người trẻ tiếp cận vị trí công việc tốt hơn và có triển vọng thăng tiến vững vàng về lâu dài.\n\n<strong>Mặt khác, <em>bắt đầu đi làm ngay sau khi tốt nghiệp trung học giúp người trẻ tích lũy kinh nghiệm thực tế, phát triển kỹ năng làm việc và trở nên độc lập về tài chính sớm hơn</em>.</strong> Đi làm ngay sau khi tốt nghiệp giúp người trẻ tiếp xúc trực tiếp với môi trường chuyên nghiệp và hiểu rõ cách nơi làm việc vận hành. Thông qua nhiệm vụ hằng ngày, họ nhanh chóng xây dựng các kỹ năng thực tế như giao tiếp với khách hàng, giải quyết vấn đề và quản lý thời gian hiệu quả. Nhận lương sớm cũng giúp họ chủ động trang trải chi phí cá nhân và giảm gánh nặng tài chính cho gia đình. Hơn nữa, họ có thể bắt đầu tiết kiệm tiền và rèn luyện thói quen quản lý tài chính lành mạnh từ khi còn trẻ. Kinh nghiệm làm việc thực tế giúp họ nhận ra điểm mạnh, sở thích và lĩnh vực nghề nghiệp phù hợp với bản thân. Theo thời gian, đi làm sớm giúp họ xây dựng hồ sơ nghề nghiệp vững vàng và phát triển sự nghiệp nhờ kinh nghiệm tích lũy.\n\nTóm lại, cả hai con đường đều mang lại những lợi thế riêng cho người trẻ. <strong><em>Theo tôi, người trẻ nên ưu tiên theo học đại học hoặc cao đẳng trước khi bắt đầu sự nghiệp.</em></strong> <strong><em>Mặc dù đi làm sớm mang lại kinh nghiệm thực tế và thu nhập, nền tảng học vấn vững chắc có thể giúp họ tiếp cận nhiều vị trí chuyên môn và có triển vọng phát triển nghề nghiệp tốt hơn về lâu dài.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Học đại học hay đi làm ngay sau lớp 12: Lựa chọn nào bền vững cho người trẻ?",
+                "summary": "Phân tích lợi thế dài hạn của bằng cấp đại học và kiến thức chuyên môn so với trải nghiệm thực tế và khả năng tự chủ tài chính khi đi làm sớm.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Định hướng nghề nghiệp sau tốt nghiệp THPT: Bằng cấp, kỹ năng hay cả hai?",
+                "summary": "Chia sẻ góc nhìn từ nhà tuyển dụng và chuyên gia hướng nghiệp về yêu cầu bằng cấp chuyên môn, chương trình thực tập và kinh nghiệm làm việc sớm.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "OECD Education",
+                "title": "Education at a Glance: Higher Education, Skills, and Long-Term Career Outcomes",
+                "summary": "Examines how university degrees improve long-term employment prospects and earnings while exploring alternative pathways into the labour market.",
+                "url": "https://www.oecd.org/en/topics/education.html"
+              },
+              {
+                "source": "World Economic Forum",
+                "title": "University Degrees vs Early Work Experience: Preparing Youth for Future Jobs",
+                "summary": "Explores how specialized academic training, internships, and early workplace experience each shape young people's career trajectories.",
+                "url": "https://www.weforum.org/topics/education-and-skills/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 24,
