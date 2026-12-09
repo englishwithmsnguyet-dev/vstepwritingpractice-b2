@@ -341450,7 +341450,1133 @@ const ESSAY_DATA = [
         "title_vi": "Máy tính trong giáo dục: lợi ích hay tác hại?",
         "context": "Computers have become an essential part of modern education and are widely used in schools, colleges, and universities. They provide students with quick access to information, interactive learning materials, and various educational tools. Some people believe that computers make learning easier, faster, and more convenient. Others argue that excessive use of computers can distract students from their studies and reduce their ability to think critically and independently.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Máy tính đã trở thành một phần thiết yếu của giáo dục hiện đại và được sử dụng rộng rãi tại các trường phổ thông, cao đẳng và đại học. Chúng giúp học sinh tiếp cận nhanh với thông tin, tài liệu học tập tương tác và nhiều công cụ giáo dục khác nhau. Một số người tin rằng máy tính giúp việc học dễ dàng, nhanh chóng và thuận tiện hơn. Những người khác lại lập luận rằng việc sử dụng máy tính quá mức có thể làm học sinh xao nhãng việc học và làm giảm khả năng tư duy phản biện cũng như tư duy độc lập.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Computers make modern education easier, faster, and more convenient for students.",
+            "vi": "Máy tính giúp giáo dục hiện đại trở nên dễ dàng, nhanh chóng và thuận tiện hơn cho học sinh."
+          },
+          {
+            "en": "Excessive computer use can distract learners and weaken their critical and independent thinking.",
+            "vi": "Việc sử dụng máy tính quá mức có thể làm người học xao nhãng và suy yếu tư duy phản biện cũng như tư duy độc lập."
+          },
+          {
+            "en": "accessing a large amount of information, interactive exercises, and educational software online",
+            "vi": "tiếp cận lượng lớn thông tin, bài tập tương tác và phần mềm giáo dục trực tuyến"
+          },
+          {
+            "en": "receiving immediate feedback, saving time on assignments, and studying at one's own pace",
+            "vi": "nhận phản hồi ngay lập tức, tiết kiệm thời gian làm bài tập và học theo tốc độ của bản thân"
+          },
+          {
+            "en": "interrupting concentration through online notifications, social media, and entertainment websites",
+            "vi": "làm gián đoạn sự tập trung thông qua thông báo trực tuyến, mạng xã hội và các trang web giải trí"
+          },
+          {
+            "en": "causing eye strain, reducing physical activity, and limiting face-to-face communication",
+            "vi": "gây mỏi mắt, giảm hoạt động thể chất và hạn chế giao tiếp trực tiếp"
+          },
+          {
+            "en": "combining digital learning tools appropriately with traditional face-to-face classroom activities",
+            "vi": "kết hợp hợp lý các công cụ học tập kỹ thuật số với các hoạt động lớp học trực tiếp truyền thống"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: MÁY TÍNH GIÚP VIỆC HỌC DỄ DÀNG, NHANH CHÓNG VÀ THUẬN TIỆN HƠN",
+                "point_en": "Computers bring many benefits to learning by helping students access information easily, save time and improve their learning efficiency.",
+                "point_vi": "Máy tính mang lại nhiều lợi ích cho quá trình học tập bằng cách giúp học sinh tiếp cận thông tin dễ dàng, tiết kiệm thời gian và nâng cao hiệu quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin"
+                  },
+                  {
+                    "en": "improve learning efficiency",
+                    "vi": "nâng cao hiệu quả học tập"
+                  }
+                ],
+                "evidence_en": "Students can quickly search for information and learning materials on the Internet. They can learn through videos, pictures and interactive exercises. Computers help students complete assignments and find information more quickly. Students can study anywhere if they have a computer and an Internet connection. Educational software makes learning more interesting and easier to understand.",
+                "evidence_vi": "Học sinh có thể nhanh chóng tìm kiếm thông tin và tài liệu học tập trên Internet. Các em có thể học thông qua video, hình ảnh và các bài tập tương tác. Máy tính giúp học sinh hoàn thành bài tập và tìm kiếm thông tin nhanh hơn. Học sinh có thể học ở bất cứ đâu nếu có máy tính và kết nối Internet. Các phần mềm học tập giúp việc học trở nên thú vị và dễ hiểu hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
+                    },
+                    {
+                      "en": "learning materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interactive exercises",
+                      "vi": "bài tập tương tác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "complete assignments",
+                      "vi": "hoàn thành bài tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "educational software",
+                      "vi": "phần mềm giáo dục"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: SỬ DỤNG MÁY TÍNH QUÁ MỨC GÂY ẢNH HƯỞNG TIÊU CỰC ĐẾN VIỆC HỌC",
+                "point_en": "Excessive computer use can negatively affect students' concentration, independent thinking and learning performance.",
+                "point_vi": "Việc sử dụng máy tính quá nhiều có thể ảnh hưởng tiêu cực đến khả năng tập trung, tư duy độc lập và hiệu quả học tập của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "excessive computer use",
+                    "vi": "việc sử dụng máy tính quá mức"
+                  },
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập"
+                  }
+                ],
+                "evidence_en": "Students can be distracted by games, social media and entertainment websites. They may spend too much time on computers and pay less attention to their studies. Students may depend on the Internet to find answers instead of thinking for themselves. Using computers for long periods can cause eye strain and affect students' health. Students may take part in fewer face-to-face activities with teachers and classmates.",
+                "evidence_vi": "Học sinh có thể bị phân tâm bởi trò chơi, mạng xã hội và các trang web giải trí. Các em có thể dành quá nhiều thời gian cho máy tính và ít tập trung vào việc học. Học sinh có thể phụ thuộc vào Internet để tìm câu trả lời thay vì tự suy nghĩ. Việc sử dụng máy tính trong thời gian dài có thể gây mỏi mắt và ảnh hưởng đến sức khỏe. Học sinh có thể ít tham gia các hoạt động giao tiếp trực tiếp với giáo viên và bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "be distracted by",
+                      "vi": "bị phân tâm bởi"
+                    },
+                    {
+                      "en": "entertainment websites",
+                      "vi": "các trang web giải trí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "distract students from their studies",
+                      "vi": "làm học sinh xao nhãng việc học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "depend on the Internet",
+                      "vi": "phụ thuộc vào Internet"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "eye strain",
+                      "vi": "tình trạng mỏi mắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: COMPUTERS MAKE LEARNING EASIER, FASTER AND MORE CONVENIENT",
+                "point_en": "Computers bring many benefits to learning by helping students access information easily, save time and improve their learning efficiency.",
+                "point_vi": "Máy tính mang lại nhiều lợi ích cho quá trình học tập bằng cách giúp học sinh tiếp cận thông tin dễ dàng, tiết kiệm thời gian và nâng cao hiệu quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin"
+                  },
+                  {
+                    "en": "improve learning efficiency",
+                    "vi": "nâng cao hiệu quả học tập"
+                  }
+                ],
+                "evidence_en": "Computers allow students to access a large amount of information and learning materials from various sources. Videos, images and interactive tools help students understand complex concepts more clearly. Educational software and applications allow students to practise their knowledge and receive immediate feedback. Computers save time when students perform tasks such as writing assignments, doing exercises and preparing presentations. Students can take online courses and continue learning outside the classroom. Digital tools allow students to choose learning materials and study at a pace that suits their individual needs.",
+                "evidence_vi": "Máy tính cho phép học sinh tiếp cận một lượng lớn thông tin và tài liệu học tập từ nhiều nguồn khác nhau. Video, hình ảnh và các công cụ tương tác giúp học sinh hiểu rõ hơn những kiến thức phức tạp. Các phần mềm và ứng dụng học tập giúp học sinh luyện tập kiến thức và nhận phản hồi nhanh chóng. Máy tính giúp tiết kiệm thời gian khi thực hiện các nhiệm vụ như soạn bài, làm bài tập và chuẩn bị bài thuyết trình. Học sinh có thể tham gia các khóa học trực tuyến và tiếp tục học tập ngoài giờ lên lớp. Các công cụ kỹ thuật số giúp học sinh chủ động lựa chọn tài liệu và tốc độ học phù hợp với nhu cầu cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "access a large amount of information",
+                      "vi": "tiếp cận lượng lớn thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "understand complex concepts",
+                      "vi": "hiểu các khái niệm phức tạp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learning applications",
+                      "vi": "ứng dụng học tập"
+                    },
+                    {
+                      "en": "receive immediate feedback",
+                      "vi": "nhận phản hồi ngay lập tức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "complete assignments",
+                      "vi": "hoàn thành bài tập"
+                    },
+                    {
+                      "en": "prepare presentations",
+                      "vi": "chuẩn bị bài thuyết trình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online courses",
+                      "vi": "khóa học trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study at one's own pace",
+                      "vi": "học theo tốc độ của bản thân"
+                    },
+                    {
+                      "en": "meet individual needs",
+                      "vi": "đáp ứng nhu cầu cá nhân"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: EXCESSIVE COMPUTER USE CAN HAVE NEGATIVE EFFECTS ON LEARNING",
+                "point_en": "Excessive computer use can negatively affect students' concentration, independent thinking and learning performance.",
+                "point_vi": "Việc sử dụng máy tính quá nhiều có thể ảnh hưởng tiêu cực đến khả năng tập trung, tư duy độc lập và hiệu quả học tập của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "excessive computer use",
+                    "vi": "việc sử dụng máy tính quá mức"
+                  },
+                  {
+                    "en": "overdependence on digital tools",
+                    "vi": "sự phụ thuộc quá mức vào công cụ kỹ thuật số"
+                  }
+                ],
+                "evidence_en": "Games, social media and online notifications can interrupt students' learning. Frequently switching between studying and entertainment activities can reduce students' ability to concentrate. If students frequently copy information from the Internet, they may have fewer opportunities to develop their analytical and critical thinking skills. Overdependence on digital tools can weaken students' ability to solve problems independently. Spending long hours on computers can cause eye strain, reduce physical activity and affect physical health. Spending too much time studying in front of screens can reduce opportunities for face-to-face communication and cooperation.",
+                "evidence_vi": "Các trò chơi, mạng xã hội và thông báo trực tuyến có thể làm gián đoạn quá trình học tập của học sinh. Việc thường xuyên chuyển đổi giữa học tập và các hoạt động giải trí có thể làm giảm khả năng tập trung. Nếu thường xuyên sao chép thông tin có sẵn trên Internet, học sinh có thể ít rèn luyện khả năng phân tích và tư duy phản biện. Việc phụ thuộc quá nhiều vào các công cụ kỹ thuật số có thể làm giảm khả năng tự giải quyết vấn đề. Sử dụng máy tính trong thời gian dài có thể gây mỏi mắt, ít vận động và ảnh hưởng đến sức khỏe thể chất. Việc dành quá nhiều thời gian học tập trước màn hình có thể làm giảm cơ hội giao tiếp và hợp tác trực tiếp với người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online notifications",
+                      "vi": "thông báo trực tuyến"
+                    },
+                    {
+                      "en": "interrupt the learning process",
+                      "vi": "làm gián đoạn quá trình học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce concentration",
+                      "vi": "giảm khả năng tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "copy information",
+                      "vi": "sao chép thông tin"
+                    },
+                    {
+                      "en": "critical thinking skills",
+                      "vi": "kỹ năng tư duy phản biện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overdependence on digital tools",
+                      "vi": "sự phụ thuộc quá mức vào công cụ kỹ thuật số"
+                    },
+                    {
+                      "en": "solve problems independently",
+                      "vi": "tự giải quyết vấn đề"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "eye strain",
+                      "vi": "tình trạng mỏi mắt"
+                    },
+                    {
+                      "en": "physical activity",
+                      "vi": "hoạt động thể chất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "spend long hours in front of screens",
+                      "vi": "dành nhiều giờ trước màn hình"
+                    },
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "an essential part of education",
+              "vi": "một phần thiết yếu của giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "access information",
+              "vi": "tiếp cận thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "learning materials",
+              "vi": "tài liệu học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "search for information",
+              "vi": "tìm kiếm thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "interactive learning materials",
+              "vi": "tài liệu học tập tương tác",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "interactive exercises",
+              "vi": "bài tập tương tác",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "educational software",
+              "vi": "phần mềm giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "learning applications",
+              "vi": "ứng dụng học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online courses",
+              "vi": "khóa học trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "excessive computer use",
+              "vi": "việc sử dụng máy tính quá mức",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "negative effects",
+              "vi": "những ảnh hưởng tiêu cực",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "distract students from their studies",
+              "vi": "làm học sinh xao nhãng việc học",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "be distracted by",
+              "vi": "bị phân tâm bởi",
+              "type": "Cụm tính từ",
+              "level": "B1"
+            },
+            {
+              "en": "entertainment websites",
+              "vi": "các trang web giải trí",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online notifications",
+              "vi": "thông báo trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "interrupt the learning process",
+              "vi": "làm gián đoạn quá trình học tập",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "reduce concentration",
+              "vi": "giảm khả năng tập trung",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "depend on the Internet",
+              "vi": "phụ thuộc vào Internet",
+              "type": "Cụm động từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "efficiency",
+                "ipa": "/ɪˈfɪʃnsi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "hiệu quả, năng suất",
+                "example_en": "Computers can significantly improve students' learning efficiency.",
+                "example_vi": "Máy tính có thể cải thiện đáng kể hiệu quả học tập của học sinh.",
+                "word_family": [
+                  {
+                    "word": "efficient",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "efficiently",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "interactive",
+                "ipa": "/ˌɪntərˈæktɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "tương tác",
+                "example_en": "Interactive exercises make difficult lessons easier to understand.",
+                "example_vi": "Các bài tập tương tác giúp những bài học khó trở nên dễ hiểu hơn.",
+                "word_family": [
+                  {
+                    "word": "interact",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "interaction",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "concept",
+                "ipa": "/ˈkɒnsept/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khái niệm",
+                "example_en": "Educational videos help learners grasp complex scientific concepts.",
+                "example_vi": "Video giáo dục giúp người học nắm bắt các khái niệm khoa học phức tạp.",
+                "word_family": [
+                  {
+                    "word": "conceptual",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "feedback",
+                "ipa": "/ˈfiːdbæk/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phản hồi",
+                "example_en": "Learning apps give students immediate feedback after each quiz.",
+                "example_vi": "Các ứng dụng học tập cung cấp phản hồi ngay lập tức sau mỗi bài kiểm tra nhỏ.",
+                "word_family": []
+              },
+              {
+                "word": "assignment",
+                "ipa": "/əˈsaɪnmənt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bài tập, nhiệm vụ học tập",
+                "example_en": "Using a computer helps university students complete assignments faster.",
+                "example_vi": "Sử dụng máy tính giúp sinh viên đại học hoàn thành bài tập nhanh hơn.",
+                "word_family": [
+                  {
+                    "word": "assign",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "presentation",
+                "ipa": "/ˌpreznˈteɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bài thuyết trình",
+                "example_en": "Students often use slides on laptops to prepare class presentations.",
+                "example_vi": "Học sinh thường dùng trang trình chiếu trên máy tính xách tay để chuẩn bị bài thuyết trình.",
+                "word_family": [
+                  {
+                    "word": "present",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "pace",
+                "ipa": "/peɪs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tốc độ, nhịp độ",
+                "example_en": "Online courses allow learners to study at their own pace.",
+                "example_vi": "Các khóa học trực tuyến cho phép người học học theo tốc độ của bản thân.",
+                "word_family": []
+              },
+              {
+                "word": "excessive",
+                "ipa": "/ɪkˈsesɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "quá mức, thái quá",
+                "example_en": "Excessive screen time can harm both focus and physical health.",
+                "example_vi": "Thời gian dùng màn hình quá mức có thể gây hại cho cả sự tập trung và sức khỏe thể chất.",
+                "word_family": [
+                  {
+                    "word": "excess",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "excessively",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "distract",
+                "ipa": "/dɪˈstrækt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "làm phân tâm, làm xao nhãng",
+                "example_en": "Pop-up messages on computers can easily distract students from homework.",
+                "example_vi": "Tin nhắn bật lên trên máy tính có thể dễ dàng làm học sinh xao nhãng bài tập.",
+                "word_family": [
+                  {
+                    "word": "distraction",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "distracted",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "notification",
+                "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thông báo",
+                "example_en": "Constant online notifications interrupt concentration during study hours.",
+                "example_vi": "Các thông báo trực tuyến liên tục làm gián đoạn sự tập trung trong giờ học.",
+                "word_family": [
+                  {
+                    "word": "notify",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "interrupt",
+                "ipa": "/ˌɪntəˈrʌpt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "làm gián đoạn",
+                "example_en": "Social media alerts often interrupt students' reading and writing.",
+                "example_vi": "Thông báo mạng xã hội thường làm gián đoạn việc đọc và viết của học sinh.",
+                "word_family": [
+                  {
+                    "word": "interruption",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "concentration",
+                "ipa": "/ˌkɒnsnˈtreɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tập trung",
+                "example_en": "Switching between study tabs and games quickly reduces concentration.",
+                "example_vi": "Chuyển đổi giữa thẻ học tập và trò chơi nhanh chóng làm giảm sự tập trung.",
+                "word_family": [
+                  {
+                    "word": "concentrate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "analytical",
+                "ipa": "/ˌænəˈlɪtɪkl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về phân tích",
+                "example_en": "Copying ready-made answers limits students' analytical skills.",
+                "example_vi": "Sao chép câu trả lời có sẵn hạn chế kỹ năng phân tích của học sinh.",
+                "word_family": [
+                  {
+                    "word": "analyse",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "analysis",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "overdependence",
+                "ipa": "/ˌəʊvədɪˈpendəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự phụ thuộc quá mức",
+                "example_en": "Overdependence on digital tools weakens independent problem-solving.",
+                "example_vi": "Sự phụ thuộc quá mức vào công cụ kỹ thuật số làm suy yếu khả năng tự giải quyết vấn đề.",
+                "word_family": [
+                  {
+                    "word": "depend",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "dependent",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "strain",
+                "ipa": "/streɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự căng mỏi, áp lực",
+                "example_en": "Looking at bright screens for hours often causes severe eye strain.",
+                "example_vi": "Nhìn màn hình sáng nhiều giờ liền thường gây mỏi mắt nặng.",
+                "word_family": [
+                  {
+                    "word": "strained",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "appropriately",
+                "ipa": "/əˈprəʊpriətli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "một cách hợp lý, phù hợp",
+                "example_en": "Computers become powerful learning tools when used appropriately.",
+                "example_vi": "Máy tính trở thành công cụ học tập mạnh mẽ khi được sử dụng hợp lý.",
+                "word_family": [
+                  {
+                    "word": "appropriate",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "computers_benefits",
+                "badge": "VIEW 01 – LỢI ÍCH CỦA MÁY TÍNH",
+                "theme": "Benefits of computers in education – Lợi ích của máy tính trong giáo dục",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "an essential part of education",
+                    "vi": "một phần thiết yếu của giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Computers have become an essential part of education worldwide.",
+                    "example_vi": "Máy tính đã trở thành một phần thiết yếu của giáo dục trên toàn thế giới."
+                  },
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students use computers daily to access information for school projects.",
+                    "example_vi": "Học sinh sử dụng máy tính hằng ngày để tiếp cận thông tin cho các dự án học tập."
+                  },
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online libraries provide free learning materials for all subjects.",
+                    "example_vi": "Thư viện trực tuyến cung cấp tài liệu học tập miễn phí cho mọi môn học."
+                  },
+                  {
+                    "en": "search for information",
+                    "vi": "tìm kiếm thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Learners can quickly search for information on the Internet.",
+                    "example_vi": "Người học có thể nhanh chóng tìm kiếm thông tin trên Internet."
+                  },
+                  {
+                    "en": "interactive learning materials",
+                    "vi": "tài liệu học tập tương tác",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Interactive learning materials keep young students engaged in class.",
+                    "example_vi": "Tài liệu học tập tương tác giúp học sinh duy trì sự hứng thú trong lớp."
+                  },
+                  {
+                    "en": "interactive exercises",
+                    "vi": "bài tập tương tác",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students enjoy practising grammar through interactive exercises online.",
+                    "example_vi": "Học sinh thích luyện ngữ pháp qua các bài tập tương tác trực tuyến."
+                  },
+                  {
+                    "en": "educational software",
+                    "vi": "phần mềm giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Educational software makes complex topics easier to understand.",
+                    "example_vi": "Phần mềm giáo dục giúp các chủ đề phức tạp trở nên dễ hiểu hơn."
+                  },
+                  {
+                    "en": "learning applications",
+                    "vi": "ứng dụng học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many schools recommend learning applications for vocabulary review.",
+                    "example_vi": "Nhiều trường học khuyến nghị các ứng dụng học tập để ôn từ vựng."
+                  },
+                  {
+                    "en": "online courses",
+                    "vi": "khóa học trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can join online courses to continue studying outside school.",
+                    "example_vi": "Học sinh có thể tham gia các khóa học trực tuyến để tiếp tục học ngoài trường."
+                  },
+                  {
+                    "en": "digital tools",
+                    "vi": "công cụ kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Modern digital tools support flexible and personalized study.",
+                    "example_vi": "Các công cụ kỹ thuật số hiện đại hỗ trợ việc học linh hoạt và cá nhân hóa."
+                  },
+                  {
+                    "en": "access a large amount of information",
+                    "vi": "tiếp cận lượng lớn thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Computers let students access a large amount of information from diverse sources.",
+                    "example_vi": "Máy tính cho phép học sinh tiếp cận lượng lớn thông tin từ nhiều nguồn đa dạng."
+                  },
+                  {
+                    "en": "understand complex concepts",
+                    "vi": "hiểu các khái niệm phức tạp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Visual animations help learners understand complex concepts clearly.",
+                    "example_vi": "Hình ảnh động trực quan giúp người học hiểu các khái niệm phức tạp rõ ràng."
+                  },
+                  {
+                    "en": "receive immediate feedback",
+                    "vi": "nhận phản hồi ngay lập tức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online quizzes allow students to receive immediate feedback on mistakes.",
+                    "example_vi": "Bài kiểm tra trực tuyến cho phép học sinh nhận phản hồi ngay lập tức về lỗi sai."
+                  },
+                  {
+                    "en": "complete assignments",
+                    "vi": "hoàn thành bài tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Word processors help learners type and complete assignments neatly.",
+                    "example_vi": "Phần mềm soạn thảo giúp người học đánh máy và hoàn thành bài tập gọn gàng."
+                  },
+                  {
+                    "en": "prepare presentations",
+                    "vi": "chuẩn bị bài thuyết trình",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students use computers to design visuals and prepare presentations.",
+                    "example_vi": "Học sinh dùng máy tính để thiết kế hình ảnh và chuẩn bị bài thuyết trình."
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Searching digital databases helps university students save time.",
+                    "example_vi": "Tìm kiếm trong cơ sở dữ liệu số giúp sinh viên đại học tiết kiệm thời gian."
+                  },
+                  {
+                    "en": "improve learning efficiency",
+                    "vi": "nâng cao hiệu quả học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Purposeful computer use can greatly improve learning efficiency.",
+                    "example_vi": "Sử dụng máy tính có mục đích có thể nâng cao đáng kể hiệu quả học tập."
+                  },
+                  {
+                    "en": "study at one's own pace",
+                    "vi": "học theo tốc độ của bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Recorded lectures allow each learner to study at their own pace.",
+                    "example_vi": "Bài giảng ghi hình cho phép mỗi người học học theo tốc độ của bản thân."
+                  },
+                  {
+                    "en": "meet individual needs",
+                    "vi": "đáp ứng nhu cầu cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Digital materials can be selected to meet individual needs.",
+                    "example_vi": "Tài liệu số có thể được lựa chọn để đáp ứng nhu cầu cá nhân."
+                  },
+                  {
+                    "en": "learn independently",
+                    "vi": "học tập độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reliable online resources help motivated teenagers learn independently.",
+                    "example_vi": "Các nguồn trực tuyến đáng tin cậy giúp thanh thiếu niên có động lực học tập độc lập."
+                  }
+                ]
+              },
+              {
+                "id": "computers_drawbacks",
+                "badge": "VIEW 02 – TÁC HẠI CỦA VIỆC DÙNG QUÁ MỨC",
+                "theme": "Negative effects of excessive computer use – Tác hại của việc sử dụng máy tính quá mức",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "excessive computer use",
+                    "vi": "việc sử dụng máy tính quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive computer use can harm concentration and academic results.",
+                    "example_vi": "Việc sử dụng máy tính quá mức có thể gây hại cho sự tập trung và kết quả học tập."
+                  },
+                  {
+                    "en": "negative effects",
+                    "vi": "những ảnh hưởng tiêu cực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Uncontrolled screen time brings negative effects to young learners.",
+                    "example_vi": "Thời gian dùng màn hình thiếu kiểm soát mang lại những ảnh hưởng tiêu cực cho người học trẻ."
+                  },
+                  {
+                    "en": "distract students from their studies",
+                    "vi": "làm học sinh xao nhãng việc học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online games and videos easily distract students from their studies.",
+                    "example_vi": "Trò chơi và video trực tuyến dễ làm học sinh xao nhãng việc học."
+                  },
+                  {
+                    "en": "be distracted by",
+                    "vi": "bị phân tâm bởi",
+                    "type": "Cụm tính từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers are distracted by social media while doing homework.",
+                    "example_vi": "Nhiều thanh thiếu niên bị phân tâm bởi mạng xã hội khi làm bài tập về nhà."
+                  },
+                  {
+                    "en": "entertainment websites",
+                    "vi": "các trang web giải trí",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students often open entertainment websites during online study sessions.",
+                    "example_vi": "Học sinh thường mở các trang web giải trí trong giờ tự học trực tuyến."
+                  },
+                  {
+                    "en": "online notifications",
+                    "vi": "thông báo trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Turning off online notifications helps learners stay focused.",
+                    "example_vi": "Tắt thông báo trực tuyến giúp người học duy trì sự tập trung."
+                  },
+                  {
+                    "en": "interrupt the learning process",
+                    "vi": "làm gián đoạn quá trình học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Frequent messages and alerts interrupt the learning process.",
+                    "example_vi": "Tin nhắn và thông báo liên tục làm gián đoạn quá trình học tập."
+                  },
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Switching between study and entertainment can reduce concentration.",
+                    "example_vi": "Chuyển đổi giữa học tập và giải trí có thể làm giảm khả năng tập trung."
+                  },
+                  {
+                    "en": "depend on the Internet",
+                    "vi": "phụ thuộc vào Internet",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some students depend on the Internet for every homework question.",
+                    "example_vi": "Một số học sinh phụ thuộc vào Internet cho mọi câu hỏi bài tập."
+                  },
+                  {
+                    "en": "copy information",
+                    "vi": "sao chép thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students learn very little if they simply copy information from websites.",
+                    "example_vi": "Học sinh học được rất ít nếu chỉ đơn thuần sao chép thông tin từ các trang web."
+                  },
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Relying on quick search results reduces opportunities to think independently.",
+                    "example_vi": "Dựa vào kết quả tìm kiếm nhanh làm giảm cơ hội suy nghĩ độc lập."
+                  },
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Passive copying weakens students' critical thinking skills over time.",
+                    "example_vi": "Sao chép thụ động làm suy yếu kỹ năng tư duy phản biện của học sinh theo thời gian."
+                  },
+                  {
+                    "en": "analytical skills",
+                    "vi": "kỹ năng phân tích",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Solving problems without instant answers strengthens analytical skills.",
+                    "example_vi": "Giải quyết vấn đề không cần đáp án có sẵn giúp củng cố kỹ năng phân tích."
+                  },
+                  {
+                    "en": "solve problems independently",
+                    "vi": "tự giải quyết vấn đề",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Overusing digital tools makes it harder to solve problems independently.",
+                    "example_vi": "Lạm dụng công cụ số khiến học sinh khó tự giải quyết vấn đề hơn."
+                  },
+                  {
+                    "en": "overdependence on digital tools",
+                    "vi": "sự phụ thuộc quá mức vào công cụ kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Educators warn against overdependence on digital tools in schools.",
+                    "example_vi": "Các nhà giáo dục cảnh báo về sự phụ thuộc quá mức vào công cụ kỹ thuật số trong trường học."
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "tình trạng mỏi mắt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Staring at computer monitors for hours often leads to eye strain.",
+                    "example_vi": "Nhìn chằm chằm vào màn hình máy tính nhiều giờ thường dẫn đến tình trạng mỏi mắt."
+                  },
+                  {
+                    "en": "physical activity",
+                    "vi": "hoạt động thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long computer sessions reduce daily physical activity among teenagers.",
+                    "example_vi": "Các buổi ngồi máy tính kéo dài làm giảm hoạt động thể chất hằng ngày của thanh thiếu niên."
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Studying only on screens limits face-to-face communication with peers.",
+                    "example_vi": "Chỉ học qua màn hình hạn chế giao tiếp trực tiếp với bạn bè."
+                  },
+                  {
+                    "en": "cooperate with others",
+                    "vi": "hợp tác với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Classroom discussions teach students how to cooperate with others.",
+                    "example_vi": "Thảo luận trên lớp dạy học sinh cách hợp tác với người khác."
+                  },
+                  {
+                    "en": "spend long hours in front of screens",
+                    "vi": "dành nhiều giờ trước màn hình",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students should not spend long hours in front of screens without breaks.",
+                    "example_vi": "Học sinh không nên dành nhiều giờ trước màn hình mà không nghỉ giải lao."
+                  }
+                ]
+              },
+              {
+                "id": "computers_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "bring many benefits to learning",
+                    "vi": "mang lại nhiều lợi ích cho việc học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Computers bring many benefits to learning when used with discipline.",
+                    "example_vi": "Máy tính mang lại nhiều lợi ích cho việc học khi được sử dụng có kỷ luật."
+                  },
+                  {
+                    "en": "use computers properly",
+                    "vi": "sử dụng máy tính đúng cách",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers should guide students to use computers properly.",
+                    "example_vi": "Giáo viên nên hướng dẫn học sinh sử dụng máy tính đúng cách."
+                  },
+                  {
+                    "en": "depend on computers too much",
+                    "vi": "phụ thuộc quá nhiều vào máy tính",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young learners should not depend on computers too much for basic tasks.",
+                    "example_vi": "Người học nhỏ tuổi không nên phụ thuộc quá nhiều vào máy tính cho các nhiệm vụ cơ bản."
+                  },
+                  {
+                    "en": "use computers as learning tools",
+                    "vi": "sử dụng máy tính như công cụ học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools should use computers as learning tools to support lessons.",
+                    "example_vi": "Nhà trường nên sử dụng máy tính như công cụ học tập để hỗ trợ bài giảng."
+                  },
+                  {
+                    "en": "replace traditional learning methods",
+                    "vi": "thay thế các phương pháp học truyền thống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Technology should not completely replace traditional learning methods.",
+                    "example_vi": "Công nghệ không nên thay thế hoàn toàn các phương pháp học truyền thống."
+                  },
+                  {
+                    "en": "improve learning efficiency",
+                    "vi": "nâng cao hiệu quả học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Used wisely, digital devices can clearly improve learning efficiency.",
+                    "example_vi": "Được sử dụng khôn ngoan, thiết bị số có thể nâng cao rõ rệt hiệu quả học tập."
+                  },
+                  {
+                    "en": "maintain independent thinking",
+                    "vi": "duy trì khả năng tư duy độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Offline discussions help students maintain independent thinking.",
+                    "example_vi": "Thảo luận trực tiếp giúp học sinh duy trì khả năng tư duy độc lập."
+                  },
+                  {
+                    "en": "combine A with B",
+                    "vi": "kết hợp A với B",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers can combine digital resources with face-to-face classroom activities.",
+                    "example_vi": "Giáo viên có thể kết hợp tài nguyên số với các hoạt động trực tiếp trên lớp."
+                  },
+                  {
+                    "en": "use technology appropriately",
+                    "vi": "sử dụng công nghệ một cách hợp lý",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Clear school rules help teenagers use technology appropriately.",
+                    "example_vi": "Nội quy trường học rõ ràng giúp thanh thiếu niên sử dụng công nghệ một cách hợp lý."
+                  },
+                  {
+                    "en": "balance online and offline learning",
+                    "vi": "cân bằng việc học trực tuyến và trực tiếp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools need to balance online and offline learning for holistic growth.",
+                    "example_vi": "Nhà trường cần cân bằng việc học trực tuyến và trực tiếp để học sinh phát triển toàn diện."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>the use of computers in education</strong> has become a common topic of discussion. Some people believe that <strong><em>computers make learning easier, faster, and more convenient</em></strong>, while others argue that <strong><em>excessive computer use can distract students and harm their independent thinking</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>computers bring many benefits to learning by helping students access information easily, save time, and improve their learning efficiency</em>.</strong> First, students can quickly search for information and learning materials on the Internet. Second, they can learn through videos, pictures, and interactive exercises. In addition, computers help students complete assignments and find information more quickly. Moreover, students can study anywhere if they have a computer and an Internet connection. Finally, educational software makes learning more interesting and easier to understand.\n\n<strong>On the other hand, it is believed that <em>excessive computer use can negatively affect students' concentration, independent thinking, and learning performance</em>.</strong> First, students can be distracted by games, social media, and entertainment websites. Second, they may spend too much time on computers and pay less attention to their studies. In addition, students may depend on the Internet to find answers instead of thinking for themselves. Moreover, using computers for long periods can cause eye strain and affect students' health. Finally, students may take part in fewer face-to-face activities with teachers and classmates.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that computers bring many benefits to learning if students use them properly</em></strong>. <strong><em>This is because computers help students find information and study more effectively, but they should not depend on them too much.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>việc sử dụng máy tính trong giáo dục</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>máy tính giúp việc học trở nên dễ dàng, nhanh chóng và thuận tiện hơn</em></strong>, trong khi những người khác lại cho rằng <strong><em>việc sử dụng máy tính quá mức có thể làm học sinh xao nhãng và ảnh hưởng đến tư duy độc lập</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>máy tính mang lại nhiều lợi ích cho quá trình học tập bằng cách giúp học sinh tiếp cận thông tin dễ dàng, tiết kiệm thời gian và nâng cao hiệu quả học tập</em>.</strong> Trước hết, học sinh có thể nhanh chóng tìm kiếm thông tin và tài liệu học tập trên Internet. Thứ hai, các em có thể học thông qua video, hình ảnh và các bài tập tương tác. Ngoài ra, máy tính giúp học sinh hoàn thành bài tập và tìm kiếm thông tin nhanh hơn. Hơn nữa, học sinh có thể học ở bất cứ đâu nếu có máy tính và kết nối Internet. Cuối cùng, các phần mềm học tập giúp việc học trở nên thú vị và dễ hiểu hơn.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>việc sử dụng máy tính quá nhiều có thể ảnh hưởng tiêu cực đến khả năng tập trung, tư duy độc lập và hiệu quả học tập của học sinh</em>.</strong> Trước hết, học sinh có thể bị phân tâm bởi trò chơi, mạng xã hội và các trang web giải trí. Thứ hai, các em có thể dành quá nhiều thời gian cho máy tính và ít tập trung vào việc học. Ngoài ra, học sinh có thể phụ thuộc vào Internet để tìm câu trả lời thay vì tự suy nghĩ. Hơn nữa, việc sử dụng máy tính trong thời gian dài có thể gây mỏi mắt và ảnh hưởng đến sức khỏe. Cuối cùng, học sinh có thể ít tham gia các hoạt động giao tiếp trực tiếp với giáo viên và bạn bè.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng máy tính mang lại nhiều lợi ích cho việc học nếu học sinh sử dụng chúng đúng cách</em></strong>. <strong><em>Bởi vì máy tính giúp các em tìm kiếm thông tin và học tập hiệu quả hơn, nhưng các em không nên phụ thuộc quá nhiều vào chúng.</em></strong>",
+          "sample_b2": "Nowadays, <strong>the use of computers in modern education</strong> has sparked considerable debate. While some people believe that <strong><em>computers make learning easier, faster, and more convenient</em></strong>, others contend that <strong><em>excessive computer use distracts learners and weakens independent thinking</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>computers bring many benefits to learning by helping students access information easily, save time, and improve their learning efficiency</em>.</strong> Computers allow students to access a large amount of information and learning materials from various reliable sources. Videos, images, and interactive tools also help learners understand complex concepts much more clearly. In addition, educational software and learning applications enable students to practise their knowledge and receive immediate feedback. Computers save considerable time when students perform everyday tasks such as writing assignments, doing exercises, and preparing presentations. Furthermore, students can take online courses and continue learning outside the classroom. Digital tools also allow learners to choose suitable materials and study at a pace matched to their individual needs.\n\n<strong>On the other hand, <em>excessive computer use can negatively affect students' concentration, independent thinking, and learning performance</em>.</strong> Games, social media, and constant online notifications frequently interrupt the learning process. Regularly switching between studying and entertainment activities can steadily reduce students' ability to concentrate. Moreover, if learners frequently copy information from the Internet, they have fewer opportunities to develop analytical and critical thinking skills. Overdependence on digital tools can also weaken students' ability to solve problems independently. Spending long hours on computers often causes eye strain, reduces physical activity, and harms physical health. Finally, studying for too long in front of screens limits valuable opportunities for face-to-face communication and cooperation with teachers and peers.\n\nIn conclusion, computers offer clear academic advantages yet pose noticeable risks when overused. <strong><em>In my opinion, computers should be used as learning tools rather than completely replacing traditional learning methods.</em></strong> <strong><em>When used appropriately, computers can improve learning efficiency, while combining them with face-to-face learning activities helps students maintain their independent thinking and communication skills.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>việc sử dụng máy tính trong giáo dục hiện đại</strong> đã làm dấy lên nhiều tranh luận đáng chú ý. Trong khi một số người tin rằng <strong><em>máy tính giúp việc học dễ dàng, nhanh chóng và thuận tiện hơn</em></strong>, những người khác lại cho rằng <strong><em>việc sử dụng máy tính quá mức làm người học xao nhãng và suy yếu tư duy độc lập</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>máy tính mang lại nhiều lợi ích cho quá trình học tập bằng cách giúp học sinh tiếp cận thông tin dễ dàng, tiết kiệm thời gian và nâng cao hiệu quả học tập</em>.</strong> Máy tính cho phép học sinh tiếp cận một lượng lớn thông tin và tài liệu học tập từ nhiều nguồn đáng tin cậy khác nhau. Video, hình ảnh và các công cụ tương tác cũng giúp người học hiểu rõ hơn những khái niệm phức tạp. Ngoài ra, phần mềm giáo dục và ứng dụng học tập giúp học sinh luyện tập kiến thức và nhận phản hồi ngay lập tức. Máy tính tiết kiệm đáng kể thời gian khi học sinh thực hiện các nhiệm vụ hằng ngày như viết bài luận, làm bài tập và chuẩn bị bài thuyết trình. Hơn nữa, học sinh có thể tham gia các khóa học trực tuyến và tiếp tục học tập ngoài giờ lên lớp. Các công cụ kỹ thuật số cũng giúp người học chủ động lựa chọn tài liệu phù hợp và học theo tốc độ đáp ứng nhu cầu cá nhân.\n\n<strong>Mặt khác, <em>việc sử dụng máy tính quá nhiều có thể ảnh hưởng tiêu cực đến khả năng tập trung, tư duy độc lập và hiệu quả học tập của học sinh</em>.</strong> Các trò chơi, mạng xã hội và thông báo trực tuyến liên tục thường xuyên làm gián đoạn quá trình học tập. Việc thường xuyên chuyển đổi giữa học tập và giải trí có thể làm giảm dần khả năng tập trung của học sinh. Hơn nữa, nếu người học thường xuyên sao chép thông tin trên Internet, các em sẽ có ít cơ hội rèn luyện kỹ năng phân tích và tư duy phản biện. Sự phụ thuộc quá mức vào công cụ kỹ thuật số cũng có thể làm giảm khả năng tự giải quyết vấn đề. Dành nhiều giờ bên máy tính thường gây mỏi mắt, giảm hoạt động thể chất và ảnh hưởng đến sức khỏe thể chất. Cuối cùng, việc học quá lâu trước màn hình làm hạn chế những cơ hội quý giá để giao tiếp và hợp tác trực tiếp với giáo viên và bạn bè.\n\nTóm lại, máy tính mang lại những lợi thế học thuật rõ ràng nhưng cũng tiềm ẩn rủi ro đáng kể khi bị lạm dụng. <strong><em>Theo tôi, máy tính nên được sử dụng như một công cụ hỗ trợ học tập thay vì thay thế hoàn toàn các phương pháp học truyền thống.</em></strong> <strong><em>Khi được sử dụng hợp lý, máy tính có thể nâng cao hiệu quả học tập, trong khi việc kết hợp với các hoạt động học tập trực tiếp giúp học sinh duy trì khả năng tư duy độc lập và giao tiếp.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Ứng dụng máy tính và công cụ số trong lớp học: Lợi ích và giới hạn cần lưu ý",
+                "summary": "Phân tích cách máy tính, học liệu tương tác và khóa học trực tuyến hỗ trợ học sinh học hiệu quả hơn đồng thời cảnh báo nguy cơ xao nhãng và phụ thuộc màn hình.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Cân bằng giữa học trên máy tính và tương tác trực tiếp tại trường học",
+                "summary": "Các chuyên gia giáo dục chia sẻ giải pháp kết hợp công nghệ số với thảo luận trực tiếp nhằm rèn tư duy phản biện và bảo vệ thị lực cho học sinh.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO",
+                "title": "Technology in Education: Making Digital Tools Serve Effective Learning",
+                "summary": "Reviews global research on how computers enhance access to educational resources while emphasizing the need to curb digital distraction and protect critical thinking.",
+                "url": "https://www.unesco.org/en/digital-education"
+              },
+              {
+                "source": "OECD Education",
+                "title": "Students, Computers and Learning: Balancing Digital Convenience with Deep Thinking",
+                "summary": "Examines how moderate, purposeful computer use supports academic efficiency while excessive screen time can undermine concentration and well-being.",
+                "url": "https://www.oecd.org/en/topics/education.html"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 6,
