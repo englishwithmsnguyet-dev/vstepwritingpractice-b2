@@ -356456,7 +356456,1111 @@ const ESSAY_DATA = [
         "title_vi": "Việc nghỉ một năm sau khi tốt nghiệp trung học: có lợi hay lãng phí thời gian?",
         "context": "After finishing high school, many students face an important decision about their future education and career paths. While some choose to continue their studies immediately, others decide to take a gap year before entering university or starting a career. Some people believe that taking a gap year can be beneficial because it gives young people an opportunity to relax, travel, and gain valuable life experience. Others argue that a gap year may be a waste of time and could reduce students' motivation to continue their education.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Sau khi hoàn thành bậc trung học phổ thông, nhiều học sinh phải đối mặt với một quyết định quan trọng về con đường học vấn và nghề nghiệp tương lai. Trong khi một số em chọn tiếp tục việc học ngay lập tức, những em khác lại quyết định dành một năm nghỉ (gap year) trước khi vào đại học hoặc bắt đầu đi làm. Một số người tin rằng nghỉ một năm mang lại nhiều lợi ích vì giúp người trẻ có cơ hội thư giãn, du lịch và tích lũy kinh nghiệm sống quý báu. Những người khác lại lập luận rằng một năm nghỉ có thể gây lãng phí thời gian và làm giảm động lực tiếp tục việc học của học sinh.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Taking a gap year before university gives young people opportunities to relax, travel, and gain life experience.",
+            "vi": "Dành một năm nghỉ trước đại học mang lại cho người trẻ cơ hội thư giãn, du lịch và tích lũy kinh nghiệm sống."
+          },
+          {
+            "en": "An unplanned gap year can waste time, reduce study motivation, and make returning to university harder.",
+            "vi": "Một năm nghỉ thiếu kế hoạch có thể gây lãng phí thời gian, giảm động lực học và khiến việc quay lại đại học khó khăn hơn."
+          },
+          {
+            "en": "recharging after stressful examinations and broadening cultural understanding through travel",
+            "vi": "phục hồi năng lượng sau những kỳ thi căng thẳng và mở rộng hiểu biết văn hóa thông qua du lịch"
+          },
+          {
+            "en": "gaining practical experience, developing communication skills, and becoming independent through part-time work and volunteering",
+            "vi": "tích lũy kinh nghiệm thực tế, phát triển kỹ năng giao tiếp và trở nên tự lập qua việc làm thêm và tình nguyện"
+          },
+          {
+            "en": "losing study habits, weakening self-discipline, and struggling to adapt to examination pressure again",
+            "vi": "mất thói quen học tập, suy giảm tính kỷ luật và gặp khó khăn khi thích nghi lại với áp lực thi cử"
+          },
+          {
+            "en": "creating a financial burden from travel and accommodation expenses while delaying career entry",
+            "vi": "tạo gánh nặng tài chính từ chi phí đi lại, ăn ở đồng thời trì hoãn thời điểm bắt đầu sự nghiệp"
+          },
+          {
+            "en": "using a gap year wisely with a clear plan without disrupting long-term educational goals",
+            "vi": "sử dụng năm nghỉ một cách hợp lý với kế hoạch rõ ràng mà không làm gián đoạn mục tiêu học tập dài hạn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: DÀNH MỘT NĂM NGHỈ SAU KHI TỐT NGHIỆP THPT CÓ THỂ MANG LẠI NHIỀU LỢI ÍCH",
+                "point_en": "Taking a gap year before continuing education or starting a career gives young people opportunities to relax, explore the world and gain life experience.",
+                "point_vi": "Dành một năm nghỉ trước khi tiếp tục học tập hoặc bắt đầu sự nghiệp mang lại cho người trẻ nhiều cơ hội thư giãn, khám phá thế giới và tích lũy kinh nghiệm sống.",
+                "point_collocations": [
+                  {
+                    "en": "take a gap year",
+                    "vi": "dành một năm nghỉ"
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới"
+                  }
+                ],
+                "evidence_en": "Students have time to relax after many years of stressful studying. Young people can travel and explore new places. They have opportunities to learn about different cultures and lifestyles. Young people can take part in part-time jobs to earn extra money and gain experience. A gap year gives students more time to think about their interests and future career choices.",
+                "evidence_vi": "Học sinh có thời gian nghỉ ngơi sau nhiều năm học tập căng thẳng. Người trẻ có thể đi du lịch và khám phá những địa điểm mới. Họ có cơ hội tìm hiểu những nền văn hóa và lối sống khác nhau. Người trẻ có thể tham gia các công việc bán thời gian để kiếm thêm tiền và tích lũy kinh nghiệm. Một năm nghỉ giúp học sinh có thêm thời gian suy nghĩ về sở thích và lựa chọn nghề nghiệp tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relax after years of studying",
+                      "vi": "thư giãn sau nhiều năm học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "explore new places",
+                      "vi": "khám phá những địa điểm mới"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "different cultures and lifestyles",
+                      "vi": "những nền văn hóa và lối sống khác nhau"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "part-time jobs",
+                      "vi": "công việc bán thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career choices",
+                      "vi": "lựa chọn nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: DÀNH MỘT NĂM NGHỈ CÓ THỂ GÂY LÃNG PHÍ THỜI GIAN",
+                "point_en": "Taking a gap year can have disadvantages if students lack a clear plan because it may reduce their motivation to study and make it difficult for them to return to education.",
+                "point_vi": "Một năm nghỉ có thể gây ra những bất lợi nếu học sinh thiếu kế hoạch, vì điều này có thể làm giảm động lực học tập và khiến họ gặp khó khăn khi quay lại trường học.",
+                "point_collocations": [
+                  {
+                    "en": "lack a clear plan",
+                    "vi": "thiếu kế hoạch rõ ràng"
+                  },
+                  {
+                    "en": "lose motivation",
+                    "vi": "mất động lực"
+                  }
+                ],
+                "evidence_en": "Some students may spend too much time on entertainment instead of useful activities. They may lose their study habits after a long break. Some students may lose their motivation to return to university. Travelling and taking part in activities during a gap year can cost a lot of money. Young people may graduate later than those who continue studying immediately after high school.",
+                "evidence_vi": "Một số học sinh có thể dành quá nhiều thời gian cho các hoạt động giải trí thay vì những việc có ích. Họ có thể mất thói quen học tập sau một thời gian dài nghỉ ngơi. Một số học sinh có thể mất động lực quay lại trường đại học. Việc đi du lịch và tham gia các hoạt động trong năm nghỉ có thể tốn nhiều tiền. Người trẻ có thể tốt nghiệp muộn hơn so với những bạn tiếp tục học ngay sau khi tốt nghiệp THPT.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment activities",
+                      "vi": "các hoạt động giải trí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose study habits",
+                      "vi": "mất thói quen học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "return to university",
+                      "vi": "quay lại trường đại học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "travel expenses",
+                      "vi": "chi phí đi lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "delay university education",
+                      "vi": "trì hoãn việc học đại học"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: TAKING A GAP YEAR CAN BE BENEFICIAL",
+                "point_en": "Taking a gap year before continuing education or starting a career gives young people opportunities to relax, explore the world and gain life experience.",
+                "point_vi": "Dành một năm nghỉ trước khi tiếp tục học tập hoặc bắt đầu sự nghiệp mang lại cho người trẻ nhiều cơ hội thư giãn, khám phá thế giới và tích lũy kinh nghiệm sống.",
+                "point_collocations": [
+                  {
+                    "en": "recharge",
+                    "vi": "phục hồi năng lượng"
+                  },
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế"
+                  }
+                ],
+                "evidence_en": "A gap year allows students to recharge and reduce pressure after years of studying and taking examinations. Travelling allows young people to explore new places and broaden their understanding of the world. Exposure to different cultures helps them become more open-minded and respectful of differences. Taking part in part-time jobs or volunteer activities helps young people gain practical experience and develop communication skills. Experiencing different activities helps students identify their strengths, interests and suitable career fields. A well-planned gap year helps young people become more independent and responsible and prepare better for the next stage of their lives.",
+                "evidence_vi": "Một năm nghỉ giúp học sinh phục hồi năng lượng và giảm áp lực sau nhiều năm học tập và thi cử. Việc đi du lịch giúp người trẻ khám phá những địa điểm mới và mở rộng hiểu biết về thế giới. Tiếp xúc với những nền văn hóa khác nhau giúp họ trở nên cởi mở và tôn trọng sự khác biệt hơn. Tham gia các công việc bán thời gian hoặc hoạt động tình nguyện giúp người trẻ tích lũy kinh nghiệm thực tế và phát triển kỹ năng giao tiếp. Việc trải nghiệm nhiều hoạt động khác nhau giúp học sinh nhận ra điểm mạnh, sở thích và lĩnh vực nghề nghiệp phù hợp với bản thân. Một năm nghỉ có kế hoạch giúp người trẻ trở nên tự lập, có trách nhiệm hơn và chuẩn bị tốt hơn cho giai đoạn tiếp theo của cuộc đời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "recharge",
+                      "vi": "phục hồi năng lượng"
+                    },
+                    {
+                      "en": "reduce academic pressure",
+                      "vi": "giảm áp lực học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "broaden one's understanding",
+                      "vi": "mở rộng hiểu biết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exposure to different cultures",
+                      "vi": "sự tiếp xúc với các nền văn hóa khác nhau"
+                    },
+                    {
+                      "en": "become open-minded",
+                      "vi": "trở nên cởi mở"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "volunteer activities",
+                      "vi": "các hoạt động tình nguyện"
+                    },
+                    {
+                      "en": "develop communication skills",
+                      "vi": "phát triển kỹ năng giao tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "identify one's strengths",
+                      "vi": "nhận ra điểm mạnh của bản thân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "become independent",
+                      "vi": "trở nên tự lập"
+                    },
+                    {
+                      "en": "develop a sense of responsibility",
+                      "vi": "phát triển tinh thần trách nhiệm"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: TAKING A GAP YEAR MAY BE A WASTE OF TIME",
+                "point_en": "Taking a gap year can have disadvantages if students lack a clear plan because it may reduce their motivation to study and make it difficult for them to return to education.",
+                "point_vi": "Một năm nghỉ có thể gây ra những bất lợi nếu học sinh thiếu kế hoạch, vì điều này có thể làm giảm động lực học tập và khiến họ gặp khó khăn khi quay lại trường học.",
+                "point_collocations": [
+                  {
+                    "en": "a long break from studying",
+                    "vi": "một khoảng nghỉ dài khỏi việc học"
+                  },
+                  {
+                    "en": "create a financial burden",
+                    "vi": "tạo gánh nặng tài chính"
+                  }
+                ],
+                "evidence_en": "Without clear goals, students may waste time on activities that do not bring value to their future. Taking a long break from studying may cause them to forget what they have learned and struggle to continue university programmes. The lack of a learning environment may reduce some students' self-discipline and motivation to study. Travel, accommodation and activity expenses can create a financial burden for students and their families. Delaying university education may cause young people to start their careers later and miss some development opportunities. After a gap year, some students may find it difficult to adapt to study schedules and examination pressure again.",
+                "evidence_vi": "Nếu không có mục tiêu rõ ràng, học sinh có thể lãng phí thời gian vào những hoạt động không mang lại giá trị cho tương lai. Việc ngừng học trong thời gian dài có thể khiến họ quên kiến thức đã học và gặp khó khăn khi tiếp tục chương trình đại học. Việc thiếu môi trường học tập có thể làm giảm tính kỷ luật và động lực học tập của một số học sinh. Chi phí đi lại, ăn ở và tham gia các hoạt động có thể tạo gánh nặng tài chính cho bản thân và gia đình. Việc trì hoãn học đại học có thể khiến người trẻ bắt đầu con đường nghề nghiệp muộn hơn và mất đi một số cơ hội phát triển. Sau một năm nghỉ, một số học sinh có thể gặp khó khăn trong việc thích nghi lại với lịch học và áp lực thi cử.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "waste time",
+                      "vi": "lãng phí thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forget what one has learned",
+                      "vi": "quên những kiến thức đã học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lack of a learning environment",
+                      "vi": "thiếu môi trường học tập"
+                    },
+                    {
+                      "en": "self-discipline",
+                      "vi": "tính kỷ luật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "accommodation expenses",
+                      "vi": "chi phí ăn ở"
+                    },
+                    {
+                      "en": "create a financial burden",
+                      "vi": "tạo gánh nặng tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "start a career later",
+                      "vi": "bắt đầu sự nghiệp muộn hơn"
+                    },
+                    {
+                      "en": "miss development opportunities",
+                      "vi": "bỏ lỡ cơ hội phát triển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "adapt to study schedules",
+                      "vi": "thích nghi với lịch học"
+                    },
+                    {
+                      "en": "examination pressure",
+                      "vi": "áp lực thi cử"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "take a gap year",
+              "vi": "dành một năm nghỉ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "continue one's studies",
+              "vi": "tiếp tục việc học",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "future career paths",
+              "vi": "con đường nghề nghiệp tương lai",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "relax after years of studying",
+              "vi": "thư giãn sau nhiều năm học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "recharge",
+              "vi": "phục hồi năng lượng",
+              "type": "Động từ",
+              "level": "B2"
+            },
+            {
+              "en": "reduce academic pressure",
+              "vi": "giảm áp lực học tập",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "explore new places",
+              "vi": "khám phá những địa điểm mới",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "travel abroad",
+              "vi": "đi du lịch nước ngoài",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "broaden one's understanding",
+              "vi": "mở rộng hiểu biết",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "waste time",
+              "vi": "lãng phí thời gian",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "lack a clear plan",
+              "vi": "thiếu kế hoạch rõ ràng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "entertainment activities",
+              "vi": "các hoạt động giải trí",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "lose study habits",
+              "vi": "mất thói quen học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "lose motivation",
+              "vi": "mất động lực",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "return to university",
+              "vi": "quay lại trường đại học",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "a long break from studying",
+              "vi": "một khoảng nghỉ dài khỏi việc học",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "forget what one has learned",
+              "vi": "quên những kiến thức đã học",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "lack of a learning environment",
+              "vi": "thiếu môi trường học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "recharge",
+                "ipa": "/ˌriːˈtʃɑːdʒ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "nạp lại năng lượng, phục hồi tinh thần",
+                "example_en": "A gap year gives exhausted graduates time to recharge before university.",
+                "example_vi": "Một năm nghỉ mang lại cho học sinh mệt mỏi thời gian phục hồi năng lượng trước đại học.",
+                "word_family": []
+              },
+              {
+                "word": "broaden",
+                "ipa": "/ˈbrɔːdn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "mở rộng",
+                "example_en": "Travelling abroad helps teenagers broaden their understanding of the world.",
+                "example_vi": "Du lịch nước ngoài giúp thanh thiếu niên mở rộng hiểu biết về thế giới.",
+                "word_family": [
+                  {
+                    "word": "broad",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "exposure",
+                "ipa": "/ɪkˈspəʊʒər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tiếp xúc, trải nghiệm",
+                "example_en": "Exposure to diverse lifestyles makes young adults more adaptable.",
+                "example_vi": "Sự tiếp xúc với nhiều lối sống đa dạng giúp người trẻ thích nghi tốt hơn.",
+                "word_family": [
+                  {
+                    "word": "expose",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "open-minded",
+                "ipa": "/ˌəʊpən ˈmaɪndɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "cởi mở, thoáng đạt",
+                "example_en": "Meeting people from different countries helps students become open-minded.",
+                "example_vi": "Gặp gỡ mọi người từ nhiều quốc gia giúp học sinh trở nên cởi mở hơn.",
+                "word_family": []
+              },
+              {
+                "word": "respectful",
+                "ipa": "/rɪˈspektfl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "tôn trọng, lễ phép",
+                "example_en": "Cultural exchange teaches young travellers to be respectful of differences.",
+                "example_vi": "Giao lưu văn hóa dạy du khách trẻ biết tôn trọng sự khác biệt.",
+                "word_family": [
+                  {
+                    "word": "respect",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "volunteer",
+                "ipa": "/ˌvɒlənˈtɪər/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "tình nguyện, làm tình nguyện",
+                "example_en": "Many gap-year students volunteer in community education projects.",
+                "example_vi": "Nhiều học sinh nghỉ một năm làm tình nguyện trong các dự án giáo dục cộng đồng.",
+                "word_family": [
+                  {
+                    "word": "voluntary",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "identify",
+                "ipa": "/aɪˈdentɪfaɪ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "xác định, nhận ra",
+                "example_en": "Trying part-time jobs helps youth identify their personal strengths.",
+                "example_vi": "Thử làm các công việc bán thời gian giúp người trẻ nhận ra điểm mạnh cá nhân.",
+                "word_family": [
+                  {
+                    "word": "identification",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "independent",
+                "ipa": "/ˌɪndɪˈpendənt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "tự lập, độc lập",
+                "example_en": "Living away from home during a gap year helps teenagers become independent.",
+                "example_vi": "Sống xa nhà trong năm nghỉ giúp thanh thiếu niên trở nên tự lập.",
+                "word_family": [
+                  {
+                    "word": "independence",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "motivation",
+                "ipa": "/ˌməʊtɪˈveɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "động lực",
+                "example_en": "A long unstructured break may reduce students' motivation to study.",
+                "example_vi": "Một khoảng nghỉ dài thiếu định hướng có thể làm giảm động lực học tập của học sinh.",
+                "word_family": [
+                  {
+                    "word": "motivate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "motivated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "self-discipline",
+                "ipa": "/ˌself ˈdɪsəplɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tính kỷ luật, tự giác",
+                "example_en": "Without regular classes, some young people lose their self-discipline.",
+                "example_vi": "Không có lịch học đều đặn, một số người trẻ đánh mất tính kỷ luật của bản thân.",
+                "word_family": [
+                  {
+                    "word": "disciplined",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "accommodation",
+                "ipa": "/əˌkɒməˈdeɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chỗ ở, nơi lưu trú",
+                "example_en": "Travel and accommodation expenses during a gap year can be very high.",
+                "example_vi": "Chi phí đi lại và chỗ ở trong một năm nghỉ có thể rất cao.",
+                "word_family": [
+                  {
+                    "word": "accommodate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "delay",
+                "ipa": "/dɪˈleɪ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "trì hoãn, làm chậm lại",
+                "example_en": "Taking a year off can delay university graduation and career entry.",
+                "example_vi": "Nghỉ một năm có thể trì hoãn việc tốt nghiệp đại học và bắt đầu sự nghiệp.",
+                "word_family": []
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thích nghi",
+                "example_en": "Returning students sometimes struggle to adapt to strict exam schedules.",
+                "example_vi": "Sinh viên quay lại học đôi khi gặp khó khăn khi thích nghi với lịch thi nghiêm ngặt.",
+                "word_family": [
+                  {
+                    "word": "adaptation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "adaptable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "disrupt",
+                "ipa": "/dɪsˈrʌpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "làm gián đoạn",
+                "example_en": "A well-structured break does not disrupt long-term educational plans.",
+                "example_vi": "Một khoảng nghỉ có kế hoạch rõ ràng không làm gián đoạn kế hoạch học tập dài hạn.",
+                "word_family": [
+                  {
+                    "word": "disruption",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "wisely",
+                "ipa": "/ˈwaɪzli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "một cách khôn ngoan, hợp lý",
+                "example_en": "A gap year is worthwhile only when students use their time wisely.",
+                "example_vi": "Một năm nghỉ chỉ đáng giá khi học sinh sử dụng thời gian một cách hợp lý.",
+                "word_family": [
+                  {
+                    "word": "wise",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "wisdom",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "stage",
+                "ipa": "/steɪdʒ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "giai đoạn",
+                "example_en": "Real-world experiences prepare graduates for the next stage of life.",
+                "example_vi": "Trải nghiệm thực tế chuẩn bị cho học sinh bước vào giai đoạn tiếp theo của cuộc đời.",
+                "word_family": []
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "gap_year_benefits",
+                "badge": "VIEW 01 – LỢI ÍCH CỦA GAP YEAR",
+                "theme": "Benefits of taking a gap year – Lợi ích của việc nghỉ một năm",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "take a gap year",
+                    "vi": "dành một năm nghỉ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many high school leavers decide to take a gap year before university.",
+                    "example_vi": "Nhiều học sinh tốt nghiệp THPT quyết định dành một năm nghỉ trước khi vào đại học."
+                  },
+                  {
+                    "en": "continue one's studies",
+                    "vi": "tiếp tục việc học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some teenagers prefer to continue their studies immediately after graduation.",
+                    "example_vi": "Một số thanh thiếu niên thích tiếp tục việc học ngay sau khi tốt nghiệp."
+                  },
+                  {
+                    "en": "future career paths",
+                    "vi": "con đường nghề nghiệp tương lai",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A gap year gives youth space to reflect on their future career paths.",
+                    "example_vi": "Một năm nghỉ tạo không gian cho người trẻ suy ngẫm về con đường nghề nghiệp tương lai."
+                  },
+                  {
+                    "en": "relax after years of studying",
+                    "vi": "thư giãn sau nhiều năm học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Graduates need time to relax after years of studying for difficult exams.",
+                    "example_vi": "Học sinh tốt nghiệp cần thời gian thư giãn sau nhiều năm học tập cho các kỳ thi khó."
+                  },
+                  {
+                    "en": "recharge",
+                    "vi": "phục hồi năng lượng",
+                    "type": "Động từ",
+                    "level": "B2",
+                    "example_en": "Taking a planned break allows young learners to recharge mentally.",
+                    "example_vi": "Nghỉ ngơi có kế hoạch cho phép người học trẻ phục hồi năng lượng tinh thần."
+                  },
+                  {
+                    "en": "reduce academic pressure",
+                    "vi": "giảm áp lực học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Stepping away from textbooks briefly can significantly reduce academic pressure.",
+                    "example_vi": "Tạm rời xa sách vở trong thời gian ngắn có thể giảm đáng kể áp lực học tập."
+                  },
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá những địa điểm mới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many gap-year students travel to explore new places across the country.",
+                    "example_vi": "Nhiều bạn trẻ nghỉ một năm đi du lịch để khám phá những địa điểm mới khắp đất nước."
+                  },
+                  {
+                    "en": "travel abroad",
+                    "vi": "đi du lịch nước ngoài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students with enough savings may travel abroad during their gap year.",
+                    "example_vi": "Học sinh có đủ tiền tiết kiệm có thể đi du lịch nước ngoài trong năm nghỉ."
+                  },
+                  {
+                    "en": "broaden one's understanding",
+                    "vi": "mở rộng hiểu biết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Experiencing life in another region helps youth broaden their understanding.",
+                    "example_vi": "Trải nghiệm cuộc sống ở vùng miền khác giúp người trẻ mở rộng hiểu biết."
+                  },
+                  {
+                    "en": "different cultures and lifestyles",
+                    "vi": "những nền văn hóa và lối sống khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travelling lets young people learn about different cultures and lifestyles.",
+                    "example_vi": "Du lịch cho phép người trẻ tìm hiểu những nền văn hóa và lối sống khác nhau."
+                  },
+                  {
+                    "en": "exposure to different cultures",
+                    "vi": "sự tiếp xúc với các nền văn hóa khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Exposure to different cultures nurtures empathy and global awareness.",
+                    "example_vi": "Sự tiếp xúc với các nền văn hóa khác nhau nuôi dưỡng sự đồng cảm và nhận thức toàn cầu."
+                  },
+                  {
+                    "en": "become open-minded",
+                    "vi": "trở nên cởi mở",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Meeting people from diverse backgrounds helps teenagers become open-minded.",
+                    "example_vi": "Gặp gỡ những người có xuất thân đa dạng giúp thanh thiếu niên trở nên cởi mở."
+                  },
+                  {
+                    "en": "respect differences",
+                    "vi": "tôn trọng sự khác biệt",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Cultural travel encourages young adults to understand and respect differences.",
+                    "example_vi": "Du lịch văn hóa khuyến khích người trẻ hiểu và tôn trọng sự khác biệt."
+                  },
+                  {
+                    "en": "part-time jobs",
+                    "vi": "công việc bán thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Taking part-time jobs helps gap-year students earn money and learn skills.",
+                    "example_vi": "Làm công việc bán thời gian giúp học sinh nghỉ một năm kiếm tiền và học kỹ năng."
+                  },
+                  {
+                    "en": "volunteer activities",
+                    "vi": "các hoạt động tình nguyện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Joining volunteer activities builds teamwork and social responsibility.",
+                    "example_vi": "Tham gia các hoạt động tình nguyện xây dựng tinh thần làm việc nhóm và trách nhiệm xã hội."
+                  },
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Internships and charity work help young people gain practical experience.",
+                    "example_vi": "Thực tập và công tác thiện nguyện giúp người trẻ tích lũy kinh nghiệm thực tế."
+                  },
+                  {
+                    "en": "develop communication skills",
+                    "vi": "phát triển kỹ năng giao tiếp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Working with customers and volunteers helps youth develop communication skills.",
+                    "example_vi": "Làm việc với khách hàng và tình nguyện viên giúp người trẻ phát triển kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "identify one's strengths",
+                    "vi": "nhận ra điểm mạnh của bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Real-life projects help graduates identify their strengths and interests.",
+                    "example_vi": "Các dự án thực tế giúp học sinh nhận ra điểm mạnh và sở thích của bản thân."
+                  },
+                  {
+                    "en": "career choices",
+                    "vi": "lựa chọn nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Having extra reflection time leads to smarter university and career choices.",
+                    "example_vi": "Có thêm thời gian suy ngẫm dẫn đến lựa chọn ngành học và nghề nghiệp sáng suốt hơn."
+                  },
+                  {
+                    "en": "become independent",
+                    "vi": "trở nên tự lập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Managing daily budgets during a gap year helps young people become independent.",
+                    "example_vi": "Tự quản lý chi tiêu hằng ngày trong năm nghỉ giúp người trẻ trở nên tự lập."
+                  },
+                  {
+                    "en": "develop a sense of responsibility",
+                    "vi": "phát triển tinh thần trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Working and living on their own helps youth develop a sense of responsibility.",
+                    "example_vi": "Đi làm và tự lập giúp người trẻ phát triển tinh thần trách nhiệm."
+                  },
+                  {
+                    "en": "personal development",
+                    "vi": "sự phát triển bản thân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A structured gap year can strongly accelerate personal development.",
+                    "example_vi": "Một năm nghỉ có kế hoạch có thể thúc đẩy mạnh mẽ sự phát triển bản thân."
+                  }
+                ]
+              },
+              {
+                "id": "gap_year_drawbacks",
+                "badge": "VIEW 02 – BẤT LỢI CỦA GAP YEAR",
+                "theme": "Disadvantages of taking a gap year – Bất lợi của việc nghỉ một năm",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "waste time",
+                    "vi": "lãng phí thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Without clear objectives, young people may waste time during a gap year.",
+                    "example_vi": "Không có mục tiêu rõ ràng, người trẻ có thể lãng phí thời gian trong năm nghỉ."
+                  },
+                  {
+                    "en": "lack a clear plan",
+                    "vi": "thiếu kế hoạch rõ ràng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Problems often arise when gap-year students lack a clear plan.",
+                    "example_vi": "Vấn đề thường phát sinh khi học sinh nghỉ một năm thiếu kế hoạch rõ ràng."
+                  },
+                  {
+                    "en": "entertainment activities",
+                    "vi": "các hoạt động giải trí",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some teenagers spend too many hours on entertainment activities instead of learning.",
+                    "example_vi": "Một số thanh thiếu niên dành quá nhiều giờ cho các hoạt động giải trí thay vì học hỏi."
+                  },
+                  {
+                    "en": "lose study habits",
+                    "vi": "mất thói quen học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Staying away from classrooms for a year can make learners lose study habits.",
+                    "example_vi": "Rời xa lớp học suốt một năm có thể khiến người học mất thói quen học tập."
+                  },
+                  {
+                    "en": "lose motivation",
+                    "vi": "mất động lực",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some young adults lose motivation to pursue a degree after working early.",
+                    "example_vi": "Một số người trẻ mất động lực theo đuổi bằng đại học sau khi đi làm sớm."
+                  },
+                  {
+                    "en": "return to university",
+                    "vi": "quay lại trường đại học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "A few students find it hard to return to university after earning money.",
+                    "example_vi": "Một vài học sinh thấy khó quay lại trường đại học sau khi đã kiếm được tiền."
+                  },
+                  {
+                    "en": "a long break from studying",
+                    "vi": "một khoảng nghỉ dài khỏi việc học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A long break from studying can weaken students' memory of key subjects.",
+                    "example_vi": "Một khoảng nghỉ dài khỏi việc học có thể làm giảm trí nhớ về các môn học chính."
+                  },
+                  {
+                    "en": "forget what one has learned",
+                    "vi": "quên những kiến thức đã học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Without revision, students may forget what they have learned in high school.",
+                    "example_vi": "Nếu không ôn tập, học sinh có thể quên những kiến thức đã học ở trung học."
+                  },
+                  {
+                    "en": "lack of a learning environment",
+                    "vi": "thiếu môi trường học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The lack of a learning environment reduces daily discipline for some youths.",
+                    "example_vi": "Việc thiếu môi trường học tập làm giảm tính kỷ luật hằng ngày ở một số bạn trẻ."
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Maintaining strong self-discipline is essential during an independent gap year.",
+                    "example_vi": "Duy trì tính kỷ luật vững vàng là điều thiết yếu trong một năm nghỉ tự do."
+                  },
+                  {
+                    "en": "examination pressure",
+                    "vi": "áp lực thi cử",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Returning students may struggle to cope with examination pressure again.",
+                    "example_vi": "Học sinh quay lại học có thể gặp khó khăn khi đối mặt lại với áp lực thi cử."
+                  },
+                  {
+                    "en": "create a financial burden",
+                    "vi": "tạo gánh nặng tài chính",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Expensive overseas trips can create a financial burden for families.",
+                    "example_vi": "Những chuyến đi nước ngoài đắt đỏ có thể tạo gánh nặng tài chính cho gia đình."
+                  },
+                  {
+                    "en": "travel expenses",
+                    "vi": "chi phí đi lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "High travel expenses make international gap years difficult for many students.",
+                    "example_vi": "Chi phí đi lại cao khiến năm nghỉ ở nước ngoài trở nên khó khăn với nhiều học sinh."
+                  },
+                  {
+                    "en": "accommodation expenses",
+                    "vi": "chi phí ăn ở",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students must carefully budget for food and accommodation expenses abroad.",
+                    "example_vi": "Học sinh phải dự trù cẩn thận chi phí ăn uống và ăn ở khi ra nước ngoài."
+                  },
+                  {
+                    "en": "delay university education",
+                    "vi": "trì hoãn việc học đại học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Some parents worry that a gap year will delay university education unnecessarily.",
+                    "example_vi": "Một số phụ huynh lo ngại năm nghỉ sẽ trì hoãn việc học đại học một cách không cần thiết."
+                  },
+                  {
+                    "en": "start a career later",
+                    "vi": "bắt đầu sự nghiệp muộn hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Graduating one year behind peers means young people may start a career later.",
+                    "example_vi": "Tốt nghiệp muộn một năm so với bạn bè đồng nghĩa người trẻ có thể bắt đầu sự nghiệp muộn hơn."
+                  },
+                  {
+                    "en": "miss development opportunities",
+                    "vi": "bỏ lỡ cơ hội phát triển",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Entering the job market later might cause graduates to miss development opportunities.",
+                    "example_vi": "Gia nhập thị trường lao động muộn hơn có thể khiến sinh viên bỏ lỡ cơ hội phát triển."
+                  },
+                  {
+                    "en": "adapt to study schedules",
+                    "vi": "thích nghi với lịch học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "After twelve months off, learners need time to adapt to study schedules.",
+                    "example_vi": "Sau mười hai tháng nghỉ, người học cần thời gian để thích nghi với lịch học."
+                  },
+                  {
+                    "en": "long-term plans",
+                    "vi": "kế hoạch dài hạn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "An unplanned break can easily disrupt students' long-term plans.",
+                    "example_vi": "Một khoảng nghỉ không có kế hoạch dễ làm gián đoạn các kế hoạch dài hạn của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "gap_year_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "take a gap year with a clear plan",
+                    "vi": "nghỉ một năm với kế hoạch rõ ràng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students benefit most when they take a gap year with a clear plan.",
+                    "example_vi": "Học sinh nhận được nhiều lợi ích nhất khi nghỉ một năm với kế hoạch rõ ràng."
+                  },
+                  {
+                    "en": "use time wisely",
+                    "vi": "sử dụng thời gian một cách hợp lý",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "A year off brings lasting value if young people use time wisely.",
+                    "example_vi": "Một năm nghỉ mang lại giá trị lâu dài nếu người trẻ sử dụng thời gian một cách hợp lý."
+                  },
+                  {
+                    "en": "be a valuable choice",
+                    "vi": "là một lựa chọn có giá trị",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "With clear goals, a gap year can be a valuable choice after high school.",
+                    "example_vi": "Với mục tiêu rõ ràng, năm nghỉ có thể là một lựa chọn có giá trị sau THPT."
+                  },
+                  {
+                    "en": "gain valuable experience",
+                    "vi": "tích lũy kinh nghiệm quý báu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Working and volunteering help graduates gain valuable experience early.",
+                    "example_vi": "Đi làm và tình nguyện giúp học sinh tích lũy kinh nghiệm quý báu từ sớm."
+                  },
+                  {
+                    "en": "understand future goals",
+                    "vi": "hiểu rõ mục tiêu tương lai",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Real-world activities help teenagers understand future goals more clearly.",
+                    "example_vi": "Các hoạt động thực tế giúp thanh thiếu niên hiểu rõ mục tiêu tương lai hơn."
+                  },
+                  {
+                    "en": "develop oneself",
+                    "vi": "phát triển bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "A planned year off gives young adults space to develop themselves.",
+                    "example_vi": "Một năm nghỉ có kế hoạch tạo không gian cho người trẻ phát triển bản thân."
+                  },
+                  {
+                    "en": "combine A with B",
+                    "vi": "kết hợp A với B",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Gap-year students can combine part-time work with cultural travel.",
+                    "example_vi": "Học sinh nghỉ một năm có thể kết hợp việc làm thêm với du lịch văn hóa."
+                  },
+                  {
+                    "en": "maintain study motivation",
+                    "vi": "duy trì động lực học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Setting university targets early helps learners maintain study motivation.",
+                    "example_vi": "Đặt mục tiêu đại học sớm giúp người học duy trì động lực học tập."
+                  },
+                  {
+                    "en": "avoid wasting time",
+                    "vi": "tránh lãng phí thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Writing a monthly schedule helps young people avoid wasting time.",
+                    "example_vi": "Lập lịch trình hằng tháng giúp người trẻ tránh lãng phí thời gian."
+                  },
+                  {
+                    "en": "long-term educational plans",
+                    "vi": "kế hoạch học tập dài hạn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A purposeful break supports rather than harms long-term educational plans.",
+                    "example_vi": "Một khoảng nghỉ có mục đích sẽ hỗ trợ thay vì gây hại cho kế hoạch học tập dài hạn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>whether students should take a gap year after high school</strong> has become a common topic of discussion. Some people believe that <strong><em>taking a gap year can be beneficial because it gives young people time to relax, travel, and gain life experience</em></strong>, while others argue that <strong><em>a gap year may be a waste of time and reduce students' motivation to study</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>taking a gap year before continuing education or starting a career gives young people opportunities to relax, explore the world, and gain life experience</em>.</strong> First, students have time to relax after many years of stressful studying. Second, young people can travel and explore new places. In addition, they have opportunities to learn about different cultures and lifestyles. Moreover, young people can take part in part-time jobs to earn extra money and gain experience. Finally, a gap year gives students more time to think about their interests and future career choices.\n\n<strong>On the other hand, it is believed that <em>taking a gap year can have disadvantages if students lack a clear plan because it may reduce their motivation to study and make it difficult for them to return to education</em>.</strong> First, some students may spend too much time on entertainment instead of useful activities. Second, they may lose their study habits after a long break. In addition, some students may lose their motivation to return to university. Moreover, travelling and taking part in activities during a gap year can cost a lot of money. Finally, young people may graduate later than classmates entering university immediately after high school.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that students should take a gap year if they have a clear plan</em></strong>. <strong><em>This is because this period helps them relax, gain experience, and understand their future goals better.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>việc học sinh có nên dành một năm nghỉ sau khi tốt nghiệp trung học hay không</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>dành một năm nghỉ có thể mang lại nhiều lợi ích vì giúp người trẻ có thời gian thư giãn, du lịch và tích lũy kinh nghiệm sống</em></strong>, trong khi những người khác lại cho rằng <strong><em>năm nghỉ có thể gây lãng phí thời gian và làm giảm động lực học tập</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>dành một năm nghỉ trước khi tiếp tục học tập hoặc bắt đầu sự nghiệp mang lại cho người trẻ nhiều cơ hội thư giãn, khám phá thế giới và tích lũy kinh nghiệm sống</em>.</strong> Trước hết, học sinh có thời gian nghỉ ngơi sau nhiều năm học tập căng thẳng. Thứ hai, người trẻ có thể đi du lịch và khám phá những địa điểm mới. Ngoài ra, họ có cơ hội tìm hiểu những nền văn hóa và lối sống khác nhau. Hơn nữa, người trẻ có thể tham gia các công việc bán thời gian để kiếm thêm tiền và tích lũy kinh nghiệm. Cuối cùng, một năm nghỉ giúp học sinh có thêm thời gian suy nghĩ về sở thích và lựa chọn nghề nghiệp tương lai.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>một năm nghỉ có thể gây ra những bất lợi nếu học sinh thiếu kế hoạch, vì điều này có thể làm giảm động lực học tập và khiến họ gặp khó khăn khi quay lại trường học</em>.</strong> Trước hết, một số học sinh có thể dành quá nhiều thời gian cho các hoạt động giải trí thay vì những việc có ích. Thứ hai, họ có thể mất thói quen học tập sau một thời gian dài nghỉ ngơi. Ngoài ra, một số học sinh có thể mất động lực quay lại trường đại học. Hơn nữa, việc đi du lịch và tham gia các hoạt động trong năm nghỉ có thể tốn nhiều tiền. Cuối cùng, người trẻ có thể tốt nghiệp muộn hơn so với bạn bè vào đại học ngay sau khi tốt nghiệp THPT.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng học sinh nên dành một năm nghỉ nếu họ có kế hoạch rõ ràng</em></strong>. <strong><em>Bởi vì khoảng thời gian này giúp họ thư giãn, tích lũy kinh nghiệm và hiểu rõ hơn về mục tiêu tương lai.</em></strong>",
+          "sample_b2": "Nowadays, <strong>the decision to take a gap year after finishing high school</strong> has generated considerable discussion among students, parents, and educators. While some people believe that <strong><em>a gap year offers meaningful opportunities to relax, travel, and gain valuable life experience</em></strong>, others contend that <strong><em>taking a year off may waste time and weaken students' motivation to continue their education</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>taking a gap year before continuing education or starting a career gives young people opportunities to relax, explore the world, and gain life experience</em>.</strong> A gap year allows students to recharge and reduce academic pressure after years of studying and taking examinations. Travelling also enables young people to explore new places and broaden their understanding of the world. Moreover, regular exposure to different cultures helps them become more open-minded and respectful of differences. Taking part in part-time jobs or volunteer activities further helps young adults gain practical experience and develop communication skills. Experiencing diverse activities also helps graduates identify their personal strengths, interests, and suitable career fields. Overall, a well-planned gap year helps young people become more independent and responsible and prepare better for the next stage of their lives.\n\n<strong>On the other hand, <em>taking a gap year can have disadvantages if students lack a clear plan because it may reduce their motivation to study and make it difficult for them to return to education</em>.</strong> Without clear goals, teenagers may waste time on entertainment activities lacking long-term value for their future. Taking a long break from studying can also cause them to forget essential high school knowledge and struggle to continue university programmes. In addition, the lack of a structured learning environment may lower some students' self-discipline and study motivation. Travel, accommodation, and activity expenses can likewise create a heavy financial burden for students and their families. Delaying university education may also make young people start their careers later and miss valuable development opportunities. After a year away from school, some students find it difficult to adapt to study schedules and examination pressure again.\n\nIn conclusion, a gap year brings clear personal rewards alongside real academic and financial risks. <strong><em>In my opinion, a gap year can be a valuable choice if young people know how to use their time wisely.</em></strong> <strong><em>Combining travelling, working, and taking part in personal development activities can help them gain practical experience without disrupting their long-term educational plans.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>quyết định dành một năm nghỉ sau khi tốt nghiệp trung học phổ thông</strong> đã tạo ra nhiều thảo luận đáng chú ý giữa học sinh, phụ huynh và nhà giáo dục. Trong khi một số người tin rằng <strong><em>một năm nghỉ mang lại cơ hội ý nghĩa để thư giãn, du lịch và tích lũy kinh nghiệm sống quý báu</em></strong>, những người khác lại cho rằng <strong><em>nghỉ một năm có thể gây lãng phí thời gian và làm suy giảm động lực tiếp tục việc học</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>dành một năm nghỉ trước khi tiếp tục học tập hoặc bắt đầu sự nghiệp mang lại cho người trẻ nhiều cơ hội thư giãn, khám phá thế giới và tích lũy kinh nghiệm sống</em>.</strong> Một năm nghỉ giúp học sinh phục hồi năng lượng và giảm áp lực học tập sau nhiều năm học tập và thi cử. Việc đi du lịch cũng giúp người trẻ khám phá những địa điểm mới và mở rộng hiểu biết về thế giới. Hơn nữa, sự tiếp xúc thường xuyên với những nền văn hóa khác nhau giúp họ trở nên cởi mở và tôn trọng sự khác biệt hơn. Tham gia công việc bán thời gian hoặc hoạt động tình nguyện còn giúp người trẻ tích lũy kinh nghiệm thực tế và phát triển kỹ năng giao tiếp. Việc trải nghiệm nhiều hoạt động đa dạng cũng giúp học sinh nhận ra điểm mạnh, sở thích và lĩnh vực nghề nghiệp phù hợp với bản thân. Nhìn chung, một năm nghỉ có kế hoạch giúp người trẻ trở nên tự lập, có trách nhiệm hơn và chuẩn bị tốt hơn cho giai đoạn tiếp theo của cuộc đời.\n\n<strong>Mặt khác, <em>một năm nghỉ có thể gây ra những bất lợi nếu học sinh thiếu kế hoạch, vì điều này có thể làm giảm động lực học tập và khiến họ gặp khó khăn khi quay lại trường học</em>.</strong> Nếu không có mục tiêu rõ ràng, thanh thiếu niên có thể lãng phí thời gian vào các hoạt động giải trí không mang lại giá trị lâu dài cho tương lai. Việc ngừng học trong thời gian dài cũng có thể khiến họ quên những kiến thức trung học quan trọng và gặp khó khăn khi tiếp tục chương trình đại học. Ngoài ra, việc thiếu môi trường học tập có cấu trúc có thể làm giảm tính kỷ luật và động lực học tập của một số học sinh. Chi phí đi lại, ăn ở và tham gia hoạt động cũng có thể tạo gánh nặng tài chính lớn cho học sinh và gia đình. Việc trì hoãn học đại học còn có thể khiến người trẻ bắt đầu sự nghiệp muộn hơn và bỏ lỡ những cơ hội phát triển quý giá. Sau một năm rời xa trường học, một số học sinh gặp khó khăn trong việc thích nghi lại với lịch học và áp lực thi cử.\n\nTóm lại, một năm nghỉ mang lại những giá trị cá nhân rõ rệt bên cạnh những rủi ro thực tế về học tập và tài chính. <strong><em>Theo tôi, một năm nghỉ có thể là lựa chọn có ích nếu người trẻ biết cách sử dụng thời gian một cách hợp lý.</em></strong> <strong><em>Việc kết hợp du lịch, làm việc và tham gia các hoạt động phát triển bản thân có thể giúp họ tích lũy kinh nghiệm thực tế mà không làm gián đoạn kế hoạch học tập lâu dài.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Gap year sau tốt nghiệp THPT: Cơ hội trưởng thành hay rủi ro chững lại?",
+                "summary": "Phân tích lợi ích của một năm nghỉ có kế hoạch như du lịch, làm thêm và hoạt động tình nguyện so với nguy cơ mất thói quen học tập và tốn kém chi phí.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Lập kế hoạch cho năm nghỉ trước đại học để không lãng phí tuổi trẻ",
+                "summary": "Chuyên gia hướng nghiệp chia sẻ cách kết hợp trải nghiệm thực tế và mục tiêu rõ ràng để người trẻ sẵn sàng hơn khi bước vào giảng đường đại học.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Worklife",
+                "title": "How a Structured Gap Year Shapes Young Adults' Independence and Career Clarity",
+                "summary": "Explores why students who plan meaningful travel, work, or volunteering during a gap year often return to university more focused and resilient.",
+                "url": "https://www.bbc.com/worklife"
+              },
+              {
+                "source": "Harvard College Admissions",
+                "title": "Taking Time Off Before College: Benefits, Planning, and Academic Readiness",
+                "summary": "Discusses how a well-planned gap year can help graduates recharge, broaden cultural perspectives, and prepare purposefully for higher education.",
+                "url": "https://college.harvard.edu/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 20,
