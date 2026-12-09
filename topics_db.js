@@ -102925,7 +102925,1864 @@ const ESSAY_DATA = [
         "title_vi": "Xe điện",
         "context": "In recent years, electric vehicles have become increasingly popular in many countries. Governments and car manufacturers are encouraging people to use electric cars as an alternative to traditional vehicles powered by gasoline or diesel. While many people believe that electric vehicles offer significant benefits for individuals and the environment, others argue that they also have certain disadvantages.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of electric vehicles. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong những năm gần đây, xe điện ngày càng trở nên phổ biến tại nhiều quốc gia. Chính phủ và các hãng sản xuất ô tô đang khuyến khích người dân sử dụng xe điện như một giải pháp thay thế cho các phương tiện truyền thống chạy bằng xăng hoặc dầu diesel. Trong khi nhiều người tin rằng xe điện mang lại những lợi ích lớn cho cá nhân và môi trường, những người khác lại cho rằng chúng cũng có những nhược điểm nhất định.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của xe điện. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "using electric cars instead of traditional petrol or diesel vehicles",
+            "vi": "sử dụng ô tô điện thay cho các phương tiện truyền thống chạy xăng hoặc dầu diesel"
+          },
+          {
+            "en": "adopting electric vehicles (EVs) for modern road transport",
+            "vi": "áp dụng xe điện cho giao thông đường bộ hiện đại"
+          },
+          {
+            "en": "reducing direct exhaust emissions, noise pollution, and dependence on fossil fuels",
+            "vi": "giảm khí thải trực tiếp từ ống xả, ô nhiễm tiếng ồn và sự phụ thuộc vào nhiên liệu hóa thạch"
+          },
+          {
+            "en": "saving money on fuel costs and requiring less routine vehicle maintenance",
+            "vi": "tiết kiệm chi phí nhiên liệu và cần ít bảo dưỡng phương tiện định kỳ hơn"
+          },
+          {
+            "en": "facing high purchase prices, limited driving range, and long charging times",
+            "vi": "đối mặt với giá mua cao, phạm vi di chuyển hạn chế và thời gian sạc pin lâu"
+          },
+          {
+            "en": "dealing with a shortage of public charging infrastructure in rural areas",
+            "vi": "giải quyết tình trạng thiếu hụt hạ tầng trạm sạc công cộng ở vùng nông thôn"
+          },
+          {
+            "en": "addressing battery disposal and recycling challenges to prevent environmental pollution",
+            "vi": "giải quyết thách thức xử lý và tái chế pin để ngăn ngừa ô nhiễm môi trường"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIẢM Ô NHIỄM KHÔNG KHÍ",
+                "point_vi": "Xe điện giúp giảm ô nhiễm không khí.",
+                "point_en": "Electric vehicles help reduce air pollution.",
+                "point_collocations": [
+                  {
+                    "en": "electric vehicles (EVs)",
+                    "vi": "xe điện"
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí"
+                  }
+                ],
+                "evidence_vi": "Xe điện không thải khí trực tiếp từ ống xả khi hoạt động, vì vậy chúng giúp giảm lượng khí thải từ giao thông đường bộ.",
+                "evidence_en": "Electric vehicles do not produce direct exhaust emissions when operating, so they help reduce emissions from road transport.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "direct exhaust emissions",
+                      "vi": "khí thải trực tiếp từ ống xả"
+                    },
+                    {
+                      "en": "road transport",
+                      "vi": "giao thông đường bộ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TIẾT KIỆM CHI PHÍ NHIÊN LIỆU",
+                "point_vi": "Xe điện giúp người sử dụng tiết kiệm chi phí nhiên liệu.",
+                "point_en": "Electric vehicles help users save money on fuel.",
+                "point_collocations": [
+                  {
+                    "en": "save money on fuel",
+                    "vi": "tiết kiệm tiền nhiên liệu"
+                  },
+                  {
+                    "en": "fuel costs",
+                    "vi": "chi phí nhiên liệu"
+                  }
+                ],
+                "evidence_vi": "Người lái xe có thể sạc pin bằng điện thay vì thường xuyên mua xăng hoặc dầu diesel.",
+                "evidence_en": "Drivers can charge their vehicles with electricity instead of regularly buying petrol or diesel.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "petrol or diesel",
+                      "vi": "xăng hoặc dầu diesel"
+                    },
+                    {
+                      "en": "charging costs",
+                      "vi": "chi phí sạc điện"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM Ô NHIỄM TIẾNG ỒN",
+                "point_vi": "Xe điện giúp giảm ô nhiễm tiếng ồn trong môi trường đô thị.",
+                "point_en": "Electric vehicles help reduce noise pollution in urban areas.",
+                "point_collocations": [
+                  {
+                    "en": "noise pollution",
+                    "vi": "ô nhiễm tiếng ồn"
+                  },
+                  {
+                    "en": "urban areas",
+                    "vi": "khu vực đô thị"
+                  }
+                ],
+                "evidence_vi": "Động cơ điện thường hoạt động êm hơn động cơ xăng và dầu diesel.",
+                "evidence_en": "Electric motors usually operate more quietly than petrol and diesel engines.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "electric motors",
+                      "vi": "động cơ điện"
+                    },
+                    {
+                      "en": "operate quietly",
+                      "vi": "hoạt động êm ái"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẦN ÍT CHI PHÍ BẢO TRÌ HƠN",
+                "point_vi": "Xe điện thường cần ít hoạt động bảo trì hơn xe truyền thống.",
+                "point_en": "Electric vehicles usually require less maintenance than traditional vehicles.",
+                "point_collocations": [
+                  {
+                    "en": "require less maintenance",
+                    "vi": "cần ít bảo trì hơn"
+                  }
+                ],
+                "evidence_vi": "Xe điện có ít bộ phận chuyển động trong động cơ hơn, vì vậy người sử dụng không cần thay dầu động cơ thường xuyên.",
+                "evidence_en": "Electric vehicles have fewer moving parts in their motors, so users do not need to change engine oil regularly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "moving parts",
+                      "vi": "các bộ phận chuyển động"
+                    },
+                    {
+                      "en": "change engine oil",
+                      "vi": "thay dầu động cơ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIẢM SỰ PHỤ THUỘC VÀO NHIÊN LIỆU HÓA THẠCH",
+                "point_vi": "Xe điện giúp giảm sự phụ thuộc vào nhiên liệu hóa thạch.",
+                "point_en": "Electric vehicles help reduce dependence on fossil fuels.",
+                "point_collocations": [
+                  {
+                    "en": "dependence on fossil fuels",
+                    "vi": "sự phụ thuộc vào nhiên liệu hóa thạch"
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch"
+                  }
+                ],
+                "evidence_vi": "Người sử dụng có thể dùng điện thay vì xăng và dầu diesel để vận hành phương tiện.",
+                "evidence_en": "Users can use electricity instead of petrol and diesel to power their vehicles.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "power a vehicle",
+                      "vi": "cung cấp năng lượng cho phương tiện"
+                    },
+                    {
+                      "en": "electrical energy",
+                      "vi": "năng lượng điện"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GIÁ MUA CAO",
+                "point_vi": "Xe điện thường có giá mua cao hơn nhiều mẫu xe truyền thống.",
+                "point_en": "Electric vehicles often have higher purchase prices than many traditional cars.",
+                "point_collocations": [
+                  {
+                    "en": "high purchase prices",
+                    "vi": "giá mua cao"
+                  }
+                ],
+                "evidence_vi": "Chi phí sản xuất pin và các công nghệ hiện đại khiến giá bán xe điện tăng lên.",
+                "evidence_en": "The cost of producing batteries and advanced technologies increases the prices of electric vehicles.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "production costs",
+                      "vi": "chi phí sản xuất"
+                    },
+                    {
+                      "en": "battery technology",
+                      "vi": "công nghệ pin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: QUÃNG ĐƯỜNG DI CHUYỂN HẠN CHẾ",
+                "point_vi": "Một số xe điện có phạm vi di chuyển hạn chế.",
+                "point_en": "Some electric vehicles have a limited driving range.",
+                "point_collocations": [
+                  {
+                    "en": "driving range",
+                    "vi": "phạm vi di chuyển"
+                  },
+                  {
+                    "en": "limited range",
+                    "vi": "phạm vi hạn chế"
+                  }
+                ],
+                "evidence_vi": "Người lái xe có thể phải sạc pin thường xuyên hơn khi thực hiện những chuyến đi dài.",
+                "evidence_en": "Drivers may need to charge their batteries more frequently when taking long trips.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "charge the battery",
+                      "vi": "sạc pin"
+                    },
+                    {
+                      "en": "long-distance trips",
+                      "vi": "những chuyến đi đường dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: CƠ SỞ HẠ TẦNG SẠC CÒN HẠN CHẾ",
+                "point_vi": "Hệ thống trạm sạc xe điện vẫn còn hạn chế ở một số khu vực.",
+                "point_en": "Charging infrastructure is still limited in some areas.",
+                "point_collocations": [
+                  {
+                    "en": "charging infrastructure",
+                    "vi": "cơ sở hạ tầng sạc"
+                  }
+                ],
+                "evidence_vi": "Người lái xe có thể gặp khó khăn khi tìm trạm sạc, đặc biệt ở vùng nông thôn hoặc những nơi xa trung tâm thành phố.",
+                "evidence_en": "Drivers may have difficulty finding charging stations, especially in rural areas or places far from city centres.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "charging stations",
+                      "vi": "trạm sạc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: THỜI GIAN SẠC PIN LÂU",
+                "point_vi": "Sạc xe điện thường mất nhiều thời gian hơn đổ xăng.",
+                "point_en": "Charging an electric vehicle usually takes longer than refuelling a petrol car.",
+                "point_collocations": [
+                  {
+                    "en": "charging time",
+                    "vi": "thời gian sạc"
+                  },
+                  {
+                    "en": "refuel a petrol car",
+                    "vi": "đổ xăng cho ô tô"
+                  }
+                ],
+                "evidence_vi": "Người lái xe có thể phải chờ khá lâu để pin được sạc đủ trước khi tiếp tục hành trình.",
+                "evidence_en": "Drivers may have to wait quite a long time for the battery to charge sufficiently before continuing their journeys.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "long charging times",
+                      "vi": "thời gian sạc lâu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC VẤN ĐỀ VỀ XỬ LÝ VÀ TÁI CHẾ PIN",
+                "point_vi": "Pin xe điện có thể gây ra các vấn đề về môi trường khi không được xử lý đúng cách.",
+                "point_en": "Electric vehicle batteries can cause environmental problems if they are not disposed of properly.",
+                "point_collocations": [
+                  {
+                    "en": "battery disposal",
+                    "vi": "xử lý pin sau khi sử dụng"
+                  }
+                ],
+                "evidence_vi": "Một số chất hóa học trong pin có thể gây ô nhiễm đất và nước nếu pin bị vứt bỏ không đúng quy định.",
+                "evidence_en": "Some chemicals in batteries can pollute soil and water if the batteries are thrown away improperly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "chemical materials",
+                      "vi": "các chất hóa học"
+                    },
+                    {
+                      "en": "soil and water pollution",
+                      "vi": "ô nhiễm đất và nước"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: GIẢM Ô NHIỄM KHÔNG KHÍ",
+                "point_vi": "Xe điện góp phần cải thiện chất lượng không khí, đặc biệt tại các thành phố đông dân.",
+                "point_en": "Electric vehicles help improve air quality, especially in crowded cities.",
+                "point_collocations": [
+                  {
+                    "en": "improve air quality",
+                    "vi": "cải thiện chất lượng không khí"
+                  },
+                  {
+                    "en": "air pollutants",
+                    "vi": "các chất gây ô nhiễm không khí"
+                  }
+                ],
+                "evidence_vi": "Không giống như xe chạy bằng xăng hoặc dầu diesel, xe điện không thải trực tiếp các chất ô nhiễm từ ống xả trong quá trình di chuyển. Khi ngày càng nhiều người chuyển sang sử dụng xe điện, lượng khí thải từ các phương tiện giao thông có thể giảm, giúp người dân hít thở không khí sạch hơn.",
+                "evidence_en": "Unlike petrol or diesel vehicles, electric cars do not release direct exhaust pollutants while driving. As more people switch to electric vehicles, emissions from road transport can decrease, allowing residents to breathe cleaner air.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "direct exhaust emissions",
+                      "vi": "khí thải trực tiếp từ ống xả"
+                    },
+                    {
+                      "en": "air pollutants",
+                      "vi": "các chất gây ô nhiễm không khí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "switch to electric vehicles",
+                      "vi": "chuyển sang sử dụng xe điện"
+                    },
+                    {
+                      "en": "breathe cleaner air",
+                      "vi": "hít thở không khí sạch hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TIẾT KIỆM CHI PHÍ NHIÊN LIỆU",
+                "point_vi": "Sử dụng xe điện có thể giúp người tiêu dùng giảm chi phí năng lượng trong quá trình sử dụng phương tiện.",
+                "point_en": "Using electric vehicles can help consumers reduce their energy costs.",
+                "point_collocations": [
+                  {
+                    "en": "reduce energy costs",
+                    "vi": "giảm chi phí năng lượng"
+                  },
+                  {
+                    "en": "charging costs",
+                    "vi": "chi phí sạc điện"
+                  }
+                ],
+                "evidence_vi": "Chi phí sạc điện thường thấp hơn chi phí mua xăng hoặc dầu diesel cho cùng một quãng đường di chuyển. Những người thường xuyên di chuyển có thể tiết kiệm được một khoản tiền đáng kể trong thời gian dài.",
+                "evidence_en": "Charging costs are often lower than the cost of petrol or diesel for the same travel distance. People who travel frequently can save a considerable amount of money over time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "charging costs",
+                      "vi": "chi phí sạc điện"
+                    },
+                    {
+                      "en": "travel distance",
+                      "vi": "quãng đường di chuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save a considerable amount of money",
+                      "vi": "tiết kiệm một khoản tiền đáng kể"
+                    },
+                    {
+                      "en": "over time",
+                      "vi": "trong thời gian dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM Ô NHIỄM TIẾNG ỒN",
+                "point_vi": "Xe điện góp phần tạo ra môi trường giao thông yên tĩnh hơn.",
+                "point_en": "Electric vehicles help create a quieter transport environment.",
+                "point_collocations": [
+                  {
+                    "en": "traffic noise",
+                    "vi": "tiếng ồn giao thông"
+                  },
+                  {
+                    "en": "a comfortable living environment",
+                    "vi": "môi trường sống thoải mái"
+                  }
+                ],
+                "evidence_vi": "Động cơ điện tạo ra ít tiếng ồn hơn động cơ đốt trong, đặc biệt khi xe di chuyển ở tốc độ thấp. Điều này có thể giảm tiếng ồn giao thông tại các khu dân cư đông đúc và giúp người dân có môi trường sống thoải mái hơn.",
+                "evidence_en": "Electric motors produce less noise than internal combustion engines, especially when vehicles travel at low speeds. This can reduce traffic noise in crowded residential areas and provide residents with a more comfortable living environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "electric motors",
+                      "vi": "động cơ điện"
+                    },
+                    {
+                      "en": "internal combustion engines",
+                      "vi": "động cơ đốt trong"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "residential areas",
+                      "vi": "khu dân cư"
+                    },
+                    {
+                      "en": "a comfortable living environment",
+                      "vi": "môi trường sống thoải mái"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẦN ÍT CHI PHÍ BẢO TRÌ HƠN",
+                "point_vi": "Xe điện có thể giúp chủ sở hữu tiết kiệm chi phí bảo dưỡng phương tiện.",
+                "point_en": "Electric vehicles can help owners save money on vehicle maintenance.",
+                "point_collocations": [
+                  {
+                    "en": "vehicle maintenance",
+                    "vi": "bảo dưỡng phương tiện"
+                  },
+                  {
+                    "en": "maintenance costs",
+                    "vi": "chi phí bảo dưỡng"
+                  }
+                ],
+                "evidence_vi": "Động cơ điện có cấu tạo đơn giản hơn và ít bộ phận chuyển động hơn động cơ đốt trong. Người sử dụng thường không cần thực hiện một số hoạt động bảo dưỡng như thay dầu động cơ và kiểm tra hệ thống xả, nhờ đó giảm một số chi phí sửa chữa định kỳ.",
+                "evidence_en": "Electric motors have a simpler structure and fewer moving parts than internal combustion engines. Users generally do not need certain maintenance tasks such as changing engine oil and checking exhaust systems, so some routine maintenance costs can be reduced.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "moving parts",
+                      "vi": "các bộ phận chuyển động"
+                    },
+                    {
+                      "en": "internal combustion engines",
+                      "vi": "động cơ đốt trong"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "change engine oil",
+                      "vi": "thay dầu động cơ"
+                    },
+                    {
+                      "en": "exhaust systems",
+                      "vi": "hệ thống xả"
+                    },
+                    {
+                      "en": "routine maintenance",
+                      "vi": "bảo dưỡng định kỳ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIẢM SỰ PHỤ THUỘC VÀO NHIÊN LIỆU HÓA THẠCH",
+                "point_vi": "Việc phát triển xe điện có thể giúp các quốc gia giảm sự phụ thuộc vào nguồn nhiên liệu hóa thạch.",
+                "point_en": "The development of electric vehicles can help countries reduce their dependence on fossil fuels.",
+                "point_collocations": [
+                  {
+                    "en": "dependence on fossil fuels",
+                    "vi": "sự phụ thuộc vào nhiên liệu hóa thạch"
+                  },
+                  {
+                    "en": "energy transition",
+                    "vi": "quá trình chuyển đổi năng lượng"
+                  }
+                ],
+                "evidence_vi": "Xe điện sử dụng năng lượng điện thay vì trực tiếp đốt xăng hoặc dầu diesel trong động cơ. Khi điện được sản xuất từ các nguồn năng lượng tái tạo như năng lượng mặt trời và gió, việc sử dụng xe điện có thể hỗ trợ quá trình chuyển đổi sang năng lượng sạch.",
+                "evidence_en": "Electric vehicles use electrical energy instead of directly burning petrol or diesel in their engines. When electricity is generated from renewable sources such as solar and wind power, using electric vehicles can support the transition to clean energy.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "electrical energy",
+                      "vi": "năng lượng điện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "renewable energy sources",
+                      "vi": "các nguồn năng lượng tái tạo"
+                    },
+                    {
+                      "en": "solar power",
+                      "vi": "năng lượng mặt trời"
+                    },
+                    {
+                      "en": "wind power",
+                      "vi": "năng lượng gió"
+                    },
+                    {
+                      "en": "clean energy",
+                      "vi": "năng lượng sạch"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GIÁ MUA CAO",
+                "point_vi": "Giá mua cao khiến xe điện trở nên khó tiếp cận đối với nhiều người tiêu dùng.",
+                "point_en": "High purchase prices make electric vehicles less affordable for many consumers.",
+                "point_collocations": [
+                  {
+                    "en": "high purchase prices",
+                    "vi": "giá mua cao"
+                  },
+                  {
+                    "en": "be less affordable",
+                    "vi": "khó có khả năng chi trả hơn"
+                  }
+                ],
+                "evidence_vi": "Pin và các hệ thống điện tử hiện đại chiếm một phần đáng kể trong tổng chi phí sản xuất xe điện. Những người có thu nhập thấp hoặc ngân sách hạn chế có thể không đủ khả năng mua xe điện, ngay cả khi họ muốn sử dụng phương tiện thân thiện với môi trường hơn.",
+                "evidence_en": "Batteries and advanced electronic systems account for a significant part of the total production costs of electric vehicles. People on low incomes or with limited budgets may not be able to afford electric vehicles, even if they want to use more environmentally friendly transport.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "electronic systems",
+                      "vi": "hệ thống điện tử"
+                    },
+                    {
+                      "en": "account for",
+                      "vi": "chiếm"
+                    },
+                    {
+                      "en": "production costs",
+                      "vi": "chi phí sản xuất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limited budget",
+                      "vi": "ngân sách hạn chế"
+                    },
+                    {
+                      "en": "environmentally friendly transport",
+                      "vi": "phương tiện giao thông thân thiện với môi trường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: QUÃNG ĐƯỜNG DI CHUYỂN HẠN CHẾ",
+                "point_vi": "Phạm vi di chuyển của một số mẫu xe điện có thể gây bất tiện cho người thường xuyên đi xa.",
+                "point_en": "The driving range of some electric vehicle models can be inconvenient for people who travel long distances regularly.",
+                "point_collocations": [
+                  {
+                    "en": "driving range",
+                    "vi": "phạm vi di chuyển"
+                  },
+                  {
+                    "en": "a single charge",
+                    "vi": "một lần sạc"
+                  }
+                ],
+                "evidence_vi": "Một số xe điện không thể di chuyển quãng đường dài sau một lần sạc đầy, đặc biệt trong điều kiện thời tiết lạnh hoặc khi sử dụng điều hòa nhiều. Người lái xe có thể phải dừng lại nhiều lần để sạc pin, khiến chuyến đi kéo dài hơn.",
+                "evidence_en": "Some electric vehicles cannot travel long distances on a single charge, especially in cold weather or when the air conditioning is used frequently. Drivers may have to stop several times to recharge their batteries, making their journeys longer.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a single charge",
+                      "vi": "một lần sạc"
+                    },
+                    {
+                      "en": "cold weather",
+                      "vi": "thời tiết lạnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recharge batteries",
+                      "vi": "sạc lại pin"
+                    },
+                    {
+                      "en": "make a journey longer",
+                      "vi": "khiến chuyến đi kéo dài hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: CƠ SỞ HẠ TẦNG SẠC CÒN HẠN CHẾ",
+                "point_vi": "Sự thiếu hụt trạm sạc có thể cản trở việc sử dụng xe điện trên diện rộng.",
+                "point_en": "A shortage of charging stations can prevent the widespread use of electric vehicles.",
+                "point_collocations": [
+                  {
+                    "en": "a shortage of",
+                    "vi": "sự thiếu hụt"
+                  },
+                  {
+                    "en": "widespread use",
+                    "vi": "việc sử dụng rộng rãi"
+                  }
+                ],
+                "evidence_vi": "Một số khu vực chưa có đủ trạm sạc công cộng để đáp ứng nhu cầu của người sử dụng. Những người không có chỗ đỗ xe riêng hoặc không thể lắp bộ sạc tại nhà có thể gặp nhiều khó khăn trong việc sạc xe hằng ngày.",
+                "evidence_en": "Some areas do not have enough public charging stations to meet users' needs. People without private parking spaces or the ability to install home chargers may face difficulties charging their vehicles every day.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public charging stations",
+                      "vi": "trạm sạc công cộng"
+                    },
+                    {
+                      "en": "meet users' needs",
+                      "vi": "đáp ứng nhu cầu người sử dụng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "private parking spaces",
+                      "vi": "chỗ đỗ xe riêng"
+                    },
+                    {
+                      "en": "install home chargers",
+                      "vi": "lắp bộ sạc tại nhà"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: THỜI GIAN SẠC PIN LÂU",
+                "point_vi": "Thời gian sạc pin lâu có thể gây bất tiện cho những người có lịch trình di chuyển bận rộn.",
+                "point_en": "Long charging times can be inconvenient for people with busy travel schedules.",
+                "point_collocations": [
+                  {
+                    "en": "long charging times",
+                    "vi": "thời gian sạc lâu"
+                  },
+                  {
+                    "en": "busy travel schedules",
+                    "vi": "lịch trình di chuyển bận rộn"
+                  }
+                ],
+                "evidence_vi": "Ngay cả khi sử dụng một số trạm sạc nhanh, việc sạc pin vẫn có thể mất nhiều thời gian hơn so với việc đổ đầy bình xăng. Người lái xe cần lên kế hoạch sạc pin trước, đặc biệt khi thực hiện các chuyến đi dài hoặc có lịch trình gấp.",
+                "evidence_en": "Even when using some fast-charging stations, charging a battery can take longer than filling a petrol tank. Drivers need to plan their charging stops in advance, especially when taking long trips or following tight schedules.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fast-charging stations",
+                      "vi": "trạm sạc nhanh"
+                    },
+                    {
+                      "en": "fill a petrol tank",
+                      "vi": "đổ đầy bình xăng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "plan charging stops",
+                      "vi": "lên kế hoạch dừng sạc"
+                    },
+                    {
+                      "en": "tight schedules",
+                      "vi": "lịch trình gấp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC VẤN ĐỀ VỀ XỬ LÝ VÀ TÁI CHẾ PIN",
+                "point_vi": "Việc xử lý và tái chế pin xe điện là một thách thức môi trường đáng quan tâm.",
+                "point_en": "The disposal and recycling of electric vehicle batteries are important environmental challenges.",
+                "point_collocations": [
+                  {
+                    "en": "battery disposal",
+                    "vi": "xử lý pin sau khi sử dụng"
+                  },
+                  {
+                    "en": "battery recycling",
+                    "vi": "tái chế pin"
+                  }
+                ],
+                "evidence_vi": "Pin đã qua sử dụng chứa nhiều vật liệu và hóa chất cần được xử lý theo quy trình an toàn để tránh gây ô nhiễm môi trường. Nếu hệ thống thu gom và tái chế chưa phát triển đầy đủ, một lượng lớn pin cũ có thể trở thành rác thải và gây áp lực lên môi trường.",
+                "evidence_en": "Used batteries contain materials and chemicals that need to be handled through safe processes to prevent environmental pollution. If collection and recycling systems are not sufficiently developed, large numbers of old batteries may become waste and put pressure on the environment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "used batteries",
+                      "vi": "pin đã qua sử dụng"
+                    },
+                    {
+                      "en": "safe disposal processes",
+                      "vi": "quy trình xử lý an toàn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "collection systems",
+                      "vi": "hệ thống thu gom"
+                    },
+                    {
+                      "en": "recycling systems",
+                      "vi": "hệ thống tái chế"
+                    },
+                    {
+                      "en": "electronic waste",
+                      "vi": "rác thải điện tử"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "electric vehicles (EVs)",
+              "vi": "xe điện",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "air pollution",
+              "vi": "ô nhiễm không khí",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "save money on fuel",
+              "vi": "tiết kiệm tiền nhiên liệu",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "fuel costs",
+              "vi": "chi phí nhiên liệu",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "noise pollution",
+              "vi": "ô nhiễm tiếng ồn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "urban areas",
+              "vi": "khu vực đô thị",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "require less maintenance",
+              "vi": "cần ít bảo trì hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "vehicle maintenance",
+              "vi": "bảo dưỡng phương tiện",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "dependence on fossil fuels",
+              "vi": "sự phụ thuộc vào nhiên liệu hóa thạch",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "fossil fuels",
+              "vi": "nhiên liệu hóa thạch",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "high purchase prices",
+              "vi": "giá mua cao",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "be less affordable",
+              "vi": "khó có khả năng chi trả hơn",
+              "type": "Cụm tính từ",
+              "level": "B2"
+            },
+            {
+              "en": "driving range",
+              "vi": "phạm vi di chuyển",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "limited range",
+              "vi": "phạm vi hạn chế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "charging infrastructure",
+              "vi": "cơ sở hạ tầng sạc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "charging stations",
+              "vi": "trạm sạc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "charging time",
+              "vi": "thời gian sạc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "long charging times",
+              "vi": "thời gian sạc lâu",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "battery disposal",
+              "vi": "xử lý pin sau khi sử dụng",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "battery recycling",
+              "vi": "tái chế pin",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "pollutant",
+                "ipa": "/pəˈluːtənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chất gây ô nhiễm",
+                "example_en": "Electric cars do not release direct exhaust pollutants on city roads.",
+                "example_vi": "Ô tô điện không thải trực tiếp các chất gây ô nhiễm từ ống xả trên đường phố.",
+                "word_family": [
+                  {
+                    "word": "pollute",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "pollution",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "combustion",
+                "ipa": "/kəmˈbʌstʃən/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đốt cháy (động cơ đốt trong)",
+                "example_en": "Internal combustion engines create far more noise than electric motors.",
+                "example_vi": "Động cơ đốt trong tạo ra nhiều tiếng ồn hơn nhiều so với động cơ điện.",
+                "word_family": []
+              },
+              {
+                "word": "motor",
+                "ipa": "/ˈməʊtər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "động cơ điện",
+                "example_en": "An electric motor has fewer moving parts than a petrol engine.",
+                "example_vi": "Động cơ điện có ít bộ phận chuyển động hơn động cơ xăng.",
+                "word_family": []
+              },
+              {
+                "word": "routine",
+                "ipa": "/ruːˈtiːn/",
+                "pos": "adj / n",
+                "level": "B1",
+                "vi": "định kỳ, thường lệ",
+                "example_en": "Electric car owners spend less on routine maintenance each year.",
+                "example_vi": "Chủ xe điện chi ít tiền hơn cho bảo dưỡng định kỳ mỗi năm.",
+                "word_family": [
+                  {
+                    "word": "routinely",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "transition",
+                "ipa": "/trænˈzɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quá trình chuyển đổi",
+                "example_en": "Renewable power speeds up the global transition to clean transport.",
+                "example_vi": "Năng lượng tái tạo đẩy nhanh quá trình chuyển đổi toàn cầu sang giao thông sạch.",
+                "word_family": []
+              },
+              {
+                "word": "affordable",
+                "ipa": "/əˈfɔːrdəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "có giá hợp lý, vừa túi tiền",
+                "example_en": "High battery costs make many electric cars less affordable today.",
+                "example_vi": "Chi phí pin cao khiến nhiều mẫu xe điện hiện nay kém vừa túi tiền hơn.",
+                "word_family": [
+                  {
+                    "word": "afford",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "affordability",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "range",
+                "ipa": "/reɪndʒ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phạm vi di chuyển",
+                "example_en": "Newer batteries are steadily extending the driving range of EVs.",
+                "example_vi": "Pin thế hệ mới đang mở rộng đều đặn phạm vi di chuyển của xe điện.",
+                "word_family": []
+              },
+              {
+                "word": "recharge",
+                "ipa": "/ˌriːˈtʃɑːrdʒ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "sạc lại (pin)",
+                "example_en": "Long-distance drivers must stop to recharge their batteries on highways.",
+                "example_vi": "Người lái xe đường dài phải dừng lại để sạc lại pin trên đường cao tốc.",
+                "word_family": [
+                  {
+                    "word": "rechargeable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "shortage",
+                "ipa": "/ˈʃɔːrtɪdʒ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự thiếu hụt",
+                "example_en": "A shortage of public chargers slows electric car sales in rural towns.",
+                "example_vi": "Sự thiếu hụt trạm sạc công cộng làm chậm doanh số xe điện tại các thị trấn nông thôn.",
+                "word_family": [
+                  {
+                    "word": "short",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "widespread",
+                "ipa": "/ˌwaɪdˈspred/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "rộng rãi, phổ biến",
+                "example_en": "Fast public stations are essential for the widespread adoption of EVs.",
+                "example_vi": "Trạm sạc nhanh công cộng rất thiết yếu cho việc sử dụng rộng rãi xe điện.",
+                "word_family": []
+              },
+              {
+                "word": "charger",
+                "ipa": "/ˈtʃɑːrdʒər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bộ sạc",
+                "example_en": "Apartment residents often cannot install a private home charger.",
+                "example_vi": "Cư dân chung cư thường không thể lắp đặt bộ sạc riêng tại nhà.",
+                "word_family": [
+                  {
+                    "word": "charge",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "refuel",
+                "ipa": "/ˌriːˈfjuːəl/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "đổ nhiên liệu, đổ xăng",
+                "example_en": "It only takes a few minutes to refuel a traditional petrol car.",
+                "example_vi": "Chỉ mất vài phút để đổ xăng cho một chiếc ô tô truyền thống.",
+                "word_family": [
+                  {
+                    "word": "fuel",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "sufficiently",
+                "ipa": "/səˈfɪʃntli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "đầy đủ, đủ mức",
+                "example_en": "Recycling networks are not yet sufficiently developed in many regions.",
+                "example_vi": "Mạng lưới tái chế vẫn chưa phát triển đầy đủ ở nhiều khu vực.",
+                "word_family": [
+                  {
+                    "word": "sufficient",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "disposal",
+                "ipa": "/dɪˈspəʊzl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "việc xử lý (rác thải, pin)",
+                "example_en": "Safe battery disposal prevents toxic chemicals from entering local soil.",
+                "example_vi": "Xử lý pin an toàn ngăn hóa chất độc hại thấm vào đất địa phương.",
+                "word_family": [
+                  {
+                    "word": "dispose",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "chemical",
+                "ipa": "/ˈkemɪkl/",
+                "pos": "n / adj",
+                "level": "B1",
+                "vi": "hóa chất; thuộc về hóa học",
+                "example_en": "Old batteries contain hazardous chemicals requiring careful handling.",
+                "example_vi": "Pin cũ chứa các hóa chất nguy hại đòi hỏi quy trình xử lý cẩn thận.",
+                "word_family": [
+                  {
+                    "word": "chemistry",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "recycling",
+                "ipa": "/ˌriːˈsaɪklɪŋ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "việc tái chế",
+                "example_en": "Strong battery recycling programs recover valuable metals safely.",
+                "example_vi": "Các chương trình tái chế pin mạnh mẽ thu hồi kim loại quý một cách an toàn.",
+                "word_family": [
+                  {
+                    "word": "recycle",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1_air",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Giảm ô nhiễm không khí",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "electric vehicles (EVs)",
+                    "vi": "xe điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Electric vehicles are becoming a common sight on modern city streets.",
+                    "example_vi": "Xe điện đang trở thành hình ảnh quen thuộc trên các đường phố hiện đại."
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Promoting cleaner transport is a practical way to cut air pollution.",
+                    "example_vi": "Thúc đẩy giao thông sạch hơn là cách thiết thực để giảm ô nhiễm không khí."
+                  },
+                  {
+                    "en": "improve air quality",
+                    "vi": "cải thiện chất lượng không khí",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Replacing old buses with electric ones can rapidly improve air quality.",
+                    "example_vi": "Thay xe buýt cũ bằng xe buýt điện có thể nhanh chóng cải thiện chất lượng không khí."
+                  },
+                  {
+                    "en": "direct exhaust emissions",
+                    "vi": "khí thải trực tiếp từ ống xả",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "EVs operate smoothly without releasing direct exhaust emissions.",
+                    "example_vi": "Xe điện vận hành êm ái mà không thải ra khí thải trực tiếp từ ống xả."
+                  },
+                  {
+                    "en": "air pollutants",
+                    "vi": "các chất gây ô nhiễm không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Petrol cars emit harmful air pollutants during heavy city traffic.",
+                    "example_vi": "Xe xăng thải ra các chất gây ô nhiễm không khí độc hại khi giao thông đông đúc."
+                  },
+                  {
+                    "en": "road transport",
+                    "vi": "giao thông đường bộ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Road transport accounts for a large share of urban smoke.",
+                    "example_vi": "Giao thông đường bộ chiếm tỷ lệ lớn trong lượng khói bụi đô thị."
+                  },
+                  {
+                    "en": "switch to electric vehicles",
+                    "vi": "chuyển sang sử dụng xe điện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "More young families choose to switch to electric vehicles each year.",
+                    "example_vi": "Ngày càng nhiều gia đình trẻ chọn chuyển sang sử dụng xe điện mỗi năm."
+                  },
+                  {
+                    "en": "breathe cleaner air",
+                    "vi": "hít thở không khí sạch hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Lower traffic emissions allow city residents to breathe cleaner air.",
+                    "example_vi": "Khí thải giao thông thấp hơn giúp cư dân thành phố hít thở không khí sạch hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2_fuel",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Tiết kiệm chi phí nhiên liệu",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "save money on fuel",
+                    "vi": "tiết kiệm tiền nhiên liệu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Daily commuters can save money on fuel by driving an electric car.",
+                    "example_vi": "Người đi làm hằng ngày có thể tiết kiệm tiền nhiên liệu khi lái ô tô điện."
+                  },
+                  {
+                    "en": "fuel costs",
+                    "vi": "chi phí nhiên liệu",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rising petrol prices make traditional fuel costs harder to manage.",
+                    "example_vi": "Giá xăng tăng khiến chi phí nhiên liệu truyền thống khó kiểm soát hơn."
+                  },
+                  {
+                    "en": "charging costs",
+                    "vi": "chi phí sạc điện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Home charging costs are usually far cheaper than buying gasoline.",
+                    "example_vi": "Chi phí sạc điện tại nhà thường rẻ hơn nhiều so với mua xăng."
+                  },
+                  {
+                    "en": "petrol or diesel",
+                    "vi": "xăng hoặc dầu diesel",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "EV drivers no longer need to stop regularly for petrol or diesel.",
+                    "example_vi": "Người lái xe điện không còn phải dừng thường xuyên để mua xăng hoặc dầu diesel."
+                  },
+                  {
+                    "en": "travel distance",
+                    "vi": "quãng đường di chuyển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Electricity costs less than petrol for the exact same travel distance.",
+                    "example_vi": "Tiền điện tốn ít hơn tiền xăng cho cùng một quãng đường di chuyển."
+                  },
+                  {
+                    "en": "reduce energy costs",
+                    "vi": "giảm chi phí năng lượng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Delivery fleets adopt electric vans to reduce energy costs.",
+                    "example_vi": "Các đội xe giao hàng dùng xe tải điện để giảm chi phí năng lượng."
+                  },
+                  {
+                    "en": "save a considerable amount of money",
+                    "vi": "tiết kiệm một khoản tiền đáng kể",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Taxi drivers can save a considerable amount of money with electric cars.",
+                    "example_vi": "Tài xế taxi có thể tiết kiệm một khoản tiền đáng kể khi dùng ô tô điện."
+                  },
+                  {
+                    "en": "over time",
+                    "vi": "trong thời gian dài",
+                    "type": "Cụm trạng từ",
+                    "level": "B1",
+                    "example_en": "Lower charging expenses offset higher purchase prices over time.",
+                    "example_vi": "Chi phí sạc thấp hơn bù đắp cho giá mua ban đầu cao trong thời gian dài."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3_noise",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Giảm ô nhiễm tiếng ồn",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "noise pollution",
+                    "vi": "ô nhiễm tiếng ồn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Electric buses and cars noticeably cut urban noise pollution.",
+                    "example_vi": "Xe buýt và ô tô điện cắt giảm rõ rệt ô nhiễm tiếng ồn đô thị."
+                  },
+                  {
+                    "en": "urban areas",
+                    "vi": "khu vực đô thị",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Quieter vehicles make busy urban areas far more pleasant.",
+                    "example_vi": "Phương tiện êm ái hơn làm cho các khu vực đô thị đông đúc dễ chịu hơn nhiều."
+                  },
+                  {
+                    "en": "electric motors",
+                    "vi": "động cơ điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Electric motors run almost silently at low city speeds.",
+                    "example_vi": "Động cơ điện chạy gần như không tiếng động ở tốc độ thấp trong thành phố."
+                  },
+                  {
+                    "en": "operate quietly",
+                    "vi": "hoạt động êm ái",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Modern electric scooters operate quietly through narrow residential lanes.",
+                    "example_vi": "Xe máy điện hiện đại hoạt động êm ái qua các con ngõ dân cư nhỏ."
+                  },
+                  {
+                    "en": "internal combustion engines",
+                    "vi": "động cơ đốt trong",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Internal combustion engines generate loud vibrations during acceleration.",
+                    "example_vi": "Động cơ đốt trong tạo ra tiếng ồn và rung động lớn khi tăng tốc."
+                  },
+                  {
+                    "en": "traffic noise",
+                    "vi": "tiếng ồn giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Less traffic noise helps families sleep better near main avenues.",
+                    "example_vi": "Ít tiếng ồn giao thông giúp các gia đình gần đại lộ ngủ ngon hơn."
+                  },
+                  {
+                    "en": "residential areas",
+                    "vi": "khu dân cư",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Silent EVs improve daytime comfort across crowded residential areas.",
+                    "example_vi": "Xe điện êm ái cải thiện sự thoải mái ban ngày khắp các khu dân cư đông đúc."
+                  },
+                  {
+                    "en": "a comfortable living environment",
+                    "vi": "môi trường sống thoải mái",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cleaner and quieter streets create a comfortable living environment.",
+                    "example_vi": "Đường phố sạch hơn và yên tĩnh hơn tạo nên môi trường sống thoải mái."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4_maintenance",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Cần ít chi phí bảo trì hơn",
+                "color": "cyan",
+                "cards": [
+                  {
+                    "en": "require less maintenance",
+                    "vi": "cần ít bảo trì hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Electric cars require less maintenance than petrol vehicles.",
+                    "example_vi": "Ô tô điện cần ít bảo trì hơn so với xe chạy xăng."
+                  },
+                  {
+                    "en": "vehicle maintenance",
+                    "vi": "bảo dưỡng phương tiện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Simple motor designs save drivers hours of vehicle maintenance.",
+                    "example_vi": "Thiết kế động cơ đơn giản giúp tài xế tiết kiệm nhiều giờ bảo dưỡng phương tiện."
+                  },
+                  {
+                    "en": "maintenance costs",
+                    "vi": "chi phí bảo dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fewer mechanical parts lead to lower annual maintenance costs.",
+                    "example_vi": "Ít bộ phận cơ khí hơn dẫn đến chi phí bảo dưỡng hằng năm thấp hơn."
+                  },
+                  {
+                    "en": "moving parts",
+                    "vi": "các bộ phận chuyển động",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Having fewer moving parts means fewer components wear out.",
+                    "example_vi": "Có ít bộ phận chuyển động hơn đồng nghĩa ít linh kiện bị hao mòn hơn."
+                  },
+                  {
+                    "en": "electric motors",
+                    "vi": "động cơ điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Electric motors feature a much simpler structure than petrol engines.",
+                    "example_vi": "Động cơ điện có cấu tạo đơn giản hơn nhiều so với động cơ xăng."
+                  },
+                  {
+                    "en": "internal combustion engines",
+                    "vi": "động cơ đốt trong",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Internal combustion engines require oil filters, spark plugs, and exhaust care.",
+                    "example_vi": "Động cơ đốt trong cần lọc dầu, bugi và kiểm tra hệ thống xả."
+                  },
+                  {
+                    "en": "change engine oil",
+                    "vi": "thay dầu động cơ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "EV owners never have to visit a garage to change engine oil.",
+                    "example_vi": "Chủ xe điện không bao giờ phải đến xưởng sửa xe để thay dầu động cơ."
+                  },
+                  {
+                    "en": "exhaust systems",
+                    "vi": "hệ thống xả",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Electric cars have no exhaust systems to inspect or replace.",
+                    "example_vi": "Ô tô điện không có hệ thống xả cần kiểm tra hay thay thế."
+                  },
+                  {
+                    "en": "routine maintenance",
+                    "vi": "bảo dưỡng định kỳ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cutting routine maintenance tasks lowers long-term ownership bills.",
+                    "example_vi": "Giảm các hạng mục bảo dưỡng định kỳ làm hạ chi phí sở hữu lâu dài."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5_fossil",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Giảm phụ thuộc nhiên liệu hóa thạch",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "dependence on fossil fuels",
+                    "vi": "sự phụ thuộc vào nhiên liệu hóa thạch",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Wider EV adoption reduces national dependence on fossil fuels.",
+                    "example_vi": "Sử dụng rộng rãi xe điện làm giảm sự phụ thuộc của quốc gia vào nhiên liệu hóa thạch."
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Burning fossil fuels accelerates air pollution and climate change.",
+                    "example_vi": "Đốt nhiên liệu hóa thạch đẩy nhanh ô nhiễm không khí và biến đổi khí hậu."
+                  },
+                  {
+                    "en": "electrical energy",
+                    "vi": "năng lượng điện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Electric vehicles rely on electrical energy stored in rechargeable batteries.",
+                    "example_vi": "Xe điện vận hành bằng năng lượng điện lưu trữ trong pin sạc."
+                  },
+                  {
+                    "en": "power a vehicle",
+                    "vi": "cung cấp năng lượng cho phương tiện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clean grid electricity can power a vehicle without burning oil.",
+                    "example_vi": "Điện lưới sạch có thể cung cấp năng lượng cho phương tiện mà không cần đốt dầu."
+                  },
+                  {
+                    "en": "renewable energy sources",
+                    "vi": "các nguồn năng lượng tái tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Charging EVs from renewable energy sources maximizes green benefits.",
+                    "example_vi": "Sạc xe điện từ các nguồn năng lượng tái tạo tối đa hóa lợi ích xanh."
+                  },
+                  {
+                    "en": "solar power",
+                    "vi": "năng lượng mặt trời",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some homeowners charge their cars using rooftop solar power.",
+                    "example_vi": "Một số chủ nhà sạc ô tô bằng năng lượng mặt trời trên mái nhà."
+                  },
+                  {
+                    "en": "wind power",
+                    "vi": "năng lượng gió",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Coastal wind power farms supply clean electricity to public chargers.",
+                    "example_vi": "Các trang trại năng lượng gió ven biển cung cấp điện sạch cho trạm sạc công cộng."
+                  },
+                  {
+                    "en": "clean energy",
+                    "vi": "năng lượng sạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Governments invest in clean energy alongside electric public transport.",
+                    "example_vi": "Chính phủ đầu tư vào năng lượng sạch song song với giao thông công cộng chạy điện."
+                  },
+                  {
+                    "en": "energy transition",
+                    "vi": "quá trình chuyển đổi năng lượng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Electric mobility plays a central role in the global energy transition.",
+                    "example_vi": "Giao thông điện đóng vai trò trung tâm trong quá trình chuyển đổi năng lượng toàn cầu."
+                  }
+                ]
+              },
+              {
+                "id": "dis_1_price",
+                "badge": "BẤT LỢI 01",
+                "theme": "Giá mua cao",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "high purchase prices",
+                    "vi": "giá mua cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "High purchase prices remain a major barrier for many car buyers.",
+                    "example_vi": "Giá mua cao vẫn là rào cản lớn đối với nhiều người mua ô tô."
+                  },
+                  {
+                    "en": "be less affordable",
+                    "vi": "khó có khả năng chi trả hơn",
+                    "type": "Cụm tính từ",
+                    "level": "B2",
+                    "example_en": "Modern electric SUVs tend to be less affordable than compact petrol cars.",
+                    "example_vi": "Các mẫu xe gầm cao chạy điện hiện đại thường khó chi trả hơn xe xăng cỡ nhỏ."
+                  },
+                  {
+                    "en": "production costs",
+                    "vi": "chi phí sản xuất",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Expensive battery packs drive up total EV production costs.",
+                    "example_vi": "Bộ pin đắt đỏ đẩy tổng chi phí sản xuất xe điện lên cao."
+                  },
+                  {
+                    "en": "battery technology",
+                    "vi": "công nghệ pin",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Developing safer battery technology requires heavy research investment.",
+                    "example_vi": "Phát triển công nghệ pin an toàn hơn đòi hỏi khoản đầu tư nghiên cứu lớn."
+                  },
+                  {
+                    "en": "electronic systems",
+                    "vi": "hệ thống điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Advanced electronic systems add significantly to vehicle retail prices.",
+                    "example_vi": "Các hệ thống điện tử hiện đại làm tăng đáng kể giá bán lẻ của xe."
+                  },
+                  {
+                    "en": "account for",
+                    "vi": "chiếm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Batteries account for a large share of an electric car's price.",
+                    "example_vi": "Pin chiếm một phần lớn trong giá thành của một chiếc ô tô điện."
+                  },
+                  {
+                    "en": "limited budget",
+                    "vi": "ngân sách hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Families with a limited budget often stick to cheaper used petrol cars.",
+                    "example_vi": "Các gia đình có ngân sách hạn chế thường chọn xe xăng cũ rẻ hơn."
+                  },
+                  {
+                    "en": "environmentally friendly transport",
+                    "vi": "phương tiện giao thông thân thiện với môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many citizens want environmentally friendly transport but cannot afford EVs.",
+                    "example_vi": "Nhiều người dân muốn phương tiện thân thiện môi trường nhưng chưa đủ khả năng mua xe điện."
+                  }
+                ]
+              },
+              {
+                "id": "dis_2_range",
+                "badge": "BẤT LỢI 02",
+                "theme": "Quãng đường di chuyển hạn chế",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "driving range",
+                    "vi": "phạm vi di chuyển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Buyers carefully check the driving range before choosing an electric model.",
+                    "example_vi": "Người mua kiểm tra kỹ phạm vi di chuyển trước khi chọn mẫu xe điện."
+                  },
+                  {
+                    "en": "limited range",
+                    "vi": "phạm vi hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A limited range creates worry during intercity holiday trips.",
+                    "example_vi": "Phạm vi hạn chế tạo ra lo lắng trong các chuyến đi nghỉ lễ liên tỉnh."
+                  },
+                  {
+                    "en": "long-distance trips",
+                    "vi": "những chuyến đi đường dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Petrol cars still feel easier for frequent long-distance trips.",
+                    "example_vi": "Xe xăng vẫn tạo cảm giác dễ dàng hơn cho những chuyến đi đường dài thường xuyên."
+                  },
+                  {
+                    "en": "charge the battery",
+                    "vi": "sạc pin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Drivers must stop regularly to charge the battery on mountain routes.",
+                    "example_vi": "Tài xế phải dừng thường xuyên để sạc pin trên các tuyến đường đồi núi."
+                  },
+                  {
+                    "en": "a single charge",
+                    "vi": "một lần sạc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Older EVs cannot cover very long distances on a single charge.",
+                    "example_vi": "Xe điện đời cũ không thể đi quãng đường quá dài chỉ sau một lần sạc."
+                  },
+                  {
+                    "en": "cold weather",
+                    "vi": "thời tiết lạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Very cold weather can noticeably reduce electric battery performance.",
+                    "example_vi": "Thời tiết rất lạnh có thể làm giảm rõ rệt hiệu suất pin điện."
+                  },
+                  {
+                    "en": "recharge batteries",
+                    "vi": "sạc lại pin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Stopping twice to recharge batteries adds hours to a road trip.",
+                    "example_vi": "Dừng hai lần để sạc lại pin làm tăng thêm nhiều giờ cho chuyến đi đường bộ."
+                  },
+                  {
+                    "en": "make a journey longer",
+                    "vi": "khiến chuyến đi kéo dài hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Frequent charging stops inevitably make a journey longer.",
+                    "example_vi": "Các điểm dừng sạc thường xuyên chắc chắn khiến chuyến đi kéo dài hơn."
+                  }
+                ]
+              },
+              {
+                "id": "dis_3_infra",
+                "badge": "BẤT LỢI 03",
+                "theme": "Cơ sở hạ tầng sạc còn hạn chế",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "charging infrastructure",
+                    "vi": "cơ sở hạ tầng sạc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Expanding charging infrastructure is vital for growing EV markets.",
+                    "example_vi": "Mở rộng cơ sở hạ tầng sạc là điều thiết yếu cho thị trường xe điện đang tăng trưởng."
+                  },
+                  {
+                    "en": "charging stations",
+                    "vi": "trạm sạc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rural highways still have very few charging stations available.",
+                    "example_vi": "Các tuyến đường nông thôn vẫn còn rất ít trạm sạc sẵn có."
+                  },
+                  {
+                    "en": "a shortage of",
+                    "vi": "sự thiếu hụt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A shortage of charging ports causes queues during holiday weekends.",
+                    "example_vi": "Sự thiếu hụt cổng sạc gây ra tình trạng xếp hàng vào dịp nghỉ lễ cuối tuần."
+                  },
+                  {
+                    "en": "widespread use",
+                    "vi": "việc sử dụng rộng rãi",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Weak charging networks slow down the widespread use of electric cars.",
+                    "example_vi": "Mạng lưới sạc yếu làm chậm việc sử dụng rộng rãi ô tô điện."
+                  },
+                  {
+                    "en": "public charging stations",
+                    "vi": "trạm sạc công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Cities need more public charging stations in malls and car parks.",
+                    "example_vi": "Các thành phố cần thêm trạm sạc công cộng tại trung tâm thương mại và bãi đỗ xe."
+                  },
+                  {
+                    "en": "meet users' needs",
+                    "vi": "đáp ứng nhu cầu người sử dụng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Current charging networks cannot always meet users' needs at peak times.",
+                    "example_vi": "Mạng lưới sạc hiện tại không phải lúc nào cũng đáp ứng nhu cầu người sử dụng giờ cao điểm."
+                  },
+                  {
+                    "en": "private parking spaces",
+                    "vi": "chỗ đỗ xe riêng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "City dwellers without private parking spaces struggle to charge overnight.",
+                    "example_vi": "Cư dân thành phố không có chỗ đỗ xe riêng gặp khó khăn khi sạc qua đêm."
+                  },
+                  {
+                    "en": "install home chargers",
+                    "vi": "lắp bộ sạc tại nhà",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Many apartment buildings do not allow tenants to install home chargers.",
+                    "example_vi": "Nhiều tòa nhà chung cư không cho phép người thuê lắp bộ sạc tại nhà."
+                  }
+                ]
+              },
+              {
+                "id": "dis_4_time",
+                "badge": "BẤT LỢI 04",
+                "theme": "Thời gian sạc pin lâu",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "charging time",
+                    "vi": "thời gian sạc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long charging time is a common complaint among new EV owners.",
+                    "example_vi": "Thời gian sạc lâu là phàn nàn phổ biến của những người mới dùng xe điện."
+                  },
+                  {
+                    "en": "long charging times",
+                    "vi": "thời gian sạc lâu",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long charging times cause inconvenience for busy sales drivers.",
+                    "example_vi": "Thời gian sạc lâu gây bất tiện cho các tài xế kinh doanh bận rộn."
+                  },
+                  {
+                    "en": "refuel a petrol car",
+                    "vi": "đổ xăng cho ô tô",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Drivers can refuel a petrol car completely in under five minutes.",
+                    "example_vi": "Tài xế có thể đổ xăng cho ô tô đầy bình chỉ trong chưa đầy năm phút."
+                  },
+                  {
+                    "en": "fast-charging stations",
+                    "vi": "trạm sạc nhanh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Even fast-charging stations still take thirty to forty minutes.",
+                    "example_vi": "Ngay cả các trạm sạc nhanh vẫn mất ba mươi đến bốn mươi phút."
+                  },
+                  {
+                    "en": "fill a petrol tank",
+                    "vi": "đổ đầy bình xăng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Charging an empty battery takes much longer than filling a petrol tank.",
+                    "example_vi": "Sạc một cục pin cạn tốn nhiều thời gian hơn nhiều so với đổ đầy bình xăng."
+                  },
+                  {
+                    "en": "busy travel schedules",
+                    "vi": "lịch trình di chuyển bận rộn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unexpected charging waits disrupt people's busy travel schedules.",
+                    "example_vi": "Chờ sạc ngoài dự kiến làm gián đoạn lịch trình di chuyển bận rộn của mọi người."
+                  },
+                  {
+                    "en": "plan charging stops",
+                    "vi": "lên kế hoạch dừng sạc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "EV drivers must carefully plan charging stops before long trips.",
+                    "example_vi": "Tài xế xe điện phải cẩn thận lên kế hoạch dừng sạc trước chuyến đi dài."
+                  },
+                  {
+                    "en": "tight schedules",
+                    "vi": "lịch trình gấp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Waiting for a free charger is stressful when following tight schedules.",
+                    "example_vi": "Chờ trụ sạc trống rất căng thẳng khi đang có lịch trình gấp."
+                  }
+                ]
+              },
+              {
+                "id": "dis_5_battery",
+                "badge": "BẤT LỢI 05",
+                "theme": "Vấn đề xử lý & tái chế pin",
+                "color": "slate",
+                "cards": [
+                  {
+                    "en": "battery disposal",
+                    "vi": "xử lý pin sau khi sử dụng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Safe battery disposal is essential as millions of EVs age.",
+                    "example_vi": "Xử lý pin sau khi sử dụng an toàn là điều thiết yếu khi hàng triệu xe điện cũ đi."
+                  },
+                  {
+                    "en": "battery recycling",
+                    "vi": "tái chế pin",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Manufacturers are investing heavily in modern battery recycling plants.",
+                    "example_vi": "Các nhà sản xuất đang đầu tư mạnh vào nhà máy tái chế pin hiện đại."
+                  },
+                  {
+                    "en": "environmental challenges",
+                    "vi": "những thách thức môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Old lithium batteries pose serious environmental challenges if neglected.",
+                    "example_vi": "Pin lithium cũ đặt ra những thách thức môi trường nghiêm trọng nếu bị bỏ mặc."
+                  },
+                  {
+                    "en": "used batteries",
+                    "vi": "pin đã qua sử dụng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Governments must set strict rules for collecting used batteries.",
+                    "example_vi": "Chính phủ cần đặt ra quy định nghiêm ngặt để thu gom pin đã qua sử dụng."
+                  },
+                  {
+                    "en": "chemical materials",
+                    "vi": "các chất hóa học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "EV batteries contain chemical materials requiring specialized treatment.",
+                    "example_vi": "Pin xe điện chứa các chất hóa học đòi hỏi xử lý chuyên biệt."
+                  },
+                  {
+                    "en": "safe disposal processes",
+                    "vi": "quy trình xử lý an toàn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Factories must follow safe disposal processes to protect groundwater.",
+                    "example_vi": "Các nhà máy phải tuân theo quy trình xử lý an toàn để bảo vệ nguồn nước ngầm."
+                  },
+                  {
+                    "en": "soil and water pollution",
+                    "vi": "ô nhiễm đất và nước",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Improperly dumped batteries can trigger severe soil and water pollution.",
+                    "example_vi": "Pin bị vứt bỏ sai cách có thể gây ra ô nhiễm đất và nước nghiêm trọng."
+                  },
+                  {
+                    "en": "collection systems",
+                    "vi": "hệ thống thu gom",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Countries need nationwide collection systems for expired car batteries.",
+                    "example_vi": "Các quốc gia cần hệ thống thu gom toàn quốc cho pin ô tô hết hạn."
+                  },
+                  {
+                    "en": "recycling systems",
+                    "vi": "hệ thống tái chế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Without effective recycling systems, old batteries quickly pile up as waste.",
+                    "example_vi": "Thiếu hệ thống tái chế hiệu quả, pin cũ nhanh chóng chất đống thành rác thải."
+                  },
+                  {
+                    "en": "electronic waste",
+                    "vi": "rác thải điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Discarded EV packs add pressure to growing electronic waste streams.",
+                    "example_vi": "Các khối pin xe điện bị loại bỏ làm tăng áp lực lên dòng rác thải điện tử ngày càng lớn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>electric vehicles</strong> have become more common in modern society. Although they have some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, electric vehicles have several advantages.</strong> One major benefit is that <strong><em>electric vehicles help reduce air pollution</em></strong>. Electric vehicles do not produce direct exhaust emissions when operating, so they help reduce emissions from road transport significantly. Another positive aspect is that <strong><em>electric vehicles help users save money on fuel</em></strong>. Drivers can charge their vehicles with electricity instead of regularly buying expensive petrol or diesel. A further good point is that <strong><em>electric vehicles help reduce noise pollution in urban areas</em></strong>. Electric motors usually operate much more quietly than traditional petrol and diesel engines.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>electric vehicles often have higher purchase prices than many traditional cars</em></strong>. The high cost of producing batteries and advanced technologies increases the prices of electric vehicles. Another negative aspect is that <strong><em>some electric vehicles have a limited driving range</em></strong>. Drivers may need to charge their batteries more frequently when taking long trips. A further problem is that <strong><em>charging infrastructure is still limited in some areas</em></strong>. Drivers may have difficulty finding charging stations, especially in rural areas or places far from city centres.\n\nIn conclusion, <strong>electric vehicles</strong> have both advantages and disadvantages. These points show that electric cars bring clear environmental gains alongside practical challenges. Therefore, it is important to consider both sides carefully before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>xe điện</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù chúng mang lại một số lợi ích, vẫn tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, xe điện có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>xe điện giúp giảm ô nhiễm không khí</em></strong>. Xe điện không thải khí trực tiếp từ ống xả khi hoạt động, vì vậy chúng giúp giảm đáng kể lượng khí thải từ giao thông đường bộ. Một khía cạnh tích cực khác là <strong><em>xe điện giúp người sử dụng tiết kiệm chi phí nhiên liệu</em></strong>. Người lái xe có thể sạc pin bằng điện thay vì thường xuyên mua xăng hoặc dầu diesel đắt đỏ. Một điểm tốt nữa là <strong><em>xe điện giúp giảm ô nhiễm tiếng ồn trong môi trường đô thị</em></strong>. Động cơ điện thường hoạt động êm hơn nhiều so với động cơ xăng và dầu diesel truyền thống.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>xe điện thường có giá mua cao hơn nhiều mẫu xe truyền thống</em></strong>. Chi phí sản xuất pin và các công nghệ hiện đại cao khiến giá bán xe điện tăng lên. Một khía cạnh tiêu cực khác là <strong><em>một số xe điện có phạm vi di chuyển hạn chế</em></strong>. Người lái xe có thể phải sạc pin thường xuyên hơn khi thực hiện những chuyến đi dài. Một vấn đề nữa là <strong><em>hệ thống trạm sạc xe điện vẫn còn hạn chế ở một số khu vực</em></strong>. Người lái xe có thể gặp khó khăn khi tìm trạm sạc, đặc biệt ở vùng nông thôn hoặc những nơi xa trung tâm thành phố.\n\nTóm lại, <strong>xe điện</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy ô tô điện mang lại lợi ích môi trường rõ rệt bên cạnh những thách thức thực tế. Vì vậy, điều quan trọng là cần cân nhắc kỹ cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>electric vehicles</strong> have become increasingly prevalent across many countries. Although they bring substantial benefits for consumers and the environment, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, electric vehicles offer several advantages.</strong> One major benefit is that <strong><em>electric vehicles help improve air quality, especially in crowded cities</em></strong>. Unlike petrol or diesel vehicles, electric cars do not release direct exhaust pollutants while driving, so wider adoption reduces road transport emissions and allows residents to breathe cleaner air. Another positive aspect is that <strong><em>using electric vehicles can help consumers reduce their energy costs</em></strong>. Charging costs are often lower than petrol or diesel for the same travel distance, allowing frequent drivers to save a considerable amount of money over time. A further advantage to consider is that <strong><em>electric vehicles help create a quieter transport environment</em></strong>. Electric motors produce less noise than internal combustion engines at low speeds, reducing traffic noise in residential areas and providing a more comfortable living environment.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>high purchase prices make electric vehicles less affordable for many consumers</em></strong>. Batteries and advanced electronic systems account for a large share of total production costs, so people on low incomes or limited budgets often cannot afford them. Another negative aspect is that <strong><em>the limited driving range of some models can be inconvenient for regular long-distance drivers</em></strong>. Some EVs cannot travel far on a single charge in cold weather or with heavy air-conditioning use, forcing extra stops and making journeys longer. A further concern is that <strong><em>a shortage of charging stations can prevent widespread use</em></strong>. Many areas lack enough public charging stations, and residents without private parking spaces cannot easily install home chargers.\n\nIn conclusion, <strong>electric vehicles</strong> have both positive and negative aspects in modern transport. While they cut air and noise pollution and lower running expenses, high purchase prices and charging limitations remain serious obstacles. Therefore, balanced policies and stronger infrastructure investment are essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>xe điện</strong> ngày càng trở nên phổ biến tại nhiều quốc gia. Mặc dù mang lại lợi ích lớn cho người tiêu dùng và môi trường, chúng vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, xe điện mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>xe điện góp phần cải thiện chất lượng không khí, đặc biệt tại các thành phố đông dân</em></strong>. Không giống xe chạy xăng hay dầu diesel, ô tô điện không thải trực tiếp chất ô nhiễm từ ống xả khi di chuyển, vì vậy việc sử dụng rộng rãi giảm khí thải đường bộ và giúp cư dân hít thở không khí sạch hơn. Một khía cạnh tích cực khác là <strong><em>sử dụng xe điện giúp người tiêu dùng giảm chi phí năng lượng</em></strong>. Chi phí sạc điện thường thấp hơn xăng hay dầu cho cùng quãng đường, giúp người thường xuyên di chuyển tiết kiệm khoản tiền đáng kể trong thời gian dài. Một lợi thế nữa là <strong><em>xe điện góp phần tạo môi trường giao thông yên tĩnh hơn</em></strong>. Động cơ điện tạo ít tiếng ồn hơn động cơ đốt trong ở tốc độ thấp, giảm tiếng ồn giao thông tại khu dân cư và mang lại môi trường sống thoải mái hơn.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>giá mua cao khiến xe điện khó tiếp cận với nhiều người tiêu dùng</em></strong>. Pin và hệ thống điện tử hiện đại chiếm tỷ trọng lớn trong chi phí sản xuất, khiến người thu nhập thấp hoặc ngân sách hạn chế khó mua được. Một mặt tiêu cực khác là <strong><em>phạm vi di chuyển hạn chế của một số mẫu xe gây bất tiện cho người đi đường dài thường xuyên</em></strong>. Một số xe điện không đi được xa trong một lần sạc khi trời lạnh hoặc bật điều hòa nhiều, buộc phải dừng thêm và kéo dài hành trình. Một lo ngại nữa là <strong><em>sự thiếu hụt trạm sạc cản trở việc sử dụng rộng rãi</em></strong>. Nhiều khu vực thiếu trạm sạc công cộng và người không có chỗ đỗ xe riêng khó lắp bộ sạc tại nhà.\n\nTóm lại, <strong>xe điện</strong> có cả mặt tích cực và tiêu cực trong giao thông hiện đại. Dù giảm ô nhiễm không khí, tiếng ồn và hạ chi phí vận hành, giá mua cao và hạn chế về sạc vẫn là rào cản lớn. Vì vậy, chính sách cân bằng và đầu tư hạ tầng mạnh mẽ hơn là vô cùng cần thiết.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Xe",
+                "title": "Xe điện tại Việt Nam: Tiết kiệm nhiên liệu, giảm khí thải và bài toán hạ tầng trạm sạc",
+                "summary": "Phân tích lợi ích vận hành êm ái, giảm chi phí bảo dưỡng của xe điện cùng những thách thức về giá bán, thời gian sạc và mạng lưới trạm sạc ở vùng xa.",
+                "url": "https://vnexpress.net/oto-xe-may"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Tái chế pin xe điện và chuyển đổi giao thông xanh bền vững",
+                "summary": "Đánh giá tiềm năng giảm phụ thuộc nhiên liệu hóa thạch khi kết hợp xe điện với năng lượng tái tạo cùng yêu cầu xây dựng quy trình thu gom, xử lý pin an toàn.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "International Energy Agency (IEA)",
+                "title": "Global Electric Vehicle Outlook: Emissions, Charging, and Battery Recycling",
+                "summary": "Examines how electric vehicles reduce direct exhaust emissions and support the clean energy transition while addressing purchase affordability, charging infrastructure, and battery disposal.",
+                "url": "https://www.iea.org/energy-system/transport/electric-vehicles"
+              },
+              {
+                "source": "BBC Future",
+                "title": "Electric Cars vs Petrol Cars: Running Costs, Range, and Noise Reduction",
+                "summary": "Compares charging expenses, routine maintenance, quiet urban driving, and long-distance charging stops between electric vehicles and internal combustion cars.",
+                "url": "https://www.bbc.com/future"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 49,
