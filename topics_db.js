@@ -355525,14 +355525,6 @@ const ESSAY_DATA = [
         }
       },
       {
-        "id": 16,
-        "title_en": "Strict punishments vs other measures to reduce traffic accidents.",
-        "title_vi": "Phạt nghiêm khắc so với áp dụng các biện pháp khác để giảm tai nạn giao thông.",
-        "context": "Road traffic accidents remain a serious problem in many countries, causing injuries, loss of life, and significant economic costs. To improve road safety, different approaches have been suggested. Some people believe that strict punishments for traffic violations are the most effective way to discourage irresponsible driving and reduce accidents. Others argue that measures such as improving road infrastructure, providing better driver education, and raising public awareness can achieve more sustainable results in the long term.",
-        "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
-      },
-      {
         "id": 17,
         "title_en": "Living in an apartment vs living in a house in big cities.",
         "title_vi": "Sống trong căn hộ hay nhà riêng ở các thành phố lớn.",
@@ -371059,6 +371051,14 @@ const ESSAY_DATA = [
             ]
           }
         }
+      },
+      {
+        "id": 30,
+        "title_en": "Strict punishments vs other measures to reduce traffic accidents.",
+        "title_vi": "Phạt nghiêm khắc so với áp dụng các biện pháp khác để giảm tai nạn giao thông.",
+        "context": "Road traffic accidents remain a serious problem in many countries, causing injuries, loss of life, and significant economic costs. To improve road safety, different approaches have been suggested. Some people believe that strict punishments for traffic violations are the most effective way to discourage irresponsible driving and reduce accidents. Others argue that measures such as improving road infrastructure, providing better driver education, and raising public awareness can achieve more sustainable results in the long term.",
+        "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "has_full_details": false
       }
     ]
   }
