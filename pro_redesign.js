@@ -3514,8 +3514,9 @@
   // --------------------------------------------------------------------------
   // 9. CAT ASSISTANT NEW-TOPIC ANNOUNCER (AUTO-DIFF + CURATED RECENT FEED)
   // --------------------------------------------------------------------------
-  const CAT_NEW_TOPICS_RELEASE_ID = '2026-12-09-c1t51-c1t48-c1t47-c1t53-c1t44-c1t49-c1t10-c4t7-c4t10-c3t28-c3t7-c3t27-c3t20-c3t17-c3t9-c3t19-c3t8-c1t41-c2t26';
+  const CAT_NEW_TOPICS_RELEASE_ID = '2026-12-09-c3t22-c1t51-c1t48-c1t47-c1t53-c1t44-c1t49-c1t10-c4t7-c4t10-c3t28-c3t7-c3t27-c3t20-c3t17-c3t9-c3t19-c3t8-c1t41-c2t26';
   const CAT_RECENT_NEW_TOPICS = [
+    { catId: 3, topicId: 22, addedDate: '09/12/2026', badge: 'Mới nhất', isLatest: true },
     { catId: 1, topicId: 51, addedDate: '09/12/2026', badge: 'Mới nhất', isLatest: true },
     { catId: 1, topicId: 48, addedDate: '09/12/2026', badge: 'Mới nhất', isLatest: true },
     { catId: 1, topicId: 47, addedDate: '09/12/2026', badge: 'Mới nhất', isLatest: true },
