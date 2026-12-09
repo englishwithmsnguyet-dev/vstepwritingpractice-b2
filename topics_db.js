@@ -192933,7 +192933,1306 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects]",
         "context": "Biodiversity loss has become a serious environmental issue in many parts of the world. The number of plant and animal species is declining, and many natural ecosystems are being damaged or destroyed. This trend has raised concerns among scientists, governments, and environmental organizations because biodiversity is essential for ecological balance and sustainable development.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of biodiversity loss. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Sự suy giảm đa dạng sinh học đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Số lượng các loài thực vật và động vật đang giảm dần, đồng thời nhiều hệ sinh thái tự nhiên bị hư hại hoặc phá hủy. Xu hướng này làm dấy lên lo ngại của các nhà khoa học, chính phủ và tổ chức môi trường bởi đa dạng sinh học đóng vai trò thiết yếu cho cân bằng sinh thái và phát triển bền vững.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và ảnh hưởng của sự suy giảm đa dạng sinh học. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "The decline in plant and animal species is driven by deforestation, urbanization, and pollution.",
+            "vi": "Sự sụt giảm các loài thực vật và động vật bắt nguồn từ nạn phá rừng, đô thị hóa và ô nhiễm."
+          },
+          {
+            "en": "Biodiversity loss harms natural ecosystems, human food supplies, and local economies.",
+            "vi": "Sự suy giảm đa dạng sinh học gây hại cho hệ sinh thái tự nhiên, nguồn thực phẩm của con người và kinh tế địa phương."
+          },
+          {
+            "en": "destroying natural habitats, reducing breeding grounds, and causing habitat fragmentation",
+            "vi": "phá hủy môi trường sống tự nhiên, làm giảm nơi sinh sản và gây chia cắt môi trường sống"
+          },
+          {
+            "en": "overhunting, overfishing, illegal wildlife trade, and extreme weather events",
+            "vi": "săn bắt quá mức, đánh bắt quá mức, buôn bán động vật hoang dã trái phép và thời tiết cực đoan"
+          },
+          {
+            "en": "causing ecological imbalance, disrupting food chains, and threatening food security",
+            "vi": "gây mất cân bằng sinh thái, làm gián đoạn chuỗi thức ăn và đe dọa an ninh lương thực"
+          },
+          {
+            "en": "losing medicinal plants, natural compounds, and valuable resources for medical research",
+            "vi": "mất đi cây thuốc, các hợp chất tự nhiên và nguồn tài nguyên quý giá cho nghiên cứu y học"
+          },
+          {
+            "en": "reducing ecotourism, harming local livelihoods, and weakening essential ecosystem services",
+            "vi": "làm suy giảm du lịch sinh thái, ảnh hưởng sinh kế địa phương và làm yếu các dịch vụ hệ sinh thái thiết yếu"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: NẠN PHÁ RỪNG (DEFORESTATION)",
+                "point_en": "Deforestation destroys the natural habitats of many animal and plant species.",
+                "point_vi": "Nạn phá rừng phá hủy môi trường sống tự nhiên của nhiều loài động vật và thực vật.",
+                "point_collocations": [
+                  {
+                    "en": "deforestation",
+                    "vi": "nạn phá rừng"
+                  },
+                  {
+                    "en": "destroy natural habitats",
+                    "vi": "phá hủy môi trường sống tự nhiên"
+                  }
+                ],
+                "evidence_en": "When forests are cut down, many species lose their shelter and food sources.",
+                "evidence_vi": "Khi rừng bị chặt phá, nhiều loài mất nơi trú ẩn và nguồn thức ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn thức ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: ĐÔ THỊ HÓA (URBANIZATION)",
+                "point_en": "The expansion of cities reduces the natural habitats of wildlife.",
+                "point_vi": "Sự mở rộng của các thành phố làm thu hẹp môi trường sống của động vật hoang dã.",
+                "point_collocations": [
+                  {
+                    "en": "urbanization",
+                    "vi": "quá trình đô thị hóa"
+                  },
+                  {
+                    "en": "natural environments",
+                    "vi": "môi trường tự nhiên"
+                  }
+                ],
+                "evidence_en": "Many forests and natural areas are turned into housing areas, roads, and buildings.",
+                "evidence_vi": "Nhiều khu rừng và vùng đất tự nhiên bị chuyển thành nhà ở, đường sá và các công trình xây dựng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "destroy natural habitats",
+                      "vi": "phá hủy môi trường sống tự nhiên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: Ô NHIỄM MÔI TRƯỜNG (ENVIRONMENTAL POLLUTION)",
+                "point_en": "Environmental pollution harms many living organisms.",
+                "point_vi": "Ô nhiễm môi trường gây hại cho nhiều loài sinh vật.",
+                "point_collocations": [
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_en": "Chemical waste and plastic rubbish pollute water and soil, making it difficult for many species to survive.",
+                "evidence_vi": "Chất thải hóa học và rác thải nhựa làm ô nhiễm nguồn nước và đất, khiến nhiều loài khó sinh tồn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "chemical waste",
+                      "vi": "chất thải hóa học"
+                    },
+                    {
+                      "en": "plastic waste",
+                      "vi": "rác thải nhựa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: SĂN BẮT VÀ ĐÁNH BẮT QUÁ MỨC (OVERHUNTING AND OVERFISHING)",
+                "point_en": "Overhunting and overfishing reduce the populations of many animal species.",
+                "point_vi": "Việc săn bắt và đánh bắt quá mức làm giảm số lượng nhiều loài động vật.",
+                "point_collocations": [
+                  {
+                    "en": "overhunting",
+                    "vi": "săn bắt quá mức"
+                  },
+                  {
+                    "en": "overfishing",
+                    "vi": "đánh bắt cá quá mức"
+                  }
+                ],
+                "evidence_en": "Some species are killed or caught in large numbers for their meat, skin, and valuable products.",
+                "evidence_vi": "Một số loài bị giết hoặc bắt với số lượng lớn để lấy thịt, da và các sản phẩm có giá trị.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "wildlife populations",
+                      "vi": "các quần thể động vật hoang dã"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: BIẾN ĐỔI KHÍ HẬU (CLIMATE CHANGE)",
+                "point_en": "Climate change makes it difficult for many species to adapt to new living conditions.",
+                "point_vi": "Biến đổi khí hậu khiến nhiều loài khó thích nghi với môi trường sống mới.",
+                "point_collocations": [
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu"
+                  }
+                ],
+                "evidence_en": "Rising temperatures and changing weather conditions affect their food sources and survival conditions.",
+                "evidence_vi": "Nhiệt độ tăng và thời tiết thay đổi ảnh hưởng đến nguồn thức ăn cũng như điều kiện sinh tồn của chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn thức ăn"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: MẤT CÂN BẰNG SINH THÁI (ECOLOGICAL IMBALANCE)",
+                "point_en": "Biodiversity loss causes ecological imbalance.",
+                "point_vi": "Sự suy giảm đa dạng sinh học làm mất cân bằng hệ sinh thái.",
+                "point_collocations": [
+                  {
+                    "en": "biodiversity loss",
+                    "vi": "sự suy giảm đa dạng sinh học"
+                  },
+                  {
+                    "en": "ecological imbalance",
+                    "vi": "sự mất cân bằng sinh thái"
+                  }
+                ],
+                "evidence_en": "When one species disappears, other species in the food chain may be affected by food shortages or unusual population growth.",
+                "evidence_vi": "Khi một loài biến mất, các loài khác trong chuỗi thức ăn có thể bị ảnh hưởng do thiếu thức ăn hoặc gia tăng số lượng bất thường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "disrupt food chains",
+                      "vi": "làm gián đoạn chuỗi thức ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: THIẾU HỤT THỰC PHẨM (FOOD SHORTAGES)",
+                "point_en": "Biodiversity loss can threaten the human food supply.",
+                "point_vi": "Sự suy giảm đa dạng sinh học có thể đe dọa nguồn cung thực phẩm của con người.",
+                "point_collocations": [
+                  {
+                    "en": "natural food sources",
+                    "vi": "nguồn thực phẩm tự nhiên"
+                  }
+                ],
+                "evidence_en": "The decline in fish and other animal populations leaves people with fewer natural food sources.",
+                "evidence_vi": "Sự suy giảm số lượng cá và các loài động vật khác khiến con người có ít nguồn thực phẩm tự nhiên hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food insecurity",
+                      "vi": "tình trạng mất an ninh lương thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: MẤT NGUỒN DƯỢC LIỆU (LOSS OF MEDICINAL RESOURCES)",
+                "point_en": "The disappearance of plant species reduces the availability of materials used to produce medicines.",
+                "point_vi": "Sự biến mất của các loài thực vật làm giảm nguồn nguyên liệu phục vụ sản xuất thuốc.",
+                "point_collocations": [
+                  {
+                    "en": "medicinal plants",
+                    "vi": "cây thuốc"
+                  }
+                ],
+                "evidence_en": "Some medicinal plants may disappear before people discover all their possible uses.",
+                "evidence_vi": "Một số loài cây có đặc tính chữa bệnh có thể biến mất trước khi con người khám phá hết công dụng của chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "medical research",
+                      "vi": "nghiên cứu y học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: THIỆT HẠI KINH TẾ (ECONOMIC DAMAGE)",
+                "point_en": "Biodiversity loss can damage local economies.",
+                "point_vi": "Sự suy giảm đa dạng sinh học có thể gây thiệt hại cho nền kinh tế địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "economic losses",
+                    "vi": "những thiệt hại kinh tế"
+                  }
+                ],
+                "evidence_en": "Areas that lose their natural landscapes and wildlife may attract fewer tourists.",
+                "evidence_vi": "Những khu vực mất đi cảnh quan thiên nhiên và động vật hoang dã có thể thu hút ít khách du lịch hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ecotourism",
+                      "vi": "du lịch sinh thái"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: SUY THOÁI MÔI TRƯỜNG (ENVIRONMENTAL DEGRADATION)",
+                "point_en": "Biodiversity loss reduces the quality of the natural environment.",
+                "point_vi": "Sự suy giảm đa dạng sinh học làm giảm chất lượng môi trường tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "ecosystem services",
+                    "vi": "các dịch vụ hệ sinh thái"
+                  }
+                ],
+                "evidence_en": "When the number of plants and beneficial organisms declines, natural water filtration, soil protection, and pollination can also be affected.",
+                "evidence_vi": "Khi số lượng thực vật và các sinh vật có ích giảm, khả năng lọc nước, bảo vệ đất và thụ phấn tự nhiên cũng có thể bị ảnh hưởng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "water filtration",
+                      "vi": "sự lọc nước"
+                    },
+                    {
+                      "en": "soil protection",
+                      "vi": "sự bảo vệ đất"
+                    },
+                    {
+                      "en": "pollination",
+                      "vi": "sự thụ phấn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: NẠN PHÁ RỪNG (DEFORESTATION)",
+                "point_en": "Large-scale deforestation is one of the main causes of biodiversity loss.",
+                "point_vi": "Nạn phá rừng trên quy mô lớn là một trong những nguyên nhân chính gây suy giảm đa dạng sinh học.",
+                "point_collocations": [
+                  {
+                    "en": "deforestation",
+                    "vi": "nạn phá rừng"
+                  },
+                  {
+                    "en": "biodiversity loss",
+                    "vi": "sự suy giảm đa dạng sinh học"
+                  }
+                ],
+                "evidence_en": "Cutting down forests causes many species to lose their natural habitats and move to other areas. The loss of trees also reduces food supplies and breeding grounds for many animal species.",
+                "evidence_vi": "Việc chặt phá rừng khiến nhiều loài mất môi trường sống tự nhiên và phải di chuyển đến những khu vực khác. Sự biến mất của cây cối cũng làm giảm nguồn thức ăn và nơi sinh sản của nhiều loài động vật.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "destroy natural habitats",
+                      "vi": "phá hủy môi trường sống tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn thức ăn"
+                    },
+                    {
+                      "en": "breeding grounds",
+                      "vi": "nơi sinh sản"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: ĐÔ THỊ HÓA VÀ MỞ RỘNG NÔNG NGHIỆP (URBANIZATION AND AGRICULTURAL EXPANSION)",
+                "point_en": "Urbanization and agricultural expansion reduce the size of natural habitats.",
+                "point_vi": "Quá trình đô thị hóa và mở rộng đất nông nghiệp làm thu hẹp các khu vực sinh sống tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "urbanization",
+                    "vi": "quá trình đô thị hóa"
+                  },
+                  {
+                    "en": "agricultural expansion",
+                    "vi": "sự mở rộng nông nghiệp"
+                  }
+                ],
+                "evidence_en": "Forests and wild areas are often converted into residential areas, factories, and farms. The fragmentation of habitats makes it difficult for animals to move, find food, and reproduce.",
+                "evidence_vi": "Rừng và các vùng đất hoang dã thường bị chuyển đổi thành khu dân cư, nhà máy và trang trại. Việc chia cắt các khu vực sinh sống khiến động vật khó di chuyển, tìm thức ăn và sinh sản.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural environments",
+                      "vi": "môi trường tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "habitat fragmentation",
+                      "vi": "sự chia cắt môi trường sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: Ô NHIỄM MÔI TRƯỜNG (ENVIRONMENTAL POLLUTION)",
+                "point_en": "Industrial activities and the use of chemicals pollute the habitats of many living organisms.",
+                "point_vi": "Các hoạt động công nghiệp và việc sử dụng hóa chất gây ô nhiễm môi trường sống của nhiều loài sinh vật.",
+                "point_collocations": [
+                  {
+                    "en": "industrial activities",
+                    "vi": "các hoạt động công nghiệp"
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường"
+                  }
+                ],
+                "evidence_en": "Industrial wastewater and plastic waste pollute rivers, lakes, and oceans, threatening aquatic species. Pesticides and agricultural chemicals can kill insects, birds, and other beneficial organisms.",
+                "evidence_vi": "Nước thải công nghiệp và rác thải nhựa làm ô nhiễm sông, hồ và đại dương, đe dọa các loài sinh vật dưới nước. Thuốc trừ sâu và hóa chất nông nghiệp có thể làm chết côn trùng, chim và các sinh vật có lợi khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plastic waste",
+                      "vi": "rác thải nhựa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "chemical waste",
+                      "vi": "chất thải hóa học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: KHAI THÁC ĐỘNG VẬT HOANG DÃ QUÁ MỨC (OVEREXPLOITATION OF WILDLIFE)",
+                "point_en": "The overexploitation of wildlife pushes many species towards extinction.",
+                "point_vi": "Việc khai thác động vật hoang dã quá mức đẩy nhiều loài đến nguy cơ tuyệt chủng.",
+                "point_collocations": [
+                  {
+                    "en": "overexploitation",
+                    "vi": "khai thác quá mức"
+                  },
+                  {
+                    "en": "species extinction",
+                    "vi": "sự tuyệt chủng của các loài"
+                  }
+                ],
+                "evidence_en": "Excessive hunting and fishing reduce animal populations faster than they can reproduce and recover. The demand for bushmeat, ivory, and animal skins encourages illegal wildlife trade.",
+                "evidence_vi": "Hoạt động săn bắt và đánh bắt quá mức làm giảm số lượng cá thể nhanh hơn khả năng sinh sản và phục hồi của chúng. Nhu cầu về thịt thú rừng, ngà voi và da động vật thúc đẩy nạn buôn bán động vật hoang dã trái phép.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "overhunting",
+                      "vi": "săn bắt quá mức"
+                    },
+                    {
+                      "en": "overfishing",
+                      "vi": "đánh bắt cá quá mức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "illegal wildlife trade",
+                      "vi": "buôn bán động vật hoang dã trái phép"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: BIẾN ĐỔI KHÍ HẬU (CLIMATE CHANGE)",
+                "point_en": "Climate change alters natural conditions and threatens the survival of many species.",
+                "point_vi": "Biến đổi khí hậu làm thay đổi điều kiện tự nhiên và đe dọa sự tồn tại của nhiều loài.",
+                "point_collocations": [
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu"
+                  },
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan"
+                  }
+                ],
+                "evidence_en": "Rising temperatures and extreme weather events change natural habitats, making it difficult for some species to adapt in time. Changes in temperature and rainfall can affect breeding seasons, food supplies, and animal migration patterns.",
+                "evidence_vi": "Nhiệt độ tăng và các hiện tượng thời tiết cực đoan làm thay đổi môi trường sống, khiến một số loài không thể thích nghi kịp thời. Sự thay đổi nhiệt độ và lượng mưa có thể ảnh hưởng đến mùa sinh sản, nguồn thức ăn và quá trình di cư của động vật.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "extreme weather events",
+                      "vi": "các hiện tượng thời tiết cực đoan"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "breeding grounds",
+                      "vi": "nơi sinh sản"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: MẤT CÂN BẰNG SINH THÁI (ECOLOGICAL IMBALANCE)",
+                "point_en": "Biodiversity loss disrupts the natural balance and affects the functioning of ecosystems.",
+                "point_vi": "Sự suy giảm đa dạng sinh học phá vỡ sự cân bằng tự nhiên và làm gián đoạn hoạt động của các hệ sinh thái.",
+                "point_collocations": [
+                  {
+                    "en": "ecological imbalance",
+                    "vi": "sự mất cân bằng sinh thái"
+                  },
+                  {
+                    "en": "ecosystem disruption",
+                    "vi": "sự phá vỡ hệ sinh thái"
+                  }
+                ],
+                "evidence_en": "The disappearance of one species can disrupt food chains and affect the survival of other species that depend on it. This can lead to unusual increases or decreases in certain animal populations, causing further changes throughout the ecosystem.",
+                "evidence_vi": "Sự biến mất của một loài có thể làm gián đoạn chuỗi thức ăn và ảnh hưởng đến sự tồn tại của những loài phụ thuộc vào nó. Điều này có thể dẫn đến sự gia tăng hoặc suy giảm bất thường của một số quần thể động vật, gây ra những thay đổi dây chuyền trong hệ sinh thái.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "disrupt food chains",
+                      "vi": "làm gián đoạn chuỗi thức ăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "wildlife populations",
+                      "vi": "các quần thể động vật hoang dã"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: MẤT AN NINH LƯƠNG THỰC (FOOD INSECURITY)",
+                "point_en": "Biodiversity loss threatens food security and the livelihoods of many communities.",
+                "point_vi": "Sự suy giảm đa dạng sinh học đe dọa an ninh lương thực và sinh kế của nhiều cộng đồng.",
+                "point_collocations": [
+                  {
+                    "en": "food insecurity",
+                    "vi": "tình trạng mất an ninh lương thực"
+                  },
+                  {
+                    "en": "local livelihoods",
+                    "vi": "sinh kế địa phương"
+                  }
+                ],
+                "evidence_en": "The decline in fish and wildlife populations reduces the natural food sources that people depend on. People working in fishing and other natural-resource-based industries may lose income as wildlife populations decline.",
+                "evidence_vi": "Sự suy giảm các loài cá và động vật hoang dã làm giảm nguồn thực phẩm tự nhiên mà con người phụ thuộc vào. Những người làm nghề đánh bắt và các hoạt động kinh tế dựa vào tài nguyên thiên nhiên có thể mất thu nhập khi nguồn sinh vật suy giảm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural food sources",
+                      "vi": "nguồn thực phẩm tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local livelihoods",
+                      "vi": "sinh kế địa phương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: MẤT NGUỒN TÀI NGUYÊN Y HỌC (LOSS OF MEDICAL RESOURCES)",
+                "point_en": "The extinction of plant and animal species can limit opportunities for medical research and development.",
+                "point_vi": "Sự tuyệt chủng của các loài thực vật và động vật có thể hạn chế những cơ hội nghiên cứu và phát triển y học.",
+                "point_collocations": [
+                  {
+                    "en": "species extinction",
+                    "vi": "sự tuyệt chủng của các loài"
+                  },
+                  {
+                    "en": "medical research",
+                    "vi": "nghiên cứu y học"
+                  }
+                ],
+                "evidence_en": "Many plant species contain natural compounds with potential uses in developing new medicines. When these species disappear, scientists may lose valuable resources for future medical research.",
+                "evidence_vi": "Nhiều loài thực vật chứa các hợp chất tự nhiên có tiềm năng được sử dụng để phát triển các loại thuốc mới. Khi những loài này biến mất, các nhà khoa học có thể mất đi những nguồn tài nguyên quý giá phục vụ nghiên cứu y học trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "medicinal plants",
+                      "vi": "cây thuốc"
+                    },
+                    {
+                      "en": "natural compounds",
+                      "vi": "các hợp chất tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "medical research",
+                      "vi": "nghiên cứu y học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: THIỆT HẠI KINH TẾ (ECONOMIC LOSSES)",
+                "point_en": "Biodiversity loss causes economic damage to communities that depend on nature.",
+                "point_vi": "Sự suy giảm đa dạng sinh học gây ra những tổn thất kinh tế đối với các cộng đồng phụ thuộc vào thiên nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "economic losses",
+                    "vi": "những thiệt hại kinh tế"
+                  },
+                  {
+                    "en": "ecotourism",
+                    "vi": "du lịch sinh thái"
+                  }
+                ],
+                "evidence_en": "Ecotourism may decline when forests, coral reefs, and wildlife lose their attractiveness. People working in tourism, fishing, and agriculture may lose their jobs or income as natural resources decline.",
+                "evidence_vi": "Các hoạt động du lịch sinh thái có thể suy giảm khi những khu rừng, rạn san hô và động vật hoang dã mất đi sức hấp dẫn. Những người làm việc trong ngành du lịch, đánh bắt và nông nghiệp có thể mất việc làm hoặc thu nhập do tài nguyên thiên nhiên suy giảm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ecotourism",
+                      "vi": "du lịch sinh thái"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local livelihoods",
+                      "vi": "sinh kế địa phương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: SUY GIẢM DỊCH VỤ HỆ SINH THÁI (DECLINE IN ECOSYSTEM SERVICES)",
+                "point_en": "Biodiversity loss reduces the ability of ecosystems to provide essential services.",
+                "point_vi": "Sự suy giảm đa dạng sinh học làm giảm khả năng cung cấp các dịch vụ thiết yếu của hệ sinh thái.",
+                "point_collocations": [
+                  {
+                    "en": "ecosystem services",
+                    "vi": "các dịch vụ hệ sinh thái"
+                  }
+                ],
+                "evidence_en": "The decline of pollinators such as bees and butterflies can affect the growth and production of many crops. The loss of vegetation and natural ecosystems can reduce the ability to retain soil, filter water, and limit flooding.",
+                "evidence_vi": "Sự suy giảm các loài thụ phấn như ong và bướm có thể ảnh hưởng đến quá trình sinh trưởng và sản xuất của nhiều loại cây trồng. Sự mất đi thảm thực vật và các hệ sinh thái tự nhiên có thể làm giảm khả năng giữ đất, lọc nước và hạn chế lũ lụt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pollination",
+                      "vi": "sự thụ phấn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural vegetation",
+                      "vi": "thảm thực vật tự nhiên"
+                    },
+                    {
+                      "en": "soil protection",
+                      "vi": "sự bảo vệ đất"
+                    },
+                    {
+                      "en": "water filtration",
+                      "vi": "sự lọc nước"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "biodiversity loss",
+              "vi": "sự suy giảm đa dạng sinh học",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "deforestation",
+              "vi": "nạn phá rừng",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "destroy natural habitats",
+              "vi": "phá hủy môi trường sống tự nhiên",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "habitat fragmentation",
+              "vi": "sự chia cắt môi trường sống",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "urbanization",
+              "vi": "quá trình đô thị hóa",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "agricultural expansion",
+              "vi": "sự mở rộng nông nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "industrial activities",
+              "vi": "các hoạt động công nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "chemical waste",
+              "vi": "chất thải hóa học",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "plastic waste",
+              "vi": "rác thải nhựa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "ecological imbalance",
+              "vi": "sự mất cân bằng sinh thái",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "disrupt food chains",
+              "vi": "làm gián đoạn chuỗi thức ăn",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "ecosystem disruption",
+              "vi": "sự phá vỡ hệ sinh thái",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "species extinction",
+              "vi": "sự tuyệt chủng của các loài",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "wildlife populations",
+              "vi": "các quần thể động vật hoang dã",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "food insecurity",
+              "vi": "tình trạng mất an ninh lương thực",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "natural food sources",
+              "vi": "nguồn thực phẩm tự nhiên",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "medicinal plants",
+              "vi": "cây thuốc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "medical research",
+              "vi": "nghiên cứu y học",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "đa dạng sinh học",
+                "example_en": "Protecting forests is necessary to stop biodiversity loss.",
+                "example_vi": "Bảo vệ rừng là điều cần thiết để ngăn chặn sự suy giảm đa dạng sinh học.",
+                "word_family": []
+              },
+              {
+                "word": "deforestation",
+                "ipa": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nạn phá rừng",
+                "example_en": "Large-scale deforestation destroys the homes of thousands of animals.",
+                "example_vi": "Nạn phá rừng trên quy mô lớn phá hủy nơi ở của hàng nghìn loài động vật.",
+                "word_family": [
+                  {
+                    "word": "forest",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "habitat",
+                "ipa": "/ˈhæbɪtæt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "môi trường sống tự nhiên",
+                "example_en": "Many wild species cannot survive after losing their natural habitats.",
+                "example_vi": "Nhiều loài hoang dã không thể sinh tồn sau khi mất môi trường sống tự nhiên.",
+                "word_family": []
+              },
+              {
+                "word": "urbanization",
+                "ipa": "/ˌɜːbənaɪˈzeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quá trình đô thị hóa",
+                "example_en": "Rapid urbanization turns green land into roads and housing areas.",
+                "example_vi": "Đô thị hóa nhanh chóng biến đất xanh thành đường sá và khu dân cư.",
+                "word_family": [
+                  {
+                    "word": "urban",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "organism",
+                "ipa": "/ˈɔːɡənɪzəm/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sinh vật",
+                "example_en": "Clean rivers support fish, plants, and many other living organisms.",
+                "example_vi": "Những dòng sông sạch nuôi dưỡng cá, thực vật và nhiều loài sinh vật khác.",
+                "word_family": []
+              },
+              {
+                "word": "pesticide",
+                "ipa": "/ˈpestɪsaɪd/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thuốc trừ sâu",
+                "example_en": "Using too many pesticides on farms can harm bees and birds.",
+                "example_vi": "Sử dụng quá nhiều thuốc trừ sâu trên đồng ruộng có thể gây hại cho ong và chim.",
+                "word_family": []
+              },
+              {
+                "word": "extinction",
+                "ipa": "/ɪkˈstɪŋkʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tuyệt chủng",
+                "example_en": "Illegal hunting pushes many rare animals closer to extinction.",
+                "example_vi": "Săn bắt trái phép đẩy nhiều loài động vật quý hiếm đến gần sự tuyệt chủng.",
+                "word_family": [
+                  {
+                    "word": "extinct",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "reproduce",
+                "ipa": "/ˌriːprəˈdjuːs/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "sinh sản",
+                "example_en": "Habitat loss makes it harder for wild animals to find mates and reproduce.",
+                "example_vi": "Mất môi trường sống khiến động vật hoang dã khó tìm bạn đời và sinh sản hơn.",
+                "word_family": [
+                  {
+                    "word": "reproduction",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thích nghi",
+                "example_en": "Some sensitive species cannot adapt quickly to rising temperatures.",
+                "example_vi": "Một số loài nhạy cảm không thể thích nghi nhanh với nhiệt độ tăng cao.",
+                "word_family": [
+                  {
+                    "word": "adaptation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "migration",
+                "ipa": "/maɪˈɡreɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự di cư",
+                "example_en": "Changes in weather and rainfall can disrupt bird migration patterns.",
+                "example_vi": "Thay đổi thời tiết và lượng mưa có thể làm gián đoạn quá trình di cư của chim.",
+                "word_family": [
+                  {
+                    "word": "migrate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "imbalance",
+                "ipa": "/ɪmˈbæləns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự mất cân bằng",
+                "example_en": "Losing one key predator can create a serious ecological imbalance.",
+                "example_vi": "Mất đi một loài săn mồi chính có thể tạo ra sự mất cân bằng sinh thái nghiêm trọng.",
+                "word_family": [
+                  {
+                    "word": "balance",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "disrupt",
+                "ipa": "/dɪsˈrʌpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "làm gián đoạn, phá vỡ",
+                "example_en": "Pollution and overfishing can disrupt ocean food chains.",
+                "example_vi": "Ô nhiễm và đánh bắt quá mức có thể làm gián đoạn chuỗi thức ăn đại dương.",
+                "word_family": [
+                  {
+                    "word": "disruption",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "livelihood",
+                "ipa": "/ˈlaɪvlihʊd/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sinh kế, kế sinh nhai",
+                "example_en": "Declining fish stocks directly threaten the livelihoods of coastal families.",
+                "example_vi": "Nguồn cá suy giảm đe dọa trực tiếp sinh kế của các gia đình ven biển.",
+                "word_family": []
+              },
+              {
+                "word": "medicinal",
+                "ipa": "/məˈdɪsɪnl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "có tính chữa bệnh, dùng làm thuốc",
+                "example_en": "Tropical forests contain thousands of rare medicinal plants.",
+                "example_vi": "Rừng nhiệt đới chứa hàng nghìn loài cây thuốc quý hiếm.",
+                "word_family": [
+                  {
+                    "word": "medicine",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "medical",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "pollinator",
+                "ipa": "/ˈpɒlɪneɪtər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "loài thụ phấn",
+                "example_en": "Bees and butterflies are important pollinators for many food crops.",
+                "example_vi": "Ong và bướm là những loài thụ phấn quan trọng đối với nhiều loại cây lương thực.",
+                "word_family": [
+                  {
+                    "word": "pollination",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "pollinate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "vegetation",
+                "ipa": "/ˌvedʒəˈteɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thảm thực vật",
+                "example_en": "Healthy natural vegetation helps retain soil and prevent heavy flooding.",
+                "example_vi": "Thảm thực vật tự nhiên khỏe mạnh giúp giữ đất và hạn chế lũ lụt lớn.",
+                "word_family": []
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "biodiversity_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân gây suy giảm đa dạng sinh học",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "biodiversity loss",
+                    "vi": "sự suy giảm đa dạng sinh học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Human activities are the main drivers of biodiversity loss today.",
+                    "example_vi": "Các hoạt động của con người là nguyên nhân chính gây suy giảm đa dạng sinh học ngày nay."
+                  },
+                  {
+                    "en": "deforestation",
+                    "vi": "nạn phá rừng",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Deforestation removes trees and leaves many wild animals without shelter.",
+                    "example_vi": "Nạn phá rừng làm mất cây cối và khiến nhiều động vật hoang dã không còn nơi trú ẩn."
+                  },
+                  {
+                    "en": "destroy natural habitats",
+                    "vi": "phá hủy môi trường sống tự nhiên",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clearing forests for roads and buildings can destroy natural habitats.",
+                    "example_vi": "Phá rừng làm đường sá và công trình có thể phá hủy môi trường sống tự nhiên."
+                  },
+                  {
+                    "en": "habitat fragmentation",
+                    "vi": "sự chia cắt môi trường sống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Habitat fragmentation makes it harder for animals to travel and find food.",
+                    "example_vi": "Sự chia cắt môi trường sống khiến động vật khó di chuyển và tìm thức ăn hơn."
+                  },
+                  {
+                    "en": "urbanization",
+                    "vi": "quá trình đô thị hóa",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Fast urbanization reduces green areas around big cities.",
+                    "example_vi": "Quá trình đô thị hóa nhanh làm giảm các khu vực cây xanh quanh thành phố lớn."
+                  },
+                  {
+                    "en": "agricultural expansion",
+                    "vi": "sự mở rộng nông nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Agricultural expansion often turns wild forests into large farms.",
+                    "example_vi": "Sự mở rộng nông nghiệp thường biến rừng tự nhiên thành các trang trại lớn."
+                  },
+                  {
+                    "en": "industrial activities",
+                    "vi": "các hoạt động công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncontrolled industrial activities release harmful waste into local rivers.",
+                    "example_vi": "Các hoạt động công nghiệp thiếu kiểm soát xả chất thải độc hại ra sông ngòi địa phương."
+                  },
+                  {
+                    "en": "chemical waste",
+                    "vi": "chất thải hóa học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Chemical waste from factories can poison soil and clean water sources.",
+                    "example_vi": "Chất thải hóa học từ nhà máy có thể đầu độc đất và nguồn nước sạch."
+                  },
+                  {
+                    "en": "plastic waste",
+                    "vi": "rác thải nhựa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Large amounts of plastic waste pollute oceans and harm marine animals.",
+                    "example_vi": "Lượng lớn rác thải nhựa gây ô nhiễm đại dương và làm hại động vật biển."
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Environmental pollution threatens both plants and animals in many regions.",
+                    "example_vi": "Ô nhiễm môi trường đe dọa cả thực vật lẫn động vật ở nhiều khu vực."
+                  },
+                  {
+                    "en": "overhunting",
+                    "vi": "săn bắt quá mức",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Overhunting has sharply reduced the numbers of several rare mammals.",
+                    "example_vi": "Săn bắt quá mức đã làm giảm mạnh số lượng của một số loài thú quý hiếm."
+                  },
+                  {
+                    "en": "overfishing",
+                    "vi": "đánh bắt cá quá mức",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Overfishing leaves oceans with too few fish to reproduce naturally.",
+                    "example_vi": "Đánh bắt cá quá mức khiến đại dương còn quá ít cá để sinh sản tự nhiên."
+                  },
+                  {
+                    "en": "overexploitation",
+                    "vi": "khai thác quá mức",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Overexploitation of wildlife puts many species at risk of extinction.",
+                    "example_vi": "Khai thác động vật hoang dã quá mức đặt nhiều loài vào nguy cơ tuyệt chủng."
+                  },
+                  {
+                    "en": "illegal wildlife trade",
+                    "vi": "buôn bán động vật hoang dã trái phép",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High demand for ivory and animal skins fuels illegal wildlife trade.",
+                    "example_vi": "Nhu cầu cao về ngà voi và da động vật thúc đẩy nạn buôn bán động vật hoang dã trái phép."
+                  },
+                  {
+                    "en": "invasive species",
+                    "vi": "các loài ngoại lai xâm hại",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Invasive species often compete with native plants and animals for food.",
+                    "example_vi": "Các loài ngoại lai xâm hại thường cạnh tranh thức ăn với động thực vật bản địa."
+                  },
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Climate change alters temperatures and rainfall across many ecosystems.",
+                    "example_vi": "Biến đổi khí hậu làm thay đổi nhiệt độ và lượng mưa ở nhiều hệ sinh thái."
+                  },
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Droughts and storms are extreme weather events that damage natural habitats.",
+                    "example_vi": "Hạn hán và bão là các hiện tượng thời tiết cực đoan tàn phá môi trường sống tự nhiên."
+                  },
+                  {
+                    "en": "breeding grounds",
+                    "vi": "nơi sinh sản",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cutting down forests destroys important breeding grounds for birds.",
+                    "example_vi": "Chặt phá rừng phá hủy những nơi sinh sản quan trọng của các loài chim."
+                  },
+                  {
+                    "en": "food sources",
+                    "vi": "nguồn thức ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "When plants disappear, many animals lose their main food sources.",
+                    "example_vi": "Khi thực vật biến mất, nhiều loài động vật mất đi nguồn thức ăn chính."
+                  },
+                  {
+                    "en": "natural environments",
+                    "vi": "môi trường tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Protecting natural environments helps wildlife survive and recover.",
+                    "example_vi": "Bảo vệ môi trường tự nhiên giúp động vật hoang dã sinh tồn và phục hồi."
+                  }
+                ]
+              },
+              {
+                "id": "biodiversity_effects",
+                "badge": "ẢNH HƯỞNG (EFFECTS)",
+                "theme": "Effects – Ảnh hưởng của suy giảm đa dạng sinh học",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "ecological imbalance",
+                    "vi": "sự mất cân bằng sinh thái",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The loss of key species can quickly cause ecological imbalance.",
+                    "example_vi": "Sự biến mất của các loài chủ chốt có thể nhanh chóng gây ra sự mất cân bằng sinh thái."
+                  },
+                  {
+                    "en": "disrupt food chains",
+                    "vi": "làm gián đoạn chuỗi thức ăn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "When one animal becomes extinct, it can disrupt food chains across a forest.",
+                    "example_vi": "Khi một loài động vật tuyệt chủng, điều đó có thể làm gián đoạn chuỗi thức ăn trong cả khu rừng."
+                  },
+                  {
+                    "en": "ecosystem disruption",
+                    "vi": "sự phá vỡ hệ sinh thái",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Serious ecosystem disruption affects both wildlife and human communities.",
+                    "example_vi": "Sự phá vỡ hệ sinh thái nghiêm trọng ảnh hưởng đến cả động vật hoang dã và cộng đồng con người."
+                  },
+                  {
+                    "en": "species extinction",
+                    "vi": "sự tuyệt chủng của các loài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Species extinction permanently removes valuable genetic diversity from nature.",
+                    "example_vi": "Sự tuyệt chủng của các loài vĩnh viễn làm mất đi sự đa dạng di truyền quý giá của tự nhiên."
+                  },
+                  {
+                    "en": "wildlife populations",
+                    "vi": "các quần thể động vật hoang dã",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many wildlife populations have fallen sharply over the past decades.",
+                    "example_vi": "Nhiều quần thể động vật hoang dã đã giảm mạnh trong vài thập kỷ qua."
+                  },
+                  {
+                    "en": "food insecurity",
+                    "vi": "tình trạng mất an ninh lương thực",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Declining fish stocks and crop yields can lead to food insecurity.",
+                    "example_vi": "Nguồn cá và sản lượng cây trồng suy giảm có thể dẫn đến tình trạng mất an ninh lương thực."
+                  },
+                  {
+                    "en": "natural food sources",
+                    "vi": "nguồn thực phẩm tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many coastal communities rely heavily on oceans for natural food sources.",
+                    "example_vi": "Nhiều cộng đồng ven biển phụ thuộc lớn vào đại dương để có nguồn thực phẩm tự nhiên."
+                  },
+                  {
+                    "en": "medicinal plants",
+                    "vi": "cây thuốc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Forest destruction threatens rare medicinal plants before scientists study them.",
+                    "example_vi": "Phá hủy rừng đe dọa các loài cây thuốc quý trước khi nhà khoa học kịp nghiên cứu."
+                  },
+                  {
+                    "en": "medical research",
+                    "vi": "nghiên cứu y học",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Losing wild plant species reduces resources for future medical research.",
+                    "example_vi": "Mất đi các loài thực vật hoang dã làm giảm nguồn tài nguyên cho nghiên cứu y học tương lai."
+                  },
+                  {
+                    "en": "natural compounds",
+                    "vi": "các hợp chất tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many effective drugs are created from natural compounds found in plants.",
+                    "example_vi": "Nhiều loại thuốc hiệu quả được tạo ra từ các hợp chất tự nhiên có trong thực vật."
+                  },
+                  {
+                    "en": "economic losses",
+                    "vi": "những thiệt hại kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Damaging coral reefs and forests causes heavy economic losses for local towns.",
+                    "example_vi": "Phá hủy rạn san hô và rừng gây ra những thiệt hại kinh tế nặng nề cho địa phương."
+                  },
+                  {
+                    "en": "ecotourism",
+                    "vi": "du lịch sinh thái",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Ecotourism declines quickly when natural landscapes and wildlife disappear.",
+                    "example_vi": "Du lịch sinh thái suy giảm nhanh chóng khi cảnh quan thiên nhiên và động vật hoang dã biến mất."
+                  },
+                  {
+                    "en": "local livelihoods",
+                    "vi": "sinh kế địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Healthy forests and rivers are essential to protect local livelihoods.",
+                    "example_vi": "Rừng và sông ngòi khỏe mạnh rất cần thiết để bảo vệ sinh kế địa phương."
+                  },
+                  {
+                    "en": "ecosystem services",
+                    "vi": "các dịch vụ hệ sinh thái",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clean air and water filtration are vital ecosystem services from nature.",
+                    "example_vi": "Không khí sạch và lọc nước là những dịch vụ hệ sinh thái thiết yếu từ thiên nhiên."
+                  },
+                  {
+                    "en": "pollination",
+                    "vi": "sự thụ phấn",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Farmers depend on bees for the pollination of fruit and vegetable crops.",
+                    "example_vi": "Nông dân phụ thuộc vào ong cho sự thụ phấn của cây ăn quả và rau màu."
+                  },
+                  {
+                    "en": "soil protection",
+                    "vi": "sự bảo vệ đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tree roots play an important role in soil protection on steep hills.",
+                    "example_vi": "Rễ cây đóng vai trò quan trọng trong sự bảo vệ đất trên những sườn đồi dốc."
+                  },
+                  {
+                    "en": "water filtration",
+                    "vi": "sự lọc nước",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Wetlands and plants support natural water filtration for nearby rivers.",
+                    "example_vi": "Đất ngập nước và thực vật hỗ trợ sự lọc nước tự nhiên cho các con sông lân cận."
+                  },
+                  {
+                    "en": "natural vegetation",
+                    "vi": "thảm thực vật tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The loss of natural vegetation increases the risk of severe floods.",
+                    "example_vi": "Sự mất đi thảm thực vật tự nhiên làm tăng nguy cơ lũ lụt nghiêm trọng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>biodiversity loss</strong> has become a serious environmental concern in many parts of the world. This issue affects both nature and human life in different ways. <strong>This essay will discuss the main causes of this problem and its possible effects.</strong>\n\n<strong>This issue can be caused by several factors.</strong> One major cause is that <strong><em>deforestation destroys the natural habitats of many animal and plant species</em></strong>. When forests are cut down, many species lose their shelter and food sources. Another contributing factor is that <strong><em>the expansion of cities reduces the natural habitats of wildlife</em></strong>. Many forests and natural areas are turned into housing areas, roads, and buildings. A further reason is that <strong><em>environmental pollution harms many living organisms</em></strong>. Chemical waste and plastic rubbish pollute water and soil, making it difficult for many species to survive.\n\n<strong>This problem can lead to several negative effects.</strong> One serious impact is that <strong><em>biodiversity loss causes ecological imbalance</em></strong>. When one species disappears, other species in the food chain may be affected by food shortages or unusual population growth. Another consequence is that <strong><em>biodiversity loss can threaten the human food supply</em></strong>. The decline in fish and other animal populations leaves people with fewer natural food sources. A further problem is that <strong><em>the disappearance of plant species reduces the availability of materials used to produce medicines</em></strong>. Some medicinal plants may disappear before people discover all their possible uses.\n\nIn conclusion, <strong>biodiversity loss</strong> is caused by several factors and can lead to many negative effects. By understanding these causes and paying more attention to environmental protection, people can protect wildlife and ecosystems better in the future.",
+          "translation_b1": "Trong những năm gần đây, <strong>sự suy giảm đa dạng sinh học</strong> đã trở thành một mối lo ngại nghiêm trọng về môi trường ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả thiên nhiên và đời sống con người theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của vấn đề này và các ảnh hưởng có thể xảy ra.</strong>\n\n<strong>Vấn đề này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>nạn phá rừng phá hủy môi trường sống tự nhiên của nhiều loài động vật và thực vật</em></strong>. Khi rừng bị chặt phá, nhiều loài mất nơi trú ẩn và nguồn thức ăn. Một yếu tố góp phần khác là <strong><em>sự mở rộng của các thành phố làm thu hẹp môi trường sống của động vật hoang dã</em></strong>. Nhiều khu rừng và vùng đất tự nhiên bị chuyển thành nhà ở, đường sá và các công trình xây dựng. Một lý do nữa là <strong><em>ô nhiễm môi trường gây hại cho nhiều loài sinh vật</em></strong>. Chất thải hóa học và rác thải nhựa làm ô nhiễm nguồn nước và đất, khiến nhiều loài khó sinh tồn.\n\n<strong>Vấn đề này có thể dẫn đến nhiều ảnh hưởng tiêu cực.</strong> Một tác động nghiêm trọng là <strong><em>sự suy giảm đa dạng sinh học làm mất cân bằng hệ sinh thái</em></strong>. Khi một loài biến mất, các loài khác trong chuỗi thức ăn có thể bị ảnh hưởng do thiếu thức ăn hoặc gia tăng số lượng bất thường. Một hệ quả khác là <strong><em>sự suy giảm đa dạng sinh học có thể đe dọa nguồn cung thực phẩm của con người</em></strong>. Sự suy giảm số lượng cá và các loài động vật khác khiến con người có ít nguồn thực phẩm tự nhiên hơn. Một vấn đề nữa là <strong><em>sự biến mất của các loài thực vật làm giảm nguồn nguyên liệu phục vụ sản xuất thuốc</em></strong>. Một số loài cây có đặc tính chữa bệnh có thể biến mất trước khi con người khám phá hết công dụng của chúng.\n\nTóm lại, <strong>sự suy giảm đa dạng sinh học</strong> do nhiều nguyên nhân gây ra và có thể dẫn đến nhiều ảnh hưởng tiêu cực. Bằng cách hiểu rõ những nguyên nhân này và quan tâm hơn đến bảo vệ môi trường, con người có thể bảo vệ động vật hoang dã và hệ sinh thái tốt hơn trong tương lai.",
+          "sample_b2": "In recent years, <strong>biodiversity loss</strong> has become a serious environmental issue in many parts of the world. The decline in plant and animal species has created major challenges for both ecosystems and human societies. <strong>This essay will examine the main causes of this problem and discuss its major effects.</strong>\n\n<strong>There are several factors behind the rapid loss of biodiversity.</strong> One major cause is that <strong><em>large-scale deforestation destroys natural habitats</em></strong>. Cutting down forests forces many species to lose their natural homes and move to other areas. The loss of trees also reduces food supplies and breeding grounds for many animal species. Another contributing factor is that <strong><em>urbanization and agricultural expansion reduce the size of natural habitats</em></strong>. Forests and wild areas are often converted into residential areas, factories, and farms. As a result, habitat fragmentation makes it difficult for animals to move, find food, and reproduce. A further reason is that <strong><em>industrial activities and chemical pollution harm living organisms</em></strong>. Industrial wastewater and plastic waste pollute rivers, lakes, and oceans, threatening aquatic species, while pesticides can kill insects, birds, and other beneficial organisms.\n\n<strong>This situation can have several serious effects on ecosystems and human life.</strong> One negative effect is that <strong><em>biodiversity loss disrupts the natural balance of ecosystems</em></strong>. The disappearance of one species can disrupt food chains and affect the survival of dependent species. This can lead to unusual increases or decreases in certain animal populations, causing wider changes throughout the ecosystem. Another serious impact is that <strong><em>biodiversity loss threatens food security and local livelihoods</em></strong>. Declining fish and wildlife populations leave people with fewer natural food sources. Moreover, workers in fishing and other natural-resource industries may lose income as wildlife declines. A further consequence is that <strong><em>species extinction limits medical research and development</em></strong>. Many plant species contain useful natural compounds for developing new medicines, so scientists risk losing valuable resources when these plants disappear.\n\nIn conclusion, <strong>biodiversity loss</strong> is mainly caused by <strong><em>deforestation</em></strong>, <strong><em>urbanization and agricultural expansion</em></strong>, and <strong><em>environmental pollution</em></strong>. These factors lead to serious effects, including <strong><em>ecological imbalance</em></strong>, <strong><em>food insecurity</em></strong>, and <strong><em>the loss of medical resources</em></strong>. Understanding these causes and consequences is essential for protecting nature in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>sự suy giảm đa dạng sinh học</strong> đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Sự sụt giảm các loài thực vật và động vật đã tạo ra những thách thức lớn cho cả hệ sinh thái lẫn xã hội loài người. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và thảo luận các ảnh hưởng lớn của nó.</strong>\n\n<strong>Có một số nguyên nhân đứng sau sự suy giảm nhanh chóng của đa dạng sinh học.</strong> Một nguyên nhân lớn là <strong><em>nạn phá rừng trên quy mô lớn phá hủy môi trường sống tự nhiên</em></strong>. Việc chặt phá rừng khiến nhiều loài mất đi nơi ở tự nhiên và phải di chuyển đến các khu vực khác. Sự biến mất của cây cối cũng làm giảm nguồn thức ăn và nơi sinh sản của nhiều loài động vật. Một yếu tố góp phần khác là <strong><em>quá trình đô thị hóa và mở rộng đất nông nghiệp làm thu hẹp diện tích môi trường sống tự nhiên</em></strong>. Rừng và các vùng đất hoang dã thường bị chuyển đổi thành khu dân cư, nhà máy và trang trại. Kết quả là sự chia cắt môi trường sống khiến động vật khó di chuyển, tìm thức ăn và sinh sản. Một lý do nữa là <strong><em>các hoạt động công nghiệp và ô nhiễm hóa chất gây hại cho sinh vật</em></strong>. Nước thải công nghiệp và rác thải nhựa làm ô nhiễm sông, hồ và đại dương, đe dọa các loài sinh vật dưới nước, trong khi thuốc trừ sâu có thể làm chết côn trùng, chim và các sinh vật có lợi khác.\n\n<strong>Tình trạng này có thể gây ra nhiều ảnh hưởng nghiêm trọng đối với hệ sinh thái và đời sống con người.</strong> Một ảnh hưởng tiêu cực là <strong><em>sự suy giảm đa dạng sinh học phá vỡ sự cân bằng tự nhiên của các hệ sinh thái</em></strong>. Sự biến mất của một loài có thể làm gián đoạn chuỗi thức ăn và ảnh hưởng đến sự tồn tại của các loài phụ thuộc. Điều này có thể dẫn đến sự gia tăng hoặc suy giảm bất thường ở một số quần thể động vật, gây ra những thay đổi lan rộng trong toàn bộ hệ sinh thái. Một tác động nghiêm trọng khác là <strong><em>sự suy giảm đa dạng sinh học đe dọa an ninh lương thực và sinh kế địa phương</em></strong>. Quần thể cá và động vật hoang dã giảm sút khiến con người có ít nguồn thực phẩm tự nhiên hơn. Hơn nữa, những người làm nghề đánh bắt và các ngành dựa vào tài nguyên thiên nhiên có thể mất thu nhập khi nguồn sinh vật suy giảm. Một hệ quả nữa là <strong><em>sự tuyệt chủng của các loài hạn chế nghiên cứu và phát triển y học</em></strong>. Nhiều loài thực vật chứa các hợp chất tự nhiên hữu ích để phát triển thuốc mới, vì vậy các nhà khoa học có nguy cơ mất đi nguồn tài nguyên quý giá khi những loài cây này biến mất.\n\nTóm lại, <strong>sự suy giảm đa dạng sinh học</strong> chủ yếu do <strong><em>nạn phá rừng</em></strong>, <strong><em>đô thị hóa và mở rộng nông nghiệp</em></strong>, và <strong><em>ô nhiễm môi trường</em></strong> gây ra. Những yếu tố này dẫn đến các ảnh hưởng nghiêm trọng, bao gồm <strong><em>mất cân bằng sinh thái</em></strong>, <strong><em>mất an ninh lương thực</em></strong> và <strong><em>mất nguồn tài nguyên y học</em></strong>. Hiểu rõ những nguyên nhân và hệ quả này là điều thiết yếu để bảo vệ thiên nhiên về lâu dài.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Khoa học",
+                "title": "Suy giảm đa dạng sinh học toàn cầu: Nguyên nhân chính và hệ lụy lâu dài",
+                "summary": "Phân tích các nguyên nhân như phá rừng, đô thị hóa, ô nhiễm hóa chất, khai thác quá mức và biến đổi khí hậu cùng tác động lên hệ sinh thái và nguồn lương thực.",
+                "url": "https://vnexpress.net/khoa-hoc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Bảo vệ đa dạng sinh học: Từ cân bằng chuỗi thức ăn đến an ninh lương thực",
+                "summary": "Làm rõ vai trò của thảm thực vật, loài thụ phấn và tài nguyên thiên nhiên đối với y học, du lịch sinh thái và sinh kế của cộng đồng địa phương.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "WWF (World Wide Fund for Nature)",
+                "title": "What Causes Biodiversity Loss and Why It Matters for People and Nature",
+                "summary": "Explains how habitat destruction, pollution, overexploitation, and climate change drive species decline and affect food security, water filtration, and economies.",
+                "url": "https://www.worldwildlife.org/pages/what-is-biodiversity"
+              },
+              {
+                "source": "UN Environment Programme (UNEP)",
+                "title": "Nature and Biodiversity: Ecosystems, Pollination, and Human Livelihoods",
+                "summary": "Reviews global findings on ecosystem services, medicinal plants, and the economic impacts of declining wildlife populations.",
+                "url": "https://www.unep.org/topics/nature-action"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 28,
