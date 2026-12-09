@@ -102854,7 +102854,1328 @@ const ESSAY_DATA = [
         "title_vi": "Thời trang",
         "context": "Fashion is more than simply clothing and personal appearance. It reflects cultural values, social trends, and individual identity. Moreover, the fashion industry has become an important contributor to economic and creative development in many countries. As a result, fashion is considered an essential part of modern life.",
         "prompt": "Write an essay to an educated reader to discuss the importance of fashion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "Advantages",
+        "context_vi": "Thời trang không chỉ đơn thuần là quần áo và ngoại hình cá nhân. Nó phản ánh các giá trị văn hóa, xu hướng xã hội và bản sắc riêng của mỗi người. Hơn nữa, ngành công nghiệp thời trang đã trở thành yếu tố đóng góp quan trọng cho sự phát triển kinh tế và sáng tạo tại nhiều quốc gia. Vì vậy, thời trang được xem là một phần thiết yếu của cuộc sống hiện đại.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận về tầm quan trọng của thời trang. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "the significance of fashion in modern life",
+            "vi": "tầm quan trọng của thời trang trong đời sống hiện đại"
+          },
+          {
+            "en": "the vital role of clothing and personal style in society",
+            "vi": "vai trò thiết yếu của trang phục và phong cách cá nhân trong xã hội"
+          },
+          {
+            "en": "expressing personal identity, individuality, and lifestyle through clothing styles",
+            "vi": "thể hiện bản sắc cá nhân, cá tính riêng và lối sống qua phong cách ăn mặc"
+          },
+          {
+            "en": "preserving cultural heritage, long-standing customs, and national pride",
+            "vi": "bảo tồn di sản văn hóa, phong tục lâu đời và niềm tự hào dân tộc"
+          },
+          {
+            "en": "boosting self-confidence and creating a positive personal image",
+            "vi": "nâng cao sự tự tin và tạo dựng hình ảnh cá nhân tích cực"
+          },
+          {
+            "en": "supporting economic development through clothing manufacturing, retail, and exports",
+            "vi": "thúc đẩy phát triển kinh tế qua sản xuất quần áo, bán lẻ và xuất khẩu"
+          },
+          {
+            "en": "encouraging creativity, design innovation, and distinctive seasonal collections",
+            "vi": "khuyến khích sự sáng tạo, đổi mới thiết kế và các bộ sưu tập khác biệt theo mùa"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: THỂ HIỆN BẢN SẮC CÁ NHÂN",
+                "point_vi": "Thời trang giúp mọi người thể hiện cá tính và phong cách riêng.",
+                "point_en": "Fashion helps people express their personality and personal style.",
+                "point_collocations": [
+                  {
+                    "en": "express personal identity",
+                    "vi": "thể hiện bản sắc cá nhân"
+                  },
+                  {
+                    "en": "express one's personality",
+                    "vi": "thể hiện cá tính"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể lựa chọn trang phục theo sở thích cá nhân. Màu sắc và kiểu dáng trang phục có thể phản ánh tính cách của mỗi người. Mỗi người có thể tạo ra phong cách riêng thay vì ăn mặc giống người khác.",
+                "evidence_en": "People can choose clothes based on their personal interests. Clothing colours and styles can reflect people's personalities. People can create their own styles instead of dressing like others.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal interests",
+                      "vi": "sở thích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "clothing styles",
+                      "vi": "phong cách ăn mặc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create a unique image",
+                      "vi": "tạo hình ảnh riêng biệt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: GÌN GIỮ CÁC GIÁ TRỊ VÀ TRUYỀN THỐNG VĂN HÓA",
+                "point_vi": "Thời trang giúp gìn giữ các giá trị và truyền thống văn hóa.",
+                "point_en": "Fashion helps preserve cultural values and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "preserve cultural values",
+                    "vi": "gìn giữ các giá trị văn hóa"
+                  },
+                  {
+                    "en": "cultural traditions",
+                    "vi": "truyền thống văn hóa"
+                  }
+                ],
+                "evidence_vi": "Trang phục truyền thống thể hiện lịch sử và bản sắc của một quốc gia. Mọi người có thể mặc trang phục truyền thống trong các lễ hội và sự kiện đặc biệt. Thế hệ trẻ có cơ hội tìm hiểu và trân trọng văn hóa dân tộc thông qua trang phục truyền thống.",
+                "evidence_en": "Traditional clothing reflects a country's history and identity. People can wear traditional clothes at festivals and special events. Young people have opportunities to learn about and appreciate their national culture through traditional clothing.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traditional clothing",
+                      "vi": "trang phục truyền thống"
+                    },
+                    {
+                      "en": "national identity",
+                      "vi": "bản sắc dân tộc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-standing customs",
+                      "vi": "phong tục lâu đời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural awareness",
+                      "vi": "nhận thức về văn hóa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: NÂNG CAO SỰ TỰ TIN",
+                "point_vi": "Thời trang giúp mọi người cảm thấy tự tin hơn.",
+                "point_en": "Fashion helps people feel more confident.",
+                "point_collocations": [
+                  {
+                    "en": "boost self-confidence",
+                    "vi": "nâng cao sự tự tin"
+                  }
+                ],
+                "evidence_vi": "Trang phục đẹp và phù hợp có thể giúp mọi người cảm thấy hài lòng với ngoại hình của mình. Mọi người thường cảm thấy thoải mái hơn khi mặc những bộ quần áo yêu thích. Sự tự tin giúp họ mạnh dạn hơn khi giao tiếp và tham gia các hoạt động xã hội.",
+                "evidence_en": "Attractive and suitable clothes can help people feel happy with their appearance. People often feel more comfortable when wearing their favourite clothes. Confidence helps them communicate more actively and take part in social activities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical appearance",
+                      "vi": "ngoại hình"
+                    },
+                    {
+                      "en": "feel satisfied with",
+                      "vi": "cảm thấy hài lòng với"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "appropriate clothing",
+                      "vi": "trang phục phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communicate effectively",
+                      "vi": "giao tiếp hiệu quả"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Ngành thời trang góp phần thúc đẩy sự phát triển kinh tế.",
+                "point_en": "The fashion industry contributes to economic development.",
+                "point_collocations": [
+                  {
+                    "en": "fashion industry",
+                    "vi": "ngành công nghiệp thời trang"
+                  },
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
+                  }
+                ],
+                "evidence_vi": "Các công ty thời trang tạo ra nhiều việc làm cho người lao động. Các cửa hàng quần áo và trung tâm mua sắm tạo ra thu nhập thông qua hoạt động kinh doanh. Việc xuất khẩu quần áo giúp các quốc gia tăng doanh thu.",
+                "evidence_en": "Fashion companies create many jobs for workers. Clothing stores and shopping centres generate income through business activities. Exporting clothes helps countries increase their revenue.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "retail sector",
+                      "vi": "lĩnh vực bán lẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "export fashion products",
+                      "vi": "xuất khẩu sản phẩm thời trang"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: KHUYẾN KHÍCH SỰ SÁNG TẠO VÀ ĐỔI MỚI",
+                "point_vi": "Thời trang khuyến khích sự sáng tạo và đổi mới.",
+                "point_en": "Fashion encourages creativity and innovation.",
+                "point_collocations": [
+                  {
+                    "en": "encourage creativity",
+                    "vi": "khuyến khích sự sáng tạo"
+                  },
+                  {
+                    "en": "creativity and innovation",
+                    "vi": "sự sáng tạo và đổi mới"
+                  }
+                ],
+                "evidence_vi": "Các nhà thiết kế có thể tạo ra những kiểu trang phục mới. Họ có thể kết hợp nhiều màu sắc và chất liệu khác nhau. Các xu hướng mới mang đến nhiều ý tưởng sáng tạo cho ngành thời trang.",
+                "evidence_en": "Designers can create new clothing styles. They can combine different colours and materials. New trends bring many creative ideas to the fashion industry.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fashion designers",
+                      "vi": "nhà thiết kế thời trang"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "experiment with materials",
+                      "vi": "thử nghiệm với chất liệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unique products",
+                      "vi": "sản phẩm độc đáo"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: THỂ HIỆN BẢN SẮC CÁ NHÂN",
+                "point_vi": "Thời trang là phương tiện quan trọng giúp mọi người thể hiện bản sắc và cá tính riêng.",
+                "point_en": "Fashion is an important way for people to express their identity and individuality.",
+                "point_collocations": [
+                  {
+                    "en": "express personal identity",
+                    "vi": "thể hiện bản sắc cá nhân"
+                  },
+                  {
+                    "en": "show one's individuality",
+                    "vi": "thể hiện cá tính riêng"
+                  }
+                ],
+                "evidence_vi": "Việc lựa chọn trang phục, màu sắc và phụ kiện giúp mọi người thể hiện sở thích cá nhân. Phong cách ăn mặc có thể phản ánh tính cách, lối sống và quan điểm của mỗi người. Mọi người có thể thử nghiệm nhiều phong cách khác nhau để tạo nên hình ảnh riêng biệt. Điều này giúp họ thể hiện sự khác biệt và khẳng định bản thân trong xã hội.",
+                "evidence_en": "Choosing clothes, colours and accessories allows people to express their personal interests. Clothing styles can reflect people's personalities, lifestyles and attitudes. People can experiment with different styles to create a unique image. This helps them show their individuality and establish their identity in society.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal interests",
+                      "vi": "sở thích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "clothing styles",
+                      "vi": "phong cách ăn mặc"
+                    },
+                    {
+                      "en": "reflect one's lifestyle",
+                      "vi": "phản ánh lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create a unique image",
+                      "vi": "tạo hình ảnh riêng biệt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "show one's individuality",
+                      "vi": "thể hiện cá tính riêng"
+                    },
+                    {
+                      "en": "establish one's identity",
+                      "vi": "khẳng định bản sắc cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: GÌN GIỮ CÁC GIÁ TRỊ VÀ TRUYỀN THỐNG VĂN HÓA",
+                "point_vi": "Thời trang đóng vai trò quan trọng trong việc bảo tồn và quảng bá di sản văn hóa của một quốc gia.",
+                "point_en": "Fashion plays an important role in preserving and promoting a country's cultural heritage.",
+                "point_collocations": [
+                  {
+                    "en": "preserve cultural values",
+                    "vi": "gìn giữ các giá trị văn hóa"
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa"
+                  }
+                ],
+                "evidence_vi": "Trang phục truyền thống phản ánh lịch sử, phong tục và những giá trị văn hóa được truyền lại qua nhiều thế hệ. Việc mặc trang phục truyền thống trong các lễ hội giúp duy trì những phong tục lâu đời. Các chương trình trình diễn thời trang có thể giới thiệu trang phục truyền thống đến bạn bè quốc tế. Điều này góp phần nâng cao nhận thức về văn hóa và niềm tự hào dân tộc.",
+                "evidence_en": "Traditional clothing reflects history, customs and cultural values passed down through generations. Wearing traditional clothing at festivals helps maintain long-standing customs. Fashion shows can introduce traditional clothing to international audiences. This helps raise cultural awareness and strengthen national pride.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traditional clothing",
+                      "vi": "trang phục truyền thống"
+                    },
+                    {
+                      "en": "cultural traditions",
+                      "vi": "truyền thống văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-standing customs",
+                      "vi": "phong tục lâu đời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international audiences",
+                      "vi": "khán giả quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural awareness",
+                      "vi": "nhận thức về văn hóa"
+                    },
+                    {
+                      "en": "national pride",
+                      "vi": "niềm tự hào dân tộc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: NÂNG CAO SỰ TỰ TIN",
+                "point_vi": "Thời trang có thể góp phần nâng cao lòng tự tin và hình ảnh cá nhân.",
+                "point_en": "Fashion can contribute to greater self-confidence and a positive personal image.",
+                "point_collocations": [
+                  {
+                    "en": "boost self-confidence",
+                    "vi": "nâng cao sự tự tin"
+                  },
+                  {
+                    "en": "personal image",
+                    "vi": "hình ảnh cá nhân"
+                  }
+                ],
+                "evidence_vi": "Trang phục phù hợp giúp mọi người cảm thấy hài lòng hơn với ngoại hình của mình. Một vẻ ngoài chỉn chu có thể tạo ấn tượng tích cực trong các tình huống giao tiếp. Trang phục phù hợp với hoàn cảnh giúp mọi người tự tin hơn trong các buổi phỏng vấn, cuộc họp và sự kiện quan trọng. Sự tự tin này có thể giúp họ thể hiện năng lực và giao tiếp hiệu quả hơn.",
+                "evidence_en": "Suitable clothing helps people feel more satisfied with their appearance. A neat appearance can create a positive impression in social situations. Appropriate clothing helps people feel more confident at interviews, meetings and important events. This confidence can help them demonstrate their abilities and communicate more effectively.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel satisfied with",
+                      "vi": "cảm thấy hài lòng với"
+                    },
+                    {
+                      "en": "physical appearance",
+                      "vi": "ngoại hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a neat appearance",
+                      "vi": "vẻ ngoài chỉn chu"
+                    },
+                    {
+                      "en": "create a positive impression",
+                      "vi": "tạo ấn tượng tích cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "appropriate clothing",
+                      "vi": "trang phục phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "demonstrate one's abilities",
+                      "vi": "thể hiện năng lực"
+                    },
+                    {
+                      "en": "communicate effectively",
+                      "vi": "giao tiếp hiệu quả"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Ngành công nghiệp thời trang đóng góp đáng kể vào nền kinh tế của nhiều quốc gia.",
+                "point_en": "The fashion industry makes a significant contribution to the economies of many countries.",
+                "point_collocations": [
+                  {
+                    "en": "fashion industry",
+                    "vi": "ngành công nghiệp thời trang"
+                  },
+                  {
+                    "en": "foreign currency earnings",
+                    "vi": "nguồn thu ngoại tệ"
+                  }
+                ],
+                "evidence_vi": "Các hoạt động thiết kế, sản xuất và phân phối quần áo tạo ra nhiều cơ hội việc làm. Ngành thời trang hỗ trợ nhiều lĩnh vực liên quan như dệt may, quảng cáo, vận chuyển và bán lẻ. Hoạt động xuất khẩu các sản phẩm thời trang có thể mang lại nguồn thu ngoại tệ cho quốc gia. Các thương hiệu thời trang phát triển có thể thu hút khách hàng quốc tế và thúc đẩy thương mại.",
+                "evidence_en": "Clothing design, manufacturing and distribution create numerous employment opportunities. The fashion industry supports related sectors such as textiles, advertising, transportation and retail. Exporting fashion products can generate foreign currency earnings for a country. Successful fashion brands can attract international customers and promote trade.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "clothing manufacturing",
+                      "vi": "sản xuất quần áo"
+                    },
+                    {
+                      "en": "distribution",
+                      "vi": "phân phối"
+                    },
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "textile industry",
+                      "vi": "ngành dệt may"
+                    },
+                    {
+                      "en": "retail sector",
+                      "vi": "lĩnh vực bán lẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "export fashion products",
+                      "vi": "xuất khẩu sản phẩm thời trang"
+                    },
+                    {
+                      "en": "foreign currency earnings",
+                      "vi": "nguồn thu ngoại tệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "promote international trade",
+                      "vi": "thúc đẩy thương mại quốc tế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: KHUYẾN KHÍCH SỰ SÁNG TẠO VÀ ĐỔI MỚI",
+                "point_vi": "Thời trang tạo ra môi trường thuận lợi cho sự sáng tạo và đổi mới trong lĩnh vực thiết kế.",
+                "point_en": "Fashion creates a favourable environment for creativity and innovation in design.",
+                "point_collocations": [
+                  {
+                    "en": "creativity and innovation",
+                    "vi": "sự sáng tạo và đổi mới"
+                  },
+                  {
+                    "en": "distinctive collections",
+                    "vi": "những bộ sưu tập khác biệt"
+                  }
+                ],
+                "evidence_vi": "Các nhà thiết kế liên tục thử nghiệm những kiểu dáng, màu sắc và chất liệu mới để tạo ra sản phẩm độc đáo. Sự cạnh tranh giữa các thương hiệu khuyến khích họ phát triển những bộ sưu tập mới và khác biệt. Công nghệ hiện đại giúp các nhà thiết kế sử dụng phần mềm và kỹ thuật mới trong quá trình thiết kế và sản xuất. Những đổi mới này có thể tạo ra các sản phẩm tiện dụng, đẹp mắt và đáp ứng nhu cầu ngày càng đa dạng của người tiêu dùng.",
+                "evidence_en": "Designers constantly experiment with new styles, colours and materials to create unique products. Competition between brands encourages them to develop new and distinctive collections. Modern technology allows designers to use new software and techniques in the design and production process. These innovations can produce practical and attractive products that meet consumers' increasingly diverse needs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fashion designers",
+                      "vi": "nhà thiết kế thời trang"
+                    },
+                    {
+                      "en": "experiment with materials",
+                      "vi": "thử nghiệm với chất liệu"
+                    },
+                    {
+                      "en": "unique products",
+                      "vi": "sản phẩm độc đáo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "competition between brands",
+                      "vi": "sự cạnh tranh giữa các thương hiệu"
+                    },
+                    {
+                      "en": "distinctive collections",
+                      "vi": "những bộ sưu tập khác biệt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "modern technology",
+                      "vi": "công nghệ hiện đại"
+                    },
+                    {
+                      "en": "design and production process",
+                      "vi": "quy trình thiết kế và sản xuất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "consumer needs",
+                      "vi": "nhu cầu của người tiêu dùng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "express personal identity",
+              "vi": "thể hiện bản sắc cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "express one's personality",
+              "vi": "thể hiện cá tính",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal interests",
+              "vi": "sở thích cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "clothing styles",
+              "vi": "phong cách ăn mặc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "preserve cultural values",
+              "vi": "gìn giữ các giá trị văn hóa",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "cultural traditions",
+              "vi": "truyền thống văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional clothing",
+              "vi": "trang phục truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural heritage",
+              "vi": "di sản văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "boost self-confidence",
+              "vi": "nâng cao sự tự tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal image",
+              "vi": "hình ảnh cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "feel satisfied with",
+              "vi": "cảm thấy hài lòng với",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "physical appearance",
+              "vi": "ngoại hình",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "fashion industry",
+              "vi": "ngành công nghiệp thời trang",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "economic development",
+              "vi": "phát triển kinh tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "clothing manufacturing",
+              "vi": "sản xuất quần áo",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "encourage creativity",
+              "vi": "khuyến khích sự sáng tạo",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "creativity and innovation",
+              "vi": "sự sáng tạo và đổi mới",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "fashion designers",
+              "vi": "nhà thiết kế thời trang",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "experiment with materials",
+              "vi": "thử nghiệm với chất liệu",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "individuality",
+                "ipa": "/ˌɪndɪˌvɪdʒuˈæləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cá tính riêng, nét riêng biệt",
+                "example_en": "Personal clothing choices allow young people to show their individuality.",
+                "example_vi": "Lựa chọn trang phục cá nhân cho phép người trẻ thể hiện cá tính riêng.",
+                "word_family": [
+                  {
+                    "word": "individual",
+                    "pos": "adj / n"
+                  }
+                ]
+              },
+              {
+                "word": "accessory",
+                "ipa": "/əkˈsesəri/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phụ kiện",
+                "example_en": "Hats, scarves, and watches are simple accessories for daily outfits.",
+                "example_vi": "Mũ, khăn choàng và đồng hồ là những phụ kiện đơn giản cho trang phục hằng ngày.",
+                "word_family": []
+              },
+              {
+                "word": "experiment",
+                "ipa": "/ɪkˈsperɪmənt/",
+                "pos": "v / n",
+                "level": "B1",
+                "vi": "thử nghiệm",
+                "example_en": "Many young people experiment with colours to find their best style.",
+                "example_vi": "Nhiều người trẻ thử nghiệm nhiều màu sắc để tìm phong cách phù hợp nhất.",
+                "word_family": [
+                  {
+                    "word": "experimental",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "heritage",
+                "ipa": "/ˈherɪtɪdʒ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "The traditional ao dai represents Vietnam's proud cultural heritage.",
+                "example_vi": "Áo dài truyền thống đại diện cho di sản văn hóa đáng tự hào của Việt Nam.",
+                "word_family": []
+              },
+              {
+                "word": "pride",
+                "ipa": "/praɪd/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "niềm tự hào",
+                "example_en": "Wearing national costumes during Tet strengthens cultural pride.",
+                "example_vi": "Mặc trang phục dân tộc trong dịp Tết củng cố niềm tự hào văn hóa.",
+                "word_family": [
+                  {
+                    "word": "proud",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "proudly",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "appearance",
+                "ipa": "/əˈpɪərəns/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "ngoại hình, diện mạo",
+                "example_en": "Choosing neat clothes helps people feel happier with their appearance.",
+                "example_vi": "Chọn trang phục gọn gàng giúp mọi người hài lòng hơn với ngoại hình của mình.",
+                "word_family": [
+                  {
+                    "word": "appear",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "neat",
+                "ipa": "/niːt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "chỉn chu, gọn gàng",
+                "example_en": "A neat outfit leaves a positive impression at job interviews.",
+                "example_vi": "Một bộ trang phục chỉn chu để lại ấn tượng tích cực trong buổi phỏng vấn xin việc.",
+                "word_family": [
+                  {
+                    "word": "neatly",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "impression",
+                "ipa": "/ɪmˈpreʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "ấn tượng",
+                "example_en": "Dressing appropriately helps speakers create a strong first impression.",
+                "example_vi": "Ăn mặc phù hợp giúp người nói tạo ấn tượng đầu tiên mạnh mẽ.",
+                "word_family": [
+                  {
+                    "word": "impress",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "impressive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "demonstrate",
+                "ipa": "/ˈdemənstreɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thể hiện, chứng tỏ",
+                "example_en": "Feeling confident helps candidates demonstrate their abilities clearly.",
+                "example_vi": "Cảm thấy tự tin giúp ứng viên thể hiện năng lực của mình rõ ràng.",
+                "word_family": [
+                  {
+                    "word": "demonstration",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "manufacturing",
+                "ipa": "/ˌmænjuˈfæktʃərɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sản xuất công nghiệp",
+                "example_en": "Clothing manufacturing employs millions of workers across Asia.",
+                "example_vi": "Sản xuất quần áo tạo việc làm cho hàng triệu lao động khắp châu Á.",
+                "word_family": [
+                  {
+                    "word": "manufacture",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "manufacturer",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "distribution",
+                "ipa": "/ˌdɪstrɪˈbjuːʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự phân phối",
+                "example_en": "Fashion distribution connects factories with retail stores worldwide.",
+                "example_vi": "Phân phối thời trang kết nối các nhà máy với cửa hàng bán lẻ toàn cầu.",
+                "word_family": [
+                  {
+                    "word": "distribute",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "textile",
+                "ipa": "/ˈtekstaɪl/",
+                "pos": "n / adj",
+                "level": "B2",
+                "vi": "dệt may, vải vóc",
+                "example_en": "The textile sector supplies fabrics to both local and global brands.",
+                "example_vi": "Ngành dệt may cung cấp vải cho cả thương hiệu trong nước và quốc tế.",
+                "word_family": []
+              },
+              {
+                "word": "retail",
+                "ipa": "/ˈriːteɪl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "bán lẻ",
+                "example_en": "Clothing boutiques form a major part of the urban retail sector.",
+                "example_vi": "Các cửa hàng quần áo tạo thành phần lớn của lĩnh vực bán lẻ đô thị.",
+                "word_family": [
+                  {
+                    "word": "retailer",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "export",
+                "ipa": "/ɪkˈspɔːrt/",
+                "pos": "v / n",
+                "level": "B1",
+                "vi": "xuất khẩu",
+                "example_en": "Many Asian countries export garments to Europe and North America.",
+                "example_vi": "Nhiều quốc gia châu Á xuất khẩu hàng may mặc sang châu Âu và Bắc Mỹ.",
+                "word_family": [
+                  {
+                    "word": "exporter",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "innovation",
+                "ipa": "/ˌɪnəˈveɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đổi mới, sáng kiến",
+                "example_en": "Eco-friendly fabrics are an exciting innovation in modern fashion.",
+                "example_vi": "Vải thân thiện môi trường là một đổi mới thú vị trong thời trang hiện đại.",
+                "word_family": [
+                  {
+                    "word": "innovate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "innovative",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "distinctive",
+                "ipa": "/dɪˈstɪŋktɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "khác biệt, đặc trưng",
+                "example_en": "Leading brands release distinctive collections every spring and autumn.",
+                "example_vi": "Các thương hiệu hàng đầu ra mắt những bộ sưu tập khác biệt mỗi mùa xuân và thu.",
+                "word_family": [
+                  {
+                    "word": "distinct",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "point_1_identity",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Thể hiện bản sắc cá nhân",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "express personal identity",
+                    "vi": "thể hiện bản sắc cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Fashion is a creative way to express personal identity every day.",
+                    "example_vi": "Thời trang là cách sáng tạo để thể hiện bản sắc cá nhân mỗi ngày."
+                  },
+                  {
+                    "en": "express one's personality",
+                    "vi": "thể hiện cá tính",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Bright colours and casual outfits help teenagers express their personality.",
+                    "example_vi": "Màu sắc tươi sáng và trang phục năng động giúp thanh thiếu niên thể hiện cá tính."
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Shoppers choose clothes according to their personal interests and tastes.",
+                    "example_vi": "Người mua chọn quần áo dựa theo sở thích cá nhân và gu thẩm mỹ của mình."
+                  },
+                  {
+                    "en": "clothing styles",
+                    "vi": "phong cách ăn mặc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "People's clothing styles often reflect their attitudes and habits.",
+                    "example_vi": "Phong cách ăn mặc của mọi người thường phản ánh thái độ và thói quen của họ."
+                  },
+                  {
+                    "en": "reflect one's lifestyle",
+                    "vi": "phản ánh lối sống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Sportswear and formal suits clearly reflect one's lifestyle.",
+                    "example_vi": "Đồ thể thao và bộ vest trang trọng phản ánh rõ lối sống của mỗi người."
+                  },
+                  {
+                    "en": "create a unique image",
+                    "vi": "tạo hình ảnh riêng biệt",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Combining accessories helps people create a unique image easily.",
+                    "example_vi": "Kết hợp phụ kiện giúp mọi người tạo hình ảnh riêng biệt dễ dàng."
+                  },
+                  {
+                    "en": "show one's individuality",
+                    "vi": "thể hiện cá tính riêng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Young adults love fashion because it lets them show their individuality.",
+                    "example_vi": "Người trẻ yêu thời trang vì nó cho phép họ thể hiện cá tính riêng."
+                  },
+                  {
+                    "en": "establish one's identity",
+                    "vi": "khẳng định bản sắc cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A consistent personal style helps people establish their identity in society.",
+                    "example_vi": "Phong cách cá nhân nhất quán giúp mọi người khẳng định bản sắc cá nhân trong xã hội."
+                  }
+                ]
+              },
+              {
+                "id": "point_2_culture",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Gìn giữ các giá trị & truyền thống văn hóa",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "preserve cultural values",
+                    "vi": "gìn giữ các giá trị văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Traditional garments help communities preserve cultural values across generations.",
+                    "example_vi": "Trang phục truyền thống giúp cộng đồng gìn giữ các giá trị văn hóa qua nhiều thế hệ."
+                  },
+                  {
+                    "en": "cultural traditions",
+                    "vi": "truyền thống văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Festival costumes keep local cultural traditions alive.",
+                    "example_vi": "Trang phục lễ hội giúp các truyền thống văn hóa địa phương luôn sống động."
+                  },
+                  {
+                    "en": "traditional clothing",
+                    "vi": "trang phục truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "People proudly wear traditional clothing during weddings and Tet.",
+                    "example_vi": "Mọi người tự hào mặc trang phục truyền thống trong đám cưới và dịp Tết."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Handwoven patterns form an important part of national cultural heritage.",
+                    "example_vi": "Hoa văn dệt tay tạo thành một phần quan trọng của di sản văn hóa dân tộc."
+                  },
+                  {
+                    "en": "national identity",
+                    "vi": "bản sắc dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Iconic costumes like the ao dai strengthen Vietnam's national identity.",
+                    "example_vi": "Trang phục biểu tượng như áo dài củng cố bản sắc dân tộc Việt Nam."
+                  },
+                  {
+                    "en": "long-standing customs",
+                    "vi": "phong tục lâu đời",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Wearing festive outfits helps families maintain long-standing customs.",
+                    "example_vi": "Mặc trang phục lễ hội giúp các gia đình duy trì những phong tục lâu đời."
+                  },
+                  {
+                    "en": "international audiences",
+                    "vi": "khán giả quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Global fashion shows introduce traditional embroidery to international audiences.",
+                    "example_vi": "Các buổi trình diễn thời trang toàn cầu giới thiệu nghệ thuật thêu truyền thống đến khán giả quốc tế."
+                  },
+                  {
+                    "en": "cultural awareness",
+                    "vi": "nhận thức về văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Exhibitions of ethnic costumes raise young people's cultural awareness.",
+                    "example_vi": "Triển lãm trang phục dân tộc nâng cao nhận thức về văn hóa của giới trẻ."
+                  },
+                  {
+                    "en": "national pride",
+                    "vi": "niềm tự hào dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Seeing local designers succeed abroad strengthens national pride.",
+                    "example_vi": "Thấy các nhà thiết kế trong nước thành công ở nước ngoài củng cố niềm tự hào dân tộc."
+                  }
+                ]
+              },
+              {
+                "id": "point_3_confidence",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Nâng cao sự tự tin",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "boost self-confidence",
+                    "vi": "nâng cao sự tự tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Well-fitting clothes can immediately boost self-confidence.",
+                    "example_vi": "Quần áo vừa vặn có thể lập tức nâng cao sự tự tin."
+                  },
+                  {
+                    "en": "personal image",
+                    "vi": "hình ảnh cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Thoughtful outfit choices build a professional personal image.",
+                    "example_vi": "Lựa chọn trang phục tinh tế xây dựng hình ảnh cá nhân chuyên nghiệp."
+                  },
+                  {
+                    "en": "feel satisfied with",
+                    "vi": "cảm thấy hài lòng với",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Suitable clothes help people feel satisfied with their look.",
+                    "example_vi": "Trang phục phù hợp giúp mọi người cảm thấy hài lòng với diện mạo của mình."
+                  },
+                  {
+                    "en": "physical appearance",
+                    "vi": "ngoại hình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fashion helps highlight strengths in a person's physical appearance.",
+                    "example_vi": "Thời trang giúp tôn lên những ưu điểm về ngoại hình của mỗi người."
+                  },
+                  {
+                    "en": "a neat appearance",
+                    "vi": "vẻ ngoài chỉn chu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Maintaining a neat appearance shows respect in business meetings.",
+                    "example_vi": "Duy trì vẻ ngoài chỉn chu thể hiện sự tôn trọng trong các cuộc họp công việc."
+                  },
+                  {
+                    "en": "create a positive impression",
+                    "vi": "tạo ấn tượng tích cực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Clean and suitable clothes create a positive impression during interviews.",
+                    "example_vi": "Trang phục sạch sẽ và phù hợp tạo ấn tượng tích cực trong buổi phỏng vấn."
+                  },
+                  {
+                    "en": "appropriate clothing",
+                    "vi": "trang phục phù hợp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Wearing appropriate clothing helps guests feel comfortable at formal events.",
+                    "example_vi": "Mặc trang phục phù hợp giúp khách mời cảm thấy thoải mái tại sự kiện trang trọng."
+                  },
+                  {
+                    "en": "demonstrate one's abilities",
+                    "vi": "thể hiện năng lực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Greater confidence helps applicants demonstrate their abilities clearly.",
+                    "example_vi": "Sự tự tin cao hơn giúp ứng viên thể hiện năng lực của mình rõ ràng."
+                  },
+                  {
+                    "en": "communicate effectively",
+                    "vi": "giao tiếp hiệu quả",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Confident speakers communicate effectively in social situations.",
+                    "example_vi": "Người tự tin giao tiếp hiệu quả trong các tình huống xã hội."
+                  }
+                ]
+              },
+              {
+                "id": "point_4_economy",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Thúc đẩy phát triển kinh tế",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "fashion industry",
+                    "vi": "ngành công nghiệp thời trang",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The fashion industry contributes billions to global economic growth.",
+                    "example_vi": "Ngành công nghiệp thời trang đóng góp hàng tỷ đô la vào tăng trưởng kinh tế toàn cầu."
+                  },
+                  {
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Garment exports drive strong economic development in many countries.",
+                    "example_vi": "Xuất khẩu hàng may mặc thúc đẩy phát triển kinh tế mạnh mẽ ở nhiều quốc gia."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Design studios and factories create vast employment opportunities.",
+                    "example_vi": "Xưởng thiết kế và nhà máy tạo ra vô số cơ hội việc làm."
+                  },
+                  {
+                    "en": "clothing manufacturing",
+                    "vi": "sản xuất quần áo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clothing manufacturing is a key employer in developing economies.",
+                    "example_vi": "Sản xuất quần áo là lĩnh vực tạo việc làm chủ chốt ở các nền kinh tế đang phát triển."
+                  },
+                  {
+                    "en": "distribution",
+                    "vi": "phân phối",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Transport networks support fast nationwide fashion distribution.",
+                    "example_vi": "Mạng lưới vận tải hỗ trợ phân phối thời trang nhanh chóng trên toàn quốc."
+                  },
+                  {
+                    "en": "textile industry",
+                    "vi": "ngành dệt may",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Growing clothing demand strengthens the domestic textile industry.",
+                    "example_vi": "Nhu cầu quần áo tăng cao củng cố ngành dệt may trong nước."
+                  },
+                  {
+                    "en": "retail sector",
+                    "vi": "lĩnh vực bán lẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Shopping malls and fashion boutiques energize the local retail sector.",
+                    "example_vi": "Trung tâm thương mại và cửa hàng thời trang tạo sức sống cho lĩnh vực bán lẻ địa phương."
+                  },
+                  {
+                    "en": "export fashion products",
+                    "vi": "xuất khẩu sản phẩm thời trang",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Many Vietnamese companies export fashion products to international markets.",
+                    "example_vi": "Nhiều công ty Việt Nam xuất khẩu sản phẩm thời trang sang thị trường quốc tế."
+                  },
+                  {
+                    "en": "foreign currency earnings",
+                    "vi": "nguồn thu ngoại tệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Apparel exports bring valuable foreign currency earnings each year.",
+                    "example_vi": "Xuất khẩu may mặc mang lại nguồn thu ngoại tệ quý giá mỗi năm."
+                  },
+                  {
+                    "en": "promote international trade",
+                    "vi": "thúc đẩy thương mại quốc tế",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Global fashion brands help promote international trade between nations.",
+                    "example_vi": "Các thương hiệu thời trang toàn cầu giúp thúc đẩy thương mại quốc tế giữa các nước."
+                  }
+                ]
+              },
+              {
+                "id": "point_5_creativity",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Khuyến khích sự sáng tạo & đổi mới",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "encourage creativity",
+                    "vi": "khuyến khích sự sáng tạo",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Seasonal fashion shows encourage creativity among young designers.",
+                    "example_vi": "Các buổi trình diễn thời trang theo mùa khuyến khích sự sáng tạo ở nhà thiết kế trẻ."
+                  },
+                  {
+                    "en": "creativity and innovation",
+                    "vi": "sự sáng tạo và đổi mới",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fashion provides a lively space for creativity and innovation.",
+                    "example_vi": "Thời trang mang lại không gian sôi động cho sự sáng tạo và đổi mới."
+                  },
+                  {
+                    "en": "fashion designers",
+                    "vi": "nhà thiết kế thời trang",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Talented fashion designers blend traditional patterns with modern cuts.",
+                    "example_vi": "Các nhà thiết kế thời trang tài năng kết hợp họa tiết truyền thống với đường cắt hiện đại."
+                  },
+                  {
+                    "en": "experiment with materials",
+                    "vi": "thử nghiệm với chất liệu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Designers experiment with materials such as recycled cotton and bamboo fibre.",
+                    "example_vi": "Các nhà thiết kế thử nghiệm với chất liệu như bông tái chế và sợi tre."
+                  },
+                  {
+                    "en": "unique products",
+                    "vi": "sản phẩm độc đáo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fresh design ideas help studios create unique products for shoppers.",
+                    "example_vi": "Ý tưởng thiết kế mới mẻ giúp các xưởng tạo ra sản phẩm độc đáo cho người mua."
+                  },
+                  {
+                    "en": "competition between brands",
+                    "vi": "sự cạnh tranh giữa các thương hiệu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Competition between brands pushes companies to improve fabric quality.",
+                    "example_vi": "Sự cạnh tranh giữa các thương hiệu thúc đẩy các công ty nâng cao chất lượng vải."
+                  },
+                  {
+                    "en": "distinctive collections",
+                    "vi": "những bộ sưu tập khác biệt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fashion houses compete by launching distinctive collections each season.",
+                    "example_vi": "Các nhà mốt cạnh tranh bằng cách ra mắt những bộ sưu tập khác biệt mỗi mùa."
+                  },
+                  {
+                    "en": "modern technology",
+                    "vi": "công nghệ hiện đại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Modern technology helps designers test 3D clothing models digitally.",
+                    "example_vi": "Công nghệ hiện đại giúp nhà thiết kế thử nghiệm mẫu quần áo 3D kỹ thuật số."
+                  },
+                  {
+                    "en": "design and production process",
+                    "vi": "quy trình thiết kế và sản xuất",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital software speeds up the entire design and production process.",
+                    "example_vi": "Phần mềm kỹ thuật số đẩy nhanh toàn bộ quy trình thiết kế và sản xuất."
+                  },
+                  {
+                    "en": "consumer needs",
+                    "vi": "nhu cầu của người tiêu dùng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Innovative garments satisfy diverse and changing consumer needs.",
+                    "example_vi": "Trang phục đổi mới đáp ứng nhu cầu đa dạng và luôn thay đổi của người tiêu dùng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>fashion</strong> has played an increasingly important role in modern society. It is much more than simple daily clothing and brings meaningful benefits to both individuals and national communities. <strong>This essay will discuss the main advantages of fashion.</strong>\n\nOne main advantage is that <strong><em>fashion helps people express their personality and personal style</em></strong>. First, people can freely choose clothes based on their personal interests every day. In addition, clothing colours and styles can clearly reflect people's personalities and attitudes toward life. As a result, people can create their own unique styles instead of dressing like everyone else around them.\n\nAnother positive aspect is that <strong><em>fashion helps preserve cultural values and traditions</em></strong>. Specifically, traditional clothing reflects a country's rich history, long-standing customs and proud national identity. Moreover, people can wear traditional clothes at festivals, weddings and special events throughout the year. Consequently, young people have meaningful opportunities to learn about and appreciate their national culture through traditional clothing.\n\nA further benefit is that <strong><em>fashion helps people feel more confident</em></strong>. For instance, attractive and suitable clothes can help people feel much happier with their physical appearance. Furthermore, people often feel more comfortable and relaxed when wearing their favourite clothes to school, offices or social meetings. Therefore, this growing confidence helps them communicate more actively and take part in social activities with ease.\n\nIn conclusion, <strong>fashion</strong> offers several fundamental advantages for both individuals and the whole society. It allows personal expression, preserves valuable cultural heritage, and boosts everyday self-confidence. Overall, fashion will always remain an essential and positive part of modern life.",
+          "translation_b1": "Trong những năm gần đây, <strong>thời trang</strong> ngày càng đóng vai trò quan trọng trong xã hội hiện đại. Nó vượt xa khỏi quần áo thường ngày đơn thuần và mang lại những lợi ích ý nghĩa cho cả cá nhân lẫn cộng đồng quốc gia. <strong>Bài luận này sẽ thảo luận những ưu điểm chính của thời trang.</strong>\n\nMột ưu điểm chính là <strong><em>thời trang giúp mọi người thể hiện cá tính và phong cách riêng</em></strong>. Trước hết, mọi người có thể tự do lựa chọn trang phục theo sở thích cá nhân mỗi ngày. Ngoài ra, màu sắc và kiểu dáng trang phục có thể phản ánh rõ ràng tính cách và thái độ sống của từng người. Kết quả là mọi người có thể tạo ra phong cách độc đáo của riêng mình thay vì ăn mặc giống tất cả những người xung quanh.\n\nMột khía cạnh tích cực khác là <strong><em>thời trang giúp gìn giữ các giá trị và truyền thống văn hóa</em></strong>. Cụ thể, trang phục truyền thống phản ánh lịch sử phong phú, phong tục lâu đời và bản sắc dân tộc đáng tự hào của một quốc gia. Hơn nữa, mọi người có thể mặc trang phục truyền thống trong các lễ hội, đám cưới và sự kiện đặc biệt quanh năm. Do đó, thế hệ trẻ có cơ hội ý nghĩa để tìm hiểu và trân trọng văn hóa dân tộc qua trang phục truyền thống.\n\nMột lợi ích nữa là <strong><em>thời trang giúp mọi người cảm thấy tự tin hơn</em></strong>. Chẳng hạn, trang phục đẹp và phù hợp có thể giúp mọi người cảm thấy hài lòng hơn nhiều với ngoại hình của mình. Bên cạnh đó, mọi người thường cảm thấy thoải mái và thư thái hơn khi mặc những bộ quần áo yêu thích đến trường, văn phòng hoặc các buổi gặp gỡ. Vì vậy, sự tự tin ngày càng tăng này giúp họ giao tiếp chủ động hơn và tham gia các hoạt động xã hội một cách tự nhiên.\n\nTóm lại, <strong>thời trang</strong> mang lại nhiều ưu điểm cơ bản cho cả cá nhân và toàn xã hội. Nó cho phép thể hiện bản thân, gìn giữ di sản văn hóa quý giá và nâng cao sự tự tin hằng ngày. Nhìn chung, thời trang sẽ luôn là một phần thiết yếu và tích cực của cuộc sống hiện đại.",
+          "sample_b2": "In recent years, <strong>fashion</strong> has played an increasingly vital role in contemporary society. Far beyond simple everyday garments, fashion shapes personal identity, protects cultural heritage, builds everyday confidence, and drives both economic growth and creative design. <strong>This essay will examine the key reasons why fashion is important to individuals and society as a whole.</strong>\n\n<strong>First and foremost, <em>fashion is an important way for people to express their identity and individuality</em>.</strong> Choosing suitable clothes, colours and accessories allows people to express their personal interests freely in everyday life. Clothing styles also clearly reflect people's personalities, lifestyles and attitudes toward work and leisure. Moreover, people can experiment with different styles and trends to create a unique personal image. This creative freedom helps individuals show their individuality and establish their identity confidently in modern society.\n\n<strong>Secondly, <em>fashion plays an important role in preserving and promoting a country's cultural heritage</em>.</strong> Traditional clothing reflects national history, customs and shared cultural values passed down carefully through many generations. Wearing traditional clothing at major festivals, family celebrations and public ceremonies helps communities maintain long-standing customs. In addition, international fashion shows and exhibitions can introduce traditional clothing and local fabrics to international audiences worldwide. Together, these meaningful efforts help raise cultural awareness and strengthen national pride among young citizens.\n\n<strong>Finally, <em>fashion can contribute to greater self-confidence and a positive personal image</em>.</strong> Suitable and well-fitting clothing helps people feel far more satisfied with their physical appearance every day. A neat appearance also creates a strong positive impression in both formal and casual social situations. In professional life, wearing appropriate clothing helps people feel calm and confident at job interviews, business meetings and important events. This confidence enables them to demonstrate their abilities and communicate much more effectively with colleagues and clients.\n\nIn conclusion, <strong>fashion</strong> holds profound importance across personal, cultural, and social dimensions. Alongside supporting national economic development and inspiring design innovation, it empowers self-expression, preserves cultural traditions, and strengthens self-confidence. Therefore, fashion remains an indispensable and enriching force in modern life.",
+          "translation_b2": "Trong những năm gần đây, <strong>thời trang</strong> đóng vai trò ngày càng thiết yếu trong xã hội đương đại. Vượt xa những bộ quần áo hằng ngày đơn thuần, thời trang định hình bản sắc cá nhân, bảo vệ di sản văn hóa, xây dựng sự tự tin mỗi ngày và thúc đẩy cả tăng trưởng kinh tế lẫn thiết kế sáng tạo. <strong>Bài luận này sẽ phân tích những lý do chính khiến thời trang quan trọng đối với cá nhân và toàn xã hội.</strong>\n\n<strong>Trước hết, <em>thời trang là phương tiện quan trọng giúp mọi người thể hiện bản sắc và cá tính riêng</em>.</strong> Việc lựa chọn trang phục phù hợp, màu sắc và phụ kiện cho phép mọi người tự do thể hiện sở thích cá nhân trong cuộc sống hằng ngày. Phong cách ăn mặc cũng phản ánh rõ tính cách, lối sống và quan điểm của mỗi người trong công việc lẫn giải trí. Hơn nữa, mọi người có thể thử nghiệm nhiều phong cách và xu hướng khác nhau để tạo nên hình ảnh cá nhân riêng biệt. Sự tự do sáng tạo này giúp mỗi cá nhân thể hiện cá tính riêng và tự tin khẳng định bản sắc trong xã hội hiện đại.\n\n<strong>Thứ hai, <em>thời trang đóng vai trò quan trọng trong việc bảo tồn và quảng bá di sản văn hóa của một quốc gia</em>.</strong> Trang phục truyền thống phản ánh lịch sử dân tộc, phong tục và các giá trị văn hóa chung được truyền lại cẩn thận qua nhiều thế hệ. Mặc trang phục truyền thống tại các lễ hội lớn, sự kiện gia đình và nghi lễ công cộng giúp cộng đồng duy trì những phong tục lâu đời. Ngoài ra, các buổi trình diễn thời trang quốc tế và triển lãm có thể giới thiệu trang phục truyền thống cùng chất liệu địa phương đến khán giả quốc tế trên toàn thế giới. Kết hợp lại, những nỗ lực ý nghĩa này giúp nâng cao nhận thức văn hóa và củng cố niềm tự hào dân tộc trong thế hệ trẻ.\n\n<strong>Cuối cùng, <em>thời trang có thể góp phần nâng cao lòng tự tin và hình ảnh cá nhân tích cực</em>.</strong> Trang phục phù hợp và vừa vặn giúp mọi người cảm thấy hài lòng hơn nhiều với ngoại hình của mình mỗi ngày. Một vẻ ngoài chỉn chu cũng tạo ấn tượng tích cực mạnh mẽ trong cả tình huống giao tiếp trang trọng lẫn thân mật. Trong công việc, mặc trang phục phù hợp giúp mọi người bình tĩnh và tự tin hơn tại các buổi phỏng vấn xin việc, cuộc họp kinh doanh và sự kiện quan trọng. Sự tự tin này giúp họ thể hiện năng lực và giao tiếp hiệu quả hơn nhiều với đồng nghiệp và khách hàng.\n\nTóm lại, <strong>thời trang</strong> có tầm quan trọng sâu sắc trên các phương diện cá nhân, văn hóa và xã hội. Bên cạnh việc hỗ trợ phát triển kinh tế quốc gia và khơi nguồn đổi mới thiết kế, thời trang trao quyền thể hiện bản thân, gìn giữ truyền thống văn hóa và củng cố sự tự tin. Vì vậy, thời trang vẫn là một yếu tố không thể thiếu và làm phong phú đời sống hiện đại.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giải trí – Thời trang",
+                "title": "Thời trang và bản sắc văn hóa: Đưa trang phục truyền thống ra thế giới",
+                "summary": "Phân tích vai trò của thời trang trong việc thể hiện cá tính, bảo tồn di sản trang phục dân tộc và nâng cao niềm tự hào văn hóa qua các tuần lễ thời trang quốc tế.",
+                "url": "https://vnexpress.net/giai-tri/thoi-trang"
+              },
+              {
+                "source": "Báo Công Thương",
+                "title": "Ngành dệt may – thời trang và đóng góp quan trọng cho tăng trưởng kinh tế",
+                "summary": "Đánh giá vai trò tạo việc làm, thúc đẩy xuất khẩu, đổi mới thiết kế và ứng dụng công nghệ hiện đại trong ngành công nghiệp thời trang.",
+                "url": "https://congthuong.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Culture",
+                "title": "Why Fashion Matters: Identity, Heritage, and Everyday Confidence",
+                "summary": "Explores how clothing choices communicate individuality, preserve long-standing cultural traditions, and strengthen self-confidence in personal and professional life.",
+                "url": "https://www.bbc.com/culture"
+              },
+              {
+                "source": "World Economic Forum",
+                "title": "The Global Fashion Industry: Economic Growth, Employment, and Design Innovation",
+                "summary": "Highlights how clothing design, textile manufacturing, retail, and modern design technologies generate jobs, international trade, and creative innovation.",
+                "url": "https://www.weforum.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 54,
