@@ -358710,7 +358710,1009 @@ const ESSAY_DATA = [
         "title_vi": "Học hỏi về văn hóa: thông qua du lịch hay qua phim ảnh, sách báo và Internet?",
         "context": "In an increasingly globalized world, learning about different cultures has become more important than ever. Some people believe that travelling to other countries is the best way to understand different cultures because it provides first-hand experiences and opportunities to interact directly with local people. Others argue that books, films, television programmes, and the Internet can help people learn about cultures effectively without the need for expensive or time-consuming travel.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Trong một thế giới ngày càng toàn cầu hóa, việc tìm hiểu các nền văn hóa khác nhau trở nên quan trọng hơn bao giờ hết. Một số người tin rằng đi du lịch đến các quốc gia khác là cách tốt nhất để hiểu các nền văn hóa vì mang lại trải nghiệm trực tiếp và cơ hội giao tiếp với người dân địa phương. Những người khác lại cho rằng sách, phim ảnh, chương trình truyền hình và Internet có thể giúp mọi người học hỏi về văn hóa hiệu quả mà không cần những chuyến đi tốn kém tiền bạc và thời gian.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Travelling to other countries is the best way to learn about different cultures through first-hand experiences.",
+            "vi": "Đi du lịch đến các quốc gia khác là cách tốt nhất để tìm hiểu các nền văn hóa khác nhau qua trải nghiệm trực tiếp."
+          },
+          {
+            "en": "Books, films, television programmes, and the Internet help people learn about world cultures without travelling abroad.",
+            "vi": "Sách, phim ảnh, chương trình truyền hình và Internet giúp mọi người tìm hiểu văn hóa thế giới mà không cần đi nước ngoài."
+          },
+          {
+            "en": "experiencing local lifestyles, trying traditional dishes, and joining cultural festivals in person",
+            "vi": "trải nghiệm lối sống địa phương, thưởng thức món ăn truyền thống và trực tiếp tham gia lễ hội văn hóa"
+          },
+          {
+            "en": "communicating with local residents and visiting historical buildings to reduce misunderstandings",
+            "vi": "giao tiếp với cư dân địa phương và tham quan các công trình lịch sử để giảm hiểu lầm"
+          },
+          {
+            "en": "watching documentaries, reading online articles, and exploring museums through virtual tours",
+            "vi": "xem phim tài liệu, đọc bài viết trực tuyến và khám phá bảo tàng qua các chuyến tham quan ảo"
+          },
+          {
+            "en": "saving money on travel and enjoying flexible learning at one's own pace at home",
+            "vi": "tiết kiệm chi phí du lịch và tận hưởng việc học linh hoạt theo tốc độ của bản thân tại nhà"
+          },
+          {
+            "en": "combining first-hand travel experiences with online resources to gain deeper cultural knowledge",
+            "vi": "kết hợp trải nghiệm du lịch trực tiếp với tài liệu trực tuyến để có kiến thức văn hóa sâu sắc hơn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: DU LỊCH ĐẾN CÁC QUỐC GIA KHÁC ĐỂ TÌM HIỂU VĂN HÓA",
+                "point_en": "Travelling to other countries is the best way to learn about different cultures because people can have first-hand experiences and interact directly with local people.",
+                "point_vi": "Du lịch đến các quốc gia khác là cách tốt nhất để tìm hiểu các nền văn hóa vì mọi người có thể trải nghiệm thực tế và tiếp xúc trực tiếp với người dân địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "first-hand experiences",
+                    "vi": "những trải nghiệm trực tiếp"
+                  },
+                  {
+                    "en": "communicate with local people",
+                    "vi": "giao tiếp với người dân địa phương"
+                  }
+                ],
+                "evidence_en": "People can experience local lifestyles. They can try traditional food and drinks. They can take part in cultural festivals and activities. They can communicate with local people and learn their customs. They can see famous historical places and cultural sites in person.",
+                "evidence_vi": "Mọi người có thể trải nghiệm lối sống của người dân địa phương. Họ có thể thưởng thức các món ăn và đồ uống truyền thống. Họ có thể tham gia các lễ hội và hoạt động văn hóa. Họ có thể giao tiếp với người dân địa phương và tìm hiểu phong tục của họ. Họ có thể tận mắt nhìn thấy các địa điểm lịch sử và di tích văn hóa nổi tiếng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local lifestyles",
+                      "vi": "lối sống địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional dishes",
+                      "vi": "các món ăn truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural festivals",
+                      "vi": "lễ hội văn hóa"
+                    },
+                    {
+                      "en": "cultural activities",
+                      "vi": "các hoạt động văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communicate with local people",
+                      "vi": "giao tiếp với người dân địa phương"
+                    },
+                    {
+                      "en": "local customs",
+                      "vi": "phong tục địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural sites",
+                      "vi": "các địa điểm văn hóa"
+                    },
+                    {
+                      "en": "experience something in person",
+                      "vi": "trực tiếp trải nghiệm điều gì"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: TÌM HIỂU VĂN HÓA QUA PHƯƠNG TIỆN TRUYỀN THÔNG VÀ INTERNET",
+                "point_en": "Books, films, television programmes, and the Internet are also effective ways to learn about different cultures without travelling abroad.",
+                "point_vi": "Sách, phim ảnh, chương trình truyền hình và Internet cũng là những phương tiện hiệu quả để tìm hiểu các nền văn hóa mà không cần phải đi du lịch nước ngoài.",
+                "point_collocations": [
+                  {
+                    "en": "television programmes",
+                    "vi": "các chương trình truyền hình"
+                  },
+                  {
+                    "en": "online resources",
+                    "vi": "tài liệu trực tuyến"
+                  }
+                ],
+                "evidence_en": "People can learn about many countries from books and websites. Films and television programmes show traditional lifestyles and cultural activities. The Internet provides a large amount of cultural information. People can learn at home without spending money on travelling. They can learn about different cultures at any time and at their own pace.",
+                "evidence_vi": "Mọi người có thể tìm hiểu về nhiều quốc gia thông qua sách và các trang web. Phim ảnh và các chương trình truyền hình cho thấy lối sống truyền thống và các hoạt động văn hóa. Internet cung cấp một lượng lớn thông tin về văn hóa. Mọi người có thể học tại nhà mà không cần tốn tiền đi du lịch. Họ có thể tìm hiểu các nền văn hóa khác nhau bất cứ lúc nào và theo tốc độ của riêng mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural knowledge",
+                      "vi": "kiến thức văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "television programmes",
+                      "vi": "các chương trình truyền hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural information",
+                      "vi": "thông tin văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save money on travel",
+                      "vi": "tiết kiệm tiền đi lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn at one's own pace",
+                      "vi": "học theo tốc độ của bản thân"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: TRAVELLING TO OTHER COUNTRIES",
+                "point_en": "Travelling to other countries is the best way to learn about different cultures because people can have first-hand experiences and interact directly with local people.",
+                "point_vi": "Du lịch đến các quốc gia khác là cách tốt nhất để tìm hiểu các nền văn hóa vì mọi người có thể trải nghiệm thực tế và tiếp xúc trực tiếp với người dân địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "first-hand experiences",
+                    "vi": "những trải nghiệm trực tiếp"
+                  },
+                  {
+                    "en": "gain a deeper understanding of",
+                    "vi": "hiểu sâu sắc hơn về"
+                  }
+                ],
+                "evidence_en": "Travelling allows people to experience local lifestyles in their natural settings. Trying traditional dishes helps visitors understand the food culture and local customs. Participating in cultural festivals gives travellers a deeper understanding of local traditions. Direct conversations with local residents help visitors learn about their beliefs, values, and daily habits. Visiting historical buildings and cultural sites provides a clearer picture of a country's history and heritage. First-hand experiences can create lasting memories and reduce misunderstandings about other cultures.",
+                "evidence_vi": "Du lịch cho phép mọi người trải nghiệm lối sống địa phương trong môi trường thực tế. Thưởng thức các món ăn truyền thống giúp du khách hiểu về văn hóa ẩm thực và phong tục địa phương. Tham gia các lễ hội văn hóa giúp du khách hiểu sâu hơn về truyền thống địa phương. Những cuộc trò chuyện trực tiếp với người dân địa phương giúp du khách tìm hiểu về niềm tin, giá trị và thói quen hằng ngày của họ. Tham quan các công trình lịch sử và địa điểm văn hóa giúp mọi người hình dung rõ hơn về lịch sử và di sản của một quốc gia. Những trải nghiệm thực tế có thể tạo ra ký ức lâu dài và giảm những hiểu lầm về các nền văn hóa khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local lifestyles",
+                      "vi": "lối sống địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional dishes",
+                      "vi": "các món ăn truyền thống"
+                    },
+                    {
+                      "en": "local customs",
+                      "vi": "phong tục địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural festivals",
+                      "vi": "lễ hội văn hóa"
+                    },
+                    {
+                      "en": "gain a deeper understanding of",
+                      "vi": "hiểu sâu sắc hơn về"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local residents",
+                      "vi": "cư dân địa phương"
+                    },
+                    {
+                      "en": "beliefs and values",
+                      "vi": "niềm tin và các giá trị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "historical buildings",
+                      "vi": "các công trình lịch sử"
+                    },
+                    {
+                      "en": "cultural heritage",
+                      "vi": "di sản văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce misunderstandings",
+                      "vi": "giảm những hiểu lầm"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: LEARNING THROUGH MEDIA AND THE INTERNET",
+                "point_en": "Books, films, television programmes, and the Internet are also effective ways to learn about different cultures without travelling abroad.",
+                "point_vi": "Sách, phim ảnh, chương trình truyền hình và Internet cũng là những phương tiện hiệu quả để tìm hiểu các nền văn hóa mà không cần phải đi du lịch nước ngoài.",
+                "point_collocations": [
+                  {
+                    "en": "digital platforms",
+                    "vi": "nền tảng kỹ thuật số"
+                  },
+                  {
+                    "en": "avoid travel expenses",
+                    "vi": "tránh chi phí du lịch"
+                  }
+                ],
+                "evidence_en": "Books and online articles provide detailed information about the history, traditions, and values of different societies. Films and documentaries offer visual examples of local lifestyles and cultural practices. The Internet allows people to access cultural information from many countries within seconds. Online resources help people avoid the high costs of international travel, accommodation, and food. Digital platforms make cultural learning more flexible because people can study whenever they have free time. Virtual tours and online cultural events allow people to explore places and traditions that they may never have a chance to experience in person.",
+                "evidence_vi": "Sách và các bài viết trực tuyến cung cấp thông tin chi tiết về lịch sử, truyền thống và giá trị của các xã hội khác nhau. Phim ảnh và phim tài liệu cung cấp những hình ảnh trực quan về lối sống và tập quán văn hóa địa phương. Internet cho phép mọi người tiếp cận thông tin văn hóa từ nhiều quốc gia chỉ trong vài giây. Các tài liệu trực tuyến giúp mọi người tránh được chi phí cao cho việc đi lại quốc tế, chỗ ở và ăn uống. Các nền tảng kỹ thuật số giúp việc tìm hiểu văn hóa linh hoạt hơn vì mọi người có thể học bất cứ khi nào có thời gian rảnh. Các chuyến tham quan ảo và sự kiện văn hóa trực tuyến cho phép mọi người khám phá những địa điểm và truyền thống mà họ có thể không bao giờ có cơ hội trải nghiệm trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online articles",
+                      "vi": "các bài viết trực tuyến"
+                    },
+                    {
+                      "en": "traditional values",
+                      "vi": "các giá trị truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "documentaries",
+                      "vi": "phim tài liệu"
+                    },
+                    {
+                      "en": "provide visual examples",
+                      "vi": "cung cấp những ví dụ trực quan"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access information",
+                      "vi": "tiếp cận thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid travel expenses",
+                      "vi": "tránh chi phí du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "digital platforms",
+                      "vi": "nền tảng kỹ thuật số"
+                    },
+                    {
+                      "en": "flexible learning",
+                      "vi": "việc học linh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "virtual tours",
+                      "vi": "các chuyến tham quan ảo"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "travel abroad",
+              "vi": "đi du lịch nước ngoài",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "first-hand experiences",
+              "vi": "những trải nghiệm trực tiếp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local lifestyles",
+              "vi": "lối sống địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local residents",
+              "vi": "cư dân địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional dishes",
+              "vi": "các món ăn truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural festivals",
+              "vi": "lễ hội văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural activities",
+              "vi": "các hoạt động văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local customs",
+              "vi": "phong tục địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional values",
+              "vi": "các giá trị truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural information",
+              "vi": "thông tin văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online resources",
+              "vi": "tài liệu trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital platforms",
+              "vi": "nền tảng kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "television programmes",
+              "vi": "các chương trình truyền hình",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "documentaries",
+              "vi": "phim tài liệu",
+              "type": "Danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online articles",
+              "vi": "các bài viết trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "virtual tours",
+              "vi": "các chuyến tham quan ảo",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "cultural knowledge",
+              "vi": "kiến thức văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "access information",
+              "vi": "tiếp cận thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌstəm/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phong tục, tập quán",
+                "example_en": "Visitors can learn about local customs when they visit traditional villages.",
+                "example_vi": "Du khách có thể tìm hiểu về phong tục địa phương khi đến thăm các ngôi làng truyền thống.",
+                "word_family": [
+                  {
+                    "word": "customary",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "resident",
+                "ipa": "/ˈrezɪdənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cư dân, người dân địa phương",
+                "example_en": "Talking with local residents helps tourists understand daily life better.",
+                "example_vi": "Trò chuyện với cư dân địa phương giúp du khách hiểu cuộc sống hằng ngày tốt hơn.",
+                "word_family": [
+                  {
+                    "word": "reside",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "heritage",
+                "ipa": "/ˈherɪtɪdʒ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "Old temples and museums protect a country's cultural heritage.",
+                "example_vi": "Những ngôi đền cổ và bảo tàng bảo vệ di sản văn hóa của một quốc gia.",
+                "word_family": []
+              },
+              {
+                "word": "belief",
+                "ipa": "/bɪˈliːf/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "niềm tin, tín ngưỡng",
+                "example_en": "Festivals often reflect the traditional beliefs and values of a community.",
+                "example_vi": "Các lễ hội thường phản ánh niềm tin và giá trị truyền thống của một cộng đồng.",
+                "word_family": [
+                  {
+                    "word": "believe",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "historical",
+                "ipa": "/hɪˈstɒrɪkl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "thuộc về lịch sử",
+                "example_en": "Many tourists enjoy visiting famous historical buildings in Europe and Asia.",
+                "example_vi": "Nhiều du khách thích tham quan các công trình lịch sử nổi tiếng ở châu Âu và châu Á.",
+                "word_family": [
+                  {
+                    "word": "history",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "historic",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "festival",
+                "ipa": "/ˈfestɪvl/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "lễ hội",
+                "example_en": "Joining a local festival is a great way to experience national traditions.",
+                "example_vi": "Tham gia một lễ hội địa phương là cách tuyệt vời để trải nghiệm truyền thống dân tộc.",
+                "word_family": []
+              },
+              {
+                "word": "misunderstanding",
+                "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự hiểu lầm",
+                "example_en": "Direct travel experiences help reduce misunderstandings about other cultures.",
+                "example_vi": "Những trải nghiệm du lịch trực tiếp giúp giảm sự hiểu lầm về các nền văn hóa khác.",
+                "word_family": [
+                  {
+                    "word": "misunderstand",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "documentary",
+                "ipa": "/ˌdɒkjuˈmentri/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phim tài liệu",
+                "example_en": "Students can watch documentaries to see how people live in other countries.",
+                "example_vi": "Học sinh có thể xem phim tài liệu để thấy cách con người sống ở các quốc gia khác.",
+                "word_family": []
+              },
+              {
+                "word": "visual",
+                "ipa": "/ˈvɪʒuəl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "trực quan, thuộc về hình ảnh",
+                "example_en": "Films provide clear visual examples of traditional clothing and music.",
+                "example_vi": "Phim ảnh cung cấp những ví dụ trực quan rõ ràng về trang phục và âm nhạc truyền thống.",
+                "word_family": [
+                  {
+                    "word": "visually",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "flexible",
+                "ipa": "/ˈfleksəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "linh hoạt",
+                "example_en": "Online courses offer a flexible way to learn about world cultures.",
+                "example_vi": "Các khóa học trực tuyến mang lại cách học linh hoạt về văn hóa thế giới.",
+                "word_family": [
+                  {
+                    "word": "flexibility",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "accommodation",
+                "ipa": "/əˌkɒməˈdeɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chỗ ở, nơi lưu trú",
+                "example_en": "Learning online helps people avoid high costs for flights and accommodation.",
+                "example_vi": "Học trực tuyến giúp mọi người tránh chi phí cao cho vé máy bay và chỗ ở.",
+                "word_family": []
+              },
+              {
+                "word": "virtual",
+                "ipa": "/ˈvɜːtʃuəl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "ảo, trực tuyến",
+                "example_en": "Many famous museums now offer free virtual tours on their websites.",
+                "example_vi": "Nhiều bảo tàng nổi tiếng hiện nay cung cấp các chuyến tham quan ảo miễn phí trên trang web.",
+                "word_family": []
+              },
+              {
+                "word": "diversity",
+                "ipa": "/daɪˈvɜːsəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đa dạng",
+                "example_en": "Learning about other countries helps young people appreciate cultural diversity.",
+                "example_vi": "Tìm hiểu về các quốc gia khác giúp người trẻ trân trọng sự đa dạng văn hóa.",
+                "word_family": [
+                  {
+                    "word": "diverse",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "awareness",
+                "ipa": "/əˈweənəs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nhận thức",
+                "example_en": "Reading books and travelling both increase people's cultural awareness.",
+                "example_vi": "Đọc sách và đi du lịch đều giúp nâng cao nhận thức về văn hóa của mọi người.",
+                "word_family": [
+                  {
+                    "word": "aware",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "perspective",
+                "ipa": "/pəˈspektɪv/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "góc nhìn, quan điểm",
+                "example_en": "Meeting people from different countries helps students build a global perspective.",
+                "example_vi": "Gặp gỡ mọi người từ nhiều quốc gia giúp học sinh xây dựng góc nhìn toàn cầu.",
+                "word_family": []
+              },
+              {
+                "word": "additional",
+                "ipa": "/əˈdɪʃənl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "bổ sung, thêm vào",
+                "example_en": "Websites provide useful additional information before a trip abroad.",
+                "example_vi": "Các trang web cung cấp thông tin bổ sung hữu ích trước một chuyến đi nước ngoài.",
+                "word_family": [
+                  {
+                    "word": "add",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "addition",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "cultures_travel_experiences",
+                "badge": "VIEW 01 – DU LỊCH & TRẢI NGHIỆM VĂN HÓA",
+                "theme": "Travelling and cultural experiences – Du lịch và trải nghiệm văn hóa",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "travel abroad",
+                    "vi": "đi du lịch nước ngoài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many students want to travel abroad to learn about new cultures.",
+                    "example_vi": "Nhiều sinh viên muốn đi du lịch nước ngoài để tìm hiểu các nền văn hóa mới."
+                  },
+                  {
+                    "en": "first-hand experiences",
+                    "vi": "những trải nghiệm trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Visiting another country gives people valuable first-hand experiences.",
+                    "example_vi": "Đến thăm một quốc gia khác mang lại cho mọi người những trải nghiệm trực tiếp quý giá."
+                  },
+                  {
+                    "en": "local lifestyles",
+                    "vi": "lối sống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travellers can observe local lifestyles in markets and neighbourhoods.",
+                    "example_vi": "Du khách có thể quan sát lối sống địa phương tại các khu chợ và khu dân cư."
+                  },
+                  {
+                    "en": "local residents",
+                    "vi": "cư dân địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Friendly local residents often share interesting stories about their hometown.",
+                    "example_vi": "Những cư dân địa phương thân thiện thường chia sẻ các câu chuyện thú vị về quê hương họ."
+                  },
+                  {
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Trying traditional dishes helps visitors understand local eating habits.",
+                    "example_vi": "Thưởng thức các món ăn truyền thống giúp du khách hiểu thói quen ăn uống địa phương."
+                  },
+                  {
+                    "en": "cultural festivals",
+                    "vi": "lễ hội văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourists enjoy taking part in colourful cultural festivals during holidays.",
+                    "example_vi": "Du khách thích tham gia các lễ hội văn hóa đầy màu sắc trong những dịp lễ."
+                  },
+                  {
+                    "en": "cultural activities",
+                    "vi": "các hoạt động văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Visitors can join cooking classes and other local cultural activities.",
+                    "example_vi": "Du khách có thể tham gia lớp học nấu ăn và các hoạt động văn hóa địa phương khác."
+                  },
+                  {
+                    "en": "local customs",
+                    "vi": "phong tục địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Talking with residents helps travellers learn and respect local customs.",
+                    "example_vi": "Trò chuyện với người dân giúp du khách tìm hiểu và tôn trọng phong tục địa phương."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Family celebrations clearly show a country's traditional values.",
+                    "example_vi": "Những buổi lễ gia đình thể hiện rõ các giá trị truyền thống của một đất nước."
+                  },
+                  {
+                    "en": "historical buildings",
+                    "vi": "các công trình lịch sử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Seeing old palaces and historical buildings makes history feel real.",
+                    "example_vi": "Nhìn thấy các cung điện cổ và công trình lịch sử khiến lịch sử trở nên sống động."
+                  },
+                  {
+                    "en": "cultural sites",
+                    "vi": "các địa điểm văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many travellers spend time visiting museums and famous cultural sites.",
+                    "example_vi": "Nhiều du khách dành thời gian tham quan bảo tàng và các địa điểm văn hóa nổi tiếng."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Ancient towns represent an important part of national cultural heritage.",
+                    "example_vi": "Các phố cổ đại diện cho một phần quan trọng của di sản văn hóa dân tộc."
+                  },
+                  {
+                    "en": "communicate with local people",
+                    "vi": "giao tiếp với người dân địa phương",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Travelling gives visitors chances to communicate with local people directly.",
+                    "example_vi": "Du lịch mang lại cho du khách cơ hội giao tiếp trực tiếp với người dân địa phương."
+                  },
+                  {
+                    "en": "gain a deeper understanding of",
+                    "vi": "hiểu sâu sắc hơn về",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Joining local festivals helps travellers gain a deeper understanding of traditions.",
+                    "example_vi": "Tham gia lễ hội địa phương giúp du khách hiểu sâu sắc hơn về truyền thống."
+                  },
+                  {
+                    "en": "experience something in person",
+                    "vi": "trực tiếp trải nghiệm điều gì",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People remember a culture better when they experience it in person.",
+                    "example_vi": "Mọi người ghi nhớ một nền văn hóa tốt hơn khi họ trực tiếp trải nghiệm nó."
+                  }
+                ]
+              },
+              {
+                "id": "cultures_media_technology",
+                "badge": "VIEW 02 – TRUYỀN THÔNG & CÔNG NGHỆ",
+                "theme": "Learning through media and technology – Học qua truyền thông và công nghệ",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "cultural information",
+                    "vi": "thông tin văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The Internet offers a huge amount of cultural information for free.",
+                    "example_vi": "Internet cung cấp một lượng lớn thông tin văn hóa miễn phí."
+                  },
+                  {
+                    "en": "online resources",
+                    "vi": "tài liệu trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can read online resources to prepare before travelling abroad.",
+                    "example_vi": "Học sinh có thể đọc tài liệu trực tuyến để chuẩn bị trước khi đi nước ngoài."
+                  },
+                  {
+                    "en": "digital platforms",
+                    "vi": "nền tảng kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital platforms allow people to study world cultures at home.",
+                    "example_vi": "Các nền tảng kỹ thuật số cho phép mọi người tìm hiểu văn hóa thế giới tại nhà."
+                  },
+                  {
+                    "en": "television programmes",
+                    "vi": "các chương trình truyền hình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travel television programmes show daily life in many distant countries.",
+                    "example_vi": "Các chương trình truyền hình du lịch cho thấy đời sống hằng ngày ở nhiều quốc gia xa xôi."
+                  },
+                  {
+                    "en": "documentaries",
+                    "vi": "phim tài liệu",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Educational documentaries explain local history and customs very clearly.",
+                    "example_vi": "Phim tài liệu giáo dục giải thích lịch sử và phong tục địa phương rất rõ ràng."
+                  },
+                  {
+                    "en": "online articles",
+                    "vi": "các bài viết trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "People can read online articles about festivals and food around the world.",
+                    "example_vi": "Mọi người có thể đọc các bài viết trực tuyến về lễ hội và ẩm thực khắp thế giới."
+                  },
+                  {
+                    "en": "virtual tours",
+                    "vi": "các chuyến tham quan ảo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Virtual tours let users explore famous museums on their computers.",
+                    "example_vi": "Các chuyến tham quan ảo cho phép người dùng khám phá các bảo tàng nổi tiếng trên máy tính."
+                  },
+                  {
+                    "en": "cultural knowledge",
+                    "vi": "kiến thức văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Books and films are valuable sources of cultural knowledge for learners.",
+                    "example_vi": "Sách và phim ảnh là những nguồn kiến thức văn hóa giá trị cho người học."
+                  },
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "The Internet helps learners access information about any nation in seconds.",
+                    "example_vi": "Internet giúp người học tiếp cận thông tin về bất kỳ quốc gia nào trong vài giây."
+                  },
+                  {
+                    "en": "provide visual examples",
+                    "vi": "cung cấp những ví dụ trực quan",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Films and videos provide visual examples of traditional dances and clothes.",
+                    "example_vi": "Phim và video cung cấp những ví dụ trực quan về điệu múa và trang phục truyền thống."
+                  },
+                  {
+                    "en": "learn at one's own pace",
+                    "vi": "học theo tốc độ của bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online websites allow people to read and learn at their own pace.",
+                    "example_vi": "Các trang web trực tuyến cho phép mọi người đọc và học theo tốc độ của bản thân."
+                  },
+                  {
+                    "en": "save money on travel",
+                    "vi": "tiết kiệm tiền đi lại",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Studying cultures at home helps families save money on travel.",
+                    "example_vi": "Tìm hiểu văn hóa tại nhà giúp các gia đình tiết kiệm tiền đi lại."
+                  },
+                  {
+                    "en": "avoid travel expenses",
+                    "vi": "tránh chi phí du lịch",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Using online resources helps students avoid travel expenses and hotel bills.",
+                    "example_vi": "Sử dụng tài liệu trực tuyến giúp sinh viên tránh chi phí du lịch và tiền khách sạn."
+                  },
+                  {
+                    "en": "flexible learning",
+                    "vi": "việc học linh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital media supports flexible learning whenever people have free time.",
+                    "example_vi": "Truyền thông số hỗ trợ việc học linh hoạt bất cứ khi nào mọi người có thời gian rảnh."
+                  }
+                ]
+              },
+              {
+                "id": "cultures_understanding_differences",
+                "badge": "HIỂU BIẾT KHÁC BIỆT VĂN HÓA & QUAN ĐIỂM",
+                "theme": "Understanding cultural differences – Hiểu sự khác biệt văn hóa",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "cultural differences",
+                    "vi": "sự khác biệt văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "First-hand travel helps people understand cultural differences more deeply.",
+                    "example_vi": "Du lịch trực tiếp giúp mọi người hiểu sâu sắc hơn về sự khác biệt văn hóa."
+                  },
+                  {
+                    "en": "cultural diversity",
+                    "vi": "sự đa dạng văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Exploring different countries teaches young people to value cultural diversity.",
+                    "example_vi": "Khám phá các quốc gia khác nhau dạy người trẻ trân trọng sự đa dạng văn hóa."
+                  },
+                  {
+                    "en": "cultural awareness",
+                    "vi": "nhận thức về văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Learning about world traditions improves students' cultural awareness.",
+                    "example_vi": "Tìm hiểu truyền thống thế giới cải thiện nhận thức về văn hóa của học sinh."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Traditional food, language, and art form a nation's cultural identity.",
+                    "example_vi": "Ẩm thực truyền thống, ngôn ngữ và nghệ thuật tạo nên bản sắc văn hóa của một quốc gia."
+                  },
+                  {
+                    "en": "beliefs and values",
+                    "vi": "niềm tin và các giá trị",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Conversations with locals help visitors learn about their beliefs and values.",
+                    "example_vi": "Trò chuyện với người dân giúp du khách tìm hiểu về niềm tin và các giá trị của họ."
+                  },
+                  {
+                    "en": "daily habits",
+                    "vi": "thói quen hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Staying with local families shows travellers ordinary daily habits.",
+                    "example_vi": "Ở cùng các gia đình bản địa cho du khách thấy những thói quen hằng ngày bình dị."
+                  },
+                  {
+                    "en": "reduce misunderstandings",
+                    "vi": "giảm những hiểu lầm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Real experiences with other communities help reduce misunderstandings.",
+                    "example_vi": "Những trải nghiệm thực tế với cộng đồng khác giúp giảm những hiểu lầm."
+                  },
+                  {
+                    "en": "broaden one's horizons",
+                    "vi": "mở rộng tầm hiểu biết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Both international travel and good books can broaden one's horizons.",
+                    "example_vi": "Cả du lịch quốc tế và sách hay đều có thể mở rộng tầm hiểu biết của mỗi người."
+                  },
+                  {
+                    "en": "respect other cultures",
+                    "vi": "tôn trọng các nền văn hóa khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Cultural knowledge teaches children to understand and respect other cultures.",
+                    "example_vi": "Kiến thức văn hóa dạy trẻ em hiểu và tôn trọng các nền văn hóa khác."
+                  },
+                  {
+                    "en": "develop a global perspective",
+                    "vi": "phát triển góc nhìn toàn cầu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Learning about different societies helps young adults develop a global perspective.",
+                    "example_vi": "Tìm hiểu về các xã hội khác nhau giúp người trẻ phát triển góc nhìn toàn cầu."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>the best way to learn about different cultures</strong> has become a common topic of discussion. Some people believe that <strong><em>travelling to other countries is the best way to understand different cultures</em></strong>, while others argue that <strong><em>books, films, television programmes, and the Internet are also effective ways to learn about them</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>travelling to other countries is the best way to learn about different cultures because people can have first-hand experiences and interact directly with local people</em>.</strong> First, people can experience local lifestyles during their trips. Second, they can try traditional food and drinks in different places. In addition, they can take part in cultural festivals and activities. Moreover, they can communicate with local people and learn their customs. Finally, they can see famous historical places and cultural sites in person.\n\n<strong>On the other hand, it is believed that <em>books, films, television programmes, and the Internet are also effective ways to learn about different cultures without travelling abroad</em>.</strong> First, people can learn about many countries from books and websites. Second, films and television programmes show traditional lifestyles and cultural activities clearly. In addition, the Internet provides a large amount of cultural information for learners. Moreover, people can learn at home without spending money on travelling. Finally, they can learn about different cultures at any time and at their own pace.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that travelling is a better way to understand different cultures</em></strong>. <strong><em>This is because people can experience local traditions and communicate with local residents directly.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>cách tốt nhất để tìm hiểu về các nền văn hóa khác nhau</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>đi du lịch đến các quốc gia khác là cách tốt nhất để hiểu các nền văn hóa khác nhau</em></strong>, trong khi những người khác lại cho rằng <strong><em>sách, phim ảnh, chương trình truyền hình và Internet cũng là những cách hiệu quả để tìm hiểu về chúng</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>du lịch đến các quốc gia khác là cách tốt nhất để tìm hiểu các nền văn hóa vì mọi người có thể trải nghiệm thực tế và tiếp xúc trực tiếp với người dân địa phương</em>.</strong> Trước hết, mọi người có thể trải nghiệm lối sống của người dân địa phương trong các chuyến đi. Thứ hai, họ có thể thưởng thức các món ăn và đồ uống truyền thống ở nhiều nơi khác nhau. Ngoài ra, họ có thể tham gia các lễ hội và hoạt động văn hóa. Hơn nữa, họ có thể giao tiếp với người dân địa phương và tìm hiểu phong tục của họ. Cuối cùng, họ có thể tận mắt nhìn thấy các địa điểm lịch sử và di tích văn hóa nổi tiếng.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>sách, phim ảnh, chương trình truyền hình và Internet cũng là những phương tiện hiệu quả để tìm hiểu các nền văn hóa mà không cần phải đi du lịch nước ngoài</em>.</strong> Trước hết, mọi người có thể tìm hiểu về nhiều quốc gia thông qua sách và các trang web. Thứ hai, phim ảnh và các chương trình truyền hình cho thấy lối sống truyền thống và các hoạt động văn hóa rất rõ ràng. Ngoài ra, Internet cung cấp một lượng lớn thông tin về văn hóa cho người học. Hơn nữa, mọi người có thể học tại nhà mà không cần tốn tiền đi du lịch. Cuối cùng, họ có thể tìm hiểu các nền văn hóa khác nhau bất cứ lúc nào và theo tốc độ của riêng mình.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi tin rằng du lịch là cách tốt hơn để hiểu các nền văn hóa khác nhau</em></strong>. <strong><em>Điều này là vì mọi người có thể trải nghiệm các truyền thống địa phương và giao tiếp trực tiếp với người dân bản địa.</em></strong>",
+          "sample_b2": "Nowadays, <strong>the best way to understand different cultures</strong> has become a popular topic of discussion. While some people believe that <strong><em>travelling abroad is the most effective way because it offers direct real-life experiences</em></strong>, others argue that <strong><em>books, films, television programmes, and the Internet provide convenient and affordable ways to learn about other countries</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, <em>travelling to other countries is the best way to learn about different cultures because people can have first-hand experiences and interact directly with local people</em>.</strong> Travelling allows visitors to experience local lifestyles in their natural settings. Trying traditional dishes also helps tourists understand the food culture and local customs of a region. In addition, participating in cultural festivals gives travellers a deeper understanding of local traditions. Direct conversations with local residents help visitors learn about their beliefs, values, and daily habits. Visiting historical buildings and cultural sites also provides a clearer picture of a country's history and heritage. Overall, these first-hand experiences create lasting memories and help reduce misunderstandings about other cultures.\n\n<strong>On the other hand, <em>books, films, television programmes, and the Internet are also effective ways to learn about different cultures without travelling abroad</em>.</strong> Books and online articles provide detailed information about the history, traditions, and values of different societies. Films and documentaries also offer clear visual examples of local lifestyles and cultural practices. Moreover, the Internet allows people to access cultural information from many countries within seconds. Online resources help learners avoid the high costs of international travel, accommodation, and food. Digital platforms also make cultural learning more flexible because people can study whenever they have free time. Finally, virtual tours and online cultural events allow people to explore distant places and traditions even if they never have a chance to visit them in person.\n\nIn conclusion, both travelling and using media have clear benefits for cultural learning. <strong><em>In my opinion, travelling is more effective, although books and digital media are also valuable sources of cultural knowledge.</em></strong> <strong><em>First-hand experiences allow people to understand cultural differences more deeply, while online resources can provide additional information before or after a trip.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>cách tốt nhất để hiểu các nền văn hóa khác nhau</strong> đã trở thành một chủ đề thảo luận phổ biến. Trong khi một số người tin rằng <strong><em>đi du lịch nước ngoài là cách hiệu quả nhất vì mang lại những trải nghiệm thực tế trực tiếp</em></strong>, những người khác lại cho rằng <strong><em>sách, phim ảnh, chương trình truyền hình và Internet cung cấp những cách thuận tiện và tiết kiệm để tìm hiểu về các quốc gia khác</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>du lịch đến các quốc gia khác là cách tốt nhất để tìm hiểu các nền văn hóa vì mọi người có thể trải nghiệm thực tế và tiếp xúc trực tiếp với người dân địa phương</em>.</strong> Du lịch cho phép du khách trải nghiệm lối sống địa phương trong môi trường thực tế. Thưởng thức các món ăn truyền thống cũng giúp khách du lịch hiểu về văn hóa ẩm thực và phong tục của một vùng miền. Ngoài ra, tham gia các lễ hội văn hóa giúp du khách hiểu sâu hơn về truyền thống địa phương. Những cuộc trò chuyện trực tiếp với người dân địa phương giúp du khách tìm hiểu về niềm tin, giá trị và thói quen hằng ngày của họ. Tham quan các công trình lịch sử và địa điểm văn hóa cũng giúp mọi người hình dung rõ hơn về lịch sử và di sản của một quốc gia. Nhìn chung, những trải nghiệm thực tế này tạo ra ký ức lâu dài và giúp giảm những hiểu lầm về các nền văn hóa khác.\n\n<strong>Mặt khác, <em>sách, phim ảnh, chương trình truyền hình và Internet cũng là những phương tiện hiệu quả để tìm hiểu các nền văn hóa mà không cần phải đi du lịch nước ngoài</em>.</strong> Sách và các bài viết trực tuyến cung cấp thông tin chi tiết về lịch sử, truyền thống và giá trị của các xã hội khác nhau. Phim ảnh và phim tài liệu cũng cung cấp những ví dụ trực quan rõ ràng về lối sống và tập quán văn hóa địa phương. Hơn nữa, Internet cho phép mọi người tiếp cận thông tin văn hóa từ nhiều quốc gia chỉ trong vài giây. Các tài liệu trực tuyến giúp người học tránh được chi phí cao cho việc đi lại quốc tế, chỗ ở và ăn uống. Các nền tảng kỹ thuật số cũng giúp việc tìm hiểu văn hóa linh hoạt hơn vì mọi người có thể học bất cứ khi nào có thời gian rảnh. Cuối cùng, các chuyến tham quan ảo và sự kiện văn hóa trực tuyến cho phép mọi người khám phá những địa điểm xa xôi và truyền thống ngay cả khi họ không bao giờ có cơ hội đến thăm trực tiếp.\n\nTóm lại, cả đi du lịch và sử dụng phương tiện truyền thông đều mang lại lợi ích rõ ràng cho việc tìm hiểu văn hóa. <strong><em>Theo tôi, du lịch mang lại hiệu quả cao hơn, mặc dù sách và các phương tiện truyền thông kỹ thuật số cũng là những nguồn kiến thức văn hóa có giá trị.</em></strong> <strong><em>Những trải nghiệm thực tế giúp mọi người hiểu sâu sắc hơn về sự khác biệt văn hóa, trong khi các nguồn tài liệu trực tuyến có thể cung cấp thêm thông tin trước hoặc sau chuyến đi.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Du lịch",
+                "title": "Du lịch trải nghiệm văn hóa địa phương: Vì sao đi thực tế giúp hiểu sâu hơn?",
+                "summary": "Chia sẻ góc nhìn về giá trị của việc thưởng thức ẩm thực truyền thống, tham gia lễ hội bản địa và trò chuyện trực tiếp với người dân khi du lịch nước ngoài.",
+                "url": "https://vnexpress.net/du-lich"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Khám phá văn hóa thế giới qua phim tài liệu, sách báo và tham quan trực tuyến",
+                "summary": "Phân tích lợi thế tiết kiệm chi phí và linh hoạt của các nguồn học liệu số, bảo tàng ảo và chương trình truyền hình trong việc mở rộng hiểu biết văn hóa.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO",
+                "title": "Cultural Diversity, World Heritage Sites, and Cross-Cultural Learning",
+                "summary": "Explores how both direct visits to heritage sites and open digital resources help people respect traditions and reduce cultural misunderstandings.",
+                "url": "https://www.unesco.org/en/culture"
+              },
+              {
+                "source": "National Geographic",
+                "title": "Exploring World Cultures Through Travel, Documentaries, and Digital Media",
+                "summary": "Shows how combining real-world travel with books, films, and virtual tours helps learners understand local customs and global diversity.",
+                "url": "https://www.nationalgeographic.com/culture/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 21,
