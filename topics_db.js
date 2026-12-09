@@ -99249,10 +99249,1722 @@ const ESSAY_DATA = [
       {
         "id": 49,
         "title_en": "Streaming platforms (Netflix, YouTube, etc.)",
-        "title_vi": "Nền tảng xem phim &amp; video trực tuyến",
+        "title_vi": "Nền tảng xem phim & video trực tuyến",
         "context": "In recent years, streaming platforms such as Netflix, YouTube, Disney+, and other online video services have become increasingly popular. People can watch movies, TV shows, documentaries, educational videos, and other content anytime and anywhere with an Internet connection. While many people believe that streaming platforms bring numerous benefits, others argue that they may also create several problems.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of streaming platforms. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong những năm gần đây, các nền tảng phát trực tuyến như Netflix, YouTube, Disney+ và các dịch vụ video trực tuyến khác ngày càng trở nên phổ biến. Mọi người có thể xem phim, chương trình truyền hình, phim tài liệu, video giáo dục và nhiều nội dung khác bất cứ lúc nào và ở bất cứ đâu có kết nối Internet. Trong khi nhiều người tin rằng các nền tảng phát trực tuyến mang lại vô số lợi ích, những người khác lại cho rằng chúng cũng có thể tạo ra nhiều vấn đề.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của các nền tảng phát trực tuyến. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "online video streaming services such as Netflix, YouTube and Disney+",
+            "vi": "các dịch vụ phát video trực tuyến như Netflix, YouTube và Disney+"
+          },
+          {
+            "en": "on-demand entertainment platforms with Internet access",
+            "vi": "các nền tảng giải trí theo yêu cầu có kết nối Internet"
+          },
+          {
+            "en": "offering flexible entertainment, diverse genres, and educational tutorial videos",
+            "vi": "mang lại giải trí linh hoạt, thể loại đa dạng và video hướng dẫn giáo dục"
+          },
+          {
+            "en": "providing cost-effective content libraries and promoting global cultural exchange",
+            "vi": "cung cấp thư viện nội dung tiết kiệm chi phí và thúc đẩy giao lưu văn hóa toàn cầu"
+          },
+          {
+            "en": "causing binge-watching addiction, poor time management, and screen-related health issues",
+            "vi": "gây nghiện xem phim liên tục, quản lý thời gian kém và các vấn đề sức khỏe do màn hình"
+          },
+          {
+            "en": "creating financial pressure from multiple monthly subscription fees",
+            "vi": "tạo áp lực tài chính từ nhiều khoản phí đăng ký hằng tháng"
+          },
+          {
+            "en": "exposing children to unsuitable content and reducing face-to-face communication",
+            "vi": "khiến trẻ em tiếp xúc nội dung không phù hợp và làm giảm giao tiếp trực tiếp"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: MANG LẠI SỰ TIỆN LỢI VÀ LINH HOẠT",
+                "point_vi": "Các nền tảng phát trực tuyến mang lại sự tiện lợi cho người xem.",
+                "point_en": "Streaming platforms provide convenience for viewers.",
+                "point_collocations": [
+                  {
+                    "en": "provide convenience",
+                    "vi": "mang lại sự tiện lợi"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể xem các chương trình yêu thích bất cứ lúc nào và ở bất cứ đâu có kết nối Internet.",
+                "evidence_en": "Users can watch their favourite programmes anytime and anywhere with an Internet connection.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "in one's free time",
+                      "vi": "vào thời gian rảnh"
+                    },
+                    {
+                      "en": "different devices",
+                      "vi": "các thiết bị khác nhau"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CUNG CẤP NỘI DUNG ĐA DẠNG",
+                "point_vi": "Các nền tảng phát trực tuyến cung cấp nhiều loại nội dung khác nhau.",
+                "point_en": "Streaming platforms offer a wide variety of content.",
+                "point_collocations": [
+                  {
+                    "en": "a wide variety of content",
+                    "vi": "nhiều loại nội dung đa dạng"
+                  }
+                ],
+                "evidence_vi": "Người xem có thể lựa chọn phim ảnh, chương trình truyền hình, phim tài liệu và video giáo dục theo sở thích của mình.",
+                "evidence_en": "Viewers can choose movies, TV shows, documentaries and educational videos based on their interests.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "different genres",
+                      "vi": "các thể loại khác nhau"
+                    },
+                    {
+                      "en": "suit someone's interests",
+                      "vi": "phù hợp với sở thích của ai"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: HỖ TRỢ HỌC TẬP VÀ PHÁT TRIỂN BẢN THÂN",
+                "point_vi": "Các nền tảng phát trực tuyến hỗ trợ người dùng học tập và phát triển kiến thức.",
+                "point_en": "Streaming platforms help users learn and develop their knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "support learning",
+                    "vi": "hỗ trợ học tập"
+                  },
+                  {
+                    "en": "self-development",
+                    "vi": "phát triển bản thân"
+                  }
+                ],
+                "evidence_vi": "Học sinh và sinh viên có thể xem các video giáo dục để học ngoại ngữ, tìm hiểu khoa học hoặc cải thiện kỹ năng của mình.",
+                "evidence_en": "Students can watch educational videos to learn foreign languages, explore science or improve their skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational videos",
+                      "vi": "video giáo dục"
+                    },
+                    {
+                      "en": "tutorial videos",
+                      "vi": "video hướng dẫn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: TIẾT KIỆM CHI PHÍ GIẢI TRÍ",
+                "point_vi": "Các nền tảng phát trực tuyến có thể giúp người dùng tiết kiệm tiền giải trí.",
+                "point_en": "Streaming platforms can help users save money on entertainment.",
+                "point_collocations": [
+                  {
+                    "en": "save money on entertainment",
+                    "vi": "tiết kiệm tiền giải trí"
+                  }
+                ],
+                "evidence_vi": "Một khoản phí đăng ký hằng tháng có thể cho phép người dùng xem nhiều bộ phim và chương trình thay vì phải mua từng bộ phim riêng lẻ.",
+                "evidence_en": "A monthly subscription fee can allow users to watch many movies and programmes instead of buying each movie separately.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "monthly subscription fee",
+                      "vi": "phí đăng ký hằng tháng"
+                    },
+                    {
+                      "en": "cost-effective",
+                      "vi": "tiết kiệm chi phí"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIÚP MỌI NGƯỜI TIẾP CẬN CÁC NỀN VĂN HÓA TRÊN THẾ GIỚI",
+                "point_vi": "Các nền tảng phát trực tuyến giúp người xem tìm hiểu các nền văn hóa khác nhau.",
+                "point_en": "Streaming platforms help viewers learn about different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "global cultures",
+                    "vi": "các nền văn hóa trên thế giới"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể xem phim và chương trình từ nhiều quốc gia để tìm hiểu về lối sống, phong tục và truyền thống của người dân địa phương.",
+                "evidence_en": "Users can watch films and programmes from different countries to learn about local lifestyles, customs and traditions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign films",
+                      "vi": "phim nước ngoài"
+                    },
+                    {
+                      "en": "local customs and traditions",
+                      "vi": "phong tục và truyền thống địa phương"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GÂY NGHIỆN VÀ LÃNG PHÍ THỜI GIAN",
+                "point_vi": "Việc sử dụng các nền tảng phát trực tuyến quá nhiều có thể gây lãng phí thời gian.",
+                "point_en": "Using streaming platforms too much can waste time.",
+                "point_collocations": [
+                  {
+                    "en": "waste time",
+                    "vi": "lãng phí thời gian"
+                  }
+                ],
+                "evidence_vi": "Một số người xem phim hoặc video trong nhiều giờ, vì vậy họ có ít thời gian hơn cho việc học tập và công việc.",
+                "evidence_en": "Some people watch movies or videos for many hours, so they have less time for studying and working.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "neglect one's studies",
+                      "vi": "bỏ bê việc học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE THỂ CHẤT VÀ TINH THẦN",
+                "point_vi": "Xem video trong thời gian dài có thể gây hại cho sức khỏe.",
+                "point_en": "Watching videos for long periods can be harmful to health.",
+                "point_collocations": [
+                  {
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần"
+                  }
+                ],
+                "evidence_vi": "Người xem có thể bị mỏi mắt, đau lưng và ít vận động khi ngồi trước màn hình quá lâu.",
+                "evidence_en": "Viewers may suffer from eye strain and back pain, and they may get less physical activity when sitting in front of screens for too long.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "eye strain",
+                      "vi": "mỏi mắt"
+                    },
+                    {
+                      "en": "physical activity",
+                      "vi": "hoạt động thể chất"
+                    },
+                    {
+                      "en": "sit for long periods",
+                      "vi": "ngồi trong thời gian dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GÂY ÁP LỰC TÀI CHÍNH",
+                "point_vi": "Việc sử dụng nhiều nền tảng phát trực tuyến có thể khiến người dùng tốn nhiều tiền.",
+                "point_en": "Using multiple streaming platforms can cost users a lot of money.",
+                "point_collocations": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  }
+                ],
+                "evidence_vi": "Người dùng phải trả phí đăng ký cho từng dịch vụ nếu muốn xem các nội dung độc quyền trên những nền tảng khác nhau.",
+                "evidence_en": "Users have to pay subscription fees for different services if they want to watch exclusive content on different platforms.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "subscription fees",
+                      "vi": "phí đăng ký"
+                    },
+                    {
+                      "en": "exclusive content",
+                      "vi": "nội dung độc quyền"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: TIẾP XÚC VỚI NỘI DUNG KHÔNG PHÙ HỢP",
+                "point_vi": "Một số nội dung trên các nền tảng phát trực tuyến có thể không phù hợp với trẻ em.",
+                "point_en": "Some content on streaming platforms may be unsuitable for children.",
+                "point_collocations": [
+                  {
+                    "en": "inappropriate content",
+                    "vi": "nội dung không phù hợp"
+                  },
+                  {
+                    "en": "unsuitable for children",
+                    "vi": "không phù hợp với trẻ em"
+                  }
+                ],
+                "evidence_vi": "Trẻ em có thể vô tình xem những video có bạo lực, ngôn ngữ không phù hợp hoặc nội dung người lớn.",
+                "evidence_en": "Children may accidentally watch videos with violence, inappropriate language or adult content.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "violent images",
+                      "vi": "hình ảnh bạo lực"
+                    },
+                    {
+                      "en": "parental supervision",
+                      "vi": "sự giám sát của cha mẹ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIẢM GIAO TIẾP TRỰC TIẾP",
+                "point_vi": "Việc dành quá nhiều thời gian xem nội dung trực tuyến có thể làm giảm giao tiếp trực tiếp.",
+                "point_en": "Spending too much time watching online content can reduce face-to-face communication.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_vi": "Một số người thích ở nhà xem phim hơn là gặp gỡ bạn bè và tham gia các hoạt động xã hội.",
+                "evidence_en": "Some people prefer staying at home to watch movies instead of meeting friends and joining social activities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social activities",
+                      "vi": "các hoạt động xã hội"
+                    },
+                    {
+                      "en": "social relationships",
+                      "vi": "các mối quan hệ xã hội"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: MANG LẠI SỰ TIỆN LỢI VÀ LINH HOẠT",
+                "point_vi": "Các nền tảng phát trực tuyến mang lại sự linh hoạt cao trong việc giải trí.",
+                "point_en": "Streaming platforms offer great flexibility in entertainment.",
+                "point_collocations": [
+                  {
+                    "en": "flexibility in entertainment",
+                    "vi": "sự linh hoạt trong giải trí"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể xem nội dung vào thời gian rảnh thay vì phải tuân theo lịch phát sóng cố định của truyền hình truyền thống. Họ có thể tạm dừng, tua lại hoặc tiếp tục xem chương trình trên nhiều thiết bị khác nhau như điện thoại, máy tính bảng và TV thông minh.",
+                "evidence_en": "Users can watch content in their free time instead of following fixed television schedules. They can pause, rewind or continue watching programmes on different devices such as smartphones, tablets and smart TVs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "in one's free time",
+                      "vi": "vào thời gian rảnh"
+                    },
+                    {
+                      "en": "fixed television schedules",
+                      "vi": "lịch phát sóng truyền hình cố định"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pause and rewind videos",
+                      "vi": "tạm dừng và tua lại video"
+                    },
+                    {
+                      "en": "different devices",
+                      "vi": "các thiết bị khác nhau"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CUNG CẤP NỘI DUNG ĐA DẠNG",
+                "point_vi": "Các nền tảng phát trực tuyến đáp ứng nhu cầu và sở thích đa dạng của người xem.",
+                "point_en": "Streaming platforms meet the diverse needs and interests of viewers.",
+                "point_collocations": [
+                  {
+                    "en": "diverse needs and interests",
+                    "vi": "nhu cầu và sở thích đa dạng"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể tiếp cận nhiều thể loại nội dung, từ phim hài, phim hành động đến chương trình khoa học và tài liệu lịch sử. Sự đa dạng này giúp các thành viên trong gia đình có thể tìm thấy những chương trình phù hợp với độ tuổi và sở thích riêng.",
+                "evidence_en": "Users can access different types of content, from comedies and action films to science programmes and historical documentaries. This variety allows family members to find programmes that suit their own ages and interests.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "access different types of content",
+                      "vi": "tiếp cận nhiều loại nội dung"
+                    },
+                    {
+                      "en": "historical documentaries",
+                      "vi": "phim tài liệu lịch sử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "suit someone's interests",
+                      "vi": "phù hợp với sở thích của ai"
+                    },
+                    {
+                      "en": "different genres",
+                      "vi": "các thể loại khác nhau"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: HỖ TRỢ HỌC TẬP VÀ PHÁT TRIỂN BẢN THÂN",
+                "point_vi": "Các nền tảng phát trực tuyến tạo thêm cơ hội học tập và phát triển bản thân.",
+                "point_en": "Streaming platforms provide more opportunities for learning and self-development.",
+                "point_collocations": [
+                  {
+                    "en": "support learning",
+                    "vi": "hỗ trợ học tập"
+                  },
+                  {
+                    "en": "self-development",
+                    "vi": "phát triển bản thân"
+                  }
+                ],
+                "evidence_vi": "Người học có thể tiếp cận các bài giảng, khóa học và video hướng dẫn về nhiều lĩnh vực mà không cần tham gia lớp học trực tiếp. Họ có thể xem lại bài giảng nhiều lần để hiểu rõ kiến thức và cải thiện khả năng ghi nhớ.",
+                "evidence_en": "Learners can access lectures, courses and tutorial videos in many fields without attending face-to-face classes. They can watch lessons several times to understand information better and improve their memory.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "access online courses",
+                      "vi": "tiếp cận các khóa học trực tuyến"
+                    },
+                    {
+                      "en": "tutorial videos",
+                      "vi": "video hướng dẫn"
+                    },
+                    {
+                      "en": "face-to-face classes",
+                      "vi": "lớp học trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve memory",
+                      "vi": "cải thiện trí nhớ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: TIẾT KIỆM CHI PHÍ GIẢI TRÍ",
+                "point_vi": "Các nền tảng phát trực tuyến có thể là một lựa chọn giải trí tiết kiệm chi phí.",
+                "point_en": "Streaming platforms can be a cost-effective entertainment option.",
+                "point_collocations": [
+                  {
+                    "en": "cost-effective",
+                    "vi": "tiết kiệm chi phí"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể tiếp cận một thư viện nội dung lớn với một khoản phí đăng ký cố định hằng tháng. Họ có thể giảm chi phí đi xem phim tại rạp hoặc mua đĩa và các sản phẩm giải trí riêng lẻ.",
+                "evidence_en": "Users can access a large content library for a fixed monthly subscription fee. They can reduce their spending on cinema tickets, DVDs and individual entertainment products.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "content library",
+                      "vi": "thư viện nội dung"
+                    },
+                    {
+                      "en": "fixed monthly fee",
+                      "vi": "khoản phí cố định hằng tháng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce spending on",
+                      "vi": "giảm chi tiêu cho"
+                    },
+                    {
+                      "en": "cinema tickets",
+                      "vi": "vé xem phim"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIÚP MỌI NGƯỜI TIẾP CẬN CÁC NỀN VĂN HÓA TRÊN THẾ GIỚI",
+                "point_vi": "Các nền tảng phát trực tuyến góp phần thúc đẩy sự hiểu biết và giao lưu văn hóa quốc tế.",
+                "point_en": "Streaming platforms help promote international cultural understanding and exchange.",
+                "point_collocations": [
+                  {
+                    "en": "cultural understanding",
+                    "vi": "sự hiểu biết về văn hóa"
+                  },
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa"
+                  }
+                ],
+                "evidence_vi": "Người xem có thể tiếp cận phim ảnh và chương trình truyền hình nước ngoài, qua đó tìm hiểu về các giá trị, phong tục và lối sống khác nhau. Việc tiếp xúc với nhiều nền văn hóa giúp người dùng mở rộng hiểu biết và có cái nhìn cởi mở hơn về thế giới.",
+                "evidence_en": "Viewers can access foreign films and TV programmes, so they can learn about different values, customs and lifestyles. Exposure to different cultures helps users broaden their knowledge and develop a more open-minded view of the world.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign films",
+                      "vi": "phim nước ngoài"
+                    },
+                    {
+                      "en": "local customs and traditions",
+                      "vi": "phong tục và truyền thống địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "broaden one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    },
+                    {
+                      "en": "an open-minded view",
+                      "vi": "cái nhìn cởi mở"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GÂY NGHIỆN VÀ LÃNG PHÍ THỜI GIAN",
+                "point_vi": "Việc sử dụng các nền tảng phát trực tuyến thiếu kiểm soát có thể dẫn đến tình trạng nghiện xem nội dung trực tuyến.",
+                "point_en": "Uncontrolled use of streaming platforms can lead to addiction to online content.",
+                "point_collocations": [
+                  {
+                    "en": "uncontrolled use",
+                    "vi": "việc sử dụng thiếu kiểm soát"
+                  },
+                  {
+                    "en": "lead to addiction",
+                    "vi": "dẫn đến tình trạng nghiện"
+                  }
+                ],
+                "evidence_vi": "Các tập phim liên tiếp và tính năng tự động phát có thể khiến người xem tiếp tục xem trong thời gian dài hơn dự định. Thói quen này có thể ảnh hưởng đến khả năng quản lý thời gian và khiến người dùng bỏ bê việc học, công việc hoặc các hoạt động cá nhân.",
+                "evidence_en": "Continuous episodes and autoplay features can make viewers watch for longer than they originally planned. This habit can affect time management and cause users to neglect their studies, work or personal activities.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "autoplay feature",
+                      "vi": "tính năng tự động phát"
+                    },
+                    {
+                      "en": "for longer than planned",
+                      "vi": "lâu hơn dự định"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "time management",
+                      "vi": "quản lý thời gian"
+                    },
+                    {
+                      "en": "neglect one's studies",
+                      "vi": "bỏ bê việc học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN SỨC KHỎE THỂ CHẤT VÀ TINH THẦN",
+                "point_vi": "Việc dành quá nhiều thời gian cho các nền tảng phát trực tuyến có thể ảnh hưởng tiêu cực đến sức khỏe thể chất và tinh thần.",
+                "point_en": "Spending too much time on streaming platforms can negatively affect physical and mental health.",
+                "point_collocations": [
+                  {
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần"
+                  }
+                ],
+                "evidence_vi": "Việc nhìn màn hình liên tục trong nhiều giờ có thể gây mỏi mắt, đau đầu và làm giảm chất lượng giấc ngủ. Ngồi lâu và ít tham gia các hoạt động thể chất có thể làm tăng nguy cơ thừa cân và các vấn đề sức khỏe khác.",
+                "evidence_en": "Looking at screens continuously for hours can cause eye strain and headaches, and reduce sleep quality. Sitting for long periods and doing little physical activity can increase the risk of being overweight and developing other health problems.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "eye strain",
+                      "vi": "mỏi mắt"
+                    },
+                    {
+                      "en": "suffer from headaches",
+                      "vi": "bị đau đầu"
+                    },
+                    {
+                      "en": "sleep quality",
+                      "vi": "chất lượng giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sit for long periods",
+                      "vi": "ngồi trong thời gian dài"
+                    },
+                    {
+                      "en": "increase the risk of",
+                      "vi": "làm tăng nguy cơ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GÂY ÁP LỰC TÀI CHÍNH",
+                "point_vi": "Các khoản phí đăng ký của nhiều nền tảng phát trực tuyến có thể tạo ra gánh nặng tài chính cho người dùng.",
+                "point_en": "Subscription fees for multiple streaming platforms can create a financial burden for users.",
+                "point_collocations": [
+                  {
+                    "en": "subscription fees",
+                    "vi": "phí đăng ký"
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
+                  }
+                ],
+                "evidence_vi": "Một số bộ phim và chương trình chỉ có trên một nền tảng nhất định, vì vậy người dùng có thể phải đăng ký nhiều dịch vụ cùng lúc. Những khoản phí nhỏ hằng tháng có thể cộng lại thành một số tiền đáng kể, đặc biệt đối với sinh viên và những người có thu nhập thấp.",
+                "evidence_en": "Some movies and programmes are only available on specific platforms, so users may need to subscribe to several services at the same time. Small monthly fees can add up to a considerable amount of money, especially for students and people on low incomes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exclusive content",
+                      "vi": "nội dung độc quyền"
+                    },
+                    {
+                      "en": "subscribe to several services",
+                      "vi": "đăng ký nhiều dịch vụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "add up to",
+                      "vi": "cộng lại thành"
+                    },
+                    {
+                      "en": "people on low incomes",
+                      "vi": "người có thu nhập thấp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: TIẾP XÚC VỚI NỘI DUNG KHÔNG PHÙ HỢP",
+                "point_vi": "Các nền tảng phát trực tuyến có thể khiến trẻ em tiếp xúc với những nội dung không phù hợp với độ tuổi.",
+                "point_en": "Streaming platforms can expose children to content that is unsuitable for their age.",
+                "point_collocations": [
+                  {
+                    "en": "expose someone to",
+                    "vi": "khiến ai tiếp xúc với"
+                  },
+                  {
+                    "en": "inappropriate content",
+                    "vi": "nội dung không phù hợp"
+                  }
+                ],
+                "evidence_vi": "Một số video có thể chứa hình ảnh bạo lực, ngôn ngữ xúc phạm hoặc hành vi tiêu cực mà trẻ em chưa đủ khả năng đánh giá. Nếu không có sự giám sát của cha mẹ và các biện pháp kiểm soát phù hợp, trẻ em có thể bắt chước những hành vi xấu hoặc hình thành quan niệm sai lệch.",
+                "evidence_en": "Some videos may contain violent images, offensive language or negative behaviour that children are not mature enough to evaluate. Without parental supervision and proper controls, children may copy harmful behaviour or develop incorrect ideas.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "violent images",
+                      "vi": "hình ảnh bạo lực"
+                    },
+                    {
+                      "en": "offensive language",
+                      "vi": "ngôn ngữ xúc phạm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "parental supervision",
+                      "vi": "sự giám sát của cha mẹ"
+                    },
+                    {
+                      "en": "parental controls",
+                      "vi": "các biện pháp kiểm soát của phụ huynh"
+                    },
+                    {
+                      "en": "copy harmful behaviour",
+                      "vi": "bắt chước hành vi có hại"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIẢM GIAO TIẾP TRỰC TIẾP",
+                "point_vi": "Việc phụ thuộc quá nhiều vào các nền tảng phát trực tuyến có thể làm suy yếu các mối quan hệ xã hội.",
+                "point_en": "Overdependence on streaming platforms can weaken social relationships.",
+                "point_collocations": [
+                  {
+                    "en": "overdependence on",
+                    "vi": "sự phụ thuộc quá mức vào"
+                  },
+                  {
+                    "en": "social relationships",
+                    "vi": "các mối quan hệ xã hội"
+                  }
+                ],
+                "evidence_vi": "Người dùng có thể dành phần lớn thời gian rảnh để xem nội dung trực tuyến thay vì trò chuyện hoặc tham gia hoạt động cùng gia đình và bạn bè. Việc ít giao tiếp trực tiếp có thể làm giảm cơ hội phát triển kỹ năng giao tiếp và xây dựng các mối quan hệ thân thiết.",
+                "evidence_en": "Users may spend most of their free time watching online content instead of talking or doing activities with family and friends. Limited face-to-face communication can reduce opportunities to develop communication skills and build close relationships.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend free time doing something",
+                      "vi": "dành thời gian rảnh để làm gì"
+                    },
+                    {
+                      "en": "social activities",
+                      "vi": "các hoạt động xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    },
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "build close relationships",
+                      "vi": "xây dựng các mối quan hệ thân thiết"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "provide convenience",
+              "vi": "mang lại sự tiện lợi",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "flexibility in entertainment",
+              "vi": "sự linh hoạt trong giải trí",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "a wide variety of content",
+              "vi": "nhiều loại nội dung đa dạng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "diverse needs and interests",
+              "vi": "nhu cầu và sở thích đa dạng",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "support learning",
+              "vi": "hỗ trợ học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "self-development",
+              "vi": "phát triển bản thân",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "save money on entertainment",
+              "vi": "tiết kiệm tiền giải trí",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "cost-effective",
+              "vi": "tiết kiệm chi phí",
+              "type": "Tính từ",
+              "level": "B2"
+            },
+            {
+              "en": "global cultures",
+              "vi": "các nền văn hóa trên thế giới",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural understanding",
+              "vi": "sự hiểu biết về văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "waste time",
+              "vi": "lãng phí thời gian",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "uncontrolled use",
+              "vi": "việc sử dụng thiếu kiểm soát",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "physical and mental health",
+              "vi": "sức khỏe thể chất và tinh thần",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "eye strain",
+              "vi": "mỏi mắt",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "financial pressure",
+              "vi": "áp lực tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "financial burden",
+              "vi": "gánh nặng tài chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "inappropriate content",
+              "vi": "nội dung không phù hợp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "unsuitable for children",
+              "vi": "không phù hợp với trẻ em",
+              "type": "Cụm tính từ",
+              "level": "B1"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "social relationships",
+              "vi": "các mối quan hệ xã hội",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "flexibility",
+                "ipa": "/ˌfleksəˈbɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự linh hoạt",
+                "example_en": "Streaming services offer great flexibility for busy viewers.",
+                "example_vi": "Các dịch vụ phát trực tuyến mang lại sự linh hoạt lớn cho người xem bận rộn.",
+                "word_family": [
+                  {
+                    "word": "flexible",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "rewind",
+                "ipa": "/ˌriːˈwaɪnd/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "tua lại",
+                "example_en": "Students can pause and rewind educational videos easily.",
+                "example_vi": "Học sinh có thể tạm dừng và tua lại các video giáo dục dễ dàng.",
+                "word_family": []
+              },
+              {
+                "word": "genre",
+                "ipa": "/ˈʒɒnrə/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thể loại",
+                "example_en": "Online platforms provide movies across every popular genre.",
+                "example_vi": "Các nền tảng trực tuyến cung cấp phim thuộc mọi thể loại phổ biến.",
+                "word_family": []
+              },
+              {
+                "word": "documentary",
+                "ipa": "/ˌdɒkjuˈmentri/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phim tài liệu",
+                "example_en": "Watching a science documentary helps learners understand nature.",
+                "example_vi": "Xem một bộ phim tài liệu khoa học giúp người học hiểu rõ về thiên nhiên.",
+                "word_family": []
+              },
+              {
+                "word": "tutorial",
+                "ipa": "/tjuːˈtɔːriəl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "bài hướng dẫn, video hướng dẫn",
+                "example_en": "Free YouTube tutorials teach coding, cooking, and foreign languages.",
+                "example_vi": "Các video hướng dẫn miễn phí trên YouTube dạy lập trình, nấu ăn và ngoại ngữ.",
+                "word_family": []
+              },
+              {
+                "word": "subscription",
+                "ipa": "/səbˈskrɪpʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "gói đăng ký định kỳ",
+                "example_en": "One monthly subscription unlocks thousands of movies and series.",
+                "example_vi": "Một gói đăng ký hằng tháng mở khóa hàng nghìn bộ phim và loạt phim.",
+                "word_family": [
+                  {
+                    "word": "subscribe",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "subscriber",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "cost-effective",
+                "ipa": "/ˌkɒst ɪˈfektɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "tiết kiệm chi phí, hiệu quả chi phí",
+                "example_en": "Sharing one family streaming plan is a cost-effective choice.",
+                "example_vi": "Dùng chung một gói phát trực tuyến gia đình là lựa chọn tiết kiệm chi phí.",
+                "word_family": []
+              },
+              {
+                "word": "exposure",
+                "ipa": "/ɪkˈspəʊʒər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tiếp xúc",
+                "example_en": "Regular exposure to foreign dramas improves English listening skills.",
+                "example_vi": "Thường xuyên tiếp xúc với phim nước ngoài cải thiện kỹ năng nghe tiếng Anh.",
+                "word_family": [
+                  {
+                    "word": "expose",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "addiction",
+                "ipa": "/əˈdɪkʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tình trạng nghiện",
+                "example_en": "Uncontrolled late-night streaming can gradually lead to addiction.",
+                "example_vi": "Xem phát trực tuyến đêm khuya thiếu kiểm soát có thể dần dẫn đến nghiện.",
+                "word_family": [
+                  {
+                    "word": "addicted",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "addictive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "autoplay",
+                "ipa": "/ˈɔːtəʊpleɪ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tính năng tự động phát",
+                "example_en": "Turning off autoplay helps viewers stop after one episode.",
+                "example_vi": "Tắt tính năng tự động phát giúp người xem dừng lại sau một tập phim.",
+                "word_family": []
+              },
+              {
+                "word": "neglect",
+                "ipa": "/nɪˈɡlekt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "bỏ bê, sao nhãng",
+                "example_en": "Binge-watching series may cause students to neglect their homework.",
+                "example_vi": "Xem phim liên tục có thể khiến học sinh bỏ bê bài tập về nhà.",
+                "word_family": [
+                  {
+                    "word": "neglectful",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "strain",
+                "ipa": "/streɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự căng thẳng, mỏi (mắt)",
+                "example_en": "Staring at bright screens at night causes severe eye strain.",
+                "example_vi": "Nhìn chằm chằm vào màn hình sáng vào ban đêm gây mỏi mắt nghiêm trọng.",
+                "word_family": [
+                  {
+                    "word": "strained",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "exclusive",
+                "ipa": "/ɪkˈskluːsɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "độc quyền",
+                "example_en": "Each streaming platform offers exclusive shows to attract subscribers.",
+                "example_vi": "Mỗi nền tảng phát trực tuyến cung cấp chương trình độc quyền để thu hút người đăng ký.",
+                "word_family": [
+                  {
+                    "word": "exclusively",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "offensive",
+                "ipa": "/əˈfensɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "xúc phạm, phản cảm",
+                "example_en": "Parents should block videos containing offensive language.",
+                "example_vi": "Cha mẹ nên chặn các video chứa ngôn ngữ xúc phạm.",
+                "word_family": [
+                  {
+                    "word": "offend",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "supervision",
+                "ipa": "/ˌsuːpərˈvɪʒn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự giám sát",
+                "example_en": "Young children need close parental supervision when watching YouTube.",
+                "example_vi": "Trẻ nhỏ cần sự giám sát chặt chẽ của cha mẹ khi xem YouTube.",
+                "word_family": [
+                  {
+                    "word": "supervise",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "overdependence",
+                "ipa": "/ˌəʊvərdɪˈpendəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự phụ thuộc quá mức",
+                "example_en": "Overdependence on online videos can weaken real-life friendships.",
+                "example_vi": "Sự phụ thuộc quá mức vào video trực tuyến có thể làm suy yếu tình bạn ngoài đời.",
+                "word_family": [
+                  {
+                    "word": "depend",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "dependent",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1_convenience",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Mang lại sự tiện lợi & linh hoạt",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "provide convenience",
+                    "vi": "mang lại sự tiện lợi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Streaming platforms provide convenience for busy modern families.",
+                    "example_vi": "Các nền tảng phát trực tuyến mang lại sự tiện lợi cho các gia đình hiện đại bận rộn."
+                  },
+                  {
+                    "en": "flexibility in entertainment",
+                    "vi": "sự linh hoạt trong giải trí",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "On-demand video services give viewers great flexibility in entertainment.",
+                    "example_vi": "Các dịch vụ video theo yêu cầu mang lại cho người xem sự linh hoạt lớn trong giải trí."
+                  },
+                  {
+                    "en": "in one's free time",
+                    "vi": "vào thời gian rảnh",
+                    "type": "Cụm trạng từ",
+                    "level": "B1",
+                    "example_en": "Workers can watch favourite dramas in their free time after dinner.",
+                    "example_vi": "Người đi làm có thể xem phim yêu thích vào thời gian rảnh sau bữa tối."
+                  },
+                  {
+                    "en": "fixed television schedules",
+                    "vi": "lịch phát sóng truyền hình cố định",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young people no longer need to follow fixed television schedules.",
+                    "example_vi": "Người trẻ không còn cần phải tuân theo lịch phát sóng truyền hình cố định."
+                  },
+                  {
+                    "en": "pause and rewind videos",
+                    "vi": "tạm dừng và tua lại video",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Viewers can easily pause and rewind videos whenever they miss a scene.",
+                    "example_vi": "Người xem có thể dễ dàng tạm dừng và tua lại video khi bỏ lỡ một cảnh."
+                  },
+                  {
+                    "en": "different devices",
+                    "vi": "các thiết bị khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Users continue watching shows smoothly across different devices.",
+                    "example_vi": "Người dùng tiếp tục xem chương trình mượt mà trên các thiết bị khác nhau."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2_variety",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Cung cấp nội dung đa dạng",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "a wide variety of content",
+                    "vi": "nhiều loại nội dung đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Netflix and YouTube offer a wide variety of content every day.",
+                    "example_vi": "Netflix và YouTube cung cấp nhiều loại nội dung đa dạng mỗi ngày."
+                  },
+                  {
+                    "en": "diverse needs and interests",
+                    "vi": "nhu cầu và sở thích đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Streaming catalogues satisfy viewers' diverse needs and interests.",
+                    "example_vi": "Kho nội dung phát trực tuyến đáp ứng nhu cầu và sở thích đa dạng của người xem."
+                  },
+                  {
+                    "en": "access different types of content",
+                    "vi": "tiếp cận nhiều loại nội dung",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Subscribers can access different types of content from one home screen.",
+                    "example_vi": "Người đăng ký có thể tiếp cận nhiều loại nội dung ngay từ một màn hình chính."
+                  },
+                  {
+                    "en": "different genres",
+                    "vi": "các thể loại khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Viewers switch effortlessly between comedies, thrillers, and other different genres.",
+                    "example_vi": "Người xem chuyển đổi dễ dàng giữa phim hài, phim gay cấn và các thể loại khác nhau."
+                  },
+                  {
+                    "en": "suit someone's interests",
+                    "vi": "phù hợp với sở thích của ai",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Every family member can find programmes to suit their interests.",
+                    "example_vi": "Mỗi thành viên trong gia đình đều có thể tìm chương trình phù hợp với sở thích của mình."
+                  },
+                  {
+                    "en": "historical documentaries",
+                    "vi": "phim tài liệu lịch sử",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many students enjoy watching well-made historical documentaries online.",
+                    "example_vi": "Nhiều học sinh thích xem các phim tài liệu lịch sử được làm công phu trực tuyến."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3_learning",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Hỗ trợ học tập & phát triển bản thân",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "support learning",
+                    "vi": "hỗ trợ học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Educational YouTube channels support learning outside school hours.",
+                    "example_vi": "Các kênh YouTube giáo dục hỗ trợ học tập ngoài giờ lên lớp."
+                  },
+                  {
+                    "en": "self-development",
+                    "vi": "phát triển bản thân",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Online lectures open countless doors for lifelong self-development.",
+                    "example_vi": "Các bài giảng trực tuyến mở ra vô số cơ hội cho sự phát triển bản thân suốt đời."
+                  },
+                  {
+                    "en": "educational videos",
+                    "vi": "video giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students watch educational videos to practise English pronunciation.",
+                    "example_vi": "Học sinh xem video giáo dục để luyện phát âm tiếng Anh."
+                  },
+                  {
+                    "en": "access online courses",
+                    "vi": "tiếp cận các khóa học trực tuyến",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Learners worldwide can access online courses from top universities.",
+                    "example_vi": "Người học trên toàn cầu có thể tiếp cận các khóa học trực tuyến từ đại học hàng đầu."
+                  },
+                  {
+                    "en": "tutorial videos",
+                    "vi": "video hướng dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Step-by-step tutorial videos help beginners master practical skills.",
+                    "example_vi": "Các video hướng dẫn từng bước giúp người mới nắm vững kỹ năng thực tế."
+                  },
+                  {
+                    "en": "face-to-face classes",
+                    "vi": "lớp học trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Busy adults learn new languages without attending face-to-face classes.",
+                    "example_vi": "Người lớn bận rộn học ngoại ngữ mới mà không cần tham gia lớp học trực tiếp."
+                  },
+                  {
+                    "en": "improve memory",
+                    "vi": "cải thiện trí nhớ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Rewatching key lessons several times helps students improve memory.",
+                    "example_vi": "Xem lại các bài học chính nhiều lần giúp học sinh cải thiện trí nhớ."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4_save_money",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Tiết kiệm chi phí giải trí",
+                "color": "cyan",
+                "cards": [
+                  {
+                    "en": "save money on entertainment",
+                    "vi": "tiết kiệm tiền giải trí",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Watching movies at home helps families save money on entertainment.",
+                    "example_vi": "Xem phim tại nhà giúp các gia đình tiết kiệm tiền giải trí."
+                  },
+                  {
+                    "en": "cost-effective",
+                    "vi": "tiết kiệm chi phí",
+                    "type": "Tính từ",
+                    "level": "B2",
+                    "example_en": "A shared streaming account is a very cost-effective option for households.",
+                    "example_vi": "Một tài khoản phát trực tuyến dùng chung là lựa chọn rất tiết kiệm chi phí cho hộ gia đình."
+                  },
+                  {
+                    "en": "monthly subscription fee",
+                    "vi": "phí đăng ký hằng tháng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "One monthly subscription fee covers hundreds of series and documentaries.",
+                    "example_vi": "Một khoản phí đăng ký hằng tháng bao gồm hàng trăm loạt phim và phim tài liệu."
+                  },
+                  {
+                    "en": "fixed monthly fee",
+                    "vi": "khoản phí cố định hằng tháng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Users enjoy unlimited streaming for a fixed monthly fee.",
+                    "example_vi": "Người dùng tận hưởng phát trực tuyến không giới hạn với khoản phí cố định hằng tháng."
+                  },
+                  {
+                    "en": "content library",
+                    "vi": "thư viện nội dung",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Major platforms update their massive content library every single week.",
+                    "example_vi": "Các nền tảng lớn cập nhật thư viện nội dung khổng lồ của họ mỗi tuần."
+                  },
+                  {
+                    "en": "reduce spending on",
+                    "vi": "giảm chi tiêu cho",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Families can reduce spending on weekend outings and rented movies.",
+                    "example_vi": "Các gia đình có thể giảm chi tiêu cho các buổi đi chơi cuối tuần và thuê phim."
+                  },
+                  {
+                    "en": "cinema tickets",
+                    "vi": "vé xem phim",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Streaming at home costs far less than buying cinema tickets every week.",
+                    "example_vi": "Xem trực tuyến tại nhà tốn ít hơn nhiều so với mua vé xem phim mỗi tuần."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5_cultures",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Tiếp cận các nền văn hóa trên thế giới",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "global cultures",
+                    "vi": "các nền văn hóa trên thế giới",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Streaming services connect viewers directly with global cultures.",
+                    "example_vi": "Các dịch vụ phát trực tuyến kết nối người xem trực tiếp với các nền văn hóa trên thế giới."
+                  },
+                  {
+                    "en": "cultural understanding",
+                    "vi": "sự hiểu biết về văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "International documentaries promote deeper cultural understanding.",
+                    "example_vi": "Phim tài liệu quốc tế thúc đẩy sự hiểu biết về văn hóa sâu sắc hơn."
+                  },
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sharing movies across borders encourages meaningful cultural exchange.",
+                    "example_vi": "Chia sẻ phim ảnh xuyên biên giới khuyến khích giao lưu văn hóa ý nghĩa."
+                  },
+                  {
+                    "en": "foreign films",
+                    "vi": "phim nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Watching foreign films with subtitles introduces viewers to new languages.",
+                    "example_vi": "Xem phim nước ngoài có phụ đề giới thiệu cho người xem những ngôn ngữ mới."
+                  },
+                  {
+                    "en": "local customs and traditions",
+                    "vi": "phong tục và truyền thống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travel shows highlight local customs and traditions around the world.",
+                    "example_vi": "Các chương trình du lịch làm nổi bật phong tục và truyền thống địa phương khắp thế giới."
+                  },
+                  {
+                    "en": "broaden one's knowledge",
+                    "vi": "mở rộng kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "International programmes help young people broaden their knowledge easily.",
+                    "example_vi": "Các chương trình quốc tế giúp người trẻ mở rộng kiến thức dễ dàng."
+                  },
+                  {
+                    "en": "an open-minded view",
+                    "vi": "cái nhìn cởi mở",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Seeing diverse lifestyles fosters an open-minded view of the world.",
+                    "example_vi": "Quan sát lối sống đa dạng nuôi dưỡng cái nhìn cởi mở về thế giới."
+                  }
+                ]
+              },
+              {
+                "id": "dis_1_addiction",
+                "badge": "BẤT LỢI 01",
+                "theme": "Gây nghiện & lãng phí thời gian",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "waste time",
+                    "vi": "lãng phí thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Watching random videos for hours can easily waste time.",
+                    "example_vi": "Xem các video ngẫu nhiên nhiều giờ có thể dễ dàng lãng phí thời gian."
+                  },
+                  {
+                    "en": "uncontrolled use",
+                    "vi": "việc sử dụng thiếu kiểm soát",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncontrolled use of streaming apps harms daily productivity.",
+                    "example_vi": "Việc sử dụng thiếu kiểm soát các ứng dụng phát trực tuyến làm giảm năng suất hằng ngày."
+                  },
+                  {
+                    "en": "lead to addiction",
+                    "vi": "dẫn đến tình trạng nghiện",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Endless short clips and dramas can gradually lead to addiction.",
+                    "example_vi": "Các đoạn video ngắn và phim bộ liên tục có thể dần dẫn đến tình trạng nghiện."
+                  },
+                  {
+                    "en": "autoplay feature",
+                    "vi": "tính năng tự động phát",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The autoplay feature starts the next episode within seconds.",
+                    "example_vi": "Tính năng tự động phát bắt đầu tập tiếp theo chỉ trong vài giây."
+                  },
+                  {
+                    "en": "for longer than planned",
+                    "vi": "lâu hơn dự định",
+                    "type": "Cụm trạng từ",
+                    "level": "B1",
+                    "example_en": "Many viewers stay up watching series for longer than planned.",
+                    "example_vi": "Nhiều người xem thức khuya xem phim lâu hơn dự định."
+                  },
+                  {
+                    "en": "time management",
+                    "vi": "quản lý thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Excessive streaming weakens students' daily time management.",
+                    "example_vi": "Xem phát trực tuyến quá mức làm suy yếu khả năng quản lý thời gian hằng ngày của học sinh."
+                  },
+                  {
+                    "en": "neglect one's studies",
+                    "vi": "bỏ bê việc học",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Addicted teenagers may neglect their studies before important exams.",
+                    "example_vi": "Thanh thiếu niên nghiện xem phim có thể bỏ bê việc học trước kỳ thi quan trọng."
+                  }
+                ]
+              },
+              {
+                "id": "dis_2_health",
+                "badge": "BẤT LỢI 02",
+                "theme": "Ảnh hưởng tiêu cực đến sức khỏe thể chất & tinh thần",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive screen hours damage both physical and mental health.",
+                    "example_vi": "Giờ xem màn hình quá mức gây hại cho cả sức khỏe thể chất và tinh thần."
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Watching movies in a dark room causes painful eye strain.",
+                    "example_vi": "Xem phim trong phòng tối gây ra tình trạng mỏi mắt khó chịu."
+                  },
+                  {
+                    "en": "suffer from headaches",
+                    "vi": "bị đau đầu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Heavy screen users often suffer from headaches in the evening.",
+                    "example_vi": "Người dùng màn hình nhiều thường bị đau đầu vào buổi tối."
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Streaming late at night severely lowers sleep quality.",
+                    "example_vi": "Xem phát trực tuyến khuya làm giảm nghiêm trọng chất lượng giấc ngủ."
+                  },
+                  {
+                    "en": "physical activity",
+                    "vi": "hoạt động thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Binge-watching leaves young people with too little physical activity.",
+                    "example_vi": "Xem phim liên tục khiến người trẻ có quá ít hoạt động thể chất."
+                  },
+                  {
+                    "en": "sit for long periods",
+                    "vi": "ngồi trong thời gian dài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Viewers often sit for long periods without stretching or moving.",
+                    "example_vi": "Người xem thường ngồi trong thời gian dài mà không giãn cơ hay vận động."
+                  },
+                  {
+                    "en": "increase the risk of",
+                    "vi": "làm tăng nguy cơ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "An inactive lifestyle can increase the risk of weight gain.",
+                    "example_vi": "Lối sống ít vận động có thể làm tăng nguy cơ tăng cân."
+                  }
+                ]
+              },
+              {
+                "id": "dis_3_finance",
+                "badge": "BẤT LỢI 03",
+                "theme": "Gây áp lực tài chính",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Paying for four streaming apps creates financial pressure for students.",
+                    "example_vi": "Trả tiền cho bốn ứng dụng phát trực tuyến tạo áp lực tài chính cho sinh viên."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Multiple monthly plans can quickly become a financial burden.",
+                    "example_vi": "Nhiều gói đăng ký hằng tháng có thể nhanh chóng trở thành gánh nặng tài chính."
+                  },
+                  {
+                    "en": "subscription fees",
+                    "vi": "phí đăng ký",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Users should review their total subscription fees every month.",
+                    "example_vi": "Người dùng nên kiểm tra tổng phí đăng ký của mình mỗi tháng."
+                  },
+                  {
+                    "en": "exclusive content",
+                    "vi": "nội dung độc quyền",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Viewers pay extra mainly to watch exclusive content on rival platforms.",
+                    "example_vi": "Người xem trả thêm tiền chủ yếu để xem nội dung độc quyền trên các nền tảng đối thủ."
+                  },
+                  {
+                    "en": "subscribe to several services",
+                    "vi": "đăng ký nhiều dịch vụ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Movie fans often subscribe to several services at the same time.",
+                    "example_vi": "Người yêu phim thường đăng ký nhiều dịch vụ cùng một lúc."
+                  },
+                  {
+                    "en": "add up to",
+                    "vi": "cộng lại thành",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Small monthly charges can add up to a large yearly bill.",
+                    "example_vi": "Những khoản phí nhỏ hằng tháng có thể cộng lại thành hóa đơn lớn cả năm."
+                  },
+                  {
+                    "en": "people on low incomes",
+                    "vi": "người có thu nhập thấp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Rising streaming prices hurt students and people on low incomes.",
+                    "example_vi": "Giá dịch vụ phát trực tuyến tăng ảnh hưởng đến sinh viên và người có thu nhập thấp."
+                  }
+                ]
+              },
+              {
+                "id": "dis_4_inappropriate",
+                "badge": "BẤT LỢI 04",
+                "theme": "Tiếp xúc với nội dung không phù hợp",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "inappropriate content",
+                    "vi": "nội dung không phù hợp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Children may easily come across inappropriate content online.",
+                    "example_vi": "Trẻ em có thể dễ dàng bắt gặp nội dung không phù hợp trực tuyến."
+                  },
+                  {
+                    "en": "unsuitable for children",
+                    "vi": "không phù hợp với trẻ em",
+                    "type": "Cụm tính từ",
+                    "level": "B1",
+                    "example_en": "Many crime dramas are completely unsuitable for children.",
+                    "example_vi": "Nhiều bộ phim tội phạm hoàn toàn không phù hợp với trẻ em."
+                  },
+                  {
+                    "en": "expose someone to",
+                    "vi": "khiến ai tiếp xúc với",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Unfiltered video feeds can expose young users to harmful ideas.",
+                    "example_vi": "Luồng video chưa lọc có thể khiến người dùng nhỏ tuổi tiếp xúc với quan điểm có hại."
+                  },
+                  {
+                    "en": "violent images",
+                    "vi": "hình ảnh bạo lực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Watching violent images can frighten young viewers and affect behaviour.",
+                    "example_vi": "Xem hình ảnh bạo lực có thể làm trẻ sợ hãi và ảnh hưởng đến hành vi."
+                  },
+                  {
+                    "en": "offensive language",
+                    "vi": "ngôn ngữ xúc phạm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Children may copy offensive language heard in unregulated videos.",
+                    "example_vi": "Trẻ em có thể bắt chước ngôn ngữ xúc phạm nghe thấy trong các video thiếu kiểm duyệt."
+                  },
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young learners should watch online videos under parental supervision.",
+                    "example_vi": "Học sinh nhỏ tuổi nên xem video trực tuyến dưới sự giám sát của cha mẹ."
+                  },
+                  {
+                    "en": "parental controls",
+                    "vi": "các biện pháp kiểm soát của phụ huynh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Setting parental controls blocks adult movies on family accounts.",
+                    "example_vi": "Thiết lập các biện pháp kiểm soát của phụ huynh giúp chặn phim người lớn trên tài khoản gia đình."
+                  },
+                  {
+                    "en": "copy harmful behaviour",
+                    "vi": "bắt chước hành vi có hại",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Without guidance, young children may copy harmful behaviour from clips.",
+                    "example_vi": "Thiếu hướng dẫn, trẻ nhỏ có thể bắt chước hành vi có hại từ các đoạn video."
+                  }
+                ]
+              },
+              {
+                "id": "dis_5_communication",
+                "badge": "BẤT LỢI 05",
+                "theme": "Làm giảm giao tiếp trực tiếp",
+                "color": "slate",
+                "cards": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy streaming reduces daily face-to-face communication at home.",
+                    "example_vi": "Xem phát trực tuyến nhiều làm giảm giao tiếp trực tiếp hằng ngày trong gia đình."
+                  },
+                  {
+                    "en": "social relationships",
+                    "vi": "các mối quan hệ xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Staying indoors to watch shows every weekend weakens social relationships.",
+                    "example_vi": "Ở trong nhà xem chương trình mỗi cuối tuần làm suy yếu các mối quan hệ xã hội."
+                  },
+                  {
+                    "en": "overdependence on",
+                    "vi": "sự phụ thuộc quá mức vào",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Overdependence on online entertainment isolates people from friends.",
+                    "example_vi": "Sự phụ thuộc quá mức vào giải trí trực tuyến tách biệt mọi người khỏi bạn bè."
+                  },
+                  {
+                    "en": "spend free time doing something",
+                    "vi": "dành thời gian rảnh để làm gì",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers spend their free time streaming shows alone in bedrooms.",
+                    "example_vi": "Nhiều thanh thiếu niên dành thời gian rảnh xem chương trình một mình trong phòng ngủ."
+                  },
+                  {
+                    "en": "social activities",
+                    "vi": "các hoạt động xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Young people should join outdoor sports and social activities regularly.",
+                    "example_vi": "Người trẻ nên tham gia thể thao ngoài trời và các hoạt động xã hội thường xuyên."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Limited real-life conversation slows the growth of communication skills.",
+                    "example_vi": "Ít trò chuyện thực tế làm chậm sự phát triển kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "build close relationships",
+                    "vi": "xây dựng các mối quan hệ thân thiết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Spending quality time in person helps people build close relationships.",
+                    "example_vi": "Dành thời gian chất lượng gặp gỡ trực tiếp giúp mọi người xây dựng các mối quan hệ thân thiết."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>streaming platforms</strong> such as Netflix, YouTube and Disney+ have become more common in modern society. Although they have some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, streaming platforms have several advantages.</strong> One major benefit is that <strong><em>streaming platforms provide convenience for viewers</em></strong>. Users can watch their favourite programmes anytime and anywhere with an Internet connection. Another positive aspect is that <strong><em>streaming platforms offer a wide variety of content</em></strong>. Viewers can choose movies, TV shows, documentaries and educational videos based on their personal interests. A further good point is that <strong><em>streaming platforms help users learn and develop their knowledge</em></strong>. Students can watch educational videos to learn foreign languages, explore science or improve practical skills easily.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>using streaming platforms too much can waste time</em></strong>. Some people watch movies or videos for many hours every day, so they have less time for studying and working. Another negative aspect is that <strong><em>watching videos for long periods can be harmful to health</em></strong>. Viewers may suffer from eye strain and back pain, and they may get less physical activity when sitting in front of screens for too long. A further problem is that <strong><em>using multiple streaming platforms can cost users a lot of money</em></strong>. Users have to pay subscription fees for different services to watch exclusive content.\n\nIn conclusion, <strong>streaming platforms</strong> have both advantages and disadvantages. These points show that they have different effects on daily life. Therefore, it is important to use these services wisely and consider both sides carefully.",
+          "translation_b1": "Trong những năm gần đây, <strong>các nền tảng phát trực tuyến</strong> như Netflix, YouTube và Disney+ ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù chúng mang lại một số lợi ích, vẫn tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, các nền tảng phát trực tuyến có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>các nền tảng phát trực tuyến mang lại sự tiện lợi cho người xem</em></strong>. Người dùng có thể xem các chương trình yêu thích bất cứ lúc nào và ở bất cứ đâu có kết nối Internet. Một khía cạnh tích cực khác là <strong><em>các nền tảng phát trực tuyến cung cấp nhiều loại nội dung khác nhau</em></strong>. Người xem có thể lựa chọn phim ảnh, chương trình truyền hình, phim tài liệu và video giáo dục theo sở thích cá nhân. Một điểm tốt nữa là <strong><em>các nền tảng phát trực tuyến hỗ trợ người dùng học tập và phát triển kiến thức</em></strong>. Học sinh và sinh viên có thể xem video giáo dục để học ngoại ngữ, tìm hiểu khoa học hoặc cải thiện kỹ năng thực tế dễ dàng.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>việc sử dụng các nền tảng phát trực tuyến quá nhiều có thể gây lãng phí thời gian</em></strong>. Một số người xem phim hoặc video suốt nhiều giờ mỗi ngày, vì vậy họ có ít thời gian hơn cho việc học tập và công việc. Một khía cạnh tiêu cực khác là <strong><em>xem video trong thời gian dài có thể gây hại cho sức khỏe</em></strong>. Người xem có thể bị mỏi mắt, đau lưng và ít vận động khi ngồi trước màn hình quá lâu. Một vấn đề nữa là <strong><em>việc sử dụng nhiều nền tảng phát trực tuyến có thể khiến người dùng tốn nhiều tiền</em></strong>. Người dùng phải trả phí đăng ký cho từng dịch vụ khác nhau để xem nội dung độc quyền.\n\nTóm lại, <strong>các nền tảng phát trực tuyến</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy chúng có nhiều tác động khác nhau đến cuộc sống hằng ngày. Vì vậy, điều quan trọng là cần sử dụng các dịch vụ này một cách hợp lý và cân nhắc kỹ cả hai mặt.",
+          "sample_b2": "In recent years, <strong>streaming platforms</strong> such as Netflix, YouTube and Disney+ have become increasingly prevalent in modern society. Although they bring substantial benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, streaming platforms offer several advantages.</strong> One major benefit is that <strong><em>streaming platforms offer great flexibility in entertainment</em></strong>. Users can watch content in their free time instead of following fixed television schedules, and they can pause, rewind or continue watching programmes across smartphones, tablets and smart TVs. Another positive aspect is that <strong><em>streaming platforms meet the diverse needs and interests of viewers</em></strong>. Viewers can access different genres, from comedies and action films to science programmes and historical documentaries, allowing every family member to find suitable shows. A further advantage to consider is that <strong><em>streaming platforms provide more opportunities for learning and self-development</em></strong>. Learners can access online lectures, courses and tutorial videos without attending face-to-face classes, and rewatching lessons helps them understand information better and improve their memory.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>uncontrolled use of streaming platforms can lead to addiction to online content</em></strong>. Continuous episodes and autoplay features make viewers watch for longer than planned, affecting time management and causing users to neglect their studies or work. Another negative aspect is that <strong><em>spending too much time on streaming platforms can negatively affect physical and mental health</em></strong>. Staring at screens continuously causes eye strain and headaches, lowers sleep quality, and increases the risk of weight gain due to low physical activity. A further concern is that <strong><em>subscription fees for multiple streaming platforms can create a financial burden for users</em></strong>. Because exclusive programmes appear on separate services, small monthly fees can quickly add up to a considerable sum, especially for students and people on low incomes.\n\nIn conclusion, <strong>streaming platforms</strong> have both positive and negative aspects in contemporary life. While they offer unmatched flexibility, diverse content, and educational value, excessive use brings health, time, and financial challenges. Therefore, a balanced and disciplined approach is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>các nền tảng phát trực tuyến</strong> như Netflix, YouTube và Disney+ ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù chúng mang lại những lợi ích lớn, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, các nền tảng phát trực tuyến mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>các nền tảng phát trực tuyến mang lại sự linh hoạt cao trong việc giải trí</em></strong>. Người dùng có thể xem nội dung vào thời gian rảnh thay vì tuân theo lịch phát sóng cố định của truyền hình, đồng thời có thể tạm dừng, tua lại hoặc tiếp tục xem trên điện thoại, máy tính bảng và TV thông minh. Một khía cạnh tích cực khác là <strong><em>các nền tảng phát trực tuyến đáp ứng nhu cầu và sở thích đa dạng của người xem</em></strong>. Người xem có thể tiếp cận nhiều thể loại từ phim hài, hành động đến chương trình khoa học và phim tài liệu lịch sử, giúp mọi thành viên trong gia đình tìm thấy chương trình phù hợp. Một lợi thế nữa là <strong><em>các nền tảng phát trực tuyến tạo thêm cơ hội học tập và phát triển bản thân</em></strong>. Người học có thể tiếp cận bài giảng, khóa học trực tuyến và video hướng dẫn mà không cần đến lớp trực tiếp, và xem lại bài giúp họ hiểu kỹ hơn và cải thiện trí nhớ.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>việc sử dụng thiếu kiểm soát có thể dẫn đến tình trạng nghiện nội dung trực tuyến</em></strong>. Các tập phim liên tiếp và tính năng tự động phát khiến người xem xem lâu hơn dự định, ảnh hưởng quản lý thời gian và khiến người dùng bỏ bê việc học hoặc công việc. Một mặt tiêu cực khác là <strong><em>dành quá nhiều thời gian cho các nền tảng này có thể ảnh hưởng tiêu cực đến sức khỏe thể chất và tinh thần</em></strong>. Nhìn màn hình liên tục gây mỏi mắt, đau đầu, giảm chất lượng giấc ngủ và tăng nguy cơ thừa cân do ít vận động. Một lo ngại nữa là <strong><em>phí đăng ký của nhiều nền tảng có thể tạo ra gánh nặng tài chính</em></strong>. Vì các chương trình độc quyền nằm trên những dịch vụ khác nhau, các khoản phí nhỏ hằng tháng có thể nhanh chóng cộng lại thành số tiền đáng kể, đặc biệt với sinh viên và người thu nhập thấp.\n\nTóm lại, <strong>các nền tảng phát trực tuyến</strong> có cả mặt tích cực và tiêu cực trong đời sống đương đại. Dù mang lại sự linh hoạt vượt trội, nội dung đa dạng và giá trị giáo dục, việc sử dụng quá mức kéo theo những thách thức về sức khỏe, thời gian và tài chính. Vì vậy, một cách tiếp cận cân bằng và có kỷ luật là vô cùng cần thiết.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Số hóa",
+                "title": "Sự bùng nổ của các nền tảng phát trực tuyến: Tiện lợi nhưng cần kiểm soát thời gian",
+                "summary": "Phân tích lợi ích giải trí linh hoạt, kho nội dung phong phú và học tập trực tuyến trên Netflix, YouTube cùng nguy cơ nghiện màn hình và chi phí đăng ký chồng chéo.",
+                "url": "https://vnexpress.net/so-hoa"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Bảo vệ trẻ em trước nội dung không phù hợp trên các nền tảng video trực tuyến",
+                "summary": "Nêu tầm quan trọng của sự giám sát từ phụ huynh, công cụ kiểm soát độ tuổi và cân bằng thời gian giao tiếp trực tiếp trong gia đình.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC News Technology",
+                "title": "How Streaming Platforms Changed Entertainment, Learning, and Family Habits",
+                "summary": "Explores on-demand flexibility, diverse global catalogues, and educational video channels alongside binge-watching, subscription fatigue, and screen-time health concerns.",
+                "url": "https://www.bbc.com/news/technology"
+              },
+              {
+                "source": "OECD Digital Economy",
+                "title": "Online Video Services, Digital Well-Being, and Parental Controls",
+                "summary": "Examines the cultural and educational opportunities of streaming services while highlighting practical measures to protect children and maintain healthy daily routines.",
+                "url": "https://www.oecd.org/digital/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 50,
