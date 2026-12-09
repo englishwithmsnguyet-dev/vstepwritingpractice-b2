@@ -341434,7 +341434,1128 @@ const ESSAY_DATA = [
         "title_vi": "Mọi người nên tập trung học tiếng Anh hay ngôn ngữ mẹ đẻ của mình",
         "context": "Language learning has become increasingly important in today's interconnected world. Some people believe that individuals should focus on learning English because it is widely used in international communication, business, education, and technology. Others argue that people should focus on learning their native language because it reflects cultural identity, traditions, and national heritage.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Việc học ngôn ngữ ngày càng trở nên quan trọng trong thế giới kết nối ngày nay. Một số người tin rằng mỗi cá nhân nên tập trung học tiếng Anh vì ngôn ngữ này được sử dụng rộng rãi trong giao tiếp quốc tế, kinh doanh, giáo dục và công nghệ. Những người khác lại lập luận rằng mọi người nên tập trung học ngôn ngữ mẹ đẻ vì nó phản ánh bản sắc văn hóa, truyền thống và di sản dân tộc.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Learning English helps people communicate internationally, access global knowledge, and expand career opportunities.",
+            "vi": "Học tiếng Anh giúp mọi người giao tiếp quốc tế, tiếp cận tri thức toàn cầu và mở rộng cơ hội nghề nghiệp."
+          },
+          {
+            "en": "Focusing on one's native language preserves cultural identity, traditions, and national heritage.",
+            "vi": "Tập trung vào ngôn ngữ mẹ đẻ giúp bảo tồn bản sắc văn hóa, truyền thống và di sản dân tộc."
+          },
+          {
+            "en": "gaining English proficiency to pursue international education and compete effectively in the labour market",
+            "vi": "đạt trình độ tiếng Anh thành thạo để theo đuổi giáo dục quốc tế và cạnh tranh hiệu quả trên thị trường lao động"
+          },
+          {
+            "en": "accessing academic materials, new technologies, and international workplaces through English",
+            "vi": "tiếp cận tài liệu học thuật, công nghệ mới và môi trường làm việc quốc tế thông qua tiếng Anh"
+          },
+          {
+            "en": "passing down folk stories, proverbs, and traditional literature through generations in the mother tongue",
+            "vi": "truyền lại truyện dân gian, tục ngữ và văn học truyền thống qua nhiều thế hệ bằng tiếng mẹ đẻ"
+          },
+          {
+            "en": "maintaining connections between generations and fostering a sense of belonging and national pride",
+            "vi": "duy trì sự kết nối giữa các thế hệ và nuôi dưỡng ý thức gắn bó cũng như niềm tự hào dân tộc"
+          },
+          {
+            "en": "developing strong English proficiency while continuing to value and maintain one's native language",
+            "vi": "phát triển khả năng tiếng Anh vững vàng đồng thời tiếp tục coi trọng và duy trì ngôn ngữ mẹ đẻ"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: MỌI NGƯỜI NÊN TẬP TRUNG HỌC TIẾNG ANH",
+                "point_en": "Learning English offers many benefits because it helps people communicate internationally, access knowledge and expand their career opportunities.",
+                "point_vi": "Học tiếng Anh mang lại nhiều lợi ích vì ngôn ngữ này giúp mọi người giao tiếp quốc tế, tiếp cận kiến thức và mở rộng cơ hội nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "international communication",
+                    "vi": "giao tiếp quốc tế"
+                  },
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "English helps people communicate with foreigners from different countries. Learners can find a lot of learning materials and information in English on the Internet. English helps students access international courses and educational programmes. Many companies require employees to use English at work. Knowing English gives people more opportunities to find jobs and develop their careers.",
+                "evidence_vi": "Tiếng Anh giúp mọi người giao tiếp với người nước ngoài đến từ nhiều quốc gia khác nhau. Người học có thể tìm kiếm nhiều tài liệu và thông tin bằng tiếng Anh trên Internet. Tiếng Anh giúp học sinh, sinh viên tiếp cận các khóa học và chương trình giáo dục quốc tế. Nhiều công ty yêu cầu nhân viên có khả năng sử dụng tiếng Anh trong công việc. Biết tiếng Anh giúp mọi người có thêm cơ hội tìm việc và phát triển sự nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communicate with foreigners",
+                      "vi": "giao tiếp với người nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access learning materials",
+                      "vi": "tiếp cận tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international courses",
+                      "vi": "các khóa học quốc tế"
+                    },
+                    {
+                      "en": "educational programmes",
+                      "vi": "các chương trình giáo dục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "job requirements",
+                      "vi": "yêu cầu công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop one's career",
+                      "vi": "phát triển sự nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: MỌI NGƯỜI NÊN TẬP TRUNG HỌC NGÔN NGỮ MẸ ĐẺ",
+                "point_en": "The native language should be given priority because it helps people preserve cultural identity, maintain traditions and better understand their national origins.",
+                "point_vi": "Ngôn ngữ mẹ đẻ cần được ưu tiên vì nó giúp mọi người bảo tồn bản sắc văn hóa, duy trì truyền thống và hiểu rõ hơn về nguồn gốc dân tộc.",
+                "point_collocations": [
+                  {
+                    "en": "native language",
+                    "vi": "ngôn ngữ mẹ đẻ"
+                  },
+                  {
+                    "en": "preserve cultural identity",
+                    "vi": "bảo tồn bản sắc văn hóa"
+                  }
+                ],
+                "evidence_en": "The native language helps people understand their country's history and culture better. People can use their native language to communicate with their families and local communities. Folk stories, songs and proverbs are passed down through generations in the native language. Using the native language well helps people express their thoughts and feelings more naturally. Learning the native language helps young generations preserve their national identity.",
+                "evidence_vi": "Ngôn ngữ mẹ đẻ giúp mọi người hiểu rõ hơn về lịch sử và văn hóa của đất nước mình. Mọi người có thể sử dụng ngôn ngữ mẹ đẻ để giao tiếp với gia đình và cộng đồng địa phương. Các câu chuyện dân gian, bài hát và tục ngữ được truyền lại qua nhiều thế hệ bằng ngôn ngữ mẹ đẻ. Sử dụng tốt ngôn ngữ mẹ đẻ giúp mọi người thể hiện suy nghĩ và cảm xúc một cách tự nhiên hơn. Việc học ngôn ngữ mẹ đẻ giúp thế hệ trẻ giữ gìn bản sắc dân tộc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "folk stories",
+                      "vi": "truyện dân gian"
+                    },
+                    {
+                      "en": "pass down through generations",
+                      "vi": "truyền lại qua nhiều thế hệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express thoughts and emotions",
+                      "vi": "thể hiện suy nghĩ và cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "national identity",
+                      "vi": "bản sắc dân tộc"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: PEOPLE SHOULD FOCUS ON LEARNING ENGLISH",
+                "point_en": "Learning English offers many benefits because it helps people communicate internationally, access knowledge and expand their career opportunities.",
+                "point_vi": "Học tiếng Anh mang lại nhiều lợi ích vì ngôn ngữ này giúp mọi người giao tiếp quốc tế, tiếp cận kiến thức và mở rộng cơ hội nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "English proficiency",
+                    "vi": "khả năng sử dụng tiếng Anh"
+                  },
+                  {
+                    "en": "international workplaces",
+                    "vi": "môi trường làm việc quốc tế"
+                  }
+                ],
+                "evidence_en": "English is widely used in international communication, allowing people to exchange information and build relationships with people from different cultures. English proficiency enables learners to access academic materials, research and professional information from around the world. Many universities offer programmes in English, giving students more opportunities to pursue international education. English enables employees to communicate with foreign customers, business partners and colleagues in international workplaces. English proficiency can help candidates meet job requirements and compete more effectively in the labour market. English allows people to access new information and technologies, supporting their learning and professional development.",
+                "evidence_vi": "Tiếng Anh được sử dụng rộng rãi trong giao tiếp quốc tế, giúp mọi người trao đổi thông tin và xây dựng mối quan hệ với người đến từ các nền văn hóa khác nhau. Khả năng sử dụng tiếng Anh giúp người học tiếp cận các nguồn tài liệu học thuật, nghiên cứu và thông tin chuyên môn trên toàn thế giới. Nhiều trường đại học cung cấp chương trình học bằng tiếng Anh, tạo thêm cơ hội cho sinh viên theo đuổi nền giáo dục quốc tế. Tiếng Anh giúp nhân viên giao tiếp với khách hàng, đối tác và đồng nghiệp nước ngoài trong môi trường làm việc quốc tế. Khả năng sử dụng tiếng Anh có thể giúp ứng viên đáp ứng yêu cầu tuyển dụng và cạnh tranh tốt hơn trên thị trường lao động. Tiếng Anh giúp mọi người tiếp cận các nguồn thông tin và công nghệ mới, từ đó hỗ trợ quá trình học tập và phát triển chuyên môn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exchange information",
+                      "vi": "trao đổi thông tin"
+                    },
+                    {
+                      "en": "build international relationships",
+                      "vi": "xây dựng các mối quan hệ quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic materials",
+                      "vi": "tài liệu học thuật"
+                    },
+                    {
+                      "en": "professional information",
+                      "vi": "thông tin chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pursue international education",
+                      "vi": "theo đuổi nền giáo dục quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "business partners",
+                      "vi": "đối tác kinh doanh"
+                    },
+                    {
+                      "en": "international workplaces",
+                      "vi": "môi trường làm việc quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "job requirements",
+                      "vi": "yêu cầu công việc"
+                    },
+                    {
+                      "en": "the labour market",
+                      "vi": "thị trường lao động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access new technologies",
+                      "vi": "tiếp cận công nghệ mới"
+                    },
+                    {
+                      "en": "professional development",
+                      "vi": "phát triển chuyên môn"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: PEOPLE SHOULD FOCUS ON LEARNING THEIR NATIVE LANGUAGE",
+                "point_en": "The native language should be given priority because it helps people preserve cultural identity, maintain traditions and better understand their national origins.",
+                "point_vi": "Ngôn ngữ mẹ đẻ cần được ưu tiên vì nó giúp mọi người bảo tồn bản sắc văn hóa, duy trì truyền thống và hiểu rõ hơn về nguồn gốc dân tộc.",
+                "point_collocations": [
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa"
+                  },
+                  {
+                    "en": "national pride",
+                    "vi": "niềm tự hào dân tộc"
+                  }
+                ],
+                "evidence_en": "The native language carries the cultural and historical values and the worldview of a nation. Using the native language within families and communities helps maintain connections between generations. Folk stories, traditional poems, proverbs and literary works help preserve a nation's cultural heritage. A good command of the native language allows people to express their thoughts, emotions and opinions accurately. Maintaining the native language helps prevent the loss of traditional languages and cultural values. Understanding their national language and culture helps young generations develop a sense of belonging and national pride.",
+                "evidence_vi": "Ngôn ngữ mẹ đẻ chứa đựng những giá trị văn hóa, lịch sử và cách nhìn nhận thế giới của một dân tộc. Việc sử dụng ngôn ngữ mẹ đẻ trong gia đình và cộng đồng giúp duy trì sự gắn kết giữa các thế hệ. Những câu chuyện dân gian, ca dao, tục ngữ và tác phẩm văn học truyền thống góp phần lưu giữ di sản văn hóa của dân tộc. Khả năng sử dụng thành thạo ngôn ngữ mẹ đẻ giúp mọi người diễn đạt suy nghĩ, cảm xúc và quan điểm một cách chính xác. Việc duy trì ngôn ngữ mẹ đẻ giúp ngăn chặn nguy cơ mai một những ngôn ngữ và giá trị văn hóa truyền thống. Việc hiểu rõ ngôn ngữ và văn hóa của dân tộc giúp thế hệ trẻ hình thành ý thức về nguồn gốc và niềm tự hào dân tộc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "connections between generations",
+                      "vi": "sự kết nối giữa các thế hệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional literature",
+                      "vi": "văn học truyền thống"
+                    },
+                    {
+                      "en": "cultural heritage",
+                      "vi": "di sản văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express thoughts and emotions",
+                      "vi": "thể hiện suy nghĩ và cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prevent language loss",
+                      "vi": "ngăn chặn sự mai một ngôn ngữ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a sense of belonging",
+                      "vi": "ý thức về sự gắn bó"
+                    },
+                    {
+                      "en": "national pride",
+                      "vi": "niềm tự hào dân tộc"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "international communication",
+              "vi": "giao tiếp quốc tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "communicate with foreigners",
+              "vi": "giao tiếp với người nước ngoài",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "exchange information",
+              "vi": "trao đổi thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "build international relationships",
+              "vi": "xây dựng các mối quan hệ quốc tế",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "different cultures",
+              "vi": "các nền văn hóa khác nhau",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "English proficiency",
+              "vi": "khả năng sử dụng tiếng Anh",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "language skills",
+              "vi": "kỹ năng ngôn ngữ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "access learning materials",
+              "vi": "tiếp cận tài liệu học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic materials",
+              "vi": "tài liệu học thuật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "native language",
+              "vi": "ngôn ngữ mẹ đẻ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "mother tongue",
+              "vi": "tiếng mẹ đẻ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "national identity",
+              "vi": "bản sắc dân tộc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "national heritage",
+              "vi": "di sản dân tộc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "cultural values",
+              "vi": "các giá trị văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional values",
+              "vi": "các giá trị truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "national origins",
+              "vi": "nguồn gốc dân tộc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local communities",
+              "vi": "cộng đồng địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "interconnected",
+                "ipa": "/ˌɪntəkəˈnektɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "kết nối chặt chẽ với nhau",
+                "example_en": "Foreign languages matter greatly in today's interconnected world.",
+                "example_vi": "Ngoại ngữ đóng vai trò rất lớn trong thế giới kết nối ngày nay.",
+                "word_family": [
+                  {
+                    "word": "connect",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "connection",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "proficiency",
+                "ipa": "/prəˈfɪʃnsi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự thành thạo, trình độ thông thạo",
+                "example_en": "Strong English proficiency helps graduates secure international jobs.",
+                "example_vi": "Khả năng sử dụng tiếng Anh thành thạo giúp sinh viên tìm được công việc quốc tế.",
+                "word_family": [
+                  {
+                    "word": "proficient",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "foreigner",
+                "ipa": "/ˈfɒrənər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "người nước ngoài",
+                "example_en": "Learning English allows local people to communicate easily with foreigners.",
+                "example_vi": "Học tiếng Anh giúp người dân địa phương dễ dàng giao tiếp với người nước ngoài.",
+                "word_family": [
+                  {
+                    "word": "foreign",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "exchange",
+                "ipa": "/ɪksˈtʃeɪndʒ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "trao đổi",
+                "example_en": "Shared languages help professionals exchange information across borders.",
+                "example_vi": "Ngôn ngữ chung giúp các chuyên gia trao đổi thông tin xuyên biên giới.",
+                "word_family": []
+              },
+              {
+                "word": "pursue",
+                "ipa": "/pəˈsjuː/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "theo đuổi",
+                "example_en": "Many Vietnamese students learn English to pursue international education.",
+                "example_vi": "Nhiều sinh viên Việt Nam học tiếng Anh để theo đuổi nền giáo dục quốc tế.",
+                "word_family": [
+                  {
+                    "word": "pursuit",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "candidate",
+                "ipa": "/ˈkændɪdət/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "ứng viên",
+                "example_en": "Bilingual candidates often compete better in the modern labour market.",
+                "example_vi": "Các ứng viên song ngữ thường cạnh tranh tốt hơn trên thị trường lao động hiện đại.",
+                "word_family": []
+              },
+              {
+                "word": "native",
+                "ipa": "/ˈneɪtɪv/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "bản ngữ, mẹ đẻ",
+                "example_en": "Speaking one's native language well strengthens family communication.",
+                "example_vi": "Nói tốt ngôn ngữ mẹ đẻ giúp củng cố sự giao tiếp trong gia đình.",
+                "word_family": []
+              },
+              {
+                "word": "heritage",
+                "ipa": "/ˈherɪtɪdʒ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "di sản",
+                "example_en": "Traditional poems and stories protect a country's cultural heritage.",
+                "example_vi": "Thơ ca và truyện truyền thống bảo vệ di sản văn hóa của một đất nước.",
+                "word_family": []
+              },
+              {
+                "word": "origin",
+                "ipa": "/ˈɒrɪdʒɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nguồn gốc, cội nguồn",
+                "example_en": "Understanding the mother tongue helps youth remember their national origins.",
+                "example_vi": "Hiểu tiếng mẹ đẻ giúp giới trẻ ghi nhớ nguồn gốc dân tộc của mình.",
+                "word_family": [
+                  {
+                    "word": "original",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "proverb",
+                "ipa": "/ˈprɒvɜːb/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tục ngữ",
+                "example_en": "Vietnamese proverbs pass down practical wisdom through generations.",
+                "example_vi": "Tục ngữ Việt Nam truyền lại trí tuệ thực tiễn qua nhiều thế hệ.",
+                "word_family": []
+              },
+              {
+                "word": "worldview",
+                "ipa": "/ˈwɜːldvjuː/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thế giới quan, cách nhìn nhận thế giới",
+                "example_en": "Every native language reflects the history and worldview of its speakers.",
+                "example_vi": "Mỗi ngôn ngữ mẹ đẻ phản ánh lịch sử và thế giới quan của người bản xứ.",
+                "word_family": []
+              },
+              {
+                "word": "literary",
+                "ipa": "/ˈlɪtərəri/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về văn học",
+                "example_en": "Classic literary works preserve the beauty of a national language.",
+                "example_vi": "Các tác phẩm văn học kinh điển lưu giữ vẻ đẹp của ngôn ngữ dân tộc.",
+                "word_family": [
+                  {
+                    "word": "literature",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "command",
+                "ipa": "/kəˈmɑːnd/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khả năng sử dụng thành thạo (ngôn ngữ)",
+                "example_en": "A good command of the mother tongue helps people express ideas accurately.",
+                "example_vi": "Khả năng sử dụng thành thạo tiếng mẹ đẻ giúp mọi người diễn đạt ý tưởng chính xác.",
+                "word_family": []
+              },
+              {
+                "word": "accurately",
+                "ipa": "/ˈækjərətli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "một cách chính xác",
+                "example_en": "People express deep emotions more accurately in their native language.",
+                "example_vi": "Mọi người thể hiện cảm xúc sâu sắc chính xác hơn bằng ngôn ngữ mẹ đẻ.",
+                "word_family": [
+                  {
+                    "word": "accurate",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "accuracy",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "belonging",
+                "ipa": "/bɪˈlɒŋɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự gắn bó, cảm giác thuộc về",
+                "example_en": "Sharing a local language creates a strong sense of belonging.",
+                "example_vi": "Sử dụng chung ngôn ngữ địa phương tạo nên ý thức gắn bó mạnh mẽ.",
+                "word_family": [
+                  {
+                    "word": "belong",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "pride",
+                "ipa": "/praɪd/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "niềm tự hào",
+                "example_en": "Learning national history and literature builds healthy national pride.",
+                "example_vi": "Học lịch sử và văn học dân tộc xây dựng niềm tự hào dân tộc lành mạnh.",
+                "word_family": [
+                  {
+                    "word": "proud",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "english_benefits",
+                "badge": "VIEW 01 – LỢI ÍCH CỦA VIỆC HỌC TIẾNG ANH",
+                "theme": "Benefits of learning English – Lợi ích của việc học tiếng Anh",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "international communication",
+                    "vi": "giao tiếp quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "English serves as a common bridge for international communication.",
+                    "example_vi": "Tiếng Anh đóng vai trò là cầu nối chung cho giao tiếp quốc tế."
+                  },
+                  {
+                    "en": "communicate with foreigners",
+                    "vi": "giao tiếp với người nước ngoài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Knowing English helps travellers communicate with foreigners easily.",
+                    "example_vi": "Biết tiếng Anh giúp du khách dễ dàng giao tiếp với người nước ngoài."
+                  },
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Global conferences rely on English to exchange information smoothly.",
+                    "example_vi": "Các hội nghị toàn cầu dựa vào tiếng Anh để trao đổi thông tin trôi chảy."
+                  },
+                  {
+                    "en": "build international relationships",
+                    "vi": "xây dựng các mối quan hệ quốc tế",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Speaking English helps young professionals build international relationships.",
+                    "example_vi": "Nói tiếng Anh giúp các chuyên gia trẻ xây dựng các mối quan hệ quốc tế."
+                  },
+                  {
+                    "en": "different cultures",
+                    "vi": "các nền văn hóa khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "English connects people from different cultures around the world.",
+                    "example_vi": "Tiếng Anh kết nối con người từ các nền văn hóa khác nhau trên toàn thế giới."
+                  },
+                  {
+                    "en": "English proficiency",
+                    "vi": "khả năng sử dụng tiếng Anh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High English proficiency opens doors to global scholarships.",
+                    "example_vi": "Khả năng sử dụng tiếng Anh cao mở ra cánh cửa đến các học bổng toàn cầu."
+                  },
+                  {
+                    "en": "language skills",
+                    "vi": "kỹ năng ngôn ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Employers strongly value graduates with solid language skills.",
+                    "example_vi": "Nhà tuyển dụng đánh giá cao sinh viên tốt nghiệp có kỹ năng ngôn ngữ vững vàng."
+                  },
+                  {
+                    "en": "access learning materials",
+                    "vi": "tiếp cận tài liệu học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students use English daily to access learning materials online.",
+                    "example_vi": "Học sinh sử dụng tiếng Anh hằng ngày để tiếp cận tài liệu học tập trực tuyến."
+                  },
+                  {
+                    "en": "academic materials",
+                    "vi": "tài liệu học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Most international research journals publish academic materials in English.",
+                    "example_vi": "Hầu hết tạp chí nghiên cứu quốc tế xuất bản tài liệu học thuật bằng tiếng Anh."
+                  },
+                  {
+                    "en": "professional information",
+                    "vi": "thông tin chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Doctors and engineers read professional information in English to stay updated.",
+                    "example_vi": "Bác sĩ và kỹ sư đọc thông tin chuyên môn bằng tiếng Anh để luôn cập nhật."
+                  },
+                  {
+                    "en": "international courses",
+                    "vi": "các khóa học quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "English allows university learners to join online international courses.",
+                    "example_vi": "Tiếng Anh cho phép sinh viên đại học tham gia các khóa học quốc tế trực tuyến."
+                  },
+                  {
+                    "en": "educational programmes",
+                    "vi": "các chương trình giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many top schools run joint educational programmes in English.",
+                    "example_vi": "Nhiều trường hàng đầu triển khai các chương trình giáo dục liên kết bằng tiếng Anh."
+                  },
+                  {
+                    "en": "pursue international education",
+                    "vi": "theo đuổi nền giáo dục quốc tế",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Strong language skills help teenagers pursue international education abroad.",
+                    "example_vi": "Kỹ năng ngôn ngữ vững giúp thanh thiếu niên theo đuổi nền giáo dục quốc tế ở nước ngoài."
+                  },
+                  {
+                    "en": "business partners",
+                    "vi": "đối tác kinh doanh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Staff need English to negotiate contracts with foreign business partners.",
+                    "example_vi": "Nhân viên cần tiếng Anh để đàm phán hợp đồng với đối tác kinh doanh nước ngoài."
+                  },
+                  {
+                    "en": "international workplaces",
+                    "vi": "môi trường làm việc quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "English is the main working language in international workplaces.",
+                    "example_vi": "Tiếng Anh là ngôn ngữ làm việc chính tại các môi trường làm việc quốc tế."
+                  },
+                  {
+                    "en": "job requirements",
+                    "vi": "yêu cầu công việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "English fluency is listed among key job requirements in many industries.",
+                    "example_vi": "Sự thành thạo tiếng Anh nằm trong các yêu cầu công việc chính ở nhiều ngành."
+                  },
+                  {
+                    "en": "the labour market",
+                    "vi": "thị trường lao động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Good English helps candidates stand out in the competitive labour market.",
+                    "example_vi": "Tiếng Anh tốt giúp ứng viên nổi bật trên thị trường lao động cạnh tranh."
+                  },
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Learning English expands young people's career opportunities worldwide.",
+                    "example_vi": "Học tiếng Anh mở rộng cơ hội nghề nghiệp của người trẻ trên toàn cầu."
+                  },
+                  {
+                    "en": "develop one's career",
+                    "vi": "phát triển sự nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Employees with English skills can develop their careers faster.",
+                    "example_vi": "Nhân viên có kỹ năng tiếng Anh có thể phát triển sự nghiệp nhanh hơn."
+                  },
+                  {
+                    "en": "professional development",
+                    "vi": "phát triển chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Reading global manuals supports continuous professional development.",
+                    "example_vi": "Đọc tài liệu hướng dẫn toàn cầu hỗ trợ sự phát triển chuyên môn liên tục."
+                  },
+                  {
+                    "en": "access new technologies",
+                    "vi": "tiếp cận công nghệ mới",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "English helps engineers quickly access new technologies and digital tools.",
+                    "example_vi": "Tiếng Anh giúp các kỹ sư nhanh chóng tiếp cận công nghệ mới và công cụ số."
+                  }
+                ]
+              },
+              {
+                "id": "native_language_benefits",
+                "badge": "VIEW 02 – LỢI ÍCH CỦA NGÔN NGỮ MẸ ĐẺ",
+                "theme": "Benefits of learning one's native language – Lợi ích của việc học ngôn ngữ mẹ đẻ",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "native language",
+                    "vi": "ngôn ngữ mẹ đẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Every citizen should value and master their native language.",
+                    "example_vi": "Mỗi công dân nên trân trọng và làm chủ ngôn ngữ mẹ đẻ của mình."
+                  },
+                  {
+                    "en": "mother tongue",
+                    "vi": "tiếng mẹ đẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Children first learn family values through their mother tongue.",
+                    "example_vi": "Trẻ em học những giá trị gia đình đầu tiên thông qua tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A nation's language lies at the heart of its cultural identity.",
+                    "example_vi": "Ngôn ngữ của một dân tộc nằm ở cốt lõi bản sắc văn hóa của dân tộc đó."
+                  },
+                  {
+                    "en": "national identity",
+                    "vi": "bản sắc dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teaching Vietnamese literature strengthens young people's national identity.",
+                    "example_vi": "Giảng dạy văn học Việt Nam củng cố bản sắc dân tộc của thế hệ trẻ."
+                  },
+                  {
+                    "en": "national heritage",
+                    "vi": "di sản dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Traditional expressions form a priceless part of national heritage.",
+                    "example_vi": "Những cách diễn đạt truyền thống tạo nên phần vô giá của di sản dân tộc."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local languages preserve unique cultural values across centuries.",
+                    "example_vi": "Ngôn ngữ bản địa gìn giữ các giá trị văn hóa độc đáo qua nhiều thế kỷ."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Parents pass down traditional values through everyday native speech.",
+                    "example_vi": "Cha mẹ truyền lại các giá trị truyền thống qua lời ăn tiếng nói mẹ đẻ hằng ngày."
+                  },
+                  {
+                    "en": "national origins",
+                    "vi": "nguồn gốc dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "History lessons in the native language explain people's national origins.",
+                    "example_vi": "Các bài học lịch sử bằng tiếng mẹ đẻ lý giải nguồn gốc dân tộc của con người."
+                  },
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "People use their native language daily inside families and local communities.",
+                    "example_vi": "Mọi người sử dụng tiếng mẹ đẻ hằng ngày trong gia đình và cộng đồng địa phương."
+                  },
+                  {
+                    "en": "maintain family connections",
+                    "vi": "duy trì sự gắn kết gia đình",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Speaking the same native tongue helps maintain family connections.",
+                    "example_vi": "Nói cùng tiếng mẹ đẻ giúp duy trì sự gắn kết gia đình."
+                  },
+                  {
+                    "en": "pass down through generations",
+                    "vi": "truyền lại qua nhiều thế hệ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Folk songs and legends are passed down through generations in local languages.",
+                    "example_vi": "Dân ca và truyền thuyết được truyền lại qua nhiều thế hệ bằng ngôn ngữ địa phương."
+                  },
+                  {
+                    "en": "folk stories",
+                    "vi": "truyện dân gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Grandparents often tell folk stories to teach children kindness.",
+                    "example_vi": "Ông bà thường kể truyện dân gian để dạy trẻ em lòng nhân hậu."
+                  },
+                  {
+                    "en": "traditional songs",
+                    "vi": "các bài hát truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Traditional songs express regional emotions in vivid native words.",
+                    "example_vi": "Các bài hát truyền thống thể hiện tình cảm vùng miền bằng từ ngữ bản địa sinh động."
+                  },
+                  {
+                    "en": "proverbs",
+                    "vi": "tục ngữ",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Local proverbs summarize life lessons in memorable short phrases.",
+                    "example_vi": "Tục ngữ địa phương đúc kết bài học cuộc sống trong những câu ngắn dễ nhớ."
+                  },
+                  {
+                    "en": "traditional literature",
+                    "vi": "văn học truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Reading traditional literature deepens students' appreciation of their mother tongue.",
+                    "example_vi": "Đọc văn học truyền thống giúp học sinh thêm trân trọng tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Protecting native languages keeps a country's cultural heritage alive.",
+                    "example_vi": "Bảo vệ ngôn ngữ mẹ đẻ giữ cho di sản văn hóa của một quốc gia luôn sống động."
+                  },
+                  {
+                    "en": "preserve traditions",
+                    "vi": "bảo tồn truyền thống",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Communities preserve traditions through native festivals and rituals.",
+                    "example_vi": "Các cộng đồng bảo tồn truyền thống thông qua lễ hội và nghi lễ bằng tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "preserve cultural identity",
+                    "vi": "bảo tồn bản sắc văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Maintaining the mother tongue is essential to preserve cultural identity.",
+                    "example_vi": "Duy trì tiếng mẹ đẻ là điều thiết yếu để bảo tồn bản sắc văn hóa."
+                  },
+                  {
+                    "en": "prevent language loss",
+                    "vi": "ngăn chặn sự mai một ngôn ngữ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools play a vital role to prevent language loss among young citizens.",
+                    "example_vi": "Nhà trường đóng vai trò thiết yếu nhằm ngăn chặn sự mai một ngôn ngữ ở thế hệ trẻ."
+                  },
+                  {
+                    "en": "express thoughts and emotions",
+                    "vi": "thể hiện suy nghĩ và cảm xúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People can express thoughts and emotions most naturally in their native tongue.",
+                    "example_vi": "Mọi người có thể thể hiện suy nghĩ và cảm xúc tự nhiên nhất bằng tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "a sense of belonging",
+                    "vi": "ý thức về sự gắn bó",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Shared language and customs give young people a sense of belonging.",
+                    "example_vi": "Ngôn ngữ và phong tục chung mang lại cho người trẻ ý thức về sự gắn bó."
+                  },
+                  {
+                    "en": "national pride",
+                    "vi": "niềm tự hào dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Appreciating native literature nurtures healthy national pride.",
+                    "example_vi": "Trân trọng văn học bản địa nuôi dưỡng niềm tự hào dân tộc lành mạnh."
+                  },
+                  {
+                    "en": "connections between generations",
+                    "vi": "sự kết nối giữa các thế hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Using the native language at home keeps strong connections between generations.",
+                    "example_vi": "Sử dụng ngôn ngữ mẹ đẻ ở nhà giữ vững sự kết nối giữa các thế hệ."
+                  }
+                ]
+              },
+              {
+                "id": "language_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "learn both A and B",
+                    "vi": "học cả A và B",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students should learn both English and their native language well.",
+                    "example_vi": "Học sinh nên học tốt cả tiếng Anh và ngôn ngữ mẹ đẻ của mình."
+                  },
+                  {
+                    "en": "develop English proficiency",
+                    "vi": "phát triển khả năng sử dụng tiếng Anh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Young learners need consistent practice to develop English proficiency.",
+                    "example_vi": "Người học trẻ cần luyện tập đều đặn để phát triển khả năng sử dụng tiếng Anh."
+                  },
+                  {
+                    "en": "give importance to",
+                    "vi": "coi trọng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Modern schools must continue to give importance to the mother tongue.",
+                    "example_vi": "Trường học hiện đại phải tiếp tục coi trọng tiếng mẹ đẻ."
+                  },
+                  {
+                    "en": "maintain one's native language",
+                    "vi": "duy trì ngôn ngữ mẹ đẻ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families living abroad work hard to maintain their native language.",
+                    "example_vi": "Các gia đình sống ở nước ngoài nỗ lực duy trì ngôn ngữ mẹ đẻ."
+                  },
+                  {
+                    "en": "preserve cultural identity",
+                    "vi": "bảo tồn bản sắc văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Mastering one's native tongue helps preserve cultural identity in globalization.",
+                    "example_vi": "Làm chủ tiếng mẹ đẻ giúp bảo tồn bản sắc văn hóa trong thời kỳ toàn cầu hóa."
+                  },
+                  {
+                    "en": "maintain traditional values",
+                    "vi": "duy trì các giá trị truyền thống",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "National stories help young citizens maintain traditional values.",
+                    "example_vi": "Những câu chuyện dân tộc giúp công dân trẻ duy trì các giá trị truyền thống."
+                  },
+                  {
+                    "en": "communicate with the world",
+                    "vi": "giao tiếp với thế giới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "English gives people a practical tool to communicate with the world.",
+                    "example_vi": "Tiếng Anh mang lại cho con người công cụ thiết thực để giao tiếp với thế giới."
+                  },
+                  {
+                    "en": "open up opportunities",
+                    "vi": "mở ra cơ hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Learning a global language can open up opportunities in study and work.",
+                    "example_vi": "Học một ngôn ngữ toàn cầu có thể mở ra cơ hội trong học tập và công việc."
+                  },
+                  {
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Both languages play an important role in personal and social growth.",
+                    "example_vi": "Cả hai ngôn ngữ đều đóng vai trò quan trọng trong sự phát triển cá nhân và xã hội."
+                  },
+                  {
+                    "en": "remain essential for",
+                    "vi": "vẫn cần thiết đối với",
+                    "type": "Cụm tính từ",
+                    "level": "B2",
+                    "example_en": "A strong command of the native language remains essential for family unity.",
+                    "example_vi": "Khả năng sử dụng thành thạo tiếng mẹ đẻ vẫn cần thiết đối với sự gắn kết gia đình."
+                  },
+                  {
+                    "en": "in today's interconnected world",
+                    "vi": "trong thế giới kết nối ngày nay",
+                    "type": "Cụm giới từ",
+                    "level": "B2",
+                    "example_en": "Being bilingual brings clear advantages in today's interconnected world.",
+                    "example_vi": "Thông thạo song ngữ mang lại lợi thế rõ rệt trong thế giới kết nối ngày nay."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>whether people should focus on learning English or their native language</strong> has become a common topic of discussion. Some people believe that <strong><em>individuals should focus on learning English for international communication and better careers</em></strong>, while others argue that <strong><em>people should prioritize their native language to protect cultural identity and traditions</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>learning English offers many benefits because it helps people communicate internationally, access knowledge, and expand their career opportunities</em>.</strong> First, English helps people communicate with foreigners from different countries. Second, learners can find a lot of learning materials and information in English on the Internet. In addition, English helps students access international courses and educational programmes. Moreover, many companies require employees to use English at work. Finally, knowing English gives people more opportunities to find jobs and develop their careers.\n\n<strong>On the other hand, it is believed that <em>the native language should be given priority because it helps people preserve cultural identity, maintain traditions, and better understand their national origins</em>.</strong> First, the native language helps people understand their country's history and culture better. Second, people can use their native language to communicate with their families and local communities. In addition, folk stories, songs, and proverbs are passed down through generations in the native language. Moreover, using the native language well helps people express their thoughts and feelings more naturally. Finally, learning the native language helps young generations preserve their national identity.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that people should learn both English and their native language</em></strong>. <strong><em>This is because English helps them communicate with the world, while their native language helps them preserve their national culture and traditions.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>việc mọi người nên tập trung học tiếng Anh hay ngôn ngữ mẹ đẻ của mình</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>mỗi cá nhân nên tập trung học tiếng Anh để giao tiếp quốc tế và có nghề nghiệp tốt hơn</em></strong>, trong khi những người khác lại cho rằng <strong><em>mọi người nên ưu tiên ngôn ngữ mẹ đẻ để bảo vệ bản sắc văn hóa và truyền thống</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>học tiếng Anh mang lại nhiều lợi ích vì ngôn ngữ này giúp mọi người giao tiếp quốc tế, tiếp cận kiến thức và mở rộng cơ hội nghề nghiệp</em>.</strong> Trước hết, tiếng Anh giúp mọi người giao tiếp với người nước ngoài đến từ nhiều quốc gia khác nhau. Thứ hai, người học có thể tìm kiếm nhiều tài liệu và thông tin bằng tiếng Anh trên Internet. Ngoài ra, tiếng Anh giúp học sinh, sinh viên tiếp cận các khóa học và chương trình giáo dục quốc tế. Hơn nữa, nhiều công ty yêu cầu nhân viên có khả năng sử dụng tiếng Anh trong công việc. Cuối cùng, biết tiếng Anh giúp mọi người có thêm cơ hội tìm việc và phát triển sự nghiệp.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>ngôn ngữ mẹ đẻ cần được ưu tiên vì nó giúp mọi người bảo tồn bản sắc văn hóa, duy trì truyền thống và hiểu rõ hơn về nguồn gốc dân tộc</em>.</strong> Trước hết, ngôn ngữ mẹ đẻ giúp mọi người hiểu rõ hơn về lịch sử và văn hóa của đất nước mình. Thứ hai, mọi người có thể sử dụng ngôn ngữ mẹ đẻ để giao tiếp với gia đình và cộng đồng địa phương. Ngoài ra, các câu chuyện dân gian, bài hát và tục ngữ được truyền lại qua nhiều thế hệ bằng ngôn ngữ mẹ đẻ. Hơn nữa, sử dụng tốt ngôn ngữ mẹ đẻ giúp mọi người thể hiện suy nghĩ và cảm xúc một cách tự nhiên hơn. Cuối cùng, việc học ngôn ngữ mẹ đẻ giúp thế hệ trẻ giữ gìn bản sắc dân tộc.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng mọi người nên học cả tiếng Anh và ngôn ngữ mẹ đẻ</em></strong>. <strong><em>Bởi vì tiếng Anh giúp họ giao tiếp với thế giới, trong khi ngôn ngữ mẹ đẻ giúp họ giữ gìn văn hóa và truyền thống dân tộc.</em></strong>",
+          "sample_b2": "In today's interconnected world, <strong>whether people should prioritize learning English or mastering their native language</strong> has attracted considerable debate. While some people believe that <strong><em>focusing on English brings major advantages in global communication, education, and employment</em></strong>, others contend that <strong><em>the native language deserves priority to preserve cultural heritage and national identity</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>learning English offers many benefits because it helps people communicate internationally, access knowledge, and expand their career opportunities</em>.</strong> English is widely used in international communication, allowing individuals to exchange information and build relationships across different cultures. Strong English proficiency also enables learners to access academic materials, research findings, and professional information from around the world. Furthermore, many leading universities offer programmes in English, giving students broader opportunities to pursue international education. In international workplaces, English allows employees to communicate smoothly with foreign customers, business partners, and colleagues. Good English skills help candidates meet strict job requirements and compete more effectively in the labour market. In addition, English gives people timely access to new technologies, supporting continuous learning and professional development.\n\n<strong>On the other hand, <em>the native language should be given priority because it helps people preserve cultural identity, maintain traditions, and better understand their national origins</em>.</strong> The mother tongue carries the unique cultural values, historical experiences, and worldview of a nation. Speaking the native language within families and local communities also helps maintain strong connections between generations. Moreover, folk stories, traditional poems, proverbs, and literary works play a crucial role in preserving a country's cultural heritage. Having a good command of the native language allows individuals to express complex thoughts, emotions, and opinions accurately. Maintaining the mother tongue further prevents the gradual loss of traditional languages and values. Ultimately, understanding their national language and culture helps young generations develop a deep sense of belonging and national pride.\n\nIn conclusion, both English and the native language fulfill vital purposes in modern life. <strong><em>In my opinion, people should develop their English proficiency while continuing to give importance to their native language.</em></strong> <strong><em>English opens up many opportunities in international education and employment, but having a good command of the native language remains essential for preserving cultural identity and maintaining connections between generations.</em></strong>",
+          "translation_b2": "Trong thế giới kết nối ngày nay, <strong>việc mọi người nên ưu tiên học tiếng Anh hay làm chủ ngôn ngữ mẹ đẻ</strong> đã thu hút nhiều tranh luận đáng chú ý. Trong khi một số người tin rằng <strong><em>tập trung học tiếng Anh mang lại lợi thế lớn về giao tiếp toàn cầu, giáo dục và việc làm</em></strong>, những người khác lại cho rằng <strong><em>ngôn ngữ mẹ đẻ cần được ưu tiên để bảo tồn di sản văn hóa và bản sắc dân tộc</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>học tiếng Anh mang lại nhiều lợi ích vì ngôn ngữ này giúp mọi người giao tiếp quốc tế, tiếp cận kiến thức và mở rộng cơ hội nghề nghiệp</em>.</strong> Tiếng Anh được sử dụng rộng rãi trong giao tiếp quốc tế, cho phép mỗi cá nhân trao đổi thông tin và xây dựng mối quan hệ xuyên văn hóa. Khả năng sử dụng tiếng Anh thành thạo cũng giúp người học tiếp cận tài liệu học thuật, kết quả nghiên cứu và thông tin chuyên môn từ khắp nơi trên thế giới. Hơn nữa, nhiều trường đại học hàng đầu cung cấp chương trình học bằng tiếng Anh, mang lại cơ hội rộng mở để sinh viên theo đuổi nền giáo dục quốc tế. Tại môi trường làm việc quốc tế, tiếng Anh giúp nhân viên giao tiếp trôi chảy với khách hàng, đối tác kinh doanh và đồng nghiệp nước ngoài. Kỹ năng tiếng Anh tốt giúp ứng viên đáp ứng yêu cầu công việc nghiêm ngặt và cạnh tranh hiệu quả hơn trên thị trường lao động. Ngoài ra, tiếng Anh giúp mọi người tiếp cận kịp thời công nghệ mới, hỗ trợ học tập liên tục và phát triển chuyên môn.\n\n<strong>Mặt khác, <em>ngôn ngữ mẹ đẻ cần được ưu tiên vì nó giúp mọi người bảo tồn bản sắc văn hóa, duy trì truyền thống và hiểu rõ hơn về nguồn gốc dân tộc</em>.</strong> Tiếng mẹ đẻ chứa đựng những giá trị văn hóa độc đáo, trải nghiệm lịch sử và thế giới quan của một dân tộc. Việc nói tiếng mẹ đẻ trong gia đình và cộng đồng địa phương cũng giúp duy trì sự kết nối bền chặt giữa các thế hệ. Hơn nữa, truyện dân gian, thơ ca truyền thống, tục ngữ và tác phẩm văn học đóng vai trò then chốt trong việc bảo tồn di sản văn hóa quốc gia. Khả năng sử dụng thành thạo ngôn ngữ mẹ đẻ giúp mỗi người diễn đạt chính xác những suy nghĩ, cảm xúc và quan điểm phức tạp. Duy trì tiếng mẹ đẻ còn ngăn chặn nguy cơ mai một dần các ngôn ngữ và giá trị truyền thống. Sau cùng, hiểu rõ ngôn ngữ và văn hóa dân tộc giúp thế hệ trẻ hình thành ý thức gắn bó sâu sắc và niềm tự hào dân tộc.\n\nTóm lại, cả tiếng Anh và ngôn ngữ mẹ đẻ đều đảm nhận những vai trò thiết yếu trong đời sống hiện đại. <strong><em>Theo tôi, mọi người nên phát triển khả năng sử dụng tiếng Anh nhưng vẫn duy trì sự ưu tiên đối với ngôn ngữ mẹ đẻ.</em></strong> <strong><em>Tiếng Anh mở ra nhiều cơ hội trong học tập và công việc quốc tế, nhưng việc sử dụng thành thạo ngôn ngữ mẹ đẻ vẫn rất cần thiết để bảo tồn bản sắc văn hóa và duy trì sự kết nối giữa các thế hệ.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Học tiếng Anh hội nhập quốc tế và trách nhiệm giữ gìn sự trong sáng của tiếng Việt",
+                "summary": "Phân tích lợi thế toàn cầu của tiếng Anh trong học thuật và việc làm đồng thời nhấn mạnh vai trò cốt lõi của tiếng mẹ đẻ trong bảo tồn bản sắc văn hóa.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Giáo dục song ngữ: Nuôi dưỡng công dân toàn cầu gắn bó với cội nguồn văn hóa",
+                "summary": "Các chuyên gia ngôn ngữ chia sẻ cách phát triển năng lực tiếng Anh song song với việc trau dồi ngôn ngữ mẹ đẻ và văn học truyền thống cho thế hệ trẻ.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO",
+                "title": "Mother Tongue Matters: Preserving Linguistic Diversity and Cultural Heritage",
+                "summary": "Explains why native languages carry collective history, folklore, and intergenerational bonds while supporting multilingual education worldwide.",
+                "url": "https://www.unesco.org/en/days/mother-language"
+              },
+              {
+                "source": "British Council",
+                "title": "The Role of English in Global Education, Technology, and Career Mobility",
+                "summary": "Examines how English proficiency expands access to international universities, academic research, and cross-border workplace opportunities.",
+                "url": "https://www.britishcouncil.org/research-insight"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 4,
