@@ -106518,7 +106518,1969 @@ const ESSAY_DATA = [
         "title_vi": "Toàn cầu hóa",
         "context": "Globalization has become one of the most significant developments in the modern world. Advances in transportation, communication, and technology have made it easier for countries to exchange goods, services, information, and ideas. As a result, people from different cultures and nations are becoming more connected than ever before. While many people believe that globalization brings numerous benefits, others argue that it also creates several challenges.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of globalization. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Toàn cầu hóa đã trở thành một trong những bước phát triển quan trọng nhất của thế giới hiện đại. Những tiến bộ về giao thông, truyền thông và công nghệ giúp các quốc gia trao đổi hàng hóa, dịch vụ, thông tin và ý tưởng dễ dàng hơn. Kết quả là con người từ các nền văn hóa và quốc gia khác nhau ngày càng kết nối chặt chẽ hơn bao giờ hết. Trong khi nhiều người tin rằng toàn cầu hóa mang lại vô số lợi ích, những người khác lại cho rằng nó cũng tạo ra nhiều thách thức.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của toàn cầu hóa. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "increasing economic, cultural, and technological connections among countries",
+            "vi": "sự kết nối ngày càng tăng về kinh tế, văn hóa và công nghệ giữa các quốc gia"
+          },
+          {
+            "en": "global integration through international trade, investment, and communication",
+            "vi": "hội nhập toàn cầu thông qua thương mại quốc tế, đầu tư và truyền thông"
+          },
+          {
+            "en": "promoting economic growth, expanding labour markets, and offering wider consumer choices",
+            "vi": "thúc đẩy tăng trưởng kinh tế, mở rộng thị trường lao động và mang lại nhiều lựa chọn hơn cho người tiêu dùng"
+          },
+          {
+            "en": "fostering cultural exchange, knowledge sharing, and technology transfer",
+            "vi": "thúc đẩy giao lưu văn hóa, chia sẻ kiến thức và chuyển giao công nghệ"
+          },
+          {
+            "en": "increasing competition for small local businesses and widening income inequality",
+            "vi": "gia tăng cạnh tranh cho doanh nghiệp nhỏ trong nước và nới rộng bất bình đẳng thu nhập"
+          },
+          {
+            "en": "weakening local cultural identity and raising environmental pressure worldwide",
+            "vi": "làm suy yếu bản sắc văn hóa địa phương và gia tăng áp lực môi trường toàn cầu"
+          },
+          {
+            "en": "making national economies vulnerable to global supply chain disruptions and price fluctuations",
+            "vi": "khiến nền kinh tế quốc gia dễ bị tổn thương trước gián đoạn chuỗi cung ứng toàn cầu và biến động giá cả"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: THÚC ĐẨY THƯƠNG MẠI QUỐC TẾ VÀ TĂNG TRƯỞNG KINH TẾ",
+                "point_vi": "Toàn cầu hóa thúc đẩy thương mại quốc tế và phát triển kinh tế.",
+                "point_en": "Globalization promotes international trade and economic development.",
+                "point_collocations": [
+                  {
+                    "en": "globalization",
+                    "vi": "toàn cầu hóa"
+                  },
+                  {
+                    "en": "international trade",
+                    "vi": "thương mại quốc tế"
+                  }
+                ],
+                "evidence_vi": "Các quốc gia có thể xuất khẩu sản phẩm sang nhiều thị trường khác nhau, từ đó tăng doanh thu và phát triển nền kinh tế.",
+                "evidence_en": "Countries can export products to different markets, so they can increase their revenue and develop their economies.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "export products",
+                      "vi": "xuất khẩu sản phẩm"
+                    },
+                    {
+                      "en": "economic growth",
+                      "vi": "tăng trưởng kinh tế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẠO THÊM CƠ HỘI VIỆC LÀM",
+                "point_vi": "Toàn cầu hóa tạo ra nhiều cơ hội việc làm cho người lao động.",
+                "point_en": "Globalization creates more job opportunities for workers.",
+                "point_collocations": [
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Các công ty nước ngoài có thể mở nhà máy và văn phòng tại những quốc gia khác, vì vậy họ cần tuyển thêm nhân viên địa phương.",
+                "evidence_en": "Foreign companies can open factories and offices in other countries, so they need to hire more local workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign companies",
+                      "vi": "công ty nước ngoài"
+                    },
+                    {
+                      "en": "hire local workers",
+                      "vi": "tuyển dụng lao động địa phương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIÚP TIẾP CẬN NHIỀU LOẠI SẢN PHẨM VÀ DỊCH VỤ HƠN",
+                "point_vi": "Toàn cầu hóa giúp người tiêu dùng tiếp cận nhiều loại sản phẩm và dịch vụ hơn.",
+                "point_en": "Globalization allows consumers to access a wider range of products and services.",
+                "point_collocations": [
+                  {
+                    "en": "consumers",
+                    "vi": "người tiêu dùng"
+                  },
+                  {
+                    "en": "a wider range of products",
+                    "vi": "nhiều loại sản phẩm hơn"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể mua các sản phẩm từ nhiều quốc gia khác nhau thay vì chỉ lựa chọn hàng hóa được sản xuất trong nước.",
+                "evidence_en": "People can buy products from different countries instead of choosing only goods made locally.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "goods and services",
+                      "vi": "hàng hóa và dịch vụ"
+                    },
+                    {
+                      "en": "locally produced goods",
+                      "vi": "hàng hóa được sản xuất trong nước"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: THÚC ĐẨY GIAO LƯU VÀ HIỂU BIẾT VĂN HÓA",
+                "point_vi": "Toàn cầu hóa giúp mọi người tìm hiểu các nền văn hóa khác nhau.",
+                "point_en": "Globalization helps people learn about different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể tiếp xúc với âm nhạc, ẩm thực, phim ảnh và phong tục của nhiều quốc gia.",
+                "evidence_en": "People can experience the music, food, films and customs of different countries.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customs and traditions",
+                      "vi": "phong tục và truyền thống"
+                    },
+                    {
+                      "en": "cultural understanding",
+                      "vi": "sự hiểu biết về văn hóa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: KHUYẾN KHÍCH TRAO ĐỔI KIẾN THỨC VÀ CÔNG NGHỆ",
+                "point_vi": "Toàn cầu hóa giúp các quốc gia chia sẻ kiến thức và công nghệ.",
+                "point_en": "Globalization helps countries share knowledge and technology.",
+                "point_collocations": [
+                  {
+                    "en": "knowledge exchange",
+                    "vi": "trao đổi kiến thức"
+                  },
+                  {
+                    "en": "technology transfer",
+                    "vi": "chuyển giao công nghệ"
+                  }
+                ],
+                "evidence_vi": "Các quốc gia đang phát triển có thể học hỏi những kỹ thuật hiện đại từ các quốc gia phát triển để cải thiện sản xuất và dịch vụ.",
+                "evidence_en": "Developing countries can learn modern techniques from developed countries to improve production and services.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "developing countries",
+                      "vi": "các quốc gia đang phát triển"
+                    },
+                    {
+                      "en": "developed countries",
+                      "vi": "các quốc gia phát triển"
+                    },
+                    {
+                      "en": "modern techniques",
+                      "vi": "kỹ thuật hiện đại"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: LÀM GIA TĂNG CẠNH TRANH ĐỐI VỚI DOANH NGHIỆP TRONG NƯỚC",
+                "point_vi": "Toàn cầu hóa làm gia tăng sự cạnh tranh đối với các doanh nghiệp trong nước.",
+                "point_en": "Globalization increases competition for local businesses.",
+                "point_collocations": [
+                  {
+                    "en": "increase competition",
+                    "vi": "gia tăng cạnh tranh"
+                  },
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp trong nước"
+                  }
+                ],
+                "evidence_vi": "Các công ty nhỏ có thể gặp khó khăn khi cạnh tranh với những tập đoàn nước ngoài có nhiều vốn và kinh nghiệm hơn.",
+                "evidence_en": "Small companies may struggle to compete with foreign corporations that have more capital and experience.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "multinational corporations",
+                      "vi": "tập đoàn đa quốc gia"
+                    },
+                    {
+                      "en": "competitive advantages",
+                      "vi": "lợi thế cạnh tranh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: LÀM GIA TĂNG KHOẢNG CÁCH GIÀU NGHÈO",
+                "point_vi": "Toàn cầu hóa có thể làm gia tăng khoảng cách giàu nghèo trong xã hội.",
+                "point_en": "Globalization can widen the gap between the rich and the poor.",
+                "point_collocations": [
+                  {
+                    "en": "the gap between the rich and the poor",
+                    "vi": "khoảng cách giàu nghèo"
+                  }
+                ],
+                "evidence_vi": "Những người có trình độ và kỹ năng cao thường có nhiều cơ hội nhận được công việc lương cao hơn những lao động ít kỹ năng.",
+                "evidence_en": "People with high qualifications and skills often have more opportunities to get better-paid jobs than low-skilled workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "well-paid jobs",
+                      "vi": "công việc có mức lương cao"
+                    },
+                    {
+                      "en": "low-skilled workers",
+                      "vi": "lao động có kỹ năng thấp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: ĐE DỌA VĂN HÓA VÀ TRUYỀN THỐNG ĐỊA PHƯƠNG",
+                "point_vi": "Toàn cầu hóa có thể làm suy yếu các nền văn hóa và truyền thống địa phương.",
+                "point_en": "Globalization can weaken local cultures and traditions.",
+                "point_collocations": [
+                  {
+                    "en": "local cultures",
+                    "vi": "văn hóa địa phương"
+                  }
+                ],
+                "evidence_vi": "Một số người trẻ thích âm nhạc, thời trang và lối sống nước ngoài hơn các giá trị truyền thống của đất nước mình.",
+                "evidence_en": "Some young people prefer foreign music, fashion and lifestyles to their own country's traditional values.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign cultures",
+                      "vi": "văn hóa nước ngoài"
+                    },
+                    {
+                      "en": "traditional values",
+                      "vi": "các giá trị truyền thống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GÂY TỔN HẠI ĐẾN MÔI TRƯỜNG",
+                "point_vi": "Toàn cầu hóa có thể gây ra nhiều vấn đề môi trường.",
+                "point_en": "Globalization can cause various environmental problems.",
+                "point_collocations": [
+                  {
+                    "en": "environmental problems",
+                    "vi": "các vấn đề môi trường"
+                  }
+                ],
+                "evidence_vi": "Việc vận chuyển hàng hóa giữa các quốc gia bằng tàu thủy, máy bay và xe tải làm tăng lượng khí thải gây ô nhiễm.",
+                "evidence_en": "Transporting goods between countries by ships, planes and trucks increases polluting emissions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "transport goods",
+                      "vi": "vận chuyển hàng hóa"
+                    },
+                    {
+                      "en": "greenhouse gas emissions",
+                      "vi": "khí thải nhà kính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIA TĂNG SỰ PHỤ THUỘC VÀO THỊ TRƯỜNG NƯỚC NGOÀI",
+                "point_vi": "Toàn cầu hóa có thể khiến một số quốc gia phụ thuộc quá nhiều vào thị trường nước ngoài.",
+                "point_en": "Globalization can make some countries too dependent on foreign markets.",
+                "point_collocations": [
+                  {
+                    "en": "dependence on foreign markets",
+                    "vi": "sự phụ thuộc vào thị trường nước ngoài"
+                  }
+                ],
+                "evidence_vi": "Nếu các quốc gia chủ yếu dựa vào hàng hóa nhập khẩu, họ có thể gặp khó khăn khi nguồn cung từ nước ngoài bị gián đoạn.",
+                "evidence_en": "If countries mainly depend on imported goods, they may face difficulties when foreign supplies are disrupted.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "imported goods",
+                      "vi": "hàng hóa nhập khẩu"
+                    },
+                    {
+                      "en": "foreign supplies",
+                      "vi": "nguồn cung từ nước ngoài"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: THÚC ĐẨY THƯƠNG MẠI QUỐC TẾ VÀ TĂNG TRƯỞNG KINH TẾ",
+                "point_vi": "Toàn cầu hóa tạo điều kiện cho các quốc gia mở rộng hoạt động thương mại và thúc đẩy tăng trưởng kinh tế.",
+                "point_en": "Globalization allows countries to expand their trade activities and promote economic growth.",
+                "point_collocations": [
+                  {
+                    "en": "expand trade activities",
+                    "vi": "mở rộng hoạt động thương mại"
+                  },
+                  {
+                    "en": "economic growth",
+                    "vi": "tăng trưởng kinh tế"
+                  }
+                ],
+                "evidence_vi": "Các doanh nghiệp có thể tiếp cận khách hàng ở nhiều quốc gia, nhờ đó mở rộng thị trường và tăng doanh số bán hàng. Hoạt động xuất nhập khẩu phát triển giúp các quốc gia tăng nguồn thu và thu hút đầu tư nước ngoài.",
+                "evidence_en": "Businesses can reach customers in different countries, so they can expand their markets and increase sales. Growing import and export activities help countries increase their income and attract foreign investment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand markets",
+                      "vi": "mở rộng thị trường"
+                    },
+                    {
+                      "en": "increase sales",
+                      "vi": "tăng doanh số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "import and export activities",
+                      "vi": "hoạt động xuất nhập khẩu"
+                    },
+                    {
+                      "en": "foreign investment",
+                      "vi": "đầu tư nước ngoài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TẠO THÊM CƠ HỘI VIỆC LÀM",
+                "point_vi": "Toàn cầu hóa góp phần mở rộng thị trường lao động và tạo thêm cơ hội việc làm ở nhiều quốc gia.",
+                "point_en": "Globalization helps expand labour markets and create more employment opportunities in different countries.",
+                "point_collocations": [
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động"
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Các tập đoàn quốc tế có thể đầu tư vào những thị trường mới và thành lập nhà máy, văn phòng hoặc trung tâm dịch vụ tại địa phương. Sự phát triển của các doanh nghiệp này tạo nhu cầu tuyển dụng trong nhiều lĩnh vực như sản xuất, kinh doanh, vận tải và dịch vụ.",
+                "evidence_en": "International companies can invest in new markets and establish factories, offices or service centres in local areas. The growth of these businesses creates demand for workers in various fields such as manufacturing, business, transportation and services.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "international companies",
+                      "vi": "các công ty quốc tế"
+                    },
+                    {
+                      "en": "invest in new markets",
+                      "vi": "đầu tư vào thị trường mới"
+                    },
+                    {
+                      "en": "establish factories",
+                      "vi": "thành lập nhà máy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create demand for workers",
+                      "vi": "tạo nhu cầu tuyển dụng lao động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIÚP TIẾP CẬN NHIỀU LOẠI SẢN PHẨM VÀ DỊCH VỤ HƠN",
+                "point_vi": "Toàn cầu hóa mang đến cho người tiêu dùng nhiều lựa chọn hơn về hàng hóa và dịch vụ.",
+                "point_en": "Globalization gives consumers more choices of goods and services.",
+                "point_collocations": [
+                  {
+                    "en": "goods and services",
+                    "vi": "hàng hóa và dịch vụ"
+                  },
+                  {
+                    "en": "international markets",
+                    "vi": "thị trường quốc tế"
+                  }
+                ],
+                "evidence_vi": "Các sản phẩm từ nhiều quốc gia có thể được bán trên thị trường quốc tế, giúp người tiêu dùng tiếp cận nhiều thương hiệu và mặt hàng khác nhau. Sự cạnh tranh giữa các doanh nghiệp quốc tế có thể khuyến khích họ cải thiện chất lượng sản phẩm và cung cấp mức giá hợp lý hơn.",
+                "evidence_en": "Products from different countries can be sold in international markets, allowing consumers to access various brands and goods. Competition among international businesses can encourage them to improve product quality and offer more reasonable prices.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "international markets",
+                      "vi": "thị trường quốc tế"
+                    },
+                    {
+                      "en": "various brands",
+                      "vi": "nhiều thương hiệu khác nhau"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "competition among businesses",
+                      "vi": "sự cạnh tranh giữa các doanh nghiệp"
+                    },
+                    {
+                      "en": "product quality",
+                      "vi": "chất lượng sản phẩm"
+                    },
+                    {
+                      "en": "reasonable prices",
+                      "vi": "mức giá hợp lý"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: THÚC ĐẨY GIAO LƯU VÀ HIỂU BIẾT VĂN HÓA",
+                "point_vi": "Toàn cầu hóa thúc đẩy giao lưu văn hóa và tăng cường sự hiểu biết giữa các quốc gia.",
+                "point_en": "Globalization promotes cultural exchange and strengthens understanding between countries.",
+                "point_collocations": [
+                  {
+                    "en": "promote cultural exchange",
+                    "vi": "thúc đẩy giao lưu văn hóa"
+                  },
+                  {
+                    "en": "strengthen understanding",
+                    "vi": "tăng cường sự hiểu biết"
+                  }
+                ],
+                "evidence_vi": "Internet, du lịch và các phương tiện truyền thông giúp mọi người tiếp cận những phong tục, lối sống và giá trị văn hóa khác nhau. Việc tiếp xúc với các nền văn hóa khác giúp mọi người tôn trọng sự khác biệt và có cái nhìn cởi mở hơn về thế giới.",
+                "evidence_en": "The Internet, tourism and media allow people to learn about different customs, lifestyles and cultural values. Exposure to different cultures helps people respect differences and develop a more open-minded view of the world.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural values",
+                      "vi": "các giá trị văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exposure to different cultures",
+                      "vi": "sự tiếp xúc với các nền văn hóa khác nhau"
+                    },
+                    {
+                      "en": "respect differences",
+                      "vi": "tôn trọng sự khác biệt"
+                    },
+                    {
+                      "en": "an open-minded view",
+                      "vi": "cái nhìn cởi mở"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: KHUYẾN KHÍCH TRAO ĐỔI KIẾN THỨC VÀ CÔNG NGHỆ",
+                "point_vi": "Toàn cầu hóa tạo điều kiện cho việc trao đổi kiến thức và chuyển giao công nghệ giữa các quốc gia.",
+                "point_en": "Globalization creates opportunities for knowledge exchange and technology transfer between countries.",
+                "point_collocations": [
+                  {
+                    "en": "knowledge exchange",
+                    "vi": "trao đổi kiến thức"
+                  },
+                  {
+                    "en": "technology transfer",
+                    "vi": "chuyển giao công nghệ"
+                  }
+                ],
+                "evidence_vi": "Các doanh nghiệp và chuyên gia quốc tế có thể chia sẻ kinh nghiệm, nghiên cứu và phương pháp làm việc tiên tiến với đối tác nước ngoài. Các quốc gia đang phát triển có thể tiếp nhận công nghệ hiện đại để nâng cao năng suất và cải thiện chất lượng sản phẩm.",
+                "evidence_en": "International businesses and experts can share experience, research and advanced working methods with foreign partners. Developing countries can adopt modern technologies to increase productivity and improve product quality.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share experience",
+                      "vi": "chia sẻ kinh nghiệm"
+                    },
+                    {
+                      "en": "advanced working methods",
+                      "vi": "phương pháp làm việc tiên tiến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "adopt modern technologies",
+                      "vi": "tiếp nhận công nghệ hiện đại"
+                    },
+                    {
+                      "en": "increase productivity",
+                      "vi": "tăng năng suất"
+                    },
+                    {
+                      "en": "improve product quality",
+                      "vi": "cải thiện chất lượng sản phẩm"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: LÀM GIA TĂNG CẠNH TRANH ĐỐI VỚI DOANH NGHIỆP TRONG NƯỚC",
+                "point_vi": "Toàn cầu hóa có thể gây áp lực lớn lên các doanh nghiệp nhỏ và vừa trong nước.",
+                "point_en": "Globalization can put considerable pressure on small and medium-sized local businesses.",
+                "point_collocations": [
+                  {
+                    "en": "small and medium-sized businesses",
+                    "vi": "doanh nghiệp vừa và nhỏ"
+                  },
+                  {
+                    "en": "multinational corporations",
+                    "vi": "tập đoàn đa quốc gia"
+                  }
+                ],
+                "evidence_vi": "Các tập đoàn đa quốc gia thường có nguồn vốn lớn, thương hiệu nổi tiếng và hệ thống phân phối rộng, vì vậy họ có lợi thế cạnh tranh đáng kể. Những doanh nghiệp trong nước không đủ khả năng cạnh tranh có thể mất khách hàng, giảm doanh thu hoặc thậm chí phải đóng cửa.",
+                "evidence_en": "Multinational corporations often have large financial resources, well-known brands and extensive distribution networks, so they have significant competitive advantages. Local businesses that cannot compete may lose customers, experience lower sales or even have to close down.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial resources",
+                      "vi": "nguồn lực tài chính"
+                    },
+                    {
+                      "en": "distribution networks",
+                      "vi": "mạng lưới phân phối"
+                    },
+                    {
+                      "en": "competitive advantages",
+                      "vi": "lợi thế cạnh tranh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose customers",
+                      "vi": "mất khách hàng"
+                    },
+                    {
+                      "en": "close down",
+                      "vi": "đóng cửa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: LÀM GIA TĂNG KHOẢNG CÁCH GIÀU NGHÈO",
+                "point_vi": "Lợi ích kinh tế từ toàn cầu hóa có thể không được phân chia đồng đều giữa các nhóm người trong xã hội.",
+                "point_en": "The economic benefits of globalization may not be distributed equally among different groups of people.",
+                "point_collocations": [
+                  {
+                    "en": "economic benefits",
+                    "vi": "lợi ích kinh tế"
+                  },
+                  {
+                    "en": "be distributed equally",
+                    "vi": "được phân chia đồng đều"
+                  }
+                ],
+                "evidence_vi": "Những người có trình độ chuyên môn cao và khả năng ngoại ngữ thường dễ tiếp cận các công việc có mức lương tốt trong các công ty quốc tế. Ngược lại, lao động có kỹ năng thấp có thể nhận mức lương thấp và gặp khó khăn trong việc cải thiện điều kiện sống.",
+                "evidence_en": "People with professional qualifications and foreign language skills often have better access to well-paid jobs in international companies. In contrast, low-skilled workers may receive low wages and struggle to improve their living conditions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional qualifications",
+                      "vi": "trình độ chuyên môn"
+                    },
+                    {
+                      "en": "foreign language skills",
+                      "vi": "kỹ năng ngoại ngữ"
+                    },
+                    {
+                      "en": "well-paid jobs",
+                      "vi": "công việc có mức lương cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "low-skilled workers",
+                      "vi": "lao động có kỹ năng thấp"
+                    },
+                    {
+                      "en": "living conditions",
+                      "vi": "điều kiện sống"
+                    },
+                    {
+                      "en": "income inequality",
+                      "vi": "bất bình đẳng thu nhập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: ĐE DỌA VĂN HÓA VÀ TRUYỀN THỐNG ĐỊA PHƯƠNG",
+                "point_vi": "Sự phổ biến của văn hóa nước ngoài có thể gây ảnh hưởng tiêu cực đến bản sắc văn hóa địa phương.",
+                "point_en": "The popularity of foreign cultures can have a negative impact on local cultural identity.",
+                "point_collocations": [
+                  {
+                    "en": "foreign cultures",
+                    "vi": "văn hóa nước ngoài"
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa"
+                  }
+                ],
+                "evidence_vi": "Các sản phẩm giải trí và xu hướng quốc tế có thể ảnh hưởng mạnh đến sở thích, cách ăn mặc và lối sống của giới trẻ. Nếu thế hệ trẻ ít quan tâm đến phong tục và truyền thống địa phương, một số giá trị văn hóa có thể dần bị lãng quên.",
+                "evidence_en": "International entertainment products and trends can strongly influence young people's interests, clothing choices and lifestyles. If young people pay less attention to local customs and traditions, some cultural values may gradually be forgotten.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "international trends",
+                      "vi": "xu hướng quốc tế"
+                    },
+                    {
+                      "en": "influence lifestyles",
+                      "vi": "ảnh hưởng đến lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local customs and traditions",
+                      "vi": "phong tục và truyền thống địa phương"
+                    },
+                    {
+                      "en": "gradually be forgotten",
+                      "vi": "dần bị lãng quên"
+                    },
+                    {
+                      "en": "cultural preservation",
+                      "vi": "bảo tồn văn hóa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GÂY TỔN HẠI ĐẾN MÔI TRƯỜNG",
+                "point_vi": "Sự mở rộng của hoạt động sản xuất và thương mại quốc tế có thể làm gia tăng áp lực lên môi trường.",
+                "point_en": "The expansion of international production and trade can increase pressure on the environment.",
+                "point_collocations": [
+                  {
+                    "en": "international production and trade",
+                    "vi": "sản xuất và thương mại quốc tế"
+                  },
+                  {
+                    "en": "environmental pressure",
+                    "vi": "áp lực lên môi trường"
+                  }
+                ],
+                "evidence_vi": "Nhu cầu sản xuất hàng hóa với số lượng lớn có thể dẫn đến việc khai thác quá mức tài nguyên thiên nhiên và tạo ra nhiều chất thải công nghiệp. Việc vận chuyển hàng hóa trên những quãng đường dài bằng tàu thủy và máy bay làm tăng lượng khí thải nhà kính.",
+                "evidence_en": "The demand for large-scale production can lead to excessive exploitation of natural resources and generate large amounts of industrial waste. Transporting goods over long distances by ships and planes increases greenhouse gas emissions.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "excessive exploitation",
+                      "vi": "khai thác quá mức"
+                    },
+                    {
+                      "en": "natural resources",
+                      "vi": "tài nguyên thiên nhiên"
+                    },
+                    {
+                      "en": "industrial waste",
+                      "vi": "chất thải công nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long distances",
+                      "vi": "quãng đường dài"
+                    },
+                    {
+                      "en": "greenhouse gas emissions",
+                      "vi": "khí thải nhà kính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIA TĂNG SỰ PHỤ THUỘC VÀO THỊ TRƯỜNG NƯỚC NGOÀI",
+                "point_vi": "Sự phụ thuộc quá mức vào thị trường quốc tế có thể khiến nền kinh tế của một quốc gia dễ bị tổn thương trước những biến động bên ngoài.",
+                "point_en": "Overdependence on international markets can make a country's economy vulnerable to external changes.",
+                "point_collocations": [
+                  {
+                    "en": "be vulnerable to",
+                    "vi": "dễ bị tổn thương trước"
+                  },
+                  {
+                    "en": "external changes",
+                    "vi": "những biến động bên ngoài"
+                  }
+                ],
+                "evidence_vi": "Các quốc gia phụ thuộc nhiều vào nguyên liệu và hàng hóa nhập khẩu có thể gặp khó khăn khi chuỗi cung ứng toàn cầu bị gián đoạn. Những cuộc khủng hoảng kinh tế hoặc biến động giá cả ở các thị trường lớn có thể ảnh hưởng đến hoạt động sản xuất và đời sống của người dân tại các quốc gia khác.",
+                "evidence_en": "Countries that rely heavily on imported materials and goods may face difficulties when global supply chains are disrupted. Economic crises or price fluctuations in major markets can affect production activities and people's lives in other countries.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "imported goods",
+                      "vi": "hàng hóa nhập khẩu"
+                    },
+                    {
+                      "en": "global supply chains",
+                      "vi": "chuỗi cung ứng toàn cầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "economic crises",
+                      "vi": "khủng hoảng kinh tế"
+                    },
+                    {
+                      "en": "price fluctuations",
+                      "vi": "biến động giá cả"
+                    },
+                    {
+                      "en": "production activities",
+                      "vi": "hoạt động sản xuất"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "globalization",
+              "vi": "toàn cầu hóa",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "international trade",
+              "vi": "thương mại quốc tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "job opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "consumers",
+              "vi": "người tiêu dùng",
+              "type": "Danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "a wider range of products",
+              "vi": "nhiều loại sản phẩm hơn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural exchange",
+              "vi": "giao lưu văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural understanding",
+              "vi": "sự hiểu biết về văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "knowledge exchange",
+              "vi": "trao đổi kiến thức",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "technology transfer",
+              "vi": "chuyển giao công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local businesses",
+              "vi": "doanh nghiệp trong nước",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "increase competition",
+              "vi": "gia tăng cạnh tranh",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "the gap between the rich and the poor",
+              "vi": "khoảng cách giàu nghèo",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "economic benefits",
+              "vi": "lợi ích kinh tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local cultures",
+              "vi": "văn hóa địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "cultural identity",
+              "vi": "bản sắc văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "environmental damage",
+              "vi": "tổn hại môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "environmental problems",
+              "vi": "các vấn đề môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "dependence on foreign markets",
+              "vi": "sự phụ thuộc vào thị trường nước ngoài",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "international markets",
+              "vi": "thị trường quốc tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "globalization",
+                "ipa": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "toàn cầu hóa",
+                "example_en": "Globalization connects national markets and cultures closely.",
+                "example_vi": "Toàn cầu hóa kết nối chặt chẽ các thị trường và nền văn hóa quốc gia.",
+                "word_family": [
+                  {
+                    "word": "global",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "globalize",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "export",
+                "ipa": "/ɪkˈspɔːrt/",
+                "pos": "v / n",
+                "level": "B1",
+                "vi": "xuất khẩu",
+                "example_en": "Vietnam exports agricultural products and electronics worldwide.",
+                "example_vi": "Việt Nam xuất khẩu nông sản và thiết bị điện tử ra toàn thế giới.",
+                "word_family": [
+                  {
+                    "word": "exporter",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "investment",
+                "ipa": "/ɪnˈvestmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đầu tư",
+                "example_en": "Foreign investment creates modern factories and thousands of jobs.",
+                "example_vi": "Đầu tư nước ngoài tạo ra các nhà máy hiện đại và hàng nghìn việc làm.",
+                "word_family": [
+                  {
+                    "word": "invest",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "investor",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "establish",
+                "ipa": "/ɪˈstæblɪʃ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thành lập, thiết lập",
+                "example_en": "Multinational firms establish service centres across developing cities.",
+                "example_vi": "Các tập đoàn đa quốc gia thành lập trung tâm dịch vụ tại nhiều thành phố đang phát triển.",
+                "word_family": [
+                  {
+                    "word": "establishment",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "reasonable",
+                "ipa": "/ˈriːznəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "hợp lý, phải chăng",
+                "example_en": "Healthy competition brings higher quality at reasonable prices.",
+                "example_vi": "Cạnh tranh lành mạnh mang lại chất lượng cao hơn với mức giá hợp lý.",
+                "word_family": [
+                  {
+                    "word": "reasonably",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "transfer",
+                "ipa": "/ˈtrænsfɜːr/",
+                "pos": "n / v",
+                "level": "B2",
+                "vi": "sự chuyển giao; chuyển giao",
+                "example_en": "Technology transfer helps developing nations modernize factories.",
+                "example_vi": "Chuyển giao công nghệ giúp các quốc gia đang phát triển hiện đại hóa nhà máy.",
+                "word_family": []
+              },
+              {
+                "word": "multinational",
+                "ipa": "/ˌmʌltiˈnæʃnəl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đa quốc gia",
+                "example_en": "Large multinational corporations operate branches on every continent.",
+                "example_vi": "Các tập đoàn đa quốc gia lớn vận hành chi nhánh ở mọi châu lục.",
+                "word_family": []
+              },
+              {
+                "word": "capital",
+                "ipa": "/ˈkæpɪtl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nguồn vốn",
+                "example_en": "Small family businesses often lack enough capital to compete globally.",
+                "example_vi": "Các doanh nghiệp gia đình nhỏ thường thiếu đủ nguồn vốn để cạnh tranh toàn cầu.",
+                "word_family": []
+              },
+              {
+                "word": "distribute",
+                "ipa": "/dɪˈstrɪbjuːt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phân phối, phân chia",
+                "example_en": "Economic gains are not always distributed equally across society.",
+                "example_vi": "Lợi ích kinh tế không phải lúc nào cũng được phân chia đồng đều trong xã hội.",
+                "word_family": [
+                  {
+                    "word": "distribution",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "inequality",
+                "ipa": "/ˌɪnɪˈkwɒləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bất bình đẳng",
+                "example_en": "Rapid global trade can widen income inequality if left unmanaged.",
+                "example_vi": "Thương mại toàn cầu nhanh có thể làm rộng thêm bất bình đẳng thu nhập nếu thiếu quản lý.",
+                "word_family": [
+                  {
+                    "word": "equal",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "equality",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bằng cấp, trình độ chuyên môn",
+                "example_en": "Strong qualifications help graduates secure well-paid international roles.",
+                "example_vi": "Trình độ chuyên môn vững vàng giúp sinh viên tốt nghiệp có vị trí quốc tế lương cao.",
+                "word_family": [
+                  {
+                    "word": "qualify",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "qualified",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "preservation",
+                "ipa": "/ˌprezərˈveɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bảo tồn, gìn giữ",
+                "example_en": "Schools play a key role in cultural preservation for young people.",
+                "example_vi": "Nhà trường đóng vai trò then chốt trong việc bảo tồn văn hóa cho người trẻ.",
+                "word_family": [
+                  {
+                    "word": "preserve",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "exploitation",
+                "ipa": "/ˌeksplɔɪˈteɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự khai thác quá mức",
+                "example_en": "Mass production can lead to excessive exploitation of forests and mines.",
+                "example_vi": "Sản xuất hàng loạt có thể dẫn đến khai thác quá mức rừng và khoáng sản.",
+                "word_family": [
+                  {
+                    "word": "exploit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "imported",
+                "ipa": "/ɪmˈpɔːrtɪd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "nhập khẩu",
+                "example_en": "Relying heavily on imported materials creates risks during global shortages.",
+                "example_vi": "Phụ thuộc nặng vào nguyên liệu nhập khẩu tạo rủi ro khi thiếu hụt toàn cầu.",
+                "word_family": [
+                  {
+                    "word": "import",
+                    "pos": "v / n"
+                  }
+                ]
+              },
+              {
+                "word": "crisis",
+                "ipa": "/ˈkraɪsɪs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cuộc khủng hoảng",
+                "example_en": "An economic crisis in one major country can affect trading partners quickly.",
+                "example_vi": "Một cuộc khủng hoảng kinh tế ở một nước lớn có thể ảnh hưởng nhanh đến đối tác thương mại.",
+                "word_family": []
+              },
+              {
+                "word": "fluctuation",
+                "ipa": "/ˌflʌktʃuˈeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự biến động (giá cả)",
+                "example_en": "Sudden price fluctuations in global oil markets raise transport costs.",
+                "example_vi": "Biến động giá đột ngột trên thị trường dầu mỏ toàn cầu làm tăng chi phí vận tải.",
+                "word_family": [
+                  {
+                    "word": "fluctuate",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1_trade",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Thúc đẩy thương mại quốc tế & tăng trưởng kinh tế",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "globalization",
+                    "vi": "toàn cầu hóa",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Globalization has reshaped trade and communication worldwide.",
+                    "example_vi": "Toàn cầu hóa đã định hình lại thương mại và giao tiếp trên toàn thế giới."
+                  },
+                  {
+                    "en": "international trade",
+                    "vi": "thương mại quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Open borders make international trade faster and more profitable.",
+                    "example_vi": "Biên giới rộng mở giúp thương mại quốc tế nhanh hơn và sinh lời nhiều hơn."
+                  },
+                  {
+                    "en": "economic growth",
+                    "vi": "tăng trưởng kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Strong exports contribute directly to national economic growth.",
+                    "example_vi": "Xuất khẩu mạnh đóng góp trực tiếp vào tăng trưởng kinh tế quốc gia."
+                  },
+                  {
+                    "en": "expand trade activities",
+                    "vi": "mở rộng hoạt động thương mại",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Free-trade agreements help countries expand trade activities smoothly.",
+                    "example_vi": "Các hiệp định thương mại tự do giúp quốc gia mở rộng hoạt động thương mại thuận lợi."
+                  },
+                  {
+                    "en": "export products",
+                    "vi": "xuất khẩu sản phẩm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Local farms can export products like coffee and fruit to Europe.",
+                    "example_vi": "Nông trại địa phương có thể xuất khẩu sản phẩm như cà phê và trái cây sang châu Âu."
+                  },
+                  {
+                    "en": "expand markets",
+                    "vi": "mở rộng thị trường",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online commerce lets domestic firms expand markets overseas.",
+                    "example_vi": "Thương mại trực tuyến giúp doanh nghiệp trong nước mở rộng thị trường ra nước ngoài."
+                  },
+                  {
+                    "en": "increase sales",
+                    "vi": "tăng doanh số",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reaching international buyers helps companies increase sales quickly.",
+                    "example_vi": "Tiếp cận người mua quốc tế giúp các công ty tăng doanh số nhanh chóng."
+                  },
+                  {
+                    "en": "import and export activities",
+                    "vi": "hoạt động xuất nhập khẩu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Busy seaports support daily import and export activities.",
+                    "example_vi": "Các cảng biển nhộn nhịp hỗ trợ hoạt động xuất nhập khẩu hằng ngày."
+                  },
+                  {
+                    "en": "foreign investment",
+                    "vi": "đầu tư nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Stable policies attract long-term foreign investment into developing nations.",
+                    "example_vi": "Chính sách ổn định thu hút đầu tư nước ngoài dài hạn vào các quốc gia đang phát triển."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2_jobs",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Tạo thêm cơ hội việc làm",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "job opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "New industrial parks bring thousands of job opportunities to young graduates.",
+                    "example_vi": "Các khu công nghiệp mới mang lại hàng nghìn cơ hội việc làm cho sinh viên mới tốt nghiệp."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Globalization opens diverse employment opportunities in tech and logistics.",
+                    "example_vi": "Toàn cầu hóa mở ra cơ hội việc làm đa dạng trong công nghệ và hậu cần."
+                  },
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "International companies energize the domestic labour market.",
+                    "example_vi": "Các công ty quốc tế tạo sức sống mới cho thị trường lao động trong nước."
+                  },
+                  {
+                    "en": "foreign companies",
+                    "vi": "công ty nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many foreign companies offer competitive salaries and clear training.",
+                    "example_vi": "Nhiều công ty nước ngoài trả lương cạnh tranh và đào tạo bài bản."
+                  },
+                  {
+                    "en": "international companies",
+                    "vi": "các công ty quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Graduates with strong English skills often apply to international companies.",
+                    "example_vi": "Sinh viên tốt nghiệp giỏi tiếng Anh thường ứng tuyển vào các công ty quốc tế."
+                  },
+                  {
+                    "en": "invest in new markets",
+                    "vi": "đầu tư vào thị trường mới",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Global manufacturers invest in new markets across Southeast Asia.",
+                    "example_vi": "Các nhà sản xuất toàn cầu đầu tư vào thị trường mới khắp Đông Nam Á."
+                  },
+                  {
+                    "en": "establish factories",
+                    "vi": "thành lập nhà máy",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Tech firms establish factories and assembly plants near major ports.",
+                    "example_vi": "Các hãng công nghệ thành lập nhà máy và xưởng lắp ráp gần các cảng lớn."
+                  },
+                  {
+                    "en": "hire local workers",
+                    "vi": "tuyển dụng lao động địa phương",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Foreign branches hire local workers and train them in modern skills.",
+                    "example_vi": "Chi nhánh nước ngoài tuyển dụng lao động địa phương và đào tạo họ kỹ năng hiện đại."
+                  },
+                  {
+                    "en": "create demand for workers",
+                    "vi": "tạo nhu cầu tuyển dụng lao động",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Expanding export sectors create demand for workers across many fields.",
+                    "example_vi": "Các ngành xuất khẩu mở rộng tạo nhu cầu tuyển dụng lao động trên nhiều lĩnh vực."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3_products",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Tiếp cận nhiều loại sản phẩm & dịch vụ hơn",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "consumers",
+                    "vi": "người tiêu dùng",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Global trade gives everyday consumers far more choices.",
+                    "example_vi": "Thương mại toàn cầu mang lại cho người tiêu dùng nhiều lựa chọn hơn."
+                  },
+                  {
+                    "en": "a wider range of products",
+                    "vi": "nhiều loại sản phẩm hơn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Supermarkets now stock a wider range of products from around the world.",
+                    "example_vi": "Siêu thị hiện bày bán nhiều loại sản phẩm hơn từ khắp nơi trên thế giới."
+                  },
+                  {
+                    "en": "goods and services",
+                    "vi": "hàng hóa và dịch vụ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Countries freely exchange goods and services through trade agreements.",
+                    "example_vi": "Các quốc gia tự do trao đổi hàng hóa và dịch vụ thông qua hiệp định thương mại."
+                  },
+                  {
+                    "en": "locally produced goods",
+                    "vi": "hàng hóa được sản xuất trong nước",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Shoppers can compare imported items alongside locally produced goods.",
+                    "example_vi": "Người mua có thể so sánh hàng nhập khẩu bên cạnh hàng hóa được sản xuất trong nước."
+                  },
+                  {
+                    "en": "international markets",
+                    "vi": "thị trường quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Famous electronics brands sell directly in international markets.",
+                    "example_vi": "Các thương hiệu điện tử nổi tiếng bán hàng trực tiếp tại thị trường quốc tế."
+                  },
+                  {
+                    "en": "various brands",
+                    "vi": "nhiều thương hiệu khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Customers can choose smartphones from various brands at every budget.",
+                    "example_vi": "Khách hàng có thể chọn điện thoại thông minh từ nhiều thương hiệu khác nhau ở mọi mức giá."
+                  },
+                  {
+                    "en": "competition among businesses",
+                    "vi": "sự cạnh tranh giữa các doanh nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Healthy competition among businesses benefits ordinary shoppers.",
+                    "example_vi": "Sự cạnh tranh lành mạnh giữa các doanh nghiệp mang lại lợi ích cho người mua sắm."
+                  },
+                  {
+                    "en": "product quality",
+                    "vi": "chất lượng sản phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Global rivalry pushes firms to constantly upgrade product quality.",
+                    "example_vi": "Sự cạnh tranh toàn cầu thúc đẩy doanh nghiệp không ngừng nâng cao chất lượng sản phẩm."
+                  },
+                  {
+                    "en": "reasonable prices",
+                    "vi": "mức giá hợp lý",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Wider competition helps consumers buy reliable items at reasonable prices.",
+                    "example_vi": "Cạnh tranh rộng hơn giúp người tiêu dùng mua sản phẩm tốt với mức giá hợp lý."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4_culture",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Thúc đẩy giao lưu & hiểu biết văn hóa",
+                "color": "cyan",
+                "cards": [
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Student mobility and tourism accelerate international cultural exchange.",
+                    "example_vi": "Trao đổi sinh viên và du lịch thúc đẩy nhanh giao lưu văn hóa quốc tế."
+                  },
+                  {
+                    "en": "cultural understanding",
+                    "vi": "sự hiểu biết về văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Watching foreign films and news deepens global cultural understanding.",
+                    "example_vi": "Xem phim và tin tức nước ngoài làm sâu sắc thêm sự hiểu biết về văn hóa toàn cầu."
+                  },
+                  {
+                    "en": "promote cultural exchange",
+                    "vi": "thúc đẩy giao lưu văn hóa",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "International festivals promote cultural exchange through food and music.",
+                    "example_vi": "Các lễ hội quốc tế thúc đẩy giao lưu văn hóa qua ẩm thực và âm nhạc."
+                  },
+                  {
+                    "en": "strengthen understanding",
+                    "vi": "tăng cường sự hiểu biết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Shared education programs strengthen understanding between nations.",
+                    "example_vi": "Các chương trình giáo dục chung tăng cường sự hiểu biết giữa các quốc gia."
+                  },
+                  {
+                    "en": "customs and traditions",
+                    "vi": "phong tục và truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travellers learn to appreciate unfamiliar customs and traditions.",
+                    "example_vi": "Du khách học cách trân trọng những phong tục và truyền thống mới lạ."
+                  },
+                  {
+                    "en": "cultural values",
+                    "vi": "các giá trị văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Global media introduces audiences to diverse cultural values.",
+                    "example_vi": "Truyền thông toàn cầu giới thiệu tới khán giả nhiều giá trị văn hóa đa dạng."
+                  },
+                  {
+                    "en": "respect differences",
+                    "vi": "tôn trọng sự khác biệt",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Meeting foreign friends teaches young people to respect differences.",
+                    "example_vi": "Gặp gỡ bạn bè nước ngoài dạy người trẻ biết tôn trọng sự khác biệt."
+                  },
+                  {
+                    "en": "exposure to different cultures",
+                    "vi": "sự tiếp xúc với các nền văn hóa khác nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Early exposure to different cultures broadens children's horizons.",
+                    "example_vi": "Sớm tiếp xúc với các nền văn hóa khác nhau mở rộng tầm nhìn cho trẻ em."
+                  },
+                  {
+                    "en": "an open-minded view",
+                    "vi": "cái nhìn cởi mở",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cultural interaction helps citizens build an open-minded view of the world.",
+                    "example_vi": "Tương tác văn hóa giúp người dân xây dựng cái nhìn cởi mở về thế giới."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5_knowledge",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Trao đổi kiến thức & chuyển giao công nghệ",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "knowledge exchange",
+                    "vi": "trao đổi kiến thức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Global conferences encourage rapid knowledge exchange among scientists.",
+                    "example_vi": "Các hội nghị toàn cầu khuyến khích sự trao đổi kiến thức nhanh giữa các nhà khoa học."
+                  },
+                  {
+                    "en": "technology transfer",
+                    "vi": "chuyển giao công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Joint ventures speed up technology transfer to emerging economies.",
+                    "example_vi": "Liên doanh đẩy nhanh quá trình chuyển giao công nghệ tới các nền kinh tế mới nổi."
+                  },
+                  {
+                    "en": "developing countries",
+                    "vi": "các quốc gia đang phát triển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Developing countries benefit greatly from modern medical equipment.",
+                    "example_vi": "Các quốc gia đang phát triển hưởng lợi lớn từ thiết bị y tế hiện đại."
+                  },
+                  {
+                    "en": "developed countries",
+                    "vi": "các quốc gia phát triển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Universities in developed countries often partner with Asian schools.",
+                    "example_vi": "Các đại học ở quốc gia phát triển thường hợp tác với trường học châu Á."
+                  },
+                  {
+                    "en": "modern techniques",
+                    "vi": "kỹ thuật hiện đại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Farmers adopt modern techniques to raise crop quality.",
+                    "example_vi": "Nông dân áp dụng kỹ thuật hiện đại để nâng cao chất lượng nông sản."
+                  },
+                  {
+                    "en": "share experience",
+                    "vi": "chia sẻ kinh nghiệm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "International engineers share experience during major infrastructure builds.",
+                    "example_vi": "Các kỹ sư quốc tế chia sẻ kinh nghiệm trong các công trình hạ tầng lớn."
+                  },
+                  {
+                    "en": "advanced working methods",
+                    "vi": "phương pháp làm việc tiên tiến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Foreign partners introduce advanced working methods to local factories.",
+                    "example_vi": "Đối tác nước ngoài giới thiệu phương pháp làm việc tiên tiến tới nhà máy địa phương."
+                  },
+                  {
+                    "en": "adopt modern technologies",
+                    "vi": "tiếp nhận công nghệ hiện đại",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Companies adopt modern technologies to stay competitive globally.",
+                    "example_vi": "Các công ty tiếp nhận công nghệ hiện đại để giữ sức cạnh tranh toàn cầu."
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Automated machinery helps manufacturing plants increase productivity.",
+                    "example_vi": "Máy móc tự động giúp các nhà máy sản xuất tăng năng suất."
+                  },
+                  {
+                    "en": "improve product quality",
+                    "vi": "cải thiện chất lượng sản phẩm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "New quality standards help domestic firms improve product quality.",
+                    "example_vi": "Tiêu chuẩn chất lượng mới giúp doanh nghiệp trong nước cải thiện chất lượng sản phẩm."
+                  }
+                ]
+              },
+              {
+                "id": "dis_1_competition",
+                "badge": "BẤT LỢI 01",
+                "theme": "Gia tăng cạnh tranh đối với doanh nghiệp trong nước",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "local businesses",
+                    "vi": "doanh nghiệp trong nước",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Small local businesses face tough rivalry from imported brands.",
+                    "example_vi": "Các doanh nghiệp trong nước nhỏ đối mặt sự cạnh tranh gay gắt từ thương hiệu nhập khẩu."
+                  },
+                  {
+                    "en": "increase competition",
+                    "vi": "gia tăng cạnh tranh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Opening domestic markets can sharply increase competition.",
+                    "example_vi": "Mở cửa thị trường trong nước có thể làm gia tăng cạnh tranh mạnh mẽ."
+                  },
+                  {
+                    "en": "small and medium-sized businesses",
+                    "vi": "doanh nghiệp vừa và nhỏ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Small and medium-sized businesses often struggle against global giants.",
+                    "example_vi": "Doanh nghiệp vừa và nhỏ thường chật vật trước các ông lớn toàn cầu."
+                  },
+                  {
+                    "en": "multinational corporations",
+                    "vi": "tập đoàn đa quốc gia",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Multinational corporations dominate retail with huge marketing budgets.",
+                    "example_vi": "Các tập đoàn đa quốc gia thống lĩnh bán lẻ nhờ ngân sách tiếp thị khổng lồ."
+                  },
+                  {
+                    "en": "financial resources",
+                    "vi": "nguồn lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Foreign firms possess vast financial resources to lower retail prices.",
+                    "example_vi": "Công ty nước ngoài sở hữu nguồn lực tài chính lớn để hạ giá bán lẻ."
+                  },
+                  {
+                    "en": "distribution networks",
+                    "vi": "mạng lưới phân phối",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Extensive distribution networks allow global brands to reach every city.",
+                    "example_vi": "Mạng lưới phân phối rộng giúp thương hiệu toàn cầu tiếp cận mọi thành phố."
+                  },
+                  {
+                    "en": "competitive advantages",
+                    "vi": "lợi thế cạnh tranh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Famous brand names give foreign chains huge competitive advantages.",
+                    "example_vi": "Tên thương hiệu nổi tiếng mang lại cho chuỗi nước ngoài lợi thế cạnh tranh rất lớn."
+                  },
+                  {
+                    "en": "lose customers",
+                    "vi": "mất khách hàng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Traditional neighborhood shops may lose customers to foreign supermarkets.",
+                    "example_vi": "Các cửa hàng truyền thống khu phố có thể mất khách hàng vào tay siêu thị nước ngoài."
+                  },
+                  {
+                    "en": "close down",
+                    "vi": "đóng cửa",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Weak domestic companies may eventually be forced to close down.",
+                    "example_vi": "Các công ty trong nước yếu có thể cuối cùng bị buộc phải đóng cửa."
+                  }
+                ]
+              },
+              {
+                "id": "dis_2_inequality",
+                "badge": "BẤT LỢI 02",
+                "theme": "Gia tăng khoảng cách giàu nghèo",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "the gap between the rich and the poor",
+                    "vi": "khoảng cách giàu nghèo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unequal wage growth widens the gap between the rich and the poor.",
+                    "example_vi": "Tăng trưởng lương không đều làm rộng thêm khoảng cách giàu nghèo."
+                  },
+                  {
+                    "en": "economic benefits",
+                    "vi": "lợi ích kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Globalization produces huge economic benefits, yet not for everyone equally.",
+                    "example_vi": "Toàn cầu hóa tạo ra lợi ích kinh tế lớn nhưng không đồng đều cho mọi người."
+                  },
+                  {
+                    "en": "be distributed equally",
+                    "vi": "được phân chia đồng đều",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Profits from international trade may not be distributed equally.",
+                    "example_vi": "Lợi nhuận từ thương mại quốc tế có thể không được phân chia đồng đều."
+                  },
+                  {
+                    "en": "professional qualifications",
+                    "vi": "trình độ chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Staff with strong professional qualifications earn high global salaries.",
+                    "example_vi": "Nhân sự có trình độ chuyên môn vững vàng nhận mức lương toàn cầu cao."
+                  },
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Workers with foreign language skills win promotions faster in global firms.",
+                    "example_vi": "Người lao động có kỹ năng ngoại ngữ thăng tiến nhanh hơn ở công ty toàn cầu."
+                  },
+                  {
+                    "en": "well-paid jobs",
+                    "vi": "công việc có mức lương cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Skilled engineers have easier access to well-paid jobs.",
+                    "example_vi": "Kỹ sư lành nghề dễ tiếp cận các công việc có mức lương cao hơn."
+                  },
+                  {
+                    "en": "low-skilled workers",
+                    "vi": "lao động có kỹ năng thấp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Low-skilled workers often face job insecurity and slow wage growth.",
+                    "example_vi": "Lao động có kỹ năng thấp thường đối mặt việc làm bấp bênh và tăng lương chậm."
+                  },
+                  {
+                    "en": "living conditions",
+                    "vi": "điều kiện sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Low wages make it harder for poor families to improve living conditions.",
+                    "example_vi": "Lương thấp khiến các gia đình nghèo khó cải thiện điều kiện sống hơn."
+                  },
+                  {
+                    "en": "income inequality",
+                    "vi": "bất bình đẳng thu nhập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Governments must invest in education to reduce income inequality.",
+                    "example_vi": "Chính phủ cần đầu tư vào giáo dục để giảm bất bình đẳng thu nhập."
+                  }
+                ]
+              },
+              {
+                "id": "dis_3_culture",
+                "badge": "BẤT LỢI 03",
+                "theme": "Đe dọa văn hóa & truyền thống địa phương",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "local cultures",
+                    "vi": "văn hóa địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Global media trends can gradually weaken traditional local cultures.",
+                    "example_vi": "Xu hướng truyền thông toàn cầu có thể dần làm suy yếu văn hóa địa phương truyền thống."
+                  },
+                  {
+                    "en": "cultural identity",
+                    "vi": "bản sắc văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Nations work hard to protect their unique cultural identity.",
+                    "example_vi": "Các quốc gia nỗ lực bảo vệ bản sắc văn hóa độc đáo của mình."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some teenagers pay less attention to their country's traditional values.",
+                    "example_vi": "Một số thanh thiếu niên ít quan tâm hơn đến các giá trị truyền thống của đất nước."
+                  },
+                  {
+                    "en": "foreign cultures",
+                    "vi": "văn hóa nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Social platforms spread foreign cultures across borders instantly.",
+                    "example_vi": "Các nền tảng xã hội lan truyền văn hóa nước ngoài xuyên biên giới ngay lập tức."
+                  },
+                  {
+                    "en": "international trends",
+                    "vi": "xu hướng quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young consumers quickly follow international trends in music and fashion.",
+                    "example_vi": "Người tiêu dùng trẻ nhanh chóng chạy theo xu hướng quốc tế về âm nhạc và thời trang."
+                  },
+                  {
+                    "en": "influence lifestyles",
+                    "vi": "ảnh hưởng đến lối sống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Imported movies and fast food strongly influence lifestyles in big cities.",
+                    "example_vi": "Phim ảnh nhập khẩu và thức ăn nhanh ảnh hưởng mạnh đến lối sống ở các thành phố lớn."
+                  },
+                  {
+                    "en": "local customs and traditions",
+                    "vi": "phong tục và truyền thống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Families should teach children to value local customs and traditions.",
+                    "example_vi": "Gia đình nên dạy trẻ em trân trọng phong tục và truyền thống địa phương."
+                  },
+                  {
+                    "en": "gradually be forgotten",
+                    "vi": "dần bị lãng quên",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Folk arts and old dialects may gradually be forgotten without care.",
+                    "example_vi": "Nghệ thuật dân gian và phương ngữ cũ có thể dần bị lãng quên nếu không gìn giữ."
+                  },
+                  {
+                    "en": "cultural preservation",
+                    "vi": "bảo tồn văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Museums and schools support long-term cultural preservation.",
+                    "example_vi": "Bảo tàng và trường học hỗ trợ công tác bảo tồn văn hóa lâu dài."
+                  }
+                ]
+              },
+              {
+                "id": "dis_4_environment",
+                "badge": "BẤT LỢI 04",
+                "theme": "Gây tổn hại đến môi trường",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "environmental damage",
+                    "vi": "tổn hại môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unchecked industrial expansion causes severe environmental damage.",
+                    "example_vi": "Mở rộng công nghiệp thiếu kiểm soát gây ra tổn hại môi trường nghiêm trọng."
+                  },
+                  {
+                    "en": "environmental problems",
+                    "vi": "các vấn đề môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rapid global production creates many urgent environmental problems.",
+                    "example_vi": "Sản xuất toàn cầu nhanh tạo ra nhiều vấn đề môi trường cấp bách."
+                  },
+                  {
+                    "en": "international production and trade",
+                    "vi": "sản xuất và thương mại quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Expanding international production and trade increases factory emissions.",
+                    "example_vi": "Mở rộng sản xuất và thương mại quốc tế làm tăng khí thải nhà máy."
+                  },
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mass manufacturing uses huge amounts of timber and natural resources.",
+                    "example_vi": "Sản xuất hàng loạt tiêu thụ lượng lớn gỗ và tài nguyên thiên nhiên."
+                  },
+                  {
+                    "en": "excessive exploitation",
+                    "vi": "khai thác quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High global demand leads to excessive exploitation of raw materials.",
+                    "example_vi": "Nhu cầu toàn cầu cao dẫn đến khai thác quá mức nguyên liệu thô."
+                  },
+                  {
+                    "en": "industrial waste",
+                    "vi": "chất thải công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Export factories must treat industrial waste before release.",
+                    "example_vi": "Các nhà máy xuất khẩu phải xử lý chất thải công nghiệp trước khi xả thải."
+                  },
+                  {
+                    "en": "transport goods",
+                    "vi": "vận chuyển hàng hóa",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Cargo ships and planes burn vast fuel to transport goods worldwide.",
+                    "example_vi": "Tàu chở hàng và máy bay đốt lượng nhiên liệu khổng lồ để vận chuyển hàng hóa toàn cầu."
+                  },
+                  {
+                    "en": "long distances",
+                    "vi": "quãng đường dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Shipping fresh food across long distances raises carbon footprints.",
+                    "example_vi": "Vận chuyển thực phẩm tươi qua quãng đường dài làm tăng dấu chân carbon."
+                  },
+                  {
+                    "en": "greenhouse gas emissions",
+                    "vi": "khí thải nhà kính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Global freight transport adds heavily to greenhouse gas emissions.",
+                    "example_vi": "Vận tải hàng hóa toàn cầu góp phần lớn vào khí thải nhà kính."
+                  },
+                  {
+                    "en": "environmental pressure",
+                    "vi": "áp lực lên môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Sustainable trade rules are needed to ease environmental pressure.",
+                    "example_vi": "Cần có quy định thương mại bền vững để giảm áp lực lên môi trường."
+                  }
+                ]
+              },
+              {
+                "id": "dis_5_dependence",
+                "badge": "BẤT LỢI 05",
+                "theme": "Gia tăng sự phụ thuộc vào thị trường nước ngoài",
+                "color": "slate",
+                "cards": [
+                  {
+                    "en": "dependence on foreign markets",
+                    "vi": "sự phụ thuộc vào thị trường nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Heavy dependence on foreign markets puts domestic jobs at risk.",
+                    "example_vi": "Sự phụ thuộc lớn vào thị trường nước ngoài khiến việc làm trong nước gặp rủi ro."
+                  },
+                  {
+                    "en": "international markets",
+                    "vi": "thị trường quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Export-led economies react quickly to drops in international markets.",
+                    "example_vi": "Các nền kinh tế hướng xuất khẩu phản ứng nhanh trước suy giảm tại thị trường quốc tế."
+                  },
+                  {
+                    "en": "imported goods",
+                    "vi": "hàng hóa nhập khẩu",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Countries relying mainly on imported goods suffer during border closures.",
+                    "example_vi": "Các nước phụ thuộc chủ yếu vào hàng hóa nhập khẩu gặp khó khi đóng cửa biên giới."
+                  },
+                  {
+                    "en": "foreign supplies",
+                    "vi": "nguồn cung từ nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Factories can halt production when foreign supplies are delayed.",
+                    "example_vi": "Nhà máy có thể phải dừng sản xuất khi nguồn cung từ nước ngoài bị chậm trễ."
+                  },
+                  {
+                    "en": "be vulnerable to",
+                    "vi": "dễ bị tổn thương trước",
+                    "type": "Cụm tính từ",
+                    "level": "B2",
+                    "example_en": "Connected economies can be vulnerable to sudden overseas shocks.",
+                    "example_vi": "Các nền kinh tế kết nối dễ bị tổn thương trước những cú sốc bất ngờ từ nước ngoài."
+                  },
+                  {
+                    "en": "external changes",
+                    "vi": "những biến động bên ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Diversifying local industry protects countries from external changes.",
+                    "example_vi": "Đa dạng hóa công nghiệp nội địa bảo vệ quốc gia khỏi những biến động bên ngoài."
+                  },
+                  {
+                    "en": "global supply chains",
+                    "vi": "chuỗi cung ứng toàn cầu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Natural disasters or conflicts can disrupt global supply chains.",
+                    "example_vi": "Thiên tai hoặc xung đột có thể làm gián đoạn chuỗi cung ứng toàn cầu."
+                  },
+                  {
+                    "en": "economic crises",
+                    "vi": "khủng hoảng kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Economic crises in major nations quickly spread to partner countries.",
+                    "example_vi": "Khủng hoảng kinh tế ở các nước lớn nhanh chóng lan sang các nước đối tác."
+                  },
+                  {
+                    "en": "price fluctuations",
+                    "vi": "biến động giá cả",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Sharp global price fluctuations affect household living costs.",
+                    "example_vi": "Biến động giá cả toàn cầu mạnh ảnh hưởng tới chi phí sinh hoạt hộ gia đình."
+                  },
+                  {
+                    "en": "production activities",
+                    "vi": "hoạt động sản xuất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Missing imported parts can slow down domestic production activities.",
+                    "example_vi": "Thiếu linh kiện nhập khẩu có thể làm chậm hoạt động sản xuất trong nước."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>globalization</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, globalization has several advantages.</strong> One major benefit is that <strong><em>globalization promotes international trade and economic development</em></strong>. Countries can export products to different markets, so they can increase their revenue and develop their economies strongly. Another positive aspect is that <strong><em>globalization creates more job opportunities for workers</em></strong>. Foreign companies can open factories and offices in other countries, so they need to hire more local workers. A further good point is that <strong><em>globalization allows consumers to access a wider range of products and services</em></strong>. People can buy products from different countries instead of choosing only goods made locally.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>globalization increases competition for local businesses</em></strong>. Small domestic companies often struggle to compete with huge foreign corporations with much more capital and experience. Another negative aspect is that <strong><em>globalization can widen the gap between the rich and the poor</em></strong>. People with high qualifications and skills often get better-paid jobs than low-skilled workers. A further problem is that <strong><em>globalization can weaken local cultures and traditions</em></strong>. Many young people prefer foreign music, fashion and lifestyles to their own country's traditional values.\n\nIn conclusion, <strong>globalization</strong> has both advantages and disadvantages. These points show that global connection brings major economic gains alongside real social challenges. Therefore, it is important to manage globalization wisely and consider both sides carefully.",
+          "translation_b1": "Trong những năm gần đây, <strong>toàn cầu hóa</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù nó mang lại một số lợi ích, vẫn tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, toàn cầu hóa có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>toàn cầu hóa thúc đẩy thương mại quốc tế và phát triển kinh tế</em></strong>. Các quốc gia có thể xuất khẩu sản phẩm sang nhiều thị trường khác nhau, từ đó tăng doanh thu và phát triển nền kinh tế mạnh mẽ. Một khía cạnh tích cực khác là <strong><em>toàn cầu hóa tạo ra nhiều cơ hội việc làm cho người lao động</em></strong>. Các công ty nước ngoài có thể mở nhà máy và văn phòng tại các quốc gia khác, vì vậy họ cần tuyển thêm nhân viên địa phương. Một điểm tốt nữa là <strong><em>toàn cầu hóa giúp người tiêu dùng tiếp cận nhiều loại sản phẩm và dịch vụ hơn</em></strong>. Mọi người có thể mua sản phẩm từ nhiều quốc gia thay vì chỉ chọn hàng hóa sản xuất trong nước.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>toàn cầu hóa làm gia tăng sự cạnh tranh đối với các doanh nghiệp trong nước</em></strong>. Các công ty nhỏ trong nước thường gặp khó khăn khi cạnh tranh với các tập đoàn nước ngoài lớn có nhiều vốn và kinh nghiệm hơn. Một khía cạnh tiêu cực khác là <strong><em>toàn cầu hóa có thể làm gia tăng khoảng cách giàu nghèo</em></strong>. Những người có trình độ và kỹ năng cao thường nhận được công việc lương cao hơn lao động ít kỹ năng. Một vấn đề nữa là <strong><em>toàn cầu hóa có thể làm suy yếu văn hóa và truyền thống địa phương</em></strong>. Nhiều người trẻ thích âm nhạc, thời trang và lối sống nước ngoài hơn các giá trị truyền thống của đất nước mình.\n\nTóm lại, <strong>toàn cầu hóa</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy kết nối toàn cầu mang lại lợi ích kinh tế lớn bên cạnh các thách thức xã hội thực sự. Vì vậy, điều quan trọng là cần quản lý toàn cầu hóa khôn ngoan và cân nhắc kỹ cả hai mặt.",
+          "sample_b2": "In recent years, <strong>globalization</strong> has become increasingly prevalent across almost every country. Although it brings substantial economic and social benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, globalization offers several advantages.</strong> One major benefit is that <strong><em>globalization allows countries to expand their trade activities and promote economic growth</em></strong>. Businesses can reach customers in different countries to expand markets and increase sales, while growing import and export activities raise national income and attract foreign investment. Another positive aspect is that <strong><em>globalization helps expand labour markets and create more employment opportunities</em></strong>. International companies invest in new markets and establish factories, offices or service centres locally, creating strong demand for workers across manufacturing, business, transportation and services. A further advantage to consider is that <strong><em>globalization gives consumers more choices of goods and services</em></strong>. Products from many countries enter international markets, and competition among businesses encourages higher product quality and more reasonable prices.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>globalization can put considerable pressure on small and medium-sized local businesses</em></strong>. Multinational corporations hold large financial resources, well-known brands and extensive distribution networks, so weaker local businesses may lose customers, suffer lower sales or even close down. Another negative aspect is that <strong><em>the economic benefits of globalization may not be distributed equally</em></strong>. People with professional qualifications and foreign language skills gain well-paid jobs in international firms, whereas low-skilled workers receive low wages and struggle to improve living conditions. A further concern is that <strong><em>the popularity of foreign cultures can negatively affect local cultural identity</em></strong>. International entertainment and trends strongly influence young people's lifestyles, causing traditional customs and values to gradually be forgotten.\n\nIn conclusion, <strong>globalization</strong> has both positive and negative aspects in the modern world. While it stimulates trade, employment, and consumer choice, it also intensifies local competition, income inequality, and cultural erosion. Therefore, balanced national policies are essential to maximize gains while protecting vulnerable groups and local heritage.",
+          "translation_b2": "Trong những năm gần đây, <strong>toàn cầu hóa</strong> ngày càng trở nên phổ biến ở hầu hết mọi quốc gia. Mặc dù mang lại những lợi ích kinh tế và xã hội to lớn, nó vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, toàn cầu hóa mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>toàn cầu hóa cho phép các quốc gia mở rộng hoạt động thương mại và thúc đẩy tăng trưởng kinh tế</em></strong>. Doanh nghiệp có thể tiếp cận khách hàng ở nhiều quốc gia để mở rộng thị trường và tăng doanh số, trong khi hoạt động xuất nhập khẩu tăng trưởng giúp nâng nguồn thu quốc gia và thu hút đầu tư nước ngoài. Một khía cạnh tích cực khác là <strong><em>toàn cầu hóa giúp mở rộng thị trường lao động và tạo thêm cơ hội việc làm</em></strong>. Các công ty quốc tế đầu tư vào thị trường mới và thành lập nhà máy, văn phòng hoặc trung tâm dịch vụ tại địa phương, tạo nhu cầu tuyển dụng mạnh trong sản xuất, kinh doanh, vận tải và dịch vụ. Một lợi thế nữa là <strong><em>toàn cầu hóa mang đến cho người tiêu dùng nhiều lựa chọn hơn về hàng hóa và dịch vụ</em></strong>. Sản phẩm từ nhiều nước vào thị trường quốc tế, và cạnh tranh giữa doanh nghiệp khuyến khích nâng cao chất lượng sản phẩm cùng mức giá hợp lý hơn.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>toàn cầu hóa có thể gây áp lực lớn lên doanh nghiệp vừa và nhỏ trong nước</em></strong>. Các tập đoàn đa quốc gia nắm nguồn lực tài chính lớn, thương hiệu nổi tiếng và mạng lưới phân phối rộng nên doanh nghiệp nội địa yếu hơn có thể mất khách hàng, giảm doanh số hoặc phải đóng cửa. Một mặt tiêu cực khác là <strong><em>lợi ích kinh tế từ toàn cầu hóa có thể không được phân chia đồng đều</em></strong>. Người có trình độ chuyên môn và ngoại ngữ nhận công việc lương cao tại công ty quốc tế, trong khi lao động kỹ năng thấp nhận lương thấp và khó cải thiện điều kiện sống. Một lo ngại nữa là <strong><em>sự phổ biến của văn hóa nước ngoài có thể ảnh hưởng tiêu cực tới bản sắc văn hóa địa phương</em></strong>. Giải trí và xu hướng quốc tế tác động mạnh tới lối sống giới trẻ, khiến phong tục và giá trị truyền thống dần bị lãng quên.\n\nTóm lại, <strong>toàn cầu hóa</strong> có cả mặt tích cực và tiêu cực trong thế giới hiện đại. Dù thúc đẩy thương mại, việc làm và lựa chọn cho người tiêu dùng, nó cũng làm tăng cạnh tranh nội địa, bất bình đẳng thu nhập và xói mòn văn hóa. Vì vậy, chính sách quốc gia cân bằng là vô cùng cần thiết để tối đa hóa lợi ích đồng thời bảo vệ nhóm dễ tổn thương và di sản địa phương.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Kinh doanh",
+                "title": "Toàn cầu hóa và cơ hội mở rộng thương mại, thu hút đầu tư nước ngoài",
+                "summary": "Phân tích lợi ích mở rộng thị trường xuất khẩu, tạo việc làm và chuyển giao công nghệ của toàn cầu hóa cùng áp lực cạnh tranh đối với doanh nghiệp vừa và nhỏ.",
+                "url": "https://vnexpress.net/kinh-doanh"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Giữ gìn bản sắc văn hóa và phát triển xanh trong bối cảnh hội nhập toàn cầu",
+                "summary": "Bàn về tác động của toàn cầu hóa tới khoảng cách thu nhập, chuỗi cung ứng quốc tế, khí thải vận tải và nỗ lực bảo tồn các giá trị văn hóa truyền thống.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Trade Organization (WTO)",
+                "title": "Globalization, International Trade, and Economic Growth",
+                "summary": "Explores how open trade networks expand consumer choices, stimulate foreign investment, and encourage technology transfer while addressing supply chain risks.",
+                "url": "https://www.wto.org/"
+              },
+              {
+                "source": "OECD",
+                "title": "Making Globalization Work for All: Jobs, Inequality, and Environment",
+                "summary": "Examines policies to support small local businesses, narrow income gaps, cut international shipping emissions, and preserve cultural diversity in a connected world.",
+                "url": "https://www.oecd.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 52,
