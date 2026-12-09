@@ -184432,7 +184432,1309 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects]",
         "context": "In recent years, being single has become increasingly common in many societies. Instead of getting married at a young age, many people choose to remain single and focus on their education, careers, personal interests, and individual goals. This lifestyle choice has attracted considerable attention because it may have various impacts on both individuals and society.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of being single. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Trong những năm gần đây, sống độc thân ngày càng trở nên phổ biến ở nhiều xã hội. Thay vì kết hôn từ khi còn trẻ, nhiều người lựa chọn tiếp tục sống độc thân để tập trung vào học tập, sự nghiệp, sở thích cá nhân và mục tiêu riêng. Lựa chọn lối sống này thu hút nhiều sự chú ý vì có thể gây ra nhiều tác động đối với cả cá nhân lẫn xã hội.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và ảnh hưởng của việc sống độc thân. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "More adults choose to remain single to focus on career development, personal freedom, and financial independence.",
+            "vi": "Ngày càng nhiều người trưởng thành chọn sống độc thân để tập trung vào sự nghiệp, tự do cá nhân và độc lập tài chính."
+          },
+          {
+            "en": "Living a single lifestyle for a long time can lead to negative emotional, financial, and social effects.",
+            "vi": "Sống theo lối sống độc thân trong thời gian dài có thể dẫn đến các ảnh hưởng tiêu cực về tình cảm, tài chính và xã hội."
+          },
+          {
+            "en": "devoting time to professional goals, avoiding marital conflicts, and pursuing personal interests",
+            "vi": "dành thời gian cho mục tiêu nghề nghiệp, tránh mâu thuẫn hôn nhân và theo đuổi sở thích cá nhân"
+          },
+          {
+            "en": "managing personal finances freely without having to compromise with a partner",
+            "vi": "tự do quản lý tài chính cá nhân mà không cần phải thỏa hiệp với bạn đời"
+          },
+          {
+            "en": "experiencing loneliness, social isolation, and a lack of emotional support during difficult times",
+            "vi": "trải qua sự cô đơn, cô lập xã hội và thiếu sự hỗ trợ tinh thần trong những thời điểm khó khăn"
+          },
+          {
+            "en": "carrying a heavier financial burden alone and struggling to save for old age",
+            "vi": "tự gánh vác gánh nặng tài chính lớn hơn một mình và gặp khó khăn khi tiết kiệm cho tuổi già"
+          },
+          {
+            "en": "lacking family care in later life and facing social stereotypes or negative judgments",
+            "vi": "thiếu sự chăm sóc gia đình khi về già và đối mặt với định kiến xã hội hay đánh giá tiêu cực"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: PHÁT TRIỂN SỰ NGHIỆP (CAREER DEVELOPMENT)",
+                "point_en": "Many people want to focus on their careers instead of getting married at a young age.",
+                "point_vi": "Nhiều người muốn tập trung phát triển sự nghiệp thay vì kết hôn sớm.",
+                "point_collocations": [
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "get married",
+                    "vi": "kết hôn"
+                  }
+                ],
+                "evidence_en": "They want to spend time on their jobs and achieve their career goals.",
+                "evidence_vi": "Họ muốn dành thời gian cho công việc và đạt được những mục tiêu nghề nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional goals",
+                      "vi": "mục tiêu nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TỰ DO CÁ NHÂN (PERSONAL FREEDOM)",
+                "point_en": "Some people prefer being single because they want to have more personal freedom.",
+                "point_vi": "Một số người thích sống độc thân vì họ muốn có nhiều tự do cá nhân hơn.",
+                "point_collocations": [
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân"
+                  }
+                ],
+                "evidence_en": "They can decide how to live and spend their time without having to compromise with a partner.",
+                "evidence_vi": "Họ có thể tự quyết định cách sống và sử dụng thời gian mà không cần thỏa hiệp với bạn đời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal independence",
+                      "vi": "sự độc lập cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ĐỘC LẬP TÀI CHÍNH (FINANCIAL INDEPENDENCE)",
+                "point_en": "Some people choose to remain single to build a strong financial foundation.",
+                "point_vi": "Một số người chọn sống độc thân để tập trung xây dựng nền tảng tài chính vững chắc.",
+                "point_collocations": [
+                  {
+                    "en": "remain single",
+                    "vi": "tiếp tục sống độc thân"
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "độc lập tài chính"
+                  }
+                ],
+                "evidence_en": "They can save money and use their income for their personal needs.",
+                "evidence_vi": "Họ có thể tiết kiệm tiền và sử dụng thu nhập cho những nhu cầu cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "manage personal finances",
+                      "vi": "quản lý tài chính cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: LO NGẠI CÁC VẤN ĐỀ TRONG TÌNH CẢM (FEAR OF RELATIONSHIP PROBLEMS)",
+                "point_en": "Some people do not want to get married because they are concerned about possible problems in marriage.",
+                "point_vi": "Một số người không muốn kết hôn vì lo ngại những vấn đề có thể xảy ra trong hôn nhân.",
+                "point_collocations": [
+                  {
+                    "en": "relationship problems",
+                    "vi": "các vấn đề trong mối quan hệ"
+                  }
+                ],
+                "evidence_en": "Arguments and the risk of divorce may make them feel that being single is a safer choice.",
+                "evidence_vi": "Những cuộc tranh cãi và nguy cơ ly hôn có thể khiến họ cảm thấy cuộc sống độc thân an toàn hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "marital conflicts",
+                      "vi": "mâu thuẫn trong hôn nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỞ THÍCH CÁ NHÂN VÀ PHÁT TRIỂN BẢN THÂN (PERSONAL INTERESTS AND SELF-DEVELOPMENT)",
+                "point_en": "Many people want to remain single to have more time for their hobbies and personal development.",
+                "point_vi": "Nhiều người muốn sống độc thân để có thêm thời gian theo đuổi sở thích và phát triển bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "pursue hobbies",
+                    "vi": "theo đuổi sở thích"
+                  }
+                ],
+                "evidence_en": "They can travel, learn new skills, and take part in activities they enjoy.",
+                "evidence_vi": "Họ có thể đi du lịch, học kỹ năng mới và tham gia các hoạt động yêu thích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal goals",
+                      "vi": "mục tiêu cá nhân"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: SỰ CÔ ĐƠN (LONELINESS)",
+                "point_en": "Being single for a long time may make some people feel lonely.",
+                "point_vi": "Sống độc thân trong thời gian dài có thể khiến một số người cảm thấy cô đơn.",
+                "point_collocations": [
+                  {
+                    "en": "loneliness",
+                    "vi": "sự cô đơn"
+                  }
+                ],
+                "evidence_en": "They may lack a partner to share their happiness and difficulties with.",
+                "evidence_vi": "Họ có thể thiếu một người bạn đời để chia sẻ niềm vui và khó khăn trong cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "close companion",
+                      "vi": "người đồng hành thân thiết"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: THIẾU SỰ HỖ TRỢ VỀ MẶT TÌNH CẢM (LACK OF EMOTIONAL SUPPORT)",
+                "point_en": "Single people may lack emotional support when facing difficulties.",
+                "point_vi": "Người độc thân có thể thiếu sự hỗ trợ về mặt tình cảm khi gặp khó khăn.",
+                "point_collocations": [
+                  {
+                    "en": "lack of emotional support",
+                    "vi": "thiếu sự hỗ trợ về mặt tình cảm"
+                  }
+                ],
+                "evidence_en": "They do not have a partner by their side to encourage and comfort them during difficult times.",
+                "evidence_vi": "Họ không có bạn đời bên cạnh để động viên và an ủi trong những thời điểm khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional difficulties",
+                      "vi": "những khó khăn về cảm xúc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: ÁP LỰC TÀI CHÍNH (FINANCIAL PRESSURE)",
+                "point_en": "Single people may face greater financial pressure in their lives.",
+                "point_vi": "Người độc thân có thể phải đối mặt với áp lực tài chính lớn hơn trong cuộc sống.",
+                "point_collocations": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  }
+                ],
+                "evidence_en": "They have to pay all expenses themselves, such as rent, bills, and living costs.",
+                "evidence_vi": "Họ phải tự chi trả toàn bộ các khoản như tiền thuê nhà, hóa đơn và chi phí sinh hoạt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "living expenses",
+                      "vi": "chi phí sinh hoạt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: THIẾU SỰ CHĂM SÓC GIA ĐÌNH KHI VỀ GIÀ (LACK OF FAMILY CARE IN OLD AGE)",
+                "point_en": "Single people may face difficulties when they need care in old age.",
+                "point_vi": "Người sống độc thân có thể gặp khó khăn khi cần được chăm sóc lúc về già.",
+                "point_collocations": [
+                  {
+                    "en": "family care",
+                    "vi": "sự chăm sóc từ gia đình"
+                  }
+                ],
+                "evidence_en": "They may not have a spouse or children to help them with daily activities.",
+                "evidence_vi": "Họ có thể không có bạn đời hoặc con cái để hỗ trợ trong các hoạt động hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "later life",
+                      "vi": "giai đoạn cuối đời, tuổi già"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ÁP LỰC XÃ HỘI (SOCIAL PRESSURE)",
+                "point_en": "Some single people may experience pressure from their families and society.",
+                "point_vi": "Một số người độc thân có thể chịu áp lực từ gia đình và xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội"
+                  }
+                ],
+                "evidence_en": "They often face questions or criticism about not being married.",
+                "evidence_vi": "Họ thường phải đối mặt với những câu hỏi hoặc lời phê bình về việc chưa kết hôn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "negative judgments",
+                      "vi": "những đánh giá tiêu cực"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: PHÁT TRIỂN SỰ NGHIỆP (CAREER DEVELOPMENT)",
+                "point_en": "The desire to build a successful career encourages many people to delay or avoid marriage.",
+                "point_vi": "Mong muốn xây dựng sự nghiệp thành công khiến nhiều người trì hoãn hoặc không lựa chọn kết hôn.",
+                "point_collocations": [
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "delay marriage",
+                    "vi": "trì hoãn kết hôn"
+                  }
+                ],
+                "evidence_en": "They want to devote most of their time and energy to work, especially during the early stages of their careers. Marriage and family responsibilities may make it difficult for them to balance their careers and personal lives.",
+                "evidence_vi": "Họ muốn dành phần lớn thời gian và năng lượng cho công việc, đặc biệt trong giai đoạn đầu của sự nghiệp. Những trách nhiệm trong hôn nhân và gia đình có thể khiến họ khó cân bằng giữa công việc và cuộc sống cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "career advancement",
+                      "vi": "thăng tiến trong sự nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional goals",
+                      "vi": "mục tiêu nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: TỰ DO VÀ SỰ ĐỘC LẬP CÁ NHÂN (PERSONAL FREEDOM AND INDEPENDENCE)",
+                "point_en": "The desire to maintain personal freedom and independence is an important reason why many people choose to remain single.",
+                "point_vi": "Mong muốn duy trì sự tự do và độc lập cá nhân là một lý do quan trọng khiến nhiều người lựa chọn cuộc sống độc thân.",
+                "point_collocations": [
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân"
+                  },
+                  {
+                    "en": "personal independence",
+                    "vi": "sự độc lập cá nhân"
+                  }
+                ],
+                "evidence_en": "They can make decisions about their careers, living arrangements, and lifestyles without having to compromise with a partner. They do not have to share as much time and responsibility with another person, so they can manage their own schedules more freely.",
+                "evidence_vi": "Họ có thể tự đưa ra các quyết định liên quan đến công việc, nơi ở và lối sống mà không cần thỏa hiệp với bạn đời. Họ không phải chia sẻ quá nhiều thời gian và trách nhiệm với người khác, nên có thể chủ động sắp xếp lịch trình cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "single lifestyle",
+                      "vi": "lối sống độc thân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal goals",
+                      "vi": "mục tiêu cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ĐỘC LẬP TÀI CHÍNH (FINANCIAL INDEPENDENCE)",
+                "point_en": "Financial pressure and the desire for economic independence lead some people to choose a single lifestyle.",
+                "point_vi": "Áp lực tài chính và mong muốn tự chủ về tiền bạc khiến một số người lựa chọn sống độc thân.",
+                "point_collocations": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "độc lập tài chính"
+                  }
+                ],
+                "evidence_en": "Housing costs, wedding expenses, and childcare costs can make marriage a major financial responsibility. Being single allows them to manage their income, savings, and spending according to their personal goals.",
+                "evidence_vi": "Chi phí nhà ở, tổ chức đám cưới và nuôi dạy con cái có thể khiến hôn nhân trở thành một trách nhiệm tài chính lớn. Sống độc thân giúp họ chủ động quản lý thu nhập, tiết kiệm và chi tiêu theo những mục tiêu riêng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "housing costs",
+                      "vi": "chi phí nhà ở"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "manage personal finances",
+                      "vi": "quản lý tài chính cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: LO NGẠI SỰ RÀNG BUỘC VÀ CÁC VẤN ĐỀ TÌNH CẢM (FEAR OF COMMITMENT AND RELATIONSHIP PROBLEMS)",
+                "point_en": "Negative relationship experiences and a fear of long-term commitment may lead some people to avoid marriage.",
+                "point_vi": "Những trải nghiệm tình cảm tiêu cực và nỗi sợ phải cam kết lâu dài có thể khiến một số người tránh kết hôn.",
+                "point_collocations": [
+                  {
+                    "en": "long-term commitment",
+                    "vi": "sự cam kết lâu dài"
+                  },
+                  {
+                    "en": "relationship problems",
+                    "vi": "các vấn đề trong mối quan hệ"
+                  }
+                ],
+                "evidence_en": "People who have experienced painful break-ups or witnessed unhappy marriages may lose faith in long-term relationships. They worry that conflicts and marital responsibilities may affect their personal comfort and happiness.",
+                "evidence_vi": "Những người từng trải qua chia tay đau khổ hoặc chứng kiến hôn nhân không hạnh phúc có thể mất niềm tin vào các mối quan hệ lâu dài. Họ lo ngại rằng những mâu thuẫn và trách nhiệm trong hôn nhân sẽ ảnh hưởng đến sự thoải mái và hạnh phúc cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "painful break-ups",
+                      "vi": "những cuộc chia tay đau khổ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "marital conflicts",
+                      "vi": "mâu thuẫn trong hôn nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỞ THÍCH CÁ NHÂN VÀ SỰ HOÀN THIỆN BẢN THÂN (PERSONAL INTERESTS AND SELF-FULFILMENT)",
+                "point_en": "The desire to pursue personal interests and achieve self-fulfilment encourages many people to prioritize a single lifestyle.",
+                "point_vi": "Mong muốn theo đuổi sở thích và đạt được sự hoàn thiện bản thân khiến nhiều người ưu tiên cuộc sống độc thân.",
+                "point_collocations": [
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân"
+                  },
+                  {
+                    "en": "self-fulfilment",
+                    "vi": "sự hoàn thiện bản thân"
+                  }
+                ],
+                "evidence_en": "They can devote time to travelling, studying, sports, and personal experiences. Not having to prioritize family responsibilities allows them to focus more on their own goals and plans.",
+                "evidence_vi": "Họ có thể dành thời gian cho du lịch, học tập, thể thao và những trải nghiệm cá nhân. Việc không phải ưu tiên trách nhiệm gia đình giúp họ tập trung hơn vào những mục tiêu và kế hoạch riêng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pursue hobbies",
+                      "vi": "theo đuổi sở thích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal goals",
+                      "vi": "mục tiêu cá nhân"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: CÔ ĐƠN VÀ CÔ LẬP XÃ HỘI (LONELINESS AND SOCIAL ISOLATION)",
+                "point_en": "Remaining single for a long time may increase feelings of loneliness and social isolation among some individuals.",
+                "point_vi": "Sống độc thân trong thời gian dài có thể làm gia tăng cảm giác cô đơn và cô lập xã hội ở một số người.",
+                "point_collocations": [
+                  {
+                    "en": "loneliness",
+                    "vi": "sự cô đơn"
+                  },
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội"
+                  }
+                ],
+                "evidence_en": "The absence of an intimate romantic relationship may leave them feeling a lack of connection and closeness in their lives. They may feel lonelier on special occasions or when friends and relatives spend most of their time with their own families.",
+                "evidence_vi": "Việc thiếu một mối quan hệ tình cảm thân mật có thể khiến họ cảm thấy thiếu sự kết nối và gần gũi trong cuộc sống. Họ có thể cảm thấy cô đơn hơn vào những dịp đặc biệt hoặc khi bạn bè và người thân dành phần lớn thời gian cho gia đình riêng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "intimate relationship",
+                      "vi": "mối quan hệ tình cảm thân mật"
+                    },
+                    {
+                      "en": "emotional connection",
+                      "vi": "sự kết nối tình cảm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: THIẾU SỰ HỖ TRỢ VỀ MẶT TÌNH CẢM (LACK OF EMOTIONAL SUPPORT)",
+                "point_en": "Single people may find it difficult to obtain emotional support when facing personal problems.",
+                "point_vi": "Người độc thân có thể gặp khó khăn trong việc tìm kiếm sự hỗ trợ tinh thần khi đối mặt với những vấn đề cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "lack of emotional support",
+                    "vi": "thiếu sự hỗ trợ về mặt tình cảm"
+                  },
+                  {
+                    "en": "emotional difficulties",
+                    "vi": "những khó khăn về cảm xúc"
+                  }
+                ],
+                "evidence_en": "They do not have a partner with whom they can regularly share their worries, stress, and life experiences. The absence of a close companion may make them feel stressed and find it harder to overcome difficult periods.",
+                "evidence_vi": "Họ không có bạn đời để thường xuyên chia sẻ những lo lắng, áp lực và trải nghiệm trong cuộc sống. Việc thiếu một người đồng hành thân thiết có thể khiến họ cảm thấy căng thẳng và khó vượt qua những giai đoạn khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional connection",
+                      "vi": "sự kết nối tình cảm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "close companion",
+                      "vi": "người đồng hành thân thiết"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: GÁNH NẶNG TÀI CHÍNH LỚN HƠN (GREATER FINANCIAL BURDEN)",
+                "point_en": "Single people may face a greater financial burden because they do not have a partner to share expenses with.",
+                "point_vi": "Người sống độc thân có thể phải chịu gánh nặng tài chính lớn hơn vì không có bạn đời để chia sẻ chi phí.",
+                "point_collocations": [
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
+                  }
+                ],
+                "evidence_en": "They have to cover the full costs of housing, bills, and basic necessities instead of sharing them with another person. This may make it more difficult for them to save money and prepare financially for old age.",
+                "evidence_vi": "Họ phải tự thanh toán toàn bộ chi phí nhà ở, hóa đơn và các nhu cầu thiết yếu thay vì chia sẻ với người khác. Điều này có thể khiến việc tiết kiệm tiền và chuẩn bị tài chính cho tuổi già trở nên khó khăn hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "housing costs",
+                      "vi": "chi phí nhà ở"
+                    },
+                    {
+                      "en": "basic necessities",
+                      "vi": "các nhu cầu thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financial preparation for old age",
+                      "vi": "sự chuẩn bị tài chính cho tuổi già"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: HẠN CHẾ SỰ CHĂM SÓC KHI VỀ GIÀ (LIMITED CARE IN LATER LIFE)",
+                "point_en": "Not having a spouse or children may make it difficult for single people to receive healthcare support in old age.",
+                "point_vi": "Việc không có bạn đời hoặc con cái có thể khiến người độc thân gặp khó khăn trong việc chăm sóc sức khỏe khi về già.",
+                "point_collocations": [
+                  {
+                    "en": "healthcare support",
+                    "vi": "sự hỗ trợ chăm sóc sức khỏe"
+                  },
+                  {
+                    "en": "later life",
+                    "vi": "giai đoạn cuối đời, tuổi già"
+                  }
+                ],
+                "evidence_en": "When they become ill or experience health problems, they may not have close family members to help with daily activities. They may have to rely more heavily on professional care services, creating additional financial pressure.",
+                "evidence_vi": "Khi mắc bệnh hoặc gặp vấn đề về sức khỏe, họ có thể không có người thân trực tiếp hỗ trợ các hoạt động hằng ngày. Họ có thể phải phụ thuộc nhiều hơn vào dịch vụ chăm sóc chuyên nghiệp, gây thêm áp lực về tài chính.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "family care",
+                      "vi": "sự chăm sóc từ gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional care services",
+                      "vi": "dịch vụ chăm sóc chuyên nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ÁP LỰC XÃ HỘI VÀ SỰ PHÂN BIỆT ĐỐI XỬ (SOCIAL PRESSURE AND DISCRIMINATION)",
+                "point_en": "Single people may face stereotypes and pressure from traditional views about marriage.",
+                "point_vi": "Người độc thân có thể phải đối mặt với định kiến và áp lực từ những quan niệm truyền thống về hôn nhân.",
+                "point_collocations": [
+                  {
+                    "en": "social stereotypes",
+                    "vi": "định kiến xã hội"
+                  },
+                  {
+                    "en": "traditional views on marriage",
+                    "vi": "quan niệm truyền thống về hôn nhân"
+                  }
+                ],
+                "evidence_en": "Some family members may repeatedly urge them to get married or consider being single unusual. These negative judgments may reduce their self-confidence and make them feel disrespected in society.",
+                "evidence_vi": "Một số thành viên trong gia đình có thể liên tục thúc giục họ kết hôn hoặc cho rằng sống độc thân là điều bất thường. Những đánh giá tiêu cực này có thể làm giảm sự tự tin và khiến họ cảm thấy không được tôn trọng trong xã hội.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social pressure",
+                      "vi": "áp lực xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "negative judgments",
+                      "vi": "những đánh giá tiêu cực"
+                    },
+                    {
+                      "en": "self-confidence",
+                      "vi": "sự tự tin"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "remain single",
+              "vi": "tiếp tục sống độc thân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "single lifestyle",
+              "vi": "lối sống độc thân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "get married",
+              "vi": "kết hôn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "delay marriage",
+              "vi": "trì hoãn kết hôn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "career development",
+              "vi": "phát triển sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "career advancement",
+              "vi": "thăng tiến trong sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "professional goals",
+              "vi": "mục tiêu nghề nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal freedom",
+              "vi": "tự do cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal independence",
+              "vi": "sự độc lập cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "loneliness",
+              "vi": "sự cô đơn",
+              "type": "Danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "social isolation",
+              "vi": "sự cô lập xã hội",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "lack of emotional support",
+              "vi": "thiếu sự hỗ trợ về mặt tình cảm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "emotional difficulties",
+              "vi": "những khó khăn về cảm xúc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "mental well-being",
+              "vi": "sức khỏe tinh thần",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "intimate relationship",
+              "vi": "mối quan hệ tình cảm thân mật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "close companion",
+              "vi": "người đồng hành thân thiết",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "emotional connection",
+              "vi": "sự kết nối tình cảm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "financial burden",
+              "vi": "gánh nặng tài chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "compromise",
+                "ipa": "/ˈkɒmprəmaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thỏa hiệp, nhượng bộ",
+                "example_en": "Single people can plan their schedules without having to compromise with a partner.",
+                "example_vi": "Người độc thân có thể sắp xếp lịch trình mà không cần phải thỏa hiệp với bạn đời.",
+                "word_family": []
+              },
+              {
+                "word": "devote",
+                "ipa": "/dɪˈvəʊt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "dành hết (thời gian, công sức)",
+                "example_en": "Young professionals often devote most of their energy to building their careers.",
+                "example_vi": "Người đi làm trẻ thường dành phần lớn năng lượng để xây dựng sự nghiệp.",
+                "word_family": [
+                  {
+                    "word": "devotion",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "commitment",
+                "ipa": "/kəˈmɪtmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự cam kết, gắn bó lâu dài",
+                "example_en": "Some adults avoid marriage because they are afraid of long-term commitment.",
+                "example_vi": "Một số người trưởng thành tránh kết hôn vì sợ sự cam kết lâu dài.",
+                "word_family": [
+                  {
+                    "word": "commit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "witness",
+                "ipa": "/ˈwɪtnəs/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "chứng kiến",
+                "example_en": "Seeing unhappy marriages can make young adults nervous about getting married.",
+                "example_vi": "Chứng kiến những cuộc hôn nhân không hạnh phúc có thể khiến người trẻ lo ngại chuyện kết hôn.",
+                "word_family": []
+              },
+              {
+                "word": "marital",
+                "ipa": "/ˈmærɪtl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về hôn nhân",
+                "example_en": "Fear of marital conflicts leads some people to prefer living alone.",
+                "example_vi": "Nỗi sợ mâu thuẫn trong hôn nhân khiến một số người thích sống một mình hơn.",
+                "word_family": [
+                  {
+                    "word": "marry",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "marriage",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "self-fulfilment",
+                "ipa": "/ˌself fʊlˈfɪlmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự hoàn thiện bản thân, thỏa mãn mục tiêu sống",
+                "example_en": "Many single adults focus on learning and travel to achieve self-fulfilment.",
+                "example_vi": "Nhiều người trưởng thành độc thân tập trung vào học hỏi và du lịch để hoàn thiện bản thân.",
+                "word_family": [
+                  {
+                    "word": "fulfil",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "loneliness",
+                "ipa": "/ˈləʊnlinəs/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự cô đơn",
+                "example_en": "Living alone for many years can lead to feelings of loneliness.",
+                "example_vi": "Sống một mình nhiều năm có thể dẫn đến cảm giác cô đơn.",
+                "word_family": [
+                  {
+                    "word": "lonely",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "isolation",
+                "ipa": "/ˌaɪsəˈleɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự cô lập, tách biệt",
+                "example_en": "Lack of regular social contact may cause social isolation over time.",
+                "example_vi": "Thiếu giao tiếp xã hội thường xuyên có thể gây ra sự cô lập xã hội theo thời gian.",
+                "word_family": [
+                  {
+                    "word": "isolate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "isolated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "companion",
+                "ipa": "/kəmˈpænjən/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "người đồng hành, bạn đồng hành",
+                "example_en": "Having a close companion helps people feel stronger during stressful periods.",
+                "example_vi": "Có một người đồng hành thân thiết giúp con người thấy vững vàng hơn trong giai đoạn căng thẳng.",
+                "word_family": []
+              },
+              {
+                "word": "intimate",
+                "ipa": "/ˈɪntɪmət/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thân mật, gần gũi",
+                "example_en": "An intimate relationship gives partners a deep sense of emotional closeness.",
+                "example_vi": "Một mối quan hệ thân mật mang lại cho hai người cảm giác gần gũi sâu sắc về tinh thần.",
+                "word_family": []
+              },
+              {
+                "word": "necessity",
+                "ipa": "/nəˈsesəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nhu cầu thiết yếu, vật dụng cần thiết",
+                "example_en": "Single adults must pay alone for housing, food, and other basic necessities.",
+                "example_vi": "Người độc thân phải tự chi trả cho nhà ở, thực phẩm và các nhu cầu thiết yếu khác.",
+                "word_family": [
+                  {
+                    "word": "necessary",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "spouse",
+                "ipa": "/spaʊs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "vợ hoặc chồng, bạn đời",
+                "example_en": "Without a spouse or children, older single people may need outside care.",
+                "example_vi": "Không có vợ chồng hoặc con cái, người độc thân lớn tuổi có thể cần dịch vụ chăm sóc bên ngoài.",
+                "word_family": []
+              },
+              {
+                "word": "stereotype",
+                "ipa": "/ˈsteriətaɪp/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "định kiến, khuôn mẫu rập khuôn",
+                "example_en": "Outdated social stereotypes sometimes create unfair pressure on unmarried adults.",
+                "example_vi": "Những định kiến xã hội lỗi thời đôi khi tạo ra áp lực bất công cho người chưa kết hôn.",
+                "word_family": []
+              },
+              {
+                "word": "urge",
+                "ipa": "/ɜːdʒ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thúc giục, khuyên nhủ mạnh mẽ",
+                "example_en": "Relatives often urge single adults to get married during family gatherings.",
+                "example_vi": "Họ hàng thường thúc giục người trưởng thành độc thân kết hôn trong các buổi họp mặt gia đình.",
+                "word_family": []
+              },
+              {
+                "word": "judgment",
+                "ipa": "/ˈdʒʌdʒmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đánh giá, phán xét",
+                "example_en": "Repeated negative judgments can lower a single person's self-confidence.",
+                "example_vi": "Những đánh giá tiêu cực lặp đi lặp lại có thể làm giảm sự tự tin của người độc thân.",
+                "word_family": [
+                  {
+                    "word": "judge",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "disrespected",
+                "ipa": "/ˌdɪsrɪˈspektɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "bị thiếu tôn trọng",
+                "example_en": "Unfair criticism about marital status can make individuals feel disrespected.",
+                "example_vi": "Những lời chỉ trích bất công về tình trạng hôn nhân có thể khiến cá nhân cảm thấy không được tôn trọng.",
+                "word_family": [
+                  {
+                    "word": "respect",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "being_single_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân khiến nhiều người lựa chọn sống độc thân",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "remain single",
+                    "vi": "tiếp tục sống độc thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many young adults choose to remain single while focusing on work.",
+                    "example_vi": "Nhiều người trẻ chọn tiếp tục sống độc thân trong khi tập trung vào công việc."
+                  },
+                  {
+                    "en": "single lifestyle",
+                    "vi": "lối sống độc thân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A single lifestyle offers flexibility in daily schedules and personal plans.",
+                    "example_vi": "Lối sống độc thân mang lại sự linh hoạt trong lịch trình hằng ngày và kế hoạch cá nhân."
+                  },
+                  {
+                    "en": "get married",
+                    "vi": "kết hôn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Fewer people decide to get married in their early twenties today.",
+                    "example_vi": "Ngày nay ít người quyết định kết hôn ở độ tuổi đầu hai mươi hơn."
+                  },
+                  {
+                    "en": "delay marriage",
+                    "vi": "trì hoãn kết hôn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Ambitious graduates often delay marriage until they reach career stability.",
+                    "example_vi": "Sinh viên tốt nghiệp có hoài bão thường trì hoãn kết hôn cho đến khi sự nghiệp ổn định."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Focusing on career development is a common reason for staying single.",
+                    "example_vi": "Tập trung vào phát triển sự nghiệp là một lý do phổ biến để sống độc thân."
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "thăng tiến trong sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Some workers prioritize career advancement before taking on family duties.",
+                    "example_vi": "Một số người đi làm ưu tiên thăng tiến trong sự nghiệp trước khi gánh vác trách nhiệm gia đình."
+                  },
+                  {
+                    "en": "professional goals",
+                    "vi": "mục tiêu nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Staying single allows young people more time to achieve their professional goals.",
+                    "example_vi": "Sống độc thân cho phép người trẻ có thêm thời gian đạt được mục tiêu nghề nghiệp."
+                  },
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many individuals value personal freedom and prefer making their own choices.",
+                    "example_vi": "Nhiều cá nhân coi trọng tự do cá nhân và thích tự đưa ra quyết định của riêng mình."
+                  },
+                  {
+                    "en": "personal independence",
+                    "vi": "sự độc lập cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Living alone helps adults maintain strong personal independence.",
+                    "example_vi": "Sống một mình giúp người trưởng thành duy trì sự độc lập cá nhân vững vàng."
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "độc lập tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young people often want financial independence before starting a family.",
+                    "example_vi": "Người trẻ thường muốn độc lập tài chính trước khi lập gia đình."
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "High wedding and housing expenses create heavy financial pressure for couples.",
+                    "example_vi": "Chi phí cưới hỏi và nhà ở cao tạo ra áp lực tài chính lớn cho các cặp đôi."
+                  },
+                  {
+                    "en": "manage personal finances",
+                    "vi": "quản lý tài chính cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Single adults can manage personal finances according to their own priorities.",
+                    "example_vi": "Người độc thân có thể quản lý tài chính cá nhân theo những ưu tiên riêng của mình."
+                  },
+                  {
+                    "en": "long-term commitment",
+                    "vi": "sự cam kết lâu dài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fear of long-term commitment stops some people from entering marriage.",
+                    "example_vi": "Nỗi sợ sự cam kết lâu dài khiến một số người ngần ngại bước vào hôn nhân."
+                  },
+                  {
+                    "en": "relationship problems",
+                    "vi": "các vấn đề trong mối quan hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Worries about relationship problems make some adults cautious about marriage.",
+                    "example_vi": "Lo ngại về các vấn đề trong mối quan hệ khiến một số người thận trọng với hôn nhân."
+                  },
+                  {
+                    "en": "painful break-ups",
+                    "vi": "những cuộc chia tay đau khổ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "After painful break-ups, some individuals lose trust in romantic relationships.",
+                    "example_vi": "Sau những cuộc chia tay đau khổ, một số người mất niềm tin vào chuyện tình cảm."
+                  },
+                  {
+                    "en": "marital conflicts",
+                    "vi": "mâu thuẫn trong hôn nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Seeing frequent marital conflicts in others can discourage people from marrying.",
+                    "example_vi": "Chứng kiến mâu thuẫn trong hôn nhân ở người khác có thể khiến nhiều người ngại kết hôn."
+                  },
+                  {
+                    "en": "personal interests",
+                    "vi": "sở thích cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unmarried adults have more free time to explore their personal interests.",
+                    "example_vi": "Người chưa kết hôn có nhiều thời gian rảnh hơn để khám phá sở thích cá nhân."
+                  },
+                  {
+                    "en": "pursue hobbies",
+                    "vi": "theo đuổi sở thích",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Single people can travel, play sports, and pursue hobbies freely.",
+                    "example_vi": "Người độc thân có thể tự do đi du lịch, chơi thể thao và theo đuổi sở thích."
+                  },
+                  {
+                    "en": "self-fulfilment",
+                    "vi": "sự hoàn thiện bản thân",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "For many adults, education and personal experiences bring deep self-fulfilment.",
+                    "example_vi": "Với nhiều người trưởng thành, học hỏi và trải nghiệm cá nhân mang lại sự hoàn thiện bản thân."
+                  },
+                  {
+                    "en": "personal goals",
+                    "vi": "mục tiêu cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Without family duties, single people can concentrate on their personal goals.",
+                    "example_vi": "Không có trách nhiệm gia đình, người độc thân có thể tập trung vào mục tiêu cá nhân."
+                  }
+                ]
+              },
+              {
+                "id": "being_single_negative_effects",
+                "badge": "ẢNH HƯỞNG TIÊU CỰC (NEGATIVE EFFECTS)",
+                "theme": "Effects – Những ảnh hưởng tiêu cực của việc sống độc thân",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "loneliness",
+                    "vi": "sự cô đơn",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Staying single for a long time can bring deep feelings of loneliness.",
+                    "example_vi": "Sống độc thân trong thời gian dài có thể mang lại cảm giác cô đơn sâu sắc."
+                  },
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Living alone without strong social networks increases the risk of social isolation.",
+                    "example_vi": "Sống một mình mà thiếu mạng lưới quan hệ xã hội làm tăng nguy cơ cô lập xã hội."
+                  },
+                  {
+                    "en": "lack of emotional support",
+                    "vi": "thiếu sự hỗ trợ về mặt tình cảm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A lack of emotional support makes personal setbacks harder to handle.",
+                    "example_vi": "Thiếu sự hỗ trợ về mặt tình cảm khiến những khó khăn cá nhân khó vượt qua hơn."
+                  },
+                  {
+                    "en": "emotional difficulties",
+                    "vi": "những khó khăn về cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Single people may face emotional difficulties when coping with stress alone.",
+                    "example_vi": "Người độc thân có thể gặp những khó khăn về cảm xúc khi tự mình đối mặt với căng thẳng."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Long-term loneliness can negatively affect a person's mental well-being.",
+                    "example_vi": "Sự cô đơn kéo dài có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của một người."
+                  },
+                  {
+                    "en": "intimate relationship",
+                    "vi": "mối quan hệ tình cảm thân mật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Without an intimate relationship, some people feel less emotional closeness.",
+                    "example_vi": "Không có mối quan hệ tình cảm thân mật, một số người cảm thấy thiếu sự gần gũi."
+                  },
+                  {
+                    "en": "close companion",
+                    "vi": "người đồng hành thân thiết",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Having a close companion provides comfort during tough periods in life.",
+                    "example_vi": "Có một người đồng hành thân thiết mang lại sự an ủi trong những giai đoạn khó khăn."
+                  },
+                  {
+                    "en": "emotional connection",
+                    "vi": "sự kết nối tình cảm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Everyone needs meaningful emotional connection to stay happy and resilient.",
+                    "example_vi": "Mọi người đều cần sự kết nối tình cảm ý nghĩa để luôn hạnh phúc và vững vàng."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Paying every bill alone places a heavy financial burden on single workers.",
+                    "example_vi": "Tự chi trả mọi hóa đơn đặt gánh nặng tài chính lớn lên người lao động độc thân."
+                  },
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Single residents cannot split rent and daily living expenses with a partner.",
+                    "example_vi": "Người sống độc thân không thể chia tiền thuê nhà và chi phí sinh hoạt hằng ngày với bạn đời."
+                  },
+                  {
+                    "en": "housing costs",
+                    "vi": "chi phí nhà ở",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rising housing costs in big cities are especially tough for single earners.",
+                    "example_vi": "Chi phí nhà ở tăng cao ở thành phố lớn đặc biệt khó khăn với người có một nguồn thu nhập."
+                  },
+                  {
+                    "en": "basic necessities",
+                    "vi": "các nhu cầu thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Covering basic necessities on one salary leaves less room for savings.",
+                    "example_vi": "Trang trải các nhu cầu thiết yếu bằng một khoản lương khiến việc tiết kiệm khó hơn."
+                  },
+                  {
+                    "en": "financial preparation for old age",
+                    "vi": "sự chuẩn bị tài chính cho tuổi già",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High solo living costs can slow down financial preparation for old age.",
+                    "example_vi": "Chi phí sống một mình cao có thể làm chậm sự chuẩn bị tài chính cho tuổi già."
+                  },
+                  {
+                    "en": "family care",
+                    "vi": "sự chăm sóc từ gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Older adults living alone often miss daily family care when they fall ill.",
+                    "example_vi": "Người lớn tuổi sống một mình thường thiếu sự chăm sóc từ gia đình khi ốm đau."
+                  },
+                  {
+                    "en": "healthcare support",
+                    "vi": "sự hỗ trợ chăm sóc sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Single seniors may struggle to arrange reliable healthcare support at home.",
+                    "example_vi": "Người cao tuổi độc thân có thể gặp khó khăn khi thu xếp sự hỗ trợ chăm sóc sức khỏe tại nhà."
+                  },
+                  {
+                    "en": "professional care services",
+                    "vi": "dịch vụ chăm sóc chuyên nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Relying on professional care services in old age can be very expensive.",
+                    "example_vi": "Phụ thuộc vào dịch vụ chăm sóc chuyên nghiệp khi về già có thể rất tốn kém."
+                  },
+                  {
+                    "en": "later life",
+                    "vi": "giai đoạn cuối đời, tuổi già",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Single people need careful health and savings plans for later life.",
+                    "example_vi": "Người độc thân cần kế hoạch sức khỏe và tiết kiệm cẩn thận cho giai đoạn tuổi già."
+                  },
+                  {
+                    "en": "social pressure",
+                    "vi": "áp lực xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unmarried adults often experience social pressure from relatives and neighbours.",
+                    "example_vi": "Người trưởng thành chưa kết hôn thường chịu áp lực xã hội từ họ hàng và hàng xóm."
+                  },
+                  {
+                    "en": "traditional views on marriage",
+                    "vi": "quan niệm truyền thống về hôn nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Traditional views on marriage still strongly influence many families today.",
+                    "example_vi": "Quan niệm truyền thống về hôn nhân vẫn ảnh hưởng mạnh đến nhiều gia đình ngày nay."
+                  },
+                  {
+                    "en": "social stereotypes",
+                    "vi": "định kiến xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unfair social stereotypes sometimes portray single adults in a negative way.",
+                    "example_vi": "Những định kiến xã hội bất công đôi khi nhìn nhận người độc thân theo hướng tiêu cực."
+                  },
+                  {
+                    "en": "negative judgments",
+                    "vi": "những đánh giá tiêu cực",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Constant negative judgments from others can hurt single people's confidence.",
+                    "example_vi": "Những đánh giá tiêu cực liên tục từ người khác có thể làm tổn thương sự tự tin của người độc thân."
+                  },
+                  {
+                    "en": "self-confidence",
+                    "vi": "sự tự tin",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Supportive friends help single individuals maintain strong self-confidence.",
+                    "example_vi": "Bạn bè ủng hộ giúp người độc thân duy trì sự tự tin vững vàng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>being single</strong> has become increasingly common in many societies. This lifestyle choice affects individuals in different ways. <strong>This essay will discuss the main causes of being single and its possible negative effects.</strong>\n\n<strong>This trend can be caused by several factors.</strong> One major cause is that <strong><em>many people want to focus on their careers instead of getting married at a young age</em></strong>. They want to spend time on their jobs and achieve their career goals. Another contributing factor is that <strong><em>some people prefer being single because they want to have more personal freedom</em></strong>. They can decide how to live and spend their time without having to compromise with a partner. A further reason is that <strong><em>some people choose to remain single to build a strong financial foundation</em></strong>. They can save money and use their income for their personal needs.\n\n<strong>However, being single can lead to several negative effects.</strong> One serious impact is that <strong><em>being single for a long time may make some people feel lonely</em></strong>. They may lack a partner to share their happiness and difficulties with. Another consequence is that <strong><em>single people may lack emotional support when facing difficulties</em></strong>. They do not have a partner by their side to encourage and comfort them during difficult times. A further problem is that <strong><em>single people may face greater financial pressure in their lives</em></strong>. They have to pay all expenses themselves, such as rent, bills, and living costs.\n\nIn conclusion, <strong>being single</strong> is caused by career goals, personal freedom, and financial independence, and it can lead to loneliness, lack of emotional support, and financial pressure. By understanding these causes and effects, individuals can prepare better for their future life.",
+          "translation_b1": "Trong những năm gần đây, <strong>sống độc thân</strong> đã trở nên ngày càng phổ biến trong nhiều xã hội. Lựa chọn lối sống này ảnh hưởng đến mỗi cá nhân theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của việc sống độc thân và các ảnh hưởng tiêu cực có thể xảy ra.</strong>\n\n<strong>Xu hướng này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>nhiều người muốn tập trung phát triển sự nghiệp thay vì kết hôn sớm</em></strong>. Họ muốn dành thời gian cho công việc và đạt được những mục tiêu nghề nghiệp. Một yếu tố góp phần khác là <strong><em>một số người thích sống độc thân vì họ muốn có nhiều tự do cá nhân hơn</em></strong>. Họ có thể tự quyết định cách sống và sử dụng thời gian mà không cần thỏa hiệp với bạn đời. Một lý do nữa là <strong><em>một số người chọn sống độc thân để tập trung xây dựng nền tảng tài chính vững chắc</em></strong>. Họ có thể tiết kiệm tiền và sử dụng thu nhập cho những nhu cầu cá nhân.\n\n<strong>Tuy nhiên, sống độc thân có thể dẫn đến nhiều ảnh hưởng tiêu cực.</strong> Một tác động nghiêm trọng là <strong><em>sống độc thân trong thời gian dài có thể khiến một số người cảm thấy cô đơn</em></strong>. Họ có thể thiếu một người bạn đời để chia sẻ niềm vui và khó khăn trong cuộc sống. Một hệ quả khác là <strong><em>người độc thân có thể thiếu sự hỗ trợ về mặt tình cảm khi gặp khó khăn</em></strong>. Họ không có bạn đời bên cạnh để động viên và an ủi trong những thời điểm khó khăn. Một vấn đề nữa là <strong><em>người độc thân có thể phải đối mặt với áp lực tài chính lớn hơn trong cuộc sống</em></strong>. Họ phải tự chi trả toàn bộ các khoản như tiền thuê nhà, hóa đơn và chi phí sinh hoạt.\n\nTóm lại, <strong>việc sống độc thân</strong> xuất phát từ mục tiêu sự nghiệp, tự do cá nhân và độc lập tài chính, đồng thời có thể dẫn đến sự cô đơn, thiếu hỗ trợ tinh thần và áp lực tài chính. Bằng cách hiểu rõ những nguyên nhân và ảnh hưởng này, mỗi cá nhân có thể chuẩn bị tốt hơn cho cuộc sống tương lai của mình.",
+          "sample_b2": "In recent years, <strong>remaining single</strong> has become a common lifestyle choice in many modern societies. More adults now decide to delay or avoid marriage in order to focus on their personal lives and ambitions. <strong>This essay will examine the main causes of being single and discuss its negative effects on individuals.</strong>\n\n<strong>There are several key reasons why many people choose a single lifestyle.</strong> One major cause is <strong><em>the desire to build a successful career</em></strong>. Young adults often want to devote most of their time and energy to work during the early stages of their careers, because marriage and family responsibilities can make it difficult to balance work and personal life. Another contributing factor is <strong><em>the wish to maintain personal freedom and independence</em></strong>. Single people can make decisions about their jobs, living arrangements, and daily schedules without having to compromise with a partner. A further reason is <strong><em>financial pressure and the desire for economic independence</em></strong>. Housing costs, wedding expenses, and childcare costs make marriage a major financial responsibility, while staying single allows people to manage their income and savings according to their own goals.\n\n<strong>Despite these reasons, remaining single can bring several negative effects.</strong> One serious impact is <strong><em>increased loneliness and social isolation</em></strong>. Without an intimate romantic relationship, some individuals feel a lack of closeness, especially on special occasions when friends and relatives focus on their own families. Another consequence is <strong><em>a lack of emotional support during personal difficulties</em></strong>. Single people do not have a close companion at home to regularly share worries and stress with, making tough periods harder to overcome. A further problem is <strong><em>a greater financial burden</em></strong>. Because single adults have to cover the full costs of housing, bills, and basic necessities on their own, saving money and preparing financially for old age can become much more difficult.\n\nIn conclusion, <strong>being single</strong> is mainly driven by <strong><em>career development</em></strong>, <strong><em>personal freedom</em></strong>, and <strong><em>financial independence</em></strong>. However, it can also lead to <strong><em>loneliness</em></strong>, <strong><em>limited emotional support</em></strong>, and <strong><em>heavier financial burdens</em></strong>. Understanding these causes and drawbacks helps single people build strong friendships and plan carefully for later life.",
+          "translation_b2": "Trong những năm gần đây, <strong>tiếp tục sống độc thân</strong> đã trở thành một lựa chọn lối sống phổ biến trong nhiều xã hội hiện đại. Ngày càng nhiều người trưởng thành quyết định trì hoãn hoặc tránh kết hôn để tập trung vào cuộc sống cá nhân và hoài bão riêng. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của việc sống độc thân và thảo luận các ảnh hưởng tiêu cực của nó đối với cá nhân.</strong>\n\n<strong>Có một số lý do chính khiến nhiều người lựa chọn lối sống độc thân.</strong> Một nguyên nhân lớn là <strong><em>mong muốn xây dựng một sự nghiệp thành công</em></strong>. Người trẻ thường muốn dành phần lớn thời gian và năng lượng cho công việc trong giai đoạn đầu sự nghiệp, bởi trách nhiệm hôn nhân và gia đình có thể khiến họ khó cân bằng công việc và đời sống cá nhân. Một yếu tố góp phần khác là <strong><em>mong muốn duy trì tự do và sự độc lập cá nhân</em></strong>. Người độc thân có thể tự quyết định về công việc, chỗ ở và lịch trình hằng ngày mà không phải thỏa hiệp với bạn đời. Một lý do nữa là <strong><em>áp lực tài chính và mong muốn tự chủ kinh tế</em></strong>. Chi phí nhà ở, đám cưới và nuôi dạy con khiến hôn nhân trở thành trách nhiệm tài chính lớn, trong khi sống độc thân giúp họ chủ động quản lý thu nhập và tiết kiệm theo mục tiêu riêng.\n\n<strong>Bất chấp những lý do đó, sống độc thân có thể gây ra nhiều ảnh hưởng tiêu cực.</strong> Một tác động nghiêm trọng là <strong><em>gia tăng cảm giác cô đơn và cô lập xã hội</em></strong>. Thiếu một mối quan hệ tình cảm thân mật, một số cá nhân cảm thấy thiếu sự gần gũi, đặc biệt vào những dịp lễ khi bạn bè và người thân dành thời gian cho gia đình riêng. Một hệ quả khác là <strong><em>thiếu sự hỗ trợ tinh thần khi gặp khó khăn cá nhân</em></strong>. Người độc thân không có người đồng hành thân thiết ở nhà để thường xuyên chia sẻ lo lắng và căng thẳng, khiến những giai đoạn khó khăn càng khó vượt qua hơn. Một vấn đề nữa là <strong><em>gánh nặng tài chính lớn hơn</em></strong>. Vì người trưởng thành độc thân phải tự thanh toán toàn bộ chi phí nhà ở, hóa đơn và các nhu cầu thiết yếu, việc tiết kiệm tiền và chuẩn bị tài chính cho tuổi già có thể trở nên khó khăn hơn nhiều.\n\nTóm lại, <strong>việc sống độc thân</strong> chủ yếu xuất phát từ <strong><em>phát triển sự nghiệp</em></strong>, <strong><em>tự do cá nhân</em></strong> và <strong><em>độc lập tài chính</em></strong>. Tuy nhiên, nó cũng có thể dẫn đến <strong><em>sự cô đơn</em></strong>, <strong><em>hạn chế hỗ trợ tinh thần</em></strong> và <strong><em>gánh nặng tài chính lớn hơn</em></strong>. Hiểu rõ những nguyên nhân và bất lợi này giúp người độc thân xây dựng tình bạn bền chặt và lập kế hoạch cẩn thận cho tuổi già.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Đời sống",
+                "title": "Xu hướng sống độc thân ở người trẻ: Lý do lựa chọn và những thách thức lâu dài",
+                "summary": "Phân tích nguyên nhân khiến nhiều người trẻ ưu tiên sự nghiệp, tự do cá nhân và độc lập tài chính, cùng các vấn đề về cô đơn, chi phí sinh hoạt và chăm sóc tuổi già.",
+                "url": "https://vnexpress.net/doi-song"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Sống độc thân trong xã hội hiện đại: Giữa tự do cá nhân và áp lực tâm lý",
+                "summary": "Góc nhìn xã hội học về áp lực định kiến hôn nhân, sự thiếu hụt hỗ trợ tinh thần và nhu cầu chuẩn bị tài chính cho giai đoạn tuổi già của người sống một mình.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "Pew Research Center",
+                "title": "Why More Adults Are Remaining Single: Careers, Independence, and Changing Views",
+                "summary": "Examines social and economic reasons behind rising singlehood worldwide and how living alone shapes financial planning and social support.",
+                "url": "https://www.pewresearch.org/"
+              },
+              {
+                "source": "BBC Worklife",
+                "title": "The Rise of Solo Living: Financial Costs, Loneliness, and Later-Life Care",
+                "summary": "Looks at the everyday financial burden of paying housing and living expenses alone as well as emotional and healthcare challenges in later life.",
+                "url": "https://www.bbc.com/worklife"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 24,
