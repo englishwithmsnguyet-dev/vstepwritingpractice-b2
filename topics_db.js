@@ -339359,8 +339359,8 @@ const ESSAY_DATA = [
                 "title": "VIEW 02: TÁC ĐỘNG TIÊU CỰC CỦA SÁCH TRANH",
                 "point_vi": "Sách tranh có thể gây ra một số ảnh hưởng tiêu cực đối với trẻ em.",
                 "point_en": "Picture books may have some negative effects on children.",
-                "evidence_vi": "Trẻ em có thể phụ thuộc quá nhiều vào hình ảnh thay vì sử dụng trí tưởng tượng của bản thân. Khi nhìn thấy hình minh họa liên tục, các em có thể không cố gắng tự hình dung các nhân vật hay sự việc trong câu chuyện. Sự phụ thuộc này có thể làm giảm tư duy sáng tạo và khiến các em khó chuyển sang đọc những cuốn sách chỉ có chữ. Ví dụ, một số trẻ em chủ yếu đọc sách tranh có thể cảm thấy chán nản khi phải đọc những câu chuyện dài hơn mà không có tranh vẽ.",
-                "evidence_en": "Children may rely too much on pictures instead of using their own imagination. When they see illustrations all the time, they may not try to imagine characters or events in the story. This reliance may reduce their creative thinking and make it harder for them to move on to books that contain only text. For example, some children who read mostly picture books may feel bored when they have to read longer stories without illustrations.",
+                "evidence_vi": "Trẻ em có thể phụ thuộc quá nhiều vào hình ảnh thay vì sử dụng trí tưởng tượng của bản thân. Khi nhìn thấy hình minh họa liên tục, các em có thể không cố gắng tự hình dung các nhân vật hay sự việc trong câu chuyện. Sự phụ thuộc này có thể làm giảm tư duy sáng tạo và khiến các em khó chuyển sang đọc những cuốn sách chỉ có chữ. Ví dụ, một số trẻ em chủ yếu đọc sách tranh có thể cảm thấy chán nản khi phải đọc những câu chuyện dài hơn mà không có tranh vẽ. Do đó, cha mẹ và giáo viên nên hướng dẫn trẻ dần chuyển sang đọc các cuốn sách có nhiều chữ hơn khi các em lớn lên.",
+                "evidence_en": "Children may rely too much on pictures instead of using their own imagination. When they see illustrations all the time, they may not try to imagine characters or events in the story. This reliance may reduce their creative thinking and make it harder for them to move on to books that contain only text. For example, some children who read mostly picture books may feel bored when they have to read longer stories without illustrations. Therefore, parents and teachers should guide children to gradually move to books with more text as they grow older.",
                 "collocations": [
                   {
                     "en": "have negative effects",
@@ -341556,99 +341556,19 @@ const ESSAY_DATA = [
             "benefits": [
               {
                 "title": "VIEW 01",
-                "point_vi": "Hôn nhân sắp đặt đảm bảo sự hòa hợp về mặt xã hội và tài chính.",
                 "point_en": "Arranged marriages ensure social and financial compatibility.",
-                "evidence_vi": "Cha mẹ thường xem xét kỹ lưỡng về nền tảng gia đình, giáo dục và tài chính. Điều này làm giảm nguy cơ xảy ra mâu thuẫn liên quan đến tiền bạc hoặc lối sống trong tương lai. Ngoài ra, sự ủng hộ mạnh mẽ từ cả hai gia đình tạo ra một mạng lưới hỗ trợ vững chắc. Nhờ đó, các cặp đôi có thể vượt qua những giai đoạn khó khăn trong cuộc sống dễ dàng hơn. Ví dụ, ở nhiều nền văn hóa truyền thống, các cuộc hôn nhân do gia đình sắp đặt thường duy trì tỷ lệ ly hôn thấp và sự ổn định lâu dài.",
-                "evidence_en": "Parents usually carefully consider family background, education, and financial status. This reduces the risk of conflicts related to money or lifestyle differences in the future. In addition, strong support from both families creates a solid support network. As a result, couples can overcome difficult periods in life more easily. For example, in many traditional cultures, arranged marriages often maintain lower divorce rates and long-term family stability.",
-                "collocations": [
-                  {
-                    "en": "social and financial compatibility",
-                    "vi": "sự hòa hợp về mặt xã hội và tài chính"
-                  },
-                  {
-                    "en": "carefully consider",
-                    "vi": "xem xét kỹ lưỡng"
-                  },
-                  {
-                    "en": "family background",
-                    "vi": "nền tảng gia đình"
-                  },
-                  {
-                    "en": "financial status",
-                    "vi": "tình trạng tài chính"
-                  },
-                  {
-                    "en": "reduce the risk of conflicts",
-                    "vi": "làm giảm nguy cơ xung đột"
-                  },
-                  {
-                    "en": "solid support network",
-                    "vi": "mạng lưới hỗ trợ vững chắc"
-                  },
-                  {
-                    "en": "overcome difficult periods",
-                    "vi": "vượt qua những giai đoạn khó khăn"
-                  },
-                  {
-                    "en": "financial and emotional assistance",
-                    "vi": "hỗ trợ tài chính và tinh thần"
-                  },
-                  {
-                    "en": "long-term family stability",
-                    "vi": "sự ổn định gia đình lâu dài"
-                  }
-                ]
+                "point_vi": "Hôn nhân sắp đặt đảm bảo sự hòa hợp về mặt xã hội và tài chính.",
+                "evidence_en": "Parents usually carefully consider family background, education, and financial status. This reduces the risk of conflicts related to money or lifestyle differences in the future. In addition, strong support from both families creates a solid support network. As a result, couples can overcome difficult periods in life more easily. Experienced relatives can also offer practical advice when disagreements arise between partners. For example, in many traditional cultures, arranged marriages often maintain lower divorce rates and long-term family stability.",
+                "evidence_vi": "Cha mẹ thường xem xét kỹ lưỡng về nền tảng gia đình, giáo dục và tài chính. Điều này làm giảm nguy cơ xảy ra mâu thuẫn liên quan đến tiền bạc hoặc lối sống trong tương lai. Ngoài ra, sự ủng hộ mạnh mẽ từ cả hai gia đình tạo ra một mạng lưới hỗ trợ vững chắc. Nhờ đó, các cặp đôi có thể vượt qua những giai đoạn khó khăn trong cuộc sống dễ dàng hơn. Người thân giàu kinh nghiệm cũng có thể đưa ra lời khuyên thiết thực khi hai vợ chồng phát sinh bất đồng. Ví dụ, ở nhiều nền văn hóa truyền thống, các cuộc hôn nhân do gia đình sắp đặt thường duy trì tỷ lệ ly hôn thấp và sự ổn định lâu dài."
               }
             ],
             "drawbacks": [
               {
                 "title": "VIEW 02",
-                "point_vi": "Hôn nhân dựa trên tình yêu mang lại sự gắn kết cảm xúc sâu sắc và sự thấu hiểu lẫn nhau.",
                 "point_en": "Marriages based on love bring deep emotional connection and mutual understanding.",
-                "evidence_vi": "Các cá nhân có cơ hội tìm hiểu kỹ lưỡng về đối tác của mình trước khi đưa ra cam kết cả đời. Tình yêu chân chính giúp họ dễ dàng chấp nhận những khuyết điểm của nhau. Hơn nữa, khi đối mặt với thử thách, tình cảm gắn bó giúp họ hợp tác và tìm ra giải pháp tốt hơn. Cuối cùng, sự tự chủ trong quyết định kết hôn dẫn đến mức độ hài lòng cá nhân cao hơn. Do đó, hôn nhân dựa trên tình yêu tự nguyện ngày càng được xem là nền tảng bền vững cho hạnh phúc gia đình hiện đại.",
-                "evidence_en": "Individuals have the opportunity to learn thoroughly about their partners before making a lifelong commitment. Genuine love helps them easily accept each other's flaws. Furthermore, when facing challenges, their strong emotional bond helps them cooperate and find better solutions. Ultimately, autonomy in marriage decisions leads to higher levels of personal satisfaction. Consequently, love-based marriages are increasingly regarded as a sustainable foundation for modern family happiness.",
-                "collocations": [
-                  {
-                    "en": "deep emotional connection",
-                    "vi": "sự gắn kết cảm xúc sâu sắc"
-                  },
-                  {
-                    "en": "mutual understanding",
-                    "vi": "sự thấu hiểu lẫn nhau"
-                  },
-                  {
-                    "en": "lifelong commitment",
-                    "vi": "cam kết cả đời"
-                  },
-                  {
-                    "en": "genuine love",
-                    "vi": "tình yêu chân chính"
-                  },
-                  {
-                    "en": "accept each other's flaws",
-                    "vi": "chấp nhận những khuyết điểm của nhau"
-                  },
-                  {
-                    "en": "face challenges",
-                    "vi": "đối mặt với thử thách"
-                  },
-                  {
-                    "en": "strong emotional bond",
-                    "vi": "mối liên kết tình cảm bền chặt"
-                  },
-                  {
-                    "en": "autonomy in marriage decisions",
-                    "vi": "sự tự chủ trong quyết định kết hôn"
-                  },
-                  {
-                    "en": "personal satisfaction",
-                    "vi": "mức độ hài lòng cá nhân"
-                  },
-                  {
-                    "en": "sustainable foundation",
-                    "vi": "nền tảng bền vững"
-                  }
-                ]
+                "point_vi": "Hôn nhân dựa trên tình yêu mang lại sự gắn kết cảm xúc sâu sắc và sự thấu hiểu lẫn nhau.",
+                "evidence_en": "Individuals have the opportunity to learn thoroughly about their partners before making a lifelong commitment. Genuine love helps them easily accept each other's flaws. Sharing similar values and personal interests also strengthens communication in daily life. Furthermore, when facing challenges, their strong emotional bond helps them cooperate and find better solutions. Ultimately, autonomy in marriage decisions leads to higher levels of personal satisfaction. Consequently, love-based marriages are increasingly regarded as a sustainable foundation for modern family happiness.",
+                "evidence_vi": "Các cá nhân có cơ hội tìm hiểu kỹ lưỡng về đối tác của mình trước khi đưa ra cam kết cả đời. Tình yêu chân chính giúp họ dễ dàng chấp nhận những khuyết điểm của nhau. Việc chia sẻ những giá trị và sở thích cá nhân tương đồng cũng giúp tăng cường sự giao tiếp trong đời sống hằng ngày. Hơn nữa, khi đối mặt với thử thách, tình cảm gắn bó giúp họ hợp tác và tìm ra giải pháp tốt hơn. Cuối cùng, sự tự chủ trong quyết định kết hôn dẫn đến mức độ hài lòng cá nhân cao hơn. Do đó, hôn nhân dựa trên tình yêu tự nguyện ngày càng được xem là nền tảng bền vững cho hạnh phúc gia đình hiện đại."
               }
             ]
           },
@@ -342325,21 +342245,25 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 01: DU LỊCH TẠO RA NHIỀU CƠ HỘI VIỆC LÀM CHO NGƯỜI DÂN ĐỊA PHƯƠNG",
-                "point_vi": "Du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương.",
-                "point_en": "Tourism creates numerous employment opportunities for local people.",
+                "title": "VIEW 01: DU LỊCH MANG LẠI NHIỀU LỢI ÍCH CHO CỘNG ĐỒNG ĐỊA PHƯƠNG",
+                "point_en": "Tourism brings many economic and cultural benefits to local communities.",
+                "point_vi": "Du lịch mang lại nhiều lợi ích về kinh tế và văn hóa cho cộng đồng địa phương.",
                 "point_collocations": [
                   {
                     "en": "employment opportunities",
                     "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "local residents",
-                    "vi": "người dân địa phương"
+                    "en": "boost local economies",
+                    "vi": "thúc đẩy nền kinh tế địa phương"
+                  },
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa"
                   }
                 ],
-                "evidence_vi": "Các khách sạn và nhà hàng cần tuyển nhân viên để phục vụ khách du lịch. Người dân có thể làm hướng dẫn viên du lịch hoặc tài xế. Nhờ đó, họ có thể kiếm thu nhập và cải thiện cuộc sống.",
-                "evidence_en": "Hotels and restaurants need to hire staff to serve tourists. Local people can work as tour guides or drivers. As a result, they can earn money and improve their lives.",
+                "evidence_en": "Hotels and restaurants need to hire staff to serve tourists, while local people can also work as tour guides or drivers. Tourists often spend money on accommodation, food, and entertainment activities, helping local shops and businesses sell more products. As a result, local people and communities can earn more income and improve their daily lives. In addition, tourists can learn about local customs and traditions while local residents introduce their culture and lifestyle to foreign visitors. These interactions help people understand and respect different cultures.",
+                "evidence_vi": "Các khách sạn và nhà hàng cần tuyển nhân viên để phục vụ khách du lịch, trong khi người dân địa phương cũng có thể làm hướng dẫn viên du lịch hoặc tài xế. Khách du lịch thường chi tiền cho chỗ ở, ăn uống và các hoạt động giải trí, giúp các cửa hàng và doanh nghiệp địa phương bán được nhiều sản phẩm hơn. Nhờ đó, người dân và cộng đồng địa phương có thể kiếm thêm thu nhập và cải thiện cuộc sống hằng ngày. Ngoài ra, du khách có thể tìm hiểu phong tục và truyền thống địa phương trong khi người dân giới thiệu văn hóa và lối sống của mình tới du khách nước ngoài. Những sự giao lưu này giúp mọi người hiểu và tôn trọng các nền văn hóa khác nhau.",
                 "evidence_collocations": [
                   [
                     {
@@ -342347,92 +342271,34 @@ const ESSAY_DATA = [
                       "vi": "tuyển nhân viên"
                     },
                     {
-                      "en": "serve tourists",
-                      "vi": "phục vụ khách du lịch"
-                    }
-                  ],
-                  [
-                    {
                       "en": "tour guides",
                       "vi": "hướng dẫn viên du lịch"
                     }
                   ],
                   [
                     {
-                      "en": "earn an income",
-                      "vi": "kiếm thu nhập"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 02: DU LỊCH THÚC ĐẨY NỀN KINH TẾ ĐỊA PHƯƠNG",
-                "point_vi": "Du lịch thúc đẩy nền kinh tế địa phương.",
-                "point_en": "Tourism boosts local economies.",
-                "point_collocations": [
-                  {
-                    "en": "boost the local economy",
-                    "vi": "thúc đẩy kinh tế địa phương"
-                  },
-                  {
-                    "en": "tourist spending",
-                    "vi": "chi tiêu của khách du lịch"
-                  }
-                ],
-                "evidence_vi": "Khách du lịch thường chi tiền cho khách sạn, nhà hàng và các hoạt động giải trí. Các cửa hàng và doanh nghiệp địa phương có thể bán được nhiều sản phẩm hơn. Nhờ đó, người dân và địa phương có thể kiếm được nhiều tiền hơn.",
-                "evidence_en": "Tourists often spend money on hotels, restaurants and entertainment activities. Local shops and businesses can sell more products. As a result, local people and communities can earn more money.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "tourist spending",
-                      "vi": "chi tiêu của khách du lịch"
-                    }
-                  ],
-                  [
-                    {
                       "en": "local businesses",
                       "vi": "doanh nghiệp địa phương"
+                    },
+                    {
+                      "en": "entertainment activities",
+                      "vi": "hoạt động giải trí"
                     }
                   ],
                   [
                     {
-                      "en": "economic development",
-                      "vi": "phát triển kinh tế"
+                      "en": "earn an income",
+                      "vi": "kiếm thu nhập"
+                    },
+                    {
+                      "en": "improve living standards",
+                      "vi": "cải thiện mức sống"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 03: DU LỊCH THÚC ĐẨY GIAO LƯU VĂN HÓA",
-                "point_vi": "Du lịch thúc đẩy giao lưu văn hóa giữa người dân địa phương và du khách quốc tế.",
-                "point_en": "Tourism promotes cultural exchange between local people and international visitors.",
-                "point_collocations": [
-                  {
-                    "en": "cultural exchange",
-                    "vi": "giao lưu văn hóa"
-                  },
-                  {
-                    "en": "foreign visitors",
-                    "vi": "du khách nước ngoài"
-                  }
-                ],
-                "evidence_vi": "Du khách có thể tìm hiểu phong tục và truyền thống của địa phương. Người dân địa phương có thể giới thiệu văn hóa và lối sống của mình với du khách nước ngoài. Những hoạt động này giúp mọi người hiểu và tôn trọng các nền văn hóa khác nhau.",
-                "evidence_en": "Tourists can learn about local customs and traditions. Local people can introduce their culture and lifestyle to foreign visitors. These activities help people understand and respect different cultures.",
-                "evidence_collocations": [
+                  ],
                   [
                     {
                       "en": "local customs",
                       "vi": "phong tục địa phương"
-                    },
-                    {
-                      "en": "local traditions",
-                      "vi": "truyền thống địa phương"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "lifestyle",
-                      "vi": "lối sống"
                     },
                     {
                       "en": "foreign visitors",
@@ -342443,6 +342309,10 @@ const ESSAY_DATA = [
                     {
                       "en": "mutual respect",
                       "vi": "sự tôn trọng lẫn nhau"
+                    },
+                    {
+                      "en": "cultural exchange",
+                      "vi": "giao lưu văn hóa"
                     }
                   ]
                 ]
@@ -342450,9 +342320,9 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 01: DU LỊCH QUÁ MỨC GÂY QUÁ TẢI TẠI ĐIỂM ĐẾN NỔI TIẾNG",
-                "point_vi": "Du lịch quá mức có thể gây quá tải tại các điểm đến nổi tiếng.",
-                "point_en": "Excessive tourism can lead to overcrowding at popular destinations.",
+                "title": "VIEW 02: DU LỊCH QUÁ MỨC GÂY RA NHIỀU TÁC ĐỘNG TIÊU CỰC CHO ĐỊA PHƯƠNG",
+                "point_en": "Excessive tourism can cause serious problems for local communities, the environment, and traditions.",
+                "point_vi": "Du lịch quá mức có thể gây ra nhiều vấn đề nghiêm trọng cho cộng đồng địa phương, môi trường và truyền thống.",
                 "point_collocations": [
                   {
                     "en": "excessive tourism",
@@ -342460,110 +342330,64 @@ const ESSAY_DATA = [
                   },
                   {
                     "en": "overcrowding",
-                    "vi": "tình trạng quá đông đúc"
+                    "vi": "tình trạng quá tải"
+                  },
+                  {
+                    "en": "environmental pollution",
+                    "vi": "ô nhiễm môi trường"
                   }
                 ],
-                "evidence_vi": "Các điểm du lịch nổi tiếng có thể trở nên đông đúc vào mùa cao điểm. Du khách có thể phải xếp hàng lâu khi tham quan các địa điểm nổi tiếng. Người dân địa phương có thể gặp khó khăn khi di chuyển và sinh hoạt hằng ngày.",
-                "evidence_en": "Popular tourist destinations can become crowded during peak seasons. Tourists may have to wait in long queues when visiting famous attractions. Local residents may have difficulties travelling and carrying out their daily activities.",
+                "evidence_en": "Popular tourist destinations often become overcrowded during peak seasons, making local residents face difficulties in travelling and daily activities. Tourists may leave rubbish on beaches, in parks, and at famous attractions. Tourist transport vehicles also release polluting gases, polluting the environment and affecting wildlife. Moreover, some local people may change their customs to meet tourists' preferences, turning traditional activities into simple performances. Consequently, younger generations may become less interested in local customs and cultural values.",
+                "evidence_vi": "Các điểm du lịch nổi tiếng thường trở nên quá tải vào mùa cao điểm, khiến người dân địa phương gặp khó khăn khi di chuyển và sinh hoạt hằng ngày. Du khách có thể vứt rác tại bãi biển, công viên và các điểm tham quan nổi tiếng. Các phương tiện vận chuyển khách du lịch cũng thải ra khí gây ô nhiễm, làm ô nhiễm môi trường và ảnh hưởng đến động vật hoang dã. Hơn nữa, một số người dân có thể thay đổi phong tục để đáp ứng sở thích của du khách, biến các hoạt động truyền thống thành những màn biểu diễn đơn thuần. Do đó, thế hệ trẻ có thể ít quan tâm hơn đến các phong tục và giá trị văn hóa địa phương.",
                 "evidence_collocations": [
                   [
-                    {
-                      "en": "popular destinations",
-                      "vi": "điểm đến nổi tiếng"
-                    },
                     {
                       "en": "peak seasons",
                       "vi": "mùa cao điểm"
+                    },
+                    {
+                      "en": "tourist destinations",
+                      "vi": "điểm đến du lịch"
                     }
                   ],
-                  [
-                    {
-                      "en": "overcrowding",
-                      "vi": "tình trạng quá đông đúc"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "daily activities",
-                      "vi": "hoạt động hằng ngày"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 02: HOẠT ĐỘNG DU LỊCH GÂY Ô NHIỄM VÀ TỔN HẠI MÔI TRƯỜNG",
-                "point_vi": "Hoạt động du lịch có thể gây ô nhiễm và làm tổn hại môi trường.",
-                "point_en": "Tourism activities can cause pollution and damage the environment.",
-                "point_collocations": [
-                  {
-                    "en": "tourism activities",
-                    "vi": "các hoạt động du lịch"
-                  },
-                  {
-                    "en": "environmental damage",
-                    "vi": "thiệt hại môi trường"
-                  }
-                ],
-                "evidence_vi": "Du khách có thể vứt rác tại bãi biển, công viên và các điểm tham quan. Các phương tiện vận chuyển khách du lịch có thể thải ra khí gây ô nhiễm. Những hoạt động này có thể làm ô nhiễm môi trường và ảnh hưởng đến động vật hoang dã.",
-                "evidence_en": "Tourists may leave rubbish on beaches, in parks and at tourist attractions. Tourist transport vehicles can release polluting gases. These activities can pollute the environment and affect wildlife.",
-                "evidence_collocations": [
                   [
                     {
                       "en": "leave rubbish",
-                      "vi": "vứt rác"
+                      "vi": "xả rác"
+                    },
+                    {
+                      "en": "famous attractions",
+                      "vi": "điểm tham quan nổi tiếng"
                     }
                   ],
                   [
                     {
-                      "en": "tourist transport vehicles",
-                      "vi": "phương tiện vận chuyển khách du lịch"
-                    }
-                  ],
-                  [
+                      "en": "polluting gases",
+                      "vi": "khí gây ô nhiễm"
+                    },
                     {
-                      "en": "wildlife",
-                      "vi": "động vật hoang dã"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 03: DU LỊCH QUÁ MỨC LÀM MAI MỘT TRUYỀN THỐNG VÀ BẢN SẮC VĂN HÓA",
-                "point_vi": "Du lịch quá mức có thể làm mai một truyền thống và bản sắc văn hóa địa phương.",
-                "point_en": "Excessive tourism can lead to the loss of local traditions and cultural identity.",
-                "point_collocations": [
-                  {
-                    "en": "local traditions",
-                    "vi": "truyền thống địa phương"
-                  },
-                  {
-                    "en": "cultural identity",
-                    "vi": "bản sắc văn hóa"
-                  }
-                ],
-                "evidence_vi": "Một số người dân có thể thay đổi phong tục để đáp ứng sở thích của khách du lịch. Các hoạt động truyền thống có thể dần trở thành những màn biểu diễn phục vụ du khách. Thế hệ trẻ có thể ít quan tâm hơn đến các phong tục và giá trị văn hóa của địa phương.",
-                "evidence_en": "Some local people may change their customs to meet tourists' preferences. Traditional activities may gradually become performances for tourists. Younger generations may become less interested in local customs and cultural values.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "tourists' preferences",
-                      "vi": "sở thích của khách du lịch"
+                      "en": "affect wildlife",
+                      "vi": "ảnh hưởng đến động vật hoang dã"
                     }
                   ],
                   [
                     {
                       "en": "traditional activities",
                       "vi": "hoạt động truyền thống"
+                    },
+                    {
+                      "en": "tourists' preferences",
+                      "vi": "sở thích của du khách"
                     }
                   ],
                   [
                     {
-                      "en": "younger generations",
-                      "vi": "thế hệ trẻ"
+                      "en": "cultural identity",
+                      "vi": "bản sắc văn hóa"
                     },
                     {
-                      "en": "cultural values",
-                      "vi": "các giá trị văn hóa"
+                      "en": "local traditions",
+                      "vi": "truyền thống địa phương"
                     }
                   ]
                 ]
@@ -342573,36 +342397,34 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 01: DU LỊCH TẠO RA NHIỀU CƠ HỘI VIỆC LÀM CHO NGƯỜI DÂN ĐỊA PHƯƠNG",
-                "point_vi": "Du lịch tạo ra nhiều cơ hội việc làm cho người dân địa phương.",
-                "point_en": "Tourism creates numerous employment opportunities for local people.",
+                "title": "VIEW 01: TOURISM BRINGS SIGNIFICANT ECONOMIC AND CULTURAL BENEFITS",
+                "point_en": "Tourism brings significant benefits to local communities by creating jobs, stimulating local economies, and promoting cultural exchange.",
+                "point_vi": "Du lịch mang lại những lợi ích đáng kể cho cộng đồng địa phương thông qua việc tạo việc làm, thúc đẩy kinh tế địa phương và tăng cường giao lưu văn hóa.",
                 "point_collocations": [
                   {
-                    "en": "tourism services",
-                    "vi": "dịch vụ du lịch"
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
                   },
                   {
-                    "en": "improve living standards",
-                    "vi": "cải thiện mức sống"
+                    "en": "boost local economies",
+                    "vi": "thúc đẩy nền kinh tế địa phương"
+                  },
+                  {
+                    "en": "cultural exchange",
+                    "vi": "giao lưu văn hóa"
                   }
                 ],
-                "evidence_vi": "Sự phát triển của ngành du lịch làm tăng nhu cầu tuyển dụng trong các lĩnh vực như khách sạn, nhà hàng và vận tải. Người dân địa phương có thể tìm được việc làm trong các dịch vụ du lịch như hướng dẫn tham quan và tổ chức tour. Du lịch cũng tạo cơ hội cho người dân phát triển các hoạt động kinh doanh nhỏ như bán đồ lưu niệm và đặc sản địa phương. Những nguồn thu nhập này có thể giúp cải thiện mức sống và giảm tình trạng thất nghiệp tại địa phương.",
-                "evidence_en": "The growth of tourism increases the demand for workers in sectors such as hotels, restaurants and transportation. Local residents can find jobs in tourism services such as sightseeing guidance and tour organization. Tourism also creates opportunities for local people to develop small businesses, such as selling souvenirs and local specialties. These sources of income can improve living standards and reduce unemployment in local areas.",
+                "evidence_en": "The growth of tourism increases the demand for workers in sectors such as hotels, restaurants, transportation, and tour organization. Tourism also creates opportunities for local residents to develop small businesses like selling souvenirs and local specialties, helping improve living standards and reduce unemployment. Tourist spending generates significant revenue for local businesses and stimulates commercial activities across the region. Local authorities can also collect more tax revenue from tourism-related businesses to upgrade infrastructure and public services. In addition, tourism allows visitors to experience local customs and lifestyles while enabling residents to share their history and cuisine. These meaningful interactions help reduce misunderstandings and foster mutual respect between different cultural groups.",
+                "evidence_vi": "Sự phát triển của ngành du lịch làm tăng nhu cầu tuyển dụng trong các lĩnh vực như khách sạn, nhà hàng, vận tải và tổ chức tour. Du lịch cũng tạo cơ hội cho người dân địa phương phát triển các doanh nghiệp nhỏ như bán đồ lưu niệm và đặc sản địa phương, giúp cải thiện mức sống và giảm thất nghiệp. Chi tiêu của khách du lịch mang lại nguồn doanh thu đáng kể cho doanh nghiệp địa phương và kích thích hoạt động thương mại trong khu vực. Chính quyền địa phương cũng có thể thu thêm thuế từ các hoạt động kinh doanh du lịch để nâng cấp cơ sở hạ tầng và dịch vụ công cộng. Ngoài ra, du lịch cho phép du khách trải nghiệm phong tục và lối sống địa phương đồng thời giúp người dân chia sẻ lịch sử và ẩm thực quê hương. Những cuộc giao lưu ý nghĩa này giúp giảm hiểu lầm và nuôi dưỡng sự tôn trọng lẫn nhau giữa các nhóm văn hóa khác nhau.",
                 "evidence_collocations": [
-                  [
-                    {
-                      "en": "employment opportunities",
-                      "vi": "cơ hội việc làm"
-                    }
-                  ],
                   [
                     {
                       "en": "tourism services",
                       "vi": "dịch vụ du lịch"
                     },
                     {
-                      "en": "sightseeing guidance",
-                      "vi": "hướng dẫn tham quan"
+                      "en": "demand for workers",
+                      "vi": "nhu cầu tuyển dụng"
                     }
                   ],
                   [
@@ -342611,57 +342433,14 @@ const ESSAY_DATA = [
                       "vi": "doanh nghiệp nhỏ"
                     },
                     {
-                      "en": "souvenirs",
-                      "vi": "đồ lưu niệm"
-                    },
-                    {
-                      "en": "local specialties",
-                      "vi": "đặc sản địa phương"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "improve living standards",
-                      "vi": "cải thiện mức sống"
-                    },
-                    {
                       "en": "reduce unemployment",
                       "vi": "giảm thất nghiệp"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 02: DU LỊCH THÚC ĐẨY NỀN KINH TẾ ĐỊA PHƯƠNG",
-                "point_vi": "Du lịch thúc đẩy nền kinh tế địa phương.",
-                "point_en": "Tourism boosts local economies.",
-                "point_collocations": [
-                  {
-                    "en": "generate revenue",
-                    "vi": "tạo ra doanh thu"
-                  },
-                  {
-                    "en": "tax revenue",
-                    "vi": "nguồn thu thuế"
-                  }
-                ],
-                "evidence_vi": "Chi tiêu của khách du lịch mang lại nguồn doanh thu đáng kể cho các doanh nghiệp địa phương. Nhu cầu về dịch vụ lưu trú, ăn uống và vận chuyển giúp thúc đẩy hoạt động kinh doanh trong khu vực. Chính quyền địa phương có thể thu được nhiều thuế hơn từ các hoạt động kinh doanh du lịch. Nguồn thu này có thể được sử dụng để cải thiện cơ sở hạ tầng và các dịch vụ công cộng.",
-                "evidence_en": "Tourist spending generates significant revenue for local businesses. Demand for accommodation, food and transportation services stimulates business activities in the region. Local authorities can collect more tax revenue from tourism-related businesses. This revenue can be used to improve infrastructure and public services.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "tourist spending",
-                      "vi": "chi tiêu của khách du lịch"
-                    },
-                    {
-                      "en": "generate revenue",
-                      "vi": "tạo ra doanh thu"
-                    }
                   ],
                   [
                     {
-                      "en": "accommodation services",
-                      "vi": "dịch vụ lưu trú"
+                      "en": "generate revenue",
+                      "vi": "tạo doanh thu"
                     },
                     {
                       "en": "stimulate business activities",
@@ -342674,63 +342453,18 @@ const ESSAY_DATA = [
                       "vi": "nguồn thu thuế"
                     },
                     {
-                      "en": "tourism-related businesses",
-                      "vi": "doanh nghiệp liên quan đến du lịch"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "infrastructure",
-                      "vi": "cơ sở hạ tầng"
-                    },
-                    {
                       "en": "public services",
                       "vi": "dịch vụ công cộng"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 03: DU LỊCH THÚC ĐẨY GIAO LƯU VĂN HÓA",
-                "point_vi": "Du lịch thúc đẩy giao lưu văn hóa giữa người dân địa phương và du khách quốc tế.",
-                "point_en": "Tourism promotes cultural exchange between local people and international visitors.",
-                "point_collocations": [
-                  {
-                    "en": "cultural interactions",
-                    "vi": "sự giao lưu văn hóa"
-                  },
-                  {
-                    "en": "mutual understanding",
-                    "vi": "sự thấu hiểu lẫn nhau"
-                  }
-                ],
-                "evidence_vi": "Du lịch tạo cơ hội để du khách tiếp xúc trực tiếp với phong tục, truyền thống và lối sống của cộng đồng địa phương. Người dân địa phương có thể chia sẻ kiến thức về lịch sử, ẩm thực và các giá trị văn hóa của quê hương. Những cuộc giao lưu này giúp giảm sự khác biệt và hiểu lầm giữa các nhóm văn hóa. Nhờ đó, mọi người có thể phát triển sự tôn trọng và hiểu biết lẫn nhau.",
-                "evidence_en": "Tourism gives visitors opportunities to experience the customs, traditions and lifestyles of local communities. Local residents can share knowledge about the history, cuisine and cultural values of their hometowns. These interactions help reduce differences and misunderstandings between cultural groups. As a result, people can develop mutual respect and understanding.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "local communities",
-                      "vi": "cộng đồng địa phương"
-                    }
                   ],
                   [
                     {
-                      "en": "local cuisine",
-                      "vi": "ẩm thực địa phương"
+                      "en": "local customs",
+                      "vi": "phong tục địa phương"
                     },
                     {
                       "en": "cultural values",
-                      "vi": "các giá trị văn hóa"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "cultural differences",
-                      "vi": "sự khác biệt văn hóa"
-                    },
-                    {
-                      "en": "misunderstandings",
-                      "vi": "những hiểu lầm"
+                      "vi": "giá trị văn hóa"
                     }
                   ],
                   [
@@ -342739,8 +342473,8 @@ const ESSAY_DATA = [
                       "vi": "sự tôn trọng lẫn nhau"
                     },
                     {
-                      "en": "mutual understanding",
-                      "vi": "sự thấu hiểu lẫn nhau"
+                      "en": "reduce misunderstandings",
+                      "vi": "giảm hiểu lầm"
                     }
                   ]
                 ]
@@ -342748,95 +342482,50 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 01: DU LỊCH QUÁ MỨC GÂY QUÁ TẢI TẠI ĐIỂM ĐẾN NỔI TIẾNG",
-                "point_vi": "Du lịch quá mức có thể gây quá tải tại các điểm đến nổi tiếng.",
-                "point_en": "Excessive tourism can lead to overcrowding at popular destinations.",
+                "title": "VIEW 02: EXCESSIVE TOURISM HARMS INFRASTRUCTURE, ENVIRONMENT, AND LOCAL IDENTITY",
+                "point_en": "However, excessive tourism can harm local communities through overcrowding, environmental degradation, and the loss of cultural identity.",
+                "point_vi": "Tuy nhiên, du lịch quá mức có thể gây hại cho cộng đồng địa phương thông qua tình trạng quá tải, suy thoái môi trường và mai một bản sắc văn hóa.",
                 "point_collocations": [
                   {
-                    "en": "exceed the capacity",
-                    "vi": "vượt quá khả năng đáp ứng"
+                    "en": "overcrowding",
+                    "vi": "tình trạng quá tải"
                   },
                   {
-                    "en": "quality of life",
-                    "vi": "chất lượng cuộc sống"
+                    "en": "environmental degradation",
+                    "vi": "suy thoái môi trường"
+                  },
+                  {
+                    "en": "loss of cultural identity",
+                    "vi": "mai một bản sắc văn hóa"
                   }
                 ],
-                "evidence_vi": "Lượng khách du lịch quá lớn có thể vượt quá khả năng phục vụ của cơ sở hạ tầng địa phương. Tình trạng đông đúc có thể gây ùn tắc giao thông và làm quá tải các dịch vụ công cộng. Người dân địa phương có thể mất nhiều thời gian hơn để di chuyển hoặc tiếp cận các tiện ích thiết yếu. Những bất tiện này có thể làm giảm chất lượng cuộc sống của cộng đồng địa phương.",
-                "evidence_en": "Excessive tourist numbers can exceed the capacity of local infrastructure. Overcrowding can cause traffic congestion and put pressure on public services. Local residents may spend more time travelling or accessing essential facilities. These inconveniences can reduce the quality of life in local communities.",
+                "evidence_en": "Excessive tourist numbers can exceed the capacity of local infrastructure, causing traffic congestion and heavy pressure on public services. As a result, local residents spend more time travelling or accessing essential facilities, lowering their daily quality of life. Large amounts of tourist waste pollute the soil and water sources, while transportation and accommodation increase energy consumption and carbon emissions. Furthermore, constructing large hotels and resorts can destroy natural habitats and threaten local biodiversity. In cultural terms, some communities simplify traditional customs to meet visitors' demands, making cultural practices become commercialized and lose their original meaning. In the long term, focusing too much on tourist-oriented products can weaken cultural identity and cause some traditions to gradually disappear.",
+                "evidence_vi": "Lượng khách du lịch quá lớn có thể vượt quá khả năng phục vụ của cơ sở hạ tầng địa phương, gây ùn tắc giao thông và áp lực lớn lên dịch vụ công cộng. Kết quả là người dân địa phương mất nhiều thời gian hơn để di chuyển hoặc tiếp cận tiện ích thiết yếu, làm giảm chất lượng cuộc sống hằng ngày. Lượng rác thải lớn từ du khách làm ô nhiễm đất và nguồn nước, trong khi vận chuyển và lưu trú làm tăng tiêu thụ năng lượng và khí thải carbon. Hơn nữa, việc xây dựng nhiều khách sạn và khu nghỉ dưỡng lớn có thể phá hủy môi trường sống tự nhiên và đe dọa đa dạng sinh học địa phương. Về mặt văn hóa, một số cộng đồng đơn giản hóa phong tục truyền thống để đáp ứng nhu cầu du khách, khiến sinh hoạt văn hóa bị thương mại hóa và mất đi ý nghĩa ban đầu. Về lâu dài, việc quá chú trọng vào sản phẩm phục vụ du khách có thể làm suy yếu bản sắc văn hóa và khiến một số truyền thống dần biến mất.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "tourist numbers",
-                      "vi": "số lượng khách du lịch"
-                    },
-                    {
-                      "en": "exceed the capacity",
-                      "vi": "vượt quá khả năng đáp ứng"
-                    },
-                    {
                       "en": "local infrastructure",
                       "vi": "cơ sở hạ tầng địa phương"
-                    }
-                  ],
-                  [
+                    },
                     {
                       "en": "traffic congestion",
                       "vi": "ùn tắc giao thông"
-                    },
-                    {
-                      "en": "public services",
-                      "vi": "dịch vụ công cộng"
                     }
                   ],
                   [
                     {
                       "en": "essential facilities",
-                      "vi": "các tiện ích thiết yếu"
-                    }
-                  ],
-                  [
+                      "vi": "tiện ích thiết yếu"
+                    },
                     {
                       "en": "quality of life",
                       "vi": "chất lượng cuộc sống"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 02: HOẠT ĐỘNG DU LỊCH GÂY Ô NHIỄM VÀ TỔN HẠI MÔI TRƯỜNG",
-                "point_vi": "Hoạt động du lịch có thể gây ô nhiễm và làm tổn hại môi trường.",
-                "point_en": "Tourism activities can cause pollution and damage the environment.",
-                "point_collocations": [
-                  {
-                    "en": "carbon emissions",
-                    "vi": "khí thải carbon"
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học"
-                  }
-                ],
-                "evidence_vi": "Lượng rác thải lớn từ khách du lịch có thể gây ô nhiễm đất và nguồn nước tại các điểm đến. Hoạt động vận chuyển và lưu trú làm tăng mức tiêu thụ năng lượng và lượng khí thải carbon. Việc xây dựng khách sạn và khu nghỉ dưỡng có thể phá hủy môi trường sống tự nhiên của một số loài động vật. Nếu không được kiểm soát, những tác động này có thể làm suy giảm tài nguyên thiên nhiên và đa dạng sinh học.",
-                "evidence_en": "Large amounts of tourist waste can pollute the soil and water sources at destinations. Transportation and accommodation activities increase energy consumption and carbon emissions. The construction of hotels and resorts can destroy the natural habitats of some animal species. If left uncontrolled, these impacts can damage natural resources and biodiversity.",
-                "evidence_collocations": [
+                  ],
                   [
                     {
                       "en": "tourist waste",
                       "vi": "rác thải du lịch"
-                    },
-                    {
-                      "en": "soil pollution",
-                      "vi": "ô nhiễm đất"
-                    },
-                    {
-                      "en": "water sources",
-                      "vi": "nguồn nước"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "energy consumption",
-                      "vi": "mức tiêu thụ năng lượng"
                     },
                     {
                       "en": "carbon emissions",
@@ -342845,57 +342534,18 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "hotels and resorts",
-                      "vi": "khách sạn và khu nghỉ dưỡng"
-                    },
-                    {
                       "en": "natural habitats",
                       "vi": "môi trường sống tự nhiên"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "natural resources",
-                      "vi": "tài nguyên thiên nhiên"
                     },
                     {
                       "en": "biodiversity",
                       "vi": "đa dạng sinh học"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 03: DU LỊCH QUÁ MỨC LÀM MAI MỘT TRUYỀN THỐNG VÀ BẢN SẮC VĂN HÓA",
-                "point_vi": "Du lịch quá mức có thể làm mai một truyền thống và bản sắc văn hóa địa phương.",
-                "point_en": "Excessive tourism can lead to the loss of local traditions and cultural identity.",
-                "point_collocations": [
-                  {
-                    "en": "commercialize cultural activities",
-                    "vi": "thương mại hóa các hoạt động văn hóa"
-                  },
-                  {
-                    "en": "weaken cultural identity",
-                    "vi": "làm suy yếu bản sắc văn hóa"
-                  }
-                ],
-                "evidence_vi": "Một số cộng đồng có thể điều chỉnh hoặc đơn giản hóa phong tục truyền thống để phù hợp với nhu cầu của khách du lịch. Các hoạt động văn hóa có thể bị thương mại hóa và mất đi ý nghĩa ban đầu. Việc quá chú trọng vào những sản phẩm phục vụ du khách có thể làm giảm sự quan tâm đến các giá trị văn hóa bản địa. Về lâu dài, những thay đổi này có thể làm suy yếu bản sắc văn hóa và khiến một số truyền thống dần biến mất.",
-                "evidence_en": "Some communities may adapt or simplify traditional customs to meet tourists' demands. Cultural activities may become commercialized and lose their original meaning. Focusing too much on tourist-oriented products may reduce interest in local cultural values. In the long term, these changes can weaken cultural identity and cause some traditions to gradually disappear.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "adapt customs",
-                      "vi": "điều chỉnh phong tục"
-                    },
-                    {
-                      "en": "tourists' demands",
-                      "vi": "nhu cầu của khách du lịch"
-                    }
                   ],
                   [
                     {
-                      "en": "commercialize cultural activities",
-                      "vi": "thương mại hóa các hoạt động văn hóa"
+                      "en": "become commercialized",
+                      "vi": "bị thương mại hóa"
                     },
                     {
                       "en": "original meaning",
@@ -342904,18 +342554,12 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "local cultural values",
-                      "vi": "các giá trị văn hóa bản địa"
-                    }
-                  ],
-                  [
-                    {
                       "en": "weaken cultural identity",
                       "vi": "làm suy yếu bản sắc văn hóa"
                     },
                     {
-                      "en": "traditional heritage",
-                      "vi": "di sản truyền thống"
+                      "en": "gradually disappear",
+                      "vi": "dần biến mất"
                     }
                   ]
                 ]
@@ -344301,8 +343945,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Ngược lại, nhiều người cho rằng trách nhiệm gia đình nên được chia sẻ dựa trên khả năng và hoàn cảnh thay vì giới tính.",
                 "point_en": "In contrast, many people believe that family responsibilities should be shared according to abilities and circumstances rather than gender.",
-                "evidence_vi": "Trong xã hội hiện đại, cả nam và nữ đều có thể tham gia lực lượng lao động. Khi cả hai cùng làm việc, việc chỉ một người chịu trách nhiệm về công việc nhà có thể tạo ra sự bất bình đẳng. Chia sẻ việc nhà có thể giúp giảm căng thẳng và khối lượng công việc của mỗi người. Ngoài ra, cả cha và mẹ đều có cơ hội tham gia trực tiếp vào quá trình nuôi dạy con. Ví dụ, một cặp vợ chồng có thể thay phiên nhau nấu ăn, dọn dẹp và đưa con đi học. Cách này cũng có thể giúp trẻ hiểu rằng công việc gia đình là trách nhiệm chung của các thành viên. Vì vậy, việc chia sẻ trách nhiệm không chỉ tạo sự công bằng mà còn có thể tăng cường sự hợp tác trong gia đình.",
-                "evidence_en": "In modern society, both men and women can participate in the workforce. When both partners work, expecting only one person to handle household tasks can create inequality. Sharing household tasks can reduce the stress and workload of each person. Moreover, both parents have opportunities to become directly involved in raising their children. For example, a couple can take turns cooking, cleaning, and taking their children to school. This approach can also teach children that household work is a shared responsibility among family members. Therefore, sharing responsibilities can not only create greater equality but also strengthen cooperation within the family."
+                "evidence_vi": "Trong xã hội hiện đại, vì cả nam và nữ đều có thể tham gia lực lượng lao động, việc chỉ kỳ vọng một người gánh vác công việc nhà có thể tạo ra sự bất bình đẳng. Chia sẻ việc nhà có thể giúp giảm căng thẳng và khối lượng công việc của mỗi người. Ngoài ra, cả cha và mẹ đều có cơ hội tham gia trực tiếp vào quá trình nuôi dạy con. Ví dụ, một cặp vợ chồng có thể thay phiên nhau nấu ăn, dọn dẹp và đưa con đi học. Cách này cũng có thể giúp trẻ hiểu rằng công việc gia đình là trách nhiệm chung của các thành viên. Vì vậy, việc chia sẻ trách nhiệm không chỉ tạo sự công bằng mà còn có thể tăng cường sự hợp tác trong gia đình.",
+                "evidence_en": "In modern society, since both men and women can participate in the workforce, expecting only one person to handle household tasks can create inequality. Sharing household tasks can reduce the stress and workload of each person. Moreover, both parents have opportunities to become directly involved in raising their children. For example, a couple can take turns cooking, cleaning, and taking their children to school. This approach can also teach children that household work is a shared responsibility among family members. Therefore, sharing responsibilities can not only create greater equality but also strengthen cooperation within the family."
               }
             ]
           },
@@ -345590,21 +345234,25 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 01: ĐIỆN THOẠI HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
-                "point_vi": "Điện thoại di động hỗ trợ học sinh trong quá trình học tập.",
-                "point_en": "Mobile phones support students in their learning process.",
+                "title": "VIEW 01: HỌC SINH NÊN ĐƯỢC PHÉP SỬ DỤNG ĐIỆN THOẠI Ở TRƯỜNG",
+                "point_en": "Allowing mobile phones at school can support students in learning, safety, and time management.",
+                "point_vi": "Cho phép sử dụng điện thoại di động ở trường có thể hỗ trợ học sinh trong học tập, đảm bảo an toàn và quản lý thời gian.",
                 "point_collocations": [
                   {
                     "en": "learning materials",
                     "vi": "tài liệu học tập"
                   },
                   {
-                    "en": "search for information",
-                    "vi": "tìm kiếm thông tin"
+                    "en": "contact parents",
+                    "vi": "liên lạc với cha mẹ"
+                  },
+                  {
+                    "en": "manage time",
+                    "vi": "quản lý thời gian"
                   }
                 ],
-                "evidence_vi": "Học sinh có thể tìm kiếm thông tin và tài liệu học tập trên Internet. Các em có thể sử dụng từ điển trực tuyến để tra cứu từ mới. Điện thoại giúp học sinh hoàn thành một số bài tập và hoạt động học tập dễ dàng hơn.",
-                "evidence_en": "Students can search for information and learning materials on the Internet. They can use online dictionaries to look up new words. Mobile phones help students complete some exercises and learning activities more easily.",
+                "evidence_en": "Students can search for information and learning materials on the Internet and use online dictionaries to look up new words. Mobile phones also help students complete some exercises and classroom learning activities more easily. In addition, students can call their parents when necessary, and parents can contact their children in emergencies. This helps students feel safer when going to school or taking part in activities outside school. Furthermore, students can use digital calendars and alarms to remember class schedules, homework, and important tasks.",
+                "evidence_vi": "Học sinh có thể tìm kiếm thông tin, tài liệu học tập trên Internet và sử dụng từ điển trực tuyến để tra cứu từ mới. Điện thoại cũng giúp học sinh hoàn thành một số bài tập và hoạt động học tập trên lớp dễ dàng hơn. Ngoài ra, học sinh có thể gọi điện cho cha mẹ khi cần thiết và cha mẹ có thể liên lạc với con trong tình huống khẩn cấp. Điều này giúp học sinh cảm thấy an tâm hơn khi đi học hoặc tham gia các hoạt động ngoài trường. Bên cạnh đó, học sinh có thể sử dụng lịch điện tử và báo thức để ghi nhớ lịch học, bài tập và những nhiệm vụ quan trọng.",
                 "evidence_collocations": [
                   [
                     {
@@ -345612,49 +345260,18 @@ const ESSAY_DATA = [
                       "vi": "tìm kiếm thông tin"
                     },
                     {
-                      "en": "learning materials",
-                      "vi": "tài liệu học tập"
-                    }
-                  ],
-                  [
-                    {
                       "en": "online dictionaries",
                       "vi": "từ điển trực tuyến"
-                    },
-                    {
-                      "en": "look up new words",
-                      "vi": "tra cứu từ mới"
                     }
                   ],
                   [
                     {
-                      "en": "active learning",
-                      "vi": "học tập chủ động"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH VÀ ĐẢM BẢO AN TOÀN",
-                "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình và đảm bảo an toàn.",
-                "point_en": "Mobile phones help students communicate with their families and ensure their safety.",
-                "point_collocations": [
-                  {
-                    "en": "contact parents",
-                    "vi": "liên lạc với cha mẹ"
-                  },
-                  {
-                    "en": "ensure students' safety",
-                    "vi": "đảm bảo an toàn cho học sinh"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể gọi điện cho cha mẹ khi cần thiết. Cha mẹ có thể liên lạc với con khi có tình huống khẩn cấp. Điện thoại giúp học sinh cảm thấy an tâm hơn khi đi học hoặc tham gia các hoạt động ngoài trường.",
-                "evidence_en": "Students can call their parents when necessary. Parents can contact their children in emergencies. Mobile phones help students feel safer when going to school or taking part in activities outside school.",
-                "evidence_collocations": [
-                  [
+                      "en": "learning activities",
+                      "vi": "hoạt động học tập"
+                    },
                     {
-                      "en": "call someone",
-                      "vi": "gọi điện cho ai"
+                      "en": "complete exercises",
+                      "vi": "hoàn thành bài tập"
                     }
                   ],
                   [
@@ -345671,27 +345288,12 @@ const ESSAY_DATA = [
                     {
                       "en": "feel safe",
                       "vi": "cảm thấy an toàn"
+                    },
+                    {
+                      "en": "activities outside school",
+                      "vi": "hoạt động ngoài trường"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 03: GIÚP QUẢN LÝ THỜI GIAN VÀ HOẠT ĐỘNG CÁ NHÂN HIỆU QUẢ HƠN",
-                "point_vi": "Điện thoại giúp học sinh quản lý thời gian và các hoạt động cá nhân hiệu quả hơn.",
-                "point_en": "Mobile phones help students manage their time and personal activities more effectively.",
-                "point_collocations": [
-                  {
-                    "en": "manage time",
-                    "vi": "quản lý thời gian"
-                  },
-                  {
-                    "en": "personal activities",
-                    "vi": "hoạt động cá nhân"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể sử dụng lịch điện tử để ghi nhớ lịch học và bài tập. Các em có thể đặt báo thức để nhắc nhở bản thân về những nhiệm vụ quan trọng. Những công cụ này giúp học sinh sắp xếp công việc tốt hơn và tránh quên các nhiệm vụ.",
-                "evidence_en": "Students can use digital calendars to remember their class schedules and homework. They can set alarms to remind themselves of important tasks. These tools help students organize their work better and avoid forgetting tasks.",
-                "evidence_collocations": [
+                  ],
                   [
                     {
                       "en": "digital calendars",
@@ -345701,96 +345303,57 @@ const ESSAY_DATA = [
                       "en": "class schedules",
                       "vi": "lịch học"
                     }
-                  ],
-                  [
-                    {
-                      "en": "set alarms",
-                      "vi": "đặt báo thức"
-                    },
-                    {
-                      "en": "remind someone of something",
-                      "vi": "nhắc nhở ai về điều gì"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "organize tasks",
-                      "vi": "sắp xếp nhiệm vụ"
-                    }
                   ]
                 ]
               }
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 01: ĐIỆN THOẠI KHIẾN HỌC SINH MẤT TẬP TRUNG TRONG GIỜ HỌC",
-                "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                "point_en": "Mobile phones distract students during lessons.",
+                "title": "VIEW 02: HỌC SINH KHÔNG NÊN ĐƯỢC PHÉP SỬ DỤNG ĐIỆN THOẠI Ở TRƯỜNG",
+                "point_en": "Allowing mobile phones at school can distract students, harm academic results, and encourage inappropriate behaviour.",
+                "point_vi": "Cho phép sử dụng điện thoại ở trường có thể khiến học sinh mất tập trung, ảnh hưởng kết quả học tập và dẫn đến hành vi không phù hợp.",
                 "point_collocations": [
                   {
                     "en": "distract students",
                     "vi": "làm học sinh mất tập trung"
                   },
                   {
-                    "en": "interrupt learning",
-                    "vi": "làm gián đoạn việc học"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể dành thời gian chơi trò chơi hoặc xem video thay vì nghe giảng. Các thông báo từ mạng xã hội có thể làm gián đoạn quá trình học tập. Vì vậy, các em có thể không hiểu bài học và bỏ lỡ những thông tin quan trọng.",
-                "evidence_en": "Students may spend time playing games or watching videos instead of listening to teachers. Notifications from social media can interrupt their learning. As a result, they may not understand the lessons and miss important information.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "play games",
-                      "vi": "chơi trò chơi"
-                    },
-                    {
-                      "en": "watch videos",
-                      "vi": "xem video"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "notifications",
-                      "vi": "thông báo"
-                    },
-                    {
-                      "en": "social media",
-                      "vi": "mạng xã hội"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "miss important knowledge",
-                      "vi": "bỏ lỡ kiến thức quan trọng"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 02: SỬ DỤNG ĐIỆN THOẠI QUÁ NHIỀU ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP",
-                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập.",
-                "point_en": "Excessive mobile phone use can negatively affect students' academic performance.",
-                "point_collocations": [
-                  {
-                    "en": "excessive phone use",
-                    "vi": "sử dụng điện thoại quá mức"
-                  },
-                  {
                     "en": "academic performance",
                     "vi": "kết quả học tập"
+                  },
+                  {
+                    "en": "inappropriate activities",
+                    "vi": "hoạt động không phù hợp"
                   }
                 ],
-                "evidence_vi": "Học sinh có thể dành quá nhiều thời gian sử dụng điện thoại và ít thời gian học bài. Các em có thể không hoàn thành bài tập đúng hạn. Điều này có thể dẫn đến kết quả học tập kém hơn.",
-                "evidence_en": "Students may spend too much time using their phones and less time studying. They may not finish their homework on time. This can lead to poorer academic results.",
+                "evidence_en": "Students may spend time playing games or watching videos instead of listening to teachers during lessons. Notifications from social media can interrupt their learning, causing them to miss important information in class. Moreover, spending too much time on phones leaves less time for studying and finishing homework on time, leading to poorer academic results. Some students may also use their phones to watch content unsuitable for their age. Others might record videos or take photos of classmates without permission, negatively affecting the school environment.",
+                "evidence_vi": "Học sinh có thể dành thời gian chơi trò chơi hoặc xem video thay vì nghe thầy cô giảng bài trong giờ học. Các thông báo từ mạng xã hội có thể làm gián đoạn việc học, khiến các em bỏ lỡ thông tin quan trọng trên lớp. Hơn nữa, dành quá nhiều thời gian cho điện thoại làm giảm thời gian học bài và hoàn thành bài tập đúng hạn, dẫn đến kết quả học tập kém hơn. Một số học sinh cũng có thể dùng điện thoại để xem những nội dung không phù hợp với lứa tuổi. Những em khác có thể quay phim hoặc chụp ảnh bạn học khi chưa được phép, gây ảnh hưởng tiêu cực đến môi trường học đường.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend time doing something",
-                      "vi": "dành thời gian làm gì"
+                      "en": "distract students",
+                      "vi": "làm học sinh mất tập trung"
+                    },
+                    {
+                      "en": "listen to teachers",
+                      "vi": "nghe giáo viên giảng bài"
                     }
                   ],
                   [
+                    {
+                      "en": "social media notifications",
+                      "vi": "thông báo mạng xã hội"
+                    },
+                    {
+                      "en": "miss important information",
+                      "vi": "bỏ lỡ thông tin quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "poorer academic results",
+                      "vi": "kết quả học tập kém hơn"
+                    },
                     {
                       "en": "finish homework on time",
                       "vi": "hoàn thành bài tập đúng hạn"
@@ -345798,46 +345361,15 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "academic achievement",
-                      "vi": "thành tích học tập"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 03: TẠO ĐIỀU KIỆN CHO CÁC HOẠT ĐỘNG KHÔNG PHÙ HỢP Ở TRƯỜNG",
-                "point_vi": "Điện thoại có thể tạo điều kiện cho học sinh tham gia các hoạt động không phù hợp ở trường.",
-                "point_en": "Mobile phones may encourage students to engage in inappropriate activities at school.",
-                "point_collocations": [
-                  {
-                    "en": "inappropriate activities",
-                    "vi": "các hoạt động không phù hợp"
-                  },
-                  {
-                    "en": "school environment",
-                    "vi": "môi trường học đường"
-                  }
-                ],
-                "evidence_vi": "Một số học sinh có thể sử dụng điện thoại để xem những nội dung không phù hợp với lứa tuổi. Các em có thể sử dụng điện thoại để quay phim hoặc chụp ảnh người khác mà không được phép. Những hành vi này có thể gây ảnh hưởng đến môi trường học đường.",
-                "evidence_en": "Some students may use their phones to watch content that is not suitable for their age. They may use their phones to record videos or take photos of others without permission. These behaviours can negatively affect the school environment.",
-                "evidence_collocations": [
-                  [
-                    {
                       "en": "age-inappropriate content",
-                      "vi": "nội dung không phù hợp với độ tuổi"
+                      "vi": "nội dung không phù hợp lứa tuổi"
                     }
                   ],
                   [
                     {
-                      "en": "take photos without permission",
-                      "vi": "chụp ảnh khi chưa được phép"
+                      "en": "without permission",
+                      "vi": "không được phép"
                     },
-                    {
-                      "en": "record videos",
-                      "vi": "quay video"
-                    }
-                  ],
-                  [
                     {
                       "en": "school environment",
                       "vi": "môi trường học đường"
@@ -345850,26 +345382,30 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 01: ĐIỆN THOẠI HỖ TRỢ HỌC SINH TRONG QUÁ TRÌNH HỌC TẬP",
-                "point_vi": "Điện thoại di động hỗ trợ học sinh trong quá trình học tập.",
-                "point_en": "Mobile phones support students in their learning process.",
+                "title": "VIEW 01: STUDENTS SHOULD BE ALLOWED TO USE MOBILE PHONES AT SCHOOL",
+                "point_en": "Allowing mobile phones at school offers notable benefits for independent learning, student safety, and personal organization.",
+                "point_vi": "Cho phép sử dụng điện thoại di động ở trường mang lại nhiều lợi ích đáng kể cho việc tự học, sự an toàn và kỹ năng tổ chức cá nhân của học sinh.",
                 "point_collocations": [
                   {
                     "en": "online learning resources",
                     "vi": "tài nguyên học tập trực tuyến"
                   },
                   {
-                    "en": "independent learners",
-                    "vi": "người học độc lập"
+                    "en": "ensure student safety",
+                    "vi": "đảm bảo an toàn cho học sinh"
+                  },
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian"
                   }
                 ],
-                "evidence_vi": "Học sinh có thể tiếp cận nhiều nguồn tài liệu trực tuyến để mở rộng kiến thức ngoài sách giáo khoa. Các ứng dụng giáo dục giúp các em luyện tập ngoại ngữ, làm bài kiểm tra và củng cố kiến thức. Điện thoại cung cấp quyền truy cập nhanh vào thông tin, từ đó hỗ trợ học sinh giải quyết các vấn đề học tập. Việc sử dụng công nghệ phù hợp có thể khuyến khích học sinh chủ động và độc lập hơn trong học tập.",
-                "evidence_en": "Students can access various online learning resources to expand their knowledge beyond textbooks. Educational applications allow them to practise foreign languages, take tests and reinforce their knowledge. Mobile phones provide quick access to information, helping students deal with academic problems. Appropriate use of technology can encourage students to become more active and independent learners.",
+                "evidence_en": "Students can access various online learning resources and educational applications to expand their knowledge beyond textbooks and practise foreign languages. Quick access to information helps them solve academic problems and encourages them to become more active and independent learners. In terms of safety, mobile phones allow students to contact their parents quickly during health problems or unexpected situations. Parents can also receive updates during school trips and use location services to feel more confident about their children's safety. Furthermore, time-management and reminder applications help students organize daily schedules and keep track of assignment deadlines. Note-taking apps also allow learners to save lesson content effectively, fostering stronger time-management skills and self-discipline.",
+                "evidence_vi": "Học sinh có thể tiếp cận nhiều tài nguyên học tập trực tuyến và ứng dụng giáo dục để mở rộng kiến thức ngoài sách giáo khoa và luyện tập ngoại ngữ. Khả năng tiếp cận thông tin nhanh chóng giúp các em giải quyết vấn đề học tập và khuyến khích các em trở thành người học chủ động, độc lập hơn. Về mặt an toàn, điện thoại cho phép học sinh liên lạc nhanh với cha mẹ khi gặp vấn đề sức khỏe hoặc tình huống bất ngờ. Phụ huynh cũng có thể nhận cập nhật trong các chuyến đi ngoại khóa và dùng chức năng định vị để yên tâm hơn về sự an toàn của con. Hơn nữa, các ứng dụng quản lý thời gian và nhắc nhở giúp học sinh sắp xếp lịch trình hằng ngày và theo dõi hạn nộp bài. Ứng dụng ghi chú cũng giúp người học lưu lại nội dung bài học hiệu quả, nuôi dưỡng kỹ năng quản lý thời gian và tính tự giác cao hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "online learning resources",
-                      "vi": "tài nguyên học tập trực tuyến"
+                      "en": "educational applications",
+                      "vi": "ứng dụng giáo dục"
                     },
                     {
                       "en": "expand one's knowledge",
@@ -345878,116 +345414,38 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "educational applications",
-                      "vi": "ứng dụng giáo dục"
-                    },
-                    {
-                      "en": "reinforce knowledge",
-                      "vi": "củng cố kiến thức"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "access information",
-                      "vi": "tiếp cận thông tin"
-                    },
-                    {
                       "en": "solve academic problems",
-                      "vi": "giải quyết các vấn đề học tập"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "active learning",
-                      "vi": "học tập chủ động"
+                      "vi": "giải quyết vấn đề học tập"
                     },
                     {
                       "en": "independent learners",
                       "vi": "người học độc lập"
                     }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 02: GIÚP HỌC SINH LIÊN LẠC VỚI GIA ĐÌNH VÀ ĐẢM BẢO AN TOÀN",
-                "point_vi": "Điện thoại giúp học sinh liên lạc với gia đình và đảm bảo an toàn.",
-                "point_en": "Mobile phones help students communicate with their families and ensure their safety.",
-                "point_collocations": [
-                  {
-                    "en": "quick communication",
-                    "vi": "liên lạc nhanh chóng"
-                  },
-                  {
-                    "en": "ensure students' safety",
-                    "vi": "đảm bảo an toàn cho học sinh"
-                  }
-                ],
-                "evidence_vi": "Điện thoại cho phép học sinh liên lạc nhanh chóng với cha mẹ khi gặp vấn đề về sức khỏe hoặc những tình huống bất ngờ. Phụ huynh có thể cập nhật tình hình của con khi các em tham gia những chuyến đi hoặc hoạt động ngoại khóa. Các chức năng định vị có thể giúp phụ huynh xác định vị trí của con trong những trường hợp cần thiết. Khả năng liên lạc nhanh chóng giúp phụ huynh yên tâm hơn về sự an toàn của con.",
-                "evidence_en": "Mobile phones allow students to contact their parents quickly when they experience health problems or unexpected situations. Parents can receive updates about their children when they take part in school trips or extracurricular activities. Location services can help parents identify their children's whereabouts when necessary. Quick communication helps parents feel more confident about their children's safety.",
-                "evidence_collocations": [
+                  ],
                   [
-                    {
-                      "en": "health problems",
-                      "vi": "vấn đề sức khỏe"
-                    },
                     {
                       "en": "unexpected situations",
                       "vi": "tình huống bất ngờ"
+                    },
+                    {
+                      "en": "contact parents",
+                      "vi": "liên lạc với cha mẹ"
                     }
                   ],
                   [
-                    {
-                      "en": "school trips",
-                      "vi": "chuyến đi của trường"
-                    },
                     {
                       "en": "extracurricular activities",
                       "vi": "hoạt động ngoại khóa"
-                    }
-                  ],
-                  [
+                    },
                     {
                       "en": "location services",
-                      "vi": "dịch vụ định vị"
-                    },
-                    {
-                      "en": "identify someone's location",
-                      "vi": "xác định vị trí của ai"
+                      "vi": "chức năng định vị"
                     }
                   ],
                   [
                     {
-                      "en": "quick communication",
-                      "vi": "liên lạc nhanh chóng"
-                    },
-                    {
-                      "en": "ensure students' safety",
-                      "vi": "đảm bảo an toàn cho học sinh"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 1 – LÝ DO 03: GIÚP QUẢN LÝ THỜI GIAN VÀ HOẠT ĐỘNG CÁ NHÂN HIỆU QUẢ HƠN",
-                "point_vi": "Điện thoại giúp học sinh quản lý thời gian và các hoạt động cá nhân hiệu quả hơn.",
-                "point_en": "Mobile phones help students manage their time and personal activities more effectively.",
-                "point_collocations": [
-                  {
-                    "en": "time-management applications",
-                    "vi": "ứng dụng quản lý thời gian"
-                  },
-                  {
-                    "en": "self-discipline",
-                    "vi": "tính tự giác"
-                  }
-                ],
-                "evidence_vi": "Các ứng dụng quản lý thời gian giúp học sinh lập kế hoạch học tập và sắp xếp lịch trình hằng ngày. Chức năng nhắc nhở giúp các em theo dõi thời hạn nộp bài và những nhiệm vụ quan trọng. Học sinh có thể sử dụng các ứng dụng ghi chú để lưu lại thông tin và nội dung bài học. Việc sử dụng những công cụ này có thể giúp các em phát triển kỹ năng quản lý thời gian và tính tự giác.",
-                "evidence_en": "Time-management applications help students plan their studies and organize their daily schedules. Reminder functions help them keep track of assignment deadlines and important tasks. Students can use note-taking applications to save information and lesson content. Using these tools can help them develop time-management skills and self-discipline.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "time-management applications",
-                      "vi": "ứng dụng quản lý thời gian"
+                      "en": "assignment deadlines",
+                      "vi": "hạn nộp bài tập"
                     },
                     {
                       "en": "daily schedules",
@@ -345996,17 +345454,9 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "assignment deadlines",
-                      "vi": "thời hạn nộp bài"
-                    }
-                  ],
-                  [
-                    {
                       "en": "note-taking applications",
                       "vi": "ứng dụng ghi chú"
-                    }
-                  ],
-                  [
+                    },
                     {
                       "en": "self-discipline",
                       "vi": "tính tự giác"
@@ -346017,73 +345467,44 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 01: ĐIỆN THOẠI KHIẾN HỌC SINH MẤT TẬP TRUNG TRONG GIỜ HỌC",
-                "point_vi": "Điện thoại di động khiến học sinh mất tập trung trong giờ học.",
-                "point_en": "Mobile phones distract students during lessons.",
+                "title": "VIEW 02: STUDENTS SHOULD NOT BE ALLOWED TO USE MOBILE PHONES AT SCHOOL",
+                "point_en": "Conversely, permitting mobile phones at school can disrupt concentration, undermine academic performance, and cause disciplinary issues.",
+                "point_vi": "Ngược lại, cho phép sử dụng điện thoại ở trường có thể làm gián đoạn sự tập trung, ảnh hưởng tiêu cực đến kết quả học tập và gây ra các vấn đề kỷ luật.",
                 "point_collocations": [
                   {
-                    "en": "constant notifications",
-                    "vi": "thông báo liên tục"
+                    "en": "disrupt concentration",
+                    "vi": "làm gián đoạn sự tập trung"
                   },
                   {
-                    "en": "lose concentration",
-                    "vi": "mất tập trung"
+                    "en": "academic performance",
+                    "vi": "thành tích học tập"
+                  },
+                  {
+                    "en": "disciplinary problems",
+                    "vi": "vấn đề kỷ luật"
                   }
                 ],
-                "evidence_vi": "Các ứng dụng giải trí và mạng xã hội có thể khiến học sinh chú ý đến điện thoại thay vì nội dung bài giảng. Những thông báo liên tục có thể làm gián đoạn sự tập trung và khiến các em khó theo dõi bài học. Việc thường xuyên kiểm tra điện thoại có thể làm giảm khả năng tiếp thu kiến thức trên lớp. Điều này có thể khiến học sinh bỏ lỡ những kiến thức quan trọng và gặp khó khăn khi hoàn thành bài tập.",
-                "evidence_en": "Entertainment applications and social media can make students focus on their phones instead of lesson content. Constant notifications can interrupt their concentration and make it difficult for them to follow lessons. Frequently checking phones can reduce students' ability to absorb information in class. This may cause students to miss important knowledge and struggle to complete their assignments.",
+                "evidence_en": "Entertainment applications, social media, and constant notifications frequently interrupt students' concentration during classroom lessons. Checking phones repeatedly reduces their ability to absorb information, causing them to miss essential knowledge and struggle with assignments. Excessive phone use also reduces study and revision time, encouraging a habit of delaying homework for online entertainment. Without sufficient revision, students may fail to master key concepts and achieve lower results in important examinations. In addition, unrestricted Internet access can expose young students to harmful or age-inappropriate content and even facilitate cheating in tests. Taking photos or recording videos without permission also violates privacy and creates serious disciplinary problems for the school environment.",
+                "evidence_vi": "Các ứng dụng giải trí, mạng xã hội và thông báo liên tục thường xuyên làm gián đoạn sự tập trung của học sinh trong giờ học trên lớp. Việc kiểm tra điện thoại liên tục làm giảm khả năng tiếp thu thông tin, khiến các em bỏ lỡ kiến thức thiết yếu và gặp khó khăn với bài tập. Việc sử dụng điện thoại quá mức cũng làm giảm thời gian học và ôn bài, tạo thói quen trì hoãn bài tập vì giải trí trực tuyến. Nếu thiếu thời gian ôn tập, học sinh có thể không nắm vững kiến thức cốt lõi và đạt kết quả thấp trong các kỳ thi quan trọng. Ngoài ra, việc truy cập Internet không kiểm soát có thể khiến học sinh tiếp xúc nội dung độc hại hoặc không phù hợp lứa tuổi, thậm chí tiếp tay cho hành vi gian lận thi cử. Việc chụp ảnh hoặc quay video không xin phép còn xâm phạm quyền riêng tư và gây ra các vấn đề kỷ luật nghiêm trọng cho môi trường học đường.",
                 "evidence_collocations": [
-                  [
-                    {
-                      "en": "lesson content",
-                      "vi": "nội dung bài giảng"
-                    }
-                  ],
                   [
                     {
                       "en": "constant notifications",
                       "vi": "thông báo liên tục"
                     },
                     {
-                      "en": "follow lessons",
-                      "vi": "theo dõi bài học"
+                      "en": "interrupt concentration",
+                      "vi": "làm gián đoạn sự tập trung"
                     }
                   ],
                   [
                     {
                       "en": "absorb information",
                       "vi": "tiếp thu thông tin"
-                    }
-                  ],
-                  [
+                    },
                     {
-                      "en": "miss important knowledge",
-                      "vi": "bỏ lỡ kiến thức quan trọng"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 02: SỬ DỤNG ĐIỆN THOẠI QUÁ NHIỀU ẢNH HƯỞNG TIÊU CỰC ĐẾN KẾT QUẢ HỌC TẬP",
-                "point_vi": "Việc sử dụng điện thoại quá nhiều có thể ảnh hưởng tiêu cực đến kết quả học tập.",
-                "point_en": "Excessive mobile phone use can negatively affect students' academic performance.",
-                "point_collocations": [
-                  {
-                    "en": "delay homework",
-                    "vi": "trì hoãn bài tập"
-                  },
-                  {
-                    "en": "educational goals",
-                    "vi": "mục tiêu giáo dục"
-                  }
-                ],
-                "evidence_vi": "Việc sử dụng điện thoại thường xuyên có thể làm giảm thời gian học tập và ôn bài của học sinh. Một số học sinh có thể hình thành thói quen trì hoãn bài tập do dành quá nhiều thời gian cho các hoạt động giải trí trực tuyến. Việc thiếu thời gian ôn tập có thể khiến các em không nắm vững kiến thức và đạt kết quả thấp trong các kỳ thi. Về lâu dài, thói quen này có thể ảnh hưởng đến thành tích học tập và mục tiêu giáo dục của các em.",
-                "evidence_en": "Frequent phone use can reduce the time students spend studying and reviewing lessons. Some students may develop a habit of delaying homework because they spend too much time on online entertainment. A lack of revision time may prevent them from mastering knowledge and achieving good results in exams. In the long term, this habit can affect their academic performance and educational goals.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "study and review lessons",
-                      "vi": "học và ôn bài"
+                      "en": "essential knowledge",
+                      "vi": "kiến thức thiết yếu"
                     }
                   ],
                   [
@@ -346098,77 +345519,32 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "revision time",
-                      "vi": "thời gian ôn tập"
-                    },
-                    {
                       "en": "master knowledge",
                       "vi": "nắm vững kiến thức"
                     },
                     {
-                      "en": "achieve good results",
-                      "vi": "đạt kết quả tốt"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "academic achievement",
+                      "en": "academic performance",
                       "vi": "thành tích học tập"
-                    },
-                    {
-                      "en": "educational goals",
-                      "vi": "mục tiêu giáo dục"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "QUAN ĐIỂM 2 – LÝ DO 03: TẠO ĐIỀU KIỆN CHO CÁC HOẠT ĐỘNG KHÔNG PHÙ HỢP Ở TRƯỜNG",
-                "point_vi": "Điện thoại có thể tạo điều kiện cho học sinh tham gia các hoạt động không phù hợp ở trường.",
-                "point_en": "Mobile phones may encourage students to engage in inappropriate activities at school.",
-                "point_collocations": [
-                  {
-                    "en": "cheat in examinations",
-                    "vi": "gian lận trong các kỳ thi"
-                  },
-                  {
-                    "en": "disciplinary problems",
-                    "vi": "các vấn đề về kỷ luật"
-                  }
-                ],
-                "evidence_vi": "Học sinh có thể tiếp cận những nội dung độc hại hoặc không phù hợp với độ tuổi thông qua Internet. Một số em có thể sử dụng điện thoại để gian lận trong các bài kiểm tra và kỳ thi. Việc chụp ảnh hoặc quay video người khác khi chưa được phép có thể xâm phạm quyền riêng tư. Những hành vi này có thể gây ra các vấn đề về kỷ luật và ảnh hưởng tiêu cực đến môi trường học tập.",
-                "evidence_en": "Students may access harmful or age-inappropriate content through the Internet. Some students may use their phones to cheat in tests and examinations. Taking photos or recording videos of others without permission can violate their privacy. These behaviours can create disciplinary problems and negatively affect the learning environment.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "harmful content",
-                      "vi": "nội dung độc hại"
-                    },
-                    {
-                      "en": "access online content",
-                      "vi": "tiếp cận nội dung trực tuyến"
                     }
                   ],
                   [
                     {
-                      "en": "cheat in examinations",
-                      "vi": "gian lận trong các kỳ thi"
+                      "en": "age-inappropriate content",
+                      "vi": "nội dung không phù hợp lứa tuổi"
+                    },
+                    {
+                      "en": "cheat in exams",
+                      "vi": "gian lận thi cử"
                     }
                   ],
                   [
                     {
-                      "en": "violate someone's privacy",
+                      "en": "violate privacy",
                       "vi": "xâm phạm quyền riêng tư"
-                    }
-                  ],
-                  [
+                    },
                     {
                       "en": "disciplinary problems",
-                      "vi": "các vấn đề về kỷ luật"
-                    },
-                    {
-                      "en": "learning environment",
-                      "vi": "môi trường học tập"
+                      "vi": "vấn đề kỷ luật"
                     }
                   ]
                 ]
@@ -347535,8 +346911,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Nhiều người lập luận rằng AI mang lại những lợi thế vô cùng to lớn cho cá nhân và xã hội.",
                 "point_en": "Many people argue that AI brings tremendous advantages to individuals and society.",
-                "evidence_vi": "Đầu tiên, các hệ thống tự động giúp các chuyên gia tăng năng suất làm việc một cách đáng kể. Thứ hai, AI có khả năng xử lý lượng dữ liệu khổng lồ trong tích tắc. Khả năng này cho phép các nhà lãnh đạo đưa ra những quyết định sáng suốt và chính xác hơn. Thêm vào đó, công nghệ này đang được ứng dụng rộng rãi trong các lĩnh vực thiết yếu như giáo dục, y tế và giao thông vận tải. Kết quả là, chất lượng cuộc sống hằng ngày của chúng ta đã được nâng cao đáng kể.",
-                "evidence_en": "Firstly, automated systems help professionals boost their productivity significantly. Secondly, AI has the capacity to process massive amounts of data in a fraction of a second. This capability enables leaders to make more informed and accurate decisions. Additionally, this technology is being widely applied in essential sectors such as education, healthcare, and transportation. As a result, the quality of our daily lives has been greatly enhanced."
+                "evidence_vi": "Đầu tiên, các hệ thống tự động giúp các chuyên gia tăng năng suất làm việc một cách đáng kể. Thứ hai, AI có khả năng xử lý lượng dữ liệu khổng lồ trong tích tắc. Khả năng này cho phép các nhà lãnh đạo đưa ra những quyết định sáng suốt và chính xác hơn. Thêm vào đó, công nghệ này đang được ứng dụng rộng rãi trong các lĩnh vực thiết yếu như giáo dục, y tế và giao thông vận tải. Ví dụ, các công cụ AI có thể hỗ trợ bác sĩ phát hiện bệnh sớm và giúp học sinh nhận được sự hỗ trợ học tập cá nhân hóa. Kết quả là, chất lượng cuộc sống hằng ngày của chúng ta đã được nâng cao đáng kể.",
+                "evidence_en": "Firstly, automated systems help professionals boost their productivity significantly. Secondly, AI has the capacity to process massive amounts of data in a fraction of a second. This capability enables leaders to make more informed and accurate decisions. Additionally, this technology is being widely applied in essential sectors such as education, healthcare, and transportation. For example, AI tools can assist doctors in detecting diseases early and help students receive personalized learning support. As a result, the quality of our daily lives has been greatly enhanced."
               }
             ],
             "drawbacks": [
@@ -347570,8 +346946,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Ngược lại, một bộ phận khác lại lo ngại rằng AI tạo ra những rủi ro đáng kể.",
                 "point_en": "Conversely, others are concerned that AI poses significant risks.",
-                "evidence_vi": "Đầu tiên, trí tuệ máy móc có thể thay thế con người trong nhiều ngành nghề khác nhau. Điều này có nguy cơ dẫn đến tình trạng mất việc làm hàng loạt. Hơn nữa, xã hội có thể trở nên quá phụ thuộc vào công nghệ thông minh. Sự phụ thuộc này có khả năng làm suy giảm các kỹ năng nhận thức và khả năng giải quyết vấn đề độc lập của con người. Cuối cùng, việc phát triển AI làm nảy sinh vô số vấn đề phức tạp liên quan đến đạo đức và vi phạm quyền riêng tư.",
-                "evidence_en": "First, machine intelligence could displace humans in various professions. This runs the risk of leading to mass job displacement. Furthermore, society might become overly reliant on smart technologies. This dependence could potentially diminish people's cognitive abilities and independent problem-solving skills. Finally, the development of AI gives rise to numerous complex issues regarding ethical dilemmas and privacy infringement."
+                "evidence_vi": "Đầu tiên, trí tuệ máy móc có thể thay thế con người trong nhiều ngành nghề khác nhau. Điều này có nguy cơ dẫn đến tình trạng mất việc làm hàng loạt. Hơn nữa, xã hội có thể trở nên quá phụ thuộc vào công nghệ thông minh. Sự phụ thuộc này có khả năng làm suy giảm các kỹ năng nhận thức và khả năng giải quyết vấn đề độc lập của con người. Cuối cùng, việc phát triển AI làm nảy sinh vô số vấn đề phức tạp liên quan đến đạo đức và vi phạm quyền riêng tư. Nếu thiếu các quy định chặt chẽ, những rủi ro này có thể làm gia tăng bất bình đẳng xã hội và làm suy giảm niềm tin của công chúng vào công nghệ.",
+                "evidence_en": "First, machine intelligence could displace humans in various professions. This runs the risk of leading to mass job displacement. Furthermore, society might become overly reliant on smart technologies. This dependence could potentially diminish people's cognitive abilities and independent problem-solving skills. Finally, the development of AI gives rise to numerous complex issues regarding ethical dilemmas and privacy infringement. Without strict regulations, these risks could widen social inequality and weaken public trust in technology."
               }
             ]
           },
@@ -350842,8 +350218,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Tình bạn thật sự là một kết nối vô giá mang lại sự hỗ trợ trọn đời.",
                 "point_en": "True friendship is a priceless connection providing lifelong support.",
-                "evidence_vi": "Bạn bè thật sự xây dựng mối quan hệ dựa trên sự tin tưởng và tôn trọng lẫn nhau. Họ luôn sẵn sàng hỗ trợ nhau trong những giai đoạn khó khăn. Những trải nghiệm cùng nhau giúp mối quan hệ ngày càng bền vững. Ngoài ra, họ vẫn giữ liên lạc ngay cả khi sống ở những nơi khác nhau. Vì vậy, nhiều người coi những người bạn thật sự là vô cùng quý giá.",
-                "evidence_en": "True friends build their relationships on mutual trust and respect. They are always willing to support each other during difficult times. Shared experiences make their relationship even stronger and more stable. In addition, they stay in touch even when they live in different places. Therefore, many people consider true friends invaluable."
+                "evidence_vi": "Bạn bè thật sự xây dựng mối quan hệ dựa trên sự tin tưởng và tôn trọng lẫn nhau. Họ luôn sẵn sàng hỗ trợ nhau trong những giai đoạn khó khăn. Họ cũng đưa ra những lời khuyên chân thành và sự an ủi tinh thần khi ai đó đối mặt với căng thẳng hay thất bại. Những trải nghiệm cùng nhau giúp mối quan hệ ngày càng bền vững. Ngoài ra, họ vẫn giữ liên lạc ngay cả khi sống ở những nơi khác nhau. Vì vậy, nhiều người coi những người bạn thật sự là vô cùng quý giá.",
+                "evidence_en": "True friends build their relationships on mutual trust and respect. They are always willing to support each other during difficult times. They also offer honest advice and emotional comfort when someone faces stress or failure. Shared experiences make their relationship even stronger and more stable. In addition, they stay in touch even when they live in different places. Therefore, many people consider true friends invaluable."
               }
             ],
             "drawbacks": [
@@ -350889,8 +350265,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Nhiều tình bạn vốn không bền vững khi mọi người không còn điểm chung.",
                 "point_en": "Many friendships are inherently unstable when people lack common ground.",
-                "evidence_vi": "Mọi người thường thay đổi nơi học tập, làm việc hoặc sinh sống theo thời gian. Điều này khiến họ có ít cơ hội gặp gỡ và trò chuyện với nhau hơn. Sở thích và ưu tiên của mỗi người cũng có thể thay đổi. Khi không còn nhiều điểm chung, mối quan hệ có thể dần trở nên xa cách. Cuối cùng, sự thay đổi hoàn cảnh khiến tình bạn trở nên thiếu bền vững.",
-                "evidence_en": "People often change their schools, workplaces, or places of living over time. This gives them fewer opportunities to meet and communicate with one another. Their interests and priorities may also change. When they no longer have much in common, the relationship may gradually become distant. Eventually, changing circumstances make friendships unstable."
+                "evidence_vi": "Mọi người thường thay đổi nơi học tập, làm việc hoặc sinh sống theo thời gian. Điều này khiến họ có ít cơ hội gặp gỡ và trò chuyện với nhau hơn. Lối sống hiện đại bận rộn và trách nhiệm gia đình cũng làm giảm thời gian dành cho việc duy trì tình bạn thân thiết. Sở thích và ưu tiên của mỗi người cũng có thể thay đổi. Khi không còn nhiều điểm chung, mối quan hệ có thể dần trở nên xa cách. Cuối cùng, sự thay đổi hoàn cảnh khiến tình bạn trở nên thiếu bền vững.",
+                "evidence_en": "People often change their schools, workplaces, or places of living over time. This gives them fewer opportunities to meet and communicate with one another. Busy modern lifestyles and family responsibilities also reduce the time available for maintaining close friendships. Their interests and priorities may also change. When they no longer have much in common, the relationship may gradually become distant. Eventually, changing circumstances make friendships unstable."
               }
             ]
           },
@@ -352378,8 +351754,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Những người ủng hộ việc ăn ngoài cho rằng nhà hàng đáp ứng tốt hơn nhu cầu về sự tiện lợi của cuộc sống hiện đại.",
                 "point_en": "Those who support eating out argue that restaurants better meet the need for convenience in modern life.",
-                "evidence_vi": "Những người bận rộn không cần dành nhiều thời gian để mua nguyên liệu, nấu ăn và dọn dẹp. Điều này đặc biệt hữu ích đối với những người có lịch làm việc dài hoặc không có nhiều thời gian rảnh. Ngoài ra, nhà hàng thường cung cấp nhiều món ăn thuộc các nền ẩm thực khác nhau. Khách hàng có thể lựa chọn món ăn mà không cần tự chuẩn bị. Ví dụ, một nhân viên văn phòng có thể ghé một nhà hàng sau giờ làm và dùng bữa ngay mà không phải nấu ăn. Ăn ở nhà hàng cũng có thể tạo cơ hội cho bạn bè hoặc đồng nghiệp gặp gỡ và giao lưu. Vì vậy, đối với những người có lối sống bận rộn, nhà hàng có thể là một lựa chọn thực tế và thuận tiện.",
-                "evidence_en": "Busy people do not need to spend much time buying ingredients, cooking, and cleaning up. This is particularly useful for people with long working hours or limited free time. In addition, restaurants often offer a wide range of dishes from different cuisines. Customers can choose meals without having to prepare them themselves. For example, an office worker can visit a restaurant after work and have a meal without having to cook. Eating at restaurants can also give friends or colleagues opportunities to meet and socialize. Therefore, for people with busy lifestyles, restaurants can be a practical and convenient choice."
+                "evidence_vi": "Những người bận rộn không cần dành nhiều thời gian để mua nguyên liệu, nấu ăn và dọn dẹp. Điều này đặc biệt hữu ích đối với những người có lịch làm việc dài hoặc không có nhiều thời gian rảnh. Ngoài ra, nhà hàng cung cấp nhiều món ăn thuộc các nền ẩm thực khác nhau, nên khách hàng có thể thưởng thức bữa ăn đa dạng mà không cần tự chuẩn bị. Ví dụ, một nhân viên văn phòng có thể ghé một nhà hàng sau giờ làm và dùng bữa ngay mà không phải nấu ăn. Ăn ở nhà hàng cũng có thể tạo cơ hội cho bạn bè hoặc đồng nghiệp gặp gỡ và giao lưu. Vì vậy, đối với những người có lối sống bận rộn, nhà hàng có thể là một lựa chọn thực tế và thuận tiện.",
+                "evidence_en": "Busy people do not need to spend much time buying ingredients, cooking, and cleaning up. This is particularly useful for people with long working hours or limited free time. In addition, restaurants offer a wide range of dishes from different cuisines, so customers can enjoy diverse meals without preparing them themselves. For example, an office worker can visit a restaurant after work and have a meal without having to cook. Eating at restaurants can also give friends or colleagues opportunities to meet and socialize. Therefore, for people with busy lifestyles, restaurants can be a practical and convenient choice."
               }
             ],
             "drawbacks": [
@@ -352409,8 +351785,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Ngược lại, nhiều người cho rằng chuẩn bị thức ăn tại nhà mang lại nhiều lợi ích lâu dài hơn.",
                 "point_en": "In contrast, many people believe that preparing food at home provides greater long-term benefits.",
-                "evidence_vi": "Mọi người có thể lựa chọn nguyên liệu tươi và kiểm soát lượng dầu, muối hoặc đường trong món ăn. Nhờ đó, họ có thể xây dựng chế độ ăn phù hợp hơn với nhu cầu sức khỏe của mình. Nấu ăn tại nhà cũng thường giúp giảm chi phí cho các bữa ăn thường ngày. Khoản tiền tiết kiệm được có thể được sử dụng cho những nhu cầu khác của gia đình. Ví dụ, một gia đình có thể cùng mua nguyên liệu và chuẩn bị bữa tối thay vì mỗi người mua một bữa ăn bên ngoài. Quá trình nấu và ăn cùng nhau cũng tạo cơ hội để các thành viên trò chuyện và chia sẻ những việc xảy ra trong ngày. Do đó, ăn tại nhà không chỉ có lợi về sức khỏe và tài chính mà còn có thể củng cố mối quan hệ gia đình.",
-                "evidence_en": "People can choose fresh ingredients and control the amount of oil, salt, or sugar in their meals. As a result, they can develop a diet that is more suitable for their health needs. Cooking at home also usually reduces the cost of regular meals. The money saved can be used for other family needs. For example, a family can buy ingredients and prepare dinner together instead of each person buying a meal outside. Cooking and eating together also give family members opportunities to talk and share what happened during the day. Therefore, eating at home can benefit not only health and finances but also family relationships."
+                "evidence_vi": "Mọi người có thể lựa chọn nguyên liệu tươi và kiểm soát lượng dầu, muối hoặc đường trong món ăn. Nhờ đó, họ có thể xây dựng chế độ ăn phù hợp hơn với nhu cầu sức khỏe của mình. Nấu ăn tại nhà cũng thường giúp giảm chi phí cho các bữa ăn thường ngày, cho phép các gia đình tiết kiệm tiền cho những nhu cầu quan trọng khác. Ví dụ, một gia đình có thể cùng mua nguyên liệu và chuẩn bị bữa tối thay vì mỗi người mua một bữa ăn bên ngoài. Quá trình nấu và ăn cùng nhau cũng tạo cơ hội để các thành viên trò chuyện và chia sẻ những việc xảy ra trong ngày. Do đó, ăn tại nhà không chỉ có lợi về sức khỏe và tài chính mà còn có thể củng cố mối quan hệ gia đình.",
+                "evidence_en": "People can choose fresh ingredients and control the amount of oil, salt, or sugar in their meals. As a result, they can develop a diet that is more suitable for their health needs. Cooking at home also usually reduces the cost of regular meals, allowing families to save money for other important needs. For example, a family can buy ingredients and prepare dinner together instead of each person buying a meal outside. Cooking and eating together also give family members opportunities to talk and share what happened during the day. Therefore, eating at home can benefit not only health and finances but also family relationships."
               }
             ]
           },
@@ -353808,8 +353184,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Những người ủng hộ việc lắp đặt đèn giao thông cho rằng chúng có thể điều tiết phương tiện hiệu quả hơn tại các giao lộ đông đúc.",
                 "point_en": "Those who support traffic lights argue that they can regulate vehicle movements more effectively at busy intersections.",
-                "evidence_vi": "Đèn giao thông phân chia thời gian di chuyển cho các hướng khác nhau. Nhờ đó, các phương tiện không phải cùng lúc tranh giành không gian tại một giao lộ. Hệ thống này có thể tạo ra dòng giao thông có tổ chức và dễ dự đoán hơn. Khi phương tiện di chuyển theo thứ tự, thời gian chờ và tình trạng ùn tắc có thể được giảm bớt. Ngoài ra, tín hiệu rõ ràng có thể giúp người lái xe biết khi nào nên dừng và khi nào được phép di chuyển. Ví dụ, tại một giao lộ có nhiều dòng xe từ bốn hướng, tín hiệu đèn có thể lần lượt cho phép từng hướng di chuyển. Vì vậy, những người ủng hộ cho rằng đèn giao thông có thể cải thiện cả hiệu quả giao thông và sự an toàn.",
-                "evidence_en": "Traffic lights divide movement time among different directions. As a result, vehicles do not have to compete for space at an intersection at the same time. This system can create a more organized and predictable flow of traffic. When vehicles move in an organized order, waiting times and congestion can be reduced. In addition, clear signals can help drivers know when to stop and when they are allowed to move. For example, at an intersection with heavy traffic from four directions, signals can allow each direction to move in turn. Therefore, supporters believe that traffic lights can improve both traffic efficiency and road safety."
+                "evidence_vi": "Đèn giao thông phân chia thời gian di chuyển cho các hướng khác nhau, nhờ đó các phương tiện không phải cùng lúc tranh giành không gian tại một giao lộ. Hệ thống này có thể tạo ra dòng giao thông có tổ chức và dễ dự đoán hơn. Khi phương tiện di chuyển theo thứ tự, thời gian chờ và tình trạng ùn tắc có thể được giảm bớt. Ngoài ra, tín hiệu rõ ràng có thể giúp người lái xe biết khi nào nên dừng và khi nào được phép di chuyển. Ví dụ, tại một giao lộ có nhiều dòng xe từ bốn hướng, tín hiệu đèn có thể lần lượt cho phép từng hướng di chuyển. Vì vậy, những người ủng hộ cho rằng đèn giao thông có thể cải thiện cả hiệu quả giao thông và sự an toàn.",
+                "evidence_en": "Traffic lights divide movement time among different directions, so vehicles do not have to compete for space at an intersection at the same time. This system can create a more organized and predictable flow of traffic. When vehicles move in an organized order, waiting times and congestion can be reduced. In addition, clear signals can help drivers know when to stop and when they are allowed to move. For example, at an intersection with heavy traffic from four directions, signals can allow each direction to move in turn. Therefore, supporters believe that traffic lights can improve both traffic efficiency and road safety."
               }
             ],
             "drawbacks": [
@@ -353839,8 +353215,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Những người phản đối lo ngại rằng hệ thống đèn giao thông có thể tạo thêm vấn đề nếu được thiết kế hoặc quản lý không phù hợp.",
                 "point_en": "Opponents are concerned that traffic-light systems may create additional problems if they are poorly designed or managed.",
-                "evidence_vi": "Các tín hiệu phức tạp hoặc không rõ ràng có thể khiến một số người tham gia giao thông bối rối. Sự nhầm lẫn này có thể dẫn đến những phản ứng sai và làm tăng nguy cơ va chạm. Ngoài ra, thời gian đèn không hợp lý có thể khiến phương tiện phải chờ lâu. Nếu thời gian chờ quá dài, tài xế có thể trở nên thiếu kiên nhẫn và cố vượt đèn. Điều này có thể làm giảm mức độ an toàn thay vì cải thiện nó. Ví dụ, nếu đèn đỏ kéo dài trong khi một hướng gần như không có xe, dòng phương tiện ở hướng còn lại có thể bị ùn lại không cần thiết. Do đó, việc lắp đặt đèn giao thông không tự động giải quyết được vấn đề nếu hệ thống không phù hợp với điều kiện giao thông thực tế.",
-                "evidence_en": "Complex or unclear signals may confuse some road users. This confusion can lead to incorrect reactions and increase the risk of collisions. Moreover, poorly timed signals can force vehicles to wait for long periods. If waiting times are too long, drivers may become impatient and try to go through red lights. This can reduce road safety rather than improve it. For example, if a red light lasts too long while there are very few vehicles in one direction, traffic in the other direction may become unnecessarily congested. Therefore, installing traffic lights does not automatically solve traffic problems if the system does not match actual traffic conditions."
+                "evidence_vi": "Các tín hiệu phức tạp hoặc không rõ ràng có thể khiến một số người tham gia giao thông bối rối, dẫn đến những phản ứng sai và nguy cơ va chạm cao hơn. Ngoài ra, thời gian đèn không hợp lý có thể khiến phương tiện phải chờ lâu. Nếu thời gian chờ quá dài, tài xế có thể trở nên thiếu kiên nhẫn và cố vượt đèn. Điều này có thể làm giảm mức độ an toàn thay vì cải thiện nó. Ví dụ, nếu đèn đỏ kéo dài trong khi một hướng gần như không có xe, dòng phương tiện ở hướng còn lại có thể bị ùn lại không cần thiết. Do đó, việc lắp đặt đèn giao thông không tự động giải quyết được vấn đề nếu hệ thống không phù hợp với điều kiện giao thông thực tế.",
+                "evidence_en": "Complex or unclear signals may confuse some road users, leading to incorrect reactions and a higher risk of collisions. Moreover, poorly timed signals can force vehicles to wait for long periods. If waiting times are too long, drivers may become impatient and try to go through red lights. This can reduce road safety rather than improve it. For example, if a red light lasts too long while there are very few vehicles in one direction, traffic in the other direction may become unnecessarily congested. Therefore, installing traffic lights does not automatically solve traffic problems if the system does not match actual traffic conditions."
               }
             ]
           },
@@ -355592,8 +354968,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Ngược lại, nhiều người cho rằng thành công thể thao phụ thuộc nhiều hơn vào nỗ lực lâu dài và quá trình luyện tập có kỷ luật.",
                 "point_en": "In contrast, many people believe that sporting success depends more on long-term effort and disciplined training.",
-                "evidence_vi": "Ngay cả vận động viên có năng khiếu cũng cần luyện tập thường xuyên để phát triển khả năng của mình. Luyện tập giúp họ cải thiện kỹ thuật, thể lực và khả năng thi đấu. Sự kiên trì cũng giúp họ vượt qua thất bại và những giai đoạn khó khăn. Nếu chỉ dựa vào năng khiếu, một vận động viên có thể không phát triển hết tiềm năng của mình. Ví dụ, một vận động viên có khả năng trung bình ban đầu có thể đạt thành tích cao sau nhiều năm luyện tập nghiêm túc. Hơn nữa, luyện tập thường xuyên giúp vận động viên hình thành tính kỷ luật và thói quen làm việc chăm chỉ. Vì vậy, nỗ lực và luyện tập liên tục có thể quan trọng hơn năng khiếu trong việc duy trì thành công lâu dài.",
-                "evidence_en": "Even talented athletes need regular training to develop their abilities. Training helps them improve their techniques, physical fitness, and competitive performance. Determination also helps them overcome failures and difficult periods. If athletes rely only on talent, they may fail to reach their full potential. For example, an athlete with average initial ability may achieve high performance after years of serious training. Moreover, regular training helps athletes develop discipline and strong work habits. Therefore, continuous effort and training may be more important than talent for achieving long-term success."
+                "evidence_vi": "Ngay cả vận động viên có năng khiếu cũng cần luyện tập thường xuyên để phát triển khả năng và cải thiện kỹ thuật, thể lực cũng như phong độ thi đấu. Sự kiên trì cũng giúp họ vượt qua thất bại và những giai đoạn khó khăn. Nếu chỉ dựa vào năng khiếu, một vận động viên có thể không phát triển hết tiềm năng của mình. Ví dụ, một vận động viên có khả năng trung bình ban đầu có thể đạt thành tích cao sau nhiều năm luyện tập nghiêm túc. Hơn nữa, luyện tập thường xuyên giúp vận động viên hình thành tính kỷ luật và thói quen làm việc chăm chỉ. Vì vậy, nỗ lực và luyện tập liên tục có thể quan trọng hơn năng khiếu trong việc duy trì thành công lâu dài.",
+                "evidence_en": "Even talented athletes need regular training to develop their abilities and improve their techniques, physical fitness, and competitive performance. Determination also helps them overcome failures and difficult periods. If athletes rely only on talent, they may fail to reach their full potential. For example, an athlete with average initial ability may achieve high performance after years of serious training. Moreover, regular training helps athletes develop discipline and strong work habits. Therefore, continuous effort and training may be more important than talent for achieving long-term success."
               }
             ]
           },
@@ -356796,8 +356172,8 @@ const ESSAY_DATA = [
                     "vi": "bản sắc nhà trường"
                   }
                 ],
-                "evidence_vi": "Trước hết, đồng phục thúc đẩy sự bình đẳng trong khuôn viên trường bằng cách giảm bớt sự phân biệt giàu nghèo dễ thấy qua trang phục. Thứ hai, quy định đồng phục giúp cắt giảm chi tiêu không cần thiết cho thời trang và hướng sự tập trung vào thành tích học tập. Ngoài ra, tuân thủ trang phục chuẩn mực giúp rèn tính kỷ luật và chuẩn bị cho sinh viên làm quen với tác phong công sở chuyên nghiệp. Đồng phục đại học còn củng cố niềm tự hào tập thể và tạo nên sự gắn kết trong các sự kiện học thuật hay hoạt động cộng đồng. Cuối cùng, chính sách này hỗ trợ công tác quản lý an ninh khuôn viên tốt hơn và ngăn chặn trang phục thiếu phù hợp trong môi trường học thuật.",
-                "evidence_en": "First, uniforms promote campus equality by visibly reducing socioeconomic distinctions among students. Second, uniform dress codes curb unnecessary fashion expenditure and redirect student attention toward academic achievement. In addition, following a structured dress code instills discipline and prepares undergraduates for professional workplace expectations. University uniforms also reinforce collective pride and cultivate a cohesive institutional identity during campus events. Finally, uniform policies strengthen campus security management and prevent overly casual attire in academic settings.",
+                "evidence_vi": "Trước hết, đồng phục thúc đẩy sự bình đẳng trong khuôn viên trường bằng cách giảm bớt sự phân biệt giàu nghèo dễ thấy qua trang phục. Thứ hai, quy định đồng phục giúp cắt giảm chi tiêu không cần thiết cho thời trang và hướng sự tập trung vào thành tích học tập. Ngoài ra, tuân thủ trang phục chuẩn mực giúp rèn tính kỷ luật và chuẩn bị cho sinh viên làm quen với tác phong công sở chuyên nghiệp. Đồng phục đại học còn củng cố niềm tự hào tập thể và tạo nên sự gắn kết trong các sự kiện học thuật hay hoạt động cộng đồng. Cuối cùng, chính sách này hỗ trợ công tác quản lý an ninh khuôn viên tốt hơn và ngăn chặn trang phục thiếu phù hợp trong môi trường học thuật. Vì vậy, việc yêu cầu trang phục chuẩn mực có thể góp phần tạo nên một môi trường học tập tập trung, công bằng và chuyên nghiệp hơn.",
+                "evidence_en": "First, uniforms promote campus equality by visibly reducing socioeconomic distinctions among students. Second, uniform dress codes curb unnecessary fashion expenditure and redirect student attention toward academic achievement. In addition, following a structured dress code instills discipline and prepares undergraduates for professional workplace expectations. University uniforms also reinforce collective pride and cultivate a cohesive institutional identity during campus events. Finally, uniform policies strengthen campus security management and prevent overly casual attire in academic settings. Therefore, requiring standard attire can help create a more focused, equitable, and professional learning environment.",
                 "evidence_collocations": [
                   [
                     {
@@ -356847,6 +356223,16 @@ const ESSAY_DATA = [
                     {
                       "en": "overly casual attire",
                       "vi": "trang phục quá xuề xòa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional learning environment",
+                      "vi": "môi trường học tập chuyên nghiệp"
+                    },
+                    {
+                      "en": "standard attire",
+                      "vi": "trang phục chuẩn mực"
                     }
                   ]
                 ],
@@ -356917,8 +356303,8 @@ const ESSAY_DATA = [
                     "vi": "chọn trang phục riêng"
                   }
                 ],
-                "evidence_vi": "Sinh viên đại học là những công dân trưởng thành độc lập, nên đồng phục bắt buộc đi ngược lại tinh thần tự chủ của giáo dục đại học. Tự do ăn mặc bảo vệ quyền thể hiện bản thân, kích thích tư duy sáng tạo và tôn vinh sự đa dạng văn hóa trong trường học. Hơn nữa, đồng phục chỉ tạo ra sự bình đẳng bề nổi bởi khoảng cách kinh tế vẫn hiện rõ qua điện thoại, laptop hay phương tiện đi lại. Đồng phục sản xuất hàng loạt thường thiếu linh hoạt cho lịch học đa dạng và đôi khi trở thành khoản chi bắt buộc gây tốn kém thêm. Cuối cùng, tự do chọn trang phục trong khuôn khổ lịch sự giúp sinh viên rèn khả năng đánh giá chín chắn cho các tình huống nghề nghiệp thực tế.",
-                "evidence_en": "University students are independent adults, meaning mandatory uniforms contradict the autonomy central to higher education. Freedom of dress protects self-expression, stimulates creativity, and celebrates cultural diversity across campus. Moreover, uniforms create only superficial equality because socioeconomic gaps remain clearly visible through gadgets and vehicles. Mass-produced uniforms lack practicality for varied schedules and can impose an extra mandatory expense on students. Finally, personal freedom within sensible guidelines trains students to exercise mature judgment when dressing for real-world contexts.",
+                "evidence_vi": "Sinh viên đại học là những công dân trưởng thành độc lập, nên đồng phục bắt buộc đi ngược lại tinh thần tự chủ của giáo dục đại học. Tự do ăn mặc bảo vệ quyền thể hiện bản thân, kích thích tư duy sáng tạo và tôn vinh sự đa dạng văn hóa trong trường học. Hơn nữa, đồng phục chỉ tạo ra sự bình đẳng bề nổi bởi khoảng cách kinh tế vẫn hiện rõ qua điện thoại, laptop hay phương tiện đi lại. Đồng phục sản xuất hàng loạt thường thiếu linh hoạt cho lịch học đa dạng và đôi khi trở thành khoản chi bắt buộc gây tốn kém thêm. Cuối cùng, tự do chọn trang phục trong khuôn khổ lịch sự giúp sinh viên rèn khả năng đánh giá chín chắn cho các tình huống nghề nghiệp thực tế. Kết quả là việc cho phép sinh viên tự chọn trang phục thể hiện sự tôn trọng đối với người trưởng thành và khuyến khích trách nhiệm cá nhân trong trường học.",
+                "evidence_en": "University students are independent adults, meaning mandatory uniforms contradict the autonomy central to higher education. Freedom of dress protects self-expression, stimulates creativity, and celebrates cultural diversity across campus. Moreover, uniforms create only superficial equality because socioeconomic gaps remain clearly visible through gadgets and vehicles. Mass-produced uniforms lack practicality for varied schedules and can impose an extra mandatory expense on students. Finally, personal freedom within sensible guidelines trains students to exercise mature judgment when dressing for real-world contexts. As a result, allowing students to choose their own outfits better respects adulthood and encourages personal responsibility on campus.",
                 "evidence_collocations": [
                   [
                     {
@@ -356968,6 +356354,16 @@ const ESSAY_DATA = [
                     {
                       "en": "mature judgment",
                       "vi": "sự đánh giá chín chắn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respect adulthood",
+                      "vi": "tôn trọng sự trưởng thành"
+                    },
+                    {
+                      "en": "personal responsibility",
+                      "vi": "trách nhiệm cá nhân"
                     }
                   ]
                 ],
@@ -359169,8 +358565,8 @@ const ESSAY_DATA = [
                     "vi": "nhu cầu nhân lực cấp thiết"
                   }
                 ],
-                "evidence_vi": "Trước hết, mở rộng đào tạo nghề giúp giải quyết trực tiếp sự lệch pha kỹ năng và tình trạng thất nghiệp kéo dài ở cử nhân đại học. Thứ hai, lộ trình học nghề có hiệu quả chi phí vượt trội và giúp thanh niên gia nhập thị trường lao động sớm hơn nhiều. Nguồn vốn công dồi dào còn giúp hiện đại hóa cơ sở thực hành và xóa bỏ định kiến xã hội lâu đời đối với giáo dục nghề nghiệp. Ngoài ra, chú trọng đào tạo nghề giúp phát huy năng lực thực tiễn đa dạng thay vì ép mọi học sinh theo khuôn mẫu học thuật duy nhất. Cuối cùng, lực lượng lao động kỹ thuật vững mạnh chính là xương sống của sản xuất trong nước, chuyển dịch năng lượng và hạ tầng quốc gia.",
-                "evidence_en": "First, investing in vocational training directly tackles skills mismatches and chronic graduate unemployment. Second, vocational pathways deliver superior cost-effectiveness and enable young adults to enter the workforce far sooner. Substantial public investment is also crucial to modernize trade institutes and dismantle long-standing social stigma around vocational tracks. Furthermore, prioritizing vocational education harnesses diverse practical talents rather than forcing every student into an academic mold. Finally, a robust technical workforce forms the indispensable backbone of domestic manufacturing, energy transitions, and national infrastructure.",
+                "evidence_vi": "Trước hết, mở rộng đào tạo nghề giúp giải quyết trực tiếp sự lệch pha kỹ năng và tình trạng thất nghiệp kéo dài ở cử nhân đại học. Thứ hai, lộ trình học nghề có hiệu quả chi phí vượt trội và giúp thanh niên gia nhập thị trường lao động sớm hơn nhiều. Nguồn vốn công dồi dào còn giúp hiện đại hóa cơ sở thực hành và xóa bỏ định kiến xã hội lâu đời đối với giáo dục nghề nghiệp. Ngoài ra, chú trọng đào tạo nghề giúp phát huy năng lực thực tiễn đa dạng thay vì ép mọi học sinh theo khuôn mẫu học thuật duy nhất. Cuối cùng, lực lượng lao động kỹ thuật vững mạnh chính là xương sống của sản xuất trong nước, chuyển dịch năng lượng và hạ tầng quốc gia. Vì vậy, việc mở rộng hỗ trợ tài chính cho giáo dục nghề nghiệp có thể nâng cao năng suất quốc gia và mở ra nhiều con đường sự nghiệp rộng mở hơn cho giới trẻ.",
+                "evidence_en": "First, investing in vocational training directly tackles skills mismatches and chronic graduate unemployment. Second, vocational pathways deliver superior cost-effectiveness and enable young adults to enter the workforce far sooner. Substantial public investment is also crucial to modernize trade institutes and dismantle long-standing social stigma around vocational tracks. Furthermore, prioritizing vocational education harnesses diverse practical talents rather than forcing every student into an academic mold. Finally, a robust technical workforce forms the indispensable backbone of domestic manufacturing, energy transitions, and national infrastructure. Therefore, expanding financial support for vocational education can boost national productivity and create broader career paths for young people.",
                 "evidence_collocations": [
                   [
                     {
@@ -359220,6 +358616,16 @@ const ESSAY_DATA = [
                     {
                       "en": "national infrastructure",
                       "vi": "hạ tầng quốc gia"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "national productivity",
+                      "vi": "năng suất quốc gia"
+                    },
+                    {
+                      "en": "broader career paths",
+                      "vi": "con đường sự nghiệp rộng mở hơn"
                     }
                   ]
                 ],
@@ -359290,8 +358696,8 @@ const ESSAY_DATA = [
                     "vi": "năng lực nghiên cứu"
                   }
                 ],
-                "evidence_vi": "Xã hội hiện đại không thể vận hành nếu thiếu đội ngũ bác sĩ, kỹ sư, chuyên gia kinh tế và nhà giáo được đào tạo chuyên sâu ở bậc đại học. Các trường đại học là trung tâm của nghiên cứu khoa học và đột phá công nghệ, quyết định sức cạnh tranh trong nền kinh tế tri thức. Giáo dục đại học trang bị tư duy phản biện, năng lực phân tích và khả năng thích ứng giúp người lao động đứng vững trước tự động hóa. Đầu tư công vào đại học còn bảo vệ cơ hội thăng tiến xã hội, đảm bảo sinh viên giỏi có thu nhập thấp không bị bỏ lại phía sau. Cuối cùng, vượt lên trên việc làm, môi trường đại học nuôi dưỡng công dân có trách nhiệm, năng lực lãnh đạo đạo đức và đời sống văn hóa.",
-                "evidence_en": "Modern society cannot function without rigorously trained doctors, engineers, economists, and educators produced by universities. Universities serve as engines of scientific research and technological breakthroughs that determine competitiveness in the knowledge economy. University education equips graduates with critical thinking, analytical reasoning, and adaptability needed to withstand rapid automation. Public investment in universities safeguards social mobility by ensuring talented low-income youth are not priced out of higher education. Finally, beyond employment metrics, universities cultivate informed citizenship, ethical leadership, and lasting cultural vitality.",
+                "evidence_vi": "Xã hội hiện đại không thể vận hành nếu thiếu đội ngũ bác sĩ, kỹ sư, chuyên gia kinh tế và nhà giáo được đào tạo chuyên sâu ở bậc đại học. Các trường đại học là trung tâm của nghiên cứu khoa học và đột phá công nghệ, quyết định sức cạnh tranh trong nền kinh tế tri thức. Giáo dục đại học trang bị tư duy phản biện, năng lực phân tích và khả năng thích ứng giúp người lao động đứng vững trước tự động hóa. Đầu tư công vào đại học còn bảo vệ cơ hội thăng tiến xã hội, đảm bảo sinh viên giỏi có thu nhập thấp không bị bỏ lại phía sau. Cuối cùng, vượt lên trên việc làm, môi trường đại học nuôi dưỡng công dân có trách nhiệm, năng lực lãnh đạo đạo đức và đời sống văn hóa. Do đó, việc duy trì nguồn ngân sách công vững mạnh cho các trường đại học vẫn đóng vai trò thiết yếu đối với đổi mới dài hạn và sự phát triển bền vững của quốc gia.",
+                "evidence_en": "Modern society cannot function without rigorously trained doctors, engineers, economists, and educators produced by universities. Universities serve as engines of scientific research and technological breakthroughs that determine competitiveness in the knowledge economy. University education equips graduates with critical thinking, analytical reasoning, and adaptability needed to withstand rapid automation. Public investment in universities safeguards social mobility by ensuring talented low-income youth are not priced out of higher education. Finally, beyond employment metrics, universities cultivate informed citizenship, ethical leadership, and lasting cultural vitality. Consequently, sustaining strong public funding for universities remains vital for long-term innovation and sustainable national development.",
                 "evidence_collocations": [
                   [
                     {
@@ -359341,6 +358747,16 @@ const ESSAY_DATA = [
                     {
                       "en": "ethical leadership",
                       "vi": "lãnh đạo có đạo đức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term innovation",
+                      "vi": "đổi mới sáng tạo dài hạn"
+                    },
+                    {
+                      "en": "sustainable national development",
+                      "vi": "phát triển quốc gia bền vững"
                     }
                   ]
                 ],
@@ -361542,8 +360958,8 @@ const ESSAY_DATA = [
                     "vi": "độ chuẩn xác học thuật"
                   }
                 ],
-                "evidence_vi": "Trước hết, sách giáo khoa cung cấp khung sư phạm chặt chẽ giúp người học phát triển đồng bộ ngữ pháp, từ vựng và bốn kỹ năng ngôn ngữ. Thứ hai, tài liệu in trải qua quá trình thẩm định học thuật nghiêm ngặt đồng thời hỗ trợ đọc sâu và ghi nhớ tốt hơn màn hình số. Sách giáo khoa cũng bảo vệ sự công bằng trong giáo dục vì mọi học sinh đều tiếp cận được bất kể điều kiện kinh tế hay hạ tầng công nghệ. Ngoài ra, bộ sách chuẩn hóa giúp giảm tải gánh nặng soạn giảng cho giáo viên và duy trì chuẩn chất lượng đồng đều giữa các lớp học. Cuối cùng, hệ thống bài ôn tập và luyện tập bài bản trong sách in vẫn đặc biệt hiệu quả cho các kỳ thi năng lực ngoại ngữ chuẩn hóa.",
-                "evidence_en": "First, printed textbooks deliver a coherent pedagogical framework for systematically building grammar, vocabulary, and all four language skills. Second, printed textbooks undergo rigorous academic vetting while supporting deeper comprehension and stronger memory retention than screens. Textbooks also safeguard educational equity by remaining universally accessible regardless of household wealth or technological infrastructure. In addition, standardized textbooks ease lesson-preparation burdens for educators and maintain consistent academic standards across classes. Finally, the structured review sections and systematic drills in printed textbooks remain highly effective for standardized language exams.",
+                "evidence_vi": "Trước hết, sách giáo khoa cung cấp khung sư phạm chặt chẽ giúp người học phát triển đồng bộ ngữ pháp, từ vựng và bốn kỹ năng ngôn ngữ. Thứ hai, tài liệu in trải qua quá trình thẩm định học thuật nghiêm ngặt đồng thời hỗ trợ đọc sâu và ghi nhớ tốt hơn màn hình số. Sách giáo khoa cũng bảo vệ sự công bằng trong giáo dục vì mọi học sinh đều tiếp cận được bất kể điều kiện kinh tế hay hạ tầng công nghệ. Ngoài ra, bộ sách chuẩn hóa giúp giảm tải gánh nặng soạn giảng cho giáo viên và duy trì chuẩn chất lượng đồng đều giữa các lớp học. Cuối cùng, hệ thống bài ôn tập và luyện tập bài bản trong sách in vẫn đặc biệt hiệu quả cho các kỳ thi năng lực ngoại ngữ chuẩn hóa. Do đó, sách giáo khoa in vẫn là điểm tựa không thể thiếu cho việc giảng dạy ngoại ngữ có hệ thống và ít xao nhãng tại nhiều lớp học khác nhau.",
+                "evidence_en": "First, printed textbooks deliver a coherent pedagogical framework for systematically building grammar, vocabulary, and all four language skills. Second, printed textbooks undergo rigorous academic vetting while supporting deeper comprehension and stronger memory retention than screens. Textbooks also safeguard educational equity by remaining universally accessible regardless of household wealth or technological infrastructure. In addition, standardized textbooks ease lesson-preparation burdens for educators and maintain consistent academic standards across classes. Finally, the structured review sections and systematic drills in printed textbooks remain highly effective for standardized language exams. Consequently, printed textbooks remain an indispensable anchor for structured, distraction-free language instruction across diverse classrooms.",
                 "evidence_collocations": [
                   [
                     {
@@ -361593,6 +361009,16 @@ const ESSAY_DATA = [
                     {
                       "en": "standardized exams",
                       "vi": "kỳ thi chuẩn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "distraction-free instruction",
+                      "vi": "giảng dạy không bị xao nhãng"
+                    },
+                    {
+                      "en": "indispensable anchor",
+                      "vi": "điểm tựa không thể thiếu"
                     }
                   ]
                 ],
@@ -361663,8 +361089,8 @@ const ESSAY_DATA = [
                     "vi": "sự tham gia tích cực"
                   }
                 ],
-                "evidence_vi": "Tài nguyên số mang đến trải nghiệm nghe nhìn đa phương tiện chân thực với nhiều giọng bản xứ mà trang sách tĩnh không thể tái hiện. Khác với sách in dễ lỗi thời sau khi xuất bản, học liệu số liên tục được cập nhật theo ngôn ngữ và văn hóa đương đại. Các nền tảng học tập thông minh có thể cá nhân hóa tốc độ học và cung cấp phản hồi sửa lỗi tức thì theo điểm yếu từng học viên. Hơn nữa, tính năng tương tác và trò chơi hóa bài học giúp tăng mạnh động lực và khuyến khích học sinh rụt rè tham gia tích cực hơn. Cuối cùng, học liệu điện tử mang lại sự gọn nhẹ tiện lợi mọi lúc mọi nơi đồng thời giảm đáng kể chi phí in ấn và lượng giấy tiêu thụ.",
-                "evidence_en": "Interactive digital platforms deliver authentic multimedia immersion with diverse native accents that static printed pages cannot replicate. Unlike printed textbooks that quickly grow obsolete after publication, digital materials continuously evolve alongside contemporary language and culture. Adaptive digital platforms personalize learning pace and provide immediate diagnostic feedback tailored to each student's weaknesses. Moreover, interactive tools and gamified learning activities dramatically boost motivation and encourage shy learners to participate actively. Finally, digital resources offer effortless portability for anytime study while substantially lowering printing costs and paper consumption.",
+                "evidence_vi": "Tài nguyên số mang đến trải nghiệm nghe nhìn đa phương tiện chân thực với nhiều giọng bản xứ mà trang sách tĩnh không thể tái hiện. Khác với sách in dễ lỗi thời sau khi xuất bản, học liệu số liên tục được cập nhật theo ngôn ngữ và văn hóa đương đại. Các nền tảng học tập thông minh có thể cá nhân hóa tốc độ học và cung cấp phản hồi sửa lỗi tức thì theo điểm yếu từng học viên. Hơn nữa, tính năng tương tác và trò chơi hóa bài học giúp tăng mạnh động lực và khuyến khích học sinh rụt rè tham gia tích cực hơn. Cuối cùng, học liệu điện tử mang lại sự gọn nhẹ tiện lợi mọi lúc mọi nơi đồng thời giảm đáng kể chi phí in ấn và lượng giấy tiêu thụ. Vì vậy, việc tích hợp tài nguyên số tương tác giúp lớp học ngoại ngữ hiện đại trở nên cuốn hút, linh hoạt và đáp ứng tốt hơn nhu cầu từng người học.",
+                "evidence_en": "Interactive digital platforms deliver authentic multimedia immersion with diverse native accents that static printed pages cannot replicate. Unlike printed textbooks that quickly grow obsolete after publication, digital materials continuously evolve alongside contemporary language and culture. Adaptive digital platforms personalize learning pace and provide immediate diagnostic feedback tailored to each student's weaknesses. Moreover, interactive tools and gamified learning activities dramatically boost motivation and encourage shy learners to participate actively. Finally, digital resources offer effortless portability for anytime study while substantially lowering printing costs and paper consumption. Therefore, integrating interactive digital resources enables modern language classrooms to become more engaging, flexible, and responsive to individual learners.",
                 "evidence_collocations": [
                   [
                     {
@@ -361714,6 +361140,16 @@ const ESSAY_DATA = [
                     {
                       "en": "paper consumption",
                       "vi": "lượng giấy tiêu thụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interactive digital resources",
+                      "vi": "tài nguyên số tương tác"
+                    },
+                    {
+                      "en": "responsive to learners",
+                      "vi": "đáp ứng tốt nhu cầu người học"
                     }
                   ]
                 ],
