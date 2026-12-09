@@ -184441,7 +184441,1320 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects]",
         "context": "In many countries, more couples are choosing to have children later in life. Instead of starting a family at a young age, many people prefer to focus on higher education, career development, financial stability, and personal goals before becoming parents. As a result, delaying childbirth has become an increasingly common trend in modern society.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of delaying childbirth. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Tại nhiều quốc gia, ngày càng nhiều cặp đôi lựa chọn sinh con ở độ tuổi muộn hơn. Thay vì lập gia đình từ khi còn trẻ, nhiều người muốn tập trung vào giáo dục đại học, phát triển sự nghiệp, ổn định tài chính và các mục tiêu cá nhân trước khi làm cha mẹ. Do đó, trì hoãn sinh con đã trở thành một xu hướng ngày càng phổ biến trong xã hội hiện đại.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và ảnh hưởng của việc trì hoãn sinh con. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Many modern couples choose to delay childbirth so they can complete higher education and build their careers.",
+            "vi": "Nhiều cặp đôi hiện đại chọn trì hoãn việc sinh con để hoàn thành học vấn bậc cao và xây dựng sự nghiệp."
+          },
+          {
+            "en": "Having children later in life brings both advantages and challenges for parents and children.",
+            "vi": "Sinh con ở độ tuổi muộn hơn mang lại cả lợi ích lẫn thách thức cho cha mẹ và con cái."
+          },
+          {
+            "en": "pursuing educational qualifications, gaining work experience, and achieving career advancement",
+            "vi": "theo đuổi bằng cấp học vấn, tích lũy kinh nghiệm làm việc và thăng tiến trong sự nghiệp"
+          },
+          {
+            "en": "saving money, building financial security, and managing rising living and childcare expenses",
+            "vi": "tiết kiệm tiền, xây dựng sự đảm bảo tài chính và trang trải chi phí sinh hoạt, chăm sóc trẻ tăng cao"
+          },
+          {
+            "en": "enjoying personal freedom, achieving relationship stability, and building emotional readiness",
+            "vi": "tận hưởng tự do cá nhân, đạt sự ổn định trong mối quan hệ và xây dựng sự sẵn sàng về cảm xúc"
+          },
+          {
+            "en": "providing better living conditions and stronger parenting skills through greater emotional maturity",
+            "vi": "cung cấp điều kiện sống tốt hơn và kỹ năng nuôi dạy con vững hơn nhờ sự trưởng thành về cảm xúc"
+          },
+          {
+            "en": "facing higher pregnancy complications, physical challenges, and a wider generation gap",
+            "vi": "đối mặt với biến chứng thai kỳ cao hơn, khó khăn về thể chất và khoảng cách thế hệ lớn hơn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: GIÁO DỤC ĐẠI HỌC (HIGHER EDUCATION)",
+                "point_en": "Many people want to complete their education before having children.",
+                "point_vi": "Nhiều người muốn hoàn thành việc học trước khi có con.",
+                "point_collocations": [
+                  {
+                    "en": "pursue higher education",
+                    "vi": "theo đuổi giáo dục bậc cao"
+                  }
+                ],
+                "evidence_en": "They need time to earn a university degree or pursue further education.",
+                "evidence_vi": "Họ cần thời gian để lấy bằng đại học hoặc học lên cao hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational qualifications",
+                      "vi": "bằng cấp học vấn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: PHÁT TRIỂN SỰ NGHIỆP (CAREER DEVELOPMENT)",
+                "point_en": "Many people want to focus on their careers before starting a family.",
+                "point_vi": "Nhiều người muốn tập trung phát triển sự nghiệp trước khi lập gia đình.",
+                "point_collocations": [
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "start a family",
+                    "vi": "lập gia đình, bắt đầu có con"
+                  }
+                ],
+                "evidence_en": "They want to have a stable job and achieve important career goals.",
+                "evidence_vi": "Họ muốn có một công việc ổn định và đạt được những mục tiêu nghề nghiệp quan trọng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "achieve career goals",
+                      "vi": "đạt được mục tiêu nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ỔN ĐỊNH TÀI CHÍNH (FINANCIAL STABILITY)",
+                "point_en": "Some couples delay having children because they want to have a better financial situation.",
+                "point_vi": "Một số cặp đôi trì hoãn việc sinh con vì muốn có tình hình tài chính tốt hơn.",
+                "point_collocations": [
+                  {
+                    "en": "delay childbirth",
+                    "vi": "trì hoãn việc sinh con"
+                  },
+                  {
+                    "en": "financial stability",
+                    "vi": "sự ổn định tài chính"
+                  }
+                ],
+                "evidence_en": "They need to save money to cover the costs of raising children.",
+                "evidence_vi": "Họ cần tiết kiệm tiền để trang trải chi phí nuôi dạy con cái.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    },
+                    {
+                      "en": "childcare expenses",
+                      "vi": "chi phí chăm sóc trẻ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: TỰ DO CÁ NHÂN (PERSONAL FREEDOM)",
+                "point_en": "Many people want to enjoy their personal lives before becoming parents.",
+                "point_vi": "Nhiều người muốn tận hưởng cuộc sống cá nhân trước khi trở thành cha mẹ.",
+                "point_collocations": [
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân"
+                  }
+                ],
+                "evidence_en": "They want to have time to travel, pursue hobbies, and experience new things.",
+                "evidence_vi": "Họ muốn có thời gian đi du lịch, theo đuổi sở thích và trải nghiệm những điều mới mẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pursue personal interests",
+                      "vi": "theo đuổi sở thích cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: HÔN NHÂN VÀ SỰ ỔN ĐỊNH TRONG MỐI QUAN HỆ (MARRIAGE AND RELATIONSHIP STABILITY)",
+                "point_en": "Some people want to have a stable relationship before having children.",
+                "point_vi": "Một số người muốn có một mối quan hệ tình cảm ổn định trước khi sinh con.",
+                "point_collocations": [
+                  {
+                    "en": "relationship stability",
+                    "vi": "sự ổn định trong mối quan hệ"
+                  }
+                ],
+                "evidence_en": "They need time to understand their partners and prepare for family life.",
+                "evidence_vi": "Họ cần thời gian để tìm hiểu đối phương và chuẩn bị cho cuộc sống gia đình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional readiness",
+                      "vi": "sự sẵn sàng về mặt cảm xúc"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: ĐIỀU KIỆN TÀI CHÍNH TỐT HƠN CHO CON CÁI (BETTER FINANCIAL CONDITIONS FOR CHILDREN)",
+                "point_en": "Delaying childbirth can help parents provide better living conditions for their children.",
+                "point_vi": "Sinh con muộn có thể giúp cha mẹ cung cấp điều kiện sống tốt hơn cho con.",
+                "point_collocations": [
+                  {
+                    "en": "provide better living conditions",
+                    "vi": "cung cấp điều kiện sống tốt hơn"
+                  }
+                ],
+                "evidence_en": "Parents have more time to save money and achieve a more stable income.",
+                "evidence_vi": "Cha mẹ có nhiều thời gian để tiết kiệm tiền và có thu nhập ổn định hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stable income",
+                      "vi": "thu nhập ổn định"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: KHẢ NĂNG NUÔI DẠY CON TRƯỞNG THÀNH HƠN (MORE MATURE PARENTING)",
+                "point_en": "People who have children later in life may become more mature and responsible parents.",
+                "point_vi": "Những người sinh con muộn có thể trở thành những bậc cha mẹ trưởng thành và có trách nhiệm hơn.",
+                "point_collocations": [
+                  {
+                    "en": "have children later in life",
+                    "vi": "sinh con ở độ tuổi muộn hơn"
+                  },
+                  {
+                    "en": "parenting skills",
+                    "vi": "kỹ năng nuôi dạy con"
+                  }
+                ],
+                "evidence_en": "They often have more life experience and better problem-solving skills.",
+                "evidence_vi": "Họ thường có nhiều kinh nghiệm sống và kỹ năng giải quyết vấn đề hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "life experience",
+                      "vi": "kinh nghiệm sống"
+                    },
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: RỦI RO SỨC KHỎE (HEALTH RISKS)",
+                "point_en": "Having children at an older age can increase the risk of health problems during pregnancy.",
+                "point_vi": "Sinh con ở độ tuổi cao có thể làm tăng nguy cơ gặp các vấn đề sức khỏe trong thai kỳ.",
+                "point_collocations": [
+                  {
+                    "en": "pregnancy complications",
+                    "vi": "các biến chứng thai kỳ"
+                  }
+                ],
+                "evidence_en": "Older women face a higher risk of certain complications, such as gestational diabetes and high blood pressure.",
+                "evidence_vi": "Phụ nữ lớn tuổi có nguy cơ gặp một số biến chứng như tiểu đường thai kỳ và huyết áp cao.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "gestational diabetes",
+                      "vi": "tiểu đường thai kỳ"
+                    },
+                    {
+                      "en": "high blood pressure",
+                      "vi": "huyết áp cao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: KHÓ KHĂN TRONG VIỆC NUÔI DẠY CON (DIFFICULTY IN RAISING CHILDREN)",
+                "point_en": "Older parents may find it more difficult to take care of young children.",
+                "point_vi": "Cha mẹ lớn tuổi có thể gặp khó khăn hơn trong việc chăm sóc con nhỏ.",
+                "point_collocations": [
+                  {
+                    "en": "childcare responsibilities",
+                    "vi": "trách nhiệm chăm sóc trẻ"
+                  }
+                ],
+                "evidence_en": "They may have less energy to take part in physical activities with their children.",
+                "evidence_vi": "Họ có thể ít năng lượng hơn để tham gia các hoạt động thể chất cùng con.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical challenges",
+                      "vi": "những khó khăn về thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: KHOẢNG CÁCH THẾ HỆ (GENERATION GAP)",
+                "point_en": "Delaying childbirth may increase the generation gap between parents and children.",
+                "point_vi": "Việc sinh con muộn có thể làm gia tăng khoảng cách thế hệ giữa cha mẹ và con cái.",
+                "point_collocations": [
+                  {
+                    "en": "generation gap",
+                    "vi": "khoảng cách thế hệ"
+                  }
+                ],
+                "evidence_en": "Parents and children may have different interests, opinions, and ways of using technology.",
+                "evidence_vi": "Cha mẹ và con cái có thể có sở thích, quan điểm và cách sử dụng công nghệ khác nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communication difficulties",
+                      "vi": "khó khăn trong giao tiếp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: GIÁO DỤC ĐẠI HỌC (HIGHER EDUCATION)",
+                "point_en": "The desire to achieve higher educational qualifications encourages many people to delay childbirth.",
+                "point_vi": "Mong muốn đạt được trình độ học vấn cao hơn khiến nhiều người trì hoãn việc sinh con.",
+                "point_collocations": [
+                  {
+                    "en": "educational qualifications",
+                    "vi": "bằng cấp học vấn"
+                  },
+                  {
+                    "en": "delay childbirth",
+                    "vi": "trì hoãn việc sinh con"
+                  }
+                ],
+                "evidence_en": "They need several years to complete university, postgraduate, or professional training programmes. Becoming parents too early may make it difficult for them to balance family responsibilities and their studies.",
+                "evidence_vi": "Họ cần nhiều năm để hoàn thành các chương trình đại học, sau đại học hoặc đào tạo chuyên môn. Việc trở thành cha mẹ quá sớm có thể khiến họ khó cân bằng giữa trách nhiệm gia đình và việc học.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pursue higher education",
+                      "vi": "theo đuổi giáo dục bậc cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "family responsibilities",
+                      "vi": "trách nhiệm gia đình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: PHÁT TRIỂN SỰ NGHIỆP (CAREER DEVELOPMENT)",
+                "point_en": "The desire to build a successful career is an important reason why couples delay having children.",
+                "point_vi": "Mong muốn xây dựng sự nghiệp vững chắc là một nguyên nhân quan trọng khiến các cặp đôi trì hoãn việc sinh con.",
+                "point_collocations": [
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "thăng tiến trong sự nghiệp"
+                  }
+                ],
+                "evidence_en": "Many people want to gain work experience and reach higher positions before becoming parents. Having children may interrupt career plans, especially for those who are still developing their careers.",
+                "evidence_vi": "Nhiều người muốn tích lũy kinh nghiệm làm việc và đạt được những vị trí tốt hơn trước khi trở thành cha mẹ. Việc sinh con có thể làm gián đoạn kế hoạch nghề nghiệp, đặc biệt đối với những người đang trong giai đoạn phát triển sự nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "gain work experience",
+                      "vi": "tích lũy kinh nghiệm làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "achieve career goals",
+                      "vi": "đạt được mục tiêu nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ỔN ĐỊNH TÀI CHÍNH (FINANCIAL STABILITY)",
+                "point_en": "Financial pressure encourages many couples to delay childbirth until they are financially prepared.",
+                "point_vi": "Áp lực tài chính khiến nhiều cặp đôi muốn trì hoãn việc sinh con cho đến khi họ có đủ khả năng kinh tế.",
+                "point_collocations": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  },
+                  {
+                    "en": "financial stability",
+                    "vi": "sự ổn định tài chính"
+                  }
+                ],
+                "evidence_en": "Housing, healthcare, and children's education costs place a considerable financial burden on families. Couples want to have savings and a stable income to ensure that their children have good living conditions.",
+                "evidence_vi": "Chi phí nhà ở, chăm sóc sức khỏe và giáo dục trẻ em ngày càng tạo ra gánh nặng lớn cho các gia đình. Các cặp đôi muốn có khoản tiết kiệm và nguồn thu nhập ổn định để đảm bảo con cái có điều kiện sống tốt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rising living costs",
+                      "vi": "chi phí sinh hoạt gia tăng"
+                    },
+                    {
+                      "en": "childcare expenses",
+                      "vi": "chi phí chăm sóc trẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stable income",
+                      "vi": "thu nhập ổn định"
+                    },
+                    {
+                      "en": "build financial security",
+                      "vi": "xây dựng sự đảm bảo tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: TỰ DO CÁ NHÂN VÀ PHÁT TRIỂN BẢN THÂN (PERSONAL FREEDOM AND SELF-DEVELOPMENT)",
+                "point_en": "The desire to enjoy life and develop personally makes many people unwilling to have children at a young age.",
+                "point_vi": "Mong muốn tận hưởng cuộc sống và phát triển bản thân khiến nhiều người chưa muốn có con sớm.",
+                "point_collocations": [
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân"
+                  },
+                  {
+                    "en": "self-development",
+                    "vi": "phát triển bản thân"
+                  }
+                ],
+                "evidence_en": "They want to spend time travelling, exploring new cultures, and pursuing personal interests. They believe that having children will reduce their personal time because parents must prioritize their children's needs.",
+                "evidence_vi": "Họ muốn dành thời gian đi du lịch, khám phá những nền văn hóa mới và theo đuổi sở thích cá nhân. Họ cho rằng việc có con sẽ làm giảm thời gian dành cho bản thân vì cha mẹ phải ưu tiên nhu cầu của trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "pursue personal interests",
+                      "vi": "theo đuổi sở thích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "family responsibilities",
+                      "vi": "trách nhiệm gia đình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỰ ỔN ĐỊNH TRONG MỐI QUAN HỆ VÀ SỰ SẴN SÀNG TÂM LÝ (RELATIONSHIP STABILITY AND EMOTIONAL READINESS)",
+                "point_en": "Many people want to achieve relationship stability and become emotionally prepared before becoming parents.",
+                "point_vi": "Nhiều người muốn đạt được sự ổn định trong mối quan hệ và chuẩn bị tâm lý trước khi trở thành cha mẹ.",
+                "point_collocations": [
+                  {
+                    "en": "relationship stability",
+                    "vi": "sự ổn định trong mối quan hệ"
+                  },
+                  {
+                    "en": "emotional readiness",
+                    "vi": "sự sẵn sàng về mặt cảm xúc"
+                  }
+                ],
+                "evidence_en": "They need time to build trust, understanding, and the ability to resolve conflicts with their partners. They want to make sure that both partners are ready to share the responsibilities of childcare and parenting.",
+                "evidence_vi": "Họ cần thời gian để xây dựng lòng tin, sự thấu hiểu và khả năng giải quyết mâu thuẫn với bạn đời. Họ muốn đảm bảo rằng cả hai người đều sẵn sàng chia sẻ trách nhiệm chăm sóc và nuôi dạy con cái.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relationship stability",
+                      "vi": "sự ổn định trong mối quan hệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "childcare responsibilities",
+                      "vi": "trách nhiệm chăm sóc trẻ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: CẢI THIỆN SỰ ỔN ĐỊNH TÀI CHÍNH (IMPROVED FINANCIAL SECURITY)",
+                "point_en": "Delaying childbirth can help families establish a stronger financial foundation.",
+                "point_vi": "Sinh con muộn có thể giúp các gia đình có nền tảng tài chính vững chắc hơn.",
+                "point_collocations": [
+                  {
+                    "en": "financial security",
+                    "vi": "sự đảm bảo tài chính"
+                  }
+                ],
+                "evidence_en": "Parents have more time to build assets, save money, and develop their careers. As a result, they can better afford their children's education, healthcare, and basic needs.",
+                "evidence_vi": "Cha mẹ có thêm thời gian tích lũy tài sản, tiết kiệm tiền và phát triển sự nghiệp. Nhờ đó, họ có thể chi trả tốt hơn cho giáo dục, chăm sóc sức khỏe và các nhu cầu thiết yếu của con cái.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save money",
+                      "vi": "tiết kiệm tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "afford children's education",
+                      "vi": "có khả năng chi trả cho việc học của con"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: SỰ TRƯỞNG THÀNH VỀ CẢM XÚC VÀ KỸ NĂNG NUÔI DẠY CON (GREATER EMOTIONAL MATURITY AND PARENTING SKILLS)",
+                "point_en": "Delaying childbirth can allow parents to become better prepared emotionally and develop stronger parenting skills.",
+                "point_vi": "Sinh con muộn có thể giúp cha mẹ chuẩn bị tốt hơn về mặt tâm lý và kỹ năng nuôi dạy trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "emotional maturity",
+                    "vi": "sự trưởng thành về cảm xúc"
+                  },
+                  {
+                    "en": "parenting skills",
+                    "vi": "kỹ năng nuôi dạy con"
+                  }
+                ],
+                "evidence_en": "More mature individuals are often better able to control their emotions and handle difficult situations. Life experience helps them make sensible decisions and guide their children more effectively.",
+                "evidence_vi": "Những người trưởng thành hơn thường có khả năng kiểm soát cảm xúc và xử lý các tình huống khó khăn tốt hơn. Kinh nghiệm sống giúp họ đưa ra những quyết định hợp lý và hướng dẫn con cái hiệu quả hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional maturity",
+                      "vi": "sự trưởng thành về cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "life experience",
+                      "vi": "kinh nghiệm sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: GIA TĂNG RỦI RO TRONG THAI KỲ VÀ SINH NỞ (INCREASED PREGNANCY AND CHILDBIRTH RISKS)",
+                "point_en": "Having children at an older age can increase the risk of reproductive and pregnancy-related health problems.",
+                "point_vi": "Sinh con ở độ tuổi cao có thể làm tăng nguy cơ gặp các vấn đề về sức khỏe sinh sản và thai kỳ.",
+                "point_collocations": [
+                  {
+                    "en": "reproductive health",
+                    "vi": "sức khỏe sinh sản"
+                  },
+                  {
+                    "en": "pregnancy complications",
+                    "vi": "các biến chứng thai kỳ"
+                  }
+                ],
+                "evidence_en": "Female fertility generally declines with age, making conception more difficult. Older pregnant women face higher risks of certain complications, such as gestational diabetes, pre-eclampsia, and chromosomal abnormalities in the fetus.",
+                "evidence_vi": "Khả năng sinh sản của phụ nữ thường giảm theo tuổi tác, khiến việc thụ thai trở nên khó khăn hơn. Phụ nữ mang thai ở độ tuổi cao có nguy cơ cao hơn đối với một số biến chứng như tiểu đường thai kỳ, tiền sản giật và bất thường nhiễm sắc thể ở thai nhi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "female fertility",
+                      "vi": "khả năng sinh sản của phụ nữ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gestational diabetes",
+                      "vi": "tiểu đường thai kỳ"
+                    },
+                    {
+                      "en": "pre-eclampsia",
+                      "vi": "tiền sản giật"
+                    },
+                    {
+                      "en": "chromosomal abnormalities",
+                      "vi": "bất thường nhiễm sắc thể"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: NHỮNG KHÓ KHĂN VỀ THỂ CHẤT KHI NUÔI DẠY CON (PHYSICAL CHALLENGES OF PARENTING)",
+                "point_en": "Older parents may face more physical challenges when caring for and raising young children.",
+                "point_vi": "Cha mẹ lớn tuổi có thể gặp nhiều thách thức về thể chất trong quá trình chăm sóc và nuôi dạy con nhỏ.",
+                "point_collocations": [
+                  {
+                    "en": "physical challenges",
+                    "vi": "những khó khăn về thể chất"
+                  }
+                ],
+                "evidence_en": "Looking after young children requires considerable time, energy, and daily physical activity. As parents get older, differences in health and physical fitness may make these responsibilities more demanding.",
+                "evidence_vi": "Việc chăm sóc trẻ nhỏ đòi hỏi nhiều thời gian, năng lượng và hoạt động thể chất hằng ngày. Khi cha mẹ lớn tuổi hơn, sự khác biệt về sức khỏe và thể lực có thể khiến những công việc này trở nên vất vả hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "childcare responsibilities",
+                      "vi": "trách nhiệm chăm sóc trẻ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical challenges",
+                      "vi": "những khó khăn về thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: KHOẢNG CÁCH THẾ HỆ LỚN HƠN (A WIDER GENERATION GAP)",
+                "point_en": "Delaying childbirth can create a wider generation gap, making communication between parents and children more difficult.",
+                "point_vi": "Sinh con muộn có thể tạo ra khoảng cách thế hệ lớn hơn, gây khó khăn cho việc giao tiếp giữa cha mẹ và con cái.",
+                "point_collocations": [
+                  {
+                    "en": "generation gap",
+                    "vi": "khoảng cách thế hệ"
+                  },
+                  {
+                    "en": "communication difficulties",
+                    "vi": "khó khăn trong giao tiếp"
+                  }
+                ],
+                "evidence_en": "Differences in lifestyles, interests, and social trends may lead to disagreements between the two generations. Parents may find it difficult to understand technological trends and issues that matter to their children.",
+                "evidence_vi": "Sự khác biệt về quan điểm sống, sở thích và xu hướng xã hội có thể dẫn đến những bất đồng giữa hai thế hệ. Cha mẹ có thể gặp khó khăn trong việc hiểu những xu hướng công nghệ và các vấn đề mà con cái quan tâm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "differences in lifestyles",
+                      "vi": "sự khác biệt trong lối sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communication difficulties",
+                      "vi": "khó khăn trong giao tiếp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "delay childbirth",
+              "vi": "trì hoãn việc sinh con",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "have children later in life",
+              "vi": "sinh con ở độ tuổi muộn hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "start a family",
+              "vi": "lập gia đình, bắt đầu có con",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "pursue higher education",
+              "vi": "theo đuổi giáo dục bậc cao",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "educational qualifications",
+              "vi": "bằng cấp học vấn",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "career development",
+              "vi": "phát triển sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "career advancement",
+              "vi": "thăng tiến trong sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "gain work experience",
+              "vi": "tích lũy kinh nghiệm làm việc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "achieve career goals",
+              "vi": "đạt được mục tiêu nghề nghiệp",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "financial security",
+              "vi": "sự đảm bảo tài chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "stable income",
+              "vi": "thu nhập ổn định",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "provide better living conditions",
+              "vi": "cung cấp điều kiện sống tốt hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "afford children's education",
+              "vi": "có khả năng chi trả cho việc học của con",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "emotional maturity",
+              "vi": "sự trưởng thành về cảm xúc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "parenting skills",
+              "vi": "kỹ năng nuôi dạy con",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "life experience",
+              "vi": "kinh nghiệm sống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "problem-solving skills",
+              "vi": "kỹ năng giải quyết vấn đề",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "reproductive health",
+              "vi": "sức khỏe sinh sản",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "delay",
+                "ipa": "/dɪˈleɪ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "trì hoãn",
+                "example_en": "Many modern couples choose to delay childbirth until their thirties.",
+                "example_vi": "Nhiều cặp đôi hiện đại chọn trì hoãn việc sinh con đến độ tuổi ba mươi.",
+                "word_family": []
+              },
+              {
+                "word": "postgraduate",
+                "ipa": "/ˌpəʊstˈɡrædʒuət/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "sau đại học",
+                "example_en": "Some graduates complete postgraduate courses before starting a family.",
+                "example_vi": "Một số sinh viên tốt nghiệp hoàn thành khóa học sau đại học trước khi lập gia đình.",
+                "word_family": [
+                  {
+                    "word": "graduate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "stability",
+                "ipa": "/stəˈbɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự ổn định",
+                "example_en": "Financial stability gives parents peace of mind when raising children.",
+                "example_vi": "Sự ổn định tài chính giúp cha mẹ yên tâm hơn khi nuôi dạy con cái.",
+                "word_family": [
+                  {
+                    "word": "stable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "advancement",
+                "ipa": "/ədˈvɑːnsmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự thăng tiến, tiến bộ",
+                "example_en": "Young professionals often focus on career advancement in their twenties.",
+                "example_vi": "Người đi làm trẻ thường tập trung vào sự thăng tiến nghề nghiệp ở tuổi đôi mươi.",
+                "word_family": [
+                  {
+                    "word": "advance",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "interrupt",
+                "ipa": "/ˌɪntəˈrʌpt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "làm gián đoạn",
+                "example_en": "Some workers worry that early parenthood may interrupt their career plans.",
+                "example_vi": "Một số người đi làm lo ngại rằng làm cha mẹ sớm có thể làm gián đoạn kế hoạch nghề nghiệp.",
+                "word_family": [
+                  {
+                    "word": "interruption",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜːdn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "gánh nặng",
+                "example_en": "High housing and childcare costs create a heavy financial burden for families.",
+                "example_vi": "Chi phí nhà ở và chăm sóc trẻ cao tạo ra gánh nặng tài chính lớn cho các gia đình.",
+                "word_family": []
+              },
+              {
+                "word": "readiness",
+                "ipa": "/ˈredinəs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự sẵn sàng",
+                "example_en": "Emotional readiness is very important before couples decide to have a baby.",
+                "example_vi": "Sự sẵn sàng về mặt cảm xúc rất quan trọng trước khi các cặp đôi quyết định sinh con.",
+                "word_family": [
+                  {
+                    "word": "ready",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "resolve",
+                "ipa": "/rɪˈzɒlv/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "giải quyết (mâu thuẫn, vấn đề)",
+                "example_en": "Strong couples learn to communicate calmly and resolve conflicts together.",
+                "example_vi": "Các cặp đôi bền vững học cách giao tiếp bình tĩnh và cùng nhau giải quyết mâu thuẫn.",
+                "word_family": [
+                  {
+                    "word": "resolution",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "asset",
+                "ipa": "/ˈæset/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tài sản",
+                "example_en": "Working for several years helps couples save money and build family assets.",
+                "example_vi": "Đi làm nhiều năm giúp các cặp đôi tiết kiệm tiền và tích lũy tài sản gia đình.",
+                "word_family": []
+              },
+              {
+                "word": "afford",
+                "ipa": "/əˈfɔːd/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "có đủ khả năng chi trả",
+                "example_en": "A stable income helps parents afford good schools and healthcare for children.",
+                "example_vi": "Thu nhập ổn định giúp cha mẹ có đủ khả năng chi trả trường học và y tế tốt cho con.",
+                "word_family": [
+                  {
+                    "word": "affordable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "maturity",
+                "ipa": "/məˈtʃʊərəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự trưởng thành, chín chắn",
+                "example_en": "Emotional maturity helps older parents stay patient with young children.",
+                "example_vi": "Sự trưởng thành về cảm xúc giúp cha mẹ lớn tuổi giữ được sự kiên nhẫn với trẻ nhỏ.",
+                "word_family": [
+                  {
+                    "word": "mature",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "sensible",
+                "ipa": "/ˈsensəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "hợp lý, sáng suốt",
+                "example_en": "Life experience helps parents make sensible decisions for their family.",
+                "example_vi": "Kinh nghiệm sống giúp cha mẹ đưa ra những quyết định hợp lý cho gia đình.",
+                "word_family": []
+              },
+              {
+                "word": "fertility",
+                "ipa": "/fəˈtɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khả năng sinh sản",
+                "example_en": "Medical experts note that female fertility naturally declines with age.",
+                "example_vi": "Các chuyên gia y tế lưu ý rằng khả năng sinh sản của phụ nữ giảm tự nhiên theo tuổi tác.",
+                "word_family": [
+                  {
+                    "word": "fertile",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "pregnancy",
+                "ipa": "/ˈpreɡnənsi/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thai kỳ, sự mang thai",
+                "example_en": "Regular medical check-ups help reduce health risks during pregnancy.",
+                "example_vi": "Khám sức khỏe định kỳ giúp giảm rủi ro sức khỏe trong thai kỳ.",
+                "word_family": [
+                  {
+                    "word": "pregnant",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "complication",
+                "ipa": "/ˌkɒmplɪˈkeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "biến chứng, rắc rối",
+                "example_en": "Having a baby at an older age can increase the risk of pregnancy complications.",
+                "example_vi": "Sinh con ở tuổi cao có thể làm tăng nguy cơ gặp các biến chứng thai kỳ.",
+                "word_family": [
+                  {
+                    "word": "complicated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "demanding",
+                "ipa": "/dɪˈmɑːndɪŋ/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đòi hỏi nhiều sức lực, vất vả",
+                "example_en": "Caring for active toddlers can be physically demanding for older parents.",
+                "example_vi": "Chăm sóc trẻ nhỏ hiếu động có thể rất vất vả về thể chất đối với cha mẹ lớn tuổi.",
+                "word_family": [
+                  {
+                    "word": "demand",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "delay_childbirth_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân của việc sinh con muộn",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "delay childbirth",
+                    "vi": "trì hoãn việc sinh con",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "More young couples choose to delay childbirth for education and work.",
+                    "example_vi": "Ngày càng nhiều cặp đôi trẻ chọn trì hoãn việc sinh con để học tập và làm việc."
+                  },
+                  {
+                    "en": "have children later in life",
+                    "vi": "sinh con ở độ tuổi muộn hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many families decide to have children later in life when they feel ready.",
+                    "example_vi": "Nhiều gia đình quyết định sinh con ở độ tuổi muộn hơn khi họ cảm thấy sẵn sàng."
+                  },
+                  {
+                    "en": "start a family",
+                    "vi": "lập gia đình, bắt đầu có con",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young adults often want a stable job before they start a family.",
+                    "example_vi": "Người trẻ thường muốn có công việc ổn định trước khi lập gia đình."
+                  },
+                  {
+                    "en": "pursue higher education",
+                    "vi": "theo đuổi giáo dục bậc cao",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Many students spend years to pursue higher education and earn advanced degrees.",
+                    "example_vi": "Nhiều sinh viên dành nhiều năm để theo đuổi giáo dục bậc cao và lấy bằng cấp cao hơn."
+                  },
+                  {
+                    "en": "educational qualifications",
+                    "vi": "bằng cấp học vấn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Gaining strong educational qualifications takes time and focused effort.",
+                    "example_vi": "Đạt được bằng cấp học vấn vững chắc đòi hỏi thời gian và nỗ lực tập trung."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Early twenties are often an important period for career development.",
+                    "example_vi": "Độ tuổi đầu hai mươi thường là giai đoạn quan trọng cho phát triển sự nghiệp."
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "thăng tiến trong sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Some employees delay parenthood to focus on career advancement first.",
+                    "example_vi": "Một số nhân viên trì hoãn việc làm cha mẹ để tập trung thăng tiến trong sự nghiệp trước."
+                  },
+                  {
+                    "en": "gain work experience",
+                    "vi": "tích lũy kinh nghiệm làm việc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Graduates need several years to gain work experience and build confidence.",
+                    "example_vi": "Sinh viên ra trường cần vài năm để tích lũy kinh nghiệm làm việc và xây dựng sự tự tin."
+                  },
+                  {
+                    "en": "achieve career goals",
+                    "vi": "đạt được mục tiêu nghề nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many professionals prefer to achieve career goals before raising children.",
+                    "example_vi": "Nhiều người đi làm thích đạt được mục tiêu nghề nghiệp trước khi nuôi dạy con."
+                  },
+                  {
+                    "en": "financial stability",
+                    "vi": "sự ổn định tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Couples often wait until they reach financial stability to have children.",
+                    "example_vi": "Các cặp đôi thường đợi đến khi đạt được sự ổn định tài chính mới sinh con."
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy financial pressure makes young families careful about having babies early.",
+                    "example_vi": "Áp lực tài chính nặng nề khiến các gia đình trẻ thận trọng khi sinh con sớm."
+                  },
+                  {
+                    "en": "rising living costs",
+                    "vi": "chi phí sinh hoạt gia tăng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rising living costs in big cities force many couples to save longer.",
+                    "example_vi": "Chi phí sinh hoạt gia tăng ở các thành phố lớn buộc nhiều cặp đôi tiết kiệm lâu hơn."
+                  },
+                  {
+                    "en": "childcare expenses",
+                    "vi": "chi phí chăm sóc trẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Parents need a reliable budget to cover growing childcare expenses.",
+                    "example_vi": "Cha mẹ cần ngân sách vững vàng để trang trải chi phí chăm sóc trẻ ngày càng tăng."
+                  },
+                  {
+                    "en": "save money",
+                    "vi": "tiết kiệm tiền",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Working for several years allows couples to save money for future children.",
+                    "example_vi": "Đi làm trong vài năm cho phép các cặp đôi tiết kiệm tiền cho con cái sau này."
+                  },
+                  {
+                    "en": "build financial security",
+                    "vi": "xây dựng sự đảm bảo tài chính",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Delaying parenthood gives partners time to build financial security together.",
+                    "example_vi": "Trì hoãn việc làm cha mẹ mang lại cho hai vợ chồng thời gian cùng xây dựng sự đảm bảo tài chính."
+                  },
+                  {
+                    "en": "personal freedom",
+                    "vi": "tự do cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some young adults want to enjoy personal freedom and travel before having kids.",
+                    "example_vi": "Một số người trẻ muốn tận hưởng tự do cá nhân và du lịch trước khi có con."
+                  },
+                  {
+                    "en": "pursue personal interests",
+                    "vi": "theo đuổi sở thích cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Having free time lets young people learn new skills and pursue personal interests.",
+                    "example_vi": "Có thời gian rảnh giúp người trẻ học kỹ năng mới và theo đuổi sở thích cá nhân."
+                  },
+                  {
+                    "en": "self-development",
+                    "vi": "phát triển bản thân",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Many individuals focus on self-development before taking on parental roles.",
+                    "example_vi": "Nhiều cá nhân tập trung vào phát triển bản thân trước khi đảm nhận vai trò làm cha mẹ."
+                  },
+                  {
+                    "en": "emotional readiness",
+                    "vi": "sự sẵn sàng về mặt cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Raising a child requires both financial preparation and emotional readiness.",
+                    "example_vi": "Nuôi dạy một đứa trẻ đòi hỏi cả sự chuẩn bị tài chính và sự sẵn sàng về mặt cảm xúc."
+                  },
+                  {
+                    "en": "relationship stability",
+                    "vi": "sự ổn định trong mối quan hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Partners want to build trust and relationship stability before starting a family.",
+                    "example_vi": "Hai vợ chồng muốn xây dựng niềm tin và sự ổn định trong mối quan hệ trước khi sinh con."
+                  },
+                  {
+                    "en": "family responsibilities",
+                    "vi": "trách nhiệm gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Balancing full-time study with heavy family responsibilities can be very difficult.",
+                    "example_vi": "Cân bằng việc học toàn thời gian với trách nhiệm gia đình nặng nề có thể rất khó khăn."
+                  }
+                ]
+              },
+              {
+                "id": "delay_childbirth_effects",
+                "badge": "ẢNH HƯỞNG (EFFECTS)",
+                "theme": "Effects – Ảnh hưởng của việc sinh con muộn",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "financial security",
+                    "vi": "sự đảm bảo tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Older parents often enjoy stronger financial security for their children.",
+                    "example_vi": "Cha mẹ lớn tuổi hơn thường có sự đảm bảo tài chính vững vàng hơn cho con cái."
+                  },
+                  {
+                    "en": "stable income",
+                    "vi": "thu nhập ổn định",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Having a stable income makes it easier to pay for family needs.",
+                    "example_vi": "Có thu nhập ổn định giúp dễ dàng chi trả cho các nhu cầu gia đình hơn."
+                  },
+                  {
+                    "en": "provide better living conditions",
+                    "vi": "cung cấp điều kiện sống tốt hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Saved money helps parents provide better living conditions for their children.",
+                    "example_vi": "Tiền tiết kiệm giúp cha mẹ cung cấp điều kiện sống tốt hơn cho con cái."
+                  },
+                  {
+                    "en": "afford children's education",
+                    "vi": "có khả năng chi trả cho việc học của con",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Financially prepared families can more easily afford children's education.",
+                    "example_vi": "Những gia đình chuẩn bị tốt về tài chính dễ có khả năng chi trả cho việc học của con hơn."
+                  },
+                  {
+                    "en": "emotional maturity",
+                    "vi": "sự trưởng thành về cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Greater emotional maturity helps parents handle family stress calmly.",
+                    "example_vi": "Sự trưởng thành về cảm xúc lớn hơn giúp cha mẹ bình tĩnh xử lý căng thẳng gia đình."
+                  },
+                  {
+                    "en": "parenting skills",
+                    "vi": "kỹ năng nuôi dạy con",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Older couples often take time to learn practical parenting skills.",
+                    "example_vi": "Các cặp đôi lớn tuổi hơn thường dành thời gian học các kỹ năng nuôi dạy con thiết thực."
+                  },
+                  {
+                    "en": "life experience",
+                    "vi": "kinh nghiệm sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Rich life experience allows parents to give sensible advice to their kids.",
+                    "example_vi": "Kinh nghiệm sống phong phú cho phép cha mẹ đưa ra lời khuyên hợp lý cho con."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mature adults usually have stronger problem-solving skills in daily family life.",
+                    "example_vi": "Người trưởng thành thường có kỹ năng giải quyết vấn đề tốt hơn trong đời sống gia đình."
+                  },
+                  {
+                    "en": "reproductive health",
+                    "vi": "sức khỏe sinh sản",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Age can affect couples' reproductive health and pregnancy safety.",
+                    "example_vi": "Tuổi tác có thể ảnh hưởng đến sức khỏe sinh sản và độ an toàn thai kỳ của các cặp đôi."
+                  },
+                  {
+                    "en": "female fertility",
+                    "vi": "khả năng sinh sản của phụ nữ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Female fertility tends to decline gradually after the mid-thirties.",
+                    "example_vi": "Khả năng sinh sản của phụ nữ có xu hướng giảm dần sau tuổi ba mươi lăm."
+                  },
+                  {
+                    "en": "pregnancy complications",
+                    "vi": "các biến chứng thai kỳ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Doctors monitor older mothers closely to prevent pregnancy complications.",
+                    "example_vi": "Bác sĩ theo dõi sát sao các bà mẹ lớn tuổi để phòng tránh các biến chứng thai kỳ."
+                  },
+                  {
+                    "en": "gestational diabetes",
+                    "vi": "tiểu đường thai kỳ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Older pregnant women have a higher risk of developing gestational diabetes.",
+                    "example_vi": "Phụ nữ mang thai lớn tuổi có nguy cơ mắc tiểu đường thai kỳ cao hơn."
+                  },
+                  {
+                    "en": "high blood pressure",
+                    "vi": "huyết áp cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "High blood pressure during pregnancy requires careful medical attention.",
+                    "example_vi": "Huyết áp cao trong thai kỳ cần được chăm sóc y tế cẩn thận."
+                  },
+                  {
+                    "en": "pre-eclampsia",
+                    "vi": "tiền sản giật",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Regular hospital visits help detect early signs of pre-eclampsia.",
+                    "example_vi": "Khám thai định kỳ giúp phát hiện sớm các dấu hiệu tiền sản giật."
+                  },
+                  {
+                    "en": "chromosomal abnormalities",
+                    "vi": "bất thường nhiễm sắc thể",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Late pregnancy is linked to a higher risk of chromosomal abnormalities in the fetus.",
+                    "example_vi": "Mang thai muộn có liên quan đến nguy cơ cao hơn về bất thường nhiễm sắc thể ở thai nhi."
+                  },
+                  {
+                    "en": "physical challenges",
+                    "vi": "những khó khăn về thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Older parents may experience physical challenges when caring for active toddlers.",
+                    "example_vi": "Cha mẹ lớn tuổi có thể gặp những khó khăn về thể chất khi chăm sóc trẻ nhỏ hiếu động."
+                  },
+                  {
+                    "en": "generation gap",
+                    "vi": "khoảng cách thế hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A large age difference between parents and children can widen the generation gap.",
+                    "example_vi": "Khoảng cách tuổi tác lớn giữa cha mẹ và con cái có thể làm rộng thêm khoảng cách thế hệ."
+                  },
+                  {
+                    "en": "communication difficulties",
+                    "vi": "khó khăn trong giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Different views on modern trends can cause communication difficulties at home.",
+                    "example_vi": "Quan điểm khác nhau về xu hướng hiện đại có thể gây khó khăn trong giao tiếp ở nhà."
+                  },
+                  {
+                    "en": "differences in lifestyles",
+                    "vi": "sự khác biệt trong lối sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Differences in lifestyles and interests sometimes lead to family disagreements.",
+                    "example_vi": "Sự khác biệt trong lối sống và sở thích đôi khi dẫn đến bất đồng trong gia đình."
+                  },
+                  {
+                    "en": "childcare responsibilities",
+                    "vi": "trách nhiệm chăm sóc trẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Daily childcare responsibilities demand a lot of time and energy from parents.",
+                    "example_vi": "Trách nhiệm chăm sóc trẻ hằng ngày đòi hỏi rất nhiều thời gian và năng lượng từ cha mẹ."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>delaying childbirth</strong> has become a common trend in many countries. This choice affects families and individuals in different ways. <strong>This essay will discuss the main causes of this trend and its possible effects.</strong>\n\n<strong>This trend can be caused by several factors.</strong> One major cause is that <strong><em>many people want to complete their education before having children</em></strong>. They need time to earn a university degree or pursue further education. Another contributing factor is that <strong><em>many people want to focus on their careers before starting a family</em></strong>. They want to have a stable job and achieve important career goals. A further reason is that <strong><em>some couples delay having children because they want to have a better financial situation</em></strong>. They need to save money to cover the costs of raising children.\n\n<strong>This trend can lead to both positive and negative effects.</strong> On the positive side, <strong><em>delaying childbirth can help parents provide better living conditions for their children</em></strong>. Parents have more time to save money and achieve a more stable income. Another benefit is that <strong><em>older parents may become more mature and responsible</em></strong>. They often have more life experience and better problem-solving skills. However, one serious risk is that <strong><em>having children at an older age can increase the risk of health problems during pregnancy</em></strong>. Older women face a higher risk of certain complications, such as gestational diabetes and high blood pressure.\n\nIn conclusion, <strong>delaying childbirth</strong> is caused by education, career, and financial goals, and it brings both benefits and health risks. By understanding these causes and effects, couples can plan their family life more carefully in the future.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc sinh con muộn</strong> đã trở thành một xu hướng phổ biến ở nhiều quốc gia. Lựa chọn này ảnh hưởng đến các gia đình và cá nhân theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của xu hướng này và các ảnh hưởng có thể xảy ra.</strong>\n\n<strong>Xu hướng này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>nhiều người muốn hoàn thành việc học trước khi có con</em></strong>. Họ cần thời gian để lấy bằng đại học hoặc học lên cao hơn. Một yếu tố góp phần khác là <strong><em>nhiều người muốn tập trung phát triển sự nghiệp trước khi lập gia đình</em></strong>. Họ muốn có một công việc ổn định và đạt được những mục tiêu nghề nghiệp quan trọng. Một lý do nữa là <strong><em>một số cặp đôi trì hoãn việc sinh con vì muốn có tình hình tài chính tốt hơn</em></strong>. Họ cần tiết kiệm tiền để trang trải chi phí nuôi dạy con cái.\n\n<strong>Xu hướng này có thể dẫn đến cả ảnh hưởng tích cực lẫn tiêu cực.</strong> Về mặt tích cực, <strong><em>sinh con muộn có thể giúp cha mẹ cung cấp điều kiện sống tốt hơn cho con</em></strong>. Cha mẹ có nhiều thời gian để tiết kiệm tiền và có thu nhập ổn định hơn. Một lợi ích khác là <strong><em>cha mẹ lớn tuổi hơn có thể trở nên trưởng thành và có trách nhiệm hơn</em></strong>. Họ thường có nhiều kinh nghiệm sống và kỹ năng giải quyết vấn đề hơn. Tuy nhiên, một rủi ro nghiêm trọng là <strong><em>sinh con ở độ tuổi cao có thể làm tăng nguy cơ gặp các vấn đề sức khỏe trong thai kỳ</em></strong>. Phụ nữ lớn tuổi có nguy cơ gặp một số biến chứng như tiểu đường thai kỳ và huyết áp cao.\n\nTóm lại, <strong>việc sinh con muộn</strong> bắt nguồn từ mục tiêu học tập, sự nghiệp và tài chính, đồng thời mang lại cả lợi ích lẫn rủi ro sức khỏe. Bằng cách hiểu rõ những nguyên nhân và ảnh hưởng này, các cặp đôi có thể lập kế hoạch cho cuộc sống gia đình cẩn thận hơn trong tương lai.",
+          "sample_b2": "In recent years, <strong>delaying childbirth</strong> has become an increasingly common trend in many modern societies. More couples now decide to have children later in life rather than starting a family at a young age. <strong>This essay will examine the main causes of this trend and discuss its major effects on families.</strong>\n\n<strong>There are several important reasons why couples choose to have children later.</strong> One major cause is that <strong><em>many people want to achieve higher educational qualifications before becoming parents</em></strong>. They need several years to complete university, postgraduate, or professional training programmes, and becoming parents too early can make it difficult to balance family responsibilities and studies. Another contributing factor is <strong><em>the desire to build a successful career</em></strong>. Many young adults want to gain work experience and reach higher positions first because having children can interrupt important career plans. A further reason is <strong><em>financial pressure</em></strong>. Housing, healthcare, and children's education costs place a heavy financial burden on families, so couples want savings and a stable income to provide good living conditions.\n\n<strong>This trend can have both positive and negative effects on parents and children.</strong> On the positive side, <strong><em>delaying childbirth helps families build a stronger financial foundation</em></strong>. Parents have more time to build assets, save money, and advance in their careers, so they can better afford education, healthcare, and basic needs. Another advantage is <strong><em>greater emotional maturity and stronger parenting skills</em></strong>. More mature adults are often better at controlling their emotions, handling difficult situations, and guiding their children sensibly. On the negative side, however, <strong><em>having children at an older age increases reproductive and pregnancy-related health risks</em></strong>. Female fertility generally declines with age, making conception harder, and older pregnant women face higher risks of complications such as gestational diabetes, pre-eclampsia, and chromosomal abnormalities in the fetus.\n\nIn conclusion, <strong>delaying childbirth</strong> is mainly driven by <strong><em>higher education</em></strong>, <strong><em>career development</em></strong>, and <strong><em>financial stability</em></strong>. While it can bring <strong><em>stronger financial security</em></strong> and <strong><em>greater emotional maturity</em></strong>, it also creates <strong><em>higher pregnancy and health risks</em></strong>. Understanding both the causes and effects helps couples make informed and balanced decisions about starting a family.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc sinh con muộn</strong> đã trở thành một xu hướng ngày càng phổ biến trong nhiều xã hội hiện đại. Ngày càng nhiều cặp đôi quyết định sinh con ở độ tuổi muộn hơn thay vì lập gia đình từ khi còn trẻ. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của xu hướng này và thảo luận các ảnh hưởng lớn của nó đối với gia đình.</strong>\n\n<strong>Có một số lý do quan trọng khiến các cặp đôi lựa chọn sinh con muộn hơn.</strong> Một nguyên nhân lớn là <strong><em>nhiều người muốn đạt được trình độ học vấn cao hơn trước khi làm cha mẹ</em></strong>. Họ cần nhiều năm để hoàn thành các chương trình đại học, sau đại học hoặc đào tạo chuyên môn, và việc làm cha mẹ quá sớm có thể khiến họ khó cân bằng giữa trách nhiệm gia đình và việc học. Một yếu tố góp phần khác là <strong><em>mong muốn xây dựng một sự nghiệp thành công</em></strong>. Nhiều người trẻ muốn tích lũy kinh nghiệm làm việc và đạt vị trí cao hơn trước bởi sinh con có thể làm gián đoạn những kế hoạch nghề nghiệp quan trọng. Một lý do nữa là <strong><em>áp lực tài chính</em></strong>. Chi phí nhà ở, chăm sóc sức khỏe và giáo dục trẻ em đặt gánh nặng tài chính lớn lên các gia đình, nên các cặp đôi muốn có khoản tiết kiệm và thu nhập ổn định để đảm bảo điều kiện sống tốt.\n\n<strong>Xu hướng này có thể mang lại cả ảnh hưởng tích cực lẫn tiêu cực cho cha mẹ và con cái.</strong> Về mặt tích cực, <strong><em>sinh con muộn giúp các gia đình xây dựng nền tảng tài chính vững chắc hơn</em></strong>. Cha mẹ có thêm thời gian tích lũy tài sản, tiết kiệm tiền và phát triển sự nghiệp, nhờ đó có thể chi trả tốt hơn cho giáo dục, y tế và các nhu cầu thiết yếu. Một lợi thế khác là <strong><em>sự trưởng thành lớn hơn về cảm xúc và kỹ năng nuôi dạy con vững vàng hơn</em></strong>. Người trưởng thành hơn thường kiểm soát cảm xúc tốt hơn, xử lý tình huống khó khăn hiệu quả hơn và định hướng con cái hợp lý hơn. Tuy nhiên, về mặt tiêu cực, <strong><em>sinh con ở độ tuổi cao làm tăng nguy cơ gặp các vấn đề về sức khỏe sinh sản và thai kỳ</em></strong>. Khả năng sinh sản của phụ nữ thường giảm theo tuổi tác khiến việc thụ thai khó khăn hơn, và phụ nữ mang thai lớn tuổi đối mặt nguy cơ cao hơn với các biến chứng như tiểu đường thai kỳ, tiền sản giật và bất thường nhiễm sắc thể ở thai nhi.\n\nTóm lại, <strong>việc sinh con muộn</strong> chủ yếu bắt nguồn từ <strong><em>giáo dục đại học</em></strong>, <strong><em>phát triển sự nghiệp</em></strong> và <strong><em>sự ổn định tài chính</em></strong>. Mặc dù mang lại <strong><em>sự đảm bảo tài chính vững hơn</em></strong> và <strong><em>sự trưởng thành về cảm xúc</em></strong>, xu hướng này cũng tạo ra <strong><em>rủi ro thai kỳ và sức khỏe cao hơn</em></strong>. Hiểu rõ cả nguyên nhân lẫn ảnh hưởng giúp các cặp đôi đưa ra quyết định sáng suốt và cân bằng về việc lập gia đình.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Sức khỏe",
+                "title": "Xu hướng sinh con muộn ở đô thị: Nguyên nhân kinh tế, sự nghiệp và lưu ý sức khỏe",
+                "summary": "Phân tích lý do các cặp vợ chồng trẻ trì hoãn sinh con để học tập, ổn định tài chính và sự nghiệp, cùng những khuyến nghị y khoa về sức khỏe thai kỳ.",
+                "url": "https://vnexpress.net/suc-khoe"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Sinh con sau tuổi 30: Lợi thế trưởng thành về tài chính và thách thức nuôi dạy trẻ",
+                "summary": "Chia sẻ góc nhìn từ chuyên gia tâm lý và gia đình về mặt tích cực của sự chín chắn khi làm cha mẹ và thách thức về sức lực cũng như khoảng cách thế hệ.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "OECD Family Database",
+                "title": "Why Couples Are Having Children Later in Life Across Modern Economies",
+                "summary": "Reviews how longer higher education, career goals, and rising housing and childcare expenses influence the average age of first-time parents.",
+                "url": "https://www.oecd.org/en/data/datasets/oecd-family-database.html"
+              },
+              {
+                "source": "BBC Future",
+                "title": "Having Children Later: Financial Readiness, Emotional Maturity, and Health Factors",
+                "summary": "Explores both the advantages of greater financial stability and parenting maturity and the biological risks and physical demands of later parenthood.",
+                "url": "https://www.bbc.com/future"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 25,
