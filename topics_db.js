@@ -354816,7 +354816,1189 @@ const ESSAY_DATA = [
         "title_vi": "Môn nghệ thuật ở trường học: cần thiết hay lãng phí thời gian?",
         "context": "Art has been a part of school education for many years and is taught in various forms, such as drawing, painting, music, and design. Some people believe that art is an essential subject because it helps students develop creativity, express their ideas and emotions, and improve their personal development. Others argue that art is less important than academic subjects and that students should spend more time studying practical subjects such as mathematics, science, and languages to improve their future career prospects.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Nghệ thuật đã là một phần của giáo dục học đường trong nhiều năm và được giảng dạy dưới nhiều hình thức khác nhau như vẽ, hội họa, âm nhạc và thiết kế. Một số người tin rằng nghệ thuật là môn học thiết yếu vì giúp học sinh phát triển khả năng sáng tạo, thể hiện ý tưởng, cảm xúc và hoàn thiện bản thân. Những người khác lại lập luận rằng nghệ thuật kém quan trọng hơn các môn học thuật và học sinh nên dành nhiều thời gian hơn cho các môn thực tiễn như toán học, khoa học và ngoại ngữ để cải thiện triển vọng nghề nghiệp trong tương lai.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Art plays an essential role in school education and supports students' overall development.",
+            "vi": "Nghệ thuật đóng vai trò thiết yếu trong giáo dục học đường và hỗ trợ sự phát triển toàn diện của học sinh."
+          },
+          {
+            "en": "Practical academic subjects should be prioritized to improve students' future career prospects.",
+            "vi": "Các môn học thuật thực tiễn nên được ưu tiên để cải thiện triển vọng nghề nghiệp tương lai của học sinh."
+          },
+          {
+            "en": "nurturing creativity, imagination, independent thinking, and original ideas through artistic activities",
+            "vi": "nuôi dưỡng khả năng sáng tạo, trí tưởng tượng, tư duy độc lập và ý tưởng độc đáo qua các hoạt động nghệ thuật"
+          },
+          {
+            "en": "releasing academic pressure, improving mental well-being, and building perseverance and self-discipline",
+            "vi": "giải tỏa áp lực học tập, cải thiện sức khỏe tinh thần và rèn luyện tính kiên trì, kỷ luật"
+          },
+          {
+            "en": "developing logical thinking, data analysis, and effective communication through core subjects",
+            "vi": "phát triển tư duy logic, phân tích dữ liệu và giao tiếp hiệu quả thông qua các môn học chính"
+          },
+          {
+            "en": "meeting university admission requirements and building a strong academic foundation for professional careers",
+            "vi": "đáp ứng yêu cầu tuyển sinh đại học và xây dựng nền tảng học thuật vững chắc cho các nghề nghiệp chuyên môn"
+          },
+          {
+            "en": "maintaining a healthy balance between art subjects and academic disciplines in modern schools",
+            "vi": "duy trì sự cân bằng lành mạnh giữa các môn nghệ thuật và các môn học thuật trong trường học hiện đại"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: NGHỆ THUẬT LÀ MÔN HỌC THIẾT YẾU ĐỐI VỚI HỌC SINH",
+                "point_en": "Art plays an important role in students' overall development.",
+                "point_vi": "Nghệ thuật đóng vai trò quan trọng trong sự phát triển toàn diện của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "overall development",
+                    "vi": "sự phát triển toàn diện"
+                  },
+                  {
+                    "en": "develop creativity",
+                    "vi": "phát triển khả năng sáng tạo"
+                  }
+                ],
+                "evidence_en": "Art helps students develop their creativity and imagination. Students can express their thoughts and feelings through drawing, music or creative activities. Art activities help them reduce stress after long hours of studying. Students can learn to be patient when practising artistic skills. Group art activities help them improve their teamwork and communication skills.",
+                "evidence_vi": "Nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng. Học sinh có thể thể hiện suy nghĩ và cảm xúc thông qua tranh vẽ, âm nhạc hoặc các hoạt động sáng tạo. Các hoạt động nghệ thuật giúp các em giảm căng thẳng sau những giờ học tập căng thẳng. Học sinh có thể học cách kiên nhẫn khi luyện tập các kỹ năng nghệ thuật. Các hoạt động nghệ thuật theo nhóm giúp các em cải thiện kỹ năng hợp tác và giao tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "develop creativity",
+                      "vi": "phát triển khả năng sáng tạo"
+                    },
+                    {
+                      "en": "develop imagination",
+                      "vi": "phát triển trí tưởng tượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express thoughts and feelings",
+                      "vi": "thể hiện suy nghĩ và cảm xúc"
+                    },
+                    {
+                      "en": "creative activities",
+                      "vi": "các hoạt động sáng tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "patience",
+                      "vi": "sự kiên nhẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    },
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: CÁC MÔN HỌC THUẬT QUAN TRỌNG HƠN ĐỐI VỚI HỌC SINH",
+                "point_en": "Academic subjects should be given priority because they provide essential knowledge and prepare students for their future careers.",
+                "point_vi": "Các môn học thuật nên được ưu tiên vì chúng cung cấp kiến thức nền tảng và chuẩn bị cho học sinh tương lai nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "academic subjects",
+                    "vi": "các môn học thuật"
+                  },
+                  {
+                    "en": "essential knowledge",
+                    "vi": "kiến thức thiết yếu"
+                  }
+                ],
+                "evidence_en": "Mathematics helps students develop calculation and logical thinking skills. Science helps them understand the natural world and technological advances. Languages help students communicate effectively in their studies and at work. Academic knowledge helps them prepare better for examinations and university programmes. Many professional jobs require knowledge of subjects such as mathematics, science and foreign languages.",
+                "evidence_vi": "Toán học giúp học sinh phát triển kỹ năng tính toán và tư duy logic. Khoa học giúp các em hiểu thế giới tự nhiên và những tiến bộ công nghệ. Ngôn ngữ giúp học sinh giao tiếp hiệu quả trong học tập và công việc. Kiến thức học thuật giúp các em chuẩn bị tốt hơn cho các kỳ thi và chương trình đại học. Nhiều công việc chuyên môn yêu cầu kiến thức về các môn học như toán học, khoa học và ngoại ngữ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "calculation skills",
+                      "vi": "kỹ năng tính toán"
+                    },
+                    {
+                      "en": "logical thinking skills",
+                      "vi": "kỹ năng tư duy logic"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technological advances",
+                      "vi": "những tiến bộ công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communicate effectively",
+                      "vi": "giao tiếp hiệu quả"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic knowledge",
+                      "vi": "kiến thức học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional careers",
+                      "vi": "các nghề nghiệp chuyên môn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: ART IS AN ESSENTIAL SUBJECT FOR STUDENTS",
+                "point_en": "Art plays an important role in students' overall development.",
+                "point_vi": "Nghệ thuật đóng vai trò quan trọng trong sự phát triển toàn diện của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "overall development",
+                    "vi": "sự phát triển toàn diện"
+                  },
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập"
+                  }
+                ],
+                "evidence_en": "Art activities encourage students to think independently and develop original ideas. They can communicate personal experiences and individual perspectives through artworks. Taking part in artistic activities helps students release academic pressure and improve their mental well-being. Regular practice helps them develop perseverance and self-discipline. Group art projects give students opportunities to share ideas and cooperate with others. Creativity and problem-solving skills can be applied in various professional fields.",
+                "evidence_vi": "Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và phát triển những ý tưởng độc đáo. Các em có thể truyền tải trải nghiệm cá nhân và quan điểm riêng thông qua những sản phẩm nghệ thuật. Việc tham gia các hoạt động nghệ thuật giúp học sinh giải tỏa áp lực học tập và cải thiện sức khỏe tinh thần. Quá trình luyện tập thường xuyên giúp các em hình thành tính kiên trì và tính kỷ luật. Các dự án nghệ thuật theo nhóm tạo cơ hội để học sinh chia sẻ ý tưởng và phối hợp với người khác. Khả năng sáng tạo và giải quyết vấn đề có thể được áp dụng trong nhiều lĩnh vực nghề nghiệp khác nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "think independently",
+                      "vi": "suy nghĩ độc lập"
+                    },
+                    {
+                      "en": "original ideas",
+                      "vi": "những ý tưởng độc đáo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communicate personal experiences",
+                      "vi": "truyền tải trải nghiệm cá nhân"
+                    },
+                    {
+                      "en": "individual perspectives",
+                      "vi": "quan điểm cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "release academic pressure",
+                      "vi": "giải tỏa áp lực học tập"
+                    },
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "perseverance",
+                      "vi": "tính kiên trì"
+                    },
+                    {
+                      "en": "self-discipline",
+                      "vi": "tính kỷ luật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cooperate with others",
+                      "vi": "hợp tác với người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    },
+                    {
+                      "en": "professional fields",
+                      "vi": "các lĩnh vực chuyên môn"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: ACADEMIC SUBJECTS ARE MORE IMPORTANT FOR STUDENTS",
+                "point_en": "Academic subjects should be given priority because they provide essential knowledge and prepare students for their future careers.",
+                "point_vi": "Các môn học thuật nên được ưu tiên vì chúng cung cấp kiến thức nền tảng và chuẩn bị cho học sinh tương lai nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "core subjects",
+                    "vi": "các môn học chính"
+                  },
+                  {
+                    "en": "a strong academic foundation",
+                    "vi": "nền tảng học thuật vững chắc"
+                  }
+                ],
+                "evidence_en": "Mathematics develops students' ability to analyse data, think logically and solve practical problems. Science provides essential knowledge about the natural world, the environment and modern technology. Learning foreign languages enables students to access international information and communicate with foreigners. Focusing on core subjects helps students strengthen their knowledge and improve their examination results. Good results in academic subjects can help them meet university admission requirements. A strong academic foundation enables students to pursue professional careers in fields such as medicine, engineering and information technology.",
+                "evidence_vi": "Toán học rèn luyện khả năng phân tích dữ liệu, tư duy logic và giải quyết các vấn đề thực tế. Khoa học cung cấp kiến thức cần thiết về thế giới tự nhiên, môi trường và công nghệ hiện đại. Việc học ngoại ngữ giúp học sinh tiếp cận nguồn thông tin quốc tế và giao tiếp với người nước ngoài. Việc tập trung vào các môn học chính giúp học sinh củng cố kiến thức và cải thiện kết quả trong các kỳ thi. Kết quả tốt trong các môn học thuật có thể giúp các em đáp ứng yêu cầu tuyển sinh của các trường đại học. Nền tảng học thuật vững chắc tạo điều kiện cho học sinh theo đuổi các ngành nghề chuyên môn như y học, kỹ thuật và công nghệ thông tin.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "analyse data",
+                      "vi": "phân tích dữ liệu"
+                    },
+                    {
+                      "en": "solve practical problems",
+                      "vi": "giải quyết các vấn đề thực tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential knowledge",
+                      "vi": "kiến thức thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access international information",
+                      "vi": "tiếp cận thông tin quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strengthen knowledge",
+                      "vi": "củng cố kiến thức"
+                    },
+                    {
+                      "en": "examination results",
+                      "vi": "kết quả thi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "university admission requirements",
+                      "vi": "yêu cầu tuyển sinh đại học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a strong academic foundation",
+                      "vi": "nền tảng học thuật vững chắc"
+                    },
+                    {
+                      "en": "professional careers",
+                      "vi": "các nghề nghiệp chuyên môn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "art subjects",
+              "vi": "các môn nghệ thuật",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "overall development",
+              "vi": "sự phát triển toàn diện",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "develop creativity",
+              "vi": "phát triển khả năng sáng tạo",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "develop imagination",
+              "vi": "phát triển trí tưởng tượng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "think independently",
+              "vi": "suy nghĩ độc lập",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "original ideas",
+              "vi": "những ý tưởng độc đáo",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "express thoughts and feelings",
+              "vi": "thể hiện suy nghĩ và cảm xúc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "express oneself",
+              "vi": "thể hiện bản thân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "communicate personal experiences",
+              "vi": "truyền tải trải nghiệm cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "academic subjects",
+              "vi": "các môn học thuật",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "core subjects",
+              "vi": "các môn học chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "practical subjects",
+              "vi": "các môn học thực tiễn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "essential knowledge",
+              "vi": "kiến thức thiết yếu",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic knowledge",
+              "vi": "kiến thức học thuật",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic foundation",
+              "vi": "nền tảng học thuật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "logical thinking skills",
+              "vi": "kỹ năng tư duy logic",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "calculation skills",
+              "vi": "kỹ năng tính toán",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "analyse data",
+              "vi": "phân tích dữ liệu",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "creativity",
+                "ipa": "/ˌkriːeɪˈtɪvəti/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "khả năng sáng tạo",
+                "example_en": "Art classes help students build creativity from a young age.",
+                "example_vi": "Các lớp nghệ thuật giúp học sinh xây dựng khả năng sáng tạo từ nhỏ.",
+                "word_family": [
+                  {
+                    "word": "creative",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "create",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "imagination",
+                "ipa": "/ɪˌmædʒɪˈneɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "trí tưởng tượng",
+                "example_en": "Drawing and storytelling stimulate children's imagination.",
+                "example_vi": "Vẽ tranh và kể chuyện kích thích trí tưởng tượng của trẻ em.",
+                "word_family": [
+                  {
+                    "word": "imagine",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "imaginative",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "original",
+                "ipa": "/əˈrɪdʒənl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "độc đáo, nguyên bản",
+                "example_en": "Design projects encourage teenagers to produce original ideas.",
+                "example_vi": "Các dự án thiết kế khuyến khích thanh thiếu niên tạo ra những ý tưởng độc đáo.",
+                "word_family": [
+                  {
+                    "word": "originality",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "perspective",
+                "ipa": "/pəˈspektɪv/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quan điểm, góc nhìn",
+                "example_en": "Students can share individual perspectives through paintings and music.",
+                "example_vi": "Học sinh có thể chia sẻ quan điểm cá nhân thông qua tranh vẽ và âm nhạc.",
+                "word_family": []
+              },
+              {
+                "word": "well-being",
+                "ipa": "/ˌwel ˈbiːɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sức khỏe tinh thần, trạng thái khỏe mạnh",
+                "example_en": "Creative hobbies improve students' mental well-being during exam seasons.",
+                "example_vi": "Những sở thích sáng tạo cải thiện sức khỏe tinh thần của học sinh trong mùa thi.",
+                "word_family": []
+              },
+              {
+                "word": "perseverance",
+                "ipa": "/ˌpɜːsɪˈvɪərəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tính kiên trì",
+                "example_en": "Learning a musical instrument teaches patience and perseverance.",
+                "example_vi": "Học một loại nhạc cụ rèn luyện sự kiên nhẫn và tính kiên trì.",
+                "word_family": [
+                  {
+                    "word": "persevere",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "self-discipline",
+                "ipa": "/ˌself ˈdɪsəplɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tính tự giác, tính kỷ luật",
+                "example_en": "Regular painting practice builds strong self-discipline over time.",
+                "example_vi": "Luyện vẽ thường xuyên xây dựng tính kỷ luật vững chắc theo thời gian.",
+                "word_family": [
+                  {
+                    "word": "disciplined",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "cooperate",
+                "ipa": "/kəʊˈɒpəreɪt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "hợp tác, phối hợp",
+                "example_en": "Students learn to cooperate smoothly during group art projects.",
+                "example_vi": "Học sinh học cách hợp tác nhịp nhàng trong các dự án nghệ thuật nhóm.",
+                "word_family": [
+                  {
+                    "word": "cooperation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "cooperative",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "priority",
+                "ipa": "/praɪˈɒrəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự ưu tiên",
+                "example_en": "Some parents give priority to mathematics and science over art.",
+                "example_vi": "Một số phụ huynh ưu tiên toán học và khoa học hơn môn nghệ thuật.",
+                "word_family": [
+                  {
+                    "word": "prioritize",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "logical",
+                "ipa": "/ˈlɒdʒɪkl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "hợp lý, có tính logic",
+                "example_en": "Solving math exercises trains clear and logical thinking.",
+                "example_vi": "Giải bài tập toán rèn luyện tư duy rõ ràng và logic.",
+                "word_family": [
+                  {
+                    "word": "logic",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "logically",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "analyse",
+                "ipa": "/ˈænəlaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phân tích",
+                "example_en": "Mathematics teaches learners how to analyse data accurately.",
+                "example_vi": "Toán học dạy người học cách phân tích dữ liệu chính xác.",
+                "word_family": [
+                  {
+                    "word": "analysis",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "analytical",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "foundation",
+                "ipa": "/faʊnˈdeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nền tảng",
+                "example_en": "Core subjects provide a solid foundation for university study.",
+                "example_vi": "Các môn học chính cung cấp nền tảng vững chắc cho bậc đại học.",
+                "word_family": [
+                  {
+                    "word": "foundational",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "admission",
+                "ipa": "/ədˈmɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tuyển sinh, nhập học",
+                "example_en": "High grades help students meet strict university admission requirements.",
+                "example_vi": "Điểm số cao giúp học sinh đáp ứng yêu cầu tuyển sinh đại học nghiêm ngặt.",
+                "word_family": [
+                  {
+                    "word": "admit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "prospect",
+                "ipa": "/ˈprɒspekt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "triển vọng, cơ hội",
+                "example_en": "Foreign language skills greatly improve future career prospects.",
+                "example_vi": "Kỹ năng ngoại ngữ cải thiện đáng kể triển vọng nghề nghiệp tương lai.",
+                "word_family": [
+                  {
+                    "word": "prospective",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "strengthen",
+                "ipa": "/ˈstreŋθn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "củng cố, tăng cường",
+                "example_en": "Regular revision helps students strengthen their core knowledge.",
+                "example_vi": "Ôn tập thường xuyên giúp học sinh củng cố kiến thức cốt lõi.",
+                "word_family": [
+                  {
+                    "word": "strength",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "strong",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "balance",
+                "ipa": "/ˈbæləns/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự cân bằng",
+                "example_en": "Schools should keep a healthy balance between art and core subjects.",
+                "example_vi": "Nhà trường nên giữ sự cân bằng lành mạnh giữa nghệ thuật và các môn học chính.",
+                "word_family": [
+                  {
+                    "word": "balanced",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "art_personal_development",
+                "badge": "VIEW 01 – NGHỆ THUẬT & PHÁT TRIỂN CÁ NHÂN",
+                "theme": "Art and personal development – Nghệ thuật và phát triển cá nhân",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "art subjects",
+                    "vi": "các môn nghệ thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Art subjects include drawing, painting, music, and design.",
+                    "example_vi": "Các môn nghệ thuật bao gồm vẽ, hội họa, âm nhạc và thiết kế."
+                  },
+                  {
+                    "en": "overall development",
+                    "vi": "sự phát triển toàn diện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Art plays a vital role in students' overall development.",
+                    "example_vi": "Nghệ thuật đóng vai trò thiết yếu trong sự phát triển toàn diện của học sinh."
+                  },
+                  {
+                    "en": "develop creativity",
+                    "vi": "phát triển khả năng sáng tạo",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Painting classes encourage young learners to develop creativity.",
+                    "example_vi": "Các lớp hội họa khuyến khích người học nhỏ tuổi phát triển khả năng sáng tạo."
+                  },
+                  {
+                    "en": "develop imagination",
+                    "vi": "phát triển trí tưởng tượng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Creative lessons help children develop imagination naturally.",
+                    "example_vi": "Những tiết học sáng tạo giúp trẻ phát triển trí tưởng tượng một cách tự nhiên."
+                  },
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Open-ended art tasks encourage students to think independently.",
+                    "example_vi": "Các bài tập nghệ thuật mở khuyến khích học sinh suy nghĩ độc lập."
+                  },
+                  {
+                    "en": "original ideas",
+                    "vi": "những ý tưởng độc đáo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Design clubs give teenagers space to develop original ideas.",
+                    "example_vi": "Các câu lạc bộ thiết kế tạo không gian cho thanh thiếu niên phát triển ý tưởng độc đáo."
+                  },
+                  {
+                    "en": "express thoughts and feelings",
+                    "vi": "thể hiện suy nghĩ và cảm xúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can express thoughts and feelings through drawing and music.",
+                    "example_vi": "Học sinh có thể thể hiện suy nghĩ và cảm xúc qua tranh vẽ và âm nhạc."
+                  },
+                  {
+                    "en": "express oneself",
+                    "vi": "thể hiện bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Shy children often find it easier to express themselves through art.",
+                    "example_vi": "Trẻ nhút nhát thường thấy dễ thể hiện bản thân hơn thông qua nghệ thuật."
+                  },
+                  {
+                    "en": "communicate personal experiences",
+                    "vi": "truyền tải trải nghiệm cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Young artists communicate personal experiences through their artworks.",
+                    "example_vi": "Các họa sĩ trẻ truyền tải trải nghiệm cá nhân qua tác phẩm của mình."
+                  },
+                  {
+                    "en": "individual perspectives",
+                    "vi": "quan điểm cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Artworks allow students to show their individual perspectives freely.",
+                    "example_vi": "Các tác phẩm nghệ thuật cho phép học sinh tự do thể hiện quan điểm cá nhân."
+                  },
+                  {
+                    "en": "artistic activities",
+                    "vi": "các hoạt động nghệ thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Taking part in artistic activities refreshes students' minds.",
+                    "example_vi": "Tham gia các hoạt động nghệ thuật giúp học sinh làm mới tinh thần."
+                  },
+                  {
+                    "en": "creative activities",
+                    "vi": "các hoạt động sáng tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools should include creative activities in weekly timetables.",
+                    "example_vi": "Nhà trường nên đưa các hoạt động sáng tạo vào thời khóa biểu hằng tuần."
+                  },
+                  {
+                    "en": "release academic pressure",
+                    "vi": "giải tỏa áp lực học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Music and drawing classes help students release academic pressure.",
+                    "example_vi": "Các tiết âm nhạc và vẽ giúp học sinh giải tỏa áp lực học tập."
+                  },
+                  {
+                    "en": "reduce stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Art activities help learners reduce stress after long study hours.",
+                    "example_vi": "Hoạt động nghệ thuật giúp người học giảm căng thẳng sau những giờ học dài."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Creative expression supports teenagers' mental well-being.",
+                    "example_vi": "Sự thể hiện sáng tạo hỗ trợ sức khỏe tinh thần của thanh thiếu niên."
+                  },
+                  {
+                    "en": "patience",
+                    "vi": "sự kiên nhẫn",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Practising drawing skills teaches students patience and focus.",
+                    "example_vi": "Luyện tập kỹ năng vẽ dạy học sinh sự kiên nhẫn và tập trung."
+                  },
+                  {
+                    "en": "perseverance",
+                    "vi": "tính kiên trì",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Completing a detailed artwork requires regular practice and perseverance.",
+                    "example_vi": "Hoàn thành một tác phẩm chi tiết đòi hỏi sự luyện tập thường xuyên và tính kiên trì."
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Daily music rehearsals strengthen students' self-discipline.",
+                    "example_vi": "Các buổi tập nhạc hằng ngày củng cố tính kỷ luật của học sinh."
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Group art projects improve students' teamwork skills.",
+                    "example_vi": "Các dự án nghệ thuật theo nhóm cải thiện kỹ năng làm việc nhóm của học sinh."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Presenting artworks in class builds stronger communication skills.",
+                    "example_vi": "Thuyết trình tác phẩm trước lớp xây dựng kỹ năng giao tiếp tốt hơn."
+                  },
+                  {
+                    "en": "cooperate with others",
+                    "vi": "hợp tác với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students learn to share ideas and cooperate with others in design teams.",
+                    "example_vi": "Học sinh học cách chia sẻ ý tưởng và hợp tác với người khác trong nhóm thiết kế."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Creativity and problem-solving skills are valuable in many modern careers.",
+                    "example_vi": "Khả năng sáng tạo và kỹ năng giải quyết vấn đề rất quý giá trong nhiều ngành nghề hiện đại."
+                  },
+                  {
+                    "en": "a sense of achievement",
+                    "vi": "cảm giác đạt được thành tựu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Finishing a painting gives young learners a proud sense of achievement.",
+                    "example_vi": "Hoàn thành một bức tranh mang lại cho người học nhỏ tuổi cảm giác tự hào về thành tựu."
+                  }
+                ]
+              },
+              {
+                "id": "academic_subjects_careers",
+                "badge": "VIEW 02 – MÔN HỌC THUẬT & NGHỀ NGHIỆP",
+                "theme": "Academic subjects and future careers – Môn học thuật và nghề nghiệp tương lai",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "academic subjects",
+                    "vi": "các môn học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Academic subjects provide essential knowledge for higher education.",
+                    "example_vi": "Các môn học thuật cung cấp kiến thức thiết yếu cho giáo dục bậc cao."
+                  },
+                  {
+                    "en": "core subjects",
+                    "vi": "các môn học chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Mathematics, science, and languages are core subjects in most schools.",
+                    "example_vi": "Toán học, khoa học và ngoại ngữ là các môn học chính ở hầu hết các trường."
+                  },
+                  {
+                    "en": "practical subjects",
+                    "vi": "các môn học thực tiễn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many parents believe practical subjects lead to stable careers.",
+                    "example_vi": "Nhiều phụ huynh tin rằng các môn học thực tiễn dẫn đến nghề nghiệp ổn định."
+                  },
+                  {
+                    "en": "essential knowledge",
+                    "vi": "kiến thức thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Science provides essential knowledge about nature and modern technology.",
+                    "example_vi": "Khoa học cung cấp kiến thức thiết yếu về thiên nhiên và công nghệ hiện đại."
+                  },
+                  {
+                    "en": "academic knowledge",
+                    "vi": "kiến thức học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Solid academic knowledge helps students succeed in national exams.",
+                    "example_vi": "Kiến thức học thuật vững chắc giúp học sinh thành công trong các kỳ thi quốc gia."
+                  },
+                  {
+                    "en": "academic foundation",
+                    "vi": "nền tảng học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Secondary school builds an important academic foundation for teenagers.",
+                    "example_vi": "Bậc trung học xây dựng nền tảng học thuật quan trọng cho thanh thiếu niên."
+                  },
+                  {
+                    "en": "logical thinking skills",
+                    "vi": "kỹ năng tư duy logic",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Mathematics helps students build strong logical thinking skills.",
+                    "example_vi": "Toán học giúp học sinh xây dựng kỹ năng tư duy logic vững vàng."
+                  },
+                  {
+                    "en": "calculation skills",
+                    "vi": "kỹ năng tính toán",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Good calculation skills are useful in both daily life and business.",
+                    "example_vi": "Kỹ năng tính toán tốt rất hữu ích trong cả đời sống hằng ngày và kinh doanh."
+                  },
+                  {
+                    "en": "analyse data",
+                    "vi": "phân tích dữ liệu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Modern workplaces need graduates able to analyse data accurately.",
+                    "example_vi": "Nơi làm việc hiện đại cần sinh viên tốt nghiệp có khả năng phân tích dữ liệu chính xác."
+                  },
+                  {
+                    "en": "solve practical problems",
+                    "vi": "giải quyết các vấn đề thực tế",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Math and science train learners to solve practical problems effectively.",
+                    "example_vi": "Toán và khoa học rèn luyện người học giải quyết các vấn đề thực tế hiệu quả."
+                  },
+                  {
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Science lessons help students understand rapid technological advances.",
+                    "example_vi": "Các tiết khoa học giúp học sinh hiểu những tiến bộ công nghệ nhanh chóng."
+                  },
+                  {
+                    "en": "access international information",
+                    "vi": "tiếp cận thông tin quốc tế",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Learning English allows students to access international information easily.",
+                    "example_vi": "Học tiếng Anh cho phép học sinh tiếp cận thông tin quốc tế dễ dàng."
+                  },
+                  {
+                    "en": "communicate effectively",
+                    "vi": "giao tiếp hiệu quả",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Foreign languages help graduates communicate effectively at work.",
+                    "example_vi": "Ngoại ngữ giúp sinh viên tốt nghiệp giao tiếp hiệu quả tại nơi làm việc."
+                  },
+                  {
+                    "en": "further education",
+                    "vi": "giáo dục bậc cao hơn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong exam scores open doors to further education at top universities.",
+                    "example_vi": "Điểm thi cao mở ra cánh cửa giáo dục bậc cao tại các trường đại học hàng đầu."
+                  },
+                  {
+                    "en": "university admission requirements",
+                    "vi": "yêu cầu tuyển sinh đại học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Good grades in core subjects help students meet university admission requirements.",
+                    "example_vi": "Điểm tốt ở các môn chính giúp học sinh đáp ứng yêu cầu tuyển sinh đại học."
+                  },
+                  {
+                    "en": "examination results",
+                    "vi": "kết quả thi",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Focusing on main subjects often improves students' examination results.",
+                    "example_vi": "Tập trung vào các môn chính thường cải thiện kết quả thi của học sinh."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Parents closely monitor their children's academic performance every term.",
+                    "example_vi": "Phụ huynh theo dõi sát sao kết quả học tập của con mỗi học kỳ."
+                  },
+                  {
+                    "en": "strengthen knowledge",
+                    "vi": "củng cố kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Extra study hours help students strengthen knowledge in key subjects.",
+                    "example_vi": "Thêm giờ học giúp học sinh củng cố kiến thức ở các môn trọng tâm."
+                  },
+                  {
+                    "en": "future career prospects",
+                    "vi": "triển vọng nghề nghiệp trong tương lai",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Practical subjects can improve young people's future career prospects.",
+                    "example_vi": "Các môn học thực tiễn có thể cải thiện triển vọng nghề nghiệp tương lai của giới trẻ."
+                  },
+                  {
+                    "en": "professional careers",
+                    "vi": "các nghề nghiệp chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Medicine and engineering are demanding professional careers.",
+                    "example_vi": "Y học và kỹ thuật là những nghề nghiệp chuyên môn đòi hỏi cao."
+                  },
+                  {
+                    "en": "professional fields",
+                    "vi": "các lĩnh vực chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Both analytical and creative skills are valued in many professional fields.",
+                    "example_vi": "Cả kỹ năng phân tích và sáng tạo đều được coi trọng trong nhiều lĩnh vực chuyên môn."
+                  },
+                  {
+                    "en": "a strong academic foundation",
+                    "vi": "nền tảng học thuật vững chắc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A strong academic foundation prepares students for technical degrees.",
+                    "example_vi": "Nền tảng học thuật vững chắc chuẩn bị cho học sinh theo học các ngành kỹ thuật."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "sự phát triển nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Languages and digital skills support long-term career development.",
+                    "example_vi": "Ngoại ngữ và kỹ năng số hỗ trợ sự phát triển nghề nghiệp lâu dài."
+                  }
+                ]
+              },
+              {
+                "id": "personal_opinion_expressions",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "I believe that...",
+                    "vi": "Tôi tin rằng...",
+                    "type": "Cấu trúc câu",
+                    "level": "B1",
+                    "example_en": "I believe that both art and academic subjects are important for students.",
+                    "example_vi": "Tôi tin rằng cả nghệ thuật và các môn học thuật đều quan trọng đối với học sinh."
+                  },
+                  {
+                    "en": "In my opinion,...",
+                    "vi": "Theo ý kiến của tôi,...",
+                    "type": "Cấu trúc câu",
+                    "level": "B1",
+                    "example_en": "In my opinion, schools should maintain a balance between art and academic subjects.",
+                    "example_vi": "Theo ý kiến của tôi, nhà trường nên duy trì sự cân bằng giữa nghệ thuật và các môn học thuật."
+                  },
+                  {
+                    "en": "both A and B are important",
+                    "vi": "cả A và B đều quan trọng",
+                    "type": "Cấu trúc câu",
+                    "level": "B1",
+                    "example_en": "Both creative skills and academic knowledge are important in modern education.",
+                    "example_vi": "Cả kỹ năng sáng tạo và kiến thức học thuật đều quan trọng trong giáo dục hiện đại."
+                  },
+                  {
+                    "en": "maintain a balance between A and B",
+                    "vi": "duy trì sự cân bằng giữa A và B",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools should maintain a balance between art and core subjects.",
+                    "example_vi": "Nhà trường nên duy trì sự cân bằng giữa nghệ thuật và các môn học chính."
+                  },
+                  {
+                    "en": "play an important role in...",
+                    "vi": "đóng vai trò quan trọng trong...",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Art plays an important role in students' overall development.",
+                    "example_vi": "Nghệ thuật đóng vai trò quan trọng trong sự phát triển toàn diện của học sinh."
+                  },
+                  {
+                    "en": "provide essential knowledge",
+                    "vi": "cung cấp kiến thức thiết yếu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Academic subjects provide essential knowledge for university entrance exams.",
+                    "example_vi": "Các môn học thuật cung cấp kiến thức thiết yếu cho kỳ thi tuyển sinh đại học."
+                  },
+                  {
+                    "en": "support overall development",
+                    "vi": "hỗ trợ sự phát triển toàn diện",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A balanced timetable helps support overall development for all learners.",
+                    "example_vi": "Một thời khóa biểu cân bằng giúp hỗ trợ sự phát triển toàn diện cho mọi người học."
+                  },
+                  {
+                    "en": "build a strong foundation",
+                    "vi": "xây dựng nền tảng vững chắc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Core subjects help students build a strong foundation for future careers.",
+                    "example_vi": "Các môn học chính giúp học sinh xây dựng nền tảng vững chắc cho nghề nghiệp tương lai."
+                  },
+                  {
+                    "en": "develop personal skills",
+                    "vi": "phát triển kỹ năng cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Art projects allow students to develop personal skills such as teamwork.",
+                    "example_vi": "Các dự án nghệ thuật cho phép học sinh phát triển kỹ năng cá nhân như làm việc nhóm."
+                  },
+                  {
+                    "en": "prepare students for future careers",
+                    "vi": "chuẩn bị cho học sinh nghề nghiệp tương lai",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Practical subjects prepare students for future careers in competitive markets.",
+                    "example_vi": "Các môn học thực tiễn chuẩn bị cho học sinh nghề nghiệp tương lai trong thị trường cạnh tranh."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>the role of art in school education</strong> has become a common topic of discussion. Some people believe that <strong><em>art is an essential subject for students</em></strong>, while others argue that <strong><em>academic subjects are more important for their future careers</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>art plays an important role in students' overall development</em>.</strong> First, art helps students develop their creativity and imagination from an early age. Second, students can express their thoughts and feelings through drawing, music, or creative activities. In addition, art activities help them reduce stress after long hours of studying. Moreover, students can learn to be patient when practising artistic skills every week. Finally, group art activities help them improve their teamwork and communication skills.\n\n<strong>On the other hand, it is believed that <em>academic subjects should be given priority because they provide essential knowledge and prepare students for their future careers</em>.</strong> First, mathematics helps students develop calculation and logical thinking skills. Second, science helps them understand the natural world and technological advances. In addition, languages help students communicate effectively in their studies and at work. Moreover, academic knowledge helps them prepare better for examinations and university programmes. As a result, many professional jobs require knowledge of subjects such as mathematics, science, and foreign languages.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that both art and academic subjects are important for students</em></strong>. <strong><em>This is because academic subjects provide essential knowledge, while art helps students develop their creativity.</em></strong> Therefore, schools should include both kinds of subjects to support learners effectively.",
+          "translation_b1": "Ngày nay, <strong>vai trò của nghệ thuật trong giáo dục học đường</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>nghệ thuật là môn học thiết yếu đối với học sinh</em></strong>, trong khi những người khác lại cho rằng <strong><em>các môn học thuật quan trọng hơn đối với sự nghiệp tương lai của các em</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>nghệ thuật đóng vai trò quan trọng trong sự phát triển toàn diện của học sinh</em>.</strong> Trước hết, nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng ngay từ nhỏ. Thứ hai, học sinh có thể thể hiện suy nghĩ và cảm xúc thông qua tranh vẽ, âm nhạc hoặc các hoạt động sáng tạo. Ngoài ra, các hoạt động nghệ thuật giúp các em giảm căng thẳng sau những giờ học tập căng thẳng. Hơn nữa, học sinh có thể học cách kiên nhẫn khi luyện tập các kỹ năng nghệ thuật mỗi tuần. Cuối cùng, các hoạt động nghệ thuật theo nhóm giúp các em cải thiện kỹ năng hợp tác và giao tiếp.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>các môn học thuật nên được ưu tiên vì chúng cung cấp kiến thức nền tảng và chuẩn bị cho học sinh tương lai nghề nghiệp</em>.</strong> Trước hết, toán học giúp học sinh phát triển kỹ năng tính toán và tư duy logic. Thứ hai, khoa học giúp các em hiểu thế giới tự nhiên và những tiến bộ công nghệ. Ngoài ra, ngôn ngữ giúp học sinh giao tiếp hiệu quả trong học tập và công việc. Hơn nữa, kiến thức học thuật giúp các em chuẩn bị tốt hơn cho các kỳ thi và chương trình đại học. Kết quả là nhiều công việc chuyên môn yêu cầu kiến thức về các môn học như toán học, khoa học và ngoại ngữ.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng cả nghệ thuật và các môn học thuật đều quan trọng đối với học sinh</em></strong>. <strong><em>Bởi vì các môn học thuật cung cấp kiến thức cần thiết, trong khi nghệ thuật giúp các em phát triển khả năng sáng tạo.</em></strong> Vì vậy, nhà trường nên đưa cả hai nhóm môn học vào chương trình để hỗ trợ học sinh hiệu quả.",
+          "sample_b2": "Nowadays, <strong>the importance of art in school education</strong> has attracted considerable public debate. While some people believe that <strong><em>art is an essential subject for personal growth</em></strong>, others argue that <strong><em>students should spend more time on practical academic subjects to strengthen their future career prospects</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>art plays an important role in students' overall development</em>.</strong> Art activities encourage students to think independently and develop original ideas rather than relying solely on memorization. Through artworks such as paintings, music, and design, young learners can communicate personal experiences and individual perspectives freely. Moreover, taking part in artistic activities helps students release academic pressure and improve their mental well-being during demanding school terms. Regular artistic practice also helps them build perseverance and self-discipline over time. In addition, group art projects give students meaningful opportunities to share ideas and cooperate with others. Ultimately, creativity and problem-solving skills nurtured in art classes can be applied effectively in various professional fields.\n\n<strong>On the other hand, <em>academic subjects should be given priority because they provide essential knowledge and prepare students for their future careers</em>.</strong> Mathematics develops students' ability to analyse data, think logically, and solve practical problems in daily life and work. Science provides essential knowledge about the natural world, the environment, and modern technology. Meanwhile, learning foreign languages enables students to access international information and communicate confidently with foreigners. Focusing on core subjects also helps learners strengthen their knowledge and improve their examination results. Consequently, good results in academic subjects help students meet university admission requirements more easily. With a strong academic foundation, graduates can pursue demanding professional careers in fields such as medicine, engineering, and information technology.\n\nIn conclusion, both art and academic disciplines offer clear value in modern schooling. <strong><em>In my opinion, schools should maintain a balance between art and academic subjects.</em></strong> <strong><em>This allows students not only to build a strong foundation for their future careers but also to develop their creativity and personal skills.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>tầm quan trọng của nghệ thuật trong giáo dục học đường</strong> đã thu hút nhiều tranh luận đáng chú ý. Trong khi một số người tin rằng <strong><em>nghệ thuật là môn học thiết yếu cho sự phát triển cá nhân</em></strong>, những người khác lại lập luận rằng <strong><em>học sinh nên dành nhiều thời gian hơn cho các môn học thuật thực tiễn để nâng cao triển vọng nghề nghiệp tương lai</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>nghệ thuật đóng vai trò quan trọng trong sự phát triển toàn diện của học sinh</em>.</strong> Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và phát triển những ý tưởng độc đáo thay vì chỉ dựa vào ghi nhớ máy móc. Thông qua các tác phẩm như tranh vẽ, âm nhạc và thiết kế, người học trẻ có thể tự do truyền tải trải nghiệm cá nhân và quan điểm riêng. Hơn nữa, việc tham gia các hoạt động nghệ thuật giúp học sinh giải tỏa áp lực học tập và cải thiện sức khỏe tinh thần trong những học kỳ căng thẳng. Quá trình luyện tập nghệ thuật thường xuyên cũng giúp các em hình thành tính kiên trì và tính kỷ luật theo thời gian. Ngoài ra, các dự án nghệ thuật theo nhóm tạo cơ hội ý nghĩa để học sinh chia sẻ ý tưởng và phối hợp với người khác. Sau cùng, khả năng sáng tạo và kỹ năng giải quyết vấn đề được nuôi dưỡng trong lớp nghệ thuật có thể áp dụng hiệu quả trong nhiều lĩnh vực nghề nghiệp khác nhau.\n\n<strong>Mặt khác, <em>các môn học thuật nên được ưu tiên vì chúng cung cấp kiến thức nền tảng và chuẩn bị cho học sinh tương lai nghề nghiệp</em>.</strong> Toán học rèn luyện khả năng phân tích dữ liệu, tư duy logic và giải quyết các vấn đề thực tế trong đời sống và công việc. Khoa học cung cấp kiến thức cần thiết về thế giới tự nhiên, môi trường và công nghệ hiện đại. Trong khi đó, việc học ngoại ngữ giúp học sinh tiếp cận nguồn thông tin quốc tế và giao tiếp tự tin với người nước ngoài. Việc tập trung vào các môn học chính cũng giúp người học củng cố kiến thức và cải thiện kết quả trong các kỳ thi. Do đó, kết quả tốt trong các môn học thuật giúp học sinh đáp ứng yêu cầu tuyển sinh của các trường đại học dễ dàng hơn. Với nền tảng học thuật vững chắc, sinh viên tốt nghiệp có thể theo đuổi các ngành nghề chuyên môn đòi hỏi cao như y học, kỹ thuật và công nghệ thông tin.\n\nTóm lại, cả nghệ thuật và các môn học thuật đều mang lại giá trị rõ rệt trong giáo dục hiện đại. <strong><em>Theo tôi, nhà trường nên duy trì sự cân bằng giữa nghệ thuật và các môn học thuật.</em></strong> <strong><em>Điều này giúp học sinh không chỉ xây dựng nền tảng kiến thức vững chắc cho tương lai nghề nghiệp mà còn phát triển khả năng sáng tạo và các kỹ năng cá nhân.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Vai trò của giáo dục nghệ thuật trong phát triển tư duy sáng tạo của học sinh",
+                "summary": "Phân tích lợi ích của âm nhạc, mỹ thuật và thiết kế trong việc nuôi dưỡng trí tưởng tượng, giảm áp lực học tập và cân bằng chương trình phổ thông.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Cân bằng môn học thuật và môn nghệ thuật trong chương trình học đường hiện đại",
+                "summary": "Trao đổi quan điểm giữa phụ huynh và chuyên gia giáo dục về việc kết hợp toán, khoa học, ngoại ngữ cùng các môn sáng tạo để phát triển toàn diện.",
+                "url": "https://tuoitre.vn/giao-duc.htm"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO",
+                "title": "Why Arts Education Matters for Creativity and Holistic Student Development",
+                "summary": "Highlights global evidence on how drawing, music, and creative projects nurture emotional expression, perseverance, and collaborative skills.",
+                "url": "https://www.unesco.org/en/education"
+              },
+              {
+                "source": "OECD Education",
+                "title": "Balancing Core Academic Subjects and Creative Skills for Future Careers",
+                "summary": "Examines how combining mathematics, science, and languages with arts education equips students with both technical foundations and innovative thinking.",
+                "url": "https://www.oecd.org/en/topics/education.html"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 25,
