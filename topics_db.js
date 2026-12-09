@@ -21225,746 +21225,493 @@ const ESSAY_DATA = [
         "has_full_details": true,
         "paraphrases": [
           {
-            "en": "constructing elevated railways",
-            "vi": "xây dựng hệ thống đường sắt trên cao"
+            "en": "constructing elevated railways in major cities",
+            "vi": "xây dựng hệ thống đường sắt trên cao ở các thành phố lớn"
           },
           {
-            "en": "building sky-train systems",
-            "vi": "xây dựng hệ thống tàu điện trên cao"
+            "en": "developing skytrain systems in big urban areas",
+            "vi": "phát triển hệ thống tàu điện trên cao tại các khu đô thị lớn"
           },
           {
-            "en": "investing in elevated transit",
-            "vi": "đầu tư vào giao thông công cộng trên cao"
+            "en": "easing rush-hour traffic congestion and saving daily travel time",
+            "vi": "giảm ùn tắc giao thông giờ cao điểm và tiết kiệm thời gian đi lại hằng ngày"
+          },
+          {
+            "en": "improving air quality, diversifying public transport, and promoting economic development",
+            "vi": "cải thiện chất lượng không khí, đa dạng hóa giao thông công cộng và thúc đẩy phát triển kinh tế"
+          },
+          {
+            "en": "imposing high construction, maintenance, and operating costs on government budgets",
+            "vi": "tạo áp lực chi phí xây dựng, bảo trì và vận hành cao lên ngân sách chính phủ"
+          },
+          {
+            "en": "disrupting daily lives, causing noise pollution, and affecting the urban landscape",
+            "vi": "làm gián đoạn đời sống hằng ngày, gây ô nhiễm tiếng ồn và ảnh hưởng cảnh quan đô thị"
+          },
+          {
+            "en": "displacing local residents and disrupting nearby business activities during construction",
+            "vi": "buộc người dân địa phương di dời và làm gián đoạn hoạt động kinh doanh lân cận khi thi công"
           }
         ],
         "details": {
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "ADVANTAGE 01",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "reduce traffic congestion",
-                    "vi": "giảm ùn tắc giao thông"
-                  },
-                  {
-                    "en": "big cities",
-                    "vi": "thành phố lớn"
-                  },
-                  {
-                    "en": "public transport",
-                    "vi": "phương tiện giao thông công cộng"
-                  },
-                  {
-                    "en": "private vehicles",
-                    "vi": "phương tiện cá nhân"
-                  },
-                  {
-                    "en": "instead of",
-                    "vi": "thay vì"
-                  }
-                ],
+                "title": "LỢI ÍCH 01: GIẢM ÙN TẮC GIAO THÔNG",
                 "point_vi": "Tàu điện trên cao giúp giảm ùn tắc giao thông ở các thành phố lớn.",
                 "point_en": "Skytrains help reduce traffic congestion in big cities.",
-                "evidence_vi": "Nhiều người sẽ sử dụng phương tiện giao thông công cộng thay vì phương tiện cá nhân.",
-                "evidence_en": "More people will use public transport instead of private vehicles."
-              },
-              {
-                "title": "ADVANTAGE 02",
-                "collocations": [
+                "point_collocations": [
                   {
-                    "en": "travel more quickly",
-                    "vi": "di chuyển nhanh hơn"
-                  },
-                  {
-                    "en": "traffic jams",
-                    "vi": "kẹt xe"
-                  },
-                  {
-                    "en": "travel around the city",
-                    "vi": "di chuyển trong thành phố"
-                  },
-                  {
-                    "en": "save travel time",
-                    "vi": "tiết kiệm thời gian đi lại"
-                  },
-                  {
-                    "en": "be affected by",
-                    "vi": "bị ảnh hưởng bởi"
+                    "en": "traffic congestion",
+                    "vi": "tình trạng ùn tắc giao thông"
                   }
                 ],
-                "point_vi": "Tàu điện trên cao giúp việc đi lại nhanh hơn.",
-                "point_en": "Skytrains help people travel more quickly.",
-                "evidence_vi": "Tàu điện trên cao không bị ảnh hưởng bởi tình trạng kẹt xe.",
-                "evidence_en": "Skytrains are not affected by traffic jams."
+                "evidence_vi": "Nhiều người có thể sử dụng tàu điện thay vì lái ô tô hoặc xe máy cá nhân, vì vậy số lượng phương tiện trên đường sẽ giảm.",
+                "evidence_en": "Many people can use skytrains instead of driving private cars or riding motorbikes, so there will be fewer vehicles on the roads.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    },
+                    {
+                      "en": "switch from A to B",
+                      "vi": "chuyển từ A sang B"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "ADVANTAGE 03",
-                "collocations": [
+                "title": "LỢI ÍCH 02: TIẾT KIỆM THỜI GIAN DI CHUYỂN",
+                "point_vi": "Tàu điện trên cao giúp người dân tiết kiệm thời gian di chuyển.",
+                "point_en": "Skytrains help people save travel time.",
+                "point_collocations": [
                   {
-                    "en": "environmentally friendly",
-                    "vi": "thân thiện với môi trường"
-                  },
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian di chuyển"
+                  }
+                ],
+                "evidence_vi": "Tàu điện thường chạy trên đường ray riêng, vì vậy hành khách không phải chờ đợi lâu do tình trạng kẹt xe.",
+                "evidence_en": "Skytrains usually run on separate tracks, so passengers do not have to wait too long in traffic jams.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "separate tracks",
+                      "vi": "đường ray riêng"
+                    },
+                    {
+                      "en": "traffic jams",
+                      "vi": "tình trạng kẹt xe"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: GIẢM Ô NHIỄM KHÔNG KHÍ",
+                "point_vi": "Tàu điện trên cao góp phần giảm ô nhiễm không khí.",
+                "point_en": "Skytrains help reduce air pollution.",
+                "point_collocations": [
                   {
                     "en": "air pollution",
                     "vi": "ô nhiễm không khí"
-                  },
-                  {
-                    "en": "reduce air pollution",
-                    "vi": "giảm ô nhiễm không khí"
-                  },
-                  {
-                    "en": "the number of",
-                    "vi": "số lượng"
                   }
                 ],
-                "point_vi": "Tàu điện trên cao thân thiện hơn với môi trường.",
-                "point_en": "Skytrains are more environmentally friendly.",
-                "evidence_vi": "Việc giảm số lượng phương tiện cá nhân có thể giúp giảm ô nhiễm không khí.",
-                "evidence_en": "Reducing the number of private vehicles can help reduce air pollution."
+                "evidence_vi": "Khi nhiều người sử dụng tàu điện thay vì xe cá nhân, lượng khí thải từ các phương tiện giao thông có thể giảm.",
+                "evidence_en": "When more people use skytrains instead of private vehicles, emissions from road transport can decrease.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce emissions",
+                      "vi": "giảm lượng khí thải"
+                    },
+                    {
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "ADVANTAGE 04",
-                "collocations": [
+                "title": "LỢI ÍCH 04: CẢI THIỆN DỊCH VỤ GIAO THÔNG CÔNG CỘNG",
+                "point_vi": "Tàu điện trên cao giúp cải thiện hệ thống giao thông công cộng.",
+                "point_en": "Skytrains help improve public transport services.",
+                "point_collocations": [
                   {
-                    "en": "reduce traffic accidents",
-                    "vi": "giảm thiểu tai nạn giao thông"
-                  },
-                  {
-                    "en": "dedicated elevated tracks",
-                    "vi": "đường ray trên cao chuyên biệt"
-                  },
-                  {
-                    "en": "automated safety systems",
-                    "vi": "hệ thống an toàn tự động"
-                  },
-                  {
-                    "en": "avoid road collisions",
-                    "vi": "tránh va chạm đường bộ"
-                  },
-                  {
-                    "en": "safe daily commuting",
-                    "vi": "việc đi lại hằng ngày an toàn"
+                    "en": "public transport services",
+                    "vi": "dịch vụ giao thông công cộng"
                   }
                 ],
-                "point_vi": "Tàu điện trên cao giúp giảm thiểu tai nạn giao thông đường bộ.",
-                "point_en": "Skytrains help significantly reduce road traffic accidents.",
-                "evidence_vi": "Do di chuyển trên đường ray riêng biệt trên cao và được vận hành bằng hệ thống tự động hiện đại, tàu điện tránh được các va chạm với xe máy, ô tô dưới mặt đất. Nhờ vậy, hành khách được đảm bảo an toàn cao hơn.",
-                "evidence_en": "Because they run on dedicated elevated tracks operated by modern automated systems, skytrains avoid collisions with cars and motorbikes on the ground. As a result, commuters enjoy a much safer travel experience."
+                "evidence_vi": "Người dân có thêm một lựa chọn di chuyển bên cạnh xe buýt và các phương tiện cá nhân.",
+                "evidence_en": "People have another travel option besides buses and private vehicles.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "travel options",
+                      "vi": "lựa chọn di chuyển"
+                    },
+                    {
+                      "en": "transport systems",
+                      "vi": "hệ thống giao thông"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "ADVANTAGE 05",
-                "collocations": [
+                "title": "LỢI ÍCH 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Tàu điện trên cao có thể thúc đẩy sự phát triển kinh tế của các thành phố.",
+                "point_en": "Skytrains can promote economic development in cities.",
+                "point_collocations": [
                   {
-                    "en": "stimulate urban economic growth",
-                    "vi": "kích thích tăng trưởng kinh tế đô thị"
-                  },
-                  {
-                    "en": "attract commercial investment",
-                    "vi": "thu hút đầu tư thương mại"
-                  },
-                  {
-                    "en": "boost property values around stations",
-                    "vi": "tăng giá trị bất động sản quanh nhà ga"
-                  },
-                  {
-                    "en": "modernize city landscapes",
-                    "vi": "hiện đại hóa diện mạo thành phố"
-                  },
-                  {
-                    "en": "connect suburban areas",
-                    "vi": "kết nối các khu vực ngoại ô"
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế"
                   }
                 ],
-                "point_vi": "Hệ thống tàu điện trên cao thúc đẩy phát triển kinh tế và đô thị dọc các tuyến đường.",
-                "point_en": "Skytrain systems stimulate economic and urban development along transit corridors.",
-                "evidence_vi": "Các khu vực xung quanh nhà ga thường thu hút nhiều trung tâm thương mại, văn phòng và khu dân cư mới. Điều này giúp kết nối vùng ngoại ô với trung tâm và tạo động lực tăng trưởng kinh tế mạnh mẽ.",
-                "evidence_en": "Areas surrounding train stations often attract new shopping centers, offices, and residential developments. Consequently, this connects suburban areas to the city center and drives strong economic growth."
+                "evidence_vi": "Người dân có thể đi đến nơi làm việc và các khu thương mại dễ dàng hơn, từ đó hỗ trợ các hoạt động kinh doanh.",
+                "evidence_en": "People can travel to workplaces and shopping areas more easily, so business activities can benefit.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business activities",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ]
+                ]
               }
             ],
             "drawbacks": [
               {
-                "title": "DISADVANTAGE 01",
-                "collocations": [
+                "title": "BẤT LỢI 01: CHI PHÍ XÂY DỰNG CAO",
+                "point_vi": "Xây dựng hệ thống tàu điện trên cao đòi hỏi chi phí rất lớn.",
+                "point_en": "Building skytrain systems requires a lot of money.",
+                "point_collocations": [
                   {
-                    "en": "financial investment",
-                    "vi": "nguồn vốn đầu tư"
+                    "en": "construction costs",
+                    "vi": "chi phí xây dựng"
                   },
                   {
-                    "en": "railway lines",
-                    "vi": "đường ray"
-                  },
-                  {
-                    "en": "stations",
-                    "vi": "nhà ga"
-                  },
-                  {
-                    "en": "a large amount of money",
-                    "vi": "một khoản tiền lớn"
-                  },
-                  {
-                    "en": "invest in",
-                    "vi": "đầu tư vào"
-                  },
-                  {
-                    "en": "require",
-                    "vi": "đòi hỏi"
+                    "en": "require a lot of money",
+                    "vi": "đòi hỏi nhiều tiền"
                   }
                 ],
-                "point_vi": "Việc xây dựng tàu điện trên cao đòi hỏi chi phí rất lớn.",
-                "point_en": "Building skytrains requires a huge capital investment.",
-                "evidence_vi": "Chính phủ phải đầu tư rất nhiều tiền để xây dựng hệ thống đường ray và nhà ga.",
-                "evidence_en": "The government must spend a large amount of money on railway lines, stations, and related infrastructure. This may reduce the budget available for other public services."
+                "evidence_vi": "Chính phủ phải chi nhiều tiền cho vật liệu, thiết bị và nhân công.",
+                "evidence_en": "The government has to spend a lot of money on materials, equipment and workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "government budget",
+                      "vi": "ngân sách chính phủ"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "DISADVANTAGE 02",
-                "collocations": [
+                "title": "BẤT LỢI 02: GÂY BẤT TIỆN TRONG QUÁ TRÌNH XÂY DỰNG",
+                "point_vi": "Quá trình xây dựng tàu điện trên cao có thể gây bất tiện cho người dân.",
+                "point_en": "The construction of skytrains can cause inconvenience to local residents.",
+                "point_collocations": [
                   {
-                    "en": "inconvenience",
-                    "vi": "sự bất tiện"
+                    "en": "cause inconvenience",
+                    "vi": "gây bất tiện"
                   },
                   {
-                    "en": "construction work",
-                    "vi": "công trình xây dựng"
-                  },
-                  {
-                    "en": "construction period",
-                    "vi": "giai đoạn xây dựng"
-                  },
-                  {
-                    "en": "noise",
-                    "vi": "tiếng ồn"
+                    "en": "construction process",
+                    "vi": "quá trình xây dựng"
                   }
                 ],
-                "point_vi": "Việc xây dựng tàu điện trên cao có thể gây nhiều bất tiện.",
-                "point_en": "Building skytrains may disrupt daily life.",
-                "evidence_vi": "Các công trình có thể gây kẹt xe và tiếng ồn trong thời gian xây dựng.",
-                "evidence_en": "Construction work may cause traffic congestion and noise for a long period. This may affect people's travel and daily activities."
+                "evidence_vi": "Một số con đường có thể bị thu hẹp hoặc đóng cửa, khiến việc đi lại trở nên khó khăn hơn.",
+                "evidence_en": "Some roads may become narrower or be closed, making travelling more difficult.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "narrow roads",
+                      "vi": "thu hẹp đường"
+                    },
+                    {
+                      "en": "close roads",
+                      "vi": "đóng cửa đường"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "DISADVANTAGE 03",
-                "collocations": [
+                "title": "BẤT LỢI 03: CHI PHÍ BẢO TRÌ VÀ VẬN HÀNH CAO",
+                "point_vi": "Hệ thống tàu điện trên cao cần nhiều tiền để bảo trì và vận hành.",
+                "point_en": "Skytrain systems need a lot of money for maintenance and operation.",
+                "point_collocations": [
                   {
-                    "en": "conveniently",
-                    "vi": "một cách thuận tiện"
+                    "en": "maintenance costs",
+                    "vi": "chi phí bảo trì"
                   },
                   {
-                    "en": "train stations",
-                    "vi": "nhà ga"
-                  },
-                  {
-                    "en": "forms of transport",
-                    "vi": "phương tiện giao thông"
-                  },
-                  {
-                    "en": "live far from",
-                    "vi": "sống xa"
+                    "en": "operating costs",
+                    "vi": "chi phí vận hành"
                   }
                 ],
-                "point_vi": "Không phải ai cũng có thể sử dụng tàu điện trên cao một cách thuận tiện.",
-                "point_en": "Not everyone can use skytrains conveniently.",
-                "evidence_vi": "Một số người sống quá xa nhà ga nên vẫn phải sử dụng các phương tiện khác.",
-                "evidence_en": "Some people live too far from train stations, so they still need to use other forms of transport."
+                "evidence_vi": "Chính phủ phải thường xuyên chi tiền để sửa chữa tàu điện và các thiết bị liên quan.",
+                "evidence_en": "The government has to spend money regularly on repairing trains and related equipment.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "repair equipment",
+                      "vi": "sửa chữa thiết bị"
+                    },
+                    {
+                      "en": "ensure safety",
+                      "vi": "đảm bảo an toàn"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "DISADVANTAGE 04",
-                "collocations": [
+                "title": "BẤT LỢI 04: GÂY Ô NHIỄM TIẾNG ỒN VÀ ẢNH HƯỞNG CẢNH QUAN THÀNH PHỐ",
+                "point_vi": "Tàu điện trên cao có thể gây ô nhiễm tiếng ồn và ảnh hưởng đến cảnh quan thành phố.",
+                "point_en": "Skytrains can cause noise pollution and affect the city landscape.",
+                "point_collocations": [
                   {
-                    "en": "affect urban aesthetics",
-                    "vi": "ảnh hưởng đến mỹ quan đô thị"
+                    "en": "noise pollution",
+                    "vi": "ô nhiễm tiếng ồn"
                   },
                   {
-                    "en": "massive concrete pillars and viaducts",
-                    "vi": "những trụ bê tông và cầu cạn khổng lồ"
-                  },
-                  {
-                    "en": "block natural sunlight and views",
-                    "vi": "che khuất ánh sáng tự nhiên và tầm nhìn"
-                  },
-                  {
-                    "en": "cut down urban green trees",
-                    "vi": "đốn hạ cây xanh đô thị"
-                  },
-                  {
-                    "en": "visual pollution",
-                    "vi": "ô nhiễm thị giác"
+                    "en": "urban landscape",
+                    "vi": "cảnh quan đô thị"
                   }
                 ],
-                "point_vi": "Các trụ bê tông lớn trên cao có thể làm ảnh hưởng đến cảnh quan và cây xanh đô thị.",
-                "point_en": "Massive elevated concrete structures may negatively affect urban aesthetics and green spaces.",
-                "evidence_vi": "Để xây dựng cầu cạn trên cao, thành phố đôi khi phải chặt bỏ nhiều hàng cây cổ thụ và dựng lên các khối bê tông đồ sộ. Điều này có thể che khuất tầm nhìn và làm giảm vẻ đẹp kiến trúc truyền thống.",
-                "evidence_en": "To construct elevated viaducts, cities sometimes have to cut down mature street trees and erect massive concrete pillars. This can block natural views and diminish the traditional architectural beauty of the city."
+                "evidence_vi": "Tiếng ồn từ tàu chạy và các công trình trên cao có thể làm phiền những người sống gần tuyến đường ray.",
+                "evidence_en": "Noise from passing trains and elevated structures can disturb people living near the tracks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "disturb residents",
+                      "vi": "làm phiền cư dân"
+                    },
+                    {
+                      "en": "nearby residents",
+                      "vi": "cư dân sống gần đó"
+                    }
+                  ]
+                ]
               },
               {
-                "title": "DISADVANTAGE 05",
-                "collocations": [
+                "title": "BẤT LỢI 05: KHIẾN NGƯỜI DÂN DI DỜI VÀ ẢNH HƯỞNG HOẠT ĐỘNG KINH DOANH",
+                "point_vi": "Việc xây dựng tàu điện trên cao có thể ảnh hưởng đến cuộc sống của người dân địa phương và các cửa hàng gần đó.",
+                "point_en": "Building skytrains can affect local residents and nearby shops.",
+                "point_collocations": [
                   {
-                    "en": "high operation and maintenance costs",
-                    "vi": "chi phí vận hành và bảo trì cao"
+                    "en": "local residents",
+                    "vi": "người dân địa phương"
                   },
                   {
-                    "en": "require specialized technical experts",
-                    "vi": "đòi hỏi chuyên gia kỹ thuật chuyên sâu"
-                  },
-                  {
-                    "en": "subsidize ticket prices",
-                    "vi": "trợ giá vé"
-                  },
-                  {
-                    "en": "long payback period",
-                    "vi": "thời gian hoàn vốn kéo dài"
-                  },
-                  {
-                    "en": "long-term municipal debt",
-                    "vi": "nợ công đô thị dài hạn"
+                    "en": "lose customers",
+                    "vi": "mất khách hàng"
                   }
                 ],
-                "point_vi": "Chi phí vận hành, bảo dưỡng và trợ giá vé hằng năm rất tốn kém.",
-                "point_en": "Annual operation, maintenance, and ticket subsidy costs are extremely high.",
-                "evidence_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân. Điều này tạo ra gánh nặng tài chính kéo dài nhiều thập kỷ.",
-                "evidence_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens. This creates a financial burden that can last for decades."
+                "evidence_vi": "Một số hộ gia đình hoặc cửa hàng có thể phải di dời để nhường đất cho các công trình xây dựng.",
+                "evidence_en": "Some families or shops may have to move to make space for construction projects.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "force someone to move",
+                      "vi": "buộc ai đó phải di dời"
+                    },
+                    {
+                      "en": "clear land for construction",
+                      "vi": "giải phóng mặt bằng để xây dựng"
+                    }
+                  ]
+                ]
               }
             ]
           },
           "ideas_b2": {
             "benefits": [
               {
-                "title": "THUẬN LỢI 01: GIẢM ÙN TẮC GIAO THÔNG Ở CÁC ĐÔ THỊ LỚN (REDUCE TRAFFIC CONGESTION IN BIG CITIES)",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "help reduce traffic congestion",
-                    "vi": "góp phần giảm ùn tắc giao thông"
-                  },
-                  {
-                    "en": "in big cities",
-                    "vi": "thành phố lớn"
-                  },
-                  {
-                    "en": "switch from ... to ...",
-                    "vi": "chuyển từ ... sang"
-                  },
-                  {
-                    "en": "private vehicles",
-                    "vi": "phương tiện cá nhân"
-                  },
-                  {
-                    "en": "public transport",
-                    "vi": "giao thông công cộng"
-                  },
-                  {
-                    "en": "make roads less crowded",
-                    "vi": "giúp các tuyến đường bớt đông đúc hơn"
-                  },
-                  {
-                    "en": "especially",
-                    "vi": "đặc biệt"
-                  },
-                  {
-                    "en": "during rush hours",
-                    "vi": "vào giờ cao điểm"
-                  }
-                ],
+                "title": "LỢI ÍCH 01: GIẢM ÙN TẮC GIAO THÔNG",
                 "point_vi": "Tàu điện trên cao góp phần giảm ùn tắc giao thông ở các thành phố lớn.",
-                "point_en": "Skytrains help reduce traffic congestion in big cities.",
-                "evidence_vi": "Nhiều người sẽ chuyển từ phương tiện cá nhân sang giao thông công cộng. Điều này giúp các tuyến đường bớt đông đúc hơn, đặc biệt vào giờ cao điểm.",
-                "evidence_en": "More people will switch from private vehicles to public transport. This makes roads less crowded, especially during rush hours.",
+                "point_en": "Skytrains can help ease traffic congestion in big cities.",
                 "point_collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "help reduce traffic congestion",
-                    "vi": "góp phần giảm ùn tắc giao thông"
-                  },
-                  {
-                    "en": "in big cities",
-                    "vi": "thành phố lớn"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "switch from ... to ...",
-                      "vi": "chuyển từ ... sang"
-                    },
-                    {
-                      "en": "private vehicles",
-                      "vi": "phương tiện cá nhân"
-                    },
-                    {
-                      "en": "public transport",
-                      "vi": "giao thông công cộng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "make roads less crowded",
-                      "vi": "giúp các tuyến đường bớt đông đúc hơn"
-                    },
-                    {
-                      "en": "especially",
-                      "vi": "đặc biệt"
-                    },
-                    {
-                      "en": "during rush hours",
-                      "vi": "vào giờ cao điểm"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "THUẬN LỢI 02: DI CHUYỂN NHANH CHÓNG VÀ ĐÚNG GIỜ (MAKE TRAVELLING FASTER AND MORE CONVENIENT)",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "make travelling faster",
-                    "vi": "giúp việc đi lại nhanh hơn"
-                  },
-                  {
-                    "en": "more convenient",
-                    "vi": "thuận tiện hơn"
-                  },
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "not affected by",
-                    "vi": "không bị ảnh hưởng bởi"
-                  },
                   {
                     "en": "traffic congestion",
-                    "vi": "tình trạng kẹt xe"
+                    "vi": "tình trạng ùn tắc giao thông"
                   },
                   {
-                    "en": "passengers",
-                    "vi": "hành khách"
-                  },
-                  {
-                    "en": "save time",
-                    "vi": "tiết kiệm thời gian"
-                  },
-                  {
-                    "en": "travel around the city",
-                    "vi": "di chuyển trong thành phố"
+                    "en": "ease traffic pressure",
+                    "vi": "giảm áp lực giao thông"
                   }
                 ],
-                "point_vi": "Tàu điện trên cao giúp việc đi lại nhanh hơn và thuận tiện hơn.",
-                "point_en": "Skytrains make travelling faster and more convenient.",
-                "evidence_vi": "Tàu điện trên cao không bị ảnh hưởng bởi tình trạng kẹt xe. Nhờ đó, hành khách có thể tiết kiệm thời gian khi di chuyển trong thành phố.",
-                "evidence_en": "Skytrains are not affected by traffic congestion. As a result, passengers can save time when travelling around the city.",
-                "point_collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "make travelling faster",
-                    "vi": "giúp việc đi lại nhanh hơn"
-                  },
-                  {
-                    "en": "more convenient",
-                    "vi": "thuận tiện hơn"
-                  }
-                ],
+                "evidence_vi": "Người dân có thể chuyển từ phương tiện cá nhân sang tàu điện, do đó số lượng ô tô và xe máy lưu thông trên đường sẽ giảm. Tàu điện có thể vận chuyển nhiều hành khách cùng lúc, nhờ đó giảm áp lực giao thông vào giờ cao điểm.",
+                "evidence_en": "People can switch from private vehicles to skytrains, so fewer cars and motorbikes will be on the roads. Skytrains can carry many passengers at the same time, so they can ease traffic pressure during rush hours.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "skytrains",
-                      "vi": "tàu điện trên cao"
+                      "en": "switch from A to B",
+                      "vi": "chuyển từ A sang B"
                     },
-                    {
-                      "en": "not affected by",
-                      "vi": "không bị ảnh hưởng bởi"
-                    },
-                    {
-                      "en": "traffic congestion",
-                      "vi": "tình trạng kẹt xe"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "passengers",
-                      "vi": "hành khách"
-                    },
-                    {
-                      "en": "save time",
-                      "vi": "tiết kiệm thời gian"
-                    },
-                    {
-                      "en": "travel around the city",
-                      "vi": "di chuyển trong thành phố"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "THUẬN LỢI 03: THÂN THIỆN VỚI MÔI TRƯỜNG VÀ GIẢM KHÍ THẢI (MORE ENVIRONMENTALLY FRIENDLY)",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "environmentally friendly",
-                    "vi": "môi trường"
-                  },
-                  {
-                    "en": "protect the environment",
-                    "vi": "góp phần bảo vệ môi trường"
-                  },
-                  {
-                    "en": "private vehicles",
-                    "vi": "phương tiện cá nhân"
-                  },
-                  {
-                    "en": "help reduce emissions",
-                    "vi": "giúp giảm lượng khí thải"
-                  },
-                  {
-                    "en": "reduce the number of",
-                    "vi": "giảm số lượng"
-                  },
-                  {
-                    "en": "contribute to",
-                    "vi": "góp phần"
-                  },
-                  {
-                    "en": "improve air quality",
-                    "vi": "cải thiện chất lượng không khí"
-                  },
-                  {
-                    "en": "in urban areas",
-                    "vi": "ở các thành phố lớn"
-                  }
-                ],
-                "point_vi": "Tàu điện trên cao góp phần bảo vệ môi trường.",
-                "point_en": "Skytrains are more environmentally friendly.",
-                "evidence_vi": "Việc giảm số lượng phương tiện cá nhân giúp giảm lượng khí thải. Điều này góp phần cải thiện chất lượng không khí ở các thành phố lớn.",
-                "evidence_en": "Reducing the number of private vehicles helps reduce emissions. This contributes to improving air quality in urban areas.",
-                "point_collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "environmentally friendly",
-                    "vi": "môi trường"
-                  },
-                  {
-                    "en": "protect the environment",
-                    "vi": "góp phần bảo vệ môi trường"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
                     {
                       "en": "private vehicles",
                       "vi": "phương tiện cá nhân"
-                    },
-                    {
-                      "en": "help reduce emissions",
-                      "vi": "giúp giảm lượng khí thải"
-                    },
-                    {
-                      "en": "reduce the number of",
-                      "vi": "giảm số lượng"
                     }
                   ],
                   [
                     {
-                      "en": "contribute to",
-                      "vi": "góp phần"
+                      "en": "ease traffic pressure",
+                      "vi": "giảm áp lực giao thông"
                     },
                     {
-                      "en": "improve air quality",
-                      "vi": "cải thiện chất lượng không khí"
-                    },
-                    {
-                      "en": "in urban areas",
-                      "vi": "ở các thành phố lớn"
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
                     }
                   ]
                 ]
               },
               {
-                "title": "THUẬN LỢI 04: GIẢM THIỂU TAI NẠN GIAO THÔNG ĐƯỜNG BỘ (REDUCE ROAD TRAFFIC ACCIDENTS)",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "significantly reduce",
-                    "vi": "giúp giảm thiểu"
-                  },
-                  {
-                    "en": "road traffic accidents",
-                    "vi": "tai nạn giao thông đường bộ"
-                  },
-                  {
-                    "en": "run on dedicated elevated tracks",
-                    "vi": "trên đường ray riêng biệt trên cao"
-                  },
-                  {
-                    "en": "modern automated systems",
-                    "vi": "hệ thống tự động hiện đại"
-                  },
-                  {
-                    "en": "avoid collisions with",
-                    "vi": "tránh được các va chạm với"
-                  },
-                  {
-                    "en": "cars and motorbikes on the ground",
-                    "vi": "ô tô dưới mặt đất"
-                  },
-                  {
-                    "en": "commuters",
-                    "vi": "hành khách"
-                  },
-                  {
-                    "en": "enjoy a much safer travel experience",
-                    "vi": "được đảm bảo an toàn cao hơn"
-                  }
-                ],
-                "point_vi": "Tàu điện trên cao giúp giảm thiểu tai nạn giao thông đường bộ.",
-                "point_en": "Skytrains help significantly reduce road traffic accidents.",
-                "evidence_vi": "Do di chuyển trên đường ray riêng biệt trên cao và được vận hành bằng hệ thống tự động hiện đại, tàu điện tránh được các va chạm với xe máy, ô tô dưới mặt đất. Nhờ vậy, hành khách được đảm bảo an toàn cao hơn.",
-                "evidence_en": "Because they run on dedicated elevated tracks operated by modern automated systems, skytrains avoid collisions with cars and motorbikes on the ground. As a result, commuters enjoy a much safer travel experience.",
+                "title": "LỢI ÍCH 02: TIẾT KIỆM THỜI GIAN DI CHUYỂN",
+                "point_vi": "Tàu điện trên cao giúp người dân di chuyển nhanh hơn và tiết kiệm thời gian.",
+                "point_en": "Skytrains allow people to travel faster and save time.",
                 "point_collocations": [
                   {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian di chuyển"
                   },
                   {
-                    "en": "significantly reduce",
-                    "vi": "giúp giảm thiểu"
-                  },
-                  {
-                    "en": "road traffic accidents",
-                    "vi": "tai nạn giao thông đường bộ"
+                    "en": "arrive on time",
+                    "vi": "đến đúng giờ"
                   }
                 ],
+                "evidence_vi": "Tàu điện chạy trên đường ray riêng nên không bị ảnh hưởng nhiều bởi tình trạng ùn tắc trên đường bộ. Hành khách có thể đến nơi làm việc hoặc trường học đúng giờ hơn, đặc biệt vào những khung giờ giao thông đông đúc.",
+                "evidence_en": "Skytrains run on separate tracks, so they are less affected by road traffic congestion. Passengers can arrive at work or school on time more easily, especially during busy periods.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "run on dedicated elevated tracks",
-                      "vi": "trên đường ray riêng biệt trên cao"
+                      "en": "separate tracks",
+                      "vi": "đường ray riêng"
                     },
                     {
-                      "en": "modern automated systems",
-                      "vi": "hệ thống tự động hiện đại"
-                    },
-                    {
-                      "en": "avoid collisions with",
-                      "vi": "tránh được các va chạm với"
-                    },
-                    {
-                      "en": "cars and motorbikes on the ground",
-                      "vi": "ô tô dưới mặt đất"
+                      "en": "be affected by",
+                      "vi": "bị ảnh hưởng bởi"
                     }
                   ],
                   [
                     {
-                      "en": "commuters",
-                      "vi": "hành khách"
-                    },
-                    {
-                      "en": "enjoy a much safer travel experience",
-                      "vi": "được đảm bảo an toàn cao hơn"
+                      "en": "arrive on time",
+                      "vi": "đến đúng giờ"
                     }
                   ]
                 ]
               },
               {
-                "title": "THUẬN LỢI 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ VÀ ĐÔ THỊ (STIMULATE URBAN ECONOMIC GROWTH)",
-                "collocations": [
-                  {
-                    "en": "skytrain systems",
-                    "vi": "hệ thống tàu điện trên cao"
-                  },
-                  {
-                    "en": "stimulate economic and urban development",
-                    "vi": "thúc đẩy phát triển kinh tế và đô thị"
-                  },
-                  {
-                    "en": "along transit corridors",
-                    "vi": "dọc các tuyến đường"
-                  },
-                  {
-                    "en": "areas surrounding train stations",
-                    "vi": "các khu vực xung quanh nhà ga"
-                  },
-                  {
-                    "en": "attract new shopping centers, offices",
-                    "vi": "thu hút nhiều trung tâm thương mại, văn phòng"
-                  },
-                  {
-                    "en": "residential developments",
-                    "vi": "khu dân cư mới"
-                  },
-                  {
-                    "en": "connect suburban areas to the city center",
-                    "vi": "kết nối vùng ngoại ô với trung tâm"
-                  },
-                  {
-                    "en": "drive strong economic growth",
-                    "vi": "tạo động lực tăng trưởng kinh tế mạnh mẽ"
-                  }
-                ],
-                "point_vi": "Hệ thống tàu điện trên cao thúc đẩy phát triển kinh tế và đô thị dọc các tuyến đường.",
-                "point_en": "Skytrain systems stimulate economic and urban development along transit corridors.",
-                "evidence_vi": "Các khu vực xung quanh nhà ga thường thu hút nhiều trung tâm thương mại, văn phòng và khu dân cư mới. Điều này giúp kết nối vùng ngoại ô với trung tâm và tạo động lực tăng trưởng kinh tế mạnh mẽ.",
-                "evidence_en": "Areas surrounding train stations often attract new shopping centers, offices, and residential developments. Consequently, this connects suburban areas to the city center and drives strong economic growth.",
+                "title": "LỢI ÍCH 03: GIẢM Ô NHIỄM KHÔNG KHÍ",
+                "point_vi": "Tàu điện trên cao có thể cải thiện chất lượng không khí ở các thành phố lớn.",
+                "point_en": "Skytrains can improve air quality in big cities.",
                 "point_collocations": [
                   {
-                    "en": "skytrain systems",
-                    "vi": "hệ thống tàu điện trên cao"
+                    "en": "air quality",
+                    "vi": "chất lượng không khí"
                   },
                   {
-                    "en": "stimulate economic and urban development",
-                    "vi": "thúc đẩy phát triển kinh tế và đô thị"
-                  },
-                  {
-                    "en": "along transit corridors",
-                    "vi": "dọc các tuyến đường"
+                    "en": "reduce emissions",
+                    "vi": "giảm lượng khí thải"
                   }
                 ],
+                "evidence_vi": "Các hệ thống tàu điện chạy bằng điện không thải khí trực tiếp từ ống xả như nhiều phương tiện sử dụng xăng và dầu. Nếu ngày càng nhiều người sử dụng phương tiện giao thông công cộng, lượng khí thải từ ô tô và xe máy có thể giảm đáng kể.",
+                "evidence_en": "Electric trains do not produce direct exhaust emissions like many petrol- and diesel-powered vehicles. If more people use public transport, emissions from cars and motorbikes can decrease significantly.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "areas surrounding train stations",
-                      "vi": "các khu vực xung quanh nhà ga"
+                      "en": "electric trains",
+                      "vi": "tàu điện"
                     },
                     {
-                      "en": "attract new shopping centers, offices",
-                      "vi": "thu hút nhiều trung tâm thương mại, văn phòng"
-                    },
-                    {
-                      "en": "residential developments",
-                      "vi": "khu dân cư mới"
+                      "en": "exhaust emissions",
+                      "vi": "khí thải từ ống xả"
                     }
                   ],
                   [
                     {
-                      "en": "connect suburban areas to the city center",
-                      "vi": "kết nối vùng ngoại ô với trung tâm"
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
                     },
                     {
-                      "en": "drive strong economic growth",
-                      "vi": "tạo động lực tăng trưởng kinh tế mạnh mẽ"
+                      "en": "reduce emissions",
+                      "vi": "giảm lượng khí thải"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN DỊCH VỤ GIAO THÔNG CÔNG CỘNG",
+                "point_vi": "Việc xây dựng tàu điện trên cao giúp hệ thống giao thông công cộng trở nên đa dạng và thuận tiện hơn.",
+                "point_en": "Building skytrains makes public transport systems more diverse and convenient.",
+                "point_collocations": [
+                  {
+                    "en": "transport systems",
+                    "vi": "hệ thống giao thông"
+                  },
+                  {
+                    "en": "connect different areas",
+                    "vi": "kết nối các khu vực"
+                  }
+                ],
+                "evidence_vi": "Tàu điện có thể kết nối các khu dân cư, trung tâm thương mại và khu vực làm việc, giúp người dân tiếp cận nhiều địa điểm dễ dàng hơn. Hành khách có thêm lựa chọn di chuyển, đặc biệt là những người không sở hữu ô tô hoặc xe máy.",
+                "evidence_en": "Skytrains can connect residential areas, shopping centres and workplaces, so people can reach different places more easily. Passengers have more travel options, especially those who do not own cars or motorbikes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "residential areas",
+                      "vi": "khu dân cư"
+                    },
+                    {
+                      "en": "shopping centres",
+                      "vi": "trung tâm thương mại"
+                    },
+                    {
+                      "en": "connect different areas",
+                      "vi": "kết nối các khu vực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "travel options",
+                      "vi": "lựa chọn di chuyển"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ",
+                "point_vi": "Việc xây dựng hệ thống tàu điện trên cao có thể thúc đẩy sự phát triển kinh tế lâu dài của các thành phố.",
+                "point_en": "Building skytrain systems can support the long-term economic development of cities.",
+                "point_collocations": [
+                  {
+                    "en": "long-term development",
+                    "vi": "sự phát triển lâu dài"
+                  },
+                  {
+                    "en": "attract investors",
+                    "vi": "thu hút nhà đầu tư"
+                  }
+                ],
+                "evidence_vi": "Việc xây dựng và vận hành hệ thống tàu điện tạo ra nhiều việc làm trong các lĩnh vực như xây dựng, kỹ thuật và dịch vụ. Giao thông thuận tiện hơn có thể thu hút doanh nghiệp và nhà đầu tư đến các khu vực có tuyến tàu điện đi qua.",
+                "evidence_en": "Building and operating skytrain systems creates jobs in fields such as construction, engineering and services. Better transport connections can attract businesses and investors to areas along skytrain routes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "create jobs",
+                      "vi": "tạo việc làm"
+                    },
+                    {
+                      "en": "construction industry",
+                      "vi": "ngành xây dựng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "attract investors",
+                      "vi": "thu hút nhà đầu tư"
+                    },
+                    {
+                      "en": "business activities",
+                      "vi": "hoạt động kinh doanh"
                     }
                   ]
                 ]
@@ -21972,446 +21719,200 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "BẤT LỢI 01: ĐÒI HỎI NGUỒN VỐN ĐẦU TƯ TÀI CHÍNH KHỔNG LỒ (REQUIRE A LARGE FINANCIAL INVESTMENT)",
-                "collocations": [
-                  {
-                    "en": "build skytrains",
-                    "vi": "xây dựng tàu điện trên cao"
-                  },
-                  {
-                    "en": "require",
-                    "vi": "đòi hỏi"
-                  },
-                  {
-                    "en": "a huge capital investment",
-                    "vi": "nguồn vốn đầu tư rất lớn"
-                  },
-                  {
-                    "en": "spend a large amount of money",
-                    "vi": "chi rất nhiều tiền"
-                  },
-                  {
-                    "en": "railway lines, stations",
-                    "vi": "đường ray, nhà ga"
-                  },
-                  {
-                    "en": "related infrastructure",
-                    "vi": "cơ sở hạ tầng liên quan"
-                  },
-                  {
-                    "en": "reduce the budget",
-                    "vi": "làm giảm ngân sách"
-                  },
-                  {
-                    "en": "available for",
-                    "vi": "dành cho"
-                  },
-                  {
-                    "en": "other public services",
-                    "vi": "các dịch vụ công khác"
-                  }
-                ],
-                "point_vi": "Việc xây dựng tàu điện trên cao đòi hỏi nguồn vốn đầu tư rất lớn.",
-                "point_en": "Building skytrains requires a huge capital investment.",
-                "evidence_vi": "Chính phủ phải chi rất nhiều tiền để xây dựng đường ray, nhà ga và các cơ sở hạ tầng liên quan. Điều này có thể làm giảm ngân sách dành cho các dịch vụ công khác.",
-                "evidence_en": "The government must spend a large amount of money on railway lines, stations, and related infrastructure. This may reduce the budget available for other public services.",
+                "title": "BẤT LỢI 01: CHI PHÍ XÂY DỰNG CAO",
+                "point_vi": "Chi phí xây dựng cao là một trong những thách thức lớn nhất khi phát triển hệ thống tàu điện trên cao.",
+                "point_en": "High construction costs are one of the biggest challenges in developing skytrain systems.",
                 "point_collocations": [
                   {
-                    "en": "build skytrains",
-                    "vi": "xây dựng tàu điện trên cao"
+                    "en": "construction costs",
+                    "vi": "chi phí xây dựng"
                   },
                   {
-                    "en": "require",
-                    "vi": "đòi hỏi"
-                  },
-                  {
-                    "en": "a huge capital investment",
-                    "vi": "nguồn vốn đầu tư rất lớn"
+                    "en": "invest a large amount of money",
+                    "vi": "đầu tư một khoản tiền lớn"
                   }
                 ],
+                "evidence_vi": "Chính phủ phải đầu tư một khoản ngân sách lớn để xây dựng đường ray, nhà ga và các cơ sở hạ tầng cần thiết. Những khoản đầu tư này có thể làm giảm ngân sách dành cho các lĩnh vực quan trọng khác như giáo dục và y tế.",
+                "evidence_en": "The government has to invest a large amount of money in tracks, stations and necessary infrastructure. These investments may reduce the budget available for other important areas such as education and healthcare.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "spend a large amount of money",
-                      "vi": "chi rất nhiều tiền"
+                      "en": "invest a large amount of money",
+                      "vi": "đầu tư một khoản tiền lớn"
                     },
                     {
-                      "en": "railway lines, stations",
-                      "vi": "đường ray, nhà ga"
-                    },
-                    {
-                      "en": "related infrastructure",
-                      "vi": "cơ sở hạ tầng liên quan"
+                      "en": "infrastructure",
+                      "vi": "cơ sở hạ tầng"
                     }
                   ],
                   [
                     {
-                      "en": "reduce the budget",
-                      "vi": "làm giảm ngân sách"
+                      "en": "government budget",
+                      "vi": "ngân sách chính phủ"
                     },
                     {
-                      "en": "available for",
-                      "vi": "dành cho"
-                    },
-                    {
-                      "en": "other public services",
-                      "vi": "các dịch vụ công khác"
+                      "en": "healthcare",
+                      "vi": "chăm sóc sức khỏe"
                     }
                   ]
                 ]
               },
               {
-                "title": "BẤT LỢI 02: QUÁ TRÌNH THI CÔNG LÀM GIÁN ĐOẠN ĐỜI SỐNG (CONSTRUCTION WORK DISRUPTS DAILY LIFE)",
-                "collocations": [
-                  {
-                    "en": "build skytrains",
-                    "vi": "việc xây dựng tàu điện trên cao"
-                  },
-                  {
-                    "en": "disrupt",
-                    "vi": "làm gián đoạn"
-                  },
-                  {
-                    "en": "daily life",
-                    "vi": "cuộc sống hằng ngày"
-                  },
-                  {
-                    "en": "construction work",
-                    "vi": "các công trình"
-                  },
-                  {
-                    "en": "cause traffic congestion and noise",
-                    "vi": "gây ùn tắc giao thông và tiếng ồn"
-                  },
-                  {
-                    "en": "for a long period",
-                    "vi": "trong thời gian dài"
-                  },
-                  {
-                    "en": "affect",
-                    "vi": "ảnh hưởng đến"
-                  },
-                  {
-                    "en": "people's travel",
-                    "vi": "việc đi lại ... của người dân"
-                  },
-                  {
-                    "en": "daily activities",
-                    "vi": "sinh hoạt"
-                  }
-                ],
-                "point_vi": "Việc xây dựng tàu điện trên cao có thể làm gián đoạn cuộc sống hằng ngày.",
-                "point_en": "Building skytrains may disrupt daily life.",
-                "evidence_vi": "Các công trình có thể gây ùn tắc giao thông và tiếng ồn trong thời gian dài. Điều này có thể ảnh hưởng đến việc đi lại và sinh hoạt của người dân.",
-                "evidence_en": "Construction work may cause traffic congestion and noise for a long period. This may affect people's travel and daily activities.",
+                "title": "BẤT LỢI 02: GÂY BẤT TIỆN TRONG QUÁ TRÌNH XÂY DỰNG",
+                "point_vi": "Các công trình xây dựng tàu điện trên cao có thể làm gián đoạn cuộc sống hằng ngày của người dân.",
+                "point_en": "Skytrain construction projects can disrupt people's daily lives.",
                 "point_collocations": [
                   {
-                    "en": "build skytrains",
-                    "vi": "việc xây dựng tàu điện trên cao"
+                    "en": "disrupt daily lives",
+                    "vi": "làm gián đoạn cuộc sống hằng ngày"
                   },
                   {
-                    "en": "disrupt",
-                    "vi": "làm gián đoạn"
-                  },
-                  {
-                    "en": "daily life",
-                    "vi": "cuộc sống hằng ngày"
+                    "en": "construction sites",
+                    "vi": "công trường xây dựng"
                   }
                 ],
+                "evidence_vi": "Việc đóng cửa hoặc thu hẹp một số tuyến đường có thể khiến tình trạng ùn tắc giao thông trở nên nghiêm trọng hơn trong thời gian thi công. Tiếng ồn, bụi bẩn và các hoạt động xây dựng có thể ảnh hưởng đến sức khỏe cũng như sinh hoạt của những người sống gần công trường.",
+                "evidence_en": "Closing or narrowing some roads can make traffic congestion worse during construction. Noise, dust and construction activities can affect the health and daily lives of people living near construction sites.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "construction work",
-                      "vi": "các công trình"
+                      "en": "close roads",
+                      "vi": "đóng cửa đường"
                     },
                     {
-                      "en": "cause traffic congestion and noise",
-                      "vi": "gây ùn tắc giao thông và tiếng ồn"
-                    },
-                    {
-                      "en": "for a long period",
-                      "vi": "trong thời gian dài"
+                      "en": "narrow roads",
+                      "vi": "thu hẹp đường"
                     }
                   ],
                   [
                     {
-                      "en": "affect",
-                      "vi": "ảnh hưởng đến"
+                      "en": "noise and dust",
+                      "vi": "tiếng ồn và bụi bẩn"
                     },
                     {
-                      "en": "people's travel",
-                      "vi": "việc đi lại ... của người dân"
-                    },
-                    {
-                      "en": "daily activities",
-                      "vi": "sinh hoạt"
+                      "en": "construction sites",
+                      "vi": "công trường xây dựng"
                     }
                   ]
                 ]
               },
               {
-                "title": "BẤT LỢI 03: KHÓ TIẾP CẬN ĐỐI VỚI NGƯỜI DÂN XA NHÀ GA (NOT EASILY ACCESSIBLE FOR EVERYONE)",
-                "collocations": [
-                  {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
-                  },
-                  {
-                    "en": "may not benefit",
-                    "vi": "hưởng lợi từ"
-                  },
-                  {
-                    "en": "do not have train stations",
-                    "vi": "không có nhà ga"
-                  },
-                  {
-                    "en": "make the system",
-                    "vi": "hệ thống này"
-                  },
-                  {
-                    "en": "difficult to access",
-                    "vi": "khó tiếp cận"
-                  },
-                  {
-                    "en": "live far from stations",
-                    "vi": "sống xa nhà ga"
-                  },
-                  {
-                    "en": "still need to use",
-                    "vi": "vẫn phải sử dụng"
-                  },
-                  {
-                    "en": "other forms of transport",
-                    "vi": "các phương tiện giao thông khác"
-                  }
-                ],
-                "point_vi": "Không phải mọi người đều có thể hưởng lợi từ tàu điện trên cao.",
-                "point_en": "Skytrains may not benefit everyone.",
-                "evidence_vi": "Một số khu vực không có nhà ga nên người dân khó tiếp cận hệ thống này. Những người sống xa nhà ga vẫn phải sử dụng các phương tiện giao thông khác.",
-                "evidence_en": "Some areas do not have train stations, making the system difficult to access. People living far from stations still need to use other forms of transport.",
+                "title": "BẤT LỢI 03: CHI PHÍ BẢO TRÌ VÀ VẬN HÀNH CAO",
+                "point_vi": "Chi phí bảo trì và vận hành có thể tạo ra gánh nặng tài chính lâu dài cho chính phủ.",
+                "point_en": "Maintenance and operating costs can create a long-term financial burden for the government.",
                 "point_collocations": [
                   {
-                    "en": "skytrains",
-                    "vi": "tàu điện trên cao"
+                    "en": "maintenance costs",
+                    "vi": "chi phí bảo trì"
                   },
                   {
-                    "en": "may not benefit",
-                    "vi": "hưởng lợi từ"
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
                   }
                 ],
+                "evidence_vi": "Các đoàn tàu, đường ray và hệ thống điện cần được kiểm tra và sửa chữa thường xuyên để đảm bảo an toàn. Chính phủ cũng phải trả lương cho nhân viên, chi trả tiền điện và quản lý hoạt động hằng ngày của hệ thống.",
+                "evidence_en": "Trains, tracks and electrical systems need to be inspected and repaired regularly to ensure safety. The government also has to pay staff salaries, electricity bills and daily operating expenses.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "do not have train stations",
-                      "vi": "không có nhà ga"
+                      "en": "repair equipment",
+                      "vi": "sửa chữa thiết bị"
                     },
                     {
-                      "en": "make the system",
-                      "vi": "hệ thống này"
-                    },
-                    {
-                      "en": "difficult to access",
-                      "vi": "khó tiếp cận"
+                      "en": "ensure safety",
+                      "vi": "đảm bảo an toàn"
                     }
                   ],
                   [
                     {
-                      "en": "live far from stations",
-                      "vi": "sống xa nhà ga"
+                      "en": "staff salaries",
+                      "vi": "lương nhân viên"
                     },
                     {
-                      "en": "still need to use",
-                      "vi": "vẫn phải sử dụng"
+                      "en": "electricity bills",
+                      "vi": "hóa đơn tiền điện"
                     },
                     {
-                      "en": "other forms of transport",
-                      "vi": "các phương tiện giao thông khác"
+                      "en": "operating costs",
+                      "vi": "chi phí vận hành"
                     }
                   ]
                 ]
               },
               {
-                "title": "BẤT LỢI 04: ẢNH HƯỞNG ĐẾN CẢNH QUAN VÀ CÂY XANH ĐÔ THỊ (AFFECT URBAN AESTHETICS AND GREEN SPACES)",
-                "collocations": [
-                  {
-                    "en": "massive elevated concrete structures",
-                    "vi": "các trụ bê tông lớn trên cao"
-                  },
-                  {
-                    "en": "negatively affect urban aesthetics",
-                    "vi": "làm ảnh hưởng đến cảnh quan và cây xanh đô thị"
-                  },
-                  {
-                    "en": "green spaces",
-                    "vi": "cây xanh"
-                  },
-                  {
-                    "en": "construct elevated viaducts",
-                    "vi": "xây dựng cầu cạn trên cao"
-                  },
-                  {
-                    "en": "cut down mature street trees",
-                    "vi": "chặt bỏ nhiều hàng cây cổ thụ"
-                  },
-                  {
-                    "en": "erect massive concrete pillars",
-                    "vi": "dựng lên các ... bê tông đồ sộ"
-                  },
-                  {
-                    "en": "block natural views",
-                    "vi": "che khuất tầm nhìn"
-                  },
-                  {
-                    "en": "diminish",
-                    "vi": "làm giảm"
-                  },
-                  {
-                    "en": "the traditional architectural beauty",
-                    "vi": "vẻ đẹp kiến trúc truyền thống"
-                  }
-                ],
-                "point_vi": "Các trụ bê tông lớn trên cao có thể làm ảnh hưởng đến cảnh quan và cây xanh đô thị.",
-                "point_en": "Massive elevated concrete structures may negatively affect urban aesthetics and green spaces.",
-                "evidence_vi": "Để xây dựng cầu cạn trên cao, thành phố đôi khi phải chặt bỏ nhiều hàng cây cổ thụ và dựng lên các khối bê tông đồ sộ. Điều này có thể che khuất tầm nhìn và làm giảm vẻ đẹp kiến trúc truyền thống.",
-                "evidence_en": "To construct elevated viaducts, cities sometimes have to cut down mature street trees and erect massive concrete pillars. This can block natural views and diminish the traditional architectural beauty of the city.",
+                "title": "BẤT LỢI 04: GÂY Ô NHIỄM TIẾNG ỒN VÀ ẢNH HƯỞNG CẢNH QUAN THÀNH PHỐ",
+                "point_vi": "Hệ thống tàu điện trên cao có thể ảnh hưởng tiêu cực đến môi trường sống và cảnh quan đô thị.",
+                "point_en": "Skytrain systems can have negative effects on the living environment and urban landscape.",
                 "point_collocations": [
                   {
-                    "en": "massive elevated concrete structures",
-                    "vi": "các trụ bê tông lớn trên cao"
+                    "en": "living environment",
+                    "vi": "môi trường sống"
                   },
                   {
-                    "en": "negatively affect urban aesthetics",
-                    "vi": "làm ảnh hưởng đến cảnh quan và cây xanh đô thị"
-                  },
-                  {
-                    "en": "green spaces",
-                    "vi": "cây xanh"
+                    "en": "urban landscape",
+                    "vi": "cảnh quan đô thị"
                   }
                 ],
+                "evidence_vi": "Tiếng ồn từ các đoàn tàu hoạt động thường xuyên có thể ảnh hưởng đến giấc ngủ và sự tập trung của cư dân sống gần đó. Những công trình đường ray và nhà ga trên cao có thể che khuất tầm nhìn và làm thay đổi vẻ đẹp tự nhiên của thành phố.",
+                "evidence_en": "Noise from frequently operating trains can affect the sleep and concentration of nearby residents. Elevated tracks and stations can block views and change the natural beauty of the city.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "construct elevated viaducts",
-                      "vi": "xây dựng cầu cạn trên cao"
+                      "en": "affect sleep",
+                      "vi": "ảnh hưởng đến giấc ngủ"
                     },
                     {
-                      "en": "cut down mature street trees",
-                      "vi": "chặt bỏ nhiều hàng cây cổ thụ"
-                    },
-                    {
-                      "en": "erect massive concrete pillars",
-                      "vi": "dựng lên các ... bê tông đồ sộ"
+                      "en": "nearby residents",
+                      "vi": "cư dân sống gần đó"
                     }
                   ],
                   [
                     {
-                      "en": "block natural views",
+                      "en": "block views",
                       "vi": "che khuất tầm nhìn"
                     },
                     {
-                      "en": "diminish",
-                      "vi": "làm giảm"
-                    },
-                    {
-                      "en": "the traditional architectural beauty",
-                      "vi": "vẻ đẹp kiến trúc truyền thống"
+                      "en": "urban landscape",
+                      "vi": "cảnh quan đô thị"
                     }
                   ]
                 ]
               },
               {
-                "title": "BẤT LỢI 05: CHI PHÍ VẬN HÀNH VÀ BẢO TRÌ HẰNG NĂM RẤT CAO (HIGH ANNUAL OPERATION AND MAINTENANCE COSTS)",
-                "collocations": [
-                  {
-                    "en": "annual operation, maintenance",
-                    "vi": "chi phí vận hành, bảo dưỡng"
-                  },
-                  {
-                    "en": "ticket subsidy costs",
-                    "vi": "chi phí ... trợ giá vé"
-                  },
-                  {
-                    "en": "extremely high",
-                    "vi": "tốn kém"
-                  },
-                  {
-                    "en": "municipal governments",
-                    "vi": "chính quyền thành phố"
-                  },
-                  {
-                    "en": "spend large sums on",
-                    "vi": "chi nguồn ngân sách lớn"
-                  },
-                  {
-                    "en": "maintain high-tech equipment",
-                    "vi": "bảo trì thiết bị công nghệ cao"
-                  },
-                  {
-                    "en": "subsidize ticket prices for citizens",
-                    "vi": "trợ giá vé cho người dân"
-                  },
-                  {
-                    "en": "create",
-                    "vi": "tạo ra"
-                  },
-                  {
-                    "en": "a financial burden",
-                    "vi": "gánh nặng tài chính"
-                  },
-                  {
-                    "en": "last for decades",
-                    "vi": "kéo dài nhiều thập kỷ"
-                  }
-                ],
-                "point_vi": "Chi phí vận hành, bảo dưỡng và trợ giá vé hằng năm rất tốn kém.",
-                "point_en": "Annual operation, maintenance, and ticket subsidy costs are extremely high.",
-                "evidence_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân. Điều này tạo ra gánh nặng tài chính kéo dài nhiều thập kỷ.",
-                "evidence_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens. This creates a financial burden that can last for decades.",
+                "title": "BẤT LỢI 05: KHIẾN NGƯỜI DÂN DI DỜI VÀ ẢNH HƯỞNG HOẠT ĐỘNG KINH DOANH",
+                "point_vi": "Việc xây dựng các tuyến tàu điện trên cao có thể gây ảnh hưởng đến cộng đồng dân cư và hoạt động kinh doanh tại địa phương.",
+                "point_en": "Building skytrain lines can negatively affect local communities and business activities.",
                 "point_collocations": [
                   {
-                    "en": "annual operation, maintenance",
-                    "vi": "chi phí vận hành, bảo dưỡng"
+                    "en": "local communities",
+                    "vi": "cộng đồng dân cư địa phương"
                   },
                   {
-                    "en": "ticket subsidy costs",
-                    "vi": "chi phí ... trợ giá vé"
-                  },
-                  {
-                    "en": "extremely high",
-                    "vi": "tốn kém"
+                    "en": "clear land for construction",
+                    "vi": "giải phóng mặt bằng để xây dựng"
                   }
                 ],
+                "evidence_vi": "Một số hộ gia đình có thể phải chuyển đến nơi khác nếu nhà ở hoặc đất đai của họ nằm trong khu vực cần giải phóng mặt bằng. Các cửa hàng gần công trường có thể mất khách hàng do đường đi khó tiếp cận hoặc hoạt động kinh doanh bị gián đoạn.",
+                "evidence_en": "Some families may have to move if their homes or land are located in areas needed for construction. Shops near construction sites may lose customers because they are harder to reach or their business activities are disrupted.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "municipal governments",
-                      "vi": "chính quyền thành phố"
+                      "en": "force someone to move",
+                      "vi": "buộc ai đó phải di dời"
                     },
                     {
-                      "en": "spend large sums on",
-                      "vi": "chi nguồn ngân sách lớn"
-                    },
-                    {
-                      "en": "maintain high-tech equipment",
-                      "vi": "bảo trì thiết bị công nghệ cao"
-                    },
-                    {
-                      "en": "subsidize ticket prices for citizens",
-                      "vi": "trợ giá vé cho người dân"
+                      "en": "clear land for construction",
+                      "vi": "giải phóng mặt bằng để xây dựng"
                     }
                   ],
                   [
                     {
-                      "en": "create",
-                      "vi": "tạo ra"
+                      "en": "lose customers",
+                      "vi": "mất khách hàng"
                     },
                     {
-                      "en": "a financial burden",
-                      "vi": "gánh nặng tài chính"
-                    },
-                    {
-                      "en": "last for decades",
-                      "vi": "kéo dài nhiều thập kỷ"
+                      "en": "be difficult to access",
+                      "vi": "khó tiếp cận"
                     }
                   ]
                 ]
@@ -22420,985 +21921,964 @@ const ESSAY_DATA = [
           },
           "vocab": [
             {
-              "en": "skytrains",
-              "vi": "tàu điện trên cao"
-            },
-            {
-              "en": "reduce traffic congestion",
-              "vi": "giảm ùn tắc giao thông"
-            },
-            {
-              "en": "big cities",
-              "vi": "thành phố lớn"
-            },
-            {
-              "en": "public transport",
-              "vi": "phương tiện giao thông công cộng"
+              "en": "traffic congestion",
+              "vi": "tình trạng ùn tắc giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
               "en": "private vehicles",
-              "vi": "phương tiện cá nhân"
-            },
-            {
-              "en": "instead of",
-              "vi": "thay vì"
-            },
-            {
-              "en": "travel more quickly",
-              "vi": "di chuyển nhanh hơn"
-            },
-            {
-              "en": "traffic jams",
-              "vi": "kẹt xe"
-            },
-            {
-              "en": "travel around the city",
-              "vi": "di chuyển trong thành phố"
+              "vi": "phương tiện cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
               "en": "save travel time",
-              "vi": "tiết kiệm thời gian đi lại"
+              "vi": "tiết kiệm thời gian di chuyển",
+              "type": "Cụm động từ",
+              "level": "B1"
             },
             {
-              "en": "be affected by",
-              "vi": "bị ảnh hưởng bởi"
-            },
-            {
-              "en": "environmentally friendly",
-              "vi": "thân thiện với môi trường"
+              "en": "separate tracks",
+              "vi": "đường ray riêng",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
               "en": "air pollution",
-              "vi": "ô nhiễm không khí"
-            },
-            {
-              "en": "reduce air pollution",
-              "vi": "giảm ô nhiễm không khí"
-            },
-            {
-              "en": "the number of",
-              "vi": "số lượng"
-            },
-            {
-              "en": "financial investment",
-              "vi": "nguồn vốn đầu tư"
-            },
-            {
-              "en": "railway lines",
-              "vi": "đường ray"
-            },
-            {
-              "en": "stations",
-              "vi": "nhà ga"
-            },
-            {
-              "en": "a large amount of money",
-              "vi": "một khoản tiền lớn"
-            },
-            {
-              "en": "invest in",
-              "vi": "đầu tư vào"
-            },
-            {
-              "en": "require",
-              "vi": "đòi hỏi"
-            },
-            {
-              "en": "inconvenience",
-              "vi": "sự bất tiện"
-            },
-            {
-              "en": "construction work",
-              "vi": "công trình xây dựng"
-            },
-            {
-              "en": "construction period",
-              "vi": "giai đoạn xây dựng"
-            },
-            {
-              "en": "noise",
-              "vi": "tiếng ồn"
-            },
-            {
-              "en": "conveniently",
-              "vi": "một cách thuận tiện"
-            },
-            {
-              "en": "train stations",
-              "vi": "nhà ga"
-            },
-            {
-              "en": "forms of transport",
-              "vi": "phương tiện giao thông"
-            },
-            {
-              "en": "live far from",
-              "vi": "sống xa"
-            },
-            {
-              "en": "rush hours",
-              "vi": "giờ cao điểm"
-            },
-            {
-              "en": "switch from",
-              "vi": "chuyển từ"
-            },
-            {
-              "en": "make roads less crowded",
-              "vi": "làm cho đường bớt đông đúc"
-            },
-            {
-              "en": "passengers",
-              "vi": "hành khách"
-            },
-            {
-              "en": "save time",
-              "vi": "tiết kiệm thời gian"
-            },
-            {
-              "en": "emissions",
-              "vi": "khí thải"
+              "vi": "ô nhiễm không khí",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
               "en": "air quality",
-              "vi": "chất lượng không khí"
+              "vi": "chất lượng không khí",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "urban areas",
-              "vi": "khu vực đô thị"
+              "en": "public transport services",
+              "vi": "dịch vụ giao thông công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "contribute to",
-              "vi": "góp phần vào"
+              "en": "transport systems",
+              "vi": "hệ thống giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "improve",
-              "vi": "cải thiện"
+              "en": "economic development",
+              "vi": "phát triển kinh tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "infrastructure",
-              "vi": "cơ sở hạ tầng"
+              "en": "long-term development",
+              "vi": "sự phát triển lâu dài",
+              "type": "Cụm danh từ",
+              "level": "B2"
             },
             {
-              "en": "public services",
-              "vi": "dịch vụ công"
+              "en": "construction costs",
+              "vi": "chi phí xây dựng",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "budget",
-              "vi": "ngân sách"
+              "en": "require a lot of money",
+              "vi": "đòi hỏi nhiều tiền",
+              "type": "Cụm động từ",
+              "level": "B1"
             },
             {
-              "en": "disrupt daily life",
-              "vi": "làm gián đoạn cuộc sống hằng ngày"
+              "en": "cause inconvenience",
+              "vi": "gây bất tiện",
+              "type": "Cụm động từ",
+              "level": "B1"
             },
             {
-              "en": "daily activities",
-              "vi": "sinh hoạt hằng ngày"
+              "en": "construction process",
+              "vi": "quá trình xây dựng",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "benefit",
-              "vi": "mang lại lợi ích"
+              "en": "maintenance costs",
+              "vi": "chi phí bảo trì",
+              "type": "Cụm danh từ",
+              "level": "B2"
             },
             {
-              "en": "access",
-              "vi": "tiếp cận"
+              "en": "operating costs",
+              "vi": "chi phí vận hành",
+              "type": "Cụm danh từ",
+              "level": "B2"
             },
             {
-              "en": "make something difficult",
-              "vi": "khiến việc gì trở nên khó khăn"
+              "en": "noise pollution",
+              "vi": "ô nhiễm tiếng ồn",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "reduce traffic accidents",
-              "vi": "giảm thiểu tai nạn giao thông"
+              "en": "urban landscape",
+              "vi": "cảnh quan đô thị",
+              "type": "Cụm danh từ",
+              "level": "B2"
             },
             {
-              "en": "dedicated elevated tracks",
-              "vi": "đường ray trên cao chuyên biệt"
+              "en": "local residents",
+              "vi": "người dân địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
             },
             {
-              "en": "automated safety systems",
-              "vi": "hệ thống an toàn tự động"
-            },
-            {
-              "en": "avoid road collisions",
-              "vi": "tránh va chạm đường bộ"
-            },
-            {
-              "en": "safe daily commuting",
-              "vi": "việc đi lại hằng ngày an toàn"
-            },
-            {
-              "en": "stimulate urban economic growth",
-              "vi": "kích thích tăng trưởng kinh tế đô thị"
-            },
-            {
-              "en": "attract commercial investment",
-              "vi": "thu hút đầu tư thương mại"
-            },
-            {
-              "en": "boost property values around stations",
-              "vi": "tăng giá trị bất động sản quanh nhà ga"
-            },
-            {
-              "en": "modernize city landscapes",
-              "vi": "hiện đại hóa diện mạo thành phố"
-            },
-            {
-              "en": "connect suburban areas",
-              "vi": "kết nối các khu vực ngoại ô"
-            },
-            {
-              "en": "affect urban aesthetics",
-              "vi": "ảnh hưởng đến mỹ quan đô thị"
-            },
-            {
-              "en": "massive concrete pillars and viaducts",
-              "vi": "những trụ bê tông và cầu cạn khổng lồ"
-            },
-            {
-              "en": "block natural sunlight and views",
-              "vi": "che khuất ánh sáng tự nhiên và tầm nhìn"
-            },
-            {
-              "en": "cut down urban green trees",
-              "vi": "đốn hạ cây xanh đô thị"
-            },
-            {
-              "en": "visual pollution",
-              "vi": "ô nhiễm thị giác"
-            },
-            {
-              "en": "high operation and maintenance costs",
-              "vi": "chi phí vận hành và bảo trì cao"
-            },
-            {
-              "en": "require specialized technical experts",
-              "vi": "đòi hỏi chuyên gia kỹ thuật chuyên sâu"
-            },
-            {
-              "en": "subsidize ticket prices",
-              "vi": "trợ giá vé"
-            },
-            {
-              "en": "long payback period",
-              "vi": "thời gian hoàn vốn kéo dài"
-            },
-            {
-              "en": "long-term municipal debt",
-              "vi": "nợ công đô thị dài hạn"
+              "en": "local communities",
+              "vi": "cộng đồng dân cư địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
             }
           ],
-          "sample_b1": "In recent years, building <strong>skytrains</strong> has become a popular trend in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, constructing elevated railways has several advantages.</strong> One major benefit is that <strong><em>skytrains help reduce traffic congestion in big cities</em></strong>. This is because more people will use public transport instead of private vehicles, so they can easily avoid traffic jams. Another positive aspect is that <strong><em>skytrains help people travel more quickly</em></strong>. The main reason is that skytrains are not affected by traffic jams, so passengers can save travel time. A further good point is that <strong><em>skytrains are more environmentally friendly</em></strong>. This means that reducing the number of private vehicles can help reduce air pollution.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>building skytrains requires a large financial investment</em></strong>. This is because the government has to invest a large amount of money in railway lines and stations. Another negative aspect is that <strong><em>building skytrains may cause inconvenience during the construction period</em></strong>. In fact, construction work may cause traffic jams and noise during the construction period. Finally, <strong><em>not everyone can use skytrains conveniently</em></strong>. As a result, some people live too far from train stations, so they still need to use other forms of transport.\n\nIn conclusion, <strong>building sky-train systems</strong> has both advantages and disadvantages. These points show that it has different effects on people’s lives. Therefore, it is important to consider both sides before making a decision.",
-          "translation_b1": "Trong những năm gần đây, việc xây dựng <strong>tàu điện trên cao</strong> đã trở thành một xu hướng phổ biến trong xã hội hiện đại. Mặc dù nó có một số lợi ích, cũng có một số hạn chế. <strong>Bài luận này sẽ thảo luận về cả hai khía cạnh của chủ đề này.</strong>\n\n<strong>Một mặt, việc xây dựng đường sắt trên cao có một vài lợi ích.</strong> Một lợi ích chính là <strong><em>tàu điện trên cao giúp giảm ùn tắc giao thông ở các thành phố lớn</em></strong>. Điều này là do nhiều người sẽ sử dụng phương tiện giao thông công cộng thay vì phương tiện cá nhân, điều này có thể giúp họ tránh kẹt xe. Một khía cạnh tích cực khác là <strong><em>tàu điện trên cao giúp việc đi lại nhanh hơn</em></strong>. Lý do chính là tàu điện trên cao không bị ảnh hưởng bởi tình trạng kẹt xe, nên hành khách có thể tiết kiệm thời gian đi lại. Một điểm tốt nữa là <strong><em>tàu điện trên cao thân thiện hơn với môi trường</em></strong>. Điều này có nghĩa là việc giảm số lượng phương tiện cá nhân có thể giúp giảm ô nhiễm không khí.\n\n<strong>Mặt khác, cũng có một vài bất lợi.</strong> Một hạn chế có thể xảy ra là <strong><em>việc xây dựng tàu điện trên cao đòi hỏi chi phí rất lớn</em></strong>. Điều này là do chính phủ phải đầu tư rất nhiều tiền để xây dựng hệ thống đường ray và nhà ga. Một khía cạnh tiêu cực khác là <strong><em>việc xây dựng tàu điện trên cao có thể gây nhiều bất tiện</em></strong>. Trên thực tế, các công trình có thể gây kẹt xe và tiếng ồn trong thời gian xây dựng. Cuối cùng, <strong><em>không phải ai cũng có thể sử dụng tàu điện trên cao một cách thuận tiện</em></strong>. Kết quả là, một số người sống quá xa nhà ga nên vẫn phải sử dụng các phương tiện khác.\n\nTóm lại, <strong>việc xây dựng hệ thống tàu điện trên cao</strong> có cả lợi ích và bất lợi. Những điểm này cho thấy nó có những tác động khác nhau đến cuộc sống của con người. Vì vậy, điều quan trọng là phải xem xét cả hai khía cạnh trước khi đưa ra quyết định.",
-          "sample_b2": "In recent years, <strong>building skytrains in big cities</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, building skytrains in big cities offers several advantages.</strong> One major benefit is that <strong><em>skytrains help reduce traffic congestion in big cities</em></strong>. This is because more commuters will switch from private vehicles to public transport, which makes city roads much less crowded, especially during rush hours. Another positive aspect is that <strong><em>skytrains make travelling faster and more convenient</em></strong>. Since elevated trains run on dedicated tracks and are not affected by street traffic jams, passengers can save a considerable amount of time when commuting around the city. A further advantage to consider is that <strong><em>skytrains are more environmentally friendly</em></strong>. Specifically, reducing the number of private cars and motorbikes helps cut exhaust emissions, which contributes to improving air quality in urban areas.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>building skytrains requires a large financial investment</em></strong>. Because the government must spend vast sums of money on railway lines, stations, and related infrastructure, this may reduce the public budget available for other essential services such as healthcare or education. Another negative aspect is that <strong><em>building skytrains may disrupt daily life</em></strong>. In fact, prolonged construction work often causes road narrowing, noise, and dust for years, which negatively affects residents' travel and business activities. A further concern is that <strong><em>skytrains may not benefit everyone</em></strong>. Consequently, people living in suburban areas far from train stations find the system difficult to access and still have to rely on private transport.\n\nIn conclusion, <strong>building skytrains in big cities</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
-          "translation_b2": "Trong những năm gần đây, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, cũng có một số khía cạnh tiêu cực. <strong>Bài luận này sẽ xem xét cả những thuận lợi và bất lợi.</strong>\n\n<strong>Một mặt, việc xây dựng tàu điện trên cao ở các thành phố lớn mang lại một số thuận lợi.</strong> Một lợi ích lớn là <strong><em>tàu điện trên cao góp phần giảm ùn tắc giao thông ở các thành phố lớn</em></strong>. Điều này là do nhiều người đi làm sẽ chuyển từ phương tiện cá nhân sang giao thông công cộng, giúp các tuyến đường thành phố bớt đông đúc hơn rất nhiều, đặc biệt là vào giờ cao điểm. Một khía cạnh tích cực khác là <strong><em>tàu điện trên cao giúp việc đi lại nhanh hơn và thuận tiện hơn</em></strong>. Vì tàu trên cao chạy trên đường ray riêng biệt và không bị ảnh hưởng bởi nạn kẹt xe dưới mặt đất, hành khách có thể tiết kiệm đáng kể thời gian khi di chuyển trong thành phố. Một thuận lợi nữa cần xem xét là <strong><em>tàu điện trên cao thân thiện hơn với môi trường</em></strong>. Cụ thể, việc giảm số lượng ô tô và xe máy cá nhân giúp cắt giảm lượng khí thải, góp phần cải thiện chất lượng không khí tại các khu vực đô thị.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một hạn chế có thể xảy ra là <strong><em>việc xây dựng tàu điện trên cao đòi hỏi nguồn vốn đầu tư tài chính rất lớn</em></strong>. Bởi vì chính phủ phải chi những khoản tiền khổng lồ cho đường ray, nhà ga và cơ sở hạ tầng liên quan, điều này có thể làm giảm ngân sách công dành cho các dịch vụ thiết yếu khác như y tế hoặc giáo dục. Một khía cạnh tiêu cực khác là <strong><em>quá trình xây dựng tàu điện trên cao có thể làm gián đoạn cuộc sống hằng ngày</em></strong>. Trên thực tế, các công trình thi công kéo dài thường gây thu hẹp lòng đường, tiếng ồn và khói bụi trong nhiều năm, ảnh hưởng tiêu cực đến việc đi lại và kinh doanh của người dân. Một mối lo ngại nữa là <strong><em>tàu điện trên cao có thể không mang lại lợi ích cho tất cả mọi người</em></strong>. Hệ quả là những người sống ở khu vực ngoại ô xa nhà ga thấy hệ thống này rất khó tiếp cận và vẫn phải phụ thuộc vào phương tiện cá nhân.\n\nTóm lại, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> có cả những khía cạnh tích cực và tiêu cực không nên bỏ qua. Mặc dù nó mang lại những lợi ích nhất định, nhưng những hạn chế tiềm ẩn của nó cũng có thể để lại những tác động đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là vô cùng cần thiết.",
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Hà Nội chuyển mình với mạng lưới đường sắt đô thị và tàu điện trên cao",
-                "summary": "Hệ thống tàu điện trên cao giúp giải tỏa ùn tắc giao thông giờ cao điểm, rút ngắn thời gian đi lại và giảm lượng khí thải phương tiện cá nhân.",
-                "url": "https://tuoitre.vn/ha-noi-chuyen-minh-voi-mang-luoi-metro-100260625084859351.htm"
-              },
-              {
-                "source": "VnExpress",
-                "title": "Bài toán vốn đầu tư và hiệu quả kinh tế khi xây dựng các tuyến metro, tàu điện",
-                "summary": "Phân tích nguồn vốn đầu tư khổng lồ để xây dựng đường ray, nhà ga cũng như thách thức trong quá trình thi công và kết nối hạ tầng.",
-                "url": "https://vnexpress.net/loi-lo-metro-4477792.html"
-              },
-              {
-                "source": "Báo Thanh Niên",
-                "title": "Hiện đại hóa hệ thống tàu điện trên cao phục vụ hành khách đô thị",
-                "summary": "Việc ứng dụng công nghệ vé điện tử và mở rộng mạng lưới nhà ga giúp người dân tiếp cận phương tiện giao thông xanh thuận tiện hơn.",
-                "url": "https://thanhnien.vn/hanh-khach-co-the-dung-ve-ao-de-di-tau-dien-o-ha-noi-185250729191618181.htm"
-              }
-            ],
-            "en": [
-              {
-                "source": "World Bank Transport",
-                "title": "Urban Rail Transit: Environmental and Economic Benefits for Big Cities",
-                "summary": "World Bank analysis of how elevated and metro rail systems cut urban congestion and emissions while demanding large capital investment.",
-                "url": "https://www.worldbank.org/en/topic/transport/brief/urban-rail-transit"
-              },
-              {
-                "source": "World Economic Forum (WEF)",
-                "title": "How High-Capacity Public Rail Transit Transforms Sustainable Urban Mobility",
-                "summary": "Highlights why shifting commuters from private cars to electric rail is essential for clean air and city productivity.",
-                "url": "https://www.weforum.org/stories/built-environment-and-infrastructure/12-best-ways-to-get-cars-out-of-cities-ranked-by-new-research"
-              },
-              {
-                "source": "The Guardian",
-                "title": "Why Electric Rail and Trams Are Key to Solving Big City Traffic Jams",
-                "summary": "Explores the speed, punctuality, and environmental advantages of dedicated rail tracks compared to road transport.",
-                "url": "https://www.theguardian.com/theguardian/2012/oct/31/trams-better-than-buses"
-              }
-            ]
-          },
           "vocab_step": {
-            "theme": "Tàu điện trên cao & Giao thông đô thị (Building Skytrains & Urban Transit)",
-            "overview": "Hệ thống từ vựng học thuật B2 chuyên sâu cho chủ đề \"Xây dựng tàu điện trên cao ở thành phố lớn\" (Building skytrains in big cities), bao gồm 20 từ đơn cốt lõi kèm Họ từ (Word Family) và 46 cụm Collocations bám sát 100% các luận điểm Thuận lợi - Bất lợi cùng cấu trúc khung bài viết B2.",
             "single_words": [
               {
                 "word": "congestion",
                 "ipa": "/kənˈdʒestʃən/",
-                "pos": "noun",
-                "level": "B1, B2",
+                "pos": "n",
+                "level": "B2",
                 "vi": "sự ùn tắc giao thông",
-                "example_en": "Building skytrains is an effective solution to severe traffic congestion in megacities.",
-                "example_vi": "Xây dựng tàu điện trên cao là một giải pháp hiệu quả cho tình trạng ùn tắc giao thông nghiêm trọng ở các siêu đô thị.",
-                "family": "congest (v), congested (adj)"
+                "example_en": "Skytrains help ease severe traffic congestion during rush hours.",
+                "example_vi": "Tàu điện trên cao giúp giảm tình trạng ùn tắc giao thông nghiêm trọng vào giờ cao điểm.",
+                "word_family": [
+                  {
+                    "word": "congested",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "track",
+                "ipa": "/træk/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "đường ray",
+                "example_en": "Skytrains run smoothly on separate tracks above busy roads.",
+                "example_vi": "Tàu điện trên cao chạy êm trên đường ray riêng phía trên những con đường đông đúc.",
+                "word_family": []
+              },
+              {
+                "word": "exhaust",
+                "ipa": "/ɪɡˈzɔːst/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khí thải từ ống xả",
+                "example_en": "Electric trains produce no direct exhaust emissions in city streets.",
+                "example_vi": "Tàu điện không tạo ra khí thải trực tiếp từ ống xả trên đường phố.",
+                "word_family": []
+              },
+              {
+                "word": "diverse",
+                "ipa": "/daɪˈvɜːrs/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đa dạng",
+                "example_en": "Adding skytrains makes urban transport systems more diverse.",
+                "example_vi": "Thêm tàu điện trên cao làm hệ thống giao thông đô thị đa dạng hơn.",
+                "word_family": [
+                  {
+                    "word": "diversity",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "residential",
+                "ipa": "/ˌrezɪˈdenʃl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về khu dân cư",
+                "example_en": "New rail stations link outer residential areas with the city centre.",
+                "example_vi": "Các nhà ga mới kết nối khu dân cư ngoại thành với trung tâm thành phố.",
+                "word_family": [
+                  {
+                    "word": "resident",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "investor",
+                "ipa": "/ɪnˈvestər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nhà đầu tư",
+                "example_en": "Modern transport links attract foreign investors to growing districts.",
+                "example_vi": "Kết nối giao thông hiện đại thu hút nhà đầu tư nước ngoài đến các quận đang phát triển.",
+                "word_family": [
+                  {
+                    "word": "invest",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "investment",
+                    "pos": "n"
+                  }
+                ]
               },
               {
                 "word": "infrastructure",
-                "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
-                "pos": "noun",
+                "ipa": "/ˈɪnfrəstrʌktʃər/",
+                "pos": "n",
                 "level": "B2",
                 "vi": "cơ sở hạ tầng",
-                "example_en": "Developing modern rail infrastructure requires massive government funding.",
-                "example_vi": "Phát triển cơ sở hạ tầng đường sắt hiện đại đòi hỏi nguồn vốn khổng lồ từ chính phủ.",
-                "family": "infrastructural (adj)"
+                "example_en": "Building elevated railways requires massive spending on infrastructure.",
+                "example_vi": "Xây dựng đường sắt trên cao đòi hỏi chi tiêu rất lớn cho cơ sở hạ tầng.",
+                "word_family": []
               },
               {
-                "word": "commuter",
-                "ipa": "/kəˈmjuːtə(r)/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "người đi làm/đi học hằng ngày",
-                "example_en": "Thousands of daily commuters save time by taking the elevated train during rush hours.",
-                "example_vi": "Hàng ngàn người đi làm hằng ngày tiết kiệm được thời gian nhờ đi tàu điện trên cao vào giờ cao điểm.",
-                "family": "commute (v/n), commuting (n)"
+                "word": "budget",
+                "ipa": "/ˈbʌdʒɪt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "ngân sách",
+                "example_en": "Expensive rail projects can reduce the budget for healthcare and schools.",
+                "example_vi": "Các dự án đường sắt đắt đỏ có thể làm giảm ngân sách cho y tế và trường học.",
+                "word_family": []
+              },
+              {
+                "word": "disrupt",
+                "ipa": "/dɪsˈrʌpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "làm gián đoạn",
+                "example_en": "Long construction periods often disrupt local traffic and daily routines.",
+                "example_vi": "Thời gian thi công kéo dài thường làm gián đoạn giao thông và sinh hoạt hằng ngày.",
+                "word_family": [
+                  {
+                    "word": "disruption",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "disruptive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "inconvenience",
+                "ipa": "/ˌɪnkənˈviːniəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bất tiện",
+                "example_en": "Closed roads during construction cause daily inconvenience for commuters.",
+                "example_vi": "Đóng cửa đường trong quá trình thi công gây bất tiện hằng ngày cho người đi làm.",
+                "word_family": [
+                  {
+                    "word": "inconvenient",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "maintenance",
+                "ipa": "/ˈmeɪntənəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bảo trì",
+                "example_en": "Regular maintenance keeps skytrain tracks and carriages safe.",
+                "example_vi": "Bảo trì thường xuyên giữ cho đường ray và toa tàu trên cao luôn an toàn.",
+                "word_family": [
+                  {
+                    "word": "maintain",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜːrdn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "gánh nặng",
+                "example_en": "High operating expenses can become a heavy financial burden.",
+                "example_vi": "Chi phí vận hành cao có thể trở thành một gánh nặng tài chính nặng nề.",
+                "word_family": []
+              },
+              {
+                "word": "inspect",
+                "ipa": "/ɪnˈspekt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "kiểm tra kỹ thuật",
+                "example_en": "Engineers inspect electrical systems regularly to prevent accidents.",
+                "example_vi": "Kỹ sư kiểm tra thường xuyên hệ thống điện để ngăn ngừa tai nạn.",
+                "word_family": [
+                  {
+                    "word": "inspection",
+                    "pos": "n"
+                  }
+                ]
               },
               {
                 "word": "elevated",
                 "ipa": "/ˈelɪveɪtɪd/",
                 "pos": "adj",
                 "level": "B2",
-                "vi": "trên cao (đường sắt, cầu cạn)",
-                "example_en": "Elevated railways operate above street level and are unaffected by road traffic.",
-                "example_vi": "Đường sắt trên cao hoạt động phía trên mặt đường và không bị ảnh hưởng bởi giao thông đường bộ.",
-                "family": "elevate (v), elevation (n), elevator (n)"
+                "vi": "trên cao",
+                "example_en": "Elevated stations can block natural views in historic neighborhoods.",
+                "example_vi": "Các nhà ga trên cao có thể che khuất tầm nhìn tự nhiên ở khu phố cổ.",
+                "word_family": [
+                  {
+                    "word": "elevate",
+                    "pos": "v"
+                  }
+                ]
               },
               {
-                "word": "emission",
-                "ipa": "/ɪˈmɪʃn/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "khí thải",
-                "example_en": "Switching from private cars to electric trains significantly reduces carbon emissions.",
-                "example_vi": "Chuyển từ ô tô cá nhân sang tàu điện giúp giảm đáng kể lượng khí thải carbon.",
-                "family": "emit (v), emitter (n)"
+                "word": "landscape",
+                "ipa": "/ˈlændskeɪp/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "cảnh quan",
+                "example_en": "Large concrete pillars noticeably change the urban landscape.",
+                "example_vi": "Những trụ bê tông lớn làm thay đổi rõ rệt cảnh quan đô thị.",
+                "word_family": []
               },
               {
-                "word": "disruption",
-                "ipa": "/dɪsˈrʌpʃn/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "sự gián đoạn, xáo trộn",
-                "example_en": "Prolonged construction work can cause major disruption to local businesses and residents.",
-                "example_vi": "Việc thi công kéo dài có thể gây ra sự xáo trộn lớn cho các hộ kinh doanh và cư dân địa phương.",
-                "family": "disrupt (v), disruptive (adj), disruptively (adv)"
-              },
-              {
-                "word": "accessibility",
-                "ipa": "/əkˌsesəˈbɪləti/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "khả năng tiếp cận",
-                "example_en": "Limited station accessibility prevents people in remote suburbs from using the skytrain.",
-                "example_vi": "Khả năng tiếp cận nhà ga hạn chế khiến người dân ở các vùng ngoại ô xa xôi khó sử dụng tàu điện trên cao.",
-                "family": "access (n/v), accessible (adj), inaccessible (adj)"
-              },
-              {
-                "word": "expenditure",
-                "ipa": "/ɪkˈspendɪtʃə(r)/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "chi tiêu, kinh phí",
-                "example_en": "Huge capital expenditure on metro lines may reduce budgets for healthcare and education.",
-                "example_vi": "Kinh phí đầu tư lớn cho các tuyến metro có thể làm giảm ngân sách dành cho y tế và giáo dục.",
-                "family": "expend (v), expense (n), expensive (adj)"
-              },
-              {
-                "word": "sustainable",
-                "ipa": "/səˈsteɪnəbl/",
-                "pos": "adj",
-                "level": "B1, B2",
-                "vi": "bền vững",
-                "example_en": "Electric transit networks play a vital role in sustainable urban development.",
-                "example_vi": "Mạng lưới giao thông điện đóng vai trò thiết yếu trong sự phát triển đô thị bền vững.",
-                "family": "sustainability (n), sustain (v), sustainably (adv)"
-              },
-              {
-                "word": "viaduct",
-                "ipa": "/ˈvaɪədʌkt/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "cầu cạn",
-                "example_en": "Concrete viaducts stretching across the city may alter the traditional urban landscape.",
-                "example_vi": "Những cây cầu cạn bê tông trải dài khắp thành phố có thể làm thay đổi cảnh quan đô thị truyền thống.",
-                "family": "aqueduct (n), overpass (n)"
-              },
-              {
-                "word": "punctuality",
-                "ipa": "/ˌpʌŋk.tʃuˈæl.ə.ti/",
-                "pos": "noun",
-                "level": "B1, B2",
-                "vi": "sự đúng giờ tuyệt đối",
-                "family": "punctual (adj), punctually (adv)",
-                "example_en": "Operating on dedicated elevated tracks ensures high punctuality for skytrain services.",
-                "example_vi": "Vận hành trên đường ray trên cao riêng biệt đảm bảo độ đúng giờ cao cho dịch vụ tàu điện trên cao."
-              },
-              {
-                "word": "capacity",
-                "ipa": "/kəˈpæs.ə.ti/",
-                "pos": "noun",
+                "word": "displace",
+                "ipa": "/dɪsˈpleɪs/",
+                "pos": "v",
                 "level": "B2",
-                "vi": "sức chứa, năng lực vận chuyển",
-                "family": "capacitate (v), spacious (adj)",
-                "example_en": "High-capacity skytrains can transport tens of thousands of passengers per hour.",
-                "example_vi": "Tàu điện trên cao sức chứa lớn có thể vận chuyển hàng chục nghìn hành khách mỗi giờ."
-              },
-              {
-                "word": "aesthetics",
-                "ipa": "/esˈθet.ɪks/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "mỹ quan đô thị, tính thẩm mỹ",
-                "family": "aesthetic (adj), aesthetically (adv)",
-                "example_en": "Massive concrete pillars can negatively affect urban aesthetics if poorly designed.",
-                "example_vi": "Những trụ bê tông khổng lồ có thể ảnh hưởng tiêu cực đến mỹ quan đô thị nếu được thiết kế kém."
-              },
-              {
-                "word": "maintenance",
-                "ipa": "/ˈmeɪn.tən.əns/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "công tác bảo trì, bảo dưỡng định kỳ",
-                "family": "maintain (v), maintainable (adj)",
-                "example_en": "Modern rail systems require rigorous and costly annual maintenance to ensure passenger safety.",
-                "example_vi": "Hệ thống đường sắt hiện đại đòi hỏi công tác bảo trì hằng năm nghiêm ngặt và tốn kém để đảm bảo an toàn cho hành khách."
-              },
-              {
-                "word": "relocation",
-                "ipa": "/ˌriː.ləʊˈkeɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "việc giải phóng mặt bằng, di dời",
-                "family": "relocate (v)",
-                "example_en": "Building elevated rail lines often requires land clearance and resident relocation.",
-                "example_vi": "Xây dựng các tuyến đường sắt trên cao thường đòi hỏi phải giải phóng mặt bằng và di dời dân cư."
-              },
-              {
-                "word": "gridlock",
-                "ipa": "/ˈɡrɪd.lɒk/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tình trạng kẹt cứng giao thông",
-                "family": "gridlocked (adj)",
-                "example_en": "Skytrains allow commuters to bypass severe street-level gridlock during peak hours.",
-                "example_vi": "Tàu điện trên cao cho phép người đi làm vượt qua tình trạng kẹt cứng dưới mặt đường vào giờ cao điểm."
-              },
-              {
-                "word": "decarbonize",
-                "ipa": "/diːˈkɑː.bə.naɪz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "giảm phát thải carbon",
-                "family": "decarbonization (n), carbon (n)",
-                "example_en": "Electrified skytrain networks help megacities decarbonize their public transport sector.",
-                "example_vi": "Mạng lưới tàu điện trên cao chạy điện giúp các siêu đô thị giảm phát thải carbon trong ngành giao thông công cộng."
-              },
-              {
-                "word": "overrun",
-                "ipa": "/ˌəʊ.vəˈrʌn/",
-                "pos": "noun/verb",
-                "level": "B1, B2",
-                "vi": "sự đội vốn, kéo dài tiến độ dự án",
-                "family": "cost overrun (n.phr)",
-                "example_en": "Large infrastructure projects in developing cities frequently suffer from budget overruns.",
-                "example_vi": "Các dự án cơ sở hạ tầng lớn ở các thành phố đang phát triển thường xuyên bị đội vốn ngân sách."
-              },
-              {
-                "word": "connectivity",
-                "ipa": "/ˌkɒn.ekˈtɪv.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự kết nối liên thông giữa các khu vực",
-                "family": "connect (v), connection (n), connected (adj)",
-                "example_en": "Skytrain lines enhance regional connectivity between suburban districts and the city center.",
-                "example_vi": "Các tuyến tàu điện trên cao nâng cao khả năng kết nối liên vùng giữa các quận ngoại ô và trung tâm thành phố."
-              },
-              {
-                "word": "acoustic",
-                "ipa": "/əˈkuː.stɪk/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "thuộc về âm thanh, tiếng ồn",
-                "family": "acoustics (n), acoustically (adv)",
-                "example_en": "Installing acoustic barriers along elevated tracks reduces noise pollution for nearby apartments.",
-                "example_vi": "Lắp đặt rào chắn âm thanh dọc theo đường ray trên cao giúp giảm ô nhiễm tiếng ồn cho các căn hộ gần đó."
+                "vi": "buộc phải di dời",
+                "example_en": "Major rail projects may displace families living along the route.",
+                "example_vi": "Các dự án đường sắt lớn có thể buộc những gia đình sống dọc tuyến phải di dời.",
+                "word_family": [
+                  {
+                    "word": "displacement",
+                    "pos": "n"
+                  }
+                ]
               }
             ],
             "collocation_groups": [
               {
-                "id": "benefit_cols_1",
-                "name": "THUẬN LỢI 01: GIẢM ÙN TẮC GIAO THÔNG Ở CÁC ĐÔ THỊ LỚN (REDUCE TRAFFIC CONGESTION IN BIG CITIES)",
-                "icon": "✅",
-                "badge": "Thuận lợi 01",
-                "items": [
+                "id": "adv_1_congestion",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Giảm ùn tắc giao thông",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tình trạng ùn tắc giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Skytrains help reduce traffic congestion in crowded capitals.",
+                    "example_vi": "Tàu điện trên cao giúp giảm tình trạng ùn tắc giao thông tại các thủ đô đông đúc."
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Modern rail lines reduce the number of private vehicles on main roads.",
+                    "example_vi": "Các tuyến đường sắt hiện đại giảm số lượng phương tiện cá nhân trên trục đường chính."
+                  },
+                  {
+                    "en": "switch from A to B",
+                    "vi": "chuyển từ A sang B",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Commuters can switch from motorbikes to skytrains for daily travel.",
+                    "example_vi": "Người đi làm có thể chuyển từ xe máy sang tàu điện trên cao để đi lại hằng ngày."
+                  },
+                  {
+                    "en": "ease traffic pressure",
+                    "vi": "giảm áp lực giao thông",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Carrying hundreds of passengers helps ease traffic pressure rapidly.",
+                    "example_vi": "Chở hàng trăm hành khách cùng lúc giúp giảm áp lực giao thông nhanh chóng."
+                  },
                   {
                     "en": "rush hours",
                     "vi": "giờ cao điểm",
-                    "type": "n.phr",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "This makes roads less crowded, especially during rush hours.",
-                    "example_vi": "Điều này giúp các tuyến đường bớt đông đúc hơn, đặc biệt vào giờ cao điểm."
-                  },
-                  {
-                    "en": "switch from",
-                    "vi": "chuyển từ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "More people will switch from private vehicles to public transport.",
-                    "example_vi": "Nhiều người sẽ chuyển từ phương tiện cá nhân sang giao thông công cộng."
-                  },
-                  {
-                    "en": "make roads less crowded",
-                    "vi": "làm cho đường bớt đông đúc",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "This makes roads less crowded, especially during rush hours.",
-                    "example_vi": "Điều này giúp các tuyến đường bớt đông đúc hơn, đặc biệt vào giờ cao điểm."
+                    "example_en": "Skytrains are especially helpful during crowded morning rush hours.",
+                    "example_vi": "Tàu điện trên cao đặc biệt hữu ích vào giờ cao điểm buổi sáng đông đúc."
                   }
                 ]
               },
               {
-                "id": "benefit_cols_2",
-                "name": "THUẬN LỢI 02: DI CHUYỂN NHANH CHÓNG VÀ ĐÚNG GIỜ (MAKE TRAVELLING FASTER AND MORE CONVENIENT)",
-                "icon": "✅",
-                "badge": "Thuận lợi 02",
-                "items": [
+                "id": "adv_2_time",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Tiết kiệm thời gian di chuyển",
+                "color": "emerald",
+                "cards": [
                   {
-                    "en": "passengers",
-                    "vi": "hành khách",
-                    "type": "n.phr",
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian di chuyển",
+                    "type": "Cụm động từ",
                     "level": "B1",
-                    "example_en": "As a result, passengers can save time when travelling around the city.",
-                    "example_vi": "Nhờ đó, hành khách có thể tiết kiệm thời gian khi di chuyển trong thành phố."
+                    "example_en": "Fast elevated trains help office workers save travel time every day.",
+                    "example_vi": "Tàu điện trên cao nhanh giúp nhân viên văn phòng tiết kiệm thời gian di chuyển mỗi ngày."
                   },
                   {
-                    "en": "save time",
-                    "vi": "tiết kiệm thời gian",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "As a result, passengers can save time when travelling around the city.",
-                    "example_vi": "Nhờ đó, hành khách có thể tiết kiệm thời gian khi di chuyển trong thành phố."
+                    "en": "separate tracks",
+                    "vi": "đường ray riêng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Skytrains run on separate tracks above road intersections.",
+                    "example_vi": "Tàu điện trên cao chạy trên đường ray riêng phía trên các ngã tư đường bộ."
+                  },
+                  {
+                    "en": "traffic jams",
+                    "vi": "tình trạng kẹt xe",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Passengers avoid long delays caused by street-level traffic jams.",
+                    "example_vi": "Hành khách tránh được sự chậm trễ kéo dài do tình trạng kẹt xe dưới mặt đất."
+                  },
+                  {
+                    "en": "be affected by",
+                    "vi": "bị ảnh hưởng bởi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Elevated rail schedules are rarely affected by road accidents.",
+                    "example_vi": "Lịch trình tàu trên cao hiếm khi bị ảnh hưởng bởi tai nạn đường bộ."
+                  },
+                  {
+                    "en": "arrive on time",
+                    "vi": "đến đúng giờ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reliable trains help students arrive on time for morning classes.",
+                    "example_vi": "Tàu đáng tin cậy giúp học sinh đến đúng giờ cho các tiết học sáng."
                   }
                 ]
               },
               {
-                "id": "benefit_cols_3",
-                "name": "THUẬN LỢI 03: THÂN THIỆN VỚI MÔI TRƯỜNG VÀ GIẢM KHÍ THẢI (MORE ENVIRONMENTALLY FRIENDLY)",
-                "icon": "✅",
-                "badge": "Thuận lợi 03",
-                "items": [
+                "id": "adv_3_air",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Giảm ô nhiễm không khí",
+                "color": "teal",
+                "cards": [
                   {
-                    "en": "emissions",
-                    "vi": "khí thải",
-                    "type": "n.phr",
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Reducing the number of private vehicles helps reduce emissions.",
-                    "example_vi": "Việc giảm số lượng phương tiện cá nhân giúp giảm lượng khí thải."
+                    "example_en": "Expanding clean transit helps cities fight severe air pollution.",
+                    "example_vi": "Mở rộng giao thông sạch giúp các thành phố chống lại ô nhiễm không khí nghiêm trọng."
                   },
                   {
                     "en": "air quality",
                     "vi": "chất lượng không khí",
-                    "type": "n.phr",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "This contributes to improving air quality in urban areas.",
-                    "example_vi": "Điều này góp phần cải thiện chất lượng không khí ở các thành phố lớn."
+                    "example_en": "Fewer petrol cars on the road steadily improve urban air quality.",
+                    "example_vi": "Ít ô tô chạy xăng trên đường hơn giúp cải thiện đều đặn chất lượng không khí đô thị."
                   },
                   {
-                    "en": "urban areas",
-                    "vi": "khu vực đô thị",
-                    "type": "n.phr",
+                    "en": "exhaust emissions",
+                    "vi": "khí thải từ ống xả",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Electric skytrains produce zero direct exhaust emissions.",
+                    "example_vi": "Tàu điện trên cao không tạo ra khí thải trực tiếp từ ống xả."
+                  },
+                  {
+                    "en": "electric trains",
+                    "vi": "tàu điện",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "This contributes to improving air quality in urban areas.",
-                    "example_vi": "Điều này góp phần cải thiện chất lượng không khí ở các thành phố lớn."
+                    "example_en": "Electric trains are far cleaner than old diesel buses.",
+                    "example_vi": "Tàu điện sạch hơn nhiều so với các xe buýt chạy dầu cũ."
                   },
                   {
-                    "en": "contribute to",
-                    "vi": "góp phần vào",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "This contributes to improving air quality in urban areas.",
-                    "example_vi": "Điều này góp phần cải thiện chất lượng không khí ở các thành phố lớn."
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Governments encourage residents to use public transport more often.",
+                    "example_vi": "Chính phủ khuyến khích cư dân sử dụng phương tiện giao thông công cộng thường xuyên hơn."
                   },
                   {
-                    "en": "improve",
-                    "vi": "cải thiện",
-                    "type": "v.phr",
+                    "en": "reduce emissions",
+                    "vi": "giảm lượng khí thải",
+                    "type": "Cụm động từ",
                     "level": "B2",
-                    "example_en": "Reducing the number of private vehicles helps reduce emissions.",
-                    "example_vi": "Việc giảm số lượng phương tiện cá nhân giúp giảm lượng khí thải."
+                    "example_en": "Higher skytrain ridership can significantly reduce emissions citywide.",
+                    "example_vi": "Lượng hành khách đi tàu điện cao hơn có thể giảm đáng kể khí thải toàn thành phố."
                   }
                 ]
               },
               {
-                "id": "benefit_cols_4",
-                "name": "THUẬN LỢI 04: GIẢM THIỂU TAI NẠN GIAO THÔNG ĐƯỜNG BỘ (REDUCE ROAD TRAFFIC ACCIDENTS)",
-                "icon": "✅",
-                "badge": "Thuận lợi 04",
-                "items": [
+                "id": "adv_4_services",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Cải thiện dịch vụ giao thông công cộng",
+                "color": "cyan",
+                "cards": [
                   {
-                    "en": "reduce traffic accidents",
-                    "vi": "giảm thiểu tai nạn giao thông",
-                    "type": "v.phr",
+                    "en": "public transport services",
+                    "vi": "dịch vụ giao thông công cộng",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Skytrains help significantly reduce road traffic accidents.",
-                    "example_vi": "Tàu điện trên cao giúp giảm thiểu tai nạn giao thông đường bộ."
+                    "example_en": "Skytrains modernize public transport services across major cities.",
+                    "example_vi": "Tàu điện trên cao hiện đại hóa dịch vụ giao thông công cộng ở các thành phố lớn."
                   },
                   {
-                    "en": "dedicated elevated tracks",
-                    "vi": "đường ray trên cao chuyên biệt",
-                    "type": "n.phr",
+                    "en": "transport systems",
+                    "vi": "hệ thống giao thông",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Because they run on dedicated elevated tracks operated by modern automated systems, skytrains avoid collisions with cars and motorbikes on the ground.",
-                    "example_vi": "Do di chuyển trên đường ray riêng biệt trên cao và được vận hành bằng hệ thống tự động hiện đại, tàu điện tránh được các va chạm với xe máy, ô tô dưới mặt đất."
+                    "example_en": "Diverse transport systems make urban commuting much smoother.",
+                    "example_vi": "Hệ thống giao thông đa dạng giúp việc đi lại trong đô thị suôn sẻ hơn nhiều."
                   },
                   {
-                    "en": "automated safety systems",
-                    "vi": "hệ thống an toàn tự động",
-                    "type": "n.phr",
+                    "en": "travel options",
+                    "vi": "lựa chọn di chuyển",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Because they run on dedicated elevated tracks operated by modern automated systems, skytrains avoid collisions with cars and motorbikes on the ground.",
-                    "example_vi": "Do di chuyển trên đường ray riêng biệt trên cao và được vận hành bằng hệ thống tự động hiện đại, tàu điện tránh được các va chạm với xe máy, ô tô dưới mặt đất."
+                    "example_en": "Citizens gain safer travel options besides buses and motorbikes.",
+                    "example_vi": "Người dân có thêm lựa chọn di chuyển an toàn hơn bên cạnh xe buýt và xe máy."
                   },
                   {
-                    "en": "avoid road collisions",
-                    "vi": "tránh va chạm đường bộ",
-                    "type": "v.phr",
+                    "en": "residential areas",
+                    "vi": "khu dân cư",
+                    "type": "Cụm danh từ",
                     "level": "B2",
-                    "example_en": "Because they run on dedicated elevated tracks operated by modern automated systems, skytrains avoid collisions with cars and motorbikes on the ground.",
-                    "example_vi": "Do di chuyển trên đường ray riêng biệt trên cao và được vận hành bằng hệ thống tự động hiện đại, tàu điện tránh được các va chạm với xe máy, ô tô dưới mặt đất."
+                    "example_en": "Skytrain lines connect distant residential areas to downtown offices.",
+                    "example_vi": "Các tuyến tàu điện kết nối khu dân cư xa trung tâm với văn phòng nội đô."
                   },
                   {
-                    "en": "safe daily commuting",
-                    "vi": "việc đi lại hằng ngày an toàn",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "As a result, commuters enjoy a much safer travel experience.",
-                    "example_vi": "Nhờ vậy, hành khách được đảm bảo an toàn cao hơn."
+                    "en": "shopping centres",
+                    "vi": "trung tâm thương mại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Stations near shopping centres make weekend trips very convenient.",
+                    "example_vi": "Nhà ga gần trung tâm thương mại giúp các chuyến đi cuối tuần rất thuận tiện."
+                  },
+                  {
+                    "en": "connect different areas",
+                    "vi": "kết nối các khu vực",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Elevated rail networks connect different areas of a large metropolis.",
+                    "example_vi": "Mạng lưới đường sắt trên cao kết nối các khu vực khác nhau của đô thị lớn."
                   }
                 ]
               },
               {
-                "id": "benefit_cols_5",
-                "name": "THUẬN LỢI 05: THÚC ĐẨY PHÁT TRIỂN KINH TẾ VÀ ĐÔ THỊ (STIMULATE URBAN ECONOMIC GROWTH)",
-                "icon": "✅",
-                "badge": "Thuận lợi 05",
-                "items": [
+                "id": "adv_5_economy",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Thúc đẩy phát triển kinh tế",
+                "color": "indigo",
+                "cards": [
                   {
-                    "en": "stimulate urban economic growth",
-                    "vi": "kích thích tăng trưởng kinh tế đô thị",
-                    "type": "v.phr",
+                    "en": "economic development",
+                    "vi": "phát triển kinh tế",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Skytrain systems stimulate economic and urban development along transit corridors.",
-                    "example_vi": "Hệ thống tàu điện trên cao thúc đẩy phát triển kinh tế và đô thị dọc các tuyến đường."
+                    "example_en": "Efficient public transit drives strong economic development.",
+                    "example_vi": "Giao thông công cộng hiệu quả thúc đẩy phát triển kinh tế mạnh mẽ."
                   },
                   {
-                    "en": "attract commercial investment",
-                    "vi": "thu hút đầu tư thương mại",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Areas surrounding train stations often attract new shopping centers, offices, and residential developments.",
-                    "example_vi": "Các khu vực xung quanh nhà ga thường thu hút nhiều trung tâm thương mại, văn phòng và khu dân cư mới."
-                  },
-                  {
-                    "en": "boost property values around stations",
-                    "vi": "tăng giá trị bất động sản quanh nhà ga",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Areas surrounding train stations often attract new shopping centers, offices, and residential developments.",
-                    "example_vi": "Các khu vực xung quanh nhà ga thường thu hút nhiều trung tâm thương mại, văn phòng và khu dân cư mới."
-                  },
-                  {
-                    "en": "modernize city landscapes",
-                    "vi": "hiện đại hóa diện mạo thành phố",
-                    "type": "v.phr",
+                    "en": "long-term development",
+                    "vi": "sự phát triển lâu dài",
+                    "type": "Cụm danh từ",
                     "level": "B2",
-                    "example_en": "Areas surrounding train stations often attract new shopping centers, offices, and residential developments.",
-                    "example_vi": "Các khu vực xung quanh nhà ga thường thu hút nhiều trung tâm thương mại, văn phòng và khu dân cư mới."
+                    "example_en": "Skytrain networks support the long-term development of big cities.",
+                    "example_vi": "Mạng lưới tàu điện trên cao hỗ trợ sự phát triển lâu dài của các thành phố lớn."
                   },
                   {
-                    "en": "connect suburban areas",
-                    "vi": "kết nối các khu vực ngoại ô",
-                    "type": "v.phr",
+                    "en": "create jobs",
+                    "vi": "tạo việc làm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Building and running skytrains can create jobs for thousands of workers.",
+                    "example_vi": "Xây dựng và vận hành tàu điện trên cao có thể tạo việc làm cho hàng nghìn lao động."
+                  },
+                  {
+                    "en": "construction industry",
+                    "vi": "ngành xây dựng",
+                    "type": "Cụm danh từ",
                     "level": "B2",
-                    "example_en": "Consequently, this connects suburban areas to the city center and drives strong economic growth.",
-                    "example_vi": "Điều này giúp kết nối vùng ngoại ô với trung tâm và tạo động lực tăng trưởng kinh tế mạnh mẽ."
+                    "example_en": "Urban rail projects bring major contracts to the construction industry.",
+                    "example_vi": "Các dự án đường sắt đô thị mang lại hợp đồng lớn cho ngành xây dựng."
+                  },
+                  {
+                    "en": "attract investors",
+                    "vi": "thu hút nhà đầu tư",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Easy transport access helps new districts attract investors.",
+                    "example_vi": "Khả năng kết nối giao thông thuận tiện giúp các quận mới thu hút nhà đầu tư."
+                  },
+                  {
+                    "en": "business activities",
+                    "vi": "hoạt động kinh doanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Convenient stations boost daily business activities in nearby streets.",
+                    "example_vi": "Nhà ga thuận tiện thúc đẩy hoạt động kinh doanh hằng ngày ở các tuyến phố lân cận."
                   }
                 ]
               },
               {
-                "id": "drawback_cols_1",
-                "name": "BẤT LỢI 01: ĐÒI HỎI NGUỒN VỐN ĐẦU TƯ TÀI CHÍNH KHỔNG LỒ (REQUIRE A LARGE FINANCIAL INVESTMENT)",
-                "icon": "⚠️",
-                "badge": "Bất lợi 01",
-                "items": [
+                "id": "dis_1_costs",
+                "badge": "BẤT LỢI 01",
+                "theme": "Chi phí xây dựng cao",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "construction costs",
+                    "vi": "chi phí xây dựng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "High construction costs delay many elevated railway projects.",
+                    "example_vi": "Chi phí xây dựng cao làm chậm tiến độ nhiều dự án đường sắt trên cao."
+                  },
+                  {
+                    "en": "require a lot of money",
+                    "vi": "đòi hỏi nhiều tiền",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Building modern stations and tracks can require a lot of money.",
+                    "example_vi": "Xây dựng nhà ga và đường ray hiện đại có thể đòi hỏi nhiều tiền."
+                  },
+                  {
+                    "en": "invest a large amount of money",
+                    "vi": "đầu tư một khoản tiền lớn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Cities must invest a large amount of money before the first train runs.",
+                    "example_vi": "Các thành phố phải đầu tư một khoản tiền lớn trước khi chuyến tàu đầu tiên vận hành."
+                  },
                   {
                     "en": "infrastructure",
                     "vi": "cơ sở hạ tầng",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "The government must spend a large amount of money on railway lines, stations, and related infrastructure.",
-                    "example_vi": "Chính phủ phải chi rất nhiều tiền để xây dựng đường ray, nhà ga và các cơ sở hạ tầng liên quan."
-                  },
-                  {
-                    "en": "public services",
-                    "vi": "dịch vụ công",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "This may reduce the budget available for other public services.",
-                    "example_vi": "Điều này có thể làm giảm ngân sách dành cho các dịch vụ công khác."
-                  },
-                  {
-                    "en": "budget",
-                    "vi": "ngân sách",
-                    "type": "n.phr",
+                    "type": "Danh từ",
                     "level": "B2",
-                    "example_en": "This may reduce the budget available for other public services.",
-                    "example_vi": "Điều này có thể làm giảm ngân sách dành cho các dịch vụ công khác."
+                    "example_en": "Tracks, power lines, and stations form costly urban infrastructure.",
+                    "example_vi": "Đường ray, lưới điện và nhà ga tạo nên hệ thống cơ sở hạ tầng đô thị tốn kém."
+                  },
+                  {
+                    "en": "government budget",
+                    "vi": "ngân sách chính phủ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Huge rail spending puts heavy strain on the government budget.",
+                    "example_vi": "Chi tiêu đường sắt khổng lồ tạo áp lực nặng nề lên ngân sách chính phủ."
+                  },
+                  {
+                    "en": "healthcare",
+                    "vi": "chăm sóc sức khỏe",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy transport spending may reduce funding for education and healthcare.",
+                    "example_vi": "Chi tiêu giao thông lớn có thể giảm nguồn vốn cho giáo dục và chăm sóc sức khỏe."
                   }
                 ]
               },
               {
-                "id": "drawback_cols_2",
-                "name": "BẤT LỢI 02: QUÁ TRÌNH THI CÔNG LÀM GIÁN ĐOẠN ĐỜI SỐNG (CONSTRUCTION WORK DISRUPTS DAILY LIFE)",
-                "icon": "⚠️",
-                "badge": "Bất lợi 02",
-                "items": [
+                "id": "dis_2_inconvenience",
+                "badge": "BẤT LỢI 02",
+                "theme": "Gây bất tiện trong quá trình xây dựng",
+                "color": "orange",
+                "cards": [
                   {
-                    "en": "disrupt daily life",
+                    "en": "cause inconvenience",
+                    "vi": "gây bất tiện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Road barriers around rail projects cause inconvenience for daily commuters.",
+                    "example_vi": "Rào chắn quanh dự án đường sắt gây bất tiện cho người đi làm hằng ngày."
+                  },
+                  {
+                    "en": "construction process",
+                    "vi": "quá trình xây dựng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The construction process of a skytrain line often takes several years.",
+                    "example_vi": "Quá trình xây dựng một tuyến tàu điện trên cao thường kéo dài nhiều năm."
+                  },
+                  {
+                    "en": "disrupt daily lives",
                     "vi": "làm gián đoạn cuộc sống hằng ngày",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Building skytrains may disrupt daily life.",
-                    "example_vi": "Việc xây dựng tàu điện trên cao có thể làm gián đoạn cuộc sống hằng ngày."
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Heavy machinery and detours can disrupt daily lives in nearby blocks.",
+                    "example_vi": "Máy móc hạng nặng và đường vòng có thể làm gián đoạn cuộc sống hằng ngày ở khu vực lân cận."
                   },
                   {
-                    "en": "daily activities",
-                    "vi": "sinh hoạt hằng ngày",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "This may affect people's travel and daily activities.",
-                    "example_vi": "Điều này có thể ảnh hưởng đến việc đi lại và sinh hoạt của người dân."
+                    "en": "close roads",
+                    "vi": "đóng cửa đường",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Authorities sometimes have to close roads to lift concrete beams safely.",
+                    "example_vi": "Cơ quan chức năng đôi khi phải đóng cửa đường để cẩu dầm bê tông an toàn."
+                  },
+                  {
+                    "en": "narrow roads",
+                    "vi": "thu hẹp đường",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Fences around pillars narrow roads and worsen rush-hour jams.",
+                    "example_vi": "Rào chắn quanh trụ cầu thu hẹp đường và làm kẹt xe giờ cao điểm tệ hơn."
+                  },
+                  {
+                    "en": "noise and dust",
+                    "vi": "tiếng ồn và bụi bẩn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Constant noise and dust harm the health of nearby households.",
+                    "example_vi": "Tiếng ồn và bụi bẩn liên tục ảnh hưởng đến sức khỏe các hộ dân lân cận."
+                  },
+                  {
+                    "en": "construction sites",
+                    "vi": "công trường xây dựng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Residents living next to construction sites face daily discomfort.",
+                    "example_vi": "Cư dân sống cạnh công trường xây dựng phải chịu đựng sự bất tiện mỗi ngày."
                   }
                 ]
               },
               {
-                "id": "drawback_cols_3",
-                "name": "BẤT LỢI 03: KHÓ TIẾP CẬN ĐỐI VỚI NGƯỜI DÂN XA NHÀ GA (NOT EASILY ACCESSIBLE FOR EVERYONE)",
-                "icon": "⚠️",
-                "badge": "Bất lợi 03",
-                "items": [
+                "id": "dis_3_maintenance",
+                "badge": "BẤT LỢI 03",
+                "theme": "Chi phí bảo trì & vận hành cao",
+                "color": "amber",
+                "cards": [
                   {
-                    "en": "benefit",
-                    "vi": "mang lại lợi ích",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "Skytrains may not benefit everyone.",
-                    "example_vi": "Không phải mọi người đều có thể hưởng lợi từ tàu điện trên cao."
-                  },
-                  {
-                    "en": "access",
-                    "vi": "tiếp cận",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some areas do not have train stations, making the system difficult to access.",
-                    "example_vi": "Một số khu vực không có nhà ga nên người dân khó tiếp cận hệ thống này."
-                  },
-                  {
-                    "en": "make something difficult",
-                    "vi": "khiến việc gì trở nên khó khăn",
-                    "type": "v.phr",
+                    "en": "maintenance costs",
+                    "vi": "chi phí bảo trì",
+                    "type": "Cụm danh từ",
                     "level": "B2",
-                    "example_en": "Some areas do not have train stations, making the system difficult to access.",
-                    "example_vi": "Một số khu vực không có nhà ga nên người dân khó tiếp cận hệ thống này."
+                    "example_en": "Skytrain systems bring high annual maintenance costs for cities.",
+                    "example_vi": "Hệ thống tàu điện trên cao mang lại chi phí bảo trì hằng năm rất cao cho thành phố."
+                  },
+                  {
+                    "en": "operating costs",
+                    "vi": "chi phí vận hành",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Ticket sales sometimes fail to cover full daily operating costs.",
+                    "example_vi": "Tiền bán vé đôi khi không đủ trang trải toàn bộ chi phí vận hành hằng ngày."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Long-term upkeep can become a lasting financial burden on taxpayers.",
+                    "example_vi": "Việc duy tu lâu dài có thể trở thành gánh nặng tài chính kéo dài cho người nộp thuế."
+                  },
+                  {
+                    "en": "repair equipment",
+                    "vi": "sửa chữa thiết bị",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Technicians regularly inspect and repair equipment on every line.",
+                    "example_vi": "Kỹ thuật viên thường xuyên kiểm tra và sửa chữa thiết bị trên từng tuyến."
+                  },
+                  {
+                    "en": "ensure safety",
+                    "vi": "đảm bảo an toàn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Strict routine checks are essential to ensure safety for passengers.",
+                    "example_vi": "Kiểm tra định kỳ nghiêm ngặt rất thiết yếu để đảm bảo an toàn cho hành khách."
+                  },
+                  {
+                    "en": "staff salaries",
+                    "vi": "lương nhân viên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Operators must pay staff salaries for drivers, guards, and engineers.",
+                    "example_vi": "Đơn vị vận hành phải trả lương nhân viên cho lái tàu, bảo vệ và kỹ sư."
+                  },
+                  {
+                    "en": "electricity bills",
+                    "vi": "hóa đơn tiền điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Running electric trains all day creates huge monthly electricity bills.",
+                    "example_vi": "Vận hành tàu điện suốt ngày tạo ra hóa đơn tiền điện hằng tháng rất lớn."
                   }
                 ]
               },
               {
-                "id": "drawback_cols_4",
-                "name": "BẤT LỢI 04: ẢNH HƯỞNG ĐẾN CẢNH QUAN VÀ CÂY XANH ĐÔ THỊ (AFFECT URBAN AESTHETICS AND GREEN SPACES)",
-                "icon": "⚠️",
-                "badge": "Bất lợi 04",
-                "items": [
+                "id": "dis_4_noise_landscape",
+                "badge": "BẤT LỢI 04",
+                "theme": "Ô nhiễm tiếng ồn & ảnh hưởng cảnh quan đô thị",
+                "color": "purple",
+                "cards": [
                   {
-                    "en": "affect urban aesthetics",
-                    "vi": "ảnh hưởng đến mỹ quan đô thị",
-                    "type": "v.phr",
+                    "en": "noise pollution",
+                    "vi": "ô nhiễm tiếng ồn",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Massive elevated concrete structures may negatively affect urban aesthetics and green spaces.",
-                    "example_vi": "Các trụ bê tông lớn trên cao có thể làm ảnh hưởng đến cảnh quan và cây xanh đô thị."
+                    "example_en": "Frequent passing trains create constant noise pollution along tracks.",
+                    "example_vi": "Tàu chạy qua thường xuyên tạo ra ô nhiễm tiếng ồn liên tục dọc theo đường ray."
                   },
                   {
-                    "en": "massive concrete pillars and viaducts",
-                    "vi": "những trụ bê tông và cầu cạn khổng lồ",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "To construct elevated viaducts, cities sometimes have to cut down mature street trees and erect massive concrete pillars.",
-                    "example_vi": "Để xây dựng cầu cạn trên cao, thành phố đôi khi phải chặt bỏ nhiều hàng cây cổ thụ và dựng lên các khối bê tông đồ sộ."
-                  },
-                  {
-                    "en": "block natural sunlight and views",
-                    "vi": "che khuất ánh sáng tự nhiên và tầm nhìn",
-                    "type": "n.phr",
-                    "level": "B1",
-                    "example_en": "This can block natural views and diminish the traditional architectural beauty of the city.",
-                    "example_vi": "Điều này có thể che khuất tầm nhìn và làm giảm vẻ đẹp kiến trúc truyền thống."
-                  },
-                  {
-                    "en": "cut down urban green trees",
-                    "vi": "đốn hạ cây xanh đô thị",
-                    "type": "n.phr",
+                    "en": "urban landscape",
+                    "vi": "cảnh quan đô thị",
+                    "type": "Cụm danh từ",
                     "level": "B2",
-                    "example_en": "To construct elevated viaducts, cities sometimes have to cut down mature street trees and erect massive concrete pillars.",
-                    "example_vi": "Để xây dựng cầu cạn trên cao, thành phố đôi khi phải chặt bỏ nhiều hàng cây cổ thụ và dựng lên các khối bê tông đồ sộ."
+                    "example_en": "Massive concrete bridges can spoil the beauty of the urban landscape.",
+                    "example_vi": "Những cây cầu bê tông đồ sộ có thể làm giảm vẻ đẹp của cảnh quan đô thị."
                   },
                   {
-                    "en": "visual pollution",
-                    "vi": "ô nhiễm thị giác",
-                    "type": "n.phr",
+                    "en": "living environment",
+                    "vi": "môi trường sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Noise and shade from elevated tracks affect the local living environment.",
+                    "example_vi": "Tiếng ồn và bóng râm từ đường ray trên cao ảnh hưởng đến môi trường sống địa phương."
+                  },
+                  {
+                    "en": "disturb residents",
+                    "vi": "làm phiền cư dân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Late-night train noise can easily disturb residents in nearby apartments.",
+                    "example_vi": "Tiếng ồn tàu chạy đêm khuya có thể dễ dàng làm phiền cư dân ở các căn hộ gần đó."
+                  },
+                  {
+                    "en": "affect sleep",
+                    "vi": "ảnh hưởng đến giấc ngủ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Loud rail vibrations can affect sleep and daytime focus.",
+                    "example_vi": "Rung động đường ray lớn có thể ảnh hưởng đến giấc ngủ và sự tập trung ban ngày."
+                  },
+                  {
+                    "en": "block views",
+                    "vi": "che khuất tầm nhìn",
+                    "type": "Cụm động từ",
                     "level": "B2",
-                    "example_en": "To construct elevated viaducts, cities sometimes have to cut down mature street trees and erect massive concrete pillars.",
-                    "example_vi": "Để xây dựng cầu cạn trên cao, thành phố đôi khi phải chặt bỏ nhiều hàng cây cổ thụ và dựng lên các khối bê tông đồ sộ."
+                    "example_en": "Tall elevated stations often block views and natural sunlight.",
+                    "example_vi": "Các nhà ga trên cao thường che khuất tầm nhìn và ánh sáng tự nhiên."
+                  },
+                  {
+                    "en": "nearby residents",
+                    "vi": "cư dân sống gần đó",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sound barriers should be installed to protect nearby residents.",
+                    "example_vi": "Cần lắp đặt tường chống ồn để bảo vệ cư dân sống gần đó."
                   }
                 ]
               },
               {
-                "id": "drawback_cols_5",
-                "name": "BẤT LỢI 05: CHI PHÍ VẬN HÀNH VÀ BẢO TRÌ HẰNG NĂM RẤT CAO (HIGH ANNUAL OPERATION AND MAINTENANCE COSTS)",
-                "icon": "⚠️",
-                "badge": "Bất lợi 05",
-                "items": [
+                "id": "dis_5_displacement",
+                "badge": "BẤT LỢI 05",
+                "theme": "Di dời người dân & ảnh hưởng hoạt động kinh doanh",
+                "color": "slate",
+                "cards": [
                   {
-                    "en": "high operation and maintenance costs",
-                    "vi": "chi phí vận hành và bảo trì cao",
-                    "type": "n.phr",
+                    "en": "local residents",
+                    "vi": "người dân địa phương",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Annual operation, maintenance, and ticket subsidy costs are extremely high.",
-                    "example_vi": "Chi phí vận hành, bảo dưỡng và trợ giá vé hằng năm rất tốn kém."
+                    "example_en": "Land clearance can disrupt the stable lives of local residents.",
+                    "example_vi": "Giải phóng mặt bằng có thể làm xáo trộn cuộc sống ổn định của người dân địa phương."
                   },
                   {
-                    "en": "require specialized technical experts",
-                    "vi": "đòi hỏi chuyên gia kỹ thuật chuyên sâu",
-                    "type": "v.phr",
+                    "en": "local communities",
+                    "vi": "cộng đồng dân cư địa phương",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens.",
-                    "example_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân."
+                    "example_en": "Long rail construction projects affect entire local communities.",
+                    "example_vi": "Các dự án xây dựng đường sắt kéo dài ảnh hưởng đến cả cộng đồng dân cư địa phương."
                   },
                   {
-                    "en": "subsidize ticket prices",
-                    "vi": "trợ giá vé",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens.",
-                    "example_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân."
-                  },
-                  {
-                    "en": "long payback period",
-                    "vi": "thời gian hoàn vốn kéo dài",
-                    "type": "n.phr",
+                    "en": "force someone to move",
+                    "vi": "buộc ai đó phải di dời",
+                    "type": "Cụm động từ",
                     "level": "B2",
-                    "example_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens.",
-                    "example_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân."
+                    "example_en": "New station routes may force some families to move elsewhere.",
+                    "example_vi": "Các tuyến nhà ga mới có thể buộc một số gia đình phải di dời sang nơi khác."
                   },
                   {
-                    "en": "long-term municipal debt",
-                    "vi": "nợ công đô thị dài hạn",
-                    "type": "n.phr",
+                    "en": "clear land for construction",
+                    "vi": "giải phóng mặt bằng để xây dựng",
+                    "type": "Cụm động từ",
                     "level": "B2",
-                    "example_en": "Even after construction is completed, municipal governments must spend large sums on maintaining high-tech equipment and subsidizing ticket prices for citizens.",
-                    "example_vi": "Sau khi đi vào hoạt động, chính quyền thành phố vẫn phải chi nguồn ngân sách lớn để bảo trì thiết bị công nghệ cao và trợ giá vé cho người dân."
-                  }
-                ]
-              },
-              {
-                "id": "academic_discourse_cols",
-                "name": "CỤM TỪ KHUNG DÀN Ý & DẪN LUẬN HỌC THUẬT B2 (ESSAY FRAMING & DISCOURSE)",
-                "icon": "🎯",
-                "badge": "Mở bài • Kết bài • Liên kết",
-                "items": [
+                    "example_en": "Authorities often clear land for construction before building stations.",
+                    "example_vi": "Chính quyền thường phải giải phóng mặt bằng để xây dựng trước khi lập nhà ga."
+                  },
                   {
-                    "en": "become increasingly prevalent in modern society",
-                    "vi": "ngày càng trở nên phổ biến trong xã hội hiện đại",
-                    "type": "v.phr",
+                    "en": "lose customers",
+                    "vi": "mất khách hàng",
+                    "type": "Cụm động từ",
                     "level": "B1",
-                    "example_en": "In recent years, building skytrains in big cities has become increasingly prevalent in modern society.",
-                    "example_vi": "Trong những năm gần đây, xây dựng tàu điện trên cao ở thành phố lớn ngày càng trở nên phổ biến trong xã hội hiện đại."
+                    "example_en": "Street-front cafes near fenced sites often lose customers.",
+                    "example_vi": "Các quán cà phê mặt đường gần khu rào chắn thường bị mất khách hàng."
                   },
                   {
-                    "en": "examine both the advantages and disadvantages",
-                    "vi": "xem xét cả mặt thuận lợi và bất lợi",
-                    "type": "v.phr",
+                    "en": "business activities",
+                    "vi": "hoạt động kinh doanh",
+                    "type": "Cụm danh từ",
                     "level": "B1",
-                    "example_en": "This essay will examine both the advantages and disadvantages of building skytrains in big cities.",
-                    "example_vi": "Bài tiểu luận này sẽ xem xét cả mặt thuận lợi và bất lợi của xây dựng tàu điện trên cao ở thành phố lớn."
+                    "example_en": "Blocked pavements can seriously slow down local business activities.",
+                    "example_vi": "Vỉa hè bị chắn có thể làm chậm nghiêm trọng hoạt động kinh doanh địa phương."
                   },
                   {
-                    "en": "stem from the fact that",
-                    "vi": "bắt nguồn từ thực tế là (dẫn câu giải thích B2)",
-                    "type": "v.phr",
+                    "en": "be difficult to access",
+                    "vi": "khó tiếp cận",
+                    "type": "Cụm tính từ",
                     "level": "B1",
-                    "example_en": "This largely stems from the fact that modern living conditions are changing rapidly.",
-                    "example_vi": "Điều này phần lớn bắt nguồn từ thực tế là điều kiện sống hiện đại đang thay đổi nhanh chóng."
-                  },
-                  {
-                    "en": "be explained by the fact that",
-                    "vi": "được lý giải bởi thực tế là (dẫn câu lý do B2)",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "This can be explained by the fact that individuals prioritize convenience and efficiency.",
-                    "example_vi": "Điều này có thể được lý giải bởi thực tế là các cá nhân ưu tiên sự tiện lợi và hiệu quả."
-                  },
-                  {
-                    "en": "lead to far-reaching consequences",
-                    "vi": "dẫn đến những hệ quả sâu rộng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Overlooking these challenges can lead to far-reaching consequences in the long run.",
-                    "example_vi": "Việc xem nhẹ những thách thức này có thể dẫn đến những hệ quả sâu rộng về lâu dài."
-                  },
-                  {
-                    "en": "a good example of this is that",
-                    "vi": "một ví dụ điển hình cho điều này là (dẫn chứng B2)",
-                    "type": "clause",
-                    "level": "B2",
-                    "example_en": "A good example of this is that many urban households have adopted building skytrains in big cities in daily life.",
-                    "example_vi": "Một ví dụ điển hình cho điều này là nhiều hộ gia đình đô thị đã áp dụng xây dựng tàu điện trên cao ở thành phố lớn trong đời sống hằng ngày."
-                  },
-                  {
-                    "en": "have significant implications for",
-                    "vi": "có những hệ quả/tác động đáng kể đối với",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "While building skytrains in big cities offers certain benefits, its potential drawbacks may also have significant implications.",
-                    "example_vi": "Mặc dù xây dựng tàu điện trên cao ở thành phố lớn mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể có tác động đáng kể."
-                  },
-                  {
-                    "en": "a balanced consideration of both aspects",
-                    "vi": "sự cân nhắc hài hòa cả hai khía cạnh",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "example_en": "Therefore, a balanced consideration of both aspects of building skytrains in big cities is essential.",
-                    "example_vi": "Do đó, sự cân nhắc hài hòa cả hai khía cạnh của xây dựng tàu điện trên cao ở thành phố lớn là vô cùng cần thiết."
+                    "example_en": "Small shops become difficult to access during heavy roadworks.",
+                    "example_vi": "Các cửa hàng nhỏ trở nên khó tiếp cận trong thời gian thi công đường sá."
                   }
                 ]
               }
             ]
+          },
+          "sample_b1": "In recent years, <strong>building skytrains in big cities</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, building skytrains in big cities has several advantages.</strong> One major benefit is that <strong><em>skytrains help reduce traffic congestion in big cities</em></strong>. Many people can use skytrains instead of driving private cars or riding motorbikes, so there will be fewer vehicles on the roads. Another positive aspect is that <strong><em>skytrains help people save travel time</em></strong>. Skytrains usually run on separate tracks, so passengers do not have to wait too long in traffic jams. A further good point is that <strong><em>skytrains help reduce air pollution</em></strong>. When more people use skytrains instead of private vehicles, emissions from road transport can decrease noticeably.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>building skytrain systems requires a lot of money</em></strong>. The government has to spend a huge amount of money on materials, equipment and workers. Another negative aspect is that <strong><em>the construction of skytrains can cause inconvenience to local residents</em></strong>. Some roads may become narrower or be closed during construction, making daily travelling more difficult. A further problem is that <strong><em>skytrain systems need a lot of money for maintenance and operation</em></strong>. The government has to spend money regularly on repairing trains and related equipment to ensure safety.\n\nIn conclusion, <strong>building skytrains in big cities</strong> has both advantages and disadvantages. These points show that it has different effects on urban life. Therefore, it is important to consider both sides carefully before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù nó mang lại một số lợi ích, vẫn tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, việc xây dựng tàu điện trên cao ở các thành phố lớn có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>tàu điện trên cao giúp giảm ùn tắc giao thông ở các thành phố lớn</em></strong>. Nhiều người có thể sử dụng tàu điện thay vì lái ô tô hoặc xe máy cá nhân, vì vậy số lượng phương tiện trên đường sẽ giảm. Một khía cạnh tích cực khác là <strong><em>tàu điện trên cao giúp người dân tiết kiệm thời gian di chuyển</em></strong>. Tàu điện thường chạy trên đường ray riêng, vì vậy hành khách không phải chờ đợi lâu do tình trạng kẹt xe. Một điểm tốt nữa là <strong><em>tàu điện trên cao góp phần giảm ô nhiễm không khí</em></strong>. Khi nhiều người sử dụng tàu điện thay vì xe cá nhân, lượng khí thải từ phương tiện giao thông đường bộ có thể giảm rõ rệt.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>xây dựng hệ thống tàu điện trên cao đòi hỏi chi phí rất lớn</em></strong>. Chính phủ phải chi rất nhiều tiền cho vật liệu, thiết bị và nhân công. Một khía cạnh tiêu cực khác là <strong><em>quá trình xây dựng tàu điện trên cao có thể gây bất tiện cho người dân</em></strong>. Một số con đường có thể bị thu hẹp hoặc đóng cửa trong lúc thi công, khiến việc đi lại hằng ngày trở nên khó khăn hơn. Một vấn đề nữa là <strong><em>hệ thống tàu điện trên cao cần nhiều tiền để bảo trì và vận hành</em></strong>. Chính phủ phải thường xuyên chi tiền sửa chữa tàu điện và thiết bị liên quan để đảm bảo an toàn.\n\nTóm lại, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến đời sống đô thị. Vì vậy, điều quan trọng là cần cân nhắc kỹ lưỡng cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>building skytrains in big cities</strong> has become increasingly prevalent as urban populations expand. Although it brings substantial benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, building skytrains in big cities offers several advantages.</strong> One major benefit is that <strong><em>skytrains can help ease traffic congestion in big cities</em></strong>. People can switch from private vehicles to skytrains, so fewer cars and motorbikes will be on the roads. In addition, skytrains can carry many passengers at the same time, easing traffic pressure during rush hours. Another positive aspect is that <strong><em>skytrains allow people to travel faster and save time</em></strong>. Because skytrains run on separate tracks, they are less affected by road traffic congestion, so passengers can arrive at work or school on time more easily during busy periods. A further advantage to consider is that <strong><em>skytrains can improve air quality in big cities</em></strong>. Electric trains do not produce direct exhaust emissions like petrol- and diesel-powered vehicles, so higher public transport ridership can decrease road emissions significantly.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>high construction costs are one of the biggest challenges in developing skytrain systems</em></strong>. The government has to invest a large amount of money in tracks, stations and necessary infrastructure, and these investments may reduce the budget available for education and healthcare. Another negative aspect is that <strong><em>skytrain construction projects can disrupt people's daily lives</em></strong>. Closing or narrowing roads makes traffic congestion worse during construction, while noise and dust affect the health of nearby residents. A further concern is that <strong><em>maintenance and operating costs can create a long-term financial burden for the government</em></strong>. Trains, tracks and electrical systems require regular inspection and repair to ensure safety, alongside ongoing staff salaries and electricity bills.\n\nIn conclusion, <strong>building skytrains in big cities</strong> has both positive and negative aspects in modern urban life. While it eases congestion, saves travel time, and improves air quality, its financial and construction challenges have significant implications. Therefore, a balanced consideration of both aspects is essential for city planners.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> ngày càng trở nên phổ biến khi dân số đô thị tăng nhanh. Mặc dù mang lại những lợi ích lớn, nó vẫn có một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc xây dựng tàu điện trên cao ở các thành phố lớn mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>tàu điện trên cao góp phần giảm ùn tắc giao thông ở các thành phố lớn</em></strong>. Người dân có thể chuyển từ phương tiện cá nhân sang tàu điện nên số lượng ô tô và xe máy trên đường sẽ giảm. Ngoài ra, tàu điện có thể vận chuyển nhiều hành khách cùng lúc, giảm áp lực giao thông vào giờ cao điểm. Một khía cạnh tích cực khác là <strong><em>tàu điện trên cao giúp người dân di chuyển nhanh hơn và tiết kiệm thời gian</em></strong>. Nhờ chạy trên đường ray riêng, tàu ít bị ảnh hưởng bởi ùn tắc đường bộ nên hành khách có thể đến nơi làm việc hoặc trường học đúng giờ hơn vào khung giờ đông đúc. Một lợi thế nữa là <strong><em>tàu điện trên cao có thể cải thiện chất lượng không khí ở các thành phố lớn</em></strong>. Tàu chạy bằng điện không thải khí trực tiếp từ ống xả như xe dùng xăng dầu, nên khi nhiều người đi giao thông công cộng hơn, lượng khí thải đường bộ giảm đáng kể.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>chi phí xây dựng cao là một trong những thách thức lớn nhất khi phát triển hệ thống tàu điện trên cao</em></strong>. Chính phủ phải đầu tư ngân sách lớn vào đường ray, nhà ga và hạ tầng cần thiết, và những khoản đầu tư này có thể làm giảm ngân sách cho giáo dục và y tế. Một mặt tiêu cực khác là <strong><em>các công trình xây dựng tàu điện trên cao có thể làm gián đoạn cuộc sống hằng ngày của người dân</em></strong>. Việc đóng cửa hoặc thu hẹp đường khiến kẹt xe nghiêm trọng hơn khi thi công, trong khi tiếng ồn và bụi bẩn ảnh hưởng sức khỏe cư dân gần đó. Một lo ngại nữa là <strong><em>chi phí bảo trì và vận hành có thể tạo ra gánh nặng tài chính lâu dài cho chính phủ</em></strong>. Đoàn tàu, đường ray và hệ thống điện cần kiểm tra, sửa chữa thường xuyên để đảm bảo an toàn, bên cạnh lương nhân viên và hóa đơn tiền điện hằng ngày.\n\nTóm lại, <strong>việc xây dựng tàu điện trên cao ở các thành phố lớn</strong> có cả mặt tích cực và tiêu cực trong đời sống đô thị hiện đại. Dù giúp giảm ùn tắc, tiết kiệm thời gian và cải thiện chất lượng không khí, những thách thức về tài chính và thi công cũng mang lại tác động đáng kể. Vì vậy, sự cân nhắc cân bằng cả hai khía cạnh là rất cần thiết đối với các nhà quy hoạch đô thị.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Tàu điện trên cao tại các đô thị lớn: Lợi ích giao thông và bài toán chi phí",
+                "summary": "Phân tích hiệu quả giảm ùn tắc, tiết kiệm thời gian, giảm khí thải của đường sắt đô thị trên cao cùng những thách thức về vốn đầu tư, bảo trì và giải phóng mặt bằng.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Tác động của các tuyến đường sắt đô thị đến kinh tế và đời sống cư dân",
+                "summary": "Đánh giá cơ hội kết nối khu dân cư với trung tâm thương mại và những bất tiện tạm thời về tiếng ồn, bụi bẩn và đi lại trong quá trình thi công.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Bank Transport",
+                "title": "Urban Rail and Elevated Transit Systems in Growing Cities",
+                "summary": "Examines how elevated rail eases rush-hour congestion, cuts road transport emissions, and stimulates urban development while weighing construction and maintenance budgets.",
+                "url": "https://www.worldbank.org/en/topic/transport"
+              },
+              {
+                "source": "International Transport Forum (OECD)",
+                "title": "Public Transport Infrastructure: Economic Gains and Urban Challenges",
+                "summary": "Discusses the long-term economic benefits of diversified public transport systems alongside noise, landscape, and land-clearance impacts during construction.",
+                "url": "https://www.itf-oecd.org/"
+              }
+            ]
           }
-        }
+        },
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Ngày nay, nhiều thành phố lớn đang xây dựng tàu điện trên cao để cải thiện hệ thống giao thông công cộng. Tàu điện trên cao có thể giúp người dân di chuyển trong thành phố nhanh hơn và giảm áp lực cho đường bộ. Tuy nhiên, một số người cho rằng việc xây dựng tàu điện trên cao cũng có thể gây ra nhiều vấn đề như chi phí xây dựng cao và sự bất tiện trong quá trình thi công.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc xây dựng tàu điện trên cao ở các thành phố lớn. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 11,
