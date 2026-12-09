@@ -94758,7 +94758,1865 @@ const ESSAY_DATA = [
         "title_vi": "Công nghệ trong đời sống hằng ngày",
         "context": "Technology has become an essential part of modern life. People use various technologies every day for communication, education, work, healthcare, transportation, and entertainment. From smartphones and computers to artificial intelligence and smart devices, technology has changed the way people live and interact with the world. While many people believe that technology brings numerous benefits, others argue that it may also create several challenges.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of technology in daily life. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Công nghệ đã trở thành một phần thiết yếu trong cuộc sống hiện đại. Mọi người sử dụng nhiều loại công nghệ mỗi ngày cho giao tiếp, giáo dục, công việc, chăm sóc sức khỏe, đi lại và giải trí. Từ điện thoại thông minh và máy tính đến trí tuệ nhân tạo và các thiết bị thông minh, công nghệ đã thay đổi cách con người sống và tương tác với thế giới. Trong khi nhiều người tin rằng công nghệ mang lại vô số lợi ích, những người khác lại cho rằng nó cũng có thể tạo ra nhiều thách thức.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của công nghệ trong đời sống hằng ngày. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "using modern technological devices in everyday life",
+            "vi": "sử dụng các thiết bị công nghệ hiện đại trong cuộc sống hằng ngày"
+          },
+          {
+            "en": "the role of digital technology in daily activities",
+            "vi": "vai trò của công nghệ kỹ thuật số trong các hoạt động hằng ngày"
+          },
+          {
+            "en": "improving communication, expanding learning opportunities, and increasing workplace productivity",
+            "vi": "cải thiện giao tiếp, mở rộng cơ hội học tập và tăng năng suất nơi làm việc"
+          },
+          {
+            "en": "enhancing medical diagnosis, telemedicine services, and everyday convenience",
+            "vi": "nâng cao chẩn đoán y tế, dịch vụ khám chữa bệnh từ xa và sự tiện lợi hằng ngày"
+          },
+          {
+            "en": "weakening face-to-face relationships and causing screen-related physical health problems",
+            "vi": "làm suy yếu các mối quan hệ trực tiếp và gây ra các vấn đề sức khỏe thể chất do màn hình"
+          },
+          {
+            "en": "exposing users to cybersecurity risks, fraudulent activities, and device addiction",
+            "vi": "khiến người dùng đối mặt rủi ro an ninh mạng, hoạt động lừa đảo và nghiện thiết bị"
+          },
+          {
+            "en": "replacing human workers in repetitive jobs through rapid automation technology",
+            "vi": "thay thế người lao động trong các công việc lặp đi lặp lại thông qua công nghệ tự động hóa"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: CẢI THIỆN KHẢ NĂNG GIAO TIẾP",
+                "point_vi": "Công nghệ giúp mọi người giao tiếp dễ dàng hơn.",
+                "point_en": "Technology helps people communicate more easily.",
+                "point_collocations": [
+                  {
+                    "en": "communicate easily",
+                    "vi": "giao tiếp dễ dàng"
+                  },
+                  {
+                    "en": "stay connected",
+                    "vi": "giữ liên lạc"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể gọi điện hoặc nhắn tin cho gia đình và bạn bè ở bất cứ đâu có kết nối Internet.",
+                "evidence_en": "People can call or text their family and friends anywhere with an Internet connection.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "contact relatives and friends",
+                      "vi": "liên lạc với người thân và bạn bè"
+                    },
+                    {
+                      "en": "messaging applications",
+                      "vi": "ứng dụng nhắn tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KHẢ NĂNG TIẾP CẬN THÔNG TIN VÀ GIÁO DỤC",
+                "point_vi": "Công nghệ giúp mọi người tiếp cận thông tin và kiến thức dễ dàng hơn.",
+                "point_en": "Technology helps people access information and knowledge more easily.",
+                "point_collocations": [
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin"
+                  },
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập"
+                  }
+                ],
+                "evidence_vi": "Học sinh và sinh viên có thể tìm kiếm tài liệu, xem bài giảng trực tuyến và học nhiều môn học trên Internet.",
+                "evidence_en": "Students can search for materials, watch online lessons and study different subjects on the Internet.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online courses",
+                      "vi": "khóa học trực tuyến"
+                    },
+                    {
+                      "en": "tutorial videos",
+                      "vi": "video hướng dẫn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: TĂNG HIỆU QUẢ VÀ NĂNG SUẤT LÀM VIỆC",
+                "point_vi": "Công nghệ giúp mọi người làm việc hiệu quả hơn.",
+                "point_en": "Technology helps people work more efficiently.",
+                "point_collocations": [
+                  {
+                    "en": "work efficiently",
+                    "vi": "làm việc hiệu quả"
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất"
+                  }
+                ],
+                "evidence_vi": "Máy tính và các phần mềm hỗ trợ giúp nhân viên hoàn thành công việc nhanh hơn và tiết kiệm thời gian.",
+                "evidence_en": "Computers and useful software help employees complete tasks faster and save time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    },
+                    {
+                      "en": "workplace",
+                      "vi": "môi trường làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN DỊCH VỤ CHĂM SÓC SỨC KHỎE",
+                "point_vi": "Công nghệ giúp cải thiện chất lượng dịch vụ chăm sóc sức khỏe.",
+                "point_en": "Technology helps improve healthcare services.",
+                "point_collocations": [
+                  {
+                    "en": "healthcare services",
+                    "vi": "dịch vụ chăm sóc sức khỏe"
+                  }
+                ],
+                "evidence_vi": "Bác sĩ có thể sử dụng các thiết bị hiện đại để kiểm tra sức khỏe và phát hiện bệnh chính xác hơn.",
+                "evidence_en": "Doctors can use modern equipment to examine patients and detect diseases more accurately.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "medical equipment",
+                      "vi": "thiết bị y tế"
+                    },
+                    {
+                      "en": "detect diseases early",
+                      "vi": "phát hiện bệnh sớm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIÚP CÁC HOẠT ĐỘNG HẰNG NGÀY THUẬN TIỆN HƠN",
+                "point_vi": "Công nghệ giúp các hoạt động hằng ngày trở nên thuận tiện hơn.",
+                "point_en": "Technology makes daily activities more convenient.",
+                "point_collocations": [
+                  {
+                    "en": "daily activities",
+                    "vi": "hoạt động hằng ngày"
+                  },
+                  {
+                    "en": "make life more convenient",
+                    "vi": "làm cho cuộc sống thuận tiện hơn"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể mua sắm, thanh toán hóa đơn và đặt xe trực tuyến mà không cần đến nhiều địa điểm khác nhau.",
+                "evidence_en": "People can shop, pay bills and book rides online without visiting different places.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online shopping",
+                      "vi": "mua sắm trực tuyến"
+                    },
+                    {
+                      "en": "pay bills",
+                      "vi": "thanh toán hóa đơn"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: LÀM GIẢM GIAO TIẾP TRỰC TIẾP",
+                "point_vi": "Việc sử dụng công nghệ quá nhiều có thể làm giảm giao tiếp trực tiếp.",
+                "point_en": "Using technology too much can reduce face-to-face communication.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_vi": "Một số người dành nhiều thời gian sử dụng điện thoại thay vì trò chuyện với gia đình và bạn bè.",
+                "evidence_en": "Some people spend a lot of time using their phones instead of talking to their family and friends.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "interact with others",
+                      "vi": "tương tác với người khác"
+                    },
+                    {
+                      "en": "weaken relationships",
+                      "vi": "làm suy yếu các mối quan hệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: GÂY RA CÁC VẤN ĐỀ SỨC KHỎE",
+                "point_vi": "Sử dụng các thiết bị công nghệ trong thời gian dài có thể gây hại cho sức khỏe.",
+                "point_en": "Using technological devices for long periods can be harmful to health.",
+                "point_collocations": [
+                  {
+                    "en": "technological devices",
+                    "vi": "thiết bị công nghệ"
+                  },
+                  {
+                    "en": "physical health problems",
+                    "vi": "các vấn đề sức khỏe thể chất"
+                  }
+                ],
+                "evidence_vi": "Nhìn màn hình quá lâu có thể gây mỏi mắt, đau cổ và ảnh hưởng đến giấc ngủ.",
+                "evidence_en": "Looking at screens for too long can cause eye strain and neck pain, and affect sleep.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "screen time",
+                      "vi": "thời gian sử dụng màn hình"
+                    },
+                    {
+                      "en": "eye strain",
+                      "vi": "mỏi mắt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: TẠO RA RỦI RO VỀ QUYỀN RIÊNG TƯ VÀ AN NINH",
+                "point_vi": "Công nghệ có thể gây ra các vấn đề về quyền riêng tư và bảo mật thông tin cá nhân.",
+                "point_en": "Technology can create problems with privacy and personal information security.",
+                "point_collocations": [
+                  {
+                    "en": "privacy",
+                    "vi": "quyền riêng tư"
+                  },
+                  {
+                    "en": "information security",
+                    "vi": "bảo mật thông tin"
+                  }
+                ],
+                "evidence_vi": "Thông tin cá nhân như số điện thoại, địa chỉ và thông tin ngân hàng có thể bị đánh cắp nếu người dùng không bảo vệ tài khoản cẩn thận.",
+                "evidence_en": "Personal information such as phone numbers, addresses and banking details can be stolen if users do not protect their accounts carefully.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal information",
+                      "vi": "thông tin cá nhân"
+                    },
+                    {
+                      "en": "steal personal information",
+                      "vi": "đánh cắp thông tin cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GÂY NGHIỆN VÀ LÃNG PHÍ THỜI GIAN",
+                "point_vi": "Việc sử dụng công nghệ thiếu kiểm soát có thể khiến mọi người lãng phí thời gian.",
+                "point_en": "Uncontrolled use of technology can cause people to waste time.",
+                "point_collocations": [
+                  {
+                    "en": "uncontrolled use",
+                    "vi": "việc sử dụng thiếu kiểm soát"
+                  },
+                  {
+                    "en": "waste time",
+                    "vi": "lãng phí thời gian"
+                  }
+                ],
+                "evidence_vi": "Một số người dành hàng giờ để chơi trò chơi điện tử hoặc sử dụng mạng xã hội thay vì học tập và làm việc.",
+                "evidence_en": "Some people spend hours playing video games or using social media instead of studying and working.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "video games",
+                      "vi": "trò chơi điện tử"
+                    },
+                    {
+                      "en": "social media",
+                      "vi": "mạng xã hội"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIẢM CƠ HỘI VIỆC LÀM TRONG MỘT SỐ LĨNH VỰC",
+                "point_vi": "Công nghệ có thể làm giảm cơ hội việc làm trong một số ngành nghề.",
+                "point_en": "Technology can reduce job opportunities in some fields.",
+                "point_collocations": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_vi": "Máy móc và robot có thể thay thế con người trong một số công việc đơn giản và lặp đi lặp lại.",
+                "evidence_en": "Machines and robots can replace people in some simple and repetitive jobs.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "replace human workers",
+                      "vi": "thay thế người lao động"
+                    },
+                    {
+                      "en": "repetitive jobs",
+                      "vi": "công việc lặp đi lặp lại"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: CẢI THIỆN KHẢ NĂNG GIAO TIẾP",
+                "point_vi": "Công nghệ giúp mọi người duy trì các mối quan hệ và kết nối với nhau dễ dàng hơn.",
+                "point_en": "Technology helps people maintain relationships and stay connected more easily.",
+                "point_collocations": [
+                  {
+                    "en": "maintain relationships",
+                    "vi": "duy trì các mối quan hệ"
+                  },
+                  {
+                    "en": "stay connected",
+                    "vi": "giữ liên lạc"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng nhắn tin và gọi video cho phép mọi người liên lạc với người thân và bạn bè ở xa mà không cần gặp mặt trực tiếp. Mọi người có thể chia sẻ hình ảnh, thông tin và những trải nghiệm hằng ngày, nhờ đó duy trì mối quan hệ dù sống ở những nơi khác nhau.",
+                "evidence_en": "Messaging and video-calling applications allow people to contact relatives and friends who live far away without meeting in person. People can share photos, information and daily experiences, so they can maintain relationships even when they live in different places.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "messaging applications",
+                      "vi": "ứng dụng nhắn tin"
+                    },
+                    {
+                      "en": "video-calling applications",
+                      "vi": "ứng dụng gọi video"
+                    },
+                    {
+                      "en": "contact relatives and friends",
+                      "vi": "liên lạc với người thân và bạn bè"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share daily experiences",
+                      "vi": "chia sẻ những trải nghiệm hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: CẢI THIỆN KHẢ NĂNG TIẾP CẬN THÔNG TIN VÀ GIÁO DỤC",
+                "point_vi": "Công nghệ mở rộng cơ hội học tập và giúp mọi người tiếp cận nguồn kiến thức phong phú.",
+                "point_en": "Technology expands learning opportunities and gives people access to a wide range of knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập"
+                  },
+                  {
+                    "en": "a wide range of knowledge",
+                    "vi": "nguồn kiến thức phong phú"
+                  }
+                ],
+                "evidence_vi": "Người học có thể sử dụng các khóa học trực tuyến, video hướng dẫn và thư viện điện tử để tìm hiểu nhiều lĩnh vực khác nhau. Họ có thể học theo tốc độ riêng, xem lại bài giảng nhiều lần và chủ động lựa chọn thời gian học phù hợp.",
+                "evidence_en": "Learners can use online courses, tutorial videos and digital libraries to explore different fields. They can study at their own pace, review lessons several times and choose suitable study times.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online courses",
+                      "vi": "khóa học trực tuyến"
+                    },
+                    {
+                      "en": "tutorial videos",
+                      "vi": "video hướng dẫn"
+                    },
+                    {
+                      "en": "digital libraries",
+                      "vi": "thư viện điện tử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "study at one's own pace",
+                      "vi": "học theo tốc độ của bản thân"
+                    },
+                    {
+                      "en": "review lessons",
+                      "vi": "ôn tập bài học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: TĂNG HIỆU QUẢ VÀ NĂNG SUẤT LÀM VIỆC",
+                "point_vi": "Công nghệ giúp nâng cao năng suất và hiệu quả trong môi trường làm việc.",
+                "point_en": "Technology improves productivity and efficiency in the workplace.",
+                "point_collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất"
+                  },
+                  {
+                    "en": "workplace",
+                    "vi": "môi trường làm việc"
+                  }
+                ],
+                "evidence_vi": "Các phần mềm và công cụ tự động hóa có thể xử lý những nhiệm vụ lặp đi lặp lại, nhờ đó nhân viên có thêm thời gian cho những công việc quan trọng hơn. Các nền tảng làm việc trực tuyến giúp đồng nghiệp chia sẻ tài liệu, trao đổi thông tin và phối hợp công việc nhanh chóng.",
+                "evidence_en": "Software and automation tools can handle repetitive tasks, so employees have more time for important work. Online working platforms allow colleagues to share documents, exchange information and coordinate tasks quickly.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "automation tools",
+                      "vi": "công cụ tự động hóa"
+                    },
+                    {
+                      "en": "repetitive tasks",
+                      "vi": "công việc lặp đi lặp lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share documents",
+                      "vi": "chia sẻ tài liệu"
+                    },
+                    {
+                      "en": "coordinate tasks",
+                      "vi": "phối hợp công việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN DỊCH VỤ CHĂM SÓC SỨC KHỎE",
+                "point_vi": "Những tiến bộ công nghệ giúp nâng cao chất lượng chẩn đoán và điều trị y tế.",
+                "point_en": "Technological advances improve the quality of medical diagnosis and treatment.",
+                "point_collocations": [
+                  {
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ"
+                  },
+                  {
+                    "en": "medical diagnosis",
+                    "vi": "chẩn đoán y tế"
+                  }
+                ],
+                "evidence_vi": "Các thiết bị y tế hiện đại giúp bác sĩ phát hiện bệnh sớm và đưa ra phương pháp điều trị phù hợp hơn. Các dịch vụ khám bệnh từ xa cho phép bệnh nhân trao đổi với bác sĩ mà không cần đến bệnh viện, đặc biệt hữu ích đối với người sống ở vùng xa.",
+                "evidence_en": "Modern medical equipment helps doctors detect diseases early and choose more suitable treatments. Telemedicine services allow patients to consult doctors without visiting hospitals, which is especially useful for people living in remote areas.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "medical equipment",
+                      "vi": "thiết bị y tế"
+                    },
+                    {
+                      "en": "detect diseases early",
+                      "vi": "phát hiện bệnh sớm"
+                    },
+                    {
+                      "en": "suitable treatments",
+                      "vi": "phương pháp điều trị phù hợp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "telemedicine services",
+                      "vi": "dịch vụ khám chữa bệnh từ xa"
+                    },
+                    {
+                      "en": "remote areas",
+                      "vi": "vùng sâu, vùng xa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: GIÚP CÁC HOẠT ĐỘNG HẰNG NGÀY THUẬN TIỆN HƠN",
+                "point_vi": "Công nghệ đơn giản hóa nhiều hoạt động trong cuộc sống hằng ngày.",
+                "point_en": "Technology makes many daily activities simpler.",
+                "point_collocations": [
+                  {
+                    "en": "daily activities",
+                    "vi": "hoạt động hằng ngày"
+                  },
+                  {
+                    "en": "smart devices",
+                    "vi": "thiết bị thông minh"
+                  }
+                ],
+                "evidence_vi": "Các ứng dụng ngân hàng và thanh toán trực tuyến giúp người dùng chuyển tiền, thanh toán hóa đơn và mua sắm nhanh chóng. Các thiết bị thông minh có thể hỗ trợ quản lý công việc gia đình, chẳng hạn như điều khiển đèn, máy lạnh và các thiết bị điện từ xa.",
+                "evidence_en": "Banking and online payment applications allow users to transfer money, pay bills and shop quickly. Smart devices can help manage household tasks, such as controlling lights, air conditioners and electrical appliances remotely.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online payment applications",
+                      "vi": "ứng dụng thanh toán trực tuyến"
+                    },
+                    {
+                      "en": "pay bills",
+                      "vi": "thanh toán hóa đơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "household tasks",
+                      "vi": "công việc gia đình"
+                    },
+                    {
+                      "en": "control devices remotely",
+                      "vi": "điều khiển thiết bị từ xa"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: LÀM GIẢM GIAO TIẾP TRỰC TIẾP",
+                "point_vi": "Sự phụ thuộc quá mức vào công nghệ có thể làm suy yếu các mối quan hệ trực tiếp.",
+                "point_en": "Overdependence on technology can weaken face-to-face relationships.",
+                "point_collocations": [
+                  {
+                    "en": "overdependence on technology",
+                    "vi": "sự phụ thuộc quá mức vào công nghệ"
+                  },
+                  {
+                    "en": "weaken relationships",
+                    "vi": "làm suy yếu các mối quan hệ"
+                  }
+                ],
+                "evidence_vi": "Một số người thường tập trung vào điện thoại trong các cuộc gặp mặt, vì vậy họ ít trò chuyện và tương tác với những người xung quanh. Việc thiếu giao tiếp trực tiếp có thể hạn chế cơ hội phát triển kỹ năng giao tiếp và xây dựng các mối quan hệ thân thiết.",
+                "evidence_en": "Some people often focus on their phones during social gatherings, so they have fewer conversations and interactions with people around them. Limited face-to-face communication can reduce opportunities to develop communication skills and build close relationships.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social gatherings",
+                      "vi": "các buổi gặp mặt"
+                    },
+                    {
+                      "en": "interact with others",
+                      "vi": "tương tác với người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "build close relationships",
+                      "vi": "xây dựng các mối quan hệ thân thiết"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: GÂY RA CÁC VẤN ĐỀ SỨC KHỎE",
+                "point_vi": "Việc sử dụng thiết bị công nghệ quá mức có thể gây ra nhiều vấn đề về sức khỏe thể chất.",
+                "point_en": "Excessive use of technological devices can cause various physical health problems.",
+                "point_collocations": [
+                  {
+                    "en": "excessive use",
+                    "vi": "việc sử dụng quá mức"
+                  },
+                  {
+                    "en": "physical health problems",
+                    "vi": "các vấn đề sức khỏe thể chất"
+                  }
+                ],
+                "evidence_vi": "Thời gian sử dụng màn hình kéo dài có thể gây mỏi mắt, đau đầu và các vấn đề về tư thế do ngồi không đúng cách. Việc dành quá nhiều thời gian cho các thiết bị điện tử có thể làm giảm hoạt động thể chất và tăng nguy cơ thừa cân.",
+                "evidence_en": "Long screen time can cause eye strain, headaches and posture problems due to incorrect sitting positions. Spending too much time on electronic devices can reduce physical activity and increase the risk of being overweight.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "screen time",
+                      "vi": "thời gian sử dụng màn hình"
+                    },
+                    {
+                      "en": "posture problems",
+                      "vi": "các vấn đề về tư thế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical activity",
+                      "vi": "hoạt động thể chất"
+                    },
+                    {
+                      "en": "increase the risk of being overweight",
+                      "vi": "làm tăng nguy cơ thừa cân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: TẠO RA RỦI RO VỀ QUYỀN RIÊNG TƯ VÀ AN NINH",
+                "point_vi": "Việc sử dụng Internet và các thiết bị thông minh có thể khiến người dùng đối mặt với nhiều rủi ro về an ninh mạng.",
+                "point_en": "Using the Internet and smart devices can expose users to various cybersecurity risks.",
+                "point_collocations": [
+                  {
+                    "en": "cybersecurity risks",
+                    "vi": "rủi ro an ninh mạng"
+                  },
+                  {
+                    "en": "cybercriminals",
+                    "vi": "tội phạm mạng"
+                  }
+                ],
+                "evidence_vi": "Tội phạm mạng có thể sử dụng các đường link giả mạo hoặc phần mềm độc hại để đánh cắp mật khẩu và thông tin tài chính. Thông tin cá nhân bị đánh cắp có thể bị sử dụng cho các hoạt động lừa đảo, gây thiệt hại về tài chính và ảnh hưởng đến người dùng.",
+                "evidence_en": "Cybercriminals can use fake links or malicious software to steal passwords and financial information. Stolen personal information can be used for fraudulent activities, causing financial losses and harming users.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fake links",
+                      "vi": "đường link giả mạo"
+                    },
+                    {
+                      "en": "malicious software",
+                      "vi": "phần mềm độc hại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fraudulent activities",
+                      "vi": "các hoạt động lừa đảo"
+                    },
+                    {
+                      "en": "financial losses",
+                      "vi": "thiệt hại tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GÂY NGHIỆN VÀ LÃNG PHÍ THỜI GIAN",
+                "point_vi": "Sự phụ thuộc quá mức vào công nghệ có thể dẫn đến tình trạng nghiện các thiết bị điện tử.",
+                "point_en": "Overdependence on technology can lead to addiction to electronic devices.",
+                "point_collocations": [
+                  {
+                    "en": "overdependence on technology",
+                    "vi": "sự phụ thuộc quá mức vào công nghệ"
+                  },
+                  {
+                    "en": "electronic devices",
+                    "vi": "thiết bị điện tử"
+                  }
+                ],
+                "evidence_vi": "Các trò chơi điện tử và mạng xã hội có thể khiến người dùng liên tục kiểm tra điện thoại hoặc dành nhiều giờ trực tuyến. Thói quen này có thể làm giảm khả năng tập trung và khiến mọi người không hoàn thành nhiệm vụ đúng thời hạn.",
+                "evidence_en": "Video games and social media can encourage users to check their phones constantly or spend hours online. This habit can reduce concentration and prevent people from completing tasks on time.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "check one's phone constantly",
+                      "vi": "liên tục kiểm tra điện thoại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce concentration",
+                      "vi": "giảm khả năng tập trung"
+                    },
+                    {
+                      "en": "complete tasks on time",
+                      "vi": "hoàn thành nhiệm vụ đúng thời hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: LÀM GIẢM CƠ HỘI VIỆC LÀM TRONG MỘT SỐ LĨNH VỰC",
+                "point_vi": "Sự phát triển nhanh chóng của công nghệ tự động hóa có thể khiến một số người mất việc làm.",
+                "point_en": "The rapid development of automation technology can cause some people to lose their jobs.",
+                "point_collocations": [
+                  {
+                    "en": "automation technology",
+                    "vi": "công nghệ tự động hóa"
+                  },
+                  {
+                    "en": "replace human workers",
+                    "vi": "thay thế người lao động"
+                  }
+                ],
+                "evidence_vi": "Các nhà máy và doanh nghiệp có thể sử dụng robot hoặc phần mềm để thực hiện những nhiệm vụ trước đây do con người đảm nhiệm. Người lao động có kỹ năng hạn chế có thể gặp khó khăn trong việc tìm công việc mới nếu họ không được đào tạo để thích nghi với những thay đổi công nghệ.",
+                "evidence_en": "Factories and businesses can use robots or software to perform tasks that were previously done by humans. Workers with limited skills may find it difficult to get new jobs if they are not trained to adapt to technological changes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "perform tasks",
+                      "vi": "thực hiện nhiệm vụ"
+                    },
+                    {
+                      "en": "repetitive jobs",
+                      "vi": "công việc lặp đi lặp lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limited skills",
+                      "vi": "kỹ năng hạn chế"
+                    },
+                    {
+                      "en": "adapt to technological changes",
+                      "vi": "thích nghi với những thay đổi công nghệ"
+                    },
+                    {
+                      "en": "receive training",
+                      "vi": "được đào tạo"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "communicate easily",
+              "vi": "giao tiếp dễ dàng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "maintain relationships",
+              "vi": "duy trì các mối quan hệ",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "access information",
+              "vi": "tiếp cận thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "learning opportunities",
+              "vi": "cơ hội học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "work efficiently",
+              "vi": "làm việc hiệu quả",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "increase productivity",
+              "vi": "tăng năng suất",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "healthcare services",
+              "vi": "dịch vụ chăm sóc sức khỏe",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "technological advances",
+              "vi": "những tiến bộ công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "daily activities",
+              "vi": "hoạt động hằng ngày",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "make life more convenient",
+              "vi": "làm cho cuộc sống thuận tiện hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "overdependence on technology",
+              "vi": "sự phụ thuộc quá mức vào công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "technological devices",
+              "vi": "thiết bị công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "excessive use",
+              "vi": "việc sử dụng quá mức",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "privacy",
+              "vi": "quyền riêng tư",
+              "type": "Danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal information",
+              "vi": "thông tin cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "uncontrolled use",
+              "vi": "việc sử dụng thiếu kiểm soát",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "waste time",
+              "vi": "lãng phí thời gian",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "automation technology",
+              "vi": "công nghệ tự động hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "efficiently",
+                "ipa": "/ɪˈfɪʃntli/",
+                "pos": "adv",
+                "level": "B1",
+                "vi": "một cách hiệu quả",
+                "example_en": "Modern software helps office staff work more efficiently every day.",
+                "example_vi": "Phần mềm hiện đại giúp nhân viên văn phòng làm việc hiệu quả hơn mỗi ngày.",
+                "word_family": [
+                  {
+                    "word": "efficient",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "efficiency",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒdʌkˈtɪvəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "năng suất",
+                "example_en": "Automation tools increase workplace productivity noticeably.",
+                "example_vi": "Các công cụ tự động hóa làm tăng năng suất nơi làm việc rõ rệt.",
+                "word_family": [
+                  {
+                    "word": "productive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "automation",
+                "ipa": "/ˌɔːtəˈmeɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tự động hóa",
+                "example_en": "Automation handles repetitive tasks quickly in modern factories.",
+                "example_vi": "Tự động hóa xử lý nhanh các công việc lặp đi lặp lại tại nhà máy hiện đại.",
+                "word_family": [
+                  {
+                    "word": "automate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "automated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "repetitive",
+                "ipa": "/rɪˈpetətɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "lặp đi lặp lại",
+                "example_en": "Robots can take over simple and repetitive factory jobs.",
+                "example_vi": "Robot có thể đảm nhận những công việc nhà máy đơn giản và lặp đi lặp lại.",
+                "word_family": [
+                  {
+                    "word": "repeat",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "repetition",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "coordinate",
+                "ipa": "/kəʊˈɔːrdɪneɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phối hợp, điều phối",
+                "example_en": "Online platforms help remote teams coordinate tasks smoothly.",
+                "example_vi": "Các nền tảng trực tuyến giúp nhóm làm việc từ xa phối hợp công việc nhịp nhàng.",
+                "word_family": [
+                  {
+                    "word": "coordination",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "diagnosis",
+                "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự chẩn đoán",
+                "example_en": "Advanced medical scanners support faster and clearer diagnosis.",
+                "example_vi": "Máy quét y tế tiên tiến hỗ trợ chẩn đoán nhanh và rõ ràng hơn.",
+                "word_family": [
+                  {
+                    "word": "diagnose",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "detect",
+                "ipa": "/dɪˈtekt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phát hiện",
+                "example_en": "Modern equipment helps doctors detect serious illnesses early.",
+                "example_vi": "Thiết bị hiện đại giúp bác sĩ phát hiện các căn bệnh nghiêm trọng sớm.",
+                "word_family": [
+                  {
+                    "word": "detection",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "telemedicine",
+                "ipa": "/ˌtelɪˈmedsn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "dịch vụ khám chữa bệnh từ xa",
+                "example_en": "Telemedicine brings specialist medical advice to remote villages.",
+                "example_vi": "Khám chữa bệnh từ xa mang lời khuyên y tế chuyên khoa đến các bản làng xa xôi.",
+                "word_family": []
+              },
+              {
+                "word": "remotely",
+                "ipa": "/rɪˈməʊtli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "từ xa",
+                "example_en": "Homeowners can turn off lights and air conditioners remotely.",
+                "example_vi": "Chủ nhà có thể tắt đèn và điều hòa từ xa.",
+                "word_family": [
+                  {
+                    "word": "remote",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "posture",
+                "ipa": "/ˈpɒstʃər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tư thế (ngồi, đứng)",
+                "example_en": "Sitting poorly at a computer for hours leads to posture problems.",
+                "example_vi": "Ngồi sai tư thế trước máy tính nhiều giờ dẫn đến các vấn đề về tư thế.",
+                "word_family": []
+              },
+              {
+                "word": "cybersecurity",
+                "ipa": "/ˌsaɪbərsɪˈkjʊərəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "an ninh mạng",
+                "example_en": "Strong passwords protect banking accounts from cybersecurity risks.",
+                "example_vi": "Mật khẩu mạnh bảo vệ tài khoản ngân hàng khỏi rủi ro an ninh mạng.",
+                "word_family": []
+              },
+              {
+                "word": "cybercriminal",
+                "ipa": "/ˌsaɪbərˈkrɪmɪnl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tội phạm mạng",
+                "example_en": "Every cybercriminal looks for weak passwords and careless clicks.",
+                "example_vi": "Mọi tội phạm mạng đều nhắm vào mật khẩu yếu và những cú nhấp chuột bất cẩn.",
+                "word_family": [
+                  {
+                    "word": "cybercrime",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "malicious",
+                "ipa": "/məˈlɪʃəs/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "độc hại, có ác ý",
+                "example_en": "Users must never download malicious software from unknown links.",
+                "example_vi": "Người dùng không bao giờ được tải phần mềm độc hại từ đường link lạ.",
+                "word_family": []
+              },
+              {
+                "word": "fraudulent",
+                "ipa": "/ˈfrɔːdʒələnt/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "lừa đảo, gian lận",
+                "example_en": "Stolen bank details are often used for fraudulent activities.",
+                "example_vi": "Thông tin ngân hàng bị đánh cắp thường bị dùng cho các hoạt động lừa đảo.",
+                "word_family": [
+                  {
+                    "word": "fraud",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "constantly",
+                "ipa": "/ˈkɒnstəntli/",
+                "pos": "adv",
+                "level": "B1",
+                "vi": "liên tục, không ngừng",
+                "example_en": "Checking messages constantly breaks focus during work.",
+                "example_vi": "Kiểm tra tin nhắn liên tục làm gián đoạn sự tập trung trong công việc.",
+                "word_family": [
+                  {
+                    "word": "constant",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thích nghi",
+                "example_en": "Workers need regular training to adapt to rapid digital changes.",
+                "example_vi": "Người lao động cần đào tạo thường xuyên để thích nghi với thay đổi công nghệ nhanh chóng.",
+                "word_family": [
+                  {
+                    "word": "adaptation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "adaptable",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1_comm",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Cải thiện khả năng giao tiếp",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "communicate easily",
+                    "vi": "giao tiếp dễ dàng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Smartphones help people communicate easily across long distances.",
+                    "example_vi": "Điện thoại thông minh giúp mọi người giao tiếp dễ dàng qua khoảng cách xa."
+                  },
+                  {
+                    "en": "maintain relationships",
+                    "vi": "duy trì các mối quan hệ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Video calls help overseas students maintain relationships with family.",
+                    "example_vi": "Cuộc gọi video giúp du học sinh duy trì các mối quan hệ với gia đình."
+                  },
+                  {
+                    "en": "stay connected",
+                    "vi": "giữ liên lạc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Internet access lets old friends stay connected wherever they live.",
+                    "example_vi": "Kết nối Internet giúp bạn cũ giữ liên lạc dù sống ở bất cứ đâu."
+                  },
+                  {
+                    "en": "messaging applications",
+                    "vi": "ứng dụng nhắn tin",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Messaging applications deliver texts and voice notes in seconds.",
+                    "example_vi": "Các ứng dụng nhắn tin gửi tin nhắn và ghi âm trong vài giây."
+                  },
+                  {
+                    "en": "video-calling applications",
+                    "vi": "ứng dụng gọi video",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Grandparents love using video-calling applications to see their grandchildren.",
+                    "example_vi": "Ông bà rất thích dùng ứng dụng gọi video để nhìn thấy các cháu."
+                  },
+                  {
+                    "en": "contact relatives and friends",
+                    "vi": "liên lạc với người thân và bạn bè",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People can contact relatives and friends abroad without paying high fees.",
+                    "example_vi": "Mọi người có thể liên lạc với người thân và bạn bè ở nước ngoài mà không tốn phí cao."
+                  },
+                  {
+                    "en": "share daily experiences",
+                    "vi": "chia sẻ những trải nghiệm hằng ngày",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Photos and chats let loved ones share daily experiences effortlessly.",
+                    "example_vi": "Ảnh và tin nhắn giúp người thân chia sẻ những trải nghiệm hằng ngày dễ dàng."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2_info_edu",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Tiếp cận thông tin & giáo dục",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Search engines allow citizens to access information within moments.",
+                    "example_vi": "Công cụ tìm kiếm cho phép người dân tiếp cận thông tin chỉ trong chốc lát."
+                  },
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital technology creates equal learning opportunities for rural students.",
+                    "example_vi": "Công nghệ số tạo ra cơ hội học tập bình đẳng cho học sinh vùng nông thôn."
+                  },
+                  {
+                    "en": "a wide range of knowledge",
+                    "vi": "nguồn kiến thức phong phú",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online platforms open access to a wide range of knowledge.",
+                    "example_vi": "Các nền tảng trực tuyến mở ra khả năng tiếp cận nguồn kiến thức phong phú."
+                  },
+                  {
+                    "en": "online courses",
+                    "vi": "khóa học trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Working adults join online courses to upgrade their career skills.",
+                    "example_vi": "Người đi làm tham gia các khóa học trực tuyến để nâng cao kỹ năng nghề nghiệp."
+                  },
+                  {
+                    "en": "tutorial videos",
+                    "vi": "video hướng dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Learners watch tutorial videos to understand difficult math steps.",
+                    "example_vi": "Người học xem video hướng dẫn để hiểu các bước giải toán khó."
+                  },
+                  {
+                    "en": "digital libraries",
+                    "vi": "thư viện điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital libraries provide thousands of academic books from home.",
+                    "example_vi": "Thư viện điện tử cung cấp hàng nghìn đầu sách học thuật ngay tại nhà."
+                  },
+                  {
+                    "en": "study at one's own pace",
+                    "vi": "học theo tốc độ của bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Recorded lessons allow learners to study at their own pace.",
+                    "example_vi": "Bài giảng ghi hình cho phép người học học theo tốc độ của bản thân."
+                  },
+                  {
+                    "en": "review lessons",
+                    "vi": "ôn tập bài học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can review lessons multiple times before final exams.",
+                    "example_vi": "Học sinh có thể ôn tập bài học nhiều lần trước kỳ thi cuối kỳ."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3_work",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Tăng hiệu quả & năng suất làm việc",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "work efficiently",
+                    "vi": "làm việc hiệu quả",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Modern laptops and office software help staff work efficiently.",
+                    "example_vi": "Máy tính xách tay hiện đại và phần mềm văn phòng giúp nhân viên làm việc hiệu quả."
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Smart digital workflows steadily increase productivity in companies.",
+                    "example_vi": "Quy trình số thông minh giúp tăng năng suất đều đặn tại các công ty."
+                  },
+                  {
+                    "en": "workplace",
+                    "vi": "môi trường làm việc",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Technology has reshaped almost every modern workplace.",
+                    "example_vi": "Công nghệ đã thay đổi hầu hết mọi môi trường làm việc hiện đại."
+                  },
+                  {
+                    "en": "automation tools",
+                    "vi": "công cụ tự động hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Automation tools process invoices faster and with fewer mistakes.",
+                    "example_vi": "Công cụ tự động hóa xử lý hóa đơn nhanh hơn và ít sai sót hơn."
+                  },
+                  {
+                    "en": "repetitive tasks",
+                    "vi": "công việc lặp đi lặp lại",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Software handles repetitive tasks so staff can focus on creative work.",
+                    "example_vi": "Phần mềm xử lý công việc lặp đi lặp lại để nhân viên tập trung vào việc sáng tạo."
+                  },
+                  {
+                    "en": "share documents",
+                    "vi": "chia sẻ tài liệu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Cloud storage lets colleagues share documents instantly across offices.",
+                    "example_vi": "Lưu trữ đám mây cho phép đồng nghiệp chia sẻ tài liệu tức thì giữa các văn phòng."
+                  },
+                  {
+                    "en": "coordinate tasks",
+                    "vi": "phối hợp công việc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Project apps help large teams coordinate tasks smoothly.",
+                    "example_vi": "Ứng dụng quản lý dự án giúp các nhóm lớn phối hợp công việc trôi chảy."
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online meetings save time by eliminating long business commutes.",
+                    "example_vi": "Họp trực tuyến tiết kiệm thời gian nhờ loại bỏ quãng đường đi lại dài."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4_healthcare",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Cải thiện dịch vụ chăm sóc sức khỏe",
+                "color": "cyan",
+                "cards": [
+                  {
+                    "en": "healthcare services",
+                    "vi": "dịch vụ chăm sóc sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital records make hospital healthcare services faster and safer.",
+                    "example_vi": "Hồ sơ điện tử giúp dịch vụ chăm sóc sức khỏe tại bệnh viện nhanh và an toàn hơn."
+                  },
+                  {
+                    "en": "technological advances",
+                    "vi": "những tiến bộ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Technological advances save countless lives in modern hospitals.",
+                    "example_vi": "Những tiến bộ công nghệ cứu sống vô số sinh mạng tại bệnh viện hiện đại."
+                  },
+                  {
+                    "en": "medical diagnosis",
+                    "vi": "chẩn đoán y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High-resolution imaging improves the accuracy of medical diagnosis.",
+                    "example_vi": "Chẩn đoán hình ảnh độ phân giải cao nâng cao độ chính xác của chẩn đoán y tế."
+                  },
+                  {
+                    "en": "medical equipment",
+                    "vi": "thiết bị y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Modern medical equipment helps doctors monitor patients closely.",
+                    "example_vi": "Thiết bị y tế hiện đại giúp bác sĩ theo dõi bệnh nhân sát sao."
+                  },
+                  {
+                    "en": "detect diseases early",
+                    "vi": "phát hiện bệnh sớm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Advanced lab tests enable hospitals to detect diseases early.",
+                    "example_vi": "Xét nghiệm tiên tiến giúp bệnh viện phát hiện bệnh sớm."
+                  },
+                  {
+                    "en": "suitable treatments",
+                    "vi": "phương pháp điều trị phù hợp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Accurate scan results help doctors choose suitable treatments quickly.",
+                    "example_vi": "Kết quả chụp chiếu chính xác giúp bác sĩ chọn phương pháp điều trị phù hợp nhanh chóng."
+                  },
+                  {
+                    "en": "telemedicine services",
+                    "vi": "dịch vụ khám chữa bệnh từ xa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Telemedicine services connect rural patients with city specialists online.",
+                    "example_vi": "Dịch vụ khám chữa bệnh từ xa kết nối bệnh nhân nông thôn với bác sĩ chuyên khoa thành phố."
+                  },
+                  {
+                    "en": "remote areas",
+                    "vi": "vùng sâu, vùng xa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online consultations are especially valuable for people in remote areas.",
+                    "example_vi": "Tư vấn trực tuyến đặc biệt giá trị đối với người dân ở vùng sâu, vùng xa."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5_daily",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Giúp hoạt động hằng ngày thuận tiện hơn",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "daily activities",
+                    "vi": "hoạt động hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Smart apps simplify routine daily activities for busy families.",
+                    "example_vi": "Các ứng dụng thông minh đơn giản hóa hoạt động hằng ngày cho gia đình bận rộn."
+                  },
+                  {
+                    "en": "make life more convenient",
+                    "vi": "làm cho cuộc sống thuận tiện hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Digital banking and delivery apps make life more convenient.",
+                    "example_vi": "Ngân hàng số và ứng dụng giao hàng làm cho cuộc sống thuận tiện hơn."
+                  },
+                  {
+                    "en": "online shopping",
+                    "vi": "mua sắm trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online shopping saves workers from crowded supermarket queues.",
+                    "example_vi": "Mua sắm trực tuyến giúp người đi làm tránh cảnh xếp hàng đông đúc ở siêu thị."
+                  },
+                  {
+                    "en": "pay bills",
+                    "vi": "thanh toán hóa đơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families can pay bills for water and electricity in one minute.",
+                    "example_vi": "Các gia đình có thể thanh toán hóa đơn điện nước trong một phút."
+                  },
+                  {
+                    "en": "online payment applications",
+                    "vi": "ứng dụng thanh toán trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online payment applications make money transfers fast and cashless.",
+                    "example_vi": "Ứng dụng thanh toán trực tuyến giúp chuyển tiền nhanh chóng và không dùng tiền mặt."
+                  },
+                  {
+                    "en": "smart devices",
+                    "vi": "thiết bị thông minh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Smart devices help homeowners save electricity automatically.",
+                    "example_vi": "Thiết bị thông minh giúp chủ nhà tự động tiết kiệm điện năng."
+                  },
+                  {
+                    "en": "household tasks",
+                    "vi": "công việc gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Robot vacuums and washing machines reduce tiring household tasks.",
+                    "example_vi": "Robot hút bụi và máy giặt giảm bớt các công việc gia đình mệt mỏi."
+                  },
+                  {
+                    "en": "control devices remotely",
+                    "vi": "điều khiển thiết bị từ xa",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Phone apps let users control devices remotely while away from home.",
+                    "example_vi": "Ứng dụng điện thoại cho phép người dùng điều khiển thiết bị từ xa khi vắng nhà."
+                  }
+                ]
+              },
+              {
+                "id": "dis_1_comm",
+                "badge": "BẤT LỢI 01",
+                "theme": "Làm giảm giao tiếp trực tiếp",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Excessive phone use reduces warm face-to-face communication at home.",
+                    "example_vi": "Dùng điện thoại quá nhiều làm giảm giao tiếp trực tiếp ấm áp trong gia đình."
+                  },
+                  {
+                    "en": "overdependence on technology",
+                    "vi": "sự phụ thuộc quá mức vào công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Overdependence on technology can isolate people from real communities.",
+                    "example_vi": "Sự phụ thuộc quá mức vào công nghệ có thể tách biệt con người khỏi cộng đồng thực."
+                  },
+                  {
+                    "en": "weaken relationships",
+                    "vi": "làm suy yếu các mối quan hệ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Ignoring family during meals can gradually weaken relationships.",
+                    "example_vi": "Phớt lờ người thân trong bữa ăn có thể dần làm suy yếu các mối quan hệ."
+                  },
+                  {
+                    "en": "social gatherings",
+                    "vi": "các buổi gặp mặt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many young people stare at phones even during social gatherings.",
+                    "example_vi": "Nhiều người trẻ nhìn chằm chằm vào điện thoại ngay cả trong các buổi gặp mặt."
+                  },
+                  {
+                    "en": "interact with others",
+                    "vi": "tương tác với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Children need daily playtime to interact with others naturally.",
+                    "example_vi": "Trẻ em cần thời gian vui chơi hằng ngày để tương tác với người khác tự nhiên."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Limited real conversations slow the growth of communication skills.",
+                    "example_vi": "Ít trò chuyện thực tế làm chậm sự phát triển kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "build close relationships",
+                    "vi": "xây dựng các mối quan hệ thân thiết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Putting phones away helps people build close relationships.",
+                    "example_vi": "Cất điện thoại đi giúp mọi người xây dựng các mối quan hệ thân thiết."
+                  }
+                ]
+              },
+              {
+                "id": "dis_2_health",
+                "badge": "BẤT LỢI 02",
+                "theme": "Gây ra các vấn đề sức khỏe",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "technological devices",
+                    "vi": "thiết bị công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Using technological devices all evening harms restful sleep.",
+                    "example_vi": "Sử dụng thiết bị công nghệ suốt buổi tối gây hại cho giấc ngủ ngon."
+                  },
+                  {
+                    "en": "excessive use",
+                    "vi": "việc sử dụng quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive use of smartphones causes headaches and tired eyes.",
+                    "example_vi": "Việc sử dụng quá mức điện thoại thông minh gây đau đầu và mỏi mắt."
+                  },
+                  {
+                    "en": "physical health problems",
+                    "vi": "các vấn đề sức khỏe thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Sitting inactive for hours triggers serious physical health problems.",
+                    "example_vi": "Ngồi thụ động nhiều giờ gây ra các vấn đề sức khỏe thể chất nghiêm trọng."
+                  },
+                  {
+                    "en": "screen time",
+                    "vi": "thời gian sử dụng màn hình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Doctors advise parents to limit children's daily screen time.",
+                    "example_vi": "Bác sĩ khuyên cha mẹ giới hạn thời gian sử dụng màn hình hằng ngày của trẻ."
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Short regular breaks protect office workers from eye strain.",
+                    "example_vi": "Nghỉ ngắn thường xuyên bảo vệ nhân viên văn phòng khỏi mỏi mắt."
+                  },
+                  {
+                    "en": "posture problems",
+                    "vi": "các vấn đề về tư thế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Bending over phones for hours creates neck and posture problems.",
+                    "example_vi": "Cúi đầu nhìn điện thoại nhiều giờ gây đau cổ và các vấn đề về tư thế."
+                  },
+                  {
+                    "en": "physical activity",
+                    "vi": "hoạt động thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long gaming sessions leave teenagers with very little physical activity.",
+                    "example_vi": "Chơi game kéo dài khiến thanh thiếu niên có rất ít hoạt động thể chất."
+                  },
+                  {
+                    "en": "increase the risk of being overweight",
+                    "vi": "làm tăng nguy cơ thừa cân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "An inactive lifestyle can increase the risk of being overweight.",
+                    "example_vi": "Lối sống ít vận động có thể làm tăng nguy cơ thừa cân."
+                  }
+                ]
+              },
+              {
+                "id": "dis_3_privacy",
+                "badge": "BẤT LỢI 03",
+                "theme": "Rủi ro quyền riêng tư & an ninh mạng",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "privacy",
+                    "vi": "quyền riêng tư",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Online apps collect huge data and threaten user privacy.",
+                    "example_vi": "Các ứng dụng trực tuyến thu thập dữ liệu lớn và đe dọa quyền riêng tư người dùng."
+                  },
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Users should never share personal information on unverified sites.",
+                    "example_vi": "Người dùng không bao giờ nên chia sẻ thông tin cá nhân trên trang web chưa xác thực."
+                  },
+                  {
+                    "en": "information security",
+                    "vi": "bảo mật thông tin",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Banks invest heavily in strong information security systems.",
+                    "example_vi": "Các ngân hàng đầu tư lớn vào hệ thống bảo mật thông tin vững chắc."
+                  },
+                  {
+                    "en": "cybersecurity risks",
+                    "vi": "rủi ro an ninh mạng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Connecting to public Wi-Fi exposes laptops to cybersecurity risks.",
+                    "example_vi": "Kết nối Wi-Fi công cộng khiến máy tính đối mặt với rủi ro an ninh mạng."
+                  },
+                  {
+                    "en": "cybercriminals",
+                    "vi": "tội phạm mạng",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Cybercriminals target careless users with fake banking messages.",
+                    "example_vi": "Tội phạm mạng nhắm vào người dùng bất cẩn bằng tin nhắn ngân hàng giả."
+                  },
+                  {
+                    "en": "fake links",
+                    "vi": "đường link giả mạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Clicking fake links can give hackers access to email passwords.",
+                    "example_vi": "Nhấp vào đường link giả mạo có thể giúp tin tặc truy cập mật khẩu email."
+                  },
+                  {
+                    "en": "malicious software",
+                    "vi": "phần mềm độc hại",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Antivirus tools help block malicious software from stealing data.",
+                    "example_vi": "Công cụ diệt virus giúp chặn phần mềm độc hại đánh cắp dữ liệu."
+                  },
+                  {
+                    "en": "steal personal information",
+                    "vi": "đánh cắp thông tin cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Scammers design fake websites to steal personal information.",
+                    "example_vi": "Kẻ lừa đảo thiết kế trang web giả để đánh cắp thông tin cá nhân."
+                  },
+                  {
+                    "en": "fraudulent activities",
+                    "vi": "các hoạt động lừa đảo",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Stolen credit cards are quickly used for fraudulent activities.",
+                    "example_vi": "Thẻ tín dụng bị đánh cắp nhanh chóng bị dùng cho các hoạt động lừa đảo."
+                  },
+                  {
+                    "en": "financial losses",
+                    "vi": "thiệt hại tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online scams can cause severe financial losses for victims.",
+                    "example_vi": "Lừa đảo trực tuyến có thể gây thiệt hại tài chính nghiêm trọng cho nạn nhân."
+                  }
+                ]
+              },
+              {
+                "id": "dis_4_addiction",
+                "badge": "BẤT LỢI 04",
+                "theme": "Gây nghiện & lãng phí thời gian",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "uncontrolled use",
+                    "vi": "việc sử dụng thiếu kiểm soát",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Uncontrolled use of phones lowers students' study focus.",
+                    "example_vi": "Việc sử dụng điện thoại thiếu kiểm soát làm giảm sự tập trung học tập của học sinh."
+                  },
+                  {
+                    "en": "waste time",
+                    "vi": "lãng phí thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Scrolling endlessly on social apps can easily waste time.",
+                    "example_vi": "Lướt không ngừng trên ứng dụng mạng xã hội dễ dàng làm lãng phí thời gian."
+                  },
+                  {
+                    "en": "overdependence on technology",
+                    "vi": "sự phụ thuộc quá mức vào công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Overdependence on technology can lead to device addiction.",
+                    "example_vi": "Sự phụ thuộc quá mức vào công nghệ có thể dẫn đến nghiện thiết bị."
+                  },
+                  {
+                    "en": "electronic devices",
+                    "vi": "thiết bị điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Children should take regular breaks from electronic devices.",
+                    "example_vi": "Trẻ em nên nghỉ giải lao thường xuyên khỏi các thiết bị điện tử."
+                  },
+                  {
+                    "en": "video games",
+                    "vi": "trò chơi điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Playing video games late at night leaves students exhausted.",
+                    "example_vi": "Chơi trò chơi điện tử khuya khiến học sinh kiệt sức."
+                  },
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Constant updates on social media pull workers away from tasks.",
+                    "example_vi": "Cập nhật liên tục trên mạng xã hội kéo nhân viên rời khỏi công việc."
+                  },
+                  {
+                    "en": "check one's phone constantly",
+                    "vi": "liên tục kiểm tra điện thoại",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Notifications make many users check their phone constantly.",
+                    "example_vi": "Thông báo khiến nhiều người dùng liên tục kiểm tra điện thoại."
+                  },
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Frequent digital interruptions sharply reduce concentration.",
+                    "example_vi": "Những gián đoạn kỹ thuật số thường xuyên làm giảm mạnh khả năng tập trung."
+                  },
+                  {
+                    "en": "complete tasks on time",
+                    "vi": "hoàn thành nhiệm vụ đúng thời hạn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Good digital habits help employees complete tasks on time.",
+                    "example_vi": "Thói quen số tốt giúp nhân viên hoàn thành nhiệm vụ đúng thời hạn."
+                  }
+                ]
+              },
+              {
+                "id": "dis_5_jobs",
+                "badge": "BẤT LỢI 05",
+                "theme": "Giảm cơ hội việc làm trong một số lĩnh vực",
+                "color": "slate",
+                "cards": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Automation may shrink employment opportunities in traditional factories.",
+                    "example_vi": "Tự động hóa có thể thu hẹp cơ hội việc làm tại các nhà máy truyền thống."
+                  },
+                  {
+                    "en": "automation technology",
+                    "vi": "công nghệ tự động hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Rapid advances in automation technology reshape manufacturing jobs.",
+                    "example_vi": "Những bước tiến nhanh của công nghệ tự động hóa định hình lại việc làm sản xuất."
+                  },
+                  {
+                    "en": "replace human workers",
+                    "vi": "thay thế người lao động",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Self-checkout machines can replace human workers in supermarkets.",
+                    "example_vi": "Máy thanh toán tự động có thể thay thế người lao động trong siêu thị."
+                  },
+                  {
+                    "en": "repetitive jobs",
+                    "vi": "công việc lặp đi lặp lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Robots easily perform simple and repetitive jobs around the clock.",
+                    "example_vi": "Robot dễ dàng thực hiện các công việc đơn giản và lặp đi lặp lại suốt ngày đêm."
+                  },
+                  {
+                    "en": "perform tasks",
+                    "vi": "thực hiện nhiệm vụ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Modern software can perform tasks faster than manual clerks.",
+                    "example_vi": "Phần mềm hiện đại có thể thực hiện nhiệm vụ nhanh hơn nhân viên thủ công."
+                  },
+                  {
+                    "en": "limited skills",
+                    "vi": "kỹ năng hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Workers with limited skills face higher job risks in a digital economy.",
+                    "example_vi": "Người lao động có kỹ năng hạn chế đối mặt nguy cơ mất việc cao hơn trong kinh tế số."
+                  },
+                  {
+                    "en": "find new jobs",
+                    "vi": "tìm công việc mới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Without retraining, displaced workers struggle to find new jobs.",
+                    "example_vi": "Nếu không được đào tạo lại, người lao động mất việc gặp khó khăn khi tìm công việc mới."
+                  },
+                  {
+                    "en": "adapt to technological changes",
+                    "vi": "thích nghi với những thay đổi công nghệ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Lifelong learning helps employees adapt to technological changes.",
+                    "example_vi": "Học tập suốt đời giúp nhân viên thích nghi với những thay đổi công nghệ."
+                  },
+                  {
+                    "en": "receive training",
+                    "vi": "được đào tạo",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Companies should help older staff receive training in digital tools.",
+                    "example_vi": "Các công ty nên giúp nhân viên lớn tuổi được đào tạo về công cụ số."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>technology in daily life</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, technology in daily life has several advantages.</strong> One major benefit is that <strong><em>technology helps people communicate more easily</em></strong>. People can call or text their family and friends anywhere with an Internet connection. Another positive aspect is that <strong><em>technology helps people access information and knowledge more easily</em></strong>. Students can search for materials, watch online lessons and study different subjects on the Internet. A further good point is that <strong><em>technology helps people work more efficiently</em></strong>. Computers and useful software help employees complete tasks faster and save valuable time every day.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>using technology too much can reduce face-to-face communication</em></strong>. Some people spend a lot of time using their phones instead of talking to their family and friends. Another negative aspect is that <strong><em>using technological devices for long periods can be harmful to health</em></strong>. Looking at screens for too long can cause eye strain and neck pain, and negatively affect sleep. A further problem is that <strong><em>technology can create problems with privacy and personal information security</em></strong>. Personal details such as phone numbers and banking information can be stolen if users are not careful.\n\nIn conclusion, <strong>technology in daily life</strong> has both advantages and disadvantages. These points show that it has different effects on modern living. Therefore, it is important to use technology wisely and consider both sides carefully.",
+          "translation_b1": "Trong những năm gần đây, <strong>công nghệ trong đời sống hằng ngày</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù nó mang lại một số lợi ích, vẫn tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, công nghệ trong đời sống hằng ngày có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>công nghệ giúp mọi người giao tiếp dễ dàng hơn</em></strong>. Mọi người có thể gọi điện hoặc nhắn tin cho gia đình và bạn bè ở bất cứ đâu có kết nối Internet. Một khía cạnh tích cực khác là <strong><em>công nghệ giúp mọi người tiếp cận thông tin và kiến thức dễ dàng hơn</em></strong>. Học sinh và sinh viên có thể tìm kiếm tài liệu, xem bài giảng trực tuyến và học nhiều môn học trên Internet. Một điểm tốt nữa là <strong><em>công nghệ giúp mọi người làm việc hiệu quả hơn</em></strong>. Máy tính và phần mềm hữu ích giúp nhân viên hoàn thành công việc nhanh hơn và tiết kiệm thời gian quý giá mỗi ngày.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>việc sử dụng công nghệ quá nhiều có thể làm giảm giao tiếp trực tiếp</em></strong>. Một số người dành nhiều thời gian sử dụng điện thoại thay vì trò chuyện với gia đình và bạn bè. Một khía cạnh tiêu cực khác là <strong><em>sử dụng các thiết bị công nghệ trong thời gian dài có thể gây hại cho sức khỏe</em></strong>. Nhìn màn hình quá lâu có thể gây mỏi mắt, đau cổ và ảnh hưởng tiêu cực đến giấc ngủ. Một vấn đề nữa là <strong><em>công nghệ có thể gây ra các vấn đề về quyền riêng tư và bảo mật thông tin cá nhân</em></strong>. Thông tin cá nhân như số điện thoại và thông tin ngân hàng có thể bị đánh cắp nếu người dùng không cẩn thận.\n\nTóm lại, <strong>công nghệ trong đời sống hằng ngày</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống hiện đại. Vì vậy, điều quan trọng là cần sử dụng công nghệ một cách khôn ngoan và cân nhắc kỹ cả hai mặt.",
+          "sample_b2": "In recent years, <strong>technology in daily life</strong> has become increasingly prevalent across modern society. Although it brings substantial benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, technology in daily life offers several advantages.</strong> One major benefit is that <strong><em>technology helps people maintain relationships and stay connected more easily</em></strong>. Messaging and video-calling applications allow people to contact distant relatives and friends without meeting in person, while sharing photos and daily experiences keeps bonds strong across different places. Another positive aspect is that <strong><em>technology expands learning opportunities and gives people access to a wide range of knowledge</em></strong>. Learners can use online courses, tutorial videos and digital libraries to explore different fields, study at their own pace and review lessons several times. A further advantage to consider is that <strong><em>technology improves productivity and efficiency in the workplace</em></strong>. Software and automation tools handle repetitive tasks, while online working platforms allow colleagues to share documents and coordinate tasks quickly.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>overdependence on technology can weaken face-to-face relationships</em></strong>. Focusing on phones during social gatherings limits real conversations, reducing opportunities to build communication skills and close relationships. Another negative aspect is that <strong><em>excessive use of technological devices can cause various physical health problems</em></strong>. Long screen time leads to eye strain, headaches and posture problems, while low physical activity increases the risk of being overweight. A further concern is that <strong><em>using the Internet and smart devices can expose users to various cybersecurity risks</em></strong>. Cybercriminals use fake links or malicious software to steal passwords and financial data for fraudulent activities, causing serious financial losses.\n\nIn conclusion, <strong>technology in daily life</strong> has both positive and negative aspects in modern society. While it transforms communication, education, and workplace productivity, excessive reliance brings social, health, and cybersecurity risks. Therefore, balanced and responsible use is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>công nghệ trong đời sống hằng ngày</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích to lớn, nó vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, công nghệ trong đời sống hằng ngày mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>công nghệ giúp mọi người duy trì các mối quan hệ và kết nối dễ dàng hơn</em></strong>. Các ứng dụng nhắn tin và gọi video cho phép mọi người liên lạc với người thân và bạn bè ở xa mà không cần gặp trực tiếp, đồng thời chia sẻ ảnh và trải nghiệm hằng ngày giúp giữ gắn kết dù ở khác nơi. Một khía cạnh tích cực khác là <strong><em>công nghệ mở rộng cơ hội học tập và giúp mọi người tiếp cận nguồn kiến thức phong phú</em></strong>. Người học có thể sử dụng khóa học trực tuyến, video hướng dẫn và thư viện điện tử để khám phá nhiều lĩnh vực, học theo tốc độ riêng và ôn lại bài giảng nhiều lần. Một lợi thế nữa là <strong><em>công nghệ nâng cao năng suất và hiệu quả tại nơi làm việc</em></strong>. Phần mềm và công cụ tự động hóa xử lý các nhiệm vụ lặp lại, trong khi nền tảng làm việc trực tuyến giúp đồng nghiệp chia sẻ tài liệu và phối hợp công việc nhanh chóng.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>sự phụ thuộc quá mức vào công nghệ có thể làm suy yếu các mối quan hệ trực tiếp</em></strong>. Tập trung vào điện thoại trong các buổi gặp mặt hạn chế trò chuyện thực tế, làm giảm cơ hội phát triển kỹ năng giao tiếp và mối quan hệ thân thiết. Một mặt tiêu cực khác là <strong><em>sử dụng thiết bị công nghệ quá mức có thể gây ra nhiều vấn đề sức khỏe thể chất</em></strong>. Thời gian nhìn màn hình dài dẫn đến mỏi mắt, đau đầu và vấn đề tư thế, trong khi ít vận động làm tăng nguy cơ thừa cân. Một lo ngại nữa là <strong><em>sử dụng Internet và thiết bị thông minh khiến người dùng đối mặt nhiều rủi ro an ninh mạng</em></strong>. Tội phạm mạng dùng đường link giả mạo hoặc phần mềm độc hại để đánh cắp mật khẩu và dữ liệu tài chính cho hoạt động lừa đảo, gây thiệt hại tài chính nghiêm trọng.\n\nTóm lại, <strong>công nghệ trong đời sống hằng ngày</strong> có cả mặt tích cực và tiêu cực trong xã hội hiện đại. Dù làm thay đổi giao tiếp, giáo dục và năng suất lao động, sự lệ thuộc quá mức kéo theo rủi ro về xã hội, sức khỏe và an ninh mạng. Vì vậy, việc sử dụng cân bằng và có trách nhiệm là vô cùng thiết yếu.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Số hóa",
+                "title": "Công nghệ trong đời sống hằng ngày: Tiện ích vượt trội và những mặt trái cần lưu ý",
+                "summary": "Phân tích lợi ích của công nghệ trong giao tiếp, học tập, làm việc và y tế từ xa cùng các thách thức về sức khỏe, an ninh mạng và việc làm do tự động hóa.",
+                "url": "https://vnexpress.net/so-hoa"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Cân bằng công nghệ và kết nối đời thực trong gia đình hiện đại",
+                "summary": "Chia sẻ giải pháp hạn chế tình trạng lệ thuộc điện thoại, bảo vệ thông tin cá nhân và duy trì giao tiếp trực tiếp lành mạnh giữa các thành viên.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "OECD Digital Economy",
+                "title": "How Digital Technology Transforms Daily Life, Work, and Healthcare",
+                "summary": "Examines productivity gains, online learning expansion, and telemedicine alongside cybersecurity risks, screen-time health impacts, and automation in the labour market.",
+                "url": "https://www.oecd.org/digital/"
+              },
+              {
+                "source": "World Economic Forum",
+                "title": "Navigating Technology in Everyday Life: Benefits, Privacy, and Future Skills",
+                "summary": "Highlights how smart devices simplify everyday tasks while emphasizing digital literacy, cybersecurity awareness, and worker retraining.",
+                "url": "https://www.weforum.org/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 45,
