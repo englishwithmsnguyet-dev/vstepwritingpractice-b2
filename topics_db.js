@@ -101094,7 +101094,1830 @@ const ESSAY_DATA = [
         "title_vi": "Việc làm thêm cho sinh viên",
         "context": "In many countries, a growing number of university students choose to do part-time jobs while studying. They may work in restaurants, shops, offices, tutoring centers, or other workplaces to earn extra income and gain practical experience. While many people believe that part-time jobs bring valuable benefits to students, others argue that they may also create several challenges.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of part-time jobs for students. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Tại nhiều quốc gia, ngày càng nhiều sinh viên đại học chọn làm công việc bán thời gian trong khi đi học. Các em có thể làm việc tại nhà hàng, cửa hàng, văn phòng, trung tâm gia sư hoặc các nơi làm việc khác để kiếm thêm thu nhập và tích lũy kinh nghiệm thực tế. Trong khi nhiều người tin rằng việc làm thêm mang lại những lợi ích quý giá cho sinh viên, những người khác lại cho rằng nó cũng có thể tạo ra nhiều thách thức.",
+        "prompt_vi": "Hãy viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc làm thêm đối với sinh viên. Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "working part time while studying at university",
+            "vi": "làm việc bán thời gian trong khi theo học đại học"
+          },
+          {
+            "en": "taking on part-time employment during university years",
+            "vi": "đảm nhận công việc làm thêm trong những năm đại học"
+          },
+          {
+            "en": "earning extra income, gaining practical experience, and developing essential soft skills",
+            "vi": "kiếm thêm thu nhập, tích lũy kinh nghiệm thực tế và phát triển kỹ năng mềm cần thiết"
+          },
+          {
+            "en": "improving time management skills and building valuable professional relationships",
+            "vi": "cải thiện kỹ năng quản lý thời gian và xây dựng các mối quan hệ nghề nghiệp quý giá"
+          },
+          {
+            "en": "negatively affecting academic performance and causing physical and mental stress",
+            "vi": "ảnh hưởng tiêu cực đến kết quả học tập và gây áp lực thể chất lẫn tinh thần"
+          },
+          {
+            "en": "reducing time for social activities, personal interests, and proper sleep",
+            "vi": "giảm thời gian cho hoạt động xã hội, sở thích cá nhân và giấc ngủ đầy đủ"
+          },
+          {
+            "en": "exposing inexperienced students to unfair treatment and workplace exploitation",
+            "vi": "khiến sinh viên thiếu kinh nghiệm đối mặt sự đối xử không công bằng và bóc lột lao động"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: KIẾM THÊM THU NHẬP",
+                "point_vi": "Công việc bán thời gian giúp sinh viên kiếm thêm thu nhập.",
+                "point_en": "Part-time jobs help students earn extra income.",
+                "point_collocations": [
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể sử dụng số tiền kiếm được để trả tiền ăn uống, đi lại và mua tài liệu học tập.",
+                "evidence_en": "Students can use their earnings to pay for food, transportation and study materials.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
+                    },
+                    {
+                      "en": "study materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TÍCH LŨY KINH NGHIỆM THỰC TẾ",
+                "point_vi": "Công việc bán thời gian giúp sinh viên tích lũy kinh nghiệm làm việc thực tế.",
+                "point_en": "Part-time jobs help students gain practical work experience.",
+                "point_collocations": [
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể hiểu rõ hơn về môi trường làm việc và cách hoàn thành các nhiệm vụ được giao.",
+                "evidence_en": "Students can better understand the working environment and how to complete assigned tasks.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working environment",
+                      "vi": "môi trường làm việc"
+                    },
+                    {
+                      "en": "assigned tasks",
+                      "vi": "nhiệm vụ được giao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: PHÁT TRIỂN CÁC KỸ NĂNG MỀM",
+                "point_vi": "Công việc bán thời gian giúp sinh viên phát triển các kỹ năng mềm cần thiết.",
+                "point_en": "Part-time jobs help students develop essential soft skills.",
+                "point_collocations": [
+                  {
+                    "en": "soft skills",
+                    "vi": "kỹ năng mềm"
+                  },
+                  {
+                    "en": "essential skills",
+                    "vi": "kỹ năng cần thiết"
+                  }
+                ],
+                "evidence_vi": "Khi làm việc với khách hàng và đồng nghiệp, sinh viên có thể cải thiện kỹ năng giao tiếp và làm việc nhóm.",
+                "evidence_en": "When working with customers and colleagues, students can improve their communication and teamwork skills.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN KỸ NĂNG QUẢN LÝ THỜI GIAN",
+                "point_vi": "Công việc bán thời gian giúp sinh viên cải thiện kỹ năng quản lý thời gian.",
+                "point_en": "Part-time jobs help students improve their time management skills.",
+                "point_collocations": [
+                  {
+                    "en": "time management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  }
+                ],
+                "evidence_vi": "Sinh viên phải sắp xếp thời gian hợp lý để cân bằng giữa việc học, làm thêm và nghỉ ngơi.",
+                "evidence_en": "Students have to manage their time properly to balance studying, working and resting.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "manage time properly",
+                      "vi": "quản lý thời gian hợp lý"
+                    },
+                    {
+                      "en": "balance study and work",
+                      "vi": "cân bằng việc học và làm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: XÂY DỰNG CÁC MỐI QUAN HỆ NGHỀ NGHIỆP",
+                "point_vi": "Công việc bán thời gian giúp sinh viên mở rộng các mối quan hệ.",
+                "point_en": "Part-time jobs help students expand their social networks.",
+                "point_collocations": [
+                  {
+                    "en": "expand one's social network",
+                    "vi": "mở rộng mạng lưới quan hệ"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể gặp gỡ đồng nghiệp, quản lý và những người có kinh nghiệm trong công việc.",
+                "evidence_en": "Students can meet colleagues, managers and experienced workers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "experienced workers",
+                      "vi": "người lao động có kinh nghiệm"
+                    },
+                    {
+                      "en": "build professional relationships",
+                      "vi": "xây dựng các mối quan hệ nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: ẢNH HƯỞNG ĐẾN KẾT QUẢ HỌC TẬP",
+                "point_vi": "Công việc bán thời gian có thể ảnh hưởng tiêu cực đến kết quả học tập của sinh viên.",
+                "point_en": "Part-time jobs can negatively affect students' academic performance.",
+                "point_collocations": [
+                  {
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực"
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có ít thời gian hơn để ôn bài, làm bài tập và chuẩn bị cho các kỳ thi.",
+                "evidence_en": "Students have less time to review lessons, do assignments and prepare for exams.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "review lessons",
+                      "vi": "ôn bài"
+                    },
+                    {
+                      "en": "prepare for exams",
+                      "vi": "chuẩn bị cho kỳ thi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: GÂY CĂNG THẲNG VÀ MỆT MỎI",
+                "point_vi": "Làm thêm có thể khiến sinh viên cảm thấy căng thẳng và mệt mỏi.",
+                "point_en": "Part-time jobs can make students feel stressed and tired.",
+                "point_collocations": [
+                  {
+                    "en": "cause stress and fatigue",
+                    "vi": "gây căng thẳng và mệt mỏi"
+                  }
+                ],
+                "evidence_vi": "Sinh viên phải dành nhiều thời gian cho cả việc học và công việc, vì vậy họ có ít thời gian nghỉ ngơi hơn.",
+                "evidence_en": "Students have to spend a lot of time on both studying and working, so they have less time to rest.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "have less time to rest",
+                      "vi": "có ít thời gian nghỉ ngơi hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: ÍT THỜI GIAN CHO HOẠT ĐỘNG CÁ NHÂN VÀ XÃ HỘI",
+                "point_vi": "Công việc bán thời gian có thể làm giảm thời gian dành cho các hoạt động cá nhân và xã hội.",
+                "point_en": "Part-time jobs can reduce the time available for personal and social activities.",
+                "point_collocations": [
+                  {
+                    "en": "personal and social activities",
+                    "vi": "hoạt động cá nhân và xã hội"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể ít gặp gỡ bạn bè, tham gia câu lạc bộ hoặc dành thời gian cho gia đình hơn.",
+                "evidence_en": "Students may have less time to meet friends, join clubs or spend time with their families.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "join clubs",
+                      "vi": "tham gia câu lạc bộ"
+                    },
+                    {
+                      "en": "social gatherings",
+                      "vi": "các buổi gặp mặt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: ĐỐI MẶT VỚI ĐỐI XỬ KHÔNG CÔNG BẰNG VÀ BÓC LỘT",
+                "point_vi": "Một số sinh viên có thể bị đối xử không công bằng tại nơi làm việc.",
+                "point_en": "Some students may face unfair treatment in the workplace.",
+                "point_collocations": [
+                  {
+                    "en": "unfair treatment",
+                    "vi": "sự đối xử không công bằng"
+                  }
+                ],
+                "evidence_vi": "Một số chủ lao động có thể trả lương thấp hoặc yêu cầu sinh viên làm việc nhiều giờ hơn thỏa thuận.",
+                "evidence_en": "Some employers may pay low wages or ask students to work longer hours than agreed.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "low wages",
+                      "vi": "mức lương thấp"
+                    },
+                    {
+                      "en": "workplace exploitation",
+                      "vi": "sự bóc lột tại nơi làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: ẢNH HƯỞNG SỨC KHỎE THỂ CHẤT DO THIẾU NGỦ",
+                "point_vi": "Làm thêm có thể ảnh hưởng đến sức khỏe thể chất của sinh viên.",
+                "point_en": "Part-time jobs can affect students' physical health.",
+                "point_collocations": [
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  }
+                ],
+                "evidence_vi": "Sinh viên làm việc vào buổi tối có thể ngủ muộn và không có đủ thời gian nghỉ ngơi.",
+                "evidence_en": "Students who work in the evening may go to bed late and have insufficient time to rest.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    },
+                    {
+                      "en": "sleep deprivation",
+                      "vi": "tình trạng thiếu ngủ"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: KIẾM THÊM THU NHẬP",
+                "point_vi": "Công việc bán thời gian giúp sinh viên cải thiện tình hình tài chính cá nhân.",
+                "point_en": "Part-time jobs help students improve their personal financial situation.",
+                "point_collocations": [
+                  {
+                    "en": "personal financial situation",
+                    "vi": "tình hình tài chính cá nhân"
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể tự chi trả một số khoản sinh hoạt phí như tiền ăn, tiền thuê nhà và chi phí đi lại. Thu nhập từ công việc làm thêm giúp họ giảm sự phụ thuộc tài chính vào cha mẹ và gia đình.",
+                "evidence_en": "Students can pay for some living expenses such as food, rent and transportation. Income from part-time jobs helps them become less financially dependent on their parents and families.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "living expenses",
+                      "vi": "chi phí sinh hoạt"
+                    },
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be financially dependent on",
+                      "vi": "phụ thuộc tài chính vào"
+                    },
+                    {
+                      "en": "financial independence",
+                      "vi": "sự độc lập về tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: TÍCH LŨY KINH NGHIỆM THỰC TẾ",
+                "point_vi": "Công việc bán thời gian giúp sinh viên tích lũy kinh nghiệm thực tế trước khi tốt nghiệp.",
+                "point_en": "Part-time jobs allow students to gain practical experience before graduation.",
+                "point_collocations": [
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế"
+                  },
+                  {
+                    "en": "full-time jobs",
+                    "vi": "công việc toàn thời gian"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có cơ hội làm quen với các quy trình làm việc, nội quy công ty và trách nhiệm nghề nghiệp. Những kinh nghiệm này giúp họ hiểu rõ hơn về yêu cầu của thị trường lao động và chuẩn bị tốt hơn cho công việc toàn thời gian trong tương lai.",
+                "evidence_en": "Students have opportunities to become familiar with working procedures, company rules and professional responsibilities. These experiences help them understand labour market requirements and prepare better for full-time jobs in the future.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working procedures",
+                      "vi": "quy trình làm việc"
+                    },
+                    {
+                      "en": "professional responsibilities",
+                      "vi": "trách nhiệm nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "labour market requirements",
+                      "vi": "yêu cầu của thị trường lao động"
+                    },
+                    {
+                      "en": "full-time jobs",
+                      "vi": "công việc toàn thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: PHÁT TRIỂN CÁC KỸ NĂNG MỀM",
+                "point_vi": "Công việc bán thời gian tạo cơ hội cho sinh viên rèn luyện những kỹ năng mềm cần thiết cho sự nghiệp tương lai.",
+                "point_en": "Part-time jobs give students opportunities to develop soft skills that are essential for their future careers.",
+                "point_collocations": [
+                  {
+                    "en": "soft skills",
+                    "vi": "kỹ năng mềm"
+                  },
+                  {
+                    "en": "handle workplace situations",
+                    "vi": "xử lý các tình huống tại nơi làm việc"
+                  }
+                ],
+                "evidence_vi": "Việc thường xuyên giao tiếp với khách hàng và đồng nghiệp giúp sinh viên cải thiện khả năng diễn đạt và xử lý các tình huống trong công việc. Khi phối hợp với những người khác để hoàn thành nhiệm vụ, họ có thể học cách làm việc nhóm, giải quyết vấn đề và chịu trách nhiệm.",
+                "evidence_en": "Regular communication with customers and colleagues helps students improve their communication skills and handle workplace situations. When working with others to complete tasks, they can learn teamwork, problem-solving and responsibility.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "deal with customers",
+                      "vi": "xử lý công việc với khách hàng"
+                    },
+                    {
+                      "en": "handle workplace situations",
+                      "vi": "xử lý các tình huống tại nơi làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    },
+                    {
+                      "en": "take responsibility",
+                      "vi": "chịu trách nhiệm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: CẢI THIỆN KỸ NĂNG QUẢN LÝ THỜI GIAN",
+                "point_vi": "Việc kết hợp học tập và làm thêm giúp sinh viên rèn luyện khả năng quản lý thời gian hiệu quả.",
+                "point_en": "Combining study and work helps students develop effective time management skills.",
+                "point_collocations": [
+                  {
+                    "en": "time management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật"
+                  }
+                ],
+                "evidence_vi": "Sinh viên phải lập kế hoạch và ưu tiên những nhiệm vụ quan trọng để hoàn thành cả công việc và bài tập đúng hạn. Việc tuân thủ lịch làm việc giúp họ hình thành tính kỷ luật và thói quen làm việc có tổ chức.",
+                "evidence_en": "Students have to make plans and prioritize important tasks to complete both work duties and assignments on time. Following work schedules helps them develop self-discipline and organized working habits.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make a plan",
+                      "vi": "lập kế hoạch"
+                    },
+                    {
+                      "en": "prioritize important tasks",
+                      "vi": "ưu tiên các nhiệm vụ quan trọng"
+                    },
+                    {
+                      "en": "complete assignments on time",
+                      "vi": "hoàn thành bài tập đúng hạn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "self-discipline",
+                      "vi": "tính kỷ luật"
+                    },
+                    {
+                      "en": "organized working habits",
+                      "vi": "thói quen làm việc có tổ chức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: XÂY DỰNG CÁC MỐI QUAN HỆ NGHỀ NGHIỆP",
+                "point_vi": "Công việc bán thời gian giúp sinh viên xây dựng các mối quan hệ có ích cho sự nghiệp tương lai.",
+                "point_en": "Part-time jobs help students build relationships that can benefit their future careers.",
+                "point_collocations": [
+                  {
+                    "en": "build professional relationships",
+                    "vi": "xây dựng các mối quan hệ nghề nghiệp"
+                  },
+                  {
+                    "en": "career advice",
+                    "vi": "lời khuyên nghề nghiệp"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có cơ hội kết nối với đồng nghiệp và những người có kinh nghiệm trong lĩnh vực nghề nghiệp mà họ quan tâm. Những mối quan hệ này có thể giúp họ nhận được lời khuyên nghề nghiệp, thông tin tuyển dụng hoặc cơ hội việc làm trong tương lai.",
+                "evidence_en": "Students have opportunities to connect with colleagues and experienced people in their fields of interest. These relationships may provide them with career advice, job information or employment opportunities in the future.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "connect with others",
+                      "vi": "kết nối với người khác"
+                    },
+                    {
+                      "en": "fields of interest",
+                      "vi": "lĩnh vực quan tâm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career advice",
+                      "vi": "lời khuyên nghề nghiệp"
+                    },
+                    {
+                      "en": "job information",
+                      "vi": "thông tin tuyển dụng"
+                    },
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: ẢNH HƯỞNG ĐẾN KẾT QUẢ HỌC TẬP",
+                "point_vi": "Việc dành quá nhiều thời gian cho công việc bán thời gian có thể khiến sinh viên sa sút trong học tập.",
+                "point_en": "Spending too much time on part-time jobs can lead to poor academic performance.",
+                "point_collocations": [
+                  {
+                    "en": "overall academic performance",
+                    "vi": "kết quả học tập tổng thể"
+                  },
+                  {
+                    "en": "busy work schedule",
+                    "vi": "lịch làm việc dày đặc"
+                  }
+                ],
+                "evidence_vi": "Lịch làm việc dày đặc có thể khiến sinh viên bỏ lỡ các buổi học hoặc không có đủ thời gian hoàn thành bài tập. Việc không chuẩn bị đầy đủ cho các kỳ thi có thể dẫn đến điểm số thấp và ảnh hưởng đến kết quả học tập chung.",
+                "evidence_en": "A busy work schedule may cause students to miss classes or have insufficient time to complete assignments. Insufficient exam preparation can lead to low grades and affect overall academic performance.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "busy work schedule",
+                      "vi": "lịch làm việc dày đặc"
+                    },
+                    {
+                      "en": "miss classes",
+                      "vi": "bỏ lỡ các buổi học"
+                    },
+                    {
+                      "en": "complete assignments",
+                      "vi": "hoàn thành bài tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overall academic performance",
+                      "vi": "kết quả học tập tổng thể"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: GÂY CĂNG THẲNG VÀ MỆT MỎI",
+                "point_vi": "Việc phải cân bằng giữa học tập và công việc có thể tạo ra áp lực lớn về thể chất và tinh thần cho sinh viên.",
+                "point_en": "Balancing study and work can create considerable physical and mental pressure for students.",
+                "point_collocations": [
+                  {
+                    "en": "physical and mental pressure",
+                    "vi": "áp lực thể chất và tinh thần"
+                  },
+                  {
+                    "en": "long-term stress",
+                    "vi": "căng thẳng kéo dài"
+                  }
+                ],
+                "evidence_vi": "Những ca làm việc kéo dài sau giờ học có thể khiến sinh viên kiệt sức và khó tập trung vào các hoạt động học tập. Áp lực từ công việc và các bài tập ở trường có thể gây căng thẳng kéo dài và ảnh hưởng đến sức khỏe tinh thần.",
+                "evidence_en": "Long working shifts after classes can leave students exhausted and make it difficult for them to concentrate on their studies. Pressure from work and school assignments can cause long-term stress and affect mental health.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working shifts",
+                      "vi": "ca làm việc"
+                    },
+                    {
+                      "en": "feel exhausted",
+                      "vi": "cảm thấy kiệt sức"
+                    },
+                    {
+                      "en": "concentrate on",
+                      "vi": "tập trung vào"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term stress",
+                      "vi": "căng thẳng kéo dài"
+                    },
+                    {
+                      "en": "mental health",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: ÍT THỜI GIAN CHO HOẠT ĐỘNG CÁ NHÂN VÀ XÃ HỘI",
+                "point_vi": "Lịch làm việc có thể hạn chế cơ hội tham gia các hoạt động xã hội và theo đuổi sở thích cá nhân của sinh viên.",
+                "point_en": "Work schedules can limit students' opportunities to participate in social activities and pursue personal interests.",
+                "point_collocations": [
+                  {
+                    "en": "pursue personal interests",
+                    "vi": "theo đuổi sở thích cá nhân"
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  }
+                ],
+                "evidence_vi": "Sinh viên có thể phải từ chối các buổi gặp mặt hoặc hoạt động ngoại khóa vì họ cần ưu tiên thời gian cho công việc. Việc thiếu thời gian dành cho gia đình, bạn bè và sở thích cá nhân có thể khiến cuộc sống của họ trở nên mất cân bằng.",
+                "evidence_en": "Students may have to turn down social gatherings or extracurricular activities because they need to prioritize work. A lack of time for family, friends and personal interests can make their lives unbalanced.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "turn down an invitation",
+                      "vi": "từ chối lời mời"
+                    },
+                    {
+                      "en": "extracurricular activities",
+                      "vi": "hoạt động ngoại khóa"
+                    },
+                    {
+                      "en": "prioritize work",
+                      "vi": "ưu tiên công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: ĐỐI MẶT VỚI ĐỐI XỬ KHÔNG CÔNG BẰNG VÀ BÓC LỘT",
+                "point_vi": "Sinh viên thiếu kinh nghiệm làm việc có thể trở thành đối tượng dễ bị bóc lột tại nơi làm việc.",
+                "point_en": "Students with limited work experience may become vulnerable to exploitation in the workplace.",
+                "point_collocations": [
+                  {
+                    "en": "be vulnerable to",
+                    "vi": "dễ bị ảnh hưởng hoặc tổn thương bởi"
+                  },
+                  {
+                    "en": "workplace exploitation",
+                    "vi": "sự bóc lột tại nơi làm việc"
+                  }
+                ],
+                "evidence_vi": "Một số chủ lao động có thể trả lương thấp hơn mức thỏa thuận hoặc không thanh toán đầy đủ tiền làm thêm giờ. Do thiếu hiểu biết về quyền lợi lao động, sinh viên có thể không biết cách bảo vệ bản thân khi gặp những hành vi vi phạm.",
+                "evidence_en": "Some employers may pay less than the agreed amount or fail to provide proper overtime payments. Due to limited knowledge of labour rights, students may not know how to protect themselves when they face workplace violations.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "overtime payments",
+                      "vi": "tiền làm thêm giờ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "labour rights",
+                      "vi": "quyền lợi lao động"
+                    },
+                    {
+                      "en": "protect oneself",
+                      "vi": "bảo vệ bản thân"
+                    },
+                    {
+                      "en": "workplace violations",
+                      "vi": "những hành vi vi phạm tại nơi làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: ẢNH HƯỞNG SỨC KHỎE THỂ CHẤT DO THIẾU NGỦ",
+                "point_vi": "Lịch làm việc không hợp lý có thể ảnh hưởng đến sức khỏe thể chất của sinh viên.",
+                "point_en": "An unsuitable work schedule can negatively affect students' physical health.",
+                "point_collocations": [
+                  {
+                    "en": "unsuitable work schedule",
+                    "vi": "lịch làm việc không hợp lý"
+                  },
+                  {
+                    "en": "sleep deprivation",
+                    "vi": "tình trạng thiếu ngủ"
+                  }
+                ],
+                "evidence_vi": "Sinh viên làm việc vào ban đêm hoặc sau những buổi học kéo dài có thể không ngủ đủ giấc. Tình trạng thiếu ngủ kéo dài có thể làm giảm năng lượng, gây mệt mỏi và ảnh hưởng đến khả năng tập trung trong ngày hôm sau.",
+                "evidence_en": "Students who work at night or after long classes may not get enough sleep. Long-term sleep deprivation can reduce energy, cause fatigue and affect concentration the following day.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work at night",
+                      "vi": "làm việc vào ban đêm"
+                    },
+                    {
+                      "en": "get enough sleep",
+                      "vi": "ngủ đủ giấc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sleep deprivation",
+                      "vi": "tình trạng thiếu ngủ"
+                    },
+                    {
+                      "en": "reduce energy",
+                      "vi": "làm giảm năng lượng"
+                    },
+                    {
+                      "en": "cause fatigue",
+                      "vi": "gây mệt mỏi"
+                    },
+                    {
+                      "en": "affect concentration",
+                      "vi": "ảnh hưởng đến khả năng tập trung"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "earn extra income",
+              "vi": "kiếm thêm thu nhập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal financial situation",
+              "vi": "tình hình tài chính cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "gain practical experience",
+              "vi": "tích lũy kinh nghiệm thực tế",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "working environment",
+              "vi": "môi trường làm việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "soft skills",
+              "vi": "kỹ năng mềm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "essential skills",
+              "vi": "kỹ năng cần thiết",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "time management skills",
+              "vi": "kỹ năng quản lý thời gian",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "balance study and work",
+              "vi": "cân bằng việc học và làm",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "build professional relationships",
+              "vi": "xây dựng các mối quan hệ nghề nghiệp",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "expand one's social network",
+              "vi": "mở rộng mạng lưới quan hệ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "negatively affect",
+              "vi": "ảnh hưởng tiêu cực",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "cause stress and fatigue",
+              "vi": "gây căng thẳng và mệt mỏi",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "physical and mental pressure",
+              "vi": "áp lực thể chất và tinh thần",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "personal and social activities",
+              "vi": "hoạt động cá nhân và xã hội",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "social gatherings",
+              "vi": "các buổi gặp mặt",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "unfair treatment",
+              "vi": "sự đối xử không công bằng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "workplace exploitation",
+              "vi": "sự bóc lột tại nơi làm việc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "physical health",
+              "vi": "sức khỏe thể chất",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "unsuitable work schedule",
+              "vi": "lịch làm việc không hợp lý",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "earnings",
+                "ipa": "/ˈɜːrnɪŋz/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "tiền công, thu nhập kiếm được",
+                "example_en": "Students use their monthly earnings to pay rent and buy textbooks.",
+                "example_vi": "Sinh viên dùng thu nhập hằng tháng để trả tiền thuê nhà và mua sách giáo khoa.",
+                "word_family": [
+                  {
+                    "word": "earn",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "procedure",
+                "ipa": "/prəˈsiːdʒər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "quy trình, thủ tục",
+                "example_en": "Part-time jobs introduce students to real office procedures early.",
+                "example_vi": "Công việc bán thời gian giúp sinh viên sớm làm quen với quy trình văn phòng thực tế.",
+                "word_family": []
+              },
+              {
+                "word": "colleague",
+                "ipa": "/ˈkɒliːɡ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "đồng nghiệp",
+                "example_en": "Working alongside friendly colleagues improves teamwork skills rapidly.",
+                "example_vi": "Làm việc cùng những đồng nghiệp thân thiện giúp cải thiện kỹ năng làm việc nhóm nhanh chóng.",
+                "word_family": []
+              },
+              {
+                "word": "prioritize",
+                "ipa": "/praɪˈɒrətaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "ưu tiên",
+                "example_en": "Busy university students must learn to prioritize urgent assignments.",
+                "example_vi": "Sinh viên đại học bận rộn phải học cách ưu tiên các bài tập khẩn cấp.",
+                "word_family": [
+                  {
+                    "word": "priority",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "organized",
+                "ipa": "/ˈɔːrɡənaɪzd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "có tổ chức, ngăn nắp",
+                "example_en": "Sticking to a strict shift timetable creates organized working habits.",
+                "example_vi": "Tuân thủ lịch ca làm chặt chẽ tạo ra thói quen làm việc có tổ chức.",
+                "word_family": [
+                  {
+                    "word": "organize",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "organization",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "network",
+                "ipa": "/ˈnetwɜːrk/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "mạng lưới quan hệ",
+                "example_en": "Internships help graduates build a valuable professional network.",
+                "example_vi": "Thực tập giúp sinh viên tốt nghiệp xây dựng mạng lưới quan hệ nghề nghiệp quý giá.",
+                "word_family": [
+                  {
+                    "word": "networking",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "insufficient",
+                "ipa": "/ˌɪnsəˈfɪʃnt/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không đủ, thiếu hụt",
+                "example_en": "Insufficient revision time often leads to disappointing exam scores.",
+                "example_vi": "Thiếu thời gian ôn tập thường dẫn đến điểm thi đáng thất vọng.",
+                "word_family": [
+                  {
+                    "word": "sufficient",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "fatigue",
+                "ipa": "/fəˈtiːɡ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự mệt mỏi, kiệt sức",
+                "example_en": "Late evening cafe shifts often cause daytime fatigue in class.",
+                "example_vi": "Các ca làm quán cà phê tối muộn thường gây mệt mỏi ban ngày trên lớp.",
+                "word_family": [
+                  {
+                    "word": "fatigued",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "shift",
+                "ipa": "/ʃɪft/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "ca làm việc",
+                "example_en": "Working a six-hour shift right after lectures leaves students exhausted.",
+                "example_vi": "Làm ca sáu tiếng ngay sau giờ giảng khiến sinh viên kiệt sức.",
+                "word_family": []
+              },
+              {
+                "word": "exhausted",
+                "ipa": "/ɪɡˈzɔːstɪd/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "kiệt sức",
+                "example_en": "Students often feel exhausted when balancing exams and night shifts.",
+                "example_vi": "Sinh viên thường cảm thấy kiệt sức khi cân bằng thi cử và ca đêm.",
+                "word_family": [
+                  {
+                    "word": "exhausting",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "exhaustion",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "pursue",
+                "ipa": "/pərˈsjuː/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "theo đuổi",
+                "example_en": "Heavy work schedules leave little time to pursue personal hobbies.",
+                "example_vi": "Lịch làm việc dày đặc để lại rất ít thời gian theo đuổi sở thích cá nhân.",
+                "word_family": [
+                  {
+                    "word": "pursuit",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "unbalanced",
+                "ipa": "/ʌnˈbælənst/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "mất cân bằng",
+                "example_en": "Working every weekend can make a student's lifestyle unbalanced.",
+                "example_vi": "Làm việc vào mọi cuối tuần có thể khiến lối sống của sinh viên mất cân bằng.",
+                "word_family": [
+                  {
+                    "word": "balance",
+                    "pos": "n / v"
+                  },
+                  {
+                    "word": "balanced",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "vulnerable",
+                "ipa": "/ˈvʌlnərəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "dễ bị tổn thương, dễ bị lợi dụng",
+                "example_en": "First-year students are sometimes vulnerable to unfair employers.",
+                "example_vi": "Sinh viên năm nhất đôi khi dễ bị tổn thương trước chủ lao động thiếu công bằng.",
+                "word_family": [
+                  {
+                    "word": "vulnerability",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "exploitation",
+                "ipa": "/ˌeksplɔɪˈteɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bóc lột",
+                "example_en": "Knowing basic labour laws protects young workers from exploitation.",
+                "example_vi": "Hiểu biết luật lao động cơ bản bảo vệ người lao động trẻ khỏi sự bóc lột.",
+                "word_family": [
+                  {
+                    "word": "exploit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "violation",
+                "ipa": "/ˌvaɪəˈleɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "hành vi vi phạm",
+                "example_en": "Refusing to pay overtime wages is a serious workplace violation.",
+                "example_vi": "Từ chối trả lương làm thêm giờ là một hành vi vi phạm nghiêm trọng tại nơi làm việc.",
+                "word_family": [
+                  {
+                    "word": "violate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "deprivation",
+                "ipa": "/ˌdeprɪˈveɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự thiếu hụt (giấc ngủ)",
+                "example_en": "Long-term sleep deprivation weakens memory and classroom concentration.",
+                "example_vi": "Tình trạng thiếu ngủ kéo dài làm suy yếu trí nhớ và sự tập trung trên lớp.",
+                "word_family": [
+                  {
+                    "word": "deprive",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "adv_1_income",
+                "badge": "LỢI ÍCH 01",
+                "theme": "Kiếm thêm thu nhập & tự chủ tài chính",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "earn extra income",
+                    "vi": "kiếm thêm thu nhập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tutoring after class helps university students earn extra income.",
+                    "example_vi": "Đi gia sư sau giờ học giúp sinh viên đại học kiếm thêm thu nhập."
+                  },
+                  {
+                    "en": "personal financial situation",
+                    "vi": "tình hình tài chính cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A steady weekend job improves a student's personal financial situation.",
+                    "example_vi": "Một công việc cuối tuần ổn định cải thiện tình hình tài chính cá nhân của sinh viên."
+                  },
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many students work part time to cover daily living expenses.",
+                    "example_vi": "Nhiều sinh viên làm thêm để trang trải chi phí sinh hoạt hằng ngày."
+                  },
+                  {
+                    "en": "transportation costs",
+                    "vi": "chi phí đi lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Part-time wages easily pay for bus tickets and transportation costs.",
+                    "example_vi": "Tiền lương làm thêm dễ dàng chi trả vé xe buýt và chi phí đi lại."
+                  },
+                  {
+                    "en": "study materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students can buy textbooks and study materials with their own money.",
+                    "example_vi": "Sinh viên có thể mua sách giáo khoa và tài liệu học tập bằng tiền của mình."
+                  },
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Earning a salary early builds real financial independence.",
+                    "example_vi": "Sớm tự kiếm lương xây dựng sự độc lập về tài chính thực sự."
+                  },
+                  {
+                    "en": "be financially dependent on",
+                    "vi": "phụ thuộc tài chính vào",
+                    "type": "Cụm tính từ",
+                    "level": "B2",
+                    "example_en": "Working students become less financially dependent on their parents.",
+                    "example_vi": "Sinh viên đi làm trở nên ít phụ thuộc tài chính vào cha mẹ hơn."
+                  }
+                ]
+              },
+              {
+                "id": "adv_2_experience",
+                "badge": "LỢI ÍCH 02",
+                "theme": "Tích lũy kinh nghiệm thực tế",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "gain practical experience",
+                    "vi": "tích lũy kinh nghiệm thực tế",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Office internships allow undergraduates to gain practical experience.",
+                    "example_vi": "Thực tập văn phòng giúp sinh viên đại học tích lũy kinh nghiệm thực tế."
+                  },
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Part-time jobs help young people adapt to a real working environment.",
+                    "example_vi": "Việc làm thêm giúp người trẻ thích nghi với môi trường làm việc thực tế."
+                  },
+                  {
+                    "en": "assigned tasks",
+                    "vi": "nhiệm vụ được giao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students learn how to finish assigned tasks accurately and quickly.",
+                    "example_vi": "Sinh viên học cách hoàn thành nhiệm vụ được giao chính xác và nhanh chóng."
+                  },
+                  {
+                    "en": "working procedures",
+                    "vi": "quy trình làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Trainees become familiar with clear company working procedures.",
+                    "example_vi": "Thực tập sinh làm quen với các quy trình làm việc rõ ràng của công ty."
+                  },
+                  {
+                    "en": "professional responsibilities",
+                    "vi": "trách nhiệm nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Handling customer orders teaches serious professional responsibilities.",
+                    "example_vi": "Xử lý đơn hàng của khách dạy cho sinh viên trách nhiệm nghề nghiệp nghiêm túc."
+                  },
+                  {
+                    "en": "labour market requirements",
+                    "vi": "yêu cầu của thị trường lao động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Real work helps graduates understand current labour market requirements.",
+                    "example_vi": "Công việc thực tế giúp sinh viên tốt nghiệp hiểu yêu cầu của thị trường lao động hiện nay."
+                  },
+                  {
+                    "en": "full-time jobs",
+                    "vi": "công việc toàn thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Experienced graduates prepare much better for future full-time jobs.",
+                    "example_vi": "Sinh viên có kinh nghiệm chuẩn bị tốt hơn nhiều cho công việc toàn thời gian tương lai."
+                  }
+                ]
+              },
+              {
+                "id": "adv_3_softskills",
+                "badge": "LỢI ÍCH 03",
+                "theme": "Phát triển các kỹ năng mềm",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "soft skills",
+                    "vi": "kỹ năng mềm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Employers strongly value graduates with proven soft skills.",
+                    "example_vi": "Nhà tuyển dụng đánh giá cao sinh viên tốt nghiệp có kỹ năng mềm vững vàng."
+                  },
+                  {
+                    "en": "essential skills",
+                    "vi": "kỹ năng cần thiết",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Part-time work builds essential skills rarely taught in textbooks.",
+                    "example_vi": "Việc làm thêm xây dựng các kỹ năng cần thiết ít khi có trong sách giáo khoa."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Serving guests daily sharpens students' communication skills.",
+                    "example_vi": "Phục vụ khách hằng ngày rèn giũa kỹ năng giao tiếp của sinh viên."
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Busy cafe shifts develop fast and reliable teamwork skills.",
+                    "example_vi": "Các ca làm quán cà phê bận rộn phát triển kỹ năng làm việc nhóm nhanh nhạy."
+                  },
+                  {
+                    "en": "deal with customers",
+                    "vi": "xử lý công việc với khách hàng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Retail assistants learn how to deal with customers politely.",
+                    "example_vi": "Nhân viên bán lẻ học cách xử lý công việc với khách hàng một cách lịch sự."
+                  },
+                  {
+                    "en": "handle workplace situations",
+                    "vi": "xử lý các tình huống tại nơi làm việc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Part-time experience teaches students to handle workplace situations calmly.",
+                    "example_vi": "Kinh nghiệm làm thêm dạy sinh viên bình tĩnh xử lý các tình huống tại nơi làm việc."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Resolving complaints builds strong problem-solving skills.",
+                    "example_vi": "Giải quyết phàn nàn xây dựng kỹ năng giải quyết vấn đề vững chắc."
+                  },
+                  {
+                    "en": "take responsibility",
+                    "vi": "chịu trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Having a real job encourages teenagers to take responsibility for mistakes.",
+                    "example_vi": "Có công việc thực tế khuyến khích người trẻ chịu trách nhiệm với sai sót."
+                  }
+                ]
+              },
+              {
+                "id": "adv_4_timemanagement",
+                "badge": "LỢI ÍCH 04",
+                "theme": "Cải thiện kỹ năng quản lý thời gian",
+                "color": "cyan",
+                "cards": [
+                  {
+                    "en": "time management skills",
+                    "vi": "kỹ năng quản lý thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Working part time forces students to improve time management skills.",
+                    "example_vi": "Làm bán thời gian thúc đẩy sinh viên cải thiện kỹ năng quản lý thời gian."
+                  },
+                  {
+                    "en": "balance study and work",
+                    "vi": "cân bằng việc học và làm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Clear weekly plans help undergraduates balance study and work.",
+                    "example_vi": "Kế hoạch tuần rõ ràng giúp sinh viên cân bằng việc học và làm."
+                  },
+                  {
+                    "en": "manage time properly",
+                    "vi": "quản lý thời gian hợp lý",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students must manage time properly so they still get enough rest.",
+                    "example_vi": "Sinh viên phải quản lý thời gian hợp lý để vẫn có đủ thời gian nghỉ ngơi."
+                  },
+                  {
+                    "en": "make a plan",
+                    "vi": "lập kế hoạch",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Successful working students make a plan before every busy week.",
+                    "example_vi": "Sinh viên vừa học vừa làm thành công luôn lập kế hoạch trước mỗi tuần bận rộn."
+                  },
+                  {
+                    "en": "prioritize important tasks",
+                    "vi": "ưu tiên các nhiệm vụ quan trọng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Learners quickly discover how to prioritize important tasks before deadlines.",
+                    "example_vi": "Người học nhanh chóng biết cách ưu tiên các nhiệm vụ quan trọng trước hạn chót."
+                  },
+                  {
+                    "en": "complete assignments on time",
+                    "vi": "hoàn thành bài tập đúng hạn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Good scheduling allows working students to complete assignments on time.",
+                    "example_vi": "Sắp xếp lịch tốt giúp sinh viên đi làm hoàn thành bài tập đúng hạn."
+                  },
+                  {
+                    "en": "self-discipline",
+                    "vi": "tính kỷ luật",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Arriving punctually for every shift strengthens personal self-discipline.",
+                    "example_vi": "Đến đúng giờ cho mọi ca làm củng cố tính kỷ luật cá nhân."
+                  },
+                  {
+                    "en": "organized working habits",
+                    "vi": "thói quen làm việc có tổ chức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Part-time jobs help young people form organized working habits early.",
+                    "example_vi": "Việc làm thêm giúp người trẻ sớm hình thành thói quen làm việc có tổ chức."
+                  }
+                ]
+              },
+              {
+                "id": "adv_5_networking",
+                "badge": "LỢI ÍCH 05",
+                "theme": "Xây dựng các mối quan hệ nghề nghiệp",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "build professional relationships",
+                    "vi": "xây dựng các mối quan hệ nghề nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Working in an office helps students build professional relationships.",
+                    "example_vi": "Làm việc tại văn phòng giúp sinh viên xây dựng các mối quan hệ nghề nghiệp."
+                  },
+                  {
+                    "en": "expand one's social network",
+                    "vi": "mở rộng mạng lưới quan hệ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Part-time roles allow shy students to expand their social network.",
+                    "example_vi": "Công việc bán thời gian giúp sinh viên rụt rè mở rộng mạng lưới quan hệ."
+                  },
+                  {
+                    "en": "experienced workers",
+                    "vi": "người lao động có kinh nghiệm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Young staff learn practical tips from experienced workers every day.",
+                    "example_vi": "Nhân viên trẻ học được nhiều kinh nghiệm thực tế từ người lao động có kinh nghiệm mỗi ngày."
+                  },
+                  {
+                    "en": "connect with others",
+                    "vi": "kết nối với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Team projects give students great chances to connect with others.",
+                    "example_vi": "Dự án nhóm mang đến cho sinh viên cơ hội tuyệt vời để kết nối với người khác."
+                  },
+                  {
+                    "en": "fields of interest",
+                    "vi": "lĩnh vực quan tâm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students should seek part-time roles in their own fields of interest.",
+                    "example_vi": "Sinh viên nên tìm việc làm thêm đúng với lĩnh vực quan tâm của mình."
+                  },
+                  {
+                    "en": "career advice",
+                    "vi": "lời khuyên nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Helpful managers often share honest career advice with student interns.",
+                    "example_vi": "Các quản lý tận tâm thường chia sẻ lời khuyên nghề nghiệp chân thành với sinh viên thực tập."
+                  },
+                  {
+                    "en": "job information",
+                    "vi": "thông tin tuyển dụng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Colleagues can pass along early job information about new openings.",
+                    "example_vi": "Đồng nghiệp có thể chia sẻ sớm thông tin tuyển dụng về các vị trí mới."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong workplace contacts often open full-time employment opportunities.",
+                    "example_vi": "Mối quan hệ công việc vững chắc thường mở ra cơ hội việc làm toàn thời gian."
+                  }
+                ]
+              },
+              {
+                "id": "dis_1_academic",
+                "badge": "BẤT LỢI 01",
+                "theme": "Ảnh hưởng đến kết quả học tập",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive working hours can harm a student's academic performance.",
+                    "example_vi": "Giờ làm việc quá mức có thể gây hại cho kết quả học tập của sinh viên."
+                  },
+                  {
+                    "en": "negatively affect",
+                    "vi": "ảnh hưởng tiêu cực",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Late shifts before exams can negatively affect final grades.",
+                    "example_vi": "Ca làm muộn trước kỳ thi có thể ảnh hưởng tiêu cực đến điểm cuối kỳ."
+                  },
+                  {
+                    "en": "review lessons",
+                    "vi": "ôn bài",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tired students have very little energy left to review lessons.",
+                    "example_vi": "Sinh viên mệt mỏi còn rất ít năng lượng để ôn bài."
+                  },
+                  {
+                    "en": "complete assignments",
+                    "vi": "hoàn thành bài tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Heavy shifts leave students with too little time to complete assignments.",
+                    "example_vi": "Ca làm dày đặc khiến sinh viên có quá ít thời gian hoàn thành bài tập."
+                  },
+                  {
+                    "en": "prepare for exams",
+                    "vi": "chuẩn bị cho kỳ thi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students need quiet study hours to prepare for exams properly.",
+                    "example_vi": "Sinh viên cần những giờ học yên tĩnh để chuẩn bị cho kỳ thi chu đáo."
+                  },
+                  {
+                    "en": "busy work schedule",
+                    "vi": "lịch làm việc dày đặc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A busy work schedule often clashes with university lectures.",
+                    "example_vi": "Lịch làm việc dày đặc thường xung đột với các buổi giảng đại học."
+                  },
+                  {
+                    "en": "miss classes",
+                    "vi": "bỏ lỡ các buổi học",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Overworked students may skip morning lectures and miss classes.",
+                    "example_vi": "Sinh viên làm quá sức có thể bỏ tiết sáng và bỏ lỡ các buổi học."
+                  },
+                  {
+                    "en": "overall academic performance",
+                    "vi": "kết quả học tập tổng thể",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Low grades across several subjects hurt overall academic performance.",
+                    "example_vi": "Điểm thấp ở nhiều môn làm giảm kết quả học tập tổng thể."
+                  }
+                ]
+              },
+              {
+                "id": "dis_2_stress",
+                "badge": "BẤT LỢI 02",
+                "theme": "Gây căng thẳng & mệt mỏi",
+                "color": "orange",
+                "cards": [
+                  {
+                    "en": "cause stress and fatigue",
+                    "vi": "gây căng thẳng và mệt mỏi",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Juggling tight deadlines and long shifts can cause stress and fatigue.",
+                    "example_vi": "Xoay xở giữa hạn nộp bài gấp và ca làm dài có thể gây căng thẳng và mệt mỏi."
+                  },
+                  {
+                    "en": "physical and mental pressure",
+                    "vi": "áp lực thể chất và tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Combining heavy courses with work creates physical and mental pressure.",
+                    "example_vi": "Kết hợp chương trình học nặng với việc làm tạo ra áp lực thể chất và tinh thần."
+                  },
+                  {
+                    "en": "working shifts",
+                    "vi": "ca làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Standing during long working shifts leaves young servers very tired.",
+                    "example_vi": "Đứng suốt những ca làm việc dài khiến nhân viên phục vụ trẻ rất mệt."
+                  },
+                  {
+                    "en": "feel exhausted",
+                    "vi": "cảm thấy kiệt sức",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many working undergraduates feel exhausted by Friday evening.",
+                    "example_vi": "Nhiều sinh viên đi làm cảm thấy kiệt sức vào tối thứ Sáu."
+                  },
+                  {
+                    "en": "concentrate on",
+                    "vi": "tập trung vào",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tired learners find it hard to concentrate on complex lectures.",
+                    "example_vi": "Người học mệt mỏi thấy khó tập trung vào những bài giảng phức tạp."
+                  },
+                  {
+                    "en": "long-term stress",
+                    "vi": "căng thẳng kéo dài",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unmanaged workloads can trigger serious long-term stress.",
+                    "example_vi": "Khối lượng công việc không được kiểm soát có thể gây ra căng thẳng kéo dài nghiêm trọng."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Constant exhaustion gradually harms students' mental health.",
+                    "example_vi": "Tình trạng kiệt sức liên tục dần gây hại đến sức khỏe tinh thần của sinh viên."
+                  },
+                  {
+                    "en": "have less time to rest",
+                    "vi": "có ít thời gian nghỉ ngơi hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students with weekend shifts have less time to rest and recover.",
+                    "example_vi": "Sinh viên làm ca cuối tuần có ít thời gian nghỉ ngơi và hồi phục hơn."
+                  }
+                ]
+              },
+              {
+                "id": "dis_3_social",
+                "badge": "BẤT LỢI 03",
+                "theme": "Ít thời gian cho hoạt động cá nhân & xã hội",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "personal and social activities",
+                    "vi": "hoạt động cá nhân và xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy shifts cut into students' personal and social activities.",
+                    "example_vi": "Ca làm dày đặc cắt giảm thời gian cho hoạt động cá nhân và xã hội của sinh viên."
+                  },
+                  {
+                    "en": "social gatherings",
+                    "vi": "các buổi gặp mặt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Working students often miss birthday parties and social gatherings.",
+                    "example_vi": "Sinh viên đi làm thường bỏ lỡ tiệc sinh nhật và các buổi gặp mặt."
+                  },
+                  {
+                    "en": "join clubs",
+                    "vi": "tham gia câu lạc bộ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Busy workers have fewer chances to join clubs at university.",
+                    "example_vi": "Sinh viên bận rộn đi làm có ít cơ hội tham gia câu lạc bộ ở trường đại học hơn."
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Evening shifts prevent students from attending extracurricular activities.",
+                    "example_vi": "Ca làm buổi tối ngăn sinh viên tham gia các hoạt động ngoại khóa."
+                  },
+                  {
+                    "en": "pursue personal interests",
+                    "vi": "theo đuổi sở thích cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Without free weekends, learners struggle to pursue personal interests.",
+                    "example_vi": "Không có cuối tuần rảnh rỗi, người học khó theo đuổi sở thích cá nhân."
+                  },
+                  {
+                    "en": "turn down an invitation",
+                    "vi": "từ chối lời mời",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students often have to turn down an invitation from close friends.",
+                    "example_vi": "Sinh viên thường phải từ chối lời mời từ bạn thân."
+                  },
+                  {
+                    "en": "prioritize work",
+                    "vi": "ưu tiên công việc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Needing rent money forces some students to prioritize work over hobbies.",
+                    "example_vi": "Cần tiền thuê nhà buộc một số sinh viên phải ưu tiên công việc hơn sở thích."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Setting clear hour limits helps students protect their work-life balance.",
+                    "example_vi": "Đặt giới hạn giờ làm rõ ràng giúp sinh viên bảo vệ sự cân bằng giữa công việc và cuộc sống."
+                  }
+                ]
+              },
+              {
+                "id": "dis_4_exploitation",
+                "badge": "BẤT LỢI 04",
+                "theme": "Đối xử không công bằng & bóc lột lao động",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "unfair treatment",
+                    "vi": "sự đối xử không công bằng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Young part-time staff sometimes suffer unfair treatment from managers.",
+                    "example_vi": "Nhân viên bán thời gian trẻ tuổi đôi khi chịu sự đối xử không công bằng từ quản lý."
+                  },
+                  {
+                    "en": "workplace exploitation",
+                    "vi": "sự bóc lột tại nơi làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clear written contracts help prevent workplace exploitation.",
+                    "example_vi": "Hợp đồng bằng văn bản rõ ràng giúp ngăn chặn sự bóc lột tại nơi làm việc."
+                  },
+                  {
+                    "en": "limited work experience",
+                    "vi": "kinh nghiệm làm việc hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Applicants with limited work experience may accept poor job terms.",
+                    "example_vi": "Ứng viên có kinh nghiệm làm việc hạn chế có thể chấp nhận điều kiện làm việc kém."
+                  },
+                  {
+                    "en": "be vulnerable to",
+                    "vi": "dễ bị ảnh hưởng hoặc tổn thương bởi",
+                    "type": "Cụm tính từ",
+                    "level": "B2",
+                    "example_en": "Uninformed newcomers can be vulnerable to dishonest employers.",
+                    "example_vi": "Người mới thiếu thông tin có thể dễ bị tổn thương trước chủ lao động thiếu trung thực."
+                  },
+                  {
+                    "en": "low wages",
+                    "vi": "mức lương thấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some shops offer low wages despite demanding heavy physical tasks.",
+                    "example_vi": "Một số cửa hàng trả mức lương thấp dù yêu cầu công việc chân tay nặng nhọc."
+                  },
+                  {
+                    "en": "overtime payments",
+                    "vi": "tiền làm thêm giờ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Dishonest employers may fail to provide proper overtime payments.",
+                    "example_vi": "Chủ lao động thiếu trung thực có thể không trả đầy đủ tiền làm thêm giờ."
+                  },
+                  {
+                    "en": "labour rights",
+                    "vi": "quyền lợi lao động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Universities should educate students about basic labour rights.",
+                    "example_vi": "Các trường đại học nên giáo dục sinh viên về những quyền lợi lao động cơ bản."
+                  },
+                  {
+                    "en": "protect oneself",
+                    "vi": "bảo vệ bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Understanding contracts helps young workers protect themselves.",
+                    "example_vi": "Hiểu rõ hợp đồng giúp người lao động trẻ bảo vệ bản thân."
+                  },
+                  {
+                    "en": "workplace violations",
+                    "vi": "những hành vi vi phạm tại nơi làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students should report unpaid shifts and other workplace violations.",
+                    "example_vi": "Sinh viên nên báo cáo các ca làm không trả công và những hành vi vi phạm tại nơi làm việc."
+                  }
+                ]
+              },
+              {
+                "id": "dis_5_sleep",
+                "badge": "BẤT LỢI 05",
+                "theme": "Ảnh hưởng sức khỏe thể chất do thiếu ngủ",
+                "color": "slate",
+                "cards": [
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Overworking without proper rest quickly harms physical health.",
+                    "example_vi": "Làm việc quá sức mà không nghỉ ngơi hợp lý nhanh chóng gây hại sức khỏe thể chất."
+                  },
+                  {
+                    "en": "unsuitable work schedule",
+                    "vi": "lịch làm việc không hợp lý",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "An unsuitable work schedule disrupts students' eating and sleeping routines.",
+                    "example_vi": "Lịch làm việc không hợp lý làm xáo trộn thói quen ăn uống và ngủ nghỉ của sinh viên."
+                  },
+                  {
+                    "en": "work at night",
+                    "vi": "làm việc vào ban đêm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can feel drowsy in class when they work at night.",
+                    "example_vi": "Sinh viên có thể cảm thấy buồn ngủ trên lớp khi phải làm việc vào ban đêm."
+                  },
+                  {
+                    "en": "get enough sleep",
+                    "vi": "ngủ đủ giấc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young adults need seven to eight hours daily to get enough sleep.",
+                    "example_vi": "Người trẻ cần bảy đến tám tiếng mỗi ngày để ngủ đủ giấc."
+                  },
+                  {
+                    "en": "sleep deprivation",
+                    "vi": "tình trạng thiếu ngủ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Chronic sleep deprivation weakens the immune system over time.",
+                    "example_vi": "Tình trạng thiếu ngủ kéo dài làm suy yếu hệ miễn dịch theo thời gian."
+                  },
+                  {
+                    "en": "reduce energy",
+                    "vi": "làm giảm năng lượng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Late-night shifts reduce energy for morning university lectures.",
+                    "example_vi": "Ca làm đêm muộn làm giảm năng lượng cho các tiết học đại học buổi sáng."
+                  },
+                  {
+                    "en": "cause fatigue",
+                    "vi": "gây mệt mỏi",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Lack of sleep and irregular meals quickly cause fatigue.",
+                    "example_vi": "Thiếu ngủ và ăn uống thất thường nhanh chóng gây mệt mỏi."
+                  },
+                  {
+                    "en": "affect concentration",
+                    "vi": "ảnh hưởng đến khả năng tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Extreme tiredness can seriously affect concentration during tests.",
+                    "example_vi": "Mệt mỏi cực độ có thể ảnh hưởng nghiêm trọng đến khả năng tập trung khi thi."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>part-time jobs for students</strong> have become more common in modern society. Although they have some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, part-time jobs for students have several advantages.</strong> One major benefit is that <strong><em>part-time jobs help students earn extra income</em></strong>. Students can use their earnings to pay for food, transportation and study materials every month. Another positive aspect is that <strong><em>part-time jobs help students gain practical work experience</em></strong>. Students can better understand the working environment and learn how to complete assigned tasks carefully. A further good point is that <strong><em>part-time jobs help students develop essential soft skills</em></strong>. When working with customers and colleagues, students can improve their communication and teamwork skills effectively.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>part-time jobs can negatively affect students' academic performance</em></strong>. Students often have less time to review lessons, do assignments and prepare for important exams. Another negative aspect is that <strong><em>part-time jobs can make students feel stressed and tired</em></strong>. Students have to spend a lot of time on both studying and working, so they have much less time to rest. A further problem is that <strong><em>part-time jobs can reduce the time available for personal and social activities</em></strong>. Students may have less time to meet friends, join clubs or spend time with their families.\n\nIn conclusion, <strong>part-time jobs for students</strong> have both advantages and disadvantages. These points show that working while studying has different effects on student life. Therefore, it is important to balance study and work carefully before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc làm thêm cho sinh viên</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại một số lợi ích, nó cũng tồn tại những bất lợi nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, việc làm thêm cho sinh viên có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>công việc bán thời gian giúp sinh viên kiếm thêm thu nhập</em></strong>. Sinh viên có thể sử dụng tiền kiếm được để trả tiền ăn uống, đi lại và mua tài liệu học tập hằng tháng. Một khía cạnh tích cực khác là <strong><em>công việc bán thời gian giúp sinh viên tích lũy kinh nghiệm làm việc thực tế</em></strong>. Sinh viên có thể hiểu rõ hơn về môi trường làm việc và học cách hoàn thành cẩn thận các nhiệm vụ được giao. Một điểm tốt nữa là <strong><em>công việc bán thời gian giúp sinh viên phát triển các kỹ năng mềm cần thiết</em></strong>. Khi làm việc với khách hàng và đồng nghiệp, sinh viên có thể cải thiện hiệu quả kỹ năng giao tiếp và làm việc nhóm.\n\n<strong>Mặt khác, cũng có một số nhược điểm đáng lưu ý.</strong> Một bất lợi dễ thấy là <strong><em>công việc bán thời gian có thể ảnh hưởng tiêu cực đến kết quả học tập của sinh viên</em></strong>. Sinh viên thường có ít thời gian hơn để ôn bài, làm bài tập và chuẩn bị cho các kỳ thi quan trọng. Một khía cạnh tiêu cực khác là <strong><em>làm thêm có thể khiến sinh viên cảm thấy căng thẳng và mệt mỏi</em></strong>. Sinh viên phải dành nhiều thời gian cho cả việc học và công việc, vì vậy họ có ít thời gian nghỉ ngơi hơn nhiều. Một vấn đề nữa là <strong><em>công việc bán thời gian có thể làm giảm thời gian dành cho hoạt động cá nhân và xã hội</em></strong>. Sinh viên có thể có ít thời gian gặp gỡ bạn bè, tham gia câu lạc bộ hoặc dành cho gia đình.\n\nTóm lại, <strong>việc làm thêm cho sinh viên</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy việc vừa học vừa làm mang lại nhiều tác động khác nhau đến đời sống sinh viên. Vì vậy, điều quan trọng là cần cân bằng cẩn thận giữa học tập và làm việc trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>part-time jobs for students</strong> have become increasingly prevalent across universities worldwide. Although they bring substantial benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, part-time jobs for students offer several advantages.</strong> One major benefit is that <strong><em>part-time jobs help students improve their personal financial situation</em></strong>. Students can pay for living expenses such as food, rent and transportation, becoming less financially dependent on their parents and families. Another positive aspect is that <strong><em>part-time jobs allow students to gain practical experience before graduation</em></strong>. Undergraduates become familiar with working procedures, company rules and professional responsibilities, helping them understand labour market requirements and prepare better for full-time jobs. A further advantage to consider is that <strong><em>part-time jobs give students opportunities to develop essential soft skills for their future careers</em></strong>. Regular communication with customers and colleagues strengthens communication skills, teamwork, problem-solving and personal responsibility in real workplace situations.\n\n<strong>On the other hand, there are also some disadvantages to consider.</strong> One possible drawback is that <strong><em>spending too much time on part-time jobs can lead to poor academic performance</em></strong>. A busy work schedule may cause students to miss classes or have insufficient time to complete assignments, while poor exam preparation lowers grades and overall academic performance. Another negative aspect is that <strong><em>balancing study and work can create considerable physical and mental pressure</em></strong>. Long working shifts after classes leave students exhausted and unable to concentrate, while ongoing workloads cause long-term stress and harm mental health. A further concern is that <strong><em>work schedules can limit students' opportunities for social activities and personal interests</em></strong>. Having to turn down social gatherings or extracurricular activities can make student life unbalanced.\n\nIn conclusion, <strong>part-time jobs for students</strong> have both positive and negative aspects during university years. While they build financial independence, practical experience, and soft skills, excessive working hours threaten grades, health, and work-life balance. Therefore, careful scheduling and reasonable working hours are essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc làm thêm cho sinh viên</strong> ngày càng trở nên phổ biến tại các trường đại học trên toàn thế giới. Mặc dù mang lại nhiều lợi ích lớn, nó vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc làm thêm cho sinh viên mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>công việc bán thời gian giúp sinh viên cải thiện tình hình tài chính cá nhân</em></strong>. Sinh viên có thể tự chi trả sinh hoạt phí như tiền ăn, tiền thuê nhà và chi phí đi lại, qua đó giảm sự phụ thuộc tài chính vào cha mẹ và gia đình. Một khía cạnh tích cực khác là <strong><em>công việc bán thời gian giúp sinh viên tích lũy kinh nghiệm thực tế trước khi tốt nghiệp</em></strong>. Sinh viên làm quen với quy trình làm việc, nội quy công ty và trách nhiệm nghề nghiệp, giúp họ hiểu rõ yêu cầu thị trường lao động và chuẩn bị tốt hơn cho công việc toàn thời gian. Một lợi thế nữa là <strong><em>công việc bán thời gian tạo cơ hội rèn luyện các kỹ năng mềm cần thiết cho sự nghiệp tương lai</em></strong>. Giao tiếp thường xuyên với khách hàng và đồng nghiệp củng cố kỹ năng giao tiếp, làm việc nhóm, giải quyết vấn đề và tinh thần trách nhiệm trong tình huống thực tế.\n\n<strong>Mặt khác, cũng có một số nhược điểm cần cân nhắc.</strong> Một hạn chế lớn là <strong><em>dành quá nhiều thời gian làm thêm có thể dẫn đến kết quả học tập kém</em></strong>. Lịch làm việc dày đặc có thể khiến sinh viên bỏ lỡ buổi học hoặc thiếu thời gian hoàn thành bài tập, trong khi ôn thi thiếu chu đáo làm giảm điểm số và kết quả học tập chung. Một mặt tiêu cực khác là <strong><em>cân bằng giữa học và làm có thể tạo áp lực thể chất và tinh thần lớn</em></strong>. Ca làm kéo dài sau giờ học khiến sinh viên kiệt sức và khó tập trung, còn khối lượng công việc liên tục gây căng thẳng kéo dài và ảnh hưởng sức khỏe tinh thần. Một lo ngại nữa là <strong><em>lịch làm việc hạn chế cơ hội tham gia hoạt động xã hội và sở thích cá nhân</em></strong>. Việc phải từ chối gặp mặt hay hoạt động ngoại khóa có thể khiến cuộc sống sinh viên mất cân bằng.\n\nTóm lại, <strong>việc làm thêm cho sinh viên</strong> có cả mặt tích cực và tiêu cực trong những năm đại học. Dù xây dựng độc lập tài chính, kinh nghiệm thực tế và kỹ năng mềm, số giờ làm quá nhiều đe dọa điểm số, sức khỏe và sự cân bằng cuộc sống. Vì vậy, sắp xếp lịch học hợp lý và giới hạn giờ làm là vô cùng cần thiết.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Giáo dục",
+                "title": "Sinh viên đi làm thêm: Tích lũy kỹ năng thực tế hay đánh đổi kết quả học tập?",
+                "summary": "Phân tích lợi ích về thu nhập, kỹ năng mềm và quản lý thời gian khi sinh viên làm bán thời gian, đồng thời cảnh báo nguy cơ quá tải và sa sút điểm số.",
+                "url": "https://vnexpress.net/giao-duc"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Bảo vệ quyền lợi lao động cho sinh viên làm thêm bán thời gian",
+                "summary": "Chia sẻ kinh nghiệm nhận diện rủi ro bị trả lương thấp, làm quá giờ và cách sinh viên cân bằng lịch học với công việc hợp lý để giữ gìn sức khỏe.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "OECD Education",
+                "title": "Combining Study and Part-Time Work: Skills, Income, and Academic Balance",
+                "summary": "Examines how moderate part-time employment builds practical experience and workplace readiness while excessive working hours can hinder exam preparation and rest.",
+                "url": "https://www.oecd.org/education/"
+              },
+              {
+                "source": "BBC Worklife",
+                "title": "Working While at University: Benefits, Burnout, and Workplace Rights",
+                "summary": "Explores how university students gain soft skills and professional networks through part-time jobs while highlighting sleep deprivation and fair pay awareness.",
+                "url": "https://www.bbc.com/worklife"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 48,
