@@ -356448,7 +356448,1157 @@ const ESSAY_DATA = [
         "title_vi": "Đăng bài lên mạng xã hội: có hại hay có lợi?",
         "context": "Social media has become an important part of modern life, allowing people to share their thoughts, experiences, photos, and opinions with a wide audience. While some people believe that posting on social media can be harmful because it may lead to privacy concerns, negative judgment, and excessive dependence on online platforms, others argue that it helps individuals express themselves, stay connected with others, and strengthen social relationships.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Mạng xã hội đã trở thành một phần quan trọng của cuộc sống hiện đại, cho phép mọi người chia sẻ suy nghĩ, trải nghiệm, hình ảnh và quan điểm với đông đảo khán giả. Trong khi một số người tin rằng việc đăng bài lên mạng xã hội có thể gây hại vì dẫn đến lo ngại về quyền riêng tư, sự đánh giá tiêu cực và phụ thuộc quá mức vào các nền tảng trực tuyến, những người khác lại lập luận rằng nó giúp mỗi cá nhân thể hiện bản thân, duy trì kết nối và củng cố các mối quan hệ xã hội.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Sharing too much personal content on social media can create privacy risks and harm mental well-being.",
+            "vi": "Chia sẻ quá nhiều nội dung cá nhân trên mạng xã hội có thể tạo ra rủi ro quyền riêng tư và ảnh hưởng sức khỏe tinh thần."
+          },
+          {
+            "en": "Posting updates online helps people express themselves, stay in touch, and strengthen social relationships.",
+            "vi": "Đăng tải cập nhật trực tuyến giúp mọi người thể hiện bản thân, giữ liên lạc và củng cố các mối quan hệ xã hội."
+          },
+          {
+            "en": "misusing personal details without permission and facing public criticism or negative comments",
+            "vi": "sử dụng sai mục đích thông tin cá nhân không có sự cho phép và đối mặt với chỉ trích công khai hay bình luận tiêu cực"
+          },
+          {
+            "en": "checking accounts constantly for likes, lowering self-esteem, and reducing concentration on real life",
+            "vi": "liên tục kiểm tra tài khoản vì lượt thích, làm giảm lòng tự trọng và giảm sự tập trung vào đời thực"
+          },
+          {
+            "en": "expressing one's personality, building a personal image, and keeping memorable moments online",
+            "vi": "thể hiện cá tính, xây dựng hình ảnh cá nhân và lưu giữ những khoảnh khắc đáng nhớ trực tuyến"
+          },
+          {
+            "en": "staying connected with distant friends and family members while expanding social networks",
+            "vi": "duy trì kết nối với bạn bè và người thân ở xa đồng thời mở rộng mạng lưới quan hệ xã hội"
+          },
+          {
+            "en": "controlling what one shares, protecting personal information, and avoiding oversharing to prevent unnecessary risks",
+            "vi": "kiểm soát những gì chia sẻ, bảo vệ thông tin cá nhân và tránh chia sẻ quá mức để phòng rủi ro không đáng có"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: ĐĂNG TẢI NỘI DUNG TRÊN MẠNG XÃ HỘI CÓ THỂ GÂY ẢNH HƯỞNG TIÊU CỰC",
+                "point_en": "Sharing too much personal information on social media can cause privacy problems, affect users' mental well-being and make them dependent on online platforms.",
+                "point_vi": "Việc đăng tải quá nhiều thông tin cá nhân trên mạng xã hội có thể gây ra các vấn đề về quyền riêng tư, ảnh hưởng đến tâm lý và khiến người dùng phụ thuộc vào các nền tảng trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "privacy problems",
+                    "vi": "các vấn đề về quyền riêng tư"
+                  },
+                  {
+                    "en": "depend on online platforms",
+                    "vi": "phụ thuộc vào các nền tảng trực tuyến"
+                  }
+                ],
+                "evidence_en": "Personal information and photos posted online may be used by others without permission. Users may receive negative comments or criticism from others. Some people may feel sad or lose confidence when others judge them. Users may spend too much time posting content and checking likes or comments. Paying too much attention to social media can reduce the time spent on studying, working and real-life activities.",
+                "evidence_vi": "Những thông tin và hình ảnh cá nhân được đăng tải có thể bị người khác sử dụng mà không có sự cho phép. Người dùng có thể nhận được những bình luận tiêu cực hoặc sự chỉ trích từ người khác. Một số người có thể cảm thấy buồn hoặc mất tự tin khi bị người khác đánh giá. Người dùng có thể dành quá nhiều thời gian để đăng bài và kiểm tra lượt thích hoặc bình luận. Việc quá chú trọng vào mạng xã hội có thể làm giảm thời gian dành cho học tập, công việc và các hoạt động ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "without permission",
+                      "vi": "không có sự cho phép"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "negative comments",
+                      "vi": "những bình luận tiêu cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose confidence",
+                      "vi": "mất tự tin"
+                    },
+                    {
+                      "en": "judge others",
+                      "vi": "đánh giá người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "post content on social media",
+                      "vi": "đăng nội dung trên mạng xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "real-life activities",
+                      "vi": "các hoạt động ngoài đời thực"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: ĐĂNG TẢI NỘI DUNG TRÊN MẠNG XÃ HỘI CÓ THỂ MANG LẠI NHIỀU LỢI ÍCH",
+                "point_en": "Posting on social media helps people express themselves, stay connected with others and build stronger social relationships.",
+                "point_vi": "Đăng tải nội dung trên mạng xã hội giúp mọi người thể hiện bản thân, duy trì liên lạc và xây dựng các mối quan hệ xã hội tốt đẹp hơn.",
+                "point_collocations": [
+                  {
+                    "en": "express oneself",
+                    "vi": "thể hiện bản thân"
+                  },
+                  {
+                    "en": "stay connected with others",
+                    "vi": "duy trì kết nối với người khác"
+                  }
+                ],
+                "evidence_en": "People can share their thoughts, feelings and personal interests with others. Users can share memorable moments from their lives. Social media helps people stay in touch with distant friends and family members. People can share useful information and experiences with the community. Positive posts help people understand each other better and maintain friendships.",
+                "evidence_vi": "Mọi người có thể chia sẻ suy nghĩ, cảm xúc và sở thích cá nhân với người khác. Người dùng có thể đăng tải những khoảnh khắc đáng nhớ trong cuộc sống. Mạng xã hội giúp mọi người giữ liên lạc với bạn bè và người thân ở xa. Mọi người có thể chia sẻ thông tin và kinh nghiệm hữu ích với cộng đồng. Những bài đăng tích cực giúp mọi người hiểu nhau hơn và duy trì tình bạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share thoughts and feelings",
+                      "vi": "chia sẻ suy nghĩ và cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share memorable moments",
+                      "vi": "chia sẻ những khoảnh khắc đáng nhớ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay in touch with friends",
+                      "vi": "giữ liên lạc với bạn bè"
+                    },
+                    {
+                      "en": "distant friends and family members",
+                      "vi": "bạn bè và người thân ở xa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share useful information",
+                      "vi": "chia sẻ thông tin hữu ích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain friendships",
+                      "vi": "duy trì tình bạn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: POSTING ON SOCIAL MEDIA CAN HAVE NEGATIVE EFFECTS",
+                "point_en": "Sharing too much personal information on social media can cause privacy problems, affect users' mental well-being and make them dependent on online platforms.",
+                "point_vi": "Việc đăng tải quá nhiều thông tin cá nhân trên mạng xã hội có thể gây ra các vấn đề về quyền riêng tư, ảnh hưởng đến tâm lý và khiến người dùng phụ thuộc vào các nền tảng trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "privacy concerns",
+                    "vi": "những lo ngại về quyền riêng tư"
+                  },
+                  {
+                    "en": "affect mental well-being",
+                    "vi": "ảnh hưởng đến sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Personal information such as addresses, photos and daily activities may be misused by strangers. Public posts can be shared or saved without the account owner's permission, making personal information difficult to control. Negative comments and public criticism can make users feel embarrassed, anxious and less confident. Constantly comparing oneself with other people's reactions can affect self-esteem and mental well-being. The desire to receive more likes and comments can make users check their accounts constantly and struggle to control their social media use. Spending too much time on online posts can reduce concentration on work, studies and real-life relationships.",
+                "evidence_vi": "Những thông tin cá nhân như địa chỉ, hình ảnh và hoạt động hằng ngày có thể bị người lạ khai thác cho các mục đích không phù hợp. Những bài đăng công khai có thể bị chia sẻ hoặc lưu lại mà không có sự đồng ý của chủ tài khoản, gây khó khăn trong việc kiểm soát thông tin cá nhân. Những bình luận tiêu cực và sự chỉ trích công khai có thể khiến người dùng cảm thấy xấu hổ, lo lắng và mất tự tin. Việc thường xuyên nhận xét và so sánh bản thân với phản ứng của người khác có thể ảnh hưởng đến lòng tự trọng và sức khỏe tinh thần. Mong muốn nhận được nhiều lượt thích và bình luận có thể khiến người dùng liên tục kiểm tra tài khoản và khó kiểm soát thời gian sử dụng mạng xã hội. Việc dành quá nhiều thời gian cho các bài đăng trực tuyến có thể làm giảm sự tập trung vào công việc, học tập và các mối quan hệ ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "misuse personal information",
+                      "vi": "sử dụng sai mục đích thông tin cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public posts",
+                      "vi": "các bài đăng công khai"
+                    },
+                    {
+                      "en": "control personal information",
+                      "vi": "kiểm soát thông tin cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public criticism",
+                      "vi": "sự chỉ trích công khai"
+                    },
+                    {
+                      "en": "feel embarrassed",
+                      "vi": "cảm thấy xấu hổ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "compare oneself with others",
+                      "vi": "so sánh bản thân với người khác"
+                    },
+                    {
+                      "en": "self-esteem",
+                      "vi": "lòng tự trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "check accounts constantly",
+                      "vi": "liên tục kiểm tra tài khoản"
+                    },
+                    {
+                      "en": "control social media use",
+                      "vi": "kiểm soát việc sử dụng mạng xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce concentration",
+                      "vi": "giảm khả năng tập trung"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: POSTING ON SOCIAL MEDIA CAN BRING BENEFITS",
+                "point_en": "Posting on social media helps people express themselves, stay connected with others and build stronger social relationships.",
+                "point_vi": "Đăng tải nội dung trên mạng xã hội giúp mọi người thể hiện bản thân, duy trì liên lạc và xây dựng các mối quan hệ xã hội tốt đẹp hơn.",
+                "point_collocations": [
+                  {
+                    "en": "build a personal image",
+                    "vi": "xây dựng hình ảnh cá nhân"
+                  },
+                  {
+                    "en": "expand social networks",
+                    "vi": "mở rộng mạng lưới quan hệ xã hội"
+                  }
+                ],
+                "evidence_en": "Sharing personal thoughts, opinions and experiences allows people to express their personalities and build their personal images. Posting achievements and memorable moments allows people to keep memories and share their happiness with others. Posts and comments help friends and family members stay in touch even when they live in different places. Users can share experiences, knowledge and useful advice to support people with similar interests or situations. Interacting through comments and shares can create opportunities for people to start conversations and find others with similar interests. Positive sharing and interaction can help maintain friendships, strengthen family connections and expand social networks.",
+                "evidence_vi": "Việc chia sẻ suy nghĩ, quan điểm và trải nghiệm cá nhân giúp mọi người thể hiện cá tính và xây dựng hình ảnh cá nhân. Đăng tải những thành tựu và khoảnh khắc đáng nhớ giúp mọi người lưu giữ kỷ niệm và chia sẻ niềm vui với người khác. Các bài đăng và bình luận giúp bạn bè, người thân duy trì liên lạc ngay cả khi họ sống ở những địa điểm khác nhau. Người dùng có thể chia sẻ kinh nghiệm, kiến thức và lời khuyên hữu ích để hỗ trợ những người có cùng sở thích hoặc hoàn cảnh. Việc tương tác thông qua lượt bình luận và chia sẻ có thể tạo cơ hội để mọi người bắt đầu những cuộc trò chuyện và tìm thấy những người có chung sở thích. Những hoạt động chia sẻ và tương tác tích cực có thể giúp duy trì tình bạn, củng cố sự gắn kết gia đình và mở rộng mạng lưới quan hệ xã hội.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "express one's personality",
+                      "vi": "thể hiện cá tính"
+                    },
+                    {
+                      "en": "build a personal image",
+                      "vi": "xây dựng hình ảnh cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share achievements",
+                      "vi": "chia sẻ thành tựu"
+                    },
+                    {
+                      "en": "keep memories",
+                      "vi": "lưu giữ kỷ niệm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay in touch with friends",
+                      "vi": "giữ liên lạc với bạn bè"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exchange experiences",
+                      "vi": "trao đổi kinh nghiệm"
+                    },
+                    {
+                      "en": "provide useful advice",
+                      "vi": "đưa ra lời khuyên hữu ích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interact with others",
+                      "vi": "tương tác với người khác"
+                    },
+                    {
+                      "en": "start conversations",
+                      "vi": "bắt đầu các cuộc trò chuyện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strengthen family connections",
+                      "vi": "củng cố sự gắn kết gia đình"
+                    },
+                    {
+                      "en": "expand social networks",
+                      "vi": "mở rộng mạng lưới quan hệ xã hội"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "post content on social media",
+              "vi": "đăng nội dung trên mạng xã hội",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "share personal information",
+              "vi": "chia sẻ thông tin cá nhân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "privacy concerns",
+              "vi": "những lo ngại về quyền riêng tư",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "privacy problems",
+              "vi": "các vấn đề về quyền riêng tư",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal details",
+              "vi": "thông tin cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "misuse personal information",
+              "vi": "sử dụng sai mục đích thông tin cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "without permission",
+              "vi": "không có sự cho phép",
+              "type": "Cụm giới từ",
+              "level": "B1"
+            },
+            {
+              "en": "public posts",
+              "vi": "các bài đăng công khai",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "control personal information",
+              "vi": "kiểm soát thông tin cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "express oneself",
+              "vi": "thể hiện bản thân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "express personal opinions",
+              "vi": "thể hiện quan điểm cá nhân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "share thoughts and feelings",
+              "vi": "chia sẻ suy nghĩ và cảm xúc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "express one's personality",
+              "vi": "thể hiện cá tính",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "build a personal image",
+              "vi": "xây dựng hình ảnh cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "share memorable moments",
+              "vi": "chia sẻ những khoảnh khắc đáng nhớ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "keep memories",
+              "vi": "lưu giữ kỷ niệm",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "share achievements",
+              "vi": "chia sẻ thành tựu",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "stay connected with others",
+              "vi": "duy trì kết nối với người khác",
+              "type": "Cụm động từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪvəsi/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "quyền riêng tư",
+                "example_en": "Posting home addresses online puts users' personal privacy at risk.",
+                "example_vi": "Đăng địa chỉ nhà lên mạng khiến quyền riêng tư cá nhân của người dùng gặp rủi ro.",
+                "word_family": [
+                  {
+                    "word": "private",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "misuse",
+                "ipa": "/ˌmɪsˈjuːz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "lạm dụng, sử dụng sai mục đích",
+                "example_en": "Strangers may download public photos and misuse them online.",
+                "example_vi": "Người lạ có thể tải ảnh công khai xuống và sử dụng sai mục đích trên mạng.",
+                "word_family": []
+              },
+              {
+                "word": "permission",
+                "ipa": "/pəˈmɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự cho phép",
+                "example_en": "Public posts can easily be reposted without the owner's permission.",
+                "example_vi": "Các bài đăng công khai có thể dễ dàng bị đăng lại khi không có sự cho phép của chủ sở hữu.",
+                "word_family": [
+                  {
+                    "word": "permit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "criticism",
+                "ipa": "/ˈkrɪtɪsɪzəm/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự chỉ trích, phê bình",
+                "example_en": "Harsh public criticism online can hurt young users' confidence.",
+                "example_vi": "Sự chỉ trích công khai gay gắt trên mạng có thể làm tổn thương sự tự tin của người dùng trẻ.",
+                "word_family": [
+                  {
+                    "word": "criticize",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "critical",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "judge",
+                "ipa": "/dʒʌdʒ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "đánh giá, phán xét",
+                "example_en": "People often feel anxious when strangers judge their appearance online.",
+                "example_vi": "Mọi người thường cảm thấy lo lắng khi người lạ phán xét ngoại hình của họ trên mạng.",
+                "word_family": [
+                  {
+                    "word": "judgment",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "embarrassed",
+                "ipa": "/ɪmˈbærəst/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "xấu hổ, ngượng ngùng",
+                "example_en": "Rude comments on a photo can make teenagers feel embarrassed.",
+                "example_vi": "Những bình luận thô lỗ dưới một bức ảnh có thể khiến thanh thiếu niên cảm thấy xấu hổ.",
+                "word_family": [
+                  {
+                    "word": "embarrassment",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "embarrassing",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "anxious",
+                "ipa": "/ˈæŋkʃəs/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "lo lắng, bất an",
+                "example_en": "Waiting for online reactions can make young people feel anxious.",
+                "example_vi": "Chờ đợi phản ứng trên mạng có thể khiến người trẻ cảm thấy lo lắng.",
+                "word_family": [
+                  {
+                    "word": "anxiety",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "desire",
+                "ipa": "/dɪˈzaɪər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "mong muốn, khao khát",
+                "example_en": "The desire for more likes encourages users to check phones constantly.",
+                "example_vi": "Mong muốn nhận nhiều lượt thích khiến người dùng liên tục kiểm tra điện thoại.",
+                "word_family": []
+              },
+              {
+                "word": "oversharing",
+                "ipa": "/ˌəʊvəˈʃeərɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "việc chia sẻ quá mức thông tin cá nhân",
+                "example_en": "Limiting oversharing helps social media users protect their safety.",
+                "example_vi": "Hạn chế chia sẻ quá mức giúp người dùng mạng xã hội bảo vệ sự an toàn của mình.",
+                "word_family": [
+                  {
+                    "word": "overshare",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "memorable",
+                "ipa": "/ˈmemərəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "đáng nhớ",
+                "example_en": "Families enjoy posting photos of memorable holiday moments.",
+                "example_vi": "Các gia đình thích đăng ảnh về những khoảnh khắc kỳ nghỉ đáng nhớ.",
+                "word_family": [
+                  {
+                    "word": "memory",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "distant",
+                "ipa": "/ˈdɪstənt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "ở xa, xa cách",
+                "example_en": "Social platforms help people stay close to distant relatives.",
+                "example_vi": "Các nền tảng xã hội giúp mọi người giữ gắn bó với người thân ở xa.",
+                "word_family": [
+                  {
+                    "word": "distance",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "personality",
+                "ipa": "/ˌpɜːsəˈnæləti/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tính cách, cá tính",
+                "example_en": "Creative posts allow young people to express their personality.",
+                "example_vi": "Những bài đăng sáng tạo cho phép người trẻ thể hiện cá tính của mình.",
+                "word_family": [
+                  {
+                    "word": "personal",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "interact",
+                "ipa": "/ˌɪntərˈækt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "tương tác",
+                "example_en": "Users interact with friends through comments, shares, and messages.",
+                "example_vi": "Người dùng tương tác với bạn bè qua bình luận, lượt chia sẻ và tin nhắn.",
+                "word_family": [
+                  {
+                    "word": "interaction",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "interactive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "reaction",
+                "ipa": "/riˈækʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phản ứng",
+                "example_en": "Caring too much about online reactions can lower self-esteem.",
+                "example_vi": "Quá bận tâm đến phản ứng trực tuyến có thể làm giảm lòng tự trọng.",
+                "word_family": [
+                  {
+                    "word": "react",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "strengthen",
+                "ipa": "/ˈstreŋθn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "củng cố, làm bền chặt hơn",
+                "example_en": "Supportive messages online can strengthen family connections.",
+                "example_vi": "Những tin nhắn động viên trực tuyến có thể củng cố sự gắn kết gia đình.",
+                "word_family": [
+                  {
+                    "word": "strength",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "expand",
+                "ipa": "/ɪkˈspænd/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "mở rộng",
+                "example_en": "Joining hobby groups on social media helps people expand their networks.",
+                "example_vi": "Tham gia các nhóm sở thích trên mạng xã hội giúp mọi người mở rộng mạng lưới quan hệ.",
+                "word_family": [
+                  {
+                    "word": "expansion",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "posting_negative_effects",
+                "badge": "VIEW 01 – TÁC HẠI CỦA VIỆC ĐĂNG BÀI",
+                "theme": "Negative effects of posting on social media – Tác hại của việc đăng bài trên mạng xã hội",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "post content on social media",
+                    "vi": "đăng nội dung trên mạng xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Millions of people post content on social media every single day.",
+                    "example_vi": "Hàng triệu người đăng nội dung trên mạng xã hội mỗi ngày."
+                  },
+                  {
+                    "en": "share personal information",
+                    "vi": "chia sẻ thông tin cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Users should think carefully before they share personal information online.",
+                    "example_vi": "Người dùng nên suy nghĩ cẩn thận trước khi chia sẻ thông tin cá nhân trực tuyến."
+                  },
+                  {
+                    "en": "privacy concerns",
+                    "vi": "những lo ngại về quyền riêng tư",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Frequent public updates often raise serious privacy concerns.",
+                    "example_vi": "Việc cập nhật công khai thường xuyên làm dấy lên những lo ngại nghiêm trọng về quyền riêng tư."
+                  },
+                  {
+                    "en": "privacy problems",
+                    "vi": "các vấn đề về quyền riêng tư",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sharing too many daily details can easily cause privacy problems.",
+                    "example_vi": "Chia sẻ quá nhiều chi tiết hằng ngày có thể dễ dàng gây ra các vấn đề về quyền riêng tư."
+                  },
+                  {
+                    "en": "personal details",
+                    "vi": "thông tin cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Never publish sensitive personal details such as phone numbers or addresses.",
+                    "example_vi": "Đừng bao giờ công khai thông tin cá nhân nhạy cảm như số điện thoại hay địa chỉ."
+                  },
+                  {
+                    "en": "misuse personal information",
+                    "vi": "sử dụng sai mục đích thông tin cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online scammers may collect photos and misuse personal information.",
+                    "example_vi": "Kẻ lừa đảo trực tuyến có thể thu thập ảnh và sử dụng sai mục đích thông tin cá nhân."
+                  },
+                  {
+                    "en": "without permission",
+                    "vi": "không có sự cho phép",
+                    "type": "Cụm giới từ",
+                    "level": "B1",
+                    "example_en": "Strangers might save and repost private pictures without permission.",
+                    "example_vi": "Người lạ có thể lưu và đăng lại ảnh cá nhân mà không có sự cho phép."
+                  },
+                  {
+                    "en": "public posts",
+                    "vi": "các bài đăng công khai",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Once shared widely, public posts become very hard to remove completely.",
+                    "example_vi": "Một khi đã chia sẻ rộng rãi, các bài đăng công khai rất khó xóa hoàn toàn."
+                  },
+                  {
+                    "en": "control personal information",
+                    "vi": "kiểm soát thông tin cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Adjusting account settings helps users control personal information better.",
+                    "example_vi": "Điều chỉnh cài đặt tài khoản giúp người dùng kiểm soát thông tin cá nhân tốt hơn."
+                  },
+                  {
+                    "en": "negative comments",
+                    "vi": "những bình luận tiêu cực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Receiving negative comments online can ruin someone's mood quickly.",
+                    "example_vi": "Nhận những bình luận tiêu cực trên mạng có thể nhanh chóng làm hỏng tâm trạng của ai đó."
+                  },
+                  {
+                    "en": "public criticism",
+                    "vi": "sự chỉ trích công khai",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Harsh public criticism on social platforms can make people feel anxious.",
+                    "example_vi": "Sự chỉ trích công khai gay gắt trên các nền tảng xã hội có thể khiến mọi người lo lắng."
+                  },
+                  {
+                    "en": "judge others",
+                    "vi": "đánh giá người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online audiences sometimes judge others harshly based on a single post.",
+                    "example_vi": "Khán giả trực tuyến đôi khi đánh giá người khác khắt khe chỉ dựa vào một bài đăng."
+                  },
+                  {
+                    "en": "feel embarrassed",
+                    "vi": "cảm thấy xấu hổ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Unkind remarks can make young users feel embarrassed in front of friends.",
+                    "example_vi": "Những nhận xét thiếu tử tế có thể khiến người dùng trẻ cảm thấy xấu hổ trước bạn bè."
+                  },
+                  {
+                    "en": "lose confidence",
+                    "vi": "mất tự tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Constant online judgment can cause teenagers to lose confidence quickly.",
+                    "example_vi": "Sự phán xét liên tục trên mạng có thể khiến thanh thiếu niên nhanh chóng mất tự tin."
+                  },
+                  {
+                    "en": "affect mental well-being",
+                    "vi": "ảnh hưởng đến sức khỏe tinh thần",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Online stress and comparison can negatively affect mental well-being.",
+                    "example_vi": "Căng thẳng và so sánh trên mạng có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "self-esteem",
+                    "vi": "lòng tự trọng",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Measuring personal worth by likes can gradually harm self-esteem.",
+                    "example_vi": "Đo lường giá trị bản thân bằng lượt thích có thể dần gây hại cho lòng tự trọng."
+                  },
+                  {
+                    "en": "compare oneself with others",
+                    "vi": "so sánh bản thân với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "People feel unhappy when they constantly compare themselves with others online.",
+                    "example_vi": "Mọi người cảm thấy không vui khi liên tục so sánh bản thân với người khác trên mạng."
+                  },
+                  {
+                    "en": "depend on online platforms",
+                    "vi": "phụ thuộc vào các nền tảng trực tuyến",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Heavy users may depend on online platforms for daily validation.",
+                    "example_vi": "Người dùng thường xuyên có thể phụ thuộc vào các nền tảng trực tuyến để tìm sự công nhận."
+                  },
+                  {
+                    "en": "excessive social media use",
+                    "vi": "sử dụng mạng xã hội quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Excessive social media use often reduces sleep and study productivity.",
+                    "example_vi": "Sử dụng mạng xã hội quá mức thường làm giảm giấc ngủ và hiệu suất học tập."
+                  },
+                  {
+                    "en": "check accounts constantly",
+                    "vi": "liên tục kiểm tra tài khoản",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Waiting for likes makes many teenagers check accounts constantly.",
+                    "example_vi": "Chờ đợi lượt thích khiến nhiều thanh thiếu niên liên tục kiểm tra tài khoản."
+                  },
+                  {
+                    "en": "control social media use",
+                    "vi": "kiểm soát việc sử dụng mạng xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Setting screen-time limits helps students control social media use.",
+                    "example_vi": "Đặt giới hạn thời gian màn hình giúp học sinh kiểm soát việc sử dụng mạng xã hội."
+                  },
+                  {
+                    "en": "real-life activities",
+                    "vi": "các hoạt động ngoài đời thực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Spending hours online takes time away from healthy real-life activities.",
+                    "example_vi": "Dành hàng giờ trên mạng lấy đi thời gian cho các hoạt động ngoài đời thực lành mạnh."
+                  },
+                  {
+                    "en": "reduce concentration",
+                    "vi": "giảm khả năng tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Frequently checking comments during study hours can reduce concentration.",
+                    "example_vi": "Thường xuyên kiểm tra bình luận trong giờ học có thể giảm khả năng tập trung."
+                  }
+                ]
+              },
+              {
+                "id": "posting_benefits",
+                "badge": "VIEW 02 – LỢI ÍCH CỦA VIỆC ĐĂNG BÀI",
+                "theme": "Benefits of posting on social media – Lợi ích của việc đăng bài trên mạng xã hội",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "express oneself",
+                    "vi": "thể hiện bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Social platforms give creative individuals a space to express themselves.",
+                    "example_vi": "Các nền tảng xã hội mang đến cho người sáng tạo không gian để thể hiện bản thân."
+                  },
+                  {
+                    "en": "express personal opinions",
+                    "vi": "thể hiện quan điểm cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Users can write short posts to express personal opinions on current topics.",
+                    "example_vi": "Người dùng có thể viết bài ngắn để thể hiện quan điểm cá nhân về các chủ đề hiện tại."
+                  },
+                  {
+                    "en": "share thoughts and feelings",
+                    "vi": "chia sẻ suy nghĩ và cảm xúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many people share thoughts and feelings with close friends online.",
+                    "example_vi": "Nhiều người chia sẻ suy nghĩ và cảm xúc với bạn bè thân thiết trên mạng."
+                  },
+                  {
+                    "en": "express one's personality",
+                    "vi": "thể hiện cá tính",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Photos, music, and captions help young users express their personality.",
+                    "example_vi": "Hình ảnh, âm nhạc và dòng trạng thái giúp người dùng trẻ thể hiện cá tính."
+                  },
+                  {
+                    "en": "build a personal image",
+                    "vi": "xây dựng hình ảnh cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Thoughtful posts help graduates build a positive personal image.",
+                    "example_vi": "Những bài đăng chỉn chu giúp sinh viên mới ra trường xây dựng hình ảnh cá nhân tích cực."
+                  },
+                  {
+                    "en": "share memorable moments",
+                    "vi": "chia sẻ những khoảnh khắc đáng nhớ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families love to share memorable moments from graduations and trips.",
+                    "example_vi": "Các gia đình thích chia sẻ những khoảnh khắc đáng nhớ từ lễ tốt nghiệp và chuyến đi."
+                  },
+                  {
+                    "en": "keep memories",
+                    "vi": "lưu giữ kỷ niệm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online photo albums make it easy to keep memories over many years.",
+                    "example_vi": "Album ảnh trực tuyến giúp dễ dàng lưu giữ kỷ niệm qua nhiều năm."
+                  },
+                  {
+                    "en": "share achievements",
+                    "vi": "chia sẻ thành tựu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students often share achievements to celebrate with relatives and teachers.",
+                    "example_vi": "Học sinh thường chia sẻ thành tựu để chung vui cùng người thân và thầy cô."
+                  },
+                  {
+                    "en": "stay connected with others",
+                    "vi": "duy trì kết nối với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Regular updates help busy adults stay connected with others easily.",
+                    "example_vi": "Những cập nhật thường xuyên giúp người bận rộn dễ dàng duy trì kết nối với người khác."
+                  },
+                  {
+                    "en": "stay in touch with friends",
+                    "vi": "giữ liên lạc với bạn bè",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Social media helps graduates stay in touch with friends after university.",
+                    "example_vi": "Mạng xã hội giúp sinh viên tốt nghiệp giữ liên lạc với bạn bè sau đại học."
+                  },
+                  {
+                    "en": "distant friends and family members",
+                    "vi": "bạn bè và người thân ở xa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Photos and updates keep distant friends and family members informed.",
+                    "example_vi": "Hình ảnh và bài đăng giúp bạn bè và người thân ở xa nắm bắt tin tức."
+                  },
+                  {
+                    "en": "share useful information",
+                    "vi": "chia sẻ thông tin hữu ích",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers and learners often share useful information in online study groups.",
+                    "example_vi": "Giáo viên và người học thường chia sẻ thông tin hữu ích trong các nhóm học tập trực tuyến."
+                  },
+                  {
+                    "en": "exchange experiences",
+                    "vi": "trao đổi kinh nghiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Travel and parenting communities allow members to exchange experiences.",
+                    "example_vi": "Các cộng đồng du lịch và nuôi dạy con cho phép thành viên trao đổi kinh nghiệm."
+                  },
+                  {
+                    "en": "provide useful advice",
+                    "vi": "đưa ra lời khuyên hữu ích",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Experienced professionals often provide useful advice through blog posts.",
+                    "example_vi": "Những chuyên gia giàu kinh nghiệm thường đưa ra lời khuyên hữu ích qua các bài viết."
+                  },
+                  {
+                    "en": "interact with others",
+                    "vi": "tương tác với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Comments and replies let users interact with others across great distances.",
+                    "example_vi": "Bình luận và phản hồi cho phép người dùng tương tác với người khác dù ở rất xa."
+                  },
+                  {
+                    "en": "start conversations",
+                    "vi": "bắt đầu các cuộc trò chuyện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Sharing a photo or book review can easily start conversations online.",
+                    "example_vi": "Chia sẻ một bức ảnh hoặc bài cảm nhận sách có thể dễ dàng bắt đầu các cuộc trò chuyện."
+                  },
+                  {
+                    "en": "have similar interests",
+                    "vi": "có cùng sở thích",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online communities connect people with similar interests worldwide.",
+                    "example_vi": "Các cộng đồng trực tuyến kết nối những người có cùng sở thích trên toàn thế giới."
+                  },
+                  {
+                    "en": "maintain friendships",
+                    "vi": "duy trì tình bạn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Friendly messages and positive posts help people maintain friendships.",
+                    "example_vi": "Tin nhắn thân thiện và bài đăng tích cực giúp mọi người duy trì tình bạn."
+                  },
+                  {
+                    "en": "strengthen family connections",
+                    "vi": "củng cố sự gắn kết gia đình",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Sharing everyday photos can strengthen family connections across cities.",
+                    "example_vi": "Chia sẻ ảnh đời thường có thể củng cố sự gắn kết gia đình giữa các thành phố."
+                  },
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Respectful interaction helps newcomers build social relationships faster.",
+                    "example_vi": "Tương tác tôn trọng giúp người mới xây dựng các mối quan hệ xã hội nhanh hơn."
+                  },
+                  {
+                    "en": "expand social networks",
+                    "vi": "mở rộng mạng lưới quan hệ xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Sharing professional insights helps young workers expand social networks.",
+                    "example_vi": "Chia sẻ góc nhìn chuyên môn giúp người đi làm trẻ mở rộng mạng lưới quan hệ xã hội."
+                  }
+                ]
+              },
+              {
+                "id": "posting_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "use social media properly",
+                    "vi": "sử dụng mạng xã hội đúng cách",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Online sharing is very helpful when people use social media properly.",
+                    "example_vi": "Chia sẻ trực tuyến rất hữu ích khi mọi người sử dụng mạng xã hội đúng cách."
+                  },
+                  {
+                    "en": "use social media in moderation",
+                    "vi": "sử dụng mạng xã hội ở mức độ vừa phải",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students should use social media in moderation to protect study focus.",
+                    "example_vi": "Học sinh nên sử dụng mạng xã hội ở mức độ vừa phải để bảo vệ sự tập trung học tập."
+                  },
+                  {
+                    "en": "control what people share",
+                    "vi": "kiểm soát những gì mọi người chia sẻ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Users need to carefully control what they share on public pages.",
+                    "example_vi": "Người dùng cần kiểm soát cẩn thận những gì họ chia sẻ trên trang công khai."
+                  },
+                  {
+                    "en": "protect personal information",
+                    "vi": "bảo vệ thông tin cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Strong privacy settings help every user protect personal information.",
+                    "example_vi": "Cài đặt quyền riêng tư chặt chẽ giúp mỗi người dùng bảo vệ thông tin cá nhân."
+                  },
+                  {
+                    "en": "avoid oversharing",
+                    "vi": "tránh chia sẻ quá nhiều thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Young people should avoid oversharing private family matters online.",
+                    "example_vi": "Người trẻ nên tránh chia sẻ quá nhiều thông tin riêng tư của gia đình lên mạng."
+                  },
+                  {
+                    "en": "maintain social relationships",
+                    "vi": "duy trì các mối quan hệ xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Thoughtful online interaction helps people maintain social relationships.",
+                    "example_vi": "Tương tác trực tuyến tinh tế giúp mọi người duy trì các mối quan hệ xã hội."
+                  },
+                  {
+                    "en": "bring many benefits",
+                    "vi": "mang lại nhiều lợi ích",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Responsible posting can bring many benefits for communication and learning.",
+                    "example_vi": "Đăng bài có trách nhiệm có thể mang lại nhiều lợi ích cho giao tiếp và học tập."
+                  },
+                  {
+                    "en": "avoid unnecessary risks",
+                    "vi": "tránh những rủi ro không cần thiết",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Limiting public details allows internet users to avoid unnecessary risks.",
+                    "example_vi": "Hạn chế thông tin công khai giúp người dùng Internet tránh những rủi ro không cần thiết."
+                  },
+                  {
+                    "en": "express oneself freely",
+                    "vi": "tự do thể hiện bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Safe online spaces allow users to express themselves freely and respectfully.",
+                    "example_vi": "Không gian mạng an toàn cho phép người dùng tự do thể hiện bản thân một cách tôn trọng."
+                  },
+                  {
+                    "en": "stay connected with others",
+                    "vi": "duy trì kết nối với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Social media makes it easy to stay connected with others every day.",
+                    "example_vi": "Mạng xã hội giúp dễ dàng duy trì kết nối với người khác mỗi ngày."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>the impact of posting on social media</strong> has become a common topic of discussion. Some people believe that <strong><em>posting on social media can be harmful because it causes privacy concerns and online dependence</em></strong>, while others argue that <strong><em>it helps individuals express themselves and stay connected with others</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>sharing too much personal information on social media can cause privacy problems, affect users' mental well-being, and make them dependent on online platforms</em>.</strong> First, personal information and photos posted online may be used by others without permission. Second, users may receive negative comments or criticism from others. In addition, some people may feel sad or lose confidence when others judge them. Moreover, users may spend too much time posting content and checking likes or comments. Finally, paying too much attention to social media can reduce the time spent on studying, working, and real-life activities.\n\n<strong>On the other hand, it is believed that <em>posting on social media helps people express themselves, stay connected with others, and build stronger social relationships</em>.</strong> First, people can share their thoughts, feelings, and personal interests with others. Second, users can share memorable moments from their lives. In addition, social media helps people stay in touch with distant friends and family members. Moreover, people can share useful information and experiences with the community. Finally, positive posts help people understand each other better and maintain friendships.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that posting on social media brings many benefits if people use it properly</em></strong>. <strong><em>This is because people can share memorable moments and stay in touch with friends, but they need to be careful with their personal information.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>tác động của việc đăng tải nội dung trên mạng xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>đăng bài trên mạng xã hội có thể gây hại vì tạo ra lo ngại về quyền riêng tư và sự phụ thuộc trực tuyến</em></strong>, trong khi những người khác lại cho rằng <strong><em>nó giúp mỗi cá nhân thể hiện bản thân và duy trì kết nối với người khác</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>việc đăng tải quá nhiều thông tin cá nhân trên mạng xã hội có thể gây ra các vấn đề về quyền riêng tư, ảnh hưởng đến tâm lý và khiến người dùng phụ thuộc vào các nền tảng trực tuyến</em>.</strong> Trước hết, những thông tin và hình ảnh cá nhân được đăng tải có thể bị người khác sử dụng mà không có sự cho phép. Thứ hai, người dùng có thể nhận được những bình luận tiêu cực hoặc sự chỉ trích từ người khác. Ngoài ra, một số người có thể cảm thấy buồn hoặc mất tự tin khi bị người khác đánh giá. Hơn nữa, người dùng có thể dành quá nhiều thời gian để đăng bài và kiểm tra lượt thích hoặc bình luận. Cuối cùng, việc quá chú trọng vào mạng xã hội có thể làm giảm thời gian dành cho học tập, công việc và các hoạt động ngoài đời thực.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>đăng tải nội dung trên mạng xã hội giúp mọi người thể hiện bản thân, duy trì liên lạc và xây dựng các mối quan hệ xã hội tốt đẹp hơn</em>.</strong> Trước hết, mọi người có thể chia sẻ suy nghĩ, cảm xúc và sở thích cá nhân với người khác. Thứ hai, người dùng có thể đăng tải những khoảnh khắc đáng nhớ trong cuộc sống. Ngoài ra, mạng xã hội giúp mọi người giữ liên lạc với bạn bè và người thân ở xa. Hơn nữa, mọi người có thể chia sẻ thông tin và kinh nghiệm hữu ích với cộng đồng. Cuối cùng, những bài đăng tích cực giúp mọi người hiểu nhau hơn và duy trì tình bạn.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng đăng tải nội dung trên mạng xã hội mang lại nhiều lợi ích nếu mọi người sử dụng nó một cách hợp lý</em></strong>. <strong><em>Bởi vì mọi người có thể chia sẻ những khoảnh khắc đáng nhớ và giữ liên lạc với bạn bè, nhưng họ cần cẩn thận với thông tin cá nhân.</em></strong>",
+          "sample_b2": "Nowadays, <strong>the habit of posting personal content on social media</strong> has sparked lively debate in modern society. While some people believe that <strong><em>sharing updates online can be harmful due to privacy risks, harsh judgment, and excessive platform dependence</em></strong>, others argue that <strong><em>it supports self-expression and strengthens social connections</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>sharing too much personal information on social media can cause privacy problems, affect users' mental well-being, and make them dependent on online platforms</em>.</strong> Sensitive details such as home addresses, personal photos, and daily routines may be misused by strangers. Public posts can also be shared or saved without the account owner's permission, making personal information difficult to control. Moreover, negative comments and public criticism often make users feel embarrassed, anxious, and less confident. Constantly comparing oneself with other people's reactions can steadily harm self-esteem and mental well-being. In addition, the strong desire to receive more likes and comments makes many users check their accounts constantly and struggle to control their social media use. Spending excessive time on online posts ultimately reduces concentration on work, studies, and meaningful real-life relationships.\n\n<strong>On the other hand, <em>posting on social media helps people express themselves, stay connected with others, and build stronger social relationships</em>.</strong> Sharing personal thoughts, opinions, and experiences allows individuals to express their unique personalities and build their personal images. Posting achievements and memorable moments also enables people to preserve memories and share happiness with friends and relatives. Furthermore, regular posts and comments help loved ones stay in touch even when living in different cities or countries. Users can likewise exchange practical knowledge and useful advice to support people with similar interests or life situations. Interacting through comments and shares creates natural opportunities to start conversations and meet like-minded people. Over time, positive sharing and interaction help maintain friendships, strengthen family connections, and expand social networks.\n\nIn conclusion, posting on social media brings valuable social benefits yet carries clear privacy and psychological risks. <strong><em>In my opinion, people should continue using social media to express themselves and maintain relationships, but they need to control what they share.</em></strong> <strong><em>Although online platforms make communication and connection easier, protecting personal information and limiting oversharing can help users avoid unnecessary risks.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>thói quen đăng tải nội dung cá nhân trên mạng xã hội</strong> đã làm dấy lên nhiều tranh luận sôi nổi trong xã hội hiện đại. Trong khi một số người tin rằng <strong><em>chia sẻ cập nhật trực tuyến có thể gây hại do rủi ro quyền riêng tư, sự phán xét khắt khe và sự phụ thuộc quá mức vào nền tảng</em></strong>, những người khác lại lập luận rằng <strong><em>điều đó hỗ trợ sự thể hiện bản thân và củng cố kết nối xã hội</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>việc đăng tải quá nhiều thông tin cá nhân trên mạng xã hội có thể gây ra các vấn đề về quyền riêng tư, ảnh hưởng đến tâm lý và khiến người dùng phụ thuộc vào các nền tảng trực tuyến</em>.</strong> Những thông tin nhạy cảm như địa chỉ nhà, hình ảnh cá nhân và lịch trình hằng ngày có thể bị người lạ sử dụng sai mục đích. Các bài đăng công khai cũng có thể bị chia sẻ hoặc lưu lại mà không có sự đồng ý của chủ tài khoản, khiến thông tin cá nhân khó kiểm soát. Hơn nữa, những bình luận tiêu cực và sự chỉ trích công khai thường khiến người dùng cảm thấy xấu hổ, lo lắng và kém tự tin. Việc liên tục so sánh bản thân với phản ứng của người khác có thể dần gây hại cho lòng tự trọng và sức khỏe tinh thần. Ngoài ra, mong muốn mạnh mẽ nhận được nhiều lượt thích và bình luận khiến nhiều người dùng liên tục kiểm tra tài khoản và khó kiểm soát việc sử dụng mạng xã hội. Dành quá nhiều thời gian cho các bài đăng trực tuyến rốt cuộc làm giảm sự tập trung vào công việc, học tập và các mối quan hệ ý nghĩa ngoài đời thực.\n\n<strong>Mặt khác, <em>đăng tải nội dung trên mạng xã hội giúp mọi người thể hiện bản thân, duy trì liên lạc và xây dựng các mối quan hệ xã hội tốt đẹp hơn</em>.</strong> Việc chia sẻ suy nghĩ, quan điểm và trải nghiệm cá nhân cho phép mỗi người thể hiện cá tính riêng và xây dựng hình ảnh cá nhân. Đăng tải thành tựu và những khoảnh khắc đáng nhớ cũng giúp mọi người lưu giữ kỷ niệm và chia sẻ niềm vui với bạn bè, người thân. Hơn nữa, các bài đăng và bình luận thường xuyên giúp người thân yêu giữ liên lạc ngay cả khi sống ở những thành phố hoặc quốc gia khác nhau. Người dùng cũng có thể trao đổi kiến thức thực tế và lời khuyên hữu ích để hỗ trợ những người có cùng sở thích hoặc hoàn cảnh. Tương tác qua bình luận và chia sẻ tạo ra cơ hội tự nhiên để bắt đầu cuộc trò chuyện và gặp gỡ những người cùng chí hướng. Theo thời gian, sự chia sẻ và tương tác tích cực giúp duy trì tình bạn, củng cố sự gắn kết gia đình và mở rộng mạng lưới quan hệ xã hội.\n\nTóm lại, đăng bài trên mạng xã hội mang lại những lợi ích xã hội giá trị nhưng cũng tiềm ẩn rủi ro rõ ràng về quyền riêng tư và tâm lý. <strong><em>Theo tôi, mọi người nên tiếp tục sử dụng mạng xã hội để thể hiện bản thân và duy trì các mối quan hệ, nhưng cần kiểm soát những gì họ chia sẻ.</em></strong> <strong><em>Mặc dù các nền tảng trực tuyến tạo điều kiện cho việc giao tiếp và kết nối, việc bảo vệ thông tin cá nhân và hạn chế chia sẻ quá mức sẽ giúp người dùng tránh được nhiều rủi ro không đáng có.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Chia sẻ trên mạng xã hội: Rủi ro lộ thông tin cá nhân và cách bảo vệ quyền riêng tư",
+                "summary": "Cảnh báo về nguy cơ bị khai thác ảnh, địa chỉ và dữ liệu cá nhân từ các bài đăng công khai, đồng thời hướng dẫn cách kiểm soát quyền riêng tư an toàn.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Mạng xã hội và kết nối cộng đồng: Khi chia sẻ tích cực giúp gắn kết mọi người",
+                "summary": "Phân tích cách các bài đăng tích cực giúp lưu giữ kỷ niệm, duy trì tình bạn từ xa và lan tỏa kinh nghiệm hữu ích trong đời sống hiện đại.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "Pew Research Center",
+                "title": "Social Media Sharing: Self-Expression, Connection, and Online Privacy Concerns",
+                "summary": "Surveys how adults and teenagers balance staying connected with friends and family against growing concerns about privacy, criticism, and oversharing.",
+                "url": "https://www.pewresearch.org/internet/"
+              },
+              {
+                "source": "BBC Future",
+                "title": "Why We Share Online and How Likes Affect Mental Well-Being",
+                "summary": "Explores the psychology behind posting personal updates, chasing online reactions, and building meaningful supportive communities on digital platforms.",
+                "url": "https://www.bbc.com/future"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 19,
