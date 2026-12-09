@@ -371058,7 +371058,1187 @@ const ESSAY_DATA = [
         "title_vi": "Phạt nghiêm khắc so với áp dụng các biện pháp khác để giảm tai nạn giao thông.",
         "context": "Road traffic accidents remain a serious problem in many countries, causing injuries, loss of life, and significant economic costs. To improve road safety, different approaches have been suggested. Some people believe that strict punishments for traffic violations are the most effective way to discourage irresponsible driving and reduce accidents. Others argue that measures such as improving road infrastructure, providing better driver education, and raising public awareness can achieve more sustainable results in the long term.",
         "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Discuss Both Views]"
+        ],
+        "context_vi": "Tai nạn giao thông đường bộ vẫn là một vấn đề nghiêm trọng ở nhiều quốc gia, gây ra thương tích, thiệt hại về người và tổn thất kinh tế lớn. Để cải thiện an toàn giao thông, nhiều cách tiếp cận khác nhau đã được đề xuất. Một số người tin rằng các hình phạt nghiêm khắc đối với vi phạm giao thông là cách hiệu quả nhất để ngăn chặn hành vi lái xe thiếu trách nhiệm và giảm tai nạn. Những người khác lại lập luận rằng các biện pháp như cải thiện cơ sở hạ tầng đường bộ, đào tạo lái xe tốt hơn và nâng cao nhận thức cộng đồng có thể mang lại kết quả bền vững hơn về lâu dài.",
+        "prompt_vi": "Hãy thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Imposing strict punishments on traffic violators improves law compliance and discourages dangerous driving.",
+            "vi": "Áp dụng hình phạt nghiêm khắc với người vi phạm giao thông giúp nâng cao sự tuân thủ luật và ngăn chặn lái xe nguy hiểm."
+          },
+          {
+            "en": "Improving road infrastructure, driver education, and public awareness achieves more sustainable road safety.",
+            "vi": "Cải thiện hạ tầng đường bộ, giáo dục người lái xe và nâng cao nhận thức cộng đồng giúp đạt an toàn giao thông bền vững hơn."
+          },
+          {
+            "en": "imposing heavy fines, suspending driving licences, and enforcing strict penalties for speeding and drink-driving",
+            "vi": "áp dụng mức phạt cao, đình chỉ bằng lái và xử phạt nghiêm hành vi chạy quá tốc độ cũng như lái xe sau khi uống rượu bia"
+          },
+          {
+            "en": "preventing repeat offenders from putting others at risk through strict law enforcement",
+            "vi": "ngăn chặn người tái phạm đặt người khác vào nguy hiểm thông qua việc thực thi pháp luật nghiêm túc"
+          },
+          {
+            "en": "widening busy roads, repairing dangerous sections, and installing clear street lighting and road markings",
+            "vi": "mở rộng đường đông đúc, sửa chữa đoạn đường nguy hiểm và lắp đặt chiếu sáng, vạch kẻ đường rõ ràng"
+          },
+          {
+            "en": "providing high-quality driver training programmes and running public awareness campaigns from an early age",
+            "vi": "cung cấp chương trình đào tạo lái xe chất lượng cao và thực hiện chiến dịch nâng cao nhận thức từ sớm"
+          },
+          {
+            "en": "combining infrastructure upgrades and traffic education with strict punishments for sustainable long-term results",
+            "vi": "kết hợp nâng cấp hạ tầng và giáo dục giao thông với hình phạt nghiêm khắc để đạt kết quả bền vững lâu dài"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VIEW 01: CÁC HÌNH PHẠT NGHIÊM KHẮC LÀ BIỆN PHÁP HIỆU QUẢ NHẤT ĐỂ GIẢM TAI NẠN GIAO THÔNG",
+                "point_en": "Imposing strict punishments on traffic violators can improve law compliance and prevent dangerous driving behaviours.",
+                "point_vi": "Áp dụng các hình phạt nghiêm khắc đối với những người vi phạm luật giao thông có thể giúp nâng cao ý thức chấp hành luật và ngăn chặn những hành vi lái xe nguy hiểm.",
+                "point_collocations": [
+                  {
+                    "en": "strict punishments",
+                    "vi": "các hình phạt nghiêm khắc"
+                  },
+                  {
+                    "en": "law compliance",
+                    "vi": "sự tuân thủ pháp luật"
+                  }
+                ],
+                "evidence_en": "Heavy fines can encourage drivers to be more careful on the roads. Taking away driving licences prevents serious offenders from continuing to drive. Strict punishments can discourage drivers from drinking alcohol before driving. Road users may follow speed limits to avoid penalties. Strict punishments help people understand the consequences of breaking traffic laws.",
+                "evidence_vi": "Những khoản phạt tiền cao có thể khiến người lái xe cẩn thận hơn khi tham gia giao thông. Việc tước bằng lái giúp ngăn những người vi phạm nghiêm trọng tiếp tục lái xe. Những hình phạt nghiêm khắc có thể ngăn người lái xe sử dụng rượu bia trước khi lái xe. Người tham gia giao thông có thể tuân thủ giới hạn tốc độ để tránh bị phạt. Các hình phạt nghiêm khắc giúp mọi người nhận thức rõ hơn về hậu quả của việc vi phạm luật giao thông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy fines",
+                      "vi": "các khoản phạt tiền cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "revoke a driving licence",
+                      "vi": "thu hồi bằng lái"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "drink-driving",
+                      "vi": "hành vi lái xe sau khi uống rượu bia"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "follow speed limits",
+                      "vi": "tuân thủ giới hạn tốc độ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "break traffic laws",
+                      "vi": "vi phạm luật giao thông"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: CẢI THIỆN ĐƯỜNG SÁ, GIÁO DỤC LÁI XE VÀ NÂNG CAO NHẬN THỨC MANG LẠI KẾT QUẢ LÂU DÀI",
+                "point_en": "Improving road conditions and raising road users' awareness can address the root causes of accidents and create more sustainable changes.",
+                "point_vi": "Cải thiện điều kiện giao thông và nâng cao nhận thức của người tham gia giao thông có thể giải quyết các nguyên nhân sâu xa của tai nạn và tạo ra sự thay đổi bền vững hơn.",
+                "point_collocations": [
+                  {
+                    "en": "improve road conditions",
+                    "vi": "cải thiện điều kiện đường sá"
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  }
+                ],
+                "evidence_en": "Building and repairing roads helps drivers travel more safely. Installing traffic lights and clear road signs helps reduce the risk of accidents. Driver education helps people understand traffic laws and safe driving practices. Public awareness campaigns help people understand the dangers of careless driving. Children and teenagers can develop safe road habits from an early age.",
+                "evidence_vi": "Xây dựng và sửa chữa đường sá giúp người lái xe di chuyển an toàn hơn. Lắp đặt đèn giao thông và biển báo rõ ràng giúp giảm nguy cơ xảy ra tai nạn. Giáo dục lái xe giúp mọi người hiểu rõ luật giao thông và cách lái xe an toàn. Các chiến dịch nâng cao nhận thức giúp người dân hiểu được sự nguy hiểm của việc lái xe bất cẩn. Trẻ em và thanh thiếu niên có thể hình thành thói quen tham gia giao thông an toàn từ sớm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "build better roads",
+                      "vi": "xây dựng đường sá tốt hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traffic lights",
+                      "vi": "đèn giao thông"
+                    },
+                    {
+                      "en": "road signs",
+                      "vi": "biển báo giao thông"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "driver education",
+                      "vi": "giáo dục người lái xe"
+                    },
+                    {
+                      "en": "safe driving practices",
+                      "vi": "các phương pháp lái xe an toàn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public awareness campaigns",
+                      "vi": "các chiến dịch nâng cao nhận thức cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop safe driving habits",
+                      "vi": "hình thành thói quen lái xe an toàn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VIEW 01: STRICT PUNISHMENTS ARE THE MOST EFFECTIVE WAY TO REDUCE TRAFFIC ACCIDENTS",
+                "point_en": "Imposing strict punishments on traffic violators can improve law compliance and prevent dangerous driving behaviours.",
+                "point_vi": "Áp dụng các hình phạt nghiêm khắc đối với những người vi phạm luật giao thông có thể giúp nâng cao ý thức chấp hành luật và ngăn chặn những hành vi lái xe nguy hiểm.",
+                "point_collocations": [
+                  {
+                    "en": "strict law enforcement",
+                    "vi": "việc thực thi pháp luật nghiêm túc"
+                  },
+                  {
+                    "en": "dangerous driving behaviours",
+                    "vi": "các hành vi lái xe nguy hiểm"
+                  }
+                ],
+                "evidence_en": "Heavy fines create financial pressure, encouraging drivers to think carefully before engaging in dangerous behaviours. Suspending or revoking driving licences prevents repeat offenders from continuing to put others at risk. Strict penalties for drink-driving can reduce cases of driving under the influence of alcohol. Punishing speeding can encourage drivers to follow speed limits and reduce the risk of serious collisions. Strict law enforcement helps create a more disciplined and responsible traffic environment. When people know that traffic violations will be detected and punished, they may think more carefully before breaking traffic laws.",
+                "evidence_vi": "Những khoản phạt tiền lớn tạo ra áp lực tài chính, khiến người lái xe cân nhắc kỹ hơn trước khi thực hiện các hành vi nguy hiểm. Việc đình chỉ hoặc thu hồi bằng lái giúp ngăn những người thường xuyên vi phạm tiếp tục gây nguy hiểm cho người khác. Các hình phạt nghiêm khắc đối với hành vi lái xe sau khi uống rượu bia có thể hạn chế những trường hợp lái xe trong tình trạng mất khả năng kiểm soát. Việc xử phạt hành vi chạy quá tốc độ có thể khiến người lái xe tuân thủ giới hạn tốc độ và giảm nguy cơ va chạm nghiêm trọng. Việc thực thi luật giao thông nghiêm túc giúp tạo ra môi trường giao thông có tính kỷ luật và trách nhiệm hơn. Khi người dân biết rằng các hành vi vi phạm sẽ bị phát hiện và xử lý, họ có thể cân nhắc kỹ hơn trước khi vi phạm luật giao thông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy fines",
+                      "vi": "các khoản phạt tiền cao"
+                    },
+                    {
+                      "en": "financial pressure",
+                      "vi": "áp lực tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "repeat offenders",
+                      "vi": "người tái phạm"
+                    },
+                    {
+                      "en": "put others at risk",
+                      "vi": "đặt người khác vào tình thế nguy hiểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "drink-driving",
+                      "vi": "hành vi lái xe sau khi uống rượu bia"
+                    },
+                    {
+                      "en": "drive under the influence",
+                      "vi": "lái xe trong tình trạng bị ảnh hưởng bởi chất kích thích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "speeding",
+                      "vi": "hành vi chạy quá tốc độ"
+                    },
+                    {
+                      "en": "follow speed limits",
+                      "vi": "tuân thủ giới hạn tốc độ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strict law enforcement",
+                      "vi": "việc thực thi pháp luật nghiêm túc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prevent traffic violations",
+                      "vi": "ngăn chặn vi phạm giao thông"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "VIEW 02: IMPROVING ROAD CONDITIONS, DRIVER EDUCATION AND PUBLIC AWARENESS CAN BRING LONG-TERM RESULTS",
+                "point_en": "Improving road conditions and raising road users' awareness can address the root causes of accidents and create more sustainable changes.",
+                "point_vi": "Cải thiện điều kiện giao thông và nâng cao nhận thức của người tham gia giao thông có thể giải quyết các nguyên nhân sâu xa của tai nạn và tạo ra sự thay đổi bền vững hơn.",
+                "point_collocations": [
+                  {
+                    "en": "road infrastructure",
+                    "vi": "cơ sở hạ tầng giao thông đường bộ"
+                  },
+                  {
+                    "en": "sustainable results",
+                    "vi": "kết quả bền vững"
+                  }
+                ],
+                "evidence_en": "Building better roads, widening busy routes and repairing dangerous sections can reduce the risk of accidents. Installing street lighting, clear signs and road markings helps drivers recognize dangers and make appropriate decisions. High-quality driver training programmes help new drivers develop the skills to handle different situations and control their vehicles. Traffic law education helps drivers understand their responsibilities and the consequences of unsafe behaviours. Public campaigns can remind communities about the dangers of speeding, using mobile phones and drink-driving. Developing self-awareness and safe driving habits from an early age can create long-term changes in road users' behaviour.",
+                "evidence_vi": "Xây dựng đường sá chất lượng tốt, mở rộng những tuyến đường đông đúc và sửa chữa các đoạn đường nguy hiểm có thể giảm nguy cơ tai nạn. Lắp đặt hệ thống chiếu sáng, biển báo và vạch kẻ đường rõ ràng giúp người lái xe nhận biết nguy hiểm và đưa ra quyết định phù hợp. Các chương trình đào tạo lái xe chất lượng giúp người mới lái xe phát triển kỹ năng xử lý tình huống và kiểm soát phương tiện. Việc giáo dục về luật giao thông giúp người lái xe hiểu rõ trách nhiệm và hậu quả của những hành vi thiếu an toàn. Các chiến dịch truyền thông có thể nhắc nhở cộng đồng về những nguy hiểm của việc chạy quá tốc độ, sử dụng điện thoại và lái xe sau khi uống rượu bia. Việc hình thành ý thức tự giác và thói quen lái xe an toàn từ sớm có thể tạo ra những thay đổi lâu dài trong hành vi tham gia giao thông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "widen busy roads",
+                      "vi": "mở rộng các tuyến đường đông đúc"
+                    },
+                    {
+                      "en": "repair dangerous roads",
+                      "vi": "sửa chữa những đoạn đường nguy hiểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "street lighting",
+                      "vi": "hệ thống chiếu sáng đường phố"
+                    },
+                    {
+                      "en": "road markings",
+                      "vi": "vạch kẻ đường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "driver training programmes",
+                      "vi": "các chương trình đào tạo lái xe"
+                    },
+                    {
+                      "en": "control a vehicle",
+                      "vi": "kiểm soát phương tiện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traffic law education",
+                      "vi": "giáo dục về luật giao thông"
+                    },
+                    {
+                      "en": "traffic responsibilities",
+                      "vi": "trách nhiệm khi tham gia giao thông"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public awareness campaigns",
+                      "vi": "các chiến dịch nâng cao nhận thức cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop safe driving habits",
+                      "vi": "hình thành thói quen lái xe an toàn"
+                    },
+                    {
+                      "en": "long-term changes",
+                      "vi": "những thay đổi lâu dài"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "road traffic accidents",
+              "vi": "tai nạn giao thông đường bộ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traffic violations",
+              "vi": "các hành vi vi phạm giao thông",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "traffic offenders",
+              "vi": "người vi phạm giao thông",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "strict punishments",
+              "vi": "các hình phạt nghiêm khắc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "heavy fines",
+              "vi": "các khoản phạt tiền cao",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "impose fines on drivers",
+              "vi": "phạt tiền người lái xe",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "driving licence suspension",
+              "vi": "việc đình chỉ bằng lái",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "revoke a driving licence",
+              "vi": "thu hồi bằng lái",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "repeat offenders",
+              "vi": "người tái phạm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "road safety",
+              "vi": "an toàn giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "road infrastructure",
+              "vi": "cơ sở hạ tầng giao thông đường bộ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "improve road conditions",
+              "vi": "cải thiện điều kiện đường sá",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "build better roads",
+              "vi": "xây dựng đường sá tốt hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "widen busy roads",
+              "vi": "mở rộng các tuyến đường đông đúc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "repair dangerous roads",
+              "vi": "sửa chữa những đoạn đường nguy hiểm",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "street lighting",
+              "vi": "hệ thống chiếu sáng đường phố",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traffic lights",
+              "vi": "đèn giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "road signs",
+              "vi": "biển báo giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "violation",
+                "ipa": "/ˌvaɪəˈleɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "hành vi vi phạm",
+                "example_en": "Strict fines discourage drivers from committing serious traffic violations.",
+                "example_vi": "Mức phạt nghiêm khắc ngăn cản người lái xe thực hiện các hành vi vi phạm giao thông nghiêm trọng.",
+                "word_family": [
+                  {
+                    "word": "violate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "violator",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "compliance",
+                "ipa": "/kəmˈplaɪəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tuân thủ",
+                "example_en": "Consistent police checks improve law compliance on major highways.",
+                "example_vi": "Các đợt kiểm tra nhất quán của cảnh sát giúp cải thiện sự tuân thủ pháp luật trên quốc lộ.",
+                "word_family": [
+                  {
+                    "word": "comply",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "offender",
+                "ipa": "/əˈfendər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "người vi phạm, người phạm lỗi",
+                "example_en": "Revoking licences stops repeat offenders from endangering other road users.",
+                "example_vi": "Thu hồi bằng lái ngăn người tái phạm tiếp tục gây nguy hiểm cho người tham gia giao thông khác.",
+                "word_family": [
+                  {
+                    "word": "offence",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "offend",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "suspend",
+                "ipa": "/səˈspend/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "đình chỉ, tạm dừng",
+                "example_en": "Authorities may suspend a driver's licence after reckless speeding.",
+                "example_vi": "Cơ quan chức năng có thể đình chỉ bằng lái của tài xế sau hành vi chạy quá tốc độ liều lĩnh.",
+                "word_family": [
+                  {
+                    "word": "suspension",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "revoke",
+                "ipa": "/rɪˈvəʊk/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "thu hồi, tước bỏ",
+                "example_en": "Courts can revoke driving licences in severe drink-driving cases.",
+                "example_vi": "Tòa án có thể thu hồi bằng lái trong các vụ lái xe sau khi uống rượu bia nghiêm trọng.",
+                "word_family": []
+              },
+              {
+                "word": "collision",
+                "ipa": "/kəˈlɪʒn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "vụ va chạm",
+                "example_en": "Obeying speed limits significantly lowers the risk of fatal collisions.",
+                "example_vi": "Tuân thủ giới hạn tốc độ làm giảm đáng kể nguy cơ va chạm chết người.",
+                "word_family": [
+                  {
+                    "word": "collide",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "enforcement",
+                "ipa": "/ɪnˈfɔːsmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự thực thi (pháp luật)",
+                "example_en": "Fair and strict law enforcement builds a disciplined traffic culture.",
+                "example_vi": "Việc thực thi pháp luật công bằng và nghiêm túc xây dựng văn hóa giao thông có kỷ luật.",
+                "word_family": [
+                  {
+                    "word": "enforce",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "detect",
+                "ipa": "/dɪˈtekt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "phát hiện",
+                "example_en": "Speed cameras quickly detect drivers breaking road regulations.",
+                "example_vi": "Camera tốc độ nhanh chóng phát hiện các tài xế vi phạm quy định đường bộ.",
+                "word_family": [
+                  {
+                    "word": "detection",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "irresponsible",
+                "ipa": "/ˌɪrɪˈspɒnsəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thiếu trách nhiệm",
+                "example_en": "Heavy penalties help discourage irresponsible driving on busy streets.",
+                "example_vi": "Hình phạt nặng giúp ngăn chặn hành vi lái xe thiếu trách nhiệm trên các tuyến phố đông đúc.",
+                "word_family": [
+                  {
+                    "word": "responsible",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "responsibility",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "infrastructure",
+                "ipa": "/ˈɪnfrəstrʌktʃər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "cơ sở hạ tầng",
+                "example_en": "Upgrading road infrastructure prevents many avoidable accidents.",
+                "example_vi": "Nâng cấp cơ sở hạ tầng giao thông giúp ngăn chặn nhiều vụ tai nạn có thể tránh được.",
+                "word_family": []
+              },
+              {
+                "word": "widen",
+                "ipa": "/ˈwaɪdn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "mở rộng",
+                "example_en": "Local authorities plan to widen busy roads near industrial zones.",
+                "example_vi": "Chính quyền địa phương dự kiến mở rộng các tuyến đường đông đúc gần khu công nghiệp.",
+                "word_family": [
+                  {
+                    "word": "wide",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "width",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "marking",
+                "ipa": "/ˈmɑːkɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "vạch kẻ (đường), dấu hiệu",
+                "example_en": "Clear white road markings guide drivers safely through intersections.",
+                "example_vi": "Vạch kẻ đường màu trắng rõ ràng dẫn hướng người lái xe an toàn qua giao lộ.",
+                "word_family": [
+                  {
+                    "word": "mark",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "vehicle",
+                "ipa": "/ˈviːəkl/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phương tiện giao thông",
+                "example_en": "Proper driver training helps learners control a vehicle confidently.",
+                "example_vi": "Đào tạo lái xe bài bản giúp người học kiểm soát phương tiện một cách tự tin.",
+                "word_family": []
+              },
+              {
+                "word": "campaign",
+                "ipa": "/kæmˈpeɪn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chiến dịch",
+                "example_en": "Public awareness campaigns remind citizens not to use phones while driving.",
+                "example_vi": "Các chiến dịch nâng cao nhận thức nhắc nhở người dân không dùng điện thoại khi lái xe.",
+                "word_family": []
+              },
+              {
+                "word": "sustainable",
+                "ipa": "/səˈsteɪnəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "bền vững, lâu dài",
+                "example_en": "Combining education with safer roads creates sustainable safety results.",
+                "example_vi": "Kết hợp giáo dục với đường sá an toàn hơn tạo ra kết quả an toàn bền vững.",
+                "word_family": [
+                  {
+                    "word": "sustainably",
+                    "pos": "adv"
+                  },
+                  {
+                    "word": "sustainability",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "consequence",
+                "ipa": "/ˈkɒnsɪkwəns/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "hậu quả",
+                "example_en": "Drivers must understand the serious consequences of reckless speeding.",
+                "example_vi": "Người lái xe phải hiểu hậu quả nghiêm trọng của việc chạy quá tốc độ liều lĩnh.",
+                "word_family": [
+                  {
+                    "word": "consequently",
+                    "pos": "adv"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "traffic_strict_punishments",
+                "badge": "VIEW 01 – HÌNH PHẠT NGHIÊM KHẮC",
+                "theme": "Strict punishments – Hình phạt nghiêm khắc",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "road traffic accidents",
+                    "vi": "tai nạn giao thông đường bộ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Road traffic accidents cause serious injuries and economic losses every year.",
+                    "example_vi": "Tai nạn giao thông đường bộ gây thương tích nghiêm trọng và thiệt hại kinh tế mỗi năm."
+                  },
+                  {
+                    "en": "traffic violations",
+                    "vi": "các hành vi vi phạm giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Authorities use cameras to record traffic violations accurately.",
+                    "example_vi": "Cơ quan chức năng sử dụng camera để ghi nhận chính xác các hành vi vi phạm giao thông."
+                  },
+                  {
+                    "en": "traffic offenders",
+                    "vi": "người vi phạm giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict fines should be applied fairly to all traffic offenders.",
+                    "example_vi": "Các khoản phạt nghiêm khắc nên được áp dụng công bằng với mọi người vi phạm giao thông."
+                  },
+                  {
+                    "en": "strict punishments",
+                    "vi": "các hình phạt nghiêm khắc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some people believe strict punishments quickly deter reckless drivers.",
+                    "example_vi": "Một số người tin rằng các hình phạt nghiêm khắc nhanh chóng răn đe tài xế liều lĩnh."
+                  },
+                  {
+                    "en": "heavy fines",
+                    "vi": "các khoản phạt tiền cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy fines encourage road users to think twice before breaking laws.",
+                    "example_vi": "Các khoản phạt tiền cao khuyến khích người tham gia giao thông cân nhắc kỹ trước khi vi phạm."
+                  },
+                  {
+                    "en": "impose fines on drivers",
+                    "vi": "phạt tiền người lái xe",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Police officers impose fines on drivers for running red lights.",
+                    "example_vi": "Cảnh sát giao thông phạt tiền người lái xe vì hành vi vượt đèn đỏ."
+                  },
+                  {
+                    "en": "driving licence suspension",
+                    "vi": "việc đình chỉ bằng lái",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Driving licence suspension temporarily removes dangerous drivers from streets.",
+                    "example_vi": "Việc đình chỉ bằng lái tạm thời loại bỏ những tài xế nguy hiểm khỏi đường phố."
+                  },
+                  {
+                    "en": "revoke a driving licence",
+                    "vi": "thu hồi bằng lái",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Governments should revoke a driving licence after repeated severe violations.",
+                    "example_vi": "Chính phủ nên thu hồi bằng lái sau nhiều lần vi phạm nghiêm trọng."
+                  },
+                  {
+                    "en": "repeat offenders",
+                    "vi": "người tái phạm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Stricter penalties are necessary to stop repeat offenders from endangering others.",
+                    "example_vi": "Hình phạt nghiêm khắc hơn là cần thiết để ngăn người tái phạm gây nguy hiểm cho người khác."
+                  },
+                  {
+                    "en": "drink-driving",
+                    "vi": "hành vi lái xe sau khi uống rượu bia",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Harsh penalties have significantly reduced drink-driving in many cities.",
+                    "example_vi": "Các hình phạt nặng đã làm giảm đáng kể hành vi lái xe sau khi uống rượu bia ở nhiều thành phố."
+                  },
+                  {
+                    "en": "drive under the influence",
+                    "vi": "lái xe trong tình trạng bị ảnh hưởng bởi chất kích thích",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "It is extremely dangerous to drive under the influence of alcohol.",
+                    "example_vi": "Lái xe trong tình trạng bị ảnh hưởng bởi rượu bia là vô cùng nguy hiểm."
+                  },
+                  {
+                    "en": "speeding",
+                    "vi": "hành vi chạy quá tốc độ",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Speeding remains one of the leading causes of deadly highway crashes.",
+                    "example_vi": "Hành vi chạy quá tốc độ vẫn là một trong những nguyên nhân hàng đầu gây tai nạn chết người trên cao tốc."
+                  },
+                  {
+                    "en": "follow speed limits",
+                    "vi": "tuân thủ giới hạn tốc độ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Motorists are more likely to follow speed limits when cameras are installed.",
+                    "example_vi": "Người lái xe có xu hướng tuân thủ giới hạn tốc độ hơn khi camera được lắp đặt."
+                  },
+                  {
+                    "en": "break traffic laws",
+                    "vi": "vi phạm luật giao thông",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Drivers think more carefully before breaking traffic laws when fines are high.",
+                    "example_vi": "Tài xế cân nhắc kỹ hơn trước khi vi phạm luật giao thông khi mức phạt cao."
+                  },
+                  {
+                    "en": "dangerous driving behaviours",
+                    "vi": "các hành vi lái xe nguy hiểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Strict enforcement helps curb dangerous driving behaviours on urban roads.",
+                    "example_vi": "Thực thi nghiêm giúp kiềm chế các hành vi lái xe nguy hiểm trên đường phố đô thị."
+                  },
+                  {
+                    "en": "discourage irresponsible driving",
+                    "vi": "ngăn chặn hành vi lái xe thiếu trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Tough penalties effectively discourage irresponsible driving at night.",
+                    "example_vi": "Hình phạt nghiêm khắc ngăn chặn hiệu quả hành vi lái xe thiếu trách nhiệm vào ban đêm."
+                  },
+                  {
+                    "en": "law compliance",
+                    "vi": "sự tuân thủ pháp luật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clear penalties strengthen public law compliance across the country.",
+                    "example_vi": "Hình phạt rõ ràng củng cố sự tuân thủ pháp luật của công chúng trên cả nước."
+                  },
+                  {
+                    "en": "strict law enforcement",
+                    "vi": "việc thực thi pháp luật nghiêm túc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strict law enforcement creates a safer and more disciplined traffic environment.",
+                    "example_vi": "Việc thực thi pháp luật nghiêm túc tạo ra môi trường giao thông an toàn và có kỷ luật hơn."
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Expensive traffic fines put strong financial pressure on careless drivers.",
+                    "example_vi": "Khoản tiền phạt giao thông đắt đỏ tạo áp lực tài chính lớn lên người lái xe bất cẩn."
+                  },
+                  {
+                    "en": "put others at risk",
+                    "vi": "đặt người khác vào tình thế nguy hiểm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Driving recklessly can put pedestrians and passengers at risk.",
+                    "example_vi": "Lái xe ẩu có thể đặt người đi bộ và hành khách vào tình thế nguy hiểm."
+                  },
+                  {
+                    "en": "prevent traffic violations",
+                    "vi": "ngăn chặn vi phạm giao thông",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Regular patrols help police prevent traffic violations effectively.",
+                    "example_vi": "Tuần tra thường xuyên giúp cảnh sát ngăn chặn vi phạm giao thông hiệu quả."
+                  },
+                  {
+                    "en": "consequences of violations",
+                    "vi": "hậu quả của các hành vi vi phạm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Drivers must recognize the legal and personal consequences of violations.",
+                    "example_vi": "Người lái xe phải nhận thức hậu quả pháp lý và cá nhân của các hành vi vi phạm."
+                  }
+                ]
+              },
+              {
+                "id": "traffic_improving_safety",
+                "badge": "VIEW 02 – HẠ TẦNG, GIÁO DỤC & NHẬN THỨC",
+                "theme": "Improving road safety – Cải thiện an toàn giao thông",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "road safety",
+                    "vi": "an toàn giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Improving road safety requires cooperation between authorities and citizens.",
+                    "example_vi": "Cải thiện an toàn giao thông đòi hỏi sự hợp tác giữa chính quyền và người dân."
+                  },
+                  {
+                    "en": "road infrastructure",
+                    "vi": "cơ sở hạ tầng giao thông đường bộ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Modern road infrastructure makes daily commuting safer and smoother.",
+                    "example_vi": "Cơ sở hạ tầng giao thông đường bộ hiện đại giúp việc đi lại hằng ngày an toàn và thông suốt hơn."
+                  },
+                  {
+                    "en": "improve road conditions",
+                    "vi": "cải thiện điều kiện đường sá",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Governments should invest more money to improve road conditions in rural areas.",
+                    "example_vi": "Chính phủ nên đầu tư thêm ngân sách để cải thiện điều kiện đường sá ở vùng nông thôn."
+                  },
+                  {
+                    "en": "build better roads",
+                    "vi": "xây dựng đường sá tốt hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Spending public funds to build better roads directly lowers crash rates.",
+                    "example_vi": "Chi ngân sách công để xây dựng đường sá tốt hơn trực tiếp giảm tỷ lệ tai nạn."
+                  },
+                  {
+                    "en": "widen busy roads",
+                    "vi": "mở rộng các tuyến đường đông đúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Cities should widen busy roads to reduce congestion and side collisions.",
+                    "example_vi": "Các thành phố nên mở rộng các tuyến đường đông đúc để giảm ùn tắc và va chạm."
+                  },
+                  {
+                    "en": "repair dangerous roads",
+                    "vi": "sửa chữa những đoạn đường nguy hiểm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Promptly repairing dangerous roads prevents vehicles from slipping or crashing.",
+                    "example_vi": "Kịp thời sửa chữa những đoạn đường nguy hiểm giúp ngăn xe trượt ngã hay va chạm."
+                  },
+                  {
+                    "en": "street lighting",
+                    "vi": "hệ thống chiếu sáng đường phố",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Bright street lighting improves visibility for motorists at night.",
+                    "example_vi": "Hệ thống chiếu sáng đường phố rõ giúp cải thiện tầm nhìn cho người lái xe vào ban đêm."
+                  },
+                  {
+                    "en": "traffic lights",
+                    "vi": "đèn giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Installing traffic lights at crowded junctions prevents chaotic crossings.",
+                    "example_vi": "Lắp đặt đèn giao thông tại các giao lộ đông đúc ngăn chặn tình trạng sang đường hỗn loạn."
+                  },
+                  {
+                    "en": "road signs",
+                    "vi": "biển báo giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Clear road signs warn drivers about sharp turns and school zones.",
+                    "example_vi": "Biển báo giao thông rõ ràng cảnh báo tài xế về khúc cua gấp và khu vực trường học."
+                  },
+                  {
+                    "en": "road markings",
+                    "vi": "vạch kẻ đường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Well-painted road markings help vehicles stay neatly in their lanes.",
+                    "example_vi": "Vạch kẻ đường sơn rõ giúp các phương tiện đi đúng làn đường gọn gàng."
+                  },
+                  {
+                    "en": "reduce the risk of accidents",
+                    "vi": "giảm nguy cơ tai nạn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Better lighting and clear signs significantly reduce the risk of accidents.",
+                    "example_vi": "Chiếu sáng tốt hơn và biển báo rõ ràng giúp giảm đáng kể nguy cơ tai nạn."
+                  },
+                  {
+                    "en": "driver education",
+                    "vi": "giáo dục người lái xe",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Comprehensive driver education prepares beginners for real traffic challenges.",
+                    "example_vi": "Giáo dục người lái xe toàn diện chuẩn bị cho người mới trước các thách thức giao thông thực tế."
+                  },
+                  {
+                    "en": "driver training programmes",
+                    "vi": "các chương trình đào tạo lái xe",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High-quality driver training programmes teach essential hazard perception skills.",
+                    "example_vi": "Các chương trình đào tạo lái xe chất lượng cao dạy kỹ năng nhận diện nguy hiểm thiết yếu."
+                  },
+                  {
+                    "en": "safe driving practices",
+                    "vi": "các phương pháp lái xe an toàn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Instructors emphasize safe driving practices such as keeping safe distances.",
+                    "example_vi": "Giảng viên nhấn mạnh các phương pháp lái xe an toàn như giữ khoảng cách an toàn."
+                  },
+                  {
+                    "en": "handle different situations",
+                    "vi": "xử lý các tình huống khác nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Practical lessons help new drivers handle different situations calmly.",
+                    "example_vi": "Các buổi thực hành giúp tài xế mới bình tĩnh xử lý các tình huống khác nhau."
+                  },
+                  {
+                    "en": "control a vehicle",
+                    "vi": "kiểm soát phương tiện",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Training courses ensure drivers can control a vehicle safely in bad weather.",
+                    "example_vi": "Các khóa đào tạo bảo đảm người lái có thể kiểm soát phương tiện an toàn trong thời tiết xấu."
+                  },
+                  {
+                    "en": "public awareness campaigns",
+                    "vi": "các chiến dịch nâng cao nhận thức cộng đồng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Public awareness campaigns highlight the deadly risks of distracted driving.",
+                    "example_vi": "Các chiến dịch nâng cao nhận thức cộng đồng nhấn mạnh rủi ro chết người của việc lái xe mất tập trung."
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Television and social media help authorities raise public awareness about road rules.",
+                    "example_vi": "Truyền hình và mạng xã hội giúp cơ quan chức năng nâng cao nhận thức cộng đồng về luật giao thông."
+                  },
+                  {
+                    "en": "road users",
+                    "vi": "người tham gia giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "All road users should respect pedestrians, cyclists, and motorcyclists.",
+                    "example_vi": "Mọi người tham gia giao thông nên tôn trọng người đi bộ, người đi xe đạp và xe máy."
+                  },
+                  {
+                    "en": "traffic law education",
+                    "vi": "giáo dục về luật giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Schools should introduce traffic law education to students from an early age.",
+                    "example_vi": "Nhà trường nên đưa giáo dục về luật giao thông đến với học sinh từ sớm."
+                  },
+                  {
+                    "en": "traffic responsibilities",
+                    "vi": "trách nhiệm khi tham gia giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Every licensed driver must understand their daily traffic responsibilities.",
+                    "example_vi": "Mỗi người lái xe có bằng đều phải hiểu trách nhiệm khi tham gia giao thông hằng ngày."
+                  },
+                  {
+                    "en": "develop safe driving habits",
+                    "vi": "hình thành thói quen lái xe an toàn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Early instruction helps young people develop safe driving habits for life.",
+                    "example_vi": "Hướng dẫn từ sớm giúp người trẻ hình thành thói quen lái xe an toàn suốt đời."
+                  },
+                  {
+                    "en": "personal responsibility",
+                    "vi": "trách nhiệm cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Lasting road safety depends heavily on every driver's personal responsibility.",
+                    "example_vi": "An toàn giao thông bền vững phụ thuộc lớn vào trách nhiệm cá nhân của mỗi người lái."
+                  },
+                  {
+                    "en": "long-term changes",
+                    "vi": "những thay đổi lâu dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Education and cultural shifts produce long-term changes in road behaviour.",
+                    "example_vi": "Giáo dục và thay đổi văn hóa tạo ra những thay đổi lâu dài trong hành vi giao thông."
+                  },
+                  {
+                    "en": "sustainable results",
+                    "vi": "kết quả bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Upgrading infrastructure and training delivers sustainable results in road safety.",
+                    "example_vi": "Nâng cấp hạ tầng và đào tạo mang lại kết quả bền vững về an toàn giao thông."
+                  }
+                ]
+              },
+              {
+                "id": "traffic_opinion",
+                "badge": "QUAN ĐIỂM CÁ NHÂN & CẤU TRÚC VIẾT",
+                "theme": "Personal opinion – Cụm từ nêu quan điểm cá nhân",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "improve road safety",
+                    "vi": "cải thiện an toàn giao thông",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Countries need combined policies to improve road safety effectively.",
+                    "example_vi": "Các quốc gia cần những chính sách kết hợp để cải thiện an toàn giao thông hiệu quả."
+                  },
+                  {
+                    "en": "reduce traffic accidents",
+                    "vi": "giảm tai nạn giao thông",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Better education and safer highways work together to reduce traffic accidents.",
+                    "example_vi": "Giáo dục tốt hơn và đường sá an toàn hơn phối hợp cùng nhau để giảm tai nạn giao thông."
+                  },
+                  {
+                    "en": "prevent dangerous behaviours",
+                    "vi": "ngăn chặn các hành vi nguy hiểm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Visible penalties help prevent dangerous behaviours on crowded roads.",
+                    "example_vi": "Hình phạt rõ ràng giúp ngăn chặn các hành vi nguy hiểm trên những tuyến đường đông đúc."
+                  },
+                  {
+                    "en": "address the root causes",
+                    "vi": "giải quyết các nguyên nhân gốc rễ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Driver training and road upgrades address the root causes of traffic crashes.",
+                    "example_vi": "Đào tạo lái xe và nâng cấp đường sá giải quyết các nguyên nhân gốc rễ của tai nạn giao thông."
+                  },
+                  {
+                    "en": "in the long term",
+                    "vi": "về lâu dài",
+                    "type": "Cụm trạng từ",
+                    "level": "B1",
+                    "example_en": "Educating young road users brings stronger benefits in the long term.",
+                    "example_vi": "Giáo dục người tham gia giao thông trẻ mang lại lợi ích mạnh mẽ hơn về lâu dài."
+                  },
+                  {
+                    "en": "in the short term",
+                    "vi": "trong ngắn hạn",
+                    "type": "Cụm trạng từ",
+                    "level": "B1",
+                    "example_en": "Heavy fines can quickly change driver behaviour in the short term.",
+                    "example_vi": "Mức phạt tiền cao có thể nhanh chóng thay đổi hành vi tài xế trong ngắn hạn."
+                  },
+                  {
+                    "en": "combine A with B",
+                    "vi": "kết hợp A với B",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Governments should combine strict law enforcement with better driver education.",
+                    "example_vi": "Chính phủ nên kết hợp thực thi pháp luật nghiêm với giáo dục lái xe tốt hơn."
+                  },
+                  {
+                    "en": "create sustainable changes",
+                    "vi": "tạo ra những thay đổi bền vững",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Raising awareness from school age helps create sustainable changes.",
+                    "example_vi": "Nâng cao nhận thức từ tuổi học sinh giúp tạo ra những thay đổi bền vững."
+                  },
+                  {
+                    "en": "develop personal responsibility",
+                    "vi": "hình thành trách nhiệm cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Public campaigns encourage citizens to develop personal responsibility on the road.",
+                    "example_vi": "Các chiến dịch cộng đồng khuyến khích công dân hình thành trách nhiệm cá nhân khi đi đường."
+                  },
+                  {
+                    "en": "make roads safer",
+                    "vi": "làm cho đường sá an toàn hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Installing lighting and clear signs helps make roads safer for everyone.",
+                    "example_vi": "Lắp đặt chiếu sáng và biển báo rõ ràng giúp làm cho đường sá an toàn hơn cho mọi người."
+                  },
+                  {
+                    "en": "use roads more safely",
+                    "vi": "tham gia giao thông an toàn hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Traffic lessons teach children how to use roads more safely every day.",
+                    "example_vi": "Các bài học giao thông dạy trẻ cách tham gia giao thông an toàn hơn mỗi ngày."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, <strong>the best way to reduce road traffic accidents</strong> has become a common topic of discussion. Some people believe that <strong><em>strict punishments for traffic violations are the most effective measure</em></strong>, while others argue that <strong><em>improving road infrastructure, driver education, and public awareness brings better long-term results</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>imposing strict punishments on traffic violators can improve law compliance and prevent dangerous driving behaviours</em>.</strong> First, heavy fines can encourage drivers to be more careful on the roads. Second, taking away driving licences prevents serious offenders from continuing to drive. In addition, strict punishments can discourage drivers from drinking alcohol before driving. Moreover, road users may follow speed limits to avoid penalties. Finally, strict punishments help people understand the consequences of breaking traffic laws.\n\n<strong>On the other hand, it is believed that <em>improving road conditions and raising road users' awareness can address the root causes of accidents and create more sustainable changes</em>.</strong> First, building and repairing roads helps drivers travel more safely. Second, installing traffic lights and clear road signs helps reduce the risk of accidents. In addition, driver education helps people understand traffic laws and safe driving practices. Moreover, public awareness campaigns help people understand the dangers of careless driving. Finally, children and teenagers can develop safe road habits from an early age.\n\nIn conclusion, both views have their own reasons. However, <strong><em>I believe that improving roads and educating road users are more effective measures in the long term</em></strong>. <strong><em>This is because these measures help people understand traffic laws and learn how to use roads more safely.</em></strong>",
+          "translation_b1": "Ngày nay, <strong>biện pháp tốt nhất để giảm tai nạn giao thông đường bộ</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>các hình phạt nghiêm khắc đối với vi phạm giao thông là biện pháp hiệu quả nhất</em></strong>, trong khi những người khác lại cho rằng <strong><em>cải thiện cơ sở hạ tầng đường bộ, giáo dục lái xe và nâng cao nhận thức cộng đồng mang lại kết quả lâu dài tốt hơn</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>áp dụng các hình phạt nghiêm khắc đối với những người vi phạm luật giao thông có thể giúp nâng cao ý thức chấp hành luật và ngăn chặn những hành vi lái xe nguy hiểm</em>.</strong> Trước hết, những khoản phạt tiền cao có thể khiến người lái xe cẩn thận hơn khi tham gia giao thông. Thứ hai, việc tước bằng lái giúp ngăn những người vi phạm nghiêm trọng tiếp tục lái xe. Ngoài ra, những hình phạt nghiêm khắc có thể ngăn người lái xe sử dụng rượu bia trước khi lái xe. Hơn nữa, người tham gia giao thông có thể tuân thủ giới hạn tốc độ để tránh bị phạt. Cuối cùng, các hình phạt nghiêm khắc giúp mọi người nhận thức rõ hơn về hậu quả của việc vi phạm luật giao thông.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>cải thiện điều kiện giao thông và nâng cao nhận thức của người tham gia giao thông có thể giải quyết các nguyên nhân sâu xa của tai nạn và tạo ra sự thay đổi bền vững hơn</em>.</strong> Trước hết, xây dựng và sửa chữa đường sá giúp người lái xe di chuyển an toàn hơn. Thứ hai, lắp đặt đèn giao thông và biển báo rõ ràng giúp giảm nguy cơ xảy ra tai nạn. Ngoài ra, giáo dục lái xe giúp mọi người hiểu rõ luật giao thông và cách lái xe an toàn. Hơn nữa, các chiến dịch nâng cao nhận thức giúp người dân hiểu được sự nguy hiểm của việc lái xe bất cẩn. Cuối cùng, trẻ em và thanh thiếu niên có thể hình thành thói quen tham gia giao thông an toàn từ sớm.\n\nTóm lại, cả hai quan điểm đều có những lý do riêng. Tuy nhiên, <strong><em>tôi cho rằng cải thiện đường sá và giáo dục người tham gia giao thông là những biện pháp hiệu quả hơn về lâu dài</em></strong>. <strong><em>Bởi vì những biện pháp này giúp mọi người hiểu luật giao thông và biết cách tham gia giao thông an toàn hơn.</em></strong>",
+          "sample_b2": "Nowadays, <strong>effective measures to reduce road traffic accidents</strong> remain a subject of widespread public debate. While some people believe that <strong><em>imposing strict punishments on traffic offenders is the fastest way to discourage reckless driving</em></strong>, others contend that <strong><em>better road infrastructure, driver education, and public awareness campaigns deliver more sustainable safety outcomes</em></strong>. <strong>This essay will examine both perspectives before presenting my own opinion.</strong>\n\n<strong>On the one hand, <em>imposing strict punishments on traffic violators can improve law compliance and prevent dangerous driving behaviours</em>.</strong> Heavy fines place clear financial pressure on motorists, encouraging drivers to think carefully before engaging in risky actions. Suspending or revoking driving licences also prevents repeat offenders from continuing to put innocent road users at risk. In addition, strict penalties for drink-driving significantly reduce cases of driving under the influence of alcohol. Punishing speeding likewise encourages drivers to follow speed limits and lowers the risk of serious collisions. Overall, strict law enforcement helps build a more disciplined and responsible traffic environment. When citizens know that traffic violations will be detected and punished consistently, they think much more carefully before breaking road laws.\n\n<strong>On the other hand, <em>improving road conditions and raising road users' awareness can address the root causes of accidents and create more sustainable changes</em>.</strong> Building better roads, widening busy routes, and repairing dangerous sections directly reduce accident hazards. Installing street lighting, clear signs, and visible road markings further helps drivers recognize dangers early and make sound decisions. High-quality driver training programmes also equip new drivers with practical skills to handle difficult situations and control their vehicles safely. Meanwhile, traffic law education helps drivers understand their civic responsibilities and the consequences of unsafe behaviour. Public campaigns can regularly remind communities about the dangers of speeding, using mobile phones, and drink-driving. Over time, developing self-awareness and safe driving habits from an early age fosters lasting changes in road users' behaviour.\n\nIn conclusion, both strict deterrence and preventive measures play essential roles in road safety. <strong><em>In my opinion, governments should combine infrastructure improvements and traffic education with strict punishments.</em></strong> <strong><em>Although punishments can discourage traffic violations in the short term, building safer roads and developing personal responsibility can reduce traffic accidents more sustainably.</em></strong>",
+          "translation_b2": "Ngày nay, <strong>những biện pháp hiệu quả nhằm giảm tai nạn giao thông đường bộ</strong> vẫn là chủ đề gây nhiều tranh luận rộng rãi. Trong khi một số người tin rằng <strong><em>áp dụng hình phạt nghiêm khắc đối với người vi phạm giao thông là cách nhanh nhất để ngăn chặn hành vi lái xe ẩu</em></strong>, những người khác lại cho rằng <strong><em>cơ sở hạ tầng đường bộ tốt hơn, giáo dục lái xe và chiến dịch nâng cao nhận thức mang lại kết quả an toàn bền vững hơn</em></strong>. <strong>Bài luận này sẽ phân tích cả hai góc nhìn trước khi trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, <em>áp dụng các hình phạt nghiêm khắc đối với những người vi phạm luật giao thông có thể giúp nâng cao ý thức chấp hành luật và ngăn chặn những hành vi lái xe nguy hiểm</em>.</strong> Những khoản phạt tiền lớn tạo áp lực tài chính rõ rệt lên người điều khiển phương tiện, khuyến khích họ cân nhắc kỹ trước khi thực hiện hành vi mạo hiểm. Việc đình chỉ hoặc thu hồi bằng lái cũng ngăn người tái phạm tiếp tục đặt những người tham gia giao thông vô tội vào tình thế nguy hiểm. Ngoài ra, hình phạt nghiêm khắc đối với hành vi lái xe sau khi uống rượu bia giúp giảm đáng kể các trường hợp lái xe trong tình trạng say xỉn. Việc xử phạt chạy quá tốc độ cũng khuyến khích tài xế tuân thủ giới hạn tốc độ và giảm nguy cơ va chạm nghiêm trọng. Nhìn chung, việc thực thi pháp luật nghiêm túc giúp xây dựng môi trường giao thông có kỷ luật và trách nhiệm hơn. Khi người dân biết rằng các hành vi vi phạm sẽ bị phát hiện và xử lý nhất quán, họ sẽ cân nhắc kỹ hơn nhiều trước khi vi phạm luật đường bộ.\n\n<strong>Mặt khác, <em>cải thiện điều kiện giao thông và nâng cao nhận thức của người tham gia giao thông có thể giải quyết các nguyên nhân sâu xa của tai nạn và tạo ra sự thay đổi bền vững hơn</em>.</strong> Xây dựng đường sá tốt hơn, mở rộng các tuyến đường đông đúc và sửa chữa đoạn đường nguy hiểm trực tiếp giảm thiểu nguy cơ tai nạn. Lắp đặt hệ thống chiếu sáng, biển báo rõ ràng và vạch kẻ đường dễ nhìn còn giúp tài xế nhận diện nguy hiểm sớm và đưa ra quyết định đúng đắn. Các chương trình đào tạo lái xe chất lượng cao cũng trang bị cho tài xế mới kỹ năng thực tế để xử lý tình huống khó và kiểm soát phương tiện an toàn. Trong khi đó, giáo dục luật giao thông giúp tài xế hiểu trách nhiệm công dân và hậu quả của hành vi thiếu an toàn. Các chiến dịch cộng đồng có thể thường xuyên nhắc nhở người dân về sự nguy hiểm của chạy quá tốc độ, dùng điện thoại và lái xe khi đã uống rượu bia. Theo thời gian, việc hình thành ý thức tự giác và thói quen lái xe an toàn từ sớm nuôi dưỡng những thay đổi lâu dài trong hành vi người tham gia giao thông.\n\nTóm lại, cả biện pháp răn đe nghiêm khắc lẫn biện pháp phòng ngừa đều giữ vai trò thiết yếu đối với an toàn giao thông. <strong><em>Theo tôi, chính phủ nên kết hợp việc cải thiện cơ sở hạ tầng và giáo dục giao thông với các hình phạt nghiêm khắc.</em></strong> <strong><em>Mặc dù hình phạt có thể ngăn chặn những hành vi vi phạm trước mắt, việc xây dựng đường sá an toàn và hình thành ý thức tự giác sẽ giúp giảm tai nạn giao thông một cách bền vững hơn.</em></strong>",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Xử phạt nghiêm vi phạm giao thông và bài toán nâng cao ý thức người lái xe",
+                "summary": "Phân tích hiệu quả răn đe của mức phạt cao, tước bằng lái đối với hành vi uống rượu bia, chạy quá tốc độ và nhu cầu cải thiện hạ tầng song song.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Giảm tai nạn giao thông bền vững: Hạ tầng an toàn và giáo dục từ sớm",
+                "summary": "Các chuyên gia giao thông đánh giá vai trò của hệ thống đèn tín hiệu, biển báo rõ ràng, đào tạo lái xe chất lượng và chiến dịch tuyên truyền cộng đồng.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "World Health Organization",
+                "title": "Global Road Safety: Law Enforcement, Safer Roads, and Driver Education",
+                "summary": "Reviews global evidence showing that combining strict enforcement against speeding and drink-driving with road upgrades and public campaigns saves lives.",
+                "url": "https://www.who.int/health-topics/road-safety"
+              },
+              {
+                "source": "OECD / International Transport Forum",
+                "title": "Sustainable Road Safety: Infrastructure Design and Responsible Road Users",
+                "summary": "Explores how safer road markings, lighting, driver training, and long-term behavioural change address the root causes of traffic collisions.",
+                "url": "https://www.itf-oecd.org/"
+              }
+            ]
+          }
+        }
       }
     ]
   }
