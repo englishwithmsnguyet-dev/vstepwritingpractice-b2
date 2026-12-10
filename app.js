@@ -413,7 +413,7 @@ function switchCategory(catId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến Phân tích Nguyên nhân!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến hết Phân tích Ảnh hưởng!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Dạng luận này tạm thời chưa mở cho lớp ${userClass}. Lớp hiện đã mở Dạng 01, 02 & 03!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1063,7 +1063,7 @@ function startPractice(catId, topicId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến Phân tích Nguyên nhân!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến hết Phân tích Ảnh hưởng!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài thuộc Dạng luận chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở DẠNG LUẬN 01, 02 & 03!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1082,7 +1082,7 @@ function startPractice(catId, topicId) {
 
   if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
     if (userClass === 'B212') {
-      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Hiện tại Dạng 02 mở từ "Nguyên nhân & Giải pháp" đến hết "Phân tích Nguyên nhân" (đủ 5 bước)!', 'warning');
+      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Hiện tại Dạng 02 mở từ "Nguyên nhân & Giải pháp" đến hết "Phân tích Ảnh hưởng" (đủ 5 bước)!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 & 03 (đủ 5 bước)!`, 'warning');
     } else {
@@ -11135,19 +11135,20 @@ function isTopicAllowedForUser(catId, topicId, topic) {
 
   // Class B212:
   // - Category 1 (TYPE 01): ALL topics are opened (full 5 steps)
-  // - Category 2 (TYPE 02): ALL topics up to "CHỈ PHÂN TÍCH NGUYÊN NHÂN" ("NGUYÊN NHÂN & GIẢI PHÁP", "NGUYÊN NHÂN & ẢNH HƯỞNG", "ẢNH HƯỞNG & GIẢI PHÁP", "CHỈ PHÂN TÍCH NGUYÊN NHÂN") are opened (full 5 steps); "CHỈ PHÂN TÍCH ẢNH HƯỞNG" & "CHỈ PHÂN TÍCH GIẢI PHÁP" remain locked
+  // - Category 2 (TYPE 02): ALL topics up to "CHỈ PHÂN TÍCH ẢNH HƯỞNG" ("NGUYÊN NHÂN & GIẢI PHÁP", "NGUYÊN NHÂN & ẢNH HƯỞNG", "ẢNH HƯỞNG & GIẢI PHÁP", "CHỈ PHÂN TÍCH NGUYÊN NHÂN", "CHỈ PHÂN TÍCH ẢNH HƯỞNG") are opened (full 5 steps); "CHỈ PHÂN TÍCH GIẢI PHÁP" remains locked
   // - Categories 3, 4: locked
   if (userClass === 'B212') {
     if (catId === 1 || String(catId) === '1') return true;
     if (catId === 2 || String(catId) === '2') {
       const tid = Number(topicId || (topic ? topic.id : 0));
-      const allowedCat2Ids = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 22, 23, 24, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 50, 53, 54, 55, 56, 57];
+      const allowedCat2Ids = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56, 57];
       if (topic && typeof getTopicSubtypeLabel === 'function') {
         const subtype = getTopicSubtypeLabel(topic, 2);
         return subtype === 'NGUYÊN NHÂN & GIẢI PHÁP'
           || subtype === 'NGUYÊN NHÂN & ẢNH HƯỞNG'
           || subtype === 'ẢNH HƯỞNG & GIẢI PHÁP'
-          || subtype === 'CHỈ PHÂN TÍCH NGUYÊN NHÂN';
+          || subtype === 'CHỈ PHÂN TÍCH NGUYÊN NHÂN'
+          || subtype === 'CHỈ PHÂN TÍCH ẢNH HƯỞNG';
       }
       return allowedCat2Ids.includes(tid);
     }
@@ -11175,7 +11176,7 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
 
   // Class B212:
   // - Category 1 (TYPE 01): ALL topics have ALL steps (1..5) unlocked!
-  // - Category 2 (TYPE 02): ALL allowed topics (up to "CHỈ PHÂN TÍCH NGUYÊN NHÂN") have ALL steps (1..5) unlocked!
+  // - Category 2 (TYPE 02): ALL allowed topics (up to "CHỈ PHÂN TÍCH ẢNH HƯỞNG") have ALL steps (1..5) unlocked!
   // - Categories 3, 4: locked
   if (userClass === 'B212') {
     if (catId === 1 || String(catId) === '1') {
@@ -11218,7 +11219,7 @@ function updateClassAccessUI() {
       link.classList.add('is-locked');
       let lockMsg = 'Dạng luận này tạm thời chưa mở';
       if (isB212) {
-        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến hết Phân tích Nguyên nhân)';
+        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp đã mở DẠNG LUẬN 01 và DẠNG LUẬN 02 từ Nguyên nhân & Giải pháp đến hết Phân tích Ảnh hưởng)';
       } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
         lockMsg = `Dạng luận này tạm thời chưa mở cho lớp ${userClass} (Hiện tại lớp đã mở DẠNG LUẬN 01, 02 & 03)`;
       } else if (isCB210) {
