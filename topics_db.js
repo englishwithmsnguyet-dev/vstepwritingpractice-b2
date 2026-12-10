@@ -269160,7 +269160,1150 @@ const ESSAY_DATA = [
         "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Mỗi năm, những diện tích rừng lớn bị chặt phá do các hoạt động của con người. Vấn đề này đe dọa đa dạng sinh học, sự ổn định khí hậu và cuộc sống con người.",
         "prompt": "Write an essay to an educated reader to discuss the causes of deforestation and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân của nạn phá rừng và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
-        "has_full_details": false
+        "has_full_details": true,
+        "paraphrases": [
+          {
+            "en": "The growing demand for agricultural land leads to large-scale forest clearing.",
+            "vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn."
+          },
+          {
+            "en": "rising demand for timber, furniture, paper, and construction materials",
+            "vi": "nhu cầu ngày càng tăng đối với gỗ, đồ nội thất, giấy và vật liệu xây dựng"
+          },
+          {
+            "en": "rapid infrastructure development, urban expansion, and illegal logging in remote areas",
+            "vi": "phát triển cơ sở hạ tầng nhanh chóng, mở rộng đô thị và khai thác gỗ trái phép ở các vùng xa xôi"
+          },
+          {
+            "en": "strictly enforcing forest protection laws and imposing heavier fines for repeated violations",
+            "vi": "thực thi nghiêm ngặt luật bảo vệ rừng và áp dụng mức phạt tiền nặng hơn đối với các hành vi tái phạm"
+          },
+          {
+            "en": "strengthening forest patrolling and monitoring across high-risk areas",
+            "vi": "tăng cường công tác tuần tra và giám sát rừng tại các khu vực có nguy cơ cao"
+          },
+          {
+            "en": "promoting tree-planting programmes to restore natural ecosystems and expand forest cover",
+            "vi": "đẩy mạnh các chương trình trồng cây nhằm khôi phục hệ sinh thái tự nhiên và mở rộng độ che phủ rừng"
+          },
+          {
+            "en": "developing sustainable agriculture and raising public awareness through schools and the media",
+            "vi": "phát triển nông nghiệp bền vững và nâng cao nhận thức cộng đồng qua trường học và phương tiện truyền thông"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: MỞ RỘNG ĐẤT NÔNG NGHIỆP (AGRICULTURAL EXPANSION)",
+                "point_en": "The growing demand for farmland leads people to clear many forests.",
+                "point_vi": "Nhu cầu đất canh tác ngày càng tăng khiến con người chặt phá nhiều khu rừng.",
+                "point_collocations": [
+                  {
+                    "en": "growing demand",
+                    "vi": "nhu cầu ngày càng tăng"
+                  },
+                  {
+                    "en": "clear forests",
+                    "vi": "chặt phá rừng"
+                  }
+                ],
+                "evidence_en": "People cut down trees to grow food crops and other crops such as rice, corn, coffee, and rubber.",
+                "evidence_vi": "Người dân chặt cây để trồng các loại cây lương thực và cây trồng khác như lúa, ngô, cà phê và cao su.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cut down trees",
+                      "vi": "chặt cây"
+                    },
+                    {
+                      "en": "food crops",
+                      "vi": "cây lương thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: HOẠT ĐỘNG CHĂN NUÔI GIA SÚC (LIVESTOCK FARMING)",
+                "point_en": "Raising farm animals requires large areas of land.",
+                "point_vi": "Hoạt động chăn nuôi đòi hỏi những diện tích đất rất lớn.",
+                "point_collocations": [
+                  {
+                    "en": "farm animals",
+                    "vi": "vật nuôi trang trại"
+                  },
+                  {
+                    "en": "large areas of land",
+                    "vi": "diện tích đất rộng lớn"
+                  }
+                ],
+                "evidence_en": "Farmers clear forests to make open land for animals and to grow animal feed.",
+                "evidence_vi": "Người nông dân chặt phá rừng để tạo khu đất trống chăn thả vật nuôi và trồng thức ăn cho chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "open land",
+                      "vi": "đất trống"
+                    },
+                    {
+                      "en": "animal feed",
+                      "vi": "thức ăn chăn nuôi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHU CẦU GỖ VÀ CÁC SẢN PHẨM TỪ GỖ (DEMAND FOR TIMBER AND WOOD PRODUCTS)",
+                "point_en": "High demand for wood and wood products encourages tree cutting.",
+                "point_vi": "Nhu cầu cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động chặt cây.",
+                "point_collocations": [
+                  {
+                    "en": "wood products",
+                    "vi": "các sản phẩm từ gỗ"
+                  },
+                  {
+                    "en": "tree cutting",
+                    "vi": "hoạt động chặt cây"
+                  }
+                ],
+                "evidence_en": "Wood is widely used to make furniture, paper, and building materials.",
+                "evidence_vi": "Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất, giấy và vật liệu xây dựng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "building materials",
+                      "vi": "vật liệu xây dựng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: PHÁT TRIỂN CƠ SỞ HẠ TẦNG (INFRASTRUCTURE DEVELOPMENT)",
+                "point_en": "Building new roads, houses, and factories reduces the area of natural forests.",
+                "point_vi": "Việc xây dựng đường sá, nhà ở và nhà máy mới làm thu hẹp diện tích rừng tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "natural forests",
+                    "vi": "rừng tự nhiên"
+                  }
+                ],
+                "evidence_en": "Many forest areas are cleared to make space for growing towns and transport routes.",
+                "evidence_vi": "Nhiều khu vực rừng bị chặt phá để lấy không gian cho các thị trấn đang mở rộng và các tuyến giao thông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make space for",
+                      "vi": "nhường chỗ cho"
+                    },
+                    {
+                      "en": "transport routes",
+                      "vi": "tuyến giao thông"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: KHAI THÁC GỖ TRÁI PHÉP (ILLEGAL LOGGING)",
+                "point_en": "Illegal tree cutting still happens in many forest areas.",
+                "point_vi": "Tình trạng chặt cây trái phép vẫn tiếp diễn ở nhiều khu vực rừng.",
+                "point_collocations": [
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép"
+                  }
+                ],
+                "evidence_en": "Some people cut down trees illegally to sell wood and earn quick money.",
+                "evidence_vi": "Một số người chặt cây trái phép để bán gỗ và kiếm tiền nhanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cut down trees",
+                      "vi": "chặt cây"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM PHÁP LUẬT BẢO VỆ RỪNG (STRICTLY ENFORCE FOREST PROTECTION LAWS)",
+                "point_en": "Governments should strictly enforce forest protection laws.",
+                "point_vi": "Chính phủ nên thực thi nghiêm các quy định pháp luật về bảo vệ rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng"
+                  },
+                  {
+                    "en": "strictly enforce",
+                    "vi": "thực thi nghiêm ngặt"
+                  }
+                ],
+                "evidence_en": "Authorities should punish illegal tree cutting strictly and give heavier fines for breaking the law more than once to stop illegal logging.",
+                "evidence_vi": "Các cơ quan chức năng nên xử phạt nghiêm hành vi chặt cây trái phép và phạt nặng hơn nếu tái phạm để ngăn chặn nạn khai thác gỗ trái phép.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavier fines",
+                      "vi": "mức phạt tiền nặng hơn"
+                    },
+                    {
+                      "en": "illegal logging",
+                      "vi": "khai thác gỗ trái phép"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG TUẦN TRA VÀ GIÁM SÁT RỪNG (STRENGTHEN FOREST PATROLLING AND MONITORING)",
+                "point_en": "Authorities should strengthen forest patrolling and monitoring.",
+                "point_vi": "Các cơ quan chức năng nên tăng cường công tác tuần tra và giám sát rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng"
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng"
+                  }
+                ],
+                "evidence_en": "Forest workers can watch high-risk areas closely to find illegal tree cutting early and stop it in time.",
+                "evidence_vi": "Lực lượng bảo vệ rừng có thể theo dõi sát các khu vực có nguy cơ cao để phát hiện sớm hành vi chặt cây trái phép và ngăn chặn kịp thời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-risk areas",
+                      "vi": "khu vực có nguy cơ cao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG CÂY VÀ PHỤC HỒI RỪNG (PROMOTE TREE PLANTING AND FOREST RECOVERY)",
+                "point_en": "Countries should promote tree planting and help damaged forests recover.",
+                "point_vi": "Các quốc gia nên đẩy mạnh trồng cây và giúp những khu rừng bị tàn phá phục hồi.",
+                "point_collocations": [
+                  {
+                    "en": "tree planting",
+                    "vi": "hoạt động trồng cây"
+                  },
+                  {
+                    "en": "forest cover",
+                    "vi": "độ che phủ rừng"
+                  }
+                ],
+                "evidence_en": "Planting new trees in cleared areas helps increase forest cover, bring back wild animals and plants, and improve the environment.",
+                "evidence_vi": "Trồng cây mới ở các khu vực bị chặt phá giúp tăng diện tích rừng, đưa động thực vật hoang dã trở lại và cải thiện môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plant new trees",
+                      "vi": "trồng cây mới"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHÁT TRIỂN NÔNG NGHIỆP VÀ CHĂN NUÔI BỀN VỮNG (DEVELOP SUSTAINABLE FARMING PRACTICES)",
+                "point_en": "Farmers should develop eco-friendly farming and animal raising practices.",
+                "point_vi": "Người nông dân nên phát triển các hoạt động trồng trọt và chăn nuôi thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường"
+                  },
+                  {
+                    "en": "existing farmland",
+                    "vi": "đất canh tác hiện có"
+                  }
+                ],
+                "evidence_en": "They can use existing farmland more effectively and apply eco-friendly methods to reduce the need to clear forests for more land.",
+                "evidence_vi": "Họ có thể sử dụng hiệu quả diện tích đất canh tác hiện có và áp dụng các phương pháp thân thiện với môi trường để giảm nhu cầu phá rừng mở rộng đất.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "clear forests",
+                      "vi": "chặt phá rừng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Schools and the media should raise public awareness of the importance of forests.",
+                "point_vi": "Nhà trường và phương tiện truyền thông nên nâng cao nhận thức cộng đồng về tầm quan trọng của rừng.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "forest protection",
+                    "vi": "bảo vệ rừng"
+                  }
+                ],
+                "evidence_en": "Educational activities in schools and on television can encourage more people to join tree planting and forest protection.",
+                "evidence_vi": "Các hoạt động giáo dục ở trường học và trên truyền hình có thể khuyến khích nhiều người hơn tham gia trồng cây và bảo vệ rừng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational activities",
+                      "vi": "các hoạt động giáo dục"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: MỞ RỘNG ĐẤT NÔNG NGHIỆP (AGRICULTURAL EXPANSION)",
+                "point_en": "The growing demand for agricultural land leads to large-scale forest clearing.",
+                "point_vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn.",
+                "point_collocations": [
+                  {
+                    "en": "agricultural land",
+                    "vi": "đất nông nghiệp"
+                  },
+                  {
+                    "en": "large-scale forest clearing",
+                    "vi": "phá rừng quy mô lớn"
+                  }
+                ],
+                "evidence_en": "Rapid population growth increases the global demand for food and farm products.\nTherefore, farmers and companies clear large forest areas to grow food crops and commercial crops such as rice, corn, coffee, and rubber.",
+                "evidence_vi": "Sự gia tăng dân số nhanh chóng làm tăng nhu cầu toàn cầu về lương thực và nông sản.\nVì vậy, nông dân và các doanh nghiệp chặt phá những diện tích rừng lớn để trồng cây lương thực và cây thương phẩm như lúa, ngô, cà phê và cao su.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "population growth",
+                      "vi": "gia tăng dân số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "commercial crops",
+                      "vi": "cây thương phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: HOẠT ĐỘNG CHĂN NUÔI GIA SÚC (LIVESTOCK FARMING)",
+                "point_en": "The expansion of cattle and livestock farming puts heavy pressure on forest land.",
+                "point_vi": "Sự mở rộng của ngành chăn nuôi gia súc tạo áp lực lớn lên đất rừng.",
+                "point_collocations": [
+                  {
+                    "en": "livestock farming",
+                    "vi": "chăn nuôi gia súc"
+                  },
+                  {
+                    "en": "put heavy pressure on",
+                    "vi": "tạo áp lực lớn lên"
+                  }
+                ],
+                "evidence_en": "Farmers need wide areas of open land to raise cattle and other farm animals.\nIn addition, many forest areas are cleared to grow crops for animal feed.",
+                "evidence_vi": "Người chăn nuôi cần những vùng đất rộng lớn để chăn thả bò và các loài vật nuôi khác.\nNgoài ra, nhiều khu rừng bị chặt phá để trồng các loại cây làm thức ăn chăn nuôi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "open land",
+                      "vi": "đất trống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "animal feed",
+                      "vi": "thức ăn chăn nuôi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHU CẦU GỖ VÀ CÁC SẢN PHẨM TỪ GỖ (DEMAND FOR TIMBER AND WOOD PRODUCTS)",
+                "point_en": "Rising demand for timber and wood-based products encourages large-scale logging.",
+                "point_vi": "Nhu cầu ngày càng cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động khai thác gỗ quy mô lớn.",
+                "point_collocations": [
+                  {
+                    "en": "wood-based products",
+                    "vi": "sản phẩm từ gỗ"
+                  },
+                  {
+                    "en": "large-scale logging",
+                    "vi": "khai thác gỗ quy mô lớn"
+                  }
+                ],
+                "evidence_en": "Wood is widely used to produce furniture such as tables, chairs, and cupboards.\nIt is also an essential raw material in the paper and construction industries, so companies harvest large numbers of trees to meet market demand.",
+                "evidence_vi": "Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất như bàn, ghế và tủ.\nGỗ cũng là nguyên liệu thiết yếu trong ngành giấy và xây dựng, vì vậy nhiều doanh nghiệp khai thác số lượng lớn cây rừng để đáp ứng nhu cầu thị trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "raw material",
+                      "vi": "nguyên liệu thô"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "meet market demand",
+                      "vi": "đáp ứng nhu cầu thị trường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: PHÁT TRIỂN CƠ SỞ HẠ TẦNG (INFRASTRUCTURE DEVELOPMENT)",
+                "point_en": "Rapid infrastructure development and urban expansion reduce the area of natural forests.",
+                "point_vi": "Quá trình phát triển cơ sở hạ tầng nhanh chóng và mở rộng đô thị làm thu hẹp diện tích rừng tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "infrastructure development",
+                    "vi": "phát triển cơ sở hạ tầng"
+                  },
+                  {
+                    "en": "urban expansion",
+                    "vi": "mở rộng đô thị"
+                  }
+                ],
+                "evidence_en": "Large sections of forest are cleared to build highways, railways, and new transport routes.\nMoreover, urban areas and industrial zones continue to expand, so they require large amounts of land.",
+                "evidence_vi": "Những diện tích rừng lớn bị chặt phá để xây dựng đường cao tốc, đường sắt và các tuyến giao thông mới.\nHơn nữa, các khu đô thị và khu công nghiệp tiếp tục mở rộng nên đòi hỏi một lượng đất rất lớn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "transport routes",
+                      "vi": "tuyến giao thông"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "industrial zones",
+                      "vi": "khu công nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: KHAI THÁC GỖ TRÁI PHÉP (ILLEGAL LOGGING)",
+                "point_en": "Illegal logging continues in many regions because forest management and protection remain weak.",
+                "point_vi": "Hoạt động khai thác gỗ trái phép vẫn diễn ra ở nhiều khu vực do công tác quản lý và bảo vệ rừng còn yếu.",
+                "point_collocations": [
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép"
+                  },
+                  {
+                    "en": "forest management",
+                    "vi": "quản lý rừng"
+                  }
+                ],
+                "evidence_en": "Some individuals and groups cut down valuable trees illegally to sell timber and make high profits.\nBecause forest monitoring is weak in remote areas, these illegal activities are difficult to detect and punish.",
+                "evidence_vi": "Một số cá nhân và nhóm người chặt phá cây quý trái phép để bán gỗ và thu lợi nhuận cao.\nVì công tác giám sát rừng ở những vùng xa xôi còn lỏng lẻo nên các hành vi vi phạm này khó bị phát hiện và xử phạt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make high profits",
+                      "vi": "thu lợi nhuận cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest monitoring",
+                      "vi": "giám sát rừng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM PHÁP LUẬT BẢO VỆ RỪNG (STRICTLY ENFORCE FOREST PROTECTION LAWS)",
+                "point_en": "Governments should strictly enforce legal regulations on forest protection.",
+                "point_vi": "Chính phủ nên thực thi nghiêm ngặt các quy định pháp luật về bảo vệ rừng.",
+                "point_collocations": [
+                  {
+                    "en": "strictly enforce",
+                    "vi": "thực thi nghiêm ngặt"
+                  },
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng"
+                  }
+                ],
+                "evidence_en": "Authorities should impose strict penalties on illegal forest clearing and apply heavier fines for repeated violations.\nThese strict measures can discourage illegal loggers and effectively prevent unlawful tree cutting.",
+                "evidence_vi": "Các cơ quan chức năng nên áp dụng hình phạt nghiêm khắc đối với hành vi chặt phá rừng trái phép và tăng nặng mức phạt đối với các trường hợp tái phạm.\nNhững biện pháp cứng rắn này có thể răn đe những kẻ khai thác gỗ trái phép và ngăn chặn hiệu quả nạn chặt cây trái phép.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "repeated violations",
+                      "vi": "vi phạm tái diễn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG TUẦN TRA VÀ GIÁM SÁT RỪNG (STRENGTHEN FOREST PATROLLING AND MONITORING)",
+                "point_en": "Authorities should strengthen patrolling and monitoring in forest areas.",
+                "point_vi": "Các cơ quan chức năng nên tăng cường hoạt động tuần tra và giám sát tại các khu vực rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng"
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng"
+                  }
+                ],
+                "evidence_en": "Forest agencies should increase regular patrols and keep tight control over areas with a high risk of deforestation.\nRegular monitoring helps officials detect illegal activities early and handle violations immediately.",
+                "evidence_vi": "Các cơ quan kiểm lâm nên tăng tần suất tuần tra định kỳ và kiểm soát chặt chẽ những khu vực có nguy cơ chặt phá rừng cao.\nViệc giám sát thường xuyên giúp lực lượng chức năng phát hiện sớm hoạt động trái phép và xử lý vi phạm ngay lập tức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-risk areas",
+                      "vi": "khu vực có nguy cơ cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "detect illegal activities",
+                      "vi": "phát hiện hoạt động trái phép"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG CÂY VÀ PHỤC HỒI RỪNG (PROMOTE TREE PLANTING AND FOREST RESTORATION)",
+                "point_en": "Governments and communities should promote tree-planting programmes and restore damaged forests.",
+                "point_vi": "Chính phủ và cộng đồng nên đẩy mạnh các chương trình trồng cây và phục hồi những khu rừng bị tàn phá.",
+                "point_collocations": [
+                  {
+                    "en": "tree-planting programmes",
+                    "vi": "các chương trình trồng cây"
+                  },
+                  {
+                    "en": "restore damaged forests",
+                    "vi": "phục hồi rừng bị tàn phá"
+                  }
+                ],
+                "evidence_en": "Local communities should actively plant native trees on cleared land to restore natural ecosystems.\nThese long-term tree-planting efforts help expand forest cover, protect wildlife, and improve environmental quality.",
+                "evidence_vi": "Cộng đồng địa phương nên tích cực trồng lại cây bản địa trên những vùng đất bị chặt phá để khôi phục hệ sinh thái tự nhiên.\nNhững nỗ lực trồng cây lâu dài này giúp mở rộng độ che phủ rừng, bảo vệ động vật hoang dã và cải thiện chất lượng môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "restore natural ecosystems",
+                      "vi": "khôi phục hệ sinh thái tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand forest cover",
+                      "vi": "mở rộng độ che phủ rừng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHÁT TRIỂN NÔNG NGHIỆP VÀ CHĂN NUÔI BỀN VỮNG (DEVELOP SUSTAINABLE AGRICULTURE AND FARMING)",
+                "point_en": "Countries should develop sustainable agriculture and eco-friendly cattle farming.",
+                "point_vi": "Các quốc gia nên phát triển nông nghiệp bền vững và hoạt động chăn nuôi thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "sustainable agriculture",
+                    "vi": "nông nghiệp bền vững"
+                  },
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường"
+                  }
+                ],
+                "evidence_en": "Farmers should make effective use of existing agricultural land and adopt eco-friendly farming methods to increase productivity.\nWhen productivity on existing land improves, the need to clear forests for additional farmland and animal raising will decrease significantly.",
+                "evidence_vi": "Nông dân nên sử dụng hiệu quả diện tích đất canh tác hiện có và áp dụng các phương pháp canh tác thân thiện với môi trường để nâng cao năng suất.\nKhi năng suất trên đất hiện có được cải thiện, nhu cầu chặt phá rừng để mở rộng đất trồng trọt và chăn nuôi sẽ giảm đáng kể.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "existing farmland",
+                      "vi": "đất canh tác hiện có"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase productivity",
+                      "vi": "nâng cao năng suất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Society should raise public awareness of the essential role of forests in the environment and human life.",
+                "point_vi": "Xã hội nên nâng cao nhận thức cộng đồng về vai trò thiết yếu của rừng đối với môi trường và đời sống con người.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "forest conservation",
+                    "vi": "bảo tồn rừng"
+                  }
+                ],
+                "evidence_en": "Educational programmes and public campaigns should be run widely through schools and the media to help citizens understand the value of forests.\nWith a better understanding of the harm of deforestation, people will actively participate in local tree-planting and forest conservation activities.",
+                "evidence_vi": "Các chương trình giáo dục và chiến dịch cộng đồng nên được triển khai rộng rãi qua trường học và phương tiện truyền thông để giúp người dân hiểu rõ giá trị của rừng.\nKhi hiểu rõ hơn về tác hại của nạn phá rừng, người dân sẽ chủ động tham gia các hoạt động trồng cây và bảo tồn rừng tại địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public campaigns",
+                      "vi": "các chiến dịch cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest conservation",
+                      "vi": "bảo tồn rừng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "agricultural land",
+              "vi": "đất nông nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "large-scale forest clearing",
+              "vi": "phá rừng quy mô lớn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food crops",
+              "vi": "cây lương thực",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "commercial crops",
+              "vi": "cây thương phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "livestock farming",
+              "vi": "chăn nuôi gia súc",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "animal feed",
+              "vi": "thức ăn chăn nuôi",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "wood-based products",
+              "vi": "các sản phẩm từ gỗ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "raw material",
+              "vi": "nguyên liệu thô",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "meet market demand",
+              "vi": "đáp ứng nhu cầu thị trường",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest protection laws",
+              "vi": "luật bảo vệ rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "impose strict penalties",
+              "vi": "áp dụng hình phạt nghiêm khắc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "heavier fines",
+              "vi": "mức phạt tiền nặng hơn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "repeated violations",
+              "vi": "vi phạm tái diễn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest patrolling",
+              "vi": "tuần tra rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest monitoring",
+              "vi": "giám sát rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high-risk areas",
+              "vi": "khu vực có nguy cơ cao",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "tree-planting programmes",
+              "vi": "các chương trình trồng cây",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "restore natural ecosystems",
+              "vi": "khôi phục hệ sinh thái tự nhiên",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "deforestation",
+                "ipa": "/ˌdiː.fɒr.ɪˈsteɪ.ʃən/",
+                "pos": "n",
+                "vi": "nạn phá rừng",
+                "level": "B1, B2",
+                "example_en": "Deforestation remains a major environmental challenge in many countries.",
+                "example_vi": "Nạn phá rừng vẫn là một thách thức môi trường lớn ở nhiều quốc gia."
+              },
+              {
+                "word": "farmland",
+                "ipa": "/ˈfɑːm.lænd/",
+                "pos": "n",
+                "vi": "đất canh tác, đất nông nghiệp",
+                "level": "B1, B2",
+                "example_en": "Large areas of forest are cleared every year to create new farmland.",
+                "example_vi": "Những diện tích rừng lớn bị chặt phá mỗi năm để tạo ra đất canh tác mới."
+              },
+              {
+                "word": "crop",
+                "ipa": "/krɒp/",
+                "pos": "n",
+                "vi": "cây trồng, mùa màng",
+                "level": "B1, B2",
+                "example_en": "Farmers clear hillsides to grow crops such as rice, corn, coffee, and rubber.",
+                "example_vi": "Nông dân phát quang các sườn đồi để trồng các loại cây như lúa, ngô, cà phê và cao su."
+              },
+              {
+                "word": "cattle",
+                "ipa": "/ˈkæt.əl/",
+                "pos": "n",
+                "vi": "gia súc, đàn bò",
+                "level": "B1, B2",
+                "example_en": "Raising cattle requires wide open areas for grazing and feed production.",
+                "example_vi": "Chăn nuôi gia súc đòi hỏi những khu đất trống rộng lớn để chăn thả và sản xuất thức ăn."
+              },
+              {
+                "word": "timber",
+                "ipa": "/ˈtɪm.bər/",
+                "pos": "n",
+                "vi": "gỗ xây dựng, gỗ khai thác",
+                "level": "B1, B2",
+                "example_en": "High market prices for timber encourage illegal tree cutting in remote forests.",
+                "example_vi": "Giá gỗ cao trên thị trường thúc đẩy tình trạng chặt cây trái phép ở những khu rừng hẻo lánh."
+              },
+              {
+                "word": "logging",
+                "ipa": "/ˈlɒɡ.ɪŋ/",
+                "pos": "n",
+                "vi": "hoạt động khai thác gỗ",
+                "level": "B1, B2",
+                "example_en": "Uncontrolled logging destroys the homes of thousands of wild animals.",
+                "example_vi": "Hoạt động khai thác gỗ không kiểm soát phá hủy nơi sinh sống của hàng nghìn động vật hoang dã."
+              },
+              {
+                "word": "infrastructure",
+                "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                "pos": "n",
+                "vi": "cơ sở hạ tầng",
+                "level": "B1, B2",
+                "example_en": "Building new transport infrastructure often reduces natural forest cover.",
+                "example_vi": "Xây dựng cơ sở hạ tầng giao thông mới thường làm giảm độ che phủ rừng tự nhiên."
+              },
+              {
+                "word": "enforce",
+                "ipa": "/ɪnˈfɔːs/",
+                "pos": "v",
+                "vi": "thực thi, thi hành luật",
+                "level": "B1, B2",
+                "example_en": "Governments must strictly enforce environmental laws to protect remaining forests.",
+                "example_vi": "Chính phủ phải thực thi nghiêm ngặt luật môi trường để bảo vệ những khu rừng còn lại."
+              },
+              {
+                "word": "penalty",
+                "ipa": "/ˈpen.əl.ti/",
+                "pos": "n",
+                "vi": "hình phạt, mức phạt",
+                "level": "B1, B2",
+                "example_en": "Every illegal logger should face a heavy financial penalty.",
+                "example_vi": "Mọi kẻ khai thác gỗ trái phép đều nên chịu một mức phạt tài chính nặng."
+              },
+              {
+                "word": "patrol",
+                "ipa": "/pəˈtrəʊl/",
+                "pos": "v",
+                "vi": "tuần tra",
+                "level": "B1, B2",
+                "example_en": "Forest workers patrol protected areas every week to prevent illegal clearing.",
+                "example_vi": "Lực lượng bảo vệ rừng tuần tra các khu vực được bảo vệ hằng tuần để ngăn chặn chặt phá trái phép."
+              },
+              {
+                "word": "monitor",
+                "ipa": "/ˈmɒn.ɪ.tər/",
+                "pos": "v",
+                "vi": "giám sát, theo dõi",
+                "level": "B1, B2",
+                "example_en": "Modern cameras and satellites help authorities monitor remote forest zones.",
+                "example_vi": "Máy quay hiện đại và vệ tinh giúp cơ quan chức năng giám sát các khu vực rừng xa xôi."
+              },
+              {
+                "word": "restore",
+                "ipa": "/rɪˈstɔːr/",
+                "pos": "v",
+                "vi": "phục hồi, khôi phục",
+                "level": "B1, B2",
+                "example_en": "Volunteers plant thousands of young trees every spring to restore damaged forests.",
+                "example_vi": "Tình nguyện viên trồng hàng nghìn cây non mỗi mùa xuân để phục hồi những khu rừng bị tàn phá."
+              },
+              {
+                "word": "sustainable",
+                "ipa": "/səˈsteɪ.nə.bəl/",
+                "pos": "adj",
+                "vi": "bền vững",
+                "level": "B1, B2",
+                "example_en": "Sustainable farming allows farmers to grow more food without cutting down forests.",
+                "example_vi": "Nông nghiệp bền vững cho phép nông dân sản xuất nhiều lương thực hơn mà không cần chặt phá rừng."
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "pos": "n",
+                "vi": "năng suất",
+                "level": "B1, B2",
+                "example_en": "Better seeds and modern tools help farmers raise productivity on existing land.",
+                "example_vi": "Hạt giống tốt hơn và công cụ hiện đại giúp nông dân nâng cao năng suất trên đất hiện có."
+              },
+              {
+                "word": "conservation",
+                "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự bảo tồn",
+                "level": "B1, B2",
+                "example_en": "Schools should organize field trips and talks to promote forest conservation.",
+                "example_vi": "Nhà trường nên tổ chức các chuyến đi thực tế và buổi nói chuyện để thúc đẩy bảo tồn rừng."
+              },
+              {
+                "word": "awareness",
+                "ipa": "/əˈweə.nəs/",
+                "pos": "n",
+                "vi": "nhận thức",
+                "level": "B1, B2",
+                "example_en": "Media campaigns play a key role in raising public awareness of forest protection.",
+                "example_vi": "Các chiến dịch truyền thông đóng vai trò then chốt trong việc nâng cao nhận thức cộng đồng về bảo vệ rừng."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Nguyên nhân Phá rừng (Causes of Deforestation)",
+                "icon": "🪓",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "agricultural land",
+                    "vi": "đất nông nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The growing demand for agricultural land leads to the clearing of many forests.",
+                    "example_vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến việc chặt phá nhiều khu rừng."
+                  },
+                  {
+                    "en": "large-scale forest clearing",
+                    "vi": "phá rừng quy mô lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Commercial farming often involves large-scale forest clearing in tropical countries.",
+                    "example_vi": "Nông nghiệp thương mại thường đi kèm với hoạt động phá rừng quy mô lớn ở các nước nhiệt đới."
+                  },
+                  {
+                    "en": "food crops",
+                    "vi": "cây lương thực",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Farmers clear wooded land to grow food crops such as rice and corn.",
+                    "example_vi": "Nông dân phát quang đất rừng để trồng các loại cây lương thực như lúa và ngô."
+                  },
+                  {
+                    "en": "commercial crops",
+                    "vi": "cây thương phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Large farms of commercial crops like coffee and rubber replace natural forests.",
+                    "example_vi": "Những nông trại cây thương phẩm lớn như cà phê và cao su thay thế các khu rừng tự nhiên."
+                  },
+                  {
+                    "en": "livestock farming",
+                    "vi": "chăn nuôi gia súc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Livestock farming requires huge areas of open land for cattle and animal feed.",
+                    "example_vi": "Chăn nuôi gia súc đòi hỏi những diện tích đất trống khổng lồ cho đàn bò và thức ăn chăn nuôi."
+                  },
+                  {
+                    "en": "animal feed",
+                    "vi": "thức ăn chăn nuôi",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many forested areas are cleared to grow crops for animal feed.",
+                    "example_vi": "Nhiều khu vực rừng bị chặt phá để trồng các loại cây làm thức ăn chăn nuôi."
+                  },
+                  {
+                    "en": "wood-based products",
+                    "vi": "các sản phẩm từ gỗ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rising demand for wood-based products encourages companies to cut down more trees.",
+                    "example_vi": "Nhu cầu ngày càng cao đối với các sản phẩm từ gỗ thúc đẩy các công ty chặt thêm nhiều cây."
+                  },
+                  {
+                    "en": "raw material",
+                    "vi": "nguyên liệu thô",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Wood remains an essential raw material in the paper, furniture, and building industries.",
+                    "example_vi": "Gỗ vẫn là một nguyên liệu thô thiết yếu trong các ngành giấy, nội thất và xây dựng."
+                  },
+                  {
+                    "en": "meet market demand",
+                    "vi": "đáp ứng nhu cầu thị trường",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Timber companies harvest thousands of trees every month to meet market demand.",
+                    "example_vi": "Các công ty gỗ khai thác hàng nghìn cây mỗi tháng để đáp ứng nhu cầu thị trường."
+                  },
+                  {
+                    "en": "infrastructure development",
+                    "vi": "phát triển cơ sở hạ tầng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rapid infrastructure development reduces natural forest cover around big cities.",
+                    "example_vi": "Quá trình phát triển cơ sở hạ tầng nhanh chóng làm giảm độ che phủ rừng tự nhiên quanh các thành phố lớn."
+                  },
+                  {
+                    "en": "urban expansion",
+                    "vi": "sự mở rộng đô thị",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Urban expansion forces local authorities to clear green areas for housing and roads.",
+                    "example_vi": "Sự mở rộng đô thị buộc chính quyền địa phương phải phát quang các mảng xanh để xây nhà ở và đường sá."
+                  },
+                  {
+                    "en": "industrial zones",
+                    "vi": "khu công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "New highways and industrial zones take up large areas of former forest land.",
+                    "example_vi": "Các tuyến đường cao tốc và khu công nghiệp mới chiếm dụng những diện tích lớn vốn là đất rừng."
+                  },
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Illegal logging continues in remote mountains because forest monitoring is still weak.",
+                    "example_vi": "Khai thác gỗ trái phép vẫn tiếp diễn ở các vùng núi xa xôi vì công tác giám sát rừng còn yếu."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Giải pháp Hạn chế Nạn phá rừng (Solutions to Deforestation)",
+                "icon": "🌱",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strict forest protection laws are necessary to stop unlawful tree cutting.",
+                    "example_vi": "Các bộ luật bảo vệ rừng nghiêm ngặt là cần thiết để chấm dứt nạn chặt cây trái phép."
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Governments should impose strict penalties on companies involved in illegal forest clearing.",
+                    "example_vi": "Chính phủ nên áp dụng hình phạt nghiêm khắc đối với các công ty tham gia chặt phá rừng trái phép."
+                  },
+                  {
+                    "en": "heavier fines",
+                    "vi": "mức phạt tiền nặng hơn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Applying heavier fines for repeated violations helps discourage illegal tree cutting.",
+                    "example_vi": "Áp dụng mức phạt tiền nặng hơn cho các hành vi tái phạm giúp răn đe nạn chặt cây trái phép."
+                  },
+                  {
+                    "en": "repeated violations",
+                    "vi": "vi phạm tái diễn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Courts should punish repeated violations of forest laws much more severely.",
+                    "example_vi": "Tòa án nên xử phạt nghiêm khắc hơn nhiều đối với các hành vi tái phạm luật bảo vệ rừng."
+                  },
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular forest patrolling makes it harder for illegal loggers to enter protected zones.",
+                    "example_vi": "Hoạt động tuần tra rừng thường xuyên khiến những kẻ khai thác gỗ trái phép khó xâm nhập khu bảo tồn."
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong forest monitoring helps officials detect illegal activities early and act immediately.",
+                    "example_vi": "Công tác giám sát rừng chặt chẽ giúp cơ quan chức năng phát hiện sớm hành vi trái phép và xử lý ngay."
+                  },
+                  {
+                    "en": "high-risk areas",
+                    "vi": "khu vực có nguy cơ cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Authorities need to focus extra staff and cameras on high-risk areas.",
+                    "example_vi": "Cơ quan chức năng cần tập trung thêm nhân lực và máy quay tại những khu vực có nguy cơ cao."
+                  },
+                  {
+                    "en": "tree-planting programmes",
+                    "vi": "các chương trình trồng cây",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "National tree-planting programmes help replace lost trees and cool local cities.",
+                    "example_vi": "Các chương trình trồng cây quốc gia giúp thay thế những cây đã mất và làm mát các thành phố."
+                  },
+                  {
+                    "en": "restore natural ecosystems",
+                    "vi": "khôi phục hệ sinh thái tự nhiên",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Planting native species is an effective way to restore natural ecosystems on cleared hills.",
+                    "example_vi": "Trồng các loài cây bản địa là cách hiệu quả để khôi phục hệ sinh thái tự nhiên trên các ngọn đồi trọc."
+                  },
+                  {
+                    "en": "expand forest cover",
+                    "vi": "mở rộng độ che phủ rừng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Long-term community projects can gradually expand forest cover across damaged regions.",
+                    "example_vi": "Các dự án cộng đồng dài hạn có thể dần mở rộng độ che phủ rừng trên những vùng bị tàn phá."
+                  },
+                  {
+                    "en": "sustainable agriculture",
+                    "vi": "nông nghiệp bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Promoting sustainable agriculture reduces the pressure to clear forests for new farms.",
+                    "example_vi": "Thúc đẩy nông nghiệp bền vững làm giảm áp lực phải chặt phá rừng để mở nông trại mới."
+                  },
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Farmers can adopt eco-friendly methods to protect soil health and grow better crops.",
+                    "example_vi": "Nông dân có thể áp dụng các phương pháp thân thiện với môi trường để bảo vệ sức khỏe đất và trồng cây tốt hơn."
+                  },
+                  {
+                    "en": "existing farmland",
+                    "vi": "đất canh tác hiện có",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Improving harvests on existing farmland prevents farmers from expanding into forest zones.",
+                    "example_vi": "Cải thiện sản lượng trên đất canh tác hiện có giúp ngăn nông dân mở rộng vào các khu vực rừng."
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools, newspapers, and social media can work together to raise public awareness.",
+                    "example_vi": "Nhà trường, báo chí và mạng xã hội có thể phối hợp cùng nhau để nâng cao nhận thức cộng đồng."
+                  },
+                  {
+                    "en": "forest conservation",
+                    "vi": "bảo tồn rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public education encourages young people to participate in local forest conservation activities.",
+                    "example_vi": "Giáo dục cộng đồng khuyến khích giới trẻ tham gia các hoạt động bảo tồn rừng tại địa phương."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\nThis problem can be caused by several factors. <strong>One major cause is that</strong> <strong><em>the growing demand for farmland leads people to clear many forests</em></strong>. People cut down trees to grow food crops and other crops such as rice, corn, coffee, and rubber. <strong>Another contributing factor is that</strong> <strong><em>high demand for wood and wood products encourages tree cutting</em></strong>. Wood is widely used to make furniture, paper, and building materials. <strong>A further reason is that</strong> <strong><em>building new roads, houses, and factories reduces the area of natural forests</em></strong>. Many forest areas are cleared to make space for growing towns and transport routes.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>strictly enforce forest protection laws</em></strong>. Authorities should punish illegal tree cutting strictly and give heavier fines for breaking the law more than once to stop illegal logging. <strong>Another possible measure is to</strong> <strong><em>promote tree planting and help damaged forests recover</em></strong>. Planting new trees in cleared areas helps increase forest cover, bring back wild animals and plants, and improve the environment. <strong>Finally, it is important to</strong> <strong><em>raise public awareness of the importance of forests</em></strong>. Educational activities in schools and on television can encourage more people to join tree planting and forest protection.\n\nIn conclusion, <strong>deforestation</strong> has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể xuất phát từ nhiều yếu tố. <strong>Một nguyên nhân chính là</strong> <strong><em>nhu cầu đất canh tác ngày càng tăng khiến con người chặt phá nhiều khu rừng</em></strong>. Người dân chặt cây để trồng các loại cây lương thực và cây trồng khác như lúa, ngô, cà phê và cao su. <strong>Một yếu tố góp phần khác là</strong> <strong><em>nhu cầu cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động chặt cây</em></strong>. Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất, giấy và vật liệu xây dựng. <strong>Một lý do nữa là</strong> <strong><em>việc xây dựng đường sá, nhà ở và nhà máy mới làm thu hẹp diện tích rừng tự nhiên</em></strong>. Nhiều khu vực rừng bị chặt phá để lấy không gian cho các thị trấn đang mở rộng và các tuyến giao thông.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thực thi nghiêm các quy định pháp luật về bảo vệ rừng</em></strong>. Các cơ quan chức năng nên xử phạt nghiêm hành vi chặt cây trái phép và phạt nặng hơn nếu tái phạm để ngăn chặn nạn khai thác gỗ trái phép. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đẩy mạnh trồng cây và giúp những khu rừng bị tàn phá phục hồi</em></strong>. Trồng cây mới ở các khu vực bị chặt phá giúp tăng diện tích rừng, đưa động thực vật hoang dã trở lại và cải thiện môi trường. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>nâng cao nhận thức cộng đồng về tầm quan trọng của rừng</em></strong>. Các hoạt động giáo dục ở trường học và trên truyền hình có thể khuyến khích nhiều người hơn tham gia trồng cây và bảo vệ rừng.\n\nTóm lại, <strong>nạn phá rừng</strong> có nhiều nguyên nhân và đòi hỏi các giải pháp thiết thực. Bằng cách giải quyết những nguyên nhân này và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm bớt trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and propose practical solutions.</strong>\n\nThere are several factors that contribute to the development of this problem. <strong>One major cause is that</strong> <strong><em>the growing demand for agricultural land leads to large-scale forest clearing</em></strong>. Rapid population growth increases the global demand for food and farm products. Therefore, farmers and companies clear large forest areas to grow food crops and commercial crops such as rice, corn, coffee, and rubber. <strong>Another contributing factor is that</strong> <strong><em>rising demand for timber and wood-based products encourages large-scale logging</em></strong>. Wood is widely used to produce furniture such as tables, chairs, and cupboards. It is also an essential raw material in the paper and construction industries, so companies harvest large numbers of trees to meet market demand.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>strictly enforce legal regulations on forest protection</em></strong>. Authorities should impose strict penalties on illegal forest clearing and apply heavier fines for repeated violations. These strict measures can discourage illegal loggers and effectively prevent unlawful tree cutting. <strong>Another possible measure is to</strong> <strong><em>promote tree-planting programmes and restore damaged forests</em></strong>. Local communities should actively plant native trees on cleared land to restore natural ecosystems. These long-term tree-planting efforts help expand forest cover, protect wildlife, and improve environmental quality.\n\nIn conclusion, <strong>deforestation</strong> stems from several underlying factors and requires appropriate action. By tackling the main causes, it is possible to improve the current situation. This would help bring about positive changes in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và đề xuất các giải pháp thiết thực.</strong>\n\nCó nhiều yếu tố góp phần làm phát sinh vấn đề này. <strong>Một nguyên nhân chính là</strong> <strong><em>nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn</em></strong>. Sự gia tăng dân số nhanh chóng làm tăng nhu cầu toàn cầu về lương thực và nông sản. Vì vậy, nông dân và các doanh nghiệp chặt phá những diện tích rừng lớn để trồng cây lương thực và cây thương phẩm như lúa, ngô, cà phê và cao su. <strong>Một yếu tố góp phần khác là</strong> <strong><em>nhu cầu ngày càng cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động khai thác gỗ quy mô lớn</em></strong>. Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất như bàn, ghế và tủ. Gỗ cũng là nguyên liệu thiết yếu trong ngành giấy và xây dựng, vì vậy nhiều doanh nghiệp khai thác số lượng lớn cây rừng để đáp ứng nhu cầu thị trường.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thực thi nghiêm ngặt các quy định pháp luật về bảo vệ rừng</em></strong>. Các cơ quan chức năng nên áp dụng hình phạt nghiêm khắc đối với hành vi chặt phá rừng trái phép và tăng nặng mức phạt đối với các trường hợp tái phạm. Những biện pháp cứng rắn này có thể răn đe những kẻ khai thác gỗ trái phép và ngăn chặn hiệu quả nạn chặt cây trái phép. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đẩy mạnh các chương trình trồng cây và phục hồi những khu rừng bị tàn phá</em></strong>. Cộng đồng địa phương nên tích cực trồng lại cây bản địa trên những vùng đất bị chặt phá để khôi phục hệ sinh thái tự nhiên. Những nỗ lực trồng cây lâu dài này giúp mở rộng độ che phủ rừng, bảo vệ động vật hoang dã và cải thiện chất lượng môi trường.\n\nTóm lại, <strong>nạn phá rừng</strong> bắt nguồn từ nhiều yếu tố sâu xa và đòi hỏi hành động phù hợp. Bằng cách giải quyết các nguyên nhân chính, chúng ta có thể cải thiện tình hình hiện tại. Điều này sẽ giúp mang lại những thay đổi tích cực về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Main Drivers of Deforestation and Policy Responses",
+              "source": "FAO Forestry Review",
+              "summary": "Explains how agricultural expansion, cattle farming, and timber demand reduce forest cover and how stronger laws can help.",
+              "link": "https://www.fao.org/forest-resources-assessment/"
+            },
+            {
+              "title": "Stopping Illegal Logging Through Better Monitoring",
+              "source": "WWF Forest Conservation",
+              "summary": "Discusses how regular forest patrolling, modern tracking tools, and strict penalties reduce illegal tree cutting.",
+              "link": "https://www.worldwildlife.org/threats/deforestation-and-forest-degradation"
+            },
+            {
+              "title": "Tree-Planting Programmes and Ecosystem Recovery",
+              "source": "UNEP Forests Brief",
+              "summary": "Shows how planting native trees on cleared land helps expand forest cover, protect wildlife, and improve the environment.",
+              "link": "https://www.unep.org/explore-topics/forests"
+            },
+            {
+              "title": "Sustainable Farming to Protect Tropical Forests",
+              "source": "National Geographic Education",
+              "summary": "Describes how higher productivity on existing farmland and public education reduce the pressure to clear forests.",
+              "link": "https://education.nationalgeographic.org/resource/deforestation/"
+            }
+          ]
+        }
       },
       {
         "id": 60,
@@ -269171,7 +270314,1134 @@ const ESSAY_DATA = [
         "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Khi những diện tích rừng lớn bị chặt phá mỗi năm, tình trạng này đang gây ra thiệt hại đáng kể cho môi trường và cuộc sống con người.",
         "prompt": "Write an essay to an educated reader to discuss the effects of deforestation and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những tác động của nạn phá rừng và đề xuất các giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
-        "has_full_details": false
+        "has_full_details": true,
+        "paraphrases": [
+          {
+            "en": "the destruction of natural habitats, the loss of biodiversity, and threats to endangered species",
+            "vi": "sự phá hủy môi trường sống tự nhiên, suy giảm đa dạng sinh học và mối đe dọa đối với các loài nguy cấp"
+          },
+          {
+            "en": "worsening climate change by releasing stored carbon and raising greenhouse gas levels",
+            "vi": "làm trầm trọng thêm biến đổi khí hậu do giải phóng carbon tích trữ và làm tăng mức khí nhà kính"
+          },
+          {
+            "en": "causing flash floods, soil erosion, landslides, and clean water shortages",
+            "vi": "gây ra lũ quét, xói mòn đất, sạt lở đất và tình trạng thiếu nước sạch"
+          },
+          {
+            "en": "strictly enforcing forest protection laws and imposing heavier fines for repeated violations",
+            "vi": "thực thi nghiêm ngặt luật bảo vệ rừng và áp dụng mức phạt tiền nặng hơn đối với các hành vi tái phạm"
+          },
+          {
+            "en": "strengthening forest patrolling and monitoring across high-risk areas",
+            "vi": "tăng cường công tác tuần tra và giám sát rừng tại các khu vực có nguy cơ cao"
+          },
+          {
+            "en": "promoting tree-planting programmes to restore natural ecosystems and expand forest cover",
+            "vi": "đẩy mạnh các chương trình trồng cây nhằm khôi phục hệ sinh thái tự nhiên và mở rộng độ che phủ rừng"
+          },
+          {
+            "en": "developing sustainable agriculture and raising public awareness through schools and the media",
+            "vi": "phát triển nông nghiệp bền vững và nâng cao nhận thức cộng đồng qua trường học và phương tiện truyền thông"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation leads to a serious loss of biodiversity.",
+                "point_vi": "Nạn phá rừng dẫn đến sự suy giảm nghiêm trọng đa dạng sinh học.",
+                "point_collocations": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học"
+                  }
+                ],
+                "evidence_en": "When trees are cut down, many wild animals lose their natural habitats and food sources.",
+                "evidence_vi": "Khi cây cối bị chặt phá, nhiều loài động vật hoang dã mất môi trường sống tự nhiên và nguồn thức ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    },
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn thức ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: LÀM TRẦM TRỌNG THÊM BIẾN ĐỔI KHÍ HẬU (WORSENING CLIMATE CHANGE)",
+                "point_en": "Deforestation makes climate change more serious.",
+                "point_vi": "Nạn phá rừng làm cho biến đổi khí hậu trở nên nghiêm trọng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu"
+                  }
+                ],
+                "evidence_en": "With fewer trees, the Earth absorbs less carbon dioxide and becomes warmer.",
+                "evidence_vi": "Khi có ít cây xanh hơn, Trái Đất hấp thụ ít khí carbon dioxide hơn và trở nên nóng hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "absorb carbon dioxide",
+                      "vi": "hấp thụ khí carbon dioxide"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: TĂNG NGUY CƠ LŨ LỤT VÀ SẠT LỞ ĐẤT (INCREASED RISK OF FLOODS AND LANDSLIDES)",
+                "point_en": "Deforestation increases the risk of floods and landslides.",
+                "point_vi": "Nạn phá rừng làm gia tăng nguy cơ lũ lụt và sạt lở đất.",
+                "point_collocations": [
+                  {
+                    "en": "floods and landslides",
+                    "vi": "lũ lụt và sạt lở đất"
+                  }
+                ],
+                "evidence_en": "Without tree roots to hold the soil, rainwater flows faster into rivers and causes dangerous floods.",
+                "evidence_vi": "Khi không có rễ cây giữ đất, nước mưa chảy nhanh hơn xuống sông suối và gây ra những trận lũ nguy hiểm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hold the soil together",
+                      "vi": "giữ chặt đất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LÀM SUY THOÁI CHẤT LƯỢNG ĐẤT (DECLINE IN SOIL QUALITY)",
+                "point_en": "Deforestation reduces soil quality in many areas.",
+                "point_vi": "Nạn phá rừng làm suy giảm chất lượng đất ở nhiều khu vực.",
+                "point_collocations": [
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  }
+                ],
+                "evidence_en": "Without tree cover to protect the ground, rain easily washes away nutrients and makes the soil dry.",
+                "evidence_vi": "Khi không có lớp cây che phủ bảo vệ mặt đất, nước mưa dễ cuốn trôi các chất dinh dưỡng và khiến đất trở nên khô cằn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protective tree cover",
+                      "vi": "lớp cây che phủ bảo vệ"
+                    },
+                    {
+                      "en": "wash away nutrients",
+                      "vi": "cuốn trôi chất dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN ĐỜI SỐNG CON NGƯỜI (NEGATIVE IMPACTS ON PEOPLE'S LIVES)",
+                "point_en": "Deforestation has several negative effects on people's daily lives.",
+                "point_vi": "Nạn phá rừng gây ra nhiều tác động tiêu cực đến đời sống hằng ngày của con người.",
+                "point_collocations": [
+                  {
+                    "en": "negative effects",
+                    "vi": "tác động tiêu cực"
+                  }
+                ],
+                "evidence_en": "Many local people depend on forests, so they may lose their income and suffer from polluted air.",
+                "evidence_vi": "Nhiều người dân địa phương phụ thuộc vào rừng nên họ có thể mất nguồn thu nhập và phải chịu bầu không khí ô nhiễm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    },
+                    {
+                      "en": "air quality",
+                      "vi": "chất lượng không khí"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM PHÁP LUẬT BẢO VỆ RỪNG (STRICTLY ENFORCE FOREST PROTECTION LAWS)",
+                "point_en": "Governments should strictly enforce forest protection laws.",
+                "point_vi": "Chính phủ nên thực thi nghiêm các quy định pháp luật về bảo vệ rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng"
+                  },
+                  {
+                    "en": "strictly enforce",
+                    "vi": "thực thi nghiêm ngặt"
+                  }
+                ],
+                "evidence_en": "Authorities should punish illegal tree cutting strictly and give heavier fines for breaking the law more than once to stop illegal logging.",
+                "evidence_vi": "Các cơ quan chức năng nên xử phạt nghiêm hành vi chặt cây trái phép và phạt nặng hơn nếu tái phạm để ngăn chặn nạn khai thác gỗ trái phép.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavier fines",
+                      "vi": "mức phạt tiền nặng hơn"
+                    },
+                    {
+                      "en": "illegal logging",
+                      "vi": "khai thác gỗ trái phép"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG TUẦN TRA VÀ GIÁM SÁT RỪNG (STRENGTHEN FOREST PATROLLING AND MONITORING)",
+                "point_en": "Authorities should strengthen forest patrolling and monitoring.",
+                "point_vi": "Các cơ quan chức năng nên tăng cường công tác tuần tra và giám sát rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng"
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng"
+                  }
+                ],
+                "evidence_en": "Forest workers can watch high-risk areas closely to find illegal tree cutting early and stop it in time.",
+                "evidence_vi": "Lực lượng bảo vệ rừng có thể theo dõi sát các khu vực có nguy cơ cao để phát hiện sớm hành vi chặt cây trái phép và ngăn chặn kịp thời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-risk areas",
+                      "vi": "khu vực có nguy cơ cao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG CÂY VÀ PHỤC HỒI RỪNG (PROMOTE TREE PLANTING AND FOREST RECOVERY)",
+                "point_en": "Countries should promote tree planting and help damaged forests recover.",
+                "point_vi": "Các quốc gia nên đẩy mạnh trồng cây và giúp những khu rừng bị tàn phá phục hồi.",
+                "point_collocations": [
+                  {
+                    "en": "tree planting",
+                    "vi": "hoạt động trồng cây"
+                  },
+                  {
+                    "en": "forest cover",
+                    "vi": "độ che phủ rừng"
+                  }
+                ],
+                "evidence_en": "Planting new trees in cleared areas helps increase forest cover, bring back wild animals and plants, and improve the environment.",
+                "evidence_vi": "Trồng cây mới ở các khu vực bị chặt phá giúp tăng diện tích rừng, đưa động thực vật hoang dã trở lại và cải thiện môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plant new trees",
+                      "vi": "trồng cây mới"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHÁT TRIỂN NÔNG NGHIỆP VÀ CHĂN NUÔI BỀN VỮNG (DEVELOP SUSTAINABLE FARMING PRACTICES)",
+                "point_en": "Farmers should develop eco-friendly farming and animal raising practices.",
+                "point_vi": "Người nông dân nên phát triển các hoạt động trồng trọt và chăn nuôi thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường"
+                  },
+                  {
+                    "en": "existing farmland",
+                    "vi": "đất canh tác hiện có"
+                  }
+                ],
+                "evidence_en": "They can use existing farmland more effectively and apply eco-friendly methods to reduce the need to clear forests for more land.",
+                "evidence_vi": "Họ có thể sử dụng hiệu quả diện tích đất canh tác hiện có và áp dụng các phương pháp thân thiện với môi trường để giảm nhu cầu phá rừng mở rộng đất.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "clear forests",
+                      "vi": "chặt phá rừng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Schools and the media should raise public awareness of the importance of forests.",
+                "point_vi": "Nhà trường và phương tiện truyền thông nên nâng cao nhận thức cộng đồng về tầm quan trọng của rừng.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "forest protection",
+                    "vi": "bảo vệ rừng"
+                  }
+                ],
+                "evidence_en": "Educational activities in schools and on television can encourage more people to join tree planting and forest protection.",
+                "evidence_vi": "Các hoạt động giáo dục ở trường học và trên truyền hình có thể khuyến khích nhiều người hơn tham gia trồng cây và bảo vệ rừng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational activities",
+                      "vi": "các hoạt động giáo dục"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation reduces biodiversity and threatens the survival of many plant and animal species.",
+                "point_vi": "Nạn phá rừng làm suy giảm đa dạng sinh học và đe dọa sự tồn tại của nhiều loài động thực vật.",
+                "point_collocations": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học"
+                  },
+                  {
+                    "en": "threaten the survival of",
+                    "vi": "đe dọa sự tồn tại của"
+                  }
+                ],
+                "evidence_en": "When large areas of forest are cleared, wild animals lose their shelter, breeding grounds, and natural habitats.\nAs their food sources decline, many endangered species face a higher risk of extinction.",
+                "evidence_vi": "Khi những diện tích rừng lớn bị chặt phá, động vật hoang dã mất đi nơi trú ẩn, khu vực sinh sản và môi trường sống tự nhiên.\nKhi nguồn thức ăn của chúng suy giảm, nhiều loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng cao hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face the risk of extinction",
+                      "vi": "đối mặt với nguy cơ tuyệt chủng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: LÀM TRẦM TRỌNG THÊM BIẾN ĐỔI KHÍ HẬU (WORSENING CLIMATE CHANGE)",
+                "point_en": "Deforestation worsens climate change by reducing the Earth's ability to absorb carbon dioxide.",
+                "point_vi": "Nạn phá rừng làm trầm trọng thêm biến đổi khí hậu do làm giảm khả năng hấp thụ khí CO₂ của Trái Đất.",
+                "point_collocations": [
+                  {
+                    "en": "worsen climate change",
+                    "vi": "làm trầm trọng thêm biến đổi khí hậu"
+                  },
+                  {
+                    "en": "absorb carbon dioxide",
+                    "vi": "hấp thụ khí carbon dioxide"
+                  }
+                ],
+                "evidence_en": "When large forests are cleared, the number of trees drops sharply and less carbon dioxide is removed from the air.\nIn addition, burning trees releases stored carbon into the atmosphere, so greenhouse gas levels and global temperatures rise.",
+                "evidence_vi": "Khi các khu rừng lớn bị chặt phá, số lượng cây xanh giảm mạnh và lượng khí carbon dioxide được loại bỏ khỏi không khí giảm đi.\nNgoài ra, việc đốt rừng giải phóng lượng carbon tích trữ vào khí quyển, vì vậy lượng khí nhà kính và nhiệt độ toàn cầu tăng lên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "greenhouse gas levels",
+                      "vi": "mức khí nhà kính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "global temperatures",
+                      "vi": "nhiệt độ toàn cầu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: TĂNG NGUY CƠ LŨ LỤT VÀ SẠT LỞ ĐẤT (INCREASED RISK OF FLOODS AND LANDSLIDES)",
+                "point_en": "Deforestation significantly increases the risk of floods and landslides, especially in mountainous areas.",
+                "point_vi": "Nạn phá rừng làm gia tăng đáng kể nguy cơ lũ lụt và sạt lở đất, đặc biệt ở các khu vực đồi núi.",
+                "point_collocations": [
+                  {
+                    "en": "floods and landslides",
+                    "vi": "lũ lụt và sạt lở đất"
+                  }
+                ],
+                "evidence_en": "When trees are cut down, their roots can no longer hold the soil together, and rainwater runs quickly over the ground.\nAs a result, heavy rainfall easily causes flash floods, soil erosion, and landslides on steep slopes.",
+                "evidence_vi": "Khi cây bị chặt phá, rễ cây không còn giữ chặt được đất và nước mưa chảy nhanh hơn trên bề mặt.\nKết quả là mưa lớn dễ gây ra lũ quét, xói mòn đất và sạt lở đất tại các sườn dốc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hold the soil together",
+                      "vi": "giữ chặt đất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "flash floods",
+                      "vi": "lũ quét"
+                    },
+                    {
+                      "en": "soil erosion",
+                      "vi": "xói mòn đất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LÀM SUY THOÁI CHẤT LƯỢNG ĐẤT (DECLINE IN SOIL QUALITY)",
+                "point_en": "Deforestation damages soil quality and reduces natural soil fertility.",
+                "point_vi": "Nạn phá rừng làm hư hại chất lượng đất và làm giảm độ màu mỡ tự nhiên của đất.",
+                "point_collocations": [
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  },
+                  {
+                    "en": "soil fertility",
+                    "vi": "độ màu mỡ của đất"
+                  }
+                ],
+                "evidence_en": "Without protective tree cover, the ground is directly exposed to heavy rain and strong wind.\nRainwater easily washes away fertile topsoil and essential nutrients, so the land becomes dry and poor for farming.",
+                "evidence_vi": "Khi mất đi lớp cây che phủ bảo vệ, mặt đất phải chịu tác động trực tiếp từ mưa lớn và gió mạnh.\nNước mưa dễ dàng cuốn trôi lớp đất mặt màu mỡ và các chất dinh dưỡng thiết yếu, nên đất trở nên khô cằn và kém hiệu quả cho canh tác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protective tree cover",
+                      "vi": "lớp cây che phủ bảo vệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "wash away nutrients",
+                      "vi": "cuốn trôi chất dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN ĐỜI SỐNG CON NGƯỜI (NEGATIVE IMPACTS ON PEOPLE'S LIVES)",
+                "point_en": "Deforestation negatively affects people's livelihoods and health.",
+                "point_vi": "Nạn phá rừng ảnh hưởng tiêu cực đến sinh kế và sức khỏe của con người.",
+                "point_collocations": [
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
+                  }
+                ],
+                "evidence_en": "Many local communities depend on forest resources, so losing forests reduces their income and causes clean water shortages.\nMoreover, smoke and dust from forest burning reduce air quality and can cause serious breathing problems.",
+                "evidence_vi": "Nhiều cộng đồng địa phương phụ thuộc vào tài nguyên rừng, nên việc mất rừng làm giảm thu nhập của họ và gây ra tình trạng thiếu nước sạch.\nHơn nữa, khói bụi từ hoạt động đốt rừng làm giảm chất lượng không khí và có thể gây ra các vấn đề nghiêm trọng về hô hấp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "clean water shortages",
+                      "vi": "tình trạng thiếu nước sạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "breathing problems",
+                      "vi": "các vấn đề về hô hấp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM PHÁP LUẬT BẢO VỆ RỪNG (STRICTLY ENFORCE FOREST PROTECTION LAWS)",
+                "point_en": "Governments should strictly enforce legal regulations on forest protection.",
+                "point_vi": "Chính phủ nên thực thi nghiêm ngặt các quy định pháp luật về bảo vệ rừng.",
+                "point_collocations": [
+                  {
+                    "en": "strictly enforce",
+                    "vi": "thực thi nghiêm ngặt"
+                  },
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng"
+                  }
+                ],
+                "evidence_en": "Authorities should impose strict penalties on illegal forest clearing and apply heavier fines for repeated violations.\nThese strict measures can discourage illegal loggers and effectively prevent unlawful tree cutting.",
+                "evidence_vi": "Các cơ quan chức năng nên áp dụng hình phạt nghiêm khắc đối với hành vi chặt phá rừng trái phép và tăng nặng mức phạt đối với các trường hợp tái phạm.\nNhững biện pháp cứng rắn này có thể răn đe những kẻ khai thác gỗ trái phép và ngăn chặn hiệu quả nạn chặt cây trái phép.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "impose strict penalties",
+                      "vi": "áp dụng hình phạt nghiêm khắc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "repeated violations",
+                      "vi": "vi phạm tái diễn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG TUẦN TRA VÀ GIÁM SÁT RỪNG (STRENGTHEN FOREST PATROLLING AND MONITORING)",
+                "point_en": "Authorities should strengthen patrolling and monitoring in forest areas.",
+                "point_vi": "Các cơ quan chức năng nên tăng cường hoạt động tuần tra và giám sát tại các khu vực rừng.",
+                "point_collocations": [
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng"
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng"
+                  }
+                ],
+                "evidence_en": "Forest agencies should increase regular patrols and keep tight control over areas with a high risk of deforestation.\nRegular monitoring helps officials detect illegal activities early and handle violations immediately.",
+                "evidence_vi": "Các cơ quan kiểm lâm nên tăng tần suất tuần tra định kỳ và kiểm soát chặt chẽ những khu vực có nguy cơ chặt phá rừng cao.\nViệc giám sát thường xuyên giúp lực lượng chức năng phát hiện sớm hoạt động trái phép và xử lý vi phạm ngay lập tức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-risk areas",
+                      "vi": "khu vực có nguy cơ cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "detect illegal activities",
+                      "vi": "phát hiện hoạt động trái phép"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẨY MẠNH TRỒNG CÂY VÀ PHỤC HỒI RỪNG (PROMOTE TREE PLANTING AND FOREST RESTORATION)",
+                "point_en": "Governments and communities should promote tree-planting programmes and restore damaged forests.",
+                "point_vi": "Chính phủ và cộng đồng nên đẩy mạnh các chương trình trồng cây và phục hồi những khu rừng bị tàn phá.",
+                "point_collocations": [
+                  {
+                    "en": "tree-planting programmes",
+                    "vi": "các chương trình trồng cây"
+                  },
+                  {
+                    "en": "restore damaged forests",
+                    "vi": "phục hồi rừng bị tàn phá"
+                  }
+                ],
+                "evidence_en": "Local communities should actively plant native trees on cleared land to restore natural ecosystems.\nThese long-term tree-planting efforts help expand forest cover, protect wildlife, and improve environmental quality.",
+                "evidence_vi": "Cộng đồng địa phương nên tích cực trồng lại cây bản địa trên những vùng đất bị chặt phá để khôi phục hệ sinh thái tự nhiên.\nNhững nỗ lực trồng cây lâu dài này giúp mở rộng độ che phủ rừng, bảo vệ động vật hoang dã và cải thiện chất lượng môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "restore natural ecosystems",
+                      "vi": "khôi phục hệ sinh thái tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand forest cover",
+                      "vi": "mở rộng độ che phủ rừng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHÁT TRIỂN NÔNG NGHIỆP VÀ CHĂN NUÔI BỀN VỮNG (DEVELOP SUSTAINABLE AGRICULTURE AND FARMING)",
+                "point_en": "Countries should develop sustainable agriculture and eco-friendly cattle farming.",
+                "point_vi": "Các quốc gia nên phát triển nông nghiệp bền vững và hoạt động chăn nuôi thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "sustainable agriculture",
+                    "vi": "nông nghiệp bền vững"
+                  },
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường"
+                  }
+                ],
+                "evidence_en": "Farmers should make effective use of existing agricultural land and adopt eco-friendly farming methods to increase productivity.\nWhen productivity on existing land improves, the need to clear forests for additional farmland and animal raising will decrease significantly.",
+                "evidence_vi": "Nông dân nên sử dụng hiệu quả diện tích đất canh tác hiện có và áp dụng các phương pháp canh tác thân thiện với môi trường để nâng cao năng suất.\nKhi năng suất trên đất hiện có được cải thiện, nhu cầu chặt phá rừng để mở rộng đất trồng trọt và chăn nuôi sẽ giảm đáng kể.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "existing farmland",
+                      "vi": "đất canh tác hiện có"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase productivity",
+                      "vi": "nâng cao năng suất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Society should raise public awareness of the essential role of forests in the environment and human life.",
+                "point_vi": "Xã hội nên nâng cao nhận thức cộng đồng về vai trò thiết yếu của rừng đối với môi trường và đời sống con người.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "forest conservation",
+                    "vi": "bảo tồn rừng"
+                  }
+                ],
+                "evidence_en": "Educational programmes and public campaigns should be run widely through schools and the media to help citizens understand the value of forests.\nWith a better understanding of the harm of deforestation, people will actively participate in local tree-planting and forest conservation activities.",
+                "evidence_vi": "Các chương trình giáo dục và chiến dịch cộng đồng nên được triển khai rộng rãi qua trường học và phương tiện truyền thông để giúp người dân hiểu rõ giá trị của rừng.\nKhi hiểu rõ hơn về tác hại của nạn phá rừng, người dân sẽ chủ động tham gia các hoạt động trồng cây và bảo tồn rừng tại địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public campaigns",
+                      "vi": "các chiến dịch cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest conservation",
+                      "vi": "bảo tồn rừng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "loss of biodiversity",
+              "vi": "suy giảm đa dạng sinh học",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural habitats",
+              "vi": "môi trường sống tự nhiên",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face the risk of extinction",
+              "vi": "đối mặt với nguy cơ tuyệt chủng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "worsen climate change",
+              "vi": "làm trầm trọng thêm biến đổi khí hậu",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "absorb carbon dioxide",
+              "vi": "hấp thụ khí carbon dioxide",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "greenhouse gas levels",
+              "vi": "mức khí nhà kính",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "hold the soil together",
+              "vi": "giữ chặt đất",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "flash floods",
+              "vi": "lũ quét",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "soil erosion",
+              "vi": "xói mòn đất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest protection laws",
+              "vi": "luật bảo vệ rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "impose strict penalties",
+              "vi": "áp dụng hình phạt nghiêm khắc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "heavier fines",
+              "vi": "mức phạt tiền nặng hơn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "repeated violations",
+              "vi": "vi phạm tái diễn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest patrolling",
+              "vi": "tuần tra rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest monitoring",
+              "vi": "giám sát rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high-risk areas",
+              "vi": "khu vực có nguy cơ cao",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "tree-planting programmes",
+              "vi": "các chương trình trồng cây",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "restore natural ecosystems",
+              "vi": "khôi phục hệ sinh thái tự nhiên",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "habitat",
+                "ipa": "/ˈhæb.ɪ.tæt/",
+                "pos": "n",
+                "vi": "môi trường sống tự nhiên",
+                "level": "B1, B2",
+                "example_en": "Clearing tropical forests destroys the natural habitat of rare birds and monkeys.",
+                "example_vi": "Phát quang rừng nhiệt đới phá hủy môi trường sống tự nhiên của các loài chim và khỉ quý hiếm."
+              },
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                "pos": "n",
+                "vi": "đa dạng sinh học",
+                "level": "B1, B2",
+                "example_en": "Protecting natural forests is essential for maintaining global biodiversity.",
+                "example_vi": "Bảo vệ rừng tự nhiên là điều thiết yếu để duy trì đa dạng sinh học toàn cầu."
+              },
+              {
+                "word": "extinction",
+                "ipa": "/ɪkˈstɪŋk.ʃən/",
+                "pos": "n",
+                "vi": "sự tuyệt chủng",
+                "level": "B1, B2",
+                "example_en": "Many endangered forest species face extinction when their food sources decline.",
+                "example_vi": "Nhiều loài rừng có nguy cơ bị đe dọa phải đối mặt với sự tuyệt chủng khi nguồn thức ăn của chúng giảm."
+              },
+              {
+                "word": "absorb",
+                "ipa": "/əbˈzɔːb/",
+                "pos": "v",
+                "vi": "hấp thụ",
+                "level": "B1, B2",
+                "example_en": "Forests absorb carbon dioxide from the air and help cool the planet.",
+                "example_vi": "Rừng hấp thụ khí carbon dioxide từ không khí và giúp làm mát hành tinh."
+              },
+              {
+                "word": "erosion",
+                "ipa": "/ɪˈrəʊ.ʒən/",
+                "pos": "n",
+                "vi": "sự xói mòn",
+                "level": "B1, B2",
+                "example_en": "Without deep tree roots, steep slopes suffer severe soil erosion during storms.",
+                "example_vi": "Nếu không có rễ cây bám sâu, các sườn dốc sẽ bị xói mòn đất nghiêm trọng trong các cơn bão."
+              },
+              {
+                "word": "landslide",
+                "ipa": "/ˈlænd.slaɪd/",
+                "pos": "n",
+                "vi": "sạt lở đất",
+                "level": "B1, B2",
+                "example_en": "Clearing mountain forests greatly increases the danger of deadly landslides.",
+                "example_vi": "Phá rừng miền núi làm tăng mạnh nguy cơ xảy ra những vụ sạt lở đất nguy hiểm."
+              },
+              {
+                "word": "fertile",
+                "ipa": "/ˈfɜː.taɪl/",
+                "pos": "adj",
+                "vi": "màu mỡ",
+                "level": "B1, B2",
+                "example_en": "Without tree cover, fertile land quickly becomes dry and poor for growing crops.",
+                "example_vi": "Nếu không có lớp cây che phủ, vùng đất màu mỡ nhanh chóng trở nên khô cằn và kém hiệu quả cho trồng trọt."
+              },
+              {
+                "word": "enforce",
+                "ipa": "/ɪnˈfɔːs/",
+                "pos": "v",
+                "vi": "thực thi, thi hành luật",
+                "level": "B1, B2",
+                "example_en": "Governments must strictly enforce environmental laws to protect remaining forests.",
+                "example_vi": "Chính phủ phải thực thi nghiêm ngặt luật môi trường để bảo vệ những khu rừng còn lại."
+              },
+              {
+                "word": "penalty",
+                "ipa": "/ˈpen.əl.ti/",
+                "pos": "n",
+                "vi": "hình phạt, mức phạt",
+                "level": "B1, B2",
+                "example_en": "Every illegal logger should face a heavy financial penalty.",
+                "example_vi": "Mọi kẻ khai thác gỗ trái phép đều nên chịu một mức phạt tài chính nặng."
+              },
+              {
+                "word": "patrol",
+                "ipa": "/pəˈtrəʊl/",
+                "pos": "v",
+                "vi": "tuần tra",
+                "level": "B1, B2",
+                "example_en": "Forest workers patrol protected areas every week to prevent illegal clearing.",
+                "example_vi": "Lực lượng bảo vệ rừng tuần tra các khu vực được bảo vệ hằng tuần để ngăn chặn chặt phá trái phép."
+              },
+              {
+                "word": "monitor",
+                "ipa": "/ˈmɒn.ɪ.tər/",
+                "pos": "v",
+                "vi": "giám sát, theo dõi",
+                "level": "B1, B2",
+                "example_en": "Modern cameras and satellites help authorities monitor remote forest zones.",
+                "example_vi": "Máy quay hiện đại và vệ tinh giúp cơ quan chức năng giám sát các khu vực rừng xa xôi."
+              },
+              {
+                "word": "restore",
+                "ipa": "/rɪˈstɔːr/",
+                "pos": "v",
+                "vi": "phục hồi, khôi phục",
+                "level": "B1, B2",
+                "example_en": "Volunteers plant thousands of young trees every spring to restore damaged forests.",
+                "example_vi": "Tình nguyện viên trồng hàng nghìn cây non mỗi mùa xuân để phục hồi những khu rừng bị tàn phá."
+              },
+              {
+                "word": "sustainable",
+                "ipa": "/səˈsteɪ.nə.bəl/",
+                "pos": "adj",
+                "vi": "bền vững",
+                "level": "B1, B2",
+                "example_en": "Sustainable farming allows farmers to grow more food without cutting down forests.",
+                "example_vi": "Nông nghiệp bền vững cho phép nông dân sản xuất nhiều lương thực hơn mà không cần chặt phá rừng."
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "pos": "n",
+                "vi": "năng suất",
+                "level": "B1, B2",
+                "example_en": "Better seeds and modern tools help farmers raise productivity on existing land.",
+                "example_vi": "Hạt giống tốt hơn và công cụ hiện đại giúp nông dân nâng cao năng suất trên đất hiện có."
+              },
+              {
+                "word": "conservation",
+                "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự bảo tồn",
+                "level": "B1, B2",
+                "example_en": "Schools should organize field trips and talks to promote forest conservation.",
+                "example_vi": "Nhà trường nên tổ chức các chuyến đi thực tế và buổi nói chuyện để thúc đẩy bảo tồn rừng."
+              },
+              {
+                "word": "awareness",
+                "ipa": "/əˈweə.nəs/",
+                "pos": "n",
+                "vi": "nhận thức",
+                "level": "B1, B2",
+                "example_en": "Media campaigns play a key role in raising public awareness of forest protection.",
+                "example_vi": "Các chiến dịch truyền thông đóng vai trò then chốt trong việc nâng cao nhận thức cộng đồng về bảo vệ rừng."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Hậu quả của Nạn phá rừng (Effects of Deforestation)",
+                "icon": "🌍",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clearing ancient forests leads to a serious loss of biodiversity across the region.",
+                    "example_vi": "Phá bỏ các khu rừng cổ thụ dẫn đến sự suy giảm đa dạng sinh học nghiêm trọng trong khu vực."
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Wild animals quickly lose their natural habitats when trees are cut down.",
+                    "example_vi": "Động vật hoang dã nhanh chóng mất môi trường sống tự nhiên khi cây cối bị chặt phá."
+                  },
+                  {
+                    "en": "face the risk of extinction",
+                    "vi": "đối mặt với nguy cơ tuyệt chủng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Without enough shelter and food, endangered animals face the risk of extinction.",
+                    "example_vi": "Nếu không có đủ nơi trú ẩn và thức ăn, các loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng."
+                  },
+                  {
+                    "en": "worsen climate change",
+                    "vi": "làm trầm trọng thêm biến đổi khí hậu",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Cutting and burning trees worsen climate change by raising greenhouse gas levels.",
+                    "example_vi": "Việc chặt và đốt cây làm trầm trọng thêm biến đổi khí hậu do làm tăng lượng khí nhà kính."
+                  },
+                  {
+                    "en": "absorb carbon dioxide",
+                    "vi": "hấp thụ khí carbon dioxide",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Healthy forests absorb carbon dioxide from the atmosphere and slow global warming.",
+                    "example_vi": "Những khu rừng khỏe mạnh hấp thụ khí carbon dioxide từ khí quyển và làm chậm quá trình nóng lên toàn cầu."
+                  },
+                  {
+                    "en": "greenhouse gas levels",
+                    "vi": "mức khí nhà kính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Burning forests releases stored carbon and pushes greenhouse gas levels even higher.",
+                    "example_vi": "Đốt rừng giải phóng lượng carbon tích trữ và đẩy mức khí nhà kính lên cao hơn nữa."
+                  },
+                  {
+                    "en": "hold the soil together",
+                    "vi": "giữ chặt đất",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Deep tree roots hold the soil together and protect hillsides during heavy storms.",
+                    "example_vi": "Rễ cây bám sâu giữ chặt đất và bảo vệ các sườn đồi trong những cơn bão lớn."
+                  },
+                  {
+                    "en": "flash floods",
+                    "vi": "lũ quét",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Heavy rain on bare mountain slopes easily causes dangerous flash floods.",
+                    "example_vi": "Mưa lớn trên các sườn núi trọc dễ gây ra những trận lũ quét nguy hiểm."
+                  },
+                  {
+                    "en": "soil erosion",
+                    "vi": "xói mòn đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Removing trees on steep hills leads to severe soil erosion and landslides.",
+                    "example_vi": "Chặt bỏ cây trên các ngọn đồi dốc dẫn đến xói mòn đất nghiêm trọng và sạt lở đất."
+                  },
+                  {
+                    "en": "protective tree cover",
+                    "vi": "lớp cây che phủ bảo vệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Without protective tree cover, farmland is directly exposed to heavy rain and wind.",
+                    "example_vi": "Khi không có lớp cây che phủ bảo vệ, đất canh tác phải chịu tác động trực tiếp từ mưa lớn và gió."
+                  },
+                  {
+                    "en": "soil fertility",
+                    "vi": "độ màu mỡ của đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Losing fertile topsoil greatly reduces soil fertility and harms future harvests.",
+                    "example_vi": "Mất đi lớp đất mặt màu mỡ làm giảm mạnh độ màu mỡ của đất và gây hại cho các vụ mùa tương lai."
+                  },
+                  {
+                    "en": "clean water shortages",
+                    "vi": "tình trạng thiếu nước sạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "When nearby forests disappear, rural villages often face clean water shortages.",
+                    "example_vi": "Khi các khu rừng lân cận biến mất, các ngôi làng nông thôn thường đối mặt với tình trạng thiếu nước sạch."
+                  },
+                  {
+                    "en": "breathing problems",
+                    "vi": "các vấn đề về hô hấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Thick smoke and dust from forest burning can cause serious breathing problems for residents.",
+                    "example_vi": "Khói dày đặc và bụi từ hoạt động đốt rừng có thể gây ra các vấn đề nghiêm trọng về hô hấp cho người dân."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Giải pháp Hạn chế Nạn phá rừng (Solutions to Deforestation)",
+                "icon": "🌱",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "forest protection laws",
+                    "vi": "luật bảo vệ rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strict forest protection laws are necessary to stop unlawful tree cutting.",
+                    "example_vi": "Các bộ luật bảo vệ rừng nghiêm ngặt là cần thiết để chấm dứt nạn chặt cây trái phép."
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Governments should impose strict penalties on companies involved in illegal forest clearing.",
+                    "example_vi": "Chính phủ nên áp dụng hình phạt nghiêm khắc đối với các công ty tham gia chặt phá rừng trái phép."
+                  },
+                  {
+                    "en": "heavier fines",
+                    "vi": "mức phạt tiền nặng hơn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Applying heavier fines for repeated violations helps discourage illegal tree cutting.",
+                    "example_vi": "Áp dụng mức phạt tiền nặng hơn cho các hành vi tái phạm giúp răn đe nạn chặt cây trái phép."
+                  },
+                  {
+                    "en": "repeated violations",
+                    "vi": "vi phạm tái diễn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Courts should punish repeated violations of forest laws much more severely.",
+                    "example_vi": "Tòa án nên xử phạt nghiêm khắc hơn nhiều đối với các hành vi tái phạm luật bảo vệ rừng."
+                  },
+                  {
+                    "en": "forest patrolling",
+                    "vi": "tuần tra rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular forest patrolling makes it harder for illegal loggers to enter protected zones.",
+                    "example_vi": "Hoạt động tuần tra rừng thường xuyên khiến những kẻ khai thác gỗ trái phép khó xâm nhập khu bảo tồn."
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong forest monitoring helps officials detect illegal activities early and act immediately.",
+                    "example_vi": "Công tác giám sát rừng chặt chẽ giúp cơ quan chức năng phát hiện sớm hành vi trái phép và xử lý ngay."
+                  },
+                  {
+                    "en": "high-risk areas",
+                    "vi": "khu vực có nguy cơ cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Authorities need to focus extra staff and cameras on high-risk areas.",
+                    "example_vi": "Cơ quan chức năng cần tập trung thêm nhân lực và máy quay tại những khu vực có nguy cơ cao."
+                  },
+                  {
+                    "en": "tree-planting programmes",
+                    "vi": "các chương trình trồng cây",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "National tree-planting programmes help replace lost trees and cool local cities.",
+                    "example_vi": "Các chương trình trồng cây quốc gia giúp thay thế những cây đã mất và làm mát các thành phố."
+                  },
+                  {
+                    "en": "restore natural ecosystems",
+                    "vi": "khôi phục hệ sinh thái tự nhiên",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Planting native species is an effective way to restore natural ecosystems on cleared hills.",
+                    "example_vi": "Trồng các loài cây bản địa là cách hiệu quả để khôi phục hệ sinh thái tự nhiên trên các ngọn đồi trọc."
+                  },
+                  {
+                    "en": "expand forest cover",
+                    "vi": "mở rộng độ che phủ rừng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Long-term community projects can gradually expand forest cover across damaged regions.",
+                    "example_vi": "Các dự án cộng đồng dài hạn có thể dần mở rộng độ che phủ rừng trên những vùng bị tàn phá."
+                  },
+                  {
+                    "en": "sustainable agriculture",
+                    "vi": "nông nghiệp bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Promoting sustainable agriculture reduces the pressure to clear forests for new farms.",
+                    "example_vi": "Thúc đẩy nông nghiệp bền vững làm giảm áp lực phải chặt phá rừng để mở nông trại mới."
+                  },
+                  {
+                    "en": "eco-friendly methods",
+                    "vi": "phương pháp thân thiện với môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Farmers can adopt eco-friendly methods to protect soil health and grow better crops.",
+                    "example_vi": "Nông dân có thể áp dụng các phương pháp thân thiện với môi trường để bảo vệ sức khỏe đất và trồng cây tốt hơn."
+                  },
+                  {
+                    "en": "existing farmland",
+                    "vi": "đất canh tác hiện có",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Improving harvests on existing farmland prevents farmers from expanding into forest zones.",
+                    "example_vi": "Cải thiện sản lượng trên đất canh tác hiện có giúp ngăn nông dân mở rộng vào các khu vực rừng."
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools, newspapers, and social media can work together to raise public awareness.",
+                    "example_vi": "Nhà trường, báo chí và mạng xã hội có thể phối hợp cùng nhau để nâng cao nhận thức cộng đồng."
+                  },
+                  {
+                    "en": "forest conservation",
+                    "vi": "bảo tồn rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public education encourages young people to participate in local forest conservation activities.",
+                    "example_vi": "Giáo dục cộng đồng khuyến khích giới trẻ tham gia các hoạt động bảo tồn rừng tại địa phương."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main effects and suggest possible solutions.</strong>\n\nThis issue can lead to several negative effects. <strong>One serious impact is that</strong> <strong><em>deforestation leads to a serious loss of biodiversity</em></strong>. When trees are cut down, many wild animals lose their natural habitats and food sources. <strong>Another consequence is that</strong> <strong><em>deforestation makes climate change more serious</em></strong>. With fewer trees, the Earth absorbs less carbon dioxide and becomes warmer. <strong>A further problem is that</strong> <strong><em>deforestation increases the risk of floods and landslides</em></strong>. Without tree roots to hold the soil, rainwater flows faster into rivers and causes dangerous floods.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>strictly enforce forest protection laws</em></strong>. Authorities should punish illegal tree cutting strictly and give heavier fines for breaking the law more than once to stop illegal logging. <strong>Another possible measure is to</strong> <strong><em>promote tree planting and help damaged forests recover</em></strong>. Planting new trees in cleared areas helps increase forest cover, bring back wild animals and plants, and improve the environment. <strong>Finally, it is important to</strong> <strong><em>raise public awareness of the importance of forests</em></strong>. Educational activities in schools and on television can encourage more people to join tree planting and forest protection.\n\nIn conclusion, <strong>deforestation</strong> can lead to several negative effects and requires practical solutions. By applying suitable measures and paying more attention to this problem, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những tác động chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể dẫn đến nhiều tác động tiêu cực. <strong>Một tác động nghiêm trọng là</strong> <strong><em>nạn phá rừng dẫn đến sự suy giảm nghiêm trọng đa dạng sinh học</em></strong>. Khi cây cối bị chặt phá, nhiều loài động vật hoang dã mất môi trường sống tự nhiên và nguồn thức ăn. <strong>Một hệ quả khác là</strong> <strong><em>nạn phá rừng làm cho biến đổi khí hậu trở nên nghiêm trọng hơn</em></strong>. Khi có ít cây xanh hơn, Trái Đất hấp thụ ít khí carbon dioxide hơn và trở nên nóng hơn. <strong>Một vấn đề nữa là</strong> <strong><em>nạn phá rừng làm gia tăng nguy cơ lũ lụt và sạt lở đất</em></strong>. Khi không có rễ cây giữ đất, nước mưa chảy nhanh hơn xuống sông suối và gây ra những trận lũ nguy hiểm.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thực thi nghiêm các quy định pháp luật về bảo vệ rừng</em></strong>. Các cơ quan chức năng nên xử phạt nghiêm hành vi chặt cây trái phép và phạt nặng hơn nếu tái phạm để ngăn chặn nạn khai thác gỗ trái phép. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đẩy mạnh trồng cây và giúp những khu rừng bị tàn phá phục hồi</em></strong>. Trồng cây mới ở các khu vực bị chặt phá giúp tăng diện tích rừng, đưa động thực vật hoang dã trở lại và cải thiện môi trường. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>nâng cao nhận thức cộng đồng về tầm quan trọng của rừng</em></strong>. Các hoạt động giáo dục ở trường học và trên truyền hình có thể khuyến khích nhiều người hơn tham gia trồng cây và bảo vệ rừng.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể dẫn đến nhiều tác động tiêu cực và đòi hỏi các giải pháp thiết thực. Bằng cách áp dụng các biện pháp phù hợp và quan tâm nhiều hơn đến vấn đề này, mọi người có thể góp phần cải thiện tình hình trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main effects of this problem and suggest possible solutions.</strong>\n\nThis situation can have several significant effects on individuals and society. <strong>One negative effect is that</strong> <strong><em>deforestation reduces biodiversity and threatens the survival of many plant and animal species</em></strong>. When large areas of forest are cleared, wild animals lose their shelter, breeding grounds, and natural habitats. As their food sources decline, many endangered species face a higher risk of extinction. <strong>Another serious impact is that</strong> <strong><em>deforestation worsens climate change by reducing the Earth's ability to absorb carbon dioxide</em></strong>. When large forests are cleared, the number of trees drops sharply and less carbon dioxide is removed from the air. In addition, burning trees releases stored carbon into the atmosphere, so greenhouse gas levels and global temperatures rise.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>strictly enforce legal regulations on forest protection</em></strong>. Authorities should impose strict penalties on illegal forest clearing and apply heavier fines for repeated violations. These strict measures can discourage illegal loggers and effectively prevent unlawful tree cutting. <strong>Another possible measure is to</strong> <strong><em>promote tree-planting programmes and restore damaged forests</em></strong>. Local communities should actively plant native trees on cleared land to restore natural ecosystems. These long-term tree-planting efforts help expand forest cover, protect wildlife, and improve environmental quality.\n\nIn conclusion, <strong>deforestation</strong> can have several negative effects on individuals and society and requires practical solutions. Implementing appropriate measures is essential to addressing these consequences. This would help improve the situation in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những tác động chính của vấn đề này và đề xuất các giải pháp khả thi.</strong>\n\nTình trạng này có thể gây ra nhiều tác động đáng kể đối với cá nhân và xã hội. <strong>Một tác động tiêu cực là</strong> <strong><em>nạn phá rừng làm suy giảm đa dạng sinh học và đe dọa sự tồn tại của nhiều loài động thực vật</em></strong>. Khi những diện tích rừng lớn bị chặt phá, động vật hoang dã mất đi nơi trú ẩn, khu vực sinh sản và môi trường sống tự nhiên. Khi nguồn thức ăn của chúng suy giảm, nhiều loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng cao hơn. <strong>Một tác động nghiêm trọng khác là</strong> <strong><em>nạn phá rừng làm trầm trọng thêm biến đổi khí hậu do làm giảm khả năng hấp thụ khí CO₂ của Trái Đất</em></strong>. Khi các khu rừng lớn bị chặt phá, số lượng cây xanh giảm mạnh và lượng khí carbon dioxide được loại bỏ khỏi không khí giảm đi. Ngoài ra, việc đốt rừng giải phóng lượng carbon tích trữ vào khí quyển, vì vậy lượng khí nhà kính và nhiệt độ toàn cầu tăng lên.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thực thi nghiêm ngặt các quy định pháp luật về bảo vệ rừng</em></strong>. Các cơ quan chức năng nên áp dụng hình phạt nghiêm khắc đối với hành vi chặt phá rừng trái phép và tăng nặng mức phạt đối với các trường hợp tái phạm. Những biện pháp cứng rắn này có thể răn đe những kẻ khai thác gỗ trái phép và ngăn chặn hiệu quả nạn chặt cây trái phép. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đẩy mạnh các chương trình trồng cây và phục hồi những khu rừng bị tàn phá</em></strong>. Cộng đồng địa phương nên tích cực trồng lại cây bản địa trên những vùng đất bị chặt phá để khôi phục hệ sinh thái tự nhiên. Những nỗ lực trồng cây lâu dài này giúp mở rộng độ che phủ rừng, bảo vệ động vật hoang dã và cải thiện chất lượng môi trường.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể gây ra nhiều tác động tiêu cực đối với cá nhân và xã hội và đòi hỏi các giải pháp thiết thực. Việc triển khai các biện pháp phù hợp là điều thiết yếu để giải quyết những hệ quả này. Điều này sẽ giúp cải thiện tình hình về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Environmental Effects of Deforestation and Global Solutions",
+              "source": "WWF Forest Conservation",
+              "summary": "Examines habitat loss, climate impacts, and practical measures such as strict forest laws and better patrolling.",
+              "link": "https://www.worldwildlife.org/threats/deforestation-and-forest-degradation"
+            },
+            {
+              "title": "How Forests Protect Against Floods, Erosion, and Landslides",
+              "source": "National Geographic Education",
+              "summary": "Explains how tree roots stabilize mountain slopes and why tree-planting programmes restore damaged land.",
+              "link": "https://education.nationalgeographic.org/resource/deforestation/"
+            },
+            {
+              "title": "Restoring Forests and Supporting Local Communities",
+              "source": "UNEP Forests Brief",
+              "summary": "Highlights community tree-planting efforts, sustainable agriculture, and public education campaigns to protect forests.",
+              "link": "https://www.unep.org/explore-topics/forests"
+            },
+            {
+              "title": "Forest Conservation Laws and Sustainable Land Use",
+              "source": "FAO Forestry Review",
+              "summary": "Shows how combining strict penalties, regular monitoring, and higher farm productivity reduces forest loss.",
+              "link": "https://www.fao.org/forest-resources-assessment/"
+            }
+          ]
+        }
       }
     ]
   },
