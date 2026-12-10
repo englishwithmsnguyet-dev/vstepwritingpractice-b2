@@ -203284,7 +203284,1303 @@ const ESSAY_DATA = [
         "tags": "[Causes & Effects]",
         "context": "The digital divide has become an important issue in today's technology-driven world. While many people have easy access to the Internet, computers, smartphones, and digital services, others still face difficulties in accessing or using these technologies. This gap in access to digital resources and skills can create inequalities in education, employment, communication, and economic opportunities.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of the digital divide. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Khoảng cách số đã trở thành một vấn đề quan trọng trong thế giới vận hành bằng công nghệ ngày nay. Trong khi nhiều người dễ dàng tiếp cận Internet, máy tính, điện thoại thông minh và các dịch vụ kỹ thuật số, những người khác vẫn gặp khó khăn trong việc tiếp cận hoặc sử dụng những công nghệ này. Sự chênh lệch về khả năng tiếp cận tài nguyên và kỹ năng số này có thể tạo ra bất bình đẳng trong giáo dục, việc làm, giao tiếp và cơ hội kinh tế.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và ảnh hưởng của khoảng cách số. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "The digital divide is caused by income inequality, uneven Internet infrastructure, and lack of digital skills.",
+            "vi": "Khoảng cách số xuất phát từ bất bình đẳng thu nhập, hạ tầng Internet không đồng đều và thiếu kỹ năng số."
+          },
+          {
+            "en": "Unequal access to technology creates serious disadvantages in education, employment, and communication.",
+            "vi": "Tiếp cận công nghệ không bình đẳng tạo ra những bất lợi nghiêm trọng trong giáo dục, việc làm và giao tiếp."
+          },
+          {
+            "en": "struggling to afford technological devices and monthly Internet fees in low-income households",
+            "vi": "gặp khó khăn khi chi trả thiết bị công nghệ và phí Internet hằng tháng ở các hộ gia đình thu nhập thấp"
+          },
+          {
+            "en": "lacking high-speed Internet in remote areas and lacking technology training programmes",
+            "vi": "thiếu Internet tốc độ cao ở vùng sâu vùng xa và thiếu các chương trình đào tạo công nghệ"
+          },
+          {
+            "en": "facing educational inequality, lower academic performance, and fewer employment opportunities",
+            "vi": "đối mặt với bất bình đẳng giáo dục, kết quả học tập thấp hơn và ít cơ hội việc làm hơn"
+          },
+          {
+            "en": "experiencing social isolation, communication barriers, and difficulty accessing online public services",
+            "vi": "trải qua sự cô lập xã hội, rào cản giao tiếp và khó khăn khi tiếp cận dịch vụ công trực tuyến"
+          },
+          {
+            "en": "widening economic inequality and the income gap between people with and without digital skills",
+            "vi": "làm gia tăng bất bình đẳng kinh tế và khoảng cách thu nhập giữa người có và không có kỹ năng số"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: KHÓ KHĂN TÀI CHÍNH (FINANCIAL DIFFICULTIES)",
+                "point_en": "Financial difficulties prevent many people from accessing technological devices.",
+                "point_vi": "Khó khăn tài chính khiến nhiều người không đủ khả năng tiếp cận các thiết bị công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "financial difficulties",
+                    "vi": "khó khăn tài chính"
+                  },
+                  {
+                    "en": "technological devices",
+                    "vi": "thiết bị công nghệ"
+                  }
+                ],
+                "evidence_en": "They do not have enough money to buy computers or smartphones or pay monthly Internet fees.",
+                "evidence_vi": "Họ không có đủ tiền để mua máy tính, điện thoại thông minh hoặc trả phí Internet hằng tháng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "Internet fees",
+                      "vi": "phí Internet"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: CƠ SỞ HẠ TẦNG INTERNET KÉM (POOR INTERNET INFRASTRUCTURE)",
+                "point_en": "Poor Internet infrastructure makes it difficult for people in some areas to access technology.",
+                "point_vi": "Cơ sở hạ tầng Internet kém khiến người dân ở một số khu vực khó tiếp cận công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "poor Internet infrastructure",
+                    "vi": "cơ sở hạ tầng Internet kém"
+                  }
+                ],
+                "evidence_en": "Many rural and remote areas do not have stable Internet connections.",
+                "evidence_vi": "Nhiều vùng nông thôn và vùng sâu vùng xa không có kết nối Internet ổn định.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rural areas",
+                      "vi": "khu vực nông thôn"
+                    },
+                    {
+                      "en": "remote areas",
+                      "vi": "vùng sâu vùng xa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: THIẾU KỸ NĂNG SỐ (LACK OF DIGITAL SKILLS)",
+                "point_en": "A lack of digital skills prevents some people from using digital devices and services effectively.",
+                "point_vi": "Thiếu kỹ năng công nghệ khiến một số người không thể sử dụng các thiết bị và dịch vụ kỹ thuật số hiệu quả.",
+                "point_collocations": [
+                  {
+                    "en": "digital skills",
+                    "vi": "kỹ năng số"
+                  }
+                ],
+                "evidence_en": "They do not know how to use computers, search for information, or access online services.",
+                "evidence_vi": "Họ không biết cách sử dụng máy tính, tìm kiếm thông tin hoặc truy cập các dịch vụ trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital services",
+                      "vi": "dịch vụ kỹ thuật số"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: SỰ KHÁC BIỆT VỀ GIÁO DỤC (EDUCATIONAL DIFFERENCES)",
+                "point_en": "Differences in educational opportunities contribute to the digital divide among different groups of people.",
+                "point_vi": "Sự khác biệt về cơ hội giáo dục góp phần tạo ra khoảng cách số giữa các nhóm dân cư.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  },
+                  {
+                    "en": "digital divide",
+                    "vi": "khoảng cách số"
+                  }
+                ],
+                "evidence_en": "People with fewer educational opportunities often lack sufficient technological knowledge and skills.",
+                "evidence_vi": "Những người có ít cơ hội học tập thường không được trang bị đầy đủ kiến thức và kỹ năng công nghệ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "technological knowledge",
+                      "vi": "kiến thức công nghệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỰ KHÁC BIỆT VỀ ĐỘ TUỔI (AGE DIFFERENCES)",
+                "point_en": "Age differences make it difficult for some people to access and use technology.",
+                "point_vi": "Sự khác biệt về độ tuổi khiến một số người gặp khó khăn trong việc tiếp cận và sử dụng công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "age-related barriers",
+                    "vi": "những rào cản liên quan đến độ tuổi"
+                  }
+                ],
+                "evidence_en": "Older people often have fewer opportunities to use modern devices and may find it difficult to learn how to operate them.",
+                "evidence_vi": "Người lớn tuổi thường ít có cơ hội tiếp xúc với các thiết bị hiện đại và có thể gặp khó khăn khi học cách sử dụng chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "generational differences",
+                      "vi": "sự khác biệt giữa các thế hệ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: BẤT LỢI TRONG GIÁO DỤC (EDUCATIONAL DISADVANTAGES)",
+                "point_en": "The digital divide puts some students at a disadvantage in their studies.",
+                "point_vi": "Khoảng cách số khiến một số học sinh và sinh viên gặp bất lợi trong học tập.",
+                "point_collocations": [
+                  {
+                    "en": "educational disadvantages",
+                    "vi": "những bất lợi trong giáo dục"
+                  }
+                ],
+                "evidence_en": "They cannot easily access online materials, attend online classes, or use digital learning tools.",
+                "evidence_vi": "Họ không thể dễ dàng truy cập tài liệu trực tuyến, tham gia lớp học online hoặc sử dụng các công cụ học tập kỹ thuật số.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online learning materials",
+                      "vi": "tài liệu học tập trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: HẠN CHẾ CƠ HỘI VIỆC LÀM (LIMITED JOB OPPORTUNITIES)",
+                "point_en": "The digital divide reduces employment opportunities for some people.",
+                "point_vi": "Khoảng cách số làm giảm cơ hội tìm kiếm việc làm của một số người.",
+                "point_collocations": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_en": "They may lack the technological skills needed to apply for jobs and work in many modern industries.",
+                "evidence_vi": "Họ có thể thiếu kỹ năng công nghệ cần thiết để ứng tuyển và làm việc trong nhiều ngành nghề hiện đại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "job applications",
+                      "vi": "hồ sơ ứng tuyển"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: KHÓ KHĂN TRONG GIAO TIẾP (COMMUNICATION DIFFICULTIES)",
+                "point_en": "The digital divide makes communication and connection with others more difficult.",
+                "point_vi": "Khoảng cách số gây khó khăn cho việc giao tiếp và kết nối với người khác.",
+                "point_collocations": [
+                  {
+                    "en": "communication barriers",
+                    "vi": "rào cản giao tiếp"
+                  }
+                ],
+                "evidence_en": "People who do not use the Internet regularly may find it difficult to contact friends and relatives who live far away.",
+                "evidence_vi": "Những người không sử dụng Internet thường xuyên có thể khó liên lạc với bạn bè và người thân ở xa.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "maintain social connections",
+                      "vi": "duy trì các mối quan hệ xã hội"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: KHẢ NĂNG TIẾP CẬN THÔNG TIN KHÔNG BÌNH ĐẲNG (UNEQUAL ACCESS TO INFORMATION)",
+                "point_en": "The digital divide makes it difficult for some people to access essential information.",
+                "point_vi": "Khoảng cách số khiến một số người khó tiếp cận thông tin cần thiết.",
+                "point_collocations": [
+                  {
+                    "en": "access essential information",
+                    "vi": "tiếp cận thông tin thiết yếu"
+                  }
+                ],
+                "evidence_en": "They may miss information about education, healthcare, and online public services.",
+                "evidence_vi": "Họ có thể bỏ lỡ các thông tin về giáo dục, sức khỏe và các dịch vụ công trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online public services",
+                      "vi": "dịch vụ công trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: BẤT BÌNH ĐẲNG KINH TẾ (ECONOMIC INEQUALITY)",
+                "point_en": "The digital divide can increase economic inequality in society.",
+                "point_vi": "Khoảng cách số có thể làm gia tăng sự bất bình đẳng về kinh tế trong xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "economic inequality",
+                    "vi": "bất bình đẳng kinh tế"
+                  }
+                ],
+                "evidence_en": "People without access to technology often have fewer opportunities to earn money and develop businesses.",
+                "evidence_vi": "Những người không có điều kiện tiếp cận công nghệ thường có ít cơ hội kiếm tiền và phát triển kinh doanh hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "limited access to technology",
+                      "vi": "khả năng tiếp cận công nghệ hạn chế"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: BẤT BÌNH ĐẲNG KINH TẾ (ECONOMIC INEQUALITY)",
+                "point_en": "Income inequality is a major cause of the digital divide.",
+                "point_vi": "Sự bất bình đẳng về thu nhập là một nguyên nhân chính dẫn đến khoảng cách số.",
+                "point_collocations": [
+                  {
+                    "en": "income gap",
+                    "vi": "khoảng cách thu nhập"
+                  },
+                  {
+                    "en": "digital divide",
+                    "vi": "khoảng cách số"
+                  }
+                ],
+                "evidence_en": "People with low incomes often cannot afford devices such as computers, tablets, and smartphones. Monthly Internet and digital service fees can also become a burden for financially disadvantaged households.",
+                "evidence_vi": "Những người có thu nhập thấp thường không đủ khả năng mua các thiết bị như máy tính, máy tính bảng và điện thoại thông minh. Chi phí Internet và các dịch vụ kỹ thuật số hằng tháng cũng có thể trở thành gánh nặng đối với những hộ gia đình có điều kiện kinh tế hạn chế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "technological devices",
+                      "vi": "thiết bị công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "Internet fees",
+                      "vi": "phí Internet"
+                    },
+                    {
+                      "en": "low-income households",
+                      "vi": "các hộ gia đình có thu nhập thấp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: CƠ SỞ HẠ TẦNG INTERNET KHÔNG ĐỒNG ĐỀU (UNEQUAL INTERNET INFRASTRUCTURE)",
+                "point_en": "Uneven technological infrastructure makes it difficult for people in certain areas to access the Internet.",
+                "point_vi": "Sự phát triển không đồng đều của cơ sở hạ tầng công nghệ khiến người dân ở một số khu vực khó tiếp cận Internet.",
+                "point_collocations": [
+                  {
+                    "en": "poor Internet infrastructure",
+                    "vi": "cơ sở hạ tầng Internet kém"
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet"
+                  }
+                ],
+                "evidence_en": "Rural, mountainous, and remote areas often lack high-speed and reliable Internet connections. Investing in and upgrading telecommunications systems in these areas can be expensive, slowing down technological development.",
+                "evidence_vi": "Các khu vực nông thôn, miền núi và vùng sâu vùng xa thường thiếu mạng Internet tốc độ cao và ổn định. Việc đầu tư và nâng cấp hệ thống viễn thông ở những khu vực này có thể tốn kém, khiến quá trình phát triển công nghệ diễn ra chậm hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-speed Internet",
+                      "vi": "Internet tốc độ cao"
+                    },
+                    {
+                      "en": "remote areas",
+                      "vi": "vùng sâu vùng xa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "telecommunications systems",
+                      "vi": "hệ thống viễn thông"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: THIẾU HIỂU BIẾT VÀ KỸ NĂNG SỐ (LACK OF DIGITAL LITERACY)",
+                "point_en": "A lack of digital literacy prevents many people from making effective use of modern technologies.",
+                "point_vi": "Thiếu kiến thức và kỹ năng số khiến nhiều người không thể tận dụng hiệu quả các công nghệ hiện đại.",
+                "point_collocations": [
+                  {
+                    "en": "digital literacy",
+                    "vi": "hiểu biết và kỹ năng số"
+                  }
+                ],
+                "evidence_en": "They may not know how to use software, find reliable information, or carry out online transactions. A lack of technology training programmes makes it difficult for them to develop the skills needed in the digital environment.",
+                "evidence_vi": "Họ có thể không biết cách sử dụng phần mềm, tìm kiếm thông tin đáng tin cậy hoặc thực hiện các giao dịch trực tuyến. Việc thiếu các chương trình đào tạo công nghệ khiến họ khó cập nhật những kỹ năng cần thiết trong môi trường số.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital skills",
+                      "vi": "kỹ năng số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technology training programmes",
+                      "vi": "các chương trình đào tạo công nghệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: CƠ HỘI GIÁO DỤC KHÔNG ĐỒNG ĐỀU (UNEQUAL EDUCATIONAL OPPORTUNITIES)",
+                "point_en": "Differences in access to education contribute to a wider gap in technological skills.",
+                "point_vi": "Sự khác biệt trong cơ hội tiếp cận giáo dục góp phần làm gia tăng khoảng cách về kỹ năng công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_en": "Students at schools with limited equipment and computer facilities have fewer opportunities to practise using technology. People with lower levels of education may find it more difficult to acquire new digital knowledge and skills.",
+                "evidence_vi": "Học sinh ở những trường thiếu thiết bị và phòng máy tính có ít cơ hội thực hành công nghệ hơn. Những người có trình độ học vấn thấp có thể gặp khó khăn hơn trong việc tiếp thu kiến thức và kỹ năng kỹ thuật số mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "computer facilities",
+                      "vi": "cơ sở vật chất máy tính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technological knowledge",
+                      "vi": "kiến thức công nghệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: RÀO CẢN LIÊN QUAN ĐẾN ĐỘ TUỔI (AGE-RELATED BARRIERS)",
+                "point_en": "Generational differences can create a gap in people's ability to access and use technology.",
+                "point_vi": "Sự khác biệt về thế hệ có thể tạo ra khoảng cách trong khả năng tiếp cận và sử dụng công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "generational differences",
+                    "vi": "sự khác biệt giữa các thế hệ"
+                  },
+                  {
+                    "en": "age-related barriers",
+                    "vi": "những rào cản liên quan đến độ tuổi"
+                  }
+                ],
+                "evidence_en": "Older people have often had less exposure to digital technology during their earlier education and working lives. They may struggle to learn how to use new applications, online platforms, and digital services.",
+                "evidence_vi": "Người lớn tuổi thường ít tiếp xúc với công nghệ số trong quá trình học tập và làm việc trước đây. Họ có thể gặp khó khăn khi học cách sử dụng các ứng dụng, nền tảng trực tuyến và dịch vụ kỹ thuật số mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital inequality",
+                      "vi": "bất bình đẳng kỹ thuật số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "digital services",
+                      "vi": "dịch vụ kỹ thuật số"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: BẤT BÌNH ĐẲNG TRONG GIÁO DỤC (EDUCATIONAL INEQUALITY)",
+                "point_en": "The digital divide increases educational inequality among different groups of students.",
+                "point_vi": "Khoảng cách số làm gia tăng sự bất bình đẳng trong cơ hội học tập giữa các nhóm học sinh và sinh viên.",
+                "point_collocations": [
+                  {
+                    "en": "educational inequality",
+                    "vi": "bất bình đẳng trong giáo dục"
+                  }
+                ],
+                "evidence_en": "People without computers or reliable Internet connections struggle to access online courses, learning materials, and academic resources. This may result in lower academic performance and fewer opportunities to develop knowledge and professional skills.",
+                "evidence_vi": "Những người không có máy tính hoặc kết nối Internet ổn định khó tiếp cận các khóa học trực tuyến, tài liệu học tập và nguồn kiến thức học thuật. Điều này có thể khiến họ đạt kết quả học tập thấp hơn và có ít cơ hội phát triển kiến thức cũng như kỹ năng chuyên môn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online learning materials",
+                      "vi": "tài liệu học tập trực tuyến"
+                    },
+                    {
+                      "en": "academic resources",
+                      "vi": "nguồn tài liệu học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional skills",
+                      "vi": "kỹ năng chuyên môn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: GIẢM CƠ HỘI VIỆC LÀM (REDUCED EMPLOYMENT OPPORTUNITIES)",
+                "point_en": "The digital divide puts people with limited access to technology at a disadvantage in the labour market.",
+                "point_vi": "Khoảng cách số khiến những người thiếu khả năng tiếp cận công nghệ gặp bất lợi trên thị trường lao động.",
+                "point_collocations": [
+                  {
+                    "en": "limited access to technology",
+                    "vi": "khả năng tiếp cận công nghệ hạn chế"
+                  },
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động"
+                  }
+                ],
+                "evidence_en": "Many jobs today require applicants to have skills in using computers, software, and online platforms. People with limited digital skills may struggle to find jobs, participate in training programmes, or compete with candidates who have stronger technological abilities.",
+                "evidence_vi": "Nhiều công việc hiện nay yêu cầu ứng viên có kỹ năng sử dụng máy tính, phần mềm và các nền tảng trực tuyến. Những người thiếu kỹ năng số có thể khó tìm việc, tham gia các chương trình đào tạo hoặc cạnh tranh với những ứng viên có năng lực công nghệ tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "job applications",
+                      "vi": "hồ sơ ứng tuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: CÔ LẬP XÃ HỘI VÀ RÀO CẢN GIAO TIẾP (SOCIAL ISOLATION AND COMMUNICATION BARRIERS)",
+                "point_en": "The digital divide can increase social isolation and limit communication between individuals.",
+                "point_vi": "Khoảng cách số có thể làm gia tăng sự cô lập xã hội và hạn chế khả năng kết nối giữa các cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội"
+                  },
+                  {
+                    "en": "communication barriers",
+                    "vi": "rào cản giao tiếp"
+                  }
+                ],
+                "evidence_en": "People who cannot use online platforms may struggle to maintain contact with friends, relatives, and their communities. They may also miss social activities, online events, and opportunities to interact in the digital environment.",
+                "evidence_vi": "Những người không thể sử dụng các nền tảng trực tuyến có thể gặp khó khăn trong việc duy trì liên lạc với bạn bè, người thân và cộng đồng. Họ cũng có thể bỏ lỡ các hoạt động xã hội, sự kiện trực tuyến và những cơ hội giao lưu trong môi trường số.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "maintain social connections",
+                      "vi": "duy trì các mối quan hệ xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social isolation",
+                      "vi": "sự cô lập xã hội"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: HẠN CHẾ TIẾP CẬN DỊCH VỤ VÀ THÔNG TIN THIẾT YẾU (LIMITED ACCESS TO ESSENTIAL SERVICES AND INFORMATION)",
+                "point_en": "The digital divide can prevent some people from accessing essential services and information.",
+                "point_vi": "Khoảng cách số có thể ngăn cản một số người tiếp cận các dịch vụ và thông tin thiết yếu trong cuộc sống.",
+                "point_collocations": [
+                  {
+                    "en": "access essential information",
+                    "vi": "tiếp cận thông tin thiết yếu"
+                  }
+                ],
+                "evidence_en": "Many services, such as booking medical appointments, completing administrative procedures, and banking, are increasingly provided through online platforms. People without digital devices or skills may spend more time completing these tasks or have to depend on others for assistance.",
+                "evidence_vi": "Nhiều dịch vụ như đặt lịch khám bệnh, thực hiện thủ tục hành chính và giao dịch ngân hàng ngày càng được cung cấp trên nền tảng trực tuyến. Những người thiếu thiết bị hoặc kỹ năng số có thể mất nhiều thời gian hơn để thực hiện các công việc này hoặc phải phụ thuộc vào sự trợ giúp của người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "administrative procedures",
+                      "vi": "thủ tục hành chính"
+                    },
+                    {
+                      "en": "online banking",
+                      "vi": "ngân hàng trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online public services",
+                      "vi": "dịch vụ công trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: GIA TĂNG BẤT BÌNH ĐẲNG KINH TẾ (WIDENING ECONOMIC INEQUALITY)",
+                "point_en": "The digital divide can widen the economic gap between people with access to technology and those with limited access.",
+                "point_vi": "Khoảng cách số có thể làm gia tăng khoảng cách kinh tế giữa những người có điều kiện tiếp cận công nghệ và những người bị hạn chế về công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "economic inequality",
+                    "vi": "bất bình đẳng kinh tế"
+                  },
+                  {
+                    "en": "income gap",
+                    "vi": "khoảng cách thu nhập"
+                  }
+                ],
+                "evidence_en": "People with strong digital skills often have more opportunities to access online jobs, e-commerce, and new sources of income. In contrast, people with limited access to technology may fall behind and struggle to improve their economic conditions.",
+                "evidence_vi": "Những người có kỹ năng số tốt thường có nhiều cơ hội tiếp cận việc làm trực tuyến, kinh doanh điện tử và các nguồn thu nhập mới. Ngược lại, những người thiếu khả năng tiếp cận công nghệ có thể bị tụt lại phía sau và gặp khó khăn trong việc cải thiện điều kiện kinh tế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "e-commerce",
+                      "vi": "thương mại điện tử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fall behind",
+                      "vi": "bị tụt lại phía sau"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "digital divide",
+              "vi": "khoảng cách số",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "digital inequality",
+              "vi": "bất bình đẳng kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "financial difficulties",
+              "vi": "khó khăn tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "low-income households",
+              "vi": "các hộ gia đình có thu nhập thấp",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "technological devices",
+              "vi": "thiết bị công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "Internet access",
+              "vi": "khả năng truy cập Internet",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "Internet fees",
+              "vi": "phí Internet",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "poor Internet infrastructure",
+              "vi": "cơ sở hạ tầng Internet kém",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "high-speed Internet",
+              "vi": "Internet tốc độ cao",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "educational inequality",
+              "vi": "bất bình đẳng trong giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "educational disadvantages",
+              "vi": "những bất lợi trong giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online learning materials",
+              "vi": "tài liệu học tập trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic resources",
+              "vi": "nguồn tài liệu học thuật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "labour market",
+              "vi": "thị trường lao động",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "professional skills",
+              "vi": "kỹ năng chuyên môn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "job applications",
+              "vi": "hồ sơ ứng tuyển",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "social isolation",
+              "vi": "sự cô lập xã hội",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "inequality",
+                "ipa": "/ˌɪnɪˈkwɒləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự bất bình đẳng",
+                "example_en": "Income inequality is a major reason behind the digital divide.",
+                "example_vi": "Sự bất bình đẳng thu nhập là nguyên nhân lớn đằng sau khoảng cách số.",
+                "word_family": [
+                  {
+                    "word": "equal",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "unequal",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "uneven",
+                "ipa": "/ʌnˈiːvn/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không đồng đều",
+                "example_en": "Uneven Internet infrastructure leaves rural communities with slow connections.",
+                "example_vi": "Hạ tầng Internet không đồng đều khiến các cộng đồng nông thôn có kết nối chậm.",
+                "word_family": [
+                  {
+                    "word": "even",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "remote",
+                "ipa": "/rɪˈməʊt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "xa xôi, hẻo lánh",
+                "example_en": "Building fast Internet networks in remote mountain areas can be very costly.",
+                "example_vi": "Xây dựng mạng Internet nhanh ở các vùng núi xa xôi có thể rất tốn kém.",
+                "word_family": []
+              },
+              {
+                "word": "upgrade",
+                "ipa": "/ˌʌpˈɡreɪd/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "nâng cấp",
+                "example_en": "Governments need funds to upgrade telecommunications systems in rural towns.",
+                "example_vi": "Chính phủ cần kinh phí để nâng cấp hệ thống viễn thông tại các thị trấn nông thôn.",
+                "word_family": []
+              },
+              {
+                "word": "literacy",
+                "ipa": "/ˈlɪtərəsi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "trình độ hiểu biết, năng lực sử dụng",
+                "example_en": "Training workshops help older adults improve their digital literacy.",
+                "example_vi": "Các lớp tập huấn giúp người lớn tuổi cải thiện hiểu biết và kỹ năng số.",
+                "word_family": [
+                  {
+                    "word": "literate",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "transaction",
+                "ipa": "/trænˈzækʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "giao dịch",
+                "example_en": "Without digital skills, people struggle to carry out safe online transactions.",
+                "example_vi": "Thiếu kỹ năng số, mọi người gặp khó khăn khi thực hiện các giao dịch trực tuyến an toàn.",
+                "word_family": []
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪləti/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "cơ sở vật chất, trang thiết bị",
+                "example_en": "Some countryside schools still lack computer facilities for students.",
+                "example_vi": "Một số trường học nông thôn vẫn thiếu cơ sở vật chất máy tính cho học sinh.",
+                "word_family": []
+              },
+              {
+                "word": "barrier",
+                "ipa": "/ˈbæriər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "rào cản",
+                "example_en": "High equipment prices create a serious barrier for low-income families.",
+                "example_vi": "Giá thiết bị cao tạo ra rào cản nghiêm trọng đối với các gia đình thu nhập thấp.",
+                "word_family": []
+              },
+              {
+                "word": "generational",
+                "ipa": "/ˌdʒenəˈreɪʃənl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về thế hệ",
+                "example_en": "Generational differences explain why older people learn new apps more slowly.",
+                "example_vi": "Sự khác biệt giữa các thế hệ giải thích vì sao người lớn tuổi học ứng dụng mới chậm hơn.",
+                "word_family": [
+                  {
+                    "word": "generation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "operate",
+                "ipa": "/ˈɒpəreɪt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "vận hành, sử dụng (thiết bị)",
+                "example_en": "Many seniors need patient guidance to learn how to operate smartphones.",
+                "example_vi": "Nhiều người cao tuổi cần hướng dẫn kiên nhẫn để học cách sử dụng điện thoại thông minh.",
+                "word_family": [
+                  {
+                    "word": "operation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "disadvantage",
+                "ipa": "/ˌdɪsədˈvɑːntɪdʒ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự bất lợi, thiệt thòi",
+                "example_en": "Students without home Internet are often at a disadvantage in online study.",
+                "example_vi": "Học sinh không có Internet tại nhà thường gặp bất lợi trong học tập trực tuyến.",
+                "word_family": [
+                  {
+                    "word": "disadvantaged",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "sufficient",
+                "ipa": "/səˈfɪʃnt/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đủ, đầy đủ",
+                "example_en": "Every graduate needs sufficient digital skills to compete for modern jobs.",
+                "example_vi": "Mỗi sinh viên ra trường cần có đủ kỹ năng số để cạnh tranh cho các công việc hiện đại.",
+                "word_family": [
+                  {
+                    "word": "insufficient",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "administrative",
+                "ipa": "/ədˈmɪnɪstrətɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về hành chính",
+                "example_en": "Many local offices now process administrative procedures on public websites.",
+                "example_vi": "Nhiều cơ quan địa phương hiện xử lý các thủ tục hành chính trên trang web công.",
+                "word_family": [
+                  {
+                    "word": "administration",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "assistance",
+                "ipa": "/əˈsɪstəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự hỗ trợ, trợ giúp",
+                "example_en": "Older residents often ask family members for assistance with online banking.",
+                "example_vi": "Cư dân lớn tuổi thường nhờ người thân trợ giúp khi sử dụng ngân hàng trực tuyến.",
+                "word_family": [
+                  {
+                    "word": "assist",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "widen",
+                "ipa": "/ˈwaɪdn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "làm rộng thêm, gia tăng (khoảng cách)",
+                "example_en": "Unequal access to digital tools can widen the gap between rich and poor.",
+                "example_vi": "Tiếp cận không đồng đều các công cụ số có thể làm gia tăng khoảng cách giàu nghèo.",
+                "word_family": [
+                  {
+                    "word": "wide",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "reliable",
+                "ipa": "/rɪˈlaɪəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "đáng tin cậy, ổn định",
+                "example_en": "Students need a reliable Internet connection to attend live online classes.",
+                "example_vi": "Học sinh cần kết nối Internet ổn định để tham gia các lớp học trực tuyến.",
+                "word_family": [
+                  {
+                    "word": "reliability",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "rely",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "digital_divide_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân gây ra khoảng cách số",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "digital divide",
+                    "vi": "khoảng cách số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The digital divide remains a major challenge in both developing and developed nations.",
+                    "example_vi": "Khoảng cách số vẫn là thách thức lớn ở cả các quốc gia đang phát triển và phát triển."
+                  },
+                  {
+                    "en": "digital inequality",
+                    "vi": "bất bình đẳng kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Reducing digital inequality requires investment in schools and rural networks.",
+                    "example_vi": "Giảm bất bình đẳng kỹ thuật số đòi hỏi đầu tư vào trường học và mạng lưới nông thôn."
+                  },
+                  {
+                    "en": "financial difficulties",
+                    "vi": "khó khăn tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Financial difficulties prevent many families from buying laptops for their children.",
+                    "example_vi": "Khó khăn tài chính ngăn nhiều gia đình mua máy tính xách tay cho con."
+                  },
+                  {
+                    "en": "low-income households",
+                    "vi": "các hộ gia đình có thu nhập thấp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Monthly broadband bills can be heavy for low-income households.",
+                    "example_vi": "Hóa đơn mạng hằng tháng có thể là gánh nặng với các hộ gia đình có thu nhập thấp."
+                  },
+                  {
+                    "en": "technological devices",
+                    "vi": "thiết bị công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students need basic technological devices like tablets or computers to study online.",
+                    "example_vi": "Học sinh cần các thiết bị công nghệ cơ bản như máy tính bảng hoặc máy tính để học trực tuyến."
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Not every rural village has fast and affordable Internet access.",
+                    "example_vi": "Không phải ngôi làng nông thôn nào cũng có khả năng truy cập Internet nhanh và hợp túi tiền."
+                  },
+                  {
+                    "en": "Internet fees",
+                    "vi": "phí Internet",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some poor households cannot easily afford monthly Internet fees.",
+                    "example_vi": "Một số hộ gia đình nghèo không dễ chi trả phí Internet hằng tháng."
+                  },
+                  {
+                    "en": "poor Internet infrastructure",
+                    "vi": "cơ sở hạ tầng Internet kém",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Poor Internet infrastructure slows down online learning in mountain areas.",
+                    "example_vi": "Cơ sở hạ tầng Internet kém làm chậm việc học trực tuyến tại các vùng núi."
+                  },
+                  {
+                    "en": "high-speed Internet",
+                    "vi": "Internet tốc độ cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Expanding high-speed Internet to villages helps close the technology gap.",
+                    "example_vi": "Mở rộng Internet tốc độ cao về các vùng quê giúp thu hẹp khoảng cách công nghệ."
+                  },
+                  {
+                    "en": "remote areas",
+                    "vi": "vùng sâu vùng xa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Installing stable cables in remote areas often costs a lot of money.",
+                    "example_vi": "Lắp đặt đường truyền ổn định ở vùng sâu vùng xa thường tốn nhiều chi phí."
+                  },
+                  {
+                    "en": "rural areas",
+                    "vi": "khu vực nông thôn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Residents in rural areas usually have fewer digital services than city dwellers.",
+                    "example_vi": "Người dân ở khu vực nông thôn thường có ít dịch vụ kỹ thuật số hơn cư dân thành phố."
+                  },
+                  {
+                    "en": "telecommunications systems",
+                    "vi": "hệ thống viễn thông",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Upgrading telecommunications systems is essential for reliable nationwide connectivity.",
+                    "example_vi": "Nâng cấp hệ thống viễn thông là điều thiết yếu cho kết nối ổn định toàn quốc."
+                  },
+                  {
+                    "en": "digital literacy",
+                    "vi": "hiểu biết và kỹ năng số",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Basic digital literacy helps citizens use websites and online services safely.",
+                    "example_vi": "Hiểu biết và kỹ năng số cơ bản giúp công dân sử dụng trang web và dịch vụ trực tuyến an toàn."
+                  },
+                  {
+                    "en": "digital skills",
+                    "vi": "kỹ năng số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Workers need practical digital skills to succeed in modern offices.",
+                    "example_vi": "Người lao động cần kỹ năng số thực tế để thành công trong văn phòng hiện đại."
+                  },
+                  {
+                    "en": "technological knowledge",
+                    "vi": "kiến thức công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Limited schooling leaves many adults with basic gaps in technological knowledge.",
+                    "example_vi": "Học vấn hạn chế khiến nhiều người trưởng thành thiếu hụt kiến thức công nghệ cơ bản."
+                  },
+                  {
+                    "en": "technology training programmes",
+                    "vi": "các chương trình đào tạo công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Free technology training programmes can help seniors learn useful online skills.",
+                    "example_vi": "Các chương trình đào tạo công nghệ miễn phí có thể giúp người lớn tuổi học kỹ năng trực tuyến hữu ích."
+                  },
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unequal educational opportunities directly affect how well young people use computers.",
+                    "example_vi": "Cơ hội giáo dục không đồng đều ảnh hưởng trực tiếp đến mức độ sử dụng máy tính của người trẻ."
+                  },
+                  {
+                    "en": "computer facilities",
+                    "vi": "cơ sở vật chất máy tính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools with modern computer facilities give students more hands-on practice.",
+                    "example_vi": "Các trường có cơ sở vật chất máy tính hiện đại mang lại cho học sinh nhiều cơ hội thực hành hơn."
+                  },
+                  {
+                    "en": "age-related barriers",
+                    "vi": "những rào cản liên quan đến độ tuổi",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Simple app designs can help older users overcome age-related barriers.",
+                    "example_vi": "Thiết kế ứng dụng đơn giản có thể giúp người dùng lớn tuổi vượt qua rào cản liên quan đến độ tuổi."
+                  },
+                  {
+                    "en": "generational differences",
+                    "vi": "sự khác biệt giữa các thế hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Generational differences influence how confidently people adopt new digital tools.",
+                    "example_vi": "Sự khác biệt giữa các thế hệ ảnh hưởng đến mức độ tự tin khi tiếp cận công cụ số mới."
+                  }
+                ]
+              },
+              {
+                "id": "digital_divide_effects",
+                "badge": "ẢNH HƯỞNG TIÊU CỰC (NEGATIVE EFFECTS)",
+                "theme": "Effects – Những ảnh hưởng tiêu cực của khoảng cách số",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "educational inequality",
+                    "vi": "bất bình đẳng trong giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Lack of home laptops widens educational inequality between urban and rural students.",
+                    "example_vi": "Thiếu máy tính tại nhà làm gia tăng bất bình đẳng trong giáo dục giữa học sinh thành thị và nông thôn."
+                  },
+                  {
+                    "en": "educational disadvantages",
+                    "vi": "những bất lợi trong giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students without Internet access face clear educational disadvantages.",
+                    "example_vi": "Học sinh không có quyền truy cập Internet đối mặt với những bất lợi rõ rệt trong giáo dục."
+                  },
+                  {
+                    "en": "online learning materials",
+                    "vi": "tài liệu học tập trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Without a computer, learners cannot easily read free online learning materials.",
+                    "example_vi": "Không có máy tính, người học khó tiếp cận tài liệu học tập trực tuyến miễn phí."
+                  },
+                  {
+                    "en": "academic resources",
+                    "vi": "nguồn tài liệu học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "University students rely on digital libraries for up-to-date academic resources.",
+                    "example_vi": "Sinh viên đại học dựa vào thư viện số để tìm nguồn tài liệu học thuật cập nhật."
+                  },
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Weak computer skills can seriously reduce a person's employment opportunities.",
+                    "example_vi": "Kỹ năng máy tính yếu có thể làm giảm nghiêm trọng cơ hội việc làm của một người."
+                  },
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Workers without digital training struggle to compete in the modern labour market.",
+                    "example_vi": "Người lao động thiếu đào tạo kỹ năng số gặp khó khăn khi cạnh tranh trên thị trường lao động hiện đại."
+                  },
+                  {
+                    "en": "professional skills",
+                    "vi": "kỹ năng chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online courses help employees continuously update their professional skills.",
+                    "example_vi": "Các khóa học trực tuyến giúp nhân viên liên tục cập nhật kỹ năng chuyên môn."
+                  },
+                  {
+                    "en": "job applications",
+                    "vi": "hồ sơ ứng tuyển",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Most employers now require candidates to submit job applications online.",
+                    "example_vi": "Hầu hết nhà tuyển dụng hiện yêu cầu ứng viên nộp hồ sơ ứng tuyển trực tuyến."
+                  },
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Older adults unable to use messaging apps may experience social isolation.",
+                    "example_vi": "Người lớn tuổi không dùng được ứng dụng nhắn tin có thể trải qua sự cô lập xã hội."
+                  },
+                  {
+                    "en": "communication barriers",
+                    "vi": "rào cản giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Limited Internet access creates communication barriers between distant relatives.",
+                    "example_vi": "Khả năng truy cập Internet hạn chế tạo ra rào cản giao tiếp giữa họ hàng ở xa."
+                  },
+                  {
+                    "en": "maintain social connections",
+                    "vi": "duy trì các mối quan hệ xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Video calls and online groups help people maintain social connections easily.",
+                    "example_vi": "Gọi video và các nhóm trực tuyến giúp mọi người duy trì các mối quan hệ xã hội dễ dàng."
+                  },
+                  {
+                    "en": "access essential information",
+                    "vi": "tiếp cận thông tin thiết yếu",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Citizens need Internet access to quickly access essential information about health.",
+                    "example_vi": "Người dân cần Internet để nhanh chóng tiếp cận thông tin thiết yếu về sức khỏe."
+                  },
+                  {
+                    "en": "online public services",
+                    "vi": "dịch vụ công trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many citizens save time by using online public services for official documents.",
+                    "example_vi": "Nhiều người dân tiết kiệm thời gian nhờ sử dụng dịch vụ công trực tuyến cho giấy tờ hành chính."
+                  },
+                  {
+                    "en": "administrative procedures",
+                    "vi": "thủ tục hành chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "People without digital skills may need help completing online administrative procedures.",
+                    "example_vi": "Người thiếu kỹ năng số có thể cần trợ giúp khi hoàn thành các thủ tục hành chính trực tuyến."
+                  },
+                  {
+                    "en": "online banking",
+                    "vi": "ngân hàng trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online banking makes paying bills faster, but it excludes people without smartphones.",
+                    "example_vi": "Ngân hàng trực tuyến giúp thanh toán hóa đơn nhanh hơn, nhưng gây khó cho người không có điện thoại thông minh."
+                  },
+                  {
+                    "en": "digital services",
+                    "vi": "dịch vụ kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Hospitals and schools increasingly rely on digital services for daily tasks.",
+                    "example_vi": "Bệnh viện và trường học ngày càng dựa vào các dịch vụ kỹ thuật số cho công việc hằng ngày."
+                  },
+                  {
+                    "en": "economic inequality",
+                    "vi": "bất bình đẳng kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unequal access to technology can deepen economic inequality across regions.",
+                    "example_vi": "Tiếp cận công nghệ không bình đẳng có thể làm sâu sắc thêm bất bình đẳng kinh tế giữa các vùng."
+                  },
+                  {
+                    "en": "income gap",
+                    "vi": "khoảng cách thu nhập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "The digital divide often widens the income gap between skilled and unskilled workers.",
+                    "example_vi": "Khoảng cách số thường làm rộng thêm khoảng cách thu nhập giữa lao động có kỹ năng và không có kỹ năng."
+                  },
+                  {
+                    "en": "e-commerce",
+                    "vi": "thương mại điện tử",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Small sellers with Internet skills can reach wider markets through e-commerce.",
+                    "example_vi": "Các hộ kinh doanh nhỏ có kỹ năng Internet có thể mở rộng thị trường qua thương mại điện tử."
+                  },
+                  {
+                    "en": "fall behind",
+                    "vi": "bị tụt lại phía sau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Without computer training, disadvantaged workers risk falling behind in the digital economy.",
+                    "example_vi": "Không được đào tạo máy tính, lao động thiệt thòi có nguy cơ bị tụt lại phía sau trong kinh tế số."
+                  },
+                  {
+                    "en": "limited access to technology",
+                    "vi": "khả năng tiếp cận công nghệ hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Limited access to technology reduces opportunities for both learning and business.",
+                    "example_vi": "Khả năng tiếp cận công nghệ hạn chế làm giảm cơ hội cho cả học tập và kinh doanh."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>the digital divide</strong> has become an important issue in many countries. This gap in access to technology affects both individuals and society in different ways. <strong>This essay will discuss the main causes of the digital divide and its possible negative effects.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>financial difficulties prevent many people from accessing technological devices</em></strong>. They do not have enough money to buy computers or smartphones or pay monthly Internet fees. Another contributing factor is that <strong><em>poor Internet infrastructure makes it difficult for people in some areas to access technology</em></strong>. Many rural and remote areas do not have stable Internet connections. A further reason is that <strong><em>a lack of digital skills prevents some people from using digital devices and services effectively</em></strong>. They do not know how to use computers, search for information, or access online services.\n\n<strong>The digital divide can lead to several negative effects.</strong> One serious impact is that <strong><em>it puts some students at a disadvantage in their studies</em></strong>. They cannot easily access online materials, attend online classes, or use digital learning tools. Another consequence is that <strong><em>the digital divide reduces employment opportunities for some people</em></strong>. They may lack the technological skills needed to apply for jobs and work in many modern industries. A further problem is that <strong><em>it makes communication and connection with others more difficult</em></strong>. People without regular Internet use may find it difficult to contact distant friends and relatives.\n\nIn conclusion, <strong>the digital divide</strong> is caused by financial difficulties, poor infrastructure, and lack of digital skills, and it leads to educational, job, and communication problems. By understanding these causes and effects, society can work to narrow this gap in the future.",
+          "translation_b1": "Trong những năm gần đây, <strong>khoảng cách số</strong> đã trở thành một vấn đề quan trọng ở nhiều quốc gia. Khoảng cách trong việc tiếp cận công nghệ này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của khoảng cách số và các ảnh hưởng tiêu cực có thể xảy ra.</strong>\n\n<strong>Vấn đề này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>khó khăn tài chính khiến nhiều người không đủ khả năng tiếp cận các thiết bị công nghệ</em></strong>. Họ không có đủ tiền để mua máy tính, điện thoại thông minh hoặc trả phí Internet hằng tháng. Một yếu tố góp phần khác là <strong><em>cơ sở hạ tầng Internet kém khiến người dân ở một số khu vực khó tiếp cận công nghệ</em></strong>. Nhiều vùng nông thôn và vùng sâu vùng xa không có kết nối Internet ổn định. Một lý do nữa là <strong><em>thiếu kỹ năng số khiến một số người không thể sử dụng các thiết bị và dịch vụ kỹ thuật số hiệu quả</em></strong>. Họ không biết cách sử dụng máy tính, tìm kiếm thông tin hoặc truy cập các dịch vụ trực tuyến.\n\n<strong>Khoảng cách số có thể dẫn đến nhiều ảnh hưởng tiêu cực.</strong> Một tác động nghiêm trọng là <strong><em>nó khiến một số học sinh và sinh viên gặp bất lợi trong học tập</em></strong>. Họ không thể dễ dàng truy cập tài liệu trực tuyến, tham gia lớp học online hoặc sử dụng các công cụ học tập kỹ thuật số. Một hệ quả khác là <strong><em>khoảng cách số làm giảm cơ hội tìm kiếm việc làm của một số người</em></strong>. Họ có thể thiếu kỹ năng công nghệ cần thiết để ứng tuyển và làm việc trong nhiều ngành nghề hiện đại. Một vấn đề nữa là <strong><em>nó gây khó khăn cho việc giao tiếp và kết nối với người khác</em></strong>. Những người không sử dụng Internet thường xuyên có thể khó liên lạc với bạn bè và người thân ở xa.\n\nTóm lại, <strong>khoảng cách số</strong> xuất phát từ khó khăn tài chính, cơ sở hạ tầng kém và thiếu kỹ năng số, đồng thời dẫn đến các vấn đề về giáo dục, việc làm và giao tiếp. Bằng cách hiểu rõ những nguyên nhân và ảnh hưởng này, xã hội có thể nỗ lực thu hẹp khoảng cách này trong tương lai.",
+          "sample_b2": "In recent years, <strong>the digital divide</strong> has become a serious concern in today's technology-driven world. While many citizens easily use modern devices and online services, others still face major barriers to digital access. <strong>This essay will examine the main causes of the digital divide and discuss its negative effects on individuals and society.</strong>\n\n<strong>There are several key factors behind this growing gap.</strong> One major cause is <strong><em>income inequality</em></strong>. People with low incomes often cannot afford computers, tablets, or smartphones, and monthly Internet and digital service fees place an extra burden on disadvantaged households. Another contributing factor is <strong><em>uneven technological infrastructure</em></strong>. Rural, mountainous, and remote areas frequently lack high-speed, reliable Internet connections because upgrading telecommunications systems in these regions can be very expensive. A further reason is <strong><em>a lack of digital literacy</em></strong>. Without adequate technology training programmes, many people do not know how to use software, find reliable information, or carry out safe online transactions.\n\n<strong>This divide can lead to several serious negative effects.</strong> One clear impact is <strong><em>greater educational inequality among students</em></strong>. Learners without computers or stable Internet connections struggle to access online courses, learning materials, and academic resources, often resulting in lower academic performance. Another major consequence is <strong><em>reduced employment opportunities in the labour market</em></strong>. Many modern jobs require computer and software skills, so applicants with limited digital skills find it harder to get hired or compete with tech-savvy candidates. A further problem is <strong><em>social isolation and communication barriers</em></strong>. People unable to use online platforms often struggle to maintain regular contact with distant friends and relatives, and they may miss online events and community activities.\n\nIn conclusion, <strong>the digital divide</strong> is mainly caused by <strong><em>income inequality</em></strong>, <strong><em>uneven Internet infrastructure</em></strong>, and <strong><em>limited digital literacy</em></strong>. As a result, it leads to <strong><em>educational inequality</em></strong>, <strong><em>fewer job opportunities</em></strong>, and <strong><em>social isolation</em></strong>. Understanding these causes and consequences is essential for building a fairer digital society.",
+          "translation_b2": "Trong những năm gần đây, <strong>khoảng cách số</strong> đã trở thành một mối lo ngại nghiêm trọng trong thế giới vận hành bằng công nghệ ngày nay. Trong khi nhiều người dân dễ dàng sử dụng thiết bị hiện đại và dịch vụ trực tuyến, những người khác vẫn đối mặt với nhiều rào cản lớn khi tiếp cận công nghệ số. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của khoảng cách số và thảo luận các ảnh hưởng tiêu cực của nó đối với cá nhân và xã hội.</strong>\n\n<strong>Có một số nguyên nhân chính đứng sau khoảng cách ngày càng lớn này.</strong> Một nguyên nhân lớn là <strong><em>sự bất bình đẳng về thu nhập</em></strong>. Những người có thu nhập thấp thường không đủ khả năng mua máy tính, máy tính bảng hay điện thoại thông minh, và phí Internet cùng dịch vụ kỹ thuật số hằng tháng tạo thêm gánh nặng cho các hộ gia đình khó khăn. Một yếu tố góp phần khác là <strong><em>cơ sở hạ tầng công nghệ không đồng đều</em></strong>. Các vùng nông thôn, miền núi và vùng sâu vùng xa thường thiếu kết nối Internet tốc độ cao và ổn định vì việc nâng cấp hệ thống viễn thông tại đây rất tốn kém. Một lý do nữa là <strong><em>thiếu hiểu biết và kỹ năng số</em></strong>. Khi thiếu các chương trình đào tạo công nghệ phù hợp, nhiều người không biết cách dùng phần mềm, tìm kiếm thông tin đáng tin cậy hay thực hiện giao dịch trực tuyến an toàn.\n\n<strong>Khoảng cách này có thể dẫn đến nhiều ảnh hưởng tiêu cực nghiêm trọng.</strong> Một tác động rõ rệt là <strong><em>gia tăng bất bình đẳng giáo dục giữa các nhóm học sinh</em></strong>. Người học không có máy tính hoặc kết nối Internet ổn định gặp khó khăn khi tiếp cận khóa học trực tuyến, tài liệu học tập và nguồn tài liệu học thuật, thường dẫn đến kết quả học tập thấp hơn. Một hệ quả lớn khác là <strong><em>giảm cơ hội việc làm trên thị trường lao động</em></strong>. Nhiều công việc hiện đại yêu cầu kỹ năng máy tính và phần mềm, nên ứng viên hạn chế kỹ năng số khó tìm việc hoặc cạnh tranh với những ứng viên thành thạo công nghệ. Một vấn đề nữa là <strong><em>cô lập xã hội và rào cản giao tiếp</em></strong>. Những người không thể sử dụng nền tảng trực tuyến thường khó duy trì liên lạc đều đặn với bạn bè, người thân ở xa và dễ bỏ lỡ các sự kiện trực tuyến cũng như hoạt động cộng đồng.\n\nTóm lại, <strong>khoảng cách số</strong> chủ yếu bắt nguồn từ <strong><em>bất bình đẳng thu nhập</em></strong>, <strong><em>hạ tầng Internet không đồng đều</em></strong> và <strong><em>hạn chế kỹ năng số</em></strong>. Kết quả là nó dẫn đến <strong><em>bất bình đẳng giáo dục</em></strong>, <strong><em>ít cơ hội việc làm hơn</em></strong> và <strong><em>cô lập xã hội</em></strong>. Hiểu rõ những nguyên nhân và hệ quả này là điều thiết yếu để xây dựng một xã hội số công bằng hơn.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress Số hóa",
+                "title": "Khoảng cách số giữa đô thị và nông thôn: Thực trạng hạ tầng và cơ hội học tập",
+                "summary": "Phân tích nguyên nhân kinh tế, hạ tầng viễn thông và kỹ năng số dẫn đến khoảng cách số, cùng tác động đến học sinh vùng sâu vùng xa và người lớn tuổi.",
+                "url": "https://vnexpress.net/so-hoa"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Thu hẹp khoảng cách số để không ai bị bỏ lại phía sau trong kỷ nguyên dịch vụ trực tuyến",
+                "summary": "Làm rõ tác động của việc thiếu thiết bị và kỹ năng số đối với tiếp cận dịch vụ công trực tuyến, ngân hàng số, việc làm và thương mại điện tử.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "UNESCO",
+                "title": "Bridging the Digital Divide in Education and Lifelong Learning",
+                "summary": "Examines how unequal access to computers, reliable Internet, and digital literacy creates learning gaps and limits career prospects for disadvantaged groups.",
+                "url": "https://www.unesco.org/en/digital-education"
+              },
+              {
+                "source": "World Bank",
+                "title": "Digital Connectivity and Economic Inclusion: Closing the Global Access Gap",
+                "summary": "Explores why remote regions and low-income households struggle to afford high-speed Internet and how limited connectivity widens economic inequality.",
+                "url": "https://www.worldbank.org/en/topic/digitaldevelopment"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 34,
