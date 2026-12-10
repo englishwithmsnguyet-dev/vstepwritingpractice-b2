@@ -108472,7 +108472,1188 @@ const ESSAY_DATA = [
         "title_vi": "Tự làm chủ / Làm việc tự do",
         "context": "In recent years, self-employment has become an increasingly popular career choice. Instead of working for a company or organization, many people choose to run their own businesses, work as freelancers, or provide services independently. While some people believe that self-employment offers greater freedom and opportunities for personal growth, others argue that it also involves several challenges and risks.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of self-employment. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong những năm gần đây, tự kinh doanh (tự làm chủ) đã trở thành một lựa chọn nghề nghiệp ngày càng phổ biến. Thay vì làm việc cho một công ty hay tổ chức, nhiều người chọn tự điều hành doanh nghiệp riêng, làm việc tự do hoặc cung cấp dịch vụ độc lập. Trong khi một số người tin rằng tự kinh doanh mang lại sự tự do lớn hơn và cơ hội phát triển bản thân, những người khác lại cho rằng hình thức này cũng đi kèm nhiều thách thức và rủi ro.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của việc tự kinh doanh. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Self-employment gives independent workers greater flexibility and control over their working hours.",
+            "vi": "Tự kinh doanh mang lại cho người lao động độc lập sự linh hoạt và khả năng kiểm soát giờ làm việc tốt hơn."
+          },
+          {
+            "en": "Running a business offers higher income potential than earning a fixed monthly salary.",
+            "vi": "Điều hành doanh nghiệp mang lại tiềm năng thu nhập cao hơn so với nhận mức lương cố định hằng tháng."
+          },
+          {
+            "en": "handling customer service, financial management, and marketing to build professional skills",
+            "vi": "xử lý chăm sóc khách hàng, quản lý tài chính và tiếp thị để xây dựng kỹ năng chuyên môn"
+          },
+          {
+            "en": "turning personal interests and passions into rewarding independent career opportunities",
+            "vi": "biến sở thích và đam mê cá nhân thành những cơ hội nghề nghiệp độc lập đầy ý nghĩa"
+          },
+          {
+            "en": "facing unstable monthly income and struggling to cover fixed expenses such as rent and bills",
+            "vi": "đối mặt với thu nhập hằng tháng không ổn định và gặp khó khăn khi trang trải chi phí cố định như tiền nhà và hóa đơn"
+          },
+          {
+            "en": "lacking employer-provided benefits such as health insurance, paid leave, and retirement plans",
+            "vi": "thiếu các chế độ phúc lợi từ người sử dụng lao động như bảo hiểm y tế, nghỉ phép có lương và quỹ hưu trí"
+          },
+          {
+            "en": "taking on high financial risks, heavy workloads, and lower long-term job security",
+            "vi": "đối mặt với rủi ro tài chính cao, khối lượng công việc lớn và sự đảm bảo việc làm lâu dài thấp hơn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: SỰ ĐỘC LẬP VÀ LINH HOẠT CAO HƠN (GREATER INDEPENDENCE AND FLEXIBILITY)",
+                "point_en": "Self-employment gives people greater independence and flexibility at work.",
+                "point_vi": "Tự kinh doanh mang lại cho mọi người sự độc lập và linh hoạt hơn trong công việc.",
+                "point_collocations": [
+                  {
+                    "en": "self-employment",
+                    "vi": "việc tự kinh doanh, tự làm chủ"
+                  }
+                ],
+                "evidence_en": "They can decide their own working hours and choose suitable places to work.",
+                "evidence_vi": "Họ có thể tự quyết định thời gian làm việc và lựa chọn địa điểm làm việc phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working hours",
+                      "vi": "giờ làm việc"
+                    },
+                    {
+                      "en": "flexible schedule",
+                      "vi": "lịch trình linh hoạt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: TIỀM NĂNG THU NHẬP CAO HƠN (HIGHER INCOME POTENTIAL)",
+                "point_en": "Self-employed people have opportunities to earn more money.",
+                "point_vi": "Người tự kinh doanh có cơ hội kiếm được nhiều tiền hơn.",
+                "point_collocations": [
+                  {
+                    "en": "self-employed people",
+                    "vi": "người tự kinh doanh"
+                  },
+                  {
+                    "en": "earn a higher income",
+                    "vi": "kiếm được thu nhập cao hơn"
+                  }
+                ],
+                "evidence_en": "Their income can increase when their businesses grow and they attract more customers.",
+                "evidence_vi": "Thu nhập của họ có thể tăng khi công việc kinh doanh phát triển và có thêm khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business growth",
+                      "vi": "sự phát triển kinh doanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: PHÁT TRIỂN BẢN THÂN VÀ KỸ NĂNG (PERSONAL GROWTH AND SKILL DEVELOPMENT)",
+                "point_en": "Self-employment helps people develop themselves and learn new skills.",
+                "point_vi": "Tự kinh doanh giúp mọi người phát triển bản thân và học thêm nhiều kỹ năng mới.",
+                "point_collocations": [
+                  {
+                    "en": "professional development",
+                    "vi": "sự phát triển nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "They can improve their communication, problem-solving and work-management skills.",
+                "evidence_vi": "Họ có thể cải thiện kỹ năng giao tiếp, giải quyết vấn đề và quản lý công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: CƠ HỘI THEO ĐUỔI SỞ THÍCH CÁ NHÂN (OPPORTUNITY TO PURSUE PERSONAL INTERESTS)",
+                "point_en": "Self-employment allows people to pursue their interests and passions.",
+                "point_vi": "Tự kinh doanh cho phép mọi người theo đuổi sở thích và đam mê của mình.",
+                "point_collocations": [
+                  {
+                    "en": "work as a freelancer",
+                    "vi": "làm việc tự do"
+                  }
+                ],
+                "evidence_en": "They can choose a business field that matches their interests and abilities.",
+                "evidence_vi": "Họ có thể lựa chọn lĩnh vực kinh doanh phù hợp với sở thích và khả năng của bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "run a business",
+                      "vi": "điều hành doanh nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: QUYỀN CHỦ ĐỘNG TRONG CÁC QUYẾT ĐỊNH KINH DOANH (DIRECT CONTROL OVER BUSINESS DECISIONS)",
+                "point_en": "Self-employed people can make their own work-related decisions.",
+                "point_vi": "Người tự kinh doanh có quyền tự đưa ra các quyết định liên quan đến công việc.",
+                "point_collocations": [
+                  {
+                    "en": "business decisions",
+                    "vi": "các quyết định kinh doanh"
+                  }
+                ],
+                "evidence_en": "They can choose their own products, services and ways of serving customers.",
+                "evidence_vi": "Họ có thể tự lựa chọn sản phẩm, dịch vụ và cách phục vụ khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "independent workers",
+                      "vi": "người lao động độc lập"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: THU NHẬP KHÔNG ỔN ĐỊNH (UNSTABLE INCOME)",
+                "point_en": "Self-employed people may face difficulties because their income is unstable.",
+                "point_vi": "Người tự kinh doanh có thể gặp khó khăn do thu nhập không ổn định.",
+                "point_collocations": [
+                  {
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
+                  }
+                ],
+                "evidence_en": "They may earn a lot of money in one month but receive less income in the following month.",
+                "evidence_vi": "Họ có thể kiếm được nhiều tiền trong một tháng nhưng có thu nhập thấp hơn trong tháng tiếp theo.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fixed salary",
+                      "vi": "mức lương cố định"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: THIẾU CÁC CHẾ ĐỘ PHÚC LỢI DÀNH CHO NHÂN VIÊN (LACK OF EMPLOYEE BENEFITS)",
+                "point_en": "Self-employed people often do not receive as many benefits as company employees.",
+                "point_vi": "Người tự kinh doanh thường không được hưởng nhiều chế độ phúc lợi như nhân viên công ty.",
+                "point_collocations": [
+                  {
+                    "en": "employee benefits",
+                    "vi": "các chế độ phúc lợi dành cho nhân viên"
+                  }
+                ],
+                "evidence_en": "They may have to pay for their own health insurance and do not receive paid leave.",
+                "evidence_vi": "Họ có thể phải tự chi trả bảo hiểm y tế và không được hưởng ngày nghỉ có lương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "health insurance",
+                      "vi": "bảo hiểm y tế"
+                    },
+                    {
+                      "en": "paid leave",
+                      "vi": "nghỉ phép có lương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: RỦI RO TÀI CHÍNH CAO (HIGH FINANCIAL RISKS)",
+                "point_en": "Self-employment can involve significant financial risks.",
+                "point_vi": "Tự kinh doanh có thể gây ra những rủi ro tài chính lớn.",
+                "point_collocations": [
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính"
+                  }
+                ],
+                "evidence_en": "If their businesses fail, they may lose the money they have invested.",
+                "evidence_vi": "Nếu hoạt động kinh doanh thất bại, họ có thể mất số tiền đã đầu tư.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "suffer financial losses",
+                      "vi": "chịu tổn thất tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: KHỐI LƯỢNG CÔNG VIỆC LỚN VÀ THỜI GIAN LÀM VIỆC DÀI (HEAVY WORKLOAD AND LONG WORKING HOURS)",
+                "point_en": "Self-employed people often have to work long hours and handle many tasks.",
+                "point_vi": "Người tự kinh doanh thường phải làm việc nhiều giờ và đảm nhận nhiều nhiệm vụ.",
+                "point_collocations": [
+                  {
+                    "en": "long working hours",
+                    "vi": "thời gian làm việc dài"
+                  },
+                  {
+                    "en": "heavy workload",
+                    "vi": "khối lượng công việc lớn"
+                  }
+                ],
+                "evidence_en": "They have to do their professional work while also managing customers and business activities.",
+                "evidence_vi": "Họ phải vừa thực hiện công việc chuyên môn vừa quản lý khách hàng và các hoạt động kinh doanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy workload",
+                      "vi": "khối lượng công việc lớn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: THIẾU SỰ ĐẢM BẢO VỀ VIỆC LÀM (LACK OF JOB SECURITY)",
+                "point_en": "Self-employed people may not have long-term job security.",
+                "point_vi": "Người tự kinh doanh có thể không có sự đảm bảo về công việc lâu dài.",
+                "point_collocations": [
+                  {
+                    "en": "job security",
+                    "vi": "sự đảm bảo về việc làm"
+                  }
+                ],
+                "evidence_en": "They may lose customers or have to stop their businesses when market conditions become difficult.",
+                "evidence_vi": "Họ có thể mất khách hàng hoặc phải ngừng kinh doanh khi thị trường trở nên khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "close a business",
+                      "vi": "đóng cửa doanh nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: SỰ ĐỘC LẬP VÀ LINH HOẠT CAO HƠN (GREATER INDEPENDENCE AND FLEXIBILITY)",
+                "point_en": "Self-employment allows people to have greater control over how and when they work.",
+                "point_vi": "Tự kinh doanh cho phép mọi người kiểm soát tốt hơn cách thức và thời gian họ làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "flexible schedule",
+                    "vi": "lịch trình linh hoạt"
+                  }
+                ],
+                "evidence_en": "They can organize their own schedules and adjust their working hours to meet personal needs. This flexibility helps them achieve a better balance between work and personal life.",
+                "evidence_vi": "Họ có thể tự sắp xếp lịch trình và điều chỉnh thời gian làm việc theo nhu cầu cá nhân. Sự linh hoạt này giúp họ cân bằng tốt hơn giữa công việc và cuộc sống cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working hours",
+                      "vi": "giờ làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: TIỀM NĂNG THU NHẬP CAO HƠN (HIGHER INCOME POTENTIAL)",
+                "point_en": "Self-employment offers greater income potential because people can directly benefit from the results of their work.",
+                "point_vi": "Tự kinh doanh mang lại tiềm năng thu nhập cao hơn vì mọi người có thể trực tiếp hưởng lợi từ kết quả công việc của mình.",
+                "point_collocations": [
+                  {
+                    "en": "income potential",
+                    "vi": "tiềm năng thu nhập"
+                  }
+                ],
+                "evidence_en": "They can increase their revenue by expanding their businesses or offering additional services. Unlike salaried employees, their income is not limited to a fixed monthly salary.",
+                "evidence_vi": "Họ có thể tăng doanh thu bằng cách mở rộng hoạt động kinh doanh hoặc cung cấp thêm dịch vụ. Khác với nhân viên hưởng mức lương cố định, thu nhập của họ không bị giới hạn bởi một mức lương hàng tháng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand a business",
+                      "vi": "mở rộng hoạt động kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fixed salary",
+                      "vi": "mức lương cố định"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: PHÁT TRIỂN BẢN THÂN VÀ KỸ NĂNG (PERSONAL GROWTH AND SKILL DEVELOPMENT)",
+                "point_en": "Self-employment creates many opportunities for people to develop their personal and professional abilities.",
+                "point_vi": "Tự kinh doanh tạo ra nhiều cơ hội để mọi người phát triển năng lực cá nhân và chuyên môn.",
+                "point_collocations": [
+                  {
+                    "en": "professional development",
+                    "vi": "sự phát triển nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "They have to handle various tasks such as finding customers, managing finances and promoting products. These experiences help them become more confident, proactive and better at solving problems.",
+                "evidence_vi": "Họ phải đảm nhận nhiều nhiệm vụ như tìm kiếm khách hàng, quản lý tài chính và quảng bá sản phẩm. Những trải nghiệm này giúp họ trở nên tự tin, chủ động và có khả năng giải quyết vấn đề tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial management",
+                      "vi": "quản lý tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "problem-solving skills",
+                      "vi": "kỹ năng giải quyết vấn đề"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: CƠ HỘI THEO ĐUỔI SỞ THÍCH CÁ NHÂN (OPPORTUNITY TO PURSUE PERSONAL INTERESTS)",
+                "point_en": "Self-employment enables people to turn their personal interests into career opportunities.",
+                "point_vi": "Tự kinh doanh giúp mọi người biến sở thích cá nhân thành cơ hội nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "work as a freelancer",
+                    "vi": "làm việc tự do"
+                  }
+                ],
+                "evidence_en": "They can build a career around areas they enjoy, such as design, cooking or photography. When they do work related to their passions, they may feel more interested in and satisfied with their careers.",
+                "evidence_vi": "Họ có thể xây dựng công việc dựa trên những lĩnh vực mình yêu thích, chẳng hạn như thiết kế, nấu ăn hoặc nhiếp ảnh. Khi làm công việc phù hợp với đam mê, họ có thể cảm thấy hứng thú và hài lòng hơn với sự nghiệp của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "run a business",
+                      "vi": "điều hành doanh nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "independent workers",
+                      "vi": "người lao động độc lập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: QUYỀN CHỦ ĐỘNG TRONG CÁC QUYẾT ĐỊNH KINH DOANH (DIRECT CONTROL OVER BUSINESS DECISIONS)",
+                "point_en": "Self-employment allows people to directly guide and develop their own businesses.",
+                "point_vi": "Tự kinh doanh cho phép mọi người trực tiếp định hướng và phát triển hoạt động kinh doanh của mình.",
+                "point_collocations": [
+                  {
+                    "en": "business decisions",
+                    "vi": "các quyết định kinh doanh"
+                  }
+                ],
+                "evidence_en": "They have the authority to decide on business strategies, prices and development goals. They can quickly change their plans when customer needs or market conditions change.",
+                "evidence_vi": "Họ có quyền quyết định chiến lược kinh doanh, giá cả và các mục tiêu phát triển. Họ có thể nhanh chóng thay đổi kế hoạch khi nhận thấy nhu cầu của khách hàng hoặc tình hình thị trường thay đổi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business growth",
+                      "vi": "sự phát triển kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "customer demand",
+                      "vi": "nhu cầu của khách hàng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: THU NHẬP KHÔNG ỔN ĐỊNH (UNSTABLE INCOME)",
+                "point_en": "Unstable income is one of the biggest challenges for self-employed people.",
+                "point_vi": "Thu nhập không ổn định là một trong những thách thức lớn nhất đối với người tự kinh doanh.",
+                "point_collocations": [
+                  {
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định"
+                  }
+                ],
+                "evidence_en": "The number of customers and market demand may change over time, making revenue difficult to predict. This makes it difficult for them to plan their finances in the long term or cover fixed expenses such as rent and bills.",
+                "evidence_vi": "Số lượng khách hàng và nhu cầu thị trường có thể thay đổi theo thời gian, khiến doanh thu khó dự đoán. Điều này khiến họ khó lập kế hoạch tài chính dài hạn hoặc trang trải các chi phí cố định như tiền thuê nhà và hóa đơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "customer demand",
+                      "vi": "nhu cầu của khách hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financial management",
+                      "vi": "quản lý tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: THIẾU CÁC CHẾ ĐỘ PHÚC LỢI DÀNH CHO NHÂN VIÊN (LACK OF EMPLOYEE BENEFITS)",
+                "point_en": "Self-employed people often lack employer-provided benefits and protection.",
+                "point_vi": "Người tự kinh doanh thường thiếu các chế độ bảo vệ và phúc lợi từ người sử dụng lao động.",
+                "point_collocations": [
+                  {
+                    "en": "employee benefits",
+                    "vi": "các chế độ phúc lợi dành cho nhân viên"
+                  }
+                ],
+                "evidence_en": "They have to pay for expenses such as health insurance and retirement savings themselves. When they become ill or need time off, they may lose income because they do not have paid sick leave.",
+                "evidence_vi": "Họ phải tự chi trả các khoản như bảo hiểm y tế và các khoản tiết kiệm cho tuổi nghỉ hưu. Khi bị ốm hoặc cần nghỉ ngơi, họ có thể mất thu nhập vì không có chế độ nghỉ ốm có lương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "health insurance",
+                      "vi": "bảo hiểm y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "paid leave",
+                      "vi": "nghỉ phép có lương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: RỦI RO TÀI CHÍNH CAO (HIGH FINANCIAL RISKS)",
+                "point_en": "Self-employed people have to take responsibility for the financial risks of their businesses.",
+                "point_vi": "Người tự kinh doanh phải tự chịu trách nhiệm về các rủi ro tài chính trong hoạt động kinh doanh.",
+                "point_collocations": [
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính"
+                  }
+                ],
+                "evidence_en": "They may need to invest a large amount of money in equipment, premises or product advertising. If they fail to attract enough customers or manage their finances poorly, they may suffer losses and fall into debt.",
+                "evidence_vi": "Họ có thể phải đầu tư một khoản tiền lớn để mua thiết bị, thuê mặt bằng hoặc quảng bá sản phẩm. Nếu không thu hút đủ khách hàng hoặc quản lý tài chính kém, họ có thể bị thua lỗ và mắc nợ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "initial investment",
+                      "vi": "khoản đầu tư ban đầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "suffer financial losses",
+                      "vi": "chịu tổn thất tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: KHỐI LƯỢNG CÔNG VIỆC LỚN VÀ THỜI GIAN LÀM VIỆC DÀI (HEAVY WORKLOAD AND LONG WORKING HOURS)",
+                "point_en": "Self-employment can create a heavy workload because one person often has to take on several different roles.",
+                "point_vi": "Tự kinh doanh có thể tạo ra khối lượng công việc lớn vì một người thường phải đảm nhận nhiều vai trò khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "heavy workload",
+                    "vi": "khối lượng công việc lớn"
+                  }
+                ],
+                "evidence_en": "Besides their main work, they also have to deal with tasks such as accounting, marketing and customer service. Having to work in the evenings or at weekends may leave them with less time for their families and themselves.",
+                "evidence_vi": "Ngoài công việc chính, họ còn phải xử lý các nhiệm vụ như kế toán, tiếp thị và chăm sóc khách hàng. Việc phải làm việc vào buổi tối hoặc cuối tuần có thể khiến họ có ít thời gian dành cho gia đình và bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy workload",
+                      "vi": "khối lượng công việc lớn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long working hours",
+                      "vi": "thời gian làm việc dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: THIẾU SỰ ĐẢM BẢO VỀ VIỆC LÀM (LACK OF JOB SECURITY)",
+                "point_en": "Self-employment offers less career stability than some salaried jobs.",
+                "point_vi": "Tự kinh doanh mang lại ít sự ổn định nghề nghiệp hơn so với một số công việc hưởng lương cố định.",
+                "point_collocations": [
+                  {
+                    "en": "job security",
+                    "vi": "sự đảm bảo về việc làm"
+                  }
+                ],
+                "evidence_en": "Business activities may be affected by market changes, competition and customer demand. If they cannot maintain a stable customer base, self-employed people may have to close their businesses or find another job.",
+                "evidence_vi": "Hoạt động kinh doanh có thể bị ảnh hưởng bởi sự thay đổi của thị trường, sự cạnh tranh và nhu cầu của khách hàng. Nếu không thể duy trì lượng khách hàng ổn định, người tự kinh doanh có thể phải đóng cửa doanh nghiệp hoặc tìm một công việc khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "market competition",
+                      "vi": "sự cạnh tranh trên thị trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "customer base",
+                      "vi": "tệp khách hàng"
+                    },
+                    {
+                      "en": "close a business",
+                      "vi": "đóng cửa doanh nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "self-employment",
+              "vi": "việc tự kinh doanh, tự làm chủ",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "self-employed people",
+              "vi": "người tự kinh doanh",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "run a business",
+              "vi": "điều hành doanh nghiệp",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "work as a freelancer",
+              "vi": "làm việc tự do",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "independent workers",
+              "vi": "người lao động độc lập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "working hours",
+              "vi": "giờ làm việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "flexible schedule",
+              "vi": "lịch trình linh hoạt",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "work-life balance",
+              "vi": "sự cân bằng giữa công việc và cuộc sống",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "income potential",
+              "vi": "tiềm năng thu nhập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "unstable income",
+              "vi": "thu nhập không ổn định",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "fixed salary",
+              "vi": "mức lương cố định",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "employee benefits",
+              "vi": "các chế độ phúc lợi dành cho nhân viên",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "health insurance",
+              "vi": "bảo hiểm y tế",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "paid leave",
+              "vi": "nghỉ phép có lương",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "financial risks",
+              "vi": "rủi ro tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "initial investment",
+              "vi": "khoản đầu tư ban đầu",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "suffer financial losses",
+              "vi": "chịu tổn thất tài chính",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "heavy workload",
+              "vi": "khối lượng công việc lớn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "freelancer",
+                "ipa": "/ˈfriːlɑːnsər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "người làm việc tự do",
+                "example_en": "Working as a freelancer allows graphic designers to choose projects from home.",
+                "example_vi": "Làm việc tự do cho phép nhà thiết kế đồ họa tự chọn dự án tại nhà.",
+                "word_family": [
+                  {
+                    "word": "freelance",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "flexibility",
+                "ipa": "/ˌfleksəˈbɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự linh hoạt",
+                "example_en": "Greater flexibility helps parents balance business duties with family life.",
+                "example_vi": "Sự linh hoạt cao hơn giúp cha mẹ cân bằng công việc kinh doanh với đời sống gia đình.",
+                "word_family": [
+                  {
+                    "word": "flexible",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "revenue",
+                "ipa": "/ˈrevənjuː/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "doanh thu",
+                "example_en": "Small shop owners can raise monthly revenue by adding online delivery.",
+                "example_vi": "Chủ cửa hàng nhỏ có thể tăng doanh thu hằng tháng bằng cách thêm dịch vụ giao hàng trực tuyến.",
+                "word_family": []
+              },
+              {
+                "word": "salaried",
+                "ipa": "/ˈsælərid/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "hưởng lương cố định",
+                "example_en": "Unlike salaried workers, independent business owners do not get a fixed paycheck.",
+                "example_vi": "Khác với nhân viên hưởng lương cố định, chủ doanh nghiệp độc lập không nhận khoản lương cố định.",
+                "word_family": [
+                  {
+                    "word": "salary",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "proactive",
+                "ipa": "/ˌprəʊˈæktɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "chủ động, tích cực",
+                "example_en": "Running a small company teaches young people to be more proactive every day.",
+                "example_vi": "Điều hành công ty nhỏ dạy người trẻ trở nên chủ động hơn mỗi ngày.",
+                "word_family": []
+              },
+              {
+                "word": "authority",
+                "ipa": "/ɔːˈθɒrəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "thẩm quyền, quyền quyết định",
+                "example_en": "Business owners have full authority to set prices and adjust their plans.",
+                "example_vi": "Chủ doanh nghiệp có toàn quyền định giá và điều chỉnh kế hoạch của mình.",
+                "word_family": []
+              },
+              {
+                "word": "strategy",
+                "ipa": "/ˈstrætədʒi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chiến lược",
+                "example_en": "A clear marketing strategy helps a new business attract regular buyers.",
+                "example_vi": "Một chiến lược tiếp thị rõ ràng giúp doanh nghiệp mới thu hút khách mua thường xuyên.",
+                "word_family": [
+                  {
+                    "word": "strategic",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "unstable",
+                "ipa": "/ʌnˈsteɪbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không ổn định, bấp bênh",
+                "example_en": "An unstable income makes it hard to pay monthly rent without worry.",
+                "example_vi": "Thu nhập không ổn định khiến việc trả tiền thuê nhà hằng tháng trở nên đáng lo.",
+                "word_family": [
+                  {
+                    "word": "stable",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "stability",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "predict",
+                "ipa": "/prɪˈdɪkt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "dự đoán",
+                "example_en": "Freelancers often find it difficult to predict their earnings for the next month.",
+                "example_vi": "Người làm tự do thường thấy khó dự đoán thu nhập của tháng tiếp theo.",
+                "word_family": [
+                  {
+                    "word": "predictable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "insurance",
+                "ipa": "/ɪnˈʃʊərəns/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bảo hiểm",
+                "example_en": "Self-employed workers usually have to buy private health insurance themselves.",
+                "example_vi": "Người tự kinh doanh thường phải tự mua bảo hiểm y tế cho bản thân.",
+                "word_family": [
+                  {
+                    "word": "insure",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "retirement",
+                "ipa": "/rɪˈtaɪəmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự nghỉ hưu, tuổi về hưu",
+                "example_en": "Independent workers need to put aside regular savings for their retirement.",
+                "example_vi": "Người lao động độc lập cần dành dụm khoản tiết kiệm đều đặn cho tuổi nghỉ hưu.",
+                "word_family": [
+                  {
+                    "word": "retire",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "premises",
+                "ipa": "/ˈpremɪsɪz/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "mặt bằng, cơ sở kinh doanh",
+                "example_en": "Renting suitable premises in the city centre requires a large initial budget.",
+                "example_vi": "Thuê mặt bằng phù hợp ở trung tâm thành phố đòi hỏi ngân sách ban đầu lớn.",
+                "word_family": []
+              },
+              {
+                "word": "debt",
+                "ipa": "/det/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khoản nợ, cảnh nợ nần",
+                "example_en": "Poor financial planning can cause a small business owner to fall into debt.",
+                "example_vi": "Lập kế hoạch tài chính kém có thể khiến chủ doanh nghiệp nhỏ rơi vào cảnh nợ nần.",
+                "word_family": []
+              },
+              {
+                "word": "accounting",
+                "ipa": "/əˈkaʊntɪŋ/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "kế toán",
+                "example_en": "Small business owners often handle basic accounting and invoices after work.",
+                "example_vi": "Chủ doanh nghiệp nhỏ thường phải tự xử lý kế toán cơ bản và hóa đơn sau giờ làm.",
+                "word_family": [
+                  {
+                    "word": "accountant",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "stability",
+                "ipa": "/stəˈbɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự ổn định",
+                "example_en": "Many employees prefer office jobs because they offer greater career stability.",
+                "example_vi": "Nhiều nhân viên thích công việc văn phòng vì chúng mang lại sự ổn định nghề nghiệp cao hơn.",
+                "word_family": [
+                  {
+                    "word": "stable",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "competition",
+                "ipa": "/ˌkɒmpəˈtɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự cạnh tranh",
+                "example_en": "Strong market competition forces small shops to keep improving service quality.",
+                "example_vi": "Sự cạnh tranh gay gắt trên thị trường buộc các cửa hàng nhỏ liên tục nâng cao chất lượng dịch vụ.",
+                "word_family": [
+                  {
+                    "word": "compete",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "competitive",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "self_employment_advantages",
+                "badge": "THUẬN LỢI (ADVANTAGES)",
+                "theme": "Advantages – Lợi ích của việc tự kinh doanh",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "self-employment",
+                    "vi": "việc tự kinh doanh, tự làm chủ",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Self-employment has become an attractive career path for many young professionals.",
+                    "example_vi": "Việc tự kinh doanh đã trở thành một con đường sự nghiệp hấp dẫn đối với nhiều người trẻ."
+                  },
+                  {
+                    "en": "self-employed people",
+                    "vi": "người tự kinh doanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Self-employed people enjoy greater freedom to organize their daily schedules.",
+                    "example_vi": "Người tự kinh doanh có nhiều tự do hơn trong việc sắp xếp lịch trình hằng ngày."
+                  },
+                  {
+                    "en": "run a business",
+                    "vi": "điều hành doanh nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Learning how to run a business requires patience, creativity, and careful planning.",
+                    "example_vi": "Học cách điều hành doanh nghiệp đòi hỏi sự kiên nhẫn, sáng tạo và lập kế hoạch cẩn thận."
+                  },
+                  {
+                    "en": "work as a freelancer",
+                    "vi": "làm việc tự do",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Many writers and photographers choose to work as a freelancer from home.",
+                    "example_vi": "Nhiều nhà văn và nhiếp ảnh gia chọn làm việc tự do tại nhà."
+                  },
+                  {
+                    "en": "independent workers",
+                    "vi": "người lao động độc lập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Independent workers can select projects based on their own skills and interests.",
+                    "example_vi": "Người lao động độc lập có thể lựa chọn dự án dựa trên kỹ năng và sở thích của mình."
+                  },
+                  {
+                    "en": "working hours",
+                    "vi": "giờ làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Business owners can adjust their working hours to spend more time with family.",
+                    "example_vi": "Chủ doanh nghiệp có thể điều chỉnh giờ làm việc để dành nhiều thời gian hơn cho gia đình."
+                  },
+                  {
+                    "en": "flexible schedule",
+                    "vi": "lịch trình linh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A flexible schedule helps freelancers stay productive without feeling stressed.",
+                    "example_vi": "Một lịch trình linh hoạt giúp người làm tự do giữ hiệu suất mà không bị căng thẳng."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Controlling their own timetable helps people achieve a better work-life balance.",
+                    "example_vi": "Tự chủ thời gian biểu giúp mọi người đạt được sự cân bằng tốt hơn giữa công việc và cuộc sống."
+                  },
+                  {
+                    "en": "income potential",
+                    "vi": "tiềm năng thu nhập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Self-employment offers strong income potential when a business attracts loyal buyers.",
+                    "example_vi": "Tự kinh doanh mang lại tiềm năng thu nhập cao khi doanh nghiệp thu hút được khách hàng trung thành."
+                  },
+                  {
+                    "en": "earn a higher income",
+                    "vi": "kiếm được thu nhập cao hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Hard-working freelancers can earn a higher income by taking on specialized projects.",
+                    "example_vi": "Người làm tự do chăm chỉ có thể kiếm được thu nhập cao hơn nhờ nhận các dự án chuyên sâu."
+                  },
+                  {
+                    "en": "business growth",
+                    "vi": "sự phát triển kinh doanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Good customer service plays an important role in long-term business growth.",
+                    "example_vi": "Dịch vụ khách hàng tốt đóng vai trò quan trọng đối với sự phát triển kinh doanh lâu dài."
+                  },
+                  {
+                    "en": "expand a business",
+                    "vi": "mở rộng hoạt động kinh doanh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Successful shop owners can expand a business by opening an online store.",
+                    "example_vi": "Chủ cửa hàng thành công có thể mở rộng hoạt động kinh doanh bằng cách mở cửa hàng trực tuyến."
+                  },
+                  {
+                    "en": "professional development",
+                    "vi": "sự phát triển nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Handling diverse roles each day accelerates personal and professional development.",
+                    "example_vi": "Đảm nhận nhiều vai trò khác nhau mỗi ngày thúc đẩy sự phát triển cá nhân và nghề nghiệp."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Dealing with unexpected market challenges quickly improves problem-solving skills.",
+                    "example_vi": "Xử lý các thách thức bất ngờ của thị trường giúp cải thiện nhanh kỹ năng giải quyết vấn đề."
+                  },
+                  {
+                    "en": "financial management",
+                    "vi": "quản lý tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong financial management helps small businesses survive quiet seasons.",
+                    "example_vi": "Quản lý tài chính vững vàng giúp doanh nghiệp nhỏ vượt qua những mùa kinh doanh vắng khách."
+                  },
+                  {
+                    "en": "business decisions",
+                    "vi": "các quyết định kinh doanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Being your own boss means making fast business decisions without waiting for approval.",
+                    "example_vi": "Tự làm chủ đồng nghĩa với việc đưa ra các quyết định kinh doanh nhanh chóng mà không phải chờ phê duyệt."
+                  }
+                ]
+              },
+              {
+                "id": "self_employment_disadvantages",
+                "badge": "BẤT LỢI (DISADVANTAGES)",
+                "theme": "Disadvantages – Rủi ro và thách thức của việc tự kinh doanh",
+                "color": "rose",
+                "cards": [
+                  {
+                    "en": "unstable income",
+                    "vi": "thu nhập không ổn định",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Unstable income is often the biggest worry for new freelancers.",
+                    "example_vi": "Thu nhập không ổn định thường là nỗi lo lớn nhất đối với người mới làm việc tự do."
+                  },
+                  {
+                    "en": "fixed salary",
+                    "vi": "mức lương cố định",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Without a fixed salary, independent workers must plan their monthly spending carefully.",
+                    "example_vi": "Không có mức lương cố định, người lao động độc lập phải lập kế hoạch chi tiêu hằng tháng cẩn thận."
+                  },
+                  {
+                    "en": "employee benefits",
+                    "vi": "các chế độ phúc lợi dành cho nhân viên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Company workers receive employee benefits like bonuses and company health plans.",
+                    "example_vi": "Nhân viên công ty nhận được các chế độ phúc lợi như tiền thưởng và bảo hiểm công ty."
+                  },
+                  {
+                    "en": "health insurance",
+                    "vi": "bảo hiểm y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Self-employed people need to pay for their own health insurance every year.",
+                    "example_vi": "Người tự kinh doanh cần tự chi trả bảo hiểm y tế cho bản thân mỗi năm."
+                  },
+                  {
+                    "en": "paid leave",
+                    "vi": "nghỉ phép có lương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Because freelancers do not have paid leave, taking a holiday means earning less money.",
+                    "example_vi": "Vì người làm tự do không có nghỉ phép có lương, đi du lịch đồng nghĩa với việc giảm thu nhập."
+                  },
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Starting a new restaurant involves high financial risks in the first year.",
+                    "example_vi": "Mở một nhà hàng mới đi kèm nhiều rủi ro tài chính cao trong năm đầu tiên."
+                  },
+                  {
+                    "en": "initial investment",
+                    "vi": "khoản đầu tư ban đầu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Buying equipment and renting space require a large initial investment.",
+                    "example_vi": "Mua thiết bị và thuê mặt bằng đòi hỏi một khoản đầu tư ban đầu lớn."
+                  },
+                  {
+                    "en": "suffer financial losses",
+                    "vi": "chịu tổn thất tài chính",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Poorly planned businesses can quickly suffer financial losses and fall into debt.",
+                    "example_vi": "Các doanh nghiệp lập kế hoạch kém có thể nhanh chóng chịu tổn thất tài chính và mắc nợ."
+                  },
+                  {
+                    "en": "heavy workload",
+                    "vi": "khối lượng công việc lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Managing marketing, accounting, and sales alone creates a heavy workload.",
+                    "example_vi": "Một mình quản lý tiếp thị, kế toán và bán hàng tạo ra khối lượng công việc lớn."
+                  },
+                  {
+                    "en": "long working hours",
+                    "vi": "thời gian làm việc dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long working hours at weekends can leave business owners feeling exhausted.",
+                    "example_vi": "Thời gian làm việc dài vào cuối tuần có thể khiến chủ doanh nghiệp cảm thấy kiệt sức."
+                  },
+                  {
+                    "en": "job security",
+                    "vi": "sự đảm bảo về việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Self-employment usually provides less job security than working for a large firm.",
+                    "example_vi": "Tự kinh doanh thường mang lại ít sự đảm bảo về việc làm hơn so với làm cho một công ty lớn."
+                  },
+                  {
+                    "en": "customer demand",
+                    "vi": "nhu cầu của khách hàng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sudden drops in customer demand can quickly reduce a small shop's monthly earnings.",
+                    "example_vi": "Sự sụt giảm đột ngột về nhu cầu của khách hàng có thể nhanh chóng làm giảm thu nhập hằng tháng của cửa hàng nhỏ."
+                  },
+                  {
+                    "en": "market competition",
+                    "vi": "sự cạnh tranh trên thị trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong market competition makes it harder for new businesses to keep loyal buyers.",
+                    "example_vi": "Sự cạnh tranh gay gắt trên thị trường khiến các doanh nghiệp mới khó giữ chân khách hàng trung thành."
+                  },
+                  {
+                    "en": "customer base",
+                    "vi": "tệp khách hàng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Building a stable customer base takes consistent quality and good communication.",
+                    "example_vi": "Xây dựng tệp khách hàng ổn định đòi hỏi chất lượng đồng đều và giao tiếp tốt."
+                  },
+                  {
+                    "en": "close a business",
+                    "vi": "đóng cửa doanh nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "If sales stay low for too long, owners may have to close a business.",
+                    "example_vi": "Nếu doanh số duy trì ở mức thấp quá lâu, chủ sở hữu có thể phải đóng cửa doanh nghiệp."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>self-employment</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, self-employment has several advantages.</strong> One major benefit is that <strong><em>self-employment gives people greater independence and flexibility at work</em></strong>. They can decide their own working hours and choose suitable places to work. Another positive aspect is that <strong><em>self-employed people have opportunities to earn more money</em></strong>. Their income can increase when their businesses grow and they attract more customers. A further good point is that <strong><em>self-employment helps people develop themselves and learn new skills</em></strong>. For example, they can improve their communication, problem-solving, and work-management skills every day.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>self-employed people may face difficulties because their income is unstable</em></strong>. They may earn a lot of money in one month, but they may receive less income in the following month. Another negative aspect is that <strong><em>self-employed people often do not receive as many benefits as company employees</em></strong>. They may have to pay for their own health insurance and do not receive paid leave when they are sick. A further problem is that <strong><em>self-employment can involve significant financial risks</em></strong>. If their businesses fail, they may lose the money they have invested.\n\nIn conclusion, <strong>self-employment</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc tự kinh doanh</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, việc tự kinh doanh có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>tự kinh doanh mang lại cho mọi người sự độc lập và linh hoạt hơn trong công việc</em></strong>. Họ có thể tự quyết định thời gian làm việc và lựa chọn địa điểm làm việc phù hợp. Một khía cạnh tích cực khác là <strong><em>người tự kinh doanh có cơ hội kiếm được nhiều tiền hơn</em></strong>. Thu nhập của họ có thể tăng khi công việc kinh doanh phát triển và họ thu hút thêm khách hàng. Một điểm tốt nữa là <strong><em>tự kinh doanh giúp mọi người phát triển bản thân và học thêm nhiều kỹ năng mới</em></strong>. Ví dụ, họ có thể cải thiện kỹ năng giao tiếp, giải quyết vấn đề và quản lý công việc mỗi ngày.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>người tự kinh doanh có thể gặp khó khăn do thu nhập không ổn định</em></strong>. Họ có thể kiếm được nhiều tiền trong một tháng, nhưng lại nhận được thu nhập thấp hơn trong tháng tiếp theo. Một mặt tiêu cực khác là <strong><em>người tự kinh doanh thường không được hưởng nhiều chế độ phúc lợi như nhân viên công ty</em></strong>. Họ có thể phải tự chi trả bảo hiểm y tế và không được hưởng ngày nghỉ có lương khi bị ốm. Một vấn đề nữa là <strong><em>tự kinh doanh có thể đi kèm những rủi ro tài chính lớn</em></strong>. Nếu hoạt động kinh doanh thất bại, họ có thể mất số tiền mình đã đầu tư.\n\nTóm lại, <strong>việc tự kinh doanh</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>self-employment</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, self-employment offers several advantages.</strong> One major benefit is that <strong><em>self-employment allows people to have greater control over how and when they work</em></strong>. They can organize their own schedules and adjust their working hours to meet personal needs. As a result, this flexibility helps them achieve a better balance between work and personal life. Another positive aspect is that <strong><em>self-employment offers greater income potential because people can directly benefit from the results of their work</em></strong>. They can increase their revenue by expanding their businesses or offering additional services, and unlike salaried employees, their income is not limited to a fixed monthly salary. A further advantage to consider is that <strong><em>self-employment creates many opportunities for people to develop their personal and professional abilities</em></strong>. Because they handle various tasks such as finding customers, managing finances, and promoting products, they become more confident, proactive, and better at solving problems.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>unstable income is one of the biggest challenges for self-employed people</em></strong>. The number of customers and market demand may change over time, so revenue becomes difficult to predict. Consequently, it is hard for them to plan their finances in the long term or cover fixed expenses such as rent and monthly bills. Another negative aspect is that <strong><em>self-employed people often lack employer-provided benefits and protection</em></strong>. They have to pay for health insurance and retirement savings themselves, and they may lose income when they become ill because they do not have paid sick leave. A further concern is that <strong><em>self-employed people have to take full responsibility for financial risks</em></strong>. They often invest a large amount of money in equipment, premises, or advertising, so they may suffer losses and fall into debt if they fail to attract enough customers.\n\nIn conclusion, <strong>self-employment</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc tự kinh doanh</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc tự kinh doanh mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>tự kinh doanh cho phép mọi người kiểm soát tốt hơn cách thức và thời gian họ làm việc</em></strong>. Họ có thể tự sắp xếp lịch trình và điều chỉnh thời gian làm việc theo nhu cầu cá nhân. Nhờ đó, sự linh hoạt này giúp họ cân bằng tốt hơn giữa công việc và cuộc sống cá nhân. Một khía cạnh tích cực khác là <strong><em>tự kinh doanh mang lại tiềm năng thu nhập cao hơn vì mọi người có thể trực tiếp hưởng lợi từ kết quả công việc của mình</em></strong>. Họ có thể tăng doanh thu bằng cách mở rộng hoạt động kinh doanh hoặc cung cấp thêm dịch vụ, và khác với nhân viên hưởng lương cố định, thu nhập của họ không bị giới hạn bởi mức lương hằng tháng. Một ưu điểm nữa cần xem xét là <strong><em>tự kinh doanh tạo ra nhiều cơ hội để mọi người phát triển năng lực cá nhân và chuyên môn</em></strong>. Vì họ đảm nhận nhiều nhiệm vụ như tìm kiếm khách hàng, quản lý tài chính và quảng bá sản phẩm, họ trở nên tự tin, chủ động và giải quyết vấn đề tốt hơn.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>thu nhập không ổn định là một trong những thách thức lớn nhất đối với người tự kinh doanh</em></strong>. Số lượng khách hàng và nhu cầu thị trường có thể thay đổi theo thời gian nên doanh thu trở nên khó dự đoán. Do đó, họ gặp khó khăn khi lập kế hoạch tài chính dài hạn hoặc trang trải các chi phí cố định như tiền thuê nhà và hóa đơn hằng tháng. Một mặt tiêu cực khác là <strong><em>người tự kinh doanh thường thiếu các chế độ phúc lợi và sự bảo vệ từ người sử dụng lao động</em></strong>. Họ phải tự chi trả bảo hiểm y tế và khoản tiết kiệm nghỉ hưu, đồng thời có thể mất thu nhập khi bị ốm vì không có chế độ nghỉ ốm có lương. Một mối lo ngại nữa là <strong><em>người tự kinh doanh phải tự chịu hoàn toàn trách nhiệm về rủi ro tài chính</em></strong>. Họ thường phải đầu tư khoản tiền lớn vào thiết bị, mặt bằng hoặc quảng bá sản phẩm, nên có thể chịu thua lỗ và mắc nợ nếu không thu hút đủ khách hàng.\n\nTóm lại, <strong>việc tự kinh doanh</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Self-Employment and the Changing World of Work",
+              "source": "International Labour Organization (ILO)",
+              "url": "https://www.ilo.org/topics/non-standard-forms-employment",
+              "summary": "Phân tích xu hướng lao động tự do, tự kinh doanh trên toàn cầu và các yếu tố về thu nhập, phúc lợi, bảo hiểm."
+            },
+            {
+              "title": "Pros and Cons of Being Self-Employed",
+              "source": "OECD Employment Outlook",
+              "url": "https://www.oecd.org/en/topics/employment.html",
+              "summary": "So sánh lợi ích về sự linh hoạt, tự chủ công việc với rủi ro tài chính và thiếu ổn định của người tự làm chủ."
+            },
+            {
+              "title": "Managing Finances and Health Insurance When Self-Employed",
+              "source": "Forbes Advisor",
+              "url": "https://www.forbes.com/advisor/business/self-employed/",
+              "summary": "Hướng dẫn thực tế về quản lý dòng tiền, lập kế hoạch tài chính và đóng bảo hiểm cho người làm việc tự do."
+            },
+            {
+              "title": "Work-Life Balance for Freelancers and Small Business Owners",
+              "source": "BBC Worklife",
+              "url": "https://www.bbc.com/worklife",
+              "summary": "Thảo luận về cách người tự kinh doanh cân bằng khối lượng công việc lớn và thời gian dành cho gia đình."
+            }
+          ]
+        }
       },
       {
         "id": 53,
