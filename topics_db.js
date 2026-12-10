@@ -219853,7 +219853,1202 @@ const ESSAY_DATA = [
         "tags": "[Causes & Solutions]",
         "context": "Academic pressure has become a major concern for students in many countries. Many students face high expectations from schools, parents, and society to achieve excellent academic results. In addition, heavy workloads, frequent examinations, and competition among peers can create significant stress. As a result, student stress caused by academic pressure has become an increasingly common issue.",
         "prompt": "Write an essay to an educated reader to discuss the causes of student stress caused by academic pressure and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Áp lực học tập đã trở thành mối lo ngại lớn đối với học sinh ở nhiều quốc gia. Nhiều học sinh phải đối mặt với kỳ vọng cao từ nhà trường, cha mẹ và xã hội để đạt được kết quả học tập xuất sắc. Bên cạnh đó, khối lượng bài vở lớn, các kỳ thi thường xuyên và sự cạnh tranh giữa bạn bè có thể tạo ra căng thẳng đáng kể. Do đó, tình trạng căng thẳng ở học sinh do áp lực học tập ngày càng trở nên phổ biến.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân gây căng thẳng ở học sinh do áp lực học tập và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Unrealistic expectations from parents and schools place heavy psychological pressure on students.",
+            "vi": "Những kỳ vọng không thực tế từ cha mẹ và nhà trường tạo ra áp lực tâm lý nặng nề cho học sinh."
+          },
+          {
+            "en": "Heavy workloads, frequent examinations, and peer competition increase academic stress among learners.",
+            "vi": "Khối lượng bài tập lớn, các kỳ thi thường xuyên và sự cạnh tranh giữa bạn bè làm gia tăng áp lực học tập ở người học."
+          },
+          {
+            "en": "poor time-management skills and procrastination causing assignments to pile up before deadlines",
+            "vi": "kỹ năng quản lý thời gian kém và sự trì hoãn khiến bài tập chồng chất trước thời hạn"
+          },
+          {
+            "en": "worrying about university admission, academic performance, and future career prospects",
+            "vi": "lo lắng về tuyển sinh đại học, kết quả học tập và triển vọng nghề nghiệp tương lai"
+          },
+          {
+            "en": "setting realistic expectations and recognizing students' individual progress and effort",
+            "vi": "đặt ra kỳ vọng thực tế và ghi nhận sự tiến bộ cũng như nỗ lực cá nhân của học sinh"
+          },
+          {
+            "en": "reducing academic workloads, improving assessment methods, and promoting cooperative learning",
+            "vi": "giảm khối lượng học tập, cải thiện phương pháp đánh giá và thúc đẩy học tập hợp tác"
+          },
+          {
+            "en": "teaching time-management skills and offering career guidance and psychological support at school",
+            "vi": "dạy kỹ năng quản lý thời gian và cung cấp định hướng nghề nghiệp cùng hỗ trợ tâm lý tại trường"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: KỲ VỌNG CAO TỪ PHỤ HUYNH VÀ NHÀ TRƯỜNG (HIGH EXPECTATIONS FROM PARENTS AND SCHOOLS)",
+                "point_en": "Unrealistic expectations from parents and schools make students feel stressed.",
+                "point_vi": "Kỳ vọng quá cao từ cha mẹ và nhà trường khiến học sinh cảm thấy căng thẳng.",
+                "point_collocations": [
+                  {
+                    "en": "unrealistic expectations",
+                    "vi": "những kỳ vọng không thực tế"
+                  }
+                ],
+                "evidence_en": "Students may feel disappointed and worried when they fail to achieve the grades expected by others.",
+                "evidence_vi": "Học sinh có thể cảm thấy thất vọng và lo lắng khi không đạt được điểm số như mọi người mong đợi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic performance",
+                      "vi": "kết quả học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: KHỐI LƯỢNG BÀI TẬP LỚN VÀ CÁC KỲ THI THƯỜNG XUYÊN (HEAVY WORKLOADS AND FREQUENT EXAMINATIONS)",
+                "point_en": "Heavy workloads and frequent examinations put students under considerable pressure.",
+                "point_vi": "Khối lượng bài tập lớn và các kỳ thi thường xuyên khiến học sinh chịu nhiều áp lực.",
+                "point_collocations": [
+                  {
+                    "en": "heavy workloads",
+                    "vi": "khối lượng công việc lớn"
+                  },
+                  {
+                    "en": "frequent examinations",
+                    "vi": "các kỳ thi thường xuyên"
+                  }
+                ],
+                "evidence_en": "They have to spend a lot of time studying and preparing for exams, so they have little time to relax.",
+                "evidence_vi": "Các em phải dành nhiều thời gian học tập và ôn thi, vì vậy có ít thời gian nghỉ ngơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exam preparation",
+                      "vi": "việc ôn thi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SỰ CẠNH TRANH GIỮA BẠN BÈ (COMPETITION AMONG PEERS)",
+                "point_en": "Competition among classmates can make students feel pressured.",
+                "point_vi": "Sự cạnh tranh giữa các bạn cùng lớp có thể khiến học sinh cảm thấy áp lực.",
+                "point_collocations": [
+                  {
+                    "en": "peer competition",
+                    "vi": "sự cạnh tranh giữa bạn bè"
+                  }
+                ],
+                "evidence_en": "They often compare their grades with their classmates' and feel worried when they get lower marks.",
+                "evidence_vi": "Các em thường so sánh điểm số của mình với bạn bè và lo lắng khi có kết quả thấp hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: KỸ NĂNG QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
+                "point_en": "Poor time management makes it difficult for students to balance their academic tasks.",
+                "point_vi": "Kỹ năng quản lý thời gian kém khiến học sinh khó cân bằng các nhiệm vụ học tập.",
+                "point_collocations": [
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém"
+                  }
+                ],
+                "evidence_en": "They may put off their assignments and have to complete many tasks at the same time before deadlines.",
+                "evidence_vi": "Các em có thể trì hoãn bài tập và phải hoàn thành nhiều nhiệm vụ cùng lúc trước thời hạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "meet deadlines",
+                      "vi": "hoàn thành đúng thời hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỰ KHÔNG CHẮC CHẮN VỀ NGHỀ NGHIỆP TƯƠNG LAI (UNCERTAINTY ABOUT FUTURE CAREERS)",
+                "point_en": "Concerns about future careers can increase academic pressure.",
+                "point_vi": "Lo lắng về nghề nghiệp tương lai có thể làm tăng áp lực học tập.",
+                "point_collocations": [
+                  {
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập"
+                  }
+                ],
+                "evidence_en": "Students feel they need high grades to enter good universities and find stable jobs.",
+                "evidence_vi": "Học sinh cảm thấy mình cần đạt điểm cao để có cơ hội vào trường đại học tốt và tìm được công việc ổn định.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "university admission",
+                      "vi": "việc tuyển sinh đại học"
+                    },
+                    {
+                      "en": "career prospects",
+                      "vi": "triển vọng nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT RA NHỮNG KỲ VỌNG THỰC TẾ (SET REALISTIC EXPECTATIONS)",
+                "point_en": "Parents and teachers should set realistic expectations for students.",
+                "point_vi": "Cha mẹ và giáo viên nên đặt ra những kỳ vọng thực tế đối với học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "set realistic expectations",
+                    "vi": "đặt ra kỳ vọng thực tế"
+                  }
+                ],
+                "evidence_en": "This helps students feel more comfortable and reduces excessive pressure related to grades.",
+                "evidence_vi": "Điều này giúp các em cảm thấy thoải mái hơn và không phải chịu áp lực quá lớn về điểm số.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: GIẢM KHỐI LƯỢNG HỌC TẬP VÀ CẢI THIỆN PHƯƠNG PHÁP ĐÁNH GIÁ (REDUCE ACADEMIC WORKLOADS AND IMPROVE ASSESSMENT METHODS)",
+                "point_en": "Schools should reduce homework and avoid organizing too many examinations.",
+                "point_vi": "Nhà trường nên giảm bớt khối lượng bài tập và tránh tổ chức quá nhiều kỳ thi.",
+                "point_collocations": [
+                  {
+                    "en": "reduce academic workloads",
+                    "vi": "giảm khối lượng học tập"
+                  }
+                ],
+                "evidence_en": "As a result, students have more time to rest and take part in personal activities.",
+                "evidence_vi": "Nhờ đó, học sinh có thêm thời gian nghỉ ngơi và tham gia các hoạt động cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "assessment methods",
+                      "vi": "phương pháp đánh giá"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: KHUYẾN KHÍCH HỢP TÁC THAY VÌ CẠNH TRANH QUÁ MỨC (PROMOTE COOPERATION INSTEAD OF EXCESSIVE COMPETITION)",
+                "point_en": "Teachers should encourage students to cooperate with one another in their studies.",
+                "point_vi": "Giáo viên nên khuyến khích học sinh hợp tác với nhau trong học tập.",
+                "point_collocations": [
+                  {
+                    "en": "cooperative learning",
+                    "vi": "học tập hợp tác"
+                  }
+                ],
+                "evidence_en": "Group activities help students support their classmates and reduce the pressure to always outperform others.",
+                "evidence_vi": "Các hoạt động nhóm giúp học sinh hỗ trợ bạn bè và giảm áp lực phải luôn đạt kết quả cao hơn người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "individual progress",
+                      "vi": "sự tiến bộ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: DẠY KỸ NĂNG QUẢN LÝ THỜI GIAN VÀ PHƯƠNG PHÁP HỌC TẬP (TEACH TIME-MANAGEMENT AND STUDY SKILLS)",
+                "point_en": "Schools should teach students how to manage their time and organize their tasks.",
+                "point_vi": "Nhà trường nên hướng dẫn học sinh cách quản lý thời gian và sắp xếp công việc.",
+                "point_collocations": [
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  }
+                ],
+                "evidence_en": "These skills help them finish assignments on time and avoid an excessive workload.",
+                "evidence_vi": "Những kỹ năng này giúp các em hoàn thành bài tập đúng hạn và tránh tình trạng học tập quá tải.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "meet deadlines",
+                      "vi": "hoàn thành đúng thời hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: CUNG CẤP ĐỊNH HƯỚNG NGHỀ NGHIỆP VÀ HỖ TRỢ TÂM LÝ (PROVIDE CAREER GUIDANCE AND PSYCHOLOGICAL SUPPORT)",
+                "point_en": "Schools should provide career guidance and psychological support for students.",
+                "point_vi": "Nhà trường nên cung cấp dịch vụ tư vấn nghề nghiệp và hỗ trợ tâm lý cho học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "career guidance",
+                    "vi": "định hướng nghề nghiệp"
+                  },
+                  {
+                    "en": "psychological support",
+                    "vi": "hỗ trợ tâm lý"
+                  }
+                ],
+                "evidence_en": "These services help students worry less about the future and learn how to deal with stress.",
+                "evidence_vi": "Những hoạt động này giúp các em giảm lo lắng về tương lai và biết cách giải quyết căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cope with stress",
+                      "vi": "đối phó với căng thẳng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: KỲ VỌNG CAO TỪ PHỤ HUYNH VÀ NHÀ TRƯỜNG (HIGH EXPECTATIONS FROM PARENTS AND SCHOOLS)",
+                "point_en": "Excessive expectations from parents and schools place considerable psychological pressure on students.",
+                "point_vi": "Kỳ vọng quá cao từ cha mẹ và nhà trường tạo ra áp lực tâm lý lớn cho học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "unrealistic expectations",
+                    "vi": "những kỳ vọng không thực tế"
+                  },
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
+                  }
+                ],
+                "evidence_en": "Some parents constantly expect their children to get high marks or rank first in class, so students feel they are not allowed to make mistakes. Students may fear disappointing their parents or receiving negative judgments from teachers when their academic performance is unsatisfactory.",
+                "evidence_vi": "Một số phụ huynh luôn yêu cầu con đạt điểm cao hoặc đứng đầu lớp, khiến các em cảm thấy mình không được phép mắc lỗi. Học sinh có thể sợ làm cha mẹ thất vọng hoặc bị giáo viên đánh giá thấp khi kết quả học tập không như mong muốn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic performance",
+                      "vi": "kết quả học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: KHỐI LƯỢNG BÀI TẬP LỚN VÀ CÁC KỲ THI THƯỜNG XUYÊN (HEAVY WORKLOADS AND FREQUENT EXAMINATIONS)",
+                "point_en": "Excessive workloads and continuous examinations increase stress among students.",
+                "point_vi": "Khối lượng học tập quá lớn và các kỳ thi liên tục làm gia tăng căng thẳng ở học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "heavy workloads",
+                    "vi": "khối lượng công việc lớn"
+                  },
+                  {
+                    "en": "frequent examinations",
+                    "vi": "các kỳ thi thường xuyên"
+                  }
+                ],
+                "evidence_en": "Students have to complete numerous assignments and prepare for different subjects within the same period. Constant exam preparation can deprive students of sleep and leave them with insufficient time to recover.",
+                "evidence_vi": "Học sinh phải hoàn thành nhiều bài tập và chuẩn bị cho các môn học khác nhau trong cùng một khoảng thời gian. Việc thường xuyên phải ôn thi khiến các em thiếu ngủ và không có đủ thời gian phục hồi sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exam preparation",
+                      "vi": "việc ôn thi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "deprive students of sleep",
+                      "vi": "khiến học sinh thiếu ngủ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SỰ CẠNH TRANH GIỮA BẠN BÈ (COMPETITION AMONG PEERS)",
+                "point_en": "A highly competitive learning environment makes students feel that they must perform better than their peers.",
+                "point_vi": "Môi trường học tập có tính cạnh tranh cao khiến học sinh luôn cảm thấy mình phải đạt thành tích tốt hơn người khác.",
+                "point_collocations": [
+                  {
+                    "en": "peer competition",
+                    "vi": "sự cạnh tranh giữa bạn bè"
+                  }
+                ],
+                "evidence_en": "Constant comparisons of academic results may make students lose confidence when they perform worse than their classmates. Some students see their classmates as rivals rather than people who can support them in their studies.",
+                "evidence_vi": "Việc thường xuyên so sánh điểm số có thể khiến học sinh mất tự tin khi kết quả của mình thấp hơn bạn bè. Một số em xem bạn bè là đối thủ thay vì những người có thể hỗ trợ mình trong học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic performance",
+                      "vi": "kết quả học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "peer competition",
+                      "vi": "sự cạnh tranh giữa bạn bè"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: KỸ NĂNG QUẢN LÝ THỜI GIAN KÉM (POOR TIME MANAGEMENT)",
+                "point_en": "A lack of time-management skills makes it difficult for students to control their academic workload.",
+                "point_vi": "Thiếu kỹ năng quản lý thời gian khiến học sinh khó kiểm soát khối lượng công việc học tập.",
+                "point_collocations": [
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  }
+                ],
+                "evidence_en": "Some students do not know how to set priorities, so they spend too much time on less important tasks. Procrastination causes assignments to pile up and creates considerable pressure as deadlines approach.",
+                "evidence_vi": "Một số học sinh không biết cách sắp xếp thứ tự ưu tiên, vì vậy các em dành quá nhiều thời gian cho những nhiệm vụ ít quan trọng. Thói quen trì hoãn khiến bài tập bị dồn lại, tạo ra áp lực lớn khi thời hạn nộp bài đến gần.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set priorities",
+                      "vi": "sắp xếp thứ tự ưu tiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "procrastination",
+                      "vi": "sự trì hoãn"
+                    },
+                    {
+                      "en": "pile up",
+                      "vi": "chồng chất, dồn lại"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỰ KHÔNG CHẮC CHẮN VỀ NGHỀ NGHIỆP TƯƠNG LAI (UNCERTAINTY ABOUT FUTURE CAREERS)",
+                "point_en": "Uncertainty about future careers causes students to place excessive pressure on their academic performance.",
+                "point_vi": "Sự không chắc chắn về tương lai nghề nghiệp khiến học sinh đặt quá nhiều áp lực lên kết quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập"
+                  }
+                ],
+                "evidence_en": "Many students believe high grades are essential for university admission and future career prospects. Fear of unemployment or an unstable future makes them worry about their academic results.",
+                "evidence_vi": "Nhiều học sinh tin rằng điểm số cao là yếu tố quyết định cơ hội vào đại học và triển vọng nghề nghiệp. Nỗi sợ thất nghiệp hoặc không có một tương lai ổn định khiến các em lo lắng về kết quả học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "university admission",
+                      "vi": "việc tuyển sinh đại học"
+                    },
+                    {
+                      "en": "career prospects",
+                      "vi": "triển vọng nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic achievement",
+                      "vi": "thành tích học tập"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT RA NHỮNG KỲ VỌNG THỰC TẾ (SET REALISTIC EXPECTATIONS)",
+                "point_en": "Parents and teachers should adjust their expectations to match each student's ability.",
+                "point_vi": "Cha mẹ và giáo viên nên điều chỉnh kỳ vọng để phù hợp với khả năng của từng học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "set realistic expectations",
+                    "vi": "đặt ra kỳ vọng thực tế"
+                  }
+                ],
+                "evidence_en": "Instead of focusing only on grades, they should recognize students' progress and effort. This approach helps students understand that making mistakes is a normal part of learning.",
+                "evidence_vi": "Thay vì chỉ tập trung vào điểm số, họ nên ghi nhận sự tiến bộ và nỗ lực của học sinh. Cách tiếp cận này giúp học sinh hiểu rằng mắc lỗi là một phần bình thường của quá trình học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "recognize students' effort",
+                      "vi": "ghi nhận nỗ lực của học sinh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "individual progress",
+                      "vi": "sự tiến bộ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: GIẢM KHỐI LƯỢNG HỌC TẬP VÀ CẢI THIỆN PHƯƠNG PHÁP ĐÁNH GIÁ (REDUCE ACADEMIC WORKLOADS AND IMPROVE ASSESSMENT METHODS)",
+                "point_en": "Schools should adjust their curricula and assessment methods to reduce unnecessary pressure.",
+                "point_vi": "Nhà trường nên điều chỉnh chương trình học và phương pháp đánh giá để giảm áp lực không cần thiết.",
+                "point_collocations": [
+                  {
+                    "en": "reduce academic workloads",
+                    "vi": "giảm khối lượng học tập"
+                  },
+                  {
+                    "en": "assessment methods",
+                    "vi": "phương pháp đánh giá"
+                  }
+                ],
+                "evidence_en": "Teachers can assign homework reasonably and coordinate examination schedules across different subjects. Schools should combine examinations with projects, presentations and practical activities instead of relying only on test scores.",
+                "evidence_vi": "Giáo viên có thể phân bổ bài tập hợp lý và phối hợp lịch kiểm tra giữa các môn học. Nhà trường nên kết hợp bài kiểm tra với dự án, bài thuyết trình và hoạt động thực hành thay vì chỉ dựa vào điểm thi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce academic workloads",
+                      "vi": "giảm khối lượng học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "assessment methods",
+                      "vi": "phương pháp đánh giá"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: KHUYẾN KHÍCH HỢP TÁC THAY VÌ CẠNH TRANH QUÁ MỨC (PROMOTE COOPERATION INSTEAD OF EXCESSIVE COMPETITION)",
+                "point_en": "Schools should create a learning environment that values cooperation more than competition for grades.",
+                "point_vi": "Nhà trường nên xây dựng môi trường học tập coi trọng sự hợp tác hơn là cạnh tranh về điểm số.",
+                "point_collocations": [
+                  {
+                    "en": "cooperative learning",
+                    "vi": "học tập hợp tác"
+                  }
+                ],
+                "evidence_en": "Teachers can organize group projects so students can share knowledge and support one another. Assessing individual progress also helps students focus on their own goals instead of constantly comparing themselves with classmates.",
+                "evidence_vi": "Giáo viên có thể tổ chức các dự án nhóm để học sinh chia sẻ kiến thức và hỗ trợ lẫn nhau. Việc đánh giá sự tiến bộ cá nhân cũng giúp học sinh tập trung vào mục tiêu của bản thân thay vì liên tục so sánh với bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cooperative learning",
+                      "vi": "học tập hợp tác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "individual progress",
+                      "vi": "sự tiến bộ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: DẠY KỸ NĂNG QUẢN LÝ THỜI GIAN VÀ PHƯƠNG PHÁP HỌC TẬP (TEACH TIME-MANAGEMENT AND STUDY SKILLS)",
+                "point_en": "Schools should provide programmes on study skills and time management.",
+                "point_vi": "Nhà trường nên cung cấp các chương trình hướng dẫn kỹ năng học tập và quản lý thời gian.",
+                "point_collocations": [
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian"
+                  }
+                ],
+                "evidence_en": "Students can learn to create schedules, identify important tasks and divide academic goals into smaller steps. These methods help students manage their work more effectively and avoid completing numerous assignments at the last minute.",
+                "evidence_vi": "Học sinh có thể học cách lập thời gian biểu, xác định nhiệm vụ quan trọng và chia nhỏ các mục tiêu học tập. Những phương pháp này giúp các em kiểm soát công việc tốt hơn và tránh phải hoàn thành nhiều bài tập vào phút cuối.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "create a study schedule",
+                      "vi": "lập thời gian biểu học tập"
+                    },
+                    {
+                      "en": "set priorities",
+                      "vi": "sắp xếp thứ tự ưu tiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "meet deadlines",
+                      "vi": "hoàn thành đúng thời hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: CUNG CẤP ĐỊNH HƯỚNG NGHỀ NGHIỆP VÀ HỖ TRỢ TÂM LÝ (PROVIDE CAREER GUIDANCE AND PSYCHOLOGICAL SUPPORT)",
+                "point_en": "Schools should develop counselling services to support students with both career planning and mental health.",
+                "point_vi": "Nhà trường nên xây dựng các dịch vụ tư vấn để hỗ trợ học sinh về cả định hướng nghề nghiệp lẫn sức khỏe tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "career guidance",
+                    "vi": "định hướng nghề nghiệp"
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Career counselling sessions help students understand their abilities, interests and suitable career options. School counsellors can teach students how to manage their emotions and cope with academic stress.",
+                "evidence_vi": "Các buổi tư vấn nghề nghiệp giúp học sinh hiểu rõ năng lực, sở thích và những lựa chọn nghề nghiệp phù hợp. Chuyên viên tư vấn tâm lý có thể hướng dẫn các em kiểm soát cảm xúc và đối phó với căng thẳng học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "career guidance",
+                      "vi": "định hướng nghề nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "school counsellors",
+                      "vi": "chuyên viên tư vấn học đường"
+                    },
+                    {
+                      "en": "cope with stress",
+                      "vi": "đối phó với căng thẳng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "academic pressure",
+              "vi": "áp lực học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "academic achievement",
+              "vi": "thành tích học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "unrealistic expectations",
+              "vi": "những kỳ vọng không thực tế",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "heavy workloads",
+              "vi": "khối lượng công việc lớn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "frequent examinations",
+              "vi": "các kỳ thi thường xuyên",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "peer competition",
+              "vi": "sự cạnh tranh giữa bạn bè",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "psychological pressure",
+              "vi": "áp lực tâm lý",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "exam preparation",
+              "vi": "việc ôn thi",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "set realistic expectations",
+              "vi": "đặt ra kỳ vọng thực tế",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "reduce academic workloads",
+              "vi": "giảm khối lượng học tập",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "assessment methods",
+              "vi": "phương pháp đánh giá",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "cooperative learning",
+              "vi": "học tập hợp tác",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "individual progress",
+              "vi": "sự tiến bộ cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "time-management skills",
+              "vi": "kỹ năng quản lý thời gian",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "set priorities",
+              "vi": "sắp xếp thứ tự ưu tiên",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "meet deadlines",
+              "vi": "hoàn thành đúng thời hạn",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "create a study schedule",
+              "vi": "lập thời gian biểu học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "expectation",
+                "ipa": "/ˌekspekˈteɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự kỳ vọng, mong đợi",
+                "example_en": "High parental expectations often make students afraid of making mistakes.",
+                "example_vi": "Kỳ vọng cao của cha mẹ thường khiến học sinh sợ mắc lỗi.",
+                "word_family": [
+                  {
+                    "word": "expect",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "unrealistic",
+                "ipa": "/ˌʌnrɪəˈlɪstɪk/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "không thực tế",
+                "example_en": "Setting unrealistic goals can quickly lead to exhaustion and anxiety.",
+                "example_vi": "Đặt ra những mục tiêu không thực tế có thể nhanh chóng dẫn đến kiệt sức và lo âu.",
+                "word_family": [
+                  {
+                    "word": "realistic",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "workload",
+                "ipa": "/ˈwɜːkləʊd/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "khối lượng công việc, bài vở",
+                "example_en": "A heavy school workload leaves teenagers with very little time to rest.",
+                "example_vi": "Khối lượng bài vở nặng ở trường khiến thanh thiếu niên có rất ít thời gian nghỉ ngơi.",
+                "word_family": []
+              },
+              {
+                "word": "assignment",
+                "ipa": "/əˈsaɪnmənt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "bài tập được giao",
+                "example_en": "Students often stay up late to finish written assignments before Friday.",
+                "example_vi": "Học sinh thường thức khuya để hoàn thành các bài tập viết trước thứ Sáu.",
+                "word_family": [
+                  {
+                    "word": "assign",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "competition",
+                "ipa": "/ˌkɒmpəˈtɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự cạnh tranh",
+                "example_en": "Strong competition for top rankings creates tension inside the classroom.",
+                "example_vi": "Sự cạnh tranh gay gắt cho thứ hạng đầu tạo ra căng thẳng trong lớp học.",
+                "word_family": [
+                  {
+                    "word": "compete",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "competitive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "rival",
+                "ipa": "/ˈraɪvl/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "đối thủ cạnh tranh",
+                "example_en": "Unhealthy grading systems can make classmates view one another as rivals.",
+                "example_vi": "Hệ thống chấm điểm thiếu lành mạnh có thể khiến bạn cùng lớp xem nhau là đối thủ.",
+                "word_family": []
+              },
+              {
+                "word": "procrastination",
+                "ipa": "/prəˌkræstɪˈneɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự trì hoãn",
+                "example_en": "Habitual procrastination causes homework to pile up right before exams.",
+                "example_vi": "Thói quen trì hoãn khiến bài tập chất đống ngay trước các kỳ thi.",
+                "word_family": [
+                  {
+                    "word": "procrastinate",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "priority",
+                "ipa": "/praɪˈɒrəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "ưu tiên hàng đầu",
+                "example_en": "Learning to identify each daily priority helps students study more calmly.",
+                "example_vi": "Học cách xác định từng việc ưu tiên hằng ngày giúp học sinh học tập bình tĩnh hơn.",
+                "word_family": []
+              },
+              {
+                "word": "deadline",
+                "ipa": "/ˈdedlaɪn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "hạn chót, thời hạn",
+                "example_en": "Good planning allows learners to meet every deadline without panic.",
+                "example_vi": "Lập kế hoạch tốt giúp người học hoàn thành mọi thời hạn mà không hoảng loạn.",
+                "word_family": []
+              },
+              {
+                "word": "uncertainty",
+                "ipa": "/ʌnˈsɜːtnti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự không chắc chắn, bấp bênh",
+                "example_en": "Uncertainty about future jobs makes high school students worry about every test.",
+                "example_vi": "Sự không chắc chắn về việc làm tương lai khiến học sinh cấp ba lo lắng về mọi bài kiểm tra.",
+                "word_family": [
+                  {
+                    "word": "certain",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "uncertain",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "admission",
+                "ipa": "/ədˈmɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tuyển sinh, nhập học",
+                "example_en": "Strict university admission requirements increase pressure on final-year students.",
+                "example_vi": "Yêu cầu tuyển sinh đại học khắt khe làm tăng áp lực lên học sinh cuối cấp.",
+                "word_family": [
+                  {
+                    "word": "admit",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "prospect",
+                "ipa": "/ˈprɒspekt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "triển vọng, cơ hội tương lai",
+                "example_en": "Many young people link high grades directly to better career prospects.",
+                "example_vi": "Nhiều bạn trẻ gắn trực tiếp điểm số cao với triển vọng nghề nghiệp tốt hơn.",
+                "word_family": []
+              },
+              {
+                "word": "curriculum",
+                "ipa": "/kəˈrɪkjələm/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chương trình học",
+                "example_en": "Schools should update the curriculum so students have time for practical skills.",
+                "example_vi": "Nhà trường nên điều chỉnh chương trình học để học sinh có thời gian rèn kỹ năng thực tế.",
+                "word_family": []
+              },
+              {
+                "word": "assessment",
+                "ipa": "/əˈsesmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự đánh giá, kiểm tra",
+                "example_en": "Fair assessment should include class projects and presentations alongside written tests.",
+                "example_vi": "Việc đánh giá công bằng nên bao gồm dự án lớp học và thuyết trình bên cạnh bài thi viết.",
+                "word_family": [
+                  {
+                    "word": "assess",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "cooperate",
+                "ipa": "/kəʊˈɒpəreɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "hợp tác, phối hợp",
+                "example_en": "Students feel more confident when teachers encourage them to cooperate on tasks.",
+                "example_vi": "Học sinh tự tin hơn khi giáo viên khuyến khích các em hợp tác làm nhiệm vụ.",
+                "word_family": [
+                  {
+                    "word": "cooperation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "cooperative",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "counsellor",
+                "ipa": "/ˈkaʊnsələr/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chuyên viên tư vấn tâm lý, hướng nghiệp",
+                "example_en": "A school counsellor can help anxious teenagers find healthy ways to relax.",
+                "example_vi": "Chuyên viên tư vấn học đường có thể giúp học sinh lo âu tìm cách thư giãn lành mạnh.",
+                "word_family": [
+                  {
+                    "word": "counselling",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "academic_stress_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân gây căng thẳng học tập",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Academic pressure affects thousands of high school students during exam season.",
+                    "example_vi": "Áp lực học tập ảnh hưởng đến hàng nghìn học sinh trung học trong mùa thi."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students often feel anxious when their academic performance drops unexpectedly.",
+                    "example_vi": "Học sinh thường cảm thấy lo âu khi kết quả học tập giảm sút bất ngờ."
+                  },
+                  {
+                    "en": "academic achievement",
+                    "vi": "thành tích học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Focusing only on academic achievement can ignore a student's emotional needs.",
+                    "example_vi": "Chỉ tập trung vào thành tích học tập có thể bỏ qua nhu cầu cảm xúc của học sinh."
+                  },
+                  {
+                    "en": "unrealistic expectations",
+                    "vi": "những kỳ vọng không thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Unrealistic expectations from adults make young learners fear making any mistakes.",
+                    "example_vi": "Những kỳ vọng không thực tế từ người lớn khiến người học nhỏ tuổi sợ mắc bất kỳ lỗi nào."
+                  },
+                  {
+                    "en": "heavy workloads",
+                    "vi": "khối lượng công việc lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Heavy workloads leave students exhausted after long school days.",
+                    "example_vi": "Khối lượng bài vở lớn khiến học sinh kiệt sức sau những ngày học dài."
+                  },
+                  {
+                    "en": "frequent examinations",
+                    "vi": "các kỳ thi thường xuyên",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Frequent examinations force students to revise constantly with little rest.",
+                    "example_vi": "Các kỳ thi thường xuyên buộc học sinh phải ôn tập liên tục mà ít được nghỉ ngơi."
+                  },
+                  {
+                    "en": "peer competition",
+                    "vi": "sự cạnh tranh giữa bạn bè",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Intense peer competition makes classmates compare test scores every week.",
+                    "example_vi": "Sự cạnh tranh gay gắt giữa bạn bè khiến bạn cùng lớp so sánh điểm số hằng tuần."
+                  },
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Constant judgment over grades creates heavy psychological pressure for teenagers.",
+                    "example_vi": "Việc liên tục bị đánh giá qua điểm số tạo ra áp lực tâm lý nặng nề cho thanh thiếu niên."
+                  },
+                  {
+                    "en": "exam preparation",
+                    "vi": "việc ôn thi",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long hours of exam preparation often reduce students' sleep and energy.",
+                    "example_vi": "Nhiều giờ ôn thi kéo dài thường làm giảm giấc ngủ và năng lượng của học sinh."
+                  },
+                  {
+                    "en": "procrastination",
+                    "vi": "sự trì hoãn",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Procrastination turns manageable homework into last-minute stress.",
+                    "example_vi": "Sự trì hoãn biến bài tập vừa sức thành căng thẳng vào phút chót."
+                  },
+                  {
+                    "en": "poor time management",
+                    "vi": "quản lý thời gian kém",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Poor time management stops students from balancing study and personal rest.",
+                    "example_vi": "Quản lý thời gian kém khiến học sinh không thể cân bằng giữa học tập và nghỉ ngơi cá nhân."
+                  },
+                  {
+                    "en": "university admission",
+                    "vi": "việc tuyển sinh đại học",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Worries about university admission put great pressure on senior students.",
+                    "example_vi": "Nỗi lo về việc tuyển sinh đại học đặt áp lực lớn lên học sinh cuối cấp."
+                  },
+                  {
+                    "en": "career prospects",
+                    "vi": "triển vọng nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many families believe top grades are the only path to strong career prospects.",
+                    "example_vi": "Nhiều gia đình tin rằng điểm số cao nhất là con đường duy nhất dẫn đến triển vọng nghề nghiệp tốt."
+                  },
+                  {
+                    "en": "deprive students of sleep",
+                    "vi": "khiến học sinh thiếu ngủ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Late-night revision sessions can deprive students of sleep and harm concentration.",
+                    "example_vi": "Những buổi ôn bài khuya có thể khiến học sinh thiếu ngủ và ảnh hưởng đến sự tập trung."
+                  },
+                  {
+                    "en": "pile up",
+                    "vi": "chồng chất, dồn lại",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "When students delay homework, assignments quickly pile up before deadlines.",
+                    "example_vi": "Khi học sinh trì hoãn bài tập, bài vở nhanh chóng chồng chất trước thời hạn."
+                  }
+                ]
+              },
+              {
+                "id": "academic_stress_solutions",
+                "badge": "GIẢI PHÁP (SOLUTIONS)",
+                "theme": "Solutions – Giải pháp giảm căng thẳng học tập",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "set realistic expectations",
+                    "vi": "đặt ra kỳ vọng thực tế",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Parents should set realistic expectations based on each child's strengths.",
+                    "example_vi": "Cha mẹ nên đặt ra kỳ vọng thực tế dựa trên thế mạnh của từng đứa trẻ."
+                  },
+                  {
+                    "en": "reduce academic workloads",
+                    "vi": "giảm khối lượng học tập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools can reduce academic workloads by coordinating homework across subjects.",
+                    "example_vi": "Nhà trường có thể giảm khối lượng học tập bằng cách điều phối bài tập giữa các môn."
+                  },
+                  {
+                    "en": "assessment methods",
+                    "vi": "phương pháp đánh giá",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Flexible assessment methods reduce fear of a single final examination.",
+                    "example_vi": "Các phương pháp đánh giá linh hoạt giúp giảm nỗi sợ trước một kỳ thi cuối kỳ duy nhất."
+                  },
+                  {
+                    "en": "cooperative learning",
+                    "vi": "học tập hợp tác",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cooperative learning helps students support one another instead of competing harshly.",
+                    "example_vi": "Học tập hợp tác giúp học sinh hỗ trợ lẫn nhau thay vì cạnh tranh gay gắt."
+                  },
+                  {
+                    "en": "individual progress",
+                    "vi": "sự tiến bộ cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teachers should praise individual progress rather than ranking students publicly.",
+                    "example_vi": "Giáo viên nên khen ngợi sự tiến bộ cá nhân thay vì xếp hạng học sinh công khai."
+                  },
+                  {
+                    "en": "time-management skills",
+                    "vi": "kỹ năng quản lý thời gian",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Practical time-management skills help learners complete tasks calmly and on time.",
+                    "example_vi": "Kỹ năng quản lý thời gian thực tế giúp người học hoàn thành nhiệm vụ bình tĩnh và đúng hạn."
+                  },
+                  {
+                    "en": "set priorities",
+                    "vi": "sắp xếp thứ tự ưu tiên",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students need guidance on how to set priorities when facing multiple assignments.",
+                    "example_vi": "Học sinh cần được hướng dẫn cách sắp xếp thứ tự ưu tiên khi có nhiều bài tập."
+                  },
+                  {
+                    "en": "meet deadlines",
+                    "vi": "hoàn thành đúng thời hạn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Breaking big projects into small steps makes it easier to meet deadlines.",
+                    "example_vi": "Chia nhỏ các dự án lớn thành từng bước giúp việc hoàn thành đúng thời hạn dễ dàng hơn."
+                  },
+                  {
+                    "en": "create a study schedule",
+                    "vi": "lập thời gian biểu học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teaching students to create a study schedule prevents last-minute cramming.",
+                    "example_vi": "Hướng dẫn học sinh lập thời gian biểu học tập giúp tránh học nhồi nhét vào phút cuối."
+                  },
+                  {
+                    "en": "career guidance",
+                    "vi": "định hướng nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Early career guidance reduces teenagers' anxiety about choosing a university major.",
+                    "example_vi": "Định hướng nghề nghiệp sớm giúp giảm lo lắng của thanh thiếu niên khi chọn ngành đại học."
+                  },
+                  {
+                    "en": "psychological support",
+                    "vi": "hỗ trợ tâm lý",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Schools should offer free psychological support for students facing exam anxiety.",
+                    "example_vi": "Nhà trường nên cung cấp hỗ trợ tâm lý miễn phí cho học sinh gặp lo âu thi cử."
+                  },
+                  {
+                    "en": "cope with stress",
+                    "vi": "đối phó với căng thẳng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Regular exercise and talking with counsellors help students cope with stress.",
+                    "example_vi": "Tập thể dục đều đặn và trò chuyện với chuyên viên tư vấn giúp học sinh đối phó với căng thẳng."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Protecting students' mental well-being is just as important as achieving high grades.",
+                    "example_vi": "Bảo vệ sức khỏe tinh thần của học sinh quan trọng không kém việc đạt điểm cao."
+                  },
+                  {
+                    "en": "recognize students' effort",
+                    "vi": "ghi nhận nỗ lực của học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "When parents recognize students' effort, children feel more motivated to improve.",
+                    "example_vi": "Khi cha mẹ ghi nhận nỗ lực của học sinh, các em có thêm động lực để tiến bộ."
+                  },
+                  {
+                    "en": "school counsellors",
+                    "vi": "chuyên viên tư vấn học đường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Trained school counsellors listen carefully and guide students through tough periods.",
+                    "example_vi": "Các chuyên viên tư vấn học đường được đào tạo bài bản luôn lắng nghe và đồng hành cùng học sinh qua giai đoạn khó khăn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>student stress caused by academic pressure</strong> has become a serious problem in many countries. Many students feel tired and worried because they have to work very hard to get good results at school. <strong>This essay will discuss the main causes of academic stress and suggest some practical solutions.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>unrealistic expectations from parents and schools make students feel stressed</em></strong>. Students may feel disappointed and worried when they fail to achieve the grades expected by others. Another contributing factor is that <strong><em>heavy workloads and frequent examinations put students under considerable pressure</em></strong>. They have to spend a lot of time studying and preparing for exams, so they have little time to relax. A further reason is that <strong><em>competition among classmates can make students feel pressured</em></strong>. They often compare their grades with their classmates' and feel worried when they get lower marks.\n\n<strong>To solve this problem, several effective measures should be taken.</strong> First, <strong><em>parents and teachers should set realistic expectations for students</em></strong>. This helps students feel more comfortable and reduces excessive pressure related to grades. Second, <strong><em>schools should reduce homework and avoid organizing too many examinations</em></strong>. As a result, students have more time to rest and take part in personal activities. Finally, <strong><em>schools should teach students how to manage their time and organize their tasks</em></strong>. These skills help them finish assignments on time and avoid an excessive workload.\n\nIn conclusion, <strong>student stress caused by academic pressure</strong> mainly comes from high expectations, heavy workloads, and peer competition. By setting realistic goals, reducing workloads, and teaching time-management skills, parents and schools can help students study happily and effectively.",
+          "translation_b1": "Trong những năm gần đây, tình trạng <strong>căng thẳng ở học sinh do áp lực học tập</strong> đã trở thành một vấn đề nghiêm trọng ở nhiều quốc gia. Nhiều học sinh cảm thấy mệt mỏi và lo lắng vì phải học hành rất vất vả để đạt kết quả tốt ở trường. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của áp lực học tập và đề xuất một số giải pháp thiết thực.</strong>\n\n<strong>Vấn đề này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>kỳ vọng quá cao từ cha mẹ và nhà trường khiến học sinh cảm thấy căng thẳng</em></strong>. Học sinh có thể cảm thấy thất vọng và lo lắng khi không đạt được điểm số như mọi người mong đợi. Một yếu tố góp phần khác là <strong><em>khối lượng bài tập lớn và các kỳ thi thường xuyên khiến học sinh chịu nhiều áp lực</em></strong>. Các em phải dành nhiều thời gian học tập và ôn thi, vì vậy có ít thời gian nghỉ ngơi. Một lý do nữa là <strong><em>sự cạnh tranh giữa các bạn cùng lớp có thể khiến học sinh cảm thấy áp lực</em></strong>. Các em thường so sánh điểm số của mình với bạn bè và lo lắng khi có kết quả thấp hơn.\n\n<strong>Để giải quyết vấn đề này, cần thực hiện một số biện pháp hiệu quả.</strong> Trước hết, <strong><em>cha mẹ và giáo viên nên đặt ra những kỳ vọng thực tế đối với học sinh</em></strong>. Điều này giúp các em cảm thấy thoải mái hơn và không phải chịu áp lực quá lớn về điểm số. Thứ hai, <strong><em>nhà trường nên giảm bớt khối lượng bài tập và tránh tổ chức quá nhiều kỳ thi</em></strong>. Nhờ đó, học sinh có thêm thời gian nghỉ ngơi và tham gia các hoạt động cá nhân. Cuối cùng, <strong><em>nhà trường nên hướng dẫn học sinh cách quản lý thời gian và sắp xếp công việc</em></strong>. Những kỹ năng này giúp các em hoàn thành bài tập đúng hạn và tránh tình trạng học tập quá tải.\n\nTóm lại, tình trạng <strong>căng thẳng ở học sinh do áp lực học tập</strong> chủ yếu xuất phát từ kỳ vọng cao, khối lượng bài vở lớn và sự cạnh tranh giữa bạn bè. Bằng cách đặt mục tiêu thực tế, giảm tải bài tập và dạy kỹ năng quản lý thời gian, cha mẹ và nhà trường có thể giúp học sinh học tập vui vẻ và hiệu quả.",
+          "sample_b2": "In today's education systems, <strong>student stress caused by academic pressure</strong> has become a growing concern in many countries. Under intense demands for high marks and top rankings, numerous learners experience anxiety and exhaustion. <strong>This essay will examine the main causes of academic stress and propose practical solutions to address this issue.</strong>\n\n<strong>There are several key factors behind this widespread problem.</strong> One major cause is <strong><em>excessive expectations from parents and schools</em></strong>. When adults constantly expect high marks or top rankings, students feel unable to make mistakes and fear disappointing their families or receiving negative judgments. Another contributing factor is <strong><em>heavy workloads and continuous examinations</em></strong>. Completing numerous assignments across different subjects and revising constantly can deprive students of sleep and leave insufficient time for physical and mental recovery. A further reason is <strong><em>a lack of time-management skills</em></strong>. Without knowing how to set priorities, many learners procrastinate, causing assignments to pile up and creating intense pressure as deadlines approach.\n\n<strong>To tackle this issue, families and educational institutions should take coordinated action.</strong> First, <strong><em>parents and teachers should adjust their expectations to match each student's ability</em></strong>. Recognizing individual progress and effort rather than focusing solely on grades helps students accept mistakes as a normal part of learning. Second, <strong><em>schools should revise their curricula and assessment methods</em></strong>. Coordinating examination schedules and combining written tests with projects, presentations, and practical tasks can significantly reduce unnecessary pressure. Finally, <strong><em>schools should provide career guidance and psychological counselling services</em></strong>. Career sessions clarify suitable future pathways, while school counsellors can teach students how to manage emotions and cope with academic stress effectively.\n\nIn conclusion, <strong>academic stress among students</strong> stems primarily from <strong><em>unrealistic expectations</em></strong>, <strong><em>heavy workloads</em></strong>, and <strong><em>poor time management</em></strong>. Through <strong><em>realistic goals</em></strong>, <strong><em>fairer assessment methods</em></strong>, and <strong><em>stronger counselling support</em></strong>, parents and schools can protect students' mental well-being while supporting meaningful learning.",
+          "translation_b2": "Trong các hệ thống giáo dục ngày nay, tình trạng <strong>căng thẳng ở học sinh do áp lực học tập</strong> đã trở thành mối lo ngại ngày càng lớn ở nhiều quốc gia. Trước những đòi hỏi khắt khe về điểm cao và thứ hạng đầu, nhiều người học rơi vào trạng thái lo âu và kiệt sức. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của áp lực học tập và đề xuất các giải pháp thiết thực để giải quyết vấn đề này.</strong>\n\n<strong>Có một số nguyên nhân chính đứng sau vấn đề phổ biến này.</strong> Một nguyên nhân lớn là <strong><em>những kỳ vọng quá mức từ cha mẹ và nhà trường</em></strong>. Khi người lớn luôn yêu cầu điểm cao hoặc vị trí đứng đầu, học sinh cảm thấy mình không được phép mắc lỗi và sợ làm gia đình thất vọng hoặc bị đánh giá tiêu cực. Một yếu tố góp phần khác là <strong><em>khối lượng học tập nặng và các kỳ thi liên tục</em></strong>. Việc phải hoàn thành nhiều bài tập ở các môn khác nhau và ôn thi liên miên có thể khiến học sinh thiếu ngủ và không đủ thời gian phục hồi thể chất lẫn tinh thần. Một lý do nữa là <strong><em>thiếu kỹ năng quản lý thời gian</em></strong>. Vì không biết sắp xếp thứ tự ưu tiên, nhiều học sinh trì hoãn, khiến bài tập dồn lại và tạo áp lực nặng nề khi thời hạn đến gần.\n\n<strong>Để giải quyết vấn đề này, gia đình và nhà trường cần có hành động phối hợp.</strong> Trước hết, <strong><em>cha mẹ và giáo viên nên điều chỉnh kỳ vọng sao cho phù hợp với năng lực của từng học sinh</em></strong>. Ghi nhận sự tiến bộ và nỗ lực cá nhân thay vì chỉ nhìn vào điểm số giúp học sinh chấp nhận lỗi sai như một phần bình thường của quá trình học tập. Thứ hai, <strong><em>nhà trường nên điều chỉnh chương trình học và phương pháp đánh giá</em></strong>. Phối hợp lịch kiểm tra và kết hợp bài thi viết với dự án, bài thuyết trình và hoạt động thực hành có thể giảm đáng kể áp lực không cần thiết. Cuối cùng, <strong><em>nhà trường nên cung cấp dịch vụ định hướng nghề nghiệp và tư vấn tâm lý</em></strong>. Các buổi tư vấn nghề nghiệp giúp làm rõ lộ trình phù hợp, còn chuyên viên tư vấn học đường có thể hướng dẫn học sinh kiểm soát cảm xúc và đối phó hiệu quả với căng thẳng học tập.\n\nTóm lại, <strong>áp lực học tập ở học sinh</strong> chủ yếu bắt nguồn từ <strong><em>kỳ vọng không thực tế</em></strong>, <strong><em>khối lượng bài vở nặng</em></strong> và <strong><em>quản lý thời gian kém</em></strong>. Thông qua <strong><em>mục tiêu thực tế</em></strong>, <strong><em>phương pháp đánh giá công bằng hơn</em></strong> và <strong><em>dịch vụ tư vấn vững mạnh hơn</em></strong>, cha mẹ và nhà trường có thể bảo vệ sức khỏe tinh thần của học sinh đồng thời thúc đẩy việc học thực chất.",
+          "reference_articles": [
+            {
+              "title": "Academic Stress and Adolescent Mental Health",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+              "summary": "Phân tích áp lực học tập ở học sinh và vai trò của gia đình, nhà trường trong việc chăm sóc sức khỏe tinh thần."
+            },
+            {
+              "title": "How to Help Students Manage Exam and Homework Stress",
+              "source": "UNICEF",
+              "url": "https://www.unicef.org/parenting/mental-health/how-help-teens-manage-stress",
+              "summary": "Hướng dẫn cha mẹ và giáo viên đặt kỳ vọng phù hợp và đồng hành giúp học sinh đối phó với áp lực thi cử."
+            },
+            {
+              "title": "Students' Well-Being and School Pressure",
+              "source": "OECD Education",
+              "url": "https://www.oecd.org/en/topics/sub-issues/student-well-being.html",
+              "summary": "Khảo sát quốc tế về tác động của kỳ vọng điểm số, cạnh tranh học đường và phương pháp đánh giá đến tâm lý học sinh."
+            },
+            {
+              "title": "Managing Academic Stress and Building Study Skills",
+              "source": "American Psychological Association (APA)",
+              "url": "https://www.apa.org/topics/stress",
+              "summary": "Các chiến lược quản lý thời gian, sắp xếp ưu tiên và tư vấn tâm lý giúp học sinh cân bằng học tập và nghỉ ngơi."
+            }
+          ]
+        }
       },
       {
         "id": 43,
