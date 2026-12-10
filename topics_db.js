@@ -331112,812 +331112,207 @@ const ESSAY_DATA = [
         "title_en": "The government should impose a fee on drivers who use their vehicles during rush hour to reduce air pollution.",
         "title_vi": "Chính phủ nên áp dụng phí đối với người lái xe sử dụng phương tiện vào giờ cao điểm để giảm ô nhiễm không khí.",
         "paraphrases": [
-          "Introducing peak-hour congestion charges serves as an effective fiscal mechanism to curb metropolitan air pollution.",
-          "Levying toll fees on private motorists during rush hour significantly alleviates urban vehicular emissions.",
-          "Congestion pricing represents a pragmatic strategy to discourage private vehicle dependence and clean urban air.",
-          "Taxing drivers during peak traffic periods creates vital economic incentives for adopting eco-friendly transit."
+          {
+            "en": "Imposing a fee on drivers during peak hours encourages commuters to reduce private vehicle use.",
+            "vi": "Áp phí đối với người lái xe vào giờ cao điểm khuyến khích người đi làm giảm sử dụng phương tiện cá nhân."
+          },
+          {
+            "en": "switching from private cars to public transport, trains, or carpooling to avoid extra road fees",
+            "vi": "chuyển từ ô tô cá nhân sang phương tiện công cộng, tàu điện hoặc đi chung xe để tránh phí đường bộ phát sinh"
+          },
+          {
+            "en": "cutting harmful exhaust emissions from fossil fuels to improve urban air quality and protect public health",
+            "vi": "cắt giảm khí thải động cơ độc hại từ nhiên liệu hóa thạch nhằm cải thiện chất lượng không khí đô thị và bảo vệ sức khỏe cộng đồng"
+          },
+          {
+            "en": "reducing traffic volume and congestion so vehicles move steadily with lower fuel consumption",
+            "vi": "giảm lưu lượng và ùn tắc giao thông để phương tiện di chuyển ổn định với mức tiêu thụ nhiên liệu thấp hơn"
+          },
+          {
+            "en": "creating strong demand for buses and trains while motivating governments to invest in public transit",
+            "vi": "tạo nhu cầu lớn đối với xe buýt và tàu điện đồng thời thúc đẩy chính phủ đầu tư vào giao thông công cộng"
+          },
+          {
+            "en": "helping commuters save travel time and reduce dependence on private vehicles in crowded cities",
+            "vi": "giúp người đi làm tiết kiệm thời gian di chuyển và giảm sự phụ thuộc vào phương tiện cá nhân tại các thành phố đông đúc"
+          },
+          {
+            "en": "raising environmental awareness and promoting sustainable, environmentally friendly transport options",
+            "vi": "nâng cao nhận thức về môi trường và thúc đẩy các lựa chọn giao thông bền vững, thân thiện với môi trường"
+          }
         ],
         "context": "Traffic congestion and air pollution have become serious problems in many large cities. During rush hour, a high number of private vehicles on the roads can lead to longer travel times, increased fuel consumption, and higher levels of harmful emissions. To address these issues, some people believe that governments should charge drivers a fee for using their vehicles during peak traffic hours.",
         "prompt": "Do you agree or disagree that the government should impose a fee on drivers who use their vehicles during rush hour to reduce air pollution? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Thu phí ô tô vào nội đô giờ cao điểm: Bài học từ London, Singapore và giải pháp cho Hà Nội",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/thu-phi-o-to-vao-noi-do-gio-cao-diem-4668901.html",
-                "summary": "Phân tích hiệu quả của chính sách thu phí chống ùn tắc giúp giảm 20% lượng khí thải độc hại tại các trung tâm thành phố lớn."
-              },
-              {
-                "title": "Đề xuất thu phí phương tiện cơ giới vào khu vực có nguy cơ ùn tắc và ô nhiễm",
-                "source": "Tuổi Trẻ",
-                "url": "https://tuoitre.vn/thu-phi-xe-khu-vuc-un-tac-o-nhiem-20231115.htm",
-                "summary": "Khảo sát ý kiến chuyên gia giao thông về việc dùng nguồn thu này tái đầu tư hoàn toàn cho hệ thống xe buýt điện và tàu điện ngầm."
-              },
-              {
-                "title": "Ô nhiễm không khí từ khí thải xe cộ vào giờ cao điểm: Mối đe dọa trực tiếp tới phổi trẻ em",
-                "source": "Báo Giao Thông",
-                "url": "https://baogiaothong.vn/khi-thai-xe-co-gio-cao-diem-o-nhiem-post51209.html",
-                "summary": "Báo cáo y tế cảnh báo nồng độ bụi mịn PM2.5 tăng gấp 4 lần trong các khung giờ kẹt xe trên các trục đường huyết mạch."
-              }
-            ],
-            "en": [
-              {
-                "title": "How London's Congestion Charge Transformed Urban Air Quality and Traffic",
-                "source": "BBC News",
-                "url": "https://www.bbc.com/news/uk-england-london-congestion-charge-anniversary",
-                "summary": "Comprehensive historical review showing significant drops in nitrogen dioxide and particulate emissions following toll introduction."
-              },
-              {
-                "title": "Congestion Pricing: A Win-Win for Clean Air and Public Transit Revenue",
-                "source": "The Guardian",
-                "url": "https://www.theguardian.com/environment/congestion-pricing-urban-smog",
-                "summary": "Examines how cities like Stockholm and Milan use peak-hour driving charges to fund green bus fleets and cycling networks."
-              },
-              {
-                "title": "Economic Instruments in Urban Transport: Congestion Charging Effectiveness",
-                "source": "Transport for London",
-                "url": "https://tfl.gov.uk/corporate/publications-and-reports/congestion-charge-research",
-                "summary": "Empirical data detailing the behavioral shift of commuters from personal passenger cars to electrified public transport."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Phí Giao thông Giờ Cao điểm và Ô nhiễm Đô thị (Congestion Pricing & Urban Air Quality)",
-            "overview": "Từ vựng về công cụ kinh tế điều tiết giao thông (congestion charging), khí thải xe cộ (tailpipe emissions), bụi mịn (particulate matter) và giao thông công cộng.",
-            "single_words": [
-              {
-                "word": "congestion",
-                "ipa": "/kənˈdʒes.tʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "sự ùn tắc, tắc nghẽn",
-                "example_en": "Peak-hour traffic congestion leaves thousands of engines idling simultaneously.",
-                "example_vi": "Ùn tắc giao thông giờ cao điểm khiến hàng nghìn động cơ nổ máy chạy không tải cùng lúc.",
-                "family": "congested (adj)"
-              },
-              {
-                "word": "impose",
-                "ipa": "/ɪmˈpəʊz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "áp đặt, ban hành (thuế, phí, luật)",
-                "example_en": "City councils voted to impose a daily fee on high-emission vehicles.",
-                "example_vi": "Các hội đồng thành phố đã bỏ phiếu áp dụng mức phí hàng ngày đối với xe phát thải cao.",
-                "family": "imposition (n)"
-              },
-              {
-                "word": "deterrent",
-                "ipa": "/dɪˈter.ənt/",
-                "pos": "noun/adj",
-                "level": "B2",
-                "vi": "rào cản ngăn chặn, biện pháp răn đe",
-                "example_en": "A steep rush-hour charge acts as a powerful economic deterrent.",
-                "example_vi": "Mức phí giờ cao điểm đắt đỏ đóng vai trò như một biện pháp răn đe kinh tế mạnh mẽ.",
-                "family": "deter (v)"
-              },
-              {
-                "word": "emissions",
-                "ipa": "/iˈmɪʃ.ənz/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "khí thải độc hại",
-                "example_en": "Vehicle tailpipe emissions are the foremost contributor to urban smog.",
-                "example_vi": "Khí thải từ ống xả xe cộ là tác nhân hàng đầu gây ra khói bụi đô thị.",
-                "family": "emit (v)"
-              },
-              {
-                "word": "disincentivize",
-                "ipa": "/ˌdɪs.ɪnˈsen.tɪ.vaɪz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "làm nản lòng, làm mất động lực thực hiện",
-                "example_en": "Tolls disincentivize solo car commuting into crowded business districts.",
-                "example_vi": "Các trạm thu phí làm mất động lực tự lái xe ô tô một mình vào các khu thương mại đông đúc.",
-                "family": "incentive (n)"
-              },
-              {
-                "word": "revenue",
-                "ipa": "/ˈrev.ən.juː/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "doanh thu, tiền thuế thu được",
-                "example_en": "Toll revenue can be earmarked specifically for subsidizing electric buses.",
-                "example_vi": "Doanh thu từ phí thu có thể được dành riêng để trợ giá cho xe buýt điện.",
-                "family": "revenues (n pl)"
-              },
-              {
-                "word": "pollutant",
-                "ipa": "/pəˈluː.tənt/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "chất gây ô nhiễm",
-                "example_en": "Exhaust gases release dangerous chemical pollutants like nitrogen dioxide.",
-                "example_vi": "Khí xả giải phóng các chất ô nhiễm hóa học nguy hiểm như nitơ đioxit.",
-                "family": "pollute (v), pollution (n)"
-              },
-              {
-                "word": "commuter",
-                "ipa": "/kəˈmjuː.tər/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "người đi làm hàng ngày",
-                "example_en": "Many commuters switched to the subway system after fees were introduced.",
-                "example_vi": "Nhiều người đi làm đã chuyển sang hệ thống tàu điện ngầm sau khi các mức phí được áp dụng.",
-                "family": "commute (v/n)"
-              },
-              {
-                "word": "carpool",
-                "ipa": "/ˈkɑːˌpuːl/",
-                "pos": "verb/noun",
-                "level": "B1",
-                "vi": "đi chung xe",
-                "example_en": "Colleagues frequently carpool to split parking and congestion costs.",
-                "example_vi": "Các đồng nghiệp thường xuyên đi chung xe để chia sẻ chi phí đỗ xe và phí ùn tắc.",
-                "family": "carpooling (n)"
-              },
-              {
-                "word": "idling",
-                "ipa": "/ˈaɪ.dlɪŋ/",
-                "pos": "noun/adj",
-                "level": "B2",
-                "vi": "nổ máy đứng yên (xe không chạy)",
-                "example_en": "Engine idling in gridlock generates extraordinarily concentrated exhaust plumes.",
-                "example_vi": "Xe nổ máy đứng yên trong lúc kẹt xe tạo ra các đám khói thải tập trung đậm đặc bất thường.",
-                "family": "idle (adj/v)"
-              },
-              {
-                "word": "gridlock",
-                "ipa": "/ˈɡrɪd.lɒk/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tình trạng giao thông tê liệt hoàn toàn",
-                "example_en": "Morning gridlock severely delays ambulances and commercial deliveries.",
-                "example_vi": "Sự tê liệt giao thông buổi sáng làm chậm trễ xe cấp cứu và việc giao hàng thương mại nghiêm trọng.",
-                "family": "lock (n)"
-              },
-              {
-                "word": "alleviate",
-                "ipa": "/əˈliː.vi.eɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "làm giảm bớt, xoa dịu (khó khăn)",
-                "example_en": "Peak-hour charging helps alleviate pressure on congested city bridges.",
-                "example_vi": "Thu phí giờ cao điểm giúp giảm bớt áp lực lên các cây cầu bị tắc nghẽn của thành phố.",
-                "family": "alleviation (n)"
-              },
-              {
-                "word": "sustainable",
-                "ipa": "/səˈsteɪ.nə.bəl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "bền vững",
-                "example_en": "Bicycles and trains represent far more sustainable commuting modes.",
-                "example_vi": "Xe đạp và tàu hỏa đại diện cho các phương thức đi làm bền vững hơn nhiều.",
-                "family": "sustainability (n)"
-              },
-              {
-                "word": "equitable",
-                "ipa": "/ˈek.wɪ.tə.bəl/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "công bằng, hợp lý",
-                "example_en": "Policymakers must ensure the fee scheme is equitable for low-income workers.",
-                "example_vi": "Các nhà hoạch định chính sách phải đảm bảo biểu phí công bằng cho người lao động thu nhập thấp.",
-                "family": "equity (n)"
-              },
-              {
-                "word": "respiratory",
-                "ipa": "/rɪˈspɪr.ə.tər.i/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "thuộc hệ hô hấp",
-                "example_en": "Particulate matter causes chronic respiratory illnesses in urban youth.",
-                "example_vi": "Bụi mịn gây ra các bệnh mãn tính về đường hô hấp ở thanh thiếu niên đô thị.",
-                "family": "respire (v)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Tác động Điều tiết Hành vi & Giảm Khí thải",
-                "icon": "🚗",
-                "badge": "Behavioral Shift & Emission Reduction",
-                "items": [
-                  {
-                    "en": "discourage unnecessary private vehicle trips",
-                    "vi": "ngăn chặn những chuyến đi bằng xe cá nhân không cần thiết",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Rush-hour levies discourage unnecessary private vehicle trips across downtown areas.",
-                    "example_vi": "Phí giờ cao điểm ngăn chặn những chuyến đi bằng xe cá nhân không cần thiết qua trung tâm."
-                  },
-                  {
-                    "en": "curb hazardous tailpipe exhaust emissions",
-                    "vi": "cắt giảm lượng khí thải độc hại từ ống xả phương tiện",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Reducing traffic volume curbs hazardous tailpipe exhaust emissions substantially.",
-                    "example_vi": "Giảm lưu lượng giao thông cắt giảm đáng kể lượng khí thải độc hại từ ống xả xe."
-                  },
-                  {
-                    "en": "incentivize carpooling and modal shift",
-                    "vi": "khuyến khích việc đi chung xe và chuyển đổi phương thức đi lại",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Tolls incentivize carpooling and modal shift toward electrified subways.",
-                    "example_vi": "Thu phí khuyến khích việc đi chung xe và chuyển đổi sang tàu điện ngầm."
-                  },
-                  {
-                    "en": "reduce air pollution in big cities",
-                    "vi": "giảm ô nhiễm không khí tại các thành phố lớn",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "We need bold actions to reduce air pollution in big cities like Hanoi.",
-                    "example_vi": "Chúng ta cần những hành động quyết liệt để giảm ô nhiễm không khí tại các đô thị lớn như Hà Nội."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Tái đầu tư Hạ tầng Giao thông Công cộng",
-                "icon": "🚇",
-                "badge": "Transit Reinvestment & Urban Livability",
-                "items": [
-                  {
-                    "en": "reinvest toll revenues into green public transit",
-                    "vi": "tái đầu tư doanh thu thu phí vào giao thông công cộng xanh",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Authorities must reinvest toll revenues into green public transit infrastructure.",
-                    "example_vi": "Chính quyền phải tái đầu tư doanh thu thu phí vào cơ sở hạ tầng giao thông công cộng xanh."
-                  },
-                  {
-                    "en": "expand electrified mass transit networks",
-                    "vi": "mở rộng các mạng lưới giao thông công cộng điện hóa",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Funds should be deployed to expand electrified mass transit networks rapidly.",
-                    "example_vi": "Nguồn vốn nên được triển khai để nhanh chóng mở rộng mạng lưới giao thông điện hóa khối lượng lớn."
-                  },
-                  {
-                    "en": "enhance overall urban livability",
-                    "vi": "nâng cao chất lượng sống và khả năng đáng sống của đô thị",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Clearer skies and smoother commutes enhance overall urban livability greatly.",
-                    "example_vi": "Bầu trời quang đãng và việc đi lại thuận tiện nâng cao đáng kể chất lượng sống đô thị."
-                  },
-                  {
-                    "en": "build more bus and train lines",
-                    "vi": "xây dựng thêm các tuyến xe buýt và tàu hỏa",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "The city should build more bus and train lines for daily commuters.",
-                    "example_vi": "Thành phố nên xây thêm nhiều tuyến xe buýt và tàu hỏa cho người dân đi lại hàng ngày."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: GIẢM THIỂU LƯỢNG XE VÀ CẮT GIẢM KHÍ THẢI VÀO GIỜ CAO ĐIỂM",
-                "collocations": [
-                  {
-                    "en": "congestion pricing",
-                    "vi": "thu phí chống ùn tắc / thu phí giờ cao điểm"
-                  },
-                  {
-                    "en": "targeted financial disincentive",
-                    "vi": "biện pháp răn đe tài chính có mục tiêu"
-                  },
-                  {
-                    "en": "vehicular travel",
-                    "vi": "việc đi lại bằng phương tiện cơ giới"
-                  },
-                  {
-                    "en": "peak traffic intervals",
-                    "vi": "khoảng thời gian giao thông cao điểm"
-                  },
-                  {
-                    "en": "bumper-to-bumper traffic",
-                    "vi": "giao thông ùn ứ xe nối đuôi xe"
-                  },
-                  {
-                    "en": "burn fuel inefficiently",
-                    "vi": "đốt nhiên liệu kém hiệu quả"
-                  },
-                  {
-                    "en": "toxic pollutants",
-                    "vi": "chất gây ô nhiễm độc hại"
-                  },
-                  {
-                    "en": "discretionary commutes",
-                    "vi": "các chuyến đi lại tùy ý / không cấp bách"
-                  },
-                  {
-                    "en": "embrace carpooling",
-                    "vi": "chọn hình thức đi chung xe"
-                  },
-                  {
-                    "en": "fluid vehicular flow",
-                    "vi": "dòng chảy phương tiện thông suốt"
-                  },
-                  {
-                    "en": "ambient particulate levels",
-                    "vi": "nồng độ bụi mịn trong môi trường xung quanh"
-                  }
-                ],
-                "point_vi": "Thu phí giờ cao điểm tạo ra động lực kinh tế buộc tài xế hạn chế các chuyến đi không cần thiết vào trung tâm.",
-                "point_en": "Congestion pricing levies a targeted financial disincentive that discourages non-essential vehicular travel during peak traffic intervals.",
-                "evidence_vi": "Tình trạng xe máy và ô tô nhích từng mét trong tắc đường khiến lượng nhiên liệu bị đốt cháy lãng phí và khí độc thải ra tăng gấp nhiều lần. Khi phải trả phí, người dân sẽ chuyển đổi giờ đi lại hoặc chọn đi chung xe để tiết kiệm tiền. Lưu lượng phương tiện giảm bớt giúp các con đường thông thoáng và bầu không khí đô thị bớt ngột ngạt.",
-                "evidence_en": "Vehicles idling in bumper-to-bumper traffic burn fuel inefficiently, releasing toxic pollutants at exponentially elevated concentrations. Confronted with a toll, drivers reschedule discretionary commutes or embrace carpooling to minimize expenditures. Thinning traffic streams restores fluid vehicular flow, dramatically reducing ambient particulate levels.",
+                "title": "LÝ DO 01 (ĐỒNG Ý): GIẢM SỐ LƯỢNG PHƯƠNG TIỆN CÁ NHÂN (REDUCING THE NUMBER OF PRIVATE VEHICLES)",
+                "point_en": "Charging drivers during rush hour can encourage people to reduce their use of private vehicles.",
+                "point_vi": "Việc thu phí trong giờ cao điểm có thể khuyến khích người dân hạn chế sử dụng phương tiện cá nhân.",
                 "point_collocations": [
                   {
-                    "en": "congestion pricing",
-                    "vi": "thu phí chống ùn tắc / thu phí giờ cao điểm"
+                    "en": "impose a fee on drivers",
+                    "vi": "áp phí đối với người lái xe"
                   },
                   {
-                    "en": "targeted financial disincentive",
-                    "vi": "biện pháp răn đe tài chính có mục tiêu"
-                  },
-                  {
-                    "en": "vehicular travel",
-                    "vi": "việc đi lại bằng phương tiện cơ giới"
-                  },
-                  {
-                    "en": "peak traffic intervals",
-                    "vi": "khoảng thời gian giao thông cao điểm"
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân"
                   }
                 ],
+                "evidence_en": "Some people may choose public transport instead of driving their own vehicles to avoid paying extra fees.\nAs a result, the number of cars and motorbikes on the roads may decrease.\nThe roads may become less crowded during busy commuting hours.",
+                "evidence_vi": "Một số người có thể chọn phương tiện công cộng thay vì lái xe riêng để tránh phải trả thêm phí.\nNhờ đó, số lượng ô tô và xe máy lưu thông trên đường có thể giảm xuống.\nĐường phố sẽ bớt đông đúc hơn vào những giờ có nhiều người đi làm và đi học.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "bumper-to-bumper traffic",
-                      "vi": "giao thông ùn ứ xe nối đuôi xe"
-                    },
-                    {
-                      "en": "burn fuel inefficiently",
-                      "vi": "đốt nhiên liệu kém hiệu quả"
-                    },
-                    {
-                      "en": "toxic pollutants",
-                      "vi": "chất gây ô nhiễm độc hại"
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
                     }
                   ],
                   [
                     {
-                      "en": "discretionary commutes",
-                      "vi": "các chuyến đi lại tùy ý / không cấp bách"
-                    },
-                    {
-                      "en": "embrace carpooling",
-                      "vi": "chọn hình thức đi chung xe"
+                      "en": "reduce vehicle use",
+                      "vi": "giảm việc sử dụng phương tiện"
                     }
                   ],
                   [
                     {
-                      "en": "fluid vehicular flow",
-                      "vi": "dòng chảy phương tiện thông suốt"
-                    },
-                    {
-                      "en": "ambient particulate levels",
-                      "vi": "nồng độ bụi mịn trong môi trường xung quanh"
+                      "en": "rush hour",
+                      "vi": "giờ cao điểm"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: THÚC ĐẨY NGƯỜI DÂN CHUYỂN SANG PHƯƠNG TIỆN CÔNG CỘNG",
-                "collocations": [
-                  {
-                    "en": "private driving expenses",
-                    "vi": "chi phí lái xe cá nhân"
-                  },
-                  {
-                    "en": "mass transit alternatives",
-                    "vi": "các lựa chọn giao thông công cộng khối lượng lớn"
-                  },
-                  {
-                    "en": "electric buses",
-                    "vi": "xe buýt điện"
-                  },
-                  {
-                    "en": "empirical precedents",
-                    "vi": "tiền lệ thực nghiệm"
-                  },
-                  {
-                    "en": "congestion charges",
-                    "vi": "phí chống ùn tắc"
-                  },
-                  {
-                    "en": "metro ridership",
-                    "vi": "lượng hành khách đi tàu điện"
-                  },
-                  {
-                    "en": "economically prohibitive",
-                    "vi": "đắt đỏ đến mức khó chấp nhận về kinh tế"
-                  },
-                  {
-                    "en": "rapid public transit",
-                    "vi": "hệ thống vận tải công cộng nhanh"
-                  },
-                  {
-                    "en": "fundamental paradigm shift",
-                    "vi": "sự chuyển dịch mô hình căn bản"
-                  },
-                  {
-                    "en": "urban decarbonization",
-                    "vi": "sự khử carbon đô thị"
-                  }
-                ],
-                "point_vi": "Chi phí lái xe tăng cao sẽ khuyến khích người dân từ bỏ xe cá nhân để chuyển sang đi xe buýt và tàu điện.",
-                "point_en": "Escalating private driving expenses structurally shifts commuters toward mass transit alternatives like metros and electric buses.",
-                "evidence_vi": "Kinh nghiệm từ các thành phố lớn như London hay Singapore cho thấy thu phí giờ cao điểm khiến lượng người đi tàu điện ngầm tăng vọt 30%. Khi chi phí đi xe riêng đắt hơn vé phương tiện công cộng, thói quen đi lại của người dân sẽ thay đổi căn bản. Sự chuyển dịch văn minh này là giải pháp lâu dài cho một thành phố xanh và hiện đại.",
-                "evidence_en": "Empirical precedents from London and Singapore confirm that congestion charges instantly drove metro ridership up by over thirty percent. When driving becomes economically prohibitive, commuters naturally embrace cost-effective rapid public transit. This fundamental paradigm shift underpins long-term urban decarbonization.",
+                "title": "LÝ DO 02 (ĐỒNG Ý): GIẢM LƯỢNG KHÍ THẢI ĐỘC HẠI (REDUCING HARMFUL EMISSIONS)",
+                "point_en": "Charging drivers during rush hour can help reduce harmful emissions.",
+                "point_vi": "Thu phí trong giờ cao điểm có thể góp phần giảm lượng khí thải độc hại.",
                 "point_collocations": [
                   {
-                    "en": "private driving expenses",
-                    "vi": "chi phí lái xe cá nhân"
-                  },
-                  {
-                    "en": "mass transit alternatives",
-                    "vi": "các lựa chọn giao thông công cộng khối lượng lớn"
-                  },
-                  {
-                    "en": "electric buses",
-                    "vi": "xe buýt điện"
+                    "en": "harmful emissions",
+                    "vi": "khí thải độc hại"
                   }
                 ],
+                "evidence_en": "When fewer vehicles are on the roads, the amount of smoke and exhaust emissions may decrease.\nThis helps improve air quality in cities.\nResidents may benefit from a cleaner living environment.",
+                "evidence_vi": "Khi ít phương tiện hoạt động hơn, lượng khói và khí thải từ động cơ xe có thể giảm.\nĐiều này giúp cải thiện chất lượng không khí trong thành phố.\nNgười dân có thể được hưởng lợi từ môi trường sống trong lành hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "empirical precedents",
-                      "vi": "tiền lệ thực nghiệm"
-                    },
-                    {
-                      "en": "congestion charges",
-                      "vi": "phí chống ùn tắc"
-                    },
-                    {
-                      "en": "metro ridership",
-                      "vi": "lượng hành khách đi tàu điện"
+                      "en": "exhaust emissions",
+                      "vi": "khí thải từ động cơ"
                     }
                   ],
                   [
                     {
-                      "en": "economically prohibitive",
-                      "vi": "đắt đỏ đến mức khó chấp nhận về kinh tế"
-                    },
-                    {
-                      "en": "rapid public transit",
-                      "vi": "hệ thống vận tải công cộng nhanh"
+                      "en": "air quality",
+                      "vi": "chất lượng không khí"
                     }
                   ],
                   [
                     {
-                      "en": "fundamental paradigm shift",
-                      "vi": "sự chuyển dịch mô hình căn bản"
-                    },
-                    {
-                      "en": "urban decarbonization",
-                      "vi": "sự khử carbon đô thị"
+                      "en": "public health",
+                      "vi": "sức khỏe cộng đồng"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: TÁI ĐẦU TƯ NGUỒN THU PHÍ ĐỂ NÂNG CẤP HẠ TẦNG GIAO THÔNG",
-                "collocations": [
-                  {
-                    "en": "peak-hour surcharges",
-                    "vi": "phụ phí / phí thu vào giờ cao điểm"
-                  },
-                  {
-                    "en": "directly reinvested into",
-                    "vi": "được tái đầu tư trực tiếp vào"
-                  },
-                  {
-                    "en": "public transit networks",
-                    "vi": "mạng lưới giao thông công cộng"
-                  },
-                  {
-                    "en": "municipal funds",
-                    "vi": "nguồn quỹ thành phố / đô thị"
-                  },
-                  {
-                    "en": "electric bus fleets",
-                    "vi": "đội xe buýt điện"
-                  },
-                  {
-                    "en": "cycling networks",
-                    "vi": "mạng lưới đường dành cho xe đạp"
-                  },
-                  {
-                    "en": "reciprocal dividends",
-                    "vi": "những lợi ích / cổ tức đáp lại"
-                  },
-                  {
-                    "en": "punctual public transit",
-                    "vi": "giao thông công cộng đúng giờ"
-                  },
-                  {
-                    "en": "reallocate funds",
-                    "vi": "tái phân bổ nguồn quỹ"
-                  },
-                  {
-                    "en": "environmental justice",
-                    "vi": "sự công bằng môi trường"
-                  }
-                ],
-                "point_vi": "Toàn bộ nguồn thu từ phí xe có thể được dùng để mở rộng mạng lưới giao thông công cộng và trợ giá vé cho người nghèo.",
-                "point_en": "Revenues gathered from peak-hour surcharges can be directly reinvested into upgrading public transit networks and subsidizing tickets.",
-                "evidence_vi": "Chính sách này tạo ra nguồn ngân sách ổn định hàng trăm tỷ đồng để mua thêm xe buýt điện mới và xây dựng làn đường riêng cho xe đạp. Người dân sẽ được hưởng lợi ngược lại từ hệ thống giao thông sạch sẽ, tiện nghi và đúng giờ. Đây là cơ chế lấy tiền từ nguồn gây ô nhiễm để phục vụ lại lợi ích chung của toàn xã hội.",
-                "evidence_en": "This policy mechanism generates reliable annual municipal funds to purchase electric bus fleets and construct protected cycling networks. Citizens directly reap reciprocal dividends in the form of punctual, clean, and modern public transit infrastructure. Reallocating funds from carbon polluters to finance public welfare embodies textbook environmental justice.",
+                "title": "LÝ DO 03 (ĐỒNG Ý): KHUYẾN KHÍCH SỬ DỤNG PHƯƠNG TIỆN CÔNG CỘNG (ENCOURAGING THE USE OF PUBLIC TRANSPORT)",
+                "point_en": "The charging policy can encourage people to use public transport more frequently.",
+                "point_vi": "Chính sách thu phí có thể thúc đẩy người dân sử dụng phương tiện giao thông công cộng thường xuyên hơn.",
                 "point_collocations": [
                   {
-                    "en": "peak-hour surcharges",
-                    "vi": "phụ phí / phí thu vào giờ cao điểm"
-                  },
-                  {
-                    "en": "directly reinvested into",
-                    "vi": "được tái đầu tư trực tiếp vào"
-                  },
-                  {
-                    "en": "public transit networks",
-                    "vi": "mạng lưới giao thông công cộng"
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng"
                   }
                 ],
+                "evidence_en": "People may use buses or trains to save money on transportation.\nThey do not have to worry about paying fees for driving private vehicles during rush hour.\nThis helps people develop the habit of using public transport.",
+                "evidence_vi": "Người dân có thể sử dụng xe buýt hoặc tàu điện để tiết kiệm chi phí đi lại.\nHọ không cần lo lắng về việc trả phí khi lái xe riêng trong giờ cao điểm.\nĐiều này giúp hình thành thói quen sử dụng phương tiện công cộng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "municipal funds",
-                      "vi": "nguồn quỹ thành phố / đô thị"
-                    },
-                    {
-                      "en": "electric bus fleets",
-                      "vi": "đội xe buýt điện"
-                    },
-                    {
-                      "en": "cycling networks",
-                      "vi": "mạng lưới đường dành cho xe đạp"
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
                     }
                   ],
                   [
                     {
-                      "en": "reciprocal dividends",
-                      "vi": "những lợi ích / cổ tức đáp lại"
-                    },
-                    {
-                      "en": "punctual public transit",
-                      "vi": "giao thông công cộng đúng giờ"
+                      "en": "peak hours",
+                      "vi": "những khung giờ cao điểm"
                     }
                   ],
                   [
                     {
-                      "en": "reallocate funds",
-                      "vi": "tái phân bổ nguồn quỹ"
-                    },
-                    {
-                      "en": "environmental justice",
-                      "vi": "sự công bằng môi trường"
+                      "en": "reduce dependence on private vehicles",
+                      "vi": "giảm sự phụ thuộc vào phương tiện cá nhân"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: BẢO VỆ SỨC KHỎE HỆ HÔ HẤP CHO NGƯỜI ĐI ĐƯỜNG",
-                "collocations": [
-                  {
-                    "en": "suppress toxic exhaust fumes",
-                    "vi": "ngăn chặn / giảm bớt khí thải độc hại"
-                  },
-                  {
-                    "en": "roadside vendors",
-                    "vi": "những người buôn bán ven đường"
-                  },
-                  {
-                    "en": "respiratory damage",
-                    "vi": "tổn thương hệ hô hấp"
-                  },
-                  {
-                    "en": "gridlocked rush hours",
-                    "vi": "giờ cao điểm tắc nghẽn giao thông"
-                  },
-                  {
-                    "en": "ultrafine PM2.5",
-                    "vi": "bụi siêu mịn PM2.5"
-                  },
-                  {
-                    "en": "hazardous levels",
-                    "vi": "mức độ nguy hiểm"
-                  },
-                  {
-                    "en": "breathe carcinogens directly",
-                    "vi": "hít trực tiếp các chất gây ung thư"
-                  },
-                  {
-                    "en": "chronic asthma",
-                    "vi": "bệnh hen suyễn mãn tính"
-                  },
-                  {
-                    "en": "pulmonary disease",
-                    "vi": "bệnh phổi"
-                  },
-                  {
-                    "en": "clearing roadway bottlenecks",
-                    "vi": "khơi thông các điểm nghẽn giao thông"
-                  },
-                  {
-                    "en": "airborne health hazard",
-                    "vi": "mối đe dọa sức khỏe từ không khí"
-                  }
-                ],
-                "point_vi": "Giảm mật độ khí thải vào giờ tan tầm bảo vệ lá phổi của hàng triệu người dân, đặc biệt là cảnh sát và người buôn bán ven đường.",
-                "point_en": "Suppressing toxic exhaust fumes during peak hours shields pedestrians, roadside vendors, and traffic officers from severe respiratory damage.",
-                "evidence_vi": "Vào giờ cao điểm, nồng độ khí CO và bụi siêu mịn PM2.5 ở các ngã tư thường vượt ngưỡng an toàn gấp nhiều lần. Người đi xe máy và người đi bộ phải hít trực tiếp luồng khí độc này, dẫn đến các bệnh viêm phổi và hen suyễn mãn tính. Giải phóng các nút thắt giao thông giúp bảo vệ sức khỏe cộng đồng khỏi hiểm họa vô hình.",
-                "evidence_en": "During gridlocked rush hours, concentrations of carbon monoxide and ultrafine PM2.5 at intersections surge to hazardous levels. Motorcyclists and pedestrians breathe these carcinogens directly into their lungs, precipitating chronic asthma and pulmonary disease. Clearing roadway bottlenecks neutralizes an invisible airborne health hazard.",
+                "title": "LÝ DO 04 (ĐỒNG Ý): CẢI THIỆN LƯU THÔNG VÀ GIẢM TIÊU THỤ NHIÊN LIỆU (IMPROVING TRAFFIC FLOW AND REDUCING FUEL CONSUMPTION)",
+                "point_en": "Rush-hour charges can help improve traffic flow and reduce fuel consumption.",
+                "point_vi": "Thu phí giờ cao điểm có thể giúp giao thông lưu thông thuận lợi hơn và giảm lượng nhiên liệu tiêu thụ.",
                 "point_collocations": [
                   {
-                    "en": "suppress toxic exhaust fumes",
-                    "vi": "ngăn chặn / giảm bớt khí thải độc hại"
-                  },
-                  {
-                    "en": "roadside vendors",
-                    "vi": "những người buôn bán ven đường"
-                  },
-                  {
-                    "en": "respiratory damage",
-                    "vi": "tổn thương hệ hô hấp"
+                    "en": "fuel consumption",
+                    "vi": "lượng nhiên liệu tiêu thụ"
                   }
                 ],
+                "evidence_en": "When there are fewer vehicles, traffic congestion may decrease.\nDrivers may travel faster and spend less time waiting on the roads.\nThis helps reduce fuel wasted when vehicles repeatedly stop and start.",
+                "evidence_vi": "Khi ít xe hơn, tình trạng ùn tắc giao thông có thể giảm.\nNgười lái xe có thể di chuyển nhanh hơn và không phải chờ quá lâu trên đường.\nĐiều này giúp hạn chế lượng nhiên liệu bị lãng phí khi xe phải dừng và khởi động liên tục.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "gridlocked rush hours",
-                      "vi": "giờ cao điểm tắc nghẽn giao thông"
-                    },
-                    {
-                      "en": "ultrafine PM2.5",
-                      "vi": "bụi siêu mịn PM2.5"
-                    },
-                    {
-                      "en": "hazardous levels",
-                      "vi": "mức độ nguy hiểm"
+                      "en": "traffic congestion",
+                      "vi": "tình trạng ùn tắc giao thông"
                     }
                   ],
                   [
                     {
-                      "en": "breathe carcinogens directly",
-                      "vi": "hít trực tiếp các chất gây ung thư"
-                    },
-                    {
-                      "en": "chronic asthma",
-                      "vi": "bệnh hen suyễn mãn tính"
-                    },
-                    {
-                      "en": "pulmonary disease",
-                      "vi": "bệnh phổi"
+                      "en": "save travel time",
+                      "vi": "tiết kiệm thời gian đi lại"
                     }
                   ],
                   [
                     {
-                      "en": "clearing roadway bottlenecks",
-                      "vi": "khơi thông các điểm nghẽn giao thông"
-                    },
-                    {
-                      "en": "airborne health hazard",
-                      "vi": "mối đe dọa sức khỏe từ không khí"
+                      "en": "fuel consumption",
+                      "vi": "lượng nhiên liệu tiêu thụ"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: NÂNG CAO NĂNG SUẤT KINH TẾ VÀ TIẾT KIỆM THỜI GIAN",
-                "collocations": [
-                  {
-                    "en": "fluid roadway mobility",
-                    "vi": "sự lưu thông đường bộ thông suốt"
-                  },
-                  {
-                    "en": "streamline freight distribution",
-                    "vi": "tối ưu hóa việc phân phối hàng hóa"
-                  },
-                  {
-                    "en": "commercial commutes",
-                    "vi": "việc đi lại phục vụ thương mại"
-                  },
-                  {
-                    "en": "reclaim wasted economic hours",
-                    "vi": "giành lại hàng triệu giờ kinh tế bị lãng phí"
-                  },
-                  {
-                    "en": "drain billions of dollars",
-                    "vi": "tiêu tốn hàng tỷ đô la"
-                  },
-                  {
-                    "en": "delayed deliveries",
-                    "vi": "giao hàng chậm trễ"
-                  },
-                  {
-                    "en": "workforce exhaustion",
-                    "vi": "sự kiệt sức của lực lượng lao động"
-                  },
-                  {
-                    "en": "filter out non-essential travel",
-                    "vi": "sàng lọc bớt các chuyến đi không cần thiết"
-                  },
-                  {
-                    "en": "express logistics",
-                    "vi": "dịch vụ hậu cần chuyển phát nhanh"
-                  },
-                  {
-                    "en": "surging labor productivity",
-                    "vi": "năng suất lao động tăng vọt"
-                  },
-                  {
-                    "en": "far outweighs the fee",
-                    "vi": "vượt xa số tiền phí thu được"
-                  }
-                ],
-                "point_vi": "Đường sá thông thoáng giúp hàng hóa và lực lượng lao động lưu thông nhanh chóng, tiết kiệm hàng triệu giờ lãng phí mỗi năm.",
-                "point_en": "Fluid roadway mobility streamlines freight distribution and commercial commutes, reclaiming millions of wasted economic hours.",
-                "evidence_vi": "Ùn tắc giao thông gây thiệt hại kinh tế hàng tỷ đô la mỗi năm do trễ hẹn giao hàng và làm người lao động kiệt sức trước khi đến văn phòng. Khi phí giờ cao điểm thanh lọc bớt phương tiện thừa, các phương tiện vận tải quan trọng sẽ đến đích đúng giờ. Năng suất lao động xã hội tăng lên sẽ bù đắp gấp nhiều lần số tiền phí mà người dân phải trả.",
-                "evidence_en": "Severe congestion drains billions of dollars annually through delayed commercial deliveries and workforce exhaustion. When peak tolls filter out non-essential travel, critical business fleets and express logistics arrive at destinations punctually. Surging labor productivity generated by rapid transit far outweighs the modest fee collected.",
+                "title": "LÝ DO 05 (ĐỒNG Ý): NÂNG CAO Ý THỨC BẢO VỆ MÔI TRƯỜNG (RAISING ENVIRONMENTAL AWARENESS)",
+                "point_en": "The charging policy can raise public awareness of the environmental impact of private vehicle use.",
+                "point_vi": "Chính sách thu phí có thể nâng cao nhận thức của người dân về tác động môi trường của việc sử dụng phương tiện cá nhân.",
                 "point_collocations": [
                   {
-                    "en": "fluid roadway mobility",
-                    "vi": "sự lưu thông đường bộ thông suốt"
-                  },
-                  {
-                    "en": "streamline freight distribution",
-                    "vi": "tối ưu hóa việc phân phối hàng hóa"
-                  },
-                  {
-                    "en": "commercial commutes",
-                    "vi": "việc đi lại phục vụ thương mại"
-                  },
-                  {
-                    "en": "reclaim wasted economic hours",
-                    "vi": "giành lại hàng triệu giờ kinh tế bị lãng phí"
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường"
                   }
                 ],
+                "evidence_en": "People may realize that frequent use of private vehicles contributes to air pollution.\nThey may think more about environmentally friendly transport options.\nThis encourages people to take greater responsibility for the environment.",
+                "evidence_vi": "Người dân có thể nhận ra rằng việc lái xe riêng thường xuyên góp phần gây ô nhiễm không khí.\nHọ có thể suy nghĩ nhiều hơn về những lựa chọn giao thông thân thiện với môi trường.\nĐiều này khuyến khích mọi người có trách nhiệm hơn với môi trường.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "drain billions of dollars",
-                      "vi": "tiêu tốn hàng tỷ đô la"
-                    },
-                    {
-                      "en": "delayed deliveries",
-                      "vi": "giao hàng chậm trễ"
-                    },
-                    {
-                      "en": "workforce exhaustion",
-                      "vi": "sự kiệt sức của lực lượng lao động"
+                      "en": "air pollution",
+                      "vi": "ô nhiễm không khí"
                     }
                   ],
                   [
                     {
-                      "en": "filter out non-essential travel",
-                      "vi": "sàng lọc bớt các chuyến đi không cần thiết"
-                    },
-                    {
-                      "en": "express logistics",
-                      "vi": "dịch vụ hậu cần chuyển phát nhanh"
+                      "en": "environmentally friendly transport",
+                      "vi": "giao thông thân thiện với môi trường"
                     }
                   ],
                   [
                     {
-                      "en": "surging labor productivity",
-                      "vi": "năng suất lao động tăng vọt"
-                    },
-                    {
-                      "en": "far outweighs the fee",
-                      "vi": "vượt xa số tiền phí thu được"
+                      "en": "sustainable travel options",
+                      "vi": "các lựa chọn đi lại bền vững"
                     }
                   ]
                 ]
@@ -331928,520 +331323,216 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: GIẢM THIỂU LƯỢNG XE VÀ CẮT GIẢM KHÍ THẢI VÀO GIỜ CAO ĐIỂM",
-                "collocations": [
-                  {
-                    "en": "congestion pricing",
-                    "vi": "thu phí chống ùn tắc / thu phí giờ cao điểm"
-                  },
-                  {
-                    "en": "targeted financial disincentive",
-                    "vi": "biện pháp răn đe tài chính có mục tiêu"
-                  },
-                  {
-                    "en": "vehicular travel",
-                    "vi": "việc đi lại bằng phương tiện cơ giới"
-                  },
-                  {
-                    "en": "peak traffic intervals",
-                    "vi": "khoảng thời gian giao thông cao điểm"
-                  },
-                  {
-                    "en": "bumper-to-bumper traffic",
-                    "vi": "giao thông ùn ứ xe nối đuôi xe"
-                  },
-                  {
-                    "en": "burn fuel inefficiently",
-                    "vi": "đốt nhiên liệu kém hiệu quả"
-                  },
-                  {
-                    "en": "toxic pollutants",
-                    "vi": "chất gây ô nhiễm độc hại"
-                  },
-                  {
-                    "en": "discretionary commutes",
-                    "vi": "các chuyến đi lại tùy ý / không cấp bách"
-                  },
-                  {
-                    "en": "embrace carpooling",
-                    "vi": "chọn hình thức đi chung xe"
-                  },
-                  {
-                    "en": "fluid vehicular flow",
-                    "vi": "dòng chảy phương tiện thông suốt"
-                  },
-                  {
-                    "en": "ambient particulate levels",
-                    "vi": "nồng độ bụi mịn trong môi trường xung quanh"
-                  }
-                ],
-                "point_vi": "Thu phí giờ cao điểm tạo ra động lực kinh tế buộc tài xế hạn chế các chuyến đi không cần thiết vào trung tâm.",
-                "point_en": "Congestion pricing levies a targeted financial disincentive that discourages non-essential vehicular travel during peak traffic intervals.",
-                "evidence_vi": "Tình trạng xe máy và ô tô nhích từng mét trong tắc đường khiến lượng nhiên liệu bị đốt cháy lãng phí và khí độc thải ra tăng gấp nhiều lần. Khi phải trả phí, người dân sẽ chuyển đổi giờ đi lại hoặc chọn đi chung xe để tiết kiệm tiền. Lưu lượng phương tiện giảm bớt giúp các con đường thông thoáng và bầu không khí đô thị bớt ngột ngạt.",
-                "evidence_en": "Vehicles idling in bumper-to-bumper traffic burn fuel inefficiently, releasing toxic pollutants at exponentially elevated concentrations. Confronted with a toll, drivers reschedule discretionary commutes or embrace carpooling to minimize expenditures. Thinning traffic streams restores fluid vehicular flow, dramatically reducing ambient particulate levels.",
+                "title": "LÝ DO 01 (ĐỒNG Ý): GIẢM SỐ LƯỢNG PHƯƠNG TIỆN CÁ NHÂN (REDUCING THE NUMBER OF PRIVATE VEHICLES)",
+                "point_en": "Charging drivers during rush hour can encourage people to reduce their use of private vehicles.",
+                "point_vi": "Việc thu phí trong giờ cao điểm có thể khuyến khích người dân hạn chế sử dụng phương tiện cá nhân.",
                 "point_collocations": [
                   {
-                    "en": "congestion pricing",
-                    "vi": "thu phí chống ùn tắc / thu phí giờ cao điểm"
+                    "en": "impose a fee on drivers",
+                    "vi": "áp phí đối với người lái xe"
                   },
                   {
-                    "en": "targeted financial disincentive",
-                    "vi": "biện pháp răn đe tài chính có mục tiêu"
-                  },
-                  {
-                    "en": "vehicular travel",
-                    "vi": "việc đi lại bằng phương tiện cơ giới"
-                  },
-                  {
-                    "en": "peak traffic intervals",
-                    "vi": "khoảng thời gian giao thông cao điểm"
+                    "en": "reduce vehicle use",
+                    "vi": "giảm việc sử dụng phương tiện"
                   }
                 ],
+                "evidence_en": "The additional charge may encourage people to think carefully before using private vehicles during peak hours.\nSome commuters may switch to buses, trains or carpooling.\nWhen fewer private vehicles are on the roads, traffic pressure on busy streets may also decrease.\nThis can help reduce emissions from vehicles in the city.",
+                "evidence_vi": "Khoản phí bổ sung có thể khiến người dân cân nhắc kỹ hơn trước khi sử dụng phương tiện cá nhân vào giờ cao điểm.\nMột bộ phận người dân có thể chuyển sang xe buýt, tàu điện hoặc đi chung xe.\nKhi số lượng phương tiện cá nhân giảm, áp lực giao thông tại các tuyến đường đông đúc cũng có thể được hạn chế.\nĐiều này có thể góp phần giảm lượng khí thải từ các phương tiện giao thông trong thành phố.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "bumper-to-bumper traffic",
-                      "vi": "giao thông ùn ứ xe nối đuôi xe"
-                    },
-                    {
-                      "en": "burn fuel inefficiently",
-                      "vi": "đốt nhiên liệu kém hiệu quả"
-                    },
-                    {
-                      "en": "toxic pollutants",
-                      "vi": "chất gây ô nhiễm độc hại"
+                      "en": "peak hours",
+                      "vi": "những khung giờ cao điểm"
                     }
                   ],
                   [
                     {
-                      "en": "discretionary commutes",
-                      "vi": "các chuyến đi lại tùy ý / không cấp bách"
-                    },
-                    {
-                      "en": "embrace carpooling",
-                      "vi": "chọn hình thức đi chung xe"
+                      "en": "carpooling",
+                      "vi": "đi chung xe"
                     }
                   ],
                   [
                     {
-                      "en": "fluid vehicular flow",
-                      "vi": "dòng chảy phương tiện thông suốt"
-                    },
+                      "en": "traffic volume",
+                      "vi": "lưu lượng giao thông"
+                    }
+                  ],
+                  [
                     {
-                      "en": "ambient particulate levels",
-                      "vi": "nồng độ bụi mịn trong môi trường xung quanh"
+                      "en": "harmful emissions",
+                      "vi": "khí thải độc hại"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: THÚC ĐẨY NGƯỜI DÂN CHUYỂN SANG PHƯƠNG TIỆN CÔNG CỘNG",
-                "collocations": [
-                  {
-                    "en": "private driving expenses",
-                    "vi": "chi phí lái xe cá nhân"
-                  },
-                  {
-                    "en": "mass transit alternatives",
-                    "vi": "các lựa chọn giao thông công cộng khối lượng lớn"
-                  },
-                  {
-                    "en": "electric buses",
-                    "vi": "xe buýt điện"
-                  },
-                  {
-                    "en": "empirical precedents",
-                    "vi": "tiền lệ thực nghiệm"
-                  },
-                  {
-                    "en": "congestion charges",
-                    "vi": "phí chống ùn tắc"
-                  },
-                  {
-                    "en": "metro ridership",
-                    "vi": "lượng hành khách đi tàu điện"
-                  },
-                  {
-                    "en": "economically prohibitive",
-                    "vi": "đắt đỏ đến mức khó chấp nhận về kinh tế"
-                  },
-                  {
-                    "en": "rapid public transit",
-                    "vi": "hệ thống vận tải công cộng nhanh"
-                  },
-                  {
-                    "en": "fundamental paradigm shift",
-                    "vi": "sự chuyển dịch mô hình căn bản"
-                  },
-                  {
-                    "en": "urban decarbonization",
-                    "vi": "sự khử carbon đô thị"
-                  }
-                ],
-                "point_vi": "Chi phí lái xe tăng cao sẽ khuyến khích người dân từ bỏ xe cá nhân để chuyển sang đi xe buýt và tàu điện.",
-                "point_en": "Escalating private driving expenses structurally shifts commuters toward mass transit alternatives like metros and electric buses.",
-                "evidence_vi": "Kinh nghiệm từ các thành phố lớn như London hay Singapore cho thấy thu phí giờ cao điểm khiến lượng người đi tàu điện ngầm tăng vọt 30%. Khi chi phí đi xe riêng đắt hơn vé phương tiện công cộng, thói quen đi lại của người dân sẽ thay đổi căn bản. Sự chuyển dịch văn minh này là giải pháp lâu dài cho một thành phố xanh và hiện đại.",
-                "evidence_en": "Empirical precedents from London and Singapore confirm that congestion charges instantly drove metro ridership up by over thirty percent. When driving becomes economically prohibitive, commuters naturally embrace cost-effective rapid public transit. This fundamental paradigm shift underpins long-term urban decarbonization.",
+                "title": "LÝ DO 02 (ĐỒNG Ý): GIẢM LƯỢNG KHÍ THẢI ĐỘC HẠI (REDUCING HARMFUL EMISSIONS)",
+                "point_en": "Charging drivers during rush hour can help reduce harmful emissions.",
+                "point_vi": "Thu phí trong giờ cao điểm có thể góp phần giảm lượng khí thải độc hại.",
                 "point_collocations": [
                   {
-                    "en": "private driving expenses",
-                    "vi": "chi phí lái xe cá nhân"
+                    "en": "harmful emissions",
+                    "vi": "khí thải độc hại"
                   },
                   {
-                    "en": "mass transit alternatives",
-                    "vi": "các lựa chọn giao thông công cộng khối lượng lớn"
-                  },
-                  {
-                    "en": "electric buses",
-                    "vi": "xe buýt điện"
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí"
                   }
                 ],
+                "evidence_en": "Cars and motorbikes that use fossil fuels release pollutants such as carbon monoxide and nitrogen oxides.\nLimiting the number of vehicles on the roads can reduce the total amount of emissions released into the environment.\nThis is particularly important in densely populated areas, where many vehicles operate at the same time.\nIn the long term, this policy can help protect public health from the effects of air pollution.",
+                "evidence_vi": "Ô tô và xe máy sử dụng nhiên liệu hóa thạch thải ra các chất gây ô nhiễm như carbon monoxide và nitrogen oxides.\nViệc hạn chế số lượng phương tiện lưu thông có thể làm giảm tổng lượng khí thải được thải ra môi trường.\nĐiều này đặc biệt quan trọng tại các khu vực đông dân cư, nơi nhiều phương tiện thường hoạt động cùng lúc.\nVề lâu dài, chính sách này có thể góp phần bảo vệ sức khỏe cộng đồng trước những tác động của ô nhiễm không khí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "empirical precedents",
-                      "vi": "tiền lệ thực nghiệm"
-                    },
-                    {
-                      "en": "congestion charges",
-                      "vi": "phí chống ùn tắc"
-                    },
-                    {
-                      "en": "metro ridership",
-                      "vi": "lượng hành khách đi tàu điện"
+                      "en": "fossil fuels",
+                      "vi": "nhiên liệu hóa thạch"
                     }
                   ],
                   [
                     {
-                      "en": "economically prohibitive",
-                      "vi": "đắt đỏ đến mức khó chấp nhận về kinh tế"
-                    },
-                    {
-                      "en": "rapid public transit",
-                      "vi": "hệ thống vận tải công cộng nhanh"
+                      "en": "exhaust emissions",
+                      "vi": "khí thải từ động cơ"
                     }
                   ],
                   [
                     {
-                      "en": "fundamental paradigm shift",
-                      "vi": "sự chuyển dịch mô hình căn bản"
-                    },
+                      "en": "air quality",
+                      "vi": "chất lượng không khí"
+                    }
+                  ],
+                  [
                     {
-                      "en": "urban decarbonization",
-                      "vi": "sự khử carbon đô thị"
+                      "en": "public health",
+                      "vi": "sức khỏe cộng đồng"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: TÁI ĐẦU TƯ NGUỒN THU PHÍ ĐỂ NÂNG CẤP HẠ TẦNG GIAO THÔNG",
-                "collocations": [
-                  {
-                    "en": "peak-hour surcharges",
-                    "vi": "phụ phí / phí thu vào giờ cao điểm"
-                  },
-                  {
-                    "en": "directly reinvested into",
-                    "vi": "được tái đầu tư trực tiếp vào"
-                  },
-                  {
-                    "en": "public transit networks",
-                    "vi": "mạng lưới giao thông công cộng"
-                  },
-                  {
-                    "en": "municipal funds",
-                    "vi": "nguồn quỹ thành phố / đô thị"
-                  },
-                  {
-                    "en": "electric bus fleets",
-                    "vi": "đội xe buýt điện"
-                  },
-                  {
-                    "en": "cycling networks",
-                    "vi": "mạng lưới đường dành cho xe đạp"
-                  },
-                  {
-                    "en": "reciprocal dividends",
-                    "vi": "những lợi ích / cổ tức đáp lại"
-                  },
-                  {
-                    "en": "punctual public transit",
-                    "vi": "giao thông công cộng đúng giờ"
-                  },
-                  {
-                    "en": "reallocate funds",
-                    "vi": "tái phân bổ nguồn quỹ"
-                  },
-                  {
-                    "en": "environmental justice",
-                    "vi": "sự công bằng môi trường"
-                  }
-                ],
-                "point_vi": "Toàn bộ nguồn thu từ phí xe có thể được dùng để mở rộng mạng lưới giao thông công cộng và trợ giá vé cho người nghèo.",
-                "point_en": "Revenues gathered from peak-hour surcharges can be directly reinvested into upgrading public transit networks and subsidizing tickets.",
-                "evidence_vi": "Chính sách này tạo ra nguồn ngân sách ổn định hàng trăm tỷ đồng để mua thêm xe buýt điện mới và xây dựng làn đường riêng cho xe đạp. Người dân sẽ được hưởng lợi ngược lại từ hệ thống giao thông sạch sẽ, tiện nghi và đúng giờ. Đây là cơ chế lấy tiền từ nguồn gây ô nhiễm để phục vụ lại lợi ích chung của toàn xã hội.",
-                "evidence_en": "This policy mechanism generates reliable annual municipal funds to purchase electric bus fleets and construct protected cycling networks. Citizens directly reap reciprocal dividends in the form of punctual, clean, and modern public transit infrastructure. Reallocating funds from carbon polluters to finance public welfare embodies textbook environmental justice.",
+                "title": "LÝ DO 03 (ĐỒNG Ý): KHUYẾN KHÍCH SỬ DỤNG PHƯƠNG TIỆN CÔNG CỘNG (ENCOURAGING THE USE OF PUBLIC TRANSPORT)",
+                "point_en": "The charging policy can encourage people to use public transport more frequently.",
+                "point_vi": "Chính sách thu phí có thể thúc đẩy người dân sử dụng phương tiện giao thông công cộng thường xuyên hơn.",
                 "point_collocations": [
                   {
-                    "en": "peak-hour surcharges",
-                    "vi": "phụ phí / phí thu vào giờ cao điểm"
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng"
                   },
                   {
-                    "en": "directly reinvested into",
-                    "vi": "được tái đầu tư trực tiếp vào"
-                  },
-                  {
-                    "en": "public transit networks",
-                    "vi": "mạng lưới giao thông công cộng"
+                    "en": "reduce dependence on private vehicles",
+                    "vi": "giảm sự phụ thuộc vào phương tiện cá nhân"
                   }
                 ],
+                "evidence_en": "As the cost of driving private vehicles increases, public transport becomes a more economical option for many people.\nDemand for buses and trains may increase, creating an incentive for governments to invest in public transport systems.\nA convenient public transport system can help people reduce their dependence on private vehicles.\nWhen more people use public transport, emissions per passenger may be lower than when everyone travels in a separate vehicle.",
+                "evidence_vi": "Khi chi phí lái xe riêng tăng lên, phương tiện công cộng trở thành lựa chọn kinh tế hơn đối với nhiều người.\nNhu cầu sử dụng xe buýt và tàu điện có thể tăng, tạo động lực để chính quyền đầu tư vào hệ thống giao thông công cộng.\nMột hệ thống giao thông công cộng thuận tiện có thể giúp người dân giảm sự phụ thuộc vào phương tiện cá nhân.\nKhi nhiều người cùng sử dụng phương tiện công cộng, lượng khí thải tính trên mỗi hành khách có thể thấp hơn so với việc mỗi người sử dụng một phương tiện riêng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "municipal funds",
-                      "vi": "nguồn quỹ thành phố / đô thị"
-                    },
-                    {
-                      "en": "electric bus fleets",
-                      "vi": "đội xe buýt điện"
-                    },
-                    {
-                      "en": "cycling networks",
-                      "vi": "mạng lưới đường dành cho xe đạp"
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "reciprocal dividends",
-                      "vi": "những lợi ích / cổ tức đáp lại"
-                    },
-                    {
-                      "en": "punctual public transit",
-                      "vi": "giao thông công cộng đúng giờ"
+                      "en": "public transport",
+                      "vi": "phương tiện giao thông công cộng"
                     }
                   ],
                   [
                     {
-                      "en": "reallocate funds",
-                      "vi": "tái phân bổ nguồn quỹ"
-                    },
+                      "en": "reduce dependence on private vehicles",
+                      "vi": "giảm sự phụ thuộc vào phương tiện cá nhân"
+                    }
+                  ],
+                  [
                     {
-                      "en": "environmental justice",
-                      "vi": "sự công bằng môi trường"
+                      "en": "harmful emissions",
+                      "vi": "khí thải độc hại"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: BẢO VỆ SỨC KHỎE HỆ HÔ HẤP CHO NGƯỜI ĐI ĐƯỜNG",
-                "collocations": [
-                  {
-                    "en": "suppress toxic exhaust fumes",
-                    "vi": "ngăn chặn / giảm bớt khí thải độc hại"
-                  },
-                  {
-                    "en": "roadside vendors",
-                    "vi": "những người buôn bán ven đường"
-                  },
-                  {
-                    "en": "respiratory damage",
-                    "vi": "tổn thương hệ hô hấp"
-                  },
-                  {
-                    "en": "gridlocked rush hours",
-                    "vi": "giờ cao điểm tắc nghẽn giao thông"
-                  },
-                  {
-                    "en": "ultrafine PM2.5",
-                    "vi": "bụi siêu mịn PM2.5"
-                  },
-                  {
-                    "en": "hazardous levels",
-                    "vi": "mức độ nguy hiểm"
-                  },
-                  {
-                    "en": "breathe carcinogens directly",
-                    "vi": "hít trực tiếp các chất gây ung thư"
-                  },
-                  {
-                    "en": "chronic asthma",
-                    "vi": "bệnh hen suyễn mãn tính"
-                  },
-                  {
-                    "en": "pulmonary disease",
-                    "vi": "bệnh phổi"
-                  },
-                  {
-                    "en": "clearing roadway bottlenecks",
-                    "vi": "khơi thông các điểm nghẽn giao thông"
-                  },
-                  {
-                    "en": "airborne health hazard",
-                    "vi": "mối đe dọa sức khỏe từ không khí"
-                  }
-                ],
-                "point_vi": "Giảm mật độ khí thải vào giờ tan tầm bảo vệ lá phổi của hàng triệu người dân, đặc biệt là cảnh sát và người buôn bán ven đường.",
-                "point_en": "Suppressing toxic exhaust fumes during peak hours shields pedestrians, roadside vendors, and traffic officers from severe respiratory damage.",
-                "evidence_vi": "Vào giờ cao điểm, nồng độ khí CO và bụi siêu mịn PM2.5 ở các ngã tư thường vượt ngưỡng an toàn gấp nhiều lần. Người đi xe máy và người đi bộ phải hít trực tiếp luồng khí độc này, dẫn đến các bệnh viêm phổi và hen suyễn mãn tính. Giải phóng các nút thắt giao thông giúp bảo vệ sức khỏe cộng đồng khỏi hiểm họa vô hình.",
-                "evidence_en": "During gridlocked rush hours, concentrations of carbon monoxide and ultrafine PM2.5 at intersections surge to hazardous levels. Motorcyclists and pedestrians breathe these carcinogens directly into their lungs, precipitating chronic asthma and pulmonary disease. Clearing roadway bottlenecks neutralizes an invisible airborne health hazard.",
+                "title": "LÝ DO 04 (ĐỒNG Ý): CẢI THIỆN LƯU THÔNG VÀ GIẢM TIÊU THỤ NHIÊN LIỆU (IMPROVING TRAFFIC FLOW AND REDUCING FUEL CONSUMPTION)",
+                "point_en": "Rush-hour charges can help improve traffic flow and reduce fuel consumption.",
+                "point_vi": "Thu phí giờ cao điểm có thể giúp giao thông lưu thông thuận lợi hơn và giảm lượng nhiên liệu tiêu thụ.",
                 "point_collocations": [
                   {
-                    "en": "suppress toxic exhaust fumes",
-                    "vi": "ngăn chặn / giảm bớt khí thải độc hại"
+                    "en": "traffic congestion",
+                    "vi": "tình trạng ùn tắc giao thông"
                   },
                   {
-                    "en": "roadside vendors",
-                    "vi": "những người buôn bán ven đường"
-                  },
-                  {
-                    "en": "respiratory damage",
-                    "vi": "tổn thương hệ hô hấp"
+                    "en": "fuel consumption",
+                    "vi": "lượng nhiên liệu tiêu thụ"
                   }
                 ],
+                "evidence_en": "Traffic congestion forces engines to operate for long periods while vehicles move very slowly.\nWhen traffic volume decreases, vehicles can move more steadily and consume less fuel in some cases.\nReducing fuel consumption also helps limit emissions from vehicles.\nBesides environmental benefits, commuters may also save travel time and transportation costs.",
+                "evidence_vi": "Tình trạng tắc đường khiến động cơ hoạt động trong thời gian dài nhưng phương tiện di chuyển rất chậm.\nKhi lưu lượng giao thông giảm, phương tiện có thể di chuyển ổn định hơn và tiêu thụ ít nhiên liệu hơn trong một số trường hợp.\nViệc giảm tiêu thụ nhiên liệu cũng góp phần hạn chế lượng khí thải từ các phương tiện.\nNgoài lợi ích môi trường, người dân còn có thể tiết kiệm thời gian và chi phí đi lại.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "gridlocked rush hours",
-                      "vi": "giờ cao điểm tắc nghẽn giao thông"
-                    },
-                    {
-                      "en": "ultrafine PM2.5",
-                      "vi": "bụi siêu mịn PM2.5"
-                    },
-                    {
-                      "en": "hazardous levels",
-                      "vi": "mức độ nguy hiểm"
+                      "en": "traffic congestion",
+                      "vi": "tình trạng ùn tắc giao thông"
                     }
                   ],
                   [
                     {
-                      "en": "breathe carcinogens directly",
-                      "vi": "hít trực tiếp các chất gây ung thư"
-                    },
-                    {
-                      "en": "chronic asthma",
-                      "vi": "bệnh hen suyễn mãn tính"
-                    },
-                    {
-                      "en": "pulmonary disease",
-                      "vi": "bệnh phổi"
+                      "en": "traffic volume",
+                      "vi": "lưu lượng giao thông"
                     }
                   ],
                   [
                     {
-                      "en": "clearing roadway bottlenecks",
-                      "vi": "khơi thông các điểm nghẽn giao thông"
-                    },
+                      "en": "fuel consumption",
+                      "vi": "lượng nhiên liệu tiêu thụ"
+                    }
+                  ],
+                  [
                     {
-                      "en": "airborne health hazard",
-                      "vi": "mối đe dọa sức khỏe từ không khí"
+                      "en": "save travel time",
+                      "vi": "tiết kiệm thời gian đi lại"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: NÂNG CAO NĂNG SUẤT KINH TẾ VÀ TIẾT KIỆM THỜI GIAN",
-                "collocations": [
-                  {
-                    "en": "fluid roadway mobility",
-                    "vi": "sự lưu thông đường bộ thông suốt"
-                  },
-                  {
-                    "en": "streamline freight distribution",
-                    "vi": "tối ưu hóa việc phân phối hàng hóa"
-                  },
-                  {
-                    "en": "commercial commutes",
-                    "vi": "việc đi lại phục vụ thương mại"
-                  },
-                  {
-                    "en": "reclaim wasted economic hours",
-                    "vi": "giành lại hàng triệu giờ kinh tế bị lãng phí"
-                  },
-                  {
-                    "en": "drain billions of dollars",
-                    "vi": "tiêu tốn hàng tỷ đô la"
-                  },
-                  {
-                    "en": "delayed deliveries",
-                    "vi": "giao hàng chậm trễ"
-                  },
-                  {
-                    "en": "workforce exhaustion",
-                    "vi": "sự kiệt sức của lực lượng lao động"
-                  },
-                  {
-                    "en": "filter out non-essential travel",
-                    "vi": "sàng lọc bớt các chuyến đi không cần thiết"
-                  },
-                  {
-                    "en": "express logistics",
-                    "vi": "dịch vụ hậu cần chuyển phát nhanh"
-                  },
-                  {
-                    "en": "surging labor productivity",
-                    "vi": "năng suất lao động tăng vọt"
-                  },
-                  {
-                    "en": "far outweighs the fee",
-                    "vi": "vượt xa số tiền phí thu được"
-                  }
-                ],
-                "point_vi": "Đường sá thông thoáng giúp hàng hóa và lực lượng lao động lưu thông nhanh chóng, tiết kiệm hàng triệu giờ lãng phí mỗi năm.",
-                "point_en": "Fluid roadway mobility streamlines freight distribution and commercial commutes, reclaiming millions of wasted economic hours.",
-                "evidence_vi": "Ùn tắc giao thông gây thiệt hại kinh tế hàng tỷ đô la mỗi năm do trễ hẹn giao hàng và làm người lao động kiệt sức trước khi đến văn phòng. Khi phí giờ cao điểm thanh lọc bớt phương tiện thừa, các phương tiện vận tải quan trọng sẽ đến đích đúng giờ. Năng suất lao động xã hội tăng lên sẽ bù đắp gấp nhiều lần số tiền phí mà người dân phải trả.",
-                "evidence_en": "Severe congestion drains billions of dollars annually through delayed commercial deliveries and workforce exhaustion. When peak tolls filter out non-essential travel, critical business fleets and express logistics arrive at destinations punctually. Surging labor productivity generated by rapid transit far outweighs the modest fee collected.",
+                "title": "LÝ DO 05 (ĐỒNG Ý): NÂNG CAO Ý THỨC BẢO VỆ MÔI TRƯỜNG (RAISING ENVIRONMENTAL AWARENESS)",
+                "point_en": "The charging policy can raise public awareness of the environmental impact of private vehicle use.",
+                "point_vi": "Chính sách thu phí có thể nâng cao nhận thức của người dân về tác động môi trường của việc sử dụng phương tiện cá nhân.",
                 "point_collocations": [
                   {
-                    "en": "fluid roadway mobility",
-                    "vi": "sự lưu thông đường bộ thông suốt"
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường"
                   },
                   {
-                    "en": "streamline freight distribution",
-                    "vi": "tối ưu hóa việc phân phối hàng hóa"
-                  },
-                  {
-                    "en": "commercial commutes",
-                    "vi": "việc đi lại phục vụ thương mại"
-                  },
-                  {
-                    "en": "reclaim wasted economic hours",
-                    "vi": "giành lại hàng triệu giờ kinh tế bị lãng phí"
+                    "en": "sustainable travel options",
+                    "vi": "các lựa chọn đi lại bền vững"
                   }
                 ],
+                "evidence_en": "The charge sends a message that using private vehicles during rush hour can create environmental and social costs.\nPeople may begin to consider environmental impacts when choosing their daily means of transport.\nThis policy may also encourage families and businesses to adopt more sustainable travel options.\nIn the long term, it can help promote a more environmentally responsible lifestyle.",
+                "evidence_vi": "Khoản phí này gửi đi thông điệp rằng việc sử dụng phương tiện cá nhân trong giờ cao điểm có thể gây ra những chi phí môi trường và xã hội.\nNgười dân có thể bắt đầu xem xét tác động môi trường khi lựa chọn phương tiện đi lại hằng ngày.\nChính sách này cũng có thể thúc đẩy các gia đình và doanh nghiệp áp dụng những lựa chọn đi lại bền vững hơn.\nVề lâu dài, nó có thể góp phần hình thành lối sống có trách nhiệm hơn với môi trường.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "drain billions of dollars",
-                      "vi": "tiêu tốn hàng tỷ đô la"
-                    },
-                    {
-                      "en": "delayed deliveries",
-                      "vi": "giao hàng chậm trễ"
-                    },
-                    {
-                      "en": "workforce exhaustion",
-                      "vi": "sự kiệt sức của lực lượng lao động"
+                      "en": "rush hour",
+                      "vi": "giờ cao điểm"
                     }
                   ],
                   [
                     {
-                      "en": "filter out non-essential travel",
-                      "vi": "sàng lọc bớt các chuyến đi không cần thiết"
-                    },
-                    {
-                      "en": "express logistics",
-                      "vi": "dịch vụ hậu cần chuyển phát nhanh"
+                      "en": "environmental awareness",
+                      "vi": "nhận thức về môi trường"
                     }
                   ],
                   [
                     {
-                      "en": "surging labor productivity",
-                      "vi": "năng suất lao động tăng vọt"
-                    },
+                      "en": "sustainable travel options",
+                      "vi": "các lựa chọn đi lại bền vững"
+                    }
+                  ],
+                  [
                     {
-                      "en": "far outweighs the fee",
-                      "vi": "vượt xa số tiền phí thu được"
+                      "en": "environmentally friendly transport",
+                      "vi": "giao thông thân thiện với môi trường"
                     }
                   ]
                 ]
@@ -332449,13 +331540,466 @@ const ESSAY_DATA = [
             ],
             "drawbacks": []
           },
-          "sample_b1": "Nowadays, the idea that <strong>the government should impose a fee on drivers during rush hour to reduce air pollution</strong> has become a common topic of discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>charging a rush-hour fee discourages unnecessary private driving</em>.</strong> During peak morning and evening hours, thousands of cars and motorbikes get stuck in slow traffic and release large amounts of smoke into the air. When drivers have to pay an extra fee, many people choose to travel at quieter times or share a car with colleagues. As a result, there are fewer vehicles on busy city streets.\n\n<strong>Another important reason is that <em>a peak-hour fee encourages more citizens to switch to public transport</em>.</strong> When driving a private car becomes more expensive, buses and city trains become a much more attractive daily choice. Public transport carries many passengers at once and produces far less air pollution per person. Therefore, this policy helps clean city air and ease daily traffic jams.\n\n<strong>A further reason supporting my viewpoint is that <em>money collected from the fee can be used to improve public transport and green roads</em>.</strong> Local authorities can spend this income to buy cleaner electric buses, build safer bicycle lanes, and reduce bus ticket prices for students and workers. In this way, citizens receive better travel services in return while enjoying cleaner air across the city.\n\nIn conclusion, I strongly agree with the idea that <strong>the government should impose a fee on drivers during rush hour to reduce air pollution</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that city authorities and drivers take this matter into consideration.",
-          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>chính phủ nên áp dụng phí đối với người lái xe vào giờ cao điểm để giảm ô nhiễm không khí</strong> đã trở thành một chủ đề thảo luận phổ biến. <strong>Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là <em>thu phí giờ cao điểm giúp hạn chế những chuyến đi bằng xe cá nhân không cần thiết</em>.</strong> Vào giờ cao điểm sáng và chiều, hàng nghìn ô tô và xe máy bị kẹt trong dòng xe chậm chạp và thải lượng lớn khói bụi vào không khí. Khi tài xế phải trả thêm phí, nhiều người chọn đi vào khung giờ vắng hơn hoặc đi chung xe với đồng nghiệp. Nhờ đó, lượng phương tiện trên các tuyến phố đông đúc sẽ giảm xuống.\n\n<strong>Một lý do quan trọng khác là <em>mức phí giờ cao điểm khuyến khích nhiều người dân chuyển sang giao thông công cộng</em>.</strong> Khi lái xe cá nhân trở nên tốn kém hơn, xe buýt và tàu điện đô thị trở thành lựa chọn hằng ngày hấp dẫn hơn nhiều. Giao thông công cộng chở được nhiều hành khách cùng lúc và tạo ra ít ô nhiễm không khí hơn nhiều tính trên mỗi người. Vì vậy, chính sách này giúp làm sạch không khí thành phố và giảm kẹt xe hằng ngày.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>nguồn tiền thu được từ phí có thể dùng để cải thiện giao thông công cộng và hạ tầng xanh</em>.</strong> Chính quyền địa phương có thể dùng nguồn thu này để mua thêm xe buýt điện sạch hơn, xây làn đường an toàn cho xe đạp và giảm giá vé xe buýt cho học sinh và người đi làm. Bằng cách này, người dân nhận lại dịch vụ đi lại tốt hơn đồng thời tận hưởng bầu không khí trong lành hơn khắp thành phố.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>chính phủ nên áp dụng phí đối với người lái xe vào giờ cao điểm để giảm ô nhiễm không khí</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là mọi người cần cân nhắc kỹ vấn đề này.",
-          "sample_b2": "In recent years, the idea that <strong>the government should impose a fee on drivers during rush hour to reduce air pollution</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>charging a peak-hour fee creates a clear financial reason to reduce unnecessary private car trips</em>.</strong> Vehicles stuck in heavy rush-hour traffic burn petrol inefficiently and release high levels of harmful exhaust fumes into crowded streets. When motorists have to pay a daily charge to enter city centres at busy times, many drivers decide to travel outside peak hours, work from home when possible, or share rides with coworkers. Fewer cars on the road immediately lower traffic jams and cut toxic emissions.\n\n<strong>Another important reason is that <em>higher peak driving costs encourage commuters to shift toward cleaner public transportation</em>.</strong> Real examples from major cities like London and Singapore show that congestion fees significantly increase the number of people riding buses and metro trains. Because public transport moves large groups of passengers using far less energy per person, this shift directly improves urban air quality. Cleaner air then helps protect city residents from breathing illnesses and heart problems.\n\n<strong>A further reason supporting my viewpoint is that <em>revenue from rush-hour fees can be reinvested directly into better public transport and green streets</em>.</strong> Local governments can use these regular funds to expand electric bus fleets, maintain punctual train services, and build safe walking and cycling lanes. Citizens benefit directly from faster, cleaner, and more affordable public travel options across the city. Therefore, rush-hour charges are a practical and fair way to tackle urban air pollution.\n\nIn conclusion, I strongly agree with the idea that <strong>the government should impose a fee on drivers during rush hour to reduce air pollution</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
-          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>chính phủ nên áp dụng phí đối với người lái xe vào giờ cao điểm để giảm ô nhiễm không khí</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. <strong>Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là <em>thu phí giờ cao điểm tạo ra động lực tài chính rõ ràng để giảm các chuyến đi xe cá nhân không cần thiết</em>.</strong> Các phương tiện bị kẹt trong dòng giao thông giờ cao điểm tiêu thụ xăng kém hiệu quả và thải ra lượng lớn khí thải độc hại trên các tuyến phố đông đúc. Khi người lái xe phải trả phí hằng ngày để vào trung tâm thành phố giờ cao điểm, nhiều người quyết định đi lệch giờ, làm việc tại nhà khi có thể hoặc đi chung xe với đồng nghiệp. Ít xe hơn trên đường giúp giảm ngay ùn tắc và cắt giảm khí thải độc hại.\n\n<strong>Một lý do quan trọng khác là <em>chi phí lái xe giờ cao điểm cao hơn khuyến khích người đi làm chuyển sang giao thông công cộng sạch hơn</em>.</strong> Các ví dụ thực tế từ những thành phố lớn như London và Singapore cho thấy phí chống ùn tắc làm tăng đáng kể số người đi xe buýt và tàu điện. Vì giao thông công cộng vận chuyển lượng lớn hành khách với mức tiêu thụ năng lượng ít hơn nhiều tính trên mỗi người, sự chuyển đổi này trực tiếp cải thiện chất lượng không khí đô thị. Không khí sạch hơn giúp bảo vệ cư dân thành phố khỏi các bệnh hô hấp và tim mạch.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>nguồn thu từ phí giờ cao điểm có thể tái đầu tư trực tiếp vào giao thông công cộng tốt hơn và đường phố xanh hơn</em>.</strong> Chính quyền địa phương có thể dùng nguồn kinh phí ổn định này để mở rộng đội xe buýt điện, duy trì dịch vụ tàu điện đúng giờ và xây dựng làn đường an toàn cho người đi bộ, đi xe đạp. Người dân được hưởng lợi trực tiếp từ các lựa chọn di chuyển công cộng nhanh hơn, sạch hơn và hợp túi tiền hơn khắp thành phố. Vì vậy, thu phí giờ cao điểm là cách thiết thực và công bằng để giải quyết ô nhiễm không khí đô thị.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>chính phủ nên áp dụng phí đối với người lái xe vào giờ cao điểm để giảm ô nhiễm không khí</strong>. Những lập luận trình bày ở trên đã giải thích rõ lý do vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại."
+          "vocab": [
+            {
+              "en": "impose a fee on drivers",
+              "vi": "áp phí đối với người lái xe",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rush hour",
+              "vi": "giờ cao điểm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "peak hours",
+              "vi": "những khung giờ cao điểm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "private vehicles",
+              "vi": "phương tiện cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "public transport",
+              "vi": "phương tiện giao thông công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic congestion",
+              "vi": "tình trạng ùn tắc giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic volume",
+              "vi": "lưu lượng giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reduce vehicle use",
+              "vi": "giảm việc sử dụng phương tiện",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "save travel time",
+              "vi": "tiết kiệm thời gian đi lại",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "harmful emissions",
+              "vi": "khí thải độc hại",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "exhaust emissions",
+              "vi": "khí thải từ động cơ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "air quality",
+              "vi": "chất lượng không khí",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "air pollution",
+              "vi": "ô nhiễm không khí",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fossil fuels",
+              "vi": "nhiên liệu hóa thạch",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fuel consumption",
+              "vi": "lượng nhiên liệu tiêu thụ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "environmental awareness",
+              "vi": "nhận thức về môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "environmentally friendly transport",
+              "vi": "giao thông thân thiện với môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sustainable travel options",
+              "vi": "các lựa chọn đi lại bền vững",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "impose",
+                "ipa": "/ɪmˈpəʊz/",
+                "pos": "v",
+                "vi": "áp đặt, áp dụng (phí, thuế)",
+                "level": "B1, B2",
+                "example_en": "Some major cities impose a daily charge on cars entering the city centre.",
+                "example_vi": "Một số thành phố lớn áp dụng khoản phí hằng ngày đối với ô tô đi vào trung tâm thành phố."
+              },
+              {
+                "word": "commuter",
+                "ipa": "/kəˈmjuː.tər/",
+                "pos": "n",
+                "vi": "người đi làm hằng ngày",
+                "level": "B1, B2",
+                "example_en": "Many urban commuters switch to metro lines when road fees increase.",
+                "example_vi": "Nhiều người đi làm ở đô thị chuyển sang đi tàu điện khi phí đường bộ tăng lên."
+              },
+              {
+                "word": "congestion",
+                "ipa": "/kənˈdʒes.tʃən/",
+                "pos": "n",
+                "vi": "sự ùn tắc giao thông",
+                "level": "B1, B2",
+                "example_en": "Heavy traffic congestion slows down buses and wastes millions of hours each year.",
+                "example_vi": "Tình trạng ùn tắc giao thông nghiêm trọng làm chậm xe buýt và lãng phí hàng triệu giờ mỗi năm."
+              },
+              {
+                "word": "emission",
+                "ipa": "/ɪˈmɪʃ.ən/",
+                "pos": "n",
+                "vi": "khí thải",
+                "level": "B1, B2",
+                "example_en": "Cutting vehicle emissions is essential for cleaner air in crowded capitals.",
+                "example_vi": "Cắt giảm khí thải phương tiện là điều thiết yếu để không khí trong lành hơn ở các thủ đô đông đúc."
+              },
+              {
+                "word": "exhaust",
+                "ipa": "/ɪɡˈzɔːst/",
+                "pos": "n",
+                "vi": "khí xả từ động cơ",
+                "level": "B1, B2",
+                "example_en": "Thick exhaust from old motorbikes can irritate people's eyes and lungs.",
+                "example_vi": "Khí xả dày đặc từ xe máy cũ có thể gây kích ứng mắt và phổi của người dân."
+              },
+              {
+                "word": "pollutant",
+                "ipa": "/pəˈluː.tənt/",
+                "pos": "n",
+                "vi": "chất gây ô nhiễm",
+                "level": "B1, B2",
+                "example_en": "Road traffic releases harmful pollutants into the air during morning peak hours.",
+                "example_vi": "Giao thông đường bộ thải ra các chất gây ô nhiễm độc hại vào không khí trong giờ cao điểm buổi sáng."
+              },
+              {
+                "word": "densely",
+                "ipa": "/ˈdens.li/",
+                "pos": "adv",
+                "vi": "đông đúc, dày đặc",
+                "level": "B1, B2",
+                "example_en": "Air quality worsens quickly in densely populated downtown neighbourhoods.",
+                "example_vi": "Chất lượng không khí suy giảm nhanh chóng tại các khu trung tâm đông dân cư."
+              },
+              {
+                "word": "economical",
+                "ipa": "/ˌek.əˈnɒm.ɪ.kəl/",
+                "pos": "adj",
+                "vi": "tiết kiệm, kinh tế",
+                "level": "B1, B2",
+                "example_en": "Taking a monthly bus pass is far more economical than paying daily driving fees.",
+                "example_vi": "Dùng vé xe buýt tháng tiết kiệm hơn nhiều so với trả phí lái xe hằng ngày."
+              },
+              {
+                "word": "incentive",
+                "ipa": "/ɪnˈsen.tɪv/",
+                "pos": "n",
+                "vi": "động lực, sự khuyến khích",
+                "level": "B1, B2",
+                "example_en": "Higher passenger demand gives cities a strong incentive to expand bus routes.",
+                "example_vi": "Nhu cầu hành khách tăng cao tạo cho thành phố động lực mạnh mẽ để mở rộng các tuyến xe buýt."
+              },
+              {
+                "word": "dependence",
+                "ipa": "/dɪˈpen.dəns/",
+                "pos": "n",
+                "vi": "sự phụ thuộc",
+                "level": "B1, B2",
+                "example_en": "Better metro networks help families reduce their dependence on private cars.",
+                "example_vi": "Mạng lưới tàu điện tốt hơn giúp các gia đình giảm sự phụ thuộc vào ô tô cá nhân."
+              },
+              {
+                "word": "engine",
+                "ipa": "/ˈen.dʒɪn/",
+                "pos": "n",
+                "vi": "động cơ",
+                "level": "B1, B2",
+                "example_en": "Car engines burn extra petrol when vehicles sit stuck in traffic jams.",
+                "example_vi": "Động cơ ô tô đốt thêm xăng khi xe bị kẹt trong các vụ tắc đường."
+              },
+              {
+                "word": "steadily",
+                "ipa": "/ˈsted.əl.i/",
+                "pos": "adv",
+                "vi": "ổn định, đều đặn",
+                "level": "B1, B2",
+                "example_en": "Cars use less fuel when they can move steadily instead of stopping constantly.",
+                "example_vi": "Ô tô tiêu thụ ít nhiên liệu hơn khi có thể di chuyển ổn định thay vì dừng liên tục."
+              },
+              {
+                "word": "sustainable",
+                "ipa": "/səˈsteɪ.nə.bəl/",
+                "pos": "adj",
+                "vi": "bền vững",
+                "level": "B1, B2",
+                "example_en": "Cycling and public transit are sustainable travel choices for modern cities.",
+                "example_vi": "Đạp xe và giao thông công cộng là những lựa chọn đi lại bền vững cho các thành phố hiện đại."
+              },
+              {
+                "word": "responsible",
+                "ipa": "/rɪˈspɒn.sə.bəl/",
+                "pos": "adj",
+                "vi": "có trách nhiệm",
+                "level": "B1, B2",
+                "example_en": "Environmental policies encourage citizens to make more responsible daily choices.",
+                "example_vi": "Các chính sách môi trường khuyến khích người dân đưa ra những lựa chọn hằng ngày có trách nhiệm hơn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Chính sách thu phí & Giao thông đô thị (Traffic Fees & Public Transport)",
+                "icon": "🚦",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "impose a fee on drivers",
+                    "vi": "áp phí đối với người lái xe",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Some city councils impose a fee on drivers entering central roads during busy hours.",
+                    "example_vi": "Một số hội đồng thành phố áp phí đối với người lái xe đi vào các tuyến đường trung tâm trong giờ đông đúc."
+                  },
+                  {
+                    "en": "rush hour",
+                    "vi": "giờ cao điểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Main city roads become extremely crowded during morning and evening rush hour.",
+                    "example_vi": "Các tuyến đường chính trong thành phố trở nên cực kỳ đông đúc vào giờ cao điểm sáng và tối."
+                  },
+                  {
+                    "en": "peak hours",
+                    "vi": "những khung giờ cao điểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Charging extra fees during peak hours encourages people to travel by train instead.",
+                    "example_vi": "Thu thêm phí trong những khung giờ cao điểm khuyến khích mọi người chuyển sang đi tàu."
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Too many private vehicles on narrow streets create severe delays every workday.",
+                    "example_vi": "Quá nhiều phương tiện cá nhân trên những con đường hẹp gây ra tình trạng chậm trễ nghiêm trọng mỗi ngày làm việc."
+                  },
+                  {
+                    "en": "public transport",
+                    "vi": "phương tiện giao thông công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Affordable public transport helps office workers save money on daily commutes.",
+                    "example_vi": "Phương tiện giao thông công cộng có giá phải chăng giúp nhân viên văn phòng tiết kiệm chi phí đi lại hằng ngày."
+                  },
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tình trạng ùn tắc giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Peak-hour charges have helped several European cities cut down traffic congestion.",
+                    "example_vi": "Phí giờ cao điểm đã giúp nhiều thành phố châu Âu giảm tình trạng ùn tắc giao thông."
+                  },
+                  {
+                    "en": "traffic volume",
+                    "vi": "lưu lượng giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Lower traffic volume allows buses and delivery vans to reach destinations on time.",
+                    "example_vi": "Lưu lượng giao thông thấp hơn cho phép xe buýt và xe giao hàng đến nơi đúng giờ."
+                  },
+                  {
+                    "en": "reduce vehicle use",
+                    "vi": "giảm việc sử dụng phương tiện",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Road charges encourage families to reduce vehicle use for short trips inside town.",
+                    "example_vi": "Phí đường bộ khuyến khích các gia đình giảm việc sử dụng phương tiện cho những chuyến đi ngắn trong thành phố."
+                  },
+                  {
+                    "en": "save travel time",
+                    "vi": "tiết kiệm thời gian đi lại",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Clearer roads help workers save travel time and feel less stressed each morning.",
+                    "example_vi": "Đường phố thông thoáng hơn giúp người đi làm tiết kiệm thời gian đi lại và bớt căng thẳng mỗi sáng."
+                  },
+                  {
+                    "en": "carpooling",
+                    "vi": "đi chung xe",
+                    "type": "Danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Colleagues living in the same district can share petrol costs through carpooling.",
+                    "example_vi": "Đồng nghiệp sống cùng quận có thể chia sẻ chi phí xăng xe thông qua việc đi chung xe."
+                  },
+                  {
+                    "en": "reduce dependence on private vehicles",
+                    "vi": "giảm sự phụ thuộc vào phương tiện cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Reliable bus lanes make it easier to reduce dependence on private vehicles.",
+                    "example_vi": "Làn đường xe buýt đáng tin cậy giúp việc giảm sự phụ thuộc vào phương tiện cá nhân trở nên dễ dàng hơn."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Khí thải, Năng lượng & Bảo vệ Môi trường (Emissions & Environment)",
+                "icon": "🌿",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "harmful emissions",
+                    "vi": "khí thải độc hại",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fewer cars on busy avenues directly lower harmful emissions in residential areas.",
+                    "example_vi": "Ít ô tô hơn trên các đại lộ đông đúc trực tiếp làm giảm khí thải độc hại tại khu dân cư."
+                  },
+                  {
+                    "en": "exhaust emissions",
+                    "vi": "khí thải từ động cơ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Reducing petrol traffic cuts down exhaust emissions along crowded school routes.",
+                    "example_vi": "Giảm lượng xe chạy xăng giúp cắt giảm khí thải từ động cơ dọc các tuyến đường đông học sinh."
+                  },
+                  {
+                    "en": "air quality",
+                    "vi": "chất lượng không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strict traffic policies play an important role in improving urban air quality.",
+                    "example_vi": "Các chính sách giao thông nghiêm ngặt đóng vai trò quan trọng trong việc cải thiện chất lượng không khí đô thị."
+                  },
+                  {
+                    "en": "air pollution",
+                    "vi": "ô nhiễm không khí",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Severe air pollution in big cities increases breathing problems among children.",
+                    "example_vi": "Ô nhiễm không khí nghiêm trọng ở các thành phố lớn làm tăng các vấn đề hô hấp ở trẻ em."
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Most traditional cars still burn fossil fuels like petrol and diesel every day.",
+                    "example_vi": "Hầu hết ô tô truyền thống vẫn đốt nhiên liệu hóa thạch như xăng và dầu diesel mỗi ngày."
+                  },
+                  {
+                    "en": "fuel consumption",
+                    "vi": "lượng nhiên liệu tiêu thụ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Smoother traffic flow lowers unnecessary fuel consumption during daily commutes.",
+                    "example_vi": "Lưu thông giao thông suôn sẻ hơn làm giảm lượng nhiên liệu tiêu thụ không cần thiết trong hành trình hằng ngày."
+                  },
+                  {
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rush-hour charges help build stronger environmental awareness among urban drivers.",
+                    "example_vi": "Phí giờ cao điểm giúp xây dựng nhận thức về môi trường mạnh mẽ hơn ở người lái xe đô thị."
+                  },
+                  {
+                    "en": "environmentally friendly transport",
+                    "vi": "giao thông thân thiện với môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Governments should invest road fee revenue into environmentally friendly transport.",
+                    "example_vi": "Chính phủ nên đầu tư nguồn thu từ phí đường bộ vào giao thông thân thiện với môi trường."
+                  },
+                  {
+                    "en": "sustainable travel options",
+                    "vi": "các lựa chọn đi lại bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Electric buses, trains, and cycling are practical sustainable travel options.",
+                    "example_vi": "Xe buýt điện, tàu điện và đạp xe là những lựa chọn đi lại bền vững thiết thực."
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Cleaner city air brings long-term protection for public health.",
+                    "example_vi": "Không khí thành phố sạch hơn mang lại sự bảo vệ lâu dài cho sức khỏe cộng đồng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>governments should charge drivers a fee for using private vehicles during rush hour to reduce air pollution</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>charging drivers during rush hour can encourage people to reduce their use of private vehicles</em></strong>. First, some people may choose public transport instead of driving their own vehicles to avoid paying extra fees. As a result, the number of cars and motorbikes on the roads may decrease. The roads may also become less crowded during busy commuting hours.\n\n<strong>Another important reason is that</strong> <strong><em>charging drivers during rush hour can help reduce harmful emissions</em></strong>. When fewer vehicles are on the roads, the amount of smoke and exhaust emissions from engines may decrease. This helps improve air quality in large cities. Consequently, residents can benefit from a much cleaner living environment.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>the charging policy can encourage people to use public transport more frequently</em></strong>. For example, people may use buses or trains to save money on daily transportation. They do not have to worry about paying extra fees during peak hours. Over time, this helps people develop the habit of using public transport.\n\nIn conclusion, I strongly agree with the idea that <strong>governments should charge drivers a fee for using private vehicles during rush hour to reduce air pollution</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that city governments take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>chính phủ nên thu phí người lái xe khi sử dụng phương tiện cá nhân vào giờ cao điểm để giảm ô nhiễm không khí</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>việc thu phí trong giờ cao điểm có thể khuyến khích người dân giảm sử dụng phương tiện cá nhân</em></strong>. Trước hết, một số người có thể chọn phương tiện công cộng thay vì tự lái xe để tránh trả thêm phí. Nhờ đó, số lượng ô tô và xe máy trên đường có thể giảm xuống. Đường phố cũng sẽ bớt đông đúc hơn trong những giờ cao điểm đi làm và đi học.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>thu phí trong giờ cao điểm có thể giúp giảm lượng khí thải độc hại</em></strong>. Khi có ít phương tiện lưu thông trên đường hơn, lượng khói và khí thải từ động cơ có thể giảm. Điều này giúp cải thiện chất lượng không khí ở các thành phố lớn. Do đó, người dân có thể hưởng lợi từ một môi trường sống trong lành hơn nhiều.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>chính sách thu phí có thể khuyến khích người dân sử dụng phương tiện công cộng thường xuyên hơn</em></strong>. Ví dụ, mọi người có thể đi xe buýt hoặc tàu điện để tiết kiệm chi phí đi lại hằng ngày. Họ không phải lo lắng về việc trả thêm phí trong giờ cao điểm. Theo thời gian, điều này giúp mọi người hình thành thói quen sử dụng phương tiện công cộng.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>chính phủ nên thu phí người lái xe khi sử dụng phương tiện cá nhân vào giờ cao điểm để giảm ô nhiễm không khí</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là chính quyền các thành phố cần cân nhắc nghiêm túc vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>governments should charge drivers a fee for using private vehicles during rush hour to reduce air pollution</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>charging drivers during rush hour can encourage people to reduce their use of private vehicles</em></strong>. The additional charge may prompt commuters to think carefully before driving into busy city centres during peak hours. Instead, many commuters may switch to buses, trains, or carpooling. With fewer private cars on the roads, traffic pressure on crowded streets decreases and overall city emissions decline.\n\n<strong>Another important reason is that</strong> <strong><em>charging drivers during rush hour can help reduce harmful emissions</em></strong>. Petrol cars and motorbikes release dangerous pollutants such as carbon monoxide and nitrogen oxides. Limiting the number of active vehicles lowers the total amount of toxic exhaust in densely populated areas. In the long term, this policy helps protect public health from the harmful effects of air pollution.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>the charging policy can encourage people to use public transport more frequently</em></strong>. As the cost of driving private vehicles rises, public transport becomes a more economical option for daily commuters. Higher demand for buses and trains also motivates governments to invest in better public transit systems. When more people travel together on public transport, emissions per passenger become much lower than when everyone drives separately.\n\nIn conclusion, I strongly agree with the idea that <strong>governments should charge drivers a fee for using private vehicles during rush hour to reduce air pollution</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>chính phủ nên thu phí người lái xe khi sử dụng phương tiện cá nhân vào giờ cao điểm để giảm ô nhiễm không khí</strong> đã thu hút nhiều sự chú ý và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>việc thu phí trong giờ cao điểm có thể khuyến khích người dân giảm sử dụng phương tiện cá nhân</em></strong>. Khoản phí bổ sung có thể khiến người đi làm cân nhắc kỹ trước khi lái xe vào trung tâm thành phố đông đúc trong giờ cao điểm. Thay vào đó, nhiều người có thể chuyển sang xe buýt, tàu điện hoặc đi chung xe. Khi có ít ô tô cá nhân trên đường hơn, áp lực giao thông trên các tuyến phố đông đúc giảm xuống và tổng lượng khí thải đô thị cũng giảm theo.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>thu phí trong giờ cao điểm có thể giúp giảm lượng khí thải độc hại</em></strong>. Ô tô và xe máy chạy xăng thải ra các chất gây ô nhiễm nguy hiểm như carbon monoxide và nitrogen oxides. Việc hạn chế số lượng phương tiện lưu thông làm giảm tổng lượng khí xả độc hại tại các khu vực đông dân cư. Về lâu dài, chính sách này giúp bảo vệ sức khỏe cộng đồng trước những tác động có hại của ô nhiễm không khí.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>chính sách thu phí có thể khuyến khích người dân sử dụng phương tiện công cộng thường xuyên hơn</em></strong>. Khi chi phí lái xe cá nhân tăng lên, giao thông công cộng trở thành lựa chọn kinh tế hơn đối với người đi làm hằng ngày. Nhu cầu đi xe buýt và tàu điện tăng cao cũng thúc đẩy chính phủ đầu tư vào hệ thống giao thông công cộng tốt hơn. Khi nhiều người di chuyển chung bằng phương tiện công cộng, lượng khí thải tính trên mỗi hành khách thấp hơn nhiều so với khi mỗi người lái xe riêng.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>chính phủ nên thu phí người lái xe khi sử dụng phương tiện cá nhân vào giờ cao điểm để giảm ô nhiễm không khí</strong>. Những lập luận được trình bày ở trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Congestion Pricing: Reducing Urban Traffic and Air Pollution",
+              "source": "World Resources Institute (WRI)",
+              "url": "https://www.wri.org/cities",
+              "summary": "Phân tích hiệu quả của chính sách thu phí phương tiện giờ cao điểm tại London, Stockholm và Singapore trong việc giảm kẹt xe và khí thải."
+            },
+            {
+              "title": "Urban Air Pollution and Vehicle Emissions",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/health-topics/air-pollution",
+              "summary": "Đánh giá tác động của khí thải giao thông tại các khu đô thị đông dân đối với sức khỏe cộng đồng và chất lượng không khí."
+            },
+            {
+              "title": "How Peak-Hour Fees Encourage Public Transport Investment",
+              "source": "OECD Transport Policy",
+              "url": "https://www.oecd.org/en/topics/transport.html",
+              "summary": "Trình bày cách nguồn thu và nhu cầu tăng lên từ chính sách thu phí giao thông thúc đẩy phát triển xe buýt, tàu điện và đi chung xe."
+            },
+            {
+              "title": "Why Smoother Traffic Flow Saves Fuel and Cuts Emissions",
+              "source": "BBC Future",
+              "url": "https://www.bbc.com/future",
+              "summary": "Giải thích lý do tình trạng dừng-khởi động liên tục khi tắc đường làm tăng tiêu thụ nhiên liệu và khí thải từ động cơ."
+            }
+          ]
         },
-        "context_vi": "Ùn tắc giao thông và ô nhiễm không khí đã trở thành những vấn đề nghiêm trọng ở nhiều thành phố lớn. Vào giờ cao điểm, số lượng lớn phương tiện cá nhân trên đường có thể dẫn đến thời gian di chuyển dài hơn, mức tiêu thụ nhiên liệu tăng và lượng khí thải độc hại cao hơn. Để giải quyết những vấn đề này, một số người tin rằng các chính phủ nên thu phí người lái xe sử dụng phương tiện của họ trong những giờ giao thông cao điểm.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng chính phủ nên thu phí đối với những người lái xe sử dụng phương tiện vào giờ cao điểm để giảm ô nhiễm không khí? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "context_vi": "Ùn tắc giao thông và ô nhiễm không khí đã trở thành những vấn đề nghiêm trọng tại nhiều thành phố lớn. Trong giờ cao điểm, số lượng lớn phương tiện cá nhân trên đường có thể dẫn đến thời gian di chuyển kéo dài hơn, mức tiêu thụ nhiên liệu tăng cao và lượng khí thải độc hại lớn hơn. Để giải quyết các vấn đề này, một số người tin rằng chính phủ nên thu phí đối với người lái xe khi sử dụng phương tiện trong những khung giờ cao điểm.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý rằng chính phủ nên áp dụng phí đối với người lái xe sử dụng phương tiện trong giờ cao điểm để giảm ô nhiễm không khí? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "tags": "[Opinion / Agree]"
       },
       {
         "id": 25,
