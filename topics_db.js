@@ -190175,517 +190175,188 @@ const ESSAY_DATA = [
         "context": "Deforestation has become a serious environmental issue in many parts of the world. As large areas of forest are being cut down every year, this practice is causing significant damage to the environment and human life.",
         "prompt": "Write an essay to discuss the effects of deforestation. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task fulfillment, Organization, Vocabulary, and Grammar.",
         "details": {
-          "vocab": [
-            {
-              "en": "deforestation",
-              "vi": "nạn phá rừng"
-            },
-            {
-              "en": "cut down trees",
-              "vi": "chặt hạ cây cối"
-            },
-            {
-              "en": "damage to the environment",
-              "vi": "thiệt hại cho môi trường"
-            },
-            {
-              "en": "natural habitats",
-              "vi": "môi trường sống tự nhiên"
-            },
-            {
-              "en": "biodiversity",
-              "vi": "đa dạng sinh học"
-            },
-            {
-              "en": "climate change",
-              "vi": "biến đổi khí hậu"
-            },
-            {
-              "en": "natural disasters",
-              "vi": "thiên tai"
-            },
-            {
-              "en": "absorb carbon dioxide",
-              "vi": "hấp thụ khí carbon dioxide"
-            },
-            {
-              "en": "greenhouse gases",
-              "vi": "khí nhà kính"
-            },
-            {
-              "en": "global warming",
-              "vi": "sự nóng lên toàn cầu"
-            },
-            {
-              "en": "soil erosion",
-              "vi": "xói mòn đất"
-            },
-            {
-              "en": "farming productivity",
-              "vi": "năng suất canh tác"
-            }
-          ],
-          "sample_b1": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main effects.</strong>\n\nOne major effect is that <strong><em>deforestation causes serious damage to the environment and biodiversity</em></strong>. In fact, many forests are natural habitats for animals and plants, so cutting down trees destroys their living environment. In addition, some species may gradually disappear because they cannot survive without forests or find enough food and shelter. As a result, ecosystems become weaker and biodiversity is reduced in many areas around the world.\n\nAnother serious impact is that <strong><em>deforestation contributes to climate change and natural disasters</em></strong>. The main reason is that trees help absorb carbon dioxide and control temperatures in the environment. However, when forests are destroyed, more greenhouse gases remain in the atmosphere and global warming becomes more serious. Consequently, many countries may experience floods, droughts, storms, and soil erosion more frequently than before.\n\nA further consequence is that <strong><em>deforestation negatively affects human life</em></strong>. This is because many local people depend on forests for food, water, medicine, and income in their daily lives. Moreover, environmental damage caused by deforestation can reduce farming productivity and worsen living conditions in these areas. Therefore, many people may face financial difficulties, unemployment, and health problems in the future.\n\nIn conclusion, <strong>deforestation</strong> can lead to several negative effects on both individuals and society. These effects can influence different areas of life. Therefore, governments and citizens should work together to protect forests and plant more trees in the future.",
-          "sample_b2": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main effects of this problem.</strong>\n\nOne major effect is that <strong><em>deforestation causes serious environmental damage and loss of biodiversity</em></strong>. Forests serve as vital natural habitats for millions of plant and animal species, so large-scale tree clearing directly destroys their living environment. Without adequate shelter and food sources, numerous vulnerable species face the threat of extinction. Consequently, natural food chains are disrupted and global biodiversity is significantly reduced.\n\nAnother significant impact is that <strong><em>forest destruction accelerates climate change and intensifies natural disasters</em></strong>. Trees play a crucial role in absorbing carbon dioxide from the atmosphere and stabilizing the global climate. When vast areas of forest are burned or cut down, massive amounts of greenhouse gases remain trapped in the air, and this worsens global warming. Furthermore, the absence of tree roots weakens soil structure, leading to severe soil erosion, flash floods, landslides, and prolonged droughts across many regions.\n\nA further consequence is that <strong><em>deforestation directly threatens human livelihoods and living standards</em></strong>. Millions of indigenous and rural residents rely on forest resources for freshwater, timber, traditional medicine, and daily income. Moreover, the disruption of local water cycles and soil fertility reduces agricultural productivity, pushing farming communities into economic hardship, unemployment, and food insecurity in the long term.\n\nIn conclusion, <strong>deforestation</strong> can have several negative effects on both individuals and society. These consequences can affect various aspects of people's lives and should not be overlooked. Understanding these impacts provides a clearer picture of the seriousness of this issue.",
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "ẢNH HƯỞNG 01: THIỆT HẠI MÔI TRƯỜNG VÀ ĐA DẠNG SINH HỌC",
-                "collocations": [
-                  {
-                    "en": "damage to the environment",
-                    "vi": "thiệt hại cho môi trường"
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học"
-                  },
-                  {
-                    "en": "natural habitats",
-                    "vi": "môi trường sống tự nhiên"
-                  },
-                  {
-                    "en": "ecosystems",
-                    "vi": "hệ sinh thái"
-                  }
-                ],
-                "point_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học.",
-                "point_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                "evidence_vi": "Trên thực tế, nhiều khu rừng là môi trường sống tự nhiên của động thực vật, vì vậy việc chặt phá cây cối sẽ phá hủy môi trường sống của chúng. Ngoài ra, một số loài có thể dần biến mất vì chúng không thể sống sót nếu thiếu rừng hoặc không thể tìm đủ thức ăn và nơi trú ẩn. Kết quả là các hệ sinh thái trở nên yếu đi và đa dạng sinh học bị suy giảm ở nhiều khu vực trên khắp thế giới.",
-                "evidence_en": "In fact, many forests are natural habitats for animals and plants, so cutting down trees destroys their living environment. In addition, some species may gradually disappear because they cannot survive without forests or find enough food and shelter. As a result, ecosystems become weaker and biodiversity is reduced in many areas around the world.",
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation destroys natural habitats and threatens the survival of many plant and animal species.",
+                "point_vi": "Nạn phá rừng phá hủy môi trường sống tự nhiên và đe dọa sự tồn tại của nhiều loài động thực vật.",
                 "point_collocations": [
                   {
-                    "en": "damage to the environment",
-                    "vi": "thiệt hại cho môi trường"
+                    "en": "destroy natural habitats",
+                    "vi": "phá hủy môi trường sống tự nhiên"
                   },
                   {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học"
                   }
                 ],
+                "evidence_en": "Many animals lose their habitats and food sources.\nSome species may have to move to other areas to find new habitats.\nSome species may disappear if they cannot adapt to their new environments.",
+                "evidence_vi": "Nhiều loài động vật mất nơi sinh sống và nguồn thức ăn.\nMột số loài có thể phải di chuyển đến những khu vực khác để tìm nơi sinh sống.\nMột số loài có nguy cơ biến mất nếu không thể thích nghi với môi trường mới.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "natural habitats",
-                      "vi": "môi trường sống tự nhiên"
-                    },
-                    {
-                      "en": "cut down trees",
-                      "vi": "chặt hạ cây cối"
-                    },
-                    {
-                      "en": "in fact",
-                      "vi": "trên thực tế"
-                    },
-                    {
-                      "en": "natural environment",
-                      "vi": "môi trường tự nhiên"
-                    },
-                    {
-                      "en": "living environment",
-                      "vi": "môi trường sống"
+                      "en": "wildlife species",
+                      "vi": "các loài động vật hoang dã"
                     }
                   ],
                   [
                     {
-                      "en": "in addition",
-                      "vi": "ngoài ra / thêm vào đó"
-                    },
-                    {
-                      "en": "gradually",
-                      "vi": "dần dần"
-                    },
-                    {
-                      "en": "damage to the environment",
-                      "vi": "thiệt hại cho môi trường"
+                      "en": "destroy natural habitats",
+                      "vi": "phá hủy môi trường sống tự nhiên"
                     }
                   ],
                   [
                     {
-                      "en": "biodiversity",
-                      "vi": "đa dạng sinh học"
-                    },
-                    {
-                      "en": "ecosystems",
-                      "vi": "hệ sinh thái"
-                    },
-                    {
-                      "en": "as a result",
-                      "vi": "nhờ đó / kết quả là"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "trong dài hạn"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
+                      "en": "face the risk of extinction",
+                      "vi": "đối mặt với nguy cơ tuyệt chủng"
                     }
                   ]
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 02: BIẾN ĐỔI KHÍ HẬU VÀ THIÊN TAI",
-                "collocations": [
-                  {
-                    "en": "contributes to climate change",
-                    "vi": "góp phần vào biến đổi khí hậu"
-                  },
-                  {
-                    "en": "natural disasters",
-                    "vi": "thiên tai"
-                  },
-                  {
-                    "en": "absorb carbon dioxide",
-                    "vi": "hấp thụ khí carbon dioxide"
-                  },
-                  {
-                    "en": "greenhouse gases",
-                    "vi": "khí nhà kính"
-                  },
-                  {
-                    "en": "soil erosion",
-                    "vi": "xói mòn đất"
-                  }
-                ],
-                "point_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên.",
-                "point_en": "Deforestation contributes to climate change and natural disasters.",
-                "evidence_vi": "Lý do chính là cây xanh giúp hấp thụ khí carbon dioxide và điều hòa nhiệt độ trong môi trường. Tuy nhiên, khi rừng bị tàn phá, nhiều khí nhà kính hơn sẽ đọng lại trong khí quyển và hiện tượng nóng lên toàn cầu trở nên nghiêm trọng hơn. Do đó, nhiều quốc gia có thể phải trải qua lũ lụt, hạn hán, bão và xói mòn đất thường xuyên hơn trước.",
-                "evidence_en": "The main reason is that trees help absorb carbon dioxide and control temperatures in the environment. However, when forests are destroyed, more greenhouse gases remain in the atmosphere and global warming becomes more serious. Consequently, many countries may experience floods, droughts, storms, and soil erosion more frequently than before.",
+                "title": "ẢNH HƯỞNG 02: BIẾN ĐỔI KHÍ HẬU VÀ NÓNG LÊN TOÀN CẦU (CLIMATE CHANGE AND GLOBAL WARMING)",
+                "point_en": "Deforestation contributes to climate change and global warming.",
+                "point_vi": "Nạn phá rừng góp phần làm gia tăng biến đổi khí hậu và hiện tượng nóng lên toàn cầu.",
                 "point_collocations": [
-                  {
-                    "en": "contributes to climate change",
-                    "vi": "góp phần vào biến đổi khí hậu"
-                  },
-                  {
-                    "en": "natural disasters",
-                    "vi": "thiên tai"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
                   {
                     "en": "climate change",
                     "vi": "biến đổi khí hậu"
+                  },
+                  {
+                    "en": "global warming",
+                    "vi": "nóng lên toàn cầu"
                   }
                 ],
+                "evidence_en": "Trees absorb carbon dioxide, so cutting down forests reduces the ability to absorb this gas.\nSome forest-burning activities also release more greenhouse gases into the air.\nThis can cause the Earth's temperature to rise.",
+                "evidence_vi": "Cây xanh hấp thụ carbon dioxide, vì vậy việc chặt phá rừng làm giảm khả năng hấp thụ khí này.\nMột số hoạt động đốt rừng còn thải thêm khí nhà kính vào không khí.\nĐiều này khiến nhiệt độ Trái Đất có thể tăng lên.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "absorb carbon dioxide",
                       "vi": "hấp thụ khí carbon dioxide"
-                    },
-                    {
-                      "en": "damage to the environment",
-                      "vi": "thiệt hại cho môi trường"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "trong dài hạn"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
-                    },
-                    {
-                      "en": "in the future",
-                      "vi": "trong tương lai"
                     }
                   ],
                   [
                     {
                       "en": "greenhouse gases",
                       "vi": "khí nhà kính"
-                    },
+                    }
+                  ],
+                  [
                     {
                       "en": "global warming",
-                      "vi": "sự nóng lên toàn cầu"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "trong dài hạn"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
-                    },
-                    {
-                      "en": "in the future",
-                      "vi": "trong tương lai"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "soil erosion",
-                      "vi": "xói mòn đất"
-                    },
-                    {
-                      "en": "consequently",
-                      "vi": "hệ quả là / do đó"
-                    },
-                    {
-                      "en": "frequently",
-                      "vi": "thường xuyên"
+                      "vi": "nóng lên toàn cầu"
                     }
                   ]
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 03: TÁC ĐỘNG TIÊU CỰC ĐẾN ĐỜI SỐNG CON NGƯỜI",
-                "collocations": [
-                  {
-                    "en": "negatively affects human life",
-                    "vi": "ảnh hưởng tiêu cực đến đời sống con người"
-                  },
-                  {
-                    "en": "depend on forests",
-                    "vi": "phụ thuộc vào rừng"
-                  },
-                  {
-                    "en": "farming productivity",
-                    "vi": "năng suất canh tác"
-                  },
-                  {
-                    "en": "financial difficulties",
-                    "vi": "khó khăn tài chính"
-                  }
-                ],
-                "point_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người.",
-                "point_en": "Deforestation negatively affects human life.",
-                "evidence_vi": "Điều này là do nhiều người dân địa phương phụ thuộc vào rừng để có thức ăn, nước uống, thuốc men và thu nhập trong cuộc sống hàng ngày. Hơn nữa, những thiệt hại môi trường do nạn phá rừng gây ra có thể làm giảm năng suất canh tác nông nghiệp và làm xấu đi điều kiện sống ở những khu vực này. Vì vậy, nhiều người có thể phải đối mặt với khó khăn tài chính, thất nghiệp và các vấn đề sức khỏe trong tương lai.",
-                "evidence_en": "This is because many local people depend on forests for food, water, medicine, and income in their daily lives. Moreover, environmental damage caused by deforestation can reduce farming productivity and worsen living conditions in these areas. Therefore, many people may face financial difficulties, unemployment, and health problems in the future.",
-                "point_collocations": [
-                  {
-                    "en": "negatively affects human life",
-                    "vi": "ảnh hưởng tiêu cực đến đời sống con người"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
-                  {
-                    "en": "depend on forests",
-                    "vi": "phụ thuộc vào rừng"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "depend on forests",
-                      "vi": "phụ thuộc vào rừng"
-                    },
-                    {
-                      "en": "on a daily basis",
-                      "vi": "hằng ngày"
-                    },
-                    {
-                      "en": "in daily life",
-                      "vi": "trong đời sống hằng ngày"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "farming productivity",
-                      "vi": "năng suất canh tác"
-                    },
-                    {
-                      "en": "deforestation",
-                      "vi": "nạn phá rừng"
-                    },
-                    {
-                      "en": "moreover",
-                      "vi": "ngoài ra / hơn nữa"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "financial difficulties",
-                      "vi": "khó khăn tài chính"
-                    },
-                    {
-                      "en": "therefore",
-                      "vi": "vì vậy / do đó"
-                    },
-                    {
-                      "en": "in the long run",
-                      "vi": "trong dài hạn"
-                    },
-                    {
-                      "en": "in the long term",
-                      "vi": "trong dài hạn / lâu dài"
-                    },
-                    {
-                      "en": "in the future",
-                      "vi": "trong tương lai"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "ẢNH HƯỞNG 04: LÀM XÓI MÒN ĐẤT VÀ SUY GIẢM NGUỒN NƯỚC SẠCH",
-                "point_vi": "Nạn phá rừng gây xói mòn đất nghiêm trọng và làm giảm nguồn nước sạch.",
-                "point_en": "Deforestation causes serious soil erosion and reduces clean water supplies.",
+                "title": "ẢNH HƯỞNG 03: XÓI MÒN ĐẤT VÀ SUY THOÁI ĐẤT (SOIL EROSION AND LAND DEGRADATION)",
+                "point_en": "Deforestation makes soil more vulnerable to erosion and degradation.",
+                "point_vi": "Nạn phá rừng khiến đất dễ bị xói mòn và suy thoái.",
                 "point_collocations": [
                   {
                     "en": "soil erosion",
                     "vi": "xói mòn đất"
                   },
                   {
-                    "en": "clean water supplies",
-                    "vi": "nguồn cung nước sạch"
+                    "en": "land degradation",
+                    "vi": "suy thoái đất"
                   }
                 ],
-                "evidence_vi": "Khi rừng bị chặt phá, không còn rễ cây giữ chặt lớp đất mặt trên sườn đồi và bờ sông. Do đó, mưa lớn dễ dàng cuốn trôi lớp đất màu mỡ xuống sông hồ và làm nguồn nước sinh hoạt bị đục bẩn. Điều này khiến đất canh tác kém màu mỡ hơn và làm giảm nguồn nước sạch cho cộng đồng.",
-                "evidence_en": "When forests are cut down, there are no tree roots left to hold the soil on hills and riverbanks. As a result, heavy rain easily washes fertile soil into rivers and makes drinking water dirty. This leaves farmland less productive and reduces clean water supplies for local communities.",
+                "evidence_en": "Tree roots hold the soil together, so when trees are cut down, soil can be washed away by heavy rain.\nThe soil may lose essential nutrients for plants.\nThis makes the soil less fertile and more difficult to farm.",
+                "evidence_vi": "Rễ cây giúp giữ đất, vì vậy khi cây bị chặt, đất dễ bị cuốn trôi bởi mưa lớn.\nĐất có thể mất đi các chất dinh dưỡng cần thiết cho cây trồng.\nĐiều này khiến đất trở nên kém màu mỡ và khó canh tác hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "tree roots",
-                      "vi": "rễ cây"
-                    },
-                    {
-                      "en": "hold the soil",
-                      "vi": "giữ đất"
+                      "en": "cut down trees",
+                      "vi": "chặt cây"
                     }
                   ],
                   [
                     {
-                      "en": "fertile soil",
-                      "vi": "đất màu mỡ"
-                    },
-                    {
-                      "en": "drinking water",
-                      "vi": "nước uống"
+                      "en": "nutrient-rich topsoil",
+                      "vi": "lớp đất mặt giàu chất dinh dưỡng"
                     }
                   ],
                   [
                     {
-                      "en": "less productive",
-                      "vi": "kém màu mỡ / năng suất hơn"
-                    },
-                    {
-                      "en": "clean water supplies",
-                      "vi": "nguồn cung nước sạch"
+                      "en": "soil fertility",
+                      "vi": "độ màu mỡ của đất"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "soil erosion",
-                    "vi": "xói mòn đất"
-                  },
-                  {
-                    "en": "clean water supplies",
-                    "vi": "nguồn cung nước sạch"
-                  },
-                  {
-                    "en": "tree roots",
-                    "vi": "rễ cây"
-                  },
-                  {
-                    "en": "hold the soil",
-                    "vi": "giữ đất"
-                  },
-                  {
-                    "en": "fertile soil",
-                    "vi": "đất màu mỡ"
-                  },
-                  {
-                    "en": "drinking water",
-                    "vi": "nước uống"
-                  },
-                  {
-                    "en": "less productive",
-                    "vi": "kém màu mỡ / năng suất hơn"
-                  }
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 05: LÀM TĂNG Ô NHIỄM KHÔNG KHÍ VÀ TỔN HẠI KINH TẾ LÂU DÀI",
-                "point_vi": "Phá rừng làm chất lượng không khí kém đi và gây thiệt hại kinh tế lâu dài cho nhiều quốc gia.",
-                "point_en": "Deforestation worsens air quality and causes long-term economic losses for many countries.",
+                "title": "ẢNH HƯỞNG 04: GIA TĂNG NGUY CƠ LŨ LỤT VÀ THIÊN TAI (INCREASED RISK OF FLOODS AND NATURAL DISASTERS)",
+                "point_en": "Deforestation can increase the risk of floods and certain natural disasters in many areas.",
+                "point_vi": "Phá rừng có thể làm tăng nguy cơ lũ lụt và một số thiên tai tại nhiều khu vực.",
                 "point_collocations": [
                   {
-                    "en": "worsen air quality",
-                    "vi": "làm xấu đi chất lượng không khí"
-                  },
-                  {
-                    "en": "economic losses",
-                    "vi": "thiệt hại kinh tế"
+                    "en": "natural disasters",
+                    "vi": "thiên tai"
                   }
                 ],
-                "evidence_vi": "Việc đốt rừng lấy đất tạo ra rất nhiều khói bụi độc hại làm không khí trở nên ô nhiễm nặng. Bên cạnh đó, chính phủ phải chi khoản tiền lớn để khắc phục thiệt hại do lũ lụt và sạt lở đất gây ra. Ngoài ra, nhiều địa phương còn mất đi nguồn thu từ du lịch sinh thái khi cảnh quan thiên nhiên bị phá hủy.",
-                "evidence_en": "Burning forests for land creates thick harmful smoke that severely pollutes the air. Besides, governments have to spend large amounts of money repairing damage from floods and landslides. Furthermore, many areas lose income from eco-tourism when natural scenery is destroyed.",
+                "evidence_en": "Trees absorb rainwater, so when forests disappear, surface water runoff may increase.\nThis may cause floods to occur more frequently in some areas.\nPeople may lose their homes and property because of natural disasters.",
+                "evidence_vi": "Cây xanh hấp thụ nước mưa, vì vậy khi rừng biến mất, lượng nước chảy trên bề mặt đất có thể tăng lên.\nĐiều này có thể khiến lũ lụt xảy ra thường xuyên hơn ở một số khu vực.\nNgười dân có thể mất nhà cửa và tài sản do thiên tai.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "harmful smoke",
-                      "vi": "khói độc hại"
-                    },
-                    {
-                      "en": "pollute the air",
-                      "vi": "làm ô nhiễm không khí"
+                      "en": "surface water runoff",
+                      "vi": "dòng chảy nước trên bề mặt"
                     }
                   ],
                   [
                     {
-                      "en": "repair damage",
-                      "vi": "khắc phục thiệt hại"
-                    },
-                    {
-                      "en": "floods and landslides",
-                      "vi": "lũ lụt và sạt lở đất"
+                      "en": "flash floods",
+                      "vi": "lũ quét"
                     }
                   ],
                   [
                     {
-                      "en": "eco-tourism",
-                      "vi": "du lịch sinh thái"
-                    },
-                    {
-                      "en": "natural scenery",
-                      "vi": "cảnh quan thiên nhiên"
+                      "en": "natural disasters",
+                      "vi": "thiên tai"
                     }
                   ]
-                ],
-                "collocations": [
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN SINH KẾ VÀ ĐIỀU KIỆN SỐNG CỦA CON NGƯỜI (NEGATIVE IMPACTS ON HUMAN LIVELIHOODS AND LIVING CONDITIONS)",
+                "point_en": "Deforestation can negatively affect the livelihoods and living conditions of communities that depend on forests.",
+                "point_vi": "Nạn phá rừng có thể ảnh hưởng tiêu cực đến sinh kế và điều kiện sống của những cộng đồng phụ thuộc vào rừng.",
+                "point_collocations": [
                   {
-                    "en": "worsen air quality",
-                    "vi": "làm xấu đi chất lượng không khí"
+                    "en": "human livelihoods",
+                    "vi": "sinh kế của con người"
                   },
                   {
-                    "en": "economic losses",
-                    "vi": "thiệt hại kinh tế"
-                  },
-                  {
-                    "en": "harmful smoke",
-                    "vi": "khói độc hại"
-                  },
-                  {
-                    "en": "pollute the air",
-                    "vi": "làm ô nhiễm không khí"
-                  },
-                  {
-                    "en": "repair damage",
-                    "vi": "khắc phục thiệt hại"
-                  },
-                  {
-                    "en": "floods and landslides",
-                    "vi": "lũ lụt và sạt lở đất"
-                  },
-                  {
-                    "en": "eco-tourism",
-                    "vi": "du lịch sinh thái"
-                  },
-                  {
-                    "en": "natural scenery",
-                    "vi": "cảnh quan thiên nhiên"
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
                   }
+                ],
+                "evidence_en": "People living near forests may lose sources of food and natural materials.\nSome people may lose their jobs in activities related to forest resources.\nThis can make their lives more difficult.",
+                "evidence_vi": "Người dân sống gần rừng có thể mất nguồn thực phẩm và nguyên liệu tự nhiên.\nMột số người có thể mất việc làm trong các hoạt động liên quan đến tài nguyên rừng.\nĐiều này có thể khiến cuộc sống của họ trở nên khó khăn hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural resources",
+                      "vi": "tài nguyên thiên nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sources of income",
+                      "vi": "nguồn thu nhập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
                 ]
               }
             ],
@@ -190694,92 +190365,32 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "ẢNH HƯỞNG 01: SUY THOÁI HỆ SINH THÁI VÀ MẤT ĐA DẠNG SINH HỌC",
-                "collocations": [
-                  {
-                    "en": "ecological degradation",
-                    "vi": "suy thoái sinh thái"
-                  },
-                  {
-                    "en": "loss of biodiversity",
-                    "vi": "sự suy giảm đa dạng sinh học"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học"
-                  },
-                  {
-                    "en": "irreplaceable habitats",
-                    "vi": "môi trường sống không thể thay thế"
-                  },
-                  {
-                    "en": "be deprived of",
-                    "vi": "bị tước đoạt"
-                  },
-                  {
-                    "en": "breeding grounds",
-                    "vi": "nơi sinh sản"
-                  },
-                  {
-                    "en": "brink of extinction",
-                    "vi": "bờ vực tuyệt chủng"
-                  },
-                  {
-                    "en": "food chains",
-                    "vi": "chuỗi thức ăn"
-                  },
-                  {
-                    "en": "balance of ecosystems",
-                    "vi": "sự cân bằng hệ sinh thái"
-                  }
-                ],
-                "point_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học.",
-                "point_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                "evidence_vi": "Các khu rừng nhiệt đới là môi trường sống tự nhiên không thể thay thế của hàng triệu loài động thực vật quý hiếm. Khi hoạt động khai thác gỗ quy mô lớn diễn ra, nhiều loài sinh vật bị tước đoạt nơi trú ẩn, nguồn thức ăn và không gian sinh sản. Chẳng hạn, nạn phá rừng tại nhiều vùng nhiệt đới đang đẩy các loài như đười ươi và hổ rừng đến bờ vực tuyệt chủng. Về lâu dài, sự biến mất của các loài chủ chốt này sẽ phá vỡ chuỗi thức ăn và làm mất cân bằng hệ sinh thái tự nhiên.",
-                "evidence_en": "Tropical forests serve as irreplaceable natural habitats for millions of plant and animal species. When large-scale logging occurs, countless organisms are deprived of shelter, food sources, and breeding grounds. For example, extensive forest clearance in tropical regions has pushed endangered species such as orangutans and tigers to the brink of extinction. Over time, losing these vital species breaks food chains and severely disrupts the balance of natural ecosystems.",
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation destroys natural habitats and threatens the survival of many plant and animal species.",
+                "point_vi": "Nạn phá rừng phá hủy môi trường sống tự nhiên và đe dọa sự tồn tại của nhiều loài động thực vật.",
                 "point_collocations": [
                   {
-                    "en": "ecological degradation",
-                    "vi": "suy thoái sinh thái"
+                    "en": "destroy natural habitats",
+                    "vi": "phá hủy môi trường sống tự nhiên"
                   },
                   {
                     "en": "loss of biodiversity",
-                    "vi": "sự suy giảm đa dạng sinh học"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học"
+                    "vi": "suy giảm đa dạng sinh học"
                   }
                 ],
+                "evidence_en": "Cutting down forests destroys the places where many wild animals live, reproduce and find food.\nSpecies that cannot move or adapt to new environments may face the risk of extinction.\nThe disappearance of certain species can disrupt food chains and upset ecological balance.\nThis reduces biodiversity and affects the stability of natural ecosystems.",
+                "evidence_vi": "Việc chặt phá rừng làm mất đi nơi trú ẩn, sinh sản và kiếm ăn của nhiều loài động vật hoang dã.\nNhững loài không thể di chuyển hoặc thích nghi với môi trường mới có thể đối mặt với nguy cơ tuyệt chủng.\nSự biến mất của một số loài có thể phá vỡ chuỗi thức ăn và làm mất cân bằng hệ sinh thái.\nĐiều này làm suy giảm đa dạng sinh học và ảnh hưởng đến sự ổn định của các hệ sinh thái tự nhiên.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "irreplaceable habitats",
-                      "vi": "môi trường sống không thể thay thế"
+                      "en": "wildlife species",
+                      "vi": "các loài động vật hoang dã"
                     }
                   ],
                   [
                     {
-                      "en": "be deprived of",
-                      "vi": "bị tước đoạt"
-                    },
-                    {
-                      "en": "breeding grounds",
-                      "vi": "nơi sinh sản"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "brink of extinction",
-                      "vi": "bờ vực tuyệt chủng"
+                      "en": "face the risk of extinction",
+                      "vi": "đối mặt với nguy cơ tuyệt chủng"
                     }
                   ],
                   [
@@ -190788,1048 +190399,722 @@ const ESSAY_DATA = [
                       "vi": "chuỗi thức ăn"
                     },
                     {
-                      "en": "balance of ecosystems",
-                      "vi": "sự cân bằng hệ sinh thái"
+                      "en": "ecological balance",
+                      "vi": "cân bằng sinh thái"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "loss of biodiversity",
+                      "vi": "suy giảm đa dạng sinh học"
                     }
                   ]
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 02: THÚC ĐẨY BIẾN ĐỔI KHÍ HẬU VÀ THIÊN TAI CỰC ĐOAN",
-                "collocations": [
-                  {
-                    "en": "accelerate climate change",
-                    "vi": "thúc đẩy biến đổi khí hậu"
-                  },
+                "title": "ẢNH HƯỞNG 02: BIẾN ĐỔI KHÍ HẬU VÀ NÓNG LÊN TOÀN CẦU (CLIMATE CHANGE AND GLOBAL WARMING)",
+                "point_en": "Deforestation contributes to climate change and global warming.",
+                "point_vi": "Nạn phá rừng góp phần làm gia tăng biến đổi khí hậu và hiện tượng nóng lên toàn cầu.",
+                "point_collocations": [
                   {
                     "en": "climate change",
                     "vi": "biến đổi khí hậu"
                   },
                   {
-                    "en": "natural disasters",
-                    "vi": "thiên tai"
-                  },
-                  {
-                    "en": "regulate global climate",
-                    "vi": "điều hòa khí hậu toàn cầu"
-                  },
-                  {
-                    "en": "accumulate in the atmosphere",
-                    "vi": "tích tụ trong khí quyển"
-                  },
-                  {
-                    "en": "intensify global warming",
-                    "vi": "làm trầm trọng sự nóng lên toàn cầu"
-                  },
-                  {
-                    "en": "forest cover",
-                    "vi": "độ che phủ rừng"
-                  },
-                  {
-                    "en": "flash floods and landslides",
-                    "vi": "lũ quét và sạt lở đất"
-                  },
-                  {
-                    "en": "prolonged droughts",
-                    "vi": "hạn hán kéo dài"
-                  },
-                  {
-                    "en": "devastating floods",
-                    "vi": "lũ lụt tàn khốc"
+                    "en": "global warming",
+                    "vi": "nóng lên toàn cầu"
                   }
                 ],
-                "point_vi": "Việc tàn phá rừng làm gia tăng biến đổi khí hậu và khiến thiên tai xảy ra dữ dội hơn.",
-                "point_en": "Forest destruction accelerates climate change and intensifies natural disasters.",
-                "evidence_vi": "Cây xanh đóng vai trò thiết yếu trong việc hấp thụ khí carbon dioxide và điều hòa khí hậu toàn cầu. Khi hàng triệu héc-ta rừng bị đốn hạ hoặc đốt cháy, lượng khí nhà kính tích tụ ngày càng lớn trong khí quyển và đẩy nhanh sự nóng lên toàn cầu. Đồng thời, việc mất đi thảm thực vật che phủ khiến đất không còn khả năng giữ nước mưa, làm gia tăng lũ quét và sạt lở đất dữ dội. Ví dụ, nhiều khu vực miền núi từng có rừng rậm nay thường xuyên hứng chịu hạn hán kéo dài vào mùa khô và ngập lụt nặng vào mùa mưa.",
-                "evidence_en": "Trees play a vital role in absorbing carbon dioxide and regulating the global climate. When millions of hectares of forest are cleared or burned, vast amounts of greenhouse gases accumulate in the atmosphere and intensify global warming. Meanwhile, the loss of forest cover removes the land's capacity to retain rainwater, triggering severe flash floods and landslides. For instance, formerly forested mountain regions now frequently endure prolonged droughts in dry seasons and devastating floods during storms.",
-                "point_collocations": [
-                  {
-                    "en": "accelerate climate change",
-                    "vi": "thúc đẩy biến đổi khí hậu"
-                  },
-                  {
-                    "en": "climate change",
-                    "vi": "biến đổi khí hậu"
-                  },
-                  {
-                    "en": "natural disasters",
-                    "vi": "thiên tai"
-                  }
-                ],
+                "evidence_en": "Forests play an important role in absorbing and storing carbon dioxide from the atmosphere.\nWhen trees are cut down or burned, the carbon stored in them can be released into the atmosphere.\nAt the same time, the reduction in forest areas means that the Earth loses part of its capacity to absorb greenhouse gases.\nThis contributes to global warming and makes related climate impacts more severe.",
+                "evidence_vi": "Rừng đóng vai trò quan trọng trong việc hấp thụ và lưu trữ carbon dioxide từ khí quyển.\nKhi cây bị chặt hoặc đốt, lượng carbon được lưu trữ trong cây có thể được giải phóng vào khí quyển.\nĐồng thời, diện tích rừng giảm khiến Trái Đất mất đi một phần khả năng hấp thụ khí nhà kính.\nĐiều này góp phần làm trầm trọng thêm hiện tượng nóng lên toàn cầu và các tác động liên quan đến khí hậu.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "regulate global climate",
-                      "vi": "điều hòa khí hậu toàn cầu"
+                      "en": "absorb carbon dioxide",
+                      "vi": "hấp thụ khí carbon dioxide"
                     }
                   ],
                   [
                     {
-                      "en": "accumulate in the atmosphere",
-                      "vi": "tích tụ trong khí quyển"
-                    },
-                    {
-                      "en": "intensify global warming",
-                      "vi": "làm trầm trọng sự nóng lên toàn cầu"
+                      "en": "release carbon into the atmosphere",
+                      "vi": "giải phóng carbon vào khí quyển"
                     }
                   ],
                   [
                     {
-                      "en": "forest cover",
-                      "vi": "độ che phủ rừng"
-                    },
-                    {
-                      "en": "flash floods and landslides",
-                      "vi": "lũ quét và sạt lở đất"
+                      "en": "greenhouse gases",
+                      "vi": "khí nhà kính"
                     }
                   ],
                   [
                     {
-                      "en": "prolonged droughts",
-                      "vi": "hạn hán kéo dài"
-                    },
-                    {
-                      "en": "devastating floods",
-                      "vi": "lũ lụt tàn khốc"
+                      "en": "global warming",
+                      "vi": "nóng lên toàn cầu"
                     }
                   ]
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 03: ĐE DỌA SINH KẾ VÀ ĐỜI SỐNG CON NGƯỜI",
-                "collocations": [
-                  {
-                    "en": "threaten human livelihoods",
-                    "vi": "đe dọa sinh kế của con người"
-                  },
-                  {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
-                  {
-                    "en": "indigenous communities",
-                    "vi": "các cộng đồng bản địa"
-                  },
-                  {
-                    "en": "forest resources",
-                    "vi": "tài nguyên rừng"
-                  },
-                  {
-                    "en": "traditional livelihoods",
-                    "vi": "sinh kế truyền thống"
-                  },
-                  {
-                    "en": "migrate in search of work",
-                    "vi": "di cư tìm việc làm"
-                  },
-                  {
-                    "en": "erratic rainfall",
-                    "vi": "lượng mưa thất thường"
-                  },
-                  {
-                    "en": "agricultural productivity",
-                    "vi": "năng suất nông nghiệp"
-                  },
-                  {
-                    "en": "food insecurity",
-                    "vi": "mất an ninh lương thực"
-                  },
-                  {
-                    "en": "living standards",
-                    "vi": "mức sống"
-                  }
-                ],
-                "point_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người.",
-                "point_en": "Deforestation directly threatens human livelihoods and living standards.",
-                "evidence_vi": "Hàng triệu cư dân nông thôn và cộng đồng bản địa phụ thuộc trực tiếp vào tài nguyên rừng để có lương thực, dược liệu và nguồn thu nhập hằng ngày. Khi rừng bị tàn phá, sinh kế truyền thống của họ bị đe dọa nghiêm trọng và nhiều gia đình buộc phải rời bỏ quê hương tìm việc làm. Hơn nữa, tình trạng thoái hóa đất và biến đổi thời tiết do phá rừng làm sụt giảm mạnh năng suất nông nghiệp ở các vùng lân cận. Hệ quả là nhiều hộ gia đình dễ rơi vào cảnh nghèo đói, mất an ninh lương thực và suy giảm chất lượng sống.",
-                "evidence_en": "Millions of rural residents and indigenous communities rely directly on forest resources for food, traditional medicine, and daily income. When woodlands are destroyed, their traditional livelihoods are severely threatened, forcing many families to migrate in search of work. Furthermore, soil degradation and erratic rainfall caused by deforestation substantially lower agricultural productivity in surrounding areas. Consequently, vulnerable rural households face heightened economic hardship, food insecurity, and declining living standards.",
+                "title": "ẢNH HƯỞNG 03: XÓI MÒN ĐẤT VÀ SUY THOÁI ĐẤT (SOIL EROSION AND LAND DEGRADATION)",
+                "point_en": "Deforestation makes soil more vulnerable to erosion and degradation.",
+                "point_vi": "Nạn phá rừng khiến đất dễ bị xói mòn và suy thoái.",
                 "point_collocations": [
                   {
-                    "en": "threaten human livelihoods",
-                    "vi": "đe dọa sinh kế của con người"
+                    "en": "soil erosion",
+                    "vi": "xói mòn đất"
                   },
                   {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng"
-                  },
-                  {
-                    "en": "indigenous communities",
-                    "vi": "các cộng đồng bản địa"
-                  }
-                ],
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "indigenous communities",
-                      "vi": "cộng đồng bản địa"
-                    },
-                    {
-                      "en": "forest resources",
-                      "vi": "tài nguyên rừng"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "traditional livelihoods",
-                      "vi": "sinh kế truyền thống"
-                    },
-                    {
-                      "en": "migrate in search of work",
-                      "vi": "di cư tìm việc làm"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "erratic rainfall",
-                      "vi": "lượng mưa thất thường"
-                    },
-                    {
-                      "en": "agricultural productivity",
-                      "vi": "năng suất nông nghiệp"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "food insecurity",
-                      "vi": "mất an ninh lương thực"
-                    },
-                    {
-                      "en": "living standards",
-                      "vi": "mức sống"
-                    }
-                  ]
-                ]
-              },
-              {
-                "title": "ẢNH HƯỞNG 04: GÂY XÓI MÒN ĐẤT VÀ PHÁ VỠ CHU TRÌNH NƯỚC TỰ NHIÊN",
-                "point_vi": "Việc chặt phá rừng quy mô lớn đẩy nhanh quá trình xói mòn đất và làm gián đoạn chu trình nước tự nhiên.",
-                "point_en": "Large-scale forest clearance accelerates soil degradation and disrupts the natural water cycle.",
-                "point_collocations": [
-                  {
-                    "en": "soil degradation",
+                    "en": "land degradation",
                     "vi": "suy thoái đất"
-                  },
-                  {
-                    "en": "natural water cycle",
-                    "vi": "chu trình nước tự nhiên"
                   }
                 ],
-                "evidence_vi": "Hệ thống rễ cây vững chắc có chức năng cố định lớp đất mặt giàu dinh dưỡng và giúp nước mưa thấm chậm xuống các tầng chứa nước ngầm. Khi lớp phủ thực vật bị cạo sạch, mưa lớn nhanh chóng cuốn trôi đất màu, để lại những vùng đất cằn cỗi khó phục hồi. Cùng lúc đó, lượng bùn đất trôi xuống làm bồi lắng lòng sông, gây ô nhiễm nguồn nước ngọt và làm giảm khả năng tích nước của hồ chứa. Chẳng hạn, nhiều con sông chảy qua các vùng đồi trọc thường rơi vào tình trạng đục ngầu và cạn kiệt nhanh chóng vào mùa khô.",
-                "evidence_en": "Extensive tree root systems anchor nutrient-rich topsoil and allow rainwater to filter gradually into underground aquifers. Once forest vegetation is stripped away, heavy downpours rapidly wash away fertile soil, leaving behind barren land that is difficult to restore. Simultaneously, eroded sediment clogs riverbeds, pollutes freshwater supplies, and reduces the storage capacity of reservoirs. For example, rivers flowing through deforested hills often become heavily silted and dry up far more quickly during dry months.",
+                "evidence_en": "Tree root systems hold soil layers together and help prevent soil erosion.\nWhen vegetation cover is removed, soil becomes more vulnerable to being washed away by rain and eroded by wind.\nThe nutrient-rich topsoil may be lost, reducing agricultural productivity.\nIn the long term, the land may become barren and difficult to restore for agricultural use.",
+                "evidence_vi": "Hệ thống rễ cây giúp liên kết các lớp đất và hạn chế tình trạng đất bị rửa trôi.\nKhi lớp phủ thực vật bị loại bỏ, đất dễ bị cuốn trôi bởi nước mưa và bị gió làm xói mòn.\nLớp đất mặt giàu chất dinh dưỡng có thể bị mất đi, làm giảm khả năng sản xuất nông nghiệp.\nVề lâu dài, đất có thể trở nên khô cằn và khó phục hồi để phục vụ sản xuất.",
                 "evidence_collocations": [
+                  [
+                    {
+                      "en": "soil erosion",
+                      "vi": "xói mòn đất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "land degradation",
+                      "vi": "suy thoái đất"
+                    }
+                  ],
                   [
                     {
                       "en": "nutrient-rich topsoil",
-                      "vi": "tầng đất mặt giàu dinh dưỡng"
-                    },
-                    {
-                      "en": "underground aquifers",
-                      "vi": "tầng chứa nước ngầm"
+                      "vi": "lớp đất mặt giàu chất dinh dưỡng"
                     }
                   ],
                   [
                     {
-                      "en": "barren land",
-                      "vi": "vùng đất cằn cỗi"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "eroded sediment",
-                      "vi": "bùn đất bị xói mòn"
-                    },
-                    {
-                      "en": "storage capacity",
-                      "vi": "khả năng tích trữ"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "deforested hills",
-                      "vi": "đồi trọc do phá rừng"
-                    },
-                    {
-                      "en": "heavily silted",
-                      "vi": "bị bồi lắng nặng"
+                      "en": "soil fertility",
+                      "vi": "độ màu mỡ của đất"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "soil degradation",
-                    "vi": "suy thoái đất"
-                  },
-                  {
-                    "en": "natural water cycle",
-                    "vi": "chu trình nước tự nhiên"
-                  },
-                  {
-                    "en": "nutrient-rich topsoil",
-                    "vi": "tầng đất mặt giàu dinh dưỡng"
-                  },
-                  {
-                    "en": "underground aquifers",
-                    "vi": "tầng chứa nước ngầm"
-                  },
-                  {
-                    "en": "barren land",
-                    "vi": "vùng đất cằn cỗi"
-                  },
-                  {
-                    "en": "eroded sediment",
-                    "vi": "bùn đất bị xói mòn"
-                  },
-                  {
-                    "en": "storage capacity",
-                    "vi": "khả năng tích trữ"
-                  },
-                  {
-                    "en": "deforested hills",
-                    "vi": "đồi trọc do phá rừng"
-                  },
-                  {
-                    "en": "heavily silted",
-                    "vi": "bị bồi lắng nặng"
-                  }
                 ]
               },
               {
-                "title": "ẢNH HƯỞNG 05: GIA TĂNG Ô NHIỄM KHÔNG KHÍ VÀ GÁNH NẶNG KINH TẾ LÂU DÀI",
-                "point_vi": "Nạn phá rừng làm suy giảm nghiêm trọng chất lượng không khí và gây ra những tổn thất kinh tế nặng nề về lâu dài.",
-                "point_en": "Deforestation significantly degrades air quality and inflicts heavy long-term economic costs.",
+                "title": "ẢNH HƯỞNG 04: GIA TĂNG NGUY CƠ LŨ LỤT VÀ THIÊN TAI (INCREASED RISK OF FLOODS AND NATURAL DISASTERS)",
+                "point_en": "Deforestation can increase the risk of floods and certain natural disasters in many areas.",
+                "point_vi": "Phá rừng có thể làm tăng nguy cơ lũ lụt và một số thiên tai tại nhiều khu vực.",
                 "point_collocations": [
                   {
-                    "en": "degrade air quality",
-                    "vi": "làm suy giảm chất lượng không khí"
+                    "en": "flash floods",
+                    "vi": "lũ quét"
                   },
                   {
-                    "en": "long-term economic costs",
-                    "vi": "tổn thất kinh tế dài hạn"
+                    "en": "landslides",
+                    "vi": "sạt lở đất"
                   }
                 ],
-                "evidence_vi": "Phương thức đốt rừng làm nương rẫy thải ra những đám khói mù dày đặc chứa nhiều hạt bụi độc hại, làm suy giảm nghiêm trọng chất lượng không khí. Lớp khói bụi này có thể lan rộng sang các đô thị lân cận, làm tăng tỷ lệ bệnh hô hấp và gây gián đoạn sinh hoạt hằng ngày. Bên cạnh tổn hại sức khỏe, ngân sách quốc gia còn phải gánh chịu chi phí khổng lồ để khắc phục hậu quả thiên tai và mất đi nguồn thu bền vững từ du lịch sinh thái. Vì vậy, lợi ích kinh tế ngắn hạn từ việc khai thác gỗ không bao giờ có thể bù đắp những tổn thất nặng nề về lâu dài.",
-                "evidence_en": "Slash-and-burn clearing releases thick clouds of toxic haze filled with fine pollutants that severely degrade regional air quality. This hazardous smoke can drift across neighboring cities, increasing respiratory illnesses and disrupting everyday activities. Beyond public health costs, national budgets are heavily strained by disaster recovery expenses while losing sustainable revenue from eco-tourism. Therefore, the short-term financial gains from logging can never outweigh the devastating long-term economic losses.",
+                "evidence_en": "Forests help retain rainwater and slow down surface runoff.\nWhen trees are removed, rainwater can flow quickly into rivers and residential areas, increasing the risk of flash floods and flooding.\nIn mountainous areas, the loss of vegetation cover can also increase the risk of landslides.\nThese disasters can cause damage to human lives, property and infrastructure.",
+                "evidence_vi": "Rừng giúp giữ nước mưa và làm chậm dòng chảy trên bề mặt đất.\nKhi cây bị chặt phá, nước mưa có thể chảy nhanh xuống sông và khu dân cư, làm tăng nguy cơ lũ quét và ngập lụt.\nỞ những khu vực đồi núi, việc mất lớp phủ thực vật còn có thể làm tăng nguy cơ sạt lở đất.\nNhững thiên tai này có thể gây thiệt hại về người, tài sản và cơ sở hạ tầng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "slash-and-burn clearing",
-                      "vi": "phát quang đốt rừng"
-                    },
-                    {
-                      "en": "toxic haze",
-                      "vi": "khói mù độc hại"
+                      "en": "surface water runoff",
+                      "vi": "dòng chảy nước trên bề mặt"
                     }
                   ],
                   [
                     {
-                      "en": "respiratory illnesses",
-                      "vi": "bệnh về đường hô hấp"
+                      "en": "flash floods",
+                      "vi": "lũ quét"
                     }
                   ],
                   [
                     {
-                      "en": "disaster recovery expenses",
-                      "vi": "chi phí khắc phục thiên tai"
-                    },
-                    {
-                      "en": "sustainable revenue",
-                      "vi": "nguồn thu bền vững"
+                      "en": "landslides",
+                      "vi": "sạt lở đất"
                     }
                   ],
                   [
                     {
-                      "en": "short-term financial gains",
-                      "vi": "lợi ích tài chính ngắn hạn"
-                    },
-                    {
-                      "en": "long-term economic losses",
-                      "vi": "tổn thất kinh tế dài hạn"
+                      "en": "natural disasters",
+                      "vi": "thiên tai"
                     }
                   ]
-                ],
-                "collocations": [
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN SINH KẾ VÀ ĐIỀU KIỆN SỐNG CỦA CON NGƯỜI (NEGATIVE IMPACTS ON HUMAN LIVELIHOODS AND LIVING CONDITIONS)",
+                "point_en": "Deforestation can negatively affect the livelihoods and living conditions of communities that depend on forests.",
+                "point_vi": "Nạn phá rừng có thể ảnh hưởng tiêu cực đến sinh kế và điều kiện sống của những cộng đồng phụ thuộc vào rừng.",
+                "point_collocations": [
                   {
-                    "en": "degrade air quality",
-                    "vi": "làm suy giảm chất lượng không khí"
+                    "en": "human livelihoods",
+                    "vi": "sinh kế của con người"
                   },
                   {
-                    "en": "long-term economic costs",
-                    "vi": "tổn thất kinh tế dài hạn"
-                  },
-                  {
-                    "en": "slash-and-burn clearing",
-                    "vi": "phát quang đốt rừng"
-                  },
-                  {
-                    "en": "toxic haze",
-                    "vi": "khói mù độc hại"
-                  },
-                  {
-                    "en": "respiratory illnesses",
-                    "vi": "bệnh về đường hô hấp"
-                  },
-                  {
-                    "en": "disaster recovery expenses",
-                    "vi": "chi phí khắc phục thiên tai"
-                  },
-                  {
-                    "en": "sustainable revenue",
-                    "vi": "nguồn thu bền vững"
-                  },
-                  {
-                    "en": "short-term financial gains",
-                    "vi": "lợi ích tài chính ngắn hạn"
-                  },
-                  {
-                    "en": "long-term economic losses",
-                    "vi": "tổn thất kinh tế dài hạn"
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
                   }
+                ],
+                "evidence_en": "Many local communities depend on forests for food, medicinal plants and other resources for daily life.\nWhen forests are destroyed, they may lose income from activities such as forest product collection and ecotourism.\nThe loss of natural resources can make it difficult for these communities to maintain their livelihoods in the long term.\nThis may increase poverty and affect people's quality of life.",
+                "evidence_vi": "Nhiều cộng đồng địa phương phụ thuộc vào rừng để có thực phẩm, dược liệu và các nguồn tài nguyên phục vụ cuộc sống.\nKhi rừng bị phá hủy, họ có thể mất nguồn thu nhập từ các hoạt động như khai thác lâm sản và du lịch sinh thái.\nSự suy giảm tài nguyên thiên nhiên có thể khiến những cộng đồng này gặp khó khăn trong việc duy trì sinh kế lâu dài.\nĐiều này có thể làm gia tăng tình trạng nghèo đói và ảnh hưởng đến chất lượng cuộc sống của người dân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sources of income",
+                      "vi": "nguồn thu nhập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "natural resources",
+                      "vi": "tài nguyên thiên nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
                 ]
               }
             ],
             "drawbacks": []
           },
-          "translation_b1": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo những cách khác nhau. <strong>Bài tiểu luận này sẽ thảo luận về những tác động chính của nó.</strong>\n\nMột tác động lớn là <strong><em>nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học</em></strong>. Trên thực tế, nhiều khu rừng là môi trường sống tự nhiên của các loài động thực vật, vì vậy việc chặt phá cây cối sẽ hủy hoại môi trường sống của chúng. Ngoài ra, một số loài có thể dần biến mất vì chúng không thể sống sót nếu thiếu rừng hoặc không thể tìm đủ thức ăn và nơi trú ẩn. Kết quả là các hệ sinh thái trở nên suy yếu và đa dạng sinh học bị sụt giảm ở nhiều khu vực trên thế giới.\n\nMột ảnh hưởng nghiêm trọng khác là <strong><em>nạn phá rừng góp phần gây ra biến đổi khí hậu và thiên tai</em></strong>. Lý do chính là cây xanh giúp hấp thụ khí carbon dioxide và điều hòa nhiệt độ trong môi trường. Tuy nhiên, khi rừng bị tàn phá, nhiều khí nhà kính hơn sẽ đọng lại trong bầu khí quyển và hiện tượng nóng lên toàn cầu trở nên nghiêm trọng hơn. Do đó, nhiều quốc gia có thể phải hứng chịu lũ lụt, hạn hán, bão và xói mòn đất thường xuyên hơn trước đây.\n\nMột hệ quả nữa là <strong><em>nạn phá rừng tác động tiêu cực đến đời sống của con người</em></strong>. Điều này là do nhiều người dân địa phương phụ thuộc vào rừng để có thức ăn, nước uống, thuốc men và thu nhập trong cuộc sống hằng ngày. Hơn nữa, những thiệt hại môi trường do nạn phá rừng gây ra có thể làm giảm năng suất canh tác nông nghiệp và làm xấu đi điều kiện sống tại các khu vực này. Vì vậy, nhiều người có thể phải đối mặt với khó khăn tài chính, thất nghiệp và các vấn đề sức khỏe trong tương lai.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể dẫn đến nhiều tác động tiêu cực cho cả cá nhân và xã hội. Những tác động này ảnh hưởng đến nhiều lĩnh vực của đời sống. Vì vậy, chính phủ và người dân cần chung tay bảo vệ rừng và trồng thêm nhiều cây xanh trong tương lai.",
-          "translation_b2": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ xem xét những tác động chính của vấn đề này.</strong>\n\nMột tác động lớn là <strong><em>nạn phá rừng gây ra sự suy thoái sinh thái nghiêm trọng và làm mất đa dạng sinh học</em></strong>. Các khu rừng đóng vai trò là môi trường sống tự nhiên thiết yếu của hàng triệu loài động thực vật, vì vậy việc chặt phá cây trên quy mô lớn trực tiếp hủy hoại không gian sống của chúng. Khi không còn đủ nơi trú ẩn và nguồn thức ăn, vô số loài sinh vật dễ bị tổn thương phải đối mặt với nguy cơ tuyệt chủng. Hệ quả là các chuỗi thức ăn tự nhiên bị đứt gãy và đa dạng sinh học toàn cầu bị suy giảm đáng kể.\n\nMột ảnh hưởng đáng kể khác là <strong><em>sự tàn phá rừng thúc đẩy biến đổi khí hậu và làm trầm trọng thêm các thảm họa thiên nhiên</em></strong>. Cây xanh đóng vai trò then chốt trong việc hấp thụ khí carbon dioxide từ bầu khí quyển và ổn định khí hậu toàn cầu. Khi những diện tích rừng rộng lớn bị đốt hoặc đốn hạ, một lượng khổng lồ khí nhà kính bị giữ lại trong không khí, làm trầm trọng thêm hiện tượng nóng lên toàn cầu. Hơn nữa, sự thiếu vắng hệ thống rễ cây làm suy yếu cấu trúc đất, dẫn đến tình trạng xói mòn đất nghiêm trọng, lũ quét, sạt lở đất và hạn hán kéo dài ở nhiều khu vực.\n\nMột hệ quả nữa là <strong><em>nạn phá rừng đe dọa trực tiếp đến sinh kế và mức sống của con người</em></strong>. Hàng triệu cư dân bản địa và nông thôn phụ thuộc vào tài nguyên rừng để có nước ngọt, gỗ, dược liệu truyền thống và thu nhập hằng ngày. Hơn thế nữa, sự gián đoạn chu trình nước tại địa phương và độ phì nhiêu của đất sụt giảm làm giảm năng suất nông nghiệp, đẩy các cộng đồng nông dân vào cảnh khó khăn kinh tế, thất nghiệp và mất an ninh lương thực trong dài hạn.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể gây ra nhiều tác động tiêu cực đối với cả cá nhân và xã hội. Những hệ quả này có thể ảnh hưởng đến nhiều khía cạnh trong đời sống con người và không thể bị xem nhẹ. Hiểu rõ những tác động này mang lại một bức tranh rõ nét hơn về mức độ nghiêm trọng của vấn đề này.",
+          "vocab": [
+            {
+              "en": "deforestation",
+              "vi": "nạn phá rừng",
+              "type": "Danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cut down trees",
+              "vi": "chặt cây",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "destroy natural habitats",
+              "vi": "phá hủy môi trường sống tự nhiên",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "loss of biodiversity",
+              "vi": "suy giảm đa dạng sinh học",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "wildlife species",
+              "vi": "các loài động vật hoang dã",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face the risk of extinction",
+              "vi": "đối mặt với nguy cơ tuyệt chủng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food chains",
+              "vi": "chuỗi thức ăn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "ecological balance",
+              "vi": "cân bằng sinh thái",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "climate change",
+              "vi": "biến đổi khí hậu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "soil erosion",
+              "vi": "xói mòn đất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "land degradation",
+              "vi": "suy thoái đất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "nutrient-rich topsoil",
+              "vi": "lớp đất mặt giàu chất dinh dưỡng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "soil fertility",
+              "vi": "độ màu mỡ của đất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "surface water runoff",
+              "vi": "dòng chảy nước trên bề mặt",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "flash floods",
+              "vi": "lũ quét",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "landslides",
+              "vi": "sạt lở đất",
+              "type": "Danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural disasters",
+              "vi": "thiên tai",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "human livelihoods",
+              "vi": "sinh kế của con người",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
           "vocab_step": {
-            "theme": "Nạn phá rừng & Đa dạng sinh học (Deforestation & Biodiversity Loss)",
-            "overview": "Bộ từ vựng về khai thác rừng quy mô lớn, mất môi trường sống hoang dã, thúc đẩy nóng lên toàn cầu và tổn thất sinh kế cộng đồng bản địa.",
             "single_words": [
-              {
-                "word": "deforestation",
-                "ipa": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "nạn phá rừng",
-                "family": "forest (n), reforest (v)",
-                "example_en": "Deforestation in tropical basins accelerates global climate change.",
-                "example_vi": "Nạn phá rừng ở lưu vực nhiệt đới đẩy nhanh biến đổi khí hậu toàn cầu."
-              },
-              {
-                "word": "biodiversity",
-                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự đa dạng sinh học",
-                "family": "biodiverse (adj)",
-                "example_en": "Tropical rainforests harbor unmatched biodiversity of plants and insects.",
-                "example_vi": "Rừng mưa nhiệt đới lưu giữ sự đa dạng sinh học vô song của thực vật và côn trùng."
-              },
               {
                 "word": "habitat",
                 "ipa": "/ˈhæb.ɪ.tæt/",
-                "pos": "noun",
-                "level": "B1, B2",
+                "pos": "n",
                 "vi": "môi trường sống tự nhiên",
-                "family": "inhabit (v), inhabitant (n)",
-                "example_en": "Logging destroys the natural habitat of endangered tigers and primates.",
-                "example_vi": "Khai thác gỗ phá hủy môi trường sống tự nhiên của hổ và linh trưởng nguy cấp."
-              },
-              {
-                "word": "logging",
-                "ipa": "/ˈlɒɡ.ɪŋ/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "hoạt động đốn gỗ",
-                "family": "logger (n), log (v/n)",
-                "example_en": "Illegal commercial logging devastates pristine protected wilderness areas.",
-                "example_vi": "Hoạt động đốn gỗ thương mại trái phép tàn phá các khu bảo tồn nguyên sinh."
-              },
-              {
-                "word": "canopy",
-                "ipa": "/ˈkæn.ə.pi/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tán rừng rậm rạp",
-                "family": "canopies (pl)",
-                "example_en": "The dense forest canopy shelters moist soil from burning solar rays.",
-                "example_vi": "Tán rừng rậm rạp che chắn đất ẩm khỏi tia nắng mặt trời thiêu đốt."
-              },
-              {
-                "word": "erosion",
-                "ipa": "/ɪˈrəʊ.ʒən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự xói mòn (đất)",
-                "family": "erode (v), erosive (adj)",
-                "example_en": "Tree roots prevent severe soil erosion during monsoon downpours.",
-                "example_vi": "Rễ cây ngăn ngừa xói mòn đất nghiêm trọng trong những trận mưa như trút mùa gió mùa."
-              },
-              {
-                "word": "sink",
-                "ipa": "/sɪŋk/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "bể hấp thụ (carbon)",
-                "family": "carbon sink (n.phr)",
-                "example_en": "Vast rainforests act as vital carbon sinks that clean the atmosphere.",
-                "example_vi": "Những cánh rừng mưa bạt ngàn đóng vai trò là bể hấp thụ carbon làm sạch bầu khí quyển."
-              },
-              {
-                "word": "indigenous",
-                "ipa": "/ɪnˈdɪdʒ.ɪ.nəs/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "bản địa, nguyên trú",
-                "family": "indigenously (adv)",
-                "example_en": "Indigenous tribes rely entirely on the forest for medicine and shelter.",
-                "example_vi": "Các bộ tộc bản địa hoàn toàn phụ thuộc vào rừng để có thuốc men và nơi ở."
-              },
-              {
-                "word": "ecosystem",
-                "ipa": "/ˈiː.kəʊˌsɪs.təm/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "hệ sinh thái",
-                "family": "ecological (adj)",
-                "example_en": "Removing keystone trees collapses the entire local forest ecosystem.",
-                "example_vi": "Hạ gục những cây cổ thụ then chốt làm sụp đổ toàn bộ hệ sinh thái rừng địa phương."
+                "level": "B1, B2",
+                "example_en": "Clearing tropical forests destroys the natural habitat of rare birds and monkeys.",
+                "example_vi": "Phát quang rừng nhiệt đới phá hủy môi trường sống tự nhiên của các loài chim và khỉ quý hiếm."
               },
               {
                 "word": "extinction",
                 "ipa": "/ɪkˈstɪŋk.ʃən/",
-                "pos": "noun",
-                "level": "B2",
+                "pos": "n",
                 "vi": "sự tuyệt chủng",
-                "family": "extinct (adj)",
-                "example_en": "Habitat fragmentation drives rare amphibians toward imminent extinction.",
-                "example_vi": "Môi trường sống bị chia cắt đẩy các loài lưỡng cư quý hiếm đến bờ vực tuyệt chủng."
-              },
-              {
-                "word": "reforestation",
-                "ipa": "/ˌriː.fɒr.ɪˈsteɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "việc trồng lại rừng",
-                "family": "reforest (v)",
-                "example_en": "Massive reforestation initiatives restore degraded hillsides.",
-                "example_vi": "Các sáng kiến trồng lại rừng quy mô lớn phục hồi các sườn đồi thoái hóa."
-              },
-              {
-                "word": "agricultural",
-                "ipa": "/ˌæɡ.rɪˈkʌl.tʃər.əl/",
-                "pos": "adj",
                 "level": "B1, B2",
-                "vi": "thuộc nông nghiệp",
-                "family": "agriculture (n)",
-                "example_en": "Clearing land for agricultural pasture causes extensive forest burning.",
-                "example_vi": "Phát quang đất làm đồng cỏ nông nghiệp gây ra nạn đốt rừng trên diện rộng."
+                "example_en": "Many endangered forest animals face extinction if habitat loss continues.",
+                "example_vi": "Nhiều loài động vật rừng quý hiếm đối mặt với sự tuyệt chủng nếu tình trạng mất môi trường sống tiếp diễn."
               },
               {
-                "word": "landslide",
-                "ipa": "/ˈlænd.slaɪd/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "vụ sạt lở đất",
-                "family": "landslides (pl)",
-                "example_en": "Deforested hillsides trigger catastrophic mudslides and landslides in rains.",
-                "example_vi": "Sườn đồi mất rừng kích hoạt các trận lũ bùn và sạt lở đất thảm khốc khi mưa về."
+                "word": "disrupt",
+                "ipa": "/dɪsˈrʌpt/",
+                "pos": "v",
+                "vi": "phá vỡ, làm gián đoạn",
+                "level": "B1, B2",
+                "example_en": "Losing one key predator can disrupt the whole forest food chain.",
+                "example_vi": "Mất đi một loài săn mồi chủ chốt có thể phá vỡ toàn bộ chuỗi thức ăn trong rừng."
               },
               {
-                "word": "timber",
-                "ipa": "/ˈtɪm.bər/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "gỗ xây dựng, gỗ xẻ",
-                "family": "timberland (n)",
-                "example_en": "The voracious global demand for timber fuels relentless deforestation.",
-                "example_vi": "Nhu cầu gỗ xây dựng ngấu nghiến của thế giới thúc đẩy nạn chặt phá rừng không ngừng."
+                "word": "absorb",
+                "ipa": "/əbˈzɔːb/",
+                "pos": "v",
+                "vi": "hấp thụ",
+                "level": "B1, B2",
+                "example_en": "Large trees absorb carbon dioxide and also soak up heavy rainwater.",
+                "example_vi": "Những cây lớn hấp thụ khí carbon dioxide và đồng thời thấm giữ nước mưa lớn."
+              },
+              {
+                "word": "atmosphere",
+                "ipa": "/ˈæt.mə.sfɪər/",
+                "pos": "n",
+                "vi": "khí quyển",
+                "level": "B1, B2",
+                "example_en": "Burning forests releases huge amounts of stored carbon into the atmosphere.",
+                "example_vi": "Đốt rừng giải phóng lượng lớn carbon tích trữ vào khí quyển."
+              },
+              {
+                "word": "erosion",
+                "ipa": "/ɪˈrəʊ.ʒən/",
+                "pos": "n",
+                "vi": "sự xói mòn",
+                "level": "B1, B2",
+                "example_en": "Without deep tree roots, steep hillsides suffer severe soil erosion during storms.",
+                "example_vi": "Nếu không có rễ cây bám sâu, các sườn đồi dốc sẽ bị xói mòn đất nghiêm trọng trong các cơn bão."
               },
               {
                 "word": "fertile",
                 "ipa": "/ˈfɜː.taɪl/",
                 "pos": "adj",
-                "level": "B2",
-                "vi": "màu mỡ (đất)",
-                "family": "fertility (n), fertilizer (n)",
-                "example_en": "Without tree cover, once-fertile topsoil washes away in torrential storms.",
-                "example_vi": "Không có lớp phủ cây xanh, tầng đất mặt từng màu mỡ bị cuốn trôi trong bão lớn."
+                "vi": "màu mỡ",
+                "level": "B1, B2",
+                "example_en": "Heavy rain washes away fertile topsoil and makes farming much harder.",
+                "example_vi": "Mưa lớn cuốn trôi lớp đất mặt màu mỡ và khiến việc canh tác khó khăn hơn nhiều."
               },
               {
-                "word": "slash-and-burn",
-                "ipa": "/ˌslæʃ.ənˈbɜːn/",
+                "word": "barren",
+                "ipa": "/ˈbær.ən/",
                 "pos": "adj",
-                "level": "B2",
-                "vi": "chặt đốt làm rẫy",
-                "family": "burn (v)",
-                "example_en": "Traditional slash-and-burn agriculture turns ancient woodlands into ash.",
-                "example_vi": "Tập quán nông nghiệp chặt đốt làm rẫy biến những cánh rừng cổ xưa thành tro tàn."
+                "vi": "khô cằn, cằn cỗi",
+                "level": "B1, B2",
+                "example_en": "Over time, degraded forest areas can turn into dry and barren land.",
+                "example_vi": "Theo thời gian, các khu vực rừng bị suy thoái có thể biến thành vùng đất khô cằn."
               },
               {
-                "word": "sanctuary",
-                "ipa": "/ˈsæŋk.tʃʊə.ri/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "khu bảo tồn động vật hoang dã",
-                "family": "sanctuaries (pl)",
-                "example_en": "National parks act as sanctuaries for species fleeing forest destruction.",
-                "example_vi": "Các vườn quốc gia đóng vai trò là nơi bảo tồn cho các loài chạy trốn sự tàn phá rừng."
+                "word": "vegetation",
+                "ipa": "/ˌvedʒ.ɪˈteɪ.ʃən/",
+                "pos": "n",
+                "vi": "thảm thực vật",
+                "level": "B1, B2",
+                "example_en": "Natural vegetation protects mountain slopes against wind and heavy rain.",
+                "example_vi": "Thảm thực vật tự nhiên bảo vệ các sườn núi trước gió và mưa lớn."
               },
               {
-                "word": "watershed",
-                "ipa": "/ˈwɔː.tə.ʃed/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "lưu vực sông, rừng đầu nguồn",
-                "family": "watersheds (pl)",
-                "example_en": "Protecting upland watersheds ensures clean drinking water for plains cities.",
-                "example_vi": "Bảo vệ rừng đầu nguồn đảm bảo nguồn nước uống sạch cho các thành phố đồng bằng."
+                "word": "retain",
+                "ipa": "/rɪˈteɪn/",
+                "pos": "v",
+                "vi": "giữ lại, lưu giữ",
+                "level": "B1, B2",
+                "example_en": "Healthy forests help the ground retain water and prevent sudden floods.",
+                "example_vi": "Những khu rừng khỏe mạnh giúp mặt đất giữ nước và ngăn ngừa lũ lụt đột ngột."
               },
               {
-                "word": "devastate",
-                "ipa": "/ˈdev.ə.steɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "tàn phá khốc liệt",
-                "family": "devastating (adj), devastation (n)",
-                "example_en": "Wildfires exacerbated by drought devastate thousands of forest hectares.",
-                "example_vi": "Cháy rừng trầm trọng hơn do hạn hán tàn phá khốc liệt hàng ngàn héc-ta rừng."
+                "word": "runoff",
+                "ipa": "/ˈrʌn.ɒf/",
+                "pos": "n",
+                "vi": "dòng chảy bề mặt",
+                "level": "B1, B2",
+                "example_en": "Fast rainwater runoff from bare hills often floods nearby rivers and villages.",
+                "example_vi": "Dòng chảy nước mưa nhanh từ các ngọn đồi trọc thường làm ngập các con sông và ngôi làng lân cận."
               },
               {
-                "word": "conservation",
-                "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự bảo tồn thiên nhiên",
-                "family": "conserve (v)",
-                "example_en": "International conservation treaties prohibit trade in endangered timber.",
-                "example_vi": "Các hiệp ước bảo tồn quốc tế nghiêm cấm buôn bán các loại gỗ quý hiếm."
+                "word": "landslide",
+                "ipa": "/ˈlænd.slaɪd/",
+                "pos": "n",
+                "vi": "sạt lở đất",
+                "level": "B1, B2",
+                "example_en": "Cutting trees on mountain slopes increases the danger of deadly landslides.",
+                "example_vi": "Chặt cây trên sườn núi làm tăng nguy cơ xảy ra những vụ sạt lở đất chết người."
+              },
+              {
+                "word": "livelihood",
+                "ipa": "/ˈlaɪv.li.hʊd/",
+                "pos": "n",
+                "vi": "sinh kế, kế sinh nhai",
+                "level": "B1, B2",
+                "example_en": "Thousands of rural families rely on forest products for their daily livelihood.",
+                "example_vi": "Hàng nghìn gia đình nông thôn dựa vào lâm sản cho sinh kế hằng ngày của họ."
+              },
+              {
+                "word": "ecotourism",
+                "ipa": "/ˈiː.kəʊˌtʊə.rɪ.zəm/",
+                "pos": "n",
+                "vi": "du lịch sinh thái",
+                "level": "B1, B2",
+                "example_en": "Destroying national forests costs local villages valuable jobs in ecotourism.",
+                "example_vi": "Phá hủy rừng quốc gia khiến các ngôi làng địa phương mất đi nhiều việc làm quý giá trong ngành du lịch sinh thái."
               }
             ],
             "collocation_groups": [
               {
-                "id": "effects_ecosystem",
-                "name": "Nhóm Collocations: Tác động đến sinh thái & Đa dạng sinh học",
-                "icon": "🌲",
-                "badge": "Thân bài 1 (Body 1)",
+                "id": "group_1",
+                "name": "Nhóm 1: Đa dạng Sinh học & Biến đổi Khí hậu (Biodiversity & Climate)",
+                "icon": "🌍",
+                "badge": "Nhóm 1",
                 "items": [
-                  {
-                    "en": "damage the environment",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "vi": "hủy hoại môi trường",
-                    "example": "Widespread logging causes permanent damage to the natural environment."
-                  },
-                  {
-                    "en": "destroy natural habitats",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "vi": "phá hủy môi trường sống tự nhiên",
-                    "example": "Clearing woodlands destroys natural habitats for countless wild animals."
-                  },
-                  {
-                    "en": "loss of biodiversity",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "vi": "sự sụt giảm đa dạng sinh học",
-                    "example": "Deforestation is the primary driver of catastrophic biodiversity loss."
-                  },
-                  {
-                    "en": "severe soil erosion",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "vi": "xói mòn đất nghiêm trọng",
-                    "example": "Barren hillsides suffer severe soil erosion during tropical monsoon rains."
-                  },
-                  {
-                    "en": "endangered species extinction",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "vi": "sự tuyệt chủng của loài nguy cấp",
-                    "example": "Habitat loss accelerates the extinction of rare endangered species."
-                  },
-                  {
-                    "en": "damage to the environment",
-                    "vi": "thiệt hại cho môi trường",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học."
-                  },
-                  {
-                    "en": "natural habitats",
-                    "vi": "môi trường sống tự nhiên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học."
-                  },
                   {
                     "en": "deforestation",
                     "vi": "nạn phá rừng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học."
+                    "type": "Danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Deforestation remains one of the most urgent environmental threats in tropical regions.",
+                    "example_vi": "Nạn phá rừng vẫn là một trong những mối đe dọa môi trường cấp bách nhất ở các vùng nhiệt đới."
                   },
                   {
-                    "en": "natural disasters",
-                    "vi": "thiên tai",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
+                    "en": "cut down trees",
+                    "vi": "chặt cây",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Companies often cut down trees to clear land for farming and timber sales.",
+                    "example_vi": "Các công ty thường chặt cây để lấy đất canh tác và khai thác gỗ."
                   },
                   {
-                    "en": "greenhouse gases",
-                    "vi": "khí nhà kính",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
+                    "en": "destroy natural habitats",
+                    "vi": "phá hủy môi trường sống tự nhiên",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Large-scale logging can quickly destroy natural habitats for thousands of wild animals.",
+                    "example_vi": "Khai thác gỗ quy mô lớn có thể nhanh chóng phá hủy môi trường sống tự nhiên của hàng nghìn động vật hoang dã."
                   },
                   {
-                    "en": "contributes to climate change",
-                    "vi": "góp phần vào biến đổi khí hậu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rapid forest clearance leads to a serious loss of biodiversity across the globe.",
+                    "example_vi": "Việc phá rừng nhanh chóng dẫn đến sự suy giảm đa dạng sinh học nghiêm trọng trên toàn cầu."
                   },
                   {
-                    "en": "negatively affects human life",
-                    "vi": "ảnh hưởng tiêu cực đến đời sống con người",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
+                    "en": "wildlife species",
+                    "vi": "các loài động vật hoang dã",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many rare wildlife species struggle to survive outside protected rainforests.",
+                    "example_vi": "Nhiều loài động vật hoang dã quý hiếm khó sinh tồn bên ngoài các khu rừng mưa được bảo vệ."
                   },
                   {
-                    "en": "farming productivity",
-                    "vi": "năng suất canh tác",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
+                    "en": "face the risk of extinction",
+                    "vi": "đối mặt với nguy cơ tuyệt chủng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Animals without enough food or shelter soon face the risk of extinction.",
+                    "example_vi": "Các loài động vật không đủ thức ăn hoặc nơi trú ẩn sẽ sớm đối mặt với nguy cơ tuyệt chủng."
                   },
                   {
-                    "en": "depend on forests",
-                    "vi": "phụ thuộc vào rừng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
-                  },
-                  {
-                    "en": "ecological degradation",
-                    "vi": "suy thoái sinh thái",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
+                    "en": "food chains",
+                    "vi": "chuỗi thức ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The disappearance of insects and birds can damage entire forest food chains.",
+                    "example_vi": "Sự biến mất của côn trùng và chim chóc có thể làm tổn hại toàn bộ chuỗi thức ăn trong rừng."
                   },
                   {
                     "en": "ecological balance",
-                    "vi": "sự cân bằng sinh thái",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
-                  },
-                  {
-                    "en": "absorb carbon dioxide",
-                    "vi": "hấp thụ khí carbon dioxide",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Forest destruction accelerates climate change and intensifies natural disasters.",
-                    "example_vi": "Việc tàn phá rừng làm gia tăng biến đổi khí hậu và khiến thiên tai xảy ra dữ dội hơn."
-                  },
-                  {
-                    "en": "accelerate climate change",
-                    "vi": "thúc đẩy biến đổi khí hậu",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Forest destruction accelerates climate change and intensifies natural disasters.",
-                    "example_vi": "Việc tàn phá rừng làm gia tăng biến đổi khí hậu và khiến thiên tai xảy ra dữ dội hơn."
-                  },
-                  {
-                    "en": "indigenous communities",
-                    "vi": "các cộng đồng bản địa",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation directly threatens human livelihoods and living standards.",
-                    "example_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người."
-                  },
-                  {
-                    "en": "water cycle disruption",
-                    "vi": "sự gián đoạn chu trình nước",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation directly threatens human livelihoods and living standards.",
-                    "example_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người."
-                  },
-                  {
-                    "en": "threaten human livelihoods",
-                    "vi": "đe dọa sinh kế của con người",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation directly threatens human livelihoods and living standards.",
-                    "example_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người."
-                  }
-                ]
-              },
-              {
-                "id": "effects_climate_humans",
-                "name": "Nhóm Collocations: Biến đổi khí hậu & Đời sống con người",
-                "icon": "⛈️",
-                "badge": "Thân bài 2 (Body 2)",
-                "items": [
-                  {
-                    "en": "contribute to climate change",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "vi": "góp phần vào biến đổi khí hậu",
-                    "example": "Burning forests releases stored carbon and contributes to climate change."
-                  },
-                  {
-                    "en": "absorb carbon dioxide",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "vi": "hấp thụ khí carbon dioxide",
-                    "example": "Healthy trees absorb carbon dioxide and release fresh oxygen into the air."
-                  },
-                  {
-                    "en": "flash floods and landslides",
-                    "type": "n.phr",
-                    "level": "B2",
-                    "vi": "lũ quét và sạt lở đất",
-                    "example": "Deforested mountain slopes cause deadly flash floods and landslides below."
-                  },
-                  {
-                    "en": "threaten human livelihoods",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "vi": "đe dọa sinh kế con người",
-                    "example": "Droughts from water cycle disruption threaten human farming livelihoods."
-                  },
-                  {
-                    "en": "disrupt the water cycle",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "vi": "làm đảo lộn chu trình nước",
-                    "example": "Felling tree canopies disrupts the regional water cycle and reduces rainfall."
-                  },
-                  {
-                    "en": "biodiversity",
-                    "vi": "đa dạng sinh học",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học."
-                  },
-                  {
-                    "en": "ecosystems",
-                    "vi": "hệ sinh thái",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation causes serious damage to the environment and biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra thiệt hại nghiêm trọng cho môi trường và đa dạng sinh học."
-                  },
-                  {
-                    "en": "contributes to climate change",
-                    "vi": "góp phần vào biến đổi khí hậu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
-                  },
-                  {
-                    "en": "soil erosion",
-                    "vi": "xói mòn đất",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
-                  },
-                  {
-                    "en": "natural disasters",
-                    "vi": "thiên tai",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
+                    "vi": "cân bằng sinh thái",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Protecting ancient forests is essential for maintaining long-term ecological balance.",
+                    "example_vi": "Bảo vệ các khu rừng nguyên sinh là điều thiết yếu để duy trì cân bằng sinh thái lâu dài."
                   },
                   {
                     "en": "climate change",
                     "vi": "biến đổi khí hậu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation contributes to climate change and natural disasters.",
-                    "example_vi": "Nạn phá rừng góp phần gây ra biến đổi khí hậu và các thảm họa thiên nhiên."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Losing large forest areas speeds up global climate change every decade.",
+                    "example_vi": "Mất đi các diện tích rừng lớn đẩy nhanh tình trạng biến đổi khí hậu toàn cầu qua từng thập kỷ."
                   },
                   {
-                    "en": "depend on forests",
-                    "vi": "phụ thuộc vào rừng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
+                    "en": "global warming",
+                    "vi": "nóng lên toàn cầu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fewer trees on Earth allow more heat-trapping gases to worsen global warming.",
+                    "example_vi": "Ít cây xanh hơn trên Trái Đất khiến nhiều khí giữ nhiệt làm trầm trọng thêm tình trạng nóng lên toàn cầu."
                   },
                   {
-                    "en": "financial difficulties",
-                    "vi": "khó khăn tài chính",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
+                    "en": "absorb carbon dioxide",
+                    "vi": "hấp thụ khí carbon dioxide",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Healthy rainforests absorb carbon dioxide from the air and release clean oxygen.",
+                    "example_vi": "Những khu rừng mưa khỏe mạnh hấp thụ khí carbon dioxide từ không khí và thải ra oxy sạch."
                   },
                   {
-                    "en": "deforestation",
-                    "vi": "nạn phá rừng",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Deforestation negatively affects human life.",
-                    "example_vi": "Nạn phá rừng tác động tiêu cực đến đời sống của con người."
+                    "en": "greenhouse gases",
+                    "vi": "khí nhà kính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Forest fires emit massive amounts of greenhouse gases into the sky.",
+                    "example_vi": "Cháy rừng thải ra lượng khổng lồ khí nhà kính lên bầu trời."
                   },
                   {
-                    "en": "loss of biodiversity",
-                    "vi": "sự suy giảm đa dạng sinh học",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
+                    "en": "release carbon into the atmosphere",
+                    "vi": "giải phóng carbon vào khí quyển",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Cutting and burning trees release carbon into the atmosphere very rapidly.",
+                    "example_vi": "Việc chặt và đốt cây giải phóng carbon vào khí quyển rất nhanh chóng."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Xói mòn Đất, Thiên tai & Sinh kế Con người (Soil, Disasters & Livelihoods)",
+                "icon": "⚠️",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "soil erosion",
+                    "vi": "xói mòn đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Tree roots hold earth firmly in place and prevent dangerous soil erosion.",
+                    "example_vi": "Rễ cây giữ đất chắc chắn tại chỗ và ngăn ngừa tình trạng xói mòn đất nguy hiểm."
                   },
                   {
-                    "en": "endangered species",
-                    "vi": "các loài có nguy cơ tuyệt chủng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
+                    "en": "land degradation",
+                    "vi": "suy thoái đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Years of careless tree clearing often cause severe land degradation in rural regions.",
+                    "example_vi": "Nhiều năm phá cây thiếu kiểm soát thường gây ra tình trạng suy thoái đất nghiêm trọng ở vùng nông thôn."
                   },
                   {
-                    "en": "ecological degradation",
-                    "vi": "suy thoái sinh thái",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation causes severe ecological degradation and loss of biodiversity.",
-                    "example_vi": "Nạn phá rừng gây ra sự suy thoái môi trường nghiêm trọng và làm mất đa dạng sinh học."
+                    "en": "nutrient-rich topsoil",
+                    "vi": "lớp đất mặt giàu chất dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Heavy rain easily washes away nutrient-rich topsoil from bare farmland.",
+                    "example_vi": "Mưa lớn dễ dàng cuốn trôi lớp đất mặt giàu chất dinh dưỡng khỏi đất canh tác trơ trụi."
                   },
                   {
-                    "en": "accelerate climate change",
-                    "vi": "thúc đẩy biến đổi khí hậu",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Forest destruction accelerates climate change and intensifies natural disasters.",
-                    "example_vi": "Việc tàn phá rừng làm gia tăng biến đổi khí hậu và khiến thiên tai xảy ra dữ dội hơn."
+                    "en": "soil fertility",
+                    "vi": "độ màu mỡ của đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Declining soil fertility forces farmers to harvest smaller crops every season.",
+                    "example_vi": "Độ màu mỡ của đất suy giảm buộc nông dân phải thu hoạch vụ mùa ít hơn qua từng năm."
                   },
                   {
-                    "en": "greenhouse gas emissions",
-                    "vi": "lượng khí thải nhà kính",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Forest destruction accelerates climate change and intensifies natural disasters.",
-                    "example_vi": "Việc tàn phá rừng làm gia tăng biến đổi khí hậu và khiến thiên tai xảy ra dữ dội hơn."
+                    "en": "surface water runoff",
+                    "vi": "dòng chảy nước trên bề mặt",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Without trees to slow rain down, surface water runoff rushes straight into towns.",
+                    "example_vi": "Không có cây làm chậm nước mưa, dòng chảy nước trên bề mặt đổ thẳng vào các thị trấn."
                   },
                   {
-                    "en": "agricultural productivity",
-                    "vi": "năng suất nông nghiệp",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation directly threatens human livelihoods and living standards.",
-                    "example_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người."
+                    "en": "flash floods",
+                    "vi": "lũ quét",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Deforested mountain valleys often suffer sudden flash floods during the rainy season.",
+                    "example_vi": "Các thung lũng miền núi bị phá rừng thường hứng chịu lũ quét bất ngờ vào mùa mưa."
                   },
                   {
-                    "en": "economic hardship",
-                    "vi": "khó khăn kinh tế",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Deforestation directly threatens human livelihoods and living standards.",
-                    "example_vi": "Nạn phá rừng gây ảnh hưởng tiêu cực trực tiếp đến sinh kế và chất lượng sống của con người."
+                    "en": "landslides",
+                    "vi": "sạt lở đất",
+                    "type": "Danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Destructive landslides can block mountain highways and bury houses in minutes.",
+                    "example_vi": "Những trận sạt lở đất có sức tàn phá lớn có thể làm tắc đường núi và vùi lấp nhà cửa chỉ trong vài phút."
+                  },
+                  {
+                    "en": "natural disasters",
+                    "vi": "thiên tai",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Protecting upstream forests helps coastal areas reduce damage from natural disasters.",
+                    "example_vi": "Bảo vệ rừng đầu nguồn giúp các vùng ven biển giảm thiệt hại do thiên tai."
+                  },
+                  {
+                    "en": "human livelihoods",
+                    "vi": "sinh kế của con người",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Destroying local forests puts human livelihoods in rural villages at serious risk.",
+                    "example_vi": "Phá hủy rừng địa phương đặt sinh kế của con người tại các làng quê vào tình trạng rủi ro nghiêm trọng."
+                  },
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Forests supply clean water, timber, food, and other vital natural resources.",
+                    "example_vi": "Rừng cung cấp nước sạch, gỗ, thực phẩm và nhiều tài nguyên thiên nhiên thiết yếu khác."
+                  },
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many local communities rely on forest herbs and honey to support their families.",
+                    "example_vi": "Nhiều cộng đồng địa phương dựa vào thảo dược và mật ong rừng để nuôi sống gia đình."
+                  },
+                  {
+                    "en": "sources of income",
+                    "vi": "nguồn thu nhập",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "When forests disappear, villagers lose traditional sources of income like ecotourism.",
+                    "example_vi": "Khi rừng biến mất, người dân làng mất đi các nguồn thu nhập truyền thống như du lịch sinh thái."
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Floods, poverty, and polluted air greatly reduce people's overall quality of life.",
+                    "example_vi": "Lũ lụt, nghèo đói và không khí ô nhiễm làm giảm đáng kể chất lượng cuộc sống chung của người dân."
                   }
                 ]
               }
             ]
           },
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "VnExpress",
-                "title": "Chủ tịch công ty trồng rừng bị kết tội phá 30.000 m2 rừng",
-                "summary": "Vụ án điển hình về hành vi triệt phá rừng tự nhiên trái phép, gióng lên hồi chuông cảnh báo về trách nhiệm bảo vệ tài nguyên rừng đầu nguồn.",
-                "url": "https://vnexpress.net/chu-tich-cong-ty-trong-rung-bi-ket-toi-pha-30-000-m2-rung-4770058.html"
-              },
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Chuyên đề Phá rừng và bảo vệ tài nguyên rừng - Tuổi Trẻ Online",
-                "summary": "Phóng sự điều tra các điểm nóng phá rừng, xâm lấn đất lâm nghiệp và các nỗ lực của lực lượng kiểm lâm bảo tồn hệ sinh thái đa dạng sinh học.",
-                "url": "https://tuoitre.vn/pha-rung.htm"
-              },
-              {
-                "source": "Báo Dân Trí",
-                "title": "Chuyên mục Pháp luật về bảo vệ rừng - Báo Dân Trí",
-                "summary": "Các chế tài xử lý hình sự đối với hành vi lâm tặc chặt phá rừng, khai thác gỗ lậu và các chính sách giao đất giao rừng cho đồng bào địa phương.",
-                "url": "https://dantri.com.vn/phap-luat/pha-rung.htm"
-              }
-            ],
-            "en": [
-              {
-                "source": "World Wildlife Fund (WWF)",
-                "title": "Deforestation Fronts: Drivers and Solutions in Vital Forest Biomes",
-                "summary": "Global conservation report pinpointing commercial cattle ranching, soy and palm oil cultivation, and illegal logging as chief causes of forest loss.",
-                "url": "https://www.worldwildlife.org/threats/deforestation-and-forest-degradation"
-              },
-              {
-                "source": "National Geographic",
-                "title": "Deforestation Explained: Biodiversity Loss and Carbon Storage Breakdown",
-                "summary": "Explains how the destruction of primary tropical canopies releases gigatons of stored carbon and accelerates global wildlife extinctions.",
-                "url": "https://www.nationalgeographic.com/environment/article/deforestation"
-              },
-              {
-                "source": "The Guardian",
-                "title": "Forests and Canopy Loss: Global Monitoring and Reforestation",
-                "summary": "Investigating satellite tracking against illegal logging syndicates and government subsidy reforms restoring natural tree covers.",
-                "url": "https://www.theguardian.com/environment/deforestation"
-              }
-            ]
-          }
+          "sample_b1": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main negative effects.</strong>\n\n<strong>One major effect is that</strong> <strong><em>deforestation destroys natural habitats and threatens the survival of many plant and animal species</em></strong>. First, when large forests are cut down, many wild animals quickly lose their habitats and daily food sources. As a result, some species have to move to other areas to find new homes. Sadly, many species may disappear forever if they cannot adapt to their new environments.\n\n<strong>Another significant impact is that</strong> <strong><em>deforestation contributes to climate change and global warming</em></strong>. Trees absorb carbon dioxide from the air, so cutting down forests greatly reduces the Earth's ability to absorb this harmful gas. In addition, some forest-burning activities also release even more greenhouse gases into the atmosphere. Consequently, this causes the Earth's average temperature to rise steadily over time.\n\n<strong>A further result is that</strong> <strong><em>deforestation can increase the risk of floods and certain natural disasters in many areas</em></strong>. Specifically, trees and soil absorb rainwater, so when forests disappear, surface water runoff increases rapidly during heavy rain. This causes dangerous floods and landslides to occur more frequently in low-lying regions. Therefore, local residents may lose their homes, crops, and valuable property because of these natural disasters.\n\nIn conclusion, <strong>deforestation</strong> can lead to several negative effects on both individuals and society. These effects can influence different areas of life. Therefore, it is important to pay more attention to this issue.",
+          "translation_b1": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những tác động tiêu cực chính của nó.</strong>\n\n<strong>Một tác động lớn là</strong> <strong><em>nạn phá rừng phá hủy môi trường sống tự nhiên và đe dọa sự tồn tại của nhiều loài động thực vật</em></strong>. Trước hết, khi những khu rừng lớn bị chặt phá, nhiều loài động vật hoang dã nhanh chóng mất nơi sinh sống và nguồn thức ăn hằng ngày. Do đó, một số loài buộc phải di chuyển sang khu vực khác để tìm nơi ở mới. Đáng buồn là nhiều loài có nguy cơ biến mất vĩnh viễn nếu không thể thích nghi với môi trường mới.\n\n<strong>Một tác động đáng kể khác là</strong> <strong><em>nạn phá rừng góp phần làm gia tăng biến đổi khí hậu và hiện tượng nóng lên toàn cầu</em></strong>. Cây xanh hấp thụ khí carbon dioxide từ không khí, nên việc chặt phá rừng làm giảm mạnh khả năng hấp thụ loại khí có hại này của Trái Đất. Ngoài ra, một số hoạt động đốt rừng còn thải thêm nhiều khí nhà kính vào khí quyển. Do đó, điều này khiến nhiệt độ trung bình của Trái Đất tăng đều theo thời gian.\n\n<strong>Một hệ quả nữa là</strong> <strong><em>phá rừng có thể làm tăng nguy cơ lũ lụt và một số thiên tai tại nhiều khu vực</em></strong>. Cụ thể, cây xanh và đất giúp hấp thụ nước mưa, nên khi rừng biến mất, dòng chảy nước trên bề mặt tăng lên nhanh chóng khi có mưa lớn. Điều này khiến lũ lụt nguy hiểm và sạt lở đất xảy ra thường xuyên hơn ở các vùng trũng thấp. Vì vậy, người dân địa phương có thể mất nhà cửa, mùa màng và tài sản quý giá do những thiên tai này.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể dẫn đến nhiều tác động tiêu cực đối với cả cá nhân và xã hội. Những tác động này có thể ảnh hưởng đến nhiều lĩnh vực của cuộc sống. Vì vậy, điều quan trọng là cần quan tâm nhiều hơn đến vấn đề này.",
+          "sample_b2": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main effects of this problem.</strong>\n\n<strong>One major effect is that</strong> <strong><em>deforestation destroys natural habitats and threatens the survival of many plant and animal species</em></strong>. Cutting down forests removes the shelter, breeding areas, and food sources of many wild animals. If these vulnerable species cannot move or adapt to new environments, they may face a serious risk of extinction. In turn, the disappearance of key species can disrupt food chains, upset ecological balance, and cause a serious loss of natural biodiversity.\n\n<strong>Another significant impact is that</strong> <strong><em>deforestation contributes to climate change and global warming</em></strong>. Forests play a vital role in absorbing and storing carbon dioxide from the atmosphere. When large areas of trees are cut down or burned, stored carbon is released directly into the air while the Earth loses much of its natural capacity to absorb greenhouse gases. As a result, global warming worsens and extreme weather events become increasingly severe across many regions.\n\n<strong>A further consequence is that</strong> <strong><em>deforestation can increase the risk of floods and natural disasters in many areas</em></strong>. Normally, healthy forests retain rainwater and slow down surface water runoff on hills and mountains. Without vegetation cover, heavy rainwater flows quickly into rivers and residential zones, so flash floods and dangerous landslides occur far more often. These disasters cause serious damage to human lives, homes, farmland, and public infrastructure.\n\nIn conclusion, <strong>deforestation</strong> can have several negative effects on both individuals and society. These consequences can affect various aspects of people's lives and should not be overlooked. Understanding these impacts provides a clearer picture of the seriousness of this issue.",
+          "translation_b2": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những tác động chính của vấn đề này.</strong>\n\n<strong>Một tác động lớn là</strong> <strong><em>nạn phá rừng phá hủy môi trường sống tự nhiên và đe dọa sự tồn tại của nhiều loài động thực vật</em></strong>. Việc chặt phá rừng lấy đi nơi trú ẩn, khu vực sinh sản và nguồn thức ăn của nhiều loài động vật hoang dã. Nếu những loài dễ tổn thương này không thể di chuyển hoặc thích nghi với môi trường mới, chúng có thể đối mặt với nguy cơ tuyệt chủng nghiêm trọng. Đổi lại, sự biến mất của các loài chủ chốt có thể phá vỡ chuỗi thức ăn, làm mất cân bằng sinh thái và gây suy giảm nghiêm trọng đa dạng sinh học tự nhiên.\n\n<strong>Một tác động đáng kể khác là</strong> <strong><em>nạn phá rừng góp phần làm gia tăng biến đổi khí hậu và hiện tượng nóng lên toàn cầu</em></strong>. Rừng đóng vai trò thiết yếu trong việc hấp thụ và lưu trữ khí carbon dioxide từ khí quyển. Khi những diện tích cây lớn bị chặt hoặc đốt, lượng carbon tích trữ được giải phóng trực tiếp vào không khí trong khi Trái Đất mất đi phần lớn khả năng tự nhiên trong việc hấp thụ khí nhà kính. Kết quả là, tình trạng nóng lên toàn cầu ngày càng trầm trọng và các hiện tượng thời tiết cực đoan trở nên nghiêm trọng hơn ở nhiều khu vực.\n\n<strong>Một hệ quả nữa là</strong> <strong><em>phá rừng có thể làm tăng nguy cơ lũ lụt và thiên tai tại nhiều khu vực</em></strong>. Thông thường, những khu rừng khỏe mạnh giúp giữ nước mưa và làm chậm dòng chảy nước trên bề mặt tại các vùng đồi núi. Khi thiếu lớp phủ thực vật, nước mưa lớn chảy nhanh xuống sông và khu dân cư nên lũ quét và sạt lở đất nguy hiểm xảy ra thường xuyên hơn nhiều. Những thiên tai này gây thiệt hại nghiêm trọng về người, nhà cửa, đất nông nghiệp và cơ sở hạ tầng công cộng.\n\nTóm lại, <strong>nạn phá rừng</strong> có thể gây ra nhiều tác động tiêu cực đến cả cá nhân và xã hội. Những hệ quả này có thể ảnh hưởng đến nhiều khía cạnh trong cuộc sống con người và không nên bị xem nhẹ. Hiểu rõ những tác động này mang lại cái nhìn rõ ràng hơn về mức độ nghiêm trọng của vấn đề.",
+          "reference_articles": [
+            {
+              "title": "Deforestation and Forest Degradation: Impacts on Biodiversity and Climate",
+              "source": "World Wildlife Fund (WWF)",
+              "url": "https://www.worldwildlife.org/threats/deforestation-and-forest-degradation",
+              "summary": "Phân tích sâu tác động của nạn phá rừng đến môi trường sống động vật hoang dã, khí thải carbon và hiện tượng nóng lên toàn cầu."
+            },
+            {
+              "title": "The State of the World's Forests",
+              "source": "Food and Agriculture Organization (FAO)",
+              "url": "https://www.fao.org/forest-resources-assessment/en/",
+              "summary": "Báo cáo toàn cầu về diện tích rừng bị suy giảm, xói mòn đất và vai trò của tài nguyên rừng đối với sinh kế của cộng đồng địa phương."
+            },
+            {
+              "title": "How Forests Prevent Soil Erosion, Flash Floods, and Landslides",
+              "source": "National Geographic",
+              "url": "https://www.nationalgeographic.com/environment/article/deforestation",
+              "summary": "Giải thích cơ chế rễ cây giữ đất, hấp thụ nước mưa và giảm nguy cơ lũ quét, sạt lở đất ở vùng đồi núi."
+            },
+            {
+              "title": "Forests, Carbon Storage, and Global Warming",
+              "source": "United Nations Environment Programme (UNEP)",
+              "url": "https://www.unep.org/topics/forests",
+              "summary": "Đánh giá vai trò hấp thụ khí nhà kính của rừng và hậu quả khi cây bị chặt phá hoặc đốt cháy."
+            }
+          ]
         },
         "paraphrases": [
           {
-            "original": "deforestation",
-            "rewrites": [
-              {
-                "en": "the clearing and destruction of forests",
-                "vi": "việc đốn hạ và tàn phá rừng"
-              },
-              {
-                "en": "large-scale forest loss",
-                "vi": "sự mất rừng trên quy mô lớn"
-              },
-              {
-                "en": "cutting down trees for agriculture and logging",
-                "vi": "việc chặt cây để làm nông nghiệp và khai thác gỗ"
-              }
-            ]
+            "en": "Deforestation destroys natural habitats and puts many wildlife species at risk of extinction.",
+            "vi": "Nạn phá rừng phá hủy môi trường sống tự nhiên và đặt nhiều loài động vật hoang dã trước nguy cơ tuyệt chủng."
           },
           {
-            "original": "effects of deforestation",
-            "rewrites": [
-              {
-                "en": "negative consequences of forest destruction",
-                "vi": "những hệ lụy tiêu cực của sự tàn phá rừng"
-              },
-              {
-                "en": "environmental and social impacts of clearing forests",
-                "vi": "những tác động môi trường và xã hội của việc phá rừng"
-              },
-              {
-                "en": "serious problems caused by the loss of trees",
-                "vi": "những vấn đề nghiêm trọng do mất cây rừng gây ra"
-              }
-            ]
+            "en": "disrupting food chains, upsetting ecological balance, and causing a severe loss of biodiversity",
+            "vi": "phá vỡ chuỗi thức ăn, làm mất cân bằng sinh thái và gây suy giảm đa dạng sinh học nghiêm trọng"
+          },
+          {
+            "en": "releasing stored carbon into the atmosphere and reducing the Earth's capacity to absorb carbon dioxide",
+            "vi": "giải phóng carbon tích trữ vào khí quyển và làm giảm khả năng hấp thụ khí carbon dioxide của Trái Đất"
+          },
+          {
+            "en": "worsening climate change and global warming through higher greenhouse gas emissions",
+            "vi": "làm trầm trọng thêm biến đổi khí hậu và nóng lên toàn cầu do lượng khí thải nhà kính cao hơn"
+          },
+          {
+            "en": "causing soil erosion and land degradation by washing away nutrient-rich topsoil and lowering soil fertility",
+            "vi": "gây xói mòn và suy thoái đất do cuốn trôi lớp đất mặt giàu dinh dưỡng và làm giảm độ màu mỡ của đất"
+          },
+          {
+            "en": "increasing surface water runoff, flash floods, and landslides during heavy rainfall",
+            "vi": "làm gia tăng dòng chảy nước trên bề mặt, lũ quét và sạt lở đất khi có mưa lớn"
+          },
+          {
+            "en": "harming human livelihoods, cutting sources of income, and lowering the quality of life for local communities",
+            "vi": "gây tổn hại đến sinh kế của con người, cắt giảm nguồn thu nhập và làm giảm chất lượng cuộc sống của cộng đồng địa phương"
           }
         ],
-        "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Khi những diện tích rừng rộng lớn tiếp tục bị chặt phá hằng năm, hoạt động này đang gây ra những tổn thất nặng nề cho môi trường sinh thái và đời sống của con người.",
-        "prompt_vi": "Hãy viết một bài luận để thảo luận về các tác động của nạn phá rừng. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp."
+        "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Khi những diện tích rừng lớn bị chặt phá mỗi năm, tình trạng này đang gây ra thiệt hại đáng kể cho môi trường và cuộc sống con người.",
+        "prompt_vi": "Viết một bài luận để thảo luận những tác động của nạn phá rừng. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 22,
