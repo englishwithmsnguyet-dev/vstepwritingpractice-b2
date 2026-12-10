@@ -122890,7 +122890,1101 @@ const ESSAY_DATA = [
         "title_vi": "Lối sống lành mạnh",
         "context": "In today's fast-paced world, maintaining a healthy lifestyle has become increasingly important. A healthy lifestyle often includes regular physical exercise, a balanced diet, sufficient sleep, and the avoidance of harmful habits such as smoking and excessive alcohol consumption. Many people believe that adopting a healthy lifestyle brings significant benefits to individuals and society.",
         "prompt": "Write an essay to an educated reader to discuss the importance of having a healthy lifestyle. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "Advantages",
+        "context_vi": "Trong thế giới nhịp độ nhanh ngày nay, duy trì một lối sống lành mạnh ngày càng trở nên quan trọng. Một lối sống lành mạnh thường bao gồm việc tập thể dục thường xuyên, chế độ ăn uống cân bằng, giấc ngủ đầy đủ và tránh những thói quen có hại như hút thuốc và tiêu thụ quá nhiều rượu bia. Nhiều người tin rằng việc áp dụng lối sống lành mạnh mang lại những lợi ích đáng kể cho cá nhân và xã hội.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận tầm quan trọng của việc có một lối sống lành mạnh. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Regular physical exercise, a balanced diet, and sufficient sleep help people maintain good physical fitness.",
+            "vi": "Hoạt động thể chất thường xuyên, chế độ ăn uống cân bằng và giấc ngủ đầy đủ giúp mọi người duy trì thể lực tốt."
+          },
+          {
+            "en": "strengthening muscles, improving endurance, and supporting cardiovascular health over the long term",
+            "vi": "tăng cường cơ bắp, cải thiện sức bền và hỗ trợ sức khỏe tim mạch về lâu dài"
+          },
+          {
+            "en": "avoiding harmful habits such as smoking and excessive alcohol consumption to prevent chronic diseases",
+            "vi": "tránh những thói quen có hại như hút thuốc và uống quá nhiều rượu bia để phòng ngừa các bệnh mãn tính"
+          },
+          {
+            "en": "lowering the risk of type 2 diabetes and heart conditions while improving life expectancy",
+            "vi": "giảm nguy cơ mắc bệnh tiểu đường loại 2 và các bệnh tim mạch đồng thời cải thiện tuổi thọ"
+          },
+          {
+            "en": "supporting mental well-being, relieving daily stress, and improving emotional control",
+            "vi": "hỗ trợ sức khỏe tinh thần, giảm căng thẳng hằng ngày và cải thiện khả năng kiểm soát cảm xúc"
+          },
+          {
+            "en": "boosting cognitive functions, concentration, and work performance through steady energy levels",
+            "vi": "nâng cao chức năng nhận thức, khả năng tập trung và hiệu quả công việc nhờ mức năng lượng ổn định"
+          },
+          {
+            "en": "reducing medical expenses, easing pressure on the healthcare system, and building a healthy workforce",
+            "vi": "giảm chi phí y tế, giảm áp lực lên hệ thống y tế và xây dựng một lực lượng lao động khỏe mạnh"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "TẦM QUAN TRỌNG 01: CẢI THIỆN SỨC KHỎE THỂ CHẤT (IMPROVING PHYSICAL HEALTH)",
+                "point_en": "A healthy lifestyle helps people improve their physical health.",
+                "point_vi": "Lối sống lành mạnh giúp mọi người cải thiện sức khỏe thể chất.",
+                "point_collocations": [
+                  {
+                    "en": "healthy lifestyle",
+                    "vi": "lối sống lành mạnh"
+                  },
+                  {
+                    "en": "maintain good health",
+                    "vi": "duy trì sức khỏe tốt"
+                  }
+                ],
+                "evidence_en": "Regular exercise and a balanced diet help keep the body healthy.\nGetting enough sleep helps the body recover energy after a working day.\nAs a result, people can maintain good physical fitness and take part in daily activities more easily.",
+                "evidence_vi": "Tập thể dục thường xuyên và ăn uống đầy đủ chất dinh dưỡng giúp cơ thể khỏe mạnh hơn.\nNgủ đủ giấc giúp cơ thể phục hồi năng lượng sau một ngày làm việc.\nNhờ đó, mọi người có thể duy trì thể lực tốt và tham gia các hoạt động hằng ngày dễ dàng hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "regular physical exercise",
+                      "vi": "hoạt động thể chất thường xuyên"
+                    },
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recover energy",
+                      "vi": "phục hồi năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical fitness",
+                      "vi": "thể lực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 02: PHÒNG NGỪA BỆNH TẬT VÀ CẢI THIỆN TUỔI THỌ (PREVENTING DISEASES AND IMPROVING LIFE EXPECTANCY)",
+                "point_en": "A healthy lifestyle helps reduce the risk of many serious diseases.",
+                "point_vi": "Lối sống lành mạnh giúp giảm nguy cơ mắc nhiều bệnh nguy hiểm.",
+                "point_collocations": [
+                  {
+                    "en": "reduce the risk of",
+                    "vi": "giảm nguy cơ"
+                  },
+                  {
+                    "en": "prevent diseases",
+                    "vi": "phòng ngừa bệnh tật"
+                  }
+                ],
+                "evidence_en": "Exercising and eating properly can help control body weight and reduce the risk of cardiovascular diseases.\nAvoiding smoking and excessive alcohol consumption helps protect long-term health.\nAs a result, people can live healthier and longer lives.",
+                "evidence_vi": "Tập thể dục và ăn uống hợp lý có thể giúp kiểm soát cân nặng và giảm nguy cơ mắc bệnh tim mạch.\nTránh hút thuốc và uống quá nhiều rượu giúp bảo vệ sức khỏe lâu dài.\nNhờ đó, mọi người có thể sống khỏe mạnh và lâu hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cardiovascular health",
+                      "vi": "sức khỏe tim mạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "excessive alcohol consumption",
+                      "vi": "việc tiêu thụ quá nhiều rượu bia"
+                    },
+                    {
+                      "en": "long-term health",
+                      "vi": "sức khỏe lâu dài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "life expectancy",
+                      "vi": "tuổi thọ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 03: CẢI THIỆN SỨC KHỎE TINH THẦN VÀ GIẢM CĂNG THẲNG (IMPROVING MENTAL HEALTH AND REDUCING STRESS)",
+                "point_en": "A healthy lifestyle helps people improve their mental health and reduce stress.",
+                "point_vi": "Lối sống lành mạnh giúp mọi người cải thiện sức khỏe tinh thần và giảm căng thẳng.",
+                "point_collocations": [
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "relieve stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ],
+                "evidence_en": "Regular exercise can help them feel happier and more relaxed.\nGetting enough sleep helps reduce tiredness and improve mood.\nPositive habits help people manage their emotions better in daily life.",
+                "evidence_vi": "Tập thể dục thường xuyên có thể giúp họ cảm thấy vui vẻ và thư giãn hơn.\nNgủ đủ giấc giúp giảm mệt mỏi và cải thiện tâm trạng.\nNhững thói quen tích cực giúp mọi người kiểm soát cảm xúc tốt hơn trong cuộc sống hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "regular physical exercise",
+                      "vi": "hoạt động thể chất thường xuyên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sufficient sleep",
+                      "vi": "giấc ngủ đầy đủ"
+                    },
+                    {
+                      "en": "improve mood",
+                      "vi": "cải thiện tâm trạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional control",
+                      "vi": "khả năng kiểm soát cảm xúc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 04: NÂNG CAO NĂNG SUẤT VÀ KHẢ NĂNG TẬP TRUNG (INCREASING PRODUCTIVITY AND CONCENTRATION)",
+                "point_en": "A healthy lifestyle helps people study and work more effectively.",
+                "point_vi": "Lối sống lành mạnh giúp mọi người học tập và làm việc hiệu quả hơn.",
+                "point_collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất"
+                  },
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu quả công việc"
+                  }
+                ],
+                "evidence_en": "Eating well and getting enough sleep give them sufficient energy to complete their tasks.\nRegular exercise can improve concentration.\nAs a result, students can study better and employees can improve their work performance.",
+                "evidence_vi": "Ăn uống đầy đủ và ngủ đủ giấc giúp họ có đủ năng lượng để hoàn thành nhiệm vụ.\nTập thể dục thường xuyên có thể cải thiện khả năng tập trung.\nNhờ đó, học sinh có thể học tốt hơn và người lao động có thể nâng cao hiệu quả công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nutritious food",
+                      "vi": "thực phẩm giàu dinh dưỡng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve concentration",
+                      "vi": "cải thiện khả năng tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work performance",
+                      "vi": "hiệu quả công việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 05: GIẢM CHI PHÍ CHĂM SÓC SỨC KHỎE VÀ MANG LẠI LỢI ÍCH CHO XÃ HỘI (REDUCING HEALTHCARE COSTS AND BENEFITING SOCIETY)",
+                "point_en": "A healthy lifestyle benefits not only individuals but also helps reduce the burden on society.",
+                "point_vi": "Lối sống lành mạnh không chỉ có lợi cho cá nhân mà còn giúp giảm gánh nặng cho xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "healthcare costs",
+                    "vi": "chi phí chăm sóc sức khỏe"
+                  },
+                  {
+                    "en": "economic burden",
+                    "vi": "gánh nặng kinh tế"
+                  }
+                ],
+                "evidence_en": "When people suffer from fewer illnesses, they can reduce their medical expenses.\nFamilies and healthcare systems can also save resources on patient care.\nAs a result, society has more resources to invest in education and other public services.",
+                "evidence_vi": "Khi ít mắc bệnh hơn, mọi người có thể giảm chi phí khám chữa bệnh.\nCác gia đình và hệ thống y tế cũng có thể tiết kiệm nguồn lực cho việc chăm sóc người bệnh.\nNhờ đó, xã hội có thêm nguồn lực để đầu tư vào giáo dục và các dịch vụ công cộng khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "medical expenses",
+                      "vi": "chi phí y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "healthcare system",
+                      "vi": "hệ thống y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public health",
+                      "vi": "sức khỏe cộng đồng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "TẦM QUAN TRỌNG 01: CẢI THIỆN SỨC KHỎE THỂ CHẤT (IMPROVING PHYSICAL HEALTH)",
+                "point_en": "Maintaining a healthy lifestyle plays an important role in improving physical health and supporting normal body functions.",
+                "point_vi": "Duy trì lối sống lành mạnh đóng vai trò quan trọng trong việc nâng cao sức khỏe thể chất và duy trì hoạt động bình thường của cơ thể.",
+                "point_collocations": [
+                  {
+                    "en": "healthy lifestyle",
+                    "vi": "lối sống lành mạnh"
+                  },
+                  {
+                    "en": "physical fitness",
+                    "vi": "thể lực"
+                  }
+                ],
+                "evidence_en": "Regular physical activity helps strengthen muscles, improve endurance and support cardiovascular function.\nA balanced diet provides essential nutrients for the body to grow and function effectively.\nGetting sufficient sleep helps the body recover from physical activities and maintain stable energy levels.\nBy combining these habits, people can maintain physical fitness and improve their quality of life.",
+                "evidence_vi": "Hoạt động thể chất thường xuyên giúp tăng cường sức mạnh cơ bắp, cải thiện sức bền và hỗ trợ hoạt động của tim mạch.\nMột chế độ ăn cân bằng cung cấp các chất dinh dưỡng cần thiết để cơ thể phát triển và hoạt động hiệu quả.\nNgủ đủ giấc giúp cơ thể phục hồi sau hoạt động thể chất và duy trì mức năng lượng ổn định.\nNhờ kết hợp những thói quen này, mọi người có thể duy trì thể lực và cải thiện chất lượng cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "strengthen muscles",
+                      "vi": "tăng cường cơ bắp"
+                    },
+                    {
+                      "en": "improve endurance",
+                      "vi": "cải thiện sức bền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    },
+                    {
+                      "en": "essential nutrients",
+                      "vi": "các chất dinh dưỡng thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sufficient sleep",
+                      "vi": "giấc ngủ đầy đủ"
+                    },
+                    {
+                      "en": "recover energy",
+                      "vi": "phục hồi năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 02: PHÒNG NGỪA BỆNH TẬT VÀ CẢI THIỆN TUỔI THỌ (PREVENTING DISEASES AND IMPROVING LIFE EXPECTANCY)",
+                "point_en": "A healthy lifestyle contributes to the prevention of chronic diseases and improved life expectancy.",
+                "point_vi": "Lối sống lành mạnh góp phần phòng ngừa các bệnh mãn tính và cải thiện tuổi thọ.",
+                "point_collocations": [
+                  {
+                    "en": "chronic diseases",
+                    "vi": "các bệnh mãn tính"
+                  },
+                  {
+                    "en": "life expectancy",
+                    "vi": "tuổi thọ"
+                  }
+                ],
+                "evidence_en": "Physical activity and a balanced diet can lower the risk of diseases such as type 2 diabetes and cardiovascular conditions.\nAvoiding smoking and limiting alcohol consumption help reduce harmful effects on body organs.\nDisease prevention helps people reduce the risk of long-term treatment and serious complications.\nTherefore, they can maintain good health over time and have a better chance of enjoying a longer life.",
+                "evidence_vi": "Hoạt động thể chất và chế độ ăn uống hợp lý có thể làm giảm nguy cơ mắc các bệnh như tiểu đường loại 2 và bệnh tim mạch.\nViệc tránh hút thuốc và hạn chế rượu bia giúp giảm những tác động tiêu cực đến các cơ quan trong cơ thể.\nPhòng ngừa bệnh tật giúp mọi người giảm nguy cơ phải điều trị lâu dài và đối mặt với các biến chứng nghiêm trọng.\nVì vậy, họ có thể duy trì sức khỏe tốt trong thời gian dài và có cơ hội tận hưởng cuộc sống lâu hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "type 2 diabetes",
+                      "vi": "bệnh tiểu đường loại 2"
+                    },
+                    {
+                      "en": "cardiovascular health",
+                      "vi": "sức khỏe tim mạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "harmful habits",
+                      "vi": "những thói quen có hại"
+                    },
+                    {
+                      "en": "excessive alcohol consumption",
+                      "vi": "việc tiêu thụ quá nhiều rượu bia"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "prevent diseases",
+                      "vi": "phòng ngừa bệnh tật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term health",
+                      "vi": "sức khỏe lâu dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 03: CẢI THIỆN SỨC KHỎE TINH THẦN VÀ GIẢM CĂNG THẲNG (IMPROVING MENTAL HEALTH AND REDUCING STRESS)",
+                "point_en": "Maintaining a healthy lifestyle has a positive effect on mental well-being and emotional control.",
+                "point_vi": "Duy trì lối sống lành mạnh có tác động tích cực đến sức khỏe tinh thần và khả năng kiểm soát cảm xúc.",
+                "point_collocations": [
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "emotional control",
+                    "vi": "khả năng kiểm soát cảm xúc"
+                  }
+                ],
+                "evidence_en": "Physical activity can reduce stress and improve mood by releasing beneficial chemicals in the brain.\nSufficient sleep allows the brain to rest and supports emotional regulation.\nHabits such as meditation, walking and taking time to relax can help people cope with pressure more effectively.\nWith better mental well-being, they can maintain a positive attitude and enjoy life.",
+                "evidence_vi": "Hoạt động thể chất có thể giúp giảm căng thẳng và cải thiện tâm trạng thông qua việc giải phóng các chất hóa học có lợi trong não.\nGiấc ngủ đầy đủ giúp não bộ nghỉ ngơi và hỗ trợ khả năng điều chỉnh cảm xúc.\nNhững thói quen như thiền, đi bộ và dành thời gian thư giãn có thể giúp mọi người đối phó với áp lực hiệu quả hơn.\nNhờ có sức khỏe tinh thần tốt hơn, họ có thể duy trì thái độ tích cực và tận hưởng cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relieve stress",
+                      "vi": "giảm căng thẳng"
+                    },
+                    {
+                      "en": "improve mood",
+                      "vi": "cải thiện tâm trạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sufficient sleep",
+                      "vi": "giấc ngủ đầy đủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cope with pressure",
+                      "vi": "đối phó với áp lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 04: NÂNG CAO NĂNG SUẤT VÀ KHẢ NĂNG TẬP TRUNG (INCREASING PRODUCTIVITY AND CONCENTRATION)",
+                "point_en": "A healthy lifestyle improves study and work performance by supporting energy levels and cognitive functions.",
+                "point_vi": "Lối sống lành mạnh giúp nâng cao hiệu quả học tập và làm việc thông qua việc cải thiện năng lượng và chức năng nhận thức.",
+                "point_collocations": [
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu quả công việc"
+                  },
+                  {
+                    "en": "cognitive functions",
+                    "vi": "các chức năng nhận thức"
+                  }
+                ],
+                "evidence_en": "A balanced diet provides the energy needed to support brain and body functions.\nGetting enough sleep can improve memory, attention and information processing.\nRegular physical activity can also help people stay alert and focused while studying or working.\nAs a result, they can complete tasks more efficiently and achieve better results.",
+                "evidence_vi": "Chế độ dinh dưỡng hợp lý cung cấp năng lượng cần thiết để duy trì hoạt động của não bộ và cơ thể.\nNgủ đủ giấc có thể cải thiện trí nhớ, sự chú ý và khả năng xử lý thông tin.\nHoạt động thể chất thường xuyên cũng có thể giúp mọi người duy trì sự tỉnh táo và tập trung trong quá trình học tập hoặc làm việc.\nNhờ vậy, họ có thể hoàn thành nhiệm vụ hiệu quả hơn và đạt kết quả tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nutritious food",
+                      "vi": "thực phẩm giàu dinh dưỡng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "information processing",
+                      "vi": "xử lý thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve concentration",
+                      "vi": "cải thiện khả năng tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "increase productivity",
+                      "vi": "nâng cao năng suất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TẦM QUAN TRỌNG 05: GIẢM CHI PHÍ CHĂM SÓC SỨC KHỎE VÀ MANG LẠI LỢI ÍCH CHO XÃ HỘI (REDUCING HEALTHCARE COSTS AND BENEFITING SOCIETY)",
+                "point_en": "Promoting healthy lifestyles in communities can reduce economic burdens and improve social well-being.",
+                "point_vi": "Việc xây dựng lối sống lành mạnh trong cộng đồng có thể giảm gánh nặng kinh tế và cải thiện phúc lợi xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "economic burden",
+                    "vi": "gánh nặng kinh tế"
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng"
+                  }
+                ],
+                "evidence_en": "When the rates of preventable diseases decrease, individuals and families will spend less money on medical treatment.\nHealthcare systems can reduce pressure on staff, facilities and treatment budgets.\nPeople in good health are often better able to study, work and contribute to their communities.\nAs a result, society can develop a healthier workforce and improve overall quality of life.",
+                "evidence_vi": "Khi tỷ lệ mắc các bệnh có thể phòng ngừa giảm xuống, cá nhân và gia đình sẽ phải chi ít tiền hơn cho việc điều trị.\nHệ thống y tế có thể giảm áp lực về nhân lực, cơ sở vật chất và ngân sách dành cho việc điều trị bệnh.\nNhững người có sức khỏe tốt thường có khả năng học tập, làm việc và đóng góp cho cộng đồng tốt hơn.\nNhờ đó, xã hội có thể xây dựng một lực lượng lao động khỏe mạnh và nâng cao chất lượng cuộc sống chung.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "healthcare costs",
+                      "vi": "chi phí chăm sóc sức khỏe"
+                    },
+                    {
+                      "en": "medical expenses",
+                      "vi": "chi phí y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "healthcare system",
+                      "vi": "hệ thống y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain good health",
+                      "vi": "duy trì sức khỏe tốt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "healthy workforce",
+                      "vi": "lực lượng lao động khỏe mạnh"
+                    },
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "healthy lifestyle",
+              "vi": "lối sống lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "maintain good health",
+              "vi": "duy trì sức khỏe tốt",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "regular physical exercise",
+              "vi": "hoạt động thể chất thường xuyên",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "balanced diet",
+              "vi": "chế độ ăn uống cân bằng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sufficient sleep",
+              "vi": "giấc ngủ đầy đủ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "nutritious food",
+              "vi": "thực phẩm giàu dinh dưỡng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "essential nutrients",
+              "vi": "các chất dinh dưỡng thiết yếu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "physical fitness",
+              "vi": "thể lực",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cardiovascular health",
+              "vi": "sức khỏe tim mạch",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "mental well-being",
+              "vi": "sức khỏe tinh thần",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "emotional control",
+              "vi": "khả năng kiểm soát cảm xúc",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "relieve stress",
+              "vi": "giảm căng thẳng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "improve mood",
+              "vi": "cải thiện tâm trạng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cope with pressure",
+              "vi": "đối phó với áp lực",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cognitive functions",
+              "vi": "các chức năng nhận thức",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "improve concentration",
+              "vi": "cải thiện khả năng tập trung",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "information processing",
+              "vi": "xử lý thông tin",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "increase productivity",
+              "vi": "nâng cao năng suất",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "lifestyle",
+                "ipa": "/ˈlaɪf.staɪl/",
+                "pos": "n",
+                "vi": "lối sống",
+                "level": "B1, B2",
+                "example_en": "An active lifestyle helps people stay energetic throughout the week.",
+                "example_vi": "Một lối sống năng động giúp mọi người duy trì năng lượng suốt cả tuần."
+              },
+              {
+                "word": "balanced",
+                "ipa": "/ˈbæl.ənst/",
+                "pos": "adj",
+                "vi": "cân bằng, hợp lý",
+                "level": "B1, B2",
+                "example_en": "A balanced meal includes vegetables, fruit, protein, and whole grains.",
+                "example_vi": "Một bữa ăn cân bằng bao gồm rau củ, trái cây, chất đạm và ngũ cốc nguyên hạt."
+              },
+              {
+                "word": "sufficient",
+                "ipa": "/səˈfɪʃ.ənt/",
+                "pos": "adj",
+                "vi": "đầy đủ",
+                "level": "B1, B2",
+                "example_en": "Teenagers need sufficient sleep every night to grow and concentrate well.",
+                "example_vi": "Thanh thiếu niên cần ngủ đủ giấc mỗi đêm để phát triển và tập trung tốt."
+              },
+              {
+                "word": "nutrient",
+                "ipa": "/ˈnjuː.tri.ənt/",
+                "pos": "n",
+                "vi": "chất dinh dưỡng",
+                "level": "B1, B2",
+                "example_en": "Fresh vegetables provide many important nutrients for the human body.",
+                "example_vi": "Rau tươi cung cấp nhiều chất dinh dưỡng quan trọng cho cơ thể con người."
+              },
+              {
+                "word": "endurance",
+                "ipa": "/ɪnˈdjʊə.rəns/",
+                "pos": "n",
+                "vi": "sức bền",
+                "level": "B1, B2",
+                "example_en": "Swimming three times a week builds strong physical endurance.",
+                "example_vi": "Bơi lội ba lần mỗi tuần giúp xây dựng sức bền thể chất tốt."
+              },
+              {
+                "word": "recover",
+                "ipa": "/rɪˈkʌv.ər/",
+                "pos": "v",
+                "vi": "phục hồi, hồi phục",
+                "level": "B1, B2",
+                "example_en": "Deep sleep allows muscles and the brain to recover after busy days.",
+                "example_vi": "Giấc ngủ sâu cho phép cơ bắp và não bộ phục hồi sau những ngày bận rộn."
+              },
+              {
+                "word": "prevent",
+                "ipa": "/prɪˈvent/",
+                "pos": "v",
+                "vi": "phòng ngừa, ngăn chặn",
+                "level": "B1, B2",
+                "example_en": "Healthy eating habits help prevent obesity and heart problems.",
+                "example_vi": "Thói quen ăn uống lành mạnh giúp phòng ngừa béo phì và các vấn đề tim mạch."
+              },
+              {
+                "word": "chronic",
+                "ipa": "/ˈkrɒn.ɪk/",
+                "pos": "adj",
+                "vi": "mãn tính, kéo dài",
+                "level": "B1, B2",
+                "example_en": "Doctors encourage daily exercise to lower the risk of chronic illnesses.",
+                "example_vi": "Các bác sĩ khuyến khích tập thể dục hằng ngày để giảm nguy cơ mắc bệnh mãn tính."
+              },
+              {
+                "word": "consumption",
+                "ipa": "/kənˈsʌmp.ʃən/",
+                "pos": "n",
+                "vi": "sự tiêu thụ",
+                "level": "B1, B2",
+                "example_en": "Reducing sugar and alcohol consumption protects long-term health.",
+                "example_vi": "Giảm tiêu thụ đường và rượu bia giúp bảo vệ sức khỏe lâu dài."
+              },
+              {
+                "word": "expectancy",
+                "ipa": "/ɪkˈspek.tən.si/",
+                "pos": "n",
+                "vi": "tuổi thọ dự kiến",
+                "level": "B1, B2",
+                "example_en": "Better healthcare and healthy habits have raised average life expectancy.",
+                "example_vi": "Chăm sóc y tế tốt hơn và thói quen lành mạnh đã nâng cao tuổi thọ trung bình."
+              },
+              {
+                "word": "meditation",
+                "ipa": "/ˌmed.ɪˈteɪ.ʃən/",
+                "pos": "n",
+                "vi": "thiền định",
+                "level": "B1, B2",
+                "example_en": "Ten minutes of morning meditation can calm the mind before work.",
+                "example_vi": "Mười phút thiền buổi sáng có thể giúp tâm trí bình tĩnh trước giờ làm việc."
+              },
+              {
+                "word": "alert",
+                "ipa": "/əˈlɜːt/",
+                "pos": "adj",
+                "vi": "tỉnh táo, nhanh nhạy",
+                "level": "B1, B2",
+                "example_en": "A short walk at lunchtime helps office workers stay alert in the afternoon.",
+                "example_vi": "Đi bộ ngắn vào giờ nghỉ trưa giúp nhân viên văn phòng giữ sự tỉnh táo vào buổi chiều."
+              },
+              {
+                "word": "cognitive",
+                "ipa": "/ˈkɒɡ.nə.tɪv/",
+                "pos": "adj",
+                "vi": "thuộc về nhận thức",
+                "level": "B1, B2",
+                "example_en": "Good sleep and nutrition strongly support memory and cognitive functions.",
+                "example_vi": "Giấc ngủ ngon và dinh dưỡng tốt hỗ trợ mạnh mẽ cho trí nhớ và các chức năng nhận thức."
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "pos": "n",
+                "vi": "năng suất",
+                "level": "B1, B2",
+                "example_en": "Healthy employees usually achieve higher productivity and miss fewer workdays.",
+                "example_vi": "Những nhân viên khỏe mạnh thường đạt năng suất cao hơn và ít nghỉ ốm hơn."
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜː.dən/",
+                "pos": "n",
+                "vi": "gánh nặng",
+                "level": "B1, B2",
+                "example_en": "Preventing common diseases lowers the financial burden on families and hospitals.",
+                "example_vi": "Phòng ngừa các bệnh phổ biến giúp giảm gánh nặng tài chính cho gia đình và bệnh viện."
+              },
+              {
+                "word": "workforce",
+                "ipa": "/ˈwɜːk.fɔːs/",
+                "pos": "n",
+                "vi": "lực lượng lao động",
+                "level": "B1, B2",
+                "example_en": "Public fitness programmes help build a stronger and healthier workforce.",
+                "example_vi": "Các chương trình rèn luyện sức khỏe cộng đồng giúp xây dựng lực lượng lao động khỏe mạnh hơn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Sức khỏe thể chất & Phòng ngừa bệnh tật (Physical Health & Disease Prevention)",
+                "icon": "✅",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "healthy lifestyle",
+                    "vi": "lối sống lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Adopting a healthy lifestyle brings lasting benefits to both body and mind.",
+                    "example_vi": "Xây dựng lối sống lành mạnh mang lại lợi ích lâu dài cho cả cơ thể lẫn tinh thần."
+                  },
+                  {
+                    "en": "maintain good health",
+                    "vi": "duy trì sức khỏe tốt",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Daily walks and home-cooked meals help older adults maintain good health.",
+                    "example_vi": "Đi bộ hằng ngày và các bữa ăn tự nấu giúp người lớn tuổi duy trì sức khỏe tốt."
+                  },
+                  {
+                    "en": "regular physical exercise",
+                    "vi": "hoạt động thể chất thường xuyên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular physical exercise keeps the heart strong and helps control body weight.",
+                    "example_vi": "Hoạt động thể chất thường xuyên giữ cho trái tim khỏe mạnh và giúp kiểm soát cân nặng."
+                  },
+                  {
+                    "en": "balanced diet",
+                    "vi": "chế độ ăn uống cân bằng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Children need a balanced diet to grow properly and stay active at school.",
+                    "example_vi": "Trẻ em cần một chế độ ăn uống cân bằng để phát triển tốt và năng động ở trường."
+                  },
+                  {
+                    "en": "sufficient sleep",
+                    "vi": "giấc ngủ đầy đủ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Getting sufficient sleep every night is just as important as eating healthy food.",
+                    "example_vi": "Có giấc ngủ đầy đủ mỗi đêm cũng quan trọng không kém việc ăn thực phẩm lành mạnh."
+                  },
+                  {
+                    "en": "nutritious food",
+                    "vi": "thực phẩm giàu dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Choosing nutritious food instead of fast food gives the body steady energy.",
+                    "example_vi": "Lựa chọn thực phẩm giàu dinh dưỡng thay vì đồ ăn nhanh mang lại cho cơ thể nguồn năng lượng ổn định."
+                  },
+                  {
+                    "en": "essential nutrients",
+                    "vi": "các chất dinh dưỡng thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fruits, vegetables, and whole grains supply essential nutrients for daily growth.",
+                    "example_vi": "Trái cây, rau củ và ngũ cốc nguyên hạt cung cấp các chất dinh dưỡng thiết yếu cho sự phát triển hằng ngày."
+                  },
+                  {
+                    "en": "physical fitness",
+                    "vi": "thể lực",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Good physical fitness makes everyday tasks like climbing stairs much easier.",
+                    "example_vi": "Thể lực tốt khiến những hoạt động hằng ngày như leo cầu thang trở nên dễ dàng hơn nhiều."
+                  },
+                  {
+                    "en": "cardiovascular health",
+                    "vi": "sức khỏe tim mạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Jogging and cycling regularly are great ways to improve cardiovascular health.",
+                    "example_vi": "Chạy bộ và đạp xe đều đặn là những cách tuyệt vời để cải thiện sức khỏe tim mạch."
+                  },
+                  {
+                    "en": "strengthen muscles",
+                    "vi": "tăng cường cơ bắp",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Simple home workouts help strengthen muscles and protect joint health.",
+                    "example_vi": "Các bài tập đơn giản tại nhà giúp tăng cường cơ bắp và bảo vệ sức khỏe xương khớp."
+                  },
+                  {
+                    "en": "improve endurance",
+                    "vi": "cải thiện sức bền",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Consistent running helps athletes and beginners gradually improve endurance.",
+                    "example_vi": "Chạy bộ đều đặn giúp cả vận động viên lẫn người mới tập dần cải thiện sức bền."
+                  },
+                  {
+                    "en": "recover energy",
+                    "vi": "phục hồi năng lượng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Proper rest at night allows tired workers to recover energy for the next morning.",
+                    "example_vi": "Nghỉ ngơi hợp lý vào ban đêm cho phép người đi làm mệt mỏi phục hồi năng lượng cho sáng hôm sau."
+                  },
+                  {
+                    "en": "prevent diseases",
+                    "vi": "phòng ngừa bệnh tật",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Clean living habits and regular check-ups help prevent diseases effectively.",
+                    "example_vi": "Thói quen sống sạch sẽ và khám sức khỏe định kỳ giúp phòng ngừa bệnh tật hiệu quả."
+                  },
+                  {
+                    "en": "chronic diseases",
+                    "vi": "các bệnh mãn tính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Poor diets and lack of exercise increase the risk of chronic diseases later in life.",
+                    "example_vi": "Chế độ ăn kém và thiếu vận động làm tăng nguy cơ mắc các bệnh mãn tính về sau."
+                  },
+                  {
+                    "en": "type 2 diabetes",
+                    "vi": "bệnh tiểu đường loại 2",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Limiting sugary drinks and exercising daily can help prevent type 2 diabetes.",
+                    "example_vi": "Hạn chế đồ uống nhiều đường và tập thể dục hằng ngày có thể giúp phòng ngừa bệnh tiểu đường loại 2."
+                  },
+                  {
+                    "en": "reduce the risk of",
+                    "vi": "giảm nguy cơ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Stopping smoking can significantly reduce the risk of lung and heart problems.",
+                    "example_vi": "Bỏ thuốc lá có thể giảm đáng kể nguy cơ mắc các vấn đề về phổi và tim."
+                  },
+                  {
+                    "en": "harmful habits",
+                    "vi": "những thói quen có hại",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Staying up late and skipping breakfast are harmful habits for young students.",
+                    "example_vi": "Thức khuya và bỏ bữa sáng là những thói quen có hại đối với học sinh."
+                  },
+                  {
+                    "en": "excessive alcohol consumption",
+                    "vi": "việc tiêu thụ quá nhiều rượu bia",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Excessive alcohol consumption can seriously damage the liver and nervous system.",
+                    "example_vi": "Việc tiêu thụ quá nhiều rượu bia có thể gây tổn hại nghiêm trọng đến gan và hệ thần kinh."
+                  },
+                  {
+                    "en": "long-term health",
+                    "vi": "sức khỏe lâu dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Small healthy choices made each day bring huge rewards for long-term health.",
+                    "example_vi": "Những lựa chọn lành mạnh nhỏ mỗi ngày mang lại lợi ích to lớn cho sức khỏe lâu dài."
+                  },
+                  {
+                    "en": "life expectancy",
+                    "vi": "tuổi thọ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Active lifestyles and balanced diets contribute to higher life expectancy.",
+                    "example_vi": "Lối sống năng động và chế độ ăn cân bằng góp phần nâng cao tuổi thọ."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Sức khỏe tinh thần, Năng suất & Lợi ích xã hội (Mental Health, Productivity & Society)",
+                "icon": "🧠",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Outdoor walks and good sleep play a vital role in supporting mental well-being.",
+                    "example_vi": "Đi bộ ngoài trời và ngủ ngon đóng vai trò thiết yếu trong việc hỗ trợ sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "emotional control",
+                    "vi": "khả năng kiểm soát cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Adequate rest helps people maintain better emotional control during stressful days.",
+                    "example_vi": "Nghỉ ngơi đầy đủ giúp mọi người duy trì khả năng kiểm soát cảm xúc tốt hơn trong những ngày căng thẳng."
+                  },
+                  {
+                    "en": "relieve stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Playing badminton after work is an enjoyable way to relieve stress.",
+                    "example_vi": "Chơi cầu lông sau giờ làm việc là một cách thú vị để giảm căng thẳng."
+                  },
+                  {
+                    "en": "improve mood",
+                    "vi": "cải thiện tâm trạng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Even twenty minutes of light exercise can quickly improve mood.",
+                    "example_vi": "Ngay cả hai mươi phút tập thể dục nhẹ nhàng cũng có thể nhanh chóng cải thiện tâm trạng."
+                  },
+                  {
+                    "en": "cope with pressure",
+                    "vi": "đối phó với áp lực",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Healthy routines help university students cope with pressure before final exams.",
+                    "example_vi": "Thói quen lành mạnh giúp sinh viên đại học đối phó với áp lực trước kỳ thi cuối kỳ."
+                  },
+                  {
+                    "en": "cognitive functions",
+                    "vi": "các chức năng nhận thức",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular sleep schedules protect memory and other important cognitive functions.",
+                    "example_vi": "Lịch ngủ đều đặn bảo vệ trí nhớ và các chức năng nhận thức quan trọng khác."
+                  },
+                  {
+                    "en": "improve concentration",
+                    "vi": "cải thiện khả năng tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Eating a nutritious breakfast helps learners improve concentration in morning classes.",
+                    "example_vi": "Ăn một bữa sáng giàu dinh dưỡng giúp người học cải thiện khả năng tập trung trong các tiết học sáng."
+                  },
+                  {
+                    "en": "information processing",
+                    "vi": "xử lý thông tin",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Lack of sleep slows down information processing and increases simple mistakes.",
+                    "example_vi": "Thiếu ngủ làm chậm quá trình xử lý thông tin và gia tăng những lỗi sai đơn giản."
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "nâng cao năng suất",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Companies encourage fitness breaks to help employees stay healthy and increase productivity.",
+                    "example_vi": "Các công ty khuyến khích giờ nghỉ vận động để giúp nhân viên khỏe mạnh và nâng cao năng suất."
+                  },
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu quả công việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Stable energy levels allow staff members to maintain strong work performance all day.",
+                    "example_vi": "Mức năng lượng ổn định cho phép nhân viên duy trì hiệu quả công việc tốt suốt cả ngày."
+                  },
+                  {
+                    "en": "healthcare costs",
+                    "vi": "chi phí chăm sóc sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Preventing illnesses early helps both families and governments lower healthcare costs.",
+                    "example_vi": "Phòng ngừa bệnh tật sớm giúp cả gia đình và chính phủ giảm chi phí chăm sóc sức khỏe."
+                  },
+                  {
+                    "en": "medical expenses",
+                    "vi": "chi phí y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Staying fit and avoiding smoking can save people significant medical expenses.",
+                    "example_vi": "Giữ gìn thể lực và tránh hút thuốc có thể giúp mọi người tiết kiệm đáng kể chi phí y tế."
+                  },
+                  {
+                    "en": "healthcare system",
+                    "vi": "hệ thống y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fewer preventable illnesses reduce pressure on doctors and the national healthcare system.",
+                    "example_vi": "Ít bệnh có thể phòng ngừa hơn giúp giảm áp lực cho bác sĩ và hệ thống y tế quốc gia."
+                  },
+                  {
+                    "en": "economic burden",
+                    "vi": "gánh nặng kinh tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Chronic diseases create a heavy economic burden for families and public budgets.",
+                    "example_vi": "Các bệnh mãn tính tạo ra gánh nặng kinh tế nặng nề cho gia đình và ngân sách công."
+                  },
+                  {
+                    "en": "public health",
+                    "vi": "sức khỏe cộng đồng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Community parks and sports campaigns play a big part in improving public health.",
+                    "example_vi": "Công viên cộng đồng và các chiến dịch thể thao đóng vai trò lớn trong việc cải thiện sức khỏe cộng đồng."
+                  },
+                  {
+                    "en": "healthy workforce",
+                    "vi": "lực lượng lao động khỏe mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A healthy workforce is essential for steady economic growth and social progress.",
+                    "example_vi": "Một lực lượng lao động khỏe mạnh là điều thiết yếu cho tăng trưởng kinh tế ổn định và tiến bộ xã hội."
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Combining good nutrition, exercise, and rest greatly improves overall quality of life.",
+                    "example_vi": "Kết hợp dinh dưỡng tốt, tập thể dục và nghỉ ngơi cải thiện đáng kể chất lượng cuộc sống chung."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Đề hỏi tầm quan trọng của lối sống lành mạnh nên Mở bài và Kết bài điều chỉnh nhẹ \"has become more common / a positive development\" thành \"has become increasingly important / a positive choice\" cho sát đề.",
+          "sample_b2_template_note": "Đề hỏi tầm quan trọng của lối sống lành mạnh nên Mở bài điều chỉnh nhẹ \"has become increasingly prevalent\" thành \"has become increasingly important\" để bám sát yêu cầu đề bài.",
+          "sample_b1": "In recent years, <strong>having a healthy lifestyle</strong> has become increasingly important in modern society. Many people see this as a positive habit. <strong>This essay will discuss its main advantages.</strong>\n\nOne main advantage is that <strong><em>a healthy lifestyle helps people improve their physical health</em></strong>. First, regular exercise and a balanced diet help keep the body strong and healthy every day. In addition, getting enough sleep every night helps the body recover energy after a long working or studying day. As a result, people can maintain good physical fitness and take part in daily activities much more easily.\n\nAnother positive aspect is that <strong><em>a healthy lifestyle helps reduce the risk of many serious diseases</em></strong>. For example, exercising regularly and eating nutritious meals can help control body weight and reduce the risk of cardiovascular diseases. Furthermore, avoiding harmful habits such as smoking and excessive alcohol consumption helps protect long-term health effectively. Consequently, people can avoid many medical problems and live healthier and longer lives.\n\nA further benefit is that <strong><em>a healthy lifestyle helps people improve their mental health and reduce stress</em></strong>. Specifically, regular exercise such as walking, cycling, or swimming can help them feel happier and more relaxed. Moreover, getting enough sleep helps reduce tiredness and improve their mood during busy weeks. Therefore, these positive habits help people manage their emotions better in daily life.\n\nIn conclusion, <strong>having a healthy lifestyle</strong> offers several benefits. These advantages make it useful for many people. Overall, it is a positive choice in modern society.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc có một lối sống lành mạnh</strong> đã trở nên ngày càng quan trọng trong xã hội hiện đại. Nhiều người xem đây là một thói quen tích cực. <strong>Bài luận này sẽ thảo luận những lợi ích chính của nó.</strong>\n\nMột lợi ích chính là <strong><em>lối sống lành mạnh giúp mọi người cải thiện sức khỏe thể chất</em></strong>. Trước hết, tập thể dục thường xuyên và một chế độ ăn uống cân bằng giúp giữ cho cơ thể khỏe mạnh mỗi ngày. Ngoài ra, ngủ đủ giấc mỗi đêm giúp cơ thể phục hồi năng lượng sau một ngày làm việc hoặc học tập dài. Nhờ đó, mọi người có thể duy trì thể lực tốt và tham gia các hoạt động hằng ngày dễ dàng hơn nhiều.\n\nMột khía cạnh tích cực khác là <strong><em>lối sống lành mạnh giúp giảm nguy cơ mắc nhiều bệnh nguy hiểm</em></strong>. Ví dụ, tập thể dục đều đặn và ăn các bữa ăn giàu dinh dưỡng có thể giúp kiểm soát cân nặng và giảm nguy cơ mắc bệnh tim mạch. Hơn nữa, tránh những thói quen có hại như hút thuốc và uống quá nhiều rượu bia giúp bảo vệ sức khỏe lâu dài hiệu quả. Do đó, mọi người có thể tránh nhiều vấn đề y tế và sống khỏe mạnh, lâu dài hơn.\n\nMột lợi ích nữa là <strong><em>lối sống lành mạnh giúp mọi người cải thiện sức khỏe tinh thần và giảm căng thẳng</em></strong>. Cụ thể, các bài tập thể dục thường xuyên như đi bộ, đạp xe hoặc bơi lội có thể giúp họ cảm thấy vui vẻ và thư giãn hơn. Bên cạnh đó, ngủ đủ giấc giúp giảm mệt mỏi và cải thiện tâm trạng trong những tuần bận rộn. Vì vậy, những thói quen tích cực này giúp mọi người kiểm soát cảm xúc tốt hơn trong cuộc sống hằng ngày.\n\nTóm lại, <strong>việc có một lối sống lành mạnh</strong> mang lại nhiều lợi ích. Những ưu điểm này khiến nó trở nên hữu ích đối với nhiều người. Nhìn chung, đây là một lựa chọn tích cực trong xã hội hiện đại.",
+          "sample_b2": "In recent years, <strong>maintaining a healthy lifestyle</strong> has become increasingly important in modern society. This has led to a range of benefits across different contexts. <strong>This essay will focus on the main advantages associated with it.</strong>\n\n<strong>One major benefit is that <em>maintaining a healthy lifestyle plays an important role in improving physical health and supporting normal body functions</em>.</strong> Regular physical activity helps strengthen muscles, improve endurance, and support cardiovascular function. In addition, a balanced diet provides essential nutrients for the body to grow and function effectively. Getting sufficient sleep also helps the body recover from physical activities and maintain stable energy levels. By combining these habits, people can maintain physical fitness and improve their overall quality of life.\n\n<strong>Another positive aspect is that <em>a healthy lifestyle contributes to the prevention of chronic diseases and improved life expectancy</em>.</strong> Physical activity and a balanced diet can lower the risk of serious illnesses such as type 2 diabetes and cardiovascular conditions. Furthermore, avoiding smoking and limiting alcohol consumption help reduce harmful effects on vital body organs. Effective disease prevention helps people reduce the risk of long-term treatment and serious complications. Therefore, individuals can maintain good health over time and have a better chance of enjoying a longer life.\n\n<strong>A further advantage is that <em>maintaining a healthy lifestyle has a positive effect on mental well-being and emotional control</em>.</strong> Physical activity can reduce stress and improve mood by releasing beneficial chemicals in the brain. At the same time, sufficient sleep allows the brain to rest and supports healthy emotional regulation. Daily habits such as meditation, walking, and taking time to relax can also help people cope with pressure more effectively. With better mental well-being, they can maintain a positive attitude and enjoy their daily lives more fully.\n\nIn conclusion, <strong>maintaining a healthy lifestyle</strong> offers several notable advantages. These benefits can have a positive influence on individuals and society in various ways. Overall, its positive contributions highlight the importance of maintaining a healthy lifestyle in modern life.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc duy trì lối sống lành mạnh</strong> đã trở nên ngày càng quan trọng trong xã hội hiện đại. Điều này đã mang lại hàng loạt lợi ích trong nhiều bối cảnh khác nhau. <strong>Bài luận này sẽ tập trung vào những lợi ích chính gắn liền với nó.</strong>\n\n<strong>Một lợi ích lớn là <em>duy trì lối sống lành mạnh đóng vai trò quan trọng trong việc nâng cao sức khỏe thể chất và hỗ trợ hoạt động bình thường của cơ thể</em>.</strong> Hoạt động thể chất thường xuyên giúp tăng cường sức mạnh cơ bắp, cải thiện sức bền và hỗ trợ chức năng tim mạch. Bên cạnh đó, một chế độ ăn uống cân bằng cung cấp các chất dinh dưỡng thiết yếu để cơ thể phát triển và hoạt động hiệu quả. Ngủ đủ giấc cũng giúp cơ thể phục hồi sau các hoạt động thể chất và duy trì mức năng lượng ổn định. Nhờ kết hợp những thói quen này, mọi người có thể duy trì thể lực và cải thiện chất lượng cuộc sống chung.\n\n<strong>Một khía cạnh tích cực khác là <em>lối sống lành mạnh góp phần phòng ngừa các bệnh mãn tính và cải thiện tuổi thọ</em>.</strong> Hoạt động thể chất và chế độ ăn cân bằng có thể làm giảm nguy cơ mắc các bệnh nghiêm trọng như tiểu đường loại 2 và các bệnh tim mạch. Hơn nữa, việc tránh hút thuốc và hạn chế rượu bia giúp giảm những tác động có hại đến các cơ quan quan trọng trong cơ thể. Phòng ngừa bệnh tật hiệu quả giúp mọi người giảm nguy cơ phải điều trị lâu dài và gặp biến chứng nghiêm trọng. Vì vậy, mỗi cá nhân có thể duy trì sức khỏe tốt theo thời gian và có cơ hội tận hưởng cuộc sống lâu hơn.\n\n<strong>Một ưu điểm nữa là <em>duy trì lối sống lành mạnh có tác động tích cực đến sức khỏe tinh thần và khả năng kiểm soát cảm xúc</em>.</strong> Hoạt động thể chất có thể giúp giảm căng thẳng và cải thiện tâm trạng thông qua việc giải phóng các chất hóa học có lợi trong não. Đồng thời, giấc ngủ đầy đủ giúp não bộ nghỉ ngơi và hỗ trợ khả năng điều chỉnh cảm xúc lành mạnh. Những thói quen hằng ngày như thiền, đi bộ và dành thời gian thư giãn cũng giúp mọi người đối phó với áp lực hiệu quả hơn. Nhờ sức khỏe tinh thần tốt hơn, họ có thể duy trì thái độ tích cực và tận hưởng cuộc sống hằng ngày trọn vẹn hơn.\n\nTóm lại, <strong>việc duy trì lối sống lành mạnh</strong> mang lại nhiều ưu điểm đáng chú ý. Những lợi ích này có thể tạo ra ảnh hưởng tích cực đến cá nhân và xã hội theo nhiều cách khác nhau. Nhìn chung, những đóng góp tích cực của nó làm nổi bật tầm quan trọng của việc duy trì lối sống lành mạnh trong cuộc sống hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Healthy Diet and Physical Activity Recommendations",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+              "summary": "Khuyến nghị của WHO về chế độ ăn cân bằng, vận động thường xuyên và phòng ngừa các bệnh mãn tính như tim mạch và tiểu đường loại 2."
+            },
+            {
+              "title": "Benefits of Physical Activity for Physical and Mental Health",
+              "source": "Centers for Disease Control and Prevention (CDC)",
+              "url": "https://www.cdc.gov/physical-activity-basics/benefits/",
+              "summary": "Phân tích tác động của tập thể dục đều đặn đối với sức khỏe tim mạch, kiểm soát cân nặng, chất lượng giấc ngủ và tâm trạng."
+            },
+            {
+              "title": "How Sleep and Nutrition Support Brain Function and Productivity",
+              "source": "Harvard Health Publishing",
+              "url": "https://www.health.harvard.edu/topics/staying-healthy",
+              "summary": "Giải thích mối liên hệ giữa giấc ngủ đầy đủ, dinh dưỡng hợp lý với trí nhớ, khả năng tập trung và hiệu suất học tập, làm việc."
+            },
+            {
+              "title": "Preventive Health and Reducing National Healthcare Costs",
+              "source": "OECD Health Policy",
+              "url": "https://www.oecd.org/en/topics/health.html",
+              "summary": "Đánh giá vai trò của lối sống lành mạnh trong cộng đồng đối với việc giảm chi phí y tế và xây dựng lực lượng lao động khỏe mạnh."
+            }
+          ]
+        }
       },
       {
         "id": 68,
