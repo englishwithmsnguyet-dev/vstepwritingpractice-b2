@@ -268012,6 +268012,39 @@ const ESSAY_DATA = [
           "sample_b2_template_note": "Đã điều chỉnh lại để phù hợp hơn với đề luận này (vế thứ 2 của đề bài hỏi dạng đánh giá 'liệu xu hướng mặc đồ giống bạn thân có làm mất cá tính hay không' thay vì hỏi 3 ảnh hưởng tiêu cực, nên Mở bài, Thân bài 2 và Kết bài được điều chỉnh để trả lời trực tiếp câu hỏi đánh giá này trong khi Thân bài 1 vẫn giữ chuẩn khung Nguyên nhân).",
           "sample_b1_template_note": "Đề cá biệt: Vế 1 hỏi nguyên nhân xu hướng mặc đồ giống nhau ở nhóm bạn trẻ (xu hướng xã hội trung tính), còn vế 2 hỏi dạng đánh giá 'liệu xu hướng này có làm mất cá tính hay không' thay vì hỏi 3 tác hại thuần túy. Do đó, Mở bài, Thân bài 2 và Kết bài được điều chỉnh để trả lời trực tiếp câu hỏi đánh giá cá tính, trong khi Thân bài 1 vẫn giữ chuẩn bộ từ nối Nguyên nhân B1."
         }
+      },
+      {
+        "id": 58,
+        "title_en": "Deforestation: Causes & Effects",
+        "title_vi": "Nạn phá rừng: Nguyên nhân & Hậu quả",
+        "tags": "[Causes & Effects]",
+        "context": "Deforestation has become a serious environmental issue in many parts of the world. Every year, large areas of forest are cleared for agriculture, logging, urbanization, and industrial development. This practice causes significant damage to ecosystems and human life.",
+        "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Mỗi năm, những diện tích rừng lớn bị chặt phá để phục vụ nông nghiệp, khai thác gỗ, đô thị hóa và phát triển công nghiệp. Thực trạng này gây ra thiệt hại đáng kể cho hệ sinh thái và cuộc sống con người.",
+        "prompt": "Write an essay to an educated reader to discuss the causes and effects of deforestation. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và hậu quả của nạn phá rừng. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "has_full_details": false
+      },
+      {
+        "id": 59,
+        "title_en": "Deforestation: Causes & Solutions",
+        "title_vi": "Nạn phá rừng: Nguyên nhân & Giải pháp",
+        "tags": "[Causes & Solutions]",
+        "context": "Deforestation has become a serious environmental issue in many parts of the world. Every year, large areas of forest are cut down due to human activities. This issue threatens biodiversity, climate stability, and human life.",
+        "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Mỗi năm, những diện tích rừng lớn bị chặt phá do các hoạt động của con người. Vấn đề này đe dọa đa dạng sinh học, sự ổn định khí hậu và cuộc sống con người.",
+        "prompt": "Write an essay to an educated reader to discuss the causes of deforestation and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân của nạn phá rừng và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "has_full_details": false
+      },
+      {
+        "id": 60,
+        "title_en": "Deforestation: Effects & Solutions",
+        "title_vi": "Nạn phá rừng: Hậu quả & Giải pháp",
+        "tags": "[Effects & Solutions]",
+        "context": "Deforestation has become a serious environmental issue in many parts of the world. As large areas of forest are being cut down every year, this practice is causing significant damage to the environment and human life.",
+        "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Khi những diện tích rừng lớn bị chặt phá mỗi năm, tình trạng này đang gây ra thiệt hại đáng kể cho môi trường và cuộc sống con người.",
+        "prompt": "Write an essay to an educated reader to discuss the effects of deforestation and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những tác động của nạn phá rừng và đề xuất các giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "has_full_details": false
       }
     ]
   },
