@@ -112132,7 +112132,1155 @@ const ESSAY_DATA = [
         "title_vi": "Mạng xã hội đối với các mối quan hệ",
         "context": "Social media has become an important part of modern life. People use social networking platforms to communicate with family members, stay in touch with friends, share experiences, and build new connections. These platforms have changed the way people interact and maintain relationships. While many people believe that social media brings significant benefits to personal relationships, others argue that it may also create several problems.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of social media on relationships. Include reasons and any relevant examples to support your answer.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Mạng xã hội đã trở thành một phần quan trọng của cuộc sống hiện đại. Mọi người sử dụng các nền tảng mạng xã hội để giao tiếp với các thành viên trong gia đình, giữ liên lạc với bạn bè, chia sẻ trải nghiệm và xây dựng những kết nối mới. Những nền tảng này đã thay đổi cách mọi người tương tác và duy trì các mối quan hệ. Trong khi nhiều người tin rằng mạng xã hội mang lại lợi ích đáng kể cho các mối quan hệ cá nhân, những người khác lại cho rằng nó cũng có thể tạo ra nhiều vấn đề.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của mạng xã hội đối với các mối quan hệ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời.",
+        "paraphrases": [
+          {
+            "en": "Social networking platforms help people maintain long-distance relationships and stay connected with loved ones.",
+            "vi": "Các nền tảng mạng xã hội giúp mọi người duy trì các mối quan hệ ở xa và giữ kết nối với người thân yêu."
+          },
+          {
+            "en": "strengthening emotional bonds by sharing photos, personal experiences, and warm wishes regularly",
+            "vi": "củng cố sự gắn kết tình cảm bằng cách thường xuyên chia sẻ hình ảnh, trải nghiệm cá nhân và lời chúc ấm áp"
+          },
+          {
+            "en": "building new connections and receiving emotional support through online communities with common interests",
+            "vi": "xây dựng những mối quan hệ mới và nhận sự hỗ trợ tinh thần thông qua các cộng đồng trực tuyến có cùng sở thích"
+          },
+          {
+            "en": "reducing face-to-face communication and real-life interactions with family members and close friends",
+            "vi": "làm giảm giao tiếp trực tiếp và những tương tác trong đời thực với gia đình và bạn bè thân thiết"
+          },
+          {
+            "en": "causing misunderstandings because text messages lack tone of voice, facial expressions, and body language",
+            "vi": "gây ra những hiểu lầm vì tin nhắn văn bản thiếu giọng điệu, biểu cảm khuôn mặt và ngôn ngữ cơ thể"
+          },
+          {
+            "en": "creating jealousy, suspicion, and relationship conflicts that weaken trust between couples or friends",
+            "vi": "tạo ra sự ghen tuông, nghi ngờ và xung đột trong các mối quan hệ làm suy giảm lòng tin giữa các cặp đôi hoặc bạn bè"
+          },
+          {
+            "en": "violating someone's privacy and replacing sincere conversations with superficial online connections",
+            "vi": "xâm phạm quyền riêng tư của người khác và thay thế những cuộc trò chuyện chân thành bằng các kết nối trực tuyến hời hợt"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: DUY TRÌ CÁC MỐI QUAN HỆ Ở XA (MAINTAINING LONG-DISTANCE RELATIONSHIPS)",
+                "point_en": "Social media helps people maintain relationships with family members and friends who live far away.",
+                "point_vi": "Mạng xã hội giúp mọi người duy trì các mối quan hệ với gia đình và bạn bè ở xa.",
+                "point_collocations": [
+                  {
+                    "en": "maintain relationships",
+                    "vi": "duy trì các mối quan hệ"
+                  },
+                  {
+                    "en": "long-distance relationships",
+                    "vi": "các mối quan hệ ở xa"
+                  }
+                ],
+                "evidence_en": "They can send messages, make calls and share information regularly without meeting face to face.",
+                "evidence_vi": "Họ có thể nhắn tin, gọi điện và chia sẻ thông tin với nhau thường xuyên mà không cần gặp mặt trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stay connected",
+                      "vi": "duy trì kết nối"
+                    },
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: CỦNG CỐ CÁC MỐI QUAN HỆ HIỆN CÓ (STRENGTHENING EXISTING RELATIONSHIPS)",
+                "point_en": "Social media helps people strengthen their relationships with family and friends.",
+                "point_vi": "Mạng xã hội giúp mọi người củng cố các mối quan hệ với gia đình và bạn bè.",
+                "point_collocations": [
+                  {
+                    "en": "strengthen emotional bonds",
+                    "vi": "củng cố sự gắn kết tình cảm"
+                  }
+                ],
+                "evidence_en": "They can share photos, news and personal experiences to understand each other better.",
+                "evidence_vi": "Họ có thể chia sẻ hình ảnh, tin tức và những trải nghiệm cá nhân để hiểu nhau hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share personal experiences",
+                      "vi": "chia sẻ trải nghiệm cá nhân"
+                    },
+                    {
+                      "en": "personal relationships",
+                      "vi": "các mối quan hệ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: XÂY DỰNG CÁC MỐI QUAN HỆ MỚI (BUILDING NEW RELATIONSHIPS)",
+                "point_en": "Social media helps people make friends and build new relationships.",
+                "point_vi": "Mạng xã hội giúp mọi người kết bạn và xây dựng những mối quan hệ mới.",
+                "point_collocations": [
+                  {
+                    "en": "build new connections",
+                    "vi": "xây dựng các mối quan hệ mới"
+                  }
+                ],
+                "evidence_en": "They can connect with people who have similar interests or concerns.",
+                "evidence_vi": "Họ có thể kết nối với những người có cùng sở thích hoặc mối quan tâm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "common interests",
+                      "vi": "sở thích chung"
+                    },
+                    {
+                      "en": "online communities",
+                      "vi": "các cộng đồng trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TÌM KIẾM SỰ HỖ TRỢ VỀ MẶT TINH THẦN (FINDING EMOTIONAL SUPPORT)",
+                "point_en": "Social media helps people receive encouragement and emotional support from others.",
+                "point_vi": "Mạng xã hội giúp mọi người nhận được sự động viên và hỗ trợ tinh thần từ người khác.",
+                "point_collocations": [
+                  {
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ tinh thần"
+                  }
+                ],
+                "evidence_en": "When they face difficulties, they can share their feelings and receive advice from friends.",
+                "evidence_vi": "Khi gặp khó khăn, họ có thể chia sẻ cảm xúc và nhận được những lời khuyên từ bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "show care and concern",
+                      "vi": "thể hiện sự quan tâm"
+                    },
+                    {
+                      "en": "receive advice",
+                      "vi": "nhận được lời khuyên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: DUY TRÌ KẾT NỐI XÃ HỘI MỘT CÁCH THUẬN TIỆN (MAINTAINING SOCIAL CONNECTIONS THROUGH CONVENIENCE)",
+                "point_en": "Social media helps people stay in touch with others conveniently.",
+                "point_vi": "Mạng xã hội giúp mọi người giữ liên lạc với người khác một cách thuận tiện.",
+                "point_collocations": [
+                  {
+                    "en": "stay in touch with",
+                    "vi": "giữ liên lạc với"
+                  }
+                ],
+                "evidence_en": "They can communicate with many people at the same time without spending too much time or money on travelling.",
+                "evidence_vi": "Họ có thể giao tiếp với nhiều người cùng lúc mà không cần dành quá nhiều thời gian hoặc chi phí đi lại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online communication",
+                      "vi": "giao tiếp trực tuyến"
+                    },
+                    {
+                      "en": "social networking platforms",
+                      "vi": "các nền tảng mạng xã hội"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GIẢM GIAO TIẾP TRỰC TIẾP (REDUCED FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Excessive use of social media may reduce face-to-face communication.",
+                "point_vi": "Việc sử dụng mạng xã hội quá nhiều có thể làm giảm giao tiếp trực tiếp giữa mọi người.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "Some people spend too much time online and have fewer direct conversations with their family or friends.",
+                "evidence_vi": "Một số người dành quá nhiều thời gian trên mạng và ít trò chuyện trực tiếp với gia đình hoặc bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "real-life interactions",
+                      "vi": "những tương tác trong đời thực"
+                    },
+                    {
+                      "en": "body language",
+                      "vi": "ngôn ngữ cơ thể"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: HIỂU LẦM TRONG GIAO TIẾP TRỰC TUYẾN (MISUNDERSTANDINGS IN ONLINE COMMUNICATION)",
+                "point_en": "Communication through social media can lead to misunderstandings.",
+                "point_vi": "Giao tiếp qua mạng xã hội có thể dẫn đến những hiểu lầm giữa mọi người.",
+                "point_collocations": [
+                  {
+                    "en": "misunderstandings",
+                    "vi": "những sự hiểu lầm"
+                  }
+                ],
+                "evidence_en": "Messages sometimes fail to express the sender's feelings and attitudes clearly.",
+                "evidence_vi": "Tin nhắn đôi khi không thể hiện rõ cảm xúc và thái độ của người gửi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tone of voice",
+                      "vi": "giọng điệu"
+                    },
+                    {
+                      "en": "facial expressions",
+                      "vi": "biểu cảm khuôn mặt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GHEN TUÔNG VÀ XUNG ĐỘT TRONG CÁC MỐI QUAN HỆ (JEALOUSY AND RELATIONSHIP CONFLICTS)",
+                "point_en": "Social media can cause jealousy and conflicts between couples or friends.",
+                "point_vi": "Mạng xã hội có thể gây ra sự ghen tuông và xung đột giữa các cặp đôi hoặc bạn bè.",
+                "point_collocations": [
+                  {
+                    "en": "relationship conflicts",
+                    "vi": "xung đột trong các mối quan hệ"
+                  },
+                  {
+                    "en": "feel jealous",
+                    "vi": "cảm thấy ghen tuông"
+                  }
+                ],
+                "evidence_en": "Some people may feel uncomfortable when their partners frequently interact with others online.",
+                "evidence_vi": "Một số người có thể cảm thấy khó chịu khi đối phương thường xuyên tương tác với người khác trên mạng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "weaken trust",
+                      "vi": "làm suy giảm lòng tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: VẤN ĐỀ QUYỀN RIÊNG TƯ VÀ MẤT LÒNG TIN (PRIVACY PROBLEMS AND LOSS OF TRUST)",
+                "point_en": "Social media can create privacy and trust issues in personal relationships.",
+                "point_vi": "Mạng xã hội có thể gây ra các vấn đề về quyền riêng tư và lòng tin trong những mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "privacy issues",
+                    "vi": "các vấn đề về quyền riêng tư"
+                  }
+                ],
+                "evidence_en": "Some people share other people's photos or private information without their permission.",
+                "evidence_vi": "Một số người chia sẻ hình ảnh hoặc thông tin riêng tư của người khác mà chưa được sự đồng ý.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share private information",
+                      "vi": "chia sẻ thông tin riêng tư"
+                    },
+                    {
+                      "en": "violate someone's privacy",
+                      "vi": "xâm phạm quyền riêng tư của ai"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC MỐI QUAN HỆ HỜI HỢT (SUPERFICIAL RELATIONSHIPS)",
+                "point_en": "Social media may make some relationships superficial.",
+                "point_vi": "Mạng xã hội có thể khiến một số mối quan hệ trở nên hời hợt.",
+                "point_collocations": [
+                  {
+                    "en": "superficial relationships",
+                    "vi": "các mối quan hệ hời hợt"
+                  }
+                ],
+                "evidence_en": "People may have many online friends but do not really understand or care about one another.",
+                "evidence_vi": "Mọi người có thể có nhiều bạn bè trực tuyến nhưng không thực sự hiểu rõ hoặc quan tâm đến nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "quality of relationships",
+                      "vi": "chất lượng các mối quan hệ"
+                    },
+                    {
+                      "en": "sincere conversations",
+                      "vi": "những cuộc trò chuyện chân thành"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: DUY TRÌ CÁC MỐI QUAN HỆ Ở XA (MAINTAINING LONG-DISTANCE RELATIONSHIPS)",
+                "point_en": "Social media helps people stay connected with their loved ones even when they live in different places.",
+                "point_vi": "Mạng xã hội giúp mọi người duy trì sự gắn kết với những người thân yêu dù họ sống ở những nơi khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "stay connected",
+                    "vi": "duy trì kết nối"
+                  },
+                  {
+                    "en": "long-distance relationships",
+                    "vi": "các mối quan hệ ở xa"
+                  }
+                ],
+                "evidence_en": "These platforms allow users to send messages, make video calls and share moments from their daily lives.\nThrough regular communication, family members and friends can maintain close relationships even when they cannot meet in person.",
+                "evidence_vi": "Các nền tảng này cho phép người dùng nhắn tin, gọi video và chia sẻ những khoảnh khắc trong cuộc sống hằng ngày.\nNhờ giao tiếp thường xuyên, các thành viên trong gia đình và bạn bè có thể duy trì sự gần gũi dù không có cơ hội gặp nhau trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "social networking platforms",
+                      "vi": "các nền tảng mạng xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain relationships",
+                      "vi": "duy trì các mối quan hệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: CỦNG CỐ CÁC MỐI QUAN HỆ HIỆN CÓ (STRENGTHENING EXISTING RELATIONSHIPS)",
+                "point_en": "Social media creates more opportunities for people to show care and maintain close relationships.",
+                "point_vi": "Mạng xã hội tạo thêm cơ hội để mọi người duy trì sự quan tâm và gắn bó trong các mối quan hệ hiện có.",
+                "point_collocations": [
+                  {
+                    "en": "show care and concern",
+                    "vi": "thể hiện sự quan tâm"
+                  },
+                  {
+                    "en": "strengthen emotional bonds",
+                    "vi": "củng cố sự gắn kết tình cảm"
+                  }
+                ],
+                "evidence_en": "People can regularly keep up with each other's lives through photos, posts and messages.\nSending wishes on special occasions or encouraging friends during difficult times can help strengthen emotional bonds.",
+                "evidence_vi": "Mọi người có thể thường xuyên cập nhật cuộc sống của nhau thông qua hình ảnh, bài đăng và tin nhắn.\nViệc gửi lời chúc vào những dịp đặc biệt hoặc động viên bạn bè khi họ gặp khó khăn có thể giúp củng cố tình cảm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share personal experiences",
+                      "vi": "chia sẻ trải nghiệm cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strengthen emotional bonds",
+                      "vi": "củng cố sự gắn kết tình cảm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: XÂY DỰNG CÁC MỐI QUAN HỆ MỚI (BUILDING NEW RELATIONSHIPS)",
+                "point_en": "Social media expands opportunities to meet and connect with new people.",
+                "point_vi": "Mạng xã hội mở rộng cơ hội gặp gỡ và kết nối với những người mới.",
+                "point_collocations": [
+                  {
+                    "en": "build new connections",
+                    "vi": "xây dựng các mối quan hệ mới"
+                  }
+                ],
+                "evidence_en": "Users can join online groups about education, sports, music or personal interests.\nThese common interests create opportunities for them to start conversations and develop new friendships.",
+                "evidence_vi": "Người dùng có thể tham gia các nhóm trực tuyến về học tập, thể thao, âm nhạc hoặc những sở thích cá nhân.\nNhững điểm chung này tạo điều kiện để họ bắt đầu các cuộc trò chuyện và phát triển tình bạn mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online communities",
+                      "vi": "các cộng đồng trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "common interests",
+                      "vi": "sở thích chung"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TÌM KIẾM SỰ HỖ TRỢ VỀ MẶT TINH THẦN (FINDING EMOTIONAL SUPPORT)",
+                "point_en": "Social media allows people to seek understanding and emotional support from online communities.",
+                "point_vi": "Mạng xã hội tạo điều kiện để mọi người tìm kiếm sự đồng cảm và hỗ trợ tinh thần từ cộng đồng.",
+                "point_collocations": [
+                  {
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ tinh thần"
+                  },
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến"
+                  }
+                ],
+                "evidence_en": "Users can share personal problems with friends or join communities with similar experiences.\nEncouragement and shared experiences from others can make them feel cared for and less lonely.",
+                "evidence_vi": "Người dùng có thể chia sẻ những vấn đề cá nhân với bạn bè hoặc tham gia các cộng đồng có cùng trải nghiệm.\nNhững lời động viên và sự chia sẻ từ người khác có thể giúp họ cảm thấy được quan tâm và bớt cô đơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share personal experiences",
+                      "vi": "chia sẻ trải nghiệm cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel cared for",
+                      "vi": "cảm thấy được quan tâm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: DUY TRÌ KẾT NỐI XÃ HỘI MỘT CÁCH THUẬN TIỆN (MAINTAINING SOCIAL CONNECTIONS THROUGH CONVENIENCE)",
+                "point_en": "Social media makes maintaining relationships more convenient and less expensive.",
+                "point_vi": "Mạng xã hội giúp việc duy trì các mối quan hệ trở nên thuận tiện và ít tốn kém hơn.",
+                "point_collocations": [
+                  {
+                    "en": "stay in touch with",
+                    "vi": "giữ liên lạc với"
+                  },
+                  {
+                    "en": "online communication",
+                    "vi": "giao tiếp trực tuyến"
+                  }
+                ],
+                "evidence_en": "Users can send messages or share information quickly through their phones and computers.\nThis is particularly useful for people with busy schedules who find it difficult to arrange meetings with friends.",
+                "evidence_vi": "Người dùng có thể gửi tin nhắn hoặc chia sẻ thông tin nhanh chóng thông qua điện thoại và máy tính.\nĐiều này đặc biệt hữu ích đối với những người có lịch trình bận rộn và khó sắp xếp thời gian gặp gỡ bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "busy schedules",
+                      "vi": "lịch trình bận rộn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "arrange meetings",
+                      "vi": "sắp xếp các buổi gặp gỡ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: GIẢM GIAO TIẾP TRỰC TIẾP (REDUCED FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Dependence on online communication may reduce face-to-face interactions in relationships.",
+                "point_vi": "Sự phụ thuộc vào giao tiếp trực tuyến có thể làm suy giảm những tương tác trực tiếp trong các mối quan hệ.",
+                "point_collocations": [
+                  {
+                    "en": "online communication",
+                    "vi": "giao tiếp trực tuyến"
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "People may choose to send messages instead of meeting and talking directly with those close to them.\nThis reduces opportunities to share feelings and show care through body language or real-life actions.",
+                "evidence_vi": "Mọi người có thể lựa chọn nhắn tin thay vì gặp gỡ và trò chuyện trực tiếp với những người thân thiết.\nĐiều này làm giảm cơ hội chia sẻ cảm xúc và thể hiện sự quan tâm thông qua ngôn ngữ cơ thể hoặc những hành động thực tế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "real-life interactions",
+                      "vi": "những tương tác trong đời thực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "body language",
+                      "vi": "ngôn ngữ cơ thể"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: HIỂU LẦM TRONG GIAO TIẾP TRỰC TUYẾN (MISUNDERSTANDINGS IN ONLINE COMMUNICATION)",
+                "point_en": "The lack of face-to-face communication cues may cause people to misunderstand each other's intentions.",
+                "point_vi": "Việc thiếu các tín hiệu giao tiếp trực tiếp có thể khiến mọi người hiểu sai ý định của nhau.",
+                "point_collocations": [
+                  {
+                    "en": "misunderstandings",
+                    "vi": "những sự hiểu lầm"
+                  }
+                ],
+                "evidence_en": "Text messages cannot fully convey the speaker's tone of voice, facial expressions and emotions.\nA joke or an ordinary comment may be interpreted as disrespectful and lead to arguments.",
+                "evidence_vi": "Tin nhắn văn bản không thể truyền tải đầy đủ giọng điệu, nét mặt và cảm xúc của người nói.\nMột câu nói đùa hoặc lời nhận xét bình thường có thể bị hiểu là thiếu tôn trọng và gây ra tranh cãi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tone of voice",
+                      "vi": "giọng điệu"
+                    },
+                    {
+                      "en": "facial expressions",
+                      "vi": "biểu cảm khuôn mặt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lead to arguments",
+                      "vi": "dẫn đến tranh cãi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: GHEN TUÔNG VÀ XUNG ĐỘT TRONG CÁC MỐI QUAN HỆ (JEALOUSY AND RELATIONSHIP CONFLICTS)",
+                "point_en": "Interactions on social media can sometimes create suspicion and tension in personal relationships.",
+                "point_vi": "Việc tương tác trên mạng xã hội đôi khi tạo ra sự nghi ngờ và căng thẳng trong các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "relationship conflicts",
+                    "vi": "xung đột trong các mối quan hệ"
+                  },
+                  {
+                    "en": "feel jealous",
+                    "vi": "cảm thấy ghen tuông"
+                  }
+                ],
+                "evidence_en": "Constantly checking likes, comments or the people their partners connect with may make some individuals feel jealous.\nThese suspicions may lead to arguments and weaken trust between the people involved.",
+                "evidence_vi": "Việc thường xuyên theo dõi lượt thích, bình luận hoặc những người mà đối phương kết nối có thể khiến một số người cảm thấy ghen tuông.\nNhững nghi ngờ này có thể dẫn đến tranh cãi và làm suy giảm lòng tin giữa các bên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel jealous",
+                      "vi": "cảm thấy ghen tuông"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "weaken trust",
+                      "vi": "làm suy giảm lòng tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: VẤN ĐỀ QUYỀN RIÊNG TƯ VÀ MẤT LÒNG TIN (PRIVACY PROBLEMS AND LOSS OF TRUST)",
+                "point_en": "Careless sharing of personal information can damage privacy and trust between people.",
+                "point_vi": "Việc chia sẻ thông tin cá nhân thiếu kiểm soát có thể làm tổn hại đến quyền riêng tư và lòng tin giữa mọi người.",
+                "point_collocations": [
+                  {
+                    "en": "privacy issues",
+                    "vi": "các vấn đề về quyền riêng tư"
+                  },
+                  {
+                    "en": "violate someone's privacy",
+                    "vi": "xâm phạm quyền riêng tư của ai"
+                  }
+                ],
+                "evidence_en": "Photos, private messages or personal stories may be posted publicly without permission.\nWhen their privacy is violated, affected individuals may feel betrayed and find it difficult to trust others in the future.",
+                "evidence_vi": "Hình ảnh, tin nhắn riêng tư hoặc những câu chuyện cá nhân có thể bị đăng tải công khai mà không có sự cho phép.\nKhi quyền riêng tư bị xâm phạm, người bị ảnh hưởng có thể cảm thấy bị phản bội và khó tin tưởng người khác trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share private information",
+                      "vi": "chia sẻ thông tin riêng tư"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "violate someone's privacy",
+                      "vi": "xâm phạm quyền riêng tư của ai"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC MỐI QUAN HỆ HỜI HỢT (SUPERFICIAL RELATIONSHIPS)",
+                "point_en": "Focusing on the number of online connections may reduce the quality of personal relationships.",
+                "point_vi": "Việc tập trung vào số lượng kết nối trực tuyến có thể làm giảm chất lượng của các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "superficial relationships",
+                    "vi": "các mối quan hệ hời hợt"
+                  },
+                  {
+                    "en": "quality of relationships",
+                    "vi": "chất lượng các mối quan hệ"
+                  }
+                ],
+                "evidence_en": "Some people interact only through likes, short comments or formal greetings.\nThese interactions do not always create deep understanding and connection like sincere conversations.",
+                "evidence_vi": "Một số người chỉ tương tác thông qua lượt thích, bình luận ngắn hoặc những lời chào hỏi mang tính hình thức.\nNhững tương tác này không phải lúc nào cũng tạo ra sự thấu hiểu và gắn kết sâu sắc như những cuộc trò chuyện chân thành.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online connections",
+                      "vi": "các kết nối trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sincere conversations",
+                      "vi": "những cuộc trò chuyện chân thành"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "social media",
+              "vi": "mạng xã hội",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "social networking platforms",
+              "vi": "các nền tảng mạng xã hội",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "personal relationships",
+              "vi": "các mối quan hệ cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "maintain relationships",
+              "vi": "duy trì các mối quan hệ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "stay in touch with",
+              "vi": "giữ liên lạc với",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "stay connected",
+              "vi": "duy trì kết nối",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "long-distance relationships",
+              "vi": "các mối quan hệ ở xa",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "strengthen emotional bonds",
+              "vi": "củng cố sự gắn kết tình cảm",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "share personal experiences",
+              "vi": "chia sẻ trải nghiệm cá nhân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "online communication",
+              "vi": "giao tiếp trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "body language",
+              "vi": "ngôn ngữ cơ thể",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "misunderstandings",
+              "vi": "những sự hiểu lầm",
+              "type": "Danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "tone of voice",
+              "vi": "giọng điệu",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "facial expressions",
+              "vi": "biểu cảm khuôn mặt",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "relationship conflicts",
+              "vi": "xung đột trong các mối quan hệ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "feel jealous",
+              "vi": "cảm thấy ghen tuông",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "weaken trust",
+              "vi": "làm suy giảm lòng tin",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "maintain",
+                "ipa": "/meɪnˈteɪn/",
+                "pos": "v",
+                "vi": "duy trì, giữ gìn",
+                "level": "B1",
+                "example_en": "Video calls help families maintain close relationships across different cities.",
+                "example_vi": "Các cuộc gọi video giúp các gia đình duy trì mối quan hệ gắn bó dù ở khác thành phố."
+              },
+              {
+                "word": "strengthen",
+                "ipa": "/ˈstreŋ.θən/",
+                "pos": "v",
+                "vi": "củng cố, làm bền chặt",
+                "level": "B2",
+                "example_en": "Sending kind messages during hard times can strengthen friendships.",
+                "example_vi": "Gửi những tin nhắn ấm áp trong lúc khó khăn có thể củng cố tình bạn."
+              },
+              {
+                "word": "emotional",
+                "ipa": "/ɪˈməʊ.ʃən.əl/",
+                "pos": "adj",
+                "vi": "thuộc về cảm xúc, tinh thần",
+                "level": "B1",
+                "example_en": "Online groups often provide emotional support to people facing stress.",
+                "example_vi": "Các nhóm trực tuyến thường mang lại sự hỗ trợ tinh thần cho những người đang chịu căng thẳng."
+              },
+              {
+                "word": "encouragement",
+                "ipa": "/ɪnˈkʌr.ɪdʒ.mənt/",
+                "pos": "n",
+                "vi": "sự động viên, khích lệ",
+                "level": "B2",
+                "example_en": "A few words of encouragement from close friends can improve someone's mood.",
+                "example_vi": "Một vài lời động viên từ bạn thân có thể giúp cải thiện tâm trạng của ai đó."
+              },
+              {
+                "word": "convenient",
+                "ipa": "/kənˈviː.ni.ənt/",
+                "pos": "adj",
+                "vi": "thuận tiện, tiện lợi",
+                "level": "B1",
+                "example_en": "Messaging apps make it convenient for busy workers to keep in touch.",
+                "example_vi": "Các ứng dụng nhắn tin giúp những người bận rộn giữ liên lạc một cách thuận tiện."
+              },
+              {
+                "word": "interaction",
+                "ipa": "/ˌɪn.təˈræk.ʃən/",
+                "pos": "n",
+                "vi": "sự tương tác",
+                "level": "B2",
+                "example_en": "Direct interaction is still important for building deep trust between friends.",
+                "example_vi": "Tương tác trực tiếp vẫn rất quan trọng để xây dựng lòng tin sâu sắc giữa bạn bè."
+              },
+              {
+                "word": "misunderstanding",
+                "ipa": "/ˌmɪs.ʌn.dəˈstæn.dɪŋ/",
+                "pos": "n",
+                "vi": "sự hiểu lầm",
+                "level": "B1",
+                "example_en": "Short text replies can easily cause a misunderstanding between colleagues.",
+                "example_vi": "Những tin nhắn trả lời ngắn gọn có thể dễ dàng gây ra sự hiểu lầm giữa đồng nghiệp."
+              },
+              {
+                "word": "intention",
+                "ipa": "/ɪnˈten.ʃən/",
+                "pos": "n",
+                "vi": "ý định, mục đích",
+                "level": "B2",
+                "example_en": "Without hearing the speaker's voice, readers may misread their true intention.",
+                "example_vi": "Khi không nghe được giọng nói của người nói, người đọc có thể hiểu sai ý định thật sự của họ."
+              },
+              {
+                "word": "disrespectful",
+                "ipa": "/ˌdɪs.rɪˈspekt.fəl/",
+                "pos": "adj",
+                "vi": "thiếu tôn trọng",
+                "level": "B2",
+                "example_en": "A simple joke in a chat group can sometimes sound disrespectful.",
+                "example_vi": "Một câu nói đùa đơn giản trong nhóm trò chuyện đôi khi có thể nghe như thiếu tôn trọng."
+              },
+              {
+                "word": "jealousy",
+                "ipa": "/ˈdʒel.ə.si/",
+                "pos": "n",
+                "vi": "sự ghen tuông",
+                "level": "B2",
+                "example_en": "Constant online monitoring often creates jealousy and arguments in couples.",
+                "example_vi": "Việc liên tục theo dõi trực tuyến thường tạo ra sự ghen tuông và tranh cãi ở các cặp đôi."
+              },
+              {
+                "word": "suspicion",
+                "ipa": "/səˈspɪʃ.ən/",
+                "pos": "n",
+                "vi": "sự nghi ngờ",
+                "level": "B2",
+                "example_en": "Unnecessary suspicion on social media can slowly damage a good relationship.",
+                "example_vi": "Sự nghi ngờ không cần thiết trên mạng xã hội có thể dần làm tổn hại một mối quan hệ tốt đẹp."
+              },
+              {
+                "word": "conflict",
+                "ipa": "/ˈkɒn.flɪkt/",
+                "pos": "n",
+                "vi": "sự xung đột, mâu thuẫn",
+                "level": "B2",
+                "example_en": "Public disagreements on networking sites can turn small issues into serious conflicts.",
+                "example_vi": "Những bất đồng công khai trên mạng xã hội có thể biến chuyện nhỏ thành xung đột nghiêm trọng."
+              },
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪv.ə.si/",
+                "pos": "n",
+                "vi": "quyền riêng tư",
+                "level": "B1",
+                "example_en": "Friends should always respect each other's privacy before sharing personal photos.",
+                "example_vi": "Bạn bè nên luôn tôn trọng quyền riêng tư của nhau trước khi chia sẻ ảnh cá nhân."
+              },
+              {
+                "word": "betrayed",
+                "ipa": "/bɪˈtreɪd/",
+                "pos": "adj",
+                "vi": "cảm thấy bị phản bội",
+                "level": "B2",
+                "example_en": "People feel deeply betrayed when their private messages are posted online.",
+                "example_vi": "Mọi người cảm thấy bị phản bội sâu sắc khi tin nhắn riêng tư của họ bị đăng công khai lên mạng."
+              },
+              {
+                "word": "superficial",
+                "ipa": "/ˌsuː.pəˈfɪʃ.əl/",
+                "pos": "adj",
+                "vi": "hời hợt, nông cạn",
+                "level": "B2",
+                "example_en": "Having hundreds of online contacts can still lead to superficial friendships.",
+                "example_vi": "Có hàng trăm liên hệ trực tuyến vẫn có thể dẫn đến những tình bạn hời hợt."
+              },
+              {
+                "word": "sincere",
+                "ipa": "/sɪnˈsɪər/",
+                "pos": "adj",
+                "vi": "chân thành",
+                "level": "B2",
+                "example_en": "Sincere conversations over coffee help people understand each other deeply.",
+                "example_vi": "Những cuộc trò chuyện chân thành bên ly cà phê giúp mọi người thấu hiểu nhau sâu sắc."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "group_title": "Nhóm 1: Lợi ích & Kết nối trên mạng xã hội (Advantages & Connections)",
+                "cards": [
+                  {
+                    "en": "social media",
+                    "vi": "mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Social media plays a major role in how young people communicate every day.",
+                    "example_vi": "Mạng xã hội đóng vai trò lớn trong cách giới trẻ giao tiếp hằng ngày."
+                  },
+                  {
+                    "en": "social networking platforms",
+                    "vi": "các nền tảng mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Social networking platforms allow users to share news and photos in seconds.",
+                    "example_vi": "Các nền tảng mạng xã hội cho phép người dùng chia sẻ tin tức và hình ảnh trong vài giây."
+                  },
+                  {
+                    "en": "personal relationships",
+                    "vi": "các mối quan hệ cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Digital habits can affect personal relationships in both positive and negative ways.",
+                    "example_vi": "Thói quen kỹ thuật số có thể ảnh hưởng đến các mối quan hệ cá nhân theo cả hai hướng tích cực và tiêu cực."
+                  },
+                  {
+                    "en": "maintain relationships",
+                    "vi": "duy trì các mối quan hệ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Regular video calls help overseas students maintain relationships with their parents.",
+                    "example_vi": "Các cuộc gọi video thường xuyên giúp du học sinh duy trì mối quan hệ với cha mẹ."
+                  },
+                  {
+                    "en": "stay in touch with",
+                    "vi": "giữ liên lạc với",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People can easily stay in touch with old school friends through messaging apps.",
+                    "example_vi": "Mọi người có thể dễ dàng giữ liên lạc với bạn học cũ qua các ứng dụng nhắn tin."
+                  },
+                  {
+                    "en": "stay connected",
+                    "vi": "duy trì kết nối",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Even busy relatives can stay connected through family chat groups.",
+                    "example_vi": "Ngay cả những người họ hàng bận rộn cũng có thể duy trì kết nối qua nhóm trò chuyện gia đình."
+                  },
+                  {
+                    "en": "long-distance relationships",
+                    "vi": "các mối quan hệ ở xa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Social media makes it much easier for couples and families to keep long-distance relationships strong.",
+                    "example_vi": "Mạng xã hội giúp các cặp đôi và gia đình giữ gìn các mối quan hệ ở xa dễ dàng hơn nhiều."
+                  },
+                  {
+                    "en": "strengthen emotional bonds",
+                    "vi": "củng cố sự gắn kết tình cảm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Remembering birthdays and sending warm wishes can strengthen emotional bonds.",
+                    "example_vi": "Nhớ ngày sinh nhật và gửi những lời chúc ấm áp có thể củng cố sự gắn kết tình cảm."
+                  },
+                  {
+                    "en": "share personal experiences",
+                    "vi": "chia sẻ trải nghiệm cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Friends often share personal experiences and travel photos to stay close.",
+                    "example_vi": "Bạn bè thường chia sẻ trải nghiệm cá nhân và ảnh du lịch để giữ sự gần gũi."
+                  },
+                  {
+                    "en": "build new connections",
+                    "vi": "xây dựng các mối quan hệ mới",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Interest groups on Facebook help learners build new connections with peers nationwide.",
+                    "example_vi": "Các nhóm sở thích trên Facebook giúp người học xây dựng những mối quan hệ mới với bạn bè khắp cả nước."
+                  },
+                  {
+                    "en": "common interests",
+                    "vi": "sở thích chung",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Common interests in music or sports make it easier to start friendly conversations.",
+                    "example_vi": "Sở thích chung về âm nhạc hay thể thao giúp việc bắt đầu những cuộc trò chuyện thân thiện trở nên dễ dàng hơn."
+                  },
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many new parents join online communities to exchange practical childcare advice.",
+                    "example_vi": "Nhiều bậc cha mẹ trẻ tham gia các cộng đồng trực tuyến để trao đổi lời khuyên chăm sóc con thực tế."
+                  },
+                  {
+                    "en": "emotional support",
+                    "vi": "sự hỗ trợ tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Receiving emotional support from friends online helps people feel less alone.",
+                    "example_vi": "Nhận được sự hỗ trợ tinh thần từ bạn bè trên mạng giúp mọi người cảm thấy bớt cô đơn."
+                  },
+                  {
+                    "en": "show care and concern",
+                    "vi": "thể hiện sự quan tâm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A short message after a tough day is a simple way to show care and concern.",
+                    "example_vi": "Một tin nhắn ngắn sau một ngày vất vả là cách đơn giản để thể hiện sự quan tâm."
+                  },
+                  {
+                    "en": "sincere conversations",
+                    "vi": "những cuộc trò chuyện chân thành",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Strong friendships depend on sincere conversations rather than quick online likes.",
+                    "example_vi": "Tình bạn bền chặt phụ thuộc vào những cuộc trò chuyện chân thành hơn là những lượt thích nhanh trên mạng."
+                  }
+                ]
+              },
+              {
+                "group_title": "Nhóm 2: Bất lợi & Rủi ro đối với các mối quan hệ (Disadvantages & Risks)",
+                "cards": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Spending too many hours on phones can reduce face-to-face communication at home.",
+                    "example_vi": "Dành quá nhiều giờ cho điện thoại có thể làm giảm giao tiếp trực tiếp tại nhà."
+                  },
+                  {
+                    "en": "online communication",
+                    "vi": "giao tiếp trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online communication is fast, but it cannot replace real meetings completely.",
+                    "example_vi": "Giao tiếp trực tuyến nhanh chóng nhưng không thể thay thế hoàn toàn những buổi gặp mặt trực tiếp."
+                  },
+                  {
+                    "en": "body language",
+                    "vi": "ngôn ngữ cơ thể",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "In person, people can read body language to understand how others truly feel.",
+                    "example_vi": "Khi gặp trực tiếp, mọi người có thể đọc ngôn ngữ cơ thể để hiểu người khác thực sự cảm thấy thế nào."
+                  },
+                  {
+                    "en": "misunderstandings",
+                    "vi": "những sự hiểu lầm",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Careless text messages often create unnecessary misunderstandings between friends.",
+                    "example_vi": "Những tin nhắn thiếu cẩn trọng thường tạo ra các sự hiểu lầm không đáng có giữa bạn bè."
+                  },
+                  {
+                    "en": "tone of voice",
+                    "vi": "giọng điệu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Text chats cannot show a speaker's friendly tone of voice clearly.",
+                    "example_vi": "Tin nhắn văn bản không thể thể hiện rõ giọng điệu thân thiện của người nói."
+                  },
+                  {
+                    "en": "facial expressions",
+                    "vi": "biểu cảm khuôn mặt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Without facial expressions, a light joke may be misunderstood as criticism.",
+                    "example_vi": "Thiếu biểu cảm khuôn mặt, một câu đùa nhẹ nhàng có thể bị hiểu nhầm là lời chỉ trích."
+                  },
+                  {
+                    "en": "relationship conflicts",
+                    "vi": "xung đột trong các mối quan hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online arguments and jealousy can lead to serious relationship conflicts.",
+                    "example_vi": "Những tranh cãi trên mạng và sự ghen tuông có thể dẫn đến xung đột nghiêm trọng trong các mối quan hệ."
+                  },
+                  {
+                    "en": "feel jealous",
+                    "vi": "cảm thấy ghen tuông",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Some partners feel jealous when they see frequent online interactions with strangers.",
+                    "example_vi": "Một số người cảm thấy ghen tuông khi thấy đối phương thường xuyên tương tác trực tuyến với người lạ."
+                  },
+                  {
+                    "en": "weaken trust",
+                    "vi": "làm suy giảm lòng tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Constant suspicion and secret chats can quickly weaken trust in a relationship.",
+                    "example_vi": "Sự nghi ngờ thường xuyên và những cuộc trò chuyện giấu giếm có thể nhanh chóng làm suy giảm lòng tin trong một mối quan hệ."
+                  },
+                  {
+                    "en": "privacy issues",
+                    "vi": "các vấn đề về quyền riêng tư",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Oversharing family details on social media can create serious privacy issues.",
+                    "example_vi": "Chia sẻ quá mức chi tiết gia đình lên mạng xã hội có thể gây ra những vấn đề quyền riêng tư nghiêm trọng."
+                  },
+                  {
+                    "en": "violate someone's privacy",
+                    "vi": "xâm phạm quyền riêng tư của ai",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Posting private screenshots without permission can violate someone's privacy.",
+                    "example_vi": "Đăng ảnh chụp màn hình riêng tư khi chưa được phép có thể xâm phạm quyền riêng tư của người khác."
+                  },
+                  {
+                    "en": "share private information",
+                    "vi": "chia sẻ thông tin riêng tư",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People should never share private information about their friends on public pages.",
+                    "example_vi": "Mọi người không bao giờ nên chia sẻ thông tin riêng tư về bạn bè trên các trang công khai."
+                  },
+                  {
+                    "en": "superficial relationships",
+                    "vi": "các mối quan hệ hời hợt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Relying only on likes and short comments often results in superficial relationships.",
+                    "example_vi": "Chỉ dựa vào lượt thích và bình luận ngắn thường dẫn đến các mối quan hệ hời hợt."
+                  },
+                  {
+                    "en": "quality of relationships",
+                    "vi": "chất lượng các mối quan hệ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Spending quality time offline helps improve the quality of relationships.",
+                    "example_vi": "Dành thời gian chất lượng ngoài đời thực giúp cải thiện chất lượng các mối quan hệ."
+                  },
+                  {
+                    "en": "real-life interactions",
+                    "vi": "những tương tác trong đời thực",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Balanced users make sure social media never replaces their real-life interactions.",
+                    "example_vi": "Những người dùng cân bằng luôn đảm bảo mạng xã hội không bao giờ thay thế các tương tác trong đời thực."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>using social media in personal relationships</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, using social media in personal relationships has several advantages.</strong> One major benefit is that <strong><em>social media helps people maintain long-distance relationships with family members and friends</em></strong>. They can send messages, make calls, and share information regularly without meeting face to face. Another positive aspect is that <strong><em>social media helps people make friends and build new relationships</em></strong>. For example, they can connect with others with similar interests or shared hobbies through online groups. A further good point is that <strong><em>social media helps people receive encouragement and emotional support from others</em></strong>. When they face difficulties, they can share their feelings and receive helpful advice from friends.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>excessive use of social media may reduce face-to-face communication</em></strong>. Some people spend too much time online and have fewer direct conversations with their family or friends. Another negative aspect is that <strong><em>communication through social media can lead to misunderstandings</em></strong>. Text messages sometimes fail to express the sender's feelings and attitudes clearly. A further problem is that <strong><em>social media can create privacy and trust issues in personal relationships</em></strong>. Some people share other people's photos or private information without their permission.\n\nIn conclusion, <strong>using social media in personal relationships</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc sử dụng mạng xã hội trong các mối quan hệ cá nhân</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, việc sử dụng mạng xã hội trong các mối quan hệ cá nhân có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>mạng xã hội giúp mọi người duy trì các mối quan hệ ở xa với gia đình và bạn bè</em></strong>. Họ có thể nhắn tin, gọi điện và chia sẻ thông tin thường xuyên mà không cần gặp mặt trực tiếp. Một khía cạnh tích cực khác là <strong><em>mạng xã hội giúp mọi người kết bạn và xây dựng những mối quan hệ mới</em></strong>. Ví dụ, họ có thể kết nối với những người có cùng sở thích hoặc đam mê chung thông qua các nhóm trực tuyến. Một điểm tốt nữa là <strong><em>mạng xã hội giúp mọi người nhận được sự động viên và hỗ trợ tinh thần từ người khác</em></strong>. Khi gặp khó khăn, họ có thể chia sẻ cảm xúc và nhận được những lời khuyên hữu ích từ bạn bè.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>việc sử dụng mạng xã hội quá nhiều có thể làm giảm giao tiếp trực tiếp</em></strong>. Một số người dành quá nhiều thời gian trên mạng và ít trò chuyện trực tiếp với gia đình hoặc bạn bè. Một mặt tiêu cực khác là <strong><em>giao tiếp qua mạng xã hội có thể dẫn đến những hiểu lầm</em></strong>. Tin nhắn văn bản đôi khi không thể hiện rõ cảm xúc và thái độ của người gửi. Một vấn đề nữa là <strong><em>mạng xã hội có thể gây ra các vấn đề về quyền riêng tư và lòng tin trong những mối quan hệ cá nhân</em></strong>. Một số người chia sẻ hình ảnh hoặc thông tin riêng tư của người khác mà chưa được sự đồng ý.\n\nTóm lại, <strong>việc sử dụng mạng xã hội trong các mối quan hệ cá nhân</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>using social media in personal relationships</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, using social media in personal relationships offers several advantages.</strong> One major benefit is that <strong><em>social media helps people stay connected with their loved ones even when they live in different places</em></strong>. These platforms allow users to send messages, make video calls, and share moments from their daily lives. Through regular communication, family members and friends can maintain close relationships even when they cannot meet in person. Another positive aspect is that <strong><em>social media expands opportunities to meet and connect with new people</em></strong>. Users can join online groups about education, sports, music, or personal interests. These common interests create opportunities for them to start conversations and develop new friendships. A further advantage to consider is that <strong><em>social media allows people to seek understanding and emotional support from online communities</em></strong>. Users can share personal problems with friends or join communities with similar experiences. As a result, encouragement and shared experiences from others can make them feel cared for and less lonely.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>dependence on online communication may reduce face-to-face interactions in relationships</em></strong>. People may choose to send messages instead of meeting and talking directly with their family members and close friends. This reduces opportunities to share feelings and show care through body language or real-life actions. Another negative aspect is that <strong><em>the lack of face-to-face communication cues may cause people to misunderstand each other's intentions</em></strong>. Text messages cannot fully convey the speaker's tone of voice, facial expressions, and emotions. Consequently, a joke or an ordinary comment may be interpreted as disrespectful and lead to arguments. A further concern is that <strong><em>careless sharing of personal information can damage privacy and trust between people</em></strong>. Photos, private messages, or personal stories may be posted publicly without permission. When their privacy is violated, affected individuals may feel betrayed and find it difficult to trust others in the future.\n\nIn conclusion, <strong>using social media in personal relationships</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc sử dụng mạng xã hội trong các mối quan hệ cá nhân</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc sử dụng mạng xã hội trong các mối quan hệ cá nhân mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>mạng xã hội giúp mọi người duy trì sự gắn kết với những người thân yêu dù họ sống ở những nơi khác nhau</em></strong>. Các nền tảng này cho phép người dùng nhắn tin, gọi video và chia sẻ những khoảnh khắc trong cuộc sống hằng ngày. Nhờ giao tiếp thường xuyên, các thành viên trong gia đình và bạn bè có thể duy trì sự gần gũi dù không thể gặp nhau trực tiếp. Một khía cạnh tích cực khác là <strong><em>mạng xã hội mở rộng cơ hội gặp gỡ và kết nối với những người mới</em></strong>. Người dùng có thể tham gia các nhóm trực tuyến về học tập, thể thao, âm nhạc hoặc sở thích cá nhân. Những điểm chung này tạo điều kiện để họ bắt đầu các cuộc trò chuyện và phát triển tình bạn mới. Một ưu điểm nữa cần xem xét là <strong><em>mạng xã hội tạo điều kiện để mọi người tìm kiếm sự đồng cảm và hỗ trợ tinh thần từ các cộng đồng trực tuyến</em></strong>. Người dùng có thể chia sẻ những vấn đề cá nhân với bạn bè hoặc tham gia các cộng đồng có cùng trải nghiệm. Nhờ đó, những lời động viên và sự chia sẻ từ người khác có thể giúp họ cảm thấy được quan tâm và bớt cô đơn.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>sự phụ thuộc vào giao tiếp trực tuyến có thể làm suy giảm những tương tác trực tiếp trong các mối quan hệ</em></strong>. Mọi người có thể lựa chọn nhắn tin thay vì gặp gỡ và trò chuyện trực tiếp với gia đình và bạn bè thân thiết. Điều này làm giảm cơ hội chia sẻ cảm xúc và thể hiện sự quan tâm thông qua ngôn ngữ cơ thể hoặc những hành động thực tế. Một mặt tiêu cực khác là <strong><em>việc thiếu các tín hiệu giao tiếp trực tiếp có thể khiến mọi người hiểu sai ý định của nhau</em></strong>. Tin nhắn văn bản không thể truyền tải đầy đủ giọng điệu, biểu cảm khuôn mặt và cảm xúc của người nói. Do đó, một câu nói đùa hoặc lời nhận xét bình thường có thể bị hiểu là thiếu tôn trọng và dẫn đến tranh cãi. Một mối lo ngại nữa là <strong><em>việc chia sẻ thông tin cá nhân thiếu kiểm soát có thể làm tổn hại đến quyền riêng tư và lòng tin giữa mọi người</em></strong>. Hình ảnh, tin nhắn riêng tư hoặc những câu chuyện cá nhân có thể bị đăng tải công khai mà không có sự cho phép. Khi quyền riêng tư bị xâm phạm, người bị ảnh hưởng có thể cảm thấy bị phản bội và khó tin tưởng người khác trong tương lai.\n\nTóm lại, <strong>việc sử dụng mạng xã hội trong các mối quan hệ cá nhân</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Social Media and Personal Relationships: Benefits and Challenges",
+              "source": "Pew Research Center",
+              "url": "https://www.pewresearch.org/internet/",
+              "summary": "Khảo sát tác động của mạng xã hội đến cách mọi người giữ liên lạc với gia đình, bạn bè, cũng như các vấn đề về hiểu lầm và sự ghen tuông."
+            },
+            {
+              "title": "How Digital Communication Shapes Friendships and Family Bonds",
+              "source": "American Psychological Association (APA)",
+              "url": "https://www.apa.org/topics/social-media-internet",
+              "summary": "Phân tích vai trò của tương tác trực tuyến trong việc hỗ trợ tinh thần và so sánh chiều sâu của giao tiếp trực tiếp với kết nối trực tuyến."
+            },
+            {
+              "title": "Online Privacy, Trust, and Healthy Social Media Habits",
+              "source": "UNICEF",
+              "url": "https://www.unicef.org/parenting/digital-wellbeing",
+              "summary": "Hướng dẫn bảo vệ quyền riêng tư, xây dựng lòng tin và cân bằng giữa giao tiếp trên mạng xã hội với tương tác trong đời thực."
+            },
+            {
+              "title": "Why Text Messages Can Lead to Misunderstandings in Relationships",
+              "source": "BBC Future",
+              "url": "https://www.bbc.com/future",
+              "summary": "Giải thích lý do việc thiếu giọng điệu, biểu cảm khuôn mặt và ngôn ngữ cơ thể trong tin nhắn dễ dẫn đến hiểu lầm và tranh cãi."
+            }
+          ]
+        }
       },
       {
         "id": 55,
