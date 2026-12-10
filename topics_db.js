@@ -113296,7 +113296,1229 @@ const ESSAY_DATA = [
         "title_vi": "Trở thành người nổi tiếng thành công",
         "context": "In modern society, many people dream of becoming successful celebrities. Famous singers, actors, athletes, influencers, and other public figures often enjoy wealth, recognition, and large numbers of followers. However, being a celebrity may also bring various pressures and challenges that are not always visible to the public.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of being a successful celebrity. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong xã hội hiện đại, nhiều người mơ ước trở thành những người nổi tiếng thành công. Các ca sĩ, diễn viên, vận động viên, người có sức ảnh hưởng và những nhân vật công chúng khác thường tận hưởng sự giàu có, sự công nhận và lượng người theo dõi đông đảo. Tuy nhiên, trở thành người nổi tiếng cũng có thể mang lại nhiều áp lực và thách thức không phải lúc nào công chúng cũng nhìn thấy.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của việc trở thành người nổi tiếng thành công. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Successful celebrities often achieve financial security through performances, advertising contracts, and brand partnerships.",
+            "vi": "Những người nổi tiếng thành công thường đạt được sự ổn định tài chính thông qua biểu diễn, hợp đồng quảng cáo và hợp tác thương hiệu."
+          },
+          {
+            "en": "receiving widespread fame, public recognition, and attractive career opportunities in new fields",
+            "vi": "nhận được danh tiếng rộng rãi, sự công nhận của công chúng và nhiều cơ hội nghề nghiệp hấp dẫn trong các lĩnh vực mới"
+          },
+          {
+            "en": "using social influence and large numbers of followers to support charity activities and raise public awareness",
+            "vi": "sử dụng sức ảnh hưởng xã hội và lượng người theo dõi lớn để hỗ trợ hoạt động từ thiện và nâng cao nhận thức cộng đồng"
+          },
+          {
+            "en": "suffering a major loss of privacy as journalists and fans closely follow their personal lives",
+            "vi": "chịu sự mất quyền riêng tư lớn khi phóng viên và người hâm mộ theo dõi sát sao cuộc sống cá nhân của họ"
+          },
+          {
+            "en": "facing constant public pressure, online criticism, and high expectations from audiences",
+            "vi": "đối mặt với áp lực liên tục từ công chúng, sự chỉ trích trên mạng và kỳ vọng cao từ khán giả"
+          },
+          {
+            "en": "struggling to maintain work-life balance and genuine relationships with trustworthy people",
+            "vi": "gặp khó khăn trong việc duy trì cân bằng công việc – cuộc sống và các mối quan hệ chân thành với người đáng tin cậy"
+          },
+          {
+            "en": "experiencing emotional stress, sleep problems, and physical exhaustion due to demanding schedules",
+            "vi": "trải qua căng thẳng cảm xúc, các vấn đề về giấc ngủ và kiệt sức thể chất do lịch trình dày đặc"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: THU NHẬP CAO VÀ SỰ ỔN ĐỊNH TÀI CHÍNH (HIGH INCOME AND FINANCIAL SECURITY)",
+                "point_en": "Successful celebrities often have opportunities to earn a high income.",
+                "point_vi": "Những người nổi tiếng thành công thường có cơ hội kiếm được thu nhập cao.",
+                "point_collocations": [
+                  {
+                    "en": "successful celebrity",
+                    "vi": "người nổi tiếng thành công"
+                  },
+                  {
+                    "en": "earn a high income",
+                    "vi": "kiếm được thu nhập cao"
+                  }
+                ],
+                "evidence_en": "They can earn money from professional activities, advertising contracts and collaboration projects.",
+                "evidence_vi": "Họ có thể nhận được tiền từ các hoạt động nghề nghiệp, hợp đồng quảng cáo và những dự án hợp tác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "advertising contracts",
+                      "vi": "hợp đồng quảng cáo"
+                    },
+                    {
+                      "en": "financial security",
+                      "vi": "sự ổn định tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: DANH TIẾNG VÀ SỰ CÔNG NHẬN CỦA CÔNG CHÚNG (FAME AND PUBLIC RECOGNITION)",
+                "point_en": "Celebrities receive attention and recognition from the public.",
+                "point_vi": "Người nổi tiếng nhận được sự chú ý và công nhận từ đông đảo công chúng.",
+                "point_collocations": [
+                  {
+                    "en": "fame and recognition",
+                    "vi": "danh tiếng và sự công nhận"
+                  },
+                  {
+                    "en": "public attention",
+                    "vi": "sự chú ý của công chúng"
+                  }
+                ],
+                "evidence_en": "They may become widely known, appreciated and admired for their achievements.",
+                "evidence_vi": "Họ có thể được nhiều người biết đến, yêu mến và ngưỡng mộ nhờ những thành tựu của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional achievements",
+                      "vi": "thành tựu nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: NHIỀU CƠ HỘI NGHỀ NGHIỆP HƠN (MORE CAREER OPPORTUNITIES)",
+                "point_en": "Celebrities can access a wide range of attractive career opportunities.",
+                "point_vi": "Người nổi tiếng có thể tiếp cận nhiều cơ hội nghề nghiệp hấp dẫn.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "They may be invited to take part in films, television programmes, events or major projects.",
+                "evidence_vi": "Họ có thể được mời tham gia các bộ phim, chương trình truyền hình, sự kiện hoặc dự án lớn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand career opportunities",
+                      "vi": "mở rộng cơ hội nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: SỨC ẢNH HƯỞNG XÃ HỘI LỚN HƠN (GREATER SOCIAL INFLUENCE)",
+                "point_en": "Celebrities can use their fame to have a positive influence on society.",
+                "point_vi": "Người nổi tiếng có thể sử dụng danh tiếng để tạo ảnh hưởng tích cực đến xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "social influence",
+                    "vi": "sức ảnh hưởng xã hội"
+                  }
+                ],
+                "evidence_en": "They can encourage people to take part in charity activities and raise awareness of community issues.",
+                "evidence_vi": "Họ có thể khuyến khích mọi người tham gia các hoạt động từ thiện và nâng cao nhận thức về những vấn đề cộng đồng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "charity activities",
+                      "vi": "các hoạt động từ thiện"
+                    },
+                    {
+                      "en": "raise public awareness",
+                      "vi": "nâng cao nhận thức cộng đồng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: TIẾP CẬN CUỘC SỐNG TỐT HƠN VÀ NHỮNG TRẢI NGHIỆM GIÁ TRỊ (ACCESS TO A BETTER LIFESTYLE AND VALUABLE EXPERIENCES)",
+                "point_en": "Successful celebrities can enjoy a lifestyle with more advantages.",
+                "point_vi": "Người nổi tiếng thành công có thể tận hưởng cuộc sống với nhiều điều kiện thuận lợi hơn.",
+                "point_collocations": [
+                  {
+                    "en": "improve one's quality of life",
+                    "vi": "cải thiện chất lượng cuộc sống"
+                  }
+                ],
+                "evidence_en": "They can travel, use high-quality services and attend special events.",
+                "evidence_vi": "Họ có thể đi du lịch, sử dụng các dịch vụ chất lượng cao và tham gia những sự kiện đặc biệt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "valuable experiences",
+                      "vi": "những trải nghiệm có giá trị"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: MẤT QUYỀN RIÊNG TƯ (LOSS OF PRIVACY)",
+                "point_en": "Celebrities often have difficulty protecting their privacy.",
+                "point_vi": "Người nổi tiếng thường gặp khó khăn trong việc bảo vệ quyền riêng tư.",
+                "point_collocations": [
+                  {
+                    "en": "loss of privacy",
+                    "vi": "sự mất quyền riêng tư"
+                  }
+                ],
+                "evidence_en": "Their personal lives and daily activities may be followed by the media or fans.",
+                "evidence_vi": "Cuộc sống cá nhân và các hoạt động hằng ngày của họ có thể bị truyền thông hoặc người hâm mộ theo dõi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal life",
+                      "vi": "cuộc sống cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: ÁP LỰC VÀ SỰ CHỈ TRÍCH LIÊN TỤC TỪ CÔNG CHÚNG (CONSTANT PUBLIC PRESSURE AND CRITICISM)",
+                "point_en": "Celebrities have to deal with considerable public pressure and criticism.",
+                "point_vi": "Người nổi tiếng phải đối mặt với nhiều áp lực và sự chỉ trích từ công chúng.",
+                "point_collocations": [
+                  {
+                    "en": "public pressure",
+                    "vi": "áp lực từ công chúng"
+                  },
+                  {
+                    "en": "public criticism",
+                    "vi": "sự chỉ trích từ công chúng"
+                  }
+                ],
+                "evidence_en": "They may receive negative judgments when they make mistakes or fail to meet fans' expectations.",
+                "evidence_vi": "Họ có thể bị đánh giá tiêu cực khi mắc sai lầm hoặc không đáp ứng được kỳ vọng của người hâm mộ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "meet public expectations",
+                      "vi": "đáp ứng kỳ vọng của công chúng"
+                    },
+                    {
+                      "en": "negative comments",
+                      "vi": "những bình luận tiêu cực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: THIẾU THỜI GIAN DÀNH CHO BẢN THÂN (LACK OF PERSONAL TIME)",
+                "point_en": "Busy schedules may leave celebrities with little time for themselves.",
+                "point_vi": "Lịch trình bận rộn có thể khiến người nổi tiếng thiếu thời gian cho bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "demanding schedules",
+                    "vi": "lịch trình dày đặc"
+                  }
+                ],
+                "evidence_en": "They have to attend performances, events, promotional activities and frequent business trips.",
+                "evidence_vi": "Họ phải tham gia các buổi biểu diễn, sự kiện, hoạt động quảng bá và những chuyến công tác thường xuyên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promotional activities",
+                      "vi": "các hoạt động quảng bá"
+                    },
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: KHÓ DUY TRÌ CÁC MỐI QUAN HỆ CHÂN THÀNH (DIFFICULTY MAINTAINING GENUINE RELATIONSHIPS)",
+                "point_en": "Celebrities may find it difficult to build and maintain genuine relationships.",
+                "point_vi": "Người nổi tiếng có thể gặp khó khăn trong việc xây dựng và duy trì những mối quan hệ chân thành.",
+                "point_collocations": [
+                  {
+                    "en": "genuine relationships",
+                    "vi": "những mối quan hệ chân thành"
+                  }
+                ],
+                "evidence_en": "They may find it difficult to know whether others genuinely care about them or simply want to benefit from their fame.",
+                "evidence_vi": "Họ có thể không dễ dàng biết được liệu người khác thực sự quan tâm đến mình hay chỉ muốn lợi dụng danh tiếng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "trustworthy people",
+                      "vi": "những người đáng tin cậy"
+                    },
+                    {
+                      "en": "personal benefits",
+                      "vi": "lợi ích cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN VÀ THỂ CHẤT (MENTAL AND PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "The lifestyle of celebrities may negatively affect their mental and physical health.",
+                "point_vi": "Cuộc sống của người nổi tiếng có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần và thể chất.",
+                "point_collocations": [
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  }
+                ],
+                "evidence_en": "Work pressure, busy schedules and constant attention may make them tired and stressed.",
+                "evidence_vi": "Áp lực công việc, lịch trình bận rộn và sự chú ý liên tục có thể khiến họ mệt mỏi và căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional stress",
+                      "vi": "căng thẳng về mặt cảm xúc"
+                    },
+                    {
+                      "en": "exhaustion",
+                      "vi": "sự kiệt sức"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: THU NHẬP CAO VÀ SỰ ỔN ĐỊNH TÀI CHÍNH (HIGH INCOME AND FINANCIAL SECURITY)",
+                "point_en": "Success in entertainment or sports can provide celebrities with substantial income.",
+                "point_vi": "Thành công trong lĩnh vực giải trí hoặc thể thao có thể mang lại cho người nổi tiếng nguồn thu nhập đáng kể.",
+                "point_collocations": [
+                  {
+                    "en": "earn a high income",
+                    "vi": "kiếm được thu nhập cao"
+                  },
+                  {
+                    "en": "financial security",
+                    "vi": "sự ổn định tài chính"
+                  }
+                ],
+                "evidence_en": "They can earn money from various sources such as performances, acting, competitions, advertising and brand partnerships.\nA high income allows them to improve their quality of life and invest in their future.",
+                "evidence_vi": "Họ có thể kiếm tiền từ nhiều nguồn khác nhau như biểu diễn, đóng phim, thi đấu, quảng cáo và hợp tác với các thương hiệu.\nNguồn thu nhập cao giúp họ cải thiện chất lượng cuộc sống và có điều kiện đầu tư cho tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "brand partnerships",
+                      "vi": "các hoạt động hợp tác với thương hiệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve one's quality of life",
+                      "vi": "cải thiện chất lượng cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: DANH TIẾNG VÀ SỰ CÔNG NHẬN CỦA CÔNG CHÚNG (FAME AND PUBLIC RECOGNITION)",
+                "point_en": "Fame allows celebrities to receive widespread recognition for their talents and achievements.",
+                "point_vi": "Danh tiếng giúp người nổi tiếng nhận được sự công nhận rộng rãi cho tài năng và thành tựu của mình.",
+                "point_collocations": [
+                  {
+                    "en": "fame and recognition",
+                    "vi": "danh tiếng và sự công nhận"
+                  },
+                  {
+                    "en": "professional achievements",
+                    "vi": "thành tựu nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Achievements in music, film or sports can help them build a positive public image.\nThis recognition may give them a sense of pride and satisfaction with their professional efforts.",
+                "evidence_vi": "Những thành công trong âm nhạc, điện ảnh hoặc thể thao có thể giúp họ xây dựng hình ảnh tích cực trong mắt công chúng.\nSự công nhận này có thể mang lại cho họ cảm giác tự hào và hài lòng về những nỗ lực trong sự nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "build a positive public image",
+                      "vi": "xây dựng hình ảnh tích cực trước công chúng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public attention",
+                      "vi": "sự chú ý của công chúng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: NHIỀU CƠ HỘI NGHỀ NGHIỆP HƠN (MORE CAREER OPPORTUNITIES)",
+                "point_en": "Fame can open up various opportunities for career development in different fields.",
+                "point_vi": "Danh tiếng có thể mở ra nhiều cơ hội phát triển sự nghiệp trong các lĩnh vực khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "expand career opportunities",
+                    "vi": "mở rộng cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Celebrities may receive collaboration offers from major brands, producers and organizations.\nThey can also expand their activities into new areas such as business, fashion or content creation.",
+                "evidence_vi": "Những người nổi tiếng có thể nhận được lời mời hợp tác từ các thương hiệu, nhà sản xuất và tổ chức lớn.\nHọ cũng có thể mở rộng hoạt động sang những lĩnh vực mới như kinh doanh, thời trang hoặc sản xuất nội dung.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "advertising contracts",
+                      "vi": "hợp đồng quảng cáo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career opportunities",
+                      "vi": "cơ hội nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: SỨC ẢNH HƯỞNG XÃ HỘI LỚN HƠN (GREATER SOCIAL INFLUENCE)",
+                "point_en": "Celebrities have considerable influence and can make positive contributions to the community.",
+                "point_vi": "Người nổi tiếng có sức ảnh hưởng lớn và có thể đóng góp tích cực cho cộng đồng.",
+                "point_collocations": [
+                  {
+                    "en": "social influence",
+                    "vi": "sức ảnh hưởng xã hội"
+                  },
+                  {
+                    "en": "large numbers of followers",
+                    "vi": "số lượng người theo dõi lớn"
+                  }
+                ],
+                "evidence_en": "With large numbers of followers, they can spread messages about education, health or environmental protection to a wide audience.\nThey can also use their resources and fame to support charity activities or disadvantaged groups.",
+                "evidence_vi": "Nhờ có lượng người theo dõi lớn, họ có thể truyền tải thông điệp về giáo dục, sức khỏe hoặc bảo vệ môi trường đến đông đảo công chúng.\nHọ cũng có thể sử dụng nguồn lực và danh tiếng để hỗ trợ các hoạt động từ thiện hoặc những nhóm người có hoàn cảnh khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "raise public awareness",
+                      "vi": "nâng cao nhận thức cộng đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "charity activities",
+                      "vi": "các hoạt động từ thiện"
+                    },
+                    {
+                      "en": "disadvantaged groups",
+                      "vi": "những nhóm người có hoàn cảnh khó khăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: TIẾP CẬN CUỘC SỐNG TỐT HƠN VÀ NHỮNG TRẢI NGHIỆM GIÁ TRỊ (ACCESS TO A BETTER LIFESTYLE AND VALUABLE EXPERIENCES)",
+                "point_en": "Success and fame can give celebrities access to special experiences and opportunities in life.",
+                "point_vi": "Thành công và danh tiếng có thể giúp người nổi tiếng tiếp cận những trải nghiệm và cơ hội đặc biệt trong cuộc sống.",
+                "point_collocations": [
+                  {
+                    "en": "valuable experiences",
+                    "vi": "những trải nghiệm có giá trị"
+                  },
+                  {
+                    "en": "influential figures",
+                    "vi": "những nhân vật có ảnh hưởng"
+                  }
+                ],
+                "evidence_en": "They can attend international events, meet influential figures and explore different cultures.\nThese experiences help them broaden their knowledge, build valuable relationships and enjoy a richer life.",
+                "evidence_vi": "Họ có thể tham dự các sự kiện quốc tế, gặp gỡ những nhân vật có ảnh hưởng và khám phá nhiều nền văn hóa khác nhau.\nNhững trải nghiệm này giúp họ mở rộng kiến thức, xây dựng các mối quan hệ có giá trị và tận hưởng cuộc sống phong phú hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "influential figures",
+                      "vi": "những nhân vật có ảnh hưởng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public figure",
+                      "vi": "nhân vật của công chúng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: MẤT QUYỀN RIÊNG TƯ (LOSS OF PRIVACY)",
+                "point_en": "Fame can cause celebrities to lose a considerable amount of privacy.",
+                "point_vi": "Sự nổi tiếng có thể khiến người nổi tiếng mất đi một phần đáng kể quyền riêng tư.",
+                "point_collocations": [
+                  {
+                    "en": "loss of privacy",
+                    "vi": "sự mất quyền riêng tư"
+                  },
+                  {
+                    "en": "personal life",
+                    "vi": "cuộc sống cá nhân"
+                  }
+                ],
+                "evidence_en": "Journalists and fans may frequently seek information about their families, relationships and personal lives.\nEven ordinary activities such as shopping or eating out may be photographed and shared online.",
+                "evidence_vi": "Các phóng viên và người hâm mộ có thể thường xuyên tìm kiếm thông tin về gia đình, các mối quan hệ và cuộc sống cá nhân của họ.\nNgay cả những hoạt động bình thường như đi mua sắm hoặc ăn uống cũng có thể bị chụp ảnh và đưa lên mạng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal life",
+                      "vi": "cuộc sống cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public attention",
+                      "vi": "sự chú ý của công chúng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: ÁP LỰC VÀ SỰ CHỈ TRÍCH LIÊN TỤC TỪ CÔNG CHÚNG (CONSTANT PUBLIC PRESSURE AND CRITICISM)",
+                "point_en": "Being constantly in the public eye places considerable pressure on celebrities.",
+                "point_vi": "Việc thường xuyên trở thành tâm điểm chú ý khiến người nổi tiếng phải chịu áp lực lớn từ dư luận.",
+                "point_collocations": [
+                  {
+                    "en": "be in the public eye",
+                    "vi": "trở thành tâm điểm chú ý"
+                  },
+                  {
+                    "en": "public pressure",
+                    "vi": "áp lực từ công chúng"
+                  }
+                ],
+                "evidence_en": "Their statements, actions and personal decisions may be examined and judged by the public.\nCriticism or negative comments on social media may affect their confidence and mental well-being.",
+                "evidence_vi": "Những phát ngôn, hành động và quyết định cá nhân của họ có thể bị công chúng phân tích và đánh giá.\nNhững lời chỉ trích hoặc bình luận tiêu cực trên mạng xã hội có thể ảnh hưởng đến sự tự tin và sức khỏe tinh thần của họ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public criticism",
+                      "vi": "sự chỉ trích từ công chúng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "negative comments",
+                      "vi": "những bình luận tiêu cực"
+                    },
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: THIẾU THỜI GIAN DÀNH CHO BẢN THÂN (LACK OF PERSONAL TIME)",
+                "point_en": "Constant professional demands may make it difficult for celebrities to balance work and personal life.",
+                "point_vi": "Những yêu cầu nghề nghiệp liên tục có thể khiến người nổi tiếng khó cân bằng giữa công việc và cuộc sống cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  },
+                  {
+                    "en": "demanding schedules",
+                    "vi": "lịch trình dày đặc"
+                  }
+                ],
+                "evidence_en": "They often have to follow demanding schedules and spend considerable time practising, performing or promoting their public image.\nAs a result, they may have less time to rest, take care of themselves and enjoy their favourite activities.",
+                "evidence_vi": "Họ thường phải làm việc theo lịch trình dày đặc và dành nhiều thời gian cho việc luyện tập, biểu diễn hoặc quảng bá hình ảnh.\nVì vậy, họ có thể ít có thời gian nghỉ ngơi, chăm sóc bản thân và tham gia các hoạt động yêu thích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promotional activities",
+                      "vi": "các hoạt động quảng bá"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: KHÓ DUY TRÌ CÁC MỐI QUAN HỆ CHÂN THÀNH (DIFFICULTY MAINTAINING GENUINE RELATIONSHIPS)",
+                "point_en": "Fame can make it difficult for celebrities to identify trustworthy people in their personal relationships.",
+                "point_vi": "Danh tiếng có thể khiến người nổi tiếng khó xác định ai thực sự đáng tin cậy trong các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "genuine relationships",
+                    "vi": "những mối quan hệ chân thành"
+                  },
+                  {
+                    "en": "trustworthy people",
+                    "vi": "những người đáng tin cậy"
+                  }
+                ],
+                "evidence_en": "Some people may approach them for money, fame or personal benefits.\nThis may make them more cautious and less willing to trust friends or new acquaintances.",
+                "evidence_vi": "Một số người có thể tiếp cận họ vì tiền bạc, danh tiếng hoặc những lợi ích cá nhân.\nĐiều này có thể khiến họ trở nên thận trọng và khó xây dựng lòng tin với bạn bè hoặc những người mới quen.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal benefits",
+                      "vi": "lợi ích cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "genuine relationships",
+                      "vi": "những mối quan hệ chân thành"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: CÁC VẤN ĐỀ VỀ SỨC KHỎE TINH THẦN VÀ THỂ CHẤT (MENTAL AND PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "Long-term career pressures may cause health problems for celebrities.",
+                "point_vi": "Những áp lực kéo dài trong sự nghiệp có thể gây ra các vấn đề về sức khỏe cho người nổi tiếng.",
+                "point_collocations": [
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  },
+                  {
+                    "en": "emotional stress",
+                    "vi": "căng thẳng về mặt cảm xúc"
+                  }
+                ],
+                "evidence_en": "Demanding schedules and insufficient rest may lead to exhaustion and sleep problems.\nLong-term stress and public criticism may increase the risk of mental health problems.",
+                "evidence_vi": "Lịch trình làm việc dày đặc và thiếu thời gian nghỉ ngơi có thể dẫn đến kiệt sức và các vấn đề về giấc ngủ.\nSự căng thẳng kéo dài và những lời chỉ trích từ công chúng có thể làm gia tăng nguy cơ gặp các vấn đề về sức khỏe tinh thần.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exhaustion",
+                      "vi": "sự kiệt sức"
+                    },
+                    {
+                      "en": "sleep problems",
+                      "vi": "các vấn đề về giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "successful celebrity",
+              "vi": "người nổi tiếng thành công",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "public figure",
+              "vi": "nhân vật của công chúng",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "fame and recognition",
+              "vi": "danh tiếng và sự công nhận",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "public attention",
+              "vi": "sự chú ý của công chúng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "large numbers of followers",
+              "vi": "số lượng người theo dõi lớn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "earn a high income",
+              "vi": "kiếm được thu nhập cao",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "advertising contracts",
+              "vi": "hợp đồng quảng cáo",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "brand partnerships",
+              "vi": "các hoạt động hợp tác với thương hiệu",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "financial security",
+              "vi": "sự ổn định tài chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "loss of privacy",
+              "vi": "sự mất quyền riêng tư",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal life",
+              "vi": "cuộc sống cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "be in the public eye",
+              "vi": "trở thành tâm điểm chú ý",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "public pressure",
+              "vi": "áp lực từ công chúng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "public criticism",
+              "vi": "sự chỉ trích từ công chúng",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "meet public expectations",
+              "vi": "đáp ứng kỳ vọng của công chúng",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "negative comments",
+              "vi": "những bình luận tiêu cực",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "demanding schedules",
+              "vi": "lịch trình dày đặc",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "promotional activities",
+              "vi": "các hoạt động quảng bá",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "celebrity",
+                "ipa": "/səˈleb.rə.ti/",
+                "pos": "n",
+                "vi": "người nổi tiếng",
+                "level": "B1",
+                "example_en": "Becoming a successful celebrity requires both talent and years of hard work.",
+                "example_vi": "Trở thành người nổi tiếng thành công đòi hỏi cả tài năng lẫn nhiều năm chăm chỉ."
+              },
+              {
+                "word": "recognition",
+                "ipa": "/ˌrek.əɡˈnɪʃ.ən/",
+                "pos": "n",
+                "vi": "sự công nhận",
+                "level": "B2",
+                "example_en": "National athletes often receive wide recognition after winning major medals.",
+                "example_vi": "Các vận động viên quốc gia thường nhận được sự công nhận rộng rãi sau khi giành huy chương lớn."
+              },
+              {
+                "word": "admire",
+                "ipa": "/ədˈmaɪər/",
+                "pos": "v",
+                "vi": "ngưỡng mộ",
+                "level": "B1",
+                "example_en": "Many young fans admire famous singers for their confidence on stage.",
+                "example_vi": "Nhiều người hâm mộ trẻ ngưỡng mộ các ca sĩ nổi tiếng vì sự tự tin trên sân khấu."
+              },
+              {
+                "word": "achievement",
+                "ipa": "/əˈtʃiːv.mənt/",
+                "pos": "n",
+                "vi": "thành tựu",
+                "level": "B1",
+                "example_en": "Winning an international film award is a major achievement for any actor.",
+                "example_vi": "Giành giải thưởng điện ảnh quốc tế là một thành tựu lớn đối với bất kỳ diễn viên nào."
+              },
+              {
+                "word": "partnership",
+                "ipa": "/ˈpɑːt.nə.ʃɪp/",
+                "pos": "n",
+                "vi": "sự hợp tác, quan hệ đối tác",
+                "level": "B2",
+                "example_en": "A long-term partnership with a global fashion brand can bring high earnings.",
+                "example_vi": "Quan hệ hợp tác lâu dài với một thương hiệu thời trang toàn cầu có thể mang lại thu nhập cao."
+              },
+              {
+                "word": "influence",
+                "ipa": "/ˈɪn.flu.əns/",
+                "pos": "n",
+                "vi": "sự ảnh hưởng, tầm ảnh hưởng",
+                "level": "B1",
+                "example_en": "Popular figures can use their influence to promote healthy habits among teenagers.",
+                "example_vi": "Các nhân vật nổi tiếng có thể dùng tầm ảnh hưởng của mình để khuyến khích thói quen lành mạnh ở thanh thiếu niên."
+              },
+              {
+                "word": "charity",
+                "ipa": "/ˈtʃær.ə.ti/",
+                "pos": "n",
+                "vi": "từ thiện, hoạt động thiện nguyện",
+                "level": "B1",
+                "example_en": "Several famous musicians organize yearly concerts to raise money for charity.",
+                "example_vi": "Một số nhạc sĩ nổi tiếng tổ chức hòa nhạc hằng năm để gây quỹ từ thiện."
+              },
+              {
+                "word": "disadvantaged",
+                "ipa": "/ˌdɪs.ədˈvɑːn.tɪdʒd/",
+                "pos": "adj",
+                "vi": "có hoàn cảnh khó khăn, thiệt thòi",
+                "level": "B2",
+                "example_en": "Celebrity donations can provide books and scholarships for disadvantaged children.",
+                "example_vi": "Các khoản quyên góp của người nổi tiếng có thể cung cấp sách vở và học bổng cho trẻ em có hoàn cảnh khó khăn."
+              },
+              {
+                "word": "privacy",
+                "ipa": "/ˈprɪv.ə.si/",
+                "pos": "n",
+                "vi": "quyền riêng tư",
+                "level": "B1",
+                "example_en": "Famous actors rarely enjoy full privacy when they go out with their families.",
+                "example_vi": "Các diễn viên nổi tiếng hiếm khi có được quyền riêng tư trọn vẹn khi đi chơi cùng gia đình."
+              },
+              {
+                "word": "journalist",
+                "ipa": "/ˈdʒɜː.nə.lɪst/",
+                "pos": "n",
+                "vi": "nhà báo, phóng viên",
+                "level": "B1",
+                "example_en": "Journalists often wait outside airports to take photos of well-known stars.",
+                "example_vi": "Các phóng viên thường chờ bên ngoài sân bay để chụp ảnh những ngôi sao nổi tiếng."
+              },
+              {
+                "word": "criticism",
+                "ipa": "/ˈkrɪt.ɪ.sɪ.zəm/",
+                "pos": "n",
+                "vi": "sự chỉ trích, phê bình",
+                "level": "B2",
+                "example_en": "Harsh online criticism can easily hurt a young performer's confidence.",
+                "example_vi": "Những lời chỉ trích gay gắt trên mạng có thể dễ dàng làm tổn thương sự tự tin của nghệ sĩ trẻ."
+              },
+              {
+                "word": "expectation",
+                "ipa": "/ˌek.spekˈteɪ.ʃən/",
+                "pos": "n",
+                "vi": "kỳ vọng, sự mong đợi",
+                "level": "B2",
+                "example_en": "High expectations from fans make some stars afraid of making small mistakes.",
+                "example_vi": "Kỳ vọng cao từ người hâm mộ khiến một số ngôi sao lo sợ mắc phải những sai lầm nhỏ."
+              },
+              {
+                "word": "demanding",
+                "ipa": "/dɪˈmɑːn.dɪŋ/",
+                "pos": "adj",
+                "vi": "đòi hỏi cao, căng thẳng",
+                "level": "B2",
+                "example_en": "A demanding tour schedule leaves singers very little time to see their families.",
+                "example_vi": "Lịch lưu diễn căng thẳng khiến các ca sĩ có rất ít thời gian gặp gỡ gia đình."
+              },
+              {
+                "word": "genuine",
+                "ipa": "/ˈdʒen.ju.ɪn/",
+                "pos": "adj",
+                "vi": "chân thành, thật lòng",
+                "level": "B2",
+                "example_en": "Wealthy stars sometimes struggle to build genuine friendships outside their work.",
+                "example_vi": "Những ngôi sao giàu có đôi khi gặp khó khăn trong việc xây dựng tình bạn chân thành ngoài công việc."
+              },
+              {
+                "word": "trustworthy",
+                "ipa": "/ˈtrʌstˌwɜː.ði/",
+                "pos": "adj",
+                "vi": "đáng tin cậy",
+                "level": "B2",
+                "example_en": "Public figures need trustworthy friends and family members around them for support.",
+                "example_vi": "Người của công chúng cần những người bạn và người thân đáng tin cậy ở bên cạnh để hỗ trợ."
+              },
+              {
+                "word": "exhaustion",
+                "ipa": "/ɪɡˈzɔːs.tʃən/",
+                "pos": "n",
+                "vi": "sự kiệt sức",
+                "level": "B2",
+                "example_en": "Working late every night without enough sleep can quickly lead to exhaustion.",
+                "example_vi": "Làm việc khuya mỗi tối mà không ngủ đủ giấc có thể nhanh chóng dẫn đến sự kiệt sức."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "group_title": "Nhóm 1: Danh tiếng, Thu nhập & Sức ảnh hưởng tích cực (Advantages & Fame)",
+                "cards": [
+                  {
+                    "en": "successful celebrity",
+                    "vi": "người nổi tiếng thành công",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many young people dream of becoming a successful celebrity in music or sports.",
+                    "example_vi": "Nhiều bạn trẻ mơ ước trở thành người nổi tiếng thành công trong lĩnh vực âm nhạc hoặc thể thao."
+                  },
+                  {
+                    "en": "public figure",
+                    "vi": "nhân vật của công chúng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Every public figure has to be careful about their words and behaviour.",
+                    "example_vi": "Mỗi nhân vật của công chúng đều phải cẩn trọng về lời nói và hành vi của mình."
+                  },
+                  {
+                    "en": "fame and recognition",
+                    "vi": "danh tiếng và sự công nhận",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Years of dedication can bring talented performers great fame and recognition.",
+                    "example_vi": "Nhiều năm cống hiến có thể mang lại cho nghệ sĩ tài năng danh tiếng và sự công nhận lớn."
+                  },
+                  {
+                    "en": "public attention",
+                    "vi": "sự chú ý của công chúng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Winning an international contest puts young artists under strong public attention.",
+                    "example_vi": "Giành chiến thắng trong cuộc thi quốc tế đặt các nghệ sĩ trẻ dưới sự chú ý mạnh mẽ của công chúng."
+                  },
+                  {
+                    "en": "large numbers of followers",
+                    "vi": "số lượng người theo dõi lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Influencers with large numbers of followers can reach millions of people in minutes.",
+                    "example_vi": "Những người có tầm ảnh hưởng với số lượng người theo dõi lớn có thể tiếp cận hàng triệu người chỉ trong vài phút."
+                  },
+                  {
+                    "en": "earn a high income",
+                    "vi": "kiếm được thu nhập cao",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Top football players and famous actors can earn a high income each year.",
+                    "example_vi": "Các cầu thủ bóng đá hàng đầu và diễn viên nổi tiếng có thể kiếm được thu nhập cao mỗi năm."
+                  },
+                  {
+                    "en": "advertising contracts",
+                    "vi": "hợp đồng quảng cáo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Advertising contracts often provide celebrities with a major share of their earnings.",
+                    "example_vi": "Hợp đồng quảng cáo thường mang lại cho người nổi tiếng một phần lớn thu nhập của họ."
+                  },
+                  {
+                    "en": "brand partnerships",
+                    "vi": "các hoạt động hợp tác với thương hiệu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many singers sign brand partnerships with fashion and beauty companies.",
+                    "example_vi": "Nhiều ca sĩ ký kết hợp tác thương hiệu với các công ty thời trang và làm đẹp."
+                  },
+                  {
+                    "en": "financial security",
+                    "vi": "sự ổn định tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Smart savings from early success can give athletes long-term financial security.",
+                    "example_vi": "Tiết kiệm khôn ngoan từ thành công sớm có thể mang lại cho vận động viên sự ổn định tài chính lâu dài."
+                  },
+                  {
+                    "en": "improve one's quality of life",
+                    "vi": "cải thiện chất lượng cuộc sống",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "A high income enables stars to improve their quality of life and support their families.",
+                    "example_vi": "Thu nhập cao cho phép các ngôi sao cải thiện chất lượng cuộc sống và hỗ trợ gia đình."
+                  },
+                  {
+                    "en": "professional achievements",
+                    "vi": "thành tựu nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Audiences deeply respect artists for their hard work and professional achievements.",
+                    "example_vi": "Khán giả rất tôn trọng nghệ sĩ vì sự nỗ lực và những thành tựu nghề nghiệp của họ."
+                  },
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Success in one hit movie can create many exciting career opportunities.",
+                    "example_vi": "Thành công từ một bộ phim ăn khách có thể tạo ra nhiều cơ hội nghề nghiệp hấp dẫn."
+                  },
+                  {
+                    "en": "expand career opportunities",
+                    "vi": "mở rộng cơ hội nghề nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Public recognition helps singers expand career opportunities into business or hosting.",
+                    "example_vi": "Sự công nhận của công chúng giúp ca sĩ mở rộng cơ hội nghề nghiệp sang kinh doanh hoặc dẫn chương trình."
+                  },
+                  {
+                    "en": "build a positive public image",
+                    "vi": "xây dựng hình ảnh tích cực trước công chúng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Joining community projects helps young stars build a positive public image.",
+                    "example_vi": "Tham gia các dự án cộng đồng giúp những ngôi sao trẻ xây dựng hình ảnh tích cực trước công chúng."
+                  },
+                  {
+                    "en": "social influence",
+                    "vi": "sức ảnh hưởng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Celebrities can use their social influence to encourage environmental protection.",
+                    "example_vi": "Người nổi tiếng có thể sử dụng sức ảnh hưởng xã hội để khuyến khích bảo vệ môi trường."
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Famous actors often speak at campaigns to raise public awareness of mental health.",
+                    "example_vi": "Các diễn viên nổi tiếng thường phát biểu tại các chiến dịch nhằm nâng cao nhận thức cộng đồng về sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "charity activities",
+                    "vi": "các hoạt động từ thiện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fans are often inspired to join charity activities supported by their favourite idols.",
+                    "example_vi": "Người hâm mộ thường được truyền cảm hứng tham gia các hoạt động từ thiện do thần tượng ủng hộ."
+                  },
+                  {
+                    "en": "disadvantaged groups",
+                    "vi": "những nhóm người có hoàn cảnh khó khăn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Public donations from well-known figures can bring timely help to disadvantaged groups.",
+                    "example_vi": "Các khoản quyên góp từ nhân vật nổi tiếng có thể mang lại sự hỗ trợ kịp thời cho những nhóm người khó khăn."
+                  },
+                  {
+                    "en": "valuable experiences",
+                    "vi": "những trải nghiệm có giá trị",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "International tours give young musicians valuable experiences across many countries.",
+                    "example_vi": "Các chuyến lưu diễn quốc tế mang lại cho nhạc sĩ trẻ những trải nghiệm có giá trị ở nhiều quốc gia."
+                  },
+                  {
+                    "en": "influential figures",
+                    "vi": "những nhân vật có ảnh hưởng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "At global events, celebrities often meet influential figures from art and business.",
+                    "example_vi": "Tại các sự kiện toàn cầu, người nổi tiếng thường gặp gỡ những nhân vật có ảnh hưởng trong nghệ thuật và kinh doanh."
+                  }
+                ]
+              },
+              {
+                "group_title": "Nhóm 2: Áp lực dư luận, Quyền riêng tư & Sức khỏe (Disadvantages & Pressures)",
+                "cards": [
+                  {
+                    "en": "loss of privacy",
+                    "vi": "sự mất quyền riêng tư",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Loss of privacy is one of the hardest challenges for famous people and their families.",
+                    "example_vi": "Sự mất quyền riêng tư là một trong những thử thách khó khăn nhất đối với người nổi tiếng và gia đình họ."
+                  },
+                  {
+                    "en": "personal life",
+                    "vi": "cuộc sống cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many stars try to keep their personal life separate from media coverage.",
+                    "example_vi": "Nhiều ngôi sao cố gắng giữ cuộc sống cá nhân tách biệt khỏi sự đưa tin của truyền thông."
+                  },
+                  {
+                    "en": "be in the public eye",
+                    "vi": "trở thành tâm điểm chú ý",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "People in the public eye are constantly watched by fans and reporters.",
+                    "example_vi": "Những người trở thành tâm điểm chú ý luôn bị người hâm mộ và phóng viên dõi theo."
+                  },
+                  {
+                    "en": "public pressure",
+                    "vi": "áp lực từ công chúng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Constant public pressure can make famous athletes feel anxious before every match.",
+                    "example_vi": "Áp lực liên tục từ công chúng có thể khiến vận động viên nổi tiếng lo lắng trước mỗi trận đấu."
+                  },
+                  {
+                    "en": "public criticism",
+                    "vi": "sự chỉ trích từ công chúng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Even a small mistake in an interview can trigger strong public criticism online.",
+                    "example_vi": "Ngay cả một sai sót nhỏ trong buổi phỏng vấn cũng có thể gây ra sự chỉ trích mạnh mẽ từ công chúng trên mạng."
+                  },
+                  {
+                    "en": "meet public expectations",
+                    "vi": "đáp ứng kỳ vọng của công chúng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "It is exhausting for celebrities to always meet public expectations in every appearance.",
+                    "example_vi": "Thật mệt mỏi cho người nổi tiếng khi lúc nào cũng phải đáp ứng kỳ vọng của công chúng trong mọi lần xuất hiện."
+                  },
+                  {
+                    "en": "negative comments",
+                    "vi": "những bình luận tiêu cực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Reading negative comments on social media every day can damage a star's mood.",
+                    "example_vi": "Đọc những bình luận tiêu cực trên mạng xã hội mỗi ngày có thể làm tổn hại tâm trạng của một ngôi sao."
+                  },
+                  {
+                    "en": "demanding schedules",
+                    "vi": "lịch trình dày đặc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Demanding schedules often prevent actors from taking regular vacations with loved ones.",
+                    "example_vi": "Lịch trình dày đặc thường khiến các diễn viên không thể đi nghỉ đều đặn cùng người thân."
+                  },
+                  {
+                    "en": "promotional activities",
+                    "vi": "các hoạt động quảng bá",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "After finishing a film, actors still spend weeks attending promotional activities.",
+                    "example_vi": "Sau khi hoàn thành một bộ phim, diễn viên vẫn mất nhiều tuần tham gia các hoạt động quảng bá."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Frequent travel makes it very hard for celebrities to maintain a healthy work-life balance.",
+                    "example_vi": "Việc di chuyển thường xuyên khiến người nổi tiếng rất khó duy trì sự cân bằng lành mạnh giữa công việc và cuộc sống."
+                  },
+                  {
+                    "en": "genuine relationships",
+                    "vi": "những mối quan hệ chân thành",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fame can make it harder to build genuine relationships based on real care.",
+                    "example_vi": "Danh tiếng có thể khiến việc xây dựng những mối quan hệ chân thành dựa trên sự quan tâm thật lòng trở nên khó hơn."
+                  },
+                  {
+                    "en": "trustworthy people",
+                    "vi": "những người đáng tin cậy",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Celebrities often stay close to childhood friends because they are trustworthy people.",
+                    "example_vi": "Người nổi tiếng thường gắn bó với bạn thuở nhỏ vì họ là những người đáng tin cậy."
+                  },
+                  {
+                    "en": "personal benefits",
+                    "vi": "lợi ích cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some acquaintances approach famous stars mainly for money or personal benefits.",
+                    "example_vi": "Một số người quen tiếp cận các ngôi sao nổi tiếng chủ yếu vì tiền bạc hoặc lợi ích cá nhân."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online rumours and constant judgment can seriously harm a celebrity's mental well-being.",
+                    "example_vi": "Tin đồn trực tuyến và sự phán xét liên tục có thể gây hại nghiêm trọng đến sức khỏe tinh thần của người nổi tiếng."
+                  },
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Long flights and late-night shows can gradually weaken a performer's physical health.",
+                    "example_vi": "Những chuyến bay dài và buổi diễn khuya có thể dần làm suy yếu sức khỏe thể chất của nghệ sĩ."
+                  },
+                  {
+                    "en": "emotional stress",
+                    "vi": "căng thẳng về mặt cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Facing harsh media attention every day creates heavy emotional stress.",
+                    "example_vi": "Đối mặt với sự soi xét gay gắt của truyền thông mỗi ngày tạo ra căng thẳng nặng nề về mặt cảm xúc."
+                  },
+                  {
+                    "en": "exhaustion",
+                    "vi": "sự kiệt sức",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Without proper rest between concerts, singers may suffer from physical exhaustion.",
+                    "example_vi": "Nếu không nghỉ ngơi hợp lý giữa các buổi diễn, ca sĩ có thể rơi vào tình trạng kiệt sức về thể chất."
+                  },
+                  {
+                    "en": "sleep problems",
+                    "vi": "các vấn đề về giấc ngủ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Irregular working hours and constant worry frequently cause sleep problems.",
+                    "example_vi": "Giờ làm việc thất thường và lo âu kéo dài thường xuyên gây ra các vấn đề về giấc ngủ."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Chỉ một số ít người trở thành người nổi tiếng thành công nên Mở bài đổi nhẹ \"has become more common\" thành \"has become a popular dream\" cho hợp logic thực tế.",
+          "sample_b2_template_note": "Chỉ một số ít người đạt danh tiếng lớn nên Mở bài đổi nhẹ \"has become increasingly prevalent\" thành \"has become an increasingly attractive goal\" cho hợp nghĩa.",
+          "sample_b1": "In recent years, <strong>becoming a successful celebrity</strong> has become a popular dream in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, being a successful celebrity has several advantages.</strong> One major benefit is that <strong><em>successful celebrities often have opportunities to earn a high income</em></strong>. They can earn money from professional activities, advertising contracts, and collaboration projects. Another positive aspect is that <strong><em>celebrities can access a wide range of attractive career opportunities</em></strong>. For example, they may be invited to take part in films, television programmes, events, or major projects. A further good point is that <strong><em>celebrities can use their fame to have a positive influence on society</em></strong>. They can encourage people to take part in charity activities and raise awareness of community issues.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>celebrities often have difficulty protecting their privacy</em></strong>. Their personal lives and daily activities may be followed closely by the media or fans. Another negative aspect is that <strong><em>celebrities have to deal with considerable public pressure and criticism</em></strong>. They may receive negative judgments when they make mistakes or fail to meet fans' expectations. A further problem is that <strong><em>busy schedules may leave celebrities with little time for themselves</em></strong>. They have to attend performances, events, promotional activities, and frequent business trips.\n\nIn conclusion, <strong>being a successful celebrity</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc trở thành người nổi tiếng thành công</strong> đã trở thành một ước mơ phổ biến trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, trở thành người nổi tiếng thành công có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>những người nổi tiếng thành công thường có cơ hội kiếm được thu nhập cao</em></strong>. Họ có thể kiếm tiền từ các hoạt động nghề nghiệp, hợp đồng quảng cáo và những dự án hợp tác. Một khía cạnh tích cực khác là <strong><em>người nổi tiếng có thể tiếp cận nhiều cơ hội nghề nghiệp hấp dẫn</em></strong>. Ví dụ, họ có thể được mời tham gia các bộ phim, chương trình truyền hình, sự kiện hoặc dự án lớn. Một điểm tốt nữa là <strong><em>người nổi tiếng có thể sử dụng danh tiếng để tạo ảnh hưởng tích cực đến xã hội</em></strong>. Họ có thể khuyến khích mọi người tham gia các hoạt động từ thiện và nâng cao nhận thức về những vấn đề cộng đồng.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>người nổi tiếng thường gặp khó khăn trong việc bảo vệ quyền riêng tư</em></strong>. Cuộc sống cá nhân và các hoạt động hằng ngày của họ có thể bị truyền thông hoặc người hâm mộ theo dõi sát sao. Một mặt tiêu cực khác là <strong><em>người nổi tiếng phải đối mặt với nhiều áp lực và sự chỉ trích từ công chúng</em></strong>. Họ có thể bị đánh giá tiêu cực khi mắc sai lầm hoặc không đáp ứng được kỳ vọng của người hâm mộ. Một vấn đề nữa là <strong><em>lịch trình bận rộn có thể khiến người nổi tiếng thiếu thời gian cho bản thân</em></strong>. Họ phải tham gia các buổi biểu diễn, sự kiện, hoạt động quảng bá và những chuyến công tác thường xuyên.\n\nTóm lại, <strong>việc trở thành người nổi tiếng thành công</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>becoming a successful celebrity</strong> has become an increasingly attractive goal in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, being a successful celebrity offers several advantages.</strong> One major benefit is that <strong><em>success in entertainment or sports can provide celebrities with significant income</em></strong>. They can earn money from various sources such as performances, acting, competitions, advertising, and brand partnerships. As a result, a high income allows them to improve their quality of life and invest in their future. Another positive aspect is that <strong><em>fame can open up various opportunities for career development in different fields</em></strong>. Celebrities may receive collaboration offers from major brands, producers, and organizations. They can also expand their activities into new areas such as business, fashion, or content creation. A further advantage to consider is that <strong><em>celebrities have considerable influence and can make positive contributions to the community</em></strong>. With large numbers of followers, they can spread messages about education, health, or environmental protection to a wide audience. In addition, they can use their resources and fame to support charity activities or disadvantaged groups.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>fame can cause celebrities to lose a considerable amount of privacy</em></strong>. Journalists and fans may frequently seek information about their families, relationships, and personal lives. Even ordinary activities such as shopping or eating out may be photographed and shared online. Another negative aspect is that <strong><em>being constantly in the public eye places considerable pressure on celebrities</em></strong>. Their statements, actions, and personal decisions may be examined and judged by the public. Consequently, criticism or negative comments on social media may affect their confidence and mental well-being. A further concern is that <strong><em>constant professional demands may make it difficult for celebrities to balance work and personal life</em></strong>. They often have to follow demanding schedules and spend considerable time practising, performing, or promoting their public image. As a result, they may have less time to rest, take care of themselves, and enjoy their favourite activities.\n\nIn conclusion, <strong>being a successful celebrity</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc trở thành người nổi tiếng thành công</strong> đã trở thành một mục tiêu ngày càng hấp dẫn trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, trở thành người nổi tiếng thành công mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>thành công trong lĩnh vực giải trí hoặc thể thao có thể mang lại cho người nổi tiếng nguồn thu nhập đáng kể</em></strong>. Họ có thể kiếm tiền từ nhiều nguồn khác nhau như biểu diễn, đóng phim, thi đấu, quảng cáo và hợp tác với các thương hiệu. Nhờ đó, nguồn thu nhập cao giúp họ cải thiện chất lượng cuộc sống và đầu tư cho tương lai. Một khía cạnh tích cực khác là <strong><em>danh tiếng có thể mở ra nhiều cơ hội phát triển sự nghiệp trong các lĩnh vực khác nhau</em></strong>. Người nổi tiếng có thể nhận được lời mời hợp tác từ các thương hiệu, nhà sản xuất và tổ chức lớn. Họ cũng có thể mở rộng hoạt động sang những lĩnh vực mới như kinh doanh, thời trang hoặc sản xuất nội dung. Một ưu điểm nữa cần xem xét là <strong><em>người nổi tiếng có sức ảnh hưởng lớn và có thể đóng góp tích cực cho cộng đồng</em></strong>. Nhờ có lượng người theo dõi lớn, họ có thể truyền tải thông điệp về giáo dục, sức khỏe hoặc bảo vệ môi trường đến đông đảo công chúng. Ngoài ra, họ có thể sử dụng nguồn lực và danh tiếng để hỗ trợ các hoạt động từ thiện hoặc những nhóm người có hoàn cảnh khó khăn.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>sự nổi tiếng có thể khiến người nổi tiếng mất đi một phần đáng kể quyền riêng tư</em></strong>. Các phóng viên và người hâm mộ có thể thường xuyên tìm kiếm thông tin về gia đình, các mối quan hệ và cuộc sống cá nhân của họ. Ngay cả những hoạt động bình thường như đi mua sắm hoặc ăn uống cũng có thể bị chụp ảnh và chia sẻ lên mạng. Một mặt tiêu cực khác là <strong><em>việc thường xuyên trở thành tâm điểm chú ý khiến người nổi tiếng phải chịu áp lực lớn từ dư luận</em></strong>. Những phát ngôn, hành động và quyết định cá nhân của họ có thể bị công chúng phân tích và đánh giá. Do đó, những lời chỉ trích hoặc bình luận tiêu cực trên mạng xã hội có thể ảnh hưởng đến sự tự tin và sức khỏe tinh thần của họ. Một mối lo ngại nữa là <strong><em>những yêu cầu nghề nghiệp liên tục có thể khiến người nổi tiếng khó cân bằng giữa công việc và cuộc sống cá nhân</em></strong>. Họ thường phải làm việc theo lịch trình dày đặc và dành nhiều thời gian luyện tập, biểu diễn hoặc quảng bá hình ảnh. Vì vậy, họ có thể ít có thời gian nghỉ ngơi, chăm sóc bản thân và tận hưởng những hoạt động yêu thích.\n\nTóm lại, <strong>việc trở thành người nổi tiếng thành công</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "The Psychology of Fame: Rewards and Pressures of Being in the Public Eye",
+              "source": "Psychology Today",
+              "url": "https://www.psychologytoday.com/us/basics/fame",
+              "summary": "Phân tích hai mặt của sự nổi tiếng: từ danh tiếng, cơ hội nghề nghiệp đến áp lực dư luận, mất quyền riêng tư và căng thẳng tinh thần."
+            },
+            {
+              "title": "How Celebrities Use Their Influence for Charity and Social Causes",
+              "source": "BBC Culture",
+              "url": "https://www.bbc.com/culture",
+              "summary": "Tìm hiểu cách các nghệ sĩ và vận động viên nổi tiếng dùng tầm ảnh hưởng để nâng cao nhận thức cộng đồng và hỗ trợ hoạt động từ thiện."
+            },
+            {
+              "title": "Mental Health and Burnout Among Public Figures and Performers",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/health-topics/mental-health",
+              "summary": "Đề cập đến tác động của lịch trình dày đặc, thiếu ngủ và chỉ trích trên mạng xã hội đối với sức khỏe thể chất và tinh thần."
+            },
+            {
+              "title": "Privacy Rights and Media Attention in the Digital Age",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/media/privacy",
+              "summary": "Thảo luận về những thách thức trong việc bảo vệ đời sống riêng tư và duy trì các mối quan hệ chân thành của người nổi tiếng."
+            }
+          ]
+        }
       },
       {
         "id": 57,
