@@ -268022,7 +268022,1134 @@ const ESSAY_DATA = [
         "context_vi": "Nạn phá rừng đã trở thành một vấn đề môi trường nghiêm trọng ở nhiều nơi trên thế giới. Mỗi năm, những diện tích rừng lớn bị chặt phá để phục vụ nông nghiệp, khai thác gỗ, đô thị hóa và phát triển công nghiệp. Thực trạng này gây ra thiệt hại đáng kể cho hệ sinh thái và cuộc sống con người.",
         "prompt": "Write an essay to an educated reader to discuss the causes and effects of deforestation. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân và hậu quả của nạn phá rừng. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
-        "has_full_details": false
+        "has_full_details": true,
+        "paraphrases": [
+          {
+            "en": "The growing demand for agricultural land leads to large-scale forest clearing.",
+            "vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn."
+          },
+          {
+            "en": "clearing forests to grow food crops, commercial crops, and animal feed",
+            "vi": "chặt phá rừng để trồng cây lương thực, cây thương phẩm và thức ăn chăn nuôi"
+          },
+          {
+            "en": "rising demand for timber, paper, furniture, and building materials",
+            "vi": "nhu cầu ngày càng tăng đối với gỗ, giấy, đồ nội thất và vật liệu xây dựng"
+          },
+          {
+            "en": "rapid infrastructure development, urban expansion, and illegal logging in remote areas",
+            "vi": "phát triển cơ sở hạ tầng nhanh chóng, mở rộng đô thị và khai thác gỗ trái phép ở vùng xa xôi"
+          },
+          {
+            "en": "the destruction of natural habitats, the loss of biodiversity, and threats to endangered species",
+            "vi": "phá hủy môi trường sống tự nhiên, làm suy giảm đa dạng sinh học và đe dọa các loài có nguy cơ tuyệt chủng"
+          },
+          {
+            "en": "worsening climate change by releasing stored carbon and raising greenhouse gas levels",
+            "vi": "làm trầm trọng thêm biến đổi khí hậu do giải phóng carbon tích trữ và làm tăng mức khí nhà kính"
+          },
+          {
+            "en": "causing flash floods, soil erosion, landslides, and clean water shortages",
+            "vi": "gây ra lũ quét, xói mòn đất, sạt lở đất và tình trạng thiếu nước sạch"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: MỞ RỘNG ĐẤT NÔNG NGHIỆP (AGRICULTURAL EXPANSION)",
+                "point_en": "The growing demand for farmland leads people to clear many forests.",
+                "point_vi": "Nhu cầu đất canh tác ngày càng tăng khiến con người chặt phá nhiều khu rừng.",
+                "point_collocations": [
+                  {
+                    "en": "growing demand",
+                    "vi": "nhu cầu ngày càng tăng"
+                  },
+                  {
+                    "en": "clear forests",
+                    "vi": "chặt phá rừng"
+                  }
+                ],
+                "evidence_en": "People cut down trees to grow food crops and other crops such as rice, corn, coffee, and rubber.",
+                "evidence_vi": "Người dân chặt cây để trồng các loại cây lương thực và cây trồng khác như lúa, ngô, cà phê và cao su.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cut down trees",
+                      "vi": "chặt cây"
+                    },
+                    {
+                      "en": "food crops",
+                      "vi": "cây lương thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: HOẠT ĐỘNG CHĂN NUÔI GIA SÚC (LIVESTOCK FARMING)",
+                "point_en": "Raising farm animals requires large areas of land.",
+                "point_vi": "Hoạt động chăn nuôi đòi hỏi những diện tích đất rất lớn.",
+                "point_collocations": [
+                  {
+                    "en": "farm animals",
+                    "vi": "vật nuôi trang trại"
+                  },
+                  {
+                    "en": "large areas of land",
+                    "vi": "diện tích đất rộng lớn"
+                  }
+                ],
+                "evidence_en": "Farmers clear forests to make open land for animals and to grow animal feed.",
+                "evidence_vi": "Người nông dân chặt phá rừng để tạo khu đất trống chăn thả vật nuôi và trồng thức ăn cho chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "open land",
+                      "vi": "đất trống"
+                    },
+                    {
+                      "en": "animal feed",
+                      "vi": "thức ăn chăn nuôi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHU CẦU GỖ VÀ CÁC SẢN PHẨM TỪ GỖ (DEMAND FOR TIMBER AND WOOD PRODUCTS)",
+                "point_en": "High demand for wood and wood products encourages tree cutting.",
+                "point_vi": "Nhu cầu cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động chặt cây.",
+                "point_collocations": [
+                  {
+                    "en": "wood products",
+                    "vi": "các sản phẩm từ gỗ"
+                  },
+                  {
+                    "en": "tree cutting",
+                    "vi": "hoạt động chặt cây"
+                  }
+                ],
+                "evidence_en": "Wood is widely used to make furniture, paper, and building materials.",
+                "evidence_vi": "Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất, giấy và vật liệu xây dựng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "building materials",
+                      "vi": "vật liệu xây dựng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: PHÁT TRIỂN CƠ SỞ HẠ TẦNG (INFRASTRUCTURE DEVELOPMENT)",
+                "point_en": "Building new roads, houses, and factories reduces the area of natural forests.",
+                "point_vi": "Việc xây dựng đường sá, nhà ở và nhà máy mới làm thu hẹp diện tích rừng tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "natural forests",
+                    "vi": "rừng tự nhiên"
+                  }
+                ],
+                "evidence_en": "Many forest areas are cleared to make space for growing towns and transport routes.",
+                "evidence_vi": "Nhiều khu vực rừng bị chặt phá để lấy không gian cho các thị trấn đang mở rộng và các tuyến giao thông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make space for",
+                      "vi": "nhường chỗ cho"
+                    },
+                    {
+                      "en": "transport routes",
+                      "vi": "tuyến giao thông"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: KHAI THÁC GỖ TRÁI PHÉP (ILLEGAL LOGGING)",
+                "point_en": "Illegal tree cutting still happens in many forest areas.",
+                "point_vi": "Tình trạng chặt cây trái phép vẫn tiếp diễn ở nhiều khu vực rừng.",
+                "point_collocations": [
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép"
+                  }
+                ],
+                "evidence_en": "Some people cut down trees illegally to sell wood and earn quick money.",
+                "evidence_vi": "Một số người chặt cây trái phép để bán gỗ và kiếm tiền nhanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cut down trees",
+                      "vi": "chặt cây"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation leads to a serious loss of biodiversity.",
+                "point_vi": "Nạn phá rừng dẫn đến sự suy giảm nghiêm trọng đa dạng sinh học.",
+                "point_collocations": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học"
+                  }
+                ],
+                "evidence_en": "When trees are cut down, many wild animals lose their natural habitats and food sources.",
+                "evidence_vi": "Khi cây cối bị chặt phá, nhiều loài động vật hoang dã mất môi trường sống tự nhiên và nguồn thức ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    },
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn thức ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: LÀM TRẦM TRỌNG THÊM BIẾN ĐỔI KHÍ HẬU (WORSENING CLIMATE CHANGE)",
+                "point_en": "Deforestation makes climate change more serious.",
+                "point_vi": "Nạn phá rừng làm cho biến đổi khí hậu trở nên nghiêm trọng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu"
+                  }
+                ],
+                "evidence_en": "With fewer trees, the Earth absorbs less carbon dioxide and becomes warmer.",
+                "evidence_vi": "Khi có ít cây xanh hơn, Trái Đất hấp thụ ít khí carbon dioxide hơn và trở nên nóng hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "absorb carbon dioxide",
+                      "vi": "hấp thụ khí carbon dioxide"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: TĂNG NGUY CƠ LŨ LỤT VÀ SẠT LỞ ĐẤT (INCREASED RISK OF FLOODS AND LANDSLIDES)",
+                "point_en": "Deforestation increases the risk of floods and landslides.",
+                "point_vi": "Nạn phá rừng làm gia tăng nguy cơ lũ lụt và sạt lở đất.",
+                "point_collocations": [
+                  {
+                    "en": "floods and landslides",
+                    "vi": "lũ lụt và sạt lở đất"
+                  }
+                ],
+                "evidence_en": "Without tree roots to hold the soil, rainwater flows faster into rivers and causes dangerous floods.",
+                "evidence_vi": "Khi không có rễ cây giữ đất, nước mưa chảy nhanh hơn xuống sông suối và gây ra những trận lũ nguy hiểm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hold the soil together",
+                      "vi": "giữ chặt đất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LÀM SUY THOÁI CHẤT LƯỢNG ĐẤT (DECLINE IN SOIL QUALITY)",
+                "point_en": "Deforestation reduces soil quality in many areas.",
+                "point_vi": "Nạn phá rừng làm suy giảm chất lượng đất ở nhiều khu vực.",
+                "point_collocations": [
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  }
+                ],
+                "evidence_en": "Without tree cover to protect the ground, rain easily washes away nutrients and makes the soil dry.",
+                "evidence_vi": "Khi không có lớp cây che phủ bảo vệ mặt đất, nước mưa dễ cuốn trôi các chất dinh dưỡng và khiến đất trở nên khô cằn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protective tree cover",
+                      "vi": "lớp cây che phủ bảo vệ"
+                    },
+                    {
+                      "en": "wash away nutrients",
+                      "vi": "cuốn trôi chất dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN ĐỜI SỐNG CON NGƯỜI (NEGATIVE IMPACTS ON PEOPLE'S LIVES)",
+                "point_en": "Deforestation has several negative effects on people's daily lives.",
+                "point_vi": "Nạn phá rừng gây ra nhiều tác động tiêu cực đến đời sống hằng ngày của con người.",
+                "point_collocations": [
+                  {
+                    "en": "negative effects",
+                    "vi": "tác động tiêu cực"
+                  }
+                ],
+                "evidence_en": "Many local people depend on forests, so they may lose their income and suffer from polluted air.",
+                "evidence_vi": "Nhiều người dân địa phương phụ thuộc vào rừng nên họ có thể mất nguồn thu nhập và phải chịu bầu không khí ô nhiễm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    },
+                    {
+                      "en": "air quality",
+                      "vi": "chất lượng không khí"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: MỞ RỘNG ĐẤT NÔNG NGHIỆP (AGRICULTURAL EXPANSION)",
+                "point_en": "The growing demand for agricultural land leads to large-scale forest clearing.",
+                "point_vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn.",
+                "point_collocations": [
+                  {
+                    "en": "agricultural land",
+                    "vi": "đất nông nghiệp"
+                  },
+                  {
+                    "en": "large-scale forest clearing",
+                    "vi": "phá rừng quy mô lớn"
+                  }
+                ],
+                "evidence_en": "Rapid population growth increases the global demand for food and farm products.\nTherefore, farmers and companies clear large forest areas to grow food crops and commercial crops such as rice, corn, coffee, and rubber.",
+                "evidence_vi": "Sự gia tăng dân số nhanh chóng làm tăng nhu cầu toàn cầu về lương thực và nông sản.\nVì vậy, nông dân và các doanh nghiệp chặt phá những diện tích rừng lớn để trồng cây lương thực và cây thương phẩm như lúa, ngô, cà phê và cao su.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "population growth",
+                      "vi": "gia tăng dân số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "commercial crops",
+                      "vi": "cây thương phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: HOẠT ĐỘNG CHĂN NUÔI GIA SÚC (LIVESTOCK FARMING)",
+                "point_en": "The expansion of cattle and livestock farming puts heavy pressure on forest land.",
+                "point_vi": "Sự mở rộng của ngành chăn nuôi gia súc tạo áp lực lớn lên đất rừng.",
+                "point_collocations": [
+                  {
+                    "en": "livestock farming",
+                    "vi": "chăn nuôi gia súc"
+                  },
+                  {
+                    "en": "put heavy pressure on",
+                    "vi": "tạo áp lực lớn lên"
+                  }
+                ],
+                "evidence_en": "Farmers need wide areas of open land to raise cattle and other farm animals.\nIn addition, many forest areas are cleared to grow crops for animal feed.",
+                "evidence_vi": "Người chăn nuôi cần những vùng đất rộng lớn để chăn thả bò và các loài vật nuôi khác.\nNgoài ra, nhiều khu rừng bị chặt phá để trồng các loại cây làm thức ăn chăn nuôi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "open land",
+                      "vi": "đất trống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "animal feed",
+                      "vi": "thức ăn chăn nuôi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: NHU CẦU GỖ VÀ CÁC SẢN PHẨM TỪ GỖ (DEMAND FOR TIMBER AND WOOD PRODUCTS)",
+                "point_en": "Rising demand for timber and wood-based products encourages large-scale logging.",
+                "point_vi": "Nhu cầu ngày càng cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động khai thác gỗ quy mô lớn.",
+                "point_collocations": [
+                  {
+                    "en": "wood-based products",
+                    "vi": "sản phẩm từ gỗ"
+                  },
+                  {
+                    "en": "large-scale logging",
+                    "vi": "khai thác gỗ quy mô lớn"
+                  }
+                ],
+                "evidence_en": "Wood is widely used to produce furniture such as tables, chairs, and cupboards.\nIt is also an essential raw material in the paper and construction industries, so companies harvest large numbers of trees to meet market demand.",
+                "evidence_vi": "Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất như bàn, ghế và tủ.\nGỗ cũng là nguyên liệu thiết yếu trong ngành giấy và xây dựng, vì vậy nhiều doanh nghiệp khai thác số lượng lớn cây rừng để đáp ứng nhu cầu thị trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "raw material",
+                      "vi": "nguyên liệu thô"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "meet market demand",
+                      "vi": "đáp ứng nhu cầu thị trường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: PHÁT TRIỂN CƠ SỞ HẠ TẦNG (INFRASTRUCTURE DEVELOPMENT)",
+                "point_en": "Rapid infrastructure development and urban expansion reduce the area of natural forests.",
+                "point_vi": "Quá trình phát triển cơ sở hạ tầng nhanh chóng và mở rộng đô thị làm thu hẹp diện tích rừng tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "infrastructure development",
+                    "vi": "phát triển cơ sở hạ tầng"
+                  },
+                  {
+                    "en": "urban expansion",
+                    "vi": "mở rộng đô thị"
+                  }
+                ],
+                "evidence_en": "Large sections of forest are cleared to build highways, railways, and new transport routes.\nMoreover, urban areas and industrial zones continue to expand, so they require large amounts of land.",
+                "evidence_vi": "Những diện tích rừng lớn bị chặt phá để xây dựng đường cao tốc, đường sắt và các tuyến giao thông mới.\nHơn nữa, các khu đô thị và khu công nghiệp tiếp tục mở rộng nên đòi hỏi một lượng đất rất lớn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "transport routes",
+                      "vi": "tuyến giao thông"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "industrial zones",
+                      "vi": "khu công nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: KHAI THÁC GỖ TRÁI PHÉP (ILLEGAL LOGGING)",
+                "point_en": "Illegal logging continues in many regions because forest management and protection remain weak.",
+                "point_vi": "Hoạt động khai thác gỗ trái phép vẫn diễn ra ở nhiều khu vực do công tác quản lý và bảo vệ rừng còn yếu.",
+                "point_collocations": [
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép"
+                  },
+                  {
+                    "en": "forest management",
+                    "vi": "quản lý rừng"
+                  }
+                ],
+                "evidence_en": "Some individuals and groups cut down valuable trees illegally to sell timber and make high profits.\nBecause forest monitoring is weak in remote areas, these illegal activities are difficult to detect and punish.",
+                "evidence_vi": "Một số cá nhân và nhóm người chặt phá cây quý trái phép để bán gỗ và thu lợi nhuận cao.\nVì công tác giám sát rừng ở những vùng xa xôi còn lỏng lẻo nên các hành vi vi phạm này khó bị phát hiện và xử phạt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make high profits",
+                      "vi": "thu lợi nhuận cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "forest monitoring",
+                      "vi": "giám sát rừng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "ẢNH HƯỞNG 01: SUY GIẢM ĐA DẠNG SINH HỌC (LOSS OF BIODIVERSITY)",
+                "point_en": "Deforestation reduces biodiversity and threatens the survival of many plant and animal species.",
+                "point_vi": "Nạn phá rừng làm suy giảm đa dạng sinh học và đe dọa sự tồn tại của nhiều loài động thực vật.",
+                "point_collocations": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học"
+                  },
+                  {
+                    "en": "threaten the survival of",
+                    "vi": "đe dọa sự tồn tại của"
+                  }
+                ],
+                "evidence_en": "When large areas of forest are cleared, wild animals lose their shelter, breeding grounds, and natural habitats.\nAs their food sources decline, many endangered species face a higher risk of extinction.",
+                "evidence_vi": "Khi những diện tích rừng lớn bị chặt phá, động vật hoang dã mất đi nơi trú ẩn, khu vực sinh sản và môi trường sống tự nhiên.\nKhi nguồn thức ăn của chúng suy giảm, nhiều loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng cao hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face the risk of extinction",
+                      "vi": "đối mặt với nguy cơ tuyệt chủng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: LÀM TRẦM TRỌNG THÊM BIẾN ĐỔI KHÍ HẬU (WORSENING CLIMATE CHANGE)",
+                "point_en": "Deforestation worsens climate change by reducing the Earth's ability to absorb carbon dioxide.",
+                "point_vi": "Nạn phá rừng làm trầm trọng thêm biến đổi khí hậu do làm giảm khả năng hấp thụ khí CO₂ của Trái Đất.",
+                "point_collocations": [
+                  {
+                    "en": "worsen climate change",
+                    "vi": "làm trầm trọng thêm biến đổi khí hậu"
+                  },
+                  {
+                    "en": "absorb carbon dioxide",
+                    "vi": "hấp thụ khí carbon dioxide"
+                  }
+                ],
+                "evidence_en": "When large forests are cleared, the number of trees drops sharply and less carbon dioxide is removed from the air.\nIn addition, burning trees releases stored carbon into the atmosphere, so greenhouse gas levels and global temperatures rise.",
+                "evidence_vi": "Khi các khu rừng lớn bị chặt phá, số lượng cây xanh giảm mạnh và lượng khí carbon dioxide được loại bỏ khỏi không khí giảm đi.\nNgoài ra, việc đốt rừng giải phóng lượng carbon tích trữ vào khí quyển, vì vậy lượng khí nhà kính và nhiệt độ toàn cầu tăng lên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "greenhouse gas levels",
+                      "vi": "mức khí nhà kính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "global temperatures",
+                      "vi": "nhiệt độ toàn cầu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: TĂNG NGUY CƠ LŨ LỤT VÀ SẠT LỞ ĐẤT (INCREASED RISK OF FLOODS AND LANDSLIDES)",
+                "point_en": "Deforestation significantly increases the risk of floods and landslides, especially in mountainous areas.",
+                "point_vi": "Nạn phá rừng làm gia tăng đáng kể nguy cơ lũ lụt và sạt lở đất, đặc biệt ở các khu vực đồi núi.",
+                "point_collocations": [
+                  {
+                    "en": "floods and landslides",
+                    "vi": "lũ lụt và sạt lở đất"
+                  }
+                ],
+                "evidence_en": "When trees are cut down, their roots can no longer hold the soil together, and rainwater runs quickly over the ground.\nAs a result, heavy rainfall easily causes flash floods, soil erosion, and landslides on steep slopes.",
+                "evidence_vi": "Khi cây bị chặt phá, rễ cây không còn giữ chặt được đất và nước mưa chảy nhanh hơn trên bề mặt.\nKết quả là mưa lớn dễ gây ra lũ quét, xói mòn đất và sạt lở đất tại các sườn dốc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hold the soil together",
+                      "vi": "giữ chặt đất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "flash floods",
+                      "vi": "lũ quét"
+                    },
+                    {
+                      "en": "soil erosion",
+                      "vi": "xói mòn đất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LÀM SUY THOÁI CHẤT LƯỢNG ĐẤT (DECLINE IN SOIL QUALITY)",
+                "point_en": "Deforestation damages soil quality and reduces natural soil fertility.",
+                "point_vi": "Nạn phá rừng làm hư hại chất lượng đất và làm giảm độ màu mỡ tự nhiên của đất.",
+                "point_collocations": [
+                  {
+                    "en": "soil quality",
+                    "vi": "chất lượng đất"
+                  },
+                  {
+                    "en": "soil fertility",
+                    "vi": "độ màu mỡ của đất"
+                  }
+                ],
+                "evidence_en": "Without protective tree cover, the ground is directly exposed to heavy rain and strong wind.\nRainwater easily washes away fertile topsoil and essential nutrients, so the land becomes dry and poor for farming.",
+                "evidence_vi": "Khi mất đi lớp cây che phủ bảo vệ, mặt đất phải chịu tác động trực tiếp từ mưa lớn và gió mạnh.\nNước mưa dễ dàng cuốn trôi lớp đất mặt màu mỡ và các chất dinh dưỡng thiết yếu, nên đất trở nên khô cằn và kém hiệu quả cho canh tác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "protective tree cover",
+                      "vi": "lớp cây che phủ bảo vệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "wash away nutrients",
+                      "vi": "cuốn trôi chất dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: ẢNH HƯỞNG TIÊU CỰC ĐẾN ĐỜI SỐNG CON NGƯỜI (NEGATIVE IMPACTS ON PEOPLE'S LIVES)",
+                "point_en": "Deforestation negatively affects people's livelihoods and health.",
+                "point_vi": "Nạn phá rừng ảnh hưởng tiêu cực đến sinh kế và sức khỏe của con người.",
+                "point_collocations": [
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
+                  }
+                ],
+                "evidence_en": "Many local communities depend on forest resources, so losing forests reduces their income and causes clean water shortages.\nMoreover, smoke and dust from forest burning reduce air quality and can cause serious breathing problems.",
+                "evidence_vi": "Nhiều cộng đồng địa phương phụ thuộc vào tài nguyên rừng, nên việc mất rừng làm giảm thu nhập của họ và gây ra tình trạng thiếu nước sạch.\nHơn nữa, khói bụi từ hoạt động đốt rừng làm giảm chất lượng không khí và có thể gây ra các vấn đề nghiêm trọng về hô hấp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "clean water shortages",
+                      "vi": "tình trạng thiếu nước sạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "breathing problems",
+                      "vi": "các vấn đề về hô hấp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "agricultural land",
+              "vi": "đất nông nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "large-scale forest clearing",
+              "vi": "phá rừng quy mô lớn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food crops",
+              "vi": "cây lương thực",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "commercial crops",
+              "vi": "cây thương phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "livestock farming",
+              "vi": "chăn nuôi gia súc",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "animal feed",
+              "vi": "thức ăn chăn nuôi",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "wood-based products",
+              "vi": "các sản phẩm từ gỗ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "raw material",
+              "vi": "nguyên liệu thô",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "meet market demand",
+              "vi": "đáp ứng nhu cầu thị trường",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "loss of biodiversity",
+              "vi": "suy giảm đa dạng sinh học",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural habitats",
+              "vi": "môi trường sống tự nhiên",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face the risk of extinction",
+              "vi": "đối mặt với nguy cơ tuyệt chủng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "worsen climate change",
+              "vi": "làm trầm trọng thêm biến đổi khí hậu",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "absorb carbon dioxide",
+              "vi": "hấp thụ khí carbon dioxide",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "greenhouse gas levels",
+              "vi": "mức khí nhà kính",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "hold the soil together",
+              "vi": "giữ chặt đất",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "flash floods",
+              "vi": "lũ quét",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "soil erosion",
+              "vi": "xói mòn đất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "deforestation",
+                "ipa": "/ˌdiː.fɒr.ɪˈsteɪ.ʃən/",
+                "pos": "n",
+                "vi": "nạn phá rừng",
+                "level": "B1, B2",
+                "example_en": "Deforestation is a serious environmental problem in many tropical regions.",
+                "example_vi": "Nạn phá rừng là một vấn đề môi trường nghiêm trọng ở nhiều vùng nhiệt đới."
+              },
+              {
+                "word": "farmland",
+                "ipa": "/ˈfɑːm.lænd/",
+                "pos": "n",
+                "vi": "đất canh tác, đất nông nghiệp",
+                "level": "B1, B2",
+                "example_en": "Large areas of forest are cleared every year to create new farmland.",
+                "example_vi": "Những diện tích rừng lớn bị chặt phá mỗi năm để tạo ra đất canh tác mới."
+              },
+              {
+                "word": "crop",
+                "ipa": "/krɒp/",
+                "pos": "n",
+                "vi": "cây trồng, mùa màng",
+                "level": "B1, B2",
+                "example_en": "Farmers clear hillsides to grow crops such as rice, corn, coffee, and rubber.",
+                "example_vi": "Nông dân phát quang các sườn đồi để trồng các loại cây như lúa, ngô, cà phê và cao su."
+              },
+              {
+                "word": "cattle",
+                "ipa": "/ˈkæt.əl/",
+                "pos": "n",
+                "vi": "gia súc, đàn bò",
+                "level": "B1, B2",
+                "example_en": "Raising cattle requires wide open areas for grazing and feed production.",
+                "example_vi": "Chăn nuôi gia súc đòi hỏi những khu đất trống rộng lớn để chăn thả và sản xuất thức ăn."
+              },
+              {
+                "word": "timber",
+                "ipa": "/ˈtɪm.bər/",
+                "pos": "n",
+                "vi": "gỗ xây dựng, gỗ khai thác",
+                "level": "B1, B2",
+                "example_en": "High market prices for timber encourage illegal tree cutting in remote forests.",
+                "example_vi": "Giá gỗ cao trên thị trường thúc đẩy tình trạng chặt cây trái phép ở những khu rừng hẻo lánh."
+              },
+              {
+                "word": "logging",
+                "ipa": "/ˈlɒɡ.ɪŋ/",
+                "pos": "n",
+                "vi": "hoạt động khai thác gỗ",
+                "level": "B1, B2",
+                "example_en": "Uncontrolled logging destroys the homes of thousands of wild animals.",
+                "example_vi": "Hoạt động khai thác gỗ không kiểm soát phá hủy nơi sinh sống của hàng nghìn động vật hoang dã."
+              },
+              {
+                "word": "infrastructure",
+                "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                "pos": "n",
+                "vi": "cơ sở hạ tầng",
+                "level": "B1, B2",
+                "example_en": "Expanding transport infrastructure often requires clearing nearby woodland.",
+                "example_vi": "Mở rộng cơ sở hạ tầng giao thông thường đòi hỏi phải phát quang các khu rừng lân cận."
+              },
+              {
+                "word": "habitat",
+                "ipa": "/ˈhæb.ɪ.tæt/",
+                "pos": "n",
+                "vi": "môi trường sống tự nhiên",
+                "level": "B1, B2",
+                "example_en": "Clearing tropical forests destroys the natural habitat of rare birds and monkeys.",
+                "example_vi": "Phát quang rừng nhiệt đới phá hủy môi trường sống tự nhiên của các loài chim và khỉ quý hiếm."
+              },
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                "pos": "n",
+                "vi": "đa dạng sinh học",
+                "level": "B1, B2",
+                "example_en": "Protecting natural forests is essential for maintaining global biodiversity.",
+                "example_vi": "Bảo vệ rừng tự nhiên là điều thiết yếu để duy trì đa dạng sinh học toàn cầu."
+              },
+              {
+                "word": "extinction",
+                "ipa": "/ɪkˈstɪŋk.ʃən/",
+                "pos": "n",
+                "vi": "sự tuyệt chủng",
+                "level": "B1, B2",
+                "example_en": "Many endangered forest species face extinction when their food sources decline.",
+                "example_vi": "Nhiều loài rừng có nguy cơ bị đe dọa phải đối mặt với sự tuyệt chủng khi nguồn thức ăn của chúng giảm."
+              },
+              {
+                "word": "absorb",
+                "ipa": "/əbˈzɔːb/",
+                "pos": "v",
+                "vi": "hấp thụ",
+                "level": "B1, B2",
+                "example_en": "Forests absorb carbon dioxide from the air and help cool the planet.",
+                "example_vi": "Rừng hấp thụ khí carbon dioxide từ không khí và giúp làm mát hành tinh."
+              },
+              {
+                "word": "erosion",
+                "ipa": "/ɪˈrəʊ.ʒən/",
+                "pos": "n",
+                "vi": "sự xói mòn",
+                "level": "B1, B2",
+                "example_en": "Without deep tree roots, steep slopes suffer severe soil erosion during heavy storms.",
+                "example_vi": "Nếu không có rễ cây bám sâu, các sườn dốc sẽ bị xói mòn đất nghiêm trọng trong các cơn bão lớn."
+              },
+              {
+                "word": "landslide",
+                "ipa": "/ˈlænd.slaɪd/",
+                "pos": "n",
+                "vi": "sạt lở đất",
+                "level": "B1, B2",
+                "example_en": "Clearing mountain forests greatly increases the danger of deadly landslides.",
+                "example_vi": "Phá rừng miền núi làm tăng mạnh nguy cơ xảy ra những vụ sạt lở đất nguy hiểm."
+              },
+              {
+                "word": "nutrient",
+                "ipa": "/ˈnjuː.tri.ənt/",
+                "pos": "n",
+                "vi": "chất dinh dưỡng",
+                "level": "B1, B2",
+                "example_en": "Heavy rain washes away essential nutrients from bare farmland.",
+                "example_vi": "Mưa lớn cuốn trôi các chất dinh dưỡng thiết yếu khỏi đất canh tác trơ trụi."
+              },
+              {
+                "word": "fertile",
+                "ipa": "/ˈfɜː.taɪl/",
+                "pos": "adj",
+                "vi": "màu mỡ",
+                "level": "B1, B2",
+                "example_en": "Without tree cover, fertile land quickly becomes dry and poor for growing crops.",
+                "example_vi": "Nếu không có lớp cây che phủ, vùng đất màu mỡ nhanh chóng trở nên khô cằn và kém hiệu quả cho trồng trọt."
+              },
+              {
+                "word": "livelihood",
+                "ipa": "/ˈlaɪv.li.hʊd/",
+                "pos": "n",
+                "vi": "sinh kế, kế sinh nhai",
+                "level": "B1, B2",
+                "example_en": "Thousands of rural families depend on forest resources for their daily livelihood.",
+                "example_vi": "Hàng nghìn gia đình nông thôn phụ thuộc vào tài nguyên rừng cho sinh kế hằng ngày của họ."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Nguyên nhân Phá rừng (Causes of Deforestation)",
+                "icon": "🪓",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "agricultural land",
+                    "vi": "đất nông nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The growing demand for agricultural land leads to the clearing of many forests.",
+                    "example_vi": "Nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến việc chặt phá nhiều khu rừng."
+                  },
+                  {
+                    "en": "large-scale forest clearing",
+                    "vi": "phá rừng quy mô lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Commercial farming often involves large-scale forest clearing in tropical countries.",
+                    "example_vi": "Nông nghiệp thương mại thường đi kèm với hoạt động phá rừng quy mô lớn ở các nước nhiệt đới."
+                  },
+                  {
+                    "en": "food crops",
+                    "vi": "cây lương thực",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Farmers clear wooded land to grow food crops such as rice and corn.",
+                    "example_vi": "Nông dân phát quang đất rừng để trồng các loại cây lương thực như lúa và ngô."
+                  },
+                  {
+                    "en": "commercial crops",
+                    "vi": "cây thương phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Large plantations of commercial crops like coffee and rubber replace natural forests.",
+                    "example_vi": "Những đồn điền cây thương phẩm lớn như cà phê và cao su thay thế các khu rừng tự nhiên."
+                  },
+                  {
+                    "en": "livestock farming",
+                    "vi": "chăn nuôi gia súc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Livestock farming requires huge areas of open land for cattle and animal feed.",
+                    "example_vi": "Chăn nuôi gia súc đòi hỏi những diện tích đất trống khổng lồ cho đàn bò và thức ăn chăn nuôi."
+                  },
+                  {
+                    "en": "animal feed",
+                    "vi": "thức ăn chăn nuôi",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many forested areas are cleared to grow crops for animal feed.",
+                    "example_vi": "Nhiều khu vực rừng bị chặt phá để trồng các loại cây làm thức ăn chăn nuôi."
+                  },
+                  {
+                    "en": "wood-based products",
+                    "vi": "các sản phẩm từ gỗ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rising demand for wood-based products encourages companies to cut down more trees.",
+                    "example_vi": "Nhu cầu ngày càng cao đối với các sản phẩm từ gỗ thúc đẩy các công ty chặt thêm nhiều cây."
+                  },
+                  {
+                    "en": "raw material",
+                    "vi": "nguyên liệu thô",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Wood remains an essential raw material in the paper, furniture, and building industries.",
+                    "example_vi": "Gỗ vẫn là một nguyên liệu thô thiết yếu trong các ngành giấy, nội thất và xây dựng."
+                  },
+                  {
+                    "en": "meet market demand",
+                    "vi": "đáp ứng nhu cầu thị trường",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Timber companies harvest thousands of trees every month to meet market demand.",
+                    "example_vi": "Các công ty gỗ khai thác hàng nghìn cây mỗi tháng để đáp ứng nhu cầu thị trường."
+                  },
+                  {
+                    "en": "infrastructure development",
+                    "vi": "phát triển cơ sở hạ tầng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rapid infrastructure development reduces natural forest cover around big cities.",
+                    "example_vi": "Quá trình phát triển cơ sở hạ tầng nhanh chóng làm giảm độ che phủ rừng tự nhiên quanh các thành phố lớn."
+                  },
+                  {
+                    "en": "urban expansion",
+                    "vi": "sự mở rộng đô thị",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Urban expansion forces local authorities to clear green areas for housing and roads.",
+                    "example_vi": "Sự mở rộng đô thị buộc chính quyền địa phương phải phát quang các mảng xanh để xây nhà ở và đường sá."
+                  },
+                  {
+                    "en": "industrial zones",
+                    "vi": "khu công nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "New highways and industrial zones take up large areas of former forest land.",
+                    "example_vi": "Các tuyến đường cao tốc và khu công nghiệp mới chiếm dụng những diện tích lớn vốn là đất rừng."
+                  },
+                  {
+                    "en": "illegal logging",
+                    "vi": "khai thác gỗ trái phép",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Illegal logging continues in remote mountains because forest monitoring is still weak.",
+                    "example_vi": "Khai thác gỗ trái phép vẫn tiếp diễn ở các vùng núi xa xôi vì công tác giám sát rừng còn yếu."
+                  },
+                  {
+                    "en": "forest monitoring",
+                    "vi": "giám sát rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Weak forest monitoring makes illegal tree cutting difficult to detect and punish.",
+                    "example_vi": "Công tác giám sát rừng yếu khiến hành vi chặt cây trái phép khó bị phát hiện và xử phạt."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Hậu quả của Nạn phá rừng (Effects of Deforestation)",
+                "icon": "🌍",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "loss of biodiversity",
+                    "vi": "suy giảm đa dạng sinh học",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clearing ancient forests leads to a serious loss of biodiversity across the region.",
+                    "example_vi": "Phá bỏ các khu rừng cổ thụ dẫn đến sự suy giảm đa dạng sinh học nghiêm trọng trong khu vực."
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Wild animals quickly lose their natural habitats when trees are cut down.",
+                    "example_vi": "Động vật hoang dã nhanh chóng mất môi trường sống tự nhiên khi cây cối bị chặt phá."
+                  },
+                  {
+                    "en": "face the risk of extinction",
+                    "vi": "đối mặt với nguy cơ tuyệt chủng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Without enough shelter and food, endangered animals face the risk of extinction.",
+                    "example_vi": "Nếu không có đủ nơi trú ẩn và thức ăn, các loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng."
+                  },
+                  {
+                    "en": "worsen climate change",
+                    "vi": "làm trầm trọng thêm biến đổi khí hậu",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Cutting and burning trees worsen climate change by raising greenhouse gas levels.",
+                    "example_vi": "Việc chặt và đốt cây làm trầm trọng thêm biến đổi khí hậu do làm tăng lượng khí nhà kính."
+                  },
+                  {
+                    "en": "absorb carbon dioxide",
+                    "vi": "hấp thụ khí carbon dioxide",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Healthy forests absorb carbon dioxide from the atmosphere and slow global warming.",
+                    "example_vi": "Những khu rừng khỏe mạnh hấp thụ khí carbon dioxide từ khí quyển và làm chậm quá trình nóng lên toàn cầu."
+                  },
+                  {
+                    "en": "greenhouse gas levels",
+                    "vi": "mức khí nhà kính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Burning forests releases stored carbon and pushes greenhouse gas levels even higher.",
+                    "example_vi": "Đốt rừng giải phóng lượng carbon tích trữ và đẩy mức khí nhà kính lên cao hơn nữa."
+                  },
+                  {
+                    "en": "hold the soil together",
+                    "vi": "giữ chặt đất",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Deep tree roots hold the soil together and protect hillsides during heavy storms.",
+                    "example_vi": "Rễ cây bám sâu giữ chặt đất và bảo vệ các sườn đồi trong những cơn bão lớn."
+                  },
+                  {
+                    "en": "flash floods",
+                    "vi": "lũ quét",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Heavy rain on bare mountain slopes easily causes dangerous flash floods.",
+                    "example_vi": "Mưa lớn trên các sườn núi trọc dễ gây ra những trận lũ quét nguy hiểm."
+                  },
+                  {
+                    "en": "soil erosion",
+                    "vi": "xói mòn đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Removing trees on steep hills leads to severe soil erosion and landslides.",
+                    "example_vi": "Chặt bỏ cây trên các ngọn đồi dốc dẫn đến xói mòn đất nghiêm trọng và sạt lở đất."
+                  },
+                  {
+                    "en": "protective tree cover",
+                    "vi": "lớp cây che phủ bảo vệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Without protective tree cover, farmland is directly exposed to heavy rain and wind.",
+                    "example_vi": "Khi không có lớp cây che phủ bảo vệ, đất canh tác phải chịu tác động trực tiếp từ mưa lớn và gió."
+                  },
+                  {
+                    "en": "wash away nutrients",
+                    "vi": "cuốn trôi chất dinh dưỡng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong rainwater can easily wash away nutrients and leave the soil dry.",
+                    "example_vi": "Nước mưa mạnh có thể dễ dàng cuốn trôi chất dinh dưỡng và khiến đất trở nên khô cằn."
+                  },
+                  {
+                    "en": "soil fertility",
+                    "vi": "độ màu mỡ của đất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Losing fertile topsoil greatly reduces soil fertility and harms future harvests.",
+                    "example_vi": "Mất đi lớp đất mặt màu mỡ làm giảm mạnh độ màu mỡ của đất và gây hại cho các vụ mùa tương lai."
+                  },
+                  {
+                    "en": "clean water shortages",
+                    "vi": "tình trạng thiếu nước sạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "When nearby forests disappear, rural villages often face clean water shortages.",
+                    "example_vi": "Khi các khu rừng lân cận biến mất, các ngôi làng nông thôn thường đối mặt với tình trạng thiếu nước sạch."
+                  },
+                  {
+                    "en": "breathing problems",
+                    "vi": "các vấn đề về hô hấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Thick smoke and dust from forest burning can cause serious breathing problems for residents.",
+                    "example_vi": "Khói dày đặc và bụi từ hoạt động đốt rừng có thể gây ra các vấn đề nghiêm trọng về hô hấp cho người dân."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and possible effects.</strong>\n\nThis problem can be caused by several factors. <strong>One major cause is that</strong> <strong><em>the growing demand for farmland leads people to clear many forests</em></strong>. People cut down trees to grow food crops and other crops such as rice, corn, coffee, and rubber. <strong>Another contributing factor is that</strong> <strong><em>high demand for wood and wood products encourages tree cutting</em></strong>. Wood is widely used to make furniture, paper, and building materials. <strong>A further reason is that</strong> <strong><em>building new roads, houses, and factories reduces the area of natural forests</em></strong>. Many forest areas are cleared to make space for growing towns and transport routes.\n\nThis issue can lead to several negative effects. <strong>One serious impact is that</strong> <strong><em>deforestation leads to a serious loss of biodiversity</em></strong>. When trees are cut down, many wild animals lose their natural habitats and food sources. <strong>Another consequence is that</strong> <strong><em>deforestation makes climate change more serious</em></strong>. With fewer trees, the Earth absorbs less carbon dioxide and becomes warmer. <strong>A further problem is that</strong> <strong><em>deforestation increases the risk of floods and landslides</em></strong>. Without tree roots to hold the soil, rainwater flows faster into rivers and causes dangerous floods.\n\nIn conclusion, <strong>deforestation</strong> has several causes and can lead to various negative effects. By understanding the causes and paying more attention to this problem, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính và các tác động có thể xảy ra của nó.</strong>\n\nVấn đề này có thể xuất phát từ nhiều yếu tố. <strong>Một nguyên nhân chính là</strong> <strong><em>nhu cầu đất canh tác ngày càng tăng khiến con người chặt phá nhiều khu rừng</em></strong>. Người dân chặt cây để trồng các loại cây lương thực và cây trồng khác như lúa, ngô, cà phê và cao su. <strong>Một yếu tố góp phần khác là</strong> <strong><em>nhu cầu cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động chặt cây</em></strong>. Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất, giấy và vật liệu xây dựng. <strong>Một lý do nữa là</strong> <strong><em>việc xây dựng đường sá, nhà ở và nhà máy mới làm thu hẹp diện tích rừng tự nhiên</em></strong>. Nhiều khu vực rừng bị chặt phá để lấy không gian cho các thị trấn đang mở rộng và các tuyến giao thông.\n\nVấn đề này có thể dẫn đến nhiều tác động tiêu cực. <strong>Một tác động nghiêm trọng là</strong> <strong><em>nạn phá rừng dẫn đến sự suy giảm nghiêm trọng đa dạng sinh học</em></strong>. Khi cây cối bị chặt phá, nhiều loài động vật hoang dã mất môi trường sống tự nhiên và nguồn thức ăn. <strong>Một hệ quả khác là</strong> <strong><em>nạn phá rừng làm cho biến đổi khí hậu trở nên nghiêm trọng hơn</em></strong>. Khi có ít cây xanh hơn, Trái Đất hấp thụ ít khí carbon dioxide hơn và trở nên nóng hơn. <strong>Một vấn đề nữa là</strong> <strong><em>nạn phá rừng làm gia tăng nguy cơ lũ lụt và sạt lở đất</em></strong>. Khi không có rễ cây giữ đất, nước mưa chảy nhanh hơn xuống sông suối và gây ra những trận lũ nguy hiểm.\n\nTóm lại, <strong>nạn phá rừng</strong> có nhiều nguyên nhân và có thể dẫn đến nhiều tác động tiêu cực khác nhau. Bằng cách hiểu rõ các nguyên nhân và quan tâm nhiều hơn đến vấn đề này, mọi người có thể góp phần cải thiện tình hình trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>deforestation</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and discuss its possible effects.</strong>\n\nThere are several factors that contribute to the development of this problem. <strong>One major cause is that</strong> <strong><em>the growing demand for agricultural land leads to large-scale forest clearing</em></strong>. Rapid population growth increases the global demand for food and farm products. Therefore, farmers and companies clear large forest areas to grow food crops and commercial crops such as rice, corn, coffee, and rubber. <strong>Another contributing factor is that</strong> <strong><em>rising demand for timber and wood-based products encourages large-scale logging</em></strong>. Wood is widely used to produce furniture such as tables, chairs, and cupboards. It is also an essential raw material in the paper and construction industries, so companies harvest large numbers of trees to meet market demand.\n\nThis situation can have several significant effects on individuals and society. <strong>One negative effect is that</strong> <strong><em>deforestation reduces biodiversity and threatens the survival of many plant and animal species</em></strong>. When large areas of forest are cleared, wild animals lose their shelter, breeding grounds, and natural habitats. As their food sources decline, many endangered species face a higher risk of extinction. <strong>Another serious impact is that</strong> <strong><em>deforestation worsens climate change by reducing the Earth's ability to absorb carbon dioxide</em></strong>. When large forests are cleared, the number of trees drops sharply and less carbon dioxide is removed from the air. In addition, burning trees releases stored carbon into the atmosphere, so greenhouse gas levels and global temperatures rise.\n\nIn conclusion, <strong>deforestation</strong> stems from several underlying factors and can have negative effects on both individuals and society. Understanding these causes and their consequences is essential to addressing the problem effectively. Appropriate action can help improve the situation in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>nạn phá rừng</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và thảo luận các tác động có thể xảy ra của nó.</strong>\n\nCó nhiều yếu tố góp phần làm phát sinh vấn đề này. <strong>Một nguyên nhân chính là</strong> <strong><em>nhu cầu mở rộng đất nông nghiệp ngày càng tăng dẫn đến hoạt động phá rừng trên quy mô lớn</em></strong>. Sự gia tăng dân số nhanh chóng làm tăng nhu cầu toàn cầu về lương thực và nông sản. Vì vậy, nông dân và các doanh nghiệp chặt phá những diện tích rừng lớn để trồng cây lương thực và cây thương phẩm như lúa, ngô, cà phê và cao su. <strong>Một yếu tố góp phần khác là</strong> <strong><em>nhu cầu ngày càng cao đối với gỗ và các sản phẩm từ gỗ thúc đẩy hoạt động khai thác gỗ quy mô lớn</em></strong>. Gỗ được sử dụng rộng rãi để sản xuất đồ nội thất như bàn, ghế và tủ. Gỗ cũng là nguyên liệu thiết yếu trong ngành giấy và xây dựng, vì vậy nhiều doanh nghiệp khai thác số lượng lớn cây rừng để đáp ứng nhu cầu thị trường.\n\nTình trạng này có thể gây ra nhiều tác động đáng kể đối với cá nhân và xã hội. <strong>Một tác động tiêu cực là</strong> <strong><em>nạn phá rừng làm suy giảm đa dạng sinh học và đe dọa sự tồn tại của nhiều loài động thực vật</em></strong>. Khi những diện tích rừng lớn bị chặt phá, động vật hoang dã mất đi nơi trú ẩn, khu vực sinh sản và môi trường sống tự nhiên. Khi nguồn thức ăn của chúng suy giảm, nhiều loài có nguy cơ bị đe dọa phải đối mặt với nguy cơ tuyệt chủng cao hơn. <strong>Một tác động nghiêm trọng khác là</strong> <strong><em>nạn phá rừng làm trầm trọng thêm biến đổi khí hậu do làm giảm khả năng hấp thụ khí CO₂ của Trái Đất</em></strong>. Khi các khu rừng lớn bị chặt phá, số lượng cây xanh giảm mạnh và lượng khí carbon dioxide được loại bỏ khỏi không khí giảm đi. Ngoài ra, việc đốt rừng giải phóng lượng carbon tích trữ vào khí quyển, vì vậy lượng khí nhà kính và nhiệt độ toàn cầu tăng lên.\n\nTóm lại, <strong>nạn phá rừng</strong> bắt nguồn từ nhiều yếu tố sâu xa và có thể gây ra những tác động tiêu cực đến cả cá nhân và xã hội. Hiểu rõ những nguyên nhân này và hệ quả của chúng là điều thiết yếu để giải quyết vấn đề một cách hiệu quả. Hành động phù hợp có thể giúp cải thiện tình hình về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Agricultural Expansion and Global Forest Loss",
+              "source": "FAO Forestry Review",
+              "summary": "Explains how growing global demand for food crops, commercial crops, and cattle farming leads to large areas of forest clearing every year.",
+              "link": "https://www.fao.org/forest-resources-assessment/"
+            },
+            {
+              "title": "Deforestation: Causes, Impacts, and Biodiversity",
+              "source": "WWF Forest Conservation",
+              "summary": "Analyzes how logging, road building, and illegal tree cutting destroy wildlife habitats and increase the risk of extinction.",
+              "link": "https://www.worldwildlife.org/threats/deforestation-and-forest-degradation"
+            },
+            {
+              "title": "Forests, Carbon Storage, and Climate Change",
+              "source": "UNEP Climate Brief",
+              "summary": "Shows how healthy trees absorb carbon dioxide and why burning forests raises greenhouse gas levels and global temperatures.",
+              "link": "https://www.unep.org/explore-topics/forests"
+            },
+            {
+              "title": "How Deforestation Affects Soil, Water, and Human Health",
+              "source": "National Geographic Education",
+              "summary": "Describes how removing tree cover leads to soil erosion, flash floods, clean water shortages, and smoke-related breathing problems.",
+              "link": "https://education.nationalgeographic.org/resource/deforestation/"
+            }
+          ]
+        }
       },
       {
         "id": 59,
