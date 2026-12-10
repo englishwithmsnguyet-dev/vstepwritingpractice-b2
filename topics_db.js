@@ -113312,7 +113312,1175 @@ const ESSAY_DATA = [
         "title_vi": "Làm việc ở nơi công cộng",
         "context": "In recent years, many people have chosen to work in public places such as coffee shops, libraries, co-working spaces, and community centers instead of traditional offices or their homes. These places often provide a comfortable environment, Internet access, and opportunities for social interaction. While many people believe that working in public places offers several benefits, others argue that it also has some disadvantages.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of working in public places. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong những năm gần đây, nhiều người đã lựa chọn làm việc tại những địa điểm công cộng như quán cà phê, thư viện, không gian làm việc chung và trung tâm cộng đồng thay vì văn phòng truyền thống hoặc tại nhà. Những địa điểm này thường mang lại môi trường thoải mái, khả năng truy cập Internet và cơ hội tương tác xã hội. Trong khi nhiều người tin rằng làm việc ở nơi công cộng mang lại nhiều lợi ích, những người khác lại cho rằng hình thức này cũng có một số bất lợi.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của việc làm việc ở nơi công cộng. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Public places such as libraries, coffee shops, and co-working spaces offer a flexible and comfortable working environment.",
+            "vi": "Những địa điểm công cộng như thư viện, quán cà phê và không gian làm việc chung mang lại môi trường làm việc linh hoạt và thoải mái."
+          },
+          {
+            "en": "working outside the home to avoid domestic distractions and maintain a clear work schedule",
+            "vi": "làm việc bên ngoài nhà riêng để tránh các yếu tố gây xao nhãng tại nhà và duy trì lịch trình làm việc rõ ràng"
+          },
+          {
+            "en": "expanding social and professional networks through daily interaction and idea-sharing with others",
+            "vi": "mở rộng các mối quan hệ xã hội và nghề nghiệp thông qua tương tác hằng ngày và trao đổi ý tưởng với người khác"
+          },
+          {
+            "en": "enjoying useful facilities and a refreshing change of scenery to reduce feelings of isolation",
+            "vi": "tận hưởng các tiện ích hữu ích và sự thay đổi không gian tươi mới để giảm cảm giác cô lập"
+          },
+          {
+            "en": "facing noise and distractions that interrupt the working process and reduce work efficiency",
+            "vi": "đối mặt với tiếng ồn và sự xao nhãng làm gián đoạn quá trình làm việc và giảm hiệu quả công việc"
+          },
+          {
+            "en": "risking personal privacy and data security when using unsecured public Wi-Fi networks",
+            "vi": "gặp rủi ro về quyền riêng tư cá nhân và bảo mật dữ liệu khi sử dụng mạng Wi-Fi công cộng không an toàn"
+          },
+          {
+            "en": "dealing with unreliable Internet connections, additional expenses, and limited seat availability during peak hours",
+            "vi": "đối mặt với kết nối Internet không ổn định, chi phí phát sinh và tình trạng hạn chế chỗ ngồi vào giờ cao điểm"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: MÔI TRƯỜNG LÀM VIỆC THOẢI MÁI HƠN (A MORE COMFORTABLE WORKING ENVIRONMENT)",
+                "point_en": "Working in public places can provide a more comfortable working environment.",
+                "point_vi": "Làm việc ở nơi công cộng có thể mang lại môi trường làm việc thoải mái hơn.",
+                "point_collocations": [
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc"
+                  }
+                ],
+                "evidence_en": "People can choose places that suit their personal preferences, such as coffee shops or libraries.",
+                "evidence_vi": "Mọi người có thể lựa chọn những địa điểm phù hợp với sở thích cá nhân, chẳng hạn như quán cà phê hoặc thư viện.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public places",
+                      "vi": "những địa điểm công cộng"
+                    },
+                    {
+                      "en": "comfortable atmosphere",
+                      "vi": "không khí thoải mái"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: TĂNG NĂNG SUẤT VÀ KHẢ NĂNG TẬP TRUNG (INCREASED PRODUCTIVITY AND CONCENTRATION)",
+                "point_en": "Working in public places can help some people work more effectively.",
+                "point_vi": "Làm việc ở nơi công cộng có thể giúp một số người làm việc hiệu quả hơn.",
+                "point_collocations": [
+                  {
+                    "en": "work productively",
+                    "vi": "làm việc hiệu quả"
+                  }
+                ],
+                "evidence_en": "A suitable working environment can help them concentrate on their tasks and finish their work on time.",
+                "evidence_vi": "Một không gian làm việc phù hợp có thể giúp họ tập trung vào nhiệm vụ và hoàn thành công việc đúng hạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "maintain concentration",
+                      "vi": "duy trì sự tập trung"
+                    },
+                    {
+                      "en": "increase productivity",
+                      "vi": "tăng năng suất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: CƠ HỘI TƯƠNG TÁC XÃ HỘI (OPPORTUNITIES FOR SOCIAL INTERACTION)",
+                "point_en": "Working in public places creates opportunities for people to communicate and meet others.",
+                "point_vi": "Làm việc ở nơi công cộng tạo cơ hội để mọi người giao tiếp và gặp gỡ những người khác.",
+                "point_collocations": [
+                  {
+                    "en": "social interaction",
+                    "vi": "tương tác xã hội"
+                  }
+                ],
+                "evidence_en": "They can talk, exchange ideas and meet people with similar interests or professional backgrounds.",
+                "evidence_vi": "Họ có thể trò chuyện, trao đổi ý tưởng và làm quen với những người có cùng sở thích hoặc lĩnh vực công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exchange ideas",
+                      "vi": "trao đổi ý tưởng"
+                    },
+                    {
+                      "en": "professional networks",
+                      "vi": "các mối quan hệ nghề nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TIẾP CẬN CÁC TIỆN ÍCH HỮU ÍCH (ACCESS TO USEFUL FACILITIES)",
+                "point_en": "Many public places provide facilities that support people's work.",
+                "point_vi": "Nhiều địa điểm công cộng cung cấp các tiện ích hỗ trợ công việc.",
+                "point_collocations": [
+                  {
+                    "en": "useful facilities",
+                    "vi": "các tiện ích hữu ích"
+                  }
+                ],
+                "evidence_en": "People can use the Internet, power outlets, tables, chairs and necessary equipment.",
+                "evidence_vi": "Mọi người có thể sử dụng Internet, ổ cắm điện, bàn ghế và các thiết bị cần thiết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "Internet access",
+                      "vi": "khả năng truy cập Internet"
+                    },
+                    {
+                      "en": "power outlets",
+                      "vi": "ổ cắm điện"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: THAY ĐỔI KHÔNG GIAN VÀ GIẢM CẢM GIÁC CÔ LẬP (A CHANGE OF SCENERY AND REDUCED ISOLATION)",
+                "point_en": "Working in different places helps people avoid feeling bored with staying in one place for too long.",
+                "point_vi": "Làm việc ở những địa điểm khác nhau giúp mọi người tránh cảm giác nhàm chán khi ở một nơi quá lâu.",
+                "point_collocations": [
+                  {
+                    "en": "a change of scenery",
+                    "vi": "sự thay đổi không gian"
+                  }
+                ],
+                "evidence_en": "Changing their working environment can make them feel refreshed and more motivated.",
+                "evidence_vi": "Việc thay đổi không gian làm việc có thể giúp họ cảm thấy mới mẻ và có thêm động lực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "flexible working space",
+                      "vi": "không gian làm việc linh hoạt"
+                    },
+                    {
+                      "en": "feel isolated",
+                      "vi": "cảm thấy cô lập"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: TIẾNG ỒN VÀ SỰ XAO NHÃNG (NOISE AND DISTRACTIONS)",
+                "point_en": "Public places can cause distractions because of noise and surrounding activities.",
+                "point_vi": "Những nơi công cộng có thể gây mất tập trung do tiếng ồn và các hoạt động xung quanh.",
+                "point_collocations": [
+                  {
+                    "en": "noise and distractions",
+                    "vi": "tiếng ồn và sự xao nhãng"
+                  }
+                ],
+                "evidence_en": "Conversations, music or people moving around may make it difficult for them to concentrate on their work.",
+                "evidence_vi": "Tiếng trò chuyện, âm nhạc hoặc tiếng người qua lại có thể khiến mọi người khó tập trung vào công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "interrupt the working process",
+                      "vi": "làm gián đoạn quá trình làm việc"
+                    },
+                    {
+                      "en": "regain concentration",
+                      "vi": "lấy lại sự tập trung"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: RỦI RO VỀ QUYỀN RIÊNG TƯ VÀ BẢO MẬT (PRIVACY AND SECURITY RISKS)",
+                "point_en": "Working in public places can create privacy and information security problems.",
+                "point_vi": "Làm việc ở nơi công cộng có thể gây ra các vấn đề về quyền riêng tư và bảo mật thông tin.",
+                "point_collocations": [
+                  {
+                    "en": "privacy concerns",
+                    "vi": "những lo ngại về quyền riêng tư"
+                  },
+                  {
+                    "en": "data security",
+                    "vi": "bảo mật dữ liệu"
+                  }
+                ],
+                "evidence_en": "Other people may see computer screens or overhear private work conversations.",
+                "evidence_vi": "Người khác có thể nhìn thấy màn hình máy tính hoặc nghe được những cuộc trò chuyện công việc riêng tư.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sensitive information",
+                      "vi": "thông tin nhạy cảm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: INTERNET KHÔNG ỔN ĐỊNH VÀ TIỆN ÍCH HẠN CHẾ (UNRELIABLE INTERNET AND LIMITED FACILITIES)",
+                "point_en": "Some public places do not provide all the facilities needed for work.",
+                "point_vi": "Một số địa điểm công cộng không cung cấp đầy đủ tiện ích cần thiết cho công việc.",
+                "point_collocations": [
+                  {
+                    "en": "unstable Internet connection",
+                    "vi": "kết nối Internet không ổn định"
+                  }
+                ],
+                "evidence_en": "Internet connections may be weak or unstable, making it difficult for people to complete online tasks.",
+                "evidence_vi": "Kết nối Internet có thể yếu hoặc không ổn định, khiến mọi người khó hoàn thành nhiệm vụ trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public Wi-Fi networks",
+                      "vi": "mạng Wi-Fi công cộng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: CHI PHÍ PHÁT SINH (ADDITIONAL COSTS)",
+                "point_en": "Working in public places may require people to spend extra money.",
+                "point_vi": "Làm việc ở nơi công cộng có thể khiến mọi người phải chi thêm tiền.",
+                "point_collocations": [
+                  {
+                    "en": "additional expenses",
+                    "vi": "chi phí phát sinh"
+                  }
+                ],
+                "evidence_en": "They may have to buy drinks and food or pay fees to use co-working spaces.",
+                "evidence_vi": "Họ có thể phải mua đồ uống, thức ăn hoặc trả phí sử dụng không gian làm việc chung.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "co-working spaces",
+                      "vi": "không gian làm việc chung"
+                    },
+                    {
+                      "en": "membership fees",
+                      "vi": "phí thành viên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: KHÓ TÌM ĐƯỢC KHÔNG GIAN PHÙ HỢP (LIMITED AVAILABILITY OF SUITABLE SPACES)",
+                "point_en": "People may have difficulty finding suitable seats in public places.",
+                "point_vi": "Mọi người có thể gặp khó khăn khi tìm được chỗ ngồi phù hợp tại các địa điểm công cộng.",
+                "point_collocations": [
+                  {
+                    "en": "limited availability",
+                    "vi": "khả năng cung cấp hạn chế"
+                  }
+                ],
+                "evidence_en": "Coffee shops and libraries may be crowded during peak hours.",
+                "evidence_vi": "Các quán cà phê và thư viện có thể đông đúc vào những giờ cao điểm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "peak hours",
+                      "vi": "giờ cao điểm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: MÔI TRƯỜNG LÀM VIỆC THOẢI MÁI HƠN (A MORE COMFORTABLE WORKING ENVIRONMENT)",
+                "point_en": "Public places can provide a comfortable working environment that suits individual preferences.",
+                "point_vi": "Những địa điểm công cộng có thể tạo ra môi trường làm việc thoải mái và phù hợp với sở thích của mỗi người.",
+                "point_collocations": [
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc"
+                  },
+                  {
+                    "en": "comfortable atmosphere",
+                    "vi": "không khí thoải mái"
+                  }
+                ],
+                "evidence_en": "Some people prefer the quiet atmosphere of libraries, while others feel more comfortable working in the friendly environment of coffee shops.\nBeing able to choose a suitable environment may help them feel relaxed and maintain a positive mood while working.",
+                "evidence_vi": "Một số người thích không gian yên tĩnh tại thư viện, trong khi những người khác cảm thấy dễ chịu hơn khi làm việc trong không khí thân thiện của quán cà phê.\nViệc được lựa chọn không gian phù hợp có thể giúp họ cảm thấy thư giãn và có tâm trạng tốt hơn khi làm việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "flexible working space",
+                      "vi": "không gian làm việc linh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "comfortable atmosphere",
+                      "vi": "không khí thoải mái"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: TĂNG NĂNG SUẤT VÀ KHẢ NĂNG TẬP TRUNG (INCREASED PRODUCTIVITY AND CONCENTRATION)",
+                "point_en": "Working outside the home may improve productivity for people who are easily distracted at home.",
+                "point_vi": "Môi trường làm việc bên ngoài nhà riêng có thể cải thiện năng suất của những người dễ bị phân tâm tại nhà.",
+                "point_collocations": [
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất"
+                  },
+                  {
+                    "en": "avoid distractions",
+                    "vi": "tránh các yếu tố gây xao nhãng"
+                  }
+                ],
+                "evidence_en": "They can avoid distractions such as housework, television programmes or family members.\nGoing to a separate place to work also helps them develop routines and maintain a clear work schedule.",
+                "evidence_vi": "Họ có thể tránh những yếu tố gây xao nhãng như việc nhà, chương trình truyền hình hoặc các thành viên trong gia đình.\nViệc đến một địa điểm riêng để làm việc cũng giúp họ hình thành thói quen và duy trì lịch trình làm việc rõ ràng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "avoid distractions",
+                      "vi": "tránh các yếu tố gây xao nhãng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "working routine",
+                      "vi": "thói quen làm việc"
+                    },
+                    {
+                      "en": "work schedule",
+                      "vi": "lịch trình làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: CƠ HỘI TƯƠNG TÁC XÃ HỘI (OPPORTUNITIES FOR SOCIAL INTERACTION)",
+                "point_en": "Working in public spaces helps people expand their social and professional networks.",
+                "point_vi": "Làm việc ở những không gian công cộng giúp mọi người mở rộng các mối quan hệ xã hội và nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "social interaction",
+                    "vi": "tương tác xã hội"
+                  },
+                  {
+                    "en": "professional networks",
+                    "vi": "các mối quan hệ nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "They can meet people from different fields and share professional experiences.\nThese conversations may create opportunities for collaboration or professional relationships in the future.",
+                "evidence_vi": "Họ có thể gặp gỡ những người làm việc trong các lĩnh vực khác nhau và chia sẻ kinh nghiệm chuyên môn.\nNhững cuộc trò chuyện này có thể tạo ra cơ hội hợp tác hoặc xây dựng các mối quan hệ nghề nghiệp trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exchange ideas",
+                      "vi": "trao đổi ý tưởng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional collaboration",
+                      "vi": "sự hợp tác chuyên môn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TIẾP CẬN CÁC TIỆN ÍCH HỮU ÍCH (ACCESS TO USEFUL FACILITIES)",
+                "point_en": "Public working spaces often provide facilities that make it easier for people to complete their tasks.",
+                "point_vi": "Những không gian làm việc công cộng thường cung cấp các tiện ích giúp mọi người thực hiện công việc thuận tiện hơn.",
+                "point_collocations": [
+                  {
+                    "en": "useful facilities",
+                    "vi": "các tiện ích hữu ích"
+                  },
+                  {
+                    "en": "co-working spaces",
+                    "vi": "không gian làm việc chung"
+                  }
+                ],
+                "evidence_en": "Libraries and co-working spaces may provide Wi-Fi, work desks and designated areas for studying or working.\nWith these facilities, people do not need to prepare all the equipment or working space themselves at home.",
+                "evidence_vi": "Thư viện và không gian làm việc chung có thể cung cấp Wi-Fi, bàn làm việc và khu vực học tập hoặc làm việc chuyên biệt.\nNhờ những tiện ích này, mọi người không cần tự chuẩn bị toàn bộ thiết bị hoặc không gian làm việc tại nhà.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "Internet access",
+                      "vi": "khả năng truy cập Internet"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "power outlets",
+                      "vi": "ổ cắm điện"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: THAY ĐỔI KHÔNG GIAN VÀ GIẢM CẢM GIÁC CÔ LẬP (A CHANGE OF SCENERY AND REDUCED ISOLATION)",
+                "point_en": "Changing the working environment may help people reduce feelings of boredom and isolation when working alone.",
+                "point_vi": "Thay đổi không gian làm việc có thể giúp mọi người giảm cảm giác đơn điệu và cô lập khi làm việc một mình.",
+                "point_collocations": [
+                  {
+                    "en": "a change of scenery",
+                    "vi": "sự thay đổi không gian"
+                  },
+                  {
+                    "en": "feel isolated",
+                    "vi": "cảm thấy cô lập"
+                  }
+                ],
+                "evidence_en": "People who usually work from home may feel bored because they stay in the same environment every day.\nGoing to places where other people are present can create a sense of connection with the community and improve their mood.",
+                "evidence_vi": "Những người thường làm việc tại nhà có thể cảm thấy nhàm chán vì phải ở trong cùng một không gian mỗi ngày.\nViệc đến những địa điểm có những người xung quanh có thể tạo cảm giác kết nối với cộng đồng và giúp họ có tinh thần tích cực hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traditional offices",
+                      "vi": "văn phòng truyền thống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social interaction",
+                      "vi": "tương tác xã hội"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: TIẾNG ỒN VÀ SỰ XAO NHÃNG (NOISE AND DISTRACTIONS)",
+                "point_en": "Noise and distractions in public environments may reduce work efficiency.",
+                "point_vi": "Tiếng ồn và các yếu tố gây xao nhãng trong môi trường công cộng có thể làm giảm hiệu quả công việc.",
+                "point_collocations": [
+                  {
+                    "en": "noise and distractions",
+                    "vi": "tiếng ồn và sự xao nhãng"
+                  }
+                ],
+                "evidence_en": "Conversations, phone sounds and surrounding activities may interrupt the working process.\nPeople may need considerable time to regain concentration after each interruption, especially when performing complex tasks.",
+                "evidence_vi": "Những cuộc trò chuyện, tiếng điện thoại và các hoạt động xung quanh có thể làm gián đoạn quá trình làm việc.\nMọi người có thể mất nhiều thời gian để lấy lại sự tập trung sau mỗi lần bị gián đoạn, đặc biệt khi thực hiện những nhiệm vụ phức tạp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "interrupt the working process",
+                      "vi": "làm gián đoạn quá trình làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regain concentration",
+                      "vi": "lấy lại sự tập trung"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: RỦI RO VỀ QUYỀN RIÊNG TƯ VÀ BẢO MẬT (PRIVACY AND SECURITY RISKS)",
+                "point_en": "Public environments may make personal information and work data more vulnerable to exposure.",
+                "point_vi": "Môi trường công cộng có thể khiến thông tin cá nhân và dữ liệu công việc dễ bị lộ hơn.",
+                "point_collocations": [
+                  {
+                    "en": "privacy concerns",
+                    "vi": "những lo ngại về quyền riêng tư"
+                  },
+                  {
+                    "en": "data security",
+                    "vi": "bảo mật dữ liệu"
+                  }
+                ],
+                "evidence_en": "People sitting nearby may see documents, passwords or sensitive information on computer screens.\nUsing unsecured public Wi-Fi networks may also increase the risk of data theft.",
+                "evidence_vi": "Những người ngồi gần có thể nhìn thấy tài liệu, mật khẩu hoặc thông tin nhạy cảm trên màn hình máy tính.\nViệc sử dụng mạng Wi-Fi công cộng không an toàn cũng có thể làm tăng nguy cơ bị đánh cắp dữ liệu.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sensitive information",
+                      "vi": "thông tin nhạy cảm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "public Wi-Fi networks",
+                      "vi": "mạng Wi-Fi công cộng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: INTERNET KHÔNG ỔN ĐỊNH VÀ TIỆN ÍCH HẠN CHẾ (UNRELIABLE INTERNET AND LIMITED FACILITIES)",
+                "point_en": "The quality of facilities in public places does not always meet work requirements.",
+                "point_vi": "Chất lượng tiện ích tại các địa điểm công cộng không phải lúc nào cũng đáp ứng được yêu cầu công việc.",
+                "point_collocations": [
+                  {
+                    "en": "unstable Internet connection",
+                    "vi": "kết nối Internet không ổn định"
+                  }
+                ],
+                "evidence_en": "Slow or unstable Internet connections may interrupt online meetings and document sharing.\nSome places may lack power outlets, suitable desks or private areas for phone calls.",
+                "evidence_vi": "Kết nối Internet chậm hoặc không ổn định có thể làm gián đoạn các cuộc họp trực tuyến và quá trình trao đổi tài liệu.\nMột số địa điểm có thể thiếu ổ cắm điện, bàn làm việc phù hợp hoặc không gian dành riêng cho các cuộc gọi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unstable Internet connection",
+                      "vi": "kết nối Internet không ổn định"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "power outlets",
+                      "vi": "ổ cắm điện"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: CHI PHÍ PHÁT SINH (ADDITIONAL COSTS)",
+                "point_en": "Regularly working outside the home may increase living and working expenses.",
+                "point_vi": "Việc thường xuyên làm việc bên ngoài có thể làm tăng chi phí sinh hoạt và làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "additional expenses",
+                    "vi": "chi phí phát sinh"
+                  }
+                ],
+                "evidence_en": "People who frequently visit coffee shops may have to spend money on drinks and food during each visit.\nIn addition, they may have to pay membership fees at co-working spaces or transportation costs.",
+                "evidence_vi": "Những người thường xuyên đến quán cà phê có thể phải chi tiền cho đồ uống và thức ăn trong mỗi lần làm việc.\nNgoài ra, họ còn có thể phải trả phí thành viên tại không gian làm việc chung hoặc chi phí đi lại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "additional expenses",
+                      "vi": "chi phí phát sinh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "membership fees",
+                      "vi": "phí thành viên"
+                    },
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí đi lại"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: KHÓ TÌM ĐƯỢC KHÔNG GIAN PHÙ HỢP (LIMITED AVAILABILITY OF SUITABLE SPACES)",
+                "point_en": "People cannot always find suitable public spaces for work.",
+                "point_vi": "Không phải lúc nào mọi người cũng có thể tìm được không gian công cộng phù hợp để làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "limited availability",
+                    "vi": "khả năng cung cấp hạn chế"
+                  },
+                  {
+                    "en": "peak hours",
+                    "vi": "giờ cao điểm"
+                  }
+                ],
+                "evidence_en": "Popular places may have no available seats at weekends or during busy hours.\nHaving to visit several places to find a seat may waste time and disrupt their work schedules.",
+                "evidence_vi": "Các địa điểm phổ biến có thể hết chỗ vào cuối tuần hoặc những khung giờ đông khách.\nViệc phải di chuyển đến nhiều địa điểm để tìm chỗ ngồi có thể gây mất thời gian và làm gián đoạn lịch trình làm việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "peak hours",
+                      "vi": "giờ cao điểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work schedule",
+                      "vi": "lịch trình làm việc"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "public places",
+              "vi": "những địa điểm công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional offices",
+              "vi": "văn phòng truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "working environment",
+              "vi": "môi trường làm việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "comfortable atmosphere",
+              "vi": "không khí thoải mái",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "flexible working space",
+              "vi": "không gian làm việc linh hoạt",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "work productively",
+              "vi": "làm việc hiệu quả",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "increase productivity",
+              "vi": "tăng năng suất",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "maintain concentration",
+              "vi": "duy trì sự tập trung",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "avoid distractions",
+              "vi": "tránh các yếu tố gây xao nhãng",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "feel isolated",
+              "vi": "cảm thấy cô lập",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "noise and distractions",
+              "vi": "tiếng ồn và sự xao nhãng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "interrupt the working process",
+              "vi": "làm gián đoạn quá trình làm việc",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "regain concentration",
+              "vi": "lấy lại sự tập trung",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "privacy concerns",
+              "vi": "những lo ngại về quyền riêng tư",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "sensitive information",
+              "vi": "thông tin nhạy cảm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "data security",
+              "vi": "bảo mật dữ liệu",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "public Wi-Fi networks",
+              "vi": "mạng Wi-Fi công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "unstable Internet connection",
+              "vi": "kết nối Internet không ổn định",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "atmosphere",
+                "ipa": "/ˈæt.mə.sfɪər/",
+                "pos": "n",
+                "vi": "bầu không khí",
+                "level": "B1",
+                "example_en": "Many freelancers enjoy the lively atmosphere of local coffee shops.",
+                "example_vi": "Nhiều người làm việc tự do thích bầu không khí sôi động của các quán cà phê địa phương."
+              },
+              {
+                "word": "preference",
+                "ipa": "/ˈpref.ər.əns/",
+                "pos": "n",
+                "vi": "sở thích, sự ưu tiên",
+                "level": "B2",
+                "example_en": "Workers can pick a library or a café depending on their personal preference.",
+                "example_vi": "Người lao động có thể chọn thư viện hoặc quán cà phê tùy theo sở thích cá nhân."
+              },
+              {
+                "word": "productivity",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "pos": "n",
+                "vi": "năng suất",
+                "level": "B2",
+                "example_en": "A quiet desk in a public library can boost daily productivity.",
+                "example_vi": "Một chiếc bàn yên tĩnh trong thư viện công cộng có thể nâng cao năng suất hằng ngày."
+              },
+              {
+                "word": "concentrate",
+                "ipa": "/ˈkɒn.sən.treɪt/",
+                "pos": "v",
+                "vi": "tập trung",
+                "level": "B1",
+                "example_en": "Loud background music makes it hard to concentrate on detailed reports.",
+                "example_vi": "Nhạc nền quá lớn khiến mọi người khó tập trung vào các báo cáo chi tiết."
+              },
+              {
+                "word": "distraction",
+                "ipa": "/dɪˈstræk.ʃən/",
+                "pos": "n",
+                "vi": "sự xao nhãng, yếu tố gây mất tập trung",
+                "level": "B2",
+                "example_en": "Leaving home helps remote workers escape everyday distractions like housework.",
+                "example_vi": "Rời khỏi nhà giúp người làm việc từ xa tránh được những yếu tố gây xao nhãng hằng ngày như việc nhà."
+              },
+              {
+                "word": "routine",
+                "ipa": "/ruːˈtiːn/",
+                "pos": "n",
+                "vi": "thói quen, nề nếp hằng ngày",
+                "level": "B1",
+                "example_en": "Visiting a co-working space every morning builds a clear working routine.",
+                "example_vi": "Đến không gian làm việc chung mỗi sáng giúp xây dựng thói quen làm việc rõ ràng."
+              },
+              {
+                "word": "collaboration",
+                "ipa": "/kəˌlæb.əˈreɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự hợp tác",
+                "level": "B2",
+                "example_en": "Casual chats in shared workspaces can lead to useful professional collaboration.",
+                "example_vi": "Những cuộc trò chuyện tự nhiên tại không gian làm việc chung có thể dẫn đến sự hợp tác chuyên môn hữu ích."
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪl.ə.ti/",
+                "pos": "n",
+                "vi": "tiện ích, cơ sở vật chất",
+                "level": "B1",
+                "example_en": "Modern community centers offer clean desks and good study facilities.",
+                "example_vi": "Các trung tâm cộng đồng hiện đại cung cấp bàn làm việc sạch sẽ và tiện ích học tập tốt."
+              },
+              {
+                "word": "scenery",
+                "ipa": "/ˈsiː.nər.i/",
+                "pos": "n",
+                "vi": "khung cảnh, không gian xung quanh",
+                "level": "B1",
+                "example_en": "A simple change of scenery often helps writers overcome boredom.",
+                "example_vi": "Một sự thay đổi không gian đơn giản thường giúp người viết vượt qua cảm giác nhàm chán."
+              },
+              {
+                "word": "isolation",
+                "ipa": "/ˌaɪ.səˈleɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự cô lập, cảm giác cô đơn",
+                "level": "B2",
+                "example_en": "Working around other people reduces feelings of isolation during long projects.",
+                "example_vi": "Làm việc xung quanh những người khác giúp giảm cảm giác cô lập trong các dự án dài ngày."
+              },
+              {
+                "word": "interrupt",
+                "ipa": "/ˌɪn.təˈrʌpt/",
+                "pos": "v",
+                "vi": "làm gián đoạn",
+                "level": "B1",
+                "example_en": "Weak Wi-Fi signals can suddenly interrupt important online meetings.",
+                "example_vi": "Tín hiệu Wi-Fi yếu có thể đột ngột làm gián đoạn các cuộc họp trực tuyến quan trọng."
+              },
+              {
+                "word": "vulnerable",
+                "ipa": "/ˈvʌl.nər.ə.bəl/",
+                "pos": "adj",
+                "vi": "dễ bị tổn thương, dễ bị lộ",
+                "level": "B2",
+                "example_en": "Private files become vulnerable when workers use unsecured public networks.",
+                "example_vi": "Các tệp tin riêng tư trở nên dễ bị lộ khi người làm việc dùng mạng công cộng không an toàn."
+              },
+              {
+                "word": "sensitive",
+                "ipa": "/ˈsen.sɪ.tɪv/",
+                "pos": "adj",
+                "vi": "nhạy cảm, cần bảo mật",
+                "level": "B2",
+                "example_en": "Employees should avoid opening sensitive company documents in crowded cafés.",
+                "example_vi": "Nhân viên nên tránh mở các tài liệu nhạy cảm của công ty tại quán cà phê đông người."
+              },
+              {
+                "word": "unsecured",
+                "ipa": "/ˌʌn.sɪˈkjʊəd/",
+                "pos": "adj",
+                "vi": "không được bảo mật, không an toàn",
+                "level": "B2",
+                "example_en": "Logging into bank accounts on unsecured Wi-Fi increases the risk of data theft.",
+                "example_vi": "Đăng nhập tài khoản ngân hàng trên Wi-Fi không bảo mật làm tăng nguy cơ bị đánh cắp dữ liệu."
+              },
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "n",
+                "vi": "chi phí, khoản chi tiêu",
+                "level": "B2",
+                "example_en": "Buying coffee and snacks every day becomes a noticeable monthly expense.",
+                "example_vi": "Mua cà phê và đồ ăn nhẹ mỗi ngày trở thành một khoản chi phí hằng tháng đáng kể."
+              },
+              {
+                "word": "availability",
+                "ipa": "/əˌveɪ.ləˈbɪl.ə.ti/",
+                "pos": "n",
+                "vi": "tình trạng sẵn có, khả năng cung cấp",
+                "level": "B2",
+                "example_en": "Seat availability in popular libraries drops sharply before university exams.",
+                "example_vi": "Lượng chỗ ngồi sẵn có tại các thư viện nổi tiếng giảm mạnh trước kỳ thi đại học."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "group_title": "Nhóm 1: Không gian, Năng suất & Tiện ích nơi công cộng (Advantages & Workspaces)",
+                "cards": [
+                  {
+                    "en": "public places",
+                    "vi": "những địa điểm công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "More freelancers now prefer working in public places instead of staying indoors all day.",
+                    "example_vi": "Ngày càng nhiều người làm việc tự do thích làm việc ở những địa điểm công cộng thay vì ở trong nhà cả ngày."
+                  },
+                  {
+                    "en": "traditional offices",
+                    "vi": "văn phòng truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Flexible schedules allow some employees to work outside traditional offices.",
+                    "example_vi": "Lịch trình linh hoạt cho phép một số nhân viên làm việc bên ngoài văn phòng truyền thống."
+                  },
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A clean and bright working environment helps people feel more energetic.",
+                    "example_vi": "Một môi trường làm việc sạch sẽ và sáng sủa giúp mọi người cảm thấy tràn đầy năng lượng hơn."
+                  },
+                  {
+                    "en": "comfortable atmosphere",
+                    "vi": "không khí thoải mái",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many cafés attract remote workers with soft lighting and a comfortable atmosphere.",
+                    "example_vi": "Nhiều quán cà phê thu hút người làm việc từ xa bằng ánh sáng dịu và không khí thoải mái."
+                  },
+                  {
+                    "en": "flexible working space",
+                    "vi": "không gian làm việc linh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Young professionals often value a flexible working space over a fixed desk.",
+                    "example_vi": "Người trẻ đi làm thường coi trọng một không gian làm việc linh hoạt hơn là bàn làm việc cố định."
+                  },
+                  {
+                    "en": "work productively",
+                    "vi": "làm việc hiệu quả",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Some people work productively when they sit in a quiet study room.",
+                    "example_vi": "Một số người làm việc hiệu quả khi họ ngồi trong phòng học yên tĩnh."
+                  },
+                  {
+                    "en": "increase productivity",
+                    "vi": "tăng năng suất",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Choosing a distraction-free library table can significantly increase productivity.",
+                    "example_vi": "Chọn một bàn thư viện không bị làm phiền có thể giúp tăng năng suất đáng kể."
+                  },
+                  {
+                    "en": "maintain concentration",
+                    "vi": "duy trì sự tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Headphones help café workers maintain concentration during busy afternoons.",
+                    "example_vi": "Tai nghe giúp người làm việc ở quán cà phê duy trì sự tập trung vào những buổi chiều đông khách."
+                  },
+                  {
+                    "en": "avoid distractions",
+                    "vi": "tránh các yếu tố gây xao nhãng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students often visit public libraries to avoid distractions at home.",
+                    "example_vi": "Sinh viên thường đến thư viện công cộng để tránh các yếu tố gây xao nhãng tại nhà."
+                  },
+                  {
+                    "en": "working routine",
+                    "vi": "thói quen làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Leaving the house at nine o'clock helps freelancers keep a steady working routine.",
+                    "example_vi": "Rời khỏi nhà lúc chín giờ giúp người làm việc tự do duy trì thói quen làm việc đều đặn."
+                  },
+                  {
+                    "en": "work schedule",
+                    "vi": "lịch trình làm việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A clear work schedule makes it easier to complete projects before deadlines.",
+                    "example_vi": "Một lịch trình làm việc rõ ràng giúp việc hoàn thành dự án trước thời hạn trở nên dễ dàng hơn."
+                  },
+                  {
+                    "en": "social interaction",
+                    "vi": "tương tác xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Shared workspaces offer daily social interaction for remote workers.",
+                    "example_vi": "Không gian làm việc chung mang lại tương tác xã hội hằng ngày cho người làm việc từ xa."
+                  },
+                  {
+                    "en": "exchange ideas",
+                    "vi": "trao đổi ý tưởng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Designers and writers often meet in co-working spaces to exchange ideas.",
+                    "example_vi": "Các nhà thiết kế và người viết thường gặp nhau tại không gian làm việc chung để trao đổi ý tưởng."
+                  },
+                  {
+                    "en": "professional networks",
+                    "vi": "các mối quan hệ nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Meeting people from other industries helps freelancers build wider professional networks.",
+                    "example_vi": "Gặp gỡ những người từ các ngành khác giúp người làm tự do xây dựng mạng lưới quan hệ nghề nghiệp rộng hơn."
+                  },
+                  {
+                    "en": "professional collaboration",
+                    "vi": "sự hợp tác chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Friendly conversations over coffee sometimes turn into valuable professional collaboration.",
+                    "example_vi": "Những cuộc trò chuyện thân thiện bên tách cà phê đôi khi trở thành sự hợp tác chuyên môn quý giá."
+                  },
+                  {
+                    "en": "useful facilities",
+                    "vi": "các tiện ích hữu ích",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Community centers provide useful facilities such as printers, desks, and meeting rooms.",
+                    "example_vi": "Các trung tâm cộng đồng cung cấp những tiện ích hữu ích như máy in, bàn làm việc và phòng họp."
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "khả năng truy cập Internet",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Free Internet access is a key reason why people bring laptops to coffee shops.",
+                    "example_vi": "Khả năng truy cập Internet miễn phí là lý do chính khiến mọi người mang laptop ra quán cà phê."
+                  },
+                  {
+                    "en": "power outlets",
+                    "vi": "ổ cắm điện",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Remote workers always look for seats near power outlets to charge their laptops.",
+                    "example_vi": "Người làm việc từ xa luôn tìm chỗ ngồi gần ổ cắm điện để sạc laptop."
+                  },
+                  {
+                    "en": "co-working spaces",
+                    "vi": "không gian làm việc chung",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Co-working spaces offer quiet booths, fast Wi-Fi, and comfortable chairs for workers.",
+                    "example_vi": "Không gian làm việc chung cung cấp buồng yên tĩnh, Wi-Fi nhanh và ghế ngồi thoải mái cho người làm việc."
+                  },
+                  {
+                    "en": "a change of scenery",
+                    "vi": "sự thay đổi không gian",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Working in a sunny café once a week provides a refreshing change of scenery.",
+                    "example_vi": "Làm việc tại một quán cà phê ngập nắng mỗi tuần một lần mang lại sự thay đổi không gian đầy tươi mới."
+                  }
+                ]
+              },
+              {
+                "group_title": "Nhóm 2: Bất lợi, Bảo mật & Chi phí phát sinh (Disadvantages & Risks)",
+                "cards": [
+                  {
+                    "en": "feel isolated",
+                    "vi": "cảm thấy cô lập",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "People working alone at home for months can easily feel isolated.",
+                    "example_vi": "Những người làm việc một mình ở nhà suốt nhiều tháng có thể dễ dàng cảm thấy cô lập."
+                  },
+                  {
+                    "en": "noise and distractions",
+                    "vi": "tiếng ồn và sự xao nhãng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Noise and distractions in busy cafés often slow down complicated writing tasks.",
+                    "example_vi": "Tiếng ồn và sự xao nhãng trong các quán cà phê đông đúc thường làm chậm các nhiệm vụ viết phức tạp."
+                  },
+                  {
+                    "en": "interrupt the working process",
+                    "vi": "làm gián đoạn quá trình làm việc",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Loud phone calls at nearby tables can repeatedly interrupt the working process.",
+                    "example_vi": "Những cuộc điện thoại ồn ào ở các bàn bên cạnh có thể liên tục làm gián đoạn quá trình làm việc."
+                  },
+                  {
+                    "en": "regain concentration",
+                    "vi": "lấy lại sự tập trung",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "After a sudden interruption, workers often need several minutes to regain concentration.",
+                    "example_vi": "Sau một lần bị gián đoạn bất ngờ, người làm việc thường cần vài phút để lấy lại sự tập trung."
+                  },
+                  {
+                    "en": "privacy concerns",
+                    "vi": "những lo ngại về quyền riêng tư",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Privacy concerns prevent some employees from handling client calls in public areas.",
+                    "example_vi": "Những lo ngại về quyền riêng tư khiến một số nhân viên không gọi điện trao đổi với khách hàng ở nơi công cộng."
+                  },
+                  {
+                    "en": "sensitive information",
+                    "vi": "thông tin nhạy cảm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Workers should protect sensitive information on their screens when sitting near strangers.",
+                    "example_vi": "Người làm việc nên bảo vệ thông tin nhạy cảm trên màn hình khi ngồi gần người lạ."
+                  },
+                  {
+                    "en": "data security",
+                    "vi": "bảo mật dữ liệu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Companies often set strict data security rules for staff working outside the office.",
+                    "example_vi": "Các công ty thường đặt ra quy định bảo mật dữ liệu nghiêm ngặt cho nhân viên làm việc ngoài văn phòng."
+                  },
+                  {
+                    "en": "public Wi-Fi networks",
+                    "vi": "mạng Wi-Fi công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Using public Wi-Fi networks without protection can expose passwords to hackers.",
+                    "example_vi": "Sử dụng mạng Wi-Fi công cộng không có lớp bảo vệ có thể làm lộ mật khẩu cho tin tặc."
+                  },
+                  {
+                    "en": "unstable Internet connection",
+                    "vi": "kết nối Internet không ổn định",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "An unstable Internet connection makes online presentations stressful and unreliable.",
+                    "example_vi": "Kết nối Internet không ổn định khiến các buổi thuyết trình trực tuyến trở nên căng thẳng và thiếu tin cậy."
+                  },
+                  {
+                    "en": "additional expenses",
+                    "vi": "chi phí phát sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Daily drinks, meals, and parking create additional expenses for café workers.",
+                    "example_vi": "Đồ uống, bữa ăn và tiền gửi xe hằng ngày tạo ra chi phí phát sinh cho người làm việc tại quán cà phê."
+                  },
+                  {
+                    "en": "membership fees",
+                    "vi": "phí thành viên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Monthly membership fees at private co-working spaces can be expensive for beginners.",
+                    "example_vi": "Phí thành viên hằng tháng tại các không gian làm việc chung tư nhân có thể tốn kém với người mới bắt đầu."
+                  },
+                  {
+                    "en": "peak hours",
+                    "vi": "giờ cao điểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Finding a quiet table near a power outlet is very difficult during peak hours.",
+                    "example_vi": "Tìm một chiếc bàn yên tĩnh gần ổ cắm điện là rất khó khăn vào giờ cao điểm."
+                  },
+                  {
+                    "en": "limited availability",
+                    "vi": "khả năng cung cấp hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The limited availability of empty desks at weekends forces workers to move elsewhere.",
+                    "example_vi": "Khả năng cung cấp chỗ trống hạn chế vào cuối tuần buộc người làm việc phải di chuyển sang nơi khác."
+                  },
+                  {
+                    "en": "transportation costs",
+                    "vi": "chi phí đi lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travelling to downtown workspaces every day adds extra transportation costs.",
+                    "example_vi": "Di chuyển tới các không gian làm việc ở trung tâm mỗi ngày làm tăng thêm chi phí đi lại."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>working in public places</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, working in public places has several advantages.</strong> One major benefit is that <strong><em>working in public places can provide a more comfortable working environment</em></strong>. People can choose suitable places based on their personal preferences, such as coffee shops or libraries. Another positive aspect is that <strong><em>working in public places can help some people work more effectively</em></strong>. A suitable working environment can help them concentrate on their tasks and finish their work on time. A further good point is that <strong><em>working in public places creates opportunities for people to communicate and meet others</em></strong>. For example, they can talk, exchange ideas, and meet people with similar interests or professional backgrounds.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>public places can cause distractions because of noise and surrounding activities</em></strong>. Conversations, music, and busy surroundings may make it difficult for workers to concentrate on their work. Another negative aspect is that <strong><em>working in public places can create privacy and information security problems</em></strong>. Other people may see computer screens or overhear private work conversations. A further problem is that <strong><em>working in public places may require people to spend extra money</em></strong>. They may have to buy drinks and food or pay fees to use co-working spaces.\n\nIn conclusion, <strong>working in public places</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc làm việc ở nơi công cộng</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, việc làm việc ở nơi công cộng có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>làm việc ở nơi công cộng có thể mang lại môi trường làm việc thoải mái hơn</em></strong>. Mọi người có thể lựa chọn những địa điểm phù hợp dựa trên sở thích cá nhân, chẳng hạn như quán cà phê hoặc thư viện. Một khía cạnh tích cực khác là <strong><em>làm việc ở nơi công cộng có thể giúp một số người làm việc hiệu quả hơn</em></strong>. Một không gian làm việc phù hợp có thể giúp họ tập trung vào nhiệm vụ và hoàn thành công việc đúng hạn. Một điểm tốt nữa là <strong><em>làm việc ở nơi công cộng tạo cơ hội để mọi người giao tiếp và gặp gỡ những người khác</em></strong>. Ví dụ, họ có thể trò chuyện, trao đổi ý tưởng và làm quen với những người có cùng sở thích hoặc lĩnh vực chuyên môn.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>những nơi công cộng có thể gây mất tập trung do tiếng ồn và các hoạt động xung quanh</em></strong>. Tiếng trò chuyện, âm nhạc và khung cảnh đông đúc xung quanh có thể khiến người làm việc khó tập trung vào công việc. Một mặt tiêu cực khác là <strong><em>làm việc ở nơi công cộng có thể gây ra các vấn đề về quyền riêng tư và bảo mật thông tin</em></strong>. Người khác có thể nhìn thấy màn hình máy tính hoặc nghe được những cuộc trò chuyện công việc riêng tư. Một vấn đề nữa là <strong><em>làm việc ở nơi công cộng có thể khiến mọi người phải chi thêm tiền</em></strong>. Họ có thể phải mua đồ uống, thức ăn hoặc trả phí sử dụng không gian làm việc chung.\n\nTóm lại, <strong>việc làm việc ở nơi công cộng</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>working in public places</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, working in public places offers several advantages.</strong> One major benefit is that <strong><em>public places can provide a comfortable working environment for individual preferences</em></strong>. Some people prefer the quiet atmosphere of libraries, while others feel more comfortable working in the friendly environment of coffee shops. As a result, choosing a suitable environment may help them feel relaxed and maintain a positive mood while working. Another positive aspect is that <strong><em>working outside the home may improve productivity for people with many distractions at home</em></strong>. They can avoid interruptions such as housework, television programmes, or family activities. Going to a separate place to work also helps them develop routines and maintain a clear work schedule. A further advantage to consider is that <strong><em>working in public spaces helps people expand their social and professional networks</em></strong>. They can meet people from different fields and share professional experiences. Over time, these conversations may create opportunities for collaboration or useful professional relationships in the future.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>noise and distractions in public environments may reduce work efficiency</em></strong>. Conversations, phone sounds, and surrounding activities may interrupt the working process. Consequently, people may need considerable time to regain concentration after each interruption, especially when performing complex tasks. Another negative aspect is that <strong><em>public environments may make personal information and work data more vulnerable to exposure</em></strong>. Nearby visitors may see documents, passwords, or sensitive information on computer screens. In addition, using unsecured public Wi-Fi networks may also increase the risk of data theft. A further concern is that <strong><em>regularly working outside the home may increase living and working expenses</em></strong>. Regular visitors to coffee shops often have to spend money on drinks and food during each visit. Furthermore, they may also have to pay membership fees at co-working spaces or extra transportation costs.\n\nIn conclusion, <strong>working in public places</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc làm việc ở nơi công cộng</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc làm việc ở nơi công cộng mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>những địa điểm công cộng có thể tạo ra môi trường làm việc thoải mái phù hợp với sở thích của mỗi người</em></strong>. Một số người thích không gian yên tĩnh tại thư viện, trong khi những người khác cảm thấy dễ chịu hơn khi làm việc trong không khí thân thiện của quán cà phê. Nhờ đó, việc lựa chọn môi trường phù hợp có thể giúp họ cảm thấy thư giãn và duy trì tâm trạng tích cực khi làm việc. Một khía cạnh tích cực khác là <strong><em>làm việc bên ngoài nhà riêng có thể cải thiện năng suất cho những người gặp nhiều yếu tố gây xao nhãng tại nhà</em></strong>. Họ có thể tránh các sự gián đoạn như việc nhà, chương trình truyền hình hoặc các hoạt động gia đình. Việc đến một địa điểm riêng để làm việc cũng giúp họ hình thành thói quen và duy trì lịch trình làm việc rõ ràng. Một ưu điểm nữa cần xem xét là <strong><em>làm việc ở những không gian công cộng giúp mọi người mở rộng các mối quan hệ xã hội và nghề nghiệp</em></strong>. Họ có thể gặp gỡ những người đến từ nhiều lĩnh vực khác nhau và chia sẻ kinh nghiệm chuyên môn. Theo thời gian, những cuộc trò chuyện này có thể tạo ra cơ hội hợp tác hoặc xây dựng các mối quan hệ nghề nghiệp hữu ích trong tương lai.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>tiếng ồn và các yếu tố gây xao nhãng trong môi trường công cộng có thể làm giảm hiệu quả công việc</em></strong>. Những cuộc trò chuyện, tiếng điện thoại và các hoạt động xung quanh có thể làm gián đoạn quá trình làm việc. Do đó, mọi người có thể cần nhiều thời gian để lấy lại sự tập trung sau mỗi lần bị gián đoạn, đặc biệt khi thực hiện những nhiệm vụ phức tạp. Một mặt tiêu cực khác là <strong><em>môi trường công cộng có thể khiến thông tin cá nhân và dữ liệu công việc dễ bị lộ hơn</em></strong>. Những người ngồi gần có thể nhìn thấy tài liệu, mật khẩu hoặc thông tin nhạy cảm trên màn hình máy tính. Ngoài ra, việc sử dụng mạng Wi-Fi công cộng không an toàn cũng có thể làm tăng nguy cơ bị đánh cắp dữ liệu. Một mối lo ngại nữa là <strong><em>việc thường xuyên làm việc bên ngoài có thể làm tăng chi phí sinh hoạt và làm việc</em></strong>. Những người thường xuyên đến quán cà phê thường phải chi tiền cho đồ uống và thức ăn trong mỗi lần ghé thăm. Hơn nữa, họ còn có thể phải trả phí thành viên tại không gian làm việc chung hoặc thêm chi phí đi lại.\n\nTóm lại, <strong>việc làm việc ở nơi công cộng</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Why People Work Better in Coffee Shops and Co-working Spaces",
+              "source": "BBC Worklife",
+              "url": "https://www.bbc.com/worklife",
+              "summary": "Phân tích lý do thay đổi không gian làm việc giúp tăng cảm hứng, giảm cô lập khi làm việc từ xa và tạo cơ hội mở rộng quan hệ."
+            },
+            {
+              "title": "Public Wi-Fi Safety Tips for Remote Workers",
+              "source": "Federal Trade Commission (FTC)",
+              "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+              "summary": "Cảnh báo các rủi ro bảo mật dữ liệu và quyền riêng tư khi truy cập mạng Wi-Fi công cộng và làm việc trên laptop ở nơi đông người."
+            },
+            {
+              "title": "The Rise of Co-Working Spaces and Flexible Work Habits",
+              "source": "Harvard Business Review",
+              "url": "https://hbr.org/topic/subject/remote-work",
+              "summary": "So sánh lợi ích về tiện ích, cộng đồng chuyên môn với chi phí thành viên và giới hạn không gian tại các điểm làm việc công cộng."
+            },
+            {
+              "title": "Managing Noise and Distractions When Working Outside the Office",
+              "source": "Psychology Today",
+              "url": "https://www.psychologytoday.com/us/basics/productivity",
+              "summary": "Đánh giá tác động của tiếng ồn xung quanh đối với khả năng tập trung và thời gian lấy lại nhịp làm việc sau mỗi lần gián đoạn."
+            }
+          ]
+        }
       },
       {
         "id": 59,
