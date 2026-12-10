@@ -106501,7 +106501,1147 @@ const ESSAY_DATA = [
         "title_vi": "Sử dụng công cụ AI trong học tập",
         "context": "With the rapid development of artificial intelligence, AI tools such as ChatGPT, Grammarly, Gemini, and other learning applications are becoming increasingly common in education. Many students use these tools to search for information, improve their writing, solve problems, and support their learning process. While many people believe that AI tools bring significant benefits to students, others argue that they may also create several challenges.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of using AI tools in studying. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Với sự phát triển nhanh chóng của trí tuệ nhân tạo, các công cụ AI như ChatGPT, Grammarly, Gemini và những ứng dụng học tập khác đang ngày càng trở nên phổ biến trong giáo dục. Nhiều học sinh sử dụng những công cụ này để tìm kiếm thông tin, cải thiện kỹ năng viết, giải quyết vấn đề và hỗ trợ quá trình học tập. Trong khi nhiều người tin rằng các công cụ AI mang lại lợi ích đáng kể cho học sinh, những người khác lại cho rằng chúng cũng có thể tạo ra nhiều thách thức.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của việc sử dụng các công cụ AI trong học tập. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "AI-powered learning tools allow students to access information and explanations quickly.",
+            "vi": "Các công cụ học tập được hỗ trợ bởi AI cho phép học sinh tiếp cận thông tin và lời giải thích nhanh chóng."
+          },
+          {
+            "en": "supporting personalized learning by adjusting explanations and exercise difficulty to each student's level",
+            "vi": "hỗ trợ học tập cá nhân hóa bằng cách điều chỉnh lời giải thích và độ khó bài tập theo trình độ từng học sinh"
+          },
+          {
+            "en": "improving learning efficiency by summarizing lengthy materials and checking grammatical errors",
+            "vi": "nâng cao hiệu quả học tập bằng cách tóm tắt tài liệu dài và kiểm tra lỗi ngữ pháp"
+          },
+          {
+            "en": "providing immediate feedback and interactive activities to boost students' learning motivation",
+            "vi": "cung cấp phản hồi tức thì và các hoạt động tương tác nhằm nâng cao động lực học tập của học sinh"
+          },
+          {
+            "en": "overdependence on AI tools weakening independent learning, critical thinking, and problem-solving skills",
+            "vi": "sự phụ thuộc quá mức vào công cụ AI làm suy yếu khả năng học tập độc lập, tư duy phản biện và kỹ năng giải quyết vấn đề"
+          },
+          {
+            "en": "relying on inaccurate or misleading AI-generated information without verifying facts",
+            "vi": "dựa vào thông tin do AI tạo ra thiếu chính xác hoặc gây hiểu lầm mà không kiểm chứng dữ kiện"
+          },
+          {
+            "en": "increasing academic dishonesty, plagiarism, and reduced face-to-face interaction with teachers and classmates",
+            "vi": "làm gia tăng gian lận học thuật, đạo văn và giảm sự tương tác trực tiếp với giáo viên và bạn bè"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: DỄ DÀNG TIẾP CẬN THÔNG TIN (EASY ACCESS TO INFORMATION)",
+                "point_en": "AI tools help students access information more quickly and easily.",
+                "point_vi": "Các công cụ AI giúp học sinh tiếp cận thông tin nhanh chóng và dễ dàng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin"
+                  }
+                ],
+                "evidence_en": "They can use AI to search for information and answer questions related to their lessons.",
+                "evidence_vi": "Các em có thể sử dụng AI để tìm kiếm thông tin và giải đáp những câu hỏi liên quan đến bài học.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "AI tools",
+                      "vi": "các công cụ AI"
+                    },
+                    {
+                      "en": "search for information",
+                      "vi": "tìm kiếm thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: CÁ NHÂN HÓA VIỆC HỌC (PERSONALIZED LEARNING)",
+                "point_en": "AI helps students learn according to their own needs and abilities.",
+                "point_vi": "AI giúp học sinh học tập theo nhu cầu và trình độ của bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "personalized learning",
+                    "vi": "học tập cá nhân hóa"
+                  }
+                ],
+                "evidence_en": "They can ask AI to explain difficult knowledge again in simpler language.",
+                "evidence_vi": "Các em có thể yêu cầu AI giải thích lại kiến thức khó bằng những từ ngữ đơn giản hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "learning process",
+                      "vi": "quá trình học tập"
+                    },
+                    {
+                      "en": "simpler language",
+                      "vi": "ngôn ngữ đơn giản hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: NÂNG CAO HIỆU QUẢ HỌC TẬP (IMPROVED LEARNING EFFICIENCY)",
+                "point_en": "AI helps students save time and improve their learning efficiency.",
+                "point_vi": "AI giúp học sinh tiết kiệm thời gian và nâng cao hiệu quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "learning efficiency",
+                    "vi": "hiệu quả học tập"
+                  }
+                ],
+                "evidence_en": "They can use AI to summarize materials, check grammar and correct mistakes in their writing.",
+                "evidence_vi": "Các em có thể sử dụng AI để tóm tắt tài liệu, kiểm tra ngữ pháp và sửa lỗi trong bài viết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "summarize learning materials",
+                      "vi": "tóm tắt tài liệu học tập"
+                    },
+                    {
+                      "en": "check grammatical errors",
+                      "vi": "kiểm tra lỗi ngữ pháp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: PHẢN HỒI TỨC THÌ VÀ TỰ SỬA LỖI (IMMEDIATE FEEDBACK AND SELF-CORRECTION)",
+                "point_en": "AI helps students receive quick feedback on their learning.",
+                "point_vi": "AI giúp học sinh nhận được phản hồi nhanh chóng về kết quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "immediate feedback",
+                    "vi": "phản hồi tức thì"
+                  }
+                ],
+                "evidence_en": "They can identify mistakes in their writing or exercises and correct them immediately.",
+                "evidence_vi": "Các em có thể phát hiện lỗi sai trong bài viết hoặc bài tập và sửa chúng ngay lập tức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "self-correction",
+                      "vi": "tự sửa lỗi"
+                    },
+                    {
+                      "en": "identify mistakes",
+                      "vi": "phát hiện lỗi sai"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: TĂNG ĐỘNG LỰC HỌC TẬP (INCREASED LEARNING MOTIVATION)",
+                "point_en": "AI can make learning more interesting and engaging.",
+                "point_vi": "AI có thể làm cho việc học trở nên thú vị và hấp dẫn hơn.",
+                "point_collocations": [
+                  {
+                    "en": "learning motivation",
+                    "vi": "động lực học tập"
+                  }
+                ],
+                "evidence_en": "Students can use AI applications to practise, answer questions and take part in interactive learning activities.",
+                "evidence_vi": "Học sinh có thể sử dụng các ứng dụng AI để luyện tập, trả lời câu hỏi và tham gia những hoạt động học tập tương tác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "AI applications",
+                      "vi": "các ứng dụng AI"
+                    },
+                    {
+                      "en": "interactive activities",
+                      "vi": "các hoạt động tương tác"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: PHỤ THUỘC QUÁ MỨC VÀO AI (OVERDEPENDENCE ON AI)",
+                "point_en": "Students may become too dependent on AI tools.",
+                "point_vi": "Học sinh có thể trở nên phụ thuộc quá nhiều vào các công cụ AI.",
+                "point_collocations": [
+                  {
+                    "en": "overdependence on AI",
+                    "vi": "sự phụ thuộc quá mức vào AI"
+                  }
+                ],
+                "evidence_en": "They may use AI to do their assignments instead of thinking independently and finding answers themselves.",
+                "evidence_vi": "Các em có thể sử dụng AI để làm bài tập thay vì tự suy nghĩ và tìm câu trả lời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "independent learning",
+                      "vi": "học tập độc lập"
+                    },
+                    {
+                      "en": "do assignments",
+                      "vi": "làm bài tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: SUY GIẢM TƯ DUY PHẢN BIỆN VÀ GIẢI QUYẾT VẤN ĐỀ (REDUCED CRITICAL THINKING AND PROBLEM-SOLVING SKILLS)",
+                "point_en": "Excessive use of AI may reduce students' ability to think independently.",
+                "point_vi": "Sử dụng AI quá nhiều có thể làm giảm khả năng tư duy độc lập của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện"
+                  }
+                ],
+                "evidence_en": "They may accept AI-generated answers without analyzing or checking the information themselves.",
+                "evidence_vi": "Các em có thể chấp nhận câu trả lời do AI cung cấp mà không tự phân tích hoặc kiểm tra thông tin.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "AI-generated content",
+                      "vi": "nội dung do AI tạo ra"
+                    },
+                    {
+                      "en": "analyze information",
+                      "vi": "phân tích thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: THÔNG TIN KHÔNG CHÍNH XÁC HOẶC GÂY HIỂU LẦM (INACCURATE OR MISLEADING INFORMATION)",
+                "point_en": "AI sometimes provides incorrect or inaccurate information.",
+                "point_vi": "AI đôi khi cung cấp thông tin sai hoặc không chính xác.",
+                "point_collocations": [
+                  {
+                    "en": "inaccurate information",
+                    "vi": "thông tin không chính xác"
+                  }
+                ],
+                "evidence_en": "Without checking the information, students may use incorrect details in their assignments and examinations.",
+                "evidence_vi": "Nếu không kiểm tra lại, học sinh có thể sử dụng những thông tin sai trong bài tập và bài kiểm tra.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "misleading information",
+                      "vi": "thông tin gây hiểu lầm"
+                    },
+                    {
+                      "en": "verify information",
+                      "vi": "kiểm chứng thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GIAN LẬN HỌC THUẬT VÀ ĐẠO VĂN (ACADEMIC DISHONESTY AND PLAGIARISM)",
+                "point_en": "The improper use of AI can lead to academic dishonesty.",
+                "point_vi": "Việc sử dụng AI không đúng cách có thể dẫn đến gian lận học thuật.",
+                "point_collocations": [
+                  {
+                    "en": "academic dishonesty",
+                    "vi": "sự thiếu trung thực trong học thuật"
+                  }
+                ],
+                "evidence_en": "Some students may copy AI-generated answers and submit them as their own work.",
+                "evidence_vi": "Một số học sinh có thể sao chép câu trả lời do AI tạo ra và nộp chúng như bài làm của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "plagiarism",
+                      "vi": "đạo văn"
+                    },
+                    {
+                      "en": "academic integrity",
+                      "vi": "tính trung thực trong học thuật"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: GIẢM TƯƠNG TÁC TRỰC TIẾP (REDUCED FACE-TO-FACE INTERACTION)",
+                "point_en": "Using AI too frequently may reduce face-to-face interaction in learning.",
+                "point_vi": "Việc sử dụng AI quá thường xuyên có thể làm giảm sự tương tác trực tiếp trong học tập.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực tiếp"
+                  }
+                ],
+                "evidence_en": "Students may communicate less with teachers and classmates when they face learning difficulties.",
+                "evidence_vi": "Học sinh có thể ít trao đổi với giáo viên và bạn bè khi gặp khó khăn trong học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    },
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: DỄ DÀNG TIẾP CẬN THÔNG TIN (EASY ACCESS TO INFORMATION)",
+                "point_en": "AI tools allow students to access information and knowledge quickly.",
+                "point_vi": "Các công cụ AI giúp học sinh tiếp cận nguồn thông tin và kiến thức một cách nhanh chóng.",
+                "point_collocations": [
+                  {
+                    "en": "AI-powered tools",
+                    "vi": "các công cụ được hỗ trợ bởi AI"
+                  },
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin"
+                  }
+                ],
+                "evidence_en": "Instead of spending a lot of time searching through different materials, students can use AI to find the information they need.\nAI can provide explanations and additional examples, helping students understand difficult topics more clearly.",
+                "evidence_vi": "Thay vì mất nhiều thời gian tìm kiếm trong các tài liệu khác nhau, học sinh có thể sử dụng AI để tìm những thông tin cần thiết.\nAI có thể cung cấp lời giải thích và ví dụ bổ sung, giúp học sinh hiểu rõ hơn những nội dung khó.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "search through materials",
+                      "vi": "tìm kiếm trong các tài liệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "provide explanations",
+                      "vi": "cung cấp lời giải thích"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: CÁ NHÂN HÓA VIỆC HỌC (PERSONALIZED LEARNING)",
+                "point_en": "AI tools can support personalized learning for individual students.",
+                "point_vi": "Các công cụ AI có thể hỗ trợ quá trình học tập cá nhân hóa cho từng học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "personalized learning",
+                    "vi": "học tập cá nhân hóa"
+                  }
+                ],
+                "evidence_en": "Students can ask AI to adjust explanations and exercise difficulty according to their level.\nThey can study at their own pace and spend more time on topics they do not fully understand.",
+                "evidence_vi": "Học sinh có thể yêu cầu AI điều chỉnh cách giải thích và độ khó của bài tập theo trình độ của mình.\nCác em có thể học theo tốc độ riêng và dành thêm thời gian cho những kiến thức mình chưa hiểu rõ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exercise difficulty",
+                      "vi": "độ khó của bài tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "at their own pace",
+                      "vi": "theo tốc độ riêng của mình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: NÂNG CAO HIỆU QUẢ HỌC TẬP (IMPROVED LEARNING EFFICIENCY)",
+                "point_en": "AI helps students complete certain academic tasks more quickly and efficiently.",
+                "point_vi": "AI giúp học sinh hoàn thành một số nhiệm vụ học tập nhanh chóng và hiệu quả hơn.",
+                "point_collocations": [
+                  {
+                    "en": "learning efficiency",
+                    "vi": "hiệu quả học tập"
+                  }
+                ],
+                "evidence_en": "These tools can help summarize lengthy materials, check language errors and organize information.\nBy saving time on simple tasks, students can focus more on analyzing and understanding knowledge.",
+                "evidence_vi": "Các công cụ này có thể hỗ trợ tóm tắt tài liệu dài, kiểm tra lỗi ngôn ngữ và sắp xếp thông tin.\nNhờ tiết kiệm thời gian cho những nhiệm vụ đơn giản, học sinh có thể tập trung nhiều hơn vào việc phân tích và hiểu kiến thức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "summarize learning materials",
+                      "vi": "tóm tắt tài liệu học tập"
+                    },
+                    {
+                      "en": "check grammatical errors",
+                      "vi": "kiểm tra lỗi ngữ pháp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "analyze information",
+                      "vi": "phân tích thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: PHẢN HỒI TỨC THÌ VÀ TỰ SỬA LỖI (IMMEDIATE FEEDBACK AND SELF-CORRECTION)",
+                "point_en": "AI tools allow students to evaluate themselves and improve their academic performance.",
+                "point_vi": "Các công cụ AI tạo điều kiện cho học sinh tự đánh giá và cải thiện kết quả học tập.",
+                "point_collocations": [
+                  {
+                    "en": "immediate feedback",
+                    "vi": "phản hồi tức thì"
+                  },
+                  {
+                    "en": "self-correction",
+                    "vi": "tự sửa lỗi"
+                  }
+                ],
+                "evidence_en": "AI can identify grammatical and vocabulary errors as well as unclear points in students' writing.\nQuick feedback helps students understand their mistakes and adjust their learning methods without waiting for teachers to mark their work.",
+                "evidence_vi": "AI có thể chỉ ra lỗi ngữ pháp, từ vựng hoặc những điểm chưa rõ ràng trong bài viết.\nPhản hồi nhanh giúp học sinh hiểu lỗi sai và điều chỉnh cách học mà không phải chờ giáo viên chấm bài.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "check grammatical errors",
+                      "vi": "kiểm tra lỗi ngữ pháp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learning methods",
+                      "vi": "phương pháp học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: TĂNG ĐỘNG LỰC HỌC TẬP (INCREASED LEARNING MOTIVATION)",
+                "point_en": "AI tools can create an interactive learning environment and encourage students to take an active role in learning.",
+                "point_vi": "Các công cụ AI có thể tạo ra môi trường học tập tương tác và khuyến khích học sinh chủ động học tập.",
+                "point_collocations": [
+                  {
+                    "en": "learning motivation",
+                    "vi": "động lực học tập"
+                  },
+                  {
+                    "en": "interactive activities",
+                    "vi": "các hoạt động tương tác"
+                  }
+                ],
+                "evidence_en": "Students can practise through conversations, quizzes and exercises designed around their needs.\nReceiving quick feedback and seeing their progress can help them maintain their interest in learning.",
+                "evidence_vi": "Học sinh có thể luyện tập thông qua các cuộc hội thoại, câu đố và bài tập được thiết kế theo nhu cầu của mình.\nViệc nhận được phản hồi nhanh và nhìn thấy sự tiến bộ có thể giúp các em duy trì hứng thú học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "AI applications",
+                      "vi": "các ứng dụng AI"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain interest in learning",
+                      "vi": "duy trì hứng thú học tập"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: PHỤ THUỘC QUÁ MỨC VÀO AI (OVERDEPENDENCE ON AI)",
+                "point_en": "Overdependence on AI may reduce students' ability to learn independently.",
+                "point_vi": "Việc phụ thuộc quá mức vào AI có thể làm giảm khả năng học tập độc lập của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "overdependence on AI",
+                    "vi": "sự phụ thuộc quá mức vào AI"
+                  },
+                  {
+                    "en": "independent learning",
+                    "vi": "học tập độc lập"
+                  }
+                ],
+                "evidence_en": "Some students may frequently ask AI to solve exercises or write essays instead of completing these tasks themselves.\nWithout regular independent practice, they may struggle to solve problems without AI assistance.",
+                "evidence_vi": "Một số học sinh có thể thường xuyên yêu cầu AI giải bài tập hoặc viết bài thay vì tự thực hiện những nhiệm vụ này.\nNếu không tự luyện tập thường xuyên, các em có thể gặp khó khăn khi phải giải quyết vấn đề mà không có sự hỗ trợ của AI.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "solve exercises",
+                      "vi": "giải bài tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "AI assistance",
+                      "vi": "sự hỗ trợ của AI"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: SUY GIẢM TƯ DUY PHẢN BIỆN VÀ GIẢI QUYẾT VẤN ĐỀ (REDUCED CRITICAL THINKING AND PROBLEM-SOLVING SKILLS)",
+                "point_en": "Relying too heavily on AI may hinder the development of critical thinking and problem-solving skills.",
+                "point_vi": "Việc dựa quá nhiều vào AI có thể cản trở sự phát triển tư duy phản biện và kỹ năng giải quyết vấn đề.",
+                "point_collocations": [
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện"
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  }
+                ],
+                "evidence_en": "When AI provides ready-made answers, students have fewer opportunities to analyze problems and find solutions themselves.\nThey may gradually lose the habit of asking questions, evaluating evidence and considering different viewpoints.",
+                "evidence_vi": "Khi AI cung cấp câu trả lời có sẵn, học sinh có ít cơ hội tự phân tích vấn đề và tìm ra giải pháp.\nCác em có thể mất dần thói quen đặt câu hỏi, đánh giá bằng chứng và xem xét những quan điểm khác nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "analyze information",
+                      "vi": "phân tích thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "evaluate evidence",
+                      "vi": "đánh giá bằng chứng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: THÔNG TIN KHÔNG CHÍNH XÁC HOẶC GÂY HIỂU LẦM (INACCURATE OR MISLEADING INFORMATION)",
+                "point_en": "Information generated by AI is not always accurate or reliable.",
+                "point_vi": "Thông tin do AI tạo ra không phải lúc nào cũng chính xác và đáng tin cậy.",
+                "point_collocations": [
+                  {
+                    "en": "inaccurate information",
+                    "vi": "thông tin không chính xác"
+                  },
+                  {
+                    "en": "misleading information",
+                    "vi": "thông tin gây hiểu lầm"
+                  }
+                ],
+                "evidence_en": "AI may produce answers that sound reasonable but contain incorrect facts or outdated information.\nStudents who lack information-evaluation skills may misunderstand the content and reach inappropriate conclusions.",
+                "evidence_vi": "AI có thể đưa ra những câu trả lời nghe có vẻ hợp lý nhưng chứa dữ kiện sai hoặc thông tin đã lỗi thời.\nHọc sinh thiếu kỹ năng đánh giá thông tin có thể hiểu sai kiến thức và đưa ra những kết luận không phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdated information",
+                      "vi": "thông tin lỗi thời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "verify information",
+                      "vi": "kiểm chứng thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: GIAN LẬN HỌC THUẬT VÀ ĐẠO VĂN (ACADEMIC DISHONESTY AND PLAGIARISM)",
+                "point_en": "The misuse of AI may increase academic dishonesty and undermine academic integrity.",
+                "point_vi": "Việc lạm dụng AI có thể làm gia tăng tình trạng gian lận và vi phạm tính trung thực trong học tập.",
+                "point_collocations": [
+                  {
+                    "en": "academic dishonesty",
+                    "vi": "sự thiếu trung thực trong học thuật"
+                  },
+                  {
+                    "en": "academic integrity",
+                    "vi": "tính trung thực trong học thuật"
+                  }
+                ],
+                "evidence_en": "Students may use AI to write entire essays or complete assignments without doing the work themselves.\nThis makes it difficult for teachers to accurately assess students' actual abilities and progress.",
+                "evidence_vi": "Học sinh có thể sử dụng AI để viết toàn bộ bài luận hoặc hoàn thành bài tập mà không tự thực hiện.\nĐiều này khiến giáo viên khó đánh giá chính xác năng lực thực sự và mức độ tiến bộ của học sinh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "AI-generated content",
+                      "vi": "nội dung do AI tạo ra"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "plagiarism",
+                      "vi": "đạo văn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: GIẢM TƯƠNG TÁC TRỰC TIẾP (REDUCED FACE-TO-FACE INTERACTION)",
+                "point_en": "Dependence on AI tools may reduce opportunities for communication and cooperation with others.",
+                "point_vi": "Việc phụ thuộc vào các công cụ AI có thể làm giảm cơ hội giao tiếp và hợp tác giữa học sinh với những người xung quanh.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực tiếp"
+                  }
+                ],
+                "evidence_en": "Instead of discussing problems with classmates or asking teachers, students may choose to get answers from AI.\nThis may limit opportunities to develop communication, teamwork and idea-sharing skills.",
+                "evidence_vi": "Thay vì thảo luận với bạn bè hoặc hỏi giáo viên, học sinh có thể chọn cách tìm câu trả lời từ AI.\nĐiều này có thể hạn chế cơ hội rèn luyện kỹ năng giao tiếp, làm việc nhóm và trao đổi ý tưởng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "teamwork skills",
+                      "vi": "kỹ năng làm việc nhóm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "artificial intelligence (AI)",
+              "vi": "trí tuệ nhân tạo",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "AI-powered tools",
+              "vi": "các công cụ được hỗ trợ bởi AI",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "AI applications",
+              "vi": "các ứng dụng AI",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "learning process",
+              "vi": "quá trình học tập",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "access information",
+              "vi": "tiếp cận thông tin",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "personalized learning",
+              "vi": "học tập cá nhân hóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "learning efficiency",
+              "vi": "hiệu quả học tập",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "summarize learning materials",
+              "vi": "tóm tắt tài liệu học tập",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "check grammatical errors",
+              "vi": "kiểm tra lỗi ngữ pháp",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "overdependence on AI",
+              "vi": "sự phụ thuộc quá mức vào AI",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "critical thinking skills",
+              "vi": "kỹ năng tư duy phản biện",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "problem-solving skills",
+              "vi": "kỹ năng giải quyết vấn đề",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "analyze information",
+              "vi": "phân tích thông tin",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "evaluate evidence",
+              "vi": "đánh giá bằng chứng",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "inaccurate information",
+              "vi": "thông tin không chính xác",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "misleading information",
+              "vi": "thông tin gây hiểu lầm",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "verify information",
+              "vi": "kiểm chứng thông tin",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "academic dishonesty",
+              "vi": "sự thiếu trung thực trong học thuật",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "intelligence",
+                "ipa": "/ɪnˈtel.ɪ.dʒəns/",
+                "pos": "n",
+                "vi": "trí tuệ, sự thông minh",
+                "level": "B1",
+                "example_en": "Artificial intelligence is changing the way students learn new subjects.",
+                "example_vi": "Trí tuệ nhân tạo đang thay đổi cách học sinh học các môn học mới."
+              },
+              {
+                "word": "personalized",
+                "ipa": "/ˈpɜː.sən.əl.aɪzd/",
+                "pos": "adj",
+                "vi": "được cá nhân hóa",
+                "level": "B2",
+                "example_en": "Many apps offer personalized study plans based on each learner's level.",
+                "example_vi": "Nhiều ứng dụng cung cấp kế hoạch học tập cá nhân hóa dựa trên trình độ của mỗi người học."
+              },
+              {
+                "word": "efficiency",
+                "ipa": "/ɪˈfɪʃ.ən.si/",
+                "pos": "n",
+                "vi": "hiệu quả, năng suất",
+                "level": "B2",
+                "example_en": "Digital tools can improve students' learning efficiency during exam preparation.",
+                "example_vi": "Các công cụ kỹ thuật số có thể nâng cao hiệu quả học tập của học sinh trong quá trình ôn thi."
+              },
+              {
+                "word": "summarize",
+                "ipa": "/ˈsʌm.ə.raɪz/",
+                "pos": "v",
+                "vi": "tóm tắt",
+                "level": "B1",
+                "example_en": "Students can summarize long chapters quickly to review key points before tests.",
+                "example_vi": "Học sinh có thể tóm tắt các chương dài nhanh chóng để ôn lại các ý chính trước kỳ kiểm tra."
+              },
+              {
+                "word": "feedback",
+                "ipa": "/ˈfiːd.bæk/",
+                "pos": "n",
+                "vi": "phản hồi, nhận xét",
+                "level": "B1",
+                "example_en": "Quick feedback helps learners notice mistakes and improve their writing skills.",
+                "example_vi": "Phản hồi nhanh giúp người học nhận ra lỗi sai và cải thiện kỹ năng viết."
+              },
+              {
+                "word": "interactive",
+                "ipa": "/ˌɪn.təˈræk.tɪv/",
+                "pos": "adj",
+                "vi": "có tính tương tác",
+                "level": "B2",
+                "example_en": "Interactive quizzes make revision more enjoyable for young learners.",
+                "example_vi": "Các bài trắc nghiệm tương tác giúp việc ôn tập trở nên thú vị hơn với người học trẻ."
+              },
+              {
+                "word": "motivation",
+                "ipa": "/ˌməʊ.tɪˈveɪ.ʃən/",
+                "pos": "n",
+                "vi": "động lực",
+                "level": "B1",
+                "example_en": "Seeing clear progress gives students stronger motivation to keep studying.",
+                "example_vi": "Nhìn thấy sự tiến bộ rõ rệt mang lại cho học sinh động lực mạnh mẽ hơn để tiếp tục học tập."
+              },
+              {
+                "word": "overdependence",
+                "ipa": "/ˌəʊ.və.dɪˈpen.dəns/",
+                "pos": "n",
+                "vi": "sự phụ thuộc quá mức",
+                "level": "B2",
+                "example_en": "Overdependence on smart tools can weaken students' study habits.",
+                "example_vi": "Sự phụ thuộc quá mức vào các công cụ thông minh có thể làm suy yếu thói quen học tập của học sinh."
+              },
+              {
+                "word": "independent",
+                "ipa": "/ˌɪn.dɪˈpen.dənt/",
+                "pos": "adj",
+                "vi": "độc lập, tự chủ",
+                "level": "B1",
+                "example_en": "Schools encourage learners to develop independent thinking and study skills.",
+                "example_vi": "Nhà trường khuyến khích người học phát triển tư duy và kỹ năng học tập độc lập."
+              },
+              {
+                "word": "analyze",
+                "ipa": "/ˈæn.əl.aɪz/",
+                "pos": "v",
+                "vi": "phân tích",
+                "level": "B2",
+                "example_en": "Students need to analyze information carefully before using it in an essay.",
+                "example_vi": "Học sinh cần phân tích thông tin cẩn thận trước khi sử dụng trong bài luận."
+              },
+              {
+                "word": "evaluate",
+                "ipa": "/ɪˈvæl.ju.eɪt/",
+                "pos": "v",
+                "vi": "đánh giá",
+                "level": "B2",
+                "example_en": "Good learners know how to evaluate sources and compare different viewpoints.",
+                "example_vi": "Người học giỏi biết cách đánh giá nguồn tin và so sánh các quan điểm khác nhau."
+              },
+              {
+                "word": "inaccurate",
+                "ipa": "/ɪnˈæk.jə.rət/",
+                "pos": "adj",
+                "vi": "không chính xác",
+                "level": "B2",
+                "example_en": "Inaccurate facts in an assignment can lower a student's final grade.",
+                "example_vi": "Những dữ kiện không chính xác trong bài tập có thể làm giảm điểm cuối cùng của học sinh."
+              },
+              {
+                "word": "misleading",
+                "ipa": "/ˌmɪsˈliː.dɪŋ/",
+                "pos": "adj",
+                "vi": "gây hiểu lầm, sai lệch",
+                "level": "B2",
+                "example_en": "Some online answers look convincing but contain misleading explanations.",
+                "example_vi": "Một số câu trả lời trực tuyến trông có vẻ thuyết phục nhưng lại chứa lời giải thích gây hiểu lầm."
+              },
+              {
+                "word": "verify",
+                "ipa": "/ˈver.ɪ.faɪ/",
+                "pos": "v",
+                "vi": "kiểm chứng, xác minh",
+                "level": "B2",
+                "example_en": "Students should always verify important dates and figures in textbooks.",
+                "example_vi": "Học sinh nên luôn kiểm chứng các mốc thời gian và số liệu quan trọng trong sách giáo khoa."
+              },
+              {
+                "word": "plagiarism",
+                "ipa": "/ˈpleɪ.dʒə.rɪ.zəm/",
+                "pos": "n",
+                "vi": "đạo văn",
+                "level": "B2",
+                "example_en": "Copying full paragraphs from an AI tool is considered a form of plagiarism.",
+                "example_vi": "Sao chép toàn bộ đoạn văn từ công cụ AI được xem là một hình thức đạo văn."
+              },
+              {
+                "word": "integrity",
+                "ipa": "/ɪnˈteɡ.rə.ti/",
+                "pos": "n",
+                "vi": "sự trung thực, liêm chính",
+                "level": "B2",
+                "example_en": "Universities have strict policies to protect academic integrity.",
+                "example_vi": "Các trường đại học có quy định nghiêm ngặt để bảo vệ tính trung thực trong học thuật."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "group_title": "Nhóm 1: Lợi ích & Ứng dụng AI trong học tập (Advantages & AI Support)",
+                "cards": [
+                  {
+                    "en": "artificial intelligence (AI)",
+                    "vi": "trí tuệ nhân tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Artificial intelligence has become a common support tool in modern classrooms.",
+                    "example_vi": "Trí tuệ nhân tạo đã trở thành một công cụ hỗ trợ phổ biến trong các lớp học hiện đại."
+                  },
+                  {
+                    "en": "AI-powered tools",
+                    "vi": "các công cụ được hỗ trợ bởi AI",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many university students rely on AI-powered tools to organize their study notes.",
+                    "example_vi": "Nhiều sinh viên đại học sử dụng các công cụ được hỗ trợ bởi AI để sắp xếp ghi chú học tập."
+                  },
+                  {
+                    "en": "AI applications",
+                    "vi": "các ứng dụng AI",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "AI applications allow students to practise English pronunciation anytime at home.",
+                    "example_vi": "Các ứng dụng AI cho phép học sinh luyện phát âm tiếng Anh bất cứ lúc nào tại nhà."
+                  },
+                  {
+                    "en": "learning process",
+                    "vi": "quá trình học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Smart study apps can make the learning process smoother and more flexible.",
+                    "example_vi": "Các ứng dụng học tập thông minh có thể giúp quá trình học tập suôn sẻ và linh hoạt hơn."
+                  },
+                  {
+                    "en": "access information",
+                    "vi": "tiếp cận thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can access information within seconds when they prepare for presentations.",
+                    "example_vi": "Học sinh có thể tiếp cận thông tin chỉ trong vài giây khi chuẩn bị bài thuyết trình."
+                  },
+                  {
+                    "en": "personalized learning",
+                    "vi": "học tập cá nhân hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Personalized learning helps weak students review basic grammar at their own pace.",
+                    "example_vi": "Học tập cá nhân hóa giúp học sinh yếu ôn lại ngữ pháp cơ bản theo tốc độ riêng."
+                  },
+                  {
+                    "en": "learning efficiency",
+                    "vi": "hiệu quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Using digital flashcards and AI summaries can significantly boost learning efficiency.",
+                    "example_vi": "Sử dụng thẻ ghi nhớ số và bản tóm tắt từ AI có thể tăng đáng kể hiệu quả học tập."
+                  },
+                  {
+                    "en": "summarize learning materials",
+                    "vi": "tóm tắt tài liệu học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "AI tools help students summarize learning materials before important examinations.",
+                    "example_vi": "Các công cụ AI giúp học sinh tóm tắt tài liệu học tập trước những kỳ thi quan trọng."
+                  },
+                  {
+                    "en": "check grammatical errors",
+                    "vi": "kiểm tra lỗi ngữ pháp",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many learners use Grammarly to check grammatical errors in their draft essays.",
+                    "example_vi": "Nhiều người học dùng Grammarly để kiểm tra lỗi ngữ pháp trong bản nháp bài luận."
+                  },
+                  {
+                    "en": "immediate feedback",
+                    "vi": "phản hồi tức thì",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Immediate feedback allows students to fix mistakes right after finishing an exercise.",
+                    "example_vi": "Phản hồi tức thì cho phép học sinh sửa lỗi ngay sau khi hoàn thành bài tập."
+                  },
+                  {
+                    "en": "self-correction",
+                    "vi": "tự sửa lỗi",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Regular self-correction helps students remember language rules more effectively.",
+                    "example_vi": "Việc tự sửa lỗi thường xuyên giúp học sinh ghi nhớ các quy tắc ngôn ngữ hiệu quả hơn."
+                  },
+                  {
+                    "en": "learning motivation",
+                    "vi": "động lực học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fun study games and quick progress reports can increase students' learning motivation.",
+                    "example_vi": "Các trò chơi học tập thú vị và báo cáo tiến độ nhanh có thể tăng động lực học tập của học sinh."
+                  },
+                  {
+                    "en": "interactive activities",
+                    "vi": "các hoạt động tương tác",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Students stay focused longer when they join interactive activities on learning apps.",
+                    "example_vi": "Học sinh tập trung lâu hơn khi tham gia các hoạt động tương tác trên ứng dụng học tập."
+                  },
+                  {
+                    "en": "independent learning",
+                    "vi": "học tập độc lập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Teachers should guide students to combine AI support with independent learning.",
+                    "example_vi": "Giáo viên nên hướng dẫn học sinh kết hợp sự hỗ trợ của AI với việc học tập độc lập."
+                  },
+                  {
+                    "en": "use AI responsibly",
+                    "vi": "sử dụng AI có trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Schools should teach students how to use AI responsibly for research and revision.",
+                    "example_vi": "Nhà trường nên dạy học sinh cách sử dụng AI có trách nhiệm cho việc nghiên cứu và ôn tập."
+                  }
+                ]
+              },
+              {
+                "group_title": "Nhóm 2: Bất lợi & Rủi ro khi lạm dụng AI (Disadvantages & Risks)",
+                "cards": [
+                  {
+                    "en": "overdependence on AI",
+                    "vi": "sự phụ thuộc quá mức vào AI",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Overdependence on AI makes it harder for students to write essays during exams.",
+                    "example_vi": "Sự phụ thuộc quá mức vào AI khiến học sinh khó tự viết luận trong kỳ thi."
+                  },
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Accepting ready-made answers can weaken students' critical thinking skills.",
+                    "example_vi": "Việc chấp nhận các câu trả lời có sẵn có thể làm suy yếu kỹ năng tư duy phản biện của học sinh."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Solving math exercises independently helps learners build strong problem-solving skills.",
+                    "example_vi": "Tự giải các bài tập toán giúp người học xây dựng kỹ năng giải quyết vấn đề vững chắc."
+                  },
+                  {
+                    "en": "analyze information",
+                    "vi": "phân tích thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Students must learn to analyze information rather than copying every suggestion.",
+                    "example_vi": "Học sinh phải học cách phân tích thông tin thay vì sao chép mọi gợi ý."
+                  },
+                  {
+                    "en": "evaluate evidence",
+                    "vi": "đánh giá bằng chứng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "University courses require learners to evaluate evidence from reliable academic sources.",
+                    "example_vi": "Các khóa học đại học yêu cầu người học đánh giá bằng chứng từ những nguồn học thuật đáng tin cậy."
+                  },
+                  {
+                    "en": "inaccurate information",
+                    "vi": "thông tin không chính xác",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "AI tools sometimes generate inaccurate information about historical events.",
+                    "example_vi": "Các công cụ AI đôi khi tạo ra thông tin không chính xác về các sự kiện lịch sử."
+                  },
+                  {
+                    "en": "misleading information",
+                    "vi": "thông tin gây hiểu lầm",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Relying on misleading information can cause students to misunderstand core lessons.",
+                    "example_vi": "Tin vào thông tin gây hiểu lầm có thể khiến học sinh hiểu sai kiến thức cốt lõi."
+                  },
+                  {
+                    "en": "verify information",
+                    "vi": "kiểm chứng thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Learners should verify information with textbooks or teachers before submitting reports.",
+                    "example_vi": "Người học nên kiểm chứng thông tin qua sách giáo khoa hoặc giáo viên trước khi nộp báo cáo."
+                  },
+                  {
+                    "en": "academic dishonesty",
+                    "vi": "sự thiếu trung thực trong học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Using AI to complete graded homework is a serious form of academic dishonesty.",
+                    "example_vi": "Sử dụng AI để làm hộ bài tập tính điểm là một hình thức thiếu trung thực nghiêm trọng trong học thuật."
+                  },
+                  {
+                    "en": "plagiarism",
+                    "vi": "đạo văn",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Many schools use detection software to prevent plagiarism in student essays.",
+                    "example_vi": "Nhiều trường học sử dụng phần mềm phát hiện để ngăn chặn đạo văn trong bài luận của học sinh."
+                  },
+                  {
+                    "en": "AI-generated content",
+                    "vi": "nội dung do AI tạo ra",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Submitting AI-generated content as personal work prevents teachers from seeing real progress.",
+                    "example_vi": "Nộp nội dung do AI tạo ra như bài tự làm khiến giáo viên không thấy được sự tiến bộ thực sự."
+                  },
+                  {
+                    "en": "academic integrity",
+                    "vi": "tính trung thực trong học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Clear guidelines help schools protect academic integrity in the digital age.",
+                    "example_vi": "Các hướng dẫn rõ ràng giúp nhà trường bảo vệ tính trung thực trong học thuật ở thời đại số."
+                  },
+                  {
+                    "en": "face-to-face interaction",
+                    "vi": "tương tác trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Asking AI every question can reduce face-to-face interaction with teachers and peers.",
+                    "example_vi": "Hỏi AI mọi câu hỏi có thể làm giảm sự tương tác trực tiếp với giáo viên và bạn bè."
+                  },
+                  {
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Classroom discussions help students practise and improve their communication skills.",
+                    "example_vi": "Các cuộc thảo luận trên lớp giúp học sinh rèn luyện và cải thiện kỹ năng giao tiếp."
+                  },
+                  {
+                    "en": "teamwork skills",
+                    "vi": "kỹ năng làm việc nhóm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Working on group projects is essential for developing effective teamwork skills.",
+                    "example_vi": "Làm các dự án nhóm là điều thiết yếu để phát triển kỹ năng làm việc nhóm hiệu quả."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>using AI tools in studying</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, using AI tools in studying has several advantages.</strong> One major benefit is that <strong><em>AI tools help students access information more quickly and easily</em></strong>. They can use AI to search for information and answer questions related to their lessons. Another positive aspect is that <strong><em>AI helps students learn according to their own needs and abilities</em></strong>. For example, they can ask AI to explain difficult knowledge again in simpler language. A further good point is that <strong><em>AI helps students save time and improve their learning efficiency</em></strong>. They can use AI to summarize materials, check grammar, and correct mistakes in their writing.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>students may become too dependent on AI tools</em></strong>. They may use AI to do their assignments instead of thinking independently and finding answers themselves. Another negative aspect is that <strong><em>AI sometimes provides incorrect or inaccurate information</em></strong>. Without checking the information, students may use incorrect details in their assignments and examinations. A further problem is that <strong><em>the improper use of AI can lead to academic dishonesty</em></strong>. Some students may copy AI-generated answers and submit them as their own work.\n\nIn conclusion, <strong>using AI tools in studying</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc sử dụng các công cụ AI trong học tập</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, việc sử dụng các công cụ AI trong học tập có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>các công cụ AI giúp học sinh tiếp cận thông tin nhanh chóng và dễ dàng hơn</em></strong>. Các em có thể sử dụng AI để tìm kiếm thông tin và giải đáp những câu hỏi liên quan đến bài học. Một khía cạnh tích cực khác là <strong><em>AI giúp học sinh học tập theo nhu cầu và trình độ của bản thân</em></strong>. Ví dụ, các em có thể yêu cầu AI giải thích lại kiến thức khó bằng những từ ngữ đơn giản hơn. Một điểm tốt nữa là <strong><em>AI giúp học sinh tiết kiệm thời gian và nâng cao hiệu quả học tập</em></strong>. Các em có thể sử dụng AI để tóm tắt tài liệu, kiểm tra ngữ pháp và sửa lỗi trong bài viết.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>học sinh có thể trở nên phụ thuộc quá nhiều vào các công cụ AI</em></strong>. Các em có thể sử dụng AI để làm bài tập thay vì tự suy nghĩ và tìm câu trả lời. Một mặt tiêu cực khác là <strong><em>AI đôi khi cung cấp thông tin sai hoặc không chính xác</em></strong>. Nếu không kiểm tra lại, học sinh có thể sử dụng những thông tin sai trong bài tập và bài kiểm tra. Một vấn đề nữa là <strong><em>việc sử dụng AI không đúng cách có thể dẫn đến gian lận học thuật</em></strong>. Một số học sinh có thể sao chép câu trả lời do AI tạo ra và nộp chúng như bài làm của mình.\n\nTóm lại, <strong>việc sử dụng các công cụ AI trong học tập</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>using AI tools in studying</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, using AI tools in studying offers several advantages.</strong> One major benefit is that <strong><em>AI tools allow students to access information and knowledge quickly</em></strong>. Instead of spending a lot of time searching through different materials, students can use AI to find the information they need. In addition, AI can provide explanations and additional examples so that students understand difficult topics more clearly. Another positive aspect is that <strong><em>AI tools can support personalized learning for individual students</em></strong>. Students can ask AI to adjust explanations and exercise difficulty according to their level. As a result, they can study at their own pace and spend more time on topics they do not fully understand. A further advantage to consider is that <strong><em>AI helps students complete certain academic tasks more quickly and efficiently</em></strong>. These tools can help summarize lengthy materials, check language errors, and organize information. By saving time on simple tasks, students can focus more on analyzing and understanding knowledge.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>overdependence on AI may reduce students' ability to learn independently</em></strong>. Some students may frequently ask AI to solve exercises or write essays instead of completing these tasks themselves. Without regular independent practice, they may struggle to solve problems without AI assistance. Another negative aspect is that <strong><em>relying too heavily on AI may hinder the development of critical thinking and problem-solving skills</em></strong>. When AI provides ready-made answers, students have fewer opportunities to analyze problems and find solutions themselves. Over time, they may gradually lose the habit of asking questions, evaluating evidence, and considering different viewpoints. A further concern is that <strong><em>the misuse of AI may increase academic dishonesty and undermine academic integrity</em></strong>. Students may use AI to write entire essays or complete assignments without doing the work themselves. Consequently, it becomes difficult for teachers to accurately assess students' actual abilities and progress.\n\nIn conclusion, <strong>using AI tools in studying</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc sử dụng các công cụ AI trong học tập</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, việc sử dụng các công cụ AI trong học tập mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>các công cụ AI giúp học sinh tiếp cận nguồn thông tin và kiến thức một cách nhanh chóng</em></strong>. Thay vì mất nhiều thời gian tìm kiếm trong các tài liệu khác nhau, học sinh có thể sử dụng AI để tìm những thông tin cần thiết. Ngoài ra, AI có thể cung cấp lời giải thích và ví dụ bổ sung để học sinh hiểu rõ hơn những nội dung khó. Một khía cạnh tích cực khác là <strong><em>các công cụ AI có thể hỗ trợ quá trình học tập cá nhân hóa cho từng học sinh</em></strong>. Học sinh có thể yêu cầu AI điều chỉnh cách giải thích và độ khó của bài tập theo trình độ của mình. Nhờ đó, các em có thể học theo tốc độ riêng và dành thêm thời gian cho những kiến thức mình chưa hiểu rõ. Một ưu điểm nữa cần xem xét là <strong><em>AI giúp học sinh hoàn thành một số nhiệm vụ học tập nhanh chóng và hiệu quả hơn</em></strong>. Các công cụ này có thể hỗ trợ tóm tắt tài liệu dài, kiểm tra lỗi ngôn ngữ và sắp xếp thông tin. Nhờ tiết kiệm thời gian cho những nhiệm vụ đơn giản, học sinh có thể tập trung nhiều hơn vào việc phân tích và hiểu kiến thức.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>việc phụ thuộc quá mức vào AI có thể làm giảm khả năng học tập độc lập của học sinh</em></strong>. Một số học sinh có thể thường xuyên yêu cầu AI giải bài tập hoặc viết bài thay vì tự thực hiện những nhiệm vụ này. Nếu không tự luyện tập thường xuyên, các em có thể gặp khó khăn khi phải giải quyết vấn đề mà không có sự hỗ trợ của AI. Một mặt tiêu cực khác là <strong><em>việc dựa quá nhiều vào AI có thể cản trở sự phát triển tư duy phản biện và kỹ năng giải quyết vấn đề</em></strong>. Khi AI cung cấp câu trả lời có sẵn, học sinh có ít cơ hội tự phân tích vấn đề và tìm ra giải pháp. Theo thời gian, các em có thể mất dần thói quen đặt câu hỏi, đánh giá bằng chứng và xem xét những quan điểm khác nhau. Một mối lo ngại nữa là <strong><em>việc lạm dụng AI có thể làm gia tăng tình trạng gian lận và vi phạm tính trung thực trong học tập</em></strong>. Học sinh có thể sử dụng AI để viết toàn bộ bài luận hoặc hoàn thành bài tập mà không tự thực hiện. Do đó, giáo viên sẽ khó đánh giá chính xác năng lực thực sự và mức độ tiến bộ của học sinh.\n\nTóm lại, <strong>việc sử dụng các công cụ AI trong học tập</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Guidance for Generative AI in Education and Research",
+              "source": "UNESCO",
+              "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+              "summary": "Hướng dẫn toàn cầu của UNESCO về cách ứng dụng công cụ AI trong học tập, bảo đảm tính trung thực học thuật và phát triển tư duy độc lập."
+            },
+            {
+              "title": "Artificial Intelligence and the Future of Teaching and Learning",
+              "source": "U.S. Department of Education",
+              "url": "https://tech.ed.gov/ai/",
+              "summary": "Phân tích lợi ích cá nhân hóa việc học, phản hồi nhanh từ AI cùng các rủi ro về sự phụ thuộc và thông tin thiếu chính xác."
+            },
+            {
+              "title": "How Students Are Using AI Tools Responsibly in Education",
+              "source": "OECD Education and Skills",
+              "url": "https://www.oecd.org/en/topics/digital-education.html",
+              "summary": "Tổng hợp cơ hội nâng cao hiệu quả học tập nhờ AI và các kỹ năng cần thiết để kiểm chứng thông tin và tránh gian lận học thuật."
+            },
+            {
+              "title": "AI in the Classroom: Benefits, Risks, and Academic Integrity",
+              "source": "BBC Education",
+              "url": "https://www.bbc.com/news/education",
+              "summary": "Thảo luận hai mặt của việc học sinh sử dụng ChatGPT, Grammarly và các ứng dụng AI trong việc làm bài tập và rèn luyện kỹ năng."
+            }
+          ]
+        }
       },
       {
         "id": 51,
