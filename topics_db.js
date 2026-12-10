@@ -114488,7 +114488,1015 @@ const ESSAY_DATA = [
         "title_vi": "Viết nhật ký",
         "context": "Keeping a diary has been a common habit for many people for a long time. By writing about their daily experiences, thoughts, feelings, and future plans, individuals can reflect on their lives and record important memories. In today's fast-paced world, many people believe that keeping a diary continues to bring valuable benefits to personal development and well-being.",
         "prompt": "Write an essay to an educated reader to discuss the benefits of keeping a diary. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "Advantages",
+        "context_vi": "Viết nhật ký đã là một thói quen phổ biến của nhiều người từ lâu. Bằng cách ghi chép lại những trải nghiệm hằng ngày, suy nghĩ, cảm xúc và kế hoạch tương lai, mỗi cá nhân có thể nhìn lại cuộc sống của mình và lưu giữ những kỷ niệm quan trọng. Trong thế giới nhịp độ nhanh ngày nay, nhiều người tin rằng viết nhật ký tiếp tục mang lại những lợi ích quý giá cho sự phát triển bản thân và sức khỏe tinh thần.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những lợi ích của việc viết nhật ký. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Keeping a diary regularly encourages self-reflection and helps people develop greater self-awareness.",
+            "vi": "Viết nhật ký thường xuyên khuyến khích sự tự nhìn nhận và giúp mọi người phát triển khả năng tự nhận thức tốt hơn."
+          },
+          {
+            "en": "identifying personal strengths, weaknesses, and values to make more suitable life decisions",
+            "vi": "nhận diện điểm mạnh, điểm yếu và các giá trị cá nhân để đưa ra những quyết định phù hợp hơn trong cuộc sống"
+          },
+          {
+            "en": "releasing bottled-up emotions, relieving stress, and supporting positive mental well-being",
+            "vi": "giải tỏa cảm xúc bị dồn nén, giảm căng thẳng và hỗ trợ sức khỏe tinh thần tích cực"
+          },
+          {
+            "en": "preserving memorable experiences, personal achievements, and special moments for the future",
+            "vi": "lưu giữ những trải nghiệm đáng nhớ, thành tựu cá nhân và khoảnh khắc đặc biệt cho tương lai"
+          },
+          {
+            "en": "setting personal goals, tracking progress, and identifying areas for improvement",
+            "vi": "đặt mục tiêu cá nhân, theo dõi sự tiến bộ và xác định những lĩnh vực cần cải thiện"
+          },
+          {
+            "en": "developing writing skills, expanding vocabulary, and organizing ideas in a logical order",
+            "vi": "phát triển kỹ năng viết, mở rộng vốn từ vựng và sắp xếp ý tưởng theo một trình tự logic"
+          },
+          {
+            "en": "expressing thoughts clearly and coping with daily pressure in a calmer and more effective way",
+            "vi": "diễn đạt suy nghĩ rõ ràng và đối phó với áp lực hằng ngày một cách bình tĩnh và hiệu quả hơn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TỰ NHÌN NHẬN VÀ THẤU HIỂU BẢN THÂN (SELF-REFLECTION AND SELF-UNDERSTANDING)",
+                "point_en": "Keeping a diary helps people understand themselves better.",
+                "point_vi": "Viết nhật ký giúp mọi người hiểu rõ hơn về bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "keep a diary",
+                    "vi": "viết nhật ký"
+                  },
+                  {
+                    "en": "understand oneself better",
+                    "vi": "hiểu rõ bản thân hơn"
+                  }
+                ],
+                "evidence_en": "They can look back on their thoughts, feelings and actions.\nThis helps them recognize their strengths and weaknesses.\nAs a result, they can better understand what they truly want in life.",
+                "evidence_vi": "Họ có thể nhìn lại những suy nghĩ, cảm xúc và hành động của mình.\nĐiều này giúp họ nhận ra điểm mạnh và điểm yếu của bản thân.\nNhờ đó, họ có thể hiểu rõ hơn về những điều mình thực sự mong muốn trong cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal thoughts",
+                      "vi": "suy nghĩ cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal strengths and weaknesses",
+                      "vi": "điểm mạnh và điểm yếu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "self-reflection",
+                      "vi": "sự tự nhìn nhận bản thân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: BỘC LỘ CẢM XÚC VÀ GIẢM CĂNG THẲNG (EMOTIONAL EXPRESSION AND STRESS RELIEF)",
+                "point_en": "Keeping a diary helps people express their feelings and reduce stress.",
+                "point_vi": "Viết nhật ký giúp mọi người giải tỏa cảm xúc và giảm căng thẳng.",
+                "point_collocations": [
+                  {
+                    "en": "express feelings",
+                    "vi": "bộc lộ cảm xúc"
+                  },
+                  {
+                    "en": "relieve stress",
+                    "vi": "giảm căng thẳng"
+                  }
+                ],
+                "evidence_en": "They can write down their worries, sadness or daily pressures.\nExpressing their feelings in writing helps them feel more relaxed.\nThis also helps them manage their emotions better when facing difficult situations.",
+                "evidence_vi": "Họ có thể viết ra những lo lắng, nỗi buồn hoặc áp lực trong cuộc sống.\nViệc chia sẻ cảm xúc trên giấy giúp họ cảm thấy nhẹ nhõm hơn.\nĐiều này cũng giúp họ kiểm soát cảm xúc tốt hơn khi đối mặt với những tình huống khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "daily experiences",
+                      "vi": "những trải nghiệm hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional expression",
+                      "vi": "sự bộc lộ cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "manage emotions",
+                      "vi": "kiểm soát cảm xúc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: LƯU GIỮ KỶ NIỆM VÀ TRẢI NGHIỆM (PRESERVING MEMORIES AND EXPERIENCES)",
+                "point_en": "Keeping a diary helps people preserve memorable experiences.",
+                "point_vi": "Viết nhật ký giúp mọi người lưu giữ những kỷ niệm đáng nhớ.",
+                "point_collocations": [
+                  {
+                    "en": "preserve memories",
+                    "vi": "lưu giữ kỷ niệm"
+                  },
+                  {
+                    "en": "memorable experiences",
+                    "vi": "những trải nghiệm đáng nhớ"
+                  }
+                ],
+                "evidence_en": "They can record important events, trips and special moments.\nThese records help them remember their past experiences.\nThey can read their diaries years later and appreciate the changes in their lives.",
+                "evidence_vi": "Họ có thể ghi lại những sự kiện quan trọng, chuyến đi và khoảnh khắc đặc biệt.\nNhững ghi chép này giúp họ nhớ lại các trải nghiệm trong quá khứ.\nHọ có thể đọc lại nhật ký sau nhiều năm và cảm nhận được những thay đổi trong cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "important events",
+                      "vi": "những sự kiện quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "look back on the past",
+                      "vi": "nhìn lại quá khứ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reflect on one's life",
+                      "vi": "nhìn lại cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: ĐẶT MỤC TIÊU VÀ THEO DÕI SỰ TIẾN BỘ CÁ NHÂN (SETTING GOALS AND TRACKING PERSONAL PROGRESS)",
+                "point_en": "Keeping a diary helps people set goals and track their personal progress.",
+                "point_vi": "Viết nhật ký giúp mọi người đặt mục tiêu và theo dõi sự tiến bộ của bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "set personal goals",
+                    "vi": "đặt mục tiêu cá nhân"
+                  },
+                  {
+                    "en": "track personal progress",
+                    "vi": "theo dõi sự tiến bộ cá nhân"
+                  }
+                ],
+                "evidence_en": "They can write down goals they want to achieve in their studies, work or daily lives.\nThey can check what they have completed and what still needs improvement.\nThis gives them more motivation to keep trying.",
+                "evidence_vi": "Họ có thể ghi lại những mục tiêu cần đạt được trong học tập, công việc hoặc cuộc sống.\nHọ có thể kiểm tra những việc mình đã hoàn thành và những nhiệm vụ còn cần cải thiện.\nĐiều này giúp họ có thêm động lực để tiếp tục cố gắng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make plans",
+                      "vi": "lập kế hoạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "identify areas for improvement",
+                      "vi": "xác định những lĩnh vực cần cải thiện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay motivated",
+                      "vi": "duy trì động lực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: CẢI THIỆN KỸ NĂNG VIẾT VÀ GIAO TIẾP (IMPROVING WRITING AND COMMUNICATION SKILLS)",
+                "point_en": "Writing a diary regularly helps people improve their writing skills.",
+                "point_vi": "Viết nhật ký thường xuyên giúp mọi người cải thiện kỹ năng viết.",
+                "point_collocations": [
+                  {
+                    "en": "diary writing",
+                    "vi": "việc viết nhật ký"
+                  },
+                  {
+                    "en": "develop writing skills",
+                    "vi": "phát triển kỹ năng viết"
+                  }
+                ],
+                "evidence_en": "They have opportunities to practise using vocabulary and sentence structures.\nWriting about different topics helps them express their thoughts more clearly.\nOver time, they can write more naturally and confidently.",
+                "evidence_vi": "Họ có cơ hội luyện tập sử dụng từ vựng và cấu trúc câu.\nViệc viết về nhiều chủ đề khác nhau giúp họ diễn đạt suy nghĩ rõ ràng hơn.\nTheo thời gian, họ có thể viết tự nhiên và tự tin hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand vocabulary",
+                      "vi": "mở rộng vốn từ vựng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express thoughts clearly",
+                      "vi": "diễn đạt suy nghĩ rõ ràng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "organize ideas",
+                      "vi": "sắp xếp ý tưởng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LỢI ÍCH 01: TỰ NHÌN NHẬN VÀ THẤU HIỂU BẢN THÂN (SELF-REFLECTION AND SELF-UNDERSTANDING)",
+                "point_en": "Keeping a diary helps people develop greater self-awareness and gain a deeper understanding of themselves.",
+                "point_vi": "Viết nhật ký giúp mọi người nâng cao khả năng tự nhận thức và hiểu rõ hơn về bản thân.",
+                "point_collocations": [
+                  {
+                    "en": "self-awareness",
+                    "vi": "sự tự nhận thức"
+                  },
+                  {
+                    "en": "self-reflection",
+                    "vi": "sự tự nhìn nhận bản thân"
+                  }
+                ],
+                "evidence_en": "Regularly recording their thoughts and actions helps them view themselves more objectively.\nThey can identify their strengths, weaknesses and habits that influence their lives.\nThis process helps them gain a clearer understanding of their personal values, interests and goals.\nBy understanding themselves better, they can make more suitable decisions in their studies, work and daily lives.",
+                "evidence_vi": "Việc thường xuyên ghi lại suy nghĩ và hành động giúp họ nhìn nhận bản thân một cách khách quan hơn.\nHọ có thể nhận ra những điểm mạnh, điểm yếu và những thói quen ảnh hưởng đến cuộc sống của mình.\nQuá trình này giúp họ hiểu rõ hơn về giá trị cá nhân, sở thích và mục tiêu của bản thân.\nKhi hiểu rõ bản thân, họ có thể đưa ra những quyết định phù hợp hơn trong học tập, công việc và cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reflect on one's life",
+                      "vi": "nhìn lại cuộc sống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal strengths and weaknesses",
+                      "vi": "điểm mạnh và điểm yếu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal values",
+                      "vi": "các giá trị cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "understand oneself better",
+                      "vi": "hiểu rõ bản thân hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 02: BỘC LỘ CẢM XÚC VÀ GIẢM CĂNG THẲNG (EMOTIONAL EXPRESSION AND STRESS RELIEF)",
+                "point_en": "Keeping a diary can improve mental well-being by helping people express and manage their emotions.",
+                "point_vi": "Viết nhật ký có thể cải thiện sức khỏe tinh thần bằng cách giúp mọi người bộc lộ và kiểm soát cảm xúc.",
+                "point_collocations": [
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
+                  },
+                  {
+                    "en": "manage emotions",
+                    "vi": "kiểm soát cảm xúc"
+                  }
+                ],
+                "evidence_en": "Writing about negative experiences helps them release bottled-up emotions instead of keeping everything inside.\nBy putting their feelings into words, they can see problems more clearly and understand the causes of their stress.\nDiary writing also gives them an opportunity to think calmly before reacting to difficult situations.\nAs a result, they may maintain a more positive state of mind and cope with pressure more effectively.",
+                "evidence_vi": "Việc ghi lại những trải nghiệm tiêu cực giúp họ giải tỏa những cảm xúc bị dồn nén thay vì giữ mọi thứ trong lòng.\nKhi diễn đạt cảm xúc thành lời, họ có thể nhìn nhận vấn đề rõ ràng hơn và hiểu được nguyên nhân gây căng thẳng.\nViết nhật ký cũng tạo cơ hội để họ bình tĩnh suy nghĩ trước khi phản ứng với những tình huống khó khăn.\nNhờ đó, họ có thể duy trì trạng thái tinh thần tích cực và đối phó với áp lực tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "release bottled-up emotions",
+                      "vi": "giải tỏa cảm xúc bị dồn nén"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "relieve stress",
+                      "vi": "giảm căng thẳng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional expression",
+                      "vi": "sự bộc lộ cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cope with pressure",
+                      "vi": "đối phó với áp lực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 03: LƯU GIỮ KỶ NIỆM VÀ TRẢI NGHIỆM (PRESERVING MEMORIES AND EXPERIENCES)",
+                "point_en": "Keeping a diary allows people to preserve personal experiences and important moments in their lives.",
+                "point_vi": "Viết nhật ký giúp mọi người lưu giữ những trải nghiệm cá nhân và những khoảnh khắc quan trọng trong cuộc sống.",
+                "point_collocations": [
+                  {
+                    "en": "preserve memories",
+                    "vi": "lưu giữ kỷ niệm"
+                  },
+                  {
+                    "en": "memorable experiences",
+                    "vi": "những trải nghiệm đáng nhớ"
+                  }
+                ],
+                "evidence_en": "They can record memorable events, personal achievements and special experiences.\nDetails such as feelings, thoughts and circumstances at that time can be preserved instead of gradually being forgotten.\nThese records become valuable personal documents when they want to look back on the past.\nThey also help people appreciate the experiences and memories that have shaped their lives.",
+                "evidence_vi": "Họ có thể ghi lại những sự kiện đáng nhớ, những thành tựu cá nhân và những trải nghiệm đặc biệt.\nNhững chi tiết như cảm xúc, suy nghĩ và hoàn cảnh tại thời điểm đó có thể được lưu giữ thay vì dần bị lãng quên.\nNhững ghi chép này trở thành nguồn tư liệu cá nhân có giá trị khi họ muốn nhìn lại quá khứ.\nChúng cũng giúp mọi người trân trọng những trải nghiệm và kỷ niệm đã góp phần tạo nên cuộc sống của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal achievements",
+                      "vi": "những thành tựu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "important events",
+                      "vi": "những sự kiện quan trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "look back on the past",
+                      "vi": "nhìn lại quá khứ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily experiences",
+                      "vi": "những trải nghiệm hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 04: ĐẶT MỤC TIÊU VÀ THEO DÕI SỰ TIẾN BỘ CÁ NHÂN (SETTING GOALS AND TRACKING PERSONAL PROGRESS)",
+                "point_en": "Keeping a diary helps people make plans and monitor their personal development.",
+                "point_vi": "Viết nhật ký giúp mọi người lập kế hoạch và theo dõi quá trình phát triển cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "make plans",
+                    "vi": "lập kế hoạch"
+                  },
+                  {
+                    "en": "track personal progress",
+                    "vi": "theo dõi sự tiến bộ cá nhân"
+                  }
+                ],
+                "evidence_en": "They can identify specific goals and record the steps needed to achieve them.\nRegularly reviewing their diaries helps them evaluate what they have accomplished and identify areas for improvement.\nThey can also adjust their plans when they face difficulties or when their original goals are no longer suitable.\nBy tracking their progress, they can stay motivated and take a more active role in their personal development.",
+                "evidence_vi": "Họ có thể xác định những mục tiêu cụ thể và ghi lại các bước cần thực hiện để đạt được chúng.\nViệc thường xuyên xem lại nhật ký giúp họ đánh giá những gì đã hoàn thành và nhận ra những lĩnh vực cần cải thiện.\nHọ cũng có thể điều chỉnh kế hoạch khi gặp khó khăn hoặc khi mục tiêu ban đầu không còn phù hợp.\nNhờ theo dõi sự tiến bộ, họ có thể duy trì động lực và chủ động hơn trong việc phát triển bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set personal goals",
+                      "vi": "đặt mục tiêu cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "identify areas for improvement",
+                      "vi": "xác định những lĩnh vực cần cải thiện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "make plans",
+                      "vi": "lập kế hoạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay motivated",
+                      "vi": "duy trì động lực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LỢI ÍCH 05: CẢI THIỆN KỸ NĂNG VIẾT VÀ GIAO TIẾP (IMPROVING WRITING AND COMMUNICATION SKILLS)",
+                "point_en": "Keeping a diary regularly helps people develop their language expression and writing skills.",
+                "point_vi": "Viết nhật ký thường xuyên giúp mọi người phát triển khả năng diễn đạt bằng ngôn ngữ và kỹ năng viết.",
+                "point_collocations": [
+                  {
+                    "en": "diary writing",
+                    "vi": "việc viết nhật ký"
+                  },
+                  {
+                    "en": "develop writing skills",
+                    "vi": "phát triển kỹ năng viết"
+                  }
+                ],
+                "evidence_en": "Writing about different topics helps them expand their vocabulary and practise using a variety of sentence structures.\nThey can learn to organize ideas and present their thoughts in a logical order.\nRegularly expressing opinions and feelings in writing helps them communicate messages more clearly.\nThese skills can support them when writing essays, emails and academic or professional documents.",
+                "evidence_vi": "Việc viết về những chủ đề khác nhau giúp họ mở rộng vốn từ vựng và luyện tập sử dụng nhiều cấu trúc câu.\nHọ có thể học cách sắp xếp ý tưởng và trình bày suy nghĩ theo một trình tự logic.\nViệc thường xuyên diễn đạt quan điểm và cảm xúc bằng văn bản giúp họ truyền đạt thông điệp rõ ràng hơn.\nNhững kỹ năng này có thể hỗ trợ họ trong việc viết bài luận, email và các tài liệu học tập hoặc công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand vocabulary",
+                      "vi": "mở rộng vốn từ vựng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "organize ideas",
+                      "vi": "sắp xếp ý tưởng"
+                    },
+                    {
+                      "en": "logical order",
+                      "vi": "trình tự logic"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "express thoughts clearly",
+                      "vi": "diễn đạt suy nghĩ rõ ràng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop writing skills",
+                      "vi": "phát triển kỹ năng viết"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "keep a diary",
+              "vi": "viết nhật ký",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "diary writing",
+              "vi": "việc viết nhật ký",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "daily experiences",
+              "vi": "những trải nghiệm hằng ngày",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal thoughts",
+              "vi": "suy nghĩ cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "express feelings",
+              "vi": "bộc lộ cảm xúc",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "reflect on one's life",
+              "vi": "nhìn lại cuộc sống",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "self-reflection",
+              "vi": "sự tự nhìn nhận bản thân",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "self-awareness",
+              "vi": "sự tự nhận thức",
+              "type": "Danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "understand oneself better",
+              "vi": "hiểu rõ bản thân hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "preserve memories",
+              "vi": "lưu giữ kỷ niệm",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "memorable experiences",
+              "vi": "những trải nghiệm đáng nhớ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "important events",
+              "vi": "những sự kiện quan trọng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "personal achievements",
+              "vi": "những thành tựu cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "look back on the past",
+              "vi": "nhìn lại quá khứ",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "set personal goals",
+              "vi": "đặt mục tiêu cá nhân",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "track personal progress",
+              "vi": "theo dõi sự tiến bộ cá nhân",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "make plans",
+              "vi": "lập kế hoạch",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "identify areas for improvement",
+              "vi": "xác định những lĩnh vực cần cải thiện",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "diary",
+                "ipa": "/ˈdaɪə.ri/",
+                "pos": "n",
+                "vi": "nhật ký",
+                "level": "B1",
+                "example_en": "Writing in a diary every night takes only ten minutes before bed.",
+                "example_vi": "Viết nhật ký mỗi tối chỉ mất khoảng mười phút trước khi đi ngủ."
+              },
+              {
+                "word": "reflect",
+                "ipa": "/rɪˈflekt/",
+                "pos": "v",
+                "vi": "suy ngẫm, nhìn lại",
+                "level": "B2",
+                "example_en": "A quiet evening is a good time to reflect on daily decisions.",
+                "example_vi": "Một buổi tối yên tĩnh là thời điểm tốt để nhìn lại những quyết định hằng ngày."
+              },
+              {
+                "word": "awareness",
+                "ipa": "/əˈweə.nəs/",
+                "pos": "n",
+                "vi": "sự nhận thức",
+                "level": "B2",
+                "example_en": "Regular writing increases awareness of personal habits and emotional patterns.",
+                "example_vi": "Việc viết thường xuyên giúp tăng sự nhận thức về thói quen cá nhân và diễn biến cảm xúc."
+              },
+              {
+                "word": "objectively",
+                "ipa": "/əbˈdʒek.tɪv.li/",
+                "pos": "adv",
+                "vi": "một cách khách quan",
+                "level": "B2",
+                "example_en": "Reading old diary entries helps people review past mistakes more objectively.",
+                "example_vi": "Đọc lại các trang nhật ký cũ giúp mọi người xem xét sai lầm trong quá khứ khách quan hơn."
+              },
+              {
+                "word": "recognize",
+                "ipa": "/ˈrek.əɡ.naɪz/",
+                "pos": "v",
+                "vi": "nhận ra",
+                "level": "B1",
+                "example_en": "Students can recognize their learning strengths by reviewing weekly study notes.",
+                "example_vi": "Học sinh có thể nhận ra điểm mạnh học tập của mình bằng cách xem lại ghi chú hằng tuần."
+              },
+              {
+                "word": "relieve",
+                "ipa": "/rɪˈliːv/",
+                "pos": "v",
+                "vi": "làm dịu, giải tỏa",
+                "level": "B2",
+                "example_en": "Putting worries onto paper can relieve tension after a stressful workday.",
+                "example_vi": "Viết nỗi lo ra giấy có thể giải tỏa căng thẳng sau một ngày làm việc áp lực."
+              },
+              {
+                "word": "calmly",
+                "ipa": "/ˈkɑːm.li/",
+                "pos": "adv",
+                "vi": "một cách bình tĩnh",
+                "level": "B1",
+                "example_en": "Writing down a problem first helps people respond calmly to sudden challenges.",
+                "example_vi": "Viết vấn đề ra trước giúp mọi người phản ứng bình tĩnh trước những thử thách bất ngờ."
+              },
+              {
+                "word": "preserve",
+                "ipa": "/prɪˈzɜːv/",
+                "pos": "v",
+                "vi": "lưu giữ, bảo tồn",
+                "level": "B2",
+                "example_en": "Travel diaries preserve small details about places and local people.",
+                "example_vi": "Nhật ký du lịch lưu giữ những chi tiết nhỏ về địa điểm và con người địa phương."
+              },
+              {
+                "word": "memorable",
+                "ipa": "/ˈmem.ər.ə.bəl/",
+                "pos": "adj",
+                "vi": "đáng nhớ",
+                "level": "B1",
+                "example_en": "Graduation day is one of the most memorable milestones in a student's diary.",
+                "example_vi": "Ngày tốt nghiệp là một trong những cột mốc đáng nhớ nhất trong nhật ký của sinh viên."
+              },
+              {
+                "word": "circumstance",
+                "ipa": "/ˈsɜː.kəm.stɑːns/",
+                "pos": "n",
+                "vi": "hoàn cảnh, tình huống",
+                "level": "B2",
+                "example_en": "Diaries capture the exact feelings and circumstances of a special period in life.",
+                "example_vi": "Nhật ký ghi lại chính xác cảm xúc và hoàn cảnh của một giai đoạn đặc biệt trong đời."
+              },
+              {
+                "word": "appreciate",
+                "ipa": "/əˈpriː.ʃi.eɪt/",
+                "pos": "v",
+                "vi": "trân trọng, cảm kích",
+                "level": "B1",
+                "example_en": "Looking back at old entries helps adults appreciate their personal growth.",
+                "example_vi": "Nhìn lại những trang viết cũ giúp người trưởng thành trân trọng sự phát triển của bản thân."
+              },
+              {
+                "word": "accomplish",
+                "ipa": "/əˈkʌm.plɪʃ/",
+                "pos": "v",
+                "vi": "hoàn thành, đạt được",
+                "level": "B2",
+                "example_en": "Listing daily tasks makes it easier to accomplish long-term study goals.",
+                "example_vi": "Liệt kê các nhiệm vụ hằng ngày giúp việc hoàn thành mục tiêu học tập dài hạn dễ dàng hơn."
+              },
+              {
+                "word": "monitor",
+                "ipa": "/ˈmɒn.ɪ.tər/",
+                "pos": "v",
+                "vi": "theo dõi, giám sát",
+                "level": "B2",
+                "example_en": "Learners use study journals to monitor their weekly progress in English.",
+                "example_vi": "Người học dùng sổ nhật ký học tập để theo dõi tiến bộ tiếng Anh hằng tuần."
+              },
+              {
+                "word": "adjust",
+                "ipa": "/əˈdʒʌst/",
+                "pos": "v",
+                "vi": "điều chỉnh",
+                "level": "B2",
+                "example_en": "If a study timetable feels too heavy, students can adjust their daily plans.",
+                "example_vi": "Nếu thời khóa biểu học tập quá nặng, học sinh có thể điều chỉnh kế hoạch hằng ngày."
+              },
+              {
+                "word": "expression",
+                "ipa": "/ɪkˈspreʃ.ən/",
+                "pos": "n",
+                "vi": "sự diễn đạt, biểu lộ",
+                "level": "B1",
+                "example_en": "Daily writing gives shy learners a safe space for personal expression.",
+                "example_vi": "Viết hằng ngày mang lại cho người học nhút nhát một không gian an toàn để thể hiện bản thân."
+              },
+              {
+                "word": "logical",
+                "ipa": "/ˈlɒdʒ.ɪ.kəl/",
+                "pos": "adj",
+                "vi": "hợp lý, có trình tự logic",
+                "level": "B2",
+                "example_en": "Practising diary writing helps students present ideas in a clear and logical way.",
+                "example_vi": "Luyện viết nhật ký giúp học sinh trình bày ý tưởng một cách rõ ràng và hợp lý."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "group_title": "Nhóm 1: Tự nhận thức & Sức khỏe tinh thần (Self-Awareness & Emotional Well-Being)",
+                "cards": [
+                  {
+                    "en": "keep a diary",
+                    "vi": "viết nhật ký",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers keep a diary to record their school memories and dreams.",
+                    "example_vi": "Nhiều thanh thiếu niên viết nhật ký để ghi lại kỷ niệm học đường và ước mơ của mình."
+                  },
+                  {
+                    "en": "diary writing",
+                    "vi": "việc viết nhật ký",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Diary writing is a simple habit with lasting benefits for personal growth.",
+                    "example_vi": "Việc viết nhật ký là một thói quen đơn giản nhưng mang lại lợi ích lâu dài cho sự phát triển cá nhân."
+                  },
+                  {
+                    "en": "daily experiences",
+                    "vi": "những trải nghiệm hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "People often write about their daily experiences at school, work, or home.",
+                    "example_vi": "Mọi người thường viết về những trải nghiệm hằng ngày ở trường, nơi làm việc hoặc ở nhà."
+                  },
+                  {
+                    "en": "personal thoughts",
+                    "vi": "suy nghĩ cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A private notebook gives individuals the freedom to share personal thoughts honestly.",
+                    "example_vi": "Một cuốn sổ riêng tư mang lại cho mỗi người sự tự do để chia sẻ suy nghĩ cá nhân một cách trung thực."
+                  },
+                  {
+                    "en": "express feelings",
+                    "vi": "bộc lộ cảm xúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Writing helps quiet people express feelings more easily than speaking aloud.",
+                    "example_vi": "Việc viết giúp những người ít nói bộc lộ cảm xúc dễ dàng hơn so với nói thành lời."
+                  },
+                  {
+                    "en": "reflect on one's life",
+                    "vi": "nhìn lại cuộc sống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Spending ten minutes journaling at night allows people to reflect on their lives.",
+                    "example_vi": "Dành mười phút viết nhật ký vào buổi tối cho phép mọi người nhìn lại cuộc sống của mình."
+                  },
+                  {
+                    "en": "self-reflection",
+                    "vi": "sự tự nhìn nhận bản thân",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Honest self-reflection helps young adults learn valuable lessons from past mistakes.",
+                    "example_vi": "Sự tự nhìn nhận bản thân trung thực giúp người trẻ rút ra bài học quý giá từ sai lầm trong quá khứ."
+                  },
+                  {
+                    "en": "self-awareness",
+                    "vi": "sự tự nhận thức",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Strong self-awareness enables students to choose suitable university majors and careers.",
+                    "example_vi": "Sự tự nhận thức tốt giúp học sinh lựa chọn ngành học đại học và nghề nghiệp phù hợp."
+                  },
+                  {
+                    "en": "understand oneself better",
+                    "vi": "hiểu rõ bản thân hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reviewing past diary pages helps individuals understand themselves better over time.",
+                    "example_vi": "Xem lại các trang nhật ký cũ giúp mỗi người hiểu rõ bản thân hơn theo thời gian."
+                  },
+                  {
+                    "en": "personal strengths and weaknesses",
+                    "vi": "điểm mạnh và điểm yếu cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Diary entries make it easier to notice personal strengths and weaknesses clearly.",
+                    "example_vi": "Các trang nhật ký giúp việc nhận ra điểm mạnh và điểm yếu cá nhân rõ ràng hơn."
+                  },
+                  {
+                    "en": "personal values",
+                    "vi": "các giá trị cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Regular writing clarifies personal values and guides important life choices.",
+                    "example_vi": "Việc viết thường xuyên làm rõ các giá trị cá nhân và định hướng những lựa chọn quan trọng trong đời."
+                  },
+                  {
+                    "en": "emotional expression",
+                    "vi": "sự bộc lộ cảm xúc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Healthy emotional expression prevents negative feelings from building up over time.",
+                    "example_vi": "Sự bộc lộ cảm xúc lành mạnh giúp ngăn những cảm xúc tiêu cực tích tụ theo thời gian."
+                  },
+                  {
+                    "en": "release bottled-up emotions",
+                    "vi": "giải tỏa cảm xúc bị dồn nén",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Writing freely in a notebook helps people release bottled-up emotions safely.",
+                    "example_vi": "Viết thoải mái trong sổ tay giúp mọi người giải tỏa cảm xúc bị dồn nén một cách an toàn."
+                  },
+                  {
+                    "en": "relieve stress",
+                    "vi": "giảm căng thẳng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many office workers keep a journal to relieve stress after busy weeks.",
+                    "example_vi": "Nhiều nhân viên văn phòng viết nhật ký để giảm căng thẳng sau những tuần làm việc bận rộn."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Positive habits like walking and diary writing strongly support mental well-being.",
+                    "example_vi": "Những thói quen tích cực như đi bộ và viết nhật ký hỗ trợ rất tốt cho sức khỏe tinh thần."
+                  },
+                  {
+                    "en": "manage emotions",
+                    "vi": "kiểm soát cảm xúc",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Writing down worries helps teenagers manage emotions calmly during exam season.",
+                    "example_vi": "Viết ra nỗi lo giúp thanh thiếu niên kiểm soát cảm xúc bình tĩnh trong mùa thi."
+                  },
+                  {
+                    "en": "cope with pressure",
+                    "vi": "đối phó với áp lực",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Clear thinking through journaling allows workers to cope with pressure more effectively.",
+                    "example_vi": "Tư duy rõ ràng nhờ viết nhật ký cho phép người đi làm đối phó với áp lực hiệu quả hơn."
+                  }
+                ]
+              },
+              {
+                "group_title": "Nhóm 2: Lưu giữ kỷ niệm, Mục tiêu & Kỹ năng viết (Memories, Goals & Writing Skills)",
+                "cards": [
+                  {
+                    "en": "preserve memories",
+                    "vi": "lưu giữ kỷ niệm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families often keep travel diaries and photo albums to preserve memories.",
+                    "example_vi": "Các gia đình thường giữ nhật ký du lịch và album ảnh để lưu giữ kỷ niệm."
+                  },
+                  {
+                    "en": "memorable experiences",
+                    "vi": "những trải nghiệm đáng nhớ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Writing right after a trip helps travellers capture all their memorable experiences.",
+                    "example_vi": "Viết ngay sau chuyến đi giúp du khách ghi lại trọn vẹn những trải nghiệm đáng nhớ."
+                  },
+                  {
+                    "en": "important events",
+                    "vi": "những sự kiện quan trọng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Diaries serve as personal records of important events such as weddings and graduations.",
+                    "example_vi": "Nhật ký đóng vai trò là bản ghi chép cá nhân về những sự kiện quan trọng như lễ cưới và lễ tốt nghiệp."
+                  },
+                  {
+                    "en": "personal achievements",
+                    "vi": "những thành tựu cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Recording personal achievements builds confidence whenever people feel discouraged.",
+                    "example_vi": "Ghi lại những thành tựu cá nhân giúp củng cố sự tự tin mỗi khi mọi người cảm thấy nản lòng."
+                  },
+                  {
+                    "en": "look back on the past",
+                    "vi": "nhìn lại quá khứ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Reading old notebooks lets people look back on the past with warmth and gratitude.",
+                    "example_vi": "Đọc lại những cuốn sổ cũ giúp mọi người nhìn lại quá khứ với sự ấm áp và trân trọng."
+                  },
+                  {
+                    "en": "set personal goals",
+                    "vi": "đặt mục tiêu cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "At the start of each year, many people use a diary to set personal goals.",
+                    "example_vi": "Vào đầu mỗi năm, nhiều người dùng nhật ký để đặt mục tiêu cá nhân."
+                  },
+                  {
+                    "en": "track personal progress",
+                    "vi": "theo dõi sự tiến bộ cá nhân",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Weekly entries make it simple for learners to track personal progress in language study.",
+                    "example_vi": "Những ghi chép hằng tuần giúp người học dễ dàng theo dõi sự tiến bộ cá nhân khi học ngoại ngữ."
+                  },
+                  {
+                    "en": "make plans",
+                    "vi": "lập kế hoạch",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Students can make plans for upcoming exams on the first page of their journals.",
+                    "example_vi": "Học sinh có thể lập kế hoạch cho các kỳ thi sắp tới ở trang đầu cuốn nhật ký."
+                  },
+                  {
+                    "en": "identify areas for improvement",
+                    "vi": "xác định những lĩnh vực cần cải thiện",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Reviewing monthly notes helps employees identify areas for improvement at work.",
+                    "example_vi": "Xem lại ghi chú hằng tháng giúp nhân viên xác định những lĩnh vực cần cải thiện trong công việc."
+                  },
+                  {
+                    "en": "stay motivated",
+                    "vi": "duy trì động lực",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Seeing small victories written down encourages students to stay motivated every day.",
+                    "example_vi": "Nhìn thấy những thành công nhỏ được ghi lại khuyến khích học sinh duy trì động lực mỗi ngày."
+                  },
+                  {
+                    "en": "develop writing skills",
+                    "vi": "phát triển kỹ năng viết",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Writing a short English diary entry daily is a practical way to develop writing skills.",
+                    "example_vi": "Viết một đoạn nhật ký tiếng Anh ngắn mỗi ngày là cách thực tế để phát triển kỹ năng viết."
+                  },
+                  {
+                    "en": "expand vocabulary",
+                    "vi": "mở rộng vốn từ vựng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Describing varied daily topics helps language learners naturally expand vocabulary.",
+                    "example_vi": "Mô tả các chủ đề hằng ngày đa dạng giúp người học ngôn ngữ mở rộng vốn từ vựng một cách tự nhiên."
+                  },
+                  {
+                    "en": "organize ideas",
+                    "vi": "sắp xếp ý tưởng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Diary writing trains students to organize ideas clearly before writing school essays.",
+                    "example_vi": "Viết nhật ký rèn cho học sinh cách sắp xếp ý tưởng rõ ràng trước khi viết bài luận ở trường."
+                  },
+                  {
+                    "en": "express thoughts clearly",
+                    "vi": "diễn đạt suy nghĩ rõ ràng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Regular writing practice helps people express thoughts clearly in emails and reports.",
+                    "example_vi": "Luyện viết thường xuyên giúp mọi người diễn đạt suy nghĩ rõ ràng trong email và báo cáo."
+                  },
+                  {
+                    "en": "logical order",
+                    "vi": "trình tự logic",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Presenting events in a logical order makes both diaries and essays easier to read.",
+                    "example_vi": "Trình bày sự việc theo một trình tự logic giúp cả nhật ký lẫn bài luận dễ đọc hơn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Đề bàn về thói quen lâu đời (viết nhật ký) thay vì xu hướng mới, nên Mở bài và Kết bài điều chỉnh nhẹ \"has become more common / a positive development\" thành \"remains a popular habit / a positive habit\" cho hợp nghĩa.",
+          "sample_b2_template_note": "Đề bàn về thói quen lâu đời (viết nhật ký) thay vì xu hướng mới nổi, nên Mở bài điều chỉnh nhẹ \"has become increasingly prevalent\" thành \"remains a meaningful and widely practised habit\" cho tự nhiên và sát đề.",
+          "sample_b1": "In today's fast-paced world, <strong>keeping a diary</strong> remains a popular habit in modern society. Many people see this as a positive habit. <strong>This essay will discuss its main advantages.</strong>\n\nOne main advantage is that <strong><em>keeping a diary helps people understand themselves better</em></strong>. First, they can look back on their daily thoughts, feelings, and actions at school, at work, or at home. For example, reading notes from previous weeks helps them recognize their personal strengths and weaknesses much more clearly. As a result, they can learn from past experiences and better understand what they truly want in life.\n\nAnother positive aspect is that <strong><em>keeping a diary helps people express their feelings and reduce stress</em></strong>. Specifically, they can write down their worries, sadness, or daily pressures honestly in a private notebook after a tiring day. Expressing their feelings in writing helps them feel much calmer, lighter, and more relaxed instead of keeping everything inside. In addition, this simple habit helps them manage their emotions better when facing difficult situations in study or work.\n\nA further benefit is that <strong><em>keeping a diary helps people preserve memorable experiences</em></strong>. For instance, they can record important events, family trips, personal achievements, and special moments with close friends throughout the year. These written records help them remember small details and happy feelings from their past experiences clearly. Therefore, they can read their diaries many years later and appreciate the meaningful changes and growth in their lives.\n\nIn conclusion, <strong>keeping a diary</strong> offers several benefits. These advantages make it useful for many people. Overall, it is a positive habit in modern society.",
+          "translation_b1": "Trong thế giới nhịp độ nhanh ngày nay, <strong>việc viết nhật ký</strong> vẫn là một thói quen phổ biến trong xã hội hiện đại. Nhiều người xem đây là một thói quen tích cực. <strong>Bài luận này sẽ thảo luận những lợi ích chính của nó.</strong>\n\nMột lợi ích chính là <strong><em>viết nhật ký giúp mọi người hiểu rõ hơn về bản thân</em></strong>. Trước hết, họ có thể nhìn lại những suy nghĩ, cảm xúc và hành động hằng ngày ở trường, nơi làm việc hoặc tại nhà. Ví dụ, việc đọc lại các ghi chép từ những tuần trước giúp họ nhận ra điểm mạnh và điểm yếu cá nhân rõ ràng hơn nhiều. Nhờ đó, họ có thể rút kinh nghiệm từ quá khứ và hiểu rõ hơn về những điều mình thực sự mong muốn trong cuộc sống.\n\nMột khía cạnh tích cực khác là <strong><em>viết nhật ký giúp mọi người giải tỏa cảm xúc và giảm căng thẳng</em></strong>. Cụ thể, họ có thể viết ra những lo lắng, nỗi buồn hoặc áp lực hằng ngày một cách chân thật vào cuốn sổ riêng tư sau một ngày mệt mỏi. Việc bộc lộ cảm xúc bằng chữ viết giúp họ cảm thấy bình tĩnh, nhẹ nhõm và thoải mái hơn nhiều thay vì giữ mọi thứ trong lòng. Ngoài ra, thói quen đơn giản này còn giúp họ kiểm soát cảm xúc tốt hơn khi đối mặt với những tình huống khó khăn trong học tập hay công việc.\n\nMột lợi ích nữa là <strong><em>viết nhật ký giúp mọi người lưu giữ những kỷ niệm đáng nhớ</em></strong>. Chẳng hạn, họ có thể ghi lại những sự kiện quan trọng, chuyến du lịch gia đình, thành tựu cá nhân và khoảnh khắc đặc biệt cùng bạn thân suốt cả năm. Những ghi chép này giúp họ nhớ rõ các chi tiết nhỏ và cảm xúc hạnh phúc từ những trải nghiệm trong quá khứ. Vì vậy, họ có thể đọc lại nhật ký nhiều năm sau đó và trân trọng những thay đổi cũng như sự trưởng thành ý nghĩa trong cuộc sống của mình.\n\nTóm lại, <strong>việc viết nhật ký</strong> mang lại nhiều lợi ích. Những ưu điểm này khiến nó trở nên hữu ích đối với nhiều người. Nhìn chung, đây là một thói quen tích cực trong xã hội hiện đại.",
+          "sample_b2": "In modern society, <strong>keeping a diary</strong> remains a meaningful and widely practised habit. This habit has led to a range of benefits across different contexts. <strong>This essay will focus on the main advantages associated with it.</strong>\n\n<strong>One major benefit is that <em>keeping a diary helps people develop greater self-awareness and gain a deeper understanding of themselves</em>.</strong> Regularly recording their thoughts and actions helps them view themselves more objectively. In addition, they can identify their strengths, weaknesses, and daily habits in a clear way. This process helps them gain a clearer understanding of their personal values, interests, and long-term goals. By understanding themselves better, they can make more suitable decisions in their studies, work, and daily lives.\n\n<strong>Another positive aspect is that <em>keeping a diary can improve mental well-being by helping people express and manage their emotions</em>.</strong> Writing about negative experiences helps them release bottled-up emotions instead of keeping everything inside. By putting their feelings into words, they can see problems more clearly and understand the causes of their stress. Diary writing also gives them an opportunity to think calmly before reacting to difficult situations. As a result, they may maintain a more positive state of mind and cope with pressure more effectively.\n\n<strong>A further advantage is that <em>keeping a diary allows people to preserve personal experiences and important moments in their lives</em>.</strong> They can record memorable events, personal achievements, and special experiences in detail. Important details such as feelings, thoughts, and circumstances at that time can be preserved instead of gradually being forgotten. These records become valuable personal documents when people want to look back on the past. Ultimately, they also help people appreciate their meaningful life experiences and memories over the years.\n\nIn conclusion, <strong>keeping a diary</strong> offers several notable advantages. These benefits can have a positive influence on individuals and society in various ways. Overall, its positive contributions highlight the importance of keeping a diary in modern life.",
+          "translation_b2": "Trong xã hội hiện đại, <strong>việc viết nhật ký</strong> vẫn là một thói quen ý nghĩa và được nhiều người duy trì. Thói quen này đã mang lại hàng loạt lợi ích trong nhiều bối cảnh khác nhau. <strong>Bài luận này sẽ tập trung vào những lợi ích chính gắn liền với nó.</strong>\n\n<strong>Một lợi ích lớn là <em>viết nhật ký giúp mọi người nâng cao khả năng tự nhận thức và hiểu rõ hơn về bản thân</em>.</strong> Việc thường xuyên ghi lại suy nghĩ và hành động giúp họ nhìn nhận bản thân một cách khách quan hơn. Bên cạnh đó, họ có thể nhận ra điểm mạnh, điểm yếu và những thói quen hằng ngày một cách rõ ràng. Quá trình này giúp họ hiểu rõ hơn về các giá trị cá nhân, sở thích và mục tiêu dài hạn của bản thân. Khi hiểu rõ bản thân hơn, họ có thể đưa ra những quyết định phù hợp hơn trong học tập, công việc và đời sống hằng ngày.\n\n<strong>Một khía cạnh tích cực khác là <em>viết nhật ký có thể cải thiện sức khỏe tinh thần bằng cách giúp mọi người bộc lộ và kiểm soát cảm xúc</em>.</strong> Việc ghi lại những trải nghiệm tiêu cực giúp họ giải tỏa những cảm xúc bị dồn nén thay vì giữ mọi thứ trong lòng. Khi diễn đạt cảm xúc thành lời, họ có thể nhìn nhận vấn đề rõ ràng hơn và hiểu được nguyên nhân gây căng thẳng. Viết nhật ký cũng tạo cơ hội để họ bình tĩnh suy nghĩ trước khi phản ứng với những tình huống khó khăn. Nhờ đó, họ có thể duy trì trạng thái tinh thần tích cực và đối phó với áp lực hiệu quả hơn.\n\n<strong>Một ưu điểm nữa là <em>viết nhật ký giúp mọi người lưu giữ những trải nghiệm cá nhân và những khoảnh khắc quan trọng trong cuộc sống</em>.</strong> Họ có thể ghi lại chi tiết các sự kiện đáng nhớ, thành tựu cá nhân và trải nghiệm đặc biệt. Những chi tiết quan trọng như cảm xúc, suy nghĩ và hoàn cảnh tại thời điểm đó có thể được lưu giữ thay vì dần bị lãng quên. Những ghi chép này trở thành nguồn tư liệu cá nhân có giá trị khi mọi người muốn nhìn lại quá khứ. Cuối cùng, chúng cũng giúp mọi người trân trọng những trải nghiệm sống và kỷ niệm ý nghĩa qua nhiều năm tháng.\n\nTóm lại, <strong>việc viết nhật ký</strong> mang lại nhiều ưu điểm đáng chú ý. Những lợi ích này có thể tạo ra ảnh hưởng tích cực đến cá nhân và xã hội theo nhiều cách khác nhau. Nhìn chung, những đóng góp tích cực của nó làm nổi bật tầm quan trọng của việc viết nhật ký trong cuộc sống hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Journaling for Mental Health and Emotional Well-Being",
+              "source": "University of Rochester Medical Center",
+              "url": "https://www.urmc.rochester.edu/encyclopedia/content.aspx?ContentID=4552&ContentTypeID=1",
+              "summary": "Giải thích cách viết nhật ký hằng ngày giúp quản lý căng thẳng, giải tỏa cảm xúc tiêu cực và nâng cao khả năng tự nhận thức."
+            },
+            {
+              "title": "The Science of Expressive Writing and Stress Relief",
+              "source": "American Psychological Association (APA)",
+              "url": "https://www.apa.org/monitor/jun02/writing",
+              "summary": "Tổng hợp các nghiên cứu tâm lý về tác động tích cực của việc diễn đạt suy nghĩ và cảm xúc bằng văn bản đối với sức khỏe tinh thần."
+            },
+            {
+              "title": "How Keeping a Daily Journal Helps You Track Personal Goals",
+              "source": "Harvard Business Review",
+              "url": "https://hbr.org/topic/subject/personal-growth-and-transformation",
+              "summary": "Phân tích lợi ích của việc ghi chép kế hoạch, đánh giá tiến độ và rút kinh nghiệm để phát triển bản thân hiệu quả hơn."
+            },
+            {
+              "title": "Why Writing a Diary Improves Memory and Communication Skills",
+              "source": "BBC Ideas",
+              "url": "https://www.bbc.co.uk/ideas",
+              "summary": "Chia sẻ vai trò của nhật ký trong việc lưu giữ kỷ niệm đáng nhớ, mở rộng vốn từ và rèn luyện cách sắp xếp ý tưởng mạch lạc."
+            }
+          ]
+        }
       },
       {
         "id": 60,
