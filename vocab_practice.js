@@ -414,17 +414,18 @@
       const hasLevelSingle = rawSingle.some(filterByLevel);
       let hasLevelCol = false;
       rawGroups.forEach(g => {
-        if ((g.items || g.collocations || []).some(filterByLevel)) hasLevelCol = true;
+        if ((g.items || g.collocations || g.cards || []).some(filterByLevel)) hasLevelCol = true;
       });
-      const effectiveFilter = (!hasLevelSingle && !hasLevelCol) ? () => true : filterByLevel;
+      const effectiveSingleFilter = hasLevelSingle ? filterByLevel : () => true;
+      const effectiveColsFilter = hasLevelCol ? filterByLevel : () => true;
 
-      rawSingle.filter(effectiveFilter).forEach((w, idx) => {
+      rawSingle.filter(effectiveSingleFilter).forEach((w, idx) => {
         pushItem(w.word || w.en, w.vi || w.meaning, 'single', w.pos, w.ipa, w.example_en || w.example, w.example_vi, idx);
       });
 
       let cIdx = 0;
       rawGroups.forEach(g => {
-        (g.items || g.collocations || []).filter(effectiveFilter).forEach(c => {
+        (g.items || g.collocations || g.cards || []).filter(effectiveColsFilter).forEach(c => {
           pushItem(c.en || c.phrase, c.vi, 'collocation', c.type, '', c.example_en || c.example, c.example_vi, cIdx++);
         });
       });

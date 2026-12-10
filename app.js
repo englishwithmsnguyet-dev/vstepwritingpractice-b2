@@ -1735,29 +1735,36 @@ function renderStepVocab() {
     }
   };
 
+  const levelBadgeClass = (lvl) => {
+    const u = (lvl || '').toUpperCase();
+    if (u.includes('B1') && u.includes('B2')) return siteLevel.toLowerCase();
+    if (u.includes('B1')) return 'b1';
+    return 'b2';
+  };
+
   let hasMatchingLevelSingle = (vData.single_words || []).some(filterByLevel);
   let hasMatchingLevelCols = false;
   (rawGroups || []).forEach(group => {
-    const rawItems = group.items || group.collocations || [];
+    const rawItems = group.items || group.collocations || group.cards || [];
     if (rawItems.some(filterByLevel)) {
       hasMatchingLevelCols = true;
     }
   });
 
-  const isLevelEmpty = !hasMatchingLevelSingle && !hasMatchingLevelCols;
-  const effectiveFilter = isLevelEmpty ? () => true : filterByLevel;
+  const effectiveSingleFilter = hasMatchingLevelSingle ? filterByLevel : () => true;
+  const effectiveColsFilter = hasMatchingLevelCols ? filterByLevel : () => true;
 
-  const levelSingleWords = (vData.single_words || []).filter(effectiveFilter);
+  const levelSingleWords = (vData.single_words || []).filter(effectiveSingleFilter);
   const singleWordsCount = levelSingleWords.length;
 
   let collocationsCount = 0;
   const levelCollocationGroups = (rawGroups || []).map(group => {
-    const rawItems = group.items || group.collocations || [];
+    const rawItems = group.items || group.collocations || group.cards || [];
     const items = rawItems.map(c => ({
       ...c,
       en: c.en || c.phrase,
       example_en: c.example_en || c.example
-    })).filter(effectiveFilter);
+    })).filter(effectiveColsFilter);
     collocationsCount += items.length;
     return { ...group, items };
   });
@@ -1820,7 +1827,7 @@ function renderStepVocab() {
               </div>
               <div class="vocab-card-meta">
                 ${w.pos ? `<span class="vocab-pos-tag">${w.pos}</span>` : ''}
-                ${w.level ? `<span class="vocab-level-badge ${w.level.toLowerCase()}">${w.level}</span>` : ''}
+                ${w.level ? `<span class="vocab-level-badge ${levelBadgeClass(w.level)}">${w.level}</span>` : ''}
               </div>
             </div>
             <div class="vocab-card-vi">👉 ${w.vi}</div>
@@ -1889,7 +1896,7 @@ function renderStepVocab() {
                 </div>
                 <div class="vocab-card-meta">
                   ${c.type ? `<span class="collocation-type-tag">${formatCollocationType(c.type)}</span>` : ''}
-                  ${c.level ? `<span class="vocab-level-badge ${c.level.toLowerCase()}">${c.level}</span>` : ''}
+                  ${c.level ? `<span class="vocab-level-badge ${levelBadgeClass(c.level)}">${c.level}</span>` : ''}
                 </div>
               </div>
               <div class="vocab-card-vi">👉 ${c.vi}</div>
@@ -1906,7 +1913,7 @@ function renderStepVocab() {
             <div class="collocation-subgroup">
               <div class="collocation-subgroup-title">
                 <span>${group.icon || '📌'}</span>
-                <span>${group.name || group.title} (${matchedCols.length} cụm)</span>
+                <span>${group.name || group.title || group.group_title} (${matchedCols.length} cụm)</span>
                 ${group.badge ? `<span style="margin-left: auto; font-size: 0.75rem; font-weight: normal; background: rgba(99,102,241,0.1); color: var(--accent-primary); padding: 2px 8px; border-radius: 4px;">${group.badge}</span>` : ''}
               </div>
               <div class="vocab-grid">
@@ -1961,7 +1968,7 @@ function renderStepVocab() {
               <span class="vocab-card-en">${w.en}</span>
               <div class="vocab-card-meta">
                 ${w.pos ? `<span class="vocab-pos-tag">${w.pos}</span>` : ''}
-                ${w.level ? `<span class="vocab-level-badge ${w.level.toLowerCase()}">${w.level}</span>` : ''}
+                ${w.level ? `<span class="vocab-level-badge ${levelBadgeClass(w.level)}">${w.level}</span>` : ''}
               </div>
             </div>
             <div class="vocab-card-vi">👉 ${w.vi}</div>
@@ -2723,7 +2730,7 @@ function buildTranslationExercises(topic, transLevel, category) {
   }
   if (topic.details.vocab_step && Array.isArray(topic.details.vocab_step.collocation_groups)) {
     topic.details.vocab_step.collocation_groups.forEach(g => {
-      (g.items || g.collocations || []).forEach(c => pushFallback(c.en || c.phrase, c.vi, c.level));
+      (g.items || g.collocations || g.cards || []).forEach(c => pushFallback(c.en || c.phrase, c.vi, c.level));
     });
   }
   if (Array.isArray(topic.details.vocab)) {
