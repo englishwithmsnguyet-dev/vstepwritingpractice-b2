@@ -203275,7 +203275,1285 @@ const ESSAY_DATA = [
         "tags": "[Causes & Solutions]",
         "context": "In today's digital age, many children spend a large amount of their free time playing digital games on smartphones, tablets, computers, and gaming consoles. Compared to outdoor sports and other physical activities, digital games are often more attractive and easily accessible. As a result, an increasing number of children prefer playing digital games to participating in physical activities, which has become a growing concern for parents, educators, and health professionals.",
         "prompt": "Write an essay to an educated reader to discuss the causes of children preferring digital games to physical activities and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Trong thời đại kỹ thuật số ngày nay, nhiều trẻ em dành phần lớn thời gian rảnh để chơi trò chơi điện tử trên điện thoại thông minh, máy tính bảng, máy tính và máy chơi game. So với các môn thể thao ngoài trời và hoạt động thể chất khác, trò chơi điện tử thường hấp dẫn và dễ tiếp cận hơn. Do đó, ngày càng nhiều trẻ thích chơi trò chơi điện tử hơn tham gia hoạt động thể chất, điều này trở thành mối lo ngại ngày càng tăng đối với cha mẹ, giáo viên và các chuyên gia sức khỏe.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân khiến trẻ em thích chơi trò chơi điện tử hơn tham gia hoạt động thể chất và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Children often choose digital games over outdoor sports because of exciting graphics and instant rewards.",
+            "vi": "Trẻ em thường chọn trò chơi điện tử thay vì thể thao ngoài trời vì đồ họa hấp dẫn và phần thưởng tức thì."
+          },
+          {
+            "en": "Easy access to digital devices and weak parental supervision increase children's daily screen time.",
+            "vi": "Dễ dàng tiếp cận thiết bị số và sự giám sát chưa chặt chẽ của cha mẹ làm tăng thời gian màn hình hằng ngày của trẻ."
+          },
+          {
+            "en": "lacking safe outdoor recreational facilities and playgrounds in crowded residential areas",
+            "vi": "thiếu cơ sở vui chơi giải trí ngoài trời và sân chơi an toàn ở các khu dân cư đông đúc"
+          },
+          {
+            "en": "being influenced by peers, multiplayer games, and online gaming culture",
+            "vi": "chịu ảnh hưởng từ bạn bè, trò chơi nhiều người chơi và văn hóa chơi game trực tuyến"
+          },
+          {
+            "en": "monitoring screen time and setting clear daily limits on smartphones, tablets, and computers",
+            "vi": "theo dõi thời gian màn hình và đặt giới hạn rõ ràng hằng ngày cho điện thoại, máy tính bảng và máy tính"
+          },
+          {
+            "en": "expanding school sports programmes, extracurricular activities, and friendly sports competitions",
+            "vi": "mở rộng các chương trình thể thao ở trường, hoạt động ngoại khóa và các cuộc thi thể thao thân thiện"
+          },
+          {
+            "en": "investing in public playgrounds and encouraging family participation in regular outdoor exercise",
+            "vi": "đầu tư vào sân chơi công cộng và khuyến khích sự tham gia của gia đình vào các hoạt động vận động ngoài trời"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: SỰ GIẢI TRÍ VÀ HẤP DẪN (ENTERTAINMENT AND EXCITEMENT)",
+                "point_en": "Digital games attract children because they provide a lot of fun and entertainment.",
+                "point_vi": "Trò chơi điện tử hấp dẫn trẻ em vì chúng mang lại nhiều niềm vui và sự giải trí.",
+                "point_collocations": [
+                  {
+                    "en": "digital games",
+                    "vi": "trò chơi điện tử"
+                  }
+                ],
+                "evidence_en": "Attractive graphics, exciting sounds, and interesting challenges make children want to play regularly.",
+                "evidence_vi": "Những hình ảnh đẹp, âm thanh sống động và các thử thách thú vị khiến trẻ muốn chơi thường xuyên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attractive graphics",
+                      "vi": "hình ảnh đồ họa hấp dẫn"
+                    },
+                    {
+                      "en": "exciting challenges",
+                      "vi": "những thử thách thú vị"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: DỄ DÀNG TIẾP CẬN CÔNG NGHỆ (EASY ACCESS TO TECHNOLOGY)",
+                "point_en": "Children can easily choose digital games because technological devices are becoming more common.",
+                "point_vi": "Trẻ em dễ lựa chọn trò chơi điện tử vì các thiết bị công nghệ ngày càng phổ biến.",
+                "point_collocations": [
+                  {
+                    "en": "easy access to technology",
+                    "vi": "dễ dàng tiếp cận công nghệ"
+                  }
+                ],
+                "evidence_en": "They can play games on smartphones, tablets, or computers at home.",
+                "evidence_vi": "Các em có thể chơi game trên điện thoại thông minh, máy tính bảng hoặc máy tính tại nhà.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital devices",
+                      "vi": "thiết bị kỹ thuật số"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: THIẾU SỰ GIÁM SÁT CỦA CHA MẸ (LACK OF PARENTAL SUPERVISION)",
+                "point_en": "A lack of parental supervision causes children to spend too much time playing games.",
+                "point_vi": "Việc thiếu sự giám sát của cha mẹ khiến trẻ dành quá nhiều thời gian chơi game.",
+                "point_collocations": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "Parents are busy with work, so they do not regularly control their children's screen time.",
+                "evidence_vi": "Cha mẹ bận rộn với công việc nên không thường xuyên kiểm soát thời gian sử dụng thiết bị của con.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "screen time",
+                      "vi": "thời gian sử dụng màn hình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THIẾU KHÔNG GIAN HOẠT ĐỘNG NGOÀI TRỜI (LIMITED OUTDOOR SPACES)",
+                "point_en": "A lack of outdoor spaces makes children prefer staying at home and playing games.",
+                "point_vi": "Thiếu không gian vui chơi ngoài trời khiến trẻ thích ở nhà chơi game hơn.",
+                "point_collocations": [
+                  {
+                    "en": "outdoor facilities",
+                    "vi": "cơ sở vật chất ngoài trời"
+                  }
+                ],
+                "evidence_en": "Some areas do not have enough parks or safe playgrounds for children.",
+                "evidence_vi": "Một số khu vực không có đủ công viên hoặc sân chơi an toàn cho trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "playgrounds",
+                      "vi": "sân chơi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: ẢNH HƯỞNG TỪ BẠN BÈ (PEER INFLUENCE)",
+                "point_en": "Peer influence can make children prefer playing digital games.",
+                "point_vi": "Ảnh hưởng từ bạn bè có thể khiến trẻ thích chơi trò chơi điện tử hơn.",
+                "point_collocations": [
+                  {
+                    "en": "peer influence",
+                    "vi": "ảnh hưởng từ bạn bè"
+                  }
+                ],
+                "evidence_en": "They want to play popular games so they can talk about and share their experiences with friends.",
+                "evidence_vi": "Các em muốn chơi những trò chơi phổ biến để có thể trò chuyện và chia sẻ trải nghiệm với bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "gaming culture",
+                      "vi": "văn hóa chơi game"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: SỰ GIÁM SÁT CỦA CHA MẸ (PARENTAL SUPERVISION)",
+                "point_en": "Parents should control the amount of time children spend using electronic devices.",
+                "point_vi": "Cha mẹ nên kiểm soát thời gian trẻ sử dụng các thiết bị điện tử.",
+                "point_collocations": [
+                  {
+                    "en": "monitor screen time",
+                    "vi": "theo dõi thời gian sử dụng màn hình"
+                  }
+                ],
+                "evidence_en": "They can set daily limits on gaming time and encourage their children to take part in outdoor activities.",
+                "evidence_vi": "Họ có thể đặt giới hạn thời gian chơi game mỗi ngày và khuyến khích con tham gia các hoạt động ngoài trời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set time limits",
+                      "vi": "đặt ra giới hạn thời gian"
+                    },
+                    {
+                      "en": "encourage physical activity",
+                      "vi": "khuyến khích hoạt động thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: CÁC CHƯƠNG TRÌNH THỂ THAO Ở TRƯỜNG HỌC (SCHOOL SPORTS PROGRAMMES)",
+                "point_en": "Schools should organize more sports activities to encourage children to exercise.",
+                "point_vi": "Trường học nên tổ chức nhiều hoạt động thể thao để khuyến khích trẻ vận động.",
+                "point_collocations": [
+                  {
+                    "en": "school sports programmes",
+                    "vi": "các chương trình thể thao ở trường"
+                  }
+                ],
+                "evidence_en": "Students can take part in sports such as football, basketball, and badminton.",
+                "evidence_vi": "Học sinh có thể tham gia các môn thể thao như bóng đá, bóng rổ và cầu lông.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor sports",
+                      "vi": "các môn thể thao ngoài trời"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: TĂNG CƯỜNG CƠ SỞ VẬT CHẤT NGOÀI TRỜI (MORE OUTDOOR FACILITIES)",
+                "point_en": "Local authorities should build more parks and playgrounds for children.",
+                "point_vi": "Chính quyền địa phương nên xây dựng thêm công viên và sân chơi cho trẻ em.",
+                "point_collocations": [
+                  {
+                    "en": "invest in public playgrounds",
+                    "vi": "đầu tư vào sân chơi công cộng"
+                  }
+                ],
+                "evidence_en": "These places provide safe spaces for children to play and exercise.",
+                "evidence_vi": "Những địa điểm này tạo không gian an toàn để trẻ vui chơi và tập thể dục.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "safe recreational spaces",
+                      "vi": "không gian vui chơi an toàn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: CÁC HOẠT ĐỘNG NGOÀI TRỜI CÙNG GIA ĐÌNH (FAMILY OUTDOOR ACTIVITIES)",
+                "point_en": "Parents should spend more time taking part in physical activities with their children.",
+                "point_vi": "Cha mẹ nên dành nhiều thời gian tham gia các hoạt động thể chất cùng con.",
+                "point_collocations": [
+                  {
+                    "en": "family participation",
+                    "vi": "sự tham gia của gia đình"
+                  }
+                ],
+                "evidence_en": "They can go walking, cycling, or play sports with their children at weekends.",
+                "evidence_vi": "Họ có thể cùng con đi bộ, đạp xe hoặc chơi thể thao vào cuối tuần.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical activities",
+                      "vi": "các hoạt động thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC CỦA TRẺ (RAISING CHILDREN'S AWARENESS)",
+                "point_en": "Schools and families should help children understand the benefits of regular physical activity.",
+                "point_vi": "Nhà trường và gia đình nên giúp trẻ hiểu được lợi ích của việc vận động thường xuyên.",
+                "point_collocations": [
+                  {
+                    "en": "raise children's awareness",
+                    "vi": "nâng cao nhận thức của trẻ"
+                  }
+                ],
+                "evidence_en": "Children need to understand that exercise helps them stay healthy and develop better.",
+                "evidence_vi": "Trẻ cần biết rằng tập thể dục giúp các em khỏe mạnh và phát triển tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "maintain a healthy lifestyle",
+                      "vi": "duy trì lối sống lành mạnh"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: SỰ GIẢI TRÍ VÀ PHẦN THƯỞNG TỨC THÌ (ENTERTAINMENT AND INSTANT REWARDS)",
+                "point_en": "The appeal of digital games makes children more likely to choose them over physical activities.",
+                "point_vi": "Sức hấp dẫn của trò chơi điện tử khiến trẻ dễ ưu tiên chúng hơn các hoạt động thể chất.",
+                "point_collocations": [
+                  {
+                    "en": "digital games",
+                    "vi": "trò chơi điện tử"
+                  },
+                  {
+                    "en": "physical activities",
+                    "vi": "các hoạt động thể chất"
+                  }
+                ],
+                "evidence_en": "Colourful graphics, sound effects, and exciting challenges create an enjoyable entertainment experience. Rewards, scores, and new levels provide an immediate sense of achievement, encouraging children to keep playing.",
+                "evidence_vi": "Hình ảnh sinh động, hiệu ứng âm thanh và những thử thách hấp dẫn tạo ra trải nghiệm giải trí thú vị. Các phần thưởng, điểm số và cấp độ mới mang lại cảm giác thành tựu ngay lập tức, khuyến khích trẻ tiếp tục chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sound effects",
+                      "vi": "hiệu ứng âm thanh"
+                    },
+                    {
+                      "en": "exciting challenges",
+                      "vi": "những thử thách thú vị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "instant rewards",
+                      "vi": "phần thưởng tức thì"
+                    },
+                    {
+                      "en": "a sense of achievement",
+                      "vi": "cảm giác đạt được thành tựu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: DỄ DÀNG TIẾP CẬN CÁC THIẾT BỊ KỸ THUẬT SỐ (EASY ACCESS TO DIGITAL DEVICES)",
+                "point_en": "The widespread availability of digital devices allows children to access digital games at any time.",
+                "point_vi": "Sự phổ biến của các thiết bị kỹ thuật số khiến trẻ dễ dàng tiếp cận trò chơi điện tử bất cứ lúc nào.",
+                "point_collocations": [
+                  {
+                    "en": "digital devices",
+                    "vi": "thiết bị kỹ thuật số"
+                  }
+                ],
+                "evidence_en": "Many families own smartphones, tablets, and computers that children can use for entertainment. Online games and mobile applications allow children to play at home without preparing for or travelling to another location.",
+                "evidence_vi": "Nhiều gia đình sở hữu điện thoại thông minh, máy tính bảng và máy tính có thể được trẻ sử dụng để giải trí. Các trò chơi trực tuyến và ứng dụng di động cho phép trẻ chơi ở nhà mà không cần chuẩn bị hoặc di chuyển đến địa điểm khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "easy access to technology",
+                      "vi": "dễ dàng tiếp cận công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gaming consoles",
+                      "vi": "máy chơi game"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: THIẾU SỰ GIÁM SÁT VÀ KIỂM SOÁT THỜI GIAN SỬ DỤNG THIẾT BỊ (LACK OF PARENTAL SUPERVISION AND SCREEN-TIME CONTROL)",
+                "point_en": "A lack of parental supervision contributes to the amount of time children spend playing digital games.",
+                "point_vi": "Việc thiếu sự giám sát của cha mẹ góp phần làm gia tăng thời gian trẻ dành cho trò chơi điện tử.",
+                "point_collocations": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "Parents are busy with work and family responsibilities, so they cannot regularly monitor their children's online activities. Without clear screen-time limits, children may develop the habit of playing games for several hours at a time.",
+                "evidence_vi": "Cha mẹ bận rộn với công việc và các trách nhiệm gia đình nên không thể thường xuyên theo dõi hoạt động trực tuyến của con. Khi không có giới hạn rõ ràng về thời gian sử dụng thiết bị, trẻ dễ hình thành thói quen chơi game trong nhiều giờ liên tục.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "monitor screen time",
+                      "vi": "theo dõi thời gian sử dụng màn hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "screen-time limits",
+                      "vi": "giới hạn thời gian sử dụng màn hình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: THIẾU CƠ SỞ VẬT CHẤT NGOÀI TRỜI VÀ LO NGẠI VỀ AN TOÀN (LIMITED OUTDOOR FACILITIES AND SAFETY CONCERNS)",
+                "point_en": "A lack of suitable recreational facilities and safety concerns discourage children from taking part in physical activities.",
+                "point_vi": "Việc thiếu địa điểm vui chơi phù hợp và những lo ngại về an toàn khiến trẻ ít tham gia hoạt động thể chất.",
+                "point_collocations": [
+                  {
+                    "en": "outdoor recreational facilities",
+                    "vi": "cơ sở vui chơi giải trí ngoài trời"
+                  },
+                  {
+                    "en": "safety concerns",
+                    "vi": "những lo ngại về an toàn"
+                  }
+                ],
+                "evidence_en": "Some residential areas lack parks, sports facilities, and playgrounds designed for children. Parents may not allow their children to go outside frequently because they are concerned about traffic accidents and other risks.",
+                "evidence_vi": "Một số khu dân cư thiếu công viên, sân thể thao và khu vui chơi dành riêng cho trẻ em. Cha mẹ có thể không cho con ra ngoài thường xuyên vì lo ngại tai nạn giao thông hoặc các nguy cơ khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "playgrounds",
+                      "vi": "sân chơi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "safety concerns",
+                      "vi": "những lo ngại về an toàn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: ẢNH HƯỞNG TỪ BẠN BÈ VÀ VĂN HÓA CHƠI GAME (PEER INFLUENCE AND GAMING CULTURE)",
+                "point_en": "Peer influence and online gaming culture can encourage children to spend more time playing digital games.",
+                "point_vi": "Ảnh hưởng từ bạn bè và văn hóa chơi game trực tuyến có thể khiến trẻ dành nhiều thời gian hơn cho trò chơi điện tử.",
+                "point_collocations": [
+                  {
+                    "en": "peer influence",
+                    "vi": "ảnh hưởng từ bạn bè"
+                  },
+                  {
+                    "en": "gaming culture",
+                    "vi": "văn hóa chơi game"
+                  }
+                ],
+                "evidence_en": "Children want to join popular games so they can interact with friends and maintain their relationships. Multiplayer games and online competitions create a sense of competition and connection, making it difficult for children to stop playing.",
+                "evidence_vi": "Trẻ muốn tham gia những trò chơi phổ biến để có thể giao lưu và duy trì mối quan hệ với bạn bè. Các trò chơi nhiều người chơi và hoạt động thi đấu trực tuyến tạo cảm giác cạnh tranh và gắn kết, khiến trẻ khó ngừng chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "peer influence",
+                      "vi": "ảnh hưởng từ bạn bè"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "multiplayer games",
+                      "vi": "trò chơi nhiều người chơi"
+                    },
+                    {
+                      "en": "online competitions",
+                      "vi": "các cuộc thi trực tuyến"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: SỰ GIÁM SÁT VÀ GIỚI HẠN THỜI GIAN SỬ DỤNG THIẾT BỊ TỪ CHA MẸ (PARENTAL SUPERVISION AND SCREEN-TIME LIMITS)",
+                "point_en": "Parents should actively monitor their children's use of digital devices and establish limits on gaming time.",
+                "point_vi": "Cha mẹ nên chủ động giám sát việc sử dụng thiết bị kỹ thuật số và thiết lập giới hạn thời gian chơi game cho trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "monitor screen time",
+                    "vi": "theo dõi thời gian sử dụng màn hình"
+                  },
+                  {
+                    "en": "set time limits",
+                    "vi": "đặt ra giới hạn thời gian"
+                  }
+                ],
+                "evidence_en": "They can establish clear rules about the amount of time children spend using smartphones, tablets, and computers each day. Parents should also encourage their children to participate in outdoor activities after school instead of continuing to play games.",
+                "evidence_vi": "Họ có thể đặt ra những quy định cụ thể về thời gian sử dụng điện thoại, máy tính bảng và máy tính mỗi ngày. Cha mẹ cũng nên khuyến khích con tham gia các hoạt động ngoài trời sau giờ học thay vì tiếp tục chơi game.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "screen-time limits",
+                      "vi": "giới hạn thời gian sử dụng màn hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce screen time",
+                      "vi": "giảm thời gian sử dụng màn hình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: CHƯƠNG TRÌNH THỂ THAO VÀ HOẠT ĐỘNG NGOẠI KHÓA Ở TRƯỜNG (SCHOOL SPORTS PROGRAMMES AND EXTRACURRICULAR ACTIVITIES)",
+                "point_en": "Schools should expand sports programmes and extracurricular activities to encourage children to be physically active.",
+                "point_vi": "Các trường học nên mở rộng chương trình thể thao và hoạt động ngoại khóa để thu hút trẻ tham gia vận động.",
+                "point_collocations": [
+                  {
+                    "en": "school sports programmes",
+                    "vi": "các chương trình thể thao ở trường"
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa"
+                  }
+                ],
+                "evidence_en": "Schools can organize football, basketball, and badminton clubs as well as sports competitions. These activities help students improve their physical fitness, teamwork skills, and team spirit.",
+                "evidence_vi": "Nhà trường có thể tổ chức các câu lạc bộ bóng đá, bóng rổ, cầu lông và các cuộc thi thể thao. Những hoạt động này giúp học sinh phát triển thể lực, kỹ năng làm việc nhóm và tinh thần đồng đội.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sports clubs",
+                      "vi": "câu lạc bộ thể thao"
+                    },
+                    {
+                      "en": "sports competitions",
+                      "vi": "các cuộc thi thể thao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "encourage physical activity",
+                      "vi": "khuyến khích hoạt động thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: ĐẦU TƯ VÀO CƠ SỞ VẬT CHẤT VUI CHƠI NGOÀI TRỜI (INVESTMENT IN OUTDOOR RECREATIONAL FACILITIES)",
+                "point_en": "Local authorities should invest more in recreational areas and sports facilities for children.",
+                "point_vi": "Chính quyền địa phương nên đầu tư thêm vào các khu vui chơi và cơ sở thể thao dành cho trẻ em.",
+                "point_collocations": [
+                  {
+                    "en": "outdoor recreational facilities",
+                    "vi": "cơ sở vui chơi giải trí ngoài trời"
+                  }
+                ],
+                "evidence_en": "Building parks, playgrounds, and sports grounds in residential areas gives children more places to exercise. Safe and accessible facilities may encourage parents to let their children participate in outdoor activities more regularly.",
+                "evidence_vi": "Việc xây dựng công viên, sân chơi và sân thể thao ở khu dân cư giúp trẻ có nhiều địa điểm để vận động. Những cơ sở vật chất an toàn và dễ tiếp cận có thể khuyến khích phụ huynh cho con tham gia hoạt động ngoài trời thường xuyên hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "invest in public playgrounds",
+                      "vi": "đầu tư vào sân chơi công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "safe recreational spaces",
+                      "vi": "không gian vui chơi an toàn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: GIA ĐÌNH CÙNG THAM GIA HOẠT ĐỘNG THỂ CHẤT (FAMILY PARTICIPATION IN PHYSICAL ACTIVITIES)",
+                "point_en": "Parents should set a good example and actively participate in physical activities with their children.",
+                "point_vi": "Cha mẹ nên làm gương và chủ động tham gia các hoạt động thể chất cùng con.",
+                "point_collocations": [
+                  {
+                    "en": "set a good example",
+                    "vi": "làm gương tốt"
+                  },
+                  {
+                    "en": "family participation",
+                    "vi": "sự tham gia của gia đình"
+                  }
+                ],
+                "evidence_en": "Families can organize activities such as walking, cycling, swimming, or playing sports at weekends. Parental involvement makes children enjoy these activities more and develop long-term exercise habits.",
+                "evidence_vi": "Các gia đình có thể tổ chức những hoạt động như đi bộ, đạp xe, bơi lội hoặc chơi thể thao vào cuối tuần. Sự tham gia của cha mẹ giúp trẻ cảm thấy vui vẻ hơn và hình thành thói quen vận động lâu dài.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor sports",
+                      "vi": "các môn thể thao ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop healthy habits",
+                      "vi": "hình thành thói quen lành mạnh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: GIÁO DỤC THỂ CHẤT VÀ NÂNG CAO NHẬN THỨC VỀ SỨC KHỎE (PHYSICAL EDUCATION AND HEALTH AWARENESS)",
+                "point_en": "Schools should strengthen physical education and raise children's awareness of the harmful effects of spending too much time in front of screens.",
+                "point_vi": "Nhà trường cần tăng cường giáo dục thể chất và nâng cao nhận thức của trẻ về tác hại của việc ngồi quá lâu trước màn hình.",
+                "point_collocations": [
+                  {
+                    "en": "physical education",
+                    "vi": "giáo dục thể chất"
+                  },
+                  {
+                    "en": "raise children's awareness",
+                    "vi": "nâng cao nhận thức của trẻ"
+                  }
+                ],
+                "evidence_en": "Teachers can explain that a lack of physical activity increases the risk of being overweight, obesity, and other health problems. Health education can help children understand the importance of balancing screen time with physical activity.",
+                "evidence_vi": "Giáo viên có thể giải thích rằng thiếu vận động làm tăng nguy cơ thừa cân, béo phì và các vấn đề sức khỏe khác. Các bài học về sức khỏe có thể giúp trẻ hiểu tầm quan trọng của việc cân bằng giữa thời gian sử dụng thiết bị và hoạt động thể chất.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "health awareness",
+                      "vi": "nhận thức về sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balance screen time and exercise",
+                      "vi": "cân bằng thời gian sử dụng màn hình và vận động"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "digital games",
+              "vi": "trò chơi điện tử",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "physical activities",
+              "vi": "các hoạt động thể chất",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "outdoor sports",
+              "vi": "các môn thể thao ngoài trời",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "screen time",
+              "vi": "thời gian sử dụng màn hình",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "digital devices",
+              "vi": "thiết bị kỹ thuật số",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "gaming consoles",
+              "vi": "máy chơi game",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "attractive graphics",
+              "vi": "hình ảnh đồ họa hấp dẫn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "sound effects",
+              "vi": "hiệu ứng âm thanh",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "exciting challenges",
+              "vi": "những thử thách thú vị",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "parental involvement",
+              "vi": "sự tham gia của cha mẹ",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "set time limits",
+              "vi": "đặt ra giới hạn thời gian",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "monitor screen time",
+              "vi": "theo dõi thời gian sử dụng màn hình",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "encourage physical activity",
+              "vi": "khuyến khích hoạt động thể chất",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "school sports programmes",
+              "vi": "các chương trình thể thao ở trường",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "extracurricular activities",
+              "vi": "hoạt động ngoại khóa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "sports clubs",
+              "vi": "câu lạc bộ thể thao",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "sports competitions",
+              "vi": "các cuộc thi thể thao",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "outdoor recreational facilities",
+              "vi": "cơ sở vui chơi giải trí ngoài trời",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "attractive",
+                "ipa": "/əˈtræktɪv/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "hấp dẫn, thu hút",
+                "example_en": "Digital games are very attractive to young children because of their bright colours.",
+                "example_vi": "Trò chơi điện tử rất hấp dẫn trẻ nhỏ nhờ màu sắc tươi sáng.",
+                "word_family": [
+                  {
+                    "word": "attract",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "attraction",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "graphics",
+                "ipa": "/ˈɡræfɪks/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "đồ họa, hình ảnh hiển thị",
+                "example_en": "Modern video games use colourful graphics to keep young players interested.",
+                "example_vi": "Trò chơi điện tử hiện đại sử dụng đồ họa nhiều màu sắc để thu hút người chơi nhỏ tuổi.",
+                "word_family": []
+              },
+              {
+                "word": "supervision",
+                "ipa": "/ˌsuːpəˈvɪʒn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự giám sát",
+                "example_en": "Without close parental supervision, children often play games late into the night.",
+                "example_vi": "Nếu không có sự giám sát sát sao của cha mẹ, trẻ thường chơi game đến khuya.",
+                "word_family": [
+                  {
+                    "word": "supervise",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "monitor",
+                "ipa": "/ˈmɒnɪtər/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "theo dõi, giám sát",
+                "example_en": "Parents should monitor how many hours their children spend on tablets each day.",
+                "example_vi": "Cha mẹ nên theo dõi số giờ con dành cho máy tính bảng mỗi ngày.",
+                "word_family": []
+              },
+              {
+                "word": "recreational",
+                "ipa": "/ˌrekriˈeɪʃənl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "thuộc về vui chơi, giải trí",
+                "example_en": "Safe recreational areas encourage children to play outdoors after school.",
+                "example_vi": "Các khu vui chơi giải trí an toàn khuyến khích trẻ chơi ngoài trời sau giờ học.",
+                "word_family": [
+                  {
+                    "word": "recreation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "accessible",
+                "ipa": "/əkˈsesəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "dễ tiếp cận",
+                "example_en": "Local parks should be safe and easily accessible for families with young children.",
+                "example_vi": "Công viên địa phương nên an toàn và dễ tiếp cận cho các gia đình có con nhỏ.",
+                "word_family": [
+                  {
+                    "word": "access",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "peer",
+                "ipa": "/pɪər/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "bạn đồng trang lứa",
+                "example_en": "Children often play popular online games to stay connected with their peers.",
+                "example_vi": "Trẻ em thường chơi các trò chơi trực tuyến phổ biến để giữ kết nối với bạn đồng trang lứa.",
+                "word_family": []
+              },
+              {
+                "word": "multiplayer",
+                "ipa": "/ˌmʌltiˈpleɪər/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "nhiều người chơi",
+                "example_en": "Multiplayer games allow classmates to compete together from their own homes.",
+                "example_vi": "Trò chơi nhiều người chơi cho phép bạn cùng lớp thi đấu với nhau ngay tại nhà.",
+                "word_family": []
+              },
+              {
+                "word": "achievement",
+                "ipa": "/əˈtʃiːvmənt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thành tựu, cảm giác đạt được kết quả",
+                "example_en": "Winning points and new levels gives young players a quick sense of achievement.",
+                "example_vi": "Giành điểm số và lên cấp độ mới mang lại cho người chơi nhỏ tuổi cảm giác thành tựu tức thì.",
+                "word_family": [
+                  {
+                    "word": "achieve",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "availability",
+                "ipa": "/əˌveɪləˈbɪləti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự sẵn có, mức độ phổ biến",
+                "example_en": "The wide availability of smartphones makes gaming very convenient for children.",
+                "example_vi": "Sự sẵn có rộng rãi của điện thoại thông minh khiến việc chơi game rất tiện lợi cho trẻ.",
+                "word_family": [
+                  {
+                    "word": "available",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "extracurricular",
+                "ipa": "/ˌekstrəkəˈrɪkjələr/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "ngoại khóa",
+                "example_en": "Schools can offer fun extracurricular sports clubs after regular classes.",
+                "example_vi": "Trường học có thể tổ chức các câu lạc bộ thể thao ngoại khóa thú vị sau giờ học chính khóa.",
+                "word_family": []
+              },
+              {
+                "word": "involvement",
+                "ipa": "/ɪnˈvɒlvmənt/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự tham gia, gắn kết",
+                "example_en": "Active parental involvement makes outdoor games much more enjoyable for children.",
+                "example_vi": "Sự tham gia tích cực của cha mẹ khiến các trò chơi ngoài trời thú vị hơn nhiều đối với trẻ.",
+                "word_family": [
+                  {
+                    "word": "involve",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "habit",
+                "ipa": "/ˈhæbɪt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thói quen",
+                "example_en": "Regular weekend cycling helps children build a healthy exercise habit.",
+                "example_vi": "Đạp xe đều đặn vào cuối tuần giúp trẻ hình thành thói quen vận động lành mạnh.",
+                "word_family": []
+              },
+              {
+                "word": "obesity",
+                "ipa": "/əʊˈbiːsəti/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "bệnh béo phì",
+                "example_en": "Sitting in front of screens for hours every day increases the risk of childhood obesity.",
+                "example_vi": "Ngồi trước màn hình nhiều giờ mỗi ngày làm tăng nguy cơ béo phì ở trẻ em.",
+                "word_family": [
+                  {
+                    "word": "obese",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "overweight",
+                "ipa": "/ˌəʊvəˈweɪt/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "thừa cân",
+                "example_en": "Children can become overweight if they rarely take part in physical exercise.",
+                "example_vi": "Trẻ em có thể bị thừa cân nếu hiếm khi tham gia vận động thể chất.",
+                "word_family": []
+              },
+              {
+                "word": "fitness",
+                "ipa": "/ˈfɪtnəs/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thể lực, sự cân đối khỏe mạnh",
+                "example_en": "Team sports like football and basketball improve students' physical fitness.",
+                "example_vi": "Các môn thể thao đồng đội như bóng đá và bóng rổ giúp cải thiện thể lực của học sinh.",
+                "word_family": [
+                  {
+                    "word": "fit",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "digital_games_causes",
+                "badge": "NGUYÊN NHÂN (CAUSES)",
+                "theme": "Causes – Nguyên nhân trẻ thích chơi game hơn vận động",
+                "color": "amber",
+                "cards": [
+                  {
+                    "en": "digital games",
+                    "vi": "trò chơi điện tử",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many children prefer digital games to outdoor sports in their free time.",
+                    "example_vi": "Nhiều trẻ em thích trò chơi điện tử hơn các môn thể thao ngoài trời vào thời gian rảnh."
+                  },
+                  {
+                    "en": "physical activities",
+                    "vi": "các hoạt động thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Regular physical activities help children grow strong and stay energetic.",
+                    "example_vi": "Các hoạt động thể chất đều đặn giúp trẻ phát triển khỏe mạnh và tràn đầy năng lượng."
+                  },
+                  {
+                    "en": "outdoor sports",
+                    "vi": "các môn thể thao ngoài trời",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Playing outdoor sports gives students fresh air and teamwork practice.",
+                    "example_vi": "Chơi các môn thể thao ngoài trời mang lại cho học sinh không khí trong lành và kỹ năng làm việc nhóm."
+                  },
+                  {
+                    "en": "screen time",
+                    "vi": "thời gian sử dụng màn hình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Too much screen time can harm children's eyesight and sleep quality.",
+                    "example_vi": "Quá nhiều thời gian sử dụng màn hình có thể gây hại cho thị lực và chất lượng giấc ngủ của trẻ."
+                  },
+                  {
+                    "en": "digital devices",
+                    "vi": "thiết bị kỹ thuật số",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Most modern households have several digital devices for work and leisure.",
+                    "example_vi": "Hầu hết các gia đình hiện đại đều có nhiều thiết bị kỹ thuật số cho công việc và giải trí."
+                  },
+                  {
+                    "en": "gaming consoles",
+                    "vi": "máy chơi game",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Some children spend whole weekends playing on gaming consoles in their bedrooms.",
+                    "example_vi": "Một số trẻ dành trọn cuối tuần chơi trên máy chơi game trong phòng ngủ."
+                  },
+                  {
+                    "en": "attractive graphics",
+                    "vi": "hình ảnh đồ họa hấp dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Attractive graphics immediately capture children's attention when they open a game.",
+                    "example_vi": "Hình ảnh đồ họa hấp dẫn lập tức thu hút sự chú ý của trẻ khi mở trò chơi."
+                  },
+                  {
+                    "en": "sound effects",
+                    "vi": "hiệu ứng âm thanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Lively sound effects make video games feel more exciting than simple indoor play.",
+                    "example_vi": "Hiệu ứng âm thanh sống động khiến trò chơi điện tử thú vị hơn các trò chơi trong nhà đơn giản."
+                  },
+                  {
+                    "en": "exciting challenges",
+                    "vi": "những thử thách thú vị",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Exciting challenges push young players to keep trying until they win.",
+                    "example_vi": "Những thử thách thú vị thúc đẩy người chơi nhỏ tuổi tiếp tục thử cho đến khi chiến thắng."
+                  },
+                  {
+                    "en": "instant rewards",
+                    "vi": "phần thưởng tức thì",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Digital games offer instant rewards like coins and badges after every short match.",
+                    "example_vi": "Trò chơi điện tử mang lại phần thưởng tức thì như xu và huy hiệu sau mỗi trận ngắn."
+                  },
+                  {
+                    "en": "a sense of achievement",
+                    "vi": "cảm giác đạt được thành tựu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Reaching a new level gives children a strong sense of achievement.",
+                    "example_vi": "Đạt đến cấp độ mới mang lại cho trẻ cảm giác đạt được thành tựu mạnh mẽ."
+                  },
+                  {
+                    "en": "easy access to technology",
+                    "vi": "dễ dàng tiếp cận công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Easy access to technology allows kids to start playing games in seconds.",
+                    "example_vi": "Dễ dàng tiếp cận công nghệ cho phép trẻ bắt đầu chơi game chỉ trong vài giây."
+                  },
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A lack of parental supervision often leads to excessive gaming at home.",
+                    "example_vi": "Thiếu sự giám sát của cha mẹ thường dẫn đến tình trạng chơi game quá mức tại nhà."
+                  },
+                  {
+                    "en": "screen-time limits",
+                    "vi": "giới hạn thời gian sử dụng màn hình",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Without clear screen-time limits, children rarely stop playing on their own.",
+                    "example_vi": "Nếu không có giới hạn thời gian sử dụng màn hình rõ ràng, trẻ hiếm khi tự dừng chơi."
+                  },
+                  {
+                    "en": "outdoor facilities",
+                    "vi": "cơ sở vật chất ngoài trời",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Crowded urban neighbourhoods often lack safe outdoor facilities for children.",
+                    "example_vi": "Các khu dân cư đô thị đông đúc thường thiếu cơ sở vật chất ngoài trời an toàn cho trẻ."
+                  },
+                  {
+                    "en": "playgrounds",
+                    "vi": "sân chơi",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Children stay indoors more often when there are no clean playgrounds nearby.",
+                    "example_vi": "Trẻ ở trong nhà nhiều hơn khi không có sân chơi sạch sẽ ở gần."
+                  },
+                  {
+                    "en": "safety concerns",
+                    "vi": "những lo ngại về an toàn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Heavy traffic and safety concerns make some parents keep their children inside.",
+                    "example_vi": "Giao thông đông đúc và những lo ngại về an toàn khiến một số cha mẹ giữ con ở trong nhà."
+                  },
+                  {
+                    "en": "peer influence",
+                    "vi": "ảnh hưởng từ bạn bè",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Peer influence encourages children to download the same mobile games as their classmates.",
+                    "example_vi": "Ảnh hưởng từ bạn bè khuyến khích trẻ tải về cùng các trò chơi di động như bạn cùng lớp."
+                  },
+                  {
+                    "en": "multiplayer games",
+                    "vi": "trò chơi nhiều người chơi",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Multiplayer games make it hard for children to leave a match before it ends.",
+                    "example_vi": "Trò chơi nhiều người chơi khiến trẻ khó rời trận đấu trước khi kết thúc."
+                  },
+                  {
+                    "en": "online competitions",
+                    "vi": "các cuộc thi trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online competitions keep young players glued to their screens for hours.",
+                    "example_vi": "Các cuộc thi trực tuyến khiến người chơi nhỏ tuổi dán mắt vào màn hình hàng giờ liền."
+                  },
+                  {
+                    "en": "gaming culture",
+                    "vi": "văn hóa chơi game",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Modern gaming culture has become a common topic of conversation among school friends.",
+                    "example_vi": "Văn hóa chơi game hiện đại đã trở thành chủ đề trò chuyện phổ biến giữa bạn bè ở trường."
+                  }
+                ]
+              },
+              {
+                "id": "digital_games_solutions",
+                "badge": "GIẢI PHÁP (SOLUTIONS)",
+                "theme": "Solutions – Giải pháp khuyến khích trẻ vận động",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "parental involvement",
+                    "vi": "sự tham gia của cha mẹ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Parental involvement encourages children to enjoy outdoor sports more regularly.",
+                    "example_vi": "Sự tham gia của cha mẹ khuyến khích trẻ yêu thích thể thao ngoài trời thường xuyên hơn."
+                  },
+                  {
+                    "en": "set time limits",
+                    "vi": "đặt ra giới hạn thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Parents should set time limits on video games during school nights.",
+                    "example_vi": "Cha mẹ nên đặt ra giới hạn thời gian chơi trò chơi điện tử vào các buổi tối đi học."
+                  },
+                  {
+                    "en": "monitor screen time",
+                    "vi": "theo dõi thời gian sử dụng màn hình",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Families can use simple schedules to monitor screen time fairly.",
+                    "example_vi": "Các gia đình có thể dùng lịch trình đơn giản để theo dõi thời gian sử dụng màn hình một cách công bằng."
+                  },
+                  {
+                    "en": "encourage physical activity",
+                    "vi": "khuyến khích hoạt động thể chất",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Teachers and parents should work together to encourage physical activity every day.",
+                    "example_vi": "Giáo viên và cha mẹ nên phối hợp để khuyến khích hoạt động thể chất mỗi ngày."
+                  },
+                  {
+                    "en": "school sports programmes",
+                    "vi": "các chương trình thể thao ở trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Better school sports programmes give every student a chance to stay active.",
+                    "example_vi": "Các chương trình thể thao ở trường tốt hơn mang lại cho mọi học sinh cơ hội vận động."
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Interesting extracurricular activities keep children busy away from smartphones.",
+                    "example_vi": "Các hoạt động ngoại khóa thú vị giúp trẻ bận rộn và rời xa điện thoại thông minh."
+                  },
+                  {
+                    "en": "sports clubs",
+                    "vi": "câu lạc bộ thể thao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Joining school sports clubs helps children make active new friends.",
+                    "example_vi": "Tham gia câu lạc bộ thể thao ở trường giúp trẻ kết thêm nhiều bạn bè năng động."
+                  },
+                  {
+                    "en": "sports competitions",
+                    "vi": "các cuộc thi thể thao",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Friendly sports competitions motivate students to practise regularly.",
+                    "example_vi": "Các cuộc thi thể thao thân thiện tạo động lực cho học sinh luyện tập thường xuyên."
+                  },
+                  {
+                    "en": "outdoor recreational facilities",
+                    "vi": "cơ sở vui chơi giải trí ngoài trời",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Cities need more outdoor recreational facilities in crowded residential districts.",
+                    "example_vi": "Các thành phố cần thêm cơ sở vui chơi giải trí ngoài trời tại các khu dân cư đông đúc."
+                  },
+                  {
+                    "en": "invest in public playgrounds",
+                    "vi": "đầu tư vào sân chơi công cộng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Local governments should invest in public playgrounds for neighbourhood children.",
+                    "example_vi": "Chính quyền địa phương nên đầu tư vào sân chơi công cộng cho trẻ em trong khu dân cư."
+                  },
+                  {
+                    "en": "safe recreational spaces",
+                    "vi": "không gian vui chơi an toàn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Parents feel more comfortable when there are safe recreational spaces near home.",
+                    "example_vi": "Cha mẹ yên tâm hơn khi có không gian vui chơi an toàn ở gần nhà."
+                  },
+                  {
+                    "en": "family participation",
+                    "vi": "sự tham gia của gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Family participation turns simple weekend walks into joyful memories.",
+                    "example_vi": "Sự tham gia của gia đình biến những buổi đi bộ cuối tuần đơn giản thành kỷ niệm vui."
+                  },
+                  {
+                    "en": "set a good example",
+                    "vi": "làm gương tốt",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Parents can set a good example by putting away phones and exercising together.",
+                    "example_vi": "Cha mẹ có thể làm gương tốt bằng cách cất điện thoại và cùng nhau tập thể dục."
+                  },
+                  {
+                    "en": "develop healthy habits",
+                    "vi": "hình thành thói quen lành mạnh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Early sports training helps children develop healthy habits for adult life.",
+                    "example_vi": "Rèn luyện thể thao sớm giúp trẻ hình thành thói quen lành mạnh cho cuộc sống sau này."
+                  },
+                  {
+                    "en": "physical education",
+                    "vi": "giáo dục thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Schools should make physical education classes more engaging and varied.",
+                    "example_vi": "Nhà trường nên làm cho các tiết giáo dục thể chất sinh động và đa dạng hơn."
+                  },
+                  {
+                    "en": "health awareness",
+                    "vi": "nhận thức về sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Better health awareness helps young people make smarter daily choices.",
+                    "example_vi": "Nhận thức về sức khỏe tốt hơn giúp người trẻ đưa ra những lựa chọn hằng ngày thông minh hơn."
+                  },
+                  {
+                    "en": "raise children's awareness",
+                    "vi": "nâng cao nhận thức của trẻ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Health lessons can raise children's awareness of the risks of sitting too long.",
+                    "example_vi": "Các bài học về sức khỏe có thể nâng cao nhận thức của trẻ về nguy cơ ngồi quá lâu."
+                  },
+                  {
+                    "en": "maintain a healthy lifestyle",
+                    "vi": "duy trì lối sống lành mạnh",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Daily exercise and good sleep help children maintain a healthy lifestyle.",
+                    "example_vi": "Vận động hằng ngày và ngủ đủ giấc giúp trẻ duy trì lối sống lành mạnh."
+                  },
+                  {
+                    "en": "reduce screen time",
+                    "vi": "giảm thời gian sử dụng màn hình",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Outdoor hobbies are an effective way to reduce screen time at weekends.",
+                    "example_vi": "Các sở thích ngoài trời là cách hiệu quả để giảm thời gian sử dụng màn hình vào cuối tuần."
+                  },
+                  {
+                    "en": "balance screen time and exercise",
+                    "vi": "cân bằng thời gian sử dụng màn hình và vận động",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Children should learn how to balance screen time and exercise every day.",
+                    "example_vi": "Trẻ em nên học cách cân bằng thời gian sử dụng màn hình và vận động mỗi ngày."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>children preferring digital games to physical activities</strong> has become a common issue in many families. Instead of playing outdoors, many young people spend hours on phones, tablets, and computers. <strong>This essay will discuss the main causes of this trend and suggest some effective solutions.</strong>\n\n<strong>This problem can be caused by several factors.</strong> One major cause is that <strong><em>digital games attract children because they provide a lot of fun and entertainment</em></strong>. Attractive graphics, exciting sounds, and interesting challenges make children want to play regularly. Another contributing factor is that <strong><em>children can easily choose digital games because technological devices are becoming more common</em></strong>. They can play games on smartphones, tablets, or computers at home at any time. A further reason is that <strong><em>a lack of parental supervision causes children to spend too much time playing games</em></strong>. Parents are busy with work, so they do not regularly control their children's screen time.\n\n<strong>To solve this problem, several practical measures should be taken.</strong> First, <strong><em>parents should control the amount of time children spend using electronic devices</em></strong>. They can set daily limits on gaming time and encourage their children to take part in outdoor activities. Second, <strong><em>schools should organize more sports activities to encourage children to exercise</em></strong>. Students can take part in sports such as football, basketball, and badminton after class. Finally, <strong><em>local authorities should build more parks and playgrounds for children</em></strong>. These places provide safe spaces for children to play and exercise regularly.\n\nIn conclusion, <strong>children preferring digital games to physical activities</strong> is mainly caused by exciting games, easy access to devices, and limited parental supervision. By combining family limits, school sports, and safer playgrounds, adults can help children stay active and healthy.",
+          "translation_b1": "Trong những năm gần đây, việc <strong>trẻ em thích chơi trò chơi điện tử hơn tham gia các hoạt động thể chất</strong> đã trở thành một vấn đề phổ biến trong nhiều gia đình. Thay vì vui chơi ngoài trời, nhiều bạn nhỏ dành hàng giờ trên điện thoại, máy tính bảng và máy tính. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của xu hướng này và đề xuất một số giải pháp hiệu quả.</strong>\n\n<strong>Vấn đề này có thể xuất phát từ một số nguyên nhân.</strong> Một nguyên nhân lớn là <strong><em>trò chơi điện tử hấp dẫn trẻ em vì chúng mang lại nhiều niềm vui và sự giải trí</em></strong>. Những hình ảnh đẹp, âm thanh sống động và các thử thách thú vị khiến trẻ muốn chơi thường xuyên. Một yếu tố góp phần khác là <strong><em>trẻ em dễ lựa chọn trò chơi điện tử vì các thiết bị công nghệ ngày càng phổ biến</em></strong>. Các em có thể chơi game trên điện thoại thông minh, máy tính bảng hoặc máy tính tại nhà bất cứ lúc nào. Một lý do nữa là <strong><em>việc thiếu sự giám sát của cha mẹ khiến trẻ dành quá nhiều thời gian chơi game</em></strong>. Cha mẹ bận rộn với công việc nên không thường xuyên kiểm soát thời gian sử dụng thiết bị của con.\n\n<strong>Để giải quyết vấn đề này, cần thực hiện một số biện pháp thiết thực.</strong> Trước hết, <strong><em>cha mẹ nên kiểm soát thời gian trẻ sử dụng các thiết bị điện tử</em></strong>. Họ có thể đặt giới hạn thời gian chơi game mỗi ngày và khuyến khích con tham gia các hoạt động ngoài trời. Thứ hai, <strong><em>trường học nên tổ chức nhiều hoạt động thể thao để khuyến khích trẻ vận động</em></strong>. Học sinh có thể tham gia các môn thể thao như bóng đá, bóng rổ và cầu lông sau giờ học. Cuối cùng, <strong><em>chính quyền địa phương nên xây dựng thêm công viên và sân chơi cho trẻ em</em></strong>. Những địa điểm này tạo không gian an toàn để trẻ vui chơi và tập thể dục đều đặn.\n\nTóm lại, việc <strong>trẻ em thích chơi trò chơi điện tử hơn hoạt động thể chất</strong> chủ yếu bắt nguồn từ sức hấp dẫn của game, sự phổ biến của thiết bị và việc thiếu giám sát từ cha mẹ. Bằng cách kết hợp giới hạn từ gia đình, thể thao học đường và sân chơi an toàn hơn, người lớn có thể giúp trẻ luôn năng động và khỏe mạnh.",
+          "sample_b2": "In today's digital age, <strong>children preferring digital games to physical activities</strong> has become a growing concern for parents, teachers, and health experts. Rather than playing outdoor sports, many youngsters spend hours in front of screens every day. <strong>This essay will examine the key causes of this trend and propose practical solutions to address it.</strong>\n\n<strong>There are several main reasons behind this shift in children's habits.</strong> One major cause is <strong><em>the strong appeal and instant rewards of digital games</em></strong>. Colourful graphics, lively sound effects, and exciting challenges create an enjoyable experience, while points and new levels give children an immediate sense of achievement. Another contributing factor is <strong><em>a lack of parental supervision and screen-time control</em></strong>. Busy with work and daily responsibilities, many parents cannot regularly monitor online activities, so children easily develop the habit of gaming for hours. A further reason is <strong><em>limited outdoor recreational facilities and safety concerns</em></strong>. Many residential districts lack safe parks and sports grounds, and parents often worry about heavy traffic and other outdoor risks.\n\n<strong>To tackle this issue, families, schools, and local authorities should work together.</strong> First, <strong><em>parents should actively monitor screen time and set clear daily limits</em></strong>. Establishing firm rules for smartphones, tablets, and computers encourages children to spend their afternoons playing outdoors instead of staying glued to screens. Second, <strong><em>schools should expand sports programmes and extracurricular activities</em></strong>. Organizing football, basketball, and badminton clubs as well as friendly competitions helps students build physical fitness, teamwork skills, and team spirit. Finally, <strong><em>local authorities should invest more in safe outdoor recreational facilities</em></strong>. Accessible neighbourhood parks and playgrounds give parents peace of mind and encourage children to exercise more regularly.\n\nIn conclusion, <strong>children choosing digital games over physical activities</strong> stems largely from <strong><em>attractive game design</em></strong>, <strong><em>weak parental supervision</em></strong>, and <strong><em>insufficient outdoor spaces</em></strong>. Through <strong><em>clear screen-time limits</em></strong>, <strong><em>active school sports programmes</em></strong>, and <strong><em>better public playgrounds</em></strong>, society can help children balance screen time with regular exercise.",
+          "translation_b2": "Trong thời đại kỹ thuật số ngày nay, việc <strong>trẻ em thích chơi trò chơi điện tử hơn tham gia các hoạt động thể chất</strong> đã trở thành mối lo ngại ngày càng lớn của phụ huynh, giáo viên và các chuyên gia y tế. Thay vì chơi thể thao ngoài trời, nhiều em nhỏ dành hàng giờ trước màn hình mỗi ngày. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của xu hướng này và đề xuất các giải pháp thiết thực để giải quyết vấn đề.</strong>\n\n<strong>Có một số nguyên nhân chính đứng sau sự thay đổi thói quen này ở trẻ em.</strong> Một nguyên nhân lớn là <strong><em>sức hấp dẫn mạnh mẽ và phần thưởng tức thì của trò chơi điện tử</em></strong>. Hình ảnh nhiều màu sắc, hiệu ứng âm thanh sống động và các thử thách thú vị tạo nên trải nghiệm giải trí hấp dẫn, trong khi điểm số và cấp độ mới mang lại cho trẻ cảm giác thành tựu ngay lập tức. Một yếu tố góp phần khác là <strong><em>thiếu sự giám sát và kiểm soát thời gian sử dụng thiết bị từ cha mẹ</em></strong>. Bận rộn với công việc và trách nhiệm hằng ngày, nhiều cha mẹ không thể thường xuyên theo dõi hoạt động trực tuyến của con, khiến trẻ dễ hình thành thói quen chơi game hàng giờ liền. Một lý do nữa là <strong><em>cơ sở vật chất vui chơi ngoài trời hạn chế và những lo ngại về an toàn</em></strong>. Nhiều khu dân cư thiếu công viên và sân thể thao an toàn, đồng thời phụ huynh thường lo lắng về giao thông đông đúc và các rủi ro ngoài trời khác.\n\n<strong>Để giải quyết vấn đề này, gia đình, nhà trường và chính quyền địa phương cần phối hợp chặt chẽ.</strong> Trước hết, <strong><em>cha mẹ nên chủ động theo dõi thời gian sử dụng màn hình và đặt ra giới hạn rõ ràng hằng ngày</em></strong>. Thiết lập quy định chặt chẽ đối với điện thoại, máy tính bảng và máy tính khuyến khích trẻ dành buổi chiều để vui chơi ngoài trời thay vì dán mắt vào màn hình. Thứ hai, <strong><em>nhà trường nên mở rộng các chương trình thể thao và hoạt động ngoại khóa</em></strong>. Tổ chức câu lạc bộ bóng đá, bóng rổ, cầu lông cũng như các giải thi đấu thân thiện giúp học sinh rèn luyện thể lực, kỹ năng làm việc nhóm và tinh thần đồng đội. Cuối cùng, <strong><em>chính quyền địa phương nên đầu tư nhiều hơn vào cơ sở vui chơi giải trí ngoài trời an toàn</em></strong>. Công viên và sân chơi dễ tiếp cận ngay tại khu dân cư giúp cha mẹ yên tâm và khuyến khích trẻ vận động đều đặn hơn.\n\nTóm lại, việc <strong>trẻ em chọn trò chơi điện tử thay cho hoạt động thể chất</strong> chủ yếu bắt nguồn từ <strong><em>thiết kế trò chơi hấp dẫn</em></strong>, <strong><em>sự giám sát chưa chặt chẽ của cha mẹ</em></strong> và <strong><em>thiếu không gian ngoài trời</em></strong>. Thông qua <strong><em>giới hạn thời gian màn hình rõ ràng</em></strong>, <strong><em>chương trình thể thao học đường sôi nổi</em></strong> và <strong><em>sân chơi công cộng tốt hơn</em></strong>, xã hội có thể giúp trẻ cân bằng giữa thời gian sử dụng màn hình và việc vận động thường xuyên.",
+          "reference_articles": [
+            {
+              "title": "Children, Screen Time, and Physical Activity",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+              "summary": "Khuyến nghị về thời lượng vận động thể chất hằng ngày và giới hạn thời gian ngồi trước màn hình đối với trẻ em và thanh thiếu niên."
+            },
+            {
+              "title": "Helping Children Balance Digital Games and Outdoor Play",
+              "source": "UNICEF Parenting",
+              "url": "https://www.unicef.org/parenting/child-development",
+              "summary": "Hướng dẫn cha mẹ đặt giới hạn thời gian chơi thiết bị điện tử và khuyến khích trẻ tham gia hoạt động ngoài trời an toàn."
+            },
+            {
+              "title": "Physical Activity Guidelines for School-Aged Children",
+              "source": "CDC – Centers for Disease Control and Prevention",
+              "url": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html",
+              "summary": "Phân tích lợi ích của thể thao học đường và vận động cùng gia đình giúp trẻ phát triển thể chất và tinh thần."
+            },
+            {
+              "title": "Screen Time and Children: How to Guide Your Child",
+              "source": "Mayo Clinic",
+              "url": "https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/screen-time/art-20047952",
+              "summary": "Tổng hợp nguyên nhân trẻ dễ cuốn vào trò chơi điện tử và các biện pháp thiết thực để cân bằng thời gian màn hình và vận động."
+            }
+          ]
+        }
       },
       {
         "id": 33,
