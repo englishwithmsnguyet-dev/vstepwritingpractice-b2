@@ -123992,7 +123992,1265 @@ const ESSAY_DATA = [
         "title_vi": "Mua đồ ăn địa phương ở nước ngoài",
         "context": "Many people choose to live, study, or work in foreign countries for a long period of time. When living abroad, they often have the option of buying local foods or purchasing imported foods from their home countries. While many people believe that buying local foods brings several benefits, others argue that it may also have some disadvantages.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of buying local foods while living in a foreign country. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Nhiều người lựa chọn sinh sống, học tập hoặc làm việc ở nước ngoài trong một thời gian dài. Khi sống ở nước ngoài, họ thường có lựa chọn mua thực phẩm địa phương hoặc mua thực phẩm nhập khẩu từ quê nhà. Trong khi nhiều người tin rằng mua thực phẩm địa phương mang lại nhiều lợi ích, những người khác lại cho rằng việc này cũng có một số bất lợi.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những thuận lợi và bất lợi của việc mua thực phẩm địa phương khi sống ở nước ngoài. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Buying reasonably priced local products reduces daily food expenses compared to purchasing imported foods.",
+            "vi": "Mua các sản phẩm địa phương có giá hợp lý giúp giảm chi phí thực phẩm hằng ngày so với mua thực phẩm nhập khẩu."
+          },
+          {
+            "en": "accessing fresh, seasonal produce with higher nutritional value and shorter food transportation",
+            "vi": "tiếp cận nông sản tươi theo mùa có giá trị dinh dưỡng cao hơn và quãng đường vận chuyển ngắn hơn"
+          },
+          {
+            "en": "supporting local farmers, generating income for small shops, and strengthening the local economy",
+            "vi": "hỗ trợ nông dân địa phương, tạo thu nhập cho các cửa hàng nhỏ và thúc đẩy nền kinh tế địa phương"
+          },
+          {
+            "en": "exploring traditional dishes and local cuisine to speed up cultural adaptation in a host country",
+            "vi": "khám phá các món ăn truyền thống và ẩm thực địa phương để thích nghi văn hóa nhanh hơn tại nước sở tại"
+          },
+          {
+            "en": "struggling with unfamiliar flavours and the limited availability of familiar ingredients from home",
+            "vi": "gặp khó khăn với những hương vị lạ và sự thiếu hụt nguyên liệu quen thuộc từ quê nhà"
+          },
+          {
+            "en": "facing challenges related to dietary restrictions, food allergies, and unfamiliar hygiene standards",
+            "vi": "đối mặt với những thách thức liên quan đến hạn chế ăn uống, dị ứng thực phẩm và tiêu chuẩn vệ sinh chưa quen thuộc"
+          },
+          {
+            "en": "dealing with language barriers when reading food labels and checking product information in local shops",
+            "vi": "đối mặt với rào cản ngôn ngữ khi đọc nhãn thực phẩm và kiểm tra thông tin sản phẩm tại các cửa hàng địa phương"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: CHI PHÍ THỰC PHẨM THẤP HƠN (LOWER FOOD COSTS)",
+                "point_en": "Buying local foods can help foreigners save money.",
+                "point_vi": "Mua thực phẩm địa phương có thể giúp người nước ngoài tiết kiệm tiền.",
+                "point_collocations": [
+                  {
+                    "en": "local foods",
+                    "vi": "thực phẩm địa phương"
+                  },
+                  {
+                    "en": "food expenses",
+                    "vi": "chi phí thực phẩm"
+                  }
+                ],
+                "evidence_en": "Local foods are often cheaper than imported products because they do not involve high international transportation costs.",
+                "evidence_vi": "Thực phẩm địa phương thường có giá thấp hơn thực phẩm nhập khẩu vì không phải chịu nhiều chi phí vận chuyển quốc tế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "imported foods",
+                      "vi": "thực phẩm nhập khẩu"
+                    },
+                    {
+                      "en": "transportation costs",
+                      "vi": "chi phí vận chuyển"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: THỰC PHẨM TƯƠI HƠN VÀ GIÁ TRỊ DINH DƯỠNG TỐT HƠN (FRESHER FOOD AND BETTER NUTRITIONAL VALUE)",
+                "point_en": "Local foods can be fresher and retain good nutritional value.",
+                "point_vi": "Thực phẩm địa phương có thể tươi hơn và giữ được giá trị dinh dưỡng tốt.",
+                "point_collocations": [
+                  {
+                    "en": "fresh produce",
+                    "vi": "nông sản tươi"
+                  },
+                  {
+                    "en": "nutritional value",
+                    "vi": "giá trị dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Many vegetables and fruits are produced near consumers, so they do not need to be transported over long distances.",
+                "evidence_vi": "Nhiều loại rau củ và trái cây được sản xuất gần nơi tiêu thụ nên không cần vận chuyển trong thời gian dài.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "seasonal products",
+                      "vi": "sản phẩm theo mùa"
+                    },
+                    {
+                      "en": "food quality",
+                      "vi": "chất lượng thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: HỖ TRỢ NỀN KINH TẾ ĐỊA PHƯƠNG (SUPPORTING THE LOCAL ECONOMY)",
+                "point_en": "Buying local foods helps support businesses and producers in the area.",
+                "point_vi": "Mua thực phẩm địa phương giúp hỗ trợ các doanh nghiệp và người sản xuất trong khu vực.",
+                "point_collocations": [
+                  {
+                    "en": "support local businesses",
+                    "vi": "hỗ trợ doanh nghiệp địa phương"
+                  },
+                  {
+                    "en": "local economy",
+                    "vi": "nền kinh tế địa phương"
+                  }
+                ],
+                "evidence_en": "When consumers buy products from local shops and farmers, they help generate income for them.",
+                "evidence_vi": "Khi mua sản phẩm từ các cửa hàng và nông dân địa phương, người tiêu dùng góp phần tạo thu nhập cho họ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local farmers",
+                      "vi": "nông dân địa phương"
+                    },
+                    {
+                      "en": "generate income",
+                      "vi": "tạo ra thu nhập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TÌM HIỂU VĂN HÓA VÀ ẨM THỰC ĐỊA PHƯƠNG (LEARNING ABOUT LOCAL CULTURE AND CUISINE)",
+                "point_en": "Buying local foods helps foreigners learn about the culture of their host country.",
+                "point_vi": "Mua thực phẩm địa phương giúp người nước ngoài tìm hiểu văn hóa của đất nước sở tại.",
+                "point_collocations": [
+                  {
+                    "en": "host country",
+                    "vi": "đất nước sở tại"
+                  },
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương"
+                  }
+                ],
+                "evidence_en": "They can discover ingredients, dishes and cooking styles that are typical of local people.",
+                "evidence_vi": "Họ có thể khám phá những nguyên liệu, món ăn và phong cách nấu nướng đặc trưng của người dân địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traditional dishes",
+                      "vi": "các món ăn truyền thống"
+                    },
+                    {
+                      "en": "typical ingredients",
+                      "vi": "nguyên liệu đặc trưng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: GIẢM TÁC ĐỘNG ĐẾN MÔI TRƯỜNG (REDUCING ENVIRONMENTAL IMPACT)",
+                "point_en": "Buying local foods can help protect the environment.",
+                "point_vi": "Mua thực phẩm địa phương có thể giúp bảo vệ môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "food transportation",
+                    "vi": "vận chuyển thực phẩm"
+                  }
+                ],
+                "evidence_en": "Foods transported over shorter distances can help reduce emissions from transportation.",
+                "evidence_vi": "Thực phẩm được vận chuyển trong khoảng cách ngắn hơn có thể giúp giảm lượng khí thải từ các phương tiện vận chuyển.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "carbon emissions",
+                      "vi": "khí thải carbon"
+                    },
+                    {
+                      "en": "fuel consumption",
+                      "vi": "mức tiêu thụ nhiên liệu"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: KHẨU VỊ VÀ THÓI QUEN ĂN UỐNG KHÔNG QUEN THUỘC (UNFAMILIAR TASTES AND EATING HABITS)",
+                "point_en": "Foreigners may find it difficult to get used to the taste of local foods.",
+                "point_vi": "Người nước ngoài có thể gặp khó khăn khi làm quen với khẩu vị của thực phẩm địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "unfamiliar flavours",
+                    "vi": "những hương vị không quen thuộc"
+                  },
+                  {
+                    "en": "eating habits",
+                    "vi": "thói quen ăn uống"
+                  }
+                ],
+                "evidence_en": "Some dishes may contain spices or ingredients different from those they usually eat in their home countries.",
+                "evidence_vi": "Một số món ăn có thể chứa những gia vị hoặc nguyên liệu khác với những gì họ thường sử dụng ở quê nhà.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "home country",
+                      "vi": "quê hương, đất nước quê nhà"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: HẠN CHẾ VỀ SỰ SẴN CÓ CỦA THỰC PHẨM QUEN THUỘC (LIMITED AVAILABILITY OF FAMILIAR FOODS)",
+                "point_en": "Local foods may not fully meet foreigners' familiar dietary needs.",
+                "point_vi": "Thực phẩm địa phương có thể không đáp ứng đầy đủ nhu cầu ăn uống quen thuộc của người nước ngoài.",
+                "point_collocations": [
+                  {
+                    "en": "dietary needs",
+                    "vi": "nhu cầu ăn uống"
+                  }
+                ],
+                "evidence_en": "Some ingredients commonly used in their home countries may be difficult to find in the countries where they live.",
+                "evidence_vi": "Một số nguyên liệu thường được sử dụng ở quê nhà có thể khó tìm thấy tại đất nước họ đang sinh sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "familiar ingredients",
+                      "vi": "nguyên liệu quen thuộc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: CHẾ ĐỘ ĂN ĐẶC BIỆT VÀ DỊ ỨNG THỰC PHẨM (DIETARY RESTRICTIONS AND FOOD ALLERGIES)",
+                "point_en": "Some foreigners may have difficulty choosing local foods because of special diets or food allergies.",
+                "point_vi": "Một số người nước ngoài có thể gặp khó khăn khi lựa chọn thực phẩm địa phương do chế độ ăn đặc biệt hoặc dị ứng thực phẩm.",
+                "point_collocations": [
+                  {
+                    "en": "dietary restrictions",
+                    "vi": "những hạn chế trong chế độ ăn"
+                  },
+                  {
+                    "en": "food allergies",
+                    "vi": "dị ứng thực phẩm"
+                  }
+                ],
+                "evidence_en": "They may not know the ingredients in a dish and accidentally consume foods that are unsuitable for their health.",
+                "evidence_vi": "Họ có thể không biết rõ thành phần của món ăn và vô tình sử dụng những nguyên liệu không phù hợp với sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food ingredients",
+                      "vi": "thành phần thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: LO NGẠI VỀ CHẤT LƯỢNG VÀ AN TOÀN THỰC PHẨM (FOOD QUALITY AND SAFETY CONCERNS)",
+                "point_en": "Foreigners may have concerns about the quality and safety of some local foods.",
+                "point_vi": "Người nước ngoài có thể lo ngại về chất lượng và độ an toàn của một số loại thực phẩm địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "food safety",
+                    "vi": "an toàn thực phẩm"
+                  },
+                  {
+                    "en": "hygiene standards",
+                    "vi": "tiêu chuẩn vệ sinh"
+                  }
+                ],
+                "evidence_en": "They may be unfamiliar with food storage methods, preparation practices or food hygiene standards in their host country.",
+                "evidence_vi": "Họ có thể chưa quen với cách bảo quản, chế biến hoặc tiêu chuẩn vệ sinh thực phẩm tại đất nước sở tại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food preservation",
+                      "vi": "bảo quản thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: RÀO CẢN NGÔN NGỮ KHI MUA THỰC PHẨM (LANGUAGE BARRIERS WHEN BUYING FOOD)",
+                "point_en": "Language barriers may make it difficult for foreigners to buy local foods.",
+                "point_vi": "Rào cản ngôn ngữ có thể khiến người nước ngoài gặp khó khăn khi mua thực phẩm địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "language barriers",
+                    "vi": "rào cản ngôn ngữ"
+                  }
+                ],
+                "evidence_en": "They may not understand product names, ingredients or instructions written on packaging.",
+                "evidence_vi": "Họ có thể không hiểu tên sản phẩm, thành phần hoặc hướng dẫn sử dụng được ghi trên bao bì.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food labels",
+                      "vi": "nhãn thực phẩm"
+                    },
+                    {
+                      "en": "product information",
+                      "vi": "thông tin sản phẩm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "THUẬN LỢI 01: CHI PHÍ THỰC PHẨM THẤP HƠN (LOWER FOOD COSTS)",
+                "point_en": "Choosing local foods can help foreigners reduce their daily living expenses.",
+                "point_vi": "Lựa chọn thực phẩm địa phương có thể giúp người nước ngoài giảm chi phí sinh hoạt hằng ngày.",
+                "point_collocations": [
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt"
+                  },
+                  {
+                    "en": "food expenses",
+                    "vi": "chi phí thực phẩm"
+                  }
+                ],
+                "evidence_en": "Imported foods often cost more because of transportation, import taxes and storage expenses.\nBuying reasonably priced local products allows them to save money for other essential needs.",
+                "evidence_vi": "Thực phẩm nhập khẩu thường có giá cao hơn do phát sinh chi phí vận chuyển, thuế nhập khẩu và bảo quản.\nViệc mua các sản phẩm địa phương với mức giá hợp lý giúp họ tiết kiệm tiền cho những nhu cầu thiết yếu khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "imported foods",
+                      "vi": "thực phẩm nhập khẩu"
+                    },
+                    {
+                      "en": "import taxes",
+                      "vi": "thuế nhập khẩu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local products",
+                      "vi": "sản phẩm địa phương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 02: THỰC PHẨM TƯƠI HƠN VÀ GIÁ TRỊ DINH DƯỠNG TỐT HƠN (FRESHER FOOD AND BETTER NUTRITIONAL VALUE)",
+                "point_en": "Buying local foods can give consumers access to fresh and seasonal products.",
+                "point_vi": "Mua thực phẩm địa phương có thể giúp người tiêu dùng tiếp cận những sản phẩm tươi và theo mùa.",
+                "point_collocations": [
+                  {
+                    "en": "fresh produce",
+                    "vi": "nông sản tươi"
+                  },
+                  {
+                    "en": "seasonal products",
+                    "vi": "sản phẩm theo mùa"
+                  }
+                ],
+                "evidence_en": "Products such as vegetables, fruits and fresh foods may come from farms or producers near their residential areas.\nShorter transportation and storage periods may help some foods maintain their freshness and quality.",
+                "evidence_vi": "Các sản phẩm như rau củ, trái cây và thực phẩm tươi sống có thể được cung cấp từ những trang trại hoặc nhà sản xuất gần khu vực sinh sống.\nThời gian vận chuyển và bảo quản ngắn hơn có thể giúp một số thực phẩm giữ được độ tươi và chất lượng tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn cung thực phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food quality",
+                      "vi": "chất lượng thực phẩm"
+                    },
+                    {
+                      "en": "nutritional value",
+                      "vi": "giá trị dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 03: HỖ TRỢ NỀN KINH TẾ ĐỊA PHƯƠNG (SUPPORTING THE LOCAL ECONOMY)",
+                "point_en": "Consuming local foods contributes to the economic development of the communities where foreigners live.",
+                "point_vi": "Tiêu thụ thực phẩm địa phương góp phần thúc đẩy sự phát triển kinh tế của cộng đồng nơi người nước ngoài sinh sống.",
+                "point_collocations": [
+                  {
+                    "en": "local economy",
+                    "vi": "nền kinh tế địa phương"
+                  },
+                  {
+                    "en": "support local businesses",
+                    "vi": "hỗ trợ doanh nghiệp địa phương"
+                  }
+                ],
+                "evidence_en": "Regular purchases help local shops, suppliers and farmers maintain their businesses.\nAs businesses grow, these establishments may expand production and create more job opportunities for local residents.",
+                "evidence_vi": "Việc mua hàng thường xuyên giúp các cửa hàng, nhà cung cấp và nông dân địa phương duy trì hoạt động kinh doanh.\nKhi hoạt động kinh doanh phát triển, các cơ sở này có thể mở rộng sản xuất và tạo thêm cơ hội việc làm cho người dân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local farmers",
+                      "vi": "nông dân địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "create job opportunities",
+                      "vi": "tạo cơ hội việc làm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 04: TÌM HIỂU VĂN HÓA VÀ ẨM THỰC ĐỊA PHƯƠNG (LEARNING ABOUT LOCAL CULTURE AND CUISINE)",
+                "point_en": "Choosing local foods gives foreigners opportunities to gain a deeper understanding of their host country's food culture.",
+                "point_vi": "Việc lựa chọn thực phẩm địa phương tạo cơ hội để người nước ngoài hiểu rõ hơn về văn hóa ẩm thực của đất nước sở tại.",
+                "point_collocations": [
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương"
+                  },
+                  {
+                    "en": "host country",
+                    "vi": "đất nước sở tại"
+                  }
+                ],
+                "evidence_en": "They can try traditional dishes and learn how local people use typical ingredients.\nThese experiences help them adapt to their new living environment and understand local customs better.",
+                "evidence_vi": "Họ có thể trải nghiệm những món ăn truyền thống và tìm hiểu cách người dân sử dụng các nguyên liệu đặc trưng.\nNhững trải nghiệm này giúp họ thích nghi với môi trường sống mới và hiểu hơn về phong tục của cộng đồng địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traditional dishes",
+                      "vi": "các món ăn truyền thống"
+                    },
+                    {
+                      "en": "typical ingredients",
+                      "vi": "nguyên liệu đặc trưng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural adaptation",
+                      "vi": "sự thích nghi văn hóa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "THUẬN LỢI 05: GIẢM TÁC ĐỘNG ĐẾN MÔI TRƯỜNG (REDUCING ENVIRONMENTAL IMPACT)",
+                "point_en": "Consuming local foods can help reduce the negative environmental impact of food transportation.",
+                "point_vi": "Tiêu thụ thực phẩm địa phương có thể góp phần giảm tác động tiêu cực của hoạt động vận chuyển thực phẩm đến môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "food transportation",
+                    "vi": "vận chuyển thực phẩm"
+                  },
+                  {
+                    "en": "carbon emissions",
+                    "vi": "khí thải carbon"
+                  }
+                ],
+                "evidence_en": "Transporting food over shorter distances may reduce fuel consumption by vehicles.\nThis may help limit carbon emissions and air pollution caused by transportation.",
+                "evidence_vi": "Việc vận chuyển thực phẩm trên những quãng đường ngắn hơn có thể làm giảm mức tiêu thụ nhiên liệu của các phương tiện.\nĐiều này có thể góp phần hạn chế lượng khí thải carbon và ô nhiễm không khí từ hoạt động vận chuyển.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fuel consumption",
+                      "vi": "mức tiêu thụ nhiên liệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "carbon emissions",
+                      "vi": "khí thải carbon"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "BẤT LỢI 01: KHẨU VỊ VÀ THÓI QUEN ĂN UỐNG KHÔNG QUEN THUỘC (UNFAMILIAR TASTES AND EATING HABITS)",
+                "point_en": "Differences in taste and cooking methods may make it difficult for foreigners to adapt to local foods.",
+                "point_vi": "Sự khác biệt về khẩu vị và cách chế biến có thể khiến người nước ngoài khó thích nghi với thực phẩm địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "unfamiliar flavours",
+                    "vi": "những hương vị không quen thuộc"
+                  },
+                  {
+                    "en": "eating habits",
+                    "vi": "thói quen ăn uống"
+                  }
+                ],
+                "evidence_en": "Some dishes may be too spicy or sweet, or contain spices that do not suit their preferences.\nIf they are unfamiliar with these flavours, they may not enjoy the food and may find it difficult to maintain local eating habits.",
+                "evidence_vi": "Một số món ăn có thể quá cay, quá ngọt hoặc sử dụng những loại gia vị không phù hợp với sở thích của họ.\nNếu không quen với những hương vị này, họ có thể không cảm thấy ngon miệng và khó duy trì thói quen ăn uống tại địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unfamiliar flavours",
+                      "vi": "những hương vị không quen thuộc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "eating habits",
+                      "vi": "thói quen ăn uống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 02: HẠN CHẾ VỀ SỰ SẴN CÓ CỦA THỰC PHẨM QUEN THUỘC (LIMITED AVAILABILITY OF FAMILIAR FOODS)",
+                "point_en": "Differences in food availability may make it difficult for foreigners to maintain their familiar diets.",
+                "point_vi": "Sự khác biệt về nguồn cung thực phẩm có thể khiến người nước ngoài khó duy trì chế độ ăn quen thuộc.",
+                "point_collocations": [
+                  {
+                    "en": "dietary needs",
+                    "vi": "nhu cầu ăn uống"
+                  },
+                  {
+                    "en": "familiar ingredients",
+                    "vi": "nguyên liệu quen thuộc"
+                  }
+                ],
+                "evidence_en": "Traditional ingredients from their home countries may not be produced or widely sold in their host countries.\nAs a result, they may have to change their recipes or give up some familiar dishes.",
+                "evidence_vi": "Những nguyên liệu đặc trưng của quê nhà có thể không được sản xuất hoặc bày bán rộng rãi tại nước sở tại.\nVì vậy, họ có thể phải thay đổi công thức nấu ăn hoặc từ bỏ một số món ăn quen thuộc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "home country",
+                      "vi": "quê hương, đất nước quê nhà"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "familiar ingredients",
+                      "vi": "nguyên liệu quen thuộc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 03: CHẾ ĐỘ ĂN ĐẶC BIỆT VÀ DỊ ỨNG THỰC PHẨM (DIETARY RESTRICTIONS AND FOOD ALLERGIES)",
+                "point_en": "Differences in food ingredients and preparation methods may create difficulties for people with special dietary requirements.",
+                "point_vi": "Sự khác biệt về thành phần và cách chế biến thực phẩm có thể gây khó khăn cho những người có yêu cầu ăn uống đặc biệt.",
+                "point_collocations": [
+                  {
+                    "en": "dietary restrictions",
+                    "vi": "những hạn chế trong chế độ ăn"
+                  },
+                  {
+                    "en": "food allergies",
+                    "vi": "dị ứng thực phẩm"
+                  }
+                ],
+                "evidence_en": "People with allergies or food intolerances need to check ingredients carefully before buying and consuming food.\nIf ingredient information is unclear or unavailable in a language they understand, the risk of choosing unsuitable foods may increase.",
+                "evidence_vi": "Những người bị dị ứng hoặc không thể tiêu thụ một số loại thực phẩm cần kiểm tra kỹ thành phần trước khi mua và sử dụng.\nNếu thông tin về thành phần không rõ ràng hoặc không được cung cấp bằng ngôn ngữ họ hiểu, nguy cơ lựa chọn nhầm thực phẩm có thể tăng lên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food intolerances",
+                      "vi": "tình trạng không dung nạp thực phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food ingredients",
+                      "vi": "thành phần thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 04: LO NGẠI VỀ CHẤT LƯỢNG VÀ AN TOÀN THỰC PHẨM (FOOD QUALITY AND SAFETY CONCERNS)",
+                "point_en": "A lack of knowledge about local food production and storage practices may make it difficult for foreigners to assess product quality.",
+                "point_vi": "Việc chưa hiểu rõ quy trình sản xuất và bảo quản thực phẩm tại địa phương có thể khiến người nước ngoài khó đánh giá chất lượng sản phẩm.",
+                "point_collocations": [
+                  {
+                    "en": "food safety",
+                    "vi": "an toàn thực phẩm"
+                  },
+                  {
+                    "en": "food preservation",
+                    "vi": "bảo quản thực phẩm"
+                  }
+                ],
+                "evidence_en": "They may not know how to identify fresh products that have been stored properly or come from reliable sources.\nIf they buy food from places with poor hygiene standards, they may experience digestive or other health problems.",
+                "evidence_vi": "Họ có thể không biết cách nhận biết những sản phẩm tươi, được bảo quản đúng cách hoặc có nguồn gốc rõ ràng.\nNếu lựa chọn thực phẩm từ những nơi không bảo đảm vệ sinh, họ có thể gặp các vấn đề về tiêu hóa hoặc sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food sources",
+                      "vi": "nguồn cung thực phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "hygiene standards",
+                      "vi": "tiêu chuẩn vệ sinh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "BẤT LỢI 05: RÀO CẢN NGÔN NGỮ KHI MUA THỰC PHẨM (LANGUAGE BARRIERS WHEN BUYING FOOD)",
+                "point_en": "Language differences can create difficulties for foreigners when choosing and buying food in local shops.",
+                "point_vi": "Sự khác biệt về ngôn ngữ có thể gây trở ngại cho người nước ngoài khi lựa chọn và mua thực phẩm tại các cửa hàng địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "language barriers",
+                    "vi": "rào cản ngôn ngữ"
+                  },
+                  {
+                    "en": "food labels",
+                    "vi": "nhãn thực phẩm"
+                  }
+                ],
+                "evidence_en": "Product labels and ingredient information may be written only in the local language.\nThey may also struggle to ask sellers about the origin, preparation methods or prices of products.",
+                "evidence_vi": "Nhãn sản phẩm và thông tin về thành phần có thể chỉ được viết bằng ngôn ngữ bản địa.\nHọ cũng có thể gặp khó khăn khi hỏi người bán về nguồn gốc, cách chế biến hoặc giá cả của sản phẩm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food labels",
+                      "vi": "nhãn thực phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "product information",
+                      "vi": "thông tin sản phẩm"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "local foods",
+              "vi": "thực phẩm địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "imported foods",
+              "vi": "thực phẩm nhập khẩu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "home country",
+              "vi": "quê hương, đất nước quê nhà",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "host country",
+              "vi": "đất nước sở tại",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "local products",
+              "vi": "sản phẩm địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food expenses",
+              "vi": "chi phí thực phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "living expenses",
+              "vi": "chi phí sinh hoạt",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "transportation costs",
+              "vi": "chi phí vận chuyển",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "import taxes",
+              "vi": "thuế nhập khẩu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "local cuisine",
+              "vi": "ẩm thực địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "typical ingredients",
+              "vi": "nguyên liệu đặc trưng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "eating habits",
+              "vi": "thói quen ăn uống",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cultural adaptation",
+              "vi": "sự thích nghi văn hóa",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "carbon emissions",
+              "vi": "khí thải carbon",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fuel consumption",
+              "vi": "mức tiêu thụ nhiên liệu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food transportation",
+              "vi": "vận chuyển thực phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "unfamiliar flavours",
+              "vi": "những hương vị không quen thuộc",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "dietary needs",
+              "vi": "nhu cầu ăn uống",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "imported",
+                "ipa": "/ɪmˈpɔː.tɪd/",
+                "pos": "adj",
+                "vi": "nhập khẩu",
+                "level": "B1, B2",
+                "example_en": "Imported snacks and sauces are usually much more expensive than local brands.",
+                "example_vi": "Đồ ăn vặt và nước chấm nhập khẩu thường đắt hơn nhiều so với các thương hiệu địa phương."
+              },
+              {
+                "word": "seasonal",
+                "ipa": "/ˈsiː.zən.əl/",
+                "pos": "adj",
+                "vi": "theo mùa",
+                "level": "B1, B2",
+                "example_en": "Seasonal fruits at outdoor markets are both tasty and affordable.",
+                "example_vi": "Trái cây theo mùa tại các chợ ngoài trời vừa ngon vừa có giá phải chăng."
+              },
+              {
+                "word": "freshness",
+                "ipa": "/ˈfreʃ.nəs/",
+                "pos": "n",
+                "vi": "độ tươi ngon",
+                "level": "B1, B2",
+                "example_en": "Short delivery times help vegetables keep their natural freshness.",
+                "example_vi": "Thời gian giao hàng ngắn giúp rau củ giữ được độ tươi ngon tự nhiên."
+              },
+              {
+                "word": "producer",
+                "ipa": "/prəˈdjuː.sər/",
+                "pos": "n",
+                "vi": "nhà sản xuất",
+                "level": "B1, B2",
+                "example_en": "Buying directly from small producers supports families in nearby towns.",
+                "example_vi": "Mua trực tiếp từ các nhà sản xuất nhỏ giúp hỗ trợ các gia đình ở thị trấn lân cận."
+              },
+              {
+                "word": "cuisine",
+                "ipa": "/kwɪˈziːn/",
+                "pos": "n",
+                "vi": "ẩm thực",
+                "level": "B1, B2",
+                "example_en": "Trying street food is a fun way to explore local cuisine.",
+                "example_vi": "Thử đồ ăn đường phố là một cách thú vị để khám phá ẩm thực địa phương."
+              },
+              {
+                "word": "ingredient",
+                "ipa": "/ɪnˈɡriː.di.ənt/",
+                "pos": "n",
+                "vi": "nguyên liệu, thành phần",
+                "level": "B1, B2",
+                "example_en": "Students abroad often learn to cook simple meals with local ingredients.",
+                "example_vi": "Du học sinh thường học cách nấu những bữa ăn đơn giản bằng nguyên liệu địa phương."
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "v",
+                "vi": "thích nghi",
+                "level": "B1, B2",
+                "example_en": "It takes a few months for newcomers to adapt to unfamiliar dishes.",
+                "example_vi": "Người mới đến thường mất vài tháng để thích nghi với các món ăn lạ."
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌs.təm/",
+                "pos": "n",
+                "vi": "phong tục, tập quán",
+                "level": "B1, B2",
+                "example_en": "Shopping at local markets helps foreigners understand everyday dining customs.",
+                "example_vi": "Mua sắm tại chợ địa phương giúp người nước ngoài hiểu các phong tục ăn uống hằng ngày."
+              },
+              {
+                "word": "emission",
+                "ipa": "/ɪˈmɪʃ.ən/",
+                "pos": "n",
+                "vi": "khí thải",
+                "level": "B1, B2",
+                "example_en": "Choosing nearby farm products helps cut down transport emissions.",
+                "example_vi": "Chọn sản phẩm từ trang trại gần đó giúp cắt giảm khí thải vận chuyển."
+              },
+              {
+                "word": "spice",
+                "ipa": "/spaɪs/",
+                "pos": "n",
+                "vi": "gia vị",
+                "level": "B1, B2",
+                "example_en": "Some traditional dishes use strong spices with intense heat.",
+                "example_vi": "Một số món ăn truyền thống sử dụng các loại gia vị mạnh có độ cay nồng."
+              },
+              {
+                "word": "flavour",
+                "ipa": "/ˈfleɪ.vər/",
+                "pos": "n",
+                "vi": "hương vị",
+                "level": "B1, B2",
+                "example_en": "Foreign visitors may need time to appreciate unfamiliar regional flavours.",
+                "example_vi": "Du khách nước ngoài có thể cần thời gian để cảm nhận những hương vị vùng miền xa lạ."
+              },
+              {
+                "word": "recipe",
+                "ipa": "/ˈres.ə.pi/",
+                "pos": "n",
+                "vi": "công thức nấu ăn",
+                "level": "B1, B2",
+                "example_en": "When familiar herbs are unavailable, home cooks often adjust their recipes.",
+                "example_vi": "Khi không có sẵn các loại rau thơm quen thuộc, người nấu ăn tại nhà thường điều chỉnh công thức."
+              },
+              {
+                "word": "allergy",
+                "ipa": "/ˈæl.ə.dʒi/",
+                "pos": "n",
+                "vi": "dị ứng",
+                "level": "B1, B2",
+                "example_en": "Travellers with a nut allergy must read every food label carefully.",
+                "example_vi": "Du khách bị dị ứng hạt phải đọc kỹ mọi nhãn thực phẩm."
+              },
+              {
+                "word": "hygiene",
+                "ipa": "/ˈhaɪ.dʒiːn/",
+                "pos": "n",
+                "vi": "vệ sinh",
+                "level": "B1, B2",
+                "example_en": "Clean kitchens and high hygiene standards keep street meals safe to eat.",
+                "example_vi": "Gian bếp sạch sẽ và tiêu chuẩn vệ sinh cao giúp đồ ăn đường phố an toàn khi thưởng thức."
+              },
+              {
+                "word": "digestive",
+                "ipa": "/daɪˈdʒes.tɪv/",
+                "pos": "adj",
+                "vi": "thuộc về tiêu hóa",
+                "level": "B1, B2",
+                "example_en": "Eating poorly stored food can quickly cause unpleasant digestive problems.",
+                "example_vi": "Ăn thực phẩm bảo quản kém có thể nhanh chóng gây ra các vấn đề tiêu hóa khó chịu."
+              },
+              {
+                "word": "packaging",
+                "ipa": "/ˈpæk.ɪ.dʒɪŋ/",
+                "pos": "n",
+                "vi": "bao bì, đóng gói",
+                "level": "B1, B2",
+                "example_en": "Supermarket packaging abroad is often printed only in the native language.",
+                "example_vi": "Bao bì siêu thị ở nước ngoài thường chỉ được in bằng ngôn ngữ bản địa."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Lợi ích, Kinh tế & Văn hóa ẩm thực địa phương (Advantages, Economy & Culture)",
+                "icon": "✅",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "local foods",
+                    "vi": "thực phẩm địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Students living abroad can save a lot of money by buying local foods.",
+                    "example_vi": "Sinh viên sống ở nước ngoài có thể tiết kiệm nhiều tiền bằng cách mua thực phẩm địa phương."
+                  },
+                  {
+                    "en": "imported foods",
+                    "vi": "thực phẩm nhập khẩu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Imported foods are convenient for homesick shoppers but often cost far more.",
+                    "example_vi": "Thực phẩm nhập khẩu tiện lợi cho người nhớ nhà nhưng thường tốn kém hơn nhiều."
+                  },
+                  {
+                    "en": "home country",
+                    "vi": "quê hương, đất nước quê nhà",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many expatriates miss the familiar soups and snacks from their home country.",
+                    "example_vi": "Nhiều người sống ở nước ngoài nhớ các món súp và đồ ăn vặt quen thuộc ở quê nhà."
+                  },
+                  {
+                    "en": "host country",
+                    "vi": "đất nước sở tại",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Learning to cook with fresh ingredients helps newcomers settle into their host country.",
+                    "example_vi": "Học nấu ăn với nguyên liệu tươi giúp người mới đến hòa nhập với đất nước sở tại."
+                  },
+                  {
+                    "en": "local products",
+                    "vi": "sản phẩm địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Supermarkets usually offer reasonably priced local products throughout every season.",
+                    "example_vi": "Các siêu thị thường bày bán sản phẩm địa phương có giá hợp lý quanh năm."
+                  },
+                  {
+                    "en": "food expenses",
+                    "vi": "chi phí thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Cooking at home with seasonal vegetables greatly lowers monthly food expenses.",
+                    "example_vi": "Tự nấu ăn ở nhà với rau củ theo mùa giúp giảm đáng kể chi phí thực phẩm hằng tháng."
+                  },
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Choosing affordable groceries helps international students manage their daily living expenses.",
+                    "example_vi": "Chọn thực phẩm có giá phải chăng giúp du học sinh quản lý chi phí sinh hoạt hằng ngày."
+                  },
+                  {
+                    "en": "transportation costs",
+                    "vi": "chi phí vận chuyển",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Long-distance shipping adds high transportation costs to imported groceries.",
+                    "example_vi": "Vận chuyển đường dài cộng thêm chi phí vận chuyển cao vào hàng thực phẩm nhập khẩu."
+                  },
+                  {
+                    "en": "import taxes",
+                    "vi": "thuế nhập khẩu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Import taxes often push up the retail prices of foreign snacks and drinks.",
+                    "example_vi": "Thuế nhập khẩu thường đẩy giá bán lẻ của đồ ăn vặt và đồ uống nước ngoài lên cao."
+                  },
+                  {
+                    "en": "fresh produce",
+                    "vi": "nông sản tươi",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Morning markets are the best places to buy fresh produce directly from farmers.",
+                    "example_vi": "Chợ buổi sáng là nơi tốt nhất để mua nông sản tươi trực tiếp từ nông dân."
+                  },
+                  {
+                    "en": "seasonal products",
+                    "vi": "sản phẩm theo mùa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Seasonal products generally taste sweeter and cost less than out-of-season items.",
+                    "example_vi": "Sản phẩm theo mùa thường ngọt hơn và rẻ hơn so với hàng trái mùa."
+                  },
+                  {
+                    "en": "nutritional value",
+                    "vi": "giá trị dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Freshly harvested vegetables retain higher nutritional value than long-stored goods.",
+                    "example_vi": "Rau mới thu hoạch giữ được giá trị dinh dưỡng cao hơn so với hàng lưu kho lâu ngày."
+                  },
+                  {
+                    "en": "food quality",
+                    "vi": "chất lượng thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Shorter storage periods help regional suppliers maintain high food quality.",
+                    "example_vi": "Thời gian bảo quản ngắn hơn giúp nhà cung cấp trong vùng duy trì chất lượng thực phẩm cao."
+                  },
+                  {
+                    "en": "food preservation",
+                    "vi": "bảo quản thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Modern cold storage improves food preservation during long-distance deliveries.",
+                    "example_vi": "Kho lạnh hiện đại cải thiện việc bảo quản thực phẩm trong quá trình giao hàng đường dài."
+                  },
+                  {
+                    "en": "support local businesses",
+                    "vi": "hỗ trợ doanh nghiệp địa phương",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Shopping at neighbourhood bakeries is a simple way to support local businesses.",
+                    "example_vi": "Mua sắm tại các tiệm bánh trong khu phố là cách đơn giản để hỗ trợ doanh nghiệp địa phương."
+                  },
+                  {
+                    "en": "local farmers",
+                    "vi": "nông dân địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular orders from community shops give local farmers steady seasonal sales.",
+                    "example_vi": "Đơn hàng đều đặn từ cửa hàng cộng đồng mang lại cho nông dân địa phương doanh số ổn định."
+                  },
+                  {
+                    "en": "generate income",
+                    "vi": "tạo ra thu nhập",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Buying regional specialties helps small family producers generate income all year.",
+                    "example_vi": "Mua đặc sản vùng miền giúp các hộ sản xuất nhỏ tạo ra thu nhập quanh năm."
+                  },
+                  {
+                    "en": "create job opportunities",
+                    "vi": "tạo cơ hội việc làm",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Growing food shops and farms can expand production and create job opportunities.",
+                    "example_vi": "Các cửa hàng thực phẩm và trang trại phát triển có thể mở rộng sản xuất và tạo cơ hội việc làm."
+                  },
+                  {
+                    "en": "local economy",
+                    "vi": "nền kinh tế địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Spending money on nearby goods keeps wealth circulating inside the local economy.",
+                    "example_vi": "Chi tiêu cho hàng hóa gần khu vực giúp dòng tiền tiếp tục luân chuyển trong nền kinh tế địa phương."
+                  },
+                  {
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Tasting traditional dishes helps visitors connect with the history of a country.",
+                    "example_vi": "Thưởng thức các món ăn truyền thống giúp du khách kết nối với lịch sử của một quốc gia."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Văn hóa, Môi trường, Khẩu vị & Rào cản khi mua thực phẩm (Culture, Environment & Challenges)",
+                "icon": "⚠️",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Exploring local cuisine is often one of the highlights of living abroad.",
+                    "example_vi": "Khám phá ẩm thực địa phương thường là một trong những điểm thú vị nhất khi sống ở nước ngoài."
+                  },
+                  {
+                    "en": "typical ingredients",
+                    "vi": "nguyên liệu đặc trưng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Cooking classes show newcomers how to combine typical ingredients in simple meals.",
+                    "example_vi": "Các lớp học nấu ăn hướng dẫn người mới cách kết hợp nguyên liệu đặc trưng trong bữa ăn đơn giản."
+                  },
+                  {
+                    "en": "eating habits",
+                    "vi": "thói quen ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Moving to a new country often requires people to adjust their daily eating habits.",
+                    "example_vi": "Chuyển đến một đất nước mới thường đòi hỏi mọi người điều chỉnh thói quen ăn uống hằng ngày."
+                  },
+                  {
+                    "en": "cultural adaptation",
+                    "vi": "sự thích nghi văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Sharing meals with neighbours speeds up cultural adaptation for foreign workers.",
+                    "example_vi": "Dùng bữa cùng hàng xóm giúp người lao động nước ngoài thích nghi văn hóa nhanh hơn."
+                  },
+                  {
+                    "en": "carbon emissions",
+                    "vi": "khí thải carbon",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Shorter delivery routes mean lower carbon emissions from trucks and cargo planes.",
+                    "example_vi": "Tuyến giao hàng ngắn hơn đồng nghĩa với lượng khí thải carbon thấp hơn từ xe tải và máy bay chở hàng."
+                  },
+                  {
+                    "en": "fuel consumption",
+                    "vi": "mức tiêu thụ nhiên liệu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Transporting produce from nearby farms cuts down total fuel consumption.",
+                    "example_vi": "Vận chuyển nông sản từ trang trại gần đó giúp giảm tổng mức tiêu thụ nhiên liệu."
+                  },
+                  {
+                    "en": "food transportation",
+                    "vi": "vận chuyển thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "International food transportation uses large amounts of energy and refrigeration.",
+                    "example_vi": "Hoạt động vận chuyển thực phẩm quốc tế tiêu tốn lượng lớn năng lượng và hệ thống làm lạnh."
+                  },
+                  {
+                    "en": "unfamiliar flavours",
+                    "vi": "những hương vị không quen thuộc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Some children hesitate to try dishes with strong or unfamiliar flavours.",
+                    "example_vi": "Một số trẻ em ngần ngại thử những món ăn có hương vị nồng hoặc không quen thuộc."
+                  },
+                  {
+                    "en": "dietary needs",
+                    "vi": "nhu cầu ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Local supermarkets may not always match every foreigner's specific dietary needs.",
+                    "example_vi": "Các siêu thị địa phương không phải lúc nào cũng đáp ứng trọn vẹn nhu cầu ăn uống riêng của người nước ngoài."
+                  },
+                  {
+                    "en": "familiar ingredients",
+                    "vi": "nguyên liệu quen thuộc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Finding familiar ingredients from home can be difficult in small foreign towns.",
+                    "example_vi": "Tìm kiếm nguyên liệu quen thuộc từ quê nhà có thể khá khó khăn tại các thị trấn nhỏ ở nước ngoài."
+                  },
+                  {
+                    "en": "dietary restrictions",
+                    "vi": "những hạn chế trong chế độ ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "People with religious or medical dietary restrictions must check restaurant menus carefully.",
+                    "example_vi": "Những người có hạn chế trong chế độ ăn vì tôn giáo hay y tế phải kiểm tra thực đơn nhà hàng cẩn thận."
+                  },
+                  {
+                    "en": "food allergies",
+                    "vi": "dị ứng thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clear ingredient lists are essential for shoppers with serious food allergies.",
+                    "example_vi": "Danh sách thành phần rõ ràng là điều thiết yếu với người mua sắm bị dị ứng thực phẩm nghiêm trọng."
+                  },
+                  {
+                    "en": "food intolerances",
+                    "vi": "tình trạng không dung nạp thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Shoppers with food intolerances need to avoid milk or gluten in packaged goods.",
+                    "example_vi": "Người bị không dung nạp thực phẩm cần tránh sữa hoặc gluten trong thực phẩm đóng gói."
+                  },
+                  {
+                    "en": "food ingredients",
+                    "vi": "thành phần thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Translation apps help tourists check food ingredients before buying unfamiliar snacks.",
+                    "example_vi": "Các ứng dụng dịch giúp du khách kiểm tra thành phần thực phẩm trước khi mua đồ ăn lạ."
+                  },
+                  {
+                    "en": "food safety",
+                    "vi": "an toàn thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Foreign residents often prefer licensed supermarkets because of food safety concerns.",
+                    "example_vi": "Người nước ngoài sinh sống lâu dài thường ưu tiên siêu thị được cấp phép vì lo ngại an toàn thực phẩm."
+                  },
+                  {
+                    "en": "hygiene standards",
+                    "vi": "tiêu chuẩn vệ sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Eating at stalls with poor hygiene standards can lead to stomach infections.",
+                    "example_vi": "Ăn tại các quầy hàng có tiêu chuẩn vệ sinh kém có thể dẫn đến nhiễm trùng đường ruột."
+                  },
+                  {
+                    "en": "food labels",
+                    "vi": "nhãn thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Reading food labels becomes challenging when every word is printed in another alphabet.",
+                    "example_vi": "Đọc nhãn thực phẩm trở nên khó khăn khi mọi từ đều được in bằng bảng chữ cái khác."
+                  },
+                  {
+                    "en": "language barriers",
+                    "vi": "rào cản ngôn ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Language barriers often make it hard to ask market sellers about cooking methods.",
+                    "example_vi": "Rào cản ngôn ngữ thường khiến người mua khó hỏi người bán ở chợ về cách chế biến."
+                  },
+                  {
+                    "en": "product information",
+                    "vi": "thông tin sản phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Unclear product information increases the risk of buying the wrong cooking sauce.",
+                    "example_vi": "Thông tin sản phẩm không rõ ràng làm tăng nguy cơ mua nhầm loại nước sốt nấu ăn."
+                  },
+                  {
+                    "en": "food sources",
+                    "vi": "nguồn cung thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Newcomers need time to discover trustworthy food sources in their new neighbourhood.",
+                    "example_vi": "Người mới đến cần thời gian để tìm hiểu những nguồn cung thực phẩm đáng tin cậy trong khu phố mới."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>buying local foods while living abroad</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, buying local foods while living abroad has several advantages.</strong> One major benefit is that <strong><em>buying local foods can help foreigners save money</em></strong>. Local foods are often cheaper than imported products because they do not involve high international transportation costs. Another positive aspect is that <strong><em>local foods can be fresher and retain good nutritional value</em></strong>. Many vegetables and fruits are produced near consumers, so they do not need to be transported over long distances. A further good point is that <strong><em>buying local foods helps foreigners learn about the culture of their host country</em></strong>. For example, they can discover typical local ingredients, traditional dishes, and cooking styles.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>foreigners may find it difficult to get used to the taste of local foods</em></strong>. Some dishes may contain unfamiliar spices or ingredients from the host country. Another negative aspect is that <strong><em>some foreigners may have difficulty choosing local foods because of special diets or food allergies</em></strong>. They may not know every ingredient in a dish and may accidentally eat unhealthy or unsuitable items. A further problem is that <strong><em>language barriers may make it difficult for foreigners to buy local foods</em></strong>. They may not understand product names, ingredient lists, or cooking instructions on packaging.\n\nIn conclusion, <strong>buying local foods while living abroad</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc mua thực phẩm địa phương khi sống ở nước ngoài</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, mua thực phẩm địa phương khi sống ở nước ngoài có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>mua thực phẩm địa phương có thể giúp người nước ngoài tiết kiệm tiền</em></strong>. Thực phẩm địa phương thường rẻ hơn hàng nhập khẩu vì không phải chịu chi phí vận chuyển quốc tế cao. Một khía cạnh tích cực khác là <strong><em>thực phẩm địa phương có thể tươi hơn và giữ được giá trị dinh dưỡng tốt</em></strong>. Nhiều loại rau củ và trái cây được sản xuất gần người tiêu dùng nên không cần vận chuyển đường dài. Một điểm tốt nữa là <strong><em>mua thực phẩm địa phương giúp người nước ngoài tìm hiểu văn hóa của đất nước sở tại</em></strong>. Ví dụ, họ có thể khám phá những nguyên liệu đặc trưng, món ăn truyền thống và phong cách nấu nướng địa phương.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>người nước ngoài có thể gặp khó khăn khi làm quen với khẩu vị của thực phẩm địa phương</em></strong>. Một số món ăn có thể chứa gia vị hoặc nguyên liệu lạ của nước sở tại. Một mặt tiêu cực khác là <strong><em>một số người nước ngoài có thể gặp khó khăn khi chọn thực phẩm địa phương do chế độ ăn đặc biệt hoặc dị ứng thực phẩm</em></strong>. Họ có thể không biết mọi thành phần trong món ăn và vô tình ăn phải đồ không phù hợp cho sức khỏe. Một vấn đề nữa là <strong><em>rào cản ngôn ngữ có thể khiến người nước ngoài khó mua thực phẩm địa phương</em></strong>. Họ có thể không hiểu tên sản phẩm, danh sách thành phần hoặc hướng dẫn nấu ăn trên bao bì.\n\nTóm lại, <strong>việc mua thực phẩm địa phương khi sống ở nước ngoài</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>buying local foods while living abroad</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, buying local foods while living abroad offers several advantages.</strong> One major benefit is that <strong><em>choosing local foods can help foreigners reduce their daily living expenses</em></strong>. Imported foods often cost more because of transportation, import taxes, and storage expenses. As a result, buying reasonably priced local products allows them to save money for other essential needs. Another positive aspect is that <strong><em>buying local foods can give consumers access to fresh and seasonal products</em></strong>. Products such as vegetables, fruits, and fresh foods often come from farms or producers near their residential areas. Shorter transportation and storage periods may help these foods maintain their freshness and quality. A further advantage to consider is that <strong><em>choosing local foods gives foreigners opportunities to gain a deeper understanding of their host country's food culture</em></strong>. They can try traditional dishes and learn how local people use typical ingredients. Consequently, these experiences help them adapt to their new living environment and understand local customs better.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>differences in taste and cooking methods may make it difficult for foreigners to adapt to local foods</em></strong>. Some dishes may be too spicy or sweet, or they may contain strong spices unsuitable for personal preferences. If foreigners are unfamiliar with these flavours, they may not enjoy the food and may struggle to maintain local eating habits. Another negative aspect is that <strong><em>differences in food ingredients and preparation methods may create difficulties for people with special dietary requirements</em></strong>. People with allergies or food intolerances need to check ingredients carefully before buying and consuming food. If ingredient information is unclear or unavailable in a familiar language, the risk of choosing unsuitable foods may increase. A further concern is that <strong><em>language differences can create difficulties for foreigners when choosing and buying food in local shops</em></strong>. Product labels and ingredient information may be written only in the local language. In addition, they may also struggle to ask sellers about the origin, preparation methods, or prices of products.\n\nIn conclusion, <strong>buying local foods while living abroad</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc mua thực phẩm địa phương khi sống ở nước ngoài</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, mua thực phẩm địa phương khi sống ở nước ngoài mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>lựa chọn thực phẩm địa phương có thể giúp người nước ngoài giảm chi phí sinh hoạt hằng ngày</em></strong>. Thực phẩm nhập khẩu thường đắt hơn do chi phí vận chuyển, thuế nhập khẩu và bảo quản. Nhờ đó, mua các sản phẩm địa phương có giá hợp lý cho phép họ tiết kiệm tiền cho những nhu cầu thiết yếu khác. Một khía cạnh tích cực khác là <strong><em>mua thực phẩm địa phương có thể giúp người tiêu dùng tiếp cận các sản phẩm tươi và theo mùa</em></strong>. Những sản phẩm như rau củ, trái cây và thực phẩm tươi sống thường đến từ các trang trại hoặc nhà sản xuất gần khu dân cư. Thời gian vận chuyển và bảo quản ngắn hơn có thể giúp thực phẩm giữ được độ tươi và chất lượng. Một ưu điểm nữa cần xem xét là <strong><em>lựa chọn thực phẩm địa phương mang lại cơ hội để người nước ngoài hiểu sâu hơn về văn hóa ẩm thực của nước sở tại</em></strong>. Họ có thể thử các món ăn truyền thống và tìm hiểu cách người dân dùng những nguyên liệu đặc trưng. Do đó, những trải nghiệm này giúp họ thích nghi với môi trường sống mới và hiểu rõ hơn phong tục địa phương.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>sự khác biệt về khẩu vị và cách chế biến có thể khiến người nước ngoài khó thích nghi với thực phẩm địa phương</em></strong>. Một số món ăn có thể quá cay hoặc quá ngọt, hoặc chứa gia vị nồng không hợp sở thích cá nhân. Nếu chưa quen với những hương vị này, họ có thể không thấy ngon miệng và gặp khó khăn khi duy trì thói quen ăn uống địa phương. Một mặt tiêu cực khác là <strong><em>sự khác biệt về thành phần và cách chế biến thực phẩm có thể gây khó khăn cho người có yêu cầu ăn uống đặc biệt</em></strong>. Những người bị dị ứng hoặc không dung nạp thực phẩm cần kiểm tra kỹ thành phần trước khi mua và sử dụng. Nếu thông tin thành phần không rõ ràng hoặc không có bằng ngôn ngữ quen thuộc, nguy cơ chọn nhầm thực phẩm không phù hợp có thể tăng lên. Một mối lo ngại nữa là <strong><em>sự khác biệt về ngôn ngữ có thể gây trở ngại cho người nước ngoài khi chọn và mua thực phẩm tại các cửa hàng địa phương</em></strong>. Nhãn sản phẩm và thông tin thành phần có thể chỉ được viết bằng ngôn ngữ bản địa. Ngoài ra, họ cũng có thể gặp khó khăn khi hỏi người bán về nguồn gốc, cách chế biến hoặc giá cả sản phẩm.\n\nTóm lại, <strong>việc mua thực phẩm địa phương khi sống ở nước ngoài</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Local Food Systems: Economic and Environmental Benefits",
+              "source": "Food and Agriculture Organization (FAO)",
+              "url": "https://www.fao.org/food-systems/en/",
+              "summary": "Phân tích lợi ích của việc tiêu thụ thực phẩm địa phương đối với thu nhập của nông dân, độ tươi của nông sản và giảm phát thải từ vận chuyển."
+            },
+            {
+              "title": "Adapting to Local Cuisine and Food Culture While Living Abroad",
+              "source": "BBC Travel",
+              "url": "https://www.bbc.com/travel",
+              "summary": "Khám phá cách trải nghiệm ẩm thực và nguyên liệu bản địa giúp người nước ngoài hiểu văn hóa và hòa nhập với nước sở tại."
+            },
+            {
+              "title": "Managing Food Allergies and Reading Labels in a Foreign Country",
+              "source": "World Health Organization (WHO)",
+              "url": "https://www.who.int/health-topics/food-safety",
+              "summary": "Hướng dẫn nhận biết thành phần thực phẩm, tiêu chuẩn vệ sinh và xử lý rào cản ngôn ngữ khi mua đồ ăn ở nước ngoài."
+            },
+            {
+              "title": "Why Imported Groceries Cost More Than Local Produce",
+              "source": "OECD Agriculture and Food",
+              "url": "https://www.oecd.org/en/topics/agriculture.html",
+              "summary": "Giải thích các yếu tố làm tăng giá thực phẩm nhập khẩu như thuế nhập khẩu, bảo quản lạnh và chi phí vận chuyển đường dài."
+            }
+          ]
+        }
       },
       {
         "id": 69,
