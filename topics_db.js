@@ -122882,7 +122882,975 @@ const ESSAY_DATA = [
         "title_vi": "Đọc sách điện tử",
         "context": "In recent years, reading e-books has become increasingly popular due to the widespread use of smartphones, tablets, computers, and e-readers. People can access thousands of books online and read them anytime and anywhere. While many readers appreciate the convenience and accessibility of e-books, others believe that they also have certain disadvantages compared to printed books.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of reading e-books. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Trong những năm gần đây, việc đọc sách điện tử ngày càng trở nên phổ biến nhờ sự lan rộng của điện thoại thông minh, máy tính bảng, máy tính và máy đọc sách. Mọi người có thể tiếp cận hàng nghìn cuốn sách trực tuyến và đọc mọi lúc, mọi nơi. Trong khi nhiều người đọc đánh giá cao sự tiện lợi và khả năng tiếp cận của sách điện tử, những người khác lại tin rằng chúng cũng có một số nhược điểm nhất định so với sách giấy.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc đọc sách điện tử. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "E-books allow readers to store hundreds of books on a light device instead of carrying heavy printed copies.",
+            "vi": "Sách điện tử cho phép người đọc lưu trữ hàng trăm cuốn sách trên một thiết bị nhẹ thay vì mang sách giấy nặng."
+          },
+          {
+            "en": "saving money on books by avoiding printing and delivery costs for printed editions",
+            "vi": "tiết kiệm tiền mua sách nhờ tránh được chi phí in ấn và vận chuyển của sách giấy"
+          },
+          {
+            "en": "downloading books online within minutes and accessing foreign reading materials easily",
+            "vi": "tải sách trực tuyến chỉ trong vài phút và tiếp cận các tài liệu đọc nước ngoài dễ dàng"
+          },
+          {
+            "en": "personalizing the reading experience by adjusting font size, screen brightness, and built-in dictionaries",
+            "vi": "cá nhân hóa trải nghiệm đọc bằng cách điều chỉnh cỡ chữ, độ sáng màn hình và dùng từ điển tích hợp"
+          },
+          {
+            "en": "reducing paper consumption and limiting tree cutting in the publishing industry",
+            "vi": "giảm lượng giấy tiêu thụ và hạn chế việc chặt cây trong ngành xuất bản"
+          },
+          {
+            "en": "causing eye strain, headaches, and poor sleep quality from reading on screens for long periods",
+            "vi": "gây mỏi mắt, đau đầu và chất lượng giấc ngủ kém do đọc trên màn hình trong thời gian dài"
+          },
+          {
+            "en": "facing digital distractions, battery dependence, and technical risks such as losing downloaded files",
+            "vi": "đối mặt với sự xao nhãng kỹ thuật số, sự phụ thuộc vào pin và rủi ro kỹ thuật như mất tệp đã tải"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: SỰ TIỆN LỢI (CONVENIENCE)",
+                "point_en": "E-books allow readers to carry many books without taking heavy printed copies.",
+                "point_vi": "Sách điện tử giúp người đọc dễ dàng mang theo nhiều cuốn sách mà không cần mang sách giấy cồng kềnh.",
+                "point_collocations": [
+                  {
+                    "en": "carry heavy printed books",
+                    "vi": "mang sách giấy nặng"
+                  }
+                ],
+                "evidence_en": "Readers can store many books on a small device, such as a smartphone or tablet.",
+                "evidence_vi": "Người đọc có thể lưu nhiều cuốn sách trên một thiết bị nhỏ như điện thoại hoặc máy tính bảng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "store books on a device",
+                      "vi": "lưu sách trên thiết bị"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: CHI PHÍ THẤP HƠN (LOWER COSTS)",
+                "point_en": "E-books help readers save money on books.",
+                "point_vi": "Sách điện tử giúp người đọc tiết kiệm tiền mua sách.",
+                "point_collocations": [
+                  {
+                    "en": "save money on books",
+                    "vi": "tiết kiệm tiền mua sách"
+                  }
+                ],
+                "evidence_en": "Many e-books are cheaper than printed books, and some are even available for free.",
+                "evidence_vi": "Nhiều sách điện tử có giá thấp hơn sách giấy, thậm chí một số cuốn được cung cấp miễn phí.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "available for free",
+                      "vi": "được cung cấp miễn phí"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: DỄ DÀNG TIẾP CẬN TÀI LIỆU (EASY ACCESS TO INFORMATION)",
+                "point_en": "E-books allow readers to find and access reading materials quickly.",
+                "point_vi": "Sách điện tử giúp người đọc tìm kiếm và tiếp cận tài liệu nhanh chóng.",
+                "point_collocations": [
+                  {
+                    "en": "access reading materials",
+                    "vi": "tiếp cận tài liệu đọc"
+                  }
+                ],
+                "evidence_en": "Readers can download books online without visiting bookstores or libraries.",
+                "evidence_vi": "Người đọc có thể tải sách trực tuyến mà không cần đến hiệu sách hoặc thư viện.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "download books online",
+                      "vi": "tải sách trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: CÁC TÍNH NĂNG HỖ TRỢ ĐỌC (USEFUL READING FEATURES)",
+                "point_en": "E-books provide useful features that help readers understand the content more easily.",
+                "point_vi": "Sách điện tử cung cấp nhiều tính năng hữu ích giúp người đọc hiểu nội dung dễ dàng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "personalize the reading experience",
+                    "vi": "cá nhân hóa trải nghiệm đọc"
+                  }
+                ],
+                "evidence_en": "Readers can use a dictionary or adjust the font size directly on their devices.",
+                "evidence_vi": "Người đọc có thể tra từ điển hoặc điều chỉnh kích thước chữ ngay trên thiết bị.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "look up unfamiliar words",
+                      "vi": "tra cứu từ chưa biết"
+                    },
+                    {
+                      "en": "adjust the font size",
+                      "vi": "điều chỉnh cỡ chữ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: BẢO VỆ MÔI TRƯỜNG (ENVIRONMENTAL PROTECTION)",
+                "point_en": "Using e-books can help reduce negative environmental impacts.",
+                "point_vi": "Sử dụng sách điện tử có thể góp phần giảm tác động tiêu cực đến môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "reduce paper consumption",
+                    "vi": "giảm lượng giấy tiêu thụ"
+                  }
+                ],
+                "evidence_en": "Using e-books reduces the need for paper production for book printing.",
+                "evidence_vi": "Việc sử dụng sách điện tử giúp giảm nhu cầu sản xuất giấy để in sách.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce paper consumption",
+                      "vi": "giảm lượng giấy tiêu thụ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CÁC VẤN ĐỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Reading e-books for long periods can cause some health problems.",
+                "point_vi": "Đọc sách điện tử trong thời gian dài có thể gây ra một số vấn đề về sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "cause eye strain",
+                    "vi": "gây mỏi mắt"
+                  }
+                ],
+                "evidence_en": "Looking at screens for too long can cause eye strain and headaches.",
+                "evidence_vi": "Nhìn vào màn hình quá lâu có thể khiến mắt bị mỏi và đau đầu.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cause eye strain",
+                      "vi": "gây mỏi mắt"
+                    },
+                    {
+                      "en": "affect sleep quality",
+                      "vi": "ảnh hưởng đến chất lượng giấc ngủ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: SỰ XAO NHÃNG TỪ THIẾT BỊ ĐIỆN TỬ (DIGITAL DISTRACTIONS)",
+                "point_en": "Electronic devices can distract readers while they are reading.",
+                "point_vi": "Các thiết bị điện tử có thể khiến người đọc mất tập trung khi đọc sách.",
+                "point_collocations": [
+                  {
+                    "en": "interrupt the reading process",
+                    "vi": "làm gián đoạn quá trình đọc"
+                  }
+                ],
+                "evidence_en": "Notifications from social media or messages can interrupt the reading process.",
+                "evidence_vi": "Thông báo từ mạng xã hội hoặc tin nhắn có thể làm gián đoạn quá trình đọc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "interrupt the reading process",
+                      "vi": "làm gián đoạn quá trình đọc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: SỰ PHỤ THUỘC VÀO THIẾT BỊ ĐIỆN TỬ (DEPENDENCE ON ELECTRONIC DEVICES)",
+                "point_en": "Reading e-books makes readers dependent on electronic devices and electricity.",
+                "point_vi": "Đọc sách điện tử khiến người đọc phụ thuộc vào các thiết bị điện tử và nguồn điện.",
+                "point_collocations": [
+                  {
+                    "en": "depend on electronic devices",
+                    "vi": "phụ thuộc vào thiết bị điện tử"
+                  }
+                ],
+                "evidence_en": "Readers cannot continue reading if their devices run out of battery or break down.",
+                "evidence_vi": "Người đọc không thể tiếp tục đọc nếu thiết bị hết pin hoặc bị hỏng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "run out of battery",
+                      "vi": "hết pin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: THIẾU TRẢI NGHIỆM ĐỌC SÁCH TRUYỀN THỐNG (LACK OF READING EXPERIENCE)",
+                "point_en": "E-books cannot provide the same reading experience as printed books.",
+                "point_vi": "Sách điện tử không mang lại trải nghiệm đọc giống như sách giấy.",
+                "point_collocations": [
+                  {
+                    "en": "personalize the reading experience",
+                    "vi": "cá nhân hóa trải nghiệm đọc"
+                  }
+                ],
+                "evidence_en": "Some people enjoy holding a book, turning its pages and smelling the paper while reading.",
+                "evidence_vi": "Một số người thích cảm giác cầm sách, lật từng trang và ngửi mùi giấy khi đọc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "printed books",
+                      "vi": "sách giấy"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ CỐ KỸ THUẬT VÀ MẤT DỮ LIỆU (TECHNICAL PROBLEMS AND DATA LOSS)",
+                "point_en": "Technical problems can interrupt the reading process.",
+                "point_vi": "Các vấn đề kỹ thuật có thể làm gián đoạn việc đọc sách điện tử.",
+                "point_collocations": [
+                  {
+                    "en": "lose downloaded files",
+                    "vi": "mất các tệp đã tải"
+                  },
+                  {
+                    "en": "back up data",
+                    "vi": "sao lưu dữ liệu"
+                  }
+                ],
+                "evidence_en": "Readers may lose their downloaded books if their devices have problems or their data is deleted.",
+                "evidence_vi": "Người đọc có thể mất sách đã tải nếu thiết bị gặp sự cố hoặc dữ liệu bị xóa.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "lose downloaded files",
+                      "vi": "mất các tệp đã tải"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: SỰ TIỆN LỢI (CONVENIENCE)",
+                "point_en": "E-books allow readers to carry many books without taking heavy printed copies.",
+                "point_vi": "Sách điện tử giúp người đọc dễ dàng mang theo nhiều cuốn sách mà không cần mang sách giấy cồng kềnh.",
+                "point_collocations": [
+                  {
+                    "en": "carry heavy printed books",
+                    "vi": "mang sách giấy nặng"
+                  },
+                  {
+                    "en": "store books on a device",
+                    "vi": "lưu sách trên thiết bị"
+                  }
+                ],
+                "evidence_en": "This is especially useful when travelling because they do not need to carry several heavy books.\nThey can also switch between different books quickly and easily.",
+                "evidence_vi": "Điều này đặc biệt hữu ích khi đi du lịch vì họ không cần mang theo nhiều cuốn sách nặng.\nHọ cũng có thể chuyển đổi giữa các cuốn sách một cách nhanh chóng và dễ dàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "carry heavy printed books",
+                      "vi": "mang sách giấy nặng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "store books on a device",
+                      "vi": "lưu sách trên thiết bị"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: CHI PHÍ THẤP HƠN (LOWER COSTS)",
+                "point_en": "E-books help readers save money on books.",
+                "point_vi": "Sách điện tử giúp người đọc tiết kiệm tiền mua sách.",
+                "point_collocations": [
+                  {
+                    "en": "save money on books",
+                    "vi": "tiết kiệm tiền mua sách"
+                  }
+                ],
+                "evidence_en": "Readers do not have to pay for printing and delivery costs as they do when buying printed books.\nAs a result, students can buy more learning materials with a limited budget.",
+                "evidence_vi": "Người đọc không phải trả các chi phí in ấn và vận chuyển như khi mua sách giấy.\nNhờ đó, học sinh và sinh viên có thể mua nhiều tài liệu học tập hơn với ngân sách hạn chế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "printing and delivery costs",
+                      "vi": "chi phí in ấn và vận chuyển"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limited budget",
+                      "vi": "ngân sách hạn chế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: DỄ DÀNG TIẾP CẬN TÀI LIỆU (EASY ACCESS TO INFORMATION)",
+                "point_en": "E-books allow readers to find and access reading materials quickly.",
+                "point_vi": "Sách điện tử giúp người đọc tìm kiếm và tiếp cận tài liệu nhanh chóng.",
+                "point_collocations": [
+                  {
+                    "en": "access reading materials",
+                    "vi": "tiếp cận tài liệu đọc"
+                  },
+                  {
+                    "en": "download books online",
+                    "vi": "tải sách trực tuyến"
+                  }
+                ],
+                "evidence_en": "They can search for specific books and download them within minutes.\nThey can also access foreign materials or books that are difficult to find locally.",
+                "evidence_vi": "Họ có thể tìm kiếm những cuốn sách cụ thể và tải chúng chỉ trong vài phút.\nHọ cũng có thể tiếp cận những tài liệu nước ngoài hoặc những cuốn sách khó tìm tại địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "download books online",
+                      "vi": "tải sách trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "access reading materials",
+                      "vi": "tiếp cận tài liệu đọc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: CÁC TÍNH NĂNG HỖ TRỢ ĐỌC (USEFUL READING FEATURES)",
+                "point_en": "E-books provide useful features that help readers understand the content more easily.",
+                "point_vi": "Sách điện tử cung cấp nhiều tính năng hữu ích giúp người đọc hiểu nội dung dễ dàng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "look up unfamiliar words",
+                    "vi": "tra cứu từ chưa biết"
+                  },
+                  {
+                    "en": "adjust the font size",
+                    "vi": "điều chỉnh cỡ chữ"
+                  }
+                ],
+                "evidence_en": "They can look up unfamiliar words immediately without using a separate dictionary.\nAdjusting the font size and screen brightness also allows readers to personalize their reading experience.",
+                "evidence_vi": "Họ có thể tra nghĩa của từ mới ngay lập tức mà không cần sử dụng một cuốn từ điển riêng.\nViệc điều chỉnh kích thước chữ và độ sáng màn hình cũng giúp người đọc cá nhân hóa trải nghiệm đọc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "look up unfamiliar words",
+                      "vi": "tra cứu từ chưa biết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personalize the reading experience",
+                      "vi": "cá nhân hóa trải nghiệm đọc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: BẢO VỆ MÔI TRƯỜNG (ENVIRONMENTAL PROTECTION)",
+                "point_en": "Using e-books can help reduce negative environmental impacts.",
+                "point_vi": "Sử dụng sách điện tử có thể góp phần giảm tác động tiêu cực đến môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "reduce paper consumption",
+                    "vi": "giảm lượng giấy tiêu thụ"
+                  }
+                ],
+                "evidence_en": "This can help reduce tree cutting and the use of natural resources in the paper industry.\nE-books can also reduce the need for packaging and transporting printed books in some cases.",
+                "evidence_vi": "Điều này có thể góp phần hạn chế việc chặt cây và sử dụng tài nguyên thiên nhiên trong ngành sản xuất giấy.\nSách điện tử cũng hạn chế nhu cầu đóng gói và vận chuyển sách giấy trong một số trường hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce paper consumption",
+                      "vi": "giảm lượng giấy tiêu thụ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "printed books",
+                      "vi": "sách giấy"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CÁC VẤN ĐỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Reading e-books for long periods can cause some health problems.",
+                "point_vi": "Đọc sách điện tử trong thời gian dài có thể gây ra một số vấn đề về sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "cause eye strain",
+                    "vi": "gây mỏi mắt"
+                  },
+                  {
+                    "en": "affect sleep quality",
+                    "vi": "ảnh hưởng đến chất lượng giấc ngủ"
+                  }
+                ],
+                "evidence_en": "Looking at screens continuously can make people's eyes feel dry and uncomfortable.\nIn addition, reading on electronic devices before bedtime may affect some people's sleep quality.",
+                "evidence_vi": "Việc tập trung nhìn màn hình liên tục có thể khiến mắt cảm thấy khô và khó chịu.\nNgoài ra, đọc sách trên thiết bị trước khi ngủ có thể ảnh hưởng đến chất lượng giấc ngủ của một số người.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cause eye strain",
+                      "vi": "gây mỏi mắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "affect sleep quality",
+                      "vi": "ảnh hưởng đến chất lượng giấc ngủ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: SỰ XAO NHÃNG TỪ THIẾT BỊ ĐIỆN TỬ (DIGITAL DISTRACTIONS)",
+                "point_en": "Electronic devices can distract readers while they are reading.",
+                "point_vi": "Các thiết bị điện tử có thể khiến người đọc mất tập trung khi đọc sách.",
+                "point_collocations": [
+                  {
+                    "en": "interrupt the reading process",
+                    "vi": "làm gián đoạn quá trình đọc"
+                  }
+                ],
+                "evidence_en": "Readers may switch to watching videos, checking messages or using entertainment applications.\nThese interruptions make it harder for them to concentrate and take more time to finish a book.",
+                "evidence_vi": "Người đọc có thể chuyển sang xem video, kiểm tra tin nhắn hoặc sử dụng các ứng dụng giải trí.\nNhững sự gián đoạn này khiến họ khó tập trung và mất nhiều thời gian hơn để hoàn thành một cuốn sách.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment applications",
+                      "vi": "các ứng dụng giải trí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "interrupt the reading process",
+                      "vi": "làm gián đoạn quá trình đọc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: SỰ PHỤ THUỘC VÀO THIẾT BỊ ĐIỆN TỬ (DEPENDENCE ON ELECTRONIC DEVICES)",
+                "point_en": "Reading e-books makes readers dependent on electronic devices and electricity.",
+                "point_vi": "Đọc sách điện tử khiến người đọc phụ thuộc vào các thiết bị điện tử và nguồn điện.",
+                "point_collocations": [
+                  {
+                    "en": "depend on electronic devices",
+                    "vi": "phụ thuộc vào thiết bị điện tử"
+                  },
+                  {
+                    "en": "run out of battery",
+                    "vi": "hết pin"
+                  }
+                ],
+                "evidence_en": "They need to charge their devices regularly to continue reading.\nWithout Internet access, some people may also have difficulty searching for or downloading new books.",
+                "evidence_vi": "Họ cần sạc pin thường xuyên để duy trì việc đọc sách.\nNếu không có Internet, một số người cũng có thể gặp khó khăn khi tìm kiếm hoặc tải thêm sách mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "run out of battery",
+                      "vi": "hết pin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "download books online",
+                      "vi": "tải sách trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: THIẾU TRẢI NGHIỆM ĐỌC SÁCH TRUYỀN THỐNG (LACK OF READING EXPERIENCE)",
+                "point_en": "E-books cannot provide the same reading experience as printed books.",
+                "point_vi": "Sách điện tử không mang lại trải nghiệm đọc giống như sách giấy.",
+                "point_collocations": [
+                  {
+                    "en": "printed books",
+                    "vi": "sách giấy"
+                  }
+                ],
+                "evidence_en": "Reading on a screen may make them feel less interested than reading a physical book.\nTherefore, people who love printed books may not feel comfortable switching entirely to e-books.",
+                "evidence_vi": "Việc đọc trên màn hình có thể khiến họ cảm thấy ít hứng thú hơn so với việc đọc một cuốn sách thật.\nVì vậy, những người yêu thích sách giấy có thể không cảm thấy thoải mái khi chuyển hoàn toàn sang sách điện tử.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical book",
+                      "vi": "sách giấy, sách vật lý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "printed books",
+                      "vi": "sách giấy"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ CỐ KỸ THUẬT VÀ MẤT DỮ LIỆU (TECHNICAL PROBLEMS AND DATA LOSS)",
+                "point_en": "Technical problems can interrupt the reading process.",
+                "point_vi": "Các vấn đề kỹ thuật có thể làm gián đoạn việc đọc sách điện tử.",
+                "point_collocations": [
+                  {
+                    "en": "lose downloaded files",
+                    "vi": "mất các tệp đã tải"
+                  },
+                  {
+                    "en": "back up data",
+                    "vi": "sao lưu dữ liệu"
+                  }
+                ],
+                "evidence_en": "Some book files may become corrupted or may not be compatible with the devices being used.\nWithout backing up their data, readers may lose important materials and have to find or download them again.",
+                "evidence_vi": "Một số tệp sách có thể bị lỗi hoặc không tương thích với thiết bị đang sử dụng.\nNếu không sao lưu dữ liệu, người đọc có thể mất những tài liệu quan trọng và phải tìm hoặc tải chúng lại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "lose downloaded files",
+                      "vi": "mất các tệp đã tải"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "back up data",
+                      "vi": "sao lưu dữ liệu"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "carry heavy printed books",
+              "vi": "mang sách giấy nặng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "store books on a device",
+              "vi": "lưu sách trên thiết bị",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "save money on books",
+              "vi": "tiết kiệm tiền mua sách",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "access reading materials",
+              "vi": "tiếp cận tài liệu đọc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "download books online",
+              "vi": "tải sách trực tuyến",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "look up unfamiliar words",
+              "vi": "tra cứu từ chưa biết",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "adjust the font size",
+              "vi": "điều chỉnh cỡ chữ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "personalize the reading experience",
+              "vi": "cá nhân hóa trải nghiệm đọc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reduce paper consumption",
+              "vi": "giảm lượng giấy tiêu thụ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cause eye strain",
+              "vi": "gây mỏi mắt",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "affect sleep quality",
+              "vi": "ảnh hưởng đến chất lượng giấc ngủ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "interrupt the reading process",
+              "vi": "làm gián đoạn quá trình đọc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "run out of battery",
+              "vi": "hết pin",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "depend on electronic devices",
+              "vi": "phụ thuộc vào thiết bị điện tử",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "lose downloaded files",
+              "vi": "mất các tệp đã tải",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "back up data",
+              "vi": "sao lưu dữ liệu",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "e-book",
+                "ipa": "/ˈiː.bʊk/",
+                "pos": "n",
+                "vi": "sách điện tử",
+                "level": "B1, B2",
+                "example_en": "Many commuters read an e-book on their phones during morning train rides.",
+                "example_vi": "Nhiều người đi làm đọc sách điện tử trên điện thoại trong các chuyến tàu sáng."
+              },
+              {
+                "word": "device",
+                "ipa": "/dɪˈvaɪs/",
+                "pos": "n",
+                "vi": "thiết bị",
+                "level": "B1, B2",
+                "example_en": "One light electronic device can hold hundreds of novels and textbooks.",
+                "example_vi": "Một thiết bị điện tử nhẹ có thể chứa hàng trăm tiểu thuyết và sách giáo khoa."
+              },
+              {
+                "word": "store",
+                "ipa": "/stɔːr/",
+                "pos": "v",
+                "vi": "lưu trữ",
+                "level": "B1, B2",
+                "example_en": "Students can store all their course materials neatly on a single tablet.",
+                "example_vi": "Sinh viên có thể lưu trữ gọn gàng toàn bộ tài liệu môn học trên một chiếc máy tính bảng."
+              },
+              {
+                "word": "download",
+                "ipa": "/ˌdaʊnˈləʊd/",
+                "pos": "v",
+                "vi": "tải xuống",
+                "level": "B1, B2",
+                "example_en": "Readers can download new releases in minutes from online bookstores.",
+                "example_vi": "Người đọc có thể tải xuống các cuốn sách mới phát hành chỉ trong vài phút từ nhà sách trực tuyến."
+              },
+              {
+                "word": "feature",
+                "ipa": "/ˈfiː.tʃər/",
+                "pos": "n",
+                "vi": "tính năng",
+                "level": "B1, B2",
+                "example_en": "The built-in dictionary is a very helpful feature for English learners.",
+                "example_vi": "Từ điển tích hợp là một tính năng rất hữu ích đối với người học tiếng Anh."
+              },
+              {
+                "word": "brightness",
+                "ipa": "/ˈbraɪt.nəs/",
+                "pos": "n",
+                "vi": "độ sáng",
+                "level": "B1, B2",
+                "example_en": "Lowering screen brightness at night helps protect the eyes while reading.",
+                "example_vi": "Giảm độ sáng màn hình vào ban đêm giúp bảo vệ mắt khi đọc sách."
+              },
+              {
+                "word": "personalize",
+                "ipa": "/ˈpɜː.sən.əl.aɪz/",
+                "pos": "v",
+                "vi": "cá nhân hóa",
+                "level": "B1, B2",
+                "example_en": "Modern reading apps let users personalize text size and background colour.",
+                "example_vi": "Các ứng dụng đọc sách hiện đại cho phép người dùng cá nhân hóa cỡ chữ và màu nền."
+              },
+              {
+                "word": "consumption",
+                "ipa": "/kənˈsʌmp.ʃən/",
+                "pos": "n",
+                "vi": "sự tiêu thụ",
+                "level": "B1, B2",
+                "example_en": "Switching to digital manuals helps companies lower their annual paper consumption.",
+                "example_vi": "Chuyển sang tài liệu số giúp các công ty giảm lượng giấy tiêu thụ hằng năm."
+              },
+              {
+                "word": "strain",
+                "ipa": "/streɪn/",
+                "pos": "n",
+                "vi": "sự căng mỏi",
+                "level": "B1, B2",
+                "example_en": "Taking short breaks every thirty minutes helps prevent eye strain.",
+                "example_vi": "Nghỉ giải lao ngắn sau mỗi ba mươi phút giúp phòng ngừa mỏi mắt."
+              },
+              {
+                "word": "notification",
+                "ipa": "/ˌnəʊ.tɪ.fɪˈkeɪ.ʃən/",
+                "pos": "n",
+                "vi": "thông báo",
+                "level": "B1, B2",
+                "example_en": "Turning off phone notifications makes it easier to stay focused on a chapter.",
+                "example_vi": "Tắt thông báo điện thoại giúp việc tập trung vào một chương sách trở nên dễ dàng hơn."
+              },
+              {
+                "word": "distract",
+                "ipa": "/dɪˈstrækt/",
+                "pos": "v",
+                "vi": "làm xao nhãng, làm mất tập trung",
+                "level": "B1, B2",
+                "example_en": "Pop-up messages on a tablet can easily distract students from reading.",
+                "example_vi": "Tin nhắn bật lên trên máy tính bảng có thể dễ dàng làm học sinh xao nhãng khi đọc."
+              },
+              {
+                "word": "battery",
+                "ipa": "/ˈbæt.ər.i/",
+                "pos": "n",
+                "vi": "pin",
+                "level": "B1, B2",
+                "example_en": "Travellers should charge their e-reader battery before long flights.",
+                "example_vi": "Du khách nên sạc đầy pin máy đọc sách trước những chuyến bay dài."
+              },
+              {
+                "word": "compatible",
+                "ipa": "/kəmˈpæt.ə.bəl/",
+                "pos": "adj",
+                "vi": "tương thích",
+                "level": "B1, B2",
+                "example_en": "Some older digital files are not compatible with newer reading apps.",
+                "example_vi": "Một số tệp kỹ thuật số cũ không tương thích với các ứng dụng đọc sách mới hơn."
+              },
+              {
+                "word": "corrupted",
+                "ipa": "/kəˈrʌp.tɪd/",
+                "pos": "adj",
+                "vi": "bị lỗi, bị hỏng tệp",
+                "level": "B1, B2",
+                "example_en": "A corrupted book file may refuse to open on a smartphone.",
+                "example_vi": "Một tệp sách bị lỗi có thể không mở được trên điện thoại thông minh."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Tiện lợi, Chi phí & Tính năng của sách điện tử (Advantages & Features)",
+                "icon": "✅",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "carry heavy printed books",
+                    "vi": "mang sách giấy nặng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "With an e-reader, travellers do not need to carry heavy printed books in their luggage.",
+                    "example_vi": "Với máy đọc sách điện tử, du khách không cần mang sách giấy nặng trong hành lý."
+                  },
+                  {
+                    "en": "store books on a device",
+                    "vi": "lưu sách trên thiết bị",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "University students can store books on a device and review notes anywhere.",
+                    "example_vi": "Sinh viên đại học có thể lưu sách trên thiết bị và xem lại ghi chú ở bất cứ đâu."
+                  },
+                  {
+                    "en": "save money on books",
+                    "vi": "tiết kiệm tiền mua sách",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Buying digital editions helps families save money on books every semester.",
+                    "example_vi": "Mua bản kỹ thuật số giúp các gia đình tiết kiệm tiền mua sách mỗi học kỳ."
+                  },
+                  {
+                    "en": "access reading materials",
+                    "vi": "tiếp cận tài liệu đọc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Online libraries allow learners in remote towns to access reading materials quickly.",
+                    "example_vi": "Thư viện trực tuyến cho phép người học ở vùng xa tiếp cận tài liệu đọc nhanh chóng."
+                  },
+                  {
+                    "en": "download books online",
+                    "vi": "tải sách trực tuyến",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Busy workers can download books online in seconds without visiting a bookstore.",
+                    "example_vi": "Người đi làm bận rộn có thể tải sách trực tuyến trong vài giây mà không cần ra hiệu sách."
+                  },
+                  {
+                    "en": "look up unfamiliar words",
+                    "vi": "tra cứu từ chưa biết",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "E-book apps help language learners look up unfamiliar words with one tap.",
+                    "example_vi": "Ứng dụng sách điện tử giúp người học ngoại ngữ tra cứu từ chưa biết chỉ bằng một chạm."
+                  },
+                  {
+                    "en": "adjust the font size",
+                    "vi": "điều chỉnh cỡ chữ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Older readers often adjust the font size so they can read comfortably without glasses.",
+                    "example_vi": "Người đọc lớn tuổi thường điều chỉnh cỡ chữ để đọc thoải mái mà không cần kính."
+                  },
+                  {
+                    "en": "personalize the reading experience",
+                    "vi": "cá nhân hóa trải nghiệm đọc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Changing brightness and text layout lets users personalize the reading experience.",
+                    "example_vi": "Thay đổi độ sáng và bố cục chữ cho phép người dùng cá nhân hóa trải nghiệm đọc."
+                  },
+                  {
+                    "en": "reduce paper consumption",
+                    "vi": "giảm lượng giấy tiêu thụ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Choosing digital textbooks can significantly reduce paper consumption in schools.",
+                    "example_vi": "Lựa chọn sách giáo khoa điện tử có thể giảm đáng kể lượng giấy tiêu thụ trong trường học."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Sức khỏe, Xao nhãng & Rủi ro kỹ thuật (Disadvantages & Risks)",
+                "icon": "⚠️",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "cause eye strain",
+                    "vi": "gây mỏi mắt",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Reading small text on a bright phone screen for hours can cause eye strain.",
+                    "example_vi": "Đọc chữ nhỏ trên màn hình điện thoại sáng trong nhiều giờ có thể gây mỏi mắt."
+                  },
+                  {
+                    "en": "affect sleep quality",
+                    "vi": "ảnh hưởng đến chất lượng giấc ngủ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Using glowing tablets right before bedtime can seriously affect sleep quality.",
+                    "example_vi": "Sử dụng máy tính bảng phát sáng ngay trước giờ ngủ có thể ảnh hưởng nghiêm trọng đến chất lượng giấc ngủ."
+                  },
+                  {
+                    "en": "interrupt the reading process",
+                    "vi": "làm gián đoạn quá trình đọc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Constant chat alerts and social media updates often interrupt the reading process.",
+                    "example_vi": "Thông báo trò chuyện và cập nhật mạng xã hội liên tục thường làm gián đoạn quá trình đọc."
+                  },
+                  {
+                    "en": "run out of battery",
+                    "vi": "hết pin",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "A tablet becomes useless on a long trip if it runs out of battery.",
+                    "example_vi": "Một chiếc máy tính bảng trở nên vô dụng trong chuyến đi dài nếu bị hết pin."
+                  },
+                  {
+                    "en": "depend on electronic devices",
+                    "vi": "phụ thuộc vào thiết bị điện tử",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "E-book fans heavily depend on electronic devices and stable electricity.",
+                    "example_vi": "Những người thích sách điện tử phụ thuộc nhiều vào thiết bị điện tử và nguồn điện ổn định."
+                  },
+                  {
+                    "en": "lose downloaded files",
+                    "vi": "mất các tệp đã tải",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "If a phone breaks suddenly, users may lose downloaded files and study notes.",
+                    "example_vi": "Nếu điện thoại hỏng đột ngột, người dùng có thể mất các tệp đã tải và ghi chú học tập."
+                  },
+                  {
+                    "en": "back up data",
+                    "vi": "sao lưu dữ liệu",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Readers should regularly back up data to cloud storage to protect their digital libraries.",
+                    "example_vi": "Người đọc nên thường xuyên sao lưu dữ liệu lên đám mây để bảo vệ thư viện số của mình."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>reading e-books</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\n<strong>On the one hand, reading e-books has several advantages.</strong> One major benefit is that <strong><em>e-books allow readers to carry many books without taking heavy printed copies</em></strong>. Readers can easily store hundreds of books on a small device such as a smartphone or tablet. Another positive aspect is that <strong><em>e-books help readers save money on books</em></strong>. Many e-books are much cheaper than printed books, and some useful titles are even available for free. A further good point is that <strong><em>e-books allow readers to find and access reading materials quickly</em></strong>. For example, people can download books online at home without visiting bookstores or libraries.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>reading e-books for long periods can cause some health problems</em></strong>. Looking at bright screens for too long can easily cause eye strain and headaches. Another negative aspect is that <strong><em>electronic devices can distract readers while they are reading</em></strong>. Frequent notifications from social media or text messages can interrupt the reading process. A further problem is that <strong><em>reading e-books makes readers dependent on electronic devices and electricity</em></strong>. Readers cannot continue reading if their devices run out of battery or break down.\n\nIn conclusion, <strong>reading e-books</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc đọc sách điện tử</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\n<strong>Một mặt, đọc sách điện tử có nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>sách điện tử giúp người đọc mang theo nhiều cuốn sách mà không cần mang sách giấy nặng</em></strong>. Người đọc có thể dễ dàng lưu trữ hàng trăm cuốn sách trên một thiết bị nhỏ như điện thoại thông minh hoặc máy tính bảng. Một khía cạnh tích cực khác là <strong><em>sách điện tử giúp người đọc tiết kiệm tiền mua sách</em></strong>. Nhiều sách điện tử rẻ hơn nhiều so với sách giấy, và một số đầu sách hữu ích thậm chí được cung cấp miễn phí. Một điểm tốt nữa là <strong><em>sách điện tử giúp người đọc tìm kiếm và tiếp cận tài liệu đọc nhanh chóng</em></strong>. Ví dụ, mọi người có thể tải sách trực tuyến tại nhà mà không cần đến hiệu sách hay thư viện.\n\n<strong>Mặt khác, cũng tồn tại nhiều bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>đọc sách điện tử trong thời gian dài có thể gây ra một số vấn đề về sức khỏe</em></strong>. Nhìn vào màn hình sáng quá lâu có thể dễ dàng gây mỏi mắt và đau đầu. Một mặt tiêu cực khác là <strong><em>các thiết bị điện tử có thể làm người đọc xao nhãng khi đang đọc</em></strong>. Những thông báo thường xuyên từ mạng xã hội hoặc tin nhắn có thể làm gián đoạn quá trình đọc. Một vấn đề nữa là <strong><em>đọc sách điện tử khiến người đọc phụ thuộc vào thiết bị điện tử và nguồn điện</em></strong>. Người đọc không thể tiếp tục đọc nếu thiết bị hết pin hoặc bị hỏng.\n\nTóm lại, <strong>việc đọc sách điện tử</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó mang lại nhiều tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>reading e-books</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, reading e-books offers several advantages.</strong> One major benefit is that <strong><em>e-books allow readers to carry many books without taking heavy printed copies</em></strong>. This is especially useful when travelling or commuting because they do not need to pack several heavy books in their bags. In addition, they can store hundreds of titles on a small tablet and switch between different books quickly and easily. Another positive aspect is that <strong><em>e-books help readers save money on books</em></strong>. Readers do not have to pay for printing, packaging, and delivery costs as they do when buying printed books from bookstores. As a result, university students and regular readers can buy more learning materials with a limited budget.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>reading e-books for long periods can cause health problems</em></strong>. Looking at bright screens continuously can make people's eyes feel dry, tired, and uncomfortable. In addition, reading on electronic devices before bedtime may negatively affect some people's sleep quality and daily energy. Another negative aspect is that <strong><em>electronic devices can distract readers while they are reading</em></strong>. Because smartphones and tablets are connected to the Internet, readers may easily switch to watching videos, checking messages, or using entertainment applications. Consequently, these frequent interruptions make it harder for them to concentrate and take more time to finish a book.\n\nIn conclusion, <strong>reading e-books</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc đọc sách điện tử</strong> ngày càng trở nên phổ biến trong xã hội hiện đại. Mặc dù mang lại những lợi ích nhất định, nhưng cũng có một số mặt tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, đọc sách điện tử mang lại nhiều ưu điểm.</strong> Một lợi ích lớn là <strong><em>sách điện tử cho phép người đọc mang theo nhiều cuốn sách mà không cần mang sách giấy nặng</em></strong>. Điều này đặc biệt hữu ích khi đi du lịch hoặc di chuyển hằng ngày vì họ không cần mang theo nhiều cuốn sách nặng trong túi. Ngoài ra, họ có thể lưu hàng trăm đầu sách trên một chiếc máy tính bảng nhỏ và chuyển đổi giữa các cuốn sách khác nhau một cách nhanh chóng, dễ dàng. Một khía cạnh tích cực khác là <strong><em>sách điện tử giúp người đọc tiết kiệm tiền mua sách</em></strong>. Người đọc không phải trả chi phí in ấn, đóng gói và vận chuyển như khi mua sách giấy tại hiệu sách. Nhờ đó, sinh viên đại học và người đọc thường xuyên có thể mua nhiều tài liệu học tập hơn với ngân sách hạn chế.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một bất lợi có thể xảy ra là <strong><em>đọc sách điện tử trong thời gian dài có thể gây ra các vấn đề về sức khỏe</em></strong>. Nhìn màn hình sáng liên tục có thể khiến mắt cảm thấy khô, mỏi và khó chịu. Ngoài ra, đọc sách trên thiết bị điện tử trước khi đi ngủ có thể ảnh hưởng tiêu cực đến chất lượng giấc ngủ và năng lượng hằng ngày của một số người. Một mặt tiêu cực khác là <strong><em>các thiết bị điện tử có thể làm người đọc mất tập trung khi đang đọc</em></strong>. Vì điện thoại thông minh và máy tính bảng có kết nối Internet, người đọc có thể dễ dàng chuyển sang xem video, kiểm tra tin nhắn hoặc sử dụng các ứng dụng giải trí. Do đó, những sự gián đoạn thường xuyên này khiến họ khó tập trung và mất nhiều thời gian hơn để hoàn thành một cuốn sách.\n\nTóm lại, <strong>việc đọc sách điện tử</strong> có cả mặt tích cực và tiêu cực không nên bỏ qua. Dù mang lại những lợi ích nhất định, những bất lợi tiềm ẩn của nó cũng có thể gây ra nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "E-Books vs. Print Books: Reading Habits in the Digital Age",
+              "source": "Pew Research Center",
+              "url": "https://www.pewresearch.org/internet/",
+              "summary": "Khảo sát thói quen đọc sách điện tử so với sách giấy và lý do người đọc chọn sự tiện lợi, giá thấp hoặc trải nghiệm đọc truyền thống."
+            },
+            {
+              "title": "Digital Eye Strain and Screen Reading Before Bedtime",
+              "source": "American Academy of Ophthalmology",
+              "url": "https://www.aao.org/eye-health/tips-prevention/computer-usage",
+              "summary": "Giải thích tác động của việc nhìn màn hình liên tục đối với tình trạng khô mỏi mắt, đau đầu và chất lượng giấc ngủ."
+            },
+            {
+              "title": "How Digital Reading Features Support Language Learners",
+              "source": "British Council",
+              "url": "https://www.britishcouncil.org/",
+              "summary": "Phân tích lợi ích của từ điển tích hợp, điều chỉnh cỡ chữ và độ sáng màn hình đối với người học ngoại ngữ và sinh viên."
+            },
+            {
+              "title": "Environmental Impact of Paper Publishing vs. Digital E-Readers",
+              "source": "BBC Future",
+              "url": "https://www.bbc.com/future",
+              "summary": "So sánh việc giảm tiêu thụ giấy, in ấn và vận chuyển của sách điện tử với nhu cầu sử dụng thiết bị điện tử và điện năng."
+            }
+          ]
+        }
       },
       {
         "id": 67,
