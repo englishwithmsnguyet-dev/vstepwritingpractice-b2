@@ -222767,7 +222767,1010 @@ const ESSAY_DATA = [
         "tags": "[Causes & Solutions]",
         "context": "Fast food consumption has increased significantly in many countries over the past few decades. Busy lifestyles, the growing number of fast-food restaurants, and the convenience of ready-made meals have made fast food a popular choice for people of all ages. However, the rising consumption of fast food has become a concern because of its potential impact on public health and well-being.",
         "prompt": "Write an essay to an educated reader to discuss the causes of fast food consumption and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Việc tiêu thụ thức ăn nhanh đã gia tăng đáng kể ở nhiều quốc gia trong vài thập kỷ qua. Lối sống bận rộn, số lượng nhà hàng thức ăn nhanh ngày càng tăng và sự tiện lợi của các bữa ăn chế biến sẵn đã khiến thức ăn nhanh trở thành lựa chọn phổ biến của mọi lứa tuổi. Tuy nhiên, mức tiêu thụ thức ăn nhanh ngày càng tăng đã trở thành mối lo ngại do tác động tiềm ẩn của nó đối với sức khỏe cộng đồng và chất lượng cuộc sống.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân của việc tiêu thụ thức ăn nhanh và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Busy lifestyles and long working hours lead many people to choose ready-made meals.",
+            "vi": "Lối sống bận rộn và thời gian làm việc kéo dài khiến nhiều người lựa chọn các bữa ăn chế biến sẵn."
+          },
+          {
+            "en": "the rapid expansion of fast-food restaurants near schools, offices, and residential areas",
+            "vi": "sự mở rộng nhanh chóng của các nhà hàng thức ăn nhanh gần trường học, văn phòng và khu dân cư"
+          },
+          {
+            "en": "appealing taste, attractive appearance, and effective advertising campaigns on social media",
+            "vi": "hương vị hấp dẫn, hình thức bắt mắt và các chiến dịch quảng cáo hiệu quả trên mạng xã hội"
+          },
+          {
+            "en": "improving time management skills and preparing ingredients in advance to cook at home",
+            "vi": "cải thiện kỹ năng quản lý thời gian và chuẩn bị nguyên liệu trước để nấu ăn tại nhà"
+          },
+          {
+            "en": "offering more healthy food options such as salads, vegetables, and low-fat dishes",
+            "vi": "cung cấp nhiều lựa chọn thực phẩm lành mạnh hơn như salad, rau củ và các món ít dầu mỡ"
+          },
+          {
+            "en": "providing clear nutritional information about calories, fat, and sugar under strict food safety standards",
+            "vi": "cung cấp thông tin dinh dưỡng rõ ràng về lượng calo, chất béo và đường theo các tiêu chuẩn an toàn thực phẩm nghiêm ngặt"
+          },
+          {
+            "en": "combining balanced meals with regular exercise to control body weight and protect overall health",
+            "vi": "kết hợp những bữa ăn cân bằng dinh dưỡng với tập thể dục thường xuyên để kiểm soát cân nặng và bảo vệ sức khỏe tổng thể"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: LỐI SỐNG BẬN RỘN (BUSY LIFESTYLES)",
+                "point_en": "Busy lifestyles lead many people to choose fast food because they do not have enough time to cook.",
+                "point_vi": "Lối sống bận rộn khiến nhiều người lựa chọn thức ăn nhanh vì họ không có đủ thời gian nấu ăn.",
+                "point_collocations": [
+                  {
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
+                  }
+                ],
+                "evidence_en": "Busy workers often work long hours and choose fast food to save time preparing meals.",
+                "evidence_vi": "Những người bận rộn thường làm việc nhiều giờ và chọn thức ăn nhanh để tiết kiệm thời gian chuẩn bị bữa ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work long hours",
+                      "vi": "làm việc nhiều giờ"
+                    },
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: SỐ LƯỢNG NHÀ HÀNG THỨC ĂN NHANH NGÀY CÀNG TĂNG (THE GROWING NUMBER OF FAST-FOOD RESTAURANTS)",
+                "point_en": "The growing number of fast-food restaurants makes this type of food more accessible to people.",
+                "point_vi": "Số lượng nhà hàng thức ăn nhanh ngày càng tăng khiến mọi người dễ dàng tiếp cận loại thực phẩm này.",
+                "point_collocations": [
+                  {
+                    "en": "fast-food consumption",
+                    "vi": "việc tiêu thụ thức ăn nhanh"
+                  }
+                ],
+                "evidence_en": "These restaurants are often located near schools, offices, and residential areas, so fast food is easy to buy.",
+                "evidence_vi": "Các cửa hàng thường xuất hiện gần trường học, văn phòng và khu dân cư nên khách hàng dễ dàng mua thức ăn nhanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SỰ TIỆN LỢI CỦA CÁC BỮA ĂN CHẾ BIẾN SẴN (CONVENIENCE OF READY-MADE MEALS)",
+                "point_en": "The convenience of ready-made meals makes fast food an attractive choice.",
+                "point_vi": "Sự tiện lợi của các bữa ăn chế biến sẵn khiến thức ăn nhanh trở thành lựa chọn hấp dẫn.",
+                "point_collocations": [
+                  {
+                    "en": "ready-made meals",
+                    "vi": "các bữa ăn chế biến sẵn"
+                  }
+                ],
+                "evidence_en": "Customers can buy prepared food without spending time cooking.",
+                "evidence_vi": "Khách hàng có thể mua thức ăn đã được chuẩn bị sẵn mà không cần dành thời gian nấu nướng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: HƯƠNG VỊ VÀ HÌNH THỨC HẤP DẪN (ATTRACTIVE TASTE AND APPEARANCE)",
+                "point_en": "The appealing taste of fast food makes many people enjoy eating it.",
+                "point_vi": "Hương vị hấp dẫn khiến nhiều người thích ăn thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "appealing taste",
+                    "vi": "hương vị hấp dẫn"
+                  }
+                ],
+                "evidence_en": "Dishes such as pizza, hamburgers, and fried chicken often have rich flavours and easily appeal to customers.",
+                "evidence_vi": "Các món như pizza, hamburger và gà rán thường có hương vị đậm đà và dễ thu hút khẩu vị của khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food preferences",
+                      "vi": "sở thích ăn uống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: QUẢNG CÁO VÀ KHUYẾN MÃI HIỆU QUẢ (EFFECTIVE ADVERTISING AND PROMOTION)",
+                "point_en": "Effective advertising and promotional campaigns encourage people to buy fast food.",
+                "point_vi": "Các chiến dịch quảng cáo và khuyến mãi hiệu quả khuyến khích mọi người mua thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "advertising campaigns",
+                    "vi": "chiến dịch quảng cáo"
+                  }
+                ],
+                "evidence_en": "Discount programmes and attractive advertisements can attract customers, especially young people.",
+                "evidence_vi": "Những chương trình giảm giá và quảng cáo hấp dẫn có thể thu hút khách hàng, đặc biệt là giới trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "promotional offers",
+                      "vi": "các chương trình ưu đãi"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: CẢI THIỆN KHẢ NĂNG QUẢN LÝ THỜI GIAN (IMPROVE TIME MANAGEMENT)",
+                "point_en": "People should manage their time better so they can prepare healthy meals at home.",
+                "point_vi": "Mọi người nên quản lý thời gian tốt hơn để có thể chuẩn bị những bữa ăn lành mạnh tại nhà.",
+                "point_collocations": [
+                  {
+                    "en": "balanced meals",
+                    "vi": "những bữa ăn cân bằng dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "They can plan their meals and prepare ingredients in advance to save cooking time.",
+                "evidence_vi": "Họ có thể lên kế hoạch cho các bữa ăn và chuẩn bị nguyên liệu trước để tiết kiệm thời gian nấu nướng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: KHUYẾN KHÍCH CÁC LỰA CHỌN THỰC PHẨM LÀNH MẠNH (PROMOTE HEALTHY FOOD OPTIONS)",
+                "point_en": "Restaurants should offer more healthy food options to encourage better eating habits.",
+                "point_vi": "Các nhà hàng nên cung cấp nhiều lựa chọn thực phẩm lành mạnh hơn để khuyến khích khách hàng ăn uống tốt hơn.",
+                "point_collocations": [
+                  {
+                    "en": "healthy food options",
+                    "vi": "các lựa chọn thực phẩm lành mạnh"
+                  }
+                ],
+                "evidence_en": "They can add salads, vegetables, and low-fat dishes to their menus.",
+                "evidence_vi": "Họ có thể bổ sung salad, rau củ và các món ăn ít dầu mỡ vào thực đơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Public awareness of the harmful effects of excessive fast-food consumption should be increased.",
+                "point_vi": "Cần nâng cao nhận thức cộng đồng về những tác hại của việc tiêu thụ quá nhiều thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "excessive consumption",
+                    "vi": "tiêu thụ quá mức"
+                  }
+                ],
+                "evidence_en": "Schools and the media can provide information about healthy diets and the health risks of fast food.",
+                "evidence_vi": "Các trường học và phương tiện truyền thông có thể cung cấp thông tin về chế độ ăn uống lành mạnh và nguy cơ sức khỏe của thức ăn nhanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unhealthy eating habits",
+                      "vi": "thói quen ăn uống không lành mạnh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: BAN HÀNH CÁC QUY ĐỊNH NGHIÊM NGẶT HƠN VỀ THỰC PHẨM (INTRODUCE STRICTER FOOD REGULATIONS)",
+                "point_en": "Governments should introduce stricter regulations to control the quality of fast food.",
+                "point_vi": "Chính phủ nên ban hành các quy định nghiêm ngặt hơn để kiểm soát chất lượng thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "food safety standards",
+                    "vi": "tiêu chuẩn an toàn thực phẩm"
+                  }
+                ],
+                "evidence_en": "Restaurants should provide clear nutritional information so customers know the amount of calories, fat, and sugar in each meal.",
+                "evidence_vi": "Các nhà hàng cần cung cấp thông tin dinh dưỡng rõ ràng để khách hàng biết lượng calo, chất béo và đường trong mỗi món ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nutritional information",
+                      "vi": "thông tin dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: KHUYẾN KHÍCH VẬN ĐỘNG VÀ THÓI QUEN SỐNG LÀNH MẠNH (ENCOURAGE PHYSICAL ACTIVITY AND HEALTHY HABITS)",
+                "point_en": "People should maintain a healthy lifestyle to reduce the negative effects of an unhealthy diet.",
+                "point_vi": "Mọi người nên duy trì lối sống lành mạnh để giảm những tác động tiêu cực liên quan đến chế độ ăn uống không hợp lý.",
+                "point_collocations": [
+                  {
+                    "en": "overall health",
+                    "vi": "sức khỏe tổng thể"
+                  }
+                ],
+                "evidence_en": "Regular exercise and a balanced diet help improve overall health.",
+                "evidence_vi": "Tập thể dục thường xuyên và ăn uống cân bằng giúp cải thiện sức khỏe tổng thể.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "control body weight",
+                      "vi": "kiểm soát cân nặng"
+                    },
+                    {
+                      "en": "overall health",
+                      "vi": "sức khỏe tổng thể"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: LỐI SỐNG BẬN RỘN (BUSY LIFESTYLES)",
+                "point_en": "Busy lifestyles encourage many people to choose fast food because they do not have enough time to prepare meals at home.",
+                "point_vi": "Lối sống bận rộn khiến nhiều người lựa chọn thức ăn nhanh vì họ không có đủ thời gian chuẩn bị những bữa ăn tại nhà.",
+                "point_collocations": [
+                  {
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn"
+                  }
+                ],
+                "evidence_en": "Office workers often work long hours and have little time for lunch breaks.\nAs a result, they often buy hamburgers, sandwiches, or fried chicken for a quick meal.",
+                "evidence_vi": "Nhân viên văn phòng thường phải làm việc nhiều giờ và có ít thời gian nghỉ trưa.\nVì vậy, họ thường mua hamburger, bánh mì sandwich hoặc gà rán để có một bữa ăn nhanh chóng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work long hours",
+                      "vi": "làm việc nhiều giờ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ready-made meals",
+                      "vi": "các bữa ăn chế biến sẵn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: SỐ LƯỢNG NHÀ HÀNG THỨC ĂN NHANH NGÀY CÀNG TĂNG (THE GROWING NUMBER OF FAST-FOOD RESTAURANTS)",
+                "point_en": "The expansion of fast-food restaurants makes it more convenient for people to buy this type of food.",
+                "point_vi": "Sự phát triển của các nhà hàng thức ăn nhanh khiến việc mua loại thực phẩm này trở nên thuận tiện hơn.",
+                "point_collocations": [
+                  {
+                    "en": "fast-food consumption",
+                    "vi": "việc tiêu thụ thức ăn nhanh"
+                  }
+                ],
+                "evidence_en": "Many restaurants are opened near schools, offices, and residential areas.\nCustomers can easily find these restaurants when they go to school, work, or shopping.",
+                "evidence_vi": "Nhiều cửa hàng được mở gần trường học, văn phòng và khu dân cư.\nKhách hàng có thể dễ dàng tìm thấy các cửa hàng này khi đi học, đi làm hoặc mua sắm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "busy lifestyles",
+                      "vi": "lối sống bận rộn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: SỰ TIỆN LỢI CỦA CÁC BỮA ĂN CHẾ BIẾN SẴN (CONVENIENCE OF READY-MADE MEALS)",
+                "point_en": "The convenience of ready-made meals encourages people to consume fast food more frequently.",
+                "point_vi": "Sự tiện lợi của các bữa ăn chế biến sẵn khuyến khích mọi người tiêu thụ thức ăn nhanh thường xuyên hơn.",
+                "point_collocations": [
+                  {
+                    "en": "ready-made meals",
+                    "vi": "các bữa ăn chế biến sẵn"
+                  }
+                ],
+                "evidence_en": "Fast food is usually prepared and served in a short time.\nSome restaurants also offer home delivery services, so customers can save the effort of travelling.",
+                "evidence_vi": "Thức ăn nhanh thường được chế biến và phục vụ trong thời gian ngắn.\nMột số nhà hàng còn cung cấp dịch vụ giao hàng tận nhà, vì vậy khách hàng có thể tiết kiệm công sức đi lại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food delivery services",
+                      "vi": "dịch vụ giao đồ ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: HƯƠNG VỊ VÀ HÌNH THỨC HẤP DẪN (ATTRACTIVE TASTE AND APPEARANCE)",
+                "point_en": "The appealing taste and attractive appearance of fast food make it popular among many people, especially young consumers.",
+                "point_vi": "Hương vị và hình thức bắt mắt khiến thức ăn nhanh trở nên hấp dẫn đối với nhiều người, đặc biệt là giới trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "appealing taste",
+                    "vi": "hương vị hấp dẫn"
+                  },
+                  {
+                    "en": "attractive appearance",
+                    "vi": "hình thức bắt mắt"
+                  }
+                ],
+                "evidence_en": "These meals often have rich flavours and are served with different kinds of sauces.\nTheir attractive presentation also encourages customers to try these dishes.",
+                "evidence_vi": "Các món ăn thường có hương vị đậm đà và được kết hợp với nhiều loại nước sốt.\nHình thức trình bày bắt mắt cũng khiến khách hàng muốn thử những món ăn này.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food preferences",
+                      "vi": "sở thích ăn uống"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "attractive appearance",
+                      "vi": "hình thức bắt mắt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: QUẢNG CÁO VÀ KHUYẾN MÃI HIỆU QUẢ (EFFECTIVE ADVERTISING AND PROMOTION)",
+                "point_en": "Advertising and promotional campaigns contribute to higher fast-food consumption.",
+                "point_vi": "Các chiến dịch quảng cáo và khuyến mãi góp phần làm gia tăng mức tiêu thụ thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "advertising campaigns",
+                    "vi": "chiến dịch quảng cáo"
+                  },
+                  {
+                    "en": "fast-food consumption",
+                    "vi": "việc tiêu thụ thức ăn nhanh"
+                  }
+                ],
+                "evidence_en": "Brands often use social media and online advertisements to introduce their products to a wide audience.\nDiscounts and group offers can encourage customers to buy fast food more frequently.",
+                "evidence_vi": "Các thương hiệu thường sử dụng mạng xã hội và quảng cáo trực tuyến để giới thiệu sản phẩm đến nhiều người.\nNhững chương trình giảm giá và ưu đãi theo nhóm có thể khiến khách hàng mua thức ăn nhanh thường xuyên hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "advertising campaigns",
+                      "vi": "chiến dịch quảng cáo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "promotional offers",
+                      "vi": "các chương trình ưu đãi"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: CẢI THIỆN KHẢ NĂNG QUẢN LÝ THỜI GIAN (IMPROVE TIME MANAGEMENT)",
+                "point_en": "People should improve their time management skills to reduce their dependence on fast food.",
+                "point_vi": "Mọi người nên cải thiện khả năng quản lý thời gian để giảm sự phụ thuộc vào thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "reduce dependence on",
+                    "vi": "giảm sự phụ thuộc vào"
+                  }
+                ],
+                "evidence_en": "They can plan their meals for the week and prepare ingredients in advance.\nThis gives them enough time to cook simple and healthy meals at home.",
+                "evidence_vi": "Họ có thể lên kế hoạch cho các bữa ăn trong tuần và chuẩn bị nguyên liệu trước.\nĐiều này giúp họ có đủ thời gian nấu những món ăn đơn giản và lành mạnh tại nhà.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: KHUYẾN KHÍCH CÁC LỰA CHỌN THỰC PHẨM LÀNH MẠNH (PROMOTE HEALTHY FOOD OPTIONS)",
+                "point_en": "Restaurants should diversify their menus by offering more healthy food options.",
+                "point_vi": "Các nhà hàng nên đa dạng hóa thực đơn bằng cách cung cấp nhiều lựa chọn thực phẩm lành mạnh hơn.",
+                "point_collocations": [
+                  {
+                    "en": "healthy food options",
+                    "vi": "các lựa chọn thực phẩm lành mạnh"
+                  }
+                ],
+                "evidence_en": "They can add salads, vegetables, and low-fat dishes to their menus.\nAs a result, customers can choose balanced meals instead of eating only high-fat dishes.",
+                "evidence_vi": "Họ có thể bổ sung salad, rau củ và các món ăn ít dầu mỡ vào thực đơn.\nNhờ đó, khách hàng có thể lựa chọn những bữa ăn cân bằng dinh dưỡng thay vì chỉ ăn các món nhiều chất béo.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "healthy food options",
+                      "vi": "các lựa chọn thực phẩm lành mạnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: NÂNG CAO NHẬN THỨC CỘNG ĐỒNG (RAISE PUBLIC AWARENESS)",
+                "point_en": "Schools and the media should raise public awareness of the harmful effects of excessive fast-food consumption.",
+                "point_vi": "Các trường học và phương tiện truyền thông cần nâng cao nhận thức của mọi người về tác hại của việc tiêu thụ quá nhiều thức ăn nhanh.",
+                "point_collocations": [
+                  {
+                    "en": "excessive consumption",
+                    "vi": "tiêu thụ quá mức"
+                  }
+                ],
+                "evidence_en": "Educational programmes can help people better understand the health risks of unhealthy diets.\nThis knowledge can encourage people to choose nutritious food and reduce their fast-food consumption.",
+                "evidence_vi": "Các chương trình giáo dục có thể giúp mọi người hiểu rõ hơn về những nguy cơ sức khỏe do chế độ ăn uống không lành mạnh gây ra.\nNhững kiến thức này có thể khuyến khích mọi người lựa chọn thực phẩm bổ dưỡng và hạn chế ăn thức ăn nhanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unhealthy eating habits",
+                      "vi": "thói quen ăn uống không lành mạnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "fast-food consumption",
+                      "vi": "việc tiêu thụ thức ăn nhanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: BAN HÀNH CÁC QUY ĐỊNH NGHIÊM NGẶT HƠN VỀ THỰC PHẨM (INTRODUCE STRICTER FOOD REGULATIONS)",
+                "point_en": "Governments should strengthen control over the fast-food industry through food safety and nutritional regulations.",
+                "point_vi": "Chính phủ nên tăng cường kiểm soát ngành công nghiệp thức ăn nhanh thông qua các quy định về an toàn và thông tin dinh dưỡng.",
+                "point_collocations": [
+                  {
+                    "en": "food safety standards",
+                    "vi": "tiêu chuẩn an toàn thực phẩm"
+                  }
+                ],
+                "evidence_en": "Restaurants should provide clear information about the amount of calories, fat, and sugar in their food.\nRelevant authorities should regularly inspect food quality to ensure restaurants follow safety standards.",
+                "evidence_vi": "Các nhà hàng cần cung cấp thông tin rõ ràng về lượng calo, chất béo và đường trong thực phẩm.\nCơ quan chức năng cần thường xuyên kiểm tra chất lượng thực phẩm để bảo đảm các nhà hàng tuân thủ tiêu chuẩn an toàn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nutritional information",
+                      "vi": "thông tin dinh dưỡng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food safety standards",
+                      "vi": "tiêu chuẩn an toàn thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: KHUYẾN KHÍCH VẬN ĐỘNG VÀ THÓI QUEN SỐNG LÀNH MẠNH (ENCOURAGE PHYSICAL ACTIVITY AND HEALTHY HABITS)",
+                "point_en": "People should combine a balanced diet with regular physical activity to protect their health.",
+                "point_vi": "Mọi người nên kết hợp chế độ ăn uống cân bằng với hoạt động thể chất thường xuyên để bảo vệ sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "balanced meals",
+                    "vi": "những bữa ăn cân bằng dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Regular exercise helps control body weight and improve heart health.\nChoosing nutritious food and limiting high-fat meals also helps reduce the risk of health problems.",
+                "evidence_vi": "Tập thể dục thường xuyên giúp kiểm soát cân nặng và cải thiện sức khỏe tim mạch.\nViệc lựa chọn thực phẩm bổ dưỡng và hạn chế thức ăn nhiều chất béo cũng giúp giảm nguy cơ mắc các vấn đề sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "control body weight",
+                      "vi": "kiểm soát cân nặng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overall health",
+                      "vi": "sức khỏe tổng thể"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "fast-food consumption",
+              "vi": "việc tiêu thụ thức ăn nhanh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "busy lifestyles",
+              "vi": "lối sống bận rộn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "work long hours",
+              "vi": "làm việc nhiều giờ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "save time",
+              "vi": "tiết kiệm thời gian",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "ready-made meals",
+              "vi": "các bữa ăn chế biến sẵn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food delivery services",
+              "vi": "dịch vụ giao đồ ăn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food preferences",
+              "vi": "sở thích ăn uống",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "appealing taste",
+              "vi": "hương vị hấp dẫn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "attractive appearance",
+              "vi": "hình thức bắt mắt",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "advertising campaigns",
+              "vi": "chiến dịch quảng cáo",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "promotional offers",
+              "vi": "các chương trình ưu đãi",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "healthy food options",
+              "vi": "các lựa chọn thực phẩm lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "balanced meals",
+              "vi": "những bữa ăn cân bằng dinh dưỡng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "excessive consumption",
+              "vi": "tiêu thụ quá mức",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "unhealthy eating habits",
+              "vi": "thói quen ăn uống không lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "nutritional information",
+              "vi": "thông tin dinh dưỡng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food safety standards",
+              "vi": "tiêu chuẩn an toàn thực phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "control body weight",
+              "vi": "kiểm soát cân nặng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "overall health",
+              "vi": "sức khỏe tổng thể",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reduce dependence on",
+              "vi": "giảm sự phụ thuộc vào",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "consumption",
+                "ipa": "/kənˈsʌmp.ʃən/",
+                "pos": "n",
+                "vi": "sự tiêu thụ",
+                "level": "B1, B2",
+                "example_en": "High fast-food consumption has become a major concern in modern cities.",
+                "example_vi": "Mức tiêu thụ thức ăn nhanh cao đã trở thành mối lo ngại lớn tại các thành phố hiện đại."
+              },
+              {
+                "word": "convenience",
+                "ipa": "/kənˈviː.ni.əns/",
+                "pos": "n",
+                "vi": "sự tiện lợi",
+                "level": "B1, B2",
+                "example_en": "Many busy workers choose ready-made meals for their convenience.",
+                "example_vi": "Nhiều người lao động bận rộn chọn bữa ăn chế biến sẵn vì sự tiện lợi của chúng."
+              },
+              {
+                "word": "accessible",
+                "ipa": "/əkˈses.ə.bəl/",
+                "pos": "adj",
+                "vi": "dễ tiếp cận",
+                "level": "B1, B2",
+                "example_en": "Opening shops near schools and offices makes fast food easily accessible.",
+                "example_vi": "Mở cửa hàng gần trường học và văn phòng khiến thức ăn nhanh dễ tiếp cận."
+              },
+              {
+                "word": "flavour",
+                "ipa": "/ˈfleɪ.vər/",
+                "pos": "n",
+                "vi": "hương vị",
+                "level": "B1, B2",
+                "example_en": "Fried chicken and pizza have rich flavours and quickly attract young customers.",
+                "example_vi": "Gà rán và pizza có hương vị đậm đà và nhanh chóng thu hút khách hàng trẻ."
+              },
+              {
+                "word": "presentation",
+                "ipa": "/ˌprez.ənˈteɪ.ʃən/",
+                "pos": "n",
+                "vi": "cách trình bày",
+                "level": "B1, B2",
+                "example_en": "Colourful food presentation makes fast food look very tempting in advertisements.",
+                "example_vi": "Cách trình bày món ăn bắt mắt khiến thức ăn nhanh trông rất hấp dẫn trong quảng cáo."
+              },
+              {
+                "word": "promotion",
+                "ipa": "/prəˈməʊ.ʃən/",
+                "pos": "n",
+                "vi": "khuyến mãi, quảng bá",
+                "level": "B1, B2",
+                "example_en": "Weekend promotions and combo discounts encourage teenagers to visit burger chains.",
+                "example_vi": "Các chương trình khuyến mãi cuối tuần và ưu đãi theo nhóm khuyến khích thanh thiếu niên ghé chuỗi cửa hàng bánh mì kẹp."
+              },
+              {
+                "word": "ingredient",
+                "ipa": "/ɪnˈɡriː.di.ənt/",
+                "pos": "n",
+                "vi": "nguyên liệu",
+                "level": "B1, B2",
+                "example_en": "Preparing fresh ingredients on Sunday helps families cook faster on weekdays.",
+                "example_vi": "Chuẩn bị sẵn nguyên liệu tươi vào Chủ nhật giúp các gia đình nấu ăn nhanh hơn vào ngày thường."
+              },
+              {
+                "word": "nutritious",
+                "ipa": "/njuːˈtrɪʃ.əs/",
+                "pos": "adj",
+                "vi": "bổ dưỡng, giàu dinh dưỡng",
+                "level": "B1, B2",
+                "example_en": "Home-cooked meals are usually more nutritious than fried fast food.",
+                "example_vi": "Những bữa ăn nấu tại nhà thường bổ dưỡng hơn thức ăn nhanh chiên rán."
+              },
+              {
+                "word": "calorie",
+                "ipa": "/ˈkæl.ər.i/",
+                "pos": "n",
+                "vi": "calo (đơn vị năng lượng thực phẩm)",
+                "level": "B1, B2",
+                "example_en": "Menus should clearly list the number of calories in every burger and drink.",
+                "example_vi": "Thực đơn nên ghi rõ lượng calo trong mỗi chiếc hamburger và đồ uống."
+              },
+              {
+                "word": "excessive",
+                "ipa": "/ekˈses.ɪv/",
+                "pos": "adj",
+                "vi": "quá mức",
+                "level": "B1, B2",
+                "example_en": "Excessive intake of sugar, salt, and fat harms people's health over time.",
+                "example_vi": "Việc tiêu thụ quá mức đường, muối và chất béo gây hại cho sức khỏe theo thời gian."
+              },
+              {
+                "word": "dependence",
+                "ipa": "/dɪˈpen.dəns/",
+                "pos": "n",
+                "vi": "sự phụ thuộc",
+                "level": "B1, B2",
+                "example_en": "Good meal planning helps busy students reduce their dependence on takeaways.",
+                "example_vi": "Lập kế hoạch bữa ăn tốt giúp sinh viên bận rộn giảm sự phụ thuộc vào đồ ăn mang đi."
+              },
+              {
+                "word": "regulation",
+                "ipa": "/ˌreɡ.jəˈleɪ.ʃən/",
+                "pos": "n",
+                "vi": "quy định",
+                "level": "B1, B2",
+                "example_en": "Strict food regulations ensure restaurants provide clear nutritional labels.",
+                "example_vi": "Các quy định thực phẩm nghiêm ngặt đảm bảo nhà hàng cung cấp nhãn dinh dưỡng rõ ràng."
+              },
+              {
+                "word": "inspect",
+                "ipa": "/ɪnˈspekt/",
+                "pos": "v",
+                "vi": "kiểm tra, thanh tra",
+                "level": "B1, B2",
+                "example_en": "Health officials should regularly inspect restaurant kitchens for food safety.",
+                "example_vi": "Cơ quan y tế nên thường xuyên kiểm tra bếp của các nhà hàng về an toàn thực phẩm."
+              },
+              {
+                "word": "obesity",
+                "ipa": "/əʊˈbiː.sə.ti/",
+                "pos": "n",
+                "vi": "bệnh béo phì",
+                "level": "B1, B2",
+                "example_en": "Regular exercise and balanced diets help lower the risk of obesity.",
+                "example_vi": "Tập thể dục đều đặn và chế độ ăn cân bằng giúp giảm nguy cơ béo phì."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Nguyên nhân Tiêu thụ Thức ăn nhanh (Causes of Fast-Food Consumption)",
+                "icon": "🍔",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "fast-food consumption",
+                    "vi": "việc tiêu thụ thức ăn nhanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fast-food consumption has risen sharply in big cities over recent decades.",
+                    "example_vi": "Việc tiêu thụ thức ăn nhanh đã tăng mạnh tại các thành phố lớn trong những thập kỷ gần đây."
+                  },
+                  {
+                    "en": "busy lifestyles",
+                    "vi": "lối sống bận rộn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Busy lifestyles leave many office workers with very little time for home cooking.",
+                    "example_vi": "Lối sống bận rộn khiến nhiều nhân viên văn phòng có rất ít thời gian nấu ăn tại nhà."
+                  },
+                  {
+                    "en": "work long hours",
+                    "vi": "làm việc nhiều giờ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "People often work long hours and buy quick meals on their way home.",
+                    "example_vi": "Mọi người thường làm việc nhiều giờ và mua các bữa ăn nhanh trên đường về nhà."
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Students buy sandwiches and fried chicken to save time between afternoon classes.",
+                    "example_vi": "Học sinh mua bánh mì sandwich và gà rán để tiết kiệm thời gian giữa các tiết học buổi chiều."
+                  },
+                  {
+                    "en": "ready-made meals",
+                    "vi": "các bữa ăn chế biến sẵn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Supermarkets and food chains sell ready-made meals for customers with tight schedules.",
+                    "example_vi": "Siêu thị và các chuỗi cửa hàng bán bữa ăn chế biến sẵn cho khách hàng có lịch trình bận rộn."
+                  },
+                  {
+                    "en": "food delivery services",
+                    "vi": "dịch vụ giao đồ ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Online food delivery services bring hot burgers and pizzas straight to people's doors.",
+                    "example_vi": "Dịch vụ giao đồ ăn trực tuyến mang hamburger và pizza nóng đến tận cửa nhà mọi người."
+                  },
+                  {
+                    "en": "food preferences",
+                    "vi": "sở thích ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Social media trends can strongly influence the food preferences of young consumers.",
+                    "example_vi": "Các xu hướng trên mạng xã hội có thể ảnh hưởng mạnh đến sở thích ăn uống của người tiêu dùng trẻ."
+                  },
+                  {
+                    "en": "appealing taste",
+                    "vi": "hương vị hấp dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rich sauces and crispy textures give fast food a very appealing taste.",
+                    "example_vi": "Các loại nước sốt đậm đà và độ giòn mang lại cho thức ăn nhanh hương vị rất hấp dẫn."
+                  },
+                  {
+                    "en": "attractive appearance",
+                    "vi": "hình thức bắt mắt",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The attractive appearance of colourful dishes makes teenagers want to try them.",
+                    "example_vi": "Hình thức bắt mắt của các món ăn nhiều màu sắc khiến thanh thiếu niên muốn thử."
+                  },
+                  {
+                    "en": "advertising campaigns",
+                    "vi": "chiến dịch quảng cáo",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Creative advertising campaigns on social media attract millions of young viewers.",
+                    "example_vi": "Các chiến dịch quảng cáo sáng tạo trên mạng xã hội thu hút hàng triệu người xem trẻ tuổi."
+                  },
+                  {
+                    "en": "promotional offers",
+                    "vi": "các chương trình ưu đãi",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Group discounts and promotional offers encourage friends to order fast food together.",
+                    "example_vi": "Giảm giá theo nhóm và các chương trình ưu đãi khuyến khích bạn bè đặt thức ăn nhanh cùng nhau."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Giải pháp & Thói quen Ăn uống Lành mạnh (Solutions & Healthy Habits)",
+                "icon": "🥗",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "healthy food options",
+                    "vi": "các lựa chọn thực phẩm lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fast-food chains should add more healthy food options such as salads and grilled dishes.",
+                    "example_vi": "Các chuỗi thức ăn nhanh nên bổ sung thêm các lựa chọn thực phẩm lành mạnh như salad và món nướng."
+                  },
+                  {
+                    "en": "balanced meals",
+                    "vi": "những bữa ăn cân bằng dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Eating balanced meals with vegetables, grains, and protein keeps the body strong.",
+                    "example_vi": "Ăn những bữa ăn cân bằng dinh dưỡng với rau củ, ngũ cốc và đạm giúp cơ thể khỏe mạnh."
+                  },
+                  {
+                    "en": "excessive consumption",
+                    "vi": "tiêu thụ quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools should warn students about the health risks of excessive consumption of junk food.",
+                    "example_vi": "Nhà trường nên cảnh báo học sinh về nguy cơ sức khỏe của việc tiêu thụ quá mức đồ ăn vặt."
+                  },
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public education campaigns can help families change unhealthy eating habits early.",
+                    "example_vi": "Các chiến dịch giáo dục cộng đồng có thể giúp gia đình thay đổi sớm thói quen ăn uống không lành mạnh."
+                  },
+                  {
+                    "en": "nutritional information",
+                    "vi": "thông tin dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clear nutritional information helps shoppers compare calories, fat, and sugar easily.",
+                    "example_vi": "Thông tin dinh dưỡng rõ ràng giúp người mua dễ dàng so sánh lượng calo, chất béo và đường."
+                  },
+                  {
+                    "en": "food safety standards",
+                    "vi": "tiêu chuẩn an toàn thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular inspections ensure every restaurant follows strict food safety standards.",
+                    "example_vi": "Việc kiểm tra thường xuyên đảm bảo mọi nhà hàng tuân thủ nghiêm ngặt tiêu chuẩn an toàn thực phẩm."
+                  },
+                  {
+                    "en": "control body weight",
+                    "vi": "kiểm soát cân nặng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Combining daily exercise with home-cooked meals helps adults control body weight.",
+                    "example_vi": "Kết hợp tập thể dục hằng ngày với bữa ăn tự nấu giúp người trưởng thành kiểm soát cân nặng."
+                  },
+                  {
+                    "en": "overall health",
+                    "vi": "sức khỏe tổng thể",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Limiting fried food and drinking more water greatly improve overall health.",
+                    "example_vi": "Hạn chế đồ chiên rán và uống nhiều nước hơn cải thiện đáng kể sức khỏe tổng thể."
+                  },
+                  {
+                    "en": "reduce dependence on",
+                    "vi": "giảm sự phụ thuộc vào",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Planning weekly menus helps busy people reduce dependence on fast food.",
+                    "example_vi": "Lên thực đơn theo tuần giúp người bận rộn giảm sự phụ thuộc vào thức ăn nhanh."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>fast-food consumption</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\nThis problem can be caused by several factors. <strong>One major cause is that</strong> <strong><em>busy lifestyles lead many people to choose fast food because they do not have enough time to cook</em></strong>. Busy workers often work long hours and choose fast food to save time preparing meals. <strong>Another contributing factor is that</strong> <strong><em>the growing number of fast-food restaurants makes this type of food more accessible to people</em></strong>. These restaurants are often located near schools, offices, and residential areas, so fast food is easy to buy. <strong>A further reason is that</strong> <strong><em>effective advertising and promotional campaigns encourage people to buy fast food</em></strong>. Discount programmes and attractive advertisements can attract customers, especially young people.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>manage time better so people can prepare healthy meals at home</em></strong>. They can plan their meals and prepare ingredients in advance to save cooking time. <strong>Another possible measure is to</strong> <strong><em>offer more healthy food options in restaurants to encourage better eating habits</em></strong>. Restaurant owners can add salads, vegetables, and low-fat dishes to their menus. <strong>Finally, it is important to</strong> <strong><em>increase public awareness of the harmful effects of excessive fast-food consumption</em></strong>. Schools and the media can provide information about healthy diets and the health risks of fast food.\n\nIn conclusion, <strong>fast-food consumption</strong> has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc tiêu thụ thức ăn nhanh</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể xuất phát từ nhiều yếu tố. <strong>Một nguyên nhân chính là</strong> <strong><em>lối sống bận rộn khiến nhiều người lựa chọn thức ăn nhanh vì họ không có đủ thời gian nấu ăn</em></strong>. Những người bận rộn thường làm việc nhiều giờ và chọn thức ăn nhanh để tiết kiệm thời gian chuẩn bị bữa ăn. <strong>Một yếu tố góp phần khác là</strong> <strong><em>số lượng nhà hàng thức ăn nhanh ngày càng tăng khiến mọi người dễ dàng tiếp cận loại thực phẩm này</em></strong>. Các cửa hàng này thường nằm gần trường học, văn phòng và khu dân cư nên thức ăn nhanh rất dễ mua. <strong>Một lý do nữa là</strong> <strong><em>các chiến dịch quảng cáo và khuyến mãi hiệu quả khuyến khích mọi người mua thức ăn nhanh</em></strong>. Các chương trình giảm giá và quảng cáo hấp dẫn có thể thu hút khách hàng, đặc biệt là giới trẻ.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>quản lý thời gian tốt hơn để mọi người có thể chuẩn bị những bữa ăn lành mạnh tại nhà</em></strong>. Họ có thể lên kế hoạch cho các bữa ăn và chuẩn bị nguyên liệu trước để tiết kiệm thời gian nấu nướng. <strong>Một biện pháp khả thi khác là</strong> <strong><em>cung cấp nhiều lựa chọn thực phẩm lành mạnh hơn tại các nhà hàng để khuyến khích thói quen ăn uống tốt hơn</em></strong>. Chủ nhà hàng có thể bổ sung salad, rau củ và các món ít dầu mỡ vào thực đơn. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>nâng cao nhận thức cộng đồng về những tác hại của việc tiêu thụ quá nhiều thức ăn nhanh</em></strong>. Nhà trường và phương tiện truyền thông có thể cung cấp thông tin về chế độ ăn uống lành mạnh và các nguy cơ sức khỏe của thức ăn nhanh.\n\nTóm lại, <strong>việc tiêu thụ thức ăn nhanh</strong> có nhiều nguyên nhân và đòi hỏi các giải pháp thiết thực. Bằng cách giải quyết những nguyên nhân này và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm bớt trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>fast-food consumption</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and propose practical solutions.</strong>\n\nThere are several factors that contribute to the development of this problem. <strong>One major cause is that</strong> <strong><em>busy lifestyles encourage many people to choose fast food because they do not have enough time to prepare meals at home</em></strong>. Office workers often work long hours and have little time for lunch breaks. As a result, they often buy hamburgers, sandwiches, or fried chicken for a quick meal. <strong>Another contributing factor is that</strong> <strong><em>the convenience of ready-made meals encourages people to consume fast food more frequently</em></strong>. Fast food is usually prepared and served in a short time. Moreover, some restaurants also offer home delivery services, so customers can save the effort of travelling.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>improve time management skills to reduce dependence on fast food</em></strong>. People can plan their meals for the week and prepare ingredients in advance. This gives them enough time to cook simple and healthy meals at home. <strong>Another possible measure is to</strong> <strong><em>strengthen control over the fast-food industry through food safety and nutritional regulations</em></strong>. Restaurants should provide clear information about the amount of calories, fat, and sugar in their food. In addition, relevant authorities should regularly inspect food quality to ensure restaurants follow safety standards.\n\nIn conclusion, <strong>fast-food consumption</strong> stems from several underlying factors and requires appropriate action. By tackling the main causes, it is possible to improve the current situation. This would help bring about positive changes in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc tiêu thụ thức ăn nhanh</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và đề xuất các giải pháp thiết thực.</strong>\n\nCó nhiều yếu tố góp phần làm phát sinh vấn đề này. <strong>Một nguyên nhân chính là</strong> <strong><em>lối sống bận rộn khiến nhiều người lựa chọn thức ăn nhanh vì họ không có đủ thời gian chuẩn bị những bữa ăn tại nhà</em></strong>. Nhân viên văn phòng thường phải làm việc nhiều giờ và có ít thời gian nghỉ trưa. Vì vậy, họ thường mua hamburger, bánh mì sandwich hoặc gà rán để có một bữa ăn nhanh chóng. <strong>Một yếu tố góp phần khác là</strong> <strong><em>sự tiện lợi của các bữa ăn chế biến sẵn khuyến khích mọi người tiêu thụ thức ăn nhanh thường xuyên hơn</em></strong>. Thức ăn nhanh thường được chế biến và phục vụ trong thời gian ngắn. Hơn nữa, một số nhà hàng còn cung cấp dịch vụ giao hàng tận nhà, vì vậy khách hàng có thể tiết kiệm công sức đi lại.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>cải thiện kỹ năng quản lý thời gian để giảm sự phụ thuộc vào thức ăn nhanh</em></strong>. Mọi người có thể lên kế hoạch cho các bữa ăn trong tuần và chuẩn bị nguyên liệu trước. Điều này giúp họ có đủ thời gian nấu những món ăn đơn giản và lành mạnh tại nhà. <strong>Một biện pháp khả thi khác là</strong> <strong><em>tăng cường kiểm soát ngành công nghiệp thức ăn nhanh thông qua các quy định về an toàn thực phẩm và dinh dưỡng</em></strong>. Các nhà hàng cần cung cấp thông tin rõ ràng về lượng calo, chất béo và đường trong thực phẩm. Ngoài ra, cơ quan chức năng cần thường xuyên kiểm tra chất lượng thực phẩm để bảo đảm các nhà hàng tuân thủ tiêu chuẩn an toàn.\n\nTóm lại, <strong>việc tiêu thụ thức ăn nhanh</strong> bắt nguồn từ nhiều yếu tố sâu xa và đòi hỏi hành động phù hợp. Bằng cách giải quyết các nguyên nhân chính, chúng ta có thể cải thiện tình hình hiện tại. Điều này sẽ giúp mang lại những thay đổi tích cực về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Why Busy Urban Lifestyles Encourage Fast-Food Habits",
+              "source": "BBC Future Food",
+              "summary": "Explores how long working hours, ready-made meals, and mobile delivery apps make fast food a daily habit for city residents.",
+              "link": "https://www.bbc.com/future"
+            },
+            {
+              "title": "Healthy Diet Guidelines and Reducing Unhealthy Food Intake",
+              "source": "World Health Organization (WHO)",
+              "summary": "Outlines practical steps for governments, schools, and families to promote balanced meals and lower fat, salt, and sugar intake.",
+              "link": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+            },
+            {
+              "title": "The Role of Menu Labelling and Nutritional Information",
+              "source": "Harvard Health Publishing",
+              "summary": "Explains how displaying calories, fat, and sugar clearly on restaurant menus helps customers make healthier food choices.",
+              "link": "https://www.health.harvard.edu/staying-healthy"
+            },
+            {
+              "title": "Meal Planning Tips for Busy Families and Workers",
+              "source": "NHS Better Health",
+              "summary": "Shares simple time management strategies for preparing ingredients in advance and cooking healthy meals at home.",
+              "link": "https://www.nhs.uk/live-well/eat-well/"
+            }
+          ]
+        }
       },
       {
         "id": 37,
