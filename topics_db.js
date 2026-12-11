@@ -121091,7 +121091,1079 @@ const ESSAY_DATA = [
         "title_vi": "Sống ở thành phố lớn",
         "context": "Living in big cities has become increasingly common as more people move to urban areas in search of better education, employment opportunities, and modern facilities. Large cities often provide convenient transportation systems, a wide range of services, and access to cultural and recreational activities. However, city life may also present several challenges, such as traffic congestion, pollution, and a high cost of living.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of living in big cities. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Sống ở các thành phố lớn ngày càng trở nên phổ biến khi ngày càng nhiều người chuyển đến các khu đô thị để tìm kiếm giáo dục tốt hơn, cơ hội việc làm và cơ sở vật chất hiện đại. Các thành phố lớn thường cung cấp hệ thống giao thông thuận tiện, nhiều loại dịch vụ và khả năng tiếp cận các hoạt động văn hóa, giải trí. Tuy nhiên, cuộc sống đô thị cũng có thể mang lại nhiều thách thức như tắc nghẽn giao thông, ô nhiễm và chi phí sinh hoạt cao.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các ưu điểm và nhược điểm của việc sống ở các thành phố lớn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Living in big cities gives residents access to better employment opportunities and career development.",
+            "vi": "Sống ở các thành phố lớn giúp cư dân tiếp cận cơ hội việc làm tốt hơn và phát triển sự nghiệp."
+          },
+          {
+            "en": "reputable universities, training institutions, skills courses, and extracurricular activities",
+            "vi": "các trường đại học uy tín, cơ sở đào tạo, khóa học kỹ năng và hoạt động ngoại khóa"
+          },
+          {
+            "en": "convenient public transportation, modern healthcare facilities, specialist doctors, and essential services",
+            "vi": "giao thông công cộng thuận tiện, cơ sở y tế hiện đại, bác sĩ chuyên khoa và các dịch vụ thiết yếu"
+          },
+          {
+            "en": "cultural activities and entertainment venues such as cinemas, parks, museums, and concerts",
+            "vi": "các hoạt động văn hóa và địa điểm giải trí như rạp chiếu phim, công viên, bảo tàng và buổi hòa nhạc"
+          },
+          {
+            "en": "heavy traffic congestion during rush hours due to the rising number of private vehicles",
+            "vi": "tình trạng tắc nghẽn giao thông nghiêm trọng vào giờ cao điểm do số lượng phương tiện cá nhân gia tăng"
+          },
+          {
+            "en": "air and noise pollution from exhaust fumes and factories and serious respiratory and sleep problems",
+            "vi": "ô nhiễm không khí và tiếng ồn từ khí thải và nhà máy cùng các vấn đề nghiêm trọng về hô hấp và giấc ngủ"
+          },
+          {
+            "en": "a high cost of living, overcrowded facilities, long waiting times, and a fast-paced lifestyle",
+            "vi": "chi phí sinh hoạt cao, cơ sở vật chất quá tải, thời gian chờ đợi lâu và lối sống có nhịp độ nhanh"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CƠ HỘI VIỆC LÀM TỐT HƠN (BETTER EMPLOYMENT OPPORTUNITIES)",
+                "point_en": "Big cities offer many employment opportunities for residents.",
+                "point_vi": "Các thành phố lớn mang đến nhiều cơ hội việc làm cho người dân.",
+                "point_collocations": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  }
+                ],
+                "evidence_en": "There are many companies and businesses in these areas, so it is easier for people to find suitable jobs.",
+                "evidence_vi": "Có nhiều công ty và doanh nghiệp hoạt động tại đây nên người dân dễ tìm được công việc phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "suitable jobs",
+                      "vi": "công việc phù hợp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: CƠ HỘI GIÁO DỤC TỐT HƠN (BETTER EDUCATIONAL OPPORTUNITIES)",
+                "point_en": "Big cities provide many learning opportunities for students.",
+                "point_vi": "Các thành phố lớn cung cấp nhiều cơ hội học tập cho học sinh và sinh viên.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_en": "Many universities, language centres, and high-quality training institutions are located in these areas.",
+                "evidence_vi": "Nhiều trường đại học, trung tâm ngoại ngữ và cơ sở đào tạo chất lượng cao tập trung tại đây.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training institutions",
+                      "vi": "cơ sở đào tạo"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: GIAO THÔNG VÀ DỊCH VỤ THUẬN TIỆN (CONVENIENT TRANSPORTATION AND SERVICES)",
+                "point_en": "Big cities provide convenient transportation systems and public services.",
+                "point_vi": "Các thành phố lớn cung cấp hệ thống giao thông và dịch vụ công cộng thuận tiện.",
+                "point_collocations": [
+                  {
+                    "en": "public transportation",
+                    "vi": "giao thông công cộng"
+                  }
+                ],
+                "evidence_en": "Residents can use buses, trains, and essential services to meet their daily needs.",
+                "evidence_vi": "Người dân có thể sử dụng xe buýt, tàu điện và các dịch vụ thiết yếu để đáp ứng nhu cầu hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: CƠ SỞ Y TẾ TỐT HƠN (BETTER HEALTHCARE FACILITIES)",
+                "point_en": "Big cities often have better healthcare systems.",
+                "point_vi": "Các thành phố lớn thường có hệ thống chăm sóc sức khỏe phát triển hơn.",
+                "point_collocations": [
+                  {
+                    "en": "healthcare facilities",
+                    "vi": "cơ sở y tế"
+                  }
+                ],
+                "evidence_en": "Residents can access many hospitals, clinics, and specialist doctors.",
+                "evidence_vi": "Người dân có thể tiếp cận nhiều bệnh viện, phòng khám và bác sĩ chuyên khoa.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "specialist doctors",
+                      "vi": "bác sĩ chuyên khoa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: NHIỀU HOẠT ĐỘNG GIẢI TRÍ VÀ VĂN HÓA HƠN (MORE ENTERTAINMENT AND CULTURAL ACTIVITIES)",
+                "point_en": "Big cities offer many entertainment options and cultural activities.",
+                "point_vi": "Các thành phố lớn mang đến nhiều lựa chọn giải trí và hoạt động văn hóa.",
+                "point_collocations": [
+                  {
+                    "en": "cultural activities",
+                    "vi": "hoạt động văn hóa"
+                  }
+                ],
+                "evidence_en": "Residents can visit cinemas, museums, shopping centres, and entertainment venues.",
+                "evidence_vi": "Người dân có thể đến rạp chiếu phim, bảo tàng, trung tâm thương mại và các địa điểm vui chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment venues",
+                      "vi": "địa điểm giải trí"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: TẮC NGHẼN GIAO THÔNG (TRAFFIC CONGESTION)",
+                "point_en": "Traffic congestion is a common problem in big cities.",
+                "point_vi": "Tắc nghẽn giao thông là một vấn đề phổ biến ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tắc nghẽn giao thông"
+                  }
+                ],
+                "evidence_en": "The large number of private vehicles makes roads crowded, especially during rush hours.",
+                "evidence_vi": "Số lượng phương tiện cá nhân quá lớn khiến đường phố thường xuyên đông đúc, đặc biệt vào giờ cao điểm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    },
+                    {
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: Ô NHIỄM KHÔNG KHÍ VÀ TIẾNG ỒN (AIR AND NOISE POLLUTION)",
+                "point_en": "Air and noise pollution negatively affect the quality of life in big cities.",
+                "point_vi": "Ô nhiễm không khí và tiếng ồn ảnh hưởng tiêu cực đến chất lượng cuộc sống ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "air and noise pollution",
+                    "vi": "ô nhiễm không khí và tiếng ồn"
+                  }
+                ],
+                "evidence_en": "Exhaust fumes from vehicles and noise from urban activities can cause health problems.",
+                "evidence_vi": "Khí thải từ phương tiện giao thông và tiếng ồn từ các hoạt động đô thị có thể gây ra những vấn đề về sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exhaust fumes",
+                      "vi": "khí thải"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: CHI PHÍ SINH HOẠT CAO (HIGH COST OF LIVING)",
+                "point_en": "The high cost of living creates financial pressure for people in big cities.",
+                "point_vi": "Chi phí sinh hoạt cao tạo áp lực tài chính cho người sống ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "high cost of living",
+                    "vi": "chi phí sinh hoạt cao"
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  }
+                ],
+                "evidence_en": "They often have to pay more for housing, food, and essential services.",
+                "evidence_vi": "Họ thường phải trả nhiều tiền hơn cho nhà ở, thực phẩm và các dịch vụ thiết yếu.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "daily necessities",
+                      "vi": "nhu cầu thiết yếu hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: TÌNH TRẠNG QUÁ ĐÔNG ĐÚC (OVERCROWDING)",
+                "point_en": "Large populations make many areas in big cities overcrowded.",
+                "point_vi": "Dân số đông khiến nhiều khu vực ở các thành phố lớn trở nên quá tải.",
+                "point_collocations": [
+                  {
+                    "en": "overcrowded facilities",
+                    "vi": "cơ sở vật chất quá tải"
+                  }
+                ],
+                "evidence_en": "Public places such as hospitals, schools, and public transport are often used by too many people.",
+                "evidence_vi": "Các địa điểm công cộng như bệnh viện, trường học và phương tiện giao thông thường có quá nhiều người sử dụng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "long waiting times",
+                      "vi": "thời gian chờ đợi lâu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: LỐI SỐNG CĂNG THẲNG (STRESSFUL LIFESTYLE)",
+                "point_en": "Life in big cities can make people feel stressed.",
+                "point_vi": "Cuộc sống ở các thành phố lớn có thể khiến người dân cảm thấy căng thẳng.",
+                "point_collocations": [
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Work pressure, living expenses, and a fast-paced lifestyle make it difficult for them to balance work and personal life.",
+                "evidence_vi": "Áp lực công việc, chi phí sinh hoạt và nhịp sống nhanh khiến họ khó cân bằng giữa công việc và cuộc sống cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fast-paced lifestyle",
+                      "vi": "lối sống có nhịp độ nhanh"
+                    },
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CƠ HỘI VIỆC LÀM TỐT HƠN (BETTER EMPLOYMENT OPPORTUNITIES)",
+                "point_en": "Living in big cities gives people access to more job opportunities and career development.",
+                "point_vi": "Sống ở các thành phố lớn giúp người dân tiếp cận nhiều cơ hội việc làm và phát triển sự nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm"
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp"
+                  }
+                ],
+                "evidence_en": "Many companies in different industries are often based in big cities.\nWorkers can find jobs suitable for their qualifications and have more opportunities for promotion.",
+                "evidence_vi": "Nhiều công ty trong các lĩnh vực khác nhau thường tập trung tại các thành phố lớn.\nNgười lao động có thể tìm được công việc phù hợp với chuyên môn và có nhiều cơ hội thăng tiến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "employment opportunities",
+                      "vi": "cơ hội việc làm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "suitable jobs",
+                      "vi": "công việc phù hợp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: CƠ HỘI GIÁO DỤC TỐT HƠN (BETTER EDUCATIONAL OPPORTUNITIES)",
+                "point_en": "Living in big cities gives people access to a wider range of educational opportunities.",
+                "point_vi": "Sống ở các thành phố lớn giúp người dân tiếp cận các cơ hội giáo dục đa dạng và chất lượng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục"
+                  }
+                ],
+                "evidence_en": "Big cities often have many universities and training institutions with different fields of study.\nStudents can also join skills courses and extracurricular activities to develop themselves.",
+                "evidence_vi": "Các thành phố lớn thường có nhiều trường đại học và cơ sở đào tạo với các chuyên ngành khác nhau.\nHọc sinh và sinh viên cũng có thể tham gia các khóa học kỹ năng và hoạt động ngoại khóa để phát triển bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training institutions",
+                      "vi": "cơ sở đào tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "extracurricular activities",
+                      "vi": "hoạt động ngoại khóa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: GIAO THÔNG VÀ DỊCH VỤ THUẬN TIỆN (CONVENIENT TRANSPORTATION AND SERVICES)",
+                "point_en": "Living in big cities allows people to access transportation systems and various essential services conveniently.",
+                "point_vi": "Sống ở các thành phố lớn giúp người dân tiếp cận hệ thống giao thông và nhiều dịch vụ thiết yếu một cách thuận tiện.",
+                "point_collocations": [
+                  {
+                    "en": "public transportation",
+                    "vi": "giao thông công cộng"
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu"
+                  }
+                ],
+                "evidence_en": "Public transport such as buses and trains helps people travel between different areas.\nHospitals, banks, and shopping centres are often located near residential areas, so people can save time.",
+                "evidence_vi": "Các phương tiện công cộng như xe buýt và tàu điện giúp người dân di chuyển giữa các khu vực.\nBệnh viện, ngân hàng và trung tâm mua sắm thường nằm gần khu dân cư nên người dân có thể tiết kiệm thời gian.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public transportation",
+                      "vi": "giao thông công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: CƠ SỞ Y TẾ TỐT HƠN (BETTER HEALTHCARE FACILITIES)",
+                "point_en": "Living in big cities gives people access to a wider range of healthcare services.",
+                "point_vi": "Sống ở các thành phố lớn giúp người dân tiếp cận các dịch vụ chăm sóc sức khỏe đa dạng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "healthcare facilities",
+                    "vi": "cơ sở y tế"
+                  }
+                ],
+                "evidence_en": "Big cities often have many hospitals and clinics with modern equipment.\nResidents can find specialist doctors and receive appropriate care when they have health problems.",
+                "evidence_vi": "Các thành phố lớn thường có nhiều bệnh viện và phòng khám với trang thiết bị hiện đại.\nNgười dân có thể tìm được bác sĩ chuyên khoa và nhận được sự chăm sóc phù hợp khi gặp vấn đề về sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "healthcare facilities",
+                      "vi": "cơ sở y tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "specialist doctors",
+                      "vi": "bác sĩ chuyên khoa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: NHIỀU HOẠT ĐỘNG GIẢI TRÍ VÀ VĂN HÓA HƠN (MORE ENTERTAINMENT AND CULTURAL ACTIVITIES)",
+                "point_en": "Living in big cities gives people more opportunities to relax and enjoy cultural activities.",
+                "point_vi": "Sống ở các thành phố lớn giúp người dân có nhiều cơ hội thư giãn và trải nghiệm các hoạt động văn hóa.",
+                "point_collocations": [
+                  {
+                    "en": "cultural activities",
+                    "vi": "hoạt động văn hóa"
+                  }
+                ],
+                "evidence_en": "There are many entertainment venues such as cinemas, parks, and shopping centres.\nResidents can also attend regular festivals, concerts, and cultural events.",
+                "evidence_vi": "Có nhiều địa điểm giải trí như rạp chiếu phim, công viên và trung tâm thương mại.\nNgười dân cũng có thể tham gia các lễ hội, buổi hòa nhạc và sự kiện văn hóa được tổ chức thường xuyên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "entertainment venues",
+                      "vi": "địa điểm giải trí"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural activities",
+                      "vi": "hoạt động văn hóa"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: TẮC NGHẼN GIAO THÔNG (TRAFFIC CONGESTION)",
+                "point_en": "Traffic congestion causes many inconveniences for city residents.",
+                "point_vi": "Tình trạng tắc nghẽn giao thông gây ra nhiều bất tiện cho người sống ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tắc nghẽn giao thông"
+                  }
+                ],
+                "evidence_en": "The increasing number of cars and motorbikes makes roads crowded, especially during rush hours.\nPeople have to spend a lot of time travelling to work or school, so they often feel tired and stressed.",
+                "evidence_vi": "Số lượng ô tô và xe máy ngày càng tăng khiến đường phố thường xuyên đông đúc, đặc biệt vào giờ cao điểm.\nNgười dân phải mất nhiều thời gian di chuyển đến nơi làm việc hoặc trường học nên họ thường cảm thấy mệt mỏi và căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "private vehicles",
+                      "vi": "phương tiện cá nhân"
+                    },
+                    {
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental health",
+                      "vi": "sức khỏe tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: Ô NHIỄM KHÔNG KHÍ VÀ TIẾNG ỒN (AIR AND NOISE POLLUTION)",
+                "point_en": "High levels of air and noise pollution reduce the quality of the urban environment.",
+                "point_vi": "Mức độ ô nhiễm không khí và tiếng ồn cao làm suy giảm chất lượng môi trường sống ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "air and noise pollution",
+                    "vi": "ô nhiễm không khí và tiếng ồn"
+                  }
+                ],
+                "evidence_en": "Smoke and emissions from cars, motorbikes, and factories pollute the air.\nLong-term exposure to polluted air and loud noise can cause respiratory problems and sleep difficulties.",
+                "evidence_vi": "Khói bụi và khí thải từ ô tô, xe máy và nhà máy làm ô nhiễm không khí.\nViệc tiếp xúc lâu dài với không khí ô nhiễm và tiếng ồn lớn có thể gây ra các vấn đề về hô hấp và giấc ngủ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "exhaust fumes",
+                      "vi": "khí thải"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respiratory problems",
+                      "vi": "vấn đề về hô hấp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: CHI PHÍ SINH HOẠT CAO (HIGH COST OF LIVING)",
+                "point_en": "The high cost of living makes it difficult for many people to manage their personal finances.",
+                "point_vi": "Chi phí sinh hoạt đắt đỏ khiến nhiều người gặp khó khăn trong việc quản lý tài chính cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "high cost of living",
+                    "vi": "chi phí sinh hoạt cao"
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  }
+                ],
+                "evidence_en": "Rent and property prices in big cities are often high.\nResidents also have to spend a lot on food, transportation, and daily necessities, so it is difficult for them to save money.",
+                "evidence_vi": "Giá thuê nhà và giá bất động sản ở các thành phố lớn thường cao.\nNgười dân cũng phải chi nhiều tiền cho thực phẩm, đi lại và các nhu cầu hằng ngày nên rất khó để tiết kiệm tiền.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial pressure",
+                      "vi": "áp lực tài chính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily necessities",
+                      "vi": "nhu cầu thiết yếu hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: TÌNH TRẠNG QUÁ ĐÔNG ĐÚC (OVERCROWDING)",
+                "point_en": "Overcrowding puts pressure on infrastructure and public services in big cities.",
+                "point_vi": "Tình trạng quá đông đúc gây áp lực lên cơ sở hạ tầng và các dịch vụ công cộng ở các thành phố lớn.",
+                "point_collocations": [
+                  {
+                    "en": "overcrowded facilities",
+                    "vi": "cơ sở vật chất quá tải"
+                  }
+                ],
+                "evidence_en": "More and more residents rely on hospitals, schools, and public transport every day.\nThis can lead to overcrowded facilities, long waiting times, and lower service quality.",
+                "evidence_vi": "Ngày càng có nhiều người dân sử dụng bệnh viện, trường học và phương tiện giao thông công cộng mỗi ngày.\nĐiều này có thể dẫn đến tình trạng quá tải, thời gian chờ đợi lâu và chất lượng dịch vụ giảm sút.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public transportation",
+                      "vi": "giao thông công cộng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcrowded facilities",
+                      "vi": "cơ sở vật chất quá tải"
+                    },
+                    {
+                      "en": "long waiting times",
+                      "vi": "thời gian chờ đợi lâu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: LỐI SỐNG CĂNG THẲNG (STRESSFUL LIFESTYLE)",
+                "point_en": "A fast-paced urban lifestyle and daily pressures can negatively affect people's mental health.",
+                "point_vi": "Nhịp sống nhanh và áp lực trong môi trường đô thị có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của người dân.",
+                "point_collocations": [
+                  {
+                    "en": "fast-paced lifestyle",
+                    "vi": "lối sống có nhịp độ nhanh"
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Many people have to work long hours and compete for career opportunities.\nThey may have less time to rest and spend with their families, so they can easily feel tired and stressed.",
+                "evidence_vi": "Nhiều người phải làm việc nhiều giờ và cạnh tranh để có cơ hội phát triển sự nghiệp.\nHọ có thể có ít thời gian nghỉ ngơi và dành cho gia đình nên dễ cảm thấy mệt mỏi và căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "career development",
+                      "vi": "phát triển sự nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "employment opportunities",
+              "vi": "cơ hội việc làm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "career development",
+              "vi": "phát triển sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "suitable jobs",
+              "vi": "công việc phù hợp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "educational opportunities",
+              "vi": "cơ hội giáo dục",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "training institutions",
+              "vi": "cơ sở đào tạo",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "extracurricular activities",
+              "vi": "hoạt động ngoại khóa",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "public transportation",
+              "vi": "giao thông công cộng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "essential services",
+              "vi": "dịch vụ thiết yếu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "healthcare facilities",
+              "vi": "cơ sở y tế",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "specialist doctors",
+              "vi": "bác sĩ chuyên khoa",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic congestion",
+              "vi": "tắc nghẽn giao thông",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rush hours",
+              "vi": "giờ cao điểm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "private vehicles",
+              "vi": "phương tiện cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "exhaust fumes",
+              "vi": "khí thải",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "air and noise pollution",
+              "vi": "ô nhiễm không khí và tiếng ồn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "respiratory problems",
+              "vi": "vấn đề về hô hấp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high cost of living",
+              "vi": "chi phí sinh hoạt cao",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial pressure",
+              "vi": "áp lực tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "daily necessities",
+              "vi": "nhu cầu thiết yếu hằng ngày",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "overcrowded facilities",
+              "vi": "cơ sở vật chất quá tải",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "resident",
+                "ipa": "/ˈrez.ɪ.dənt/",
+                "pos": "n",
+                "vi": "cư dân, người dân",
+                "level": "B1, B2",
+                "example_en": "Urban residents have quick access to modern hospitals, schools, and shopping malls.",
+                "example_vi": "Cư dân đô thị có thể tiếp cận nhanh chóng các bệnh viện, trường học và trung tâm thương mại hiện đại."
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                "pos": "n",
+                "vi": "bằng cấp, trình độ chuyên môn",
+                "level": "B1, B2",
+                "example_en": "Graduates can easily find jobs suitable for their qualifications in large cities.",
+                "example_vi": "Sinh viên tốt nghiệp có thể dễ dàng tìm công việc phù hợp với bằng cấp của mình ở các thành phố lớn."
+              },
+              {
+                "word": "promotion",
+                "ipa": "/prəˈməʊ.ʃən/",
+                "pos": "n",
+                "vi": "sự thăng tiến",
+                "level": "B1, B2",
+                "example_en": "Working for large city companies gives young employees more chances for promotion.",
+                "example_vi": "Làm việc cho các công ty lớn ở thành phố mang lại cho nhân viên trẻ nhiều cơ hội thăng tiến hơn."
+              },
+              {
+                "word": "institution",
+                "ipa": "/ˌɪn.stɪˈtjuː.ʃən/",
+                "pos": "n",
+                "vi": "cơ sở, học viện, tổ chức",
+                "level": "B1, B2",
+                "example_en": "Many leading universities and training institutions are based in major urban areas.",
+                "example_vi": "Nhiều trường đại học hàng đầu và cơ sở đào tạo đặt trụ sở tại các khu đô thị lớn."
+              },
+              {
+                "word": "specialist",
+                "ipa": "/ˈspeʃ.əl.ɪst/",
+                "pos": "n",
+                "vi": "chuyên gia, bác sĩ chuyên khoa",
+                "level": "B1, B2",
+                "example_en": "Patients in major cities can consult experienced medical specialists more easily.",
+                "example_vi": "Bệnh nhân ở các thành phố lớn có thể dễ dàng thăm khám các bác sĩ chuyên khoa giàu kinh nghiệm hơn."
+              },
+              {
+                "word": "venue",
+                "ipa": "/ˈven.juː/",
+                "pos": "n",
+                "vi": "địa điểm tổ chức, tụ điểm",
+                "level": "B1, B2",
+                "example_en": "Big cities offer many entertainment venues such as cinemas, parks, and concert halls.",
+                "example_vi": "Các thành phố lớn có nhiều địa điểm giải trí như rạp chiếu phim, công viên và nhà hát hòa nhạc."
+              },
+              {
+                "word": "congestion",
+                "ipa": "/kənˈdʒes.tʃən/",
+                "pos": "n",
+                "vi": "sự tắc nghẽn",
+                "level": "B1, B2",
+                "example_en": "Severe traffic congestion slows down daily travel during morning and evening rush hours.",
+                "example_vi": "Tình trạng tắc nghẽn giao thông nghiêm trọng làm chậm việc đi lại hằng ngày vào giờ cao điểm sáng và tối."
+              },
+              {
+                "word": "inconvenience",
+                "ipa": "/ˌɪn.kənˈviː.ni.əns/",
+                "pos": "n",
+                "vi": "sự bất tiện",
+                "level": "B1, B2",
+                "example_en": "Crowded roads and long delays cause great inconvenience for commuters.",
+                "example_vi": "Đường phố đông đúc và sự chậm trễ kéo dài gây ra nhiều bất tiện cho người đi làm."
+              },
+              {
+                "word": "emission",
+                "ipa": "/ɪˈmɪʃ.ən/",
+                "pos": "n",
+                "vi": "khí thải",
+                "level": "B1, B2",
+                "example_en": "Smoke and harmful emissions from vehicles and factories seriously pollute city air.",
+                "example_vi": "Khói bụi và khí thải độc hại từ phương tiện giao thông và nhà máy làm ô nhiễm nghiêm trọng không khí thành phố."
+              },
+              {
+                "word": "exposure",
+                "ipa": "/ɪkˈspəʊ.ʒər/",
+                "pos": "n",
+                "vi": "sự tiếp xúc, phơi nhiễm",
+                "level": "B1, B2",
+                "example_en": "Long-term exposure to loud traffic noise can cause stress and sleep problems.",
+                "example_vi": "Việc tiếp xúc lâu dài với tiếng ồn giao thông lớn có thể gây căng thẳng và khó ngủ."
+              },
+              {
+                "word": "property",
+                "ipa": "/ˈprɒp.ə.ti/",
+                "pos": "n",
+                "vi": "bất động sản, nhà đất",
+                "level": "B1, B2",
+                "example_en": "High rent and property prices make it hard for young families to buy a home.",
+                "example_vi": "Giá thuê và giá bất động sản cao khiến các gia đình trẻ khó mua được nhà."
+              },
+              {
+                "word": "necessity",
+                "ipa": "/nəˈses.ə.ti/",
+                "pos": "n",
+                "vi": "nhu yếu phẩm, nhu cầu thiết yếu",
+                "level": "B1, B2",
+                "example_en": "City residents spend a large share of their income on housing, food, and daily necessities.",
+                "example_vi": "Cư dân thành phố chi một phần lớn thu nhập cho nhà ở, thực phẩm và các nhu yếu phẩm hằng ngày."
+              },
+              {
+                "word": "overcrowding",
+                "ipa": "/ˌəʊ.vəˈkraʊ.dɪŋ/",
+                "pos": "n",
+                "vi": "tình trạng quá đông đúc, quá tải",
+                "level": "B1, B2",
+                "example_en": "Rapid population growth causes overcrowding in urban hospitals, schools, and trains.",
+                "example_vi": "Gia tăng dân số nhanh chóng gây ra tình trạng quá tải tại bệnh viện, trường học và tàu điện đô thị."
+              },
+              {
+                "word": "compete",
+                "ipa": "/kəmˈpiːt/",
+                "pos": "v",
+                "vi": "cạnh tranh",
+                "level": "B1, B2",
+                "example_en": "Many urban workers work long hours to compete for better salaries and promotions.",
+                "example_vi": "Nhiều người lao động thành thị làm việc nhiều giờ để cạnh tranh mức lương tốt hơn và cơ hội thăng tiến."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Ưu điểm của Cuộc sống Đô thị (Advantages of City Life)",
+                "icon": "🏙️",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "employment opportunities",
+                    "vi": "cơ hội việc làm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many graduates move to big cities in search of better employment opportunities.",
+                    "example_vi": "Nhiều sinh viên tốt nghiệp chuyển đến các thành phố lớn để tìm kiếm cơ hội việc làm tốt hơn."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Large urban companies provide training programmes and clear paths for career development.",
+                    "example_vi": "Các công ty lớn ở thành phố cung cấp chương trình đào tạo và lộ trình rõ ràng để phát triển sự nghiệp."
+                  },
+                  {
+                    "en": "suitable jobs",
+                    "vi": "công việc phù hợp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "With so many industries in one city, workers can find suitable jobs more quickly.",
+                    "example_vi": "Với rất nhiều ngành nghề trong cùng một thành phố, người lao động có thể tìm được công việc phù hợp nhanh hơn."
+                  },
+                  {
+                    "en": "educational opportunities",
+                    "vi": "cơ hội giáo dục",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Big cities offer wide educational opportunities for both school pupils and university students.",
+                    "example_vi": "Các thành phố lớn mang đến nhiều cơ hội giáo dục rộng mở cho cả học sinh và sinh viên."
+                  },
+                  {
+                    "en": "training institutions",
+                    "vi": "cơ sở đào tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Students can attend reputable language centres and vocational training institutions in urban areas.",
+                    "example_vi": "Học sinh có thể theo học các trung tâm ngoại ngữ uy tín và cơ sở đào tạo nghề ở khu vực đô thị."
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "City schools often organize clubs, sports, and extracurricular activities for students.",
+                    "example_vi": "Các trường học ở thành phố thường tổ chức câu lạc bộ, thể thao và các hoạt động ngoại khóa cho học sinh."
+                  },
+                  {
+                    "en": "public transportation",
+                    "vi": "giao thông công cộng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Buses and trains form a convenient public transportation network across big cities.",
+                    "example_vi": "Xe buýt và tàu điện tạo nên mạng lưới giao thông công cộng thuận tiện khắp các thành phố lớn."
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Banks, post offices, and other essential services are usually close to residential streets.",
+                    "example_vi": "Ngân hàng, bưu điện và các dịch vụ thiết yếu khác thường nằm gần các tuyến phố dân cư."
+                  },
+                  {
+                    "en": "healthcare facilities",
+                    "vi": "cơ sở y tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Modern healthcare facilities in big cities provide fast and reliable medical treatment.",
+                    "example_vi": "Các cơ sở y tế hiện đại ở thành phố lớn cung cấp dịch vụ điều trị nhanh chóng và đáng tin cậy."
+                  },
+                  {
+                    "en": "specialist doctors",
+                    "vi": "bác sĩ chuyên khoa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Large urban hospitals employ experienced specialist doctors for complex health conditions.",
+                    "example_vi": "Các bệnh viện đô thị lớn có đội ngũ bác sĩ chuyên khoa giàu kinh nghiệm cho các vấn đề sức khỏe phức tạp."
+                  },
+                  {
+                    "en": "cultural activities",
+                    "vi": "hoạt động văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Museums, exhibitions, and festivals give residents plenty of cultural activities at weekends.",
+                    "example_vi": "Bảo tàng, triển lãm và lễ hội mang lại cho cư dân nhiều hoạt động văn hóa vào cuối tuần."
+                  },
+                  {
+                    "en": "entertainment venues",
+                    "vi": "địa điểm giải trí",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Young people enjoy spending evenings at cinemas, parks, and other entertainment venues.",
+                    "example_vi": "Người trẻ thích dành buổi tối tại rạp chiếu phim, công viên và các địa điểm giải trí khác."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Thách thức & Nhược điểm ở Thành phố lớn (Disadvantages of City Life)",
+                "icon": "🚦",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tắc nghẽn giao thông",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Heavy traffic congestion wastes valuable time and increases stress for daily commuters.",
+                    "example_vi": "Tình trạng tắc nghẽn giao thông nghiêm trọng làm lãng phí thời gian quý báu và tăng căng thẳng cho người đi làm."
+                  },
+                  {
+                    "en": "rush hours",
+                    "vi": "giờ cao điểm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Main roads in big cities become extremely crowded during morning and evening rush hours.",
+                    "example_vi": "Các tuyến đường chính ở thành phố lớn trở nên cực kỳ đông đúc vào giờ cao điểm sáng và tối."
+                  },
+                  {
+                    "en": "private vehicles",
+                    "vi": "phương tiện cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The rapid increase in private vehicles puts heavy pressure on urban road networks.",
+                    "example_vi": "Sự gia tăng nhanh chóng của phương tiện cá nhân tạo áp lực lớn lên mạng lưới đường phố đô thị."
+                  },
+                  {
+                    "en": "exhaust fumes",
+                    "vi": "khí thải",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Exhaust fumes from cars, motorbikes, and buses severely reduce urban air quality.",
+                    "example_vi": "Khí thải từ ô tô, xe máy và xe buýt làm giảm nghiêm trọng chất lượng không khí đô thị."
+                  },
+                  {
+                    "en": "air and noise pollution",
+                    "vi": "ô nhiễm không khí và tiếng ồn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Air and noise pollution negatively affect the health and comfort of city residents.",
+                    "example_vi": "Ô nhiễm không khí và tiếng ồn ảnh hưởng tiêu cực đến sức khỏe và sự thoải mái của cư dân thành phố."
+                  },
+                  {
+                    "en": "respiratory problems",
+                    "vi": "vấn đề về hô hấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Breathing polluted urban air for many years can cause serious respiratory problems.",
+                    "example_vi": "Hít thở không khí đô thị ô nhiễm trong nhiều năm có thể gây ra các vấn đề nghiêm trọng về hô hấp."
+                  },
+                  {
+                    "en": "high cost of living",
+                    "vi": "chi phí sinh hoạt cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The high cost of living makes it hard for young workers to save money in big cities.",
+                    "example_vi": "Chi phí sinh hoạt cao khiến người lao động trẻ khó tiết kiệm tiền ở các thành phố lớn."
+                  },
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Expensive rent and utility bills create heavy financial pressure for many urban families.",
+                    "example_vi": "Tiền thuê nhà và hóa đơn sinh hoạt đắt đỏ tạo ra áp lực tài chính nặng nề cho nhiều gia đình thành thị."
+                  },
+                  {
+                    "en": "daily necessities",
+                    "vi": "nhu cầu thiết yếu hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Prices for food, transport, and daily necessities are much higher in major cities.",
+                    "example_vi": "Giá thực phẩm, đi lại và các nhu cầu thiết yếu hằng ngày cao hơn nhiều ở các thành phố lớn."
+                  },
+                  {
+                    "en": "overcrowded facilities",
+                    "vi": "cơ sở vật chất quá tải",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rapid urban population growth often leads to overcrowded facilities like hospitals and schools.",
+                    "example_vi": "Sự gia tăng dân số đô thị nhanh chóng thường dẫn đến cơ sở vật chất quá tải như bệnh viện và trường học."
+                  },
+                  {
+                    "en": "long waiting times",
+                    "vi": "thời gian chờ đợi lâu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Patients often face long waiting times at busy public hospitals in large cities.",
+                    "example_vi": "Bệnh nhân thường phải đối mặt với thời gian chờ đợi lâu tại các bệnh viện công đông đúc ở thành phố lớn."
+                  },
+                  {
+                    "en": "fast-paced lifestyle",
+                    "vi": "lối sống có nhịp độ nhanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A fast-paced lifestyle leaves many urban employees with little time to relax.",
+                    "example_vi": "Lối sống có nhịp độ nhanh khiến nhiều nhân viên đô thị có rất ít thời gian để thư giãn."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Long working hours and daily commutes make it difficult to maintain a healthy work-life balance.",
+                    "example_vi": "Thời gian làm việc kéo dài và việc đi lại hằng ngày khiến việc duy trì cân bằng công việc và cuộc sống trở nên khó khăn."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Constant noise, job competition, and financial stress can harm people's mental health.",
+                    "example_vi": "Tiếng ồn liên tục, sự cạnh tranh công việc và áp lực tài chính có thể gây hại cho sức khỏe tinh thần của mọi người."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>living in big cities</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, <strong>living in big cities</strong> has several advantages. <strong>One major benefit is that</strong> <strong><em>big cities offer many employment opportunities for residents</em></strong>. There are many companies and businesses in these areas, so it is easier for people to find suitable jobs. <strong>Another positive aspect is that</strong> <strong><em>big cities provide many learning opportunities for students</em></strong>. Many universities, language centres, and high-quality training institutions are located in these areas. <strong>A further good point is that</strong> <strong><em>big cities provide convenient transportation systems and public services</em></strong>. Residents can use buses, trains, and essential services to meet their daily needs.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>traffic congestion is a common problem in big cities</em></strong>. The large number of private vehicles makes roads crowded, especially during rush hours. <strong>Another negative aspect is that</strong> <strong><em>air and noise pollution negatively affect the quality of life in big cities</em></strong>. Exhaust fumes from vehicles and noise from urban activities can cause health problems. <strong>A further problem is that</strong> <strong><em>the high cost of living creates financial pressure for people in big cities</em></strong>. They often have to pay more for housing, food, and essential services.\n\nIn conclusion, <strong>living in big cities</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>cuộc sống ở các thành phố lớn</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, <strong>sống ở các thành phố lớn</strong> mang lại nhiều lợi ích. <strong>Một lợi ích chính là</strong> <strong><em>các thành phố lớn mang đến nhiều cơ hội việc làm cho người dân</em></strong>. Có nhiều công ty và doanh nghiệp hoạt động tại đây nên người dân dễ tìm được công việc phù hợp. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>các thành phố lớn cung cấp nhiều cơ hội học tập cho học sinh và sinh viên</em></strong>. Nhiều trường đại học, trung tâm ngoại ngữ và cơ sở đào tạo chất lượng cao tập trung tại đây. <strong>Một điểm tốt nữa là</strong> <strong><em>các thành phố lớn cung cấp hệ thống giao thông và dịch vụ công cộng thuận tiện</em></strong>. Người dân có thể sử dụng xe buýt, tàu điện và các dịch vụ thiết yếu để đáp ứng nhu cầu hằng ngày.\n\nMặt khác, cũng có nhiều bất lợi. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>tắc nghẽn giao thông là một vấn đề phổ biến ở các thành phố lớn</em></strong>. Số lượng phương tiện cá nhân quá lớn khiến đường phố thường xuyên đông đúc, đặc biệt vào giờ cao điểm. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>ô nhiễm không khí và tiếng ồn ảnh hưởng tiêu cực đến chất lượng cuộc sống ở các thành phố lớn</em></strong>. Khí thải từ phương tiện giao thông và tiếng ồn từ các hoạt động đô thị có thể gây ra những vấn đề về sức khỏe. <strong>Một vấn đề nữa là</strong> <strong><em>chi phí sinh hoạt cao tạo áp lực tài chính cho người sống ở các thành phố lớn</em></strong>. Họ thường phải trả nhiều tiền hơn cho nhà ở, thực phẩm và các dịch vụ thiết yếu.\n\nTóm lại, <strong>sống ở các thành phố lớn</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có những tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>living in big cities</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, <strong>living in big cities</strong> offers several advantages. <strong>One major benefit is that</strong> <strong><em>living in big cities gives people access to more job opportunities and career development</em></strong>. Many companies in different industries are often based in big cities. As a result, workers can find jobs suitable for their qualifications and have more opportunities for promotion. <strong>Another positive aspect is that</strong> <strong><em>living in big cities gives people access to a wider range of educational opportunities</em></strong>. Big cities often have many universities and training institutions with different fields of study. In addition, students can join skills courses and extracurricular activities to develop themselves.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>high levels of air and noise pollution reduce the quality of the urban environment</em></strong>. Smoke and emissions from cars, motorbikes, and factories pollute the air. Long-term exposure to polluted air and loud noise can cause respiratory problems and sleep difficulties. <strong>Another negative aspect is that</strong> <strong><em>the high cost of living makes it difficult for many people to manage their personal finances</em></strong>. Rent and property prices in big cities are often high. Moreover, residents also have to spend a lot on food, transportation, and daily necessities, so it is difficult for them to save money.\n\nIn conclusion, <strong>living in big cities</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>cuộc sống ở các thành phố lớn</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, nhưng cũng có một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, <strong>sống ở các thành phố lớn</strong> mang lại nhiều lợi ích. <strong>Một lợi ích chính là</strong> <strong><em>sống ở các thành phố lớn giúp người dân tiếp cận nhiều cơ hội việc làm và phát triển sự nghiệp</em></strong>. Nhiều công ty trong các lĩnh vực khác nhau thường tập trung tại các thành phố lớn. Nhờ đó, người lao động có thể tìm được công việc phù hợp với chuyên môn và có nhiều cơ hội thăng tiến. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>sống ở các thành phố lớn giúp người dân tiếp cận các cơ hội giáo dục đa dạng và chất lượng hơn</em></strong>. Các thành phố lớn thường có nhiều trường đại học và cơ sở đào tạo với các chuyên ngành khác nhau. Ngoài ra, học sinh và sinh viên có thể tham gia các khóa học kỹ năng và hoạt động ngoại khóa để phát triển bản thân.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>mức độ ô nhiễm không khí và tiếng ồn cao làm suy giảm chất lượng môi trường sống ở các thành phố lớn</em></strong>. Khói bụi và khí thải từ ô tô, xe máy và nhà máy làm ô nhiễm không khí. Việc tiếp xúc lâu dài với không khí ô nhiễm và tiếng ồn lớn có thể gây ra các vấn đề về hô hấp và giấc ngủ. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>chi phí sinh hoạt đắt đỏ khiến nhiều người gặp khó khăn trong việc quản lý tài chính cá nhân</em></strong>. Giá thuê nhà và giá bất động sản ở các thành phố lớn thường cao. Hơn nữa, người dân cũng phải chi nhiều tiền cho thực phẩm, đi lại và các nhu cầu thiết yếu hằng ngày nên rất khó để tiết kiệm tiền.\n\nTóm lại, <strong>sống ở các thành phố lớn</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại những lợi ích nhất định, các bất lợi tiềm ẩn của nó cũng có thể gây ra những hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai mặt là vô cùng cần thiết.",
+          "reference_articles": [
+            {
+              "title": "Urbanization: Opportunities and Challenges in Modern Cities",
+              "source": "UN-Habitat",
+              "summary": "Examines how big cities generate jobs, education, and modern healthcare while creating housing and transport pressures.",
+              "link": "https://unhabitat.org/"
+            },
+            {
+              "title": "Air Pollution, Noise, and Urban Public Health",
+              "source": "World Health Organization (WHO)",
+              "summary": "Explains how vehicle emissions and urban noise contribute to respiratory problems, stress, and sleep difficulties.",
+              "link": "https://www.who.int/health-topics/urban-health"
+            },
+            {
+              "title": "Why City Living Costs Continue to Rise Worldwide",
+              "source": "BBC Worklife",
+              "summary": "Discusses rent, property prices, daily expenses, and how young workers manage financial pressure in major cities.",
+              "link": "https://www.bbc.com/worklife"
+            },
+            {
+              "title": "Balancing Career Growth and Mental Health in Fast-Paced Cities",
+              "source": "Harvard Health Publishing",
+              "summary": "Looks at work-life balance, commuting fatigue, and practical habits to protect mental health in urban environments.",
+              "link": "https://www.health.harvard.edu/mind-and-mood"
+            }
+          ]
+        }
       },
       {
         "id": 65,
