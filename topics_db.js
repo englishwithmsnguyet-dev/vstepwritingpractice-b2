@@ -114544,7 +114544,1027 @@ const ESSAY_DATA = [
         "title_vi": "Thức ăn nhanh đối với giới trẻ",
         "context": "Fast food has become increasingly popular among young people in many countries. Busy lifestyles, affordable prices, attractive advertisements, and the convenience of fast-food restaurants have encouraged many teenagers and young adults to consume fast food regularly. While many people believe that fast food offers several benefits, others argue that it may also have negative effects on young people.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of fast food for young people. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Advantages & Disadvantages]",
+        "context_vi": "Thức ăn nhanh ngày càng trở nên phổ biến trong giới trẻ ở nhiều quốc gia. Lối sống bận rộn, giá cả phải chăng, quảng cáo hấp dẫn và sự tiện lợi của các nhà hàng thức ăn nhanh đã khuyến khích nhiều thanh thiếu niên và người trẻ tiêu thụ thức ăn nhanh thường xuyên. Trong khi nhiều người tin rằng thức ăn nhanh mang lại nhiều lợi ích, những người khác cho rằng nó cũng có thể gây ra những tác động tiêu cực đến người trẻ.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các ưu điểm và nhược điểm của thức ăn nhanh đối với người trẻ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "Fast food helps busy students save time while balancing their studies, part-time jobs, and personal activities.",
+            "vi": "Thức ăn nhanh giúp sinh viên bận rộn tiết kiệm thời gian khi phải cân bằng việc học, làm thêm và các hoạt động cá nhân."
+          },
+          {
+            "en": "affordable prices and low-cost meal options for young people with limited incomes",
+            "vi": "giá cả phải chăng và các suất ăn chi phí thấp cho người trẻ có thu nhập hạn chế"
+          },
+          {
+            "en": "easy accessibility near schools, universities, shopping centres, and workplaces",
+            "vi": "khả năng tiếp cận dễ dàng gần trường học, trường đại học, trung tâm thương mại và nơi làm việc"
+          },
+          {
+            "en": "a wide variety of choices and casual places to socialize with friends and build social relationships",
+            "vi": "nhiều lựa chọn đa dạng và địa điểm thoải mái để giao lưu với bạn bè và xây dựng các mối quan hệ xã hội"
+          },
+          {
+            "en": "meals high in fat, salt, and calories and the higher risk of obesity, heart disease, and diabetes",
+            "vi": "những bữa ăn giàu chất béo, muối và calo cùng nguy cơ cao hơn về béo phì, bệnh tim mạch và tiểu đường"
+          },
+          {
+            "en": "unhealthy eating habits, a lack of essential nutrients, and weaker concentration and academic performance",
+            "vi": "thói quen ăn uống không lành mạnh, thiếu chất dinh dưỡng thiết yếu và khả năng tập trung cùng kết quả học tập suy giảm"
+          },
+          {
+            "en": "repeated expenses, a growing financial burden, and heavy reliance on ready-made meals",
+            "vi": "các khoản chi tiêu lặp lại, gánh nặng tài chính ngày càng lớn và sự phụ thuộc nhiều vào các bữa ăn chế biến sẵn"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: TIẾT KIỆM THỜI GIAN (SAVING TIME)",
+                "point_en": "Fast food helps young people save time on busy days.",
+                "point_vi": "Thức ăn nhanh giúp người trẻ tiết kiệm thời gian trong những ngày bận rộn.",
+                "point_collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  }
+                ],
+                "evidence_en": "They can buy a meal quickly instead of spending a lot of time cooking.",
+                "evidence_vi": "Họ có thể mua một bữa ăn nhanh chóng thay vì dành nhiều thời gian nấu nướng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: GIÁ CẢ PHẢI CHĂNG (AFFORDABLE PRICES)",
+                "point_en": "Fast food is an affordable choice for many young people.",
+                "point_vi": "Thức ăn nhanh là lựa chọn phù hợp với ngân sách của nhiều người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "affordable prices",
+                    "vi": "giá cả phải chăng"
+                  }
+                ],
+                "evidence_en": "Many restaurants offer reasonably priced meals for students' budgets.",
+                "evidence_vi": "Nhiều nhà hàng cung cấp các suất ăn có giá hợp lý, phù hợp với khả năng tài chính của sinh viên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "limited income",
+                      "vi": "thu nhập hạn chế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: DỄ DÀNG TIẾP CẬN (EASY ACCESSIBILITY)",
+                "point_en": "Fast food is easy to access because many restaurants and outlets are located in populated areas.",
+                "point_vi": "Thức ăn nhanh dễ dàng tiếp cận vì có nhiều nhà hàng và cửa hàng ở các khu vực đông dân cư.",
+                "point_collocations": [
+                  {
+                    "en": "easy accessibility",
+                    "vi": "khả năng tiếp cận dễ dàng"
+                  }
+                ],
+                "evidence_en": "Young people can easily buy food near schools, universities, or workplaces.",
+                "evidence_vi": "Người trẻ có thể dễ dàng mua thức ăn gần trường học, trường đại học hoặc nơi làm việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "easy accessibility",
+                      "vi": "khả năng tiếp cận dễ dàng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: ĐA DẠNG LỰA CHỌN MÓN ĂN (VARIETY OF FOOD CHOICES)",
+                "point_en": "Fast food offers a wide variety of food choices for young people.",
+                "point_vi": "Thức ăn nhanh mang đến nhiều lựa chọn món ăn cho người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "a wide variety of choices",
+                    "vi": "nhiều lựa chọn đa dạng"
+                  }
+                ],
+                "evidence_en": "They can choose from different dishes such as pizza, hamburgers, fried chicken, and sandwiches.",
+                "evidence_vi": "Họ có thể lựa chọn nhiều món khác nhau như pizza, hamburger, gà rán và bánh mì sandwich.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a wide variety of choices",
+                      "vi": "nhiều lựa chọn đa dạng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TĂNG CƯỜNG TƯƠNG TÁC XÃ HỘI (SOCIAL INTERACTION)",
+                "point_en": "Eating fast food can give young people opportunities to socialize with friends.",
+                "point_vi": "Ăn thức ăn nhanh có thể tạo cơ hội cho người trẻ giao lưu với bạn bè.",
+                "point_collocations": [
+                  {
+                    "en": "socialize with friends",
+                    "vi": "giao lưu với bạn bè"
+                  }
+                ],
+                "evidence_en": "They often meet at fast-food restaurants to chat and relax after school.",
+                "evidence_vi": "Họ thường gặp nhau tại các nhà hàng thức ăn nhanh để trò chuyện và thư giãn sau giờ học.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "build social relationships",
+                      "vi": "xây dựng các mối quan hệ xã hội"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Eating too much fast food can cause health problems among young people.",
+                "point_vi": "Ăn quá nhiều thức ăn nhanh có thể gây ra các vấn đề về sức khỏe ở người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "health problems",
+                    "vi": "các vấn đề sức khỏe"
+                  }
+                ],
+                "evidence_en": "Fast food is often high in fat, salt, and calories, so it increases the risk of obesity.",
+                "evidence_vi": "Thức ăn nhanh thường chứa nhiều chất béo, muối và calo, vì vậy nó làm tăng nguy cơ béo phì.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high in fat and calories",
+                      "vi": "chứa nhiều chất béo và calo"
+                    },
+                    {
+                      "en": "the risk of obesity",
+                      "vi": "nguy cơ béo phì"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH (POOR EATING HABITS)",
+                "point_en": "Eating fast food regularly can create unhealthy eating habits among young people.",
+                "point_vi": "Ăn thức ăn nhanh thường xuyên có thể hình thành thói quen ăn uống không lành mạnh ở người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  }
+                ],
+                "evidence_en": "They may eat fewer vegetables and fruits because they often choose greasy food.",
+                "evidence_vi": "Họ có thể ăn ít rau xanh và trái cây hơn vì thường lựa chọn những món ăn nhiều dầu mỡ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM KHẢ NĂNG TẬP TRUNG (LACK OF CONCENTRATION)",
+                "point_en": "An unhealthy diet can affect young people's ability to concentrate.",
+                "point_vi": "Chế độ ăn uống không lành mạnh có thể ảnh hưởng đến khả năng tập trung của người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "ability to concentrate",
+                    "vi": "khả năng tập trung"
+                  }
+                ],
+                "evidence_en": "A lack of essential nutrients can make them feel tired and find it difficult to concentrate on their studies.",
+                "evidence_vi": "Việc thiếu các chất dinh dưỡng cần thiết có thể khiến họ cảm thấy mệt mỏi và khó tập trung khi học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "essential nutrients",
+                      "vi": "chất dinh dưỡng thiết yếu"
+                    },
+                    {
+                      "en": "lack energy",
+                      "vi": "thiếu năng lượng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: LÃNG PHÍ TIỀN BẠC (FINANCIAL WASTE)",
+                "point_en": "Eating fast food regularly can cause young people to spend too much money.",
+                "point_vi": "Ăn thức ăn nhanh thường xuyên có thể khiến người trẻ chi tiêu quá nhiều tiền.",
+                "point_collocations": [
+                  {
+                    "en": "repeated expenses",
+                    "vi": "các khoản chi tiêu lặp lại"
+                  }
+                ],
+                "evidence_en": "Small daily expenses on food and drinks can add up to a large cost.",
+                "evidence_vi": "Những khoản tiền nhỏ dành cho đồ ăn và nước uống mỗi ngày có thể tích lũy thành một khoản chi phí lớn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial burden",
+                      "vi": "gánh nặng tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ PHỤ THUỘC VÀO THỨC ĂN NHANH (DEPENDENCE ON FAST FOOD)",
+                "point_en": "Eating fast food regularly can make young people dependent on this type of food.",
+                "point_vi": "Việc ăn thức ăn nhanh thường xuyên có thể khiến người trẻ phụ thuộc vào loại thực phẩm này.",
+                "point_collocations": [
+                  {
+                    "en": "rely on ready-made meals",
+                    "vi": "phụ thuộc vào các bữa ăn chế biến sẵn"
+                  }
+                ],
+                "evidence_en": "They may gradually lose the habit of cooking at home and become unwilling to spend time preparing healthy meals.",
+                "evidence_vi": "Họ có thể dần mất thói quen nấu ăn tại nhà và không muốn dành thời gian chuẩn bị những bữa ăn lành mạnh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: TIẾT KIỆM THỜI GIAN (SAVING TIME)",
+                "point_en": "Fast food helps young people save time, especially when they have busy schedules.",
+                "point_vi": "Thức ăn nhanh giúp người trẻ tiết kiệm thời gian, đặc biệt khi họ có lịch trình bận rộn.",
+                "point_collocations": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  }
+                ],
+                "evidence_en": "University students often have to balance their studies, part-time jobs, and personal activities.\nAs a result, they can buy fast food without spending much time preparing a meal.",
+                "evidence_vi": "Sinh viên thường phải cân bằng giữa việc học, làm thêm và các hoạt động cá nhân.\nVì vậy, họ có thể mua thức ăn nhanh để có một bữa ăn mà không cần dành nhiều thời gian chuẩn bị.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rely on ready-made meals",
+                      "vi": "phụ thuộc vào các bữa ăn chế biến sẵn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: GIÁ CẢ PHẢI CHĂNG (AFFORDABLE PRICES)",
+                "point_en": "Affordable prices make fast food an attractive choice for young people with limited incomes.",
+                "point_vi": "Giá cả phải chăng khiến thức ăn nhanh trở thành lựa chọn hấp dẫn đối với người trẻ có thu nhập hạn chế.",
+                "point_collocations": [
+                  {
+                    "en": "affordable prices",
+                    "vi": "giá cả phải chăng"
+                  },
+                  {
+                    "en": "limited income",
+                    "vi": "thu nhập hạn chế"
+                  }
+                ],
+                "evidence_en": "Many students do not have stable jobs and depend on financial support from their families.\nLow-cost meal options help them save money on daily food expenses.",
+                "evidence_vi": "Nhiều sinh viên chưa có công việc ổn định và phải phụ thuộc vào tiền chu cấp từ gia đình.\nCác suất ăn giá rẻ giúp họ tiết kiệm chi phí ăn uống hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "limited income",
+                      "vi": "thu nhập hạn chế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "affordable prices",
+                      "vi": "giá cả phải chăng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: DỄ DÀNG TIẾP CẬN (EASY ACCESSIBILITY)",
+                "point_en": "The widespread availability of fast-food restaurants makes meals easily accessible to young people.",
+                "point_vi": "Sự phổ biến của các nhà hàng thức ăn nhanh giúp người trẻ dễ dàng tiếp cận các bữa ăn.",
+                "point_collocations": [
+                  {
+                    "en": "easy accessibility",
+                    "vi": "khả năng tiếp cận dễ dàng"
+                  }
+                ],
+                "evidence_en": "Many outlets are located near schools, universities, and shopping centres.\nFood delivery apps also allow young people to order meals and receive food at home.",
+                "evidence_vi": "Nhiều cửa hàng được đặt gần trường học, trường đại học và trung tâm thương mại.\nCác ứng dụng giao đồ ăn cũng cho phép người trẻ đặt món và nhận thức ăn ngay tại nhà.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "easy accessibility",
+                      "vi": "khả năng tiếp cận dễ dàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: ĐA DẠNG LỰA CHỌN MÓN ĂN (VARIETY OF FOOD CHOICES)",
+                "point_en": "The variety of fast food allows it to meet the different preferences of young people.",
+                "point_vi": "Sự đa dạng về món ăn giúp thức ăn nhanh đáp ứng sở thích khác nhau của người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "a wide variety of choices",
+                    "vi": "nhiều lựa chọn đa dạng"
+                  }
+                ],
+                "evidence_en": "Restaurants often offer different dishes with various flavours and ingredients.\nYoung people can choose different meals each time instead of eating the same type of food.",
+                "evidence_vi": "Các nhà hàng thường cung cấp nhiều món ăn với hương vị và nguyên liệu khác nhau.\nNgười trẻ có thể thay đổi lựa chọn mỗi lần ăn thay vì chỉ sử dụng một loại thực phẩm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a wide variety of choices",
+                      "vi": "nhiều lựa chọn đa dạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TĂNG CƯỜNG TƯƠNG TÁC XÃ HỘI (SOCIAL INTERACTION)",
+                "point_en": "Fast-food restaurants can serve as meeting places and help young people build social relationships.",
+                "point_vi": "Các nhà hàng thức ăn nhanh có thể trở thành địa điểm gặp gỡ và tăng cường mối quan hệ xã hội của người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội"
+                  }
+                ],
+                "evidence_en": "Friends can meet at these places after school or at weekends.\nThese gatherings give them opportunities to talk, share interests, and maintain friendships.",
+                "evidence_vi": "Bạn bè có thể gặp nhau tại những địa điểm này sau giờ học hoặc vào cuối tuần.\nNhững buổi gặp mặt như vậy tạo cơ hội để họ trò chuyện, chia sẻ sở thích và duy trì tình bạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "socialize with friends",
+                      "vi": "giao lưu với bạn bè"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "build social relationships",
+                      "vi": "xây dựng các mối quan hệ xã hội"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CÁC VẤN ĐỀ VỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Regular fast-food consumption can lead to various long-term health problems.",
+                "point_vi": "Việc tiêu thụ thức ăn nhanh thường xuyên có thể gây ra nhiều vấn đề sức khỏe lâu dài.",
+                "point_collocations": [
+                  {
+                    "en": "health problems",
+                    "vi": "các vấn đề sức khỏe"
+                  },
+                  {
+                    "en": "excessive consumption",
+                    "vi": "tiêu thụ quá mức"
+                  }
+                ],
+                "evidence_en": "Fast food is often high in fat, salt, and calories, so it increases the risk of being overweight and becoming obese.\nAn unhealthy diet over a long period can also increase the risk of heart disease and diabetes.",
+                "evidence_vi": "Thức ăn nhanh thường chứa nhiều chất béo, muối và calo nên làm tăng nguy cơ thừa cân và béo phì.\nChế độ ăn uống không lành mạnh trong thời gian dài cũng có thể làm tăng nguy cơ mắc bệnh tim mạch và tiểu đường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high in fat and calories",
+                      "vi": "chứa nhiều chất béo và calo"
+                    },
+                    {
+                      "en": "the risk of obesity",
+                      "vi": "nguy cơ béo phì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "health problems",
+                      "vi": "các vấn đề sức khỏe"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH (POOR EATING HABITS)",
+                "point_en": "Regular fast-food consumption can lead young people to develop an unbalanced diet.",
+                "point_vi": "Việc tiêu thụ thức ăn nhanh thường xuyên có thể khiến người trẻ hình thành chế độ ăn uống mất cân bằng.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "balanced diet",
+                    "vi": "chế độ ăn uống cân bằng"
+                  }
+                ],
+                "evidence_en": "They may eat fewer vegetables, fruits, and foods rich in fibre.\nIf they maintain this habit for a long time, their bodies may not receive enough essential vitamins and minerals.",
+                "evidence_vi": "Họ có thể ăn ít rau xanh, trái cây và các thực phẩm giàu chất xơ hơn.\nNếu duy trì thói quen này trong thời gian dài, cơ thể có thể không nhận đủ vitamin và khoáng chất cần thiết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential nutrients",
+                      "vi": "chất dinh dưỡng thiết yếu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM KHẢ NĂNG TẬP TRUNG (LACK OF CONCENTRATION)",
+                "point_en": "An unbalanced diet can negatively affect young people's concentration and academic performance.",
+                "point_vi": "Chế độ ăn uống thiếu cân bằng có thể ảnh hưởng tiêu cực đến khả năng học tập và tập trung của người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "ability to concentrate",
+                    "vi": "khả năng tập trung"
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
+                  }
+                ],
+                "evidence_en": "A lack of essential nutrients can make them feel tired and lack energy.\nThis can make it difficult for them to stay focused during lessons and while doing assignments.",
+                "evidence_vi": "Việc thiếu các chất dinh dưỡng cần thiết có thể khiến họ cảm thấy mệt mỏi và thiếu năng lượng.\nĐiều này có thể khiến họ khó duy trì sự tập trung trong các giờ học và khi làm bài tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "essential nutrients",
+                      "vi": "chất dinh dưỡng thiết yếu"
+                    },
+                    {
+                      "en": "lack energy",
+                      "vi": "thiếu năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic performance",
+                      "vi": "kết quả học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: LÃNG PHÍ TIỀN BẠC (FINANCIAL WASTE)",
+                "point_en": "Buying fast food frequently can create a financial burden for young people.",
+                "point_vi": "Việc thường xuyên mua thức ăn nhanh có thể tạo gánh nặng tài chính cho người trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
+                  }
+                ],
+                "evidence_en": "Some young people often buy soft drinks and snacks in addition to their main meals.\nThese repeated expenses can reduce the amount of money they have for education and other essential needs.",
+                "evidence_vi": "Một số người trẻ thường mua thêm nước ngọt và đồ ăn nhẹ bên cạnh bữa ăn chính.\nNhững khoản chi tiêu lặp lại này có thể làm giảm số tiền họ dành cho việc học tập và các nhu cầu thiết yếu khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "repeated expenses",
+                      "vi": "các khoản chi tiêu lặp lại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "financial burden",
+                      "vi": "gánh nặng tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ PHỤ THUỘC VÀO THỨC ĂN NHANH (DEPENDENCE ON FAST FOOD)",
+                "point_en": "Regular fast-food consumption can make young people rely too heavily on ready-made meals.",
+                "point_vi": "Việc tiêu thụ thức ăn nhanh thường xuyên có thể khiến người trẻ phụ thuộc quá nhiều vào các bữa ăn chế biến sẵn.",
+                "point_collocations": [
+                  {
+                    "en": "rely on ready-made meals",
+                    "vi": "phụ thuộc vào các bữa ăn chế biến sẵn"
+                  }
+                ],
+                "evidence_en": "They may get used to buying food outside instead of preparing meals at home.\nThis can reduce their ability to cook for themselves and maintain a healthy diet.",
+                "evidence_vi": "Họ có thể quen với việc mua thức ăn bên ngoài thay vì tự chuẩn bị bữa ăn tại nhà.\nĐiều này có thể làm giảm khả năng tự nấu ăn và duy trì một chế độ ăn uống lành mạnh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "rely on ready-made meals",
+                      "vi": "phụ thuộc vào các bữa ăn chế biến sẵn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balanced diet",
+                      "vi": "chế độ ăn uống cân bằng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "save time",
+              "vi": "tiết kiệm thời gian",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "affordable prices",
+              "vi": "giá cả phải chăng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "limited income",
+              "vi": "thu nhập hạn chế",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "easy accessibility",
+              "vi": "khả năng tiếp cận dễ dàng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "a wide variety of choices",
+              "vi": "nhiều lựa chọn đa dạng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "socialize with friends",
+              "vi": "giao lưu với bạn bè",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "build social relationships",
+              "vi": "xây dựng các mối quan hệ xã hội",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "excessive consumption",
+              "vi": "tiêu thụ quá mức",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "health problems",
+              "vi": "các vấn đề sức khỏe",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high in fat and calories",
+              "vi": "chứa nhiều chất béo và calo",
+              "type": "Cụm tính từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "the risk of obesity",
+              "vi": "nguy cơ béo phì",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "unhealthy eating habits",
+              "vi": "thói quen ăn uống không lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "balanced diet",
+              "vi": "chế độ ăn uống cân bằng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "essential nutrients",
+              "vi": "chất dinh dưỡng thiết yếu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "lack energy",
+              "vi": "thiếu năng lượng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "ability to concentrate",
+              "vi": "khả năng tập trung",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial burden",
+              "vi": "gánh nặng tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "repeated expenses",
+              "vi": "các khoản chi tiêu lặp lại",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rely on ready-made meals",
+              "vi": "phụ thuộc vào các bữa ăn chế biến sẵn",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "affordable",
+                "ipa": "/əˈfɔː.də.bəl/",
+                "pos": "adj",
+                "vi": "giá cả phải chăng",
+                "level": "B1, B2",
+                "example_en": "Many university students choose fast food because it is quick and affordable.",
+                "example_vi": "Nhiều sinh viên đại học chọn thức ăn nhanh vì nó nhanh và giá cả phải chăng."
+              },
+              {
+                "word": "budget",
+                "ipa": "/ˈbʌdʒ.ɪt/",
+                "pos": "n",
+                "vi": "ngân sách, khoản chi tiêu",
+                "level": "B1, B2",
+                "example_en": "Low-cost combo meals easily fit a college student's weekly budget.",
+                "example_vi": "Các suất ăn kết hợp giá rẻ dễ dàng phù hợp với ngân sách hằng tuần của sinh viên."
+              },
+              {
+                "word": "outlet",
+                "ipa": "/ˈaʊt.let/",
+                "pos": "n",
+                "vi": "cửa hàng đại lý, chi nhánh",
+                "level": "B1, B2",
+                "example_en": "Fast-food outlets are commonly found near schools, campuses, and shopping malls.",
+                "example_vi": "Các cửa hàng thức ăn nhanh thường xuất hiện gần trường học, khuôn viên đại học và trung tâm thương mại."
+              },
+              {
+                "word": "socialize",
+                "ipa": "/ˈsəʊ.ʃəl.aɪz/",
+                "pos": "v",
+                "vi": "giao lưu, gặp gỡ xã hội",
+                "level": "B1, B2",
+                "example_en": "Teenagers often meet at burger shops to relax and socialize after classes.",
+                "example_vi": "Thanh thiếu niên thường gặp nhau ở tiệm hamburger để thư giãn và giao lưu sau giờ học."
+              },
+              {
+                "word": "gathering",
+                "ipa": "/ˈɡæð.ər.ɪŋ/",
+                "pos": "n",
+                "vi": "buổi tụ họp, buổi gặp mặt",
+                "level": "B1, B2",
+                "example_en": "Weekend gatherings with friends help young people reduce stress and stay close.",
+                "example_vi": "Những buổi tụ họp cuối tuần cùng bạn bè giúp người trẻ giảm căng thẳng và gắn bó hơn."
+              },
+              {
+                "word": "obesity",
+                "ipa": "/əʊˈbiː.sə.ti/",
+                "pos": "n",
+                "vi": "bệnh béo phì",
+                "level": "B1, B2",
+                "example_en": "Eating fried meals every day significantly raises the risk of obesity.",
+                "example_vi": "Ăn các món chiên rán hằng ngày làm tăng đáng kể nguy cơ béo phì."
+              },
+              {
+                "word": "diabetes",
+                "ipa": "/ˌdaɪ.əˈbiː.tiːz/",
+                "pos": "n",
+                "vi": "bệnh tiểu đường",
+                "level": "B1, B2",
+                "example_en": "Consuming sugary drinks and greasy meals over many years can lead to diabetes.",
+                "example_vi": "Tiêu thụ đồ uống có đường và món nhiều dầu mỡ trong nhiều năm có thể dẫn đến bệnh tiểu đường."
+              },
+              {
+                "word": "greasy",
+                "ipa": "/ˈɡriː.si/",
+                "pos": "adj",
+                "vi": "nhiều dầu mỡ",
+                "level": "B1, B2",
+                "example_en": "Many teenagers prefer greasy snacks over boiled vegetables and fresh fruit.",
+                "example_vi": "Nhiều thanh thiếu niên thích đồ ăn vặt nhiều dầu mỡ hơn rau luộc và trái cây tươi."
+              },
+              {
+                "word": "fibre",
+                "ipa": "/ˈfaɪ.bər/",
+                "pos": "n",
+                "vi": "chất xơ",
+                "level": "B1, B2",
+                "example_en": "Vegetables, beans, and whole grains provide essential fibre for good digestion.",
+                "example_vi": "Rau củ, các loại đậu và ngũ cốc nguyên hạt cung cấp chất xơ thiết yếu cho hệ tiêu hóa khỏe mạnh."
+              },
+              {
+                "word": "nutrient",
+                "ipa": "/ˈnjuː.tri.ənt/",
+                "pos": "n",
+                "vi": "chất dinh dưỡng",
+                "level": "B1, B2",
+                "example_en": "Growing teenagers need enough vitamins, minerals, and other nutrients every day.",
+                "example_vi": "Thanh thiếu niên đang phát triển cần đủ vitamin, khoáng chất và các chất dinh dưỡng khác mỗi ngày."
+              },
+              {
+                "word": "concentrate",
+                "ipa": "/ˈkɒn.sən.treɪt/",
+                "pos": "v",
+                "vi": "tập trung",
+                "level": "B1, B2",
+                "example_en": "Without proper nutrition, students feel tired and struggle to concentrate in class.",
+                "example_vi": "Nếu không có dinh dưỡng hợp lý, học sinh cảm thấy mệt mỏi và khó tập trung trong lớp."
+              },
+              {
+                "word": "burden",
+                "ipa": "/ˈbɜː.dən/",
+                "pos": "n",
+                "vi": "gánh nặng",
+                "level": "B1, B2",
+                "example_en": "Ordering takeout every evening can quickly become a financial burden for students.",
+                "example_vi": "Đặt đồ ăn mang đi mỗi tối có thể nhanh chóng trở thành gánh nặng tài chính cho sinh viên."
+              },
+              {
+                "word": "expense",
+                "ipa": "/ɪkˈspens/",
+                "pos": "n",
+                "vi": "chi phí, khoản chi tiêu",
+                "level": "B1, B2",
+                "example_en": "Cooking simple meals at home helps young workers lower their monthly food expenses.",
+                "example_vi": "Nấu những bữa ăn đơn giản tại nhà giúp người lao động trẻ giảm chi phí ăn uống hằng tháng."
+              },
+              {
+                "word": "dependent",
+                "ipa": "/dɪˈpen.dənt/",
+                "pos": "adj",
+                "vi": "phụ thuộc",
+                "level": "B1, B2",
+                "example_en": "Busy young adults can easily become dependent on ready-made meals and delivery apps.",
+                "example_vi": "Người trẻ bận rộn có thể dễ dàng trở nên phụ thuộc vào bữa ăn chế biến sẵn và ứng dụng giao đồ ăn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Ưu điểm của Thức ăn nhanh (Advantages of Fast Food)",
+                "icon": "🍟",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Fast food helps busy university students save time between lectures and part-time shifts.",
+                    "example_vi": "Thức ăn nhanh giúp sinh viên đại học bận rộn tiết kiệm thời gian giữa các buổi học và ca làm thêm."
+                  },
+                  {
+                    "en": "affordable prices",
+                    "vi": "giá cả phải chăng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Affordable prices make burger and chicken sets very appealing to teenagers.",
+                    "example_vi": "Giá cả phải chăng khiến các suất bánh mì kẹp và gà rán rất hấp dẫn với thanh thiếu niên."
+                  },
+                  {
+                    "en": "limited income",
+                    "vi": "thu nhập hạn chế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many college students live on a limited income and look for low-cost meals.",
+                    "example_vi": "Nhiều sinh viên cao đẳng, đại học sống với thu nhập hạn chế và tìm kiếm những bữa ăn giá rẻ."
+                  },
+                  {
+                    "en": "easy accessibility",
+                    "vi": "khả năng tiếp cận dễ dàng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "The easy accessibility of fast-food outlets near schools encourages frequent visits.",
+                    "example_vi": "Khả năng tiếp cận dễ dàng của các cửa hàng thức ăn nhanh gần trường học khuyến khích việc ghé mua thường xuyên."
+                  },
+                  {
+                    "en": "a wide variety of choices",
+                    "vi": "nhiều lựa chọn đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fast-food menus offer a wide variety of choices, including pizza, burgers, and sandwiches.",
+                    "example_vi": "Thực đơn thức ăn nhanh mang đến nhiều lựa chọn đa dạng, bao gồm pizza, hamburger và bánh mì sandwich."
+                  },
+                  {
+                    "en": "socialize with friends",
+                    "vi": "giao lưu với bạn bè",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Young people often visit fast-food shops to socialize with friends after exams.",
+                    "example_vi": "Người trẻ thường đến các tiệm thức ăn nhanh để giao lưu với bạn bè sau các kỳ thi."
+                  },
+                  {
+                    "en": "build social relationships",
+                    "vi": "xây dựng các mối quan hệ xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Casual group meals help students chat, share hobbies, and build social relationships.",
+                    "example_vi": "Những bữa ăn nhóm thoải mái giúp học sinh trò chuyện, chia sẻ sở thích và xây dựng các mối quan hệ xã hội."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Nhược điểm về Sức khỏe, Học tập & Tài chính (Disadvantages & Risks)",
+                "icon": "⚠️",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "excessive consumption",
+                    "vi": "tiêu thụ quá mức",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Excessive consumption of greasy fast food can damage young people's health.",
+                    "example_vi": "Việc tiêu thụ quá mức thức ăn nhanh nhiều dầu mỡ có thể gây hại cho sức khỏe người trẻ."
+                  },
+                  {
+                    "en": "health problems",
+                    "vi": "các vấn đề sức khỏe",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Eating fast food every day can lead to serious long-term health problems.",
+                    "example_vi": "Ăn thức ăn nhanh mỗi ngày có thể dẫn đến các vấn đề sức khỏe nghiêm trọng về lâu dài."
+                  },
+                  {
+                    "en": "high in fat and calories",
+                    "vi": "chứa nhiều chất béo và calo",
+                    "type": "Cụm tính từ",
+                    "level": "B1, B2",
+                    "example_en": "Fried chicken and French fries are usually high in fat and calories.",
+                    "example_vi": "Gà rán và khoai tây chiên thường chứa nhiều chất béo và calo."
+                  },
+                  {
+                    "en": "the risk of obesity",
+                    "vi": "nguy cơ béo phì",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Frequent consumption of sugary drinks and fast food greatly increases the risk of obesity.",
+                    "example_vi": "Việc thường xuyên tiêu thụ đồ uống có đường và thức ăn nhanh làm tăng mạnh nguy cơ béo phì."
+                  },
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Choosing takeout over home cooking can quickly create unhealthy eating habits.",
+                    "example_vi": "Chọn đồ ăn mang đi thay vì nấu ăn tại nhà có thể nhanh chóng hình thành thói quen ăn uống không lành mạnh."
+                  },
+                  {
+                    "en": "balanced diet",
+                    "vi": "chế độ ăn uống cân bằng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A balanced diet with vegetables, fruit, and whole grains keeps teenagers energetic.",
+                    "example_vi": "Một chế độ ăn uống cân bằng với rau củ, trái cây và ngũ cốc nguyên hạt giúp thanh thiếu niên tràn đầy năng lượng."
+                  },
+                  {
+                    "en": "essential nutrients",
+                    "vi": "chất dinh dưỡng thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Fast-food meals often lack vitamins, minerals, and other essential nutrients.",
+                    "example_vi": "Các bữa ăn nhanh thường thiếu vitamin, khoáng chất và những chất dinh dưỡng thiết yếu khác."
+                  },
+                  {
+                    "en": "lack energy",
+                    "vi": "thiếu năng lượng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Students with poor diets often feel sleepy and lack energy during afternoon lessons.",
+                    "example_vi": "Học sinh có chế độ ăn kém thường cảm thấy buồn ngủ và thiếu năng lượng trong các tiết học buổi chiều."
+                  },
+                  {
+                    "en": "ability to concentrate",
+                    "vi": "khả năng tập trung",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Skipping nutritious meals can harm a student's ability to concentrate on assignments.",
+                    "example_vi": "Bỏ qua các bữa ăn bổ dưỡng có thể làm tổn hại khả năng tập trung vào bài tập của học sinh."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Poor nutrition and low energy levels can negatively affect students' academic performance.",
+                    "example_vi": "Dinh dưỡng kém và mức năng lượng thấp có thể ảnh hưởng tiêu cực đến kết quả học tập của học sinh."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Buying fast food and soft drinks daily can create a financial burden for college students.",
+                    "example_vi": "Mua thức ăn nhanh và nước ngọt hằng ngày có thể tạo ra gánh nặng tài chính cho sinh viên."
+                  },
+                  {
+                    "en": "repeated expenses",
+                    "vi": "các khoản chi tiêu lặp lại",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Small repeated expenses on snacks and delivery fees add up quickly over a month.",
+                    "example_vi": "Những khoản chi tiêu lặp lại nhỏ cho đồ ăn vặt và phí giao hàng cộng dồn rất nhanh trong một tháng."
+                  },
+                  {
+                    "en": "rely on ready-made meals",
+                    "vi": "phụ thuộc vào các bữa ăn chế biến sẵn",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Young adults often rely on ready-made meals and gradually lose basic cooking skills.",
+                    "example_vi": "Người trưởng thành trẻ thường phụ thuộc vào các bữa ăn chế biến sẵn và dần đánh mất kỹ năng nấu ăn cơ bản."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>fast food</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, <strong>fast food</strong> has several advantages. <strong>One major benefit is that</strong> <strong><em>fast food helps young people save time on busy days</em></strong>. They can buy a meal quickly instead of spending a lot of time cooking. <strong>Another positive aspect is that</strong> <strong><em>fast food is an affordable choice for many young people</em></strong>. Many restaurants offer reasonably priced meals for students' budgets. <strong>A further good point is that</strong> <strong><em>fast food is easy to access because many restaurants and outlets are located in populated areas</em></strong>. Young people can easily buy food near schools, universities, or workplaces.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>eating too much fast food can cause health problems among young people</em></strong>. Fast food is often high in fat, salt, and calories, so it increases the risk of obesity. <strong>Another negative aspect is that</strong> <strong><em>eating fast food regularly can create unhealthy eating habits among young people</em></strong>. They may eat fewer vegetables and fruits because they often choose greasy food. <strong>A further problem is that</strong> <strong><em>eating fast food regularly can make young people dependent on this type of food</em></strong>. They may gradually lose the habit of cooking at home and become unwilling to spend time preparing healthy meals.\n\nIn conclusion, <strong>fast food</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>thức ăn nhanh</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, nhưng cũng tồn tại một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, <strong>thức ăn nhanh</strong> mang lại nhiều lợi ích. <strong>Một lợi ích chính là</strong> <strong><em>thức ăn nhanh giúp người trẻ tiết kiệm thời gian trong những ngày bận rộn</em></strong>. Họ có thể mua một bữa ăn nhanh chóng thay vì dành nhiều thời gian nấu nướng. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>thức ăn nhanh là lựa chọn phù hợp với ngân sách của nhiều người trẻ</em></strong>. Nhiều nhà hàng cung cấp các suất ăn giá hợp lý cho ngân sách của sinh viên. <strong>Một điểm tốt nữa là</strong> <strong><em>thức ăn nhanh dễ dàng tiếp cận vì có nhiều nhà hàng và cửa hàng ở các khu vực đông dân cư</em></strong>. Người trẻ có thể dễ dàng mua thức ăn gần trường học, trường đại học hoặc nơi làm việc.\n\nMặt khác, cũng có nhiều bất lợi. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>ăn quá nhiều thức ăn nhanh có thể gây ra các vấn đề về sức khỏe ở người trẻ</em></strong>. Thức ăn nhanh thường chứa nhiều chất béo, muối và calo nên làm tăng nguy cơ béo phì. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>ăn thức ăn nhanh thường xuyên có thể hình thành thói quen ăn uống không lành mạnh ở người trẻ</em></strong>. Họ có thể ăn ít rau xanh và trái cây hơn vì thường lựa chọn những món ăn nhiều dầu mỡ. <strong>Một vấn đề nữa là</strong> <strong><em>việc ăn thức ăn nhanh thường xuyên có thể khiến người trẻ phụ thuộc vào loại thực phẩm này</em></strong>. Họ có thể dần mất thói quen nấu ăn tại nhà và không muốn dành thời gian chuẩn bị những bữa ăn lành mạnh.\n\nTóm lại, <strong>thức ăn nhanh</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có những tác động khác nhau đến cuộc sống của mọi người. Vì vậy, điều quan trọng là cần cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>fast food</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, <strong>fast food</strong> offers several advantages. <strong>One major benefit is that</strong> <strong><em>fast food helps young people save time, especially when they have busy schedules</em></strong>. University students often have to balance their studies, part-time jobs, and personal activities. As a result, they can buy fast food without spending much time preparing a meal. <strong>Another positive aspect is that</strong> <strong><em>affordable prices make fast food an attractive choice for young people with limited incomes</em></strong>. Many students do not have stable jobs and depend on financial support from their families. Therefore, low-cost meal options help them save money on daily food expenses.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>regular fast-food consumption can lead to various long-term health problems</em></strong>. Fast food is often high in fat, salt, and calories, so it increases the risk of being overweight and becoming obese. In addition, an unhealthy diet over a long period can also increase the risk of heart disease and diabetes. <strong>Another negative aspect is that</strong> <strong><em>an unbalanced diet can negatively affect young people's concentration and academic performance</em></strong>. A lack of essential nutrients can make them feel tired and lack energy. This can make it difficult for them to stay focused during lessons and while doing assignments.\n\nIn conclusion, <strong>fast food</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>thức ăn nhanh</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, nhưng cũng có một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, <strong>thức ăn nhanh</strong> mang lại nhiều lợi ích. <strong>Một lợi ích chính là</strong> <strong><em>thức ăn nhanh giúp người trẻ tiết kiệm thời gian, đặc biệt khi họ có lịch trình bận rộn</em></strong>. Sinh viên đại học thường phải cân bằng giữa việc học, làm thêm và các hoạt động cá nhân. Vì vậy, họ có thể mua thức ăn nhanh mà không cần dành nhiều thời gian chuẩn bị bữa ăn. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>giá cả phải chăng khiến thức ăn nhanh trở thành lựa chọn hấp dẫn đối với người trẻ có thu nhập hạn chế</em></strong>. Nhiều sinh viên chưa có công việc ổn định và phụ thuộc vào sự hỗ trợ tài chính từ gia đình. Do đó, các suất ăn giá rẻ giúp họ tiết kiệm tiền cho chi phí ăn uống hằng ngày.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>việc tiêu thụ thức ăn nhanh thường xuyên có thể gây ra nhiều vấn đề sức khỏe lâu dài</em></strong>. Thức ăn nhanh thường chứa nhiều chất béo, muối và calo nên làm tăng nguy cơ thừa cân và béo phì. Ngoài ra, chế độ ăn uống không lành mạnh trong thời gian dài cũng có thể làm tăng nguy cơ mắc bệnh tim mạch và tiểu đường. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>chế độ ăn uống thiếu cân bằng có thể ảnh hưởng tiêu cực đến khả năng tập trung và kết quả học tập của người trẻ</em></strong>. Việc thiếu các chất dinh dưỡng thiết yếu có thể khiến họ cảm thấy mệt mỏi và thiếu năng lượng. Điều này có thể khiến họ khó duy trì sự tập trung trong giờ học và khi làm bài tập.\n\nTóm lại, <strong>thức ăn nhanh</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại những lợi ích nhất định, các bất lợi tiềm ẩn của nó cũng có thể gây ra những hệ quả đáng kể. Vì vậy, việc cân nhắc cân bằng cả hai mặt là vô cùng cần thiết.",
+          "reference_articles": [
+            {
+              "title": "Fast Food and Teenagers: Convenience vs. Nutrition",
+              "source": "BBC Good Food",
+              "summary": "Examines why busy students choose affordable fast food and how high fat, salt, and calorie intake affects growing bodies.",
+              "link": "https://www.bbcgoodfood.com/howto/guide/healthy-eating-teenagers"
+            },
+            {
+              "title": "How Diet Affects Students' Concentration and School Performance",
+              "source": "Harvard Health Publishing",
+              "summary": "Explains the link between balanced meals, essential nutrients, steady energy levels, and classroom focus.",
+              "link": "https://www.health.harvard.edu/staying-healthy"
+            },
+            {
+              "title": "Youth Diets, Obesity Risks, and Healthy Habits",
+              "source": "World Health Organization (WHO)",
+              "summary": "Discusses long-term risks of unhealthy eating habits, including obesity, heart disease, and diabetes.",
+              "link": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+            },
+            {
+              "title": "Budget-Friendly Home Cooking for University Students",
+              "source": "NHS Better Health",
+              "summary": "Shows how cooking simple meals at home saves money on repeated food expenses and reduces reliance on takeout.",
+              "link": "https://www.nhs.uk/live-well/eat-well/"
+            }
+          ]
+        }
       },
       {
         "id": 58,
