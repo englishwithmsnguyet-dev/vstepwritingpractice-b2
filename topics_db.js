@@ -385947,340 +385947,578 @@ const ESSAY_DATA = [
           "vocab": [
             {
               "en": "natural talent",
-              "vi": "năng khiếu tự nhiên"
+              "vi": "tài năng bẩm sinh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "physical qualities",
+              "vi": "tố chất thể chất",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
               "en": "strength and speed",
-              "vi": "sức mạnh và tốc độ"
+              "vi": "sức mạnh và tốc độ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "quick reflexes",
+              "vi": "phản xạ nhanh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "initial advantage",
+              "vi": "lợi thế ban đầu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
               "en": "learn skills quickly",
-              "vi": "học kỹ năng nhanh"
+              "vi": "học kỹ năng nhanh chóng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "running events",
-              "vi": "các môn chạy"
+              "en": "pick up techniques",
+              "vi": "tiếp thu kỹ thuật",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "stand out from young age",
-              "vi": "nổi bật từ khi còn trẻ"
+              "en": "regular training",
+              "vi": "luyện tập thường xuyên",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "hard work and training",
-              "vi": "chăm chỉ và luyện tập"
-            },
-            {
-              "en": "improve physical fitness",
-              "vi": "nâng cao thể lực"
-            },
-            {
-              "en": "determination",
-              "vi": "sự kiên trì / quyết tâm"
-            },
-            {
-              "en": "avoid giving up",
-              "vi": "không bỏ cuộc"
+              "en": "disciplined training",
+              "vi": "luyện tập có kỷ luật",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
               "en": "long-term effort",
-              "vi": "nỗ lực lâu dài"
+              "vi": "nỗ lực lâu dài",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "innate physical characteristics",
-              "vi": "đặc điểm thể chất bẩm sinh"
+              "en": "continuous practice",
+              "vi": "luyện tập liên tục",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "acquire techniques rapidly",
-              "vi": "tiếp thu kỹ thuật nhanh chóng"
+              "en": "improve physical fitness",
+              "vi": "nâng cao thể lực",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "early career prominence",
-              "vi": "sự nổi bật đầu sự nghiệp"
+              "en": "sharpen skills",
+              "vi": "mài giũa kỹ năng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "speed-based sports",
-              "vi": "các môn thể thao tốc độ"
+              "en": "fix weaknesses",
+              "vi": "khắc phục điểm yếu",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "physiological foundation",
-              "vi": "nền tảng sinh lý học"
+              "en": "sporting success",
+              "vi": "thành công trong thể thao",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "systematic disciplined training",
-              "vi": "luyện tập có hệ thống và kỷ luật"
+              "en": "competitive performance",
+              "vi": "phong độ thi đấu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "unwavering determination",
-              "vi": "sự quyết tâm không lay chuyển"
+              "en": "running events",
+              "vi": "các nội dung chạy",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "reach full potential",
-              "vi": "đạt đến tiềm năng tối đa"
+              "en": "major tournaments",
+              "vi": "các giải đấu lớn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "overcome competitive setbacks",
-              "vi": "vượt qua những thất bại thi đấu"
+              "en": "handle pressure",
+              "vi": "xử lý áp lực",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "long-term athletic sustainability",
-              "vi": "sự bền vững thể thao dài hạn"
+              "en": "recover from injuries",
+              "vi": "hồi phục sau chấn thương",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "overcome defeats",
+              "vi": "vượt qua thất bại",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             }
           ],
           "sample_b1": "In recent years, <strong>the debate over whether athletic success comes from natural talent or hard work</strong> has become a common topic of discussion. Some people believe that <strong><em>natural talent gives athletes important advantages</em></strong>, while others argue that <strong><em>hard work and regular training play a more important role</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that natural talent gives athletes important advantages.</strong> Some people may have better strength, speed, or coordination from the beginning. These advantages help them learn sports skills more quickly. They may achieve good results even without many years of training. For example, a person with natural speed may have an advantage in running events. Therefore, natural talent can help some athletes stand out from a young age.\n\n<strong>On the other hand, it is believed that hard work and regular training play a more important role.</strong> Athletes need to practise regularly to improve their skills. This process helps them improve their weaknesses and physical fitness. Determination also helps them avoid giving up when they face difficulties. For example, an athlete may not have special talent but can still improve through hard training. Therefore, long-term effort can help athletes achieve their goals.\n\nIn conclusion, both views have valid reasons. However, <strong><em>I believe that hard work and training are more important than natural talent</em></strong> because <strong><em>talent can provide an initial advantage, but training decides long-term improvement</em></strong>. Therefore, athletes should focus on continuous practice and hard work to attain lasting success.",
           "translation_b1": "Trong những năm gần đây, <strong>cuộc tranh luận về việc thành công trong thể thao đến từ năng khiếu bẩm sinh hay sự chăm chỉ</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng</em></strong>, trong khi những người khác cho rằng <strong><em>sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn</em></strong>. <strong>Bài tiểu luận này sẽ thảo luận về cả hai quan điểm và đưa ra ý kiến của riêng tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng.</strong> Một số người có thể có sức mạnh, tốc độ hoặc khả năng phối hợp tốt hơn ngay từ đầu. Những lợi thế này giúp họ học các kỹ năng thể thao nhanh hơn. Họ có thể đạt thành tích tốt ngay cả khi chưa tập luyện trong thời gian dài. Ví dụ, một người có tốc độ tự nhiên tốt có thể có lợi thế trong các môn chạy. Vì vậy, năng khiếu có thể giúp một số vận động viên nổi bật ngay từ khi còn trẻ.\n\n<strong>Mặt khác, người ta tin rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn.</strong> Vận động viên cần luyện tập thường xuyên để cải thiện kỹ năng. Quá trình này giúp họ sửa chữa điểm yếu và nâng cao thể lực. Sự kiên trì cũng giúp họ không dễ dàng bỏ cuộc khi gặp khó khăn. Ví dụ, một vận động viên có thể không có năng khiếu đặc biệt nhưng vẫn tiến bộ nhờ luyện tập chăm chỉ. Do đó, nỗ lực lâu dài có thể giúp vận động viên đạt được mục tiêu của mình.\n\nTóm lại, cả hai quan điểm đều có những lý do hợp lý. Tuy nhiên, <strong><em>tôi tin rằng sự chăm chỉ và luyện tập quan trọng hơn năng khiếu tự nhiên</em></strong> vì <strong><em>năng khiếu có thể tạo lợi thế ban đầu, nhưng luyện tập quyết định khả năng phát triển lâu dài</em></strong>. Vì vậy, các vận động viên nên tập trung vào việc luyện tập liên tục và kiên trì để đạt được thành công bền vững.",
           "vocab_step": {
             "theme": "Thành công trong thể thao: nhờ tài năng bẩm sinh hay nỗ lực rèn luyện? (Topic Vocabulary)",
-            "overview": "Hệ thống từ vựng và cấu trúc diễn đạt then chốt phục vụ dàn ý bài viết VSTEP cho chủ đề 'Thành công trong thể thao: nhờ tài năng bẩm sinh hay nỗ lực rèn luyện?'.",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt then chốt B1–B2 giúp bạn phân tích vai trò của tài năng bẩm sinh, nỗ lực rèn luyện, kỷ luật và bản lĩnh thi đấu trong thể thao.",
             "single_words": [
               {
+                "word": "athlete",
+                "ipa": "/ˈæθ.liːt/",
+                "pos": "n",
+                "vi": "vận động viên",
+                "level": "B1, B2",
+                "example_en": "Successful athletes usually combine natural ability with years of daily training.",
+                "example_vi": "Các vận động viên thành công thường kết hợp năng khiếu tự nhiên với nhiều năm luyện tập hằng ngày."
+              },
+              {
+                "word": "talent",
+                "ipa": "/ˈtæl.ənt/",
+                "pos": "n",
+                "vi": "tài năng, năng khiếu",
+                "level": "B1, B2",
+                "example_en": "Natural talent can give young swimmers an early advantage in local races.",
+                "example_vi": "Tài năng bẩm sinh có thể mang lại cho các vận động viên bơi lội trẻ lợi thế sớm trong các giải đấu địa phương."
+              },
+              {
+                "word": "coordination",
+                "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự phối hợp vận động",
+                "level": "B1, B2",
+                "example_en": "Good hand-eye coordination helps tennis players react quickly during fast matches.",
+                "example_vi": "Khả năng phối hợp tay và mắt tốt giúp các tay vợt phản ứng nhanh trong những trận đấu tốc độ cao."
+              },
+              {
+                "word": "flexibility",
+                "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                "pos": "n",
+                "vi": "sự dẻo dai, linh hoạt",
+                "level": "B1, B2",
+                "example_en": "Daily stretching exercises improve flexibility and help prevent sports injuries.",
+                "example_vi": "Các bài tập giãn cơ hằng ngày giúp cải thiện sự dẻo dai và phòng ngừa chấn thương thể thao."
+              },
+              {
+                "word": "reflex",
+                "ipa": "/ˈriː.fleks/",
+                "pos": "n",
+                "vi": "phản xạ",
+                "level": "B1, B2",
+                "example_en": "Goalkeepers need quick reflexes to stop powerful shots in football.",
+                "example_vi": "Thủ môn cần có phản xạ nhanh để cản phá những cú sút mạnh trong bóng đá."
+              },
+              {
+                "word": "technique",
+                "ipa": "/tekˈniːk/",
+                "pos": "n",
+                "vi": "kỹ thuật",
+                "level": "B1, B2",
+                "example_en": "Young players spend hours repeating basic drills to improve their shooting technique.",
+                "example_vi": "Các cầu thủ trẻ dành nhiều giờ lặp lại bài tập cơ bản để cải thiện kỹ thuật sút bóng."
+              },
+              {
+                "word": "competitor",
+                "ipa": "/kəmˈpet.ɪ.tər/",
+                "pos": "n",
+                "vi": "đối thủ, người thi đấu",
+                "level": "B1, B2",
+                "example_en": "Every competitor in the final race trained hard for several years.",
+                "example_vi": "Mọi vận động viên trong vòng chung kết đều đã luyện tập chăm chỉ suốt nhiều năm."
+              },
+              {
+                "word": "coach",
+                "ipa": "/kəʊtʃ/",
+                "pos": "n",
+                "vi": "huấn luyện viên",
+                "level": "B1, B2",
+                "example_en": "An experienced coach helps young athletes fix weaknesses and build confidence.",
+                "example_vi": "Một huấn luyện viên giàu kinh nghiệm giúp các vận động viên trẻ khắc phục điểm yếu và xây dựng sự tự tin."
+              },
+              {
+                "word": "potential",
+                "ipa": "/pəˈten.ʃəl/",
+                "pos": "n",
+                "vi": "tiềm năng",
+                "level": "B1, B2",
+                "example_en": "Without regular practice, even gifted players cannot reach their full potential.",
+                "example_vi": "Nếu không luyện tập thường xuyên, ngay cả những cầu thủ có năng khiếu cũng không thể phát huy hết tiềm năng của mình."
+              },
+              {
                 "word": "determination",
-                "ipa": "",
-                "pos": "noun/verb",
-                "level": "B2",
-                "vi": "sự kiên trì, quyết tâm",
-                "example_en": "Determination plays a key role in this topic.",
-                "example_vi": "sự kiên trì / quyết tâm đóng vai trò quan trọng trong chủ đề này.",
-                "family": ""
+                "ipa": "/dɪˌtɜː.mɪˈneɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự quyết tâm, kiên trì",
+                "level": "B1, B2",
+                "example_en": "Strong determination keeps athletes working hard even after a painful loss.",
+                "example_vi": "Sự quyết tâm mạnh mẽ giúp các vận động viên tiếp tục nỗ lực ngay cả sau một trận thua đáng tiếc."
+              },
+              {
+                "word": "discipline",
+                "ipa": "/ˈdɪs.ə.plɪn/",
+                "pos": "n",
+                "vi": "tính kỷ luật",
+                "level": "B1, B2",
+                "example_en": "Daily training schedules require strict discipline, patience, and healthy sleep habits.",
+                "example_vi": "Lịch luyện tập hằng ngày đòi hỏi tính kỷ luật nghiêm ngặt, sự kiên nhẫn và thói quen ngủ nghỉ lành mạnh."
+              },
+              {
+                "word": "patience",
+                "ipa": "/ˈpeɪ.ʃəns/",
+                "pos": "n",
+                "vi": "sự kiên nhẫn",
+                "level": "B1, B2",
+                "example_en": "Mastering a difficult sport takes time, steady practice, and great patience.",
+                "example_vi": "Làm chủ một môn thể thao khó đòi hỏi thời gian, luyện tập đều đặn và sự kiên nhẫn lớn."
+              },
+              {
+                "word": "overcome",
+                "ipa": "/ˌəʊ.vəˈkʌm/",
+                "pos": "v",
+                "vi": "vượt qua",
+                "level": "B1, B2",
+                "example_en": "Hard-working players can overcome early failures and become stronger in future seasons.",
+                "example_vi": "Những vận động viên chăm chỉ có thể vượt qua thất bại ban đầu và trở nên mạnh mẽ hơn trong các mùa giải sau."
+              },
+              {
+                "word": "defeat",
+                "ipa": "/dɪˈfiːt/",
+                "pos": "n",
+                "vi": "thất bại, trận thua",
+                "level": "B1, B2",
+                "example_en": "Learning from every defeat helps athletes perform better in the next competition.",
+                "example_vi": "Học hỏi từ mỗi thất bại giúp các vận động viên thi đấu tốt hơn trong cuộc thi tiếp theo."
+              },
+              {
+                "word": "injury",
+                "ipa": "/ˈɪn.dʒər.i/",
+                "pos": "n",
+                "vi": "chấn thương",
+                "level": "B1, B2",
+                "example_en": "Proper warm-up routines reduce the risk of muscle injury during intense practice.",
+                "example_vi": "Các bài khởi động đúng cách giúp giảm nguy cơ chấn thương cơ bắp khi tập luyện cường độ cao."
+              },
+              {
+                "word": "tournament",
+                "ipa": "/ˈtʊə.nə.mənt/",
+                "pos": "n",
+                "vi": "giải đấu",
+                "level": "B1, B2",
+                "example_en": "Athletes train for months to prepare mentally and physically for international tournaments.",
+                "example_vi": "Các vận động viên luyện tập nhiều tháng để chuẩn bị về tinh thần và thể chất cho các giải đấu quốc tế."
+              },
+              {
+                "word": "champion",
+                "ipa": "/ˈtʃæm.pi.ən/",
+                "pos": "n",
+                "vi": "nhà vô địch",
+                "level": "B1, B2",
+                "example_en": "Olympic champions often spend more than ten years improving their skills every day.",
+                "example_vi": "Các nhà vô địch Olympic thường dành hơn mười năm để cải thiện kỹ năng mỗi ngày."
+              },
+              {
+                "word": "consistent",
+                "ipa": "/kənˈsɪs.tənt/",
+                "pos": "adj",
+                "vi": "kiên định, đều đặn",
+                "level": "B1, B2",
+                "example_en": "Consistent effort over many years matters more than a single lucky performance.",
+                "example_vi": "Nỗ lực đều đặn trong nhiều năm quan trọng hơn một màn trình diễn may mắn duy nhất."
               }
             ],
             "collocation_groups": [
               {
                 "id": "group_1",
-                "name": "Nhóm 1: Luận điểm & Thuận lợi (Viewpoint 1)",
+                "name": "Nhóm 1: Tài năng Bẩm sinh & Tố chất Thể thao (Natural Talent & Physical Advantages)",
                 "icon": "🌟",
-                "badge": "Key Arguments",
+                "badge": "Nhóm 1",
                 "items": [
                   {
                     "en": "natural talent",
-                    "vi": "năng khiếu tự nhiên",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider natural talent.",
-                    "example_vi": "Mọi người nên cân nhắc năng khiếu tự nhiên."
+                    "vi": "tài năng bẩm sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Natural talent helps some young athletes perform well right from the start.",
+                    "example_vi": "Tài năng bẩm sinh giúp một số vận động viên trẻ thi đấu tốt ngay từ đầu."
                   },
                   {
-                    "en": "learn skills quickly",
-                    "vi": "học kỹ năng nhanh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider learn skills quickly.",
-                    "example_vi": "Mọi người nên cân nhắc học kỹ năng nhanh."
-                  },
-                  {
-                    "en": "stand out from young age",
-                    "vi": "nổi bật từ khi còn trẻ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider stand out from young age.",
-                    "example_vi": "Mọi người nên cân nhắc nổi bật từ khi còn trẻ."
-                  },
-                  {
-                    "en": "improve physical fitness",
-                    "vi": "nâng cao thể lực",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider improve physical fitness.",
-                    "example_vi": "Mọi người nên cân nhắc nâng cao thể lực."
-                  },
-                  {
-                    "en": "avoid giving up",
-                    "vi": "không bỏ cuộc",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider avoid giving up.",
-                    "example_vi": "Mọi người nên cân nhắc không bỏ cuộc."
-                  },
-                  {
-                    "en": "innate physical characteristics",
-                    "vi": "đặc điểm thể chất bẩm sinh",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider innate physical characteristics.",
-                    "example_vi": "Mọi người nên cân nhắc đặc điểm thể chất bẩm sinh."
-                  },
-                  {
-                    "en": "early career prominence",
-                    "vi": "sự nổi bật đầu sự nghiệp",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider early career prominence.",
-                    "example_vi": "Mọi người nên cân nhắc sự nổi bật đầu sự nghiệp."
-                  },
-                  {
-                    "en": "physiological foundation",
-                    "vi": "nền tảng sinh lý học",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider physiological foundation.",
-                    "example_vi": "Mọi người nên cân nhắc nền tảng sinh lý học."
-                  },
-                  {
-                    "en": "unwavering determination",
-                    "vi": "sự quyết tâm không lay chuyển",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider unwavering determination.",
-                    "example_vi": "Mọi người nên cân nhắc sự quyết tâm không lay chuyển."
-                  },
-                  {
-                    "en": "overcome competitive setbacks",
-                    "vi": "vượt qua những thất bại thi đấu",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "People should consider overcome competitive setbacks.",
-                    "example_vi": "Mọi người nên cân nhắc vượt qua những thất bại thi đấu."
+                    "en": "physical qualities",
+                    "vi": "tố chất thể chất",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Physical qualities such as height and long arms offer big advantages in basketball and swimming.",
+                    "example_vi": "Các tố chất thể chất như chiều cao và sải tay dài mang lại lợi thế lớn trong bóng rổ và bơi lội."
                   },
                   {
                     "en": "strength and speed",
                     "vi": "sức mạnh và tốc độ",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some people believe that natural talent gives athletes important advantages.",
-                    "example_vi": "Một số người cho rằng năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Natural strength and speed give sprinters a strong head start in short races.",
+                    "example_vi": "Sức mạnh và tốc độ tự nhiên mang lại cho các vận động viên chạy nước rút sự khởi đầu thuận lợi trong các cự ly ngắn."
                   },
                   {
-                    "en": "running events",
-                    "vi": "các môn chạy",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Some people believe that natural talent gives athletes important advantages.",
-                    "example_vi": "Một số người cho rằng năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng."
+                    "en": "quick reflexes",
+                    "vi": "phản xạ nhanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Quick reflexes are especially useful in fast sports like table tennis, boxing, and football.",
+                    "example_vi": "Phản xạ nhanh đặc biệt hữu ích trong các môn thể thao tốc độ như bóng bàn, quyền anh và bóng đá."
                   },
                   {
-                    "en": "acquire techniques rapidly",
-                    "vi": "tiếp thu kỹ thuật nhanh chóng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Those who support this view argue that natural talent can provide significant advantages in sporting performance.",
-                    "example_vi": "Những người ủng hộ quan điểm này cho rằng năng khiếu tự nhiên có thể mang lại lợi thế đáng kể trong thành tích thể thao."
+                    "en": "initial advantage",
+                    "vi": "lợi thế ban đầu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Natural ability provides an initial advantage, but training decides long-term progress.",
+                    "example_vi": "Năng khiếu tự nhiên mang lại lợi thế ban đầu, nhưng luyện tập quyết định sự tiến bộ lâu dài."
                   },
                   {
-                    "en": "speed-based sports",
-                    "vi": "các môn thể thao tốc độ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Those who support this view argue that natural talent can provide significant advantages in sporting performance.",
-                    "example_vi": "Những người ủng hộ quan điểm này cho rằng năng khiếu tự nhiên có thể mang lại lợi thế đáng kể trong thành tích thể thao."
+                    "en": "learn skills quickly",
+                    "vi": "học kỹ năng nhanh chóng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Gifted children often learn sports skills quickly after only a few lessons.",
+                    "example_vi": "Trẻ em có năng khiếu thường học các kỹ năng thể thao rất nhanh chỉ sau vài buổi học."
+                  },
+                  {
+                    "en": "pick up techniques",
+                    "vi": "tiếp thu kỹ thuật",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Talented players can pick up complex techniques faster than average learners.",
+                    "example_vi": "Những vận động viên có năng khiếu có thể tiếp thu các kỹ thuật phức tạp nhanh hơn người học trung bình."
+                  },
+                  {
+                    "en": "stand out from a young age",
+                    "vi": "nổi bật từ khi còn trẻ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong natural speed helps some runners stand out from a young age at school competitions.",
+                    "example_vi": "Tốc độ tự nhiên vượt trội giúp một số vận động viên chạy bộ nổi bật từ khi còn nhỏ tại các giải trường."
+                  },
+                  {
+                    "en": "attract professional coaches",
+                    "vi": "thu hút các huấn luyện viên chuyên nghiệp",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Impressive early performances can help young athletes attract professional coaches and sponsors.",
+                    "example_vi": "Những thành tích ấn tượng sớm có thể giúp vận động viên trẻ thu hút huấn luyện viên chuyên nghiệp và nhà tài trợ."
+                  },
+                  {
+                    "en": "vital foundation",
+                    "vi": "nền tảng thiết yếu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many supporters believe natural talent forms a vital foundation for reaching the top level.",
+                    "example_vi": "Nhiều người ủng hộ tin rằng tài năng bẩm sinh tạo nên nền tảng thiết yếu để vươn tới đỉnh cao."
                   }
                 ]
               },
               {
                 "id": "group_2",
-                "name": "Nhóm 2: Luận điểm & Bất lợi (Viewpoint 2)",
-                "icon": "⚖️",
-                "badge": "Counter-arguments",
+                "name": "Nhóm 2: Nỗ lực Rèn luyện, Kỷ luật & Ý chí (Hard Work, Discipline & Determination)",
+                "icon": "💪",
+                "badge": "Nhóm 2",
                 "items": [
                   {
-                    "en": "strength and speed",
-                    "vi": "sức mạnh và tốc độ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider strength and speed.",
-                    "example_vi": "Mọi người nên cân nhắc sức mạnh và tốc độ."
+                    "en": "regular training",
+                    "vi": "luyện tập thường xuyên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Even gifted athletes need regular training to stay fit and improve their game.",
+                    "example_vi": "Ngay cả các vận động viên có năng khiếu cũng cần luyện tập thường xuyên để giữ thể lực và cải thiện phong độ."
                   },
                   {
-                    "en": "running events",
-                    "vi": "các môn chạy",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider running events.",
-                    "example_vi": "Mọi người nên cân nhắc các môn chạy."
-                  },
-                  {
-                    "en": "hard work and training",
-                    "vi": "chăm chỉ và luyện tập",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider hard work and training.",
-                    "example_vi": "Mọi người nên cân nhắc chăm chỉ và luyện tập."
+                    "en": "disciplined training",
+                    "vi": "luyện tập có kỷ luật",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Years of disciplined training can turn an ordinary player into a national star.",
+                    "example_vi": "Nhiều năm luyện tập có kỷ luật có thể biến một cầu thủ bình thường thành ngôi sao quốc gia."
                   },
                   {
                     "en": "long-term effort",
                     "vi": "nỗ lực lâu dài",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider long-term effort.",
-                    "example_vi": "Mọi người nên cân nhắc nỗ lực lâu dài."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Achieving major sporting goals depends heavily on patience and long-term effort.",
+                    "example_vi": "Đạt được những mục tiêu thể thao lớn phụ thuộc rất nhiều vào sự kiên nhẫn và nỗ lực lâu dài."
                   },
                   {
-                    "en": "acquire techniques rapidly",
-                    "vi": "tiếp thu kỹ thuật nhanh chóng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider acquire techniques rapidly.",
-                    "example_vi": "Mọi người nên cân nhắc tiếp thu kỹ thuật nhanh chóng."
-                  },
-                  {
-                    "en": "speed-based sports",
-                    "vi": "các môn thể thao tốc độ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider speed-based sports.",
-                    "example_vi": "Mọi người nên cân nhắc các môn thể thao tốc độ."
-                  },
-                  {
-                    "en": "systematic disciplined training",
-                    "vi": "luyện tập có hệ thống và kỷ luật",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider systematic disciplined training.",
-                    "example_vi": "Mọi người nên cân nhắc luyện tập có hệ thống và kỷ luật."
-                  },
-                  {
-                    "en": "reach full potential",
-                    "vi": "đạt đến tiềm năng tối đa",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider reach full potential.",
-                    "example_vi": "Mọi người nên cân nhắc đạt đến tiềm năng tối đa."
-                  },
-                  {
-                    "en": "long-term athletic sustainability",
-                    "vi": "sự bền vững thể thao dài hạn",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "People should consider long-term athletic sustainability.",
-                    "example_vi": "Mọi người nên cân nhắc sự bền vững thể thao dài hạn."
+                    "en": "continuous practice",
+                    "vi": "luyện tập liên tục",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Through continuous practice, athletes build muscle memory and make fewer mistakes.",
+                    "example_vi": "Thông qua việc luyện tập liên tục, vận động viên hình thành phản xạ cơ bắp và mắc ít lỗi hơn."
                   },
                   {
                     "en": "improve physical fitness",
                     "vi": "nâng cao thể lực",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Others argue that hard work and regular training play a more important role.",
-                    "example_vi": "Những người khác cho rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn."
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Running, swimming, and weight training help players improve physical fitness steadily.",
+                    "example_vi": "Chạy bộ, bơi lội và tập tạ giúp vận động viên nâng cao thể lực một cách bền vững."
                   },
                   {
-                    "en": "determination",
-                    "vi": "sự kiên trì / quyết tâm",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Others argue that hard work and regular training play a more important role.",
-                    "example_vi": "Những người khác cho rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn."
+                    "en": "sharpen skills",
+                    "vi": "mài giũa kỹ năng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Top athletes train every morning to sharpen their skills before major seasons.",
+                    "example_vi": "Các vận động viên hàng đầu luyện tập mỗi sáng để mài giũa kỹ năng trước các mùa giải lớn."
+                  },
+                  {
+                    "en": "fix weaknesses",
+                    "vi": "khắc phục điểm yếu",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Careful practice allows sportspeople to fix weaknesses and become more complete players.",
+                    "example_vi": "Việc luyện tập kỹ lưỡng giúp vận động viên khắc phục điểm yếu và trở nên toàn diện hơn."
                   },
                   {
                     "en": "avoid giving up",
                     "vi": "không bỏ cuộc",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Others argue that hard work and regular training play a more important role.",
-                    "example_vi": "Những người khác cho rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn."
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong willpower helps young athletes avoid giving up when training becomes exhausting.",
+                    "example_vi": "Ý chí mạnh mẽ giúp các vận động viên trẻ không bỏ cuộc khi việc tập luyện trở nên kiệt sức."
                   },
                   {
-                    "en": "unwavering determination",
-                    "vi": "sự quyết tâm không lay chuyển",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "In contrast, many people believe that sporting success depends more on long-term effort and disciplined training.",
-                    "example_vi": "Ngược lại, nhiều người cho rằng thành công thể thao phụ thuộc nhiều hơn vào nỗ lực lâu dài và quá trình luyện tập có kỷ luật."
+                    "en": "strong determination",
+                    "vi": "sự quyết tâm mạnh mẽ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong determination pushes athletes to keep improving after every difficult match.",
+                    "example_vi": "Sự quyết tâm mạnh mẽ thúc đẩy các vận động viên tiếp tục tiến bộ sau mỗi trận đấu khó khăn."
                   },
                   {
-                    "en": "overcome competitive setbacks",
-                    "vi": "vượt qua những thất bại thi đấu",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "In contrast, many people believe that sporting success depends more on long-term effort and disciplined training.",
-                    "example_vi": "Ngược lại, nhiều người cho rằng thành công thể thao phụ thuộc nhiều hơn vào nỗ lực lâu dài và quá trình luyện tập có kỷ luật."
+                    "en": "develop discipline",
+                    "vi": "rèn luyện tính kỷ luật",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Following strict daily routines helps teenagers develop discipline, focus, and teamwork.",
+                    "example_vi": "Tuân thủ lịch trình hằng ngày nghiêm ngặt giúp thanh thiếu niên rèn luyện tính kỷ luật, sự tập trung và tinh thần đồng đội."
+                  },
+                  {
+                    "en": "strong work habits",
+                    "vi": "thói quen làm việc chăm chỉ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Coaches value strong work habits because they support steady growth over many seasons.",
+                    "example_vi": "Các huấn luyện viên đánh giá cao thói quen làm việc chăm chỉ vì chúng hỗ trợ sự tiến bộ đều đặn qua nhiều mùa giải."
+                  },
+                  {
+                    "en": "consistent effort",
+                    "vi": "nỗ lực đều đặn, bền bỉ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Consistent effort often makes the real difference between average players and true champions.",
+                    "example_vi": "Nỗ lực đều đặn thường tạo ra sự khác biệt thực sự giữa vận động viên trung bình và nhà vô địch đích thực."
+                  }
+                ]
+              },
+              {
+                "id": "group_3",
+                "name": "Nhóm 3: Thi đấu, Vượt khó & Thành công Bền vững (Competition, Challenges & Lasting Success)",
+                "icon": "🏆",
+                "badge": "Nhóm 3",
+                "items": [
+                  {
+                    "en": "sporting success",
+                    "vi": "thành công trong thể thao",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "People still debate whether sporting success comes mainly from natural talent or hard work.",
+                    "example_vi": "Mọi người vẫn tranh luận liệu thành công trong thể thao chủ yếu đến từ tài năng bẩm sinh hay sự chăm chỉ."
+                  },
+                  {
+                    "en": "competitive performance",
+                    "vi": "phong độ thi đấu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Good sleep, balanced meals, and regular training all support strong competitive performance.",
+                    "example_vi": "Giấc ngủ ngon, bữa ăn cân bằng và luyện tập đều đặn đều hỗ trợ phong độ thi đấu tốt."
+                  },
+                  {
+                    "en": "running events",
+                    "vi": "các nội dung chạy",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A young athlete with natural speed often performs very well in running events.",
+                    "example_vi": "Một vận động viên trẻ có tốc độ tự nhiên thường thi đấu rất tốt ở các nội dung chạy."
+                  },
+                  {
+                    "en": "major tournaments",
+                    "vi": "các giải đấu lớn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Athletes must stay calm and focused during major tournaments in front of huge crowds.",
+                    "example_vi": "Vận động viên phải giữ bình tĩnh và tập trung trong các giải đấu lớn trước đám đông khán giả."
+                  },
+                  {
+                    "en": "handle pressure",
+                    "vi": "xử lý áp lực",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Mental strength helps players handle pressure in the final minutes of an important game.",
+                    "example_vi": "Bản lĩnh tinh thần giúp cầu thủ xử lý áp lực trong những phút cuối của một trận đấu quan trọng."
+                  },
+                  {
+                    "en": "recover from injuries",
+                    "vi": "hồi phục sau chấn thương",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Patience and determination help injured athletes recover from injuries and return to competition.",
+                    "example_vi": "Sự kiên nhẫn và quyết tâm giúp các vận động viên bị thương hồi phục sau chấn thương và trở lại thi đấu."
+                  },
+                  {
+                    "en": "overcome defeats",
+                    "vi": "vượt qua thất bại",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "True champions learn how to overcome defeats and come back stronger next year.",
+                    "example_vi": "Những nhà vô địch thực thụ biết cách vượt qua thất bại và trở lại mạnh mẽ hơn vào năm sau."
+                  },
+                  {
+                    "en": "reach full potential",
+                    "vi": "phát huy hết tiềm năng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "If talented players refuse to practise hard, they will never reach their full potential.",
+                    "example_vi": "Nếu các vận động viên có tài từ chối tập luyện chăm chỉ, họ sẽ không bao giờ phát huy hết tiềm năng của mình."
+                  },
+                  {
+                    "en": "achieve high performance",
+                    "vi": "đạt thành tích cao",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "An athlete with average initial ability can still achieve high performance after years of focused practice.",
+                    "example_vi": "Một vận động viên có năng lực ban đầu ở mức trung bình vẫn có thể đạt thành tích cao sau nhiều năm luyện tập tập trung."
+                  },
+                  {
+                    "en": "lasting success",
+                    "vi": "thành công lâu dài",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Natural talent alone cannot guarantee lasting success without continuous hard work.",
+                    "example_vi": "Chỉ riêng tài năng bẩm sinh không thể đảm bảo thành công lâu dài nếu thiếu sự chăm chỉ liên tục."
                   }
                 ]
               }
