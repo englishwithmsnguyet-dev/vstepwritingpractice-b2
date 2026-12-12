@@ -385793,158 +385793,283 @@ const ESSAY_DATA = [
         "id": 25,
         "title_en": "Athletic success: natural talent or hard work?",
         "title_vi": "Thành công trong thể thao: nhờ tài năng bẩm sinh hay nỗ lực rèn luyện?",
-        "context": "Success in sports is often influenced by a combination of different factors, and people have long debated which factor is more important. Some people believe that natural talent is the key to becoming a successful athlete because it provides physical and mental advantages that cannot easily be learned. Others argue that hard work, determination, and continuous training are more important because they enable athletes to develop their skills and reach their full potential over time.",
-        "prompt": "Discuss both views and give your own opinion. Include reasons and any relevant examples to support your answer.",
+        "context": "Although genetics, environment, and cultural background all play a part in creating an elite athlete, people still debate which factor matters most. Some believe that natural ability is the key to reaching the top level in sports because physical and mental gifts cannot easily be learned. Others argue that hard work, determination, and continuous training are more important in making a successful athlete.",
+        "prompt": "Write an essay to an educated reader to discuss whether natural ability or hard work is more important in making an elite athlete, and give your own opinion. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
-        "tags": "[Discuss Both Views]",
+        "tags": "[Discussion]",
         "paraphrases": [
           {
-            "en": "athletic success: natural talent or hard work",
-            "vi": "thành công thể thao: tài năng thiên bẩm hay nỗ lực chăm chỉ"
+            "en": "genetics, training environment, and cultural background in making an elite athlete",
+            "vi": "yếu tố di truyền, môi trường tập luyện và nền tảng văn hóa trong việc tạo nên một vận động viên đỉnh cao"
           },
           {
-            "en": "sporting excellence: innate ability versus dedicated training",
-            "vi": "sự xuất sắc thể thao: năng khiếu bẩm sinh so với tập luyện tận tụy"
+            "en": "natural ability versus hard work and disciplined training in sports",
+            "vi": "năng lực bẩm sinh so với sự chăm chỉ và luyện tập có kỷ luật trong thể thao"
           },
           {
-            "en": "inborn athleticism compared to rigorous practice in sports",
-            "vi": "thể chất bẩm sinh so với quá trình rèn luyện khắc nghiệt"
+            "en": "physical qualities such as height, strength, speed, flexibility, and coordination",
+            "vi": "các tố chất thể chất như chiều cao, sức mạnh, tốc độ, sự dẻo dai và khả năng phối hợp"
           },
           {
-            "en": "genetic athletic advantage versus perseverance and discipline",
-            "vi": "ưu thế thể thao di truyền so với sự kiên trì và kỷ luật"
+            "en": "picking up complex techniques quickly and standing out from a young age",
+            "vi": "tiếp thu kỹ thuật phức tạp nhanh chóng và nổi bật từ khi còn trẻ"
+          },
+          {
+            "en": "a supportive training environment with modern facilities and quality coaching",
+            "vi": "một môi trường tập luyện tốt với cơ sở vật chất hiện đại và sự huấn luyện chất lượng"
+          },
+          {
+            "en": "strong determination to recover from injuries, overcome defeats, and handle pressure",
+            "vi": "sự quyết tâm mạnh mẽ để hồi phục sau chấn thương, vượt qua thất bại và xử lý áp lực"
+          },
+          {
+            "en": "consistent effort, discipline, and patience for reaching full potential and lasting success",
+            "vi": "nỗ lực đều đặn, tính kỷ luật và sự kiên nhẫn để phát huy hết tiềm năng và đạt thành công lâu dài"
           }
         ],
         "details": {
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "VIEW 01: NATURAL TALENT IS IMPORTANT FOR SPORTING SUCCESS",
-                "collocations": [
+                "title": "QUAN ĐIỂM 01: NĂNG LỰC BẨM SINH VÀ YẾU TỐ DI TRUYỀN QUAN TRỌNG ĐỂ TẠO NÊN VẬN ĐỘNG VIÊN ĐỈNH CAO (NATURAL ABILITY & GENETICS)",
+                "point_en": "Natural ability and genetics give athletes important advantages in becoming elite sportspeople.",
+                "point_vi": "Năng lực bẩm sinh và yếu tố di truyền mang lại cho vận động viên những lợi thế quan trọng để trở thành vận động viên đỉnh cao.",
+                "point_collocations": [
                   {
-                    "en": "natural talent",
-                    "vi": "năng khiếu tự nhiên"
+                    "en": "natural ability",
+                    "vi": "năng lực bẩm sinh"
                   },
                   {
-                    "en": "strength and speed",
-                    "vi": "sức mạnh và tốc độ"
-                  },
-                  {
-                    "en": "learn skills quickly",
-                    "vi": "học kỹ năng nhanh"
-                  },
-                  {
-                    "en": "running events",
-                    "vi": "các môn chạy"
-                  },
-                  {
-                    "en": "stand out from young age",
-                    "vi": "nổi bật từ khi còn trẻ"
+                    "en": "elite athlete",
+                    "vi": "vận động viên đỉnh cao"
                   }
                 ],
-                "point_vi": "Một số người cho rằng năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng.",
-                "point_en": "Some people believe that natural talent gives athletes important advantages.",
-                "evidence_vi": "Một số người có thể có sức mạnh, tốc độ hoặc khả năng phối hợp tốt hơn ngay từ đầu. Những lợi thế này giúp họ học các kỹ năng thể thao nhanh hơn. Họ có thể đạt thành tích tốt ngay cả khi chưa tập luyện trong thời gian dài. Ví dụ, một người có tốc độ tự nhiên tốt có thể có lợi thế trong các môn chạy. Vì vậy, năng khiếu có thể giúp một số vận động viên nổi bật ngay từ khi còn trẻ.",
-                "evidence_en": "Some people may have better strength, speed, or coordination from the beginning. These advantages help them learn sports skills more quickly. They may achieve good results even without many years of training. For example, a person with natural speed may have an advantage in running events. Therefore, natural talent can help some athletes stand out from a young age."
+                "evidence_en": "Some people are born with better genetics, strength, speed, or coordination from the beginning.\nThese natural advantages help them learn sports skills more quickly than other players.\nThey can achieve good results even without many years of hard training.\nFor example, a person with natural speed and long legs has a clear advantage in running events.\nTherefore, natural talent can help young athletes stand out from a young age.",
+                "evidence_vi": "Một số người sinh ra đã có yếu tố di truyền, sức mạnh, tốc độ hoặc khả năng phối hợp tốt hơn ngay từ đầu.\nNhững lợi thế tự nhiên này giúp họ học các kỹ năng thể thao nhanh hơn các vận động viên khác.\nHọ có thể đạt kết quả tốt ngay cả khi chưa trải qua nhiều năm luyện tập vất vả.\nVí dụ, một người có tốc độ tự nhiên và đôi chân dài có lợi thế rõ rệt trong các nội dung chạy.\nVì vậy, tài năng bẩm sinh có thể giúp các vận động viên trẻ nổi bật ngay từ khi còn nhỏ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "strength and speed",
+                      "vi": "sức mạnh và tốc độ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn skills quickly",
+                      "vi": "học kỹ năng nhanh chóng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "initial advantage",
+                      "vi": "lợi thế ban đầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "running events",
+                      "vi": "các nội dung chạy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stand out from a young age",
+                      "vi": "nổi bật từ khi còn trẻ"
+                    }
+                  ]
+                ]
               }
             ],
             "drawbacks": [
               {
-                "title": "VIEW 02: HARD WORK AND TRAINING ARE MORE IMPORTANT",
-                "collocations": [
+                "title": "QUAN ĐIỂM 02: SỰ CHĂM CHỈ, MÔI TRƯỜNG TẬP LUYỆN VÀ QUYẾT TÂM QUAN TRỌNG HƠN (HARD WORK, ENVIRONMENT & DETERMINATION)",
+                "point_en": "Hard work, regular training, and a supportive environment play a more important role in making an elite athlete.",
+                "point_vi": "Sự chăm chỉ, luyện tập thường xuyên và môi trường hỗ trợ đóng vai trò quan trọng hơn trong việc tạo nên một vận động viên đỉnh cao.",
+                "point_collocations": [
                   {
-                    "en": "hard work and training",
-                    "vi": "chăm chỉ và luyện tập"
+                    "en": "regular training",
+                    "vi": "luyện tập thường xuyên"
                   },
                   {
-                    "en": "improve physical fitness",
-                    "vi": "nâng cao thể lực"
-                  },
-                  {
-                    "en": "determination",
-                    "vi": "sự kiên trì / quyết tâm"
-                  },
-                  {
-                    "en": "avoid giving up",
-                    "vi": "không bỏ cuộc"
-                  },
-                  {
-                    "en": "long-term effort",
-                    "vi": "nỗ lực lâu dài"
+                    "en": "training environment",
+                    "vi": "môi trường tập luyện"
                   }
                 ],
-                "point_vi": "Những người khác cho rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn.",
-                "point_en": "Others argue that hard work and regular training play a more important role.",
-                "evidence_vi": "Vận động viên cần luyện tập thường xuyên để cải thiện kỹ năng. Quá trình này giúp họ sửa chữa điểm yếu và nâng cao thể lực. Sự kiên trì cũng giúp họ không dễ dàng bỏ cuộc khi gặp khó khăn. Ví dụ, một vận động viên có thể không có năng khiếu đặc biệt nhưng vẫn tiến bộ nhờ luyện tập chăm chỉ. Do đó, nỗ lực lâu dài có thể giúp vận động viên đạt được mục tiêu của mình.",
-                "evidence_en": "Athletes need to practise regularly to improve their skills. This process helps them improve their weaknesses and physical fitness. Determination also helps them avoid giving up when they face difficulties. For example, an athlete may not have special talent but can still improve through hard training. Therefore, long-term effort can help athletes achieve their goals."
+                "evidence_en": "Athletes need to practise every day to improve their skills, physical fitness, and weaknesses.\nA good training environment and strong sports culture also give them better coaches and motivation.\nStrong determination helps athletes avoid giving up when they face injuries or defeats.\nFor example, an athlete without special talent can still succeed after years of serious practice.\nTherefore, long-term effort is necessary for lasting success in sports.",
+                "evidence_vi": "Vận động viên cần luyện tập mỗi ngày để cải thiện kỹ năng, thể lực và khắc phục điểm yếu.\nMột môi trường tập luyện tốt và văn hóa thể thao mạnh mẽ cũng mang lại cho họ huấn luyện viên giỏi và động lực tốt hơn.\nSự quyết tâm mạnh mẽ giúp vận động viên không bỏ cuộc khi đối mặt với chấn thương hay thất bại.\nVí dụ, một vận động viên không có tài năng đặc biệt vẫn có thể thành công sau nhiều năm luyện tập nghiêm túc.\nVì vậy, nỗ lực lâu dài là điều cần thiết để đạt được thành công bền vững trong thể thao.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "improve physical fitness",
+                      "vi": "nâng cao thể lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cultural background",
+                      "vi": "nền tảng văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid giving up",
+                      "vi": "không bỏ cuộc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "continuous practice",
+                      "vi": "luyện tập liên tục"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lasting success",
+                      "vi": "thành công lâu dài"
+                    }
+                  ]
+                ]
               }
             ]
           },
           "ideas_b2": {
             "benefits": [
               {
-                "title": "VIEW 01: NATURAL TALENT IS THE KEY TO SUCCESS",
-                "collocations": [
+                "title": "QUAN ĐIỂM 01: NĂNG LỰC BẨM SINH VÀ YẾU TỐ DI TRUYỀN LÀ NỀN TẢNG TẠO NÊN VẬN ĐỘNG VIÊN ĐỈNH CAO (NATURAL ABILITY & GENETICS)",
+                "point_en": "Natural ability and genetics provide major physical and mental advantages in making an elite athlete.",
+                "point_vi": "Năng lực bẩm sinh và yếu tố di truyền mang lại những lợi thế lớn về thể chất và tinh thần để tạo nên một vận động viên đỉnh cao.",
+                "point_collocations": [
                   {
-                    "en": "innate physical characteristics",
-                    "vi": "đặc điểm thể chất bẩm sinh"
+                    "en": "natural ability",
+                    "vi": "năng lực bẩm sinh"
                   },
                   {
-                    "en": "acquire techniques rapidly",
-                    "vi": "tiếp thu kỹ thuật nhanh chóng"
-                  },
-                  {
-                    "en": "early career prominence",
-                    "vi": "sự nổi bật đầu sự nghiệp"
-                  },
-                  {
-                    "en": "speed-based sports",
-                    "vi": "các môn thể thao tốc độ"
-                  },
-                  {
-                    "en": "physiological foundation",
-                    "vi": "nền tảng sinh lý học"
+                    "en": "elite athlete",
+                    "vi": "vận động viên đỉnh cao"
                   }
                 ],
-                "point_vi": "Những người ủng hộ quan điểm này cho rằng năng khiếu tự nhiên có thể mang lại lợi thế đáng kể trong thành tích thể thao.",
-                "point_en": "Those who support this view argue that natural talent can provide significant advantages in sporting performance.",
-                "evidence_vi": "Một số vận động viên có những đặc điểm thể chất phù hợp với một môn thể thao cụ thể. Họ có thể sở hữu tốc độ, sức mạnh, sự linh hoạt hoặc khả năng phối hợp tốt hơn những người khác. Những lợi thế ban đầu này có thể giúp họ tiếp thu kỹ thuật nhanh hơn. Nhờ đó, họ có thể đạt thành tích nổi bật ngay từ giai đoạn đầu của sự nghiệp. Ví dụ, một người có tốc độ và phản xạ tự nhiên tốt có thể có lợi thế lớn trong các môn thể thao tốc độ. Vì vậy, những người ủng hộ quan điểm này cho rằng năng khiếu là nền tảng quan trọng để phát triển thành một vận động viên thành công.",
-                "evidence_en": "Some athletes have physical characteristics that are particularly suitable for a specific sport. They may have greater speed, strength, flexibility, or coordination than others. These initial advantages can help them acquire techniques more quickly. As a result, they may achieve outstanding results at an early stage of their careers. For example, a person with naturally high speed and quick reactions may have a considerable advantage in speed-based sports. Therefore, supporters believe that talent is an important foundation for becoming a successful athlete."
+                "evidence_en": "Genetics can give certain athletes suitable physical qualities for a specific sport, such as height in basketball or long arms in swimming.\nThey may also naturally have greater speed, strength, flexibility, and coordination than other competitors.\nBecause of these early advantages, gifted learners can pick up complex sports techniques much faster.\nAs a result, they often achieve impressive results and attract professional coaches at an early stage of their careers.\nFor example, a sprinter with naturally quick reflexes and strong muscles often wins running events right from the start.\nTherefore, supporters believe natural ability forms a vital foundation for reaching the elite level.",
+                "evidence_vi": "Yếu tố di truyền có thể mang lại cho một số vận động viên những tố chất thể chất phù hợp với một môn thể thao cụ thể, như chiều cao trong bóng rổ hoặc sải tay dài trong bơi lội.\nHọ cũng có thể sở hữu tốc độ, sức mạnh, sự dẻo dai và khả năng phối hợp tự nhiên tốt hơn các đối thủ khác.\nNhờ những lợi thế ban đầu này, người có năng khiếu có thể tiếp thu các kỹ thuật thể thao phức tạp nhanh hơn nhiều.\nKết quả là họ thường đạt thành tích ấn tượng và thu hút các huấn luyện viên chuyên nghiệp ngay từ đầu sự nghiệp.\nVí dụ, một vận động viên chạy nước rút có phản xạ nhanh và cơ bắp khỏe bẩm sinh thường chiến thắng các nội dung chạy ngay từ đầu.\nVì vậy, những người ủng hộ tin rằng năng lực bẩm sinh tạo nên nền tảng thiết yếu để vươn tới đẳng cấp đỉnh cao.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical qualities",
+                      "vi": "tố chất thể chất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strength and speed",
+                      "vi": "sức mạnh và tốc độ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "pick up techniques",
+                      "vi": "tiếp thu kỹ thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "attract professional coaches",
+                      "vi": "thu hút các huấn luyện viên chuyên nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quick reflexes",
+                      "vi": "phản xạ nhanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "vital foundation",
+                      "vi": "nền tảng thiết yếu"
+                    }
+                  ]
+                ]
               }
             ],
             "drawbacks": [
               {
-                "title": "VIEW 02: HARD WORK, DETERMINATION AND TRAINING MATTER MORE",
-                "collocations": [
+                "title": "QUAN ĐIỂM 02: NỖ LỰC CHĂM CHỈ, MÔI TRƯỜNG TẬP LUYỆN VÀ NỀN TẢNG VĂN HÓA QUYẾT ĐỊNH THÀNH CÔNG LÂU DÀI (HARD WORK, ENVIRONMENT & CULTURE)",
+                "point_en": "Hard work, disciplined training, and a supportive environment and cultural background matter much more for becoming an elite athlete.",
+                "point_vi": "Sự chăm chỉ, luyện tập có kỷ luật cùng môi trường và nền tảng văn hóa hỗ trợ có ý nghĩa quan trọng hơn nhiều để trở thành vận động viên đỉnh cao.",
+                "point_collocations": [
                   {
-                    "en": "systematic disciplined training",
-                    "vi": "luyện tập có hệ thống và kỷ luật"
+                    "en": "disciplined training",
+                    "vi": "luyện tập có kỷ luật"
                   },
                   {
-                    "en": "unwavering determination",
-                    "vi": "sự quyết tâm không lay chuyển"
-                  },
-                  {
-                    "en": "reach full potential",
-                    "vi": "đạt đến tiềm năng tối đa"
-                  },
-                  {
-                    "en": "overcome competitive setbacks",
-                    "vi": "vượt qua những thất bại thi đấu"
-                  },
-                  {
-                    "en": "long-term athletic sustainability",
-                    "vi": "sự bền vững thể thao dài hạn"
+                    "en": "cultural background",
+                    "vi": "nền tảng văn hóa"
                   }
                 ],
-                "point_vi": "Ngược lại, nhiều người cho rằng thành công thể thao phụ thuộc nhiều hơn vào nỗ lực lâu dài và quá trình luyện tập có kỷ luật.",
-                "point_en": "In contrast, many people believe that sporting success depends more on long-term effort and disciplined training.",
-                "evidence_vi": "Ngay cả vận động viên có năng khiếu cũng cần luyện tập thường xuyên để phát triển khả năng và cải thiện kỹ thuật, thể lực cũng như phong độ thi đấu. Sự kiên trì cũng giúp họ vượt qua thất bại và những giai đoạn khó khăn. Nếu chỉ dựa vào năng khiếu, một vận động viên có thể không phát triển hết tiềm năng của mình. Ví dụ, một vận động viên có khả năng trung bình ban đầu có thể đạt thành tích cao sau nhiều năm luyện tập nghiêm túc. Hơn nữa, luyện tập thường xuyên giúp vận động viên hình thành tính kỷ luật và thói quen làm việc chăm chỉ. Vì vậy, nỗ lực và luyện tập liên tục có thể quan trọng hơn năng khiếu trong việc duy trì thành công lâu dài.",
-                "evidence_en": "Even talented athletes need regular training to develop their abilities and improve their techniques, physical fitness, and competitive performance. Determination also helps them overcome failures and difficult periods. If athletes rely only on talent, they may fail to reach their full potential. For example, an athlete with average initial ability may achieve high performance after years of serious training. Moreover, regular training helps athletes develop discipline and strong work habits. Therefore, continuous effort and training may be more important than talent for achieving long-term success."
+                "evidence_en": "Even the most gifted athletes need regular, disciplined training to sharpen their skills, build fitness, and maintain competitive performance.\nA supportive training environment and strong cultural background also provide modern facilities, quality coaching, and community encouragement.\nStrong determination helps sportspeople recover from injuries, overcome defeats, and handle pressure during major tournaments.\nIf talented athletes rely only on genetics without working hard, they often fail to reach their full potential.\nFor example, an athlete with ordinary initial ability can still achieve high performance after years of focused practice and healthy habits.\nMoreover, daily training develops discipline, patience, and strong work habits for lasting sporting success.",
+                "evidence_vi": "Ngay cả những vận động viên tài năng nhất cũng cần luyện tập đều đặn, có kỷ luật để mài giũa kỹ năng, nâng cao thể lực và duy trì phong độ thi đấu.\nMột môi trường tập luyện tốt và nền tảng văn hóa mạnh mẽ cũng cung cấp cơ sở vật chất hiện đại, sự huấn luyện chất lượng và nguồn cổ vũ từ cộng đồng.\nSự quyết tâm mạnh mẽ giúp vận động viên hồi phục sau chấn thương, vượt qua thất bại và xử lý áp lực trong các giải đấu lớn.\nNếu vận động viên có tài chỉ dựa vào gen di truyền mà không nỗ lực, họ thường không thể phát huy hết tiềm năng của mình.\nVí dụ, một vận động viên có năng lực ban đầu bình thường vẫn có thể đạt thành tích cao sau nhiều năm tập luyện tập trung và duy trì thói quen lành mạnh.\nHơn nữa, luyện tập hằng ngày rèn luyện tính kỷ luật, sự kiên nhẫn và thói quen làm việc chăm chỉ cho thành công thể thao lâu dài.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "competitive performance",
+                      "vi": "phong độ thi đấu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "training environment",
+                      "vi": "môi trường tập luyện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recover from injuries",
+                      "vi": "hồi phục sau chấn thương"
+                    },
+                    {
+                      "en": "overcome defeats",
+                      "vi": "vượt qua thất bại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reach full potential",
+                      "vi": "phát huy hết tiềm năng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "achieve high performance",
+                      "vi": "đạt thành tích cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "develop discipline",
+                      "vi": "rèn luyện tính kỷ luật"
+                    },
+                    {
+                      "en": "strong work habits",
+                      "vi": "thói quen làm việc chăm chỉ"
+                    }
+                  ]
+                ]
               }
             ]
           },
           "vocab": [
+            {
+              "en": "elite athlete",
+              "vi": "vận động viên đỉnh cao",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural ability",
+              "vi": "năng lực bẩm sinh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
             {
               "en": "natural talent",
               "vi": "tài năng bẩm sinh",
@@ -385976,15 +386101,15 @@ const ESSAY_DATA = [
               "level": "B1, B2"
             },
             {
-              "en": "learn skills quickly",
-              "vi": "học kỹ năng nhanh chóng",
-              "type": "Cụm động từ",
+              "en": "training environment",
+              "vi": "môi trường tập luyện",
+              "type": "Cụm danh từ",
               "level": "B1, B2"
             },
             {
-              "en": "pick up techniques",
-              "vi": "tiếp thu kỹ thuật",
-              "type": "Cụm động từ",
+              "en": "cultural background",
+              "vi": "nền tảng văn hóa",
+              "type": "Cụm danh từ",
               "level": "B1, B2"
             },
             {
@@ -386014,18 +386139,6 @@ const ESSAY_DATA = [
             {
               "en": "improve physical fitness",
               "vi": "nâng cao thể lực",
-              "type": "Cụm động từ",
-              "level": "B1, B2"
-            },
-            {
-              "en": "sharpen skills",
-              "vi": "mài giũa kỹ năng",
-              "type": "Cụm động từ",
-              "level": "B1, B2"
-            },
-            {
-              "en": "fix weaknesses",
-              "vi": "khắc phục điểm yếu",
               "type": "Cụm động từ",
               "level": "B1, B2"
             },
@@ -386072,12 +386185,28 @@ const ESSAY_DATA = [
               "level": "B1, B2"
             }
           ],
-          "sample_b1": "In recent years, <strong>the debate over whether athletic success comes from natural talent or hard work</strong> has become a common topic of discussion. Some people believe that <strong><em>natural talent gives athletes important advantages</em></strong>, while others argue that <strong><em>hard work and regular training play a more important role</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that natural talent gives athletes important advantages.</strong> Some people may have better strength, speed, or coordination from the beginning. These advantages help them learn sports skills more quickly. They may achieve good results even without many years of training. For example, a person with natural speed may have an advantage in running events. Therefore, natural talent can help some athletes stand out from a young age.\n\n<strong>On the other hand, it is believed that hard work and regular training play a more important role.</strong> Athletes need to practise regularly to improve their skills. This process helps them improve their weaknesses and physical fitness. Determination also helps them avoid giving up when they face difficulties. For example, an athlete may not have special talent but can still improve through hard training. Therefore, long-term effort can help athletes achieve their goals.\n\nIn conclusion, both views have valid reasons. However, <strong><em>I believe that hard work and training are more important than natural talent</em></strong> because <strong><em>talent can provide an initial advantage, but training decides long-term improvement</em></strong>. Therefore, athletes should focus on continuous practice and hard work to attain lasting success.",
-          "translation_b1": "Trong những năm gần đây, <strong>cuộc tranh luận về việc thành công trong thể thao đến từ năng khiếu bẩm sinh hay sự chăm chỉ</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng</em></strong>, trong khi những người khác cho rằng <strong><em>sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn</em></strong>. <strong>Bài tiểu luận này sẽ thảo luận về cả hai quan điểm và đưa ra ý kiến của riêng tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng năng khiếu tự nhiên mang lại cho vận động viên những lợi thế quan trọng.</strong> Một số người có thể có sức mạnh, tốc độ hoặc khả năng phối hợp tốt hơn ngay từ đầu. Những lợi thế này giúp họ học các kỹ năng thể thao nhanh hơn. Họ có thể đạt thành tích tốt ngay cả khi chưa tập luyện trong thời gian dài. Ví dụ, một người có tốc độ tự nhiên tốt có thể có lợi thế trong các môn chạy. Vì vậy, năng khiếu có thể giúp một số vận động viên nổi bật ngay từ khi còn trẻ.\n\n<strong>Mặt khác, người ta tin rằng sự chăm chỉ và luyện tập thường xuyên đóng vai trò quan trọng hơn.</strong> Vận động viên cần luyện tập thường xuyên để cải thiện kỹ năng. Quá trình này giúp họ sửa chữa điểm yếu và nâng cao thể lực. Sự kiên trì cũng giúp họ không dễ dàng bỏ cuộc khi gặp khó khăn. Ví dụ, một vận động viên có thể không có năng khiếu đặc biệt nhưng vẫn tiến bộ nhờ luyện tập chăm chỉ. Do đó, nỗ lực lâu dài có thể giúp vận động viên đạt được mục tiêu của mình.\n\nTóm lại, cả hai quan điểm đều có những lý do hợp lý. Tuy nhiên, <strong><em>tôi tin rằng sự chăm chỉ và luyện tập quan trọng hơn năng khiếu tự nhiên</em></strong> vì <strong><em>năng khiếu có thể tạo lợi thế ban đầu, nhưng luyện tập quyết định khả năng phát triển lâu dài</em></strong>. Vì vậy, các vận động viên nên tập trung vào việc luyện tập liên tục và kiên trì để đạt được thành công bền vững.",
           "vocab_step": {
             "theme": "Thành công trong thể thao: nhờ tài năng bẩm sinh hay nỗ lực rèn luyện? (Topic Vocabulary)",
-            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt then chốt B1–B2 giúp bạn phân tích vai trò của tài năng bẩm sinh, nỗ lực rèn luyện, kỷ luật và bản lĩnh thi đấu trong thể thao.",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt then chốt B1–B2 giúp bạn phân tích vai trò của yếu tố di truyền (genetics), năng lực bẩm sinh (natural ability), môi trường tập luyện (training environment), nền tảng văn hóa (cultural background) và nỗ lực rèn luyện trong việc tạo nên một vận động viên đỉnh cao (elite athlete).",
             "single_words": [
+              {
+                "word": "genetics",
+                "ipa": "/dʒəˈnet.ɪks/",
+                "pos": "n",
+                "vi": "yếu tố di truyền, di truyền học",
+                "level": "B1, B2",
+                "example_en": "Genetics can influence an athlete's height, muscle strength, and natural speed.",
+                "example_vi": "Yếu tố di truyền có thể ảnh hưởng đến chiều cao, sức mạnh cơ bắp và tốc độ tự nhiên của vận động viên."
+              },
+              {
+                "word": "elite",
+                "ipa": "/ɪˈliːt/",
+                "pos": "adj",
+                "vi": "tinh hoa, đỉnh cao, hàng đầu",
+                "level": "B1, B2",
+                "example_en": "Becoming an elite athlete requires both physical ability and years of serious training.",
+                "example_vi": "Trở thành một vận động viên đỉnh cao đòi hỏi cả tố chất thể chất và nhiều năm luyện tập nghiêm túc."
+              },
               {
                 "word": "athlete",
                 "ipa": "/ˈæθ.liːt/",
@@ -386085,7 +386214,7 @@ const ESSAY_DATA = [
                 "vi": "vận động viên",
                 "level": "B1, B2",
                 "example_en": "Successful athletes usually combine natural ability with years of daily training.",
-                "example_vi": "Các vận động viên thành công thường kết hợp năng khiếu tự nhiên với nhiều năm luyện tập hằng ngày."
+                "example_vi": "Các vận động viên thành công thường kết hợp năng lực bẩm sinh với nhiều năm luyện tập hằng ngày."
               },
               {
                 "word": "talent",
@@ -386244,10 +386373,26 @@ const ESSAY_DATA = [
             "collocation_groups": [
               {
                 "id": "group_1",
-                "name": "Nhóm 1: Tài năng Bẩm sinh & Tố chất Thể thao (Natural Talent & Physical Advantages)",
+                "name": "Nhóm 1: Di truyền, Năng lực Bẩm sinh & Tố chất Thể thao (Genetics & Natural Ability)",
                 "icon": "🌟",
                 "badge": "Nhóm 1",
                 "items": [
+                  {
+                    "en": "elite athlete",
+                    "vi": "vận động viên đỉnh cao",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Genetics, environment, and cultural background all contribute to making an elite athlete.",
+                    "example_vi": "Yếu tố di truyền, môi trường và nền tảng văn hóa đều góp phần tạo nên một vận động viên đỉnh cao."
+                  },
+                  {
+                    "en": "natural ability",
+                    "vi": "năng lực bẩm sinh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Some people believe natural ability is the key factor behind top sporting achievements.",
+                    "example_vi": "Một số người tin rằng năng lực bẩm sinh là yếu tố then chốt tạo nên những thành tích thể thao đỉnh cao."
+                  },
                   {
                     "en": "natural talent",
                     "vi": "tài năng bẩm sinh",
@@ -386286,7 +386431,7 @@ const ESSAY_DATA = [
                     "type": "Cụm danh từ",
                     "level": "B1, B2",
                     "example_en": "Natural ability provides an initial advantage, but training decides long-term progress.",
-                    "example_vi": "Năng khiếu tự nhiên mang lại lợi thế ban đầu, nhưng luyện tập quyết định sự tiến bộ lâu dài."
+                    "example_vi": "Năng lực bẩm sinh mang lại lợi thế ban đầu, nhưng luyện tập quyết định sự tiến bộ lâu dài."
                   },
                   {
                     "en": "learn skills quickly",
@@ -386332,10 +386477,26 @@ const ESSAY_DATA = [
               },
               {
                 "id": "group_2",
-                "name": "Nhóm 2: Nỗ lực Rèn luyện, Kỷ luật & Ý chí (Hard Work, Discipline & Determination)",
+                "name": "Nhóm 2: Nỗ lực Rèn luyện, Môi trường & Nền tảng Văn hóa (Hard Work, Environment & Culture)",
                 "icon": "💪",
                 "badge": "Nhóm 2",
                 "items": [
+                  {
+                    "en": "training environment",
+                    "vi": "môi trường tập luyện",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A supportive training environment provides modern facilities, good coaching, and daily motivation.",
+                    "example_vi": "Một môi trường tập luyện tốt cung cấp cơ sở vật chất hiện đại, sự huấn luyện chất lượng và động lực hằng ngày."
+                  },
+                  {
+                    "en": "cultural background",
+                    "vi": "nền tảng văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "A strong cultural background in sports often inspires children to practise from an early age.",
+                    "example_vi": "Một nền tảng văn hóa thể thao mạnh mẽ thường truyền cảm hứng cho trẻ em luyện tập từ khi còn nhỏ."
+                  },
                   {
                     "en": "regular training",
                     "vi": "luyện tập thường xuyên",
@@ -386524,9 +386685,39 @@ const ESSAY_DATA = [
               }
             ]
           },
-          "sample_b2": "In recent years, <strong>whether athletic success comes mainly from natural talent or hard work</strong> has become a subject of considerable debate. Some people believe that <strong>natural talent is the key factor behind sporting success</strong>, while others argue that <strong>long-term effort and disciplined training matter more</strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\n<strong>On the one hand, it is argued that <em>natural talent provides major advantages in sporting performance</em>.</strong> First of all, some athletes are born with physical qualities suited to a specific sport, such as height in basketball or long arms in swimming. They may also naturally possess greater speed, strength, flexibility, or balance than other competitors. Because of these early advantages, talented learners often pick up complex sports techniques much faster than average players. As a result, they can achieve impressive results and attract professional coaches at a very young age. For example, a runner with naturally quick reflexes and strong muscles often outperforms peers in sprint races right from the start. Therefore, supporters believe that natural ability forms a vital foundation for reaching the top level in sports.\n\n<strong>On the other hand, it is believed that <em>sporting success depends much more on continuous effort and disciplined training</em>.</strong> Even the most gifted athletes still need regular practice to sharpen their skills, build physical fitness, and stay competitive over the years. Strong determination also helps sportspeople recover from injuries, overcome defeats, and handle pressure during major tournaments. If talented athletes rely only on natural gifts without working hard, they often fail to reach their full potential. For example, an athlete with ordinary initial ability can still achieve high performance after years of focused practice and healthy habits. Moreover, daily training teaches discipline, patience, and teamwork, and these qualities support lasting success in every sport. Consequently, consistent effort often makes the real difference between average players and true champions.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>I personally believe that hard work is more important than natural talent because disciplined training helps athletes improve steadily while talent alone cannot guarantee lasting success</em></strong>. Therefore, people should carefully consider both perspectives before forming a final opinion.",
-          "translation_b2": "Trong những năm gần đây, <strong>việc thành công trong thể thao chủ yếu đến từ tài năng bẩm sinh hay nỗ lực rèn luyện</strong> đã trở thành một chủ đề gây nhiều tranh luận. Một số người tin rằng <strong>tài năng bẩm sinh là yếu tố quyết định đằng sau thành công thể thao</strong>, trong khi những người khác lại cho rằng <strong>nỗ lực lâu dài và sự luyện tập kỷ luật quan trọng hơn</strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>tài năng bẩm sinh mang lại những lợi thế lớn trong thành tích thể thao</em>.</strong> Trước hết, một số vận động viên sinh ra đã có tố chất thể chất phù hợp với một môn thể thao cụ thể, như chiều cao trong bóng rổ hoặc sải tay dài trong bơi lội. Họ cũng có thể sở hữu sẵn tốc độ, sức mạnh, sự dẻo dai hoặc khả năng giữ thăng bằng tốt hơn các đối thủ khác. Nhờ những lợi thế ban đầu này, người có năng khiếu thường tiếp thu các kỹ thuật thể thao phức tạp nhanh hơn nhiều so với người bình thường. Do đó, họ có thể đạt thành tích ấn tượng và thu hút huấn luyện viên chuyên nghiệp ngay từ khi còn rất trẻ. Ví dụ, một vận động viên chạy có phản xạ nhanh và cơ bắp khỏe bẩm sinh thường vượt trội hơn bạn bè trong các cuộc đua nước rút ngay từ đầu. Vì vậy, những người ủng hộ tin rằng năng khiếu tự nhiên là nền tảng thiết yếu để vươn tới đỉnh cao thể thao.\n\n<strong>Mặt khác, nhiều người tin rằng <em>thành công thể thao phụ thuộc nhiều hơn vào sự nỗ lực liên tục và luyện tập kỷ luật</em>.</strong> Ngay cả những vận động viên tài năng nhất vẫn cần tập luyện đều đặn để mài giũa kỹ năng, nâng cao thể lực và duy trì phong độ qua nhiều năm. Sự quyết tâm mạnh mẽ cũng giúp vận động viên phục hồi sau chấn thương, vượt qua thất bại và chịu được áp lực tại các giải đấu lớn. Nếu người có năng khiếu chỉ dựa vào tài năng sẵn có mà không chăm chỉ, họ thường không thể phát huy hết tiềm năng của mình. Chẳng hạn, một vận động viên có khả năng ban đầu ở mức trung bình vẫn có thể đạt thành tích cao sau nhiều năm luyện tập nghiêm túc và sống lành mạnh. Hơn nữa, rèn luyện hằng ngày còn hình thành tính kỷ luật, sự kiên nhẫn và tinh thần đồng đội, và những phẩm chất này giúp duy trì thành công bền vững trong mọi môn thể thao. Do đó, nỗ lực bền bỉ thường tạo nên sự khác biệt thực sự giữa vận động viên bình thường và nhà vô địch.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những lập luận hợp lý. Tuy nhiên, <strong><em>cá nhân tôi tin rằng nỗ lực rèn luyện quan trọng hơn tài năng bẩm sinh vì tập luyện kỷ luật giúp vận động viên tiến bộ vững chắc trong khi chỉ có tài năng thôi không thể đảm bảo thành công lâu dài</em></strong>. Vì vậy, mọi người nên cân nhắc kỹ lưỡng cả hai góc nhìn trước khi đưa ra ý kiến cuối cùng."
-        }
+          "sample_b1": "Nowadays, <strong>whether natural ability or hard work is more important in making an elite athlete</strong> has become a common topic of discussion. Some people believe that <strong><em>natural ability and genetics give athletes important advantages</em></strong>, while others argue that <strong><em>hard work, regular training, and a supportive environment play a more important role</em></strong>. <strong>This essay will discuss both views and give my own opinion.</strong>\n\n<strong>On the one hand, it is argued that <em>natural ability and genetics give athletes important advantages</em>.</strong> Some people are born with better strength, speed, or coordination from the beginning. These natural advantages help them learn sports skills more quickly than other players. They can achieve good results even without many years of hard training. For example, a person with natural speed and long legs has a clear advantage in running events. Therefore, natural talent can help young athletes stand out from a young age.\n\n<strong>On the other hand, it is believed that <em>hard work, regular training, and a supportive environment play a more important role</em>.</strong> Athletes need to practise every day to improve their skills, physical fitness, and weaknesses. A good training environment and strong sports culture also give them better coaches and motivation. Strong determination helps athletes avoid giving up when they face injuries or defeats. For example, an athlete without special talent can still succeed after years of serious practice. Therefore, long-term effort is necessary for lasting success in sports.\n\nIn conclusion, both views have their own reasons. However, I believe that <strong><em>hard work and regular training are more important than natural ability</em></strong> because <strong><em>genetics can give an early advantage, but continuous effort creates lasting success</em></strong>. Therefore, it is important that people consider both views carefully.",
+          "translation_b1": "Ngày nay, <strong>việc năng lực bẩm sinh hay sự chăm chỉ quan trọng hơn trong việc tạo nên một vận động viên đỉnh cao</strong> đã trở thành một chủ đề thảo luận phổ biến. Một số người tin rằng <strong><em>năng lực bẩm sinh và yếu tố di truyền mang lại cho vận động viên những lợi thế quan trọng</em></strong>, trong khi những người khác cho rằng <strong><em>sự chăm chỉ, luyện tập thường xuyên và môi trường hỗ trợ đóng vai trò quan trọng hơn</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai quan điểm và đưa ra ý kiến cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>năng lực bẩm sinh và yếu tố di truyền mang lại cho vận động viên những lợi thế quan trọng</em>.</strong> Một số người sinh ra đã có sức mạnh, tốc độ hoặc khả năng phối hợp tốt hơn ngay từ đầu. Những lợi thế tự nhiên này giúp họ học các kỹ năng thể thao nhanh hơn các vận động viên khác. Họ có thể đạt kết quả tốt ngay cả khi chưa trải qua nhiều năm luyện tập vất vả. Ví dụ, một người có tốc độ tự nhiên và đôi chân dài có lợi thế rõ rệt trong các nội dung chạy. Vì vậy, tài năng bẩm sinh có thể giúp các vận động viên trẻ nổi bật ngay từ khi còn nhỏ.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>sự chăm chỉ, luyện tập thường xuyên và môi trường hỗ trợ đóng vai trò quan trọng hơn</em>.</strong> Vận động viên cần luyện tập mỗi ngày để cải thiện kỹ năng, thể lực và khắc phục điểm yếu. Một môi trường tập luyện tốt và văn hóa thể thao mạnh mẽ cũng mang lại cho họ huấn luyện viên giỏi và động lực tốt hơn. Sự quyết tâm mạnh mẽ giúp vận động viên không bỏ cuộc khi đối mặt với chấn thương hay thất bại. Ví dụ, một vận động viên không có tài năng đặc biệt vẫn có thể thành công sau nhiều năm luyện tập nghiêm túc. Vì vậy, nỗ lực lâu dài là điều cần thiết để đạt được thành công bền vững trong thể thao.\n\nTóm lại, cả hai quan điểm đều có lý lẽ riêng. Tuy nhiên, tôi tin rằng <strong><em>sự chăm chỉ và luyện tập thường xuyên quan trọng hơn năng lực bẩm sinh</em></strong> vì <strong><em>di truyền có thể mang lại lợi thế ban đầu, nhưng nỗ lực liên tục mới tạo nên thành công lâu dài</em></strong>. Vì vậy, điều quan trọng là mọi người cần cân nhắc kỹ lưỡng cả hai quan điểm.",
+          "sample_b2": "In recent years, <strong>the factors behind making an elite athlete</strong> have become a subject of considerable debate. Some people believe that <strong><em>natural ability and genetics provide major advantages in sporting performance</em></strong>, while others argue that <strong><em>hard work, disciplined training, and a supportive environment matter more</em></strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\n<strong>On the one hand, it is argued that <em>natural ability and genetics provide major advantages in sporting performance</em>.</strong> Genetics can give certain athletes suitable physical qualities for a specific sport, such as height in basketball or long arms in swimming. They may also naturally have greater speed, strength, flexibility, and coordination than other competitors. Because of these early advantages, gifted learners pick up complex techniques much faster. As a result, they often achieve impressive results and attract professional coaches at an early stage of their careers. For example, a sprinter with naturally quick reflexes and strong muscles often wins running events right from the start. Therefore, natural ability forms a vital foundation for reaching the elite level.\n\n<strong>On the other hand, it is believed that <em>hard work, disciplined training, and a supportive environment matter more</em>.</strong> Even gifted athletes need regular training to sharpen skills, build fitness, and stay competitive. A supportive training environment and strong cultural background also provide modern facilities, quality coaching, and steady encouragement. Strong determination helps sportspeople recover from injuries, overcome defeats, and handle pressure during major tournaments. If talented players rely only on genetics without working hard, they often fail to reach their full potential. For example, an athlete with ordinary initial ability can still achieve high performance after years of focused practice, discipline, and patience.\n\nIn conclusion, both sides of the argument present valid points. However, I personally believe that <strong><em>hard work and disciplined training are more important than natural ability</em></strong> because <strong><em>talent alone cannot guarantee lasting success without consistent effort</em></strong>. Therefore, people should carefully consider both perspectives before forming a final opinion.",
+          "translation_b2": "Trong những năm gần đây, <strong>các yếu tố tạo nên một vận động viên đỉnh cao</strong> đã trở thành chủ đề gây nhiều tranh luận. Một số người tin rằng <strong><em>năng lực bẩm sinh và yếu tố di truyền mang lại những lợi thế lớn trong thành tích thể thao</em></strong>, trong khi những người khác cho rằng <strong><em>sự chăm chỉ, luyện tập có kỷ luật và môi trường hỗ trợ quan trọng hơn</em></strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>năng lực bẩm sinh và yếu tố di truyền mang lại những lợi thế lớn trong thành tích thể thao</em>.</strong> Yếu tố di truyền có thể mang lại cho một số vận động viên những tố chất thể chất phù hợp với một môn thể thao cụ thể, như chiều cao trong bóng rổ hoặc sải tay dài trong bơi lội. Họ cũng có thể sở hữu tốc độ, sức mạnh, sự dẻo dai và khả năng phối hợp tự nhiên tốt hơn các đối thủ khác. Nhờ những lợi thế ban đầu này, người có năng khiếu tiếp thu các kỹ thuật phức tạp nhanh hơn nhiều. Kết quả là họ thường đạt thành tích ấn tượng và thu hút các huấn luyện viên chuyên nghiệp ngay từ đầu sự nghiệp. Ví dụ, một vận động viên chạy nước rút có phản xạ nhanh và cơ bắp khỏe bẩm sinh thường chiến thắng các nội dung chạy ngay từ đầu. Vì vậy, năng lực bẩm sinh tạo nên nền tảng thiết yếu để vươn tới đẳng cấp đỉnh cao.\n\n<strong>Mặt khác, có quan điểm tin rằng <em>sự chăm chỉ, luyện tập có kỷ luật và môi trường hỗ trợ quan trọng hơn</em>.</strong> Ngay cả các vận động viên có năng khiếu cũng cần luyện tập thường xuyên để mài giũa kỹ năng, nâng cao thể lực và giữ vững khả năng cạnh tranh. Một môi trường tập luyện tốt và nền tảng văn hóa mạnh mẽ cũng cung cấp cơ sở vật chất hiện đại, sự huấn luyện chất lượng và nguồn động viên bền bỉ. Sự quyết tâm mạnh mẽ giúp vận động viên hồi phục sau chấn thương, vượt qua thất bại và xử lý áp lực trong các giải đấu lớn. Nếu các vận động viên có tài chỉ dựa vào gen di truyền mà không nỗ lực, họ thường không thể phát huy hết tiềm năng của mình. Ví dụ, một vận động viên có năng lực ban đầu bình thường vẫn có thể đạt thành tích cao sau nhiều năm luyện tập tập trung, kỷ luật và kiên nhẫn.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những luận điểm hợp lý. Tuy nhiên, cá nhân tôi tin rằng <strong><em>sự chăm chỉ và luyện tập có kỷ luật quan trọng hơn năng lực bẩm sinh</em></strong> vì <strong><em>chỉ riêng tài năng không thể đảm bảo thành công lâu dài nếu thiếu nỗ lực đều đặn</em></strong>. Vì vậy, mọi người nên cân nhắc kỹ lưỡng cả hai góc nhìn trước khi đưa ra ý kiến cuối cùng.",
+          "reference_articles": [
+            {
+              "title": "Genetics vs. Training: What Really Makes an Elite Athlete?",
+              "source": "BBC Sport Science",
+              "summary": "Explains how inherited physical qualities interact with years of disciplined practice to produce top-level athletes.",
+              "link": "https://www.bbc.com/sport"
+            },
+            {
+              "title": "How Environment and Cultural Background Shape Sporting Champions",
+              "source": "Olympic Studies Review",
+              "summary": "Looks at how strong local sports cultures, good coaching, and supportive facilities help young talent grow.",
+              "link": "https://olympics.com/ioc"
+            },
+            {
+              "title": "The Role of Determination and Daily Practice in Sports",
+              "source": "Harvard Health Publishing",
+              "summary": "Discusses how consistent effort, healthy habits, and mental discipline help athletes recover from setbacks and improve.",
+              "link": "https://www.health.harvard.edu/exercise-and-fitness"
+            },
+            {
+              "title": "Natural Ability Alone Is Not Enough for Lasting Sporting Success",
+              "source": "National Geographic Science",
+              "summary": "Shows why gifted players still need continuous training, patience, and resilience to reach their full potential.",
+              "link": "https://www.nationalgeographic.com/science"
+            }
+          ]
+        },
+        "context_vi": "Mặc dù yếu tố di truyền, môi trường và nền tảng văn hóa đều góp phần tạo nên một vận động viên đỉnh cao, mọi người vẫn tranh luận yếu tố nào quan trọng nhất. Một số người tin rằng năng lực bẩm sinh là chìa khóa để đạt đến đỉnh cao trong thể thao vì những tố chất thể chất và tinh thần không dễ học được. Những người khác cho rằng sự chăm chỉ, quyết tâm và luyện tập liên tục mới quan trọng hơn trong việc tạo nên một vận động viên thành công.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận xem năng lực bẩm sinh hay sự chăm chỉ quan trọng hơn trong việc tạo nên một vận động viên đỉnh cao, và đưa ra quan điểm cá nhân của bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "Traffic light countdown timers",
