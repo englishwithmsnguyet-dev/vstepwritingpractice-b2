@@ -210497,7 +210497,1056 @@ const ESSAY_DATA = [
         "tags": "[Effects & Solutions]",
         "context": "In recent years, social media has become a common platform for parents to share opinions and discuss issues related to their children's education. When problems arise at school, some parents choose to post their concerns on social networking sites instead of communicating directly with teachers or school administrators. This trend has attracted considerable attention because it may affect students, families, schools, and the wider community.",
         "prompt": "Write an essay to an educated reader to discuss the effects of parents posting school issues on social media and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "context_vi": "Trong những năm gần đây, mạng xã hội đã trở thành nền tảng phổ biến để phụ huynh chia sẻ quan điểm và thảo luận các vấn đề liên quan đến giáo dục của con em mình. Khi vấn đề phát sinh ở trường, một số phụ huynh chọn đăng tải lo ngại của mình lên các trang mạng xã hội thay vì trao đổi trực tiếp với giáo viên hoặc ban giám hiệu. Xu hướng này đã thu hút sự chú ý lớn vì nó có thể ảnh hưởng đến học sinh, gia đình, nhà trường và cộng đồng rộng lớn hơn.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những tác động của việc phụ huynh đăng tải các vấn đề ở trường lên mạng xã hội và đề xuất các giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "public complaints on social media and damage to teachers' reputations and professional credibility",
+            "vi": "những lời phàn nàn công khai trên mạng xã hội và tổn hại đến danh tiếng cùng uy tín nghề nghiệp của giáo viên"
+          },
+          {
+            "en": "putting psychological pressure on students and making them feel embarrassed or worried",
+            "vi": "gây áp lực tâm lý lên học sinh và khiến các em cảm thấy xấu hổ hoặc lo lắng"
+          },
+          {
+            "en": "public arguments between parents and teachers and the loss of mutual trust",
+            "vi": "những cuộc tranh cãi công khai giữa phụ huynh và giáo viên cùng sự mất lòng tin lẫn nhau"
+          },
+          {
+            "en": "presenting one side of the story and spreading unverified information online",
+            "vi": "chỉ trình bày một phía của câu chuyện và lan truyền thông tin chưa được xác minh trên mạng"
+          },
+          {
+            "en": "prioritising direct communication and private meetings with teachers and school administrators",
+            "vi": "ưu tiên trao đổi trực tiếp và các buổi gặp riêng với giáo viên và ban giám hiệu"
+          },
+          {
+            "en": "establishing official complaint channels and responding promptly, fairly, and transparently",
+            "vi": "thiết lập các kênh tiếp nhận khiếu nại chính thức và phản hồi nhanh chóng, công bằng, minh bạch"
+          },
+          {
+            "en": "raising parents' awareness, using social media responsibly, and protecting students' privacy",
+            "vi": "nâng cao nhận thức của phụ huynh, sử dụng mạng xã hội có trách nhiệm và bảo vệ quyền riêng tư của học sinh"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ẢNH HƯỞNG 01: LÀM TỔN HẠI DANH TIẾNG CỦA GIÁO VIÊN (DAMAGE TO TEACHERS' REPUTATIONS)",
+                "point_en": "Parents posting complaints on social media can damage teachers' reputations.",
+                "point_vi": "Việc phụ huynh đăng những lời phàn nàn lên mạng xã hội có thể làm tổn hại danh tiếng của giáo viên.",
+                "point_collocations": [
+                  {
+                    "en": "public complaints",
+                    "vi": "những lời phàn nàn công khai"
+                  },
+                  {
+                    "en": "teachers' reputations",
+                    "vi": "danh tiếng của giáo viên"
+                  }
+                ],
+                "evidence_en": "Negative information can spread widely and cause people to judge teachers unfairly.",
+                "evidence_vi": "Những thông tin tiêu cực có thể lan truyền rộng rãi và khiến nhiều người đánh giá giáo viên một cách thiếu công bằng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "teachers' reputations",
+                      "vi": "danh tiếng của giáo viên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN HỌC SINH (NEGATIVE EFFECTS ON STUDENTS)",
+                "point_en": "Parents publicly discussing school problems can put psychological pressure on students.",
+                "point_vi": "Việc cha mẹ công khai các vấn đề ở trường có thể gây áp lực tâm lý cho học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
+                  }
+                ],
+                "evidence_en": "Students may feel embarrassed or worried when their classmates learn about their personal problems.",
+                "evidence_vi": "Học sinh có thể cảm thấy xấu hổ hoặc lo lắng khi bạn bè biết về những vấn đề cá nhân của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel embarrassed",
+                      "vi": "cảm thấy xấu hổ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: MÂU THUẪN GIỮA PHỤ HUYNH VÀ GIÁO VIÊN (CONFLICTS BETWEEN PARENTS AND TEACHERS)",
+                "point_en": "Discussing problems on social media can increase conflicts between parents and teachers.",
+                "point_vi": "Việc giải quyết vấn đề trên mạng xã hội có thể làm gia tăng mâu thuẫn giữa phụ huynh và giáo viên.",
+                "point_collocations": [
+                  {
+                    "en": "public arguments",
+                    "vi": "những cuộc tranh cãi công khai"
+                  }
+                ],
+                "evidence_en": "Critical comments can make both sides angry and make cooperation more difficult.",
+                "evidence_vi": "Những lời bình luận mang tính chỉ trích có thể khiến hai bên trở nên tức giận và khó hợp tác với nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "lose trust in each other",
+                      "vi": "mất lòng tin lẫn nhau"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LAN TRUYỀN THÔNG TIN SAI LỆCH (SPREAD OF MISINFORMATION)",
+                "point_en": "Posting school issues on social media can lead to the spread of misinformation.",
+                "point_vi": "Việc đăng tải các vấn đề ở trường lên mạng xã hội có thể dẫn đến sự lan truyền thông tin sai lệch.",
+                "point_collocations": [
+                  {
+                    "en": "post school issues on social media",
+                    "vi": "đăng tải vấn đề ở trường lên mạng xã hội"
+                  },
+                  {
+                    "en": "spread misinformation",
+                    "vi": "lan truyền thông tin sai lệch"
+                  }
+                ],
+                "evidence_en": "Some parents share information from their personal perspectives without checking all the facts.",
+                "evidence_vi": "Một số phụ huynh chỉ chia sẻ thông tin từ góc nhìn cá nhân mà chưa kiểm chứng đầy đủ sự việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unverified information",
+                      "vi": "thông tin chưa được xác minh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: LÀM TỔN HẠI DANH TIẾNG CỦA NHÀ TRƯỜNG (DAMAGE TO SCHOOLS' REPUTATIONS)",
+                "point_en": "Negative posts on social media can damage a school's image.",
+                "point_vi": "Những bài đăng tiêu cực trên mạng xã hội có thể làm ảnh hưởng đến hình ảnh của nhà trường.",
+                "point_collocations": [
+                  {
+                    "en": "harm a school's reputation",
+                    "vi": "làm tổn hại danh tiếng nhà trường"
+                  }
+                ],
+                "evidence_en": "Parents and prospective students may lose trust in a school after reading negative information.",
+                "evidence_vi": "Phụ huynh và học sinh tiềm năng có thể mất niềm tin vào nhà trường khi đọc những thông tin tiêu cực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harm a school's reputation",
+                      "vi": "làm tổn hại danh tiếng nhà trường"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: KHUYẾN KHÍCH TRAO ĐỔI TRỰC TIẾP (ENCOURAGE DIRECT COMMUNICATION)",
+                "point_en": "Parents should communicate directly with teachers when problems arise about their children's education.",
+                "point_vi": "Phụ huynh nên trao đổi trực tiếp với giáo viên khi có vấn đề liên quan đến việc học tập của con.",
+                "point_collocations": [
+                  {
+                    "en": "direct communication",
+                    "vi": "trao đổi trực tiếp"
+                  }
+                ],
+                "evidence_en": "This approach helps both sides understand the situation and find suitable solutions without having public arguments on social media.",
+                "evidence_vi": "Cách này giúp hai bên hiểu rõ sự việc và tìm ra giải pháp phù hợp mà không cần công khai tranh cãi trên mạng xã hội.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public arguments",
+                      "vi": "những cuộc tranh cãi công khai"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THIẾT LẬP CÁC KÊNH TIẾP NHẬN KHIẾU NẠI CHÍNH THỨC (ESTABLISH OFFICIAL COMPLAINT CHANNELS)",
+                "point_en": "Schools should establish official channels for parents to report educational concerns.",
+                "point_vi": "Nhà trường nên thiết lập các kênh chính thức để phụ huynh phản ánh những vấn đề liên quan đến giáo dục.",
+                "point_collocations": [
+                  {
+                    "en": "official complaint channels",
+                    "vi": "các kênh tiếp nhận khiếu nại chính thức"
+                  }
+                ],
+                "evidence_en": "Parents can send emails or formal complaints to school administrators to receive assistance.",
+                "evidence_vi": "Phụ huynh có thể gửi email hoặc đơn khiếu nại đến ban giám hiệu để được hỗ trợ giải quyết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "school administrators",
+                      "vi": "ban giám hiệu, người quản lý nhà trường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: NÂNG CAO NHẬN THỨC CỦA PHỤ HUYNH VỀ SỬ DỤNG MẠNG XÃ HỘI CÓ TRÁCH NHIỆM (RAISE PARENTS' AWARENESS)",
+                "point_en": "Parents' awareness of responsible social media use should be increased.",
+                "point_vi": "Cần nâng cao nhận thức của phụ huynh về việc sử dụng mạng xã hội một cách có trách nhiệm.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "use social media responsibly",
+                    "vi": "sử dụng mạng xã hội có trách nhiệm"
+                  }
+                ],
+                "evidence_en": "Workshops and guidance programmes can help them understand the consequences of sharing unverified information.",
+                "evidence_vi": "Các buổi hội thảo và chương trình hướng dẫn có thể giúp họ hiểu rõ hậu quả của việc chia sẻ thông tin chưa được xác minh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unverified information",
+                      "vi": "thông tin chưa được xác minh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHẢN HỒI KHIẾU NẠI NHANH CHÓNG VÀ MINH BẠCH (RESPOND TO COMPLAINTS PROMPTLY AND TRANSPARENTLY)",
+                "point_en": "Schools should respond promptly and transparently when parents raise legitimate concerns.",
+                "point_vi": "Nhà trường cần phản hồi nhanh chóng và minh bạch khi phụ huynh đưa ra những phản ánh chính đáng.",
+                "point_collocations": [
+                  {
+                    "en": "respond promptly",
+                    "vi": "phản hồi nhanh chóng"
+                  }
+                ],
+                "evidence_en": "Clear explanations and necessary information help parents understand how the school handles problems.",
+                "evidence_vi": "Việc giải thích rõ ràng và cung cấp thông tin cần thiết giúp phụ huynh hiểu cách nhà trường xử lý vấn đề.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "handle complaints",
+                      "vi": "xử lý khiếu nại"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: BẢO VỆ QUYỀN RIÊNG TƯ CỦA HỌC SINH (PROTECT STUDENTS' PRIVACY)",
+                "point_en": "Parents should respect students' privacy when sharing information on social media.",
+                "point_vi": "Phụ huynh cần tôn trọng quyền riêng tư của học sinh khi chia sẻ thông tin trên mạng xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "protect students' privacy",
+                    "vi": "bảo vệ quyền riêng tư của học sinh"
+                  }
+                ],
+                "evidence_en": "They should not post students' photos, names, or personal information without appropriate consent.",
+                "evidence_vi": "Họ không nên đăng hình ảnh, tên tuổi hoặc thông tin cá nhân của học sinh khi chưa có sự đồng ý phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal information",
+                      "vi": "thông tin cá nhân"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ẢNH HƯỞNG 01: LÀM TỔN HẠI DANH TIẾNG CỦA GIÁO VIÊN (DAMAGE TO TEACHERS' REPUTATIONS)",
+                "point_en": "Parents publicly complaining on social media can damage teachers' reputations and professional credibility.",
+                "point_vi": "Việc phụ huynh công khai phàn nàn trên mạng xã hội có thể làm tổn hại danh tiếng và uy tín nghề nghiệp của giáo viên.",
+                "point_collocations": [
+                  {
+                    "en": "teachers' reputations",
+                    "vi": "danh tiếng của giáo viên"
+                  },
+                  {
+                    "en": "professional credibility",
+                    "vi": "uy tín nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Negative comments or accusations can spread quickly on social media.\nSome people may form a negative impression of teachers before learning all the facts.",
+                "evidence_vi": "Những lời chỉ trích hoặc cáo buộc tiêu cực có thể lan truyền nhanh chóng trên mạng xã hội.\nMột số người có thể hình thành ấn tượng xấu về giáo viên trước khi tìm hiểu đầy đủ sự việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public complaints",
+                      "vi": "những lời phàn nàn công khai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "teachers' reputations",
+                      "vi": "danh tiếng của giáo viên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 02: ẢNH HƯỞNG TIÊU CỰC ĐẾN HỌC SINH (NEGATIVE EFFECTS ON STUDENTS)",
+                "point_en": "Parents posting school issues on social media can negatively affect students' mental well-being and relationships.",
+                "point_vi": "Việc phụ huynh đưa các vấn đề ở trường lên mạng xã hội có thể ảnh hưởng tiêu cực đến tâm lý và các mối quan hệ của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "post school issues on social media",
+                    "vi": "đăng tải vấn đề ở trường lên mạng xã hội"
+                  },
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
+                  }
+                ],
+                "evidence_en": "Students may feel embarrassed, worried, or hurt when their personal problems become public.\nThey may also be teased or excluded by classmates after this information spreads.",
+                "evidence_vi": "Học sinh có thể cảm thấy xấu hổ, lo lắng hoặc bị tổn thương khi những vấn đề cá nhân bị công khai.\nCác em cũng có thể bị bạn bè trêu chọc hoặc xa lánh sau khi những thông tin này lan truyền.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel embarrassed",
+                      "vi": "cảm thấy xấu hổ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "be teased by classmates",
+                      "vi": "bị bạn bè trêu chọc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 03: MÂU THUẪN GIỮA PHỤ HUYNH VÀ GIÁO VIÊN (CONFLICTS BETWEEN PARENTS AND TEACHERS)",
+                "point_en": "Public arguments on social media can weaken relationships between parents and teachers.",
+                "point_vi": "Việc công khai tranh cãi trên mạng xã hội có thể làm suy yếu mối quan hệ giữa phụ huynh và giáo viên.",
+                "point_collocations": [
+                  {
+                    "en": "public arguments",
+                    "vi": "những cuộc tranh cãi công khai"
+                  }
+                ],
+                "evidence_en": "Teachers may feel offended when parents post public criticism.\nParents and teachers may lose trust in each other, so it becomes more difficult to discuss students' academic progress.",
+                "evidence_vi": "Giáo viên có thể cảm thấy bị xúc phạm khi phụ huynh đăng tải những lời chỉ trích công khai.\nPhụ huynh và giáo viên có thể mất lòng tin lẫn nhau nên việc trao đổi về tình hình học tập của học sinh trở nên khó khăn hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "public complaints",
+                      "vi": "những lời phàn nàn công khai"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose trust in each other",
+                      "vi": "mất lòng tin lẫn nhau"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 04: LAN TRUYỀN THÔNG TIN SAI LỆCH (SPREAD OF MISINFORMATION)",
+                "point_en": "Publicly discussing school issues on social media can cause misinformation to spread within the community.",
+                "point_vi": "Việc công khai các vấn đề ở trường trên mạng xã hội có thể khiến thông tin sai lệch lan truyền trong cộng đồng.",
+                "point_collocations": [
+                  {
+                    "en": "spread misinformation",
+                    "vi": "lan truyền thông tin sai lệch"
+                  }
+                ],
+                "evidence_en": "Some parents may present only one side of the story without considering the views of teachers or school administrators.\nOther users may share unverified information, so misunderstandings become even more serious.",
+                "evidence_vi": "Một số phụ huynh có thể chỉ trình bày một phía của câu chuyện mà không tìm hiểu quan điểm của giáo viên hoặc nhà trường.\nNhững người dùng khác có thể chia sẻ lại thông tin chưa được xác minh nên sự hiểu lầm ngày càng nghiêm trọng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "present one side of the story",
+                      "vi": "chỉ trình bày một phía của câu chuyện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unverified information",
+                      "vi": "thông tin chưa được xác minh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ẢNH HƯỞNG 05: LÀM TỔN HẠI DANH TIẾNG CỦA NHÀ TRƯỜNG (DAMAGE TO SCHOOLS' REPUTATIONS)",
+                "point_en": "Public disputes on social media can harm a school's reputation and public image.",
+                "point_vi": "Những tranh cãi công khai trên mạng xã hội có thể làm suy giảm uy tín và hình ảnh của nhà trường.",
+                "point_collocations": [
+                  {
+                    "en": "harm a school's reputation",
+                    "vi": "làm tổn hại danh tiếng nhà trường"
+                  }
+                ],
+                "evidence_en": "Negative posts may cause the community to question the quality of teaching and school management.\nThis may make some parents reluctant to enrol their children at the school.",
+                "evidence_vi": "Các bài đăng tiêu cực có thể khiến cộng đồng nghi ngờ chất lượng giảng dạy và công tác quản lý của nhà trường.\nĐiều này có thể khiến một số phụ huynh ngần ngại đăng ký cho con theo học tại trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harm a school's reputation",
+                      "vi": "làm tổn hại danh tiếng nhà trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "school administrators",
+                      "vi": "ban giám hiệu, người quản lý nhà trường"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: KHUYẾN KHÍCH TRAO ĐỔI TRỰC TIẾP (ENCOURAGE DIRECT COMMUNICATION)",
+                "point_en": "Parents should prioritise direct communication with teachers instead of posting complaints on social media.",
+                "point_vi": "Phụ huynh nên ưu tiên trao đổi trực tiếp với giáo viên thay vì đăng tải những lời phàn nàn lên mạng xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "direct communication",
+                    "vi": "trao đổi trực tiếp"
+                  }
+                ],
+                "evidence_en": "Private meetings or discussions allow parents and teachers to express their views clearly.\nBoth sides can identify the causes of the problem and agree on suitable solutions.",
+                "evidence_vi": "Các cuộc gặp mặt hoặc trao đổi riêng giúp phụ huynh và giáo viên chia sẻ quan điểm một cách rõ ràng.\nHai bên có thể cùng tìm hiểu nguyên nhân của vấn đề và thống nhất cách giải quyết phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "direct communication",
+                      "vi": "trao đổi trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "handle complaints",
+                      "vi": "xử lý khiếu nại"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: THIẾT LẬP CÁC KÊNH TIẾP NHẬN KHIẾU NẠI CHÍNH THỨC (ESTABLISH OFFICIAL COMPLAINT CHANNELS)",
+                "point_en": "Schools should establish official channels for receiving and handling complaints to reduce parents' use of social media for public disputes.",
+                "point_vi": "Nhà trường cần xây dựng các kênh tiếp nhận và xử lý phản ánh chính thức để hạn chế việc phụ huynh đưa tranh chấp lên mạng xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "official complaint channels",
+                    "vi": "các kênh tiếp nhận khiếu nại chính thức"
+                  },
+                  {
+                    "en": "handle complaints",
+                    "vi": "xử lý khiếu nại"
+                  }
+                ],
+                "evidence_en": "Parents can send emails, complete complaint forms, or arrange meetings with school administrators.\nSchools should respond within a reasonable period so parents feel their concerns are being heard.",
+                "evidence_vi": "Phụ huynh có thể gửi email, điền biểu mẫu phản ánh hoặc đặt lịch gặp ban giám hiệu.\nNhà trường cần phản hồi trong thời gian hợp lý để phụ huynh cảm thấy ý kiến của họ được lắng nghe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "school administrators",
+                      "vi": "ban giám hiệu, người quản lý nhà trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "respond promptly",
+                      "vi": "phản hồi nhanh chóng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: NÂNG CAO NHẬN THỨC CỦA PHỤ HUYNH VỀ SỬ DỤNG MẠNG XÃ HỘI CÓ TRÁCH NHIỆM (RAISE PARENTS' AWARENESS)",
+                "point_en": "Schools should raise parents' awareness of the risks of publicly posting school issues on social media.",
+                "point_vi": "Nhà trường cần nâng cao nhận thức của phụ huynh về những rủi ro khi công khai các vấn đề ở trường trên mạng xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng"
+                  },
+                  {
+                    "en": "use social media responsibly",
+                    "vi": "sử dụng mạng xã hội có trách nhiệm"
+                  }
+                ],
+                "evidence_en": "Workshops can help parents understand that negative posts can harm students, teachers, and schools.\nParents should check information and consider the consequences before sharing content about other people.",
+                "evidence_vi": "Các buổi hội thảo có thể giúp phụ huynh hiểu rằng những bài đăng tiêu cực có thể gây tổn hại đến học sinh, giáo viên và nhà trường.\nPhụ huynh cần kiểm tra thông tin và cân nhắc hậu quả trước khi chia sẻ nội dung liên quan đến người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "use social media responsibly",
+                      "vi": "sử dụng mạng xã hội có trách nhiệm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unverified information",
+                      "vi": "thông tin chưa được xác minh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: PHẢN HỒI KHIẾU NẠI NHANH CHÓNG VÀ MINH BẠCH (RESPOND TO COMPLAINTS PROMPTLY AND TRANSPARENTLY)",
+                "point_en": "School administrators should handle parents' complaints promptly, fairly, and transparently.",
+                "point_vi": "Ban giám hiệu cần xử lý các phản ánh của phụ huynh một cách nhanh chóng, công bằng và minh bạch.",
+                "point_collocations": [
+                  {
+                    "en": "handle complaints",
+                    "vi": "xử lý khiếu nại"
+                  },
+                  {
+                    "en": "respond promptly",
+                    "vi": "phản hồi nhanh chóng"
+                  }
+                ],
+                "evidence_en": "Schools should collect information from all relevant parties before reaching a conclusion.\nClear explanations of the outcomes help parents feel more confident and reduce the need to make disputes public.",
+                "evidence_vi": "Nhà trường cần tìm hiểu thông tin từ tất cả các bên liên quan trước khi đưa ra kết luận.\nViệc giải thích rõ ràng về kết quả xử lý giúp phụ huynh cảm thấy tin tưởng và giảm nhu cầu công khai tranh chấp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "school administrators",
+                      "vi": "ban giám hiệu, người quản lý nhà trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "direct communication",
+                      "vi": "trao đổi trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: BẢO VỆ QUYỀN RIÊNG TƯ CỦA HỌC SINH (PROTECT STUDENTS' PRIVACY)",
+                "point_en": "Parents and schools should protect students' personal information when dealing with educational issues.",
+                "point_vi": "Phụ huynh và nhà trường cần bảo vệ thông tin cá nhân của học sinh khi giải quyết các vấn đề liên quan đến giáo dục.",
+                "point_collocations": [
+                  {
+                    "en": "protect students' privacy",
+                    "vi": "bảo vệ quyền riêng tư của học sinh"
+                  },
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân"
+                  }
+                ],
+                "evidence_en": "Parents should avoid posting students' photos, names, or sensitive details on social media.\nSchools should apply confidentiality rules to prevent the disclosure of students' records and personal issues.",
+                "evidence_vi": "Phụ huynh nên tránh đăng tải hình ảnh, tên tuổi hoặc những chi tiết nhạy cảm về học sinh lên mạng xã hội.\nNhà trường cần áp dụng các quy định bảo mật thông tin để ngăn chặn việc tiết lộ hồ sơ và vấn đề cá nhân của học sinh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "personal information",
+                      "vi": "thông tin cá nhân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "confidentiality rules",
+                      "vi": "các quy định về bảo mật thông tin"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "post school issues on social media",
+              "vi": "đăng tải vấn đề ở trường lên mạng xã hội",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "public complaints",
+              "vi": "những lời phàn nàn công khai",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "teachers' reputations",
+              "vi": "danh tiếng của giáo viên",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "professional credibility",
+              "vi": "uy tín nghề nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "psychological pressure",
+              "vi": "áp lực tâm lý",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "feel embarrassed",
+              "vi": "cảm thấy xấu hổ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "be teased by classmates",
+              "vi": "bị bạn bè trêu chọc",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "public arguments",
+              "vi": "những cuộc tranh cãi công khai",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "lose trust in each other",
+              "vi": "mất lòng tin lẫn nhau",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "spread misinformation",
+              "vi": "lan truyền thông tin sai lệch",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "direct communication",
+              "vi": "trao đổi trực tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "official complaint channels",
+              "vi": "các kênh tiếp nhận khiếu nại chính thức",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "school administrators",
+              "vi": "ban giám hiệu, người quản lý nhà trường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "raise public awareness",
+              "vi": "nâng cao nhận thức cộng đồng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "use social media responsibly",
+              "vi": "sử dụng mạng xã hội có trách nhiệm",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "respond promptly",
+              "vi": "phản hồi nhanh chóng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "handle complaints",
+              "vi": "xử lý khiếu nại",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "protect students' privacy",
+              "vi": "bảo vệ quyền riêng tư của học sinh",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "personal information",
+              "vi": "thông tin cá nhân",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "confidentiality rules",
+              "vi": "các quy định về bảo mật thông tin",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Cha mẹ đăng vấn đề học đường lên mạng xã hội (Parents Posting School Issues on Social Media)",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt thực chiến B1–B2 giúp bạn phân tích tác động tiêu cực của việc đăng vấn đề học đường lên mạng xã hội và đề xuất giải pháp giao tiếp, xử lý khiếu nại và bảo mật thông tin học sinh.",
+            "single_words": [
+              {
+                "word": "reputation",
+                "ipa": "/ˌrep.jəˈteɪ.ʃən/",
+                "pos": "n",
+                "vi": "danh tiếng, uy tín",
+                "level": "B1, B2",
+                "example_en": "Unfair complaints on social media can seriously harm a teacher's reputation.",
+                "example_vi": "Những lời phàn nàn thiếu công bằng trên mạng xã hội có thể làm tổn hại nghiêm trọng danh tiếng của giáo viên."
+              },
+              {
+                "word": "credibility",
+                "ipa": "/ˌkred.əˈbɪl.ə.ti/",
+                "pos": "n",
+                "vi": "sự đáng tin cậy, uy tín",
+                "level": "B1, B2",
+                "example_en": "Public accusations without evidence can damage a school's credibility.",
+                "example_vi": "Những cáo buộc công khai thiếu bằng chứng có thể làm tổn hại uy tín của nhà trường."
+              },
+              {
+                "word": "accusation",
+                "ipa": "/ˌæk.jəˈzeɪ.ʃən/",
+                "pos": "n",
+                "vi": "lời cáo buộc",
+                "level": "B1, B2",
+                "example_en": "People should check all the facts before sharing serious accusations online.",
+                "example_vi": "Mọi người nên kiểm tra đầy đủ sự việc trước khi chia sẻ các lời cáo buộc nghiêm trọng lên mạng."
+              },
+              {
+                "word": "embarrassed",
+                "ipa": "/ɪmˈbær.əst/",
+                "pos": "adj",
+                "vi": "xấu hổ, ngượng ngùng",
+                "level": "B1, B2",
+                "example_en": "Students often feel embarrassed when parents share their personal mistakes online.",
+                "example_vi": "Học sinh thường cảm thấy xấu hổ khi cha mẹ chia sẻ những lỗi lầm cá nhân của các em lên mạng."
+              },
+              {
+                "word": "tease",
+                "ipa": "/tiːz/",
+                "pos": "v",
+                "vi": "trêu chọc",
+                "level": "B1, B2",
+                "example_en": "Children may be teased by classmates after private school incidents go viral.",
+                "example_vi": "Trẻ em có thể bị bạn cùng lớp trêu chọc sau khi các sự việc riêng tư ở trường lan truyền."
+              },
+              {
+                "word": "offended",
+                "ipa": "/əˈfen.dɪd/",
+                "pos": "adj",
+                "vi": "bị xúc phạm, tổn thương",
+                "level": "B1, B2",
+                "example_en": "Teachers may feel deeply offended when parents criticise them in public posts.",
+                "example_vi": "Giáo viên có thể cảm thấy bị xúc phạm sâu sắc khi phụ huynh chỉ trích họ trong các bài đăng công khai."
+              },
+              {
+                "word": "misinformation",
+                "ipa": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+                "pos": "n",
+                "vi": "thông tin sai lệch",
+                "level": "B1, B2",
+                "example_en": "One-sided stories on social networks often spread misinformation very quickly.",
+                "example_vi": "Những câu chuyện một chiều trên mạng xã hội thường lan truyền thông tin sai lệch rất nhanh."
+              },
+              {
+                "word": "unverified",
+                "ipa": "/ˌʌnˈver.ɪ.faɪd/",
+                "pos": "adj",
+                "vi": "chưa được xác minh",
+                "level": "B1, B2",
+                "example_en": "Sharing unverified claims can cause unnecessary panic among other parents.",
+                "example_vi": "Chia sẻ những thông tin chưa được xác minh có thể gây hoang mang không đáng có cho các phụ huynh khác."
+              },
+              {
+                "word": "dispute",
+                "ipa": "/dɪˈspjuːt/",
+                "pos": "n",
+                "vi": "tranh chấp, tranh cãi",
+                "level": "B1, B2",
+                "example_en": "School disputes should be solved through private meetings rather than online posts.",
+                "example_vi": "Các tranh chấp ở trường nên được giải quyết qua các buổi gặp riêng thay vì bài đăng trên mạng."
+              },
+              {
+                "word": "administrator",
+                "ipa": "/ədˈmɪn.ɪ.streɪ.tər/",
+                "pos": "n",
+                "vi": "người quản lý, ban giám hiệu",
+                "level": "B1, B2",
+                "example_en": "Parents can arrange a meeting with school administrators to discuss serious issues.",
+                "example_vi": "Phụ huynh có thể đặt lịch gặp ban giám hiệu nhà trường để trao đổi các vấn đề nghiêm trọng."
+              },
+              {
+                "word": "prioritise",
+                "ipa": "/praɪˈɒr.ə.taɪz/",
+                "pos": "v",
+                "vi": "ưu tiên",
+                "level": "B1, B2",
+                "example_en": "Families should prioritise direct and polite communication with class teachers.",
+                "example_vi": "Các gia đình nên ưu tiên việc trao đổi trực tiếp và lịch sự với giáo viên đứng lớp."
+              },
+              {
+                "word": "transparent",
+                "ipa": "/trænˈspær.ənt/",
+                "pos": "adj",
+                "vi": "minh bạch, rõ ràng",
+                "level": "B1, B2",
+                "example_en": "A fair and transparent investigation builds strong trust between parents and schools.",
+                "example_vi": "Một quy trình kiểm tra công bằng và minh bạch xây dựng niềm tin vững chắc giữa phụ huynh và nhà trường."
+              },
+              {
+                "word": "consent",
+                "ipa": "/kənˈsent/",
+                "pos": "n",
+                "vi": "sự đồng ý, chấp thuận",
+                "level": "B1, B2",
+                "example_en": "Adults should never publish children's names or photos online without consent.",
+                "example_vi": "Người lớn không bao giờ nên đăng tên hoặc ảnh của trẻ em lên mạng khi chưa có sự đồng ý."
+              },
+              {
+                "word": "confidentiality",
+                "ipa": "/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/",
+                "pos": "n",
+                "vi": "tính bảo mật",
+                "level": "B1, B2",
+                "example_en": "Strict confidentiality protects students' academic records and personal details.",
+                "example_vi": "Tính bảo mật nghiêm ngặt bảo vệ hồ sơ học tập và thông tin cá nhân của học sinh."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Ảnh hưởng Tiêu cực khi Đăng Vấn đề Học đường lên Mạng xã hội (Negative Effects)",
+                "icon": "📱",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "post school issues on social media",
+                    "vi": "đăng tải vấn đề ở trường lên mạng xã hội",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Some parents choose to post school issues on social media instead of calling the teacher.",
+                    "example_vi": "Một số phụ huynh chọn đăng tải vấn đề ở trường lên mạng xã hội thay vì gọi điện cho giáo viên."
+                  },
+                  {
+                    "en": "public complaints",
+                    "vi": "những lời phàn nàn công khai",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public complaints online can quickly attract harsh comments from strangers.",
+                    "example_vi": "Những lời phàn nàn công khai trên mạng có thể nhanh chóng thu hút các bình luận gay gắt từ người lạ."
+                  },
+                  {
+                    "en": "teachers' reputations",
+                    "vi": "danh tiếng của giáo viên",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Unfair online posts can seriously harm teachers' reputations in the community.",
+                    "example_vi": "Những bài đăng thiếu công bằng trên mạng có thể làm tổn hại nghiêm trọng danh tiếng của giáo viên trong cộng đồng."
+                  },
+                  {
+                    "en": "professional credibility",
+                    "vi": "uy tín nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Once rumours spread online, it is very hard for teachers to rebuild their professional credibility.",
+                    "example_vi": "Một khi tin đồn lan truyền trên mạng, giáo viên rất khó gây dựng lại uy tín nghề nghiệp của mình."
+                  },
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Online conflicts between adults often put heavy psychological pressure on young students.",
+                    "example_vi": "Các mâu thuẫn trực tuyến giữa người lớn thường đặt áp lực tâm lý nặng nề lên học sinh nhỏ tuổi."
+                  },
+                  {
+                    "en": "feel embarrassed",
+                    "vi": "cảm thấy xấu hổ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Teenagers may feel embarrassed when their classmates read private posts about their school life.",
+                    "example_vi": "Thanh thiếu niên có thể cảm thấy xấu hổ khi bạn cùng lớp đọc những bài đăng riêng tư về chuyện ở trường của mình."
+                  },
+                  {
+                    "en": "be teased by classmates",
+                    "vi": "bị bạn bè trêu chọc",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Students can easily be teased by classmates if parents share sensitive school incidents online.",
+                    "example_vi": "Học sinh có thể dễ dàng bị bạn bè trêu chọc nếu cha mẹ chia sẻ những sự việc nhạy cảm ở trường lên mạng."
+                  },
+                  {
+                    "en": "public arguments",
+                    "vi": "những cuộc tranh cãi công khai",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public arguments on Facebook rarely solve classroom problems and only increase anger.",
+                    "example_vi": "Những cuộc tranh cãi công khai trên Facebook hiếm khi giải quyết được vấn đề lớp học mà chỉ làm tăng sự tức giận."
+                  },
+                  {
+                    "en": "lose trust in each other",
+                    "vi": "mất lòng tin lẫn nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "When parents and teachers lose trust in each other, students suffer the most.",
+                    "example_vi": "Khi phụ huynh và giáo viên mất lòng tin lẫn nhau, học sinh là người chịu thiệt thòi nhất."
+                  },
+                  {
+                    "en": "spread misinformation",
+                    "vi": "lan truyền thông tin sai lệch",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Angry social media posts can spread misinformation across an entire town within hours.",
+                    "example_vi": "Những bài đăng giận dữ trên mạng xã hội có thể lan truyền thông tin sai lệch khắp cả thị trấn chỉ trong vài giờ."
+                  },
+                  {
+                    "en": "unverified information",
+                    "vi": "thông tin chưa được xác minh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many users forward unverified information without knowing the real cause of a school incident.",
+                    "example_vi": "Nhiều người dùng chia sẻ lại thông tin chưa được xác minh mà không biết nguyên nhân thực sự của sự việc ở trường."
+                  },
+                  {
+                    "en": "present one side of the story",
+                    "vi": "chỉ trình bày một phía của câu chuyện",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Emotional posts often present one side of the story and ignore the teacher's explanation.",
+                    "example_vi": "Những bài đăng cảm tính thường chỉ trình bày một phía của câu chuyện và bỏ qua lời giải thích của giáo viên."
+                  },
+                  {
+                    "en": "harm a school's reputation",
+                    "vi": "làm tổn hại danh tiếng nhà trường",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Repeated online disputes can harm a school's reputation and discourage new enrolments.",
+                    "example_vi": "Những tranh cãi trực tuyến lặp đi lặp lại có thể làm tổn hại danh tiếng nhà trường và khiến phụ huynh ngần ngại đăng ký học."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Giải pháp Giao tiếp, Xử lý Khiếu nại & Bảo mật (Solutions & Privacy)",
+                "icon": "🤝",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "direct communication",
+                    "vi": "trao đổi trực tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Direct communication between parents and teachers solves most classroom misunderstandings quickly.",
+                    "example_vi": "Trao đổi trực tiếp giữa phụ huynh và giáo viên giải quyết nhanh chóng hầu hết các hiểu lầm trong lớp học."
+                  },
+                  {
+                    "en": "official complaint channels",
+                    "vi": "các kênh tiếp nhận khiếu nại chính thức",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools should set up official complaint channels such as email hotlines and feedback forms.",
+                    "example_vi": "Nhà trường nên thiết lập các kênh tiếp nhận khiếu nại chính thức như đường dây email và biểu mẫu phản hồi."
+                  },
+                  {
+                    "en": "school administrators",
+                    "vi": "ban giám hiệu, người quản lý nhà trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "School administrators should listen carefully to both parents and teachers before making decisions.",
+                    "example_vi": "Ban giám hiệu nhà trường nên lắng nghe kỹ cả phụ huynh và giáo viên trước khi đưa ra quyết định."
+                  },
+                  {
+                    "en": "raise public awareness",
+                    "vi": "nâng cao nhận thức cộng đồng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Workshops and talks can raise public awareness about respectful communication in education.",
+                    "example_vi": "Các buổi hội thảo và trò chuyện có thể nâng cao nhận thức cộng đồng về giao tiếp tôn trọng trong giáo dục."
+                  },
+                  {
+                    "en": "use social media responsibly",
+                    "vi": "sử dụng mạng xã hội có trách nhiệm",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Adults should set a good example for children and use social media responsibly.",
+                    "example_vi": "Người lớn nên làm gương tốt cho trẻ em và sử dụng mạng xã hội có trách nhiệm."
+                  },
+                  {
+                    "en": "respond promptly",
+                    "vi": "phản hồi nhanh chóng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "When schools respond promptly to parent emails, families feel respected and supported.",
+                    "example_vi": "Khi nhà trường phản hồi nhanh chóng các email của phụ huynh, gia đình cảm thấy được tôn trọng và hỗ trợ."
+                  },
+                  {
+                    "en": "handle complaints",
+                    "vi": "xử lý khiếu nại",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Principals need clear and fair procedures to handle complaints from families.",
+                    "example_vi": "Hiệu trưởng cần có quy trình rõ ràng và công bằng để xử lý khiếu nại từ các gia đình."
+                  },
+                  {
+                    "en": "protect students' privacy",
+                    "vi": "bảo vệ quyền riêng tư của học sinh",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Both parents and schools have a duty to protect students' privacy online and offline.",
+                    "example_vi": "Cả phụ huynh và nhà trường đều có trách nhiệm bảo vệ quyền riêng tư của học sinh trên mạng lẫn ngoài đời."
+                  },
+                  {
+                    "en": "personal information",
+                    "vi": "thông tin cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Parents should never post students' photos, names, or personal information in public groups.",
+                    "example_vi": "Phụ huynh không bao giờ nên đăng ảnh, tên tuổi hoặc thông tin cá nhân của học sinh trong các nhóm công khai."
+                  },
+                  {
+                    "en": "confidentiality rules",
+                    "vi": "các quy định về bảo mật thông tin",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools must enforce strict confidentiality rules to keep student records safe.",
+                    "example_vi": "Nhà trường phải thực thi nghiêm các quy định về bảo mật thông tin để giữ an toàn cho hồ sơ học sinh."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>parents posting school issues on social media</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main effects and suggest possible solutions.</strong>\n\nThis issue can lead to several negative effects. <strong>One serious impact is that</strong> <strong><em>parents posting complaints on social media can damage teachers' reputations</em></strong>. Negative information can spread widely and cause people to judge teachers unfairly. <strong>Another consequence is that</strong> <strong><em>parents publicly discussing school problems can put psychological pressure on students</em></strong>. Students may feel embarrassed or worried when their classmates learn about their personal problems. <strong>A further problem is that</strong> <strong><em>posting school issues on social media can lead to the spread of misinformation</em></strong>. Some parents share information from their personal perspectives without checking all the facts.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>encourage direct communication between parents and teachers when school problems arise</em></strong>. This approach helps both sides understand the situation and find suitable solutions without having public arguments on social media. <strong>Another possible measure is to</strong> <strong><em>establish official channels for parents to report educational concerns</em></strong>. Parents can send emails or formal complaints to school administrators to receive timely assistance. <strong>Finally, it is important to</strong> <strong><em>raise parents' awareness of responsible social media use</em></strong>. Workshops and guidance programmes can help them understand the consequences of sharing unverified information.\n\nIn conclusion, <strong>parents posting school issues on social media</strong> can lead to several negative effects and requires practical solutions. By applying suitable measures and paying more attention to this problem, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc cha mẹ đăng vấn đề học đường lên mạng xã hội</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những tác động chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể dẫn đến nhiều tác động tiêu cực. <strong>Một tác động nghiêm trọng là</strong> <strong><em>việc phụ huynh đăng những lời phàn nàn lên mạng xã hội có thể làm tổn hại danh tiếng của giáo viên</em></strong>. Những thông tin tiêu cực có thể lan truyền rộng rãi và khiến mọi người đánh giá giáo viên thiếu công bằng. <strong>Một hệ quả khác là</strong> <strong><em>việc cha mẹ công khai thảo luận các vấn đề ở trường có thể gây áp lực tâm lý cho học sinh</em></strong>. Học sinh có thể cảm thấy xấu hổ hoặc lo lắng khi bạn cùng lớp biết về những vấn đề cá nhân của mình. <strong>Một vấn đề nữa là</strong> <strong><em>việc đăng tải các vấn đề ở trường lên mạng xã hội có thể dẫn đến sự lan truyền thông tin sai lệch</em></strong>. Một số phụ huynh chia sẻ thông tin từ góc nhìn cá nhân mà chưa kiểm chứng đầy đủ sự việc.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>khuyến khích trao đổi trực tiếp giữa phụ huynh và giáo viên khi vấn đề học đường phát sinh</em></strong>. Cách này giúp hai bên hiểu rõ tình hình và tìm ra giải pháp phù hợp mà không cần tranh cãi công khai trên mạng xã hội. <strong>Một biện pháp khả thi khác là</strong> <strong><em>thiết lập các kênh chính thức để phụ huynh phản ánh những lo ngại về giáo dục</em></strong>. Phụ huynh có thể gửi email hoặc đơn khiếu nại chính thức đến ban giám hiệu để được hỗ trợ kịp thời. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>nâng cao nhận thức của phụ huynh về việc sử dụng mạng xã hội có trách nhiệm</em></strong>. Các buổi hội thảo và chương trình hướng dẫn có thể giúp họ hiểu rõ hậu quả của việc chia sẻ thông tin chưa được xác minh.\n\nTóm lại, <strong>việc cha mẹ đăng vấn đề học đường lên mạng xã hội</strong> có thể dẫn đến nhiều tác động tiêu cực và đòi hỏi các giải pháp thiết thực. Bằng cách áp dụng các biện pháp phù hợp và quan tâm nhiều hơn đến vấn đề này, mọi người có thể góp phần cải thiện tình hình trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>parents posting school issues on social media</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main effects of this problem and suggest possible solutions.</strong>\n\nThis situation can have several significant effects on individuals and society. <strong>One negative effect is that</strong> <strong><em>parents publicly complaining on social media can damage teachers' reputations and professional credibility</em></strong>. Negative comments or accusations can spread quickly on social media. As a result, some people may form a negative impression of teachers before learning all the facts. <strong>Another serious impact is that</strong> <strong><em>parents posting school issues on social media can negatively affect students' mental well-being and relationships</em></strong>. Students may feel embarrassed, worried, or hurt when their personal problems become public. Moreover, they may also be teased or excluded by classmates after this information spreads.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>prioritise direct communication between parents and teachers instead of posting complaints online</em></strong>. Private meetings or discussions allow parents and teachers to express their views clearly. Both sides can identify the causes of the problem and agree on suitable solutions. <strong>Another possible measure is to</strong> <strong><em>establish official channels for receiving and handling complaints at schools</em></strong>. Parents can send emails, complete complaint forms, or arrange meetings with school administrators. Schools should also respond within a reasonable period so parents feel their concerns are being heard.\n\nIn conclusion, <strong>parents posting school issues on social media</strong> can have several negative effects on individuals and society and requires practical solutions. Implementing appropriate measures is essential to addressing these consequences. This would help improve the situation in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc cha mẹ đăng vấn đề học đường lên mạng xã hội</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những tác động chính của vấn đề này và đề xuất các giải pháp khả thi.</strong>\n\nTình trạng này có thể gây ra nhiều tác động đáng kể đối với cá nhân và xã hội. <strong>Một tác động tiêu cực là</strong> <strong><em>việc phụ huynh công khai phàn nàn trên mạng xã hội có thể làm tổn hại danh tiếng và uy tín nghề nghiệp của giáo viên</em></strong>. Những lời chỉ trích hoặc cáo buộc tiêu cực có thể lan truyền nhanh chóng trên mạng xã hội. Kết quả là một số người có thể hình thành ấn tượng xấu về giáo viên trước khi tìm hiểu đầy đủ sự việc. <strong>Một tác động nghiêm trọng khác là</strong> <strong><em>việc phụ huynh đưa các vấn đề ở trường lên mạng xã hội có thể ảnh hưởng tiêu cực đến tâm lý và các mối quan hệ của học sinh</em></strong>. Học sinh có thể cảm thấy xấu hổ, lo lắng hoặc bị tổn thương khi các vấn đề cá nhân trở nên công khai. Hơn nữa, các em cũng có thể bị bạn cùng lớp trêu chọc hoặc xa lánh sau khi thông tin này lan truyền.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>ưu tiên trao đổi trực tiếp giữa phụ huynh và giáo viên thay vì đăng lời phàn nàn lên mạng</em></strong>. Các cuộc gặp mặt hoặc trao đổi riêng cho phép phụ huynh và giáo viên trình bày quan điểm một cách rõ ràng. Hai bên có thể xác định nguyên nhân của vấn đề và thống nhất giải pháp phù hợp. <strong>Một biện pháp khả thi khác là</strong> <strong><em>thiết lập các kênh chính thức để tiếp nhận và xử lý phản ánh tại trường học</em></strong>. Phụ huynh có thể gửi email, điền biểu mẫu phản ánh hoặc đặt lịch gặp ban giám hiệu. Nhà trường cũng nên phản hồi trong khoảng thời gian hợp lý để phụ huynh cảm thấy mối quan tâm của họ được lắng nghe.\n\nTóm lại, <strong>việc cha mẹ đăng vấn đề học đường lên mạng xã hội</strong> có thể gây ra nhiều tác động tiêu cực đối với cá nhân và xã hội và đòi hỏi các giải pháp thiết thực. Việc triển khai các biện pháp phù hợp là điều thiết yếu để giải quyết những hệ quả này. Điều này sẽ giúp cải thiện tình hình về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Why Parent-Teacher Communication Works Better Offline Than on Social Media",
+              "source": "Edutopia Family Engagement",
+              "summary": "Explains how private meetings and respectful dialogue build trust and solve school problems more effectively than public posts.",
+              "link": "https://www.edutopia.org/topic/parent-involvement"
+            },
+            {
+              "title": "Protecting Student Privacy and Mental Well-Being in the Social Media Age",
+              "source": "UNICEF Digital Safety",
+              "summary": "Discusses how sharing children's names, photos, and school conflicts online can cause embarrassment and peer teasing.",
+              "link": "https://www.unicef.org/protection"
+            },
+            {
+              "title": "Handling School Complaints Fairly and Transparently",
+              "source": "UK Department for Education Guide",
+              "summary": "Outlines best practices for official complaint channels, timely responses, and clear explanations to families.",
+              "link": "https://www.gov.uk/government/organisations/department-for-education"
+            },
+            {
+              "title": "How Misinformation Spreads in Local Parent Groups Online",
+              "source": "BBC Education",
+              "summary": "Examines why one-sided stories and unverified claims damage teachers' reputations and school communities.",
+              "link": "https://www.bbc.com/news/education"
+            }
+          ]
+        }
       },
       {
         "id": 32,
