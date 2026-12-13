@@ -198651,770 +198651,391 @@ const ESSAY_DATA = [
         "title_en": "Promoting language education",
         "title_vi": "Thúc đẩy giáo dục ngôn ngữ",
         "tags": "[Measures / Solutions]",
-        "context": "In today’s globalized world, language education plays a key role in helping people communicate, work, and study across borders. However, in many countries, language learning is still limited or ineffective.",
-        "prompt": "Write an essay to suggest measures that can be taken to promote language education. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task fulfillment, Organization, Vocabulary, and Grammar.",
+        "context": "In today's globalized world, language education plays a key role in helping people communicate, work, and study across borders. However, in many countries, language learning is still limited or ineffective.",
+        "prompt": "Write an essay to suggest measures that can be taken to promote language education. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
-        "context_vi": "Trong thế giới toàn cầu hóa ngày nay, giáo dục ngôn ngữ đóng vai trò then chốt trong việc giúp con người giao tiếp, làm việc và học tập xuyên biên giới. Tuy nhiên, tại nhiều quốc gia, việc dạy và học ngoại ngữ vẫn còn nhiều hạn chế hoặc chưa đạt hiệu quả cao.",
-        "prompt_vi": "Hãy viết một bài luận để đề xuất các biện pháp có thể thực hiện nhằm thúc đẩy và nâng cao chất lượng giáo dục ngôn ngữ. Đưa ra các lý do và bất kỳ ví dụ liên quan nào để hỗ trợ cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài làm của bạn sẽ được đánh giá dựa trên các tiêu chí: Hoàn thành nhiệm vụ, Tổ chức bài viết, Từ vựng và Ngữ pháp.",
+        "context_vi": "Trong thế giới toàn cầu hóa ngày nay, giáo dục ngôn ngữ đóng vai trò then chốt giúp mọi người giao tiếp, làm việc và học tập xuyên biên giới. Tuy nhiên, ở nhiều quốc gia, việc học ngoại ngữ vẫn còn hạn chế hoặc chưa hiệu quả.",
+        "prompt_vi": "Viết một bài luận để đề xuất các biện pháp có thể thực hiện nhằm thúc đẩy giáo dục ngôn ngữ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
         "paraphrases": [
           {
-            "original": "promote language education",
-            "rewrites": [
-              {
-                "en": "improve the quality of foreign language teaching and learning",
-                "vi": "nâng cao chất lượng dạy và học ngoại ngữ"
-              },
-              {
-                "en": "encourage effective language acquisition in schools and society",
-                "vi": "khuyến khích việc tiếp thu ngôn ngữ hiệu quả trong nhà trường và xã hội"
-              },
-              {
-                "en": "enhance foreign language proficiency among learners",
-                "vi": "nâng cao trình độ thông thạo ngoại ngữ cho người học"
-              }
-            ]
+            "en": "increasing government investment, allocating more budget, and offering scholarships for language education",
+            "vi": "tăng cường đầu tư của chính phủ, phân bổ thêm ngân sách và cung cấp học bổng cho giáo dục ngôn ngữ"
           },
           {
-            "original": "measures that can be taken",
-            "rewrites": [
-              {
-                "en": "practical solutions that governments and schools can implement",
-                "vi": "những giải pháp thiết thực mà chính phủ và nhà trường có thể triển khai"
-              },
-              {
-                "en": "effective steps to reform language education",
-                "vi": "những bước đi hiệu quả nhằm đổi mới giáo dục ngôn ngữ"
-              },
-              {
-                "en": "constructive approaches to support language learners",
-                "vi": "những cách tiếp cận mang tính xây dựng để hỗ trợ người học ngoại ngữ"
-              }
-            ]
+            "en": "upgrading language classrooms and learning facilities for students from disadvantaged backgrounds",
+            "vi": "nâng cấp phòng học ngoại ngữ và cơ sở vật chất học tập cho học sinh có hoàn cảnh khó khăn"
+          },
+          {
+            "en": "designing a balanced language curriculum with listening, speaking, reading, and writing",
+            "vi": "thiết kế chương trình ngoại ngữ cân bằng bao gồm nghe, nói, đọc và viết"
+          },
+          {
+            "en": "organizing communicative activities such as group work, discussions, and role-play in real-life situations",
+            "vi": "tổ chức các hoạt động giao tiếp như làm việc nhóm, thảo luận và đóng vai trong các tình huống thực tế"
+          },
+          {
+            "en": "improving teachers' professional qualifications and language proficiency through workshops and class observations",
+            "vi": "nâng cao trình độ chuyên môn và năng lực ngoại ngữ của giáo viên qua hội thảo và hoạt động dự giờ"
+          },
+          {
+            "en": "providing audio-visual materials, modern computers, and online learning platforms for independent practice",
+            "vi": "cung cấp tài liệu nghe nhìn, máy tính hiện đại và nền tảng học trực tuyến để chủ động luyện tập"
+          },
+          {
+            "en": "establishing language clubs, exchange activities with foreigners, and international internships",
+            "vi": "thành lập câu lạc bộ ngoại ngữ, tổ chức giao lưu với người nước ngoài và các kỳ thực tập quốc tế"
           }
         ],
         "details": {
-          "mindmap_img": "assets/mindmaps/cat2_topic25_mindmap.png",
-          "mindmap_img_en": "assets/mindmaps/cat2_topic25_mindmap_en.png",
+          "mindmap_img": "",
           "ideas_b1": {
             "solutions": [
               {
-                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TỪ CHÍNH PHỦ",
-                "point_vi": "Chính phủ nên tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
-                "point_en": "Governments should invest more money and provide financial support for language education.",
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TÀI CHÍNH TỪ CHÍNH PHỦ (INCREASE GOVERNMENT INVESTMENT AND FINANCIAL SUPPORT)",
+                "point_en": "Governments should increase investment and financial support for language education.",
+                "point_vi": "Tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "invest more money",
-                    "vi": "đầu tư nhiều tiền hơn"
-                  },
                   {
                     "en": "financial support",
                     "vi": "hỗ trợ tài chính"
+                  },
+                  {
+                    "en": "language education",
+                    "vi": "giáo dục ngôn ngữ"
                   }
                 ],
-                "evidence_vi": "Chính phủ có thể tăng ngân sách cho các trường học và trung tâm ngoại ngữ để nâng cấp phòng học và thiết bị giảng dạy hiện đại. Bên cạnh đó, nhà nước nên cung cấp học bổng và hỗ trợ học phí cho học sinh có hoàn cảnh khó khăn. Điều này giúp nhiều bạn trẻ có cơ hội học ngoại ngữ tốt hơn ngay từ bậc tiểu học.",
-                "evidence_en": "Governments can provide more money to schools and language centers to upgrade classrooms and modern teaching equipment. In addition, the state should offer scholarships and financial support to students from low-income families. This helps more young people get better chances to learn foreign languages from primary school.",
+                "evidence_en": "Governments should provide more money for schools to build language rooms and upgrade learning facilities.\nThey should also offer scholarships and financial aid to students from poor families.\nThis helps more learners join quality language courses without worrying too much about costs.",
+                "evidence_vi": "Chính phủ nên cấp thêm kinh phí cho các trường học để xây dựng phòng học ngoại ngữ và nâng cấp cơ sở vật chất.\nChính phủ cũng nên cung cấp học bổng và hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn.\nĐiều này giúp nhiều người học tham gia các khóa ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "modern teaching equipment",
-                      "vi": "thiết bị giảng dạy hiện đại"
-                    },
-                    {
-                      "en": "upgrade classrooms",
-                      "vi": "nâng cấp phòng học"
+                      "en": "learning facilities",
+                      "vi": "cơ sở vật chất học tập"
                     }
                   ],
                   [
                     {
                       "en": "offer scholarships",
                       "vi": "cung cấp học bổng"
-                    },
-                    {
-                      "en": "low-income families",
-                      "vi": "gia đình có thu nhập thấp"
                     }
                   ],
                   [
                     {
-                      "en": "from primary school",
-                      "vi": "từ bậc tiểu học"
+                      "en": "quality language courses",
+                      "vi": "các khóa học ngoại ngữ chất lượng"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "invest more money",
-                    "vi": "đầu tư nhiều tiền hơn"
-                  },
-                  {
-                    "en": "financial support",
-                    "vi": "hỗ trợ tài chính"
-                  },
-                  {
-                    "en": "modern teaching equipment",
-                    "vi": "thiết bị giảng dạy hiện đại"
-                  },
-                  {
-                    "en": "upgrade classrooms",
-                    "vi": "nâng cấp phòng học"
-                  },
-                  {
-                    "en": "offer scholarships",
-                    "vi": "cung cấp học bổng"
-                  },
-                  {
-                    "en": "low-income families",
-                    "vi": "gia đình có thu nhập thấp"
-                  },
-                  {
-                    "en": "from primary school",
-                    "vi": "từ bậc tiểu học"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY",
-                "point_vi": "Các trường học nên cải thiện chương trình và phương pháp giảng dạy để giúp người học phát triển năng lực ngôn ngữ toàn diện.",
-                "point_en": "Schools should improve their curriculum and teaching methods to help students develop complete language skills.",
+                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY (IMPROVE CURRICULA AND TEACHING METHODS)",
+                "point_en": "Schools should improve language curricula and teaching methods.",
+                "point_vi": "Cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "improve their curriculum",
-                    "vi": "cải thiện chương trình học"
-                  },
                   {
                     "en": "teaching methods",
                     "vi": "phương pháp giảng dạy"
                   }
                 ],
-                "evidence_vi": "Nhà trường nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ học thuộc ngữ pháp. Giáo viên cũng cần tổ chức thêm nhiều hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình trên lớp. Nhờ vậy, học sinh có thể tự tin sử dụng ngoại ngữ trong các tình huống thực tế hằng ngày.",
-                "evidence_en": "Schools should design lessons that balance listening, speaking, reading, and writing instead of only memorizing grammar rules. Teachers also need to include more communicative activities like group discussions, role-plays, and short presentations in class. As a result, students can use foreign languages confidently in real-life situations.",
+                "evidence_en": "Schools should design courses with all four skills of listening, speaking, reading, and writing instead of only grammar and vocabulary.\nTeachers should organize group work, discussions, and role-play activities to help students practise speaking regularly.\nIn addition, exams should test real-life language use instead of only memory.",
+                "evidence_vi": "Các trường học nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng.\nGiáo viên nên tổ chức làm việc nhóm, thảo luận và đóng vai để giúp học sinh luyện nói thường xuyên.\nNgoài ra, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì chỉ kiểm tra khả năng ghi nhớ.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "memorize grammar rules",
-                      "vi": "học thuộc quy tắc ngữ pháp"
+                      "en": "four language skills",
+                      "vi": "bốn kỹ năng ngôn ngữ"
                     }
                   ],
                   [
                     {
                       "en": "communicative activities",
-                      "vi": "hoạt động giao tiếp"
-                    },
-                    {
-                      "en": "group discussions",
-                      "vi": "thảo luận nhóm"
+                      "vi": "các hoạt động giao tiếp"
                     }
                   ],
                   [
                     {
                       "en": "real-life situations",
-                      "vi": "tình huống thực tế"
+                      "vi": "các tình huống thực tế"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "improve their curriculum",
-                    "vi": "cải thiện chương trình học"
-                  },
-                  {
-                    "en": "teaching methods",
-                    "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "memorize grammar rules",
-                    "vi": "học thuộc quy tắc ngữ pháp"
-                  },
-                  {
-                    "en": "communicative activities",
-                    "vi": "hoạt động giao tiếp"
-                  },
-                  {
-                    "en": "group discussions",
-                    "vi": "thảo luận nhóm"
-                  },
-                  {
-                    "en": "real-life situations",
-                    "vi": "tình huống thực tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN",
-                "point_vi": "Các cơ sở giáo dục nên nâng cao trình độ chuyên môn của giáo viên để đảm bảo chất lượng giảng dạy ngôn ngữ.",
-                "point_en": "Schools should improve teachers’ professional skills to ensure good quality of language teaching.",
+                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN (IMPROVE LANGUAGE TEACHERS' QUALIFICATIONS)",
+                "point_en": "Schools should improve the professional qualifications and teaching skills of language teachers.",
+                "point_vi": "Nâng cao trình độ chuyên môn và năng lực giảng dạy của giáo viên ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "improve teachers' professional skills",
-                    "vi": "cải thiện kỹ năng chuyên môn của giáo viên"
+                    "en": "professional qualifications",
+                    "vi": "trình độ chuyên môn"
                   },
                   {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
+                    "en": "teaching skills",
+                    "vi": "kỹ năng giảng dạy"
                   }
                 ],
-                "evidence_vi": "Các trường học nên tổ chức các khóa đào tạo thường xuyên để giúp giáo viên cập nhật phương pháp giảng dạy mới. Đồng thời, giáo viên cần được tạo cơ hội tham gia hội thảo hoặc chương trình giao lưu quốc tế để học hỏi kinh nghiệm. Khi chất lượng giảng dạy được nâng cao, học sinh sẽ học ngoại ngữ hiệu quả và hứng thú hơn.",
-                "evidence_en": "Schools should organize regular training courses to help teachers update their teaching methods. At the same time, teachers should have chances to join workshops or international exchange programs to learn new skills. When teaching quality improves, students will learn foreign languages more effectively and enjoyably.",
+                "evidence_en": "Educational institutions should hold regular training courses to help teachers update their knowledge and methods.\nTeachers should join workshops to improve their language level and learn modern teaching techniques.\nThey can also share experiences and learn from each other through class observations.",
+                "evidence_vi": "Các cơ sở giáo dục nên thường xuyên tổ chức các khóa đào tạo để giúp giáo viên cập nhật kiến thức và phương pháp.\nGiáo viên nên tham gia các hội thảo để nâng cao trình độ ngoại ngữ và học các kỹ thuật giảng dạy hiện đại.\nHọ cũng có thể chia sẻ kinh nghiệm và học hỏi lẫn nhau thông qua hoạt động dự giờ.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "regular training courses",
-                      "vi": "khóa đào tạo định kỳ"
-                    },
-                    {
-                      "en": "teaching methods",
-                      "vi": "phương pháp giảng dạy"
+                      "en": "training courses",
+                      "vi": "các khóa đào tạo"
                     }
                   ],
                   [
                     {
-                      "en": "international exchange programs",
-                      "vi": "chương trình trao đổi quốc tế"
+                      "en": "modern teaching methods",
+                      "vi": "phương pháp giảng dạy hiện đại"
                     }
                   ],
                   [
                     {
-                      "en": "teaching quality",
-                      "vi": "chất lượng giảng dạy"
+                      "en": "class observations",
+                      "vi": "hoạt động dự giờ"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "improve teachers' professional skills",
-                    "vi": "cải thiện kỹ năng chuyên môn của giáo viên"
-                  },
-                  {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "regular training courses",
-                    "vi": "khóa đào tạo định kỳ"
-                  },
-                  {
-                    "en": "teaching methods",
-                    "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "international exchange programs",
-                    "vi": "chương trình trao đổi quốc tế"
-                  },
-                  {
-                    "en": "teaching quality",
-                    "vi": "chất lượng giảng dạy"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ",
-                "point_vi": "Các trường học nên cung cấp tài liệu học tập và công cụ công nghệ phù hợp để tạo điều kiện thuận lợi cho việc học ngôn ngữ.",
-                "point_en": "Schools should provide good learning materials and technology tools to make language learning easier.",
+                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ (PROVIDE LEARNING MATERIALS AND TECHNOLOGY)",
+                "point_en": "Schools should provide suitable learning materials and helpful technology for language learning.",
+                "point_vi": "Cung cấp tài liệu học tập phù hợp và các công cụ công nghệ hỗ trợ việc học ngoại ngữ.",
                 "point_collocations": [
                   {
                     "en": "learning materials",
                     "vi": "tài liệu học tập"
-                  },
-                  {
-                    "en": "technology tools",
-                    "vi": "công cụ công nghệ"
                   }
                 ],
-                "evidence_vi": "Thư viện trường học nên có thêm nhiều sách, truyện và tài liệu ngoại ngữ phù hợp với từng trình độ của học sinh. Ngoài ra, nhà trường cần trang bị máy tính, kết nối Internet ổn định và khuyến khích học sinh dùng các ứng dụng học ngôn ngữ trực tuyến. Nhờ có công cụ hỗ trợ tiện lợi, người học có thể tự luyện tập từ vựng và kỹ năng mọi lúc, mọi nơi.",
-                "evidence_en": "School libraries should offer more foreign language books, stories, and materials suitable for different student levels. Moreover, schools need to provide computers, stable Internet, and encourage students to use online language-learning apps. With these convenient tools, learners can practice vocabulary and skills anytime and anywhere.",
+                "evidence_en": "Schools should supply textbooks, reference books, and audio-visual materials suitable for students' levels.\nLanguage classrooms need computers, headphones, and stable Internet connections to support study.\nLearners should also use online apps and platforms to practise outside class and improve their skills.",
+                "evidence_vi": "Các trường học nên cung cấp sách giáo khoa, sách tham khảo và tài liệu nghe nhìn phù hợp với trình độ học sinh.\nPhòng học ngoại ngữ cần có máy tính, tai nghe và kết nối Internet ổn định để hỗ trợ việc học.\nNgười học cũng nên sử dụng các ứng dụng và nền tảng trực tuyến để luyện tập ngoài giờ học và cải thiện kỹ năng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "different student levels",
-                      "vi": "nhiều trình độ học sinh khác nhau"
+                      "en": "audio-visual materials",
+                      "vi": "tài liệu nghe nhìn"
                     }
                   ],
                   [
                     {
-                      "en": "stable Internet",
-                      "vi": "Internet ổn định"
-                    },
-                    {
-                      "en": "language-learning apps",
-                      "vi": "ứng dụng học ngoại ngữ"
+                      "en": "stable Internet connection",
+                      "vi": "kết nối Internet ổn định"
                     }
                   ],
                   [
                     {
-                      "en": "practice vocabulary",
-                      "vi": "luyện tập từ vựng"
+                      "en": "online learning platforms",
+                      "vi": "nền tảng học tập trực tuyến"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "learning materials",
-                    "vi": "tài liệu học tập"
-                  },
-                  {
-                    "en": "technology tools",
-                    "vi": "công cụ công nghệ"
-                  },
-                  {
-                    "en": "different student levels",
-                    "vi": "nhiều trình độ học sinh khác nhau"
-                  },
-                  {
-                    "en": "stable Internet",
-                    "vi": "Internet ổn định"
-                  },
-                  {
-                    "en": "language-learning apps",
-                    "vi": "ứng dụng học ngoại ngữ"
-                  },
-                  {
-                    "en": "practice vocabulary",
-                    "vi": "luyện tập từ vựng"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ",
-                "point_vi": "Các trường học và cộng đồng nên tạo thêm cơ hội để người học sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế.",
-                "point_en": "Schools and communities should create more chances for students to use foreign languages in real communication.",
+                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ (CREATE REAL-LIFE PRACTICE OPPORTUNITIES)",
+                "point_en": "Schools should create more opportunities for learners to use foreign languages in real-life communication.",
+                "point_vi": "Tạo thêm cơ hội để người học sử dụng ngoại ngữ trong các tình huống giao tiếp thực tế.",
                 "point_collocations": [
                   {
-                    "en": "create more chances",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "real communication",
+                    "en": "real-life communication",
                     "vi": "giao tiếp thực tế"
                   }
                 ],
-                "evidence_vi": "Các trường học có thể thành lập câu lạc bộ ngoại ngữ và tổ chức ngày hội ngôn ngữ để học sinh thực hành giao tiếp thường xuyên. Bên cạnh đó, việc tạo điều kiện cho học sinh giao lưu với người bản ngữ hoặc sinh viên quốc tế giúp các em cải thiện khả năng nói tự nhiên hơn. Những trải nghiệm thực tế này sẽ giúp người học vượt qua sự rụt rè và tăng động lực học tập.",
-                "evidence_en": "Schools can start language clubs and hold language festivals so students can practice speaking regularly. In addition, giving learners chances to talk with native speakers or international students helps them speak more naturally. These practical experiences help students overcome shyness and feel more motivated to learn.",
+                "evidence_en": "Schools should set up language clubs so students can practise speaking with each other regularly.\nExchange events with foreigners also help learners get used to natural language use.\nThese experiences help students become more confident and improve their communication skills.",
+                "evidence_vi": "Các trường học nên thành lập câu lạc bộ ngoại ngữ để học sinh có thể luyện nói với nhau thường xuyên.\nCác hoạt động giao lưu với người nước ngoài cũng giúp người học làm quen với cách sử dụng ngôn ngữ tự nhiên.\nNhững trải nghiệm này giúp học sinh tự tin hơn và cải thiện kỹ năng giao tiếp.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "language clubs",
                       "vi": "câu lạc bộ ngoại ngữ"
-                    },
-                    {
-                      "en": "practice speaking regularly",
-                      "vi": "luyện nói thường xuyên"
                     }
                   ],
                   [
                     {
-                      "en": "native speakers",
-                      "vi": "người bản ngữ"
-                    },
-                    {
-                      "en": "speak more naturally",
-                      "vi": "nói tự nhiên hơn"
+                      "en": "exchange activities",
+                      "vi": "các hoạt động giao lưu"
                     }
                   ],
                   [
                     {
-                      "en": "overcome shyness",
-                      "vi": "vượt qua sự rụt rè"
-                    },
-                    {
-                      "en": "feel more motivated",
-                      "vi": "cảm thấy có động lực hơn"
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "create more chances",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "real communication",
-                    "vi": "giao tiếp thực tế"
-                  },
-                  {
-                    "en": "language clubs",
-                    "vi": "câu lạc bộ ngoại ngữ"
-                  },
-                  {
-                    "en": "practice speaking regularly",
-                    "vi": "luyện nói thường xuyên"
-                  },
-                  {
-                    "en": "native speakers",
-                    "vi": "người bản ngữ"
-                  },
-                  {
-                    "en": "speak more naturally",
-                    "vi": "nói tự nhiên hơn"
-                  },
-                  {
-                    "en": "overcome shyness",
-                    "vi": "vượt qua sự rụt rè"
-                  },
-                  {
-                    "en": "feel more motivated",
-                    "vi": "cảm thấy có động lực hơn"
-                  }
                 ]
               }
             ],
             "benefits": [
               {
-                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TỪ CHÍNH PHỦ",
-                "point_vi": "Chính phủ nên tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
-                "point_en": "Governments should invest more money and provide financial support for language education.",
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TÀI CHÍNH TỪ CHÍNH PHỦ (INCREASE GOVERNMENT INVESTMENT AND FINANCIAL SUPPORT)",
+                "point_en": "Governments should increase investment and financial support for language education.",
+                "point_vi": "Tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "invest more money",
-                    "vi": "đầu tư nhiều tiền hơn"
-                  },
                   {
                     "en": "financial support",
                     "vi": "hỗ trợ tài chính"
+                  },
+                  {
+                    "en": "language education",
+                    "vi": "giáo dục ngôn ngữ"
                   }
                 ],
-                "evidence_vi": "Chính phủ có thể tăng ngân sách cho các trường học và trung tâm ngoại ngữ để nâng cấp phòng học và thiết bị giảng dạy hiện đại. Bên cạnh đó, nhà nước nên cung cấp học bổng và hỗ trợ học phí cho học sinh có hoàn cảnh khó khăn. Điều này giúp nhiều bạn trẻ có cơ hội học ngoại ngữ tốt hơn ngay từ bậc tiểu học.",
-                "evidence_en": "Governments can provide more money to schools and language centers to upgrade classrooms and modern teaching equipment. In addition, the state should offer scholarships and financial support to students from low-income families. This helps more young people get better chances to learn foreign languages from primary school.",
+                "evidence_en": "Governments should provide more money for schools to build language rooms and upgrade learning facilities.\nThey should also offer scholarships and financial aid to students from poor families.\nThis helps more learners join quality language courses without worrying too much about costs.",
+                "evidence_vi": "Chính phủ nên cấp thêm kinh phí cho các trường học để xây dựng phòng học ngoại ngữ và nâng cấp cơ sở vật chất.\nChính phủ cũng nên cung cấp học bổng và hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn.\nĐiều này giúp nhiều người học tham gia các khóa ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "modern teaching equipment",
-                      "vi": "thiết bị giảng dạy hiện đại"
-                    },
-                    {
-                      "en": "upgrade classrooms",
-                      "vi": "nâng cấp phòng học"
+                      "en": "learning facilities",
+                      "vi": "cơ sở vật chất học tập"
                     }
                   ],
                   [
                     {
                       "en": "offer scholarships",
                       "vi": "cung cấp học bổng"
-                    },
-                    {
-                      "en": "low-income families",
-                      "vi": "gia đình có thu nhập thấp"
                     }
                   ],
                   [
                     {
-                      "en": "from primary school",
-                      "vi": "từ bậc tiểu học"
+                      "en": "quality language courses",
+                      "vi": "các khóa học ngoại ngữ chất lượng"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "invest more money",
-                    "vi": "đầu tư nhiều tiền hơn"
-                  },
-                  {
-                    "en": "financial support",
-                    "vi": "hỗ trợ tài chính"
-                  },
-                  {
-                    "en": "modern teaching equipment",
-                    "vi": "thiết bị giảng dạy hiện đại"
-                  },
-                  {
-                    "en": "upgrade classrooms",
-                    "vi": "nâng cấp phòng học"
-                  },
-                  {
-                    "en": "offer scholarships",
-                    "vi": "cung cấp học bổng"
-                  },
-                  {
-                    "en": "low-income families",
-                    "vi": "gia đình có thu nhập thấp"
-                  },
-                  {
-                    "en": "from primary school",
-                    "vi": "từ bậc tiểu học"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY",
-                "point_vi": "Các trường học nên cải thiện chương trình và phương pháp giảng dạy để giúp người học phát triển năng lực ngôn ngữ toàn diện.",
-                "point_en": "Schools should improve their curriculum and teaching methods to help students develop complete language skills.",
+                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY (IMPROVE CURRICULA AND TEACHING METHODS)",
+                "point_en": "Schools should improve language curricula and teaching methods.",
+                "point_vi": "Cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "improve their curriculum",
-                    "vi": "cải thiện chương trình học"
-                  },
                   {
                     "en": "teaching methods",
                     "vi": "phương pháp giảng dạy"
                   }
                 ],
-                "evidence_vi": "Nhà trường nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ học thuộc ngữ pháp. Giáo viên cũng cần tổ chức thêm nhiều hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình trên lớp. Nhờ vậy, học sinh có thể tự tin sử dụng ngoại ngữ trong các tình huống thực tế hằng ngày.",
-                "evidence_en": "Schools should design lessons that balance listening, speaking, reading, and writing instead of only memorizing grammar rules. Teachers also need to include more communicative activities like group discussions, role-plays, and short presentations in class. As a result, students can use foreign languages confidently in real-life situations.",
+                "evidence_en": "Schools should design courses with all four skills of listening, speaking, reading, and writing instead of only grammar and vocabulary.\nTeachers should organize group work, discussions, and role-play activities to help students practise speaking regularly.\nIn addition, exams should test real-life language use instead of only memory.",
+                "evidence_vi": "Các trường học nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng.\nGiáo viên nên tổ chức làm việc nhóm, thảo luận và đóng vai để giúp học sinh luyện nói thường xuyên.\nNgoài ra, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì chỉ kiểm tra khả năng ghi nhớ.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "memorize grammar rules",
-                      "vi": "học thuộc quy tắc ngữ pháp"
+                      "en": "four language skills",
+                      "vi": "bốn kỹ năng ngôn ngữ"
                     }
                   ],
                   [
                     {
                       "en": "communicative activities",
-                      "vi": "hoạt động giao tiếp"
-                    },
-                    {
-                      "en": "group discussions",
-                      "vi": "thảo luận nhóm"
+                      "vi": "các hoạt động giao tiếp"
                     }
                   ],
                   [
                     {
                       "en": "real-life situations",
-                      "vi": "tình huống thực tế"
+                      "vi": "các tình huống thực tế"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "improve their curriculum",
-                    "vi": "cải thiện chương trình học"
-                  },
-                  {
-                    "en": "teaching methods",
-                    "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "memorize grammar rules",
-                    "vi": "học thuộc quy tắc ngữ pháp"
-                  },
-                  {
-                    "en": "communicative activities",
-                    "vi": "hoạt động giao tiếp"
-                  },
-                  {
-                    "en": "group discussions",
-                    "vi": "thảo luận nhóm"
-                  },
-                  {
-                    "en": "real-life situations",
-                    "vi": "tình huống thực tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN",
-                "point_vi": "Các cơ sở giáo dục nên nâng cao trình độ chuyên môn của giáo viên để đảm bảo chất lượng giảng dạy ngôn ngữ.",
-                "point_en": "Schools should improve teachers’ professional skills to ensure good quality of language teaching.",
+                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN (IMPROVE LANGUAGE TEACHERS' QUALIFICATIONS)",
+                "point_en": "Schools should improve the professional qualifications and teaching skills of language teachers.",
+                "point_vi": "Nâng cao trình độ chuyên môn và năng lực giảng dạy của giáo viên ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "improve teachers' professional skills",
-                    "vi": "cải thiện kỹ năng chuyên môn của giáo viên"
+                    "en": "professional qualifications",
+                    "vi": "trình độ chuyên môn"
                   },
                   {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
+                    "en": "teaching skills",
+                    "vi": "kỹ năng giảng dạy"
                   }
                 ],
-                "evidence_vi": "Các trường học nên tổ chức các khóa đào tạo thường xuyên để giúp giáo viên cập nhật phương pháp giảng dạy mới. Đồng thời, giáo viên cần được tạo cơ hội tham gia hội thảo hoặc chương trình giao lưu quốc tế để học hỏi kinh nghiệm. Khi chất lượng giảng dạy được nâng cao, học sinh sẽ học ngoại ngữ hiệu quả và hứng thú hơn.",
-                "evidence_en": "Schools should organize regular training courses to help teachers update their teaching methods. At the same time, teachers should have chances to join workshops or international exchange programs to learn new skills. When teaching quality improves, students will learn foreign languages more effectively and enjoyably.",
+                "evidence_en": "Educational institutions should hold regular training courses to help teachers update their knowledge and methods.\nTeachers should join workshops to improve their language level and learn modern teaching techniques.\nThey can also share experiences and learn from each other through class observations.",
+                "evidence_vi": "Các cơ sở giáo dục nên thường xuyên tổ chức các khóa đào tạo để giúp giáo viên cập nhật kiến thức và phương pháp.\nGiáo viên nên tham gia các hội thảo để nâng cao trình độ ngoại ngữ và học các kỹ thuật giảng dạy hiện đại.\nHọ cũng có thể chia sẻ kinh nghiệm và học hỏi lẫn nhau thông qua hoạt động dự giờ.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "regular training courses",
-                      "vi": "khóa đào tạo định kỳ"
-                    },
-                    {
-                      "en": "teaching methods",
-                      "vi": "phương pháp giảng dạy"
+                      "en": "training courses",
+                      "vi": "các khóa đào tạo"
                     }
                   ],
                   [
                     {
-                      "en": "international exchange programs",
-                      "vi": "chương trình trao đổi quốc tế"
+                      "en": "modern teaching methods",
+                      "vi": "phương pháp giảng dạy hiện đại"
                     }
                   ],
                   [
                     {
-                      "en": "teaching quality",
-                      "vi": "chất lượng giảng dạy"
+                      "en": "class observations",
+                      "vi": "hoạt động dự giờ"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "improve teachers' professional skills",
-                    "vi": "cải thiện kỹ năng chuyên môn của giáo viên"
-                  },
-                  {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "regular training courses",
-                    "vi": "khóa đào tạo định kỳ"
-                  },
-                  {
-                    "en": "teaching methods",
-                    "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "international exchange programs",
-                    "vi": "chương trình trao đổi quốc tế"
-                  },
-                  {
-                    "en": "teaching quality",
-                    "vi": "chất lượng giảng dạy"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ",
-                "point_vi": "Các trường học nên cung cấp tài liệu học tập và công cụ công nghệ phù hợp để tạo điều kiện thuận lợi cho việc học ngôn ngữ.",
-                "point_en": "Schools should provide good learning materials and technology tools to make language learning easier.",
+                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ (PROVIDE LEARNING MATERIALS AND TECHNOLOGY)",
+                "point_en": "Schools should provide suitable learning materials and helpful technology for language learning.",
+                "point_vi": "Cung cấp tài liệu học tập phù hợp và các công cụ công nghệ hỗ trợ việc học ngoại ngữ.",
                 "point_collocations": [
                   {
                     "en": "learning materials",
                     "vi": "tài liệu học tập"
-                  },
-                  {
-                    "en": "technology tools",
-                    "vi": "công cụ công nghệ"
                   }
                 ],
-                "evidence_vi": "Thư viện trường học nên có thêm nhiều sách, truyện và tài liệu ngoại ngữ phù hợp với từng trình độ của học sinh. Ngoài ra, nhà trường cần trang bị máy tính, kết nối Internet ổn định và khuyến khích học sinh dùng các ứng dụng học ngôn ngữ trực tuyến. Nhờ có công cụ hỗ trợ tiện lợi, người học có thể tự luyện tập từ vựng và kỹ năng mọi lúc, mọi nơi.",
-                "evidence_en": "School libraries should offer more foreign language books, stories, and materials suitable for different student levels. Moreover, schools need to provide computers, stable Internet, and encourage students to use online language-learning apps. With these convenient tools, learners can practice vocabulary and skills anytime and anywhere.",
+                "evidence_en": "Schools should supply textbooks, reference books, and audio-visual materials suitable for students' levels.\nLanguage classrooms need computers, headphones, and stable Internet connections to support study.\nLearners should also use online apps and platforms to practise outside class and improve their skills.",
+                "evidence_vi": "Các trường học nên cung cấp sách giáo khoa, sách tham khảo và tài liệu nghe nhìn phù hợp với trình độ học sinh.\nPhòng học ngoại ngữ cần có máy tính, tai nghe và kết nối Internet ổn định để hỗ trợ việc học.\nNgười học cũng nên sử dụng các ứng dụng và nền tảng trực tuyến để luyện tập ngoài giờ học và cải thiện kỹ năng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "different student levels",
-                      "vi": "nhiều trình độ học sinh khác nhau"
+                      "en": "audio-visual materials",
+                      "vi": "tài liệu nghe nhìn"
                     }
                   ],
                   [
                     {
-                      "en": "stable Internet",
-                      "vi": "Internet ổn định"
-                    },
-                    {
-                      "en": "language-learning apps",
-                      "vi": "ứng dụng học ngoại ngữ"
+                      "en": "stable Internet connection",
+                      "vi": "kết nối Internet ổn định"
                     }
                   ],
                   [
                     {
-                      "en": "practice vocabulary",
-                      "vi": "luyện tập từ vựng"
+                      "en": "online learning platforms",
+                      "vi": "nền tảng học tập trực tuyến"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "learning materials",
-                    "vi": "tài liệu học tập"
-                  },
-                  {
-                    "en": "technology tools",
-                    "vi": "công cụ công nghệ"
-                  },
-                  {
-                    "en": "different student levels",
-                    "vi": "nhiều trình độ học sinh khác nhau"
-                  },
-                  {
-                    "en": "stable Internet",
-                    "vi": "Internet ổn định"
-                  },
-                  {
-                    "en": "language-learning apps",
-                    "vi": "ứng dụng học ngoại ngữ"
-                  },
-                  {
-                    "en": "practice vocabulary",
-                    "vi": "luyện tập từ vựng"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ",
-                "point_vi": "Các trường học và cộng đồng nên tạo thêm cơ hội để người học sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế.",
-                "point_en": "Schools and communities should create more chances for students to use foreign languages in real communication.",
+                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ (CREATE REAL-LIFE PRACTICE OPPORTUNITIES)",
+                "point_en": "Schools should create more opportunities for learners to use foreign languages in real-life communication.",
+                "point_vi": "Tạo thêm cơ hội để người học sử dụng ngoại ngữ trong các tình huống giao tiếp thực tế.",
                 "point_collocations": [
                   {
-                    "en": "create more chances",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "real communication",
+                    "en": "real-life communication",
                     "vi": "giao tiếp thực tế"
                   }
                 ],
-                "evidence_vi": "Các trường học có thể thành lập câu lạc bộ ngoại ngữ và tổ chức ngày hội ngôn ngữ để học sinh thực hành giao tiếp thường xuyên. Bên cạnh đó, việc tạo điều kiện cho học sinh giao lưu với người bản ngữ hoặc sinh viên quốc tế giúp các em cải thiện khả năng nói tự nhiên hơn. Những trải nghiệm thực tế này sẽ giúp người học vượt qua sự rụt rè và tăng động lực học tập.",
-                "evidence_en": "Schools can start language clubs and hold language festivals so students can practice speaking regularly. In addition, giving learners chances to talk with native speakers or international students helps them speak more naturally. These practical experiences help students overcome shyness and feel more motivated to learn.",
+                "evidence_en": "Schools should set up language clubs so students can practise speaking with each other regularly.\nExchange events with foreigners also help learners get used to natural language use.\nThese experiences help students become more confident and improve their communication skills.",
+                "evidence_vi": "Các trường học nên thành lập câu lạc bộ ngoại ngữ để học sinh có thể luyện nói với nhau thường xuyên.\nCác hoạt động giao lưu với người nước ngoài cũng giúp người học làm quen với cách sử dụng ngôn ngữ tự nhiên.\nNhững trải nghiệm này giúp học sinh tự tin hơn và cải thiện kỹ năng giao tiếp.",
                 "evidence_collocations": [
                   [
                     {
                       "en": "language clubs",
                       "vi": "câu lạc bộ ngoại ngữ"
-                    },
-                    {
-                      "en": "practice speaking regularly",
-                      "vi": "luyện nói thường xuyên"
                     }
                   ],
                   [
                     {
-                      "en": "native speakers",
-                      "vi": "người bản ngữ"
-                    },
-                    {
-                      "en": "speak more naturally",
-                      "vi": "nói tự nhiên hơn"
+                      "en": "exchange activities",
+                      "vi": "các hoạt động giao lưu"
                     }
                   ],
                   [
                     {
-                      "en": "overcome shyness",
-                      "vi": "vượt qua sự rụt rè"
-                    },
-                    {
-                      "en": "feel more motivated",
-                      "vi": "cảm thấy có động lực hơn"
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "create more chances",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "real communication",
-                    "vi": "giao tiếp thực tế"
-                  },
-                  {
-                    "en": "language clubs",
-                    "vi": "câu lạc bộ ngoại ngữ"
-                  },
-                  {
-                    "en": "practice speaking regularly",
-                    "vi": "luyện nói thường xuyên"
-                  },
-                  {
-                    "en": "native speakers",
-                    "vi": "người bản ngữ"
-                  },
-                  {
-                    "en": "speak more naturally",
-                    "vi": "nói tự nhiên hơn"
-                  },
-                  {
-                    "en": "overcome shyness",
-                    "vi": "vượt qua sự rụt rè"
-                  },
-                  {
-                    "en": "feel more motivated",
-                    "vi": "cảm thấy có động lực hơn"
-                  }
                 ]
               }
             ],
@@ -199423,2559 +199044,435 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "solutions": [
               {
-                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TỪ CHÍNH PHỦ",
-                "point_vi": "Chính phủ nên tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TÀI CHÍNH TỪ CHÍNH PHỦ (INCREASE GOVERNMENT INVESTMENT AND FINANCIAL SUPPORT)",
                 "point_en": "Governments should increase investment and financial support for language education.",
+                "point_vi": "Tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "increase investment",
-                    "vi": "tăng cường đầu tư"
-                  },
                   {
                     "en": "financial support",
                     "vi": "hỗ trợ tài chính"
                   },
                   {
-                    "en": "language education",
-                    "vi": "giáo dục ngôn ngữ"
+                    "en": "allocate more budget",
+                    "vi": "phân bổ thêm ngân sách"
                   }
                 ],
-                "evidence_vi": "Phân bổ thêm ngân sách cho các trường học và trung tâm ngoại ngữ để cải thiện cơ sở vật chất và trang thiết bị. Cung cấp học bổng hoặc hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn để họ có thêm cơ hội học ngoại ngữ. Xây dựng các chính sách khuyến khích việc học ngoại ngữ từ bậc tiểu học nhằm tạo nền tảng ngôn ngữ vững chắc. Hợp tác với các tổ chức giáo dục quốc tế để tiếp cận nguồn tài trợ và các chương trình giáo dục tiên tiến.",
-                "evidence_en": "Authorities should allocate a larger budget to schools and language centres to improve educational infrastructure, upgrade school facilities, and purchase modern teaching equipment through increased government funding. The state should provide financial assistance and offer scholarships to students from low-income families, enabling disadvantaged students to expand access to language courses and helping reduce educational inequality. Policymakers need to introduce supportive policies to promote early language learning in primary education, which helps children build a strong language foundation, develop language skills from an early age, and encourages students to learn foreign languages effectively. Educational institutions can establish international partnerships and cooperate with international organizations to access international funding, exchange educational resources, implement advanced educational programs, and benefit from international cooperation.",
+                "evidence_en": "Governments should allocate more budget to schools to improve the quality of foreign language teaching.\nThis funding can be used to build language classrooms and upgrade learning facilities.\nIn addition, governments should offer scholarships and financial support to students from disadvantaged backgrounds.\nThis gives more people access to quality language courses without worrying too much about costs.",
+                "evidence_vi": "Chính phủ nên phân bổ thêm ngân sách cho các trường học nhằm cải thiện chất lượng giảng dạy ngoại ngữ.\nNguồn kinh phí này có thể được sử dụng để xây dựng phòng học ngoại ngữ và nâng cấp cơ sở vật chất phục vụ việc học.\nNgoài ra, chính phủ nên cung cấp học bổng và các khoản hỗ trợ tài chính cho những học sinh, sinh viên có hoàn cảnh khó khăn.\nĐiều này giúp nhiều người có cơ hội tiếp cận với các khóa học ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "allocate a larger budget to",
-                      "vi": "phân bổ ngân sách lớn hơn cho"
-                    },
-                    {
-                      "en": "government funding",
-                      "vi": "nguồn tài trợ của chính phủ"
-                    },
-                    {
-                      "en": "language centres",
-                      "vi": "các trung tâm ngoại ngữ"
-                    },
-                    {
-                      "en": "improve educational infrastructure",
-                      "vi": "cải thiện cơ sở hạ tầng giáo dục"
-                    },
-                    {
-                      "en": "upgrade school facilities",
-                      "vi": "nâng cấp cơ sở vật chất trường học"
-                    },
-                    {
-                      "en": "teaching equipment",
-                      "vi": "thiết bị giảng dạy"
+                      "en": "allocate more budget",
+                      "vi": "phân bổ thêm ngân sách"
                     }
                   ],
                   [
                     {
-                      "en": "provide financial assistance",
-                      "vi": "cung cấp hỗ trợ tài chính"
-                    },
-                    {
-                      "en": "offer scholarships to students",
-                      "vi": "cấp học bổng cho học sinh, sinh viên"
-                    },
-                    {
-                      "en": "disadvantaged students",
-                      "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-                    },
-                    {
-                      "en": "low-income families",
-                      "vi": "các gia đình có thu nhập thấp"
-                    },
-                    {
-                      "en": "expand access to language courses",
-                      "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-                    },
-                    {
-                      "en": "reduce educational inequality",
-                      "vi": "giảm bất bình đẳng trong giáo dục"
+                      "en": "upgrade learning facilities",
+                      "vi": "nâng cấp cơ sở vật chất học tập"
                     }
                   ],
                   [
                     {
-                      "en": "introduce supportive policies",
-                      "vi": "ban hành các chính sách hỗ trợ"
+                      "en": "offer scholarships",
+                      "vi": "cung cấp học bổng"
                     },
                     {
-                      "en": "promote early language learning",
-                      "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-                    },
-                    {
-                      "en": "primary education",
-                      "vi": "giáo dục tiểu học"
-                    },
-                    {
-                      "en": "build a strong language foundation",
-                      "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-                    },
-                    {
-                      "en": "develop language skills from an early age",
-                      "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-                    },
-                    {
-                      "en": "encourage students to learn foreign languages",
-                      "vi": "khuyến khích học sinh học ngoại ngữ"
+                      "en": "disadvantaged backgrounds",
+                      "vi": "hoàn cảnh khó khăn"
                     }
                   ],
                   [
                     {
-                      "en": "establish international partnerships",
-                      "vi": "thiết lập quan hệ hợp tác quốc tế"
-                    },
-                    {
-                      "en": "cooperate with international organizations",
-                      "vi": "hợp tác với các tổ chức quốc tế"
-                    },
-                    {
-                      "en": "access international funding",
-                      "vi": "tiếp cận nguồn tài trợ quốc tế"
-                    },
-                    {
-                      "en": "exchange educational resources",
-                      "vi": "trao đổi tài nguyên giáo dục"
-                    },
-                    {
-                      "en": "advanced educational programs",
-                      "vi": "các chương trình giáo dục tiên tiến"
-                    },
-                    {
-                      "en": "benefit from international cooperation",
-                      "vi": "hưởng lợi từ sự hợp tác quốc tế"
+                      "en": "quality language courses",
+                      "vi": "các khóa học ngoại ngữ chất lượng"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "allocate a larger budget to",
-                    "vi": "phân bổ ngân sách lớn hơn cho"
-                  },
-                  {
-                    "en": "government funding",
-                    "vi": "nguồn tài trợ của chính phủ"
-                  },
-                  {
-                    "en": "language centres",
-                    "vi": "các trung tâm ngoại ngữ"
-                  },
-                  {
-                    "en": "improve educational infrastructure",
-                    "vi": "cải thiện cơ sở hạ tầng giáo dục"
-                  },
-                  {
-                    "en": "upgrade school facilities",
-                    "vi": "nâng cấp cơ sở vật chất trường học"
-                  },
-                  {
-                    "en": "teaching equipment",
-                    "vi": "thiết bị giảng dạy"
-                  },
-                  {
-                    "en": "provide financial assistance",
-                    "vi": "cung cấp hỗ trợ tài chính"
-                  },
-                  {
-                    "en": "offer scholarships to students",
-                    "vi": "cấp học bổng cho học sinh, sinh viên"
-                  },
-                  {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "low-income families",
-                    "vi": "các gia đình có thu nhập thấp"
-                  },
-                  {
-                    "en": "expand access to language courses",
-                    "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-                  },
-                  {
-                    "en": "reduce educational inequality",
-                    "vi": "giảm bất bình đẳng trong giáo dục"
-                  },
-                  {
-                    "en": "introduce supportive policies",
-                    "vi": "ban hành các chính sách hỗ trợ"
-                  },
-                  {
-                    "en": "promote early language learning",
-                    "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-                  },
-                  {
-                    "en": "primary education",
-                    "vi": "giáo dục tiểu học"
-                  },
-                  {
-                    "en": "build a strong language foundation",
-                    "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-                  },
-                  {
-                    "en": "develop language skills from an early age",
-                    "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-                  },
-                  {
-                    "en": "encourage students to learn foreign languages",
-                    "vi": "khuyến khích học sinh học ngoại ngữ"
-                  },
-                  {
-                    "en": "establish international partnerships",
-                    "vi": "thiết lập quan hệ hợp tác quốc tế"
-                  },
-                  {
-                    "en": "cooperate with international organizations",
-                    "vi": "hợp tác với các tổ chức quốc tế"
-                  },
-                  {
-                    "en": "access international funding",
-                    "vi": "tiếp cận nguồn tài trợ quốc tế"
-                  },
-                  {
-                    "en": "exchange educational resources",
-                    "vi": "trao đổi tài nguyên giáo dục"
-                  },
-                  {
-                    "en": "advanced educational programs",
-                    "vi": "các chương trình giáo dục tiên tiến"
-                  },
-                  {
-                    "en": "benefit from international cooperation",
-                    "vi": "hưởng lợi từ sự hợp tác quốc tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY",
-                "point_vi": "Các trường học nên cải thiện chương trình và phương pháp giảng dạy để giúp người học phát triển năng lực ngôn ngữ toàn diện.",
-                "point_en": "Schools should improve the curriculum and teaching methods to help learners develop comprehensive language competence.",
+                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY (IMPROVE CURRICULA AND TEACHING METHODS)",
+                "point_en": "Schools should improve language curricula and teaching methods.",
+                "point_vi": "Cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "improve the curriculum",
-                    "vi": "cải thiện chương trình học"
+                    "en": "language curriculum",
+                    "vi": "chương trình học ngoại ngữ"
                   },
                   {
                     "en": "teaching methods",
                     "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "develop comprehensive language competence",
-                    "vi": "phát triển năng lực ngôn ngữ toàn diện"
                   }
                 ],
-                "evidence_vi": "Thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì tập trung quá nhiều vào ngữ pháp và từ vựng. Giảm sự phụ thuộc vào việc ghi nhớ máy móc các quy tắc ngữ pháp và từ vựng. Tăng cường các hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình để học sinh có cơ hội sử dụng ngôn ngữ. Xây dựng nội dung bài học gắn với các tình huống thực tế như giao tiếp tại nơi làm việc, du lịch và học tập.",
-                "evidence_en": "In curriculum design, the language curriculum should place equal emphasis on the four language skills—including listening comprehension, speaking fluency, reading comprehension, and written communication—to promote balanced language development. Teachers must move beyond traditional teaching methods that focus heavily on grammar and vocabulary memorization, thereby helping reduce rote memorization of grammar rules so that learners can develop practical language skills and apply knowledge in real-life situations. Classrooms should increase communicative activities such as group discussions, role-play activities, and giving presentations to enhance classroom interaction, encourage active participation, allow learners to use the target language, and improve communication skills. Lesson plans should integrate real-life situations and authentic learning materials into practical learning content, such as workplace communication, travel-related situations, and academic communication, in order to prepare learners for real-life communication.",
+                "evidence_en": "Schools should design a balanced curriculum with all four skills of listening, speaking, reading, and writing rather than focusing only on grammar and vocabulary.\nLesson content should connect with real-life situations in daily life, study, and work so learners can use the language effectively.\nTeachers should organize communicative activities such as group work, discussions, and role-play to encourage regular speaking practice.\nBesides, tests should evaluate practical language use instead of simply checking memorization.",
+                "evidence_vi": "Các trường học nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng.\nNội dung bài học nên gắn liền với những tình huống thực tế trong cuộc sống, học tập và công việc để giúp người học sử dụng ngôn ngữ hiệu quả hơn.\nGiáo viên nên tổ chức các hoạt động giao tiếp như làm việc nhóm, thảo luận và đóng vai để khuyến khích học sinh sử dụng ngoại ngữ thường xuyên.\nBên cạnh đó, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì chỉ kiểm tra khả năng ghi nhớ kiến thức.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "language curriculum",
-                      "vi": "chương trình giảng dạy ngôn ngữ"
-                    },
-                    {
-                      "en": "curriculum design",
-                      "vi": "thiết kế chương trình học"
-                    },
-                    {
-                      "en": "the four language skills",
+                      "en": "four language skills",
                       "vi": "bốn kỹ năng ngôn ngữ"
-                    },
-                    {
-                      "en": "listening comprehension",
-                      "vi": "khả năng nghe hiểu"
-                    },
-                    {
-                      "en": "speaking fluency",
-                      "vi": "độ trôi chảy khi nói"
-                    },
-                    {
-                      "en": "reading comprehension",
-                      "vi": "khả năng đọc hiểu"
-                    },
-                    {
-                      "en": "written communication",
-                      "vi": "giao tiếp bằng văn bản"
-                    },
-                    {
-                      "en": "balanced language development",
-                      "vi": "sự phát triển ngôn ngữ cân bằng"
-                    },
-                    {
-                      "en": "place equal emphasis on",
-                      "vi": "chú trọng đồng đều vào"
                     }
                   ],
                   [
                     {
-                      "en": "reduce rote memorization",
-                      "vi": "giảm việc học thuộc lòng máy móc"
-                    },
-                    {
-                      "en": "memorize grammar rules",
-                      "vi": "ghi nhớ các quy tắc ngữ pháp"
-                    },
-                    {
-                      "en": "focus heavily on grammar",
-                      "vi": "tập trung quá nhiều vào ngữ pháp"
-                    },
-                    {
-                      "en": "vocabulary memorization",
-                      "vi": "việc ghi nhớ từ vựng"
-                    },
-                    {
-                      "en": "traditional teaching methods",
-                      "vi": "các phương pháp giảng dạy truyền thống"
-                    },
-                    {
-                      "en": "develop practical language skills",
-                      "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-                    },
-                    {
-                      "en": "apply knowledge in real-life situations",
-                      "vi": "áp dụng kiến thức vào các tình huống thực tế"
+                      "en": "real-life situations",
+                      "vi": "các tình huống thực tế"
                     }
                   ],
                   [
                     {
-                      "en": "increase communicative activities",
-                      "vi": "tăng cường các hoạt động giao tiếp"
-                    },
-                    {
-                      "en": "group discussions",
-                      "vi": "thảo luận nhóm"
-                    },
-                    {
-                      "en": "role-play activities",
-                      "vi": "hoạt động đóng vai"
-                    },
-                    {
-                      "en": "give presentations",
-                      "vi": "thực hiện bài thuyết trình"
-                    },
-                    {
-                      "en": "classroom interaction",
-                      "vi": "sự tương tác trong lớp học"
-                    },
-                    {
-                      "en": "encourage active participation",
-                      "vi": "khuyến khích sự tham gia tích cực"
-                    },
-                    {
-                      "en": "improve communication skills",
-                      "vi": "cải thiện kỹ năng giao tiếp"
-                    },
-                    {
-                      "en": "use the target language",
-                      "vi": "sử dụng ngôn ngữ đích"
+                      "en": "communicative activities",
+                      "vi": "các hoạt động giao tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "integrate real-life situations",
-                      "vi": "lồng ghép các tình huống thực tế"
-                    },
-                    {
-                      "en": "practical learning content",
-                      "vi": "nội dung học tập mang tính thực tiễn"
-                    },
-                    {
-                      "en": "workplace communication",
-                      "vi": "giao tiếp tại nơi làm việc"
-                    },
-                    {
-                      "en": "travel-related situations",
-                      "vi": "các tình huống liên quan đến du lịch"
-                    },
-                    {
-                      "en": "academic communication",
-                      "vi": "giao tiếp trong môi trường học thuật"
-                    },
-                    {
-                      "en": "authentic learning materials",
-                      "vi": "tài liệu học tập thực tế"
-                    },
-                    {
-                      "en": "prepare learners for real-life communication",
-                      "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
+                      "en": "practical language use",
+                      "vi": "khả năng sử dụng ngôn ngữ thực tế"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "language curriculum",
-                    "vi": "chương trình giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "curriculum design",
-                    "vi": "thiết kế chương trình học"
-                  },
-                  {
-                    "en": "the four language skills",
-                    "vi": "bốn kỹ năng ngôn ngữ"
-                  },
-                  {
-                    "en": "listening comprehension",
-                    "vi": "khả năng nghe hiểu"
-                  },
-                  {
-                    "en": "speaking fluency",
-                    "vi": "độ trôi chảy khi nói"
-                  },
-                  {
-                    "en": "reading comprehension",
-                    "vi": "khả năng đọc hiểu"
-                  },
-                  {
-                    "en": "written communication",
-                    "vi": "giao tiếp bằng văn bản"
-                  },
-                  {
-                    "en": "balanced language development",
-                    "vi": "sự phát triển ngôn ngữ cân bằng"
-                  },
-                  {
-                    "en": "place equal emphasis on",
-                    "vi": "chú trọng đồng đều vào"
-                  },
-                  {
-                    "en": "reduce rote memorization",
-                    "vi": "giảm việc học thuộc lòng máy móc"
-                  },
-                  {
-                    "en": "memorize grammar rules",
-                    "vi": "ghi nhớ các quy tắc ngữ pháp"
-                  },
-                  {
-                    "en": "focus heavily on grammar",
-                    "vi": "tập trung quá nhiều vào ngữ pháp"
-                  },
-                  {
-                    "en": "vocabulary memorization",
-                    "vi": "việc ghi nhớ từ vựng"
-                  },
-                  {
-                    "en": "traditional teaching methods",
-                    "vi": "các phương pháp giảng dạy truyền thống"
-                  },
-                  {
-                    "en": "develop practical language skills",
-                    "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-                  },
-                  {
-                    "en": "apply knowledge in real-life situations",
-                    "vi": "áp dụng kiến thức vào các tình huống thực tế"
-                  },
-                  {
-                    "en": "increase communicative activities",
-                    "vi": "tăng cường các hoạt động giao tiếp"
-                  },
-                  {
-                    "en": "group discussions",
-                    "vi": "thảo luận nhóm"
-                  },
-                  {
-                    "en": "role-play activities",
-                    "vi": "hoạt động đóng vai"
-                  },
-                  {
-                    "en": "give presentations",
-                    "vi": "thực hiện bài thuyết trình"
-                  },
-                  {
-                    "en": "classroom interaction",
-                    "vi": "sự tương tác trong lớp học"
-                  },
-                  {
-                    "en": "encourage active participation",
-                    "vi": "khuyến khích sự tham gia tích cực"
-                  },
-                  {
-                    "en": "improve communication skills",
-                    "vi": "cải thiện kỹ năng giao tiếp"
-                  },
-                  {
-                    "en": "use the target language",
-                    "vi": "sử dụng ngôn ngữ đích"
-                  },
-                  {
-                    "en": "integrate real-life situations",
-                    "vi": "lồng ghép các tình huống thực tế"
-                  },
-                  {
-                    "en": "practical learning content",
-                    "vi": "nội dung học tập mang tính thực tiễn"
-                  },
-                  {
-                    "en": "workplace communication",
-                    "vi": "giao tiếp tại nơi làm việc"
-                  },
-                  {
-                    "en": "travel-related situations",
-                    "vi": "các tình huống liên quan đến du lịch"
-                  },
-                  {
-                    "en": "academic communication",
-                    "vi": "giao tiếp trong môi trường học thuật"
-                  },
-                  {
-                    "en": "authentic learning materials",
-                    "vi": "tài liệu học tập thực tế"
-                  },
-                  {
-                    "en": "prepare learners for real-life communication",
-                    "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN",
-                "point_vi": "Các cơ sở giáo dục nên nâng cao trình độ chuyên môn của giáo viên để đảm bảo chất lượng giảng dạy ngôn ngữ.",
-                "point_en": "Educational institutions should upgrade teachers’ professional competence to guarantee the quality of language teaching.",
+                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN (IMPROVE LANGUAGE TEACHERS' QUALIFICATIONS)",
+                "point_en": "Educational institutions should improve the professional qualifications and teaching ability of language teachers.",
+                "point_vi": "Nâng cao trình độ chuyên môn và năng lực giảng dạy của giáo viên ngoại ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "upgrade teachers' professional competence",
-                    "vi": "nâng cao năng lực chuyên môn của giáo viên"
-                  },
-                  {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  }
-                ],
-                "evidence_vi": "Tổ chức các khóa đào tạo chuyên môn định kỳ để giúp giáo viên cập nhật kiến thức và nâng cao năng lực giảng dạy. Khuyến khích giáo viên tham gia các khóa học và lấy chứng chỉ giảng dạy ngoại ngữ phù hợp. Tạo cơ hội cho giáo viên tham gia hội thảo và chương trình trao đổi quốc tế để học hỏi kinh nghiệm từ các chuyên gia. Thực hiện đánh giá năng lực giảng dạy định kỳ và cung cấp phản hồi mang tính xây dựng để giúp giáo viên cải thiện chuyên môn.",
-                "evidence_en": "Schools must organize regular training courses and professional development courses to help educators update professional knowledge, improve teaching competence, and enhance teaching effectiveness. Administrators should encourage teachers to attend courses and obtain relevant teaching certificates, which enhances their professional qualifications, improves professional competence, and helps them meet professional standards. It is essential to provide opportunities for teachers to attend professional workshops and participate in international exchange programs so that they can exchange teaching experiences, learn from experienced educators, keep up with educational trends, and gain international teaching experience. School leaders need to conduct regular assessments to evaluate teaching performance and provide constructive feedback, enabling instructors to identify professional weaknesses, improve instructional skills, and achieve continuous professional improvement.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "organize regular training courses",
-                      "vi": "tổ chức các khóa đào tạo định kỳ"
-                    },
-                    {
-                      "en": "professional development",
-                      "vi": "phát triển chuyên môn"
-                    },
-                    {
-                      "en": "professional development courses",
-                      "vi": "các khóa phát triển chuyên môn"
-                    },
-                    {
-                      "en": "update professional knowledge",
-                      "vi": "cập nhật kiến thức chuyên môn"
-                    },
-                    {
-                      "en": "improve teaching competence",
-                      "vi": "cải thiện năng lực giảng dạy"
-                    },
-                    {
-                      "en": "enhance teaching effectiveness",
-                      "vi": "nâng cao hiệu quả giảng dạy"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "encourage teachers to attend courses",
-                      "vi": "khuyến khích giáo viên tham gia các khóa học"
-                    },
-                    {
-                      "en": "obtain relevant teaching certificates",
-                      "vi": "đạt các chứng chỉ giảng dạy phù hợp"
-                    },
-                    {
-                      "en": "professional qualifications",
-                      "vi": "trình độ chuyên môn"
-                    },
-                    {
-                      "en": "teaching certificates",
-                      "vi": "chứng chỉ giảng dạy"
-                    },
-                    {
-                      "en": "improve professional competence",
-                      "vi": "nâng cao năng lực chuyên môn"
-                    },
-                    {
-                      "en": "meet professional standards",
-                      "vi": "đáp ứng các tiêu chuẩn chuyên môn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "provide opportunities for teachers to",
-                      "vi": "tạo cơ hội cho giáo viên"
-                    },
-                    {
-                      "en": "attend professional workshops",
-                      "vi": "tham gia các hội thảo chuyên môn"
-                    },
-                    {
-                      "en": "international exchange programs",
-                      "vi": "chương trình trao đổi quốc tế"
-                    },
-                    {
-                      "en": "exchange teaching experiences",
-                      "vi": "trao đổi kinh nghiệm giảng dạy"
-                    },
-                    {
-                      "en": "learn from experienced educators",
-                      "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
-                    },
-                    {
-                      "en": "keep up with educational trends",
-                      "vi": "cập nhật các xu hướng giáo dục"
-                    },
-                    {
-                      "en": "gain international teaching experience",
-                      "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "evaluate teaching performance",
-                      "vi": "đánh giá năng lực giảng dạy"
-                    },
-                    {
-                      "en": "conduct regular assessments",
-                      "vi": "tiến hành đánh giá định kỳ"
-                    },
-                    {
-                      "en": "provide constructive feedback",
-                      "vi": "cung cấp phản hồi mang tính xây dựng"
-                    },
-                    {
-                      "en": "identify professional weaknesses",
-                      "vi": "xác định những hạn chế về chuyên môn"
-                    },
-                    {
-                      "en": "improve instructional skills",
-                      "vi": "cải thiện kỹ năng giảng dạy"
-                    },
-                    {
-                      "en": "continuous professional improvement",
-                      "vi": "cải thiện chuyên môn liên tục"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "organize regular training courses",
-                    "vi": "tổ chức các khóa đào tạo định kỳ"
-                  },
-                  {
-                    "en": "professional development",
-                    "vi": "phát triển chuyên môn"
-                  },
-                  {
-                    "en": "professional development courses",
-                    "vi": "các khóa phát triển chuyên môn"
-                  },
-                  {
-                    "en": "update professional knowledge",
-                    "vi": "cập nhật kiến thức chuyên môn"
-                  },
-                  {
-                    "en": "improve teaching competence",
-                    "vi": "cải thiện năng lực giảng dạy"
-                  },
-                  {
-                    "en": "enhance teaching effectiveness",
-                    "vi": "nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "encourage teachers to attend courses",
-                    "vi": "khuyến khích giáo viên tham gia các khóa học"
-                  },
-                  {
-                    "en": "obtain relevant teaching certificates",
-                    "vi": "đạt các chứng chỉ giảng dạy phù hợp"
-                  },
                   {
                     "en": "professional qualifications",
                     "vi": "trình độ chuyên môn"
                   },
                   {
-                    "en": "teaching certificates",
-                    "vi": "chứng chỉ giảng dạy"
-                  },
-                  {
-                    "en": "improve professional competence",
-                    "vi": "nâng cao năng lực chuyên môn"
-                  },
-                  {
-                    "en": "meet professional standards",
-                    "vi": "đáp ứng các tiêu chuẩn chuyên môn"
-                  },
-                  {
-                    "en": "provide opportunities for teachers to",
-                    "vi": "tạo cơ hội cho giáo viên"
-                  },
-                  {
-                    "en": "attend professional workshops",
-                    "vi": "tham gia các hội thảo chuyên môn"
-                  },
-                  {
-                    "en": "international exchange programs",
-                    "vi": "chương trình trao đổi quốc tế"
-                  },
-                  {
-                    "en": "exchange teaching experiences",
-                    "vi": "trao đổi kinh nghiệm giảng dạy"
-                  },
-                  {
-                    "en": "learn from experienced educators",
-                    "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
-                  },
-                  {
-                    "en": "keep up with educational trends",
-                    "vi": "cập nhật các xu hướng giáo dục"
-                  },
-                  {
-                    "en": "gain international teaching experience",
-                    "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
-                  },
-                  {
-                    "en": "evaluate teaching performance",
-                    "vi": "đánh giá năng lực giảng dạy"
-                  },
-                  {
-                    "en": "conduct regular assessments",
-                    "vi": "tiến hành đánh giá định kỳ"
-                  },
-                  {
-                    "en": "provide constructive feedback",
-                    "vi": "cung cấp phản hồi mang tính xây dựng"
-                  },
-                  {
-                    "en": "identify professional weaknesses",
-                    "vi": "xác định những hạn chế về chuyên môn"
-                  },
-                  {
-                    "en": "improve instructional skills",
-                    "vi": "cải thiện kỹ năng giảng dạy"
-                  },
-                  {
-                    "en": "continuous professional improvement",
-                    "vi": "cải thiện chuyên môn liên tục"
+                    "en": "teaching skills",
+                    "vi": "kỹ năng giảng dạy"
                   }
+                ],
+                "evidence_en": "Educational institutions should regularly organize training courses to help teachers update their knowledge and improve teaching methods.\nTeachers should attend specialized courses and workshops to raise both their language proficiency and teaching skills.\nMoreover, they should learn to apply modern teaching methods to create effective and engaging lessons.\nTeachers can also share experiences and learn from colleagues through professional meetings and class observations.",
+                "evidence_vi": "Các cơ sở giáo dục nên thường xuyên tổ chức những khóa đào tạo để giúp giáo viên cập nhật kiến thức và cải thiện phương pháp giảng dạy.\nGiáo viên nên tham gia các khóa học và hội thảo chuyên môn để nâng cao trình độ ngoại ngữ cũng như kỹ năng giảng dạy.\nNgoài ra, họ nên học cách sử dụng các phương pháp giảng dạy hiện đại để tạo ra những bài học hiệu quả và thu hút người học hơn.\nCác giáo viên cũng có thể chia sẻ kinh nghiệm và học hỏi lẫn nhau thông qua các buổi sinh hoạt chuyên môn và hoạt động dự giờ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training courses",
+                      "vi": "các khóa đào tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "language proficiency",
+                      "vi": "trình độ ngoại ngữ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "modern teaching methods",
+                      "vi": "phương pháp giảng dạy hiện đại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "class observations",
+                      "vi": "hoạt động dự giờ"
+                    }
+                  ]
                 ]
               },
               {
-                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ",
-                "point_vi": "Các trường học nên cung cấp tài liệu học tập và công cụ công nghệ phù hợp để tạo điều kiện thuận lợi cho việc học ngôn ngữ.",
-                "point_en": "Schools should provide suitable learning materials and technological tools to facilitate language acquisition.",
+                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ (PROVIDE LEARNING MATERIALS AND TECHNOLOGY)",
+                "point_en": "Schools should provide suitable learning materials and technological tools to support language learning.",
+                "point_vi": "Cung cấp tài liệu học tập phù hợp và các công cụ công nghệ hỗ trợ việc học ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "suitable learning materials",
-                    "vi": "tài liệu học tập phù hợp"
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
                   },
                   {
                     "en": "technological tools",
-                    "vi": "công cụ công nghệ"
-                  },
-                  {
-                    "en": "facilitate language acquisition",
-                    "vi": "tạo điều kiện thuận lợi cho việc tiếp thu ngôn ngữ"
+                    "vi": "các công cụ công nghệ"
                   }
                 ],
-                "evidence_vi": "Trang bị thư viện với sách, truyện, báo và tài liệu ngoại ngữ phù hợp với nhiều trình độ khác nhau. Cung cấp máy tính, thiết bị nghe nhìn và kết nối Internet ổn định để hỗ trợ các hoạt động học tập. Khuyến khích học sinh sử dụng ứng dụng học ngoại ngữ và nền tảng trực tuyến để mở rộng vốn từ vựng và luyện tập các kỹ năng. Xây dựng thư viện học liệu trực tuyến để người học có thể truy cập tài liệu và tự học mọi lúc, mọi nơi.",
-                "evidence_en": "Educational centres should equip libraries with foreign language books, reference books, supplementary materials, authentic materials, and foreign language publications across different proficiency levels, creating a wide range of learning materials. Campuses must provide computers and audiovisual equipment alongside a stable Internet connection and reliable technological support, fostering a modern digital learning environment to support language learning activities. Teachers should encourage the use of language-learning applications and online learning platforms equipped with interactive learning tools, helping students expand their vocabulary, practise language skills, and improve independent learning. Institutions can develop online resource libraries and digital libraries so that students can easily access learning materials to study anytime and anywhere, which helps facilitate independent learning, support self-directed learning, provide flexible learning opportunities, and allow students to learn at their own pace.",
+                "evidence_en": "Schools should provide textbooks, reference books, and audio-visual materials suitable for learners' levels.\nLanguage classrooms should be equipped with computers, headphones, and stable Internet connections to support study.\nLearners should be encouraged to use mobile apps and online platforms to practise foreign languages outside class.\nAs a result, they can access diverse resources, practise independently, and improve their language skills.",
+                "evidence_vi": "Các trường học nên cung cấp sách giáo khoa, sách tham khảo và tài liệu nghe nhìn phù hợp với trình độ của người học.\nPhòng học ngoại ngữ cần được trang bị máy tính, tai nghe và kết nối Internet ổn định để hỗ trợ quá trình học tập.\nNgười học nên được khuyến khích sử dụng các ứng dụng và nền tảng trực tuyến để luyện tập ngoại ngữ ngoài giờ học trên lớp.\nNhờ đó, họ có thể tiếp cận nhiều nguồn tài liệu khác nhau, chủ động luyện tập và cải thiện kỹ năng ngôn ngữ của mình.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "equip libraries with",
-                      "vi": "trang bị cho thư viện"
-                    },
-                    {
-                      "en": "foreign language books",
-                      "vi": "sách ngoại ngữ"
-                    },
-                    {
-                      "en": "reference books",
-                      "vi": "sách tham khảo"
-                    },
-                    {
-                      "en": "supplementary materials",
-                      "vi": "tài liệu bổ trợ"
-                    },
-                    {
-                      "en": "authentic materials",
-                      "vi": "tài liệu thực tế"
-                    },
-                    {
-                      "en": "foreign language publications",
-                      "vi": "các ấn phẩm ngoại ngữ"
-                    },
-                    {
-                      "en": "different proficiency levels",
-                      "vi": "các trình độ năng lực khác nhau"
-                    },
-                    {
-                      "en": "a wide range of learning materials",
-                      "vi": "nhiều loại tài liệu học tập đa dạng"
+                      "en": "audio-visual materials",
+                      "vi": "tài liệu nghe nhìn"
                     }
                   ],
                   [
-                    {
-                      "en": "provide computers and audiovisual equipment",
-                      "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-                    },
-                    {
-                      "en": "audiovisual equipment",
-                      "vi": "thiết bị nghe nhìn"
-                    },
                     {
                       "en": "stable Internet connection",
                       "vi": "kết nối Internet ổn định"
-                    },
-                    {
-                      "en": "technological support",
-                      "vi": "sự hỗ trợ về công nghệ"
-                    },
-                    {
-                      "en": "digital learning environment",
-                      "vi": "môi trường học tập kỹ thuật số"
-                    },
-                    {
-                      "en": "support language learning activities",
-                      "vi": "hỗ trợ các hoạt động học ngôn ngữ"
                     }
                   ],
                   [
-                    {
-                      "en": "encourage the use of",
-                      "vi": "khuyến khích việc sử dụng"
-                    },
-                    {
-                      "en": "language-learning applications",
-                      "vi": "ứng dụng học ngôn ngữ"
-                    },
                     {
                       "en": "online learning platforms",
                       "vi": "nền tảng học tập trực tuyến"
-                    },
-                    {
-                      "en": "expand one's vocabulary",
-                      "vi": "mở rộng vốn từ vựng"
-                    },
-                    {
-                      "en": "practise language skills",
-                      "vi": "luyện tập các kỹ năng ngôn ngữ"
-                    },
-                    {
-                      "en": "interactive learning tools",
-                      "vi": "công cụ học tập tương tác"
-                    },
-                    {
-                      "en": "improve independent learning",
-                      "vi": "cải thiện khả năng tự học"
                     }
                   ],
                   [
                     {
-                      "en": "develop online resource libraries",
-                      "vi": "xây dựng thư viện tài nguyên trực tuyến"
-                    },
-                    {
-                      "en": "digital libraries",
-                      "vi": "thư viện kỹ thuật số"
-                    },
-                    {
-                      "en": "access learning materials",
-                      "vi": "truy cập tài liệu học tập"
-                    },
-                    {
-                      "en": "study anytime and anywhere",
-                      "vi": "học mọi lúc, mọi nơi"
-                    },
-                    {
-                      "en": "facilitate independent learning",
-                      "vi": "tạo điều kiện cho việc tự học"
-                    },
-                    {
-                      "en": "support self-directed learning",
-                      "vi": "hỗ trợ việc tự học có định hướng"
-                    },
-                    {
-                      "en": "provide flexible learning opportunities",
-                      "vi": "cung cấp cơ hội học tập linh hoạt"
-                    },
-                    {
-                      "en": "learn at one's own pace",
-                      "vi": "học theo tốc độ của bản thân"
+                      "en": "practise independently",
+                      "vi": "chủ động luyện tập độc lập"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "equip libraries with",
-                    "vi": "trang bị cho thư viện"
-                  },
-                  {
-                    "en": "foreign language books",
-                    "vi": "sách ngoại ngữ"
-                  },
-                  {
-                    "en": "reference books",
-                    "vi": "sách tham khảo"
-                  },
-                  {
-                    "en": "supplementary materials",
-                    "vi": "tài liệu bổ trợ"
-                  },
-                  {
-                    "en": "authentic materials",
-                    "vi": "tài liệu thực tế"
-                  },
-                  {
-                    "en": "foreign language publications",
-                    "vi": "các ấn phẩm ngoại ngữ"
-                  },
-                  {
-                    "en": "different proficiency levels",
-                    "vi": "các trình độ năng lực khác nhau"
-                  },
-                  {
-                    "en": "a wide range of learning materials",
-                    "vi": "nhiều loại tài liệu học tập đa dạng"
-                  },
-                  {
-                    "en": "provide computers and audiovisual equipment",
-                    "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-                  },
-                  {
-                    "en": "audiovisual equipment",
-                    "vi": "thiết bị nghe nhìn"
-                  },
-                  {
-                    "en": "stable Internet connection",
-                    "vi": "kết nối Internet ổn định"
-                  },
-                  {
-                    "en": "technological support",
-                    "vi": "sự hỗ trợ về công nghệ"
-                  },
-                  {
-                    "en": "digital learning environment",
-                    "vi": "môi trường học tập kỹ thuật số"
-                  },
-                  {
-                    "en": "support language learning activities",
-                    "vi": "hỗ trợ các hoạt động học ngôn ngữ"
-                  },
-                  {
-                    "en": "encourage the use of",
-                    "vi": "khuyến khích việc sử dụng"
-                  },
-                  {
-                    "en": "language-learning applications",
-                    "vi": "ứng dụng học ngôn ngữ"
-                  },
-                  {
-                    "en": "online learning platforms",
-                    "vi": "nền tảng học tập trực tuyến"
-                  },
-                  {
-                    "en": "expand one's vocabulary",
-                    "vi": "mở rộng vốn từ vựng"
-                  },
-                  {
-                    "en": "practise language skills",
-                    "vi": "luyện tập các kỹ năng ngôn ngữ"
-                  },
-                  {
-                    "en": "interactive learning tools",
-                    "vi": "công cụ học tập tương tác"
-                  },
-                  {
-                    "en": "improve independent learning",
-                    "vi": "cải thiện khả năng tự học"
-                  },
-                  {
-                    "en": "develop online resource libraries",
-                    "vi": "xây dựng thư viện tài nguyên trực tuyến"
-                  },
-                  {
-                    "en": "digital libraries",
-                    "vi": "thư viện kỹ thuật số"
-                  },
-                  {
-                    "en": "access learning materials",
-                    "vi": "truy cập tài liệu học tập"
-                  },
-                  {
-                    "en": "study anytime and anywhere",
-                    "vi": "học mọi lúc, mọi nơi"
-                  },
-                  {
-                    "en": "facilitate independent learning",
-                    "vi": "tạo điều kiện cho việc tự học"
-                  },
-                  {
-                    "en": "support self-directed learning",
-                    "vi": "hỗ trợ việc tự học có định hướng"
-                  },
-                  {
-                    "en": "provide flexible learning opportunities",
-                    "vi": "cung cấp cơ hội học tập linh hoạt"
-                  },
-                  {
-                    "en": "learn at one's own pace",
-                    "vi": "học theo tốc độ của bản thân"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ",
-                "point_vi": "Các trường học và cộng đồng nên tạo thêm cơ hội để người học sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế.",
-                "point_en": "Schools and local communities should create more opportunities for learners to use foreign languages in authentic communicative situations.",
+                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ (CREATE REAL-LIFE PRACTICE OPPORTUNITIES)",
+                "point_en": "Schools should create more opportunities for learners to use foreign languages in real-life communication.",
+                "point_vi": "Tạo thêm cơ hội để người học sử dụng ngoại ngữ trong các tình huống giao tiếp thực tế.",
                 "point_collocations": [
                   {
-                    "en": "create more opportunities",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "use foreign languages in authentic communicative situations",
-                    "vi": "sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế"
-                  },
-                  {
-                    "en": "local communities",
-                    "vi": "cộng đồng địa phương"
+                    "en": "real-life communication",
+                    "vi": "giao tiếp thực tế"
                   }
                 ],
-                "evidence_vi": "Thành lập các câu lạc bộ ngoại ngữ để học sinh có thể giao tiếp và trao đổi với nhau thường xuyên. Tổ chức các cuộc thi hùng biện, ngày hội ngôn ngữ và hoạt động ngoại khóa để khuyến khích người học sử dụng ngoại ngữ một cách tự nhiên. Tạo điều kiện cho học sinh tham gia các chương trình giao lưu với người bản ngữ hoặc sinh viên quốc tế để cải thiện kỹ năng giao tiếp. Khuyến khích các doanh nghiệp tạo cơ hội thực tập và làm việc trong môi trường quốc tế để người học áp dụng ngoại ngữ vào công việc thực tế.",
-                "evidence_en": "Schools can establish language clubs and organize regular language practice sessions, allowing members to communicate regularly, interact with other learners, practise speaking skills, create a supportive environment, and build communication confidence. Organizers can organize public speaking competitions, hold language festivals, and host engaging extracurricular activities to encourage natural language use, motivate students to participate in language events, develop presentation skills, and increase learners’ motivation. Schools ought to arrange exchange programs and cultural exchange activities for students to interact with native speakers and communicate with international students, which helps them improve communication skills, improve speaking fluency, overcome language barriers, and gain cross-cultural experience. Governments should encourage businesses to provide internship opportunities in international working environments, allowing interns to gain practical experience, apply language skills in practice, communicate with foreign colleagues, develop workplace communication skills, and improve future career prospects.",
+                "evidence_en": "Schools should establish language clubs so students can practise speaking and communicating with each other regularly.\nExchange activities with foreigners should also be organized to help learners become familiar with different ways of using the language.\nSchools can cooperate with businesses and international organizations to create internships or language-based projects.\nThese experiences help learners become more confident, improve communication skills, and better understand how to use foreign languages in daily life.",
+                "evidence_vi": "Các trường học nên thành lập những câu lạc bộ ngoại ngữ để học sinh, sinh viên có thể luyện nói và giao tiếp với nhau thường xuyên.\nCác hoạt động giao lưu với người nước ngoài cũng nên được tổ chức để giúp người học làm quen với nhiều cách sử dụng ngôn ngữ khác nhau.\nCác trường học có thể hợp tác với doanh nghiệp và tổ chức quốc tế để tạo cơ hội thực tập hoặc tham gia các dự án sử dụng ngoại ngữ.\nNhững trải nghiệm này giúp người học tự tin hơn, cải thiện kỹ năng giao tiếp và hiểu rõ hơn cách sử dụng ngoại ngữ trong cuộc sống.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "establish language clubs",
-                      "vi": "thành lập các câu lạc bộ ngoại ngữ"
-                    },
-                    {
-                      "en": "language practice sessions",
-                      "vi": "các buổi thực hành ngôn ngữ"
-                    },
-                    {
-                      "en": "communicate regularly",
-                      "vi": "giao tiếp thường xuyên"
-                    },
-                    {
-                      "en": "interact with other learners",
-                      "vi": "tương tác với những người học khác"
-                    },
-                    {
-                      "en": "practise speaking skills",
-                      "vi": "luyện tập kỹ năng nói"
-                    },
-                    {
-                      "en": "create a supportive environment",
-                      "vi": "tạo môi trường hỗ trợ"
-                    },
-                    {
-                      "en": "build communication confidence",
-                      "vi": "xây dựng sự tự tin trong giao tiếp"
+                      "en": "language clubs",
+                      "vi": "câu lạc bộ ngoại ngữ"
                     }
                   ],
                   [
                     {
-                      "en": "organize public speaking competitions",
-                      "vi": "tổ chức các cuộc thi hùng biện"
-                    },
-                    {
-                      "en": "hold language festivals",
-                      "vi": "tổ chức ngày hội ngôn ngữ"
-                    },
-                    {
-                      "en": "extracurricular activities",
-                      "vi": "các hoạt động ngoại khóa"
-                    },
-                    {
-                      "en": "encourage natural language use",
-                      "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-                    },
-                    {
-                      "en": "participate in language events",
-                      "vi": "tham gia các sự kiện ngôn ngữ"
-                    },
-                    {
-                      "en": "develop presentation skills",
-                      "vi": "phát triển kỹ năng thuyết trình"
-                    },
-                    {
-                      "en": "increase learners' motivation",
-                      "vi": "tăng động lực học tập"
+                      "en": "exchange activities",
+                      "vi": "các hoạt động giao lưu"
                     }
                   ],
                   [
                     {
-                      "en": "arrange exchange programs",
-                      "vi": "tổ chức các chương trình giao lưu"
-                    },
-                    {
-                      "en": "interact with native speakers",
-                      "vi": "tương tác với người bản ngữ"
-                    },
-                    {
-                      "en": "communicate with international students",
-                      "vi": "giao tiếp với sinh viên quốc tế"
-                    },
-                    {
-                      "en": "cultural exchange activities",
-                      "vi": "các hoạt động giao lưu văn hóa"
-                    },
-                    {
-                      "en": "improve communication skills",
-                      "vi": "cải thiện kỹ năng giao tiếp"
-                    },
-                    {
-                      "en": "improve speaking fluency",
-                      "vi": "cải thiện độ trôi chảy khi nói"
-                    },
-                    {
-                      "en": "overcome language barriers",
-                      "vi": "vượt qua rào cản ngôn ngữ"
-                    },
-                    {
-                      "en": "gain cross-cultural experience",
-                      "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
+                      "en": "international organizations",
+                      "vi": "các tổ chức quốc tế"
                     }
                   ],
                   [
                     {
-                      "en": "encourage businesses to",
-                      "vi": "khuyến khích các doanh nghiệp"
-                    },
-                    {
-                      "en": "provide internship opportunities",
-                      "vi": "cung cấp cơ hội thực tập"
-                    },
-                    {
-                      "en": "international working environments",
-                      "vi": "môi trường làm việc quốc tế"
-                    },
-                    {
-                      "en": "gain practical experience",
-                      "vi": "tích lũy kinh nghiệm thực tế"
-                    },
-                    {
-                      "en": "apply language skills in practice",
-                      "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-                    },
-                    {
-                      "en": "communicate with foreign colleagues",
-                      "vi": "giao tiếp với đồng nghiệp nước ngoài"
-                    },
-                    {
-                      "en": "develop workplace communication skills",
-                      "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-                    },
-                    {
-                      "en": "improve future career prospects",
-                      "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "establish language clubs",
-                    "vi": "thành lập các câu lạc bộ ngoại ngữ"
-                  },
-                  {
-                    "en": "language practice sessions",
-                    "vi": "các buổi thực hành ngôn ngữ"
-                  },
-                  {
-                    "en": "communicate regularly",
-                    "vi": "giao tiếp thường xuyên"
-                  },
-                  {
-                    "en": "interact with other learners",
-                    "vi": "tương tác với những người học khác"
-                  },
-                  {
-                    "en": "practise speaking skills",
-                    "vi": "luyện tập kỹ năng nói"
-                  },
-                  {
-                    "en": "create a supportive environment",
-                    "vi": "tạo môi trường hỗ trợ"
-                  },
-                  {
-                    "en": "build communication confidence",
-                    "vi": "xây dựng sự tự tin trong giao tiếp"
-                  },
-                  {
-                    "en": "organize public speaking competitions",
-                    "vi": "tổ chức các cuộc thi hùng biện"
-                  },
-                  {
-                    "en": "hold language festivals",
-                    "vi": "tổ chức ngày hội ngôn ngữ"
-                  },
-                  {
-                    "en": "extracurricular activities",
-                    "vi": "các hoạt động ngoại khóa"
-                  },
-                  {
-                    "en": "encourage natural language use",
-                    "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-                  },
-                  {
-                    "en": "participate in language events",
-                    "vi": "tham gia các sự kiện ngôn ngữ"
-                  },
-                  {
-                    "en": "develop presentation skills",
-                    "vi": "phát triển kỹ năng thuyết trình"
-                  },
-                  {
-                    "en": "increase learners' motivation",
-                    "vi": "tăng động lực học tập"
-                  },
-                  {
-                    "en": "arrange exchange programs",
-                    "vi": "tổ chức các chương trình giao lưu"
-                  },
-                  {
-                    "en": "interact with native speakers",
-                    "vi": "tương tác với người bản ngữ"
-                  },
-                  {
-                    "en": "communicate with international students",
-                    "vi": "giao tiếp với sinh viên quốc tế"
-                  },
-                  {
-                    "en": "cultural exchange activities",
-                    "vi": "các hoạt động giao lưu văn hóa"
-                  },
-                  {
-                    "en": "improve communication skills",
-                    "vi": "cải thiện kỹ năng giao tiếp"
-                  },
-                  {
-                    "en": "improve speaking fluency",
-                    "vi": "cải thiện độ trôi chảy khi nói"
-                  },
-                  {
-                    "en": "overcome language barriers",
-                    "vi": "vượt qua rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "gain cross-cultural experience",
-                    "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
-                  },
-                  {
-                    "en": "encourage businesses to",
-                    "vi": "khuyến khích các doanh nghiệp"
-                  },
-                  {
-                    "en": "provide internship opportunities",
-                    "vi": "cung cấp cơ hội thực tập"
-                  },
-                  {
-                    "en": "international working environments",
-                    "vi": "môi trường làm việc quốc tế"
-                  },
-                  {
-                    "en": "gain practical experience",
-                    "vi": "tích lũy kinh nghiệm thực tế"
-                  },
-                  {
-                    "en": "apply language skills in practice",
-                    "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-                  },
-                  {
-                    "en": "communicate with foreign colleagues",
-                    "vi": "giao tiếp với đồng nghiệp nước ngoài"
-                  },
-                  {
-                    "en": "develop workplace communication skills",
-                    "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-                  },
-                  {
-                    "en": "improve future career prospects",
-                    "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
-                  }
                 ]
               }
             ],
             "benefits": [
               {
-                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TỪ CHÍNH PHỦ",
-                "point_vi": "Chính phủ nên tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
+                "title": "GIẢI PHÁP 01: TĂNG CƯỜNG ĐẦU TƯ VÀ HỖ TRỢ TÀI CHÍNH TỪ CHÍNH PHỦ (INCREASE GOVERNMENT INVESTMENT AND FINANCIAL SUPPORT)",
                 "point_en": "Governments should increase investment and financial support for language education.",
+                "point_vi": "Tăng cường đầu tư và hỗ trợ tài chính cho giáo dục ngôn ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "increase investment",
-                    "vi": "tăng cường đầu tư"
-                  },
                   {
                     "en": "financial support",
                     "vi": "hỗ trợ tài chính"
                   },
                   {
-                    "en": "language education",
-                    "vi": "giáo dục ngôn ngữ"
+                    "en": "allocate more budget",
+                    "vi": "phân bổ thêm ngân sách"
                   }
                 ],
-                "evidence_vi": "Phân bổ thêm ngân sách cho các trường học và trung tâm ngoại ngữ để cải thiện cơ sở vật chất và trang thiết bị. Cung cấp học bổng hoặc hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn để họ có thêm cơ hội học ngoại ngữ. Xây dựng các chính sách khuyến khích việc học ngoại ngữ từ bậc tiểu học nhằm tạo nền tảng ngôn ngữ vững chắc. Hợp tác với các tổ chức giáo dục quốc tế để tiếp cận nguồn tài trợ và các chương trình giáo dục tiên tiến.",
-                "evidence_en": "Authorities should allocate a larger budget to schools and language centres to improve educational infrastructure, upgrade school facilities, and purchase modern teaching equipment through increased government funding. The state should provide financial assistance and offer scholarships to students from low-income families, enabling disadvantaged students to expand access to language courses and helping reduce educational inequality. Policymakers need to introduce supportive policies to promote early language learning in primary education, which helps children build a strong language foundation, develop language skills from an early age, and encourages students to learn foreign languages effectively. Educational institutions can establish international partnerships and cooperate with international organizations to access international funding, exchange educational resources, implement advanced educational programs, and benefit from international cooperation.",
+                "evidence_en": "Governments should allocate more budget to schools to improve the quality of foreign language teaching.\nThis funding can be used to build language classrooms and upgrade learning facilities.\nIn addition, governments should offer scholarships and financial support to students from disadvantaged backgrounds.\nThis gives more people access to quality language courses without worrying too much about costs.",
+                "evidence_vi": "Chính phủ nên phân bổ thêm ngân sách cho các trường học nhằm cải thiện chất lượng giảng dạy ngoại ngữ.\nNguồn kinh phí này có thể được sử dụng để xây dựng phòng học ngoại ngữ và nâng cấp cơ sở vật chất phục vụ việc học.\nNgoài ra, chính phủ nên cung cấp học bổng và các khoản hỗ trợ tài chính cho những học sinh, sinh viên có hoàn cảnh khó khăn.\nĐiều này giúp nhiều người có cơ hội tiếp cận với các khóa học ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "allocate a larger budget to",
-                      "vi": "phân bổ ngân sách lớn hơn cho"
-                    },
-                    {
-                      "en": "government funding",
-                      "vi": "nguồn tài trợ của chính phủ"
-                    },
-                    {
-                      "en": "language centres",
-                      "vi": "các trung tâm ngoại ngữ"
-                    },
-                    {
-                      "en": "improve educational infrastructure",
-                      "vi": "cải thiện cơ sở hạ tầng giáo dục"
-                    },
-                    {
-                      "en": "upgrade school facilities",
-                      "vi": "nâng cấp cơ sở vật chất trường học"
-                    },
-                    {
-                      "en": "teaching equipment",
-                      "vi": "thiết bị giảng dạy"
+                      "en": "allocate more budget",
+                      "vi": "phân bổ thêm ngân sách"
                     }
                   ],
                   [
                     {
-                      "en": "provide financial assistance",
-                      "vi": "cung cấp hỗ trợ tài chính"
-                    },
-                    {
-                      "en": "offer scholarships to students",
-                      "vi": "cấp học bổng cho học sinh, sinh viên"
-                    },
-                    {
-                      "en": "disadvantaged students",
-                      "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-                    },
-                    {
-                      "en": "low-income families",
-                      "vi": "các gia đình có thu nhập thấp"
-                    },
-                    {
-                      "en": "expand access to language courses",
-                      "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-                    },
-                    {
-                      "en": "reduce educational inequality",
-                      "vi": "giảm bất bình đẳng trong giáo dục"
+                      "en": "upgrade learning facilities",
+                      "vi": "nâng cấp cơ sở vật chất học tập"
                     }
                   ],
                   [
                     {
-                      "en": "introduce supportive policies",
-                      "vi": "ban hành các chính sách hỗ trợ"
+                      "en": "offer scholarships",
+                      "vi": "cung cấp học bổng"
                     },
                     {
-                      "en": "promote early language learning",
-                      "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-                    },
-                    {
-                      "en": "primary education",
-                      "vi": "giáo dục tiểu học"
-                    },
-                    {
-                      "en": "build a strong language foundation",
-                      "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-                    },
-                    {
-                      "en": "develop language skills from an early age",
-                      "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-                    },
-                    {
-                      "en": "encourage students to learn foreign languages",
-                      "vi": "khuyến khích học sinh học ngoại ngữ"
+                      "en": "disadvantaged backgrounds",
+                      "vi": "hoàn cảnh khó khăn"
                     }
                   ],
                   [
                     {
-                      "en": "establish international partnerships",
-                      "vi": "thiết lập quan hệ hợp tác quốc tế"
-                    },
-                    {
-                      "en": "cooperate with international organizations",
-                      "vi": "hợp tác với các tổ chức quốc tế"
-                    },
-                    {
-                      "en": "access international funding",
-                      "vi": "tiếp cận nguồn tài trợ quốc tế"
-                    },
-                    {
-                      "en": "exchange educational resources",
-                      "vi": "trao đổi tài nguyên giáo dục"
-                    },
-                    {
-                      "en": "advanced educational programs",
-                      "vi": "các chương trình giáo dục tiên tiến"
-                    },
-                    {
-                      "en": "benefit from international cooperation",
-                      "vi": "hưởng lợi từ sự hợp tác quốc tế"
+                      "en": "quality language courses",
+                      "vi": "các khóa học ngoại ngữ chất lượng"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "allocate a larger budget to",
-                    "vi": "phân bổ ngân sách lớn hơn cho"
-                  },
-                  {
-                    "en": "government funding",
-                    "vi": "nguồn tài trợ của chính phủ"
-                  },
-                  {
-                    "en": "language centres",
-                    "vi": "các trung tâm ngoại ngữ"
-                  },
-                  {
-                    "en": "improve educational infrastructure",
-                    "vi": "cải thiện cơ sở hạ tầng giáo dục"
-                  },
-                  {
-                    "en": "upgrade school facilities",
-                    "vi": "nâng cấp cơ sở vật chất trường học"
-                  },
-                  {
-                    "en": "teaching equipment",
-                    "vi": "thiết bị giảng dạy"
-                  },
-                  {
-                    "en": "provide financial assistance",
-                    "vi": "cung cấp hỗ trợ tài chính"
-                  },
-                  {
-                    "en": "offer scholarships to students",
-                    "vi": "cấp học bổng cho học sinh, sinh viên"
-                  },
-                  {
-                    "en": "disadvantaged students",
-                    "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "low-income families",
-                    "vi": "các gia đình có thu nhập thấp"
-                  },
-                  {
-                    "en": "expand access to language courses",
-                    "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-                  },
-                  {
-                    "en": "reduce educational inequality",
-                    "vi": "giảm bất bình đẳng trong giáo dục"
-                  },
-                  {
-                    "en": "introduce supportive policies",
-                    "vi": "ban hành các chính sách hỗ trợ"
-                  },
-                  {
-                    "en": "promote early language learning",
-                    "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-                  },
-                  {
-                    "en": "primary education",
-                    "vi": "giáo dục tiểu học"
-                  },
-                  {
-                    "en": "build a strong language foundation",
-                    "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-                  },
-                  {
-                    "en": "develop language skills from an early age",
-                    "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-                  },
-                  {
-                    "en": "encourage students to learn foreign languages",
-                    "vi": "khuyến khích học sinh học ngoại ngữ"
-                  },
-                  {
-                    "en": "establish international partnerships",
-                    "vi": "thiết lập quan hệ hợp tác quốc tế"
-                  },
-                  {
-                    "en": "cooperate with international organizations",
-                    "vi": "hợp tác với các tổ chức quốc tế"
-                  },
-                  {
-                    "en": "access international funding",
-                    "vi": "tiếp cận nguồn tài trợ quốc tế"
-                  },
-                  {
-                    "en": "exchange educational resources",
-                    "vi": "trao đổi tài nguyên giáo dục"
-                  },
-                  {
-                    "en": "advanced educational programs",
-                    "vi": "các chương trình giáo dục tiên tiến"
-                  },
-                  {
-                    "en": "benefit from international cooperation",
-                    "vi": "hưởng lợi từ sự hợp tác quốc tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY",
-                "point_vi": "Các trường học nên cải thiện chương trình và phương pháp giảng dạy để giúp người học phát triển năng lực ngôn ngữ toàn diện.",
-                "point_en": "Schools should improve the curriculum and teaching methods to help learners develop comprehensive language competence.",
+                "title": "GIẢI PHÁP 02: CẢI THIỆN CHƯƠNG TRÌNH VÀ PHƯƠNG PHÁP GIẢNG DẠY (IMPROVE CURRICULA AND TEACHING METHODS)",
+                "point_en": "Schools should improve language curricula and teaching methods.",
+                "point_vi": "Cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "improve the curriculum",
-                    "vi": "cải thiện chương trình học"
+                    "en": "language curriculum",
+                    "vi": "chương trình học ngoại ngữ"
                   },
                   {
                     "en": "teaching methods",
                     "vi": "phương pháp giảng dạy"
-                  },
-                  {
-                    "en": "develop comprehensive language competence",
-                    "vi": "phát triển năng lực ngôn ngữ toàn diện"
                   }
                 ],
-                "evidence_vi": "Thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì tập trung quá nhiều vào ngữ pháp và từ vựng. Giảm sự phụ thuộc vào việc ghi nhớ máy móc các quy tắc ngữ pháp và từ vựng. Tăng cường các hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình để học sinh có cơ hội sử dụng ngôn ngữ. Xây dựng nội dung bài học gắn với các tình huống thực tế như giao tiếp tại nơi làm việc, du lịch và học tập.",
-                "evidence_en": "In curriculum design, the language curriculum should place equal emphasis on the four language skills—including listening comprehension, speaking fluency, reading comprehension, and written communication—to promote balanced language development. Teachers must move beyond traditional teaching methods that focus heavily on grammar and vocabulary memorization, thereby helping reduce rote memorization of grammar rules so that learners can develop practical language skills and apply knowledge in real-life situations. Classrooms should increase communicative activities such as group discussions, role-play activities, and giving presentations to enhance classroom interaction, encourage active participation, allow learners to use the target language, and improve communication skills. Lesson plans should integrate real-life situations and authentic learning materials into practical learning content, such as workplace communication, travel-related situations, and academic communication, in order to prepare learners for real-life communication.",
+                "evidence_en": "Schools should design a balanced curriculum with all four skills of listening, speaking, reading, and writing rather than focusing only on grammar and vocabulary.\nLesson content should connect with real-life situations in daily life, study, and work so learners can use the language effectively.\nTeachers should organize communicative activities such as group work, discussions, and role-play to encourage regular speaking practice.\nBesides, tests should evaluate practical language use instead of simply checking memorization.",
+                "evidence_vi": "Các trường học nên thiết kế chương trình học cân bằng cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng.\nNội dung bài học nên gắn liền với những tình huống thực tế trong cuộc sống, học tập và công việc để giúp người học sử dụng ngôn ngữ hiệu quả hơn.\nGiáo viên nên tổ chức các hoạt động giao tiếp như làm việc nhóm, thảo luận và đóng vai để khuyến khích học sinh sử dụng ngoại ngữ thường xuyên.\nBên cạnh đó, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì chỉ kiểm tra khả năng ghi nhớ kiến thức.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "language curriculum",
-                      "vi": "chương trình giảng dạy ngôn ngữ"
-                    },
-                    {
-                      "en": "curriculum design",
-                      "vi": "thiết kế chương trình học"
-                    },
-                    {
-                      "en": "the four language skills",
+                      "en": "four language skills",
                       "vi": "bốn kỹ năng ngôn ngữ"
-                    },
-                    {
-                      "en": "listening comprehension",
-                      "vi": "khả năng nghe hiểu"
-                    },
-                    {
-                      "en": "speaking fluency",
-                      "vi": "độ trôi chảy khi nói"
-                    },
-                    {
-                      "en": "reading comprehension",
-                      "vi": "khả năng đọc hiểu"
-                    },
-                    {
-                      "en": "written communication",
-                      "vi": "giao tiếp bằng văn bản"
-                    },
-                    {
-                      "en": "balanced language development",
-                      "vi": "sự phát triển ngôn ngữ cân bằng"
-                    },
-                    {
-                      "en": "place equal emphasis on",
-                      "vi": "chú trọng đồng đều vào"
                     }
                   ],
                   [
                     {
-                      "en": "reduce rote memorization",
-                      "vi": "giảm việc học thuộc lòng máy móc"
-                    },
-                    {
-                      "en": "memorize grammar rules",
-                      "vi": "ghi nhớ các quy tắc ngữ pháp"
-                    },
-                    {
-                      "en": "focus heavily on grammar",
-                      "vi": "tập trung quá nhiều vào ngữ pháp"
-                    },
-                    {
-                      "en": "vocabulary memorization",
-                      "vi": "việc ghi nhớ từ vựng"
-                    },
-                    {
-                      "en": "traditional teaching methods",
-                      "vi": "các phương pháp giảng dạy truyền thống"
-                    },
-                    {
-                      "en": "develop practical language skills",
-                      "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-                    },
-                    {
-                      "en": "apply knowledge in real-life situations",
-                      "vi": "áp dụng kiến thức vào các tình huống thực tế"
+                      "en": "real-life situations",
+                      "vi": "các tình huống thực tế"
                     }
                   ],
                   [
                     {
-                      "en": "increase communicative activities",
-                      "vi": "tăng cường các hoạt động giao tiếp"
-                    },
-                    {
-                      "en": "group discussions",
-                      "vi": "thảo luận nhóm"
-                    },
-                    {
-                      "en": "role-play activities",
-                      "vi": "hoạt động đóng vai"
-                    },
-                    {
-                      "en": "give presentations",
-                      "vi": "thực hiện bài thuyết trình"
-                    },
-                    {
-                      "en": "classroom interaction",
-                      "vi": "sự tương tác trong lớp học"
-                    },
-                    {
-                      "en": "encourage active participation",
-                      "vi": "khuyến khích sự tham gia tích cực"
-                    },
-                    {
-                      "en": "improve communication skills",
-                      "vi": "cải thiện kỹ năng giao tiếp"
-                    },
-                    {
-                      "en": "use the target language",
-                      "vi": "sử dụng ngôn ngữ đích"
+                      "en": "communicative activities",
+                      "vi": "các hoạt động giao tiếp"
                     }
                   ],
                   [
                     {
-                      "en": "integrate real-life situations",
-                      "vi": "lồng ghép các tình huống thực tế"
-                    },
-                    {
-                      "en": "practical learning content",
-                      "vi": "nội dung học tập mang tính thực tiễn"
-                    },
-                    {
-                      "en": "workplace communication",
-                      "vi": "giao tiếp tại nơi làm việc"
-                    },
-                    {
-                      "en": "travel-related situations",
-                      "vi": "các tình huống liên quan đến du lịch"
-                    },
-                    {
-                      "en": "academic communication",
-                      "vi": "giao tiếp trong môi trường học thuật"
-                    },
-                    {
-                      "en": "authentic learning materials",
-                      "vi": "tài liệu học tập thực tế"
-                    },
-                    {
-                      "en": "prepare learners for real-life communication",
-                      "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
+                      "en": "practical language use",
+                      "vi": "khả năng sử dụng ngôn ngữ thực tế"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "language curriculum",
-                    "vi": "chương trình giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "curriculum design",
-                    "vi": "thiết kế chương trình học"
-                  },
-                  {
-                    "en": "the four language skills",
-                    "vi": "bốn kỹ năng ngôn ngữ"
-                  },
-                  {
-                    "en": "listening comprehension",
-                    "vi": "khả năng nghe hiểu"
-                  },
-                  {
-                    "en": "speaking fluency",
-                    "vi": "độ trôi chảy khi nói"
-                  },
-                  {
-                    "en": "reading comprehension",
-                    "vi": "khả năng đọc hiểu"
-                  },
-                  {
-                    "en": "written communication",
-                    "vi": "giao tiếp bằng văn bản"
-                  },
-                  {
-                    "en": "balanced language development",
-                    "vi": "sự phát triển ngôn ngữ cân bằng"
-                  },
-                  {
-                    "en": "place equal emphasis on",
-                    "vi": "chú trọng đồng đều vào"
-                  },
-                  {
-                    "en": "reduce rote memorization",
-                    "vi": "giảm việc học thuộc lòng máy móc"
-                  },
-                  {
-                    "en": "memorize grammar rules",
-                    "vi": "ghi nhớ các quy tắc ngữ pháp"
-                  },
-                  {
-                    "en": "focus heavily on grammar",
-                    "vi": "tập trung quá nhiều vào ngữ pháp"
-                  },
-                  {
-                    "en": "vocabulary memorization",
-                    "vi": "việc ghi nhớ từ vựng"
-                  },
-                  {
-                    "en": "traditional teaching methods",
-                    "vi": "các phương pháp giảng dạy truyền thống"
-                  },
-                  {
-                    "en": "develop practical language skills",
-                    "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-                  },
-                  {
-                    "en": "apply knowledge in real-life situations",
-                    "vi": "áp dụng kiến thức vào các tình huống thực tế"
-                  },
-                  {
-                    "en": "increase communicative activities",
-                    "vi": "tăng cường các hoạt động giao tiếp"
-                  },
-                  {
-                    "en": "group discussions",
-                    "vi": "thảo luận nhóm"
-                  },
-                  {
-                    "en": "role-play activities",
-                    "vi": "hoạt động đóng vai"
-                  },
-                  {
-                    "en": "give presentations",
-                    "vi": "thực hiện bài thuyết trình"
-                  },
-                  {
-                    "en": "classroom interaction",
-                    "vi": "sự tương tác trong lớp học"
-                  },
-                  {
-                    "en": "encourage active participation",
-                    "vi": "khuyến khích sự tham gia tích cực"
-                  },
-                  {
-                    "en": "improve communication skills",
-                    "vi": "cải thiện kỹ năng giao tiếp"
-                  },
-                  {
-                    "en": "use the target language",
-                    "vi": "sử dụng ngôn ngữ đích"
-                  },
-                  {
-                    "en": "integrate real-life situations",
-                    "vi": "lồng ghép các tình huống thực tế"
-                  },
-                  {
-                    "en": "practical learning content",
-                    "vi": "nội dung học tập mang tính thực tiễn"
-                  },
-                  {
-                    "en": "workplace communication",
-                    "vi": "giao tiếp tại nơi làm việc"
-                  },
-                  {
-                    "en": "travel-related situations",
-                    "vi": "các tình huống liên quan đến du lịch"
-                  },
-                  {
-                    "en": "academic communication",
-                    "vi": "giao tiếp trong môi trường học thuật"
-                  },
-                  {
-                    "en": "authentic learning materials",
-                    "vi": "tài liệu học tập thực tế"
-                  },
-                  {
-                    "en": "prepare learners for real-life communication",
-                    "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN",
-                "point_vi": "Các cơ sở giáo dục nên nâng cao trình độ chuyên môn của giáo viên để đảm bảo chất lượng giảng dạy ngôn ngữ.",
-                "point_en": "Educational institutions should upgrade teachers’ professional competence to guarantee the quality of language teaching.",
+                "title": "GIẢI PHÁP 03: NÂNG CAO TRÌNH ĐỘ CHUYÊN MÔN CỦA GIÁO VIÊN (IMPROVE LANGUAGE TEACHERS' QUALIFICATIONS)",
+                "point_en": "Educational institutions should improve the professional qualifications and teaching ability of language teachers.",
+                "point_vi": "Nâng cao trình độ chuyên môn và năng lực giảng dạy của giáo viên ngoại ngữ.",
                 "point_collocations": [
-                  {
-                    "en": "upgrade teachers' professional competence",
-                    "vi": "nâng cao năng lực chuyên môn của giáo viên"
-                  },
-                  {
-                    "en": "quality of language teaching",
-                    "vi": "chất lượng giảng dạy ngôn ngữ"
-                  },
-                  {
-                    "en": "educational institutions",
-                    "vi": "các cơ sở giáo dục"
-                  }
-                ],
-                "evidence_vi": "Tổ chức các khóa đào tạo chuyên môn định kỳ để giúp giáo viên cập nhật kiến thức và nâng cao năng lực giảng dạy. Khuyến khích giáo viên tham gia các khóa học và lấy chứng chỉ giảng dạy ngoại ngữ phù hợp. Tạo cơ hội cho giáo viên tham gia hội thảo và chương trình trao đổi quốc tế để học hỏi kinh nghiệm từ các chuyên gia. Thực hiện đánh giá năng lực giảng dạy định kỳ và cung cấp phản hồi mang tính xây dựng để giúp giáo viên cải thiện chuyên môn.",
-                "evidence_en": "Schools must organize regular training courses and professional development courses to help educators update professional knowledge, improve teaching competence, and enhance teaching effectiveness. Administrators should encourage teachers to attend courses and obtain relevant teaching certificates, which enhances their professional qualifications, improves professional competence, and helps them meet professional standards. It is essential to provide opportunities for teachers to attend professional workshops and participate in international exchange programs so that they can exchange teaching experiences, learn from experienced educators, keep up with educational trends, and gain international teaching experience. School leaders need to conduct regular assessments to evaluate teaching performance and provide constructive feedback, enabling instructors to identify professional weaknesses, improve instructional skills, and achieve continuous professional improvement.",
-                "evidence_collocations": [
-                  [
-                    {
-                      "en": "organize regular training courses",
-                      "vi": "tổ chức các khóa đào tạo định kỳ"
-                    },
-                    {
-                      "en": "professional development",
-                      "vi": "phát triển chuyên môn"
-                    },
-                    {
-                      "en": "professional development courses",
-                      "vi": "các khóa phát triển chuyên môn"
-                    },
-                    {
-                      "en": "update professional knowledge",
-                      "vi": "cập nhật kiến thức chuyên môn"
-                    },
-                    {
-                      "en": "improve teaching competence",
-                      "vi": "cải thiện năng lực giảng dạy"
-                    },
-                    {
-                      "en": "enhance teaching effectiveness",
-                      "vi": "nâng cao hiệu quả giảng dạy"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "encourage teachers to attend courses",
-                      "vi": "khuyến khích giáo viên tham gia các khóa học"
-                    },
-                    {
-                      "en": "obtain relevant teaching certificates",
-                      "vi": "đạt các chứng chỉ giảng dạy phù hợp"
-                    },
-                    {
-                      "en": "professional qualifications",
-                      "vi": "trình độ chuyên môn"
-                    },
-                    {
-                      "en": "teaching certificates",
-                      "vi": "chứng chỉ giảng dạy"
-                    },
-                    {
-                      "en": "improve professional competence",
-                      "vi": "nâng cao năng lực chuyên môn"
-                    },
-                    {
-                      "en": "meet professional standards",
-                      "vi": "đáp ứng các tiêu chuẩn chuyên môn"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "provide opportunities for teachers to",
-                      "vi": "tạo cơ hội cho giáo viên"
-                    },
-                    {
-                      "en": "attend professional workshops",
-                      "vi": "tham gia các hội thảo chuyên môn"
-                    },
-                    {
-                      "en": "international exchange programs",
-                      "vi": "chương trình trao đổi quốc tế"
-                    },
-                    {
-                      "en": "exchange teaching experiences",
-                      "vi": "trao đổi kinh nghiệm giảng dạy"
-                    },
-                    {
-                      "en": "learn from experienced educators",
-                      "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
-                    },
-                    {
-                      "en": "keep up with educational trends",
-                      "vi": "cập nhật các xu hướng giáo dục"
-                    },
-                    {
-                      "en": "gain international teaching experience",
-                      "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
-                    }
-                  ],
-                  [
-                    {
-                      "en": "evaluate teaching performance",
-                      "vi": "đánh giá năng lực giảng dạy"
-                    },
-                    {
-                      "en": "conduct regular assessments",
-                      "vi": "tiến hành đánh giá định kỳ"
-                    },
-                    {
-                      "en": "provide constructive feedback",
-                      "vi": "cung cấp phản hồi mang tính xây dựng"
-                    },
-                    {
-                      "en": "identify professional weaknesses",
-                      "vi": "xác định những hạn chế về chuyên môn"
-                    },
-                    {
-                      "en": "improve instructional skills",
-                      "vi": "cải thiện kỹ năng giảng dạy"
-                    },
-                    {
-                      "en": "continuous professional improvement",
-                      "vi": "cải thiện chuyên môn liên tục"
-                    }
-                  ]
-                ],
-                "collocations": [
-                  {
-                    "en": "organize regular training courses",
-                    "vi": "tổ chức các khóa đào tạo định kỳ"
-                  },
-                  {
-                    "en": "professional development",
-                    "vi": "phát triển chuyên môn"
-                  },
-                  {
-                    "en": "professional development courses",
-                    "vi": "các khóa phát triển chuyên môn"
-                  },
-                  {
-                    "en": "update professional knowledge",
-                    "vi": "cập nhật kiến thức chuyên môn"
-                  },
-                  {
-                    "en": "improve teaching competence",
-                    "vi": "cải thiện năng lực giảng dạy"
-                  },
-                  {
-                    "en": "enhance teaching effectiveness",
-                    "vi": "nâng cao hiệu quả giảng dạy"
-                  },
-                  {
-                    "en": "encourage teachers to attend courses",
-                    "vi": "khuyến khích giáo viên tham gia các khóa học"
-                  },
-                  {
-                    "en": "obtain relevant teaching certificates",
-                    "vi": "đạt các chứng chỉ giảng dạy phù hợp"
-                  },
                   {
                     "en": "professional qualifications",
                     "vi": "trình độ chuyên môn"
                   },
                   {
-                    "en": "teaching certificates",
-                    "vi": "chứng chỉ giảng dạy"
-                  },
-                  {
-                    "en": "improve professional competence",
-                    "vi": "nâng cao năng lực chuyên môn"
-                  },
-                  {
-                    "en": "meet professional standards",
-                    "vi": "đáp ứng các tiêu chuẩn chuyên môn"
-                  },
-                  {
-                    "en": "provide opportunities for teachers to",
-                    "vi": "tạo cơ hội cho giáo viên"
-                  },
-                  {
-                    "en": "attend professional workshops",
-                    "vi": "tham gia các hội thảo chuyên môn"
-                  },
-                  {
-                    "en": "international exchange programs",
-                    "vi": "chương trình trao đổi quốc tế"
-                  },
-                  {
-                    "en": "exchange teaching experiences",
-                    "vi": "trao đổi kinh nghiệm giảng dạy"
-                  },
-                  {
-                    "en": "learn from experienced educators",
-                    "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
-                  },
-                  {
-                    "en": "keep up with educational trends",
-                    "vi": "cập nhật các xu hướng giáo dục"
-                  },
-                  {
-                    "en": "gain international teaching experience",
-                    "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
-                  },
-                  {
-                    "en": "evaluate teaching performance",
-                    "vi": "đánh giá năng lực giảng dạy"
-                  },
-                  {
-                    "en": "conduct regular assessments",
-                    "vi": "tiến hành đánh giá định kỳ"
-                  },
-                  {
-                    "en": "provide constructive feedback",
-                    "vi": "cung cấp phản hồi mang tính xây dựng"
-                  },
-                  {
-                    "en": "identify professional weaknesses",
-                    "vi": "xác định những hạn chế về chuyên môn"
-                  },
-                  {
-                    "en": "improve instructional skills",
-                    "vi": "cải thiện kỹ năng giảng dạy"
-                  },
-                  {
-                    "en": "continuous professional improvement",
-                    "vi": "cải thiện chuyên môn liên tục"
+                    "en": "teaching skills",
+                    "vi": "kỹ năng giảng dạy"
                   }
+                ],
+                "evidence_en": "Educational institutions should regularly organize training courses to help teachers update their knowledge and improve teaching methods.\nTeachers should attend specialized courses and workshops to raise both their language proficiency and teaching skills.\nMoreover, they should learn to apply modern teaching methods to create effective and engaging lessons.\nTeachers can also share experiences and learn from colleagues through professional meetings and class observations.",
+                "evidence_vi": "Các cơ sở giáo dục nên thường xuyên tổ chức những khóa đào tạo để giúp giáo viên cập nhật kiến thức và cải thiện phương pháp giảng dạy.\nGiáo viên nên tham gia các khóa học và hội thảo chuyên môn để nâng cao trình độ ngoại ngữ cũng như kỹ năng giảng dạy.\nNgoài ra, họ nên học cách sử dụng các phương pháp giảng dạy hiện đại để tạo ra những bài học hiệu quả và thu hút người học hơn.\nCác giáo viên cũng có thể chia sẻ kinh nghiệm và học hỏi lẫn nhau thông qua các buổi sinh hoạt chuyên môn và hoạt động dự giờ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "training courses",
+                      "vi": "các khóa đào tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "language proficiency",
+                      "vi": "trình độ ngoại ngữ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "modern teaching methods",
+                      "vi": "phương pháp giảng dạy hiện đại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "class observations",
+                      "vi": "hoạt động dự giờ"
+                    }
+                  ]
                 ]
               },
               {
-                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ",
-                "point_vi": "Các trường học nên cung cấp tài liệu học tập và công cụ công nghệ phù hợp để tạo điều kiện thuận lợi cho việc học ngôn ngữ.",
-                "point_en": "Schools should provide suitable learning materials and technological tools to facilitate language acquisition.",
+                "title": "GIẢI PHÁP 04: CUNG CẤP TÀI LIỆU HỌC TẬP VÀ HỖ TRỢ CÔNG NGHỆ (PROVIDE LEARNING MATERIALS AND TECHNOLOGY)",
+                "point_en": "Schools should provide suitable learning materials and technological tools to support language learning.",
+                "point_vi": "Cung cấp tài liệu học tập phù hợp và các công cụ công nghệ hỗ trợ việc học ngoại ngữ.",
                 "point_collocations": [
                   {
-                    "en": "suitable learning materials",
-                    "vi": "tài liệu học tập phù hợp"
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
                   },
                   {
                     "en": "technological tools",
-                    "vi": "công cụ công nghệ"
-                  },
-                  {
-                    "en": "facilitate language acquisition",
-                    "vi": "tạo điều kiện thuận lợi cho việc tiếp thu ngôn ngữ"
+                    "vi": "các công cụ công nghệ"
                   }
                 ],
-                "evidence_vi": "Trang bị thư viện với sách, truyện, báo và tài liệu ngoại ngữ phù hợp với nhiều trình độ khác nhau. Cung cấp máy tính, thiết bị nghe nhìn và kết nối Internet ổn định để hỗ trợ các hoạt động học tập. Khuyến khích học sinh sử dụng ứng dụng học ngoại ngữ và nền tảng trực tuyến để mở rộng vốn từ vựng và luyện tập các kỹ năng. Xây dựng thư viện học liệu trực tuyến để người học có thể truy cập tài liệu và tự học mọi lúc, mọi nơi.",
-                "evidence_en": "Educational centres should equip libraries with foreign language books, reference books, supplementary materials, authentic materials, and foreign language publications across different proficiency levels, creating a wide range of learning materials. Campuses must provide computers and audiovisual equipment alongside a stable Internet connection and reliable technological support, fostering a modern digital learning environment to support language learning activities. Teachers should encourage the use of language-learning applications and online learning platforms equipped with interactive learning tools, helping students expand their vocabulary, practise language skills, and improve independent learning. Institutions can develop online resource libraries and digital libraries so that students can easily access learning materials to study anytime and anywhere, which helps facilitate independent learning, support self-directed learning, provide flexible learning opportunities, and allow students to learn at their own pace.",
+                "evidence_en": "Schools should provide textbooks, reference books, and audio-visual materials suitable for learners' levels.\nLanguage classrooms should be equipped with computers, headphones, and stable Internet connections to support study.\nLearners should be encouraged to use mobile apps and online platforms to practise foreign languages outside class.\nAs a result, they can access diverse resources, practise independently, and improve their language skills.",
+                "evidence_vi": "Các trường học nên cung cấp sách giáo khoa, sách tham khảo và tài liệu nghe nhìn phù hợp với trình độ của người học.\nPhòng học ngoại ngữ cần được trang bị máy tính, tai nghe và kết nối Internet ổn định để hỗ trợ quá trình học tập.\nNgười học nên được khuyến khích sử dụng các ứng dụng và nền tảng trực tuyến để luyện tập ngoại ngữ ngoài giờ học trên lớp.\nNhờ đó, họ có thể tiếp cận nhiều nguồn tài liệu khác nhau, chủ động luyện tập và cải thiện kỹ năng ngôn ngữ của mình.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "equip libraries with",
-                      "vi": "trang bị cho thư viện"
-                    },
-                    {
-                      "en": "foreign language books",
-                      "vi": "sách ngoại ngữ"
-                    },
-                    {
-                      "en": "reference books",
-                      "vi": "sách tham khảo"
-                    },
-                    {
-                      "en": "supplementary materials",
-                      "vi": "tài liệu bổ trợ"
-                    },
-                    {
-                      "en": "authentic materials",
-                      "vi": "tài liệu thực tế"
-                    },
-                    {
-                      "en": "foreign language publications",
-                      "vi": "các ấn phẩm ngoại ngữ"
-                    },
-                    {
-                      "en": "different proficiency levels",
-                      "vi": "các trình độ năng lực khác nhau"
-                    },
-                    {
-                      "en": "a wide range of learning materials",
-                      "vi": "nhiều loại tài liệu học tập đa dạng"
+                      "en": "audio-visual materials",
+                      "vi": "tài liệu nghe nhìn"
                     }
                   ],
                   [
-                    {
-                      "en": "provide computers and audiovisual equipment",
-                      "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-                    },
-                    {
-                      "en": "audiovisual equipment",
-                      "vi": "thiết bị nghe nhìn"
-                    },
                     {
                       "en": "stable Internet connection",
                       "vi": "kết nối Internet ổn định"
-                    },
-                    {
-                      "en": "technological support",
-                      "vi": "sự hỗ trợ về công nghệ"
-                    },
-                    {
-                      "en": "digital learning environment",
-                      "vi": "môi trường học tập kỹ thuật số"
-                    },
-                    {
-                      "en": "support language learning activities",
-                      "vi": "hỗ trợ các hoạt động học ngôn ngữ"
                     }
                   ],
                   [
-                    {
-                      "en": "encourage the use of",
-                      "vi": "khuyến khích việc sử dụng"
-                    },
-                    {
-                      "en": "language-learning applications",
-                      "vi": "ứng dụng học ngôn ngữ"
-                    },
                     {
                       "en": "online learning platforms",
                       "vi": "nền tảng học tập trực tuyến"
-                    },
-                    {
-                      "en": "expand one's vocabulary",
-                      "vi": "mở rộng vốn từ vựng"
-                    },
-                    {
-                      "en": "practise language skills",
-                      "vi": "luyện tập các kỹ năng ngôn ngữ"
-                    },
-                    {
-                      "en": "interactive learning tools",
-                      "vi": "công cụ học tập tương tác"
-                    },
-                    {
-                      "en": "improve independent learning",
-                      "vi": "cải thiện khả năng tự học"
                     }
                   ],
                   [
                     {
-                      "en": "develop online resource libraries",
-                      "vi": "xây dựng thư viện tài nguyên trực tuyến"
-                    },
-                    {
-                      "en": "digital libraries",
-                      "vi": "thư viện kỹ thuật số"
-                    },
-                    {
-                      "en": "access learning materials",
-                      "vi": "truy cập tài liệu học tập"
-                    },
-                    {
-                      "en": "study anytime and anywhere",
-                      "vi": "học mọi lúc, mọi nơi"
-                    },
-                    {
-                      "en": "facilitate independent learning",
-                      "vi": "tạo điều kiện cho việc tự học"
-                    },
-                    {
-                      "en": "support self-directed learning",
-                      "vi": "hỗ trợ việc tự học có định hướng"
-                    },
-                    {
-                      "en": "provide flexible learning opportunities",
-                      "vi": "cung cấp cơ hội học tập linh hoạt"
-                    },
-                    {
-                      "en": "learn at one's own pace",
-                      "vi": "học theo tốc độ của bản thân"
+                      "en": "practise independently",
+                      "vi": "chủ động luyện tập độc lập"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "equip libraries with",
-                    "vi": "trang bị cho thư viện"
-                  },
-                  {
-                    "en": "foreign language books",
-                    "vi": "sách ngoại ngữ"
-                  },
-                  {
-                    "en": "reference books",
-                    "vi": "sách tham khảo"
-                  },
-                  {
-                    "en": "supplementary materials",
-                    "vi": "tài liệu bổ trợ"
-                  },
-                  {
-                    "en": "authentic materials",
-                    "vi": "tài liệu thực tế"
-                  },
-                  {
-                    "en": "foreign language publications",
-                    "vi": "các ấn phẩm ngoại ngữ"
-                  },
-                  {
-                    "en": "different proficiency levels",
-                    "vi": "các trình độ năng lực khác nhau"
-                  },
-                  {
-                    "en": "a wide range of learning materials",
-                    "vi": "nhiều loại tài liệu học tập đa dạng"
-                  },
-                  {
-                    "en": "provide computers and audiovisual equipment",
-                    "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-                  },
-                  {
-                    "en": "audiovisual equipment",
-                    "vi": "thiết bị nghe nhìn"
-                  },
-                  {
-                    "en": "stable Internet connection",
-                    "vi": "kết nối Internet ổn định"
-                  },
-                  {
-                    "en": "technological support",
-                    "vi": "sự hỗ trợ về công nghệ"
-                  },
-                  {
-                    "en": "digital learning environment",
-                    "vi": "môi trường học tập kỹ thuật số"
-                  },
-                  {
-                    "en": "support language learning activities",
-                    "vi": "hỗ trợ các hoạt động học ngôn ngữ"
-                  },
-                  {
-                    "en": "encourage the use of",
-                    "vi": "khuyến khích việc sử dụng"
-                  },
-                  {
-                    "en": "language-learning applications",
-                    "vi": "ứng dụng học ngôn ngữ"
-                  },
-                  {
-                    "en": "online learning platforms",
-                    "vi": "nền tảng học tập trực tuyến"
-                  },
-                  {
-                    "en": "expand one's vocabulary",
-                    "vi": "mở rộng vốn từ vựng"
-                  },
-                  {
-                    "en": "practise language skills",
-                    "vi": "luyện tập các kỹ năng ngôn ngữ"
-                  },
-                  {
-                    "en": "interactive learning tools",
-                    "vi": "công cụ học tập tương tác"
-                  },
-                  {
-                    "en": "improve independent learning",
-                    "vi": "cải thiện khả năng tự học"
-                  },
-                  {
-                    "en": "develop online resource libraries",
-                    "vi": "xây dựng thư viện tài nguyên trực tuyến"
-                  },
-                  {
-                    "en": "digital libraries",
-                    "vi": "thư viện kỹ thuật số"
-                  },
-                  {
-                    "en": "access learning materials",
-                    "vi": "truy cập tài liệu học tập"
-                  },
-                  {
-                    "en": "study anytime and anywhere",
-                    "vi": "học mọi lúc, mọi nơi"
-                  },
-                  {
-                    "en": "facilitate independent learning",
-                    "vi": "tạo điều kiện cho việc tự học"
-                  },
-                  {
-                    "en": "support self-directed learning",
-                    "vi": "hỗ trợ việc tự học có định hướng"
-                  },
-                  {
-                    "en": "provide flexible learning opportunities",
-                    "vi": "cung cấp cơ hội học tập linh hoạt"
-                  },
-                  {
-                    "en": "learn at one's own pace",
-                    "vi": "học theo tốc độ của bản thân"
-                  }
                 ]
               },
               {
-                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ",
-                "point_vi": "Các trường học và cộng đồng nên tạo thêm cơ hội để người học sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế.",
-                "point_en": "Schools and local communities should create more opportunities for learners to use foreign languages in authentic communicative situations.",
+                "title": "GIẢI PHÁP 05: TẠO THÊM CƠ HỘI THỰC HÀNH NGÔN NGỮ TRONG THỰC TẾ (CREATE REAL-LIFE PRACTICE OPPORTUNITIES)",
+                "point_en": "Schools should create more opportunities for learners to use foreign languages in real-life communication.",
+                "point_vi": "Tạo thêm cơ hội để người học sử dụng ngoại ngữ trong các tình huống giao tiếp thực tế.",
                 "point_collocations": [
                   {
-                    "en": "create more opportunities",
-                    "vi": "tạo thêm cơ hội"
-                  },
-                  {
-                    "en": "use foreign languages in authentic communicative situations",
-                    "vi": "sử dụng ngoại ngữ trong những tình huống giao tiếp thực tế"
-                  },
-                  {
-                    "en": "local communities",
-                    "vi": "cộng đồng địa phương"
+                    "en": "real-life communication",
+                    "vi": "giao tiếp thực tế"
                   }
                 ],
-                "evidence_vi": "Thành lập các câu lạc bộ ngoại ngữ để học sinh có thể giao tiếp và trao đổi với nhau thường xuyên. Tổ chức các cuộc thi hùng biện, ngày hội ngôn ngữ và hoạt động ngoại khóa để khuyến khích người học sử dụng ngoại ngữ một cách tự nhiên. Tạo điều kiện cho học sinh tham gia các chương trình giao lưu với người bản ngữ hoặc sinh viên quốc tế để cải thiện kỹ năng giao tiếp. Khuyến khích các doanh nghiệp tạo cơ hội thực tập và làm việc trong môi trường quốc tế để người học áp dụng ngoại ngữ vào công việc thực tế.",
-                "evidence_en": "Schools can establish language clubs and organize regular language practice sessions, allowing members to communicate regularly, interact with other learners, practise speaking skills, create a supportive environment, and build communication confidence. Organizers can organize public speaking competitions, hold language festivals, and host engaging extracurricular activities to encourage natural language use, motivate students to participate in language events, develop presentation skills, and increase learners’ motivation. Schools ought to arrange exchange programs and cultural exchange activities for students to interact with native speakers and communicate with international students, which helps them improve communication skills, improve speaking fluency, overcome language barriers, and gain cross-cultural experience. Governments should encourage businesses to provide internship opportunities in international working environments, allowing interns to gain practical experience, apply language skills in practice, communicate with foreign colleagues, develop workplace communication skills, and improve future career prospects.",
+                "evidence_en": "Schools should establish language clubs so students can practise speaking and communicating with each other regularly.\nExchange activities with foreigners should also be organized to help learners become familiar with different ways of using the language.\nSchools can cooperate with businesses and international organizations to create internships or language-based projects.\nThese experiences help learners become more confident, improve communication skills, and better understand how to use foreign languages in daily life.",
+                "evidence_vi": "Các trường học nên thành lập những câu lạc bộ ngoại ngữ để học sinh, sinh viên có thể luyện nói và giao tiếp với nhau thường xuyên.\nCác hoạt động giao lưu với người nước ngoài cũng nên được tổ chức để giúp người học làm quen với nhiều cách sử dụng ngôn ngữ khác nhau.\nCác trường học có thể hợp tác với doanh nghiệp và tổ chức quốc tế để tạo cơ hội thực tập hoặc tham gia các dự án sử dụng ngoại ngữ.\nNhững trải nghiệm này giúp người học tự tin hơn, cải thiện kỹ năng giao tiếp và hiểu rõ hơn cách sử dụng ngoại ngữ trong cuộc sống.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "establish language clubs",
-                      "vi": "thành lập các câu lạc bộ ngoại ngữ"
-                    },
-                    {
-                      "en": "language practice sessions",
-                      "vi": "các buổi thực hành ngôn ngữ"
-                    },
-                    {
-                      "en": "communicate regularly",
-                      "vi": "giao tiếp thường xuyên"
-                    },
-                    {
-                      "en": "interact with other learners",
-                      "vi": "tương tác với những người học khác"
-                    },
-                    {
-                      "en": "practise speaking skills",
-                      "vi": "luyện tập kỹ năng nói"
-                    },
-                    {
-                      "en": "create a supportive environment",
-                      "vi": "tạo môi trường hỗ trợ"
-                    },
-                    {
-                      "en": "build communication confidence",
-                      "vi": "xây dựng sự tự tin trong giao tiếp"
+                      "en": "language clubs",
+                      "vi": "câu lạc bộ ngoại ngữ"
                     }
                   ],
                   [
                     {
-                      "en": "organize public speaking competitions",
-                      "vi": "tổ chức các cuộc thi hùng biện"
-                    },
-                    {
-                      "en": "hold language festivals",
-                      "vi": "tổ chức ngày hội ngôn ngữ"
-                    },
-                    {
-                      "en": "extracurricular activities",
-                      "vi": "các hoạt động ngoại khóa"
-                    },
-                    {
-                      "en": "encourage natural language use",
-                      "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-                    },
-                    {
-                      "en": "participate in language events",
-                      "vi": "tham gia các sự kiện ngôn ngữ"
-                    },
-                    {
-                      "en": "develop presentation skills",
-                      "vi": "phát triển kỹ năng thuyết trình"
-                    },
-                    {
-                      "en": "increase learners' motivation",
-                      "vi": "tăng động lực học tập"
+                      "en": "exchange activities",
+                      "vi": "các hoạt động giao lưu"
                     }
                   ],
                   [
                     {
-                      "en": "arrange exchange programs",
-                      "vi": "tổ chức các chương trình giao lưu"
-                    },
-                    {
-                      "en": "interact with native speakers",
-                      "vi": "tương tác với người bản ngữ"
-                    },
-                    {
-                      "en": "communicate with international students",
-                      "vi": "giao tiếp với sinh viên quốc tế"
-                    },
-                    {
-                      "en": "cultural exchange activities",
-                      "vi": "các hoạt động giao lưu văn hóa"
-                    },
-                    {
-                      "en": "improve communication skills",
-                      "vi": "cải thiện kỹ năng giao tiếp"
-                    },
-                    {
-                      "en": "improve speaking fluency",
-                      "vi": "cải thiện độ trôi chảy khi nói"
-                    },
-                    {
-                      "en": "overcome language barriers",
-                      "vi": "vượt qua rào cản ngôn ngữ"
-                    },
-                    {
-                      "en": "gain cross-cultural experience",
-                      "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
+                      "en": "international organizations",
+                      "vi": "các tổ chức quốc tế"
                     }
                   ],
                   [
                     {
-                      "en": "encourage businesses to",
-                      "vi": "khuyến khích các doanh nghiệp"
-                    },
-                    {
-                      "en": "provide internship opportunities",
-                      "vi": "cung cấp cơ hội thực tập"
-                    },
-                    {
-                      "en": "international working environments",
-                      "vi": "môi trường làm việc quốc tế"
-                    },
-                    {
-                      "en": "gain practical experience",
-                      "vi": "tích lũy kinh nghiệm thực tế"
-                    },
-                    {
-                      "en": "apply language skills in practice",
-                      "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-                    },
-                    {
-                      "en": "communicate with foreign colleagues",
-                      "vi": "giao tiếp với đồng nghiệp nước ngoài"
-                    },
-                    {
-                      "en": "develop workplace communication skills",
-                      "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-                    },
-                    {
-                      "en": "improve future career prospects",
-                      "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
+                      "en": "communication skills",
+                      "vi": "kỹ năng giao tiếp"
                     }
                   ]
-                ],
-                "collocations": [
-                  {
-                    "en": "establish language clubs",
-                    "vi": "thành lập các câu lạc bộ ngoại ngữ"
-                  },
-                  {
-                    "en": "language practice sessions",
-                    "vi": "các buổi thực hành ngôn ngữ"
-                  },
-                  {
-                    "en": "communicate regularly",
-                    "vi": "giao tiếp thường xuyên"
-                  },
-                  {
-                    "en": "interact with other learners",
-                    "vi": "tương tác với những người học khác"
-                  },
-                  {
-                    "en": "practise speaking skills",
-                    "vi": "luyện tập kỹ năng nói"
-                  },
-                  {
-                    "en": "create a supportive environment",
-                    "vi": "tạo môi trường hỗ trợ"
-                  },
-                  {
-                    "en": "build communication confidence",
-                    "vi": "xây dựng sự tự tin trong giao tiếp"
-                  },
-                  {
-                    "en": "organize public speaking competitions",
-                    "vi": "tổ chức các cuộc thi hùng biện"
-                  },
-                  {
-                    "en": "hold language festivals",
-                    "vi": "tổ chức ngày hội ngôn ngữ"
-                  },
-                  {
-                    "en": "extracurricular activities",
-                    "vi": "các hoạt động ngoại khóa"
-                  },
-                  {
-                    "en": "encourage natural language use",
-                    "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-                  },
-                  {
-                    "en": "participate in language events",
-                    "vi": "tham gia các sự kiện ngôn ngữ"
-                  },
-                  {
-                    "en": "develop presentation skills",
-                    "vi": "phát triển kỹ năng thuyết trình"
-                  },
-                  {
-                    "en": "increase learners' motivation",
-                    "vi": "tăng động lực học tập"
-                  },
-                  {
-                    "en": "arrange exchange programs",
-                    "vi": "tổ chức các chương trình giao lưu"
-                  },
-                  {
-                    "en": "interact with native speakers",
-                    "vi": "tương tác với người bản ngữ"
-                  },
-                  {
-                    "en": "communicate with international students",
-                    "vi": "giao tiếp với sinh viên quốc tế"
-                  },
-                  {
-                    "en": "cultural exchange activities",
-                    "vi": "các hoạt động giao lưu văn hóa"
-                  },
-                  {
-                    "en": "improve communication skills",
-                    "vi": "cải thiện kỹ năng giao tiếp"
-                  },
-                  {
-                    "en": "improve speaking fluency",
-                    "vi": "cải thiện độ trôi chảy khi nói"
-                  },
-                  {
-                    "en": "overcome language barriers",
-                    "vi": "vượt qua rào cản ngôn ngữ"
-                  },
-                  {
-                    "en": "gain cross-cultural experience",
-                    "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
-                  },
-                  {
-                    "en": "encourage businesses to",
-                    "vi": "khuyến khích các doanh nghiệp"
-                  },
-                  {
-                    "en": "provide internship opportunities",
-                    "vi": "cung cấp cơ hội thực tập"
-                  },
-                  {
-                    "en": "international working environments",
-                    "vi": "môi trường làm việc quốc tế"
-                  },
-                  {
-                    "en": "gain practical experience",
-                    "vi": "tích lũy kinh nghiệm thực tế"
-                  },
-                  {
-                    "en": "apply language skills in practice",
-                    "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-                  },
-                  {
-                    "en": "communicate with foreign colleagues",
-                    "vi": "giao tiếp với đồng nghiệp nước ngoài"
-                  },
-                  {
-                    "en": "develop workplace communication skills",
-                    "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-                  },
-                  {
-                    "en": "improve future career prospects",
-                    "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
-                  }
                 ]
               }
             ],
@@ -201983,2440 +199480,578 @@ const ESSAY_DATA = [
           },
           "vocab": [
             {
-              "en": "allocate a larger budget to",
-              "vi": "phân bổ ngân sách lớn hơn cho"
+              "en": "language education",
+              "vi": "giáo dục ngôn ngữ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "government funding",
-              "vi": "nguồn tài trợ của chính phủ"
+              "en": "financial support",
+              "vi": "hỗ trợ tài chính",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "language centres",
-              "vi": "các trung tâm ngoại ngữ"
+              "en": "allocate more budget",
+              "vi": "phân bổ thêm ngân sách",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "improve educational infrastructure",
-              "vi": "cải thiện cơ sở hạ tầng giáo dục"
+              "en": "upgrade learning facilities",
+              "vi": "nâng cấp cơ sở vật chất học tập",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "upgrade school facilities",
-              "vi": "nâng cấp cơ sở vật chất trường học"
+              "en": "offer scholarships",
+              "vi": "cung cấp học bổng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "teaching equipment",
-              "vi": "thiết bị giảng dạy"
+              "en": "disadvantaged backgrounds",
+              "vi": "hoàn cảnh khó khăn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "provide financial assistance",
-              "vi": "cung cấp hỗ trợ tài chính"
-            },
-            {
-              "en": "offer scholarships to students",
-              "vi": "cấp học bổng cho học sinh, sinh viên"
-            },
-            {
-              "en": "disadvantaged students",
-              "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-            },
-            {
-              "en": "low-income families",
-              "vi": "các gia đình có thu nhập thấp"
-            },
-            {
-              "en": "expand access to language courses",
-              "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-            },
-            {
-              "en": "reduce educational inequality",
-              "vi": "giảm bất bình đẳng trong giáo dục"
-            },
-            {
-              "en": "introduce supportive policies",
-              "vi": "ban hành các chính sách hỗ trợ"
-            },
-            {
-              "en": "promote early language learning",
-              "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-            },
-            {
-              "en": "primary education",
-              "vi": "giáo dục tiểu học"
-            },
-            {
-              "en": "build a strong language foundation",
-              "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-            },
-            {
-              "en": "develop language skills from an early age",
-              "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-            },
-            {
-              "en": "encourage students to learn foreign languages",
-              "vi": "khuyến khích học sinh học ngoại ngữ"
-            },
-            {
-              "en": "establish international partnerships",
-              "vi": "thiết lập quan hệ hợp tác quốc tế"
-            },
-            {
-              "en": "cooperate with international organizations",
-              "vi": "hợp tác với các tổ chức quốc tế"
-            },
-            {
-              "en": "access international funding",
-              "vi": "tiếp cận nguồn tài trợ quốc tế"
-            },
-            {
-              "en": "exchange educational resources",
-              "vi": "trao đổi tài nguyên giáo dục"
-            },
-            {
-              "en": "advanced educational programs",
-              "vi": "các chương trình giáo dục tiên tiến"
-            },
-            {
-              "en": "benefit from international cooperation",
-              "vi": "hưởng lợi từ sự hợp tác quốc tế"
-            },
-            {
-              "en": "language curriculum",
-              "vi": "chương trình giảng dạy ngôn ngữ"
-            },
-            {
-              "en": "curriculum design",
-              "vi": "thiết kế chương trình học"
-            },
-            {
-              "en": "the four language skills",
-              "vi": "bốn kỹ năng ngôn ngữ"
-            },
-            {
-              "en": "listening comprehension",
-              "vi": "khả năng nghe hiểu"
-            },
-            {
-              "en": "speaking fluency",
-              "vi": "độ trôi chảy khi nói"
-            },
-            {
-              "en": "reading comprehension",
-              "vi": "khả năng đọc hiểu"
-            },
-            {
-              "en": "written communication",
-              "vi": "giao tiếp bằng văn bản"
-            },
-            {
-              "en": "balanced language development",
-              "vi": "sự phát triển ngôn ngữ cân bằng"
-            },
-            {
-              "en": "place equal emphasis on",
-              "vi": "chú trọng đồng đều vào"
-            },
-            {
-              "en": "reduce rote memorization",
-              "vi": "giảm việc học thuộc lòng máy móc"
-            },
-            {
-              "en": "memorize grammar rules",
-              "vi": "ghi nhớ các quy tắc ngữ pháp"
-            },
-            {
-              "en": "focus heavily on grammar",
-              "vi": "tập trung quá nhiều vào ngữ pháp"
-            },
-            {
-              "en": "vocabulary memorization",
-              "vi": "việc ghi nhớ từ vựng"
-            },
-            {
-              "en": "traditional teaching methods",
-              "vi": "các phương pháp giảng dạy truyền thống"
-            },
-            {
-              "en": "develop practical language skills",
-              "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-            },
-            {
-              "en": "apply knowledge in real-life situations",
-              "vi": "áp dụng kiến thức vào các tình huống thực tế"
-            },
-            {
-              "en": "increase communicative activities",
-              "vi": "tăng cường các hoạt động giao tiếp"
-            },
-            {
-              "en": "group discussions",
-              "vi": "thảo luận nhóm"
-            },
-            {
-              "en": "role-play activities",
-              "vi": "hoạt động đóng vai"
-            },
-            {
-              "en": "give presentations",
-              "vi": "thực hiện bài thuyết trình"
-            },
-            {
-              "en": "classroom interaction",
-              "vi": "sự tương tác trong lớp học"
-            },
-            {
-              "en": "encourage active participation",
-              "vi": "khuyến khích sự tham gia tích cực"
-            },
-            {
-              "en": "improve communication skills",
-              "vi": "cải thiện kỹ năng giao tiếp"
-            },
-            {
-              "en": "use the target language",
-              "vi": "sử dụng ngôn ngữ đích"
-            },
-            {
-              "en": "integrate real-life situations",
-              "vi": "lồng ghép các tình huống thực tế"
-            },
-            {
-              "en": "practical learning content",
-              "vi": "nội dung học tập mang tính thực tiễn"
-            },
-            {
-              "en": "workplace communication",
-              "vi": "giao tiếp tại nơi làm việc"
-            },
-            {
-              "en": "travel-related situations",
-              "vi": "các tình huống liên quan đến du lịch"
-            },
-            {
-              "en": "academic communication",
-              "vi": "giao tiếp trong môi trường học thuật"
-            },
-            {
-              "en": "authentic learning materials",
-              "vi": "tài liệu học tập thực tế"
-            },
-            {
-              "en": "prepare learners for real-life communication",
-              "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
-            },
-            {
-              "en": "organize regular training courses",
-              "vi": "tổ chức các khóa đào tạo định kỳ"
-            },
-            {
-              "en": "professional development",
-              "vi": "phát triển chuyên môn"
-            },
-            {
-              "en": "professional development courses",
-              "vi": "các khóa phát triển chuyên môn"
-            },
-            {
-              "en": "update professional knowledge",
-              "vi": "cập nhật kiến thức chuyên môn"
-            },
-            {
-              "en": "improve teaching competence",
-              "vi": "cải thiện năng lực giảng dạy"
-            },
-            {
-              "en": "enhance teaching effectiveness",
-              "vi": "nâng cao hiệu quả giảng dạy"
-            },
-            {
-              "en": "encourage teachers to attend courses",
-              "vi": "khuyến khích giáo viên tham gia các khóa học"
-            },
-            {
-              "en": "obtain relevant teaching certificates",
-              "vi": "đạt các chứng chỉ giảng dạy phù hợp"
+              "en": "quality language courses",
+              "vi": "các khóa học ngoại ngữ chất lượng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
               "en": "professional qualifications",
-              "vi": "trình độ chuyên môn"
+              "vi": "trình độ chuyên môn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "teaching certificates",
-              "vi": "chứng chỉ giảng dạy"
+              "en": "teaching skills",
+              "vi": "kỹ năng giảng dạy",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "improve professional competence",
-              "vi": "nâng cao năng lực chuyên môn"
+              "en": "training courses",
+              "vi": "các khóa đào tạo",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "meet professional standards",
-              "vi": "đáp ứng các tiêu chuẩn chuyên môn"
+              "en": "language proficiency",
+              "vi": "trình độ ngoại ngữ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "provide opportunities for teachers to",
-              "vi": "tạo cơ hội cho giáo viên"
+              "en": "modern teaching methods",
+              "vi": "phương pháp giảng dạy hiện đại",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "attend professional workshops",
-              "vi": "tham gia các hội thảo chuyên môn"
+              "en": "class observations",
+              "vi": "hoạt động dự giờ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "international exchange programs",
-              "vi": "chương trình trao đổi quốc tế"
+              "en": "learning materials",
+              "vi": "tài liệu học tập",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "exchange teaching experiences",
-              "vi": "trao đổi kinh nghiệm giảng dạy"
+              "en": "real-life situations",
+              "vi": "các tình huống thực tế",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "learn from experienced educators",
-              "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
+              "en": "communicative activities",
+              "vi": "các hoạt động giao tiếp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "keep up with educational trends",
-              "vi": "cập nhật các xu hướng giáo dục"
+              "en": "technological tools",
+              "vi": "các công cụ công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "gain international teaching experience",
-              "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
+              "en": "practise independently",
+              "vi": "chủ động luyện tập độc lập",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
             },
             {
-              "en": "evaluate teaching performance",
-              "vi": "đánh giá năng lực giảng dạy"
+              "en": "real-life communication",
+              "vi": "giao tiếp thực tế",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "conduct regular assessments",
-              "vi": "tiến hành đánh giá định kỳ"
+              "en": "language clubs",
+              "vi": "câu lạc bộ ngoại ngữ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             },
             {
-              "en": "provide constructive feedback",
-              "vi": "cung cấp phản hồi mang tính xây dựng"
-            },
-            {
-              "en": "identify professional weaknesses",
-              "vi": "xác định những hạn chế về chuyên môn"
-            },
-            {
-              "en": "improve instructional skills",
-              "vi": "cải thiện kỹ năng giảng dạy"
-            },
-            {
-              "en": "continuous professional improvement",
-              "vi": "cải thiện chuyên môn liên tục"
-            },
-            {
-              "en": "equip libraries with",
-              "vi": "trang bị cho thư viện"
-            },
-            {
-              "en": "foreign language books",
-              "vi": "sách ngoại ngữ"
-            },
-            {
-              "en": "reference books",
-              "vi": "sách tham khảo"
-            },
-            {
-              "en": "supplementary materials",
-              "vi": "tài liệu bổ trợ"
-            },
-            {
-              "en": "authentic materials",
-              "vi": "tài liệu thực tế"
-            },
-            {
-              "en": "foreign language publications",
-              "vi": "các ấn phẩm ngoại ngữ"
-            },
-            {
-              "en": "different proficiency levels",
-              "vi": "các trình độ năng lực khác nhau"
-            },
-            {
-              "en": "a wide range of learning materials",
-              "vi": "nhiều loại tài liệu học tập đa dạng"
-            },
-            {
-              "en": "provide computers and audiovisual equipment",
-              "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-            },
-            {
-              "en": "audiovisual equipment",
-              "vi": "thiết bị nghe nhìn"
-            },
-            {
-              "en": "stable Internet connection",
-              "vi": "kết nối Internet ổn định"
-            },
-            {
-              "en": "technological support",
-              "vi": "sự hỗ trợ về công nghệ"
-            },
-            {
-              "en": "digital learning environment",
-              "vi": "môi trường học tập kỹ thuật số"
-            },
-            {
-              "en": "support language learning activities",
-              "vi": "hỗ trợ các hoạt động học ngôn ngữ"
-            },
-            {
-              "en": "encourage the use of",
-              "vi": "khuyến khích việc sử dụng"
-            },
-            {
-              "en": "language-learning applications",
-              "vi": "ứng dụng học ngôn ngữ"
-            },
-            {
-              "en": "online learning platforms",
-              "vi": "nền tảng học tập trực tuyến"
-            },
-            {
-              "en": "expand one's vocabulary",
-              "vi": "mở rộng vốn từ vựng"
-            },
-            {
-              "en": "practise language skills",
-              "vi": "luyện tập các kỹ năng ngôn ngữ"
-            },
-            {
-              "en": "interactive learning tools",
-              "vi": "công cụ học tập tương tác"
-            },
-            {
-              "en": "improve independent learning",
-              "vi": "cải thiện khả năng tự học"
-            },
-            {
-              "en": "develop online resource libraries",
-              "vi": "xây dựng thư viện tài nguyên trực tuyến"
-            },
-            {
-              "en": "digital libraries",
-              "vi": "thư viện kỹ thuật số"
-            },
-            {
-              "en": "access learning materials",
-              "vi": "truy cập tài liệu học tập"
-            },
-            {
-              "en": "study anytime and anywhere",
-              "vi": "học mọi lúc, mọi nơi"
-            },
-            {
-              "en": "facilitate independent learning",
-              "vi": "tạo điều kiện cho việc tự học"
-            },
-            {
-              "en": "support self-directed learning",
-              "vi": "hỗ trợ việc tự học có định hướng"
-            },
-            {
-              "en": "provide flexible learning opportunities",
-              "vi": "cung cấp cơ hội học tập linh hoạt"
-            },
-            {
-              "en": "learn at one's own pace",
-              "vi": "học theo tốc độ của bản thân"
-            },
-            {
-              "en": "establish language clubs",
-              "vi": "thành lập các câu lạc bộ ngoại ngữ"
-            },
-            {
-              "en": "language practice sessions",
-              "vi": "các buổi thực hành ngôn ngữ"
-            },
-            {
-              "en": "communicate regularly",
-              "vi": "giao tiếp thường xuyên"
-            },
-            {
-              "en": "interact with other learners",
-              "vi": "tương tác với những người học khác"
-            },
-            {
-              "en": "practise speaking skills",
-              "vi": "luyện tập kỹ năng nói"
-            },
-            {
-              "en": "create a supportive environment",
-              "vi": "tạo môi trường hỗ trợ"
-            },
-            {
-              "en": "build communication confidence",
-              "vi": "xây dựng sự tự tin trong giao tiếp"
-            },
-            {
-              "en": "organize public speaking competitions",
-              "vi": "tổ chức các cuộc thi hùng biện"
-            },
-            {
-              "en": "hold language festivals",
-              "vi": "tổ chức ngày hội ngôn ngữ"
-            },
-            {
-              "en": "extracurricular activities",
-              "vi": "các hoạt động ngoại khóa"
-            },
-            {
-              "en": "encourage natural language use",
-              "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-            },
-            {
-              "en": "participate in language events",
-              "vi": "tham gia các sự kiện ngôn ngữ"
-            },
-            {
-              "en": "develop presentation skills",
-              "vi": "phát triển kỹ năng thuyết trình"
-            },
-            {
-              "en": "increase learners' motivation",
-              "vi": "tăng động lực học tập"
-            },
-            {
-              "en": "arrange exchange programs",
-              "vi": "tổ chức các chương trình giao lưu"
-            },
-            {
-              "en": "interact with native speakers",
-              "vi": "tương tác với người bản ngữ"
-            },
-            {
-              "en": "communicate with international students",
-              "vi": "giao tiếp với sinh viên quốc tế"
-            },
-            {
-              "en": "cultural exchange activities",
-              "vi": "các hoạt động giao lưu văn hóa"
-            },
-            {
-              "en": "improve speaking fluency",
-              "vi": "cải thiện độ trôi chảy khi nói"
-            },
-            {
-              "en": "overcome language barriers",
-              "vi": "vượt qua rào cản ngôn ngữ"
-            },
-            {
-              "en": "gain cross-cultural experience",
-              "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
-            },
-            {
-              "en": "encourage businesses to",
-              "vi": "khuyến khích các doanh nghiệp"
-            },
-            {
-              "en": "provide internship opportunities",
-              "vi": "cung cấp cơ hội thực tập"
-            },
-            {
-              "en": "international working environments",
-              "vi": "môi trường làm việc quốc tế"
-            },
-            {
-              "en": "gain practical experience",
-              "vi": "tích lũy kinh nghiệm thực tế"
-            },
-            {
-              "en": "apply language skills in practice",
-              "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-            },
-            {
-              "en": "communicate with foreign colleagues",
-              "vi": "giao tiếp với đồng nghiệp nước ngoài"
-            },
-            {
-              "en": "develop workplace communication skills",
-              "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-            },
-            {
-              "en": "improve future career prospects",
-              "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
+              "en": "exchange activities",
+              "vi": "các hoạt động giao lưu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
             }
           ],
           "vocab_step": {
-            "theme": "Thúc đẩy giáo dục ngôn ngữ (Promoting Language Education)",
-            "overview": "Tổng hợp từ vựng học thuật chuẩn VSTEP về đầu tư tài chính của chính phủ, đổi mới chương trình và phương pháp giảng dạy tương tác, bồi dưỡng chuyên môn giáo viên, ứng dụng học liệu số và tạo dựng môi trường giao tiếp thực tế.",
+            "theme": "Thúc đẩy giáo dục ngôn ngữ (Measures to Promote Language Education)",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt thực chiến B1–B2 bám sát 5 nhóm giải pháp thúc đẩy giáo dục ngoại ngữ: đầu tư chính phủ, cải thiện chương trình, nâng cao chất lượng giáo viên, công nghệ học tập và thực hành giao tiếp thực tế.",
             "single_words": [
               {
-                "word": "proficiency",
-                "ipa": "/prəˈfɪʃ.ən.si/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự thành thạo, thông thạo",
-                "family": "proficient (adj), proficiently (adv)",
-                "example_en": "High English proficiency unlocks outstanding international employment opportunities.",
-                "example_vi": "Sự thông thạo tiếng Anh cao mở ra những cơ hội việc làm quốc tế vượt trội."
+                "word": "allocate",
+                "ipa": "/ˈæl.ə.keɪt/",
+                "pos": "v",
+                "vi": "phân bổ (ngân sách, nguồn lực)",
+                "level": "B1, B2",
+                "example_en": "Governments should allocate more money to rural schools for language rooms.",
+                "example_vi": "Chính phủ nên phân bổ thêm kinh phí cho các trường nông thôn để xây phòng học ngoại ngữ."
               },
               {
-                "word": "fluency",
-                "ipa": "/ˈfluː.ən.si/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "độ trôi chảy, lưu loát",
-                "family": "fluent (adj), fluently (adv)",
-                "example_en": "Daily communicative practice improves speaking fluency significantly.",
-                "example_vi": "Luyện tập giao tiếp hằng ngày giúp cải thiện đáng kể độ trôi chảy khi nói."
+                "word": "budget",
+                "ipa": "/ˈbʌdʒ.ɪt/",
+                "pos": "n",
+                "vi": "ngân sách",
+                "level": "B1, B2",
+                "example_en": "A larger education budget allows schools to buy modern headphones and computers.",
+                "example_vi": "Ngân sách giáo dục lớn hơn cho phép nhà trường mua tai nghe và máy tính hiện đại."
+              },
+              {
+                "word": "scholarship",
+                "ipa": "/ˈskɒl.ə.ʃɪp/",
+                "pos": "n",
+                "vi": "học bổng",
+                "level": "B1, B2",
+                "example_en": "Scholarships help poor students attend quality English courses without financial stress.",
+                "example_vi": "Học bổng giúp học sinh nghèo tham gia các khóa học tiếng Anh chất lượng mà không lo gánh nặng tài chính."
+              },
+              {
+                "word": "facility",
+                "ipa": "/fəˈsɪl.ə.ti/",
+                "pos": "n",
+                "vi": "cơ sở vật chất, trang thiết bị",
+                "level": "B1, B2",
+                "example_en": "Upgrading classroom facilities makes listening and speaking lessons much more effective.",
+                "example_vi": "Nâng cấp cơ sở vật chất phòng học giúp các giờ học nghe và nói hiệu quả hơn nhiều."
               },
               {
                 "word": "curriculum",
                 "ipa": "/kəˈrɪk.jə.ləm/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chương trình giảng dạy",
-                "family": "curricular (adj), extracurricular (adj)",
-                "example_en": "The modern language curriculum places equal emphasis on all four core skills.",
-                "example_vi": "Chương trình ngôn ngữ hiện đại chú trọng đồng đều vào cả bốn kỹ năng cốt lõi."
-              },
-              {
-                "word": "infrastructure",
-                "ipa": "/ˈɪn.frəˌstrʌk.tʃər/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "cơ sở hạ tầng",
-                "family": "infrastructural (adj)",
-                "example_en": "Investing in school infrastructure provides students with modern language labs.",
-                "example_vi": "Đầu tư vào cơ sở hạ tầng trường học cung cấp cho học sinh các phòng lab ngoại ngữ hiện đại."
-              },
-              {
-                "word": "disadvantaged",
-                "ipa": "/ˌdɪs.ədˈvæn.tɪdʒd/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "có hoàn cảnh khó khăn, thiệt thòi",
-                "family": "disadvantage (n)",
-                "example_en": "Scholarships provide disadvantaged students with access to high-quality language courses.",
-                "example_vi": "Học bổng mang lại cho học sinh có hoàn cảnh khó khăn cơ hội tiếp cận các khóa học ngôn ngữ chất lượng cao."
-              },
-              {
-                "word": "competence",
-                "ipa": "/ˈkɑːm.pə.təns/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "năng lực, khả năng thành thạo",
-                "family": "competent (adj), competently (adv)",
-                "example_en": "Teachers must continually upgrade their professional competence.",
-                "example_vi": "Giáo viên phải liên tục nâng cao năng lực chuyên môn của mình."
-              },
-              {
-                "word": "interactive",
-                "ipa": "/ˌɪn.tərˈæk.tɪv/",
-                "pos": "adj",
+                "pos": "n",
+                "vi": "chương trình học",
                 "level": "B1, B2",
-                "vi": "mang tính tương tác",
-                "family": "interact (v), interaction (n)",
-                "example_en": "Interactive classroom activities encourage students to participate enthusiastically.",
-                "example_vi": "Các hoạt động lớp học tương tác khuyến khích học sinh tham gia nhiệt tình."
+                "example_en": "A balanced language curriculum should include listening, speaking, reading, and writing.",
+                "example_vi": "Một chương trình học ngoại ngữ cân bằng nên bao gồm nghe, nói, đọc và viết."
               },
               {
-                "word": "authentic",
-                "ipa": "/ɔːˈθen.tɪk/",
-                "pos": "adj",
-                "level": "B2",
-                "vi": "thực tế, chuẩn xác bản ngữ",
-                "family": "authenticity (n), authentically (adv)",
-                "example_en": "Using authentic learning materials prepares students for real-world communication.",
-                "example_vi": "Sử dụng tài liệu học tập thực tế chuẩn bị cho học sinh giao tiếp trong thế giới thực."
-              },
-              {
-                "word": "facilitate",
-                "ipa": "/fəˈsɪl.ɪ.teɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "tạo điều kiện thuận lợi, thúc đẩy",
-                "family": "facilitation (n), facilitator (n)",
-                "example_en": "Digital learning platforms facilitate independent language practice anytime and anywhere.",
-                "example_vi": "Các nền tảng học tập kỹ thuật số tạo điều kiện thuận lợi cho việc tự luyện ngôn ngữ mọi lúc mọi nơi."
-              },
-              {
-                "word": "partnership",
-                "ipa": "/ˈpɑːrt.nər.ʃɪp/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "quan hệ đối tác, hợp tác",
-                "family": "partner (n, v)",
-                "example_en": "International partnerships allow schools to exchange valuable educational resources.",
-                "example_vi": "Quan hệ hợp tác quốc tế cho phép các trường trao đổi các tài nguyên giáo dục quý báu."
-              },
-              {
-                "word": "initiative",
-                "ipa": "/ɪˈnɪʃ.ə.tɪv/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sáng kiến, bước đi chủ động",
-                "family": "initiate (v), initiation (n)",
-                "example_en": "The government launched a new initiative to promote early language acquisition.",
-                "example_vi": "Chính phủ đã phát động một sáng kiến mới nhằm thúc đẩy việc tiếp thu ngôn ngữ từ sớm."
-              },
-              {
-                "word": "multimedia",
-                "ipa": "/ˌmʌl.tiˈmiː.di.ə/",
-                "pos": "noun, adj",
+                "word": "evaluate",
+                "ipa": "/ɪˈvæl.ju.eɪt/",
+                "pos": "v",
+                "vi": "đánh giá",
                 "level": "B1, B2",
-                "vi": "đa phương tiện",
-                "family": "medium (n), media (n)",
-                "example_en": "Multimedia equipment makes language lessons far more engaging for young learners.",
-                "example_vi": "Thiết bị đa phương tiện làm cho các tiết học ngoại ngữ trở nên hấp dẫn hơn nhiều đối với người học trẻ."
-              }
-            ],
-            "collocations": [
-              {
-                "en": "allocate a larger budget to",
-                "vi": "phân bổ ngân sách lớn hơn cho"
-              },
-              {
-                "en": "government funding",
-                "vi": "nguồn tài trợ của chính phủ"
-              },
-              {
-                "en": "language centres",
-                "vi": "các trung tâm ngoại ngữ"
-              },
-              {
-                "en": "improve educational infrastructure",
-                "vi": "cải thiện cơ sở hạ tầng giáo dục"
-              },
-              {
-                "en": "upgrade school facilities",
-                "vi": "nâng cấp cơ sở vật chất trường học"
-              },
-              {
-                "en": "teaching equipment",
-                "vi": "thiết bị giảng dạy"
-              },
-              {
-                "en": "provide financial assistance",
-                "vi": "cung cấp hỗ trợ tài chính"
-              },
-              {
-                "en": "offer scholarships to students",
-                "vi": "cấp học bổng cho học sinh, sinh viên"
-              },
-              {
-                "en": "disadvantaged students",
-                "vi": "học sinh, sinh viên có hoàn cảnh khó khăn"
-              },
-              {
-                "en": "low-income families",
-                "vi": "các gia đình có thu nhập thấp"
-              },
-              {
-                "en": "expand access to language courses",
-                "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ"
-              },
-              {
-                "en": "reduce educational inequality",
-                "vi": "giảm bất bình đẳng trong giáo dục"
-              },
-              {
-                "en": "introduce supportive policies",
-                "vi": "ban hành các chính sách hỗ trợ"
-              },
-              {
-                "en": "promote early language learning",
-                "vi": "thúc đẩy việc học ngôn ngữ từ sớm"
-              },
-              {
-                "en": "primary education",
-                "vi": "giáo dục tiểu học"
-              },
-              {
-                "en": "build a strong language foundation",
-                "vi": "xây dựng nền tảng ngôn ngữ vững chắc"
-              },
-              {
-                "en": "develop language skills from an early age",
-                "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ"
-              },
-              {
-                "en": "encourage students to learn foreign languages",
-                "vi": "khuyến khích học sinh học ngoại ngữ"
-              },
-              {
-                "en": "establish international partnerships",
-                "vi": "thiết lập quan hệ hợp tác quốc tế"
-              },
-              {
-                "en": "cooperate with international organizations",
-                "vi": "hợp tác với các tổ chức quốc tế"
-              },
-              {
-                "en": "access international funding",
-                "vi": "tiếp cận nguồn tài trợ quốc tế"
-              },
-              {
-                "en": "exchange educational resources",
-                "vi": "trao đổi tài nguyên giáo dục"
-              },
-              {
-                "en": "advanced educational programs",
-                "vi": "các chương trình giáo dục tiên tiến"
-              },
-              {
-                "en": "benefit from international cooperation",
-                "vi": "hưởng lợi từ sự hợp tác quốc tế"
-              },
-              {
-                "en": "language curriculum",
-                "vi": "chương trình giảng dạy ngôn ngữ"
-              },
-              {
-                "en": "curriculum design",
-                "vi": "thiết kế chương trình học"
-              },
-              {
-                "en": "the four language skills",
-                "vi": "bốn kỹ năng ngôn ngữ"
-              },
-              {
-                "en": "listening comprehension",
-                "vi": "khả năng nghe hiểu"
-              },
-              {
-                "en": "speaking fluency",
-                "vi": "độ trôi chảy khi nói"
-              },
-              {
-                "en": "reading comprehension",
-                "vi": "khả năng đọc hiểu"
-              },
-              {
-                "en": "written communication",
-                "vi": "giao tiếp bằng văn bản"
-              },
-              {
-                "en": "balanced language development",
-                "vi": "sự phát triển ngôn ngữ cân bằng"
-              },
-              {
-                "en": "place equal emphasis on",
-                "vi": "chú trọng đồng đều vào"
-              },
-              {
-                "en": "reduce rote memorization",
-                "vi": "giảm việc học thuộc lòng máy móc"
-              },
-              {
-                "en": "memorize grammar rules",
-                "vi": "ghi nhớ các quy tắc ngữ pháp"
-              },
-              {
-                "en": "focus heavily on grammar",
-                "vi": "tập trung quá nhiều vào ngữ pháp"
-              },
-              {
-                "en": "vocabulary memorization",
-                "vi": "việc ghi nhớ từ vựng"
-              },
-              {
-                "en": "traditional teaching methods",
-                "vi": "các phương pháp giảng dạy truyền thống"
-              },
-              {
-                "en": "develop practical language skills",
-                "vi": "phát triển kỹ năng ngôn ngữ thực tế"
-              },
-              {
-                "en": "apply knowledge in real-life situations",
-                "vi": "áp dụng kiến thức vào các tình huống thực tế"
-              },
-              {
-                "en": "increase communicative activities",
-                "vi": "tăng cường các hoạt động giao tiếp"
-              },
-              {
-                "en": "group discussions",
-                "vi": "thảo luận nhóm"
-              },
-              {
-                "en": "role-play activities",
-                "vi": "hoạt động đóng vai"
-              },
-              {
-                "en": "give presentations",
-                "vi": "thực hiện bài thuyết trình"
-              },
-              {
-                "en": "classroom interaction",
-                "vi": "sự tương tác trong lớp học"
-              },
-              {
-                "en": "encourage active participation",
-                "vi": "khuyến khích sự tham gia tích cực"
-              },
-              {
-                "en": "improve communication skills",
-                "vi": "cải thiện kỹ năng giao tiếp"
-              },
-              {
-                "en": "use the target language",
-                "vi": "sử dụng ngôn ngữ đích"
-              },
-              {
-                "en": "integrate real-life situations",
-                "vi": "lồng ghép các tình huống thực tế"
-              },
-              {
-                "en": "practical learning content",
-                "vi": "nội dung học tập mang tính thực tiễn"
-              },
-              {
-                "en": "workplace communication",
-                "vi": "giao tiếp tại nơi làm việc"
-              },
-              {
-                "en": "travel-related situations",
-                "vi": "các tình huống liên quan đến du lịch"
-              },
-              {
-                "en": "academic communication",
-                "vi": "giao tiếp trong môi trường học thuật"
-              },
-              {
-                "en": "authentic learning materials",
-                "vi": "tài liệu học tập thực tế"
-              },
-              {
-                "en": "prepare learners for real-life communication",
-                "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế"
-              },
-              {
-                "en": "organize regular training courses",
-                "vi": "tổ chức các khóa đào tạo định kỳ"
-              },
-              {
-                "en": "professional development",
-                "vi": "phát triển chuyên môn"
-              },
-              {
-                "en": "professional development courses",
-                "vi": "các khóa phát triển chuyên môn"
-              },
-              {
-                "en": "update professional knowledge",
-                "vi": "cập nhật kiến thức chuyên môn"
-              },
-              {
-                "en": "improve teaching competence",
-                "vi": "cải thiện năng lực giảng dạy"
-              },
-              {
-                "en": "enhance teaching effectiveness",
-                "vi": "nâng cao hiệu quả giảng dạy"
-              },
-              {
-                "en": "encourage teachers to attend courses",
-                "vi": "khuyến khích giáo viên tham gia các khóa học"
-              },
-              {
-                "en": "obtain relevant teaching certificates",
-                "vi": "đạt các chứng chỉ giảng dạy phù hợp"
-              },
-              {
-                "en": "professional qualifications",
-                "vi": "trình độ chuyên môn"
-              },
-              {
-                "en": "teaching certificates",
-                "vi": "chứng chỉ giảng dạy"
-              },
-              {
-                "en": "improve professional competence",
-                "vi": "nâng cao năng lực chuyên môn"
-              },
-              {
-                "en": "meet professional standards",
-                "vi": "đáp ứng các tiêu chuẩn chuyên môn"
-              },
-              {
-                "en": "provide opportunities for teachers to",
-                "vi": "tạo cơ hội cho giáo viên"
-              },
-              {
-                "en": "attend professional workshops",
-                "vi": "tham gia các hội thảo chuyên môn"
-              },
-              {
-                "en": "international exchange programs",
-                "vi": "chương trình trao đổi quốc tế"
-              },
-              {
-                "en": "exchange teaching experiences",
-                "vi": "trao đổi kinh nghiệm giảng dạy"
-              },
-              {
-                "en": "learn from experienced educators",
-                "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm"
-              },
-              {
-                "en": "keep up with educational trends",
-                "vi": "cập nhật các xu hướng giáo dục"
-              },
-              {
-                "en": "gain international teaching experience",
-                "vi": "tích lũy kinh nghiệm giảng dạy quốc tế"
-              },
-              {
-                "en": "evaluate teaching performance",
-                "vi": "đánh giá năng lực giảng dạy"
-              },
-              {
-                "en": "conduct regular assessments",
-                "vi": "tiến hành đánh giá định kỳ"
-              },
-              {
-                "en": "provide constructive feedback",
-                "vi": "cung cấp phản hồi mang tính xây dựng"
-              },
-              {
-                "en": "identify professional weaknesses",
-                "vi": "xác định những hạn chế về chuyên môn"
-              },
-              {
-                "en": "improve instructional skills",
-                "vi": "cải thiện kỹ năng giảng dạy"
-              },
-              {
-                "en": "continuous professional improvement",
-                "vi": "cải thiện chuyên môn liên tục"
-              },
-              {
-                "en": "equip libraries with",
-                "vi": "trang bị cho thư viện"
-              },
-              {
-                "en": "foreign language books",
-                "vi": "sách ngoại ngữ"
-              },
-              {
-                "en": "reference books",
-                "vi": "sách tham khảo"
-              },
-              {
-                "en": "supplementary materials",
-                "vi": "tài liệu bổ trợ"
-              },
-              {
-                "en": "authentic materials",
-                "vi": "tài liệu thực tế"
-              },
-              {
-                "en": "foreign language publications",
-                "vi": "các ấn phẩm ngoại ngữ"
-              },
-              {
-                "en": "different proficiency levels",
-                "vi": "các trình độ năng lực khác nhau"
-              },
-              {
-                "en": "a wide range of learning materials",
-                "vi": "nhiều loại tài liệu học tập đa dạng"
-              },
-              {
-                "en": "provide computers and audiovisual equipment",
-                "vi": "cung cấp máy tính và thiết bị nghe nhìn"
-              },
-              {
-                "en": "audiovisual equipment",
-                "vi": "thiết bị nghe nhìn"
-              },
-              {
-                "en": "stable Internet connection",
-                "vi": "kết nối Internet ổn định"
-              },
-              {
-                "en": "technological support",
-                "vi": "sự hỗ trợ về công nghệ"
-              },
-              {
-                "en": "digital learning environment",
-                "vi": "môi trường học tập kỹ thuật số"
-              },
-              {
-                "en": "support language learning activities",
-                "vi": "hỗ trợ các hoạt động học ngôn ngữ"
-              },
-              {
-                "en": "encourage the use of",
-                "vi": "khuyến khích việc sử dụng"
-              },
-              {
-                "en": "language-learning applications",
-                "vi": "ứng dụng học ngôn ngữ"
-              },
-              {
-                "en": "online learning platforms",
-                "vi": "nền tảng học tập trực tuyến"
-              },
-              {
-                "en": "expand one's vocabulary",
-                "vi": "mở rộng vốn từ vựng"
-              },
-              {
-                "en": "practise language skills",
-                "vi": "luyện tập các kỹ năng ngôn ngữ"
-              },
-              {
-                "en": "interactive learning tools",
-                "vi": "công cụ học tập tương tác"
-              },
-              {
-                "en": "improve independent learning",
-                "vi": "cải thiện khả năng tự học"
-              },
-              {
-                "en": "develop online resource libraries",
-                "vi": "xây dựng thư viện tài nguyên trực tuyến"
-              },
-              {
-                "en": "digital libraries",
-                "vi": "thư viện kỹ thuật số"
-              },
-              {
-                "en": "access learning materials",
-                "vi": "truy cập tài liệu học tập"
-              },
-              {
-                "en": "study anytime and anywhere",
-                "vi": "học mọi lúc, mọi nơi"
-              },
-              {
-                "en": "facilitate independent learning",
-                "vi": "tạo điều kiện cho việc tự học"
-              },
-              {
-                "en": "support self-directed learning",
-                "vi": "hỗ trợ việc tự học có định hướng"
-              },
-              {
-                "en": "provide flexible learning opportunities",
-                "vi": "cung cấp cơ hội học tập linh hoạt"
-              },
-              {
-                "en": "learn at one's own pace",
-                "vi": "học theo tốc độ của bản thân"
-              },
-              {
-                "en": "establish language clubs",
-                "vi": "thành lập các câu lạc bộ ngoại ngữ"
-              },
-              {
-                "en": "language practice sessions",
-                "vi": "các buổi thực hành ngôn ngữ"
-              },
-              {
-                "en": "communicate regularly",
-                "vi": "giao tiếp thường xuyên"
-              },
-              {
-                "en": "interact with other learners",
-                "vi": "tương tác với những người học khác"
-              },
-              {
-                "en": "practise speaking skills",
-                "vi": "luyện tập kỹ năng nói"
-              },
-              {
-                "en": "create a supportive environment",
-                "vi": "tạo môi trường hỗ trợ"
-              },
-              {
-                "en": "build communication confidence",
-                "vi": "xây dựng sự tự tin trong giao tiếp"
-              },
-              {
-                "en": "organize public speaking competitions",
-                "vi": "tổ chức các cuộc thi hùng biện"
-              },
-              {
-                "en": "hold language festivals",
-                "vi": "tổ chức ngày hội ngôn ngữ"
-              },
-              {
-                "en": "extracurricular activities",
-                "vi": "các hoạt động ngoại khóa"
-              },
-              {
-                "en": "encourage natural language use",
-                "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên"
-              },
-              {
-                "en": "participate in language events",
-                "vi": "tham gia các sự kiện ngôn ngữ"
-              },
-              {
-                "en": "develop presentation skills",
-                "vi": "phát triển kỹ năng thuyết trình"
-              },
-              {
-                "en": "increase learners' motivation",
-                "vi": "tăng động lực học tập"
-              },
-              {
-                "en": "arrange exchange programs",
-                "vi": "tổ chức các chương trình giao lưu"
-              },
-              {
-                "en": "interact with native speakers",
-                "vi": "tương tác với người bản ngữ"
-              },
-              {
-                "en": "communicate with international students",
-                "vi": "giao tiếp với sinh viên quốc tế"
-              },
-              {
-                "en": "cultural exchange activities",
-                "vi": "các hoạt động giao lưu văn hóa"
-              },
-              {
-                "en": "improve speaking fluency",
-                "vi": "cải thiện độ trôi chảy khi nói"
-              },
-              {
-                "en": "overcome language barriers",
-                "vi": "vượt qua rào cản ngôn ngữ"
-              },
-              {
-                "en": "gain cross-cultural experience",
-                "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa"
-              },
-              {
-                "en": "encourage businesses to",
-                "vi": "khuyến khích các doanh nghiệp"
-              },
-              {
-                "en": "provide internship opportunities",
-                "vi": "cung cấp cơ hội thực tập"
-              },
-              {
-                "en": "international working environments",
-                "vi": "môi trường làm việc quốc tế"
-              },
-              {
-                "en": "gain practical experience",
-                "vi": "tích lũy kinh nghiệm thực tế"
-              },
-              {
-                "en": "apply language skills in practice",
-                "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế"
-              },
-              {
-                "en": "communicate with foreign colleagues",
-                "vi": "giao tiếp với đồng nghiệp nước ngoài"
-              },
-              {
-                "en": "develop workplace communication skills",
-                "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc"
-              },
-              {
-                "en": "improve future career prospects",
-                "vi": "cải thiện triển vọng nghề nghiệp trong tương lai"
+                "example_en": "Language exams should evaluate real communication skills rather than only grammar rules.",
+                "example_vi": "Các kỳ thi ngoại ngữ nên đánh giá kỹ năng giao tiếp thực tế thay vì chỉ các quy tắc ngữ pháp."
+              },
+              {
+                "word": "memorization",
+                "ipa": "/ˌmem.ə.raɪˈzeɪ.ʃən/",
+                "pos": "n",
+                "vi": "việc học thuộc lòng, ghi nhớ máy móc",
+                "level": "B1, B2",
+                "example_en": "Focusing only on memorization makes it hard for students to speak naturally.",
+                "example_vi": "Chỉ tập trung vào việc ghi nhớ máy móc khiến học sinh khó nói một cách tự nhiên."
+              },
+              {
+                "word": "qualification",
+                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                "pos": "n",
+                "vi": "trình độ chuyên môn, bằng cấp",
+                "level": "B1, B2",
+                "example_en": "Regular training courses help language teachers improve their professional qualifications.",
+                "example_vi": "Các khóa đào tạo thường xuyên giúp giáo viên ngoại ngữ nâng cao trình độ chuyên môn."
+              },
+              {
+                "word": "proficiency",
+                "ipa": "/prəˈfɪʃ.ən.si/",
+                "pos": "n",
+                "vi": "sự thành thạo, trình độ thông thạo",
+                "level": "B1, B2",
+                "example_en": "Workshops and study programmes help teachers raise their foreign language proficiency.",
+                "example_vi": "Các hội thảo và chương trình học tập giúp giáo viên nâng cao trình độ thành thạo ngoại ngữ."
+              },
+              {
+                "word": "workshop",
+                "ipa": "/ˈwɜːk.ʃɒp/",
+                "pos": "n",
+                "vi": "hội thảo chuyên đề",
+                "level": "B1, B2",
+                "example_en": "Teachers attend annual workshops to learn creative classroom activities and techniques.",
+                "example_vi": "Giáo viên tham gia các hội thảo hằng năm để học những hoạt động và kỹ thuật lớp học sáng tạo."
+              },
+              {
+                "word": "observation",
+                "ipa": "/ˌɒb.zəˈveɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự dự giờ, quan sát",
+                "level": "B1, B2",
+                "example_en": "Class observations allow teachers to share ideas and improve their teaching style.",
+                "example_vi": "Hoạt động dự giờ cho phép giáo viên chia sẻ ý tưởng và cải thiện phong cách giảng dạy."
+              },
+              {
+                "word": "equip",
+                "ipa": "/ɪˈkwɪp/",
+                "pos": "v",
+                "vi": "trang bị",
+                "level": "B1, B2",
+                "example_en": "Schools should equip language labs with computers, headphones, and fast Internet.",
+                "example_vi": "Nhà trường nên trang bị cho phòng ngoại ngữ máy tính, tai nghe và Internet tốc độ cao."
+              },
+              {
+                "word": "platform",
+                "ipa": "/ˈplæt.fɔːm/",
+                "pos": "n",
+                "vi": "nền tảng (trực tuyến)",
+                "level": "B1, B2",
+                "example_en": "Free online learning platforms let students practise listening and pronunciation at home.",
+                "example_vi": "Các nền tảng học tập trực tuyến miễn phí cho phép học sinh luyện nghe và phát âm tại nhà."
+              },
+              {
+                "word": "establish",
+                "ipa": "/ɪˈstæb.lɪʃ/",
+                "pos": "v",
+                "vi": "thành lập, thiết lập",
+                "level": "B1, B2",
+                "example_en": "Universities should establish English clubs to give students regular speaking practice.",
+                "example_vi": "Các trường đại học nên thành lập câu lạc bộ tiếng Anh để sinh viên luyện nói thường xuyên."
+              },
+              {
+                "word": "cooperate",
+                "ipa": "/kəʊˈɒp.ə.reɪt/",
+                "pos": "v",
+                "vi": "hợp tác",
+                "level": "B1, B2",
+                "example_en": "Colleges can cooperate with international companies to offer language-based internships.",
+                "example_vi": "Các trường cao đẳng, đại học có thể hợp tác với doanh nghiệp quốc tế để mang lại cơ hội thực tập sử dụng ngoại ngữ."
+              },
+              {
+                "word": "internship",
+                "ipa": "/ˈɪn.tɜːn.ʃɪp/",
+                "pos": "n",
+                "vi": "kỳ thực tập",
+                "level": "B1, B2",
+                "example_en": "An international internship helps students use foreign languages in real workplace tasks.",
+                "example_vi": "Một kỳ thực tập quốc tế giúp sinh viên sử dụng ngoại ngữ trong các nhiệm vụ thực tế tại nơi làm việc."
               }
             ],
             "collocation_groups": [
               {
-                "id": "group_sol1_gov",
-                "name": "Nhóm 1: Đầu tư & Hỗ trợ từ chính phủ (Government Funding & Financial Support)",
-                "icon": "🏛️",
-                "badge": "Đầu tư nhà nước",
+                "id": "group_1",
+                "name": "Nhóm 1: Đầu tư, Cơ sở vật chất & Chương trình học (Investment, Facilities & Curriculum)",
+                "icon": "🏫",
+                "badge": "Nhóm 1",
                 "items": [
                   {
-                    "phrase": "allocate a larger budget to",
-                    "level": "B2",
-                    "vi": "phân bổ ngân sách lớn hơn cho",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to allocate a larger budget to effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phân bổ ngân sách lớn hơn cho một cách hiệu quả."
+                    "en": "language education",
+                    "vi": "giáo dục ngôn ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Promoting language education helps young people study and work across borders.",
+                    "example_vi": "Thúc đẩy giáo dục ngôn ngữ giúp người trẻ học tập và làm việc xuyên biên giới."
                   },
                   {
-                    "phrase": "government funding",
-                    "level": "B2",
-                    "vi": "nguồn tài trợ của chính phủ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to government funding effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nguồn tài trợ của chính phủ một cách hiệu quả."
+                    "en": "financial support",
+                    "vi": "hỗ trợ tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Government financial support helps schools buy modern equipment for language classes.",
+                    "example_vi": "Hỗ trợ tài chính từ chính phủ giúp các trường mua sắm thiết bị hiện đại cho lớp ngoại ngữ."
                   },
                   {
-                    "phrase": "language centres",
-                    "level": "B2",
-                    "vi": "các trung tâm ngoại ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to language centres effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các trung tâm ngoại ngữ một cách hiệu quả."
+                    "en": "allocate more budget",
+                    "vi": "phân bổ thêm ngân sách",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Authorities should allocate more budget to public schools to improve foreign language teaching.",
+                    "example_vi": "Cơ quan chức năng nên phân bổ thêm ngân sách cho trường công để cải thiện việc dạy ngoại ngữ."
                   },
                   {
-                    "phrase": "improve educational infrastructure",
-                    "level": "B2",
-                    "vi": "cải thiện cơ sở hạ tầng giáo dục",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve educational infrastructure effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện cơ sở hạ tầng giáo dục một cách hiệu quả."
+                    "en": "upgrade learning facilities",
+                    "vi": "nâng cấp cơ sở vật chất học tập",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Extra funding allows schools to build language labs and upgrade learning facilities.",
+                    "example_vi": "Nguồn kinh phí bổ sung cho phép nhà trường xây phòng ngoại ngữ và nâng cấp cơ sở vật chất học tập."
                   },
                   {
-                    "phrase": "upgrade school facilities",
-                    "level": "B2",
-                    "vi": "nâng cấp cơ sở vật chất trường học",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to upgrade school facilities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nâng cấp cơ sở vật chất trường học một cách hiệu quả."
+                    "en": "offer scholarships",
+                    "vi": "cung cấp học bổng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Governments should offer scholarships to motivated learners from low-income families.",
+                    "example_vi": "Chính phủ nên cung cấp học bổng cho những người học có động lực đến từ gia đình thu nhập thấp."
                   },
                   {
-                    "phrase": "teaching equipment",
-                    "level": "B2",
-                    "vi": "thiết bị giảng dạy",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to teaching equipment effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thiết bị giảng dạy một cách hiệu quả."
+                    "en": "disadvantaged backgrounds",
+                    "vi": "hoàn cảnh khó khăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Financial aid helps students from disadvantaged backgrounds join extra language classes.",
+                    "example_vi": "Hỗ trợ tài chính giúp học sinh có hoàn cảnh khó khăn tham gia các lớp học ngoại ngữ bổ sung."
                   },
                   {
-                    "phrase": "provide financial assistance",
-                    "level": "B2",
-                    "vi": "cung cấp hỗ trợ tài chính",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide financial assistance effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cung cấp hỗ trợ tài chính một cách hiệu quả."
+                    "en": "quality language courses",
+                    "vi": "các khóa học ngoại ngữ chất lượng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Lower fees enable more citizens to attend quality language courses.",
+                    "example_vi": "Học phí thấp hơn giúp nhiều người dân tham gia các khóa học ngoại ngữ chất lượng."
                   },
                   {
-                    "phrase": "offer scholarships to students",
-                    "level": "B2",
-                    "vi": "cấp học bổng cho học sinh, sinh viên",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to offer scholarships to students effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cấp học bổng cho học sinh, sinh viên một cách hiệu quả."
+                    "en": "language curriculum",
+                    "vi": "chương trình học ngoại ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools should update the language curriculum to meet modern communication needs.",
+                    "example_vi": "Các trường học nên cập nhật chương trình học ngoại ngữ để đáp ứng nhu cầu giao tiếp hiện đại."
                   },
                   {
-                    "phrase": "disadvantaged students",
-                    "level": "B2",
-                    "vi": "học sinh, sinh viên có hoàn cảnh khó khăn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to disadvantaged students effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc học sinh, sinh viên có hoàn cảnh khó khăn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "low-income families",
-                    "level": "B2",
-                    "vi": "các gia đình có thu nhập thấp",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to low-income families effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các gia đình có thu nhập thấp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "expand access to language courses",
-                    "level": "B2",
-                    "vi": "mở rộng cơ hội tiếp cận các khóa học ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to expand access to language courses effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc mở rộng cơ hội tiếp cận các khóa học ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "reduce educational inequality",
-                    "level": "B2",
-                    "vi": "giảm bất bình đẳng trong giáo dục",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to reduce educational inequality effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giảm bất bình đẳng trong giáo dục một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "introduce supportive policies",
-                    "level": "B2",
-                    "vi": "ban hành các chính sách hỗ trợ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to introduce supportive policies effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc ban hành các chính sách hỗ trợ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "promote early language learning",
-                    "level": "B2",
-                    "vi": "thúc đẩy việc học ngôn ngữ từ sớm",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to promote early language learning effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thúc đẩy việc học ngôn ngữ từ sớm một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "primary education",
-                    "level": "B2",
-                    "vi": "giáo dục tiểu học",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to primary education effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giáo dục tiểu học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "build a strong language foundation",
-                    "level": "B2",
-                    "vi": "xây dựng nền tảng ngôn ngữ vững chắc",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to build a strong language foundation effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc xây dựng nền tảng ngôn ngữ vững chắc một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "develop language skills from an early age",
-                    "level": "B2",
-                    "vi": "phát triển kỹ năng ngôn ngữ từ khi còn nhỏ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to develop language skills from an early age effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phát triển kỹ năng ngôn ngữ từ khi còn nhỏ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage students to learn foreign languages",
-                    "level": "B2",
-                    "vi": "khuyến khích học sinh học ngoại ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage students to learn foreign languages effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích học sinh học ngoại ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "establish international partnerships",
-                    "level": "B2",
-                    "vi": "thiết lập quan hệ hợp tác quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to establish international partnerships effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thiết lập quan hệ hợp tác quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "cooperate with international organizations",
-                    "level": "B2",
-                    "vi": "hợp tác với các tổ chức quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to cooperate with international organizations effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc hợp tác với các tổ chức quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "access international funding",
-                    "level": "B2",
-                    "vi": "tiếp cận nguồn tài trợ quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to access international funding effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tiếp cận nguồn tài trợ quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "exchange educational resources",
-                    "level": "B2",
-                    "vi": "trao đổi tài nguyên giáo dục",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to exchange educational resources effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc trao đổi tài nguyên giáo dục một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "advanced educational programs",
-                    "level": "B2",
-                    "vi": "các chương trình giáo dục tiên tiến",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to advanced educational programs effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các chương trình giáo dục tiên tiến một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "benefit from international cooperation",
-                    "level": "B2",
-                    "vi": "hưởng lợi từ sự hợp tác quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to benefit from international cooperation effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc hưởng lợi từ sự hợp tác quốc tế một cách hiệu quả."
-                  }
-                ]
-              },
-              {
-                "id": "group_sol2_curriculum",
-                "name": "Nhóm 2: Đổi mới chương trình & Phương pháp giảng dạy (Curriculum & Modern Teaching Methods)",
-                "icon": "📚",
-                "badge": "Chương trình & Phương pháp",
-                "items": [
-                  {
-                    "phrase": "language curriculum",
-                    "level": "B2",
-                    "vi": "chương trình giảng dạy ngôn ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to language curriculum effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc chương trình giảng dạy ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "curriculum design",
-                    "level": "B2",
-                    "vi": "thiết kế chương trình học",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to curriculum design effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thiết kế chương trình học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "the four language skills",
-                    "level": "B2",
+                    "en": "four language skills",
                     "vi": "bốn kỹ năng ngôn ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to the four language skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc bốn kỹ năng ngôn ngữ một cách hiệu quả."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Teachers should balance all four language skills: listening, speaking, reading, and writing.",
+                    "example_vi": "Giáo viên nên cân bằng cả bốn kỹ năng ngôn ngữ: nghe, nói, đọc và viết."
                   },
                   {
-                    "phrase": "listening comprehension",
-                    "level": "B2",
-                    "vi": "khả năng nghe hiểu",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to listening comprehension effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khả năng nghe hiểu một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "speaking fluency",
-                    "level": "B2",
-                    "vi": "độ trôi chảy khi nói",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to speaking fluency effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc độ trôi chảy khi nói một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "reading comprehension",
-                    "level": "B2",
-                    "vi": "khả năng đọc hiểu",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to reading comprehension effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khả năng đọc hiểu một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "written communication",
-                    "level": "B2",
-                    "vi": "giao tiếp bằng văn bản",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to written communication effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp bằng văn bản một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "balanced language development",
-                    "level": "B2",
-                    "vi": "sự phát triển ngôn ngữ cân bằng",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to balanced language development effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sự phát triển ngôn ngữ cân bằng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "place equal emphasis on",
-                    "level": "B2",
-                    "vi": "chú trọng đồng đều vào",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to place equal emphasis on effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc chú trọng đồng đều vào một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "reduce rote memorization",
-                    "level": "B2",
-                    "vi": "giảm việc học thuộc lòng máy móc",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to reduce rote memorization effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giảm việc học thuộc lòng máy móc một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "memorize grammar rules",
-                    "level": "B2",
-                    "vi": "ghi nhớ các quy tắc ngữ pháp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to memorize grammar rules effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc ghi nhớ các quy tắc ngữ pháp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "focus heavily on grammar",
-                    "level": "B2",
-                    "vi": "tập trung quá nhiều vào ngữ pháp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to focus heavily on grammar effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tập trung quá nhiều vào ngữ pháp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "vocabulary memorization",
-                    "level": "B2",
-                    "vi": "việc ghi nhớ từ vựng",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to vocabulary memorization effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc việc ghi nhớ từ vựng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "traditional teaching methods",
-                    "level": "B2",
-                    "vi": "các phương pháp giảng dạy truyền thống",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to traditional teaching methods effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các phương pháp giảng dạy truyền thống một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "develop practical language skills",
-                    "level": "B2",
-                    "vi": "phát triển kỹ năng ngôn ngữ thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to develop practical language skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phát triển kỹ năng ngôn ngữ thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "apply knowledge in real-life situations",
-                    "level": "B2",
-                    "vi": "áp dụng kiến thức vào các tình huống thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to apply knowledge in real-life situations effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc áp dụng kiến thức vào các tình huống thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "increase communicative activities",
-                    "level": "B2",
-                    "vi": "tăng cường các hoạt động giao tiếp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to increase communicative activities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tăng cường các hoạt động giao tiếp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "group discussions",
-                    "level": "B2",
-                    "vi": "thảo luận nhóm",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to group discussions effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thảo luận nhóm một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "role-play activities",
-                    "level": "B2",
-                    "vi": "hoạt động đóng vai",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to role-play activities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc hoạt động đóng vai một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "give presentations",
-                    "level": "B2",
-                    "vi": "thực hiện bài thuyết trình",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to give presentations effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thực hiện bài thuyết trình một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "classroom interaction",
-                    "level": "B2",
-                    "vi": "sự tương tác trong lớp học",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to classroom interaction effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sự tương tác trong lớp học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage active participation",
-                    "level": "B2",
-                    "vi": "khuyến khích sự tham gia tích cực",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage active participation effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích sự tham gia tích cực một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve communication skills",
-                    "level": "B2",
-                    "vi": "cải thiện kỹ năng giao tiếp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve communication skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện kỹ năng giao tiếp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "use the target language",
-                    "level": "B2",
-                    "vi": "sử dụng ngôn ngữ đích",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to use the target language effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sử dụng ngôn ngữ đích một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "integrate real-life situations",
-                    "level": "B2",
-                    "vi": "lồng ghép các tình huống thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to integrate real-life situations effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc lồng ghép các tình huống thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "practical learning content",
-                    "level": "B2",
-                    "vi": "nội dung học tập mang tính thực tiễn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to practical learning content effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nội dung học tập mang tính thực tiễn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "workplace communication",
-                    "level": "B2",
-                    "vi": "giao tiếp tại nơi làm việc",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to workplace communication effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp tại nơi làm việc một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "travel-related situations",
-                    "level": "B2",
-                    "vi": "các tình huống liên quan đến du lịch",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to travel-related situations effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các tình huống liên quan đến du lịch một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "academic communication",
-                    "level": "B2",
-                    "vi": "giao tiếp trong môi trường học thuật",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to academic communication effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp trong môi trường học thuật một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "authentic learning materials",
-                    "level": "B2",
-                    "vi": "tài liệu học tập thực tế",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to authentic learning materials effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tài liệu học tập thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "prepare learners for real-life communication",
-                    "level": "B2",
-                    "vi": "chuẩn bị cho người học giao tiếp trong đời sống thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to prepare learners for real-life communication effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc chuẩn bị cho người học giao tiếp trong đời sống thực tế một cách hiệu quả."
+                    "en": "practical language use",
+                    "vi": "khả năng sử dụng ngôn ngữ thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Modern exams should measure practical language use rather than grammar memorization.",
+                    "example_vi": "Các bài kiểm tra hiện đại nên đo lường khả năng sử dụng ngôn ngữ thực tế thay vì ghi nhớ ngữ pháp."
                   }
                 ]
               },
               {
-                "id": "group_sol3_teachers",
-                "name": "Nhóm 3: Nâng cao năng lực chuyên môn của giáo viên (Teacher Professional Competence)",
-                "icon": "👩‍🏫",
-                "badge": "Đội ngũ giáo viên",
-                "items": [
-                  {
-                    "phrase": "organize regular training courses",
-                    "level": "B2",
-                    "vi": "tổ chức các khóa đào tạo định kỳ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to organize regular training courses effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tổ chức các khóa đào tạo định kỳ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "professional development",
-                    "level": "B2",
-                    "vi": "phát triển chuyên môn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to professional development effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phát triển chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "professional development courses",
-                    "level": "B2",
-                    "vi": "các khóa phát triển chuyên môn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to professional development courses effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các khóa phát triển chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "update professional knowledge",
-                    "level": "B2",
-                    "vi": "cập nhật kiến thức chuyên môn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to update professional knowledge effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cập nhật kiến thức chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve teaching competence",
-                    "level": "B2",
-                    "vi": "cải thiện năng lực giảng dạy",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve teaching competence effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện năng lực giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "enhance teaching effectiveness",
-                    "level": "B2",
-                    "vi": "nâng cao hiệu quả giảng dạy",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to enhance teaching effectiveness effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nâng cao hiệu quả giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage teachers to attend courses",
-                    "level": "B2",
-                    "vi": "khuyến khích giáo viên tham gia các khóa học",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage teachers to attend courses effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích giáo viên tham gia các khóa học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "obtain relevant teaching certificates",
-                    "level": "B2",
-                    "vi": "đạt các chứng chỉ giảng dạy phù hợp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to obtain relevant teaching certificates effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc đạt các chứng chỉ giảng dạy phù hợp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "professional qualifications",
-                    "level": "B2",
-                    "vi": "trình độ chuyên môn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to professional qualifications effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc trình độ chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "teaching certificates",
-                    "level": "B2",
-                    "vi": "chứng chỉ giảng dạy",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to teaching certificates effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc chứng chỉ giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve professional competence",
-                    "level": "B2",
-                    "vi": "nâng cao năng lực chuyên môn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve professional competence effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nâng cao năng lực chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "meet professional standards",
-                    "level": "B2",
-                    "vi": "đáp ứng các tiêu chuẩn chuyên môn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to meet professional standards effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc đáp ứng các tiêu chuẩn chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "provide opportunities for teachers to",
-                    "level": "B2",
-                    "vi": "tạo cơ hội cho giáo viên",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide opportunities for teachers to effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tạo cơ hội cho giáo viên một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "attend professional workshops",
-                    "level": "B2",
-                    "vi": "tham gia các hội thảo chuyên môn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to attend professional workshops effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tham gia các hội thảo chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "international exchange programs",
-                    "level": "B2",
-                    "vi": "chương trình trao đổi quốc tế",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to international exchange programs effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc chương trình trao đổi quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "exchange teaching experiences",
-                    "level": "B2",
-                    "vi": "trao đổi kinh nghiệm giảng dạy",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to exchange teaching experiences effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc trao đổi kinh nghiệm giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "learn from experienced educators",
-                    "level": "B2",
-                    "vi": "học hỏi từ các nhà giáo dục giàu kinh nghiệm",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to learn from experienced educators effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc học hỏi từ các nhà giáo dục giàu kinh nghiệm một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "keep up with educational trends",
-                    "level": "B2",
-                    "vi": "cập nhật các xu hướng giáo dục",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to keep up with educational trends effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cập nhật các xu hướng giáo dục một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "gain international teaching experience",
-                    "level": "B2",
-                    "vi": "tích lũy kinh nghiệm giảng dạy quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to gain international teaching experience effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tích lũy kinh nghiệm giảng dạy quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "evaluate teaching performance",
-                    "level": "B2",
-                    "vi": "đánh giá năng lực giảng dạy",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to evaluate teaching performance effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc đánh giá năng lực giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "conduct regular assessments",
-                    "level": "B2",
-                    "vi": "tiến hành đánh giá định kỳ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to conduct regular assessments effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tiến hành đánh giá định kỳ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "provide constructive feedback",
-                    "level": "B2",
-                    "vi": "cung cấp phản hồi mang tính xây dựng",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide constructive feedback effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cung cấp phản hồi mang tính xây dựng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "identify professional weaknesses",
-                    "level": "B2",
-                    "vi": "xác định những hạn chế về chuyên môn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to identify professional weaknesses effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc xác định những hạn chế về chuyên môn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve instructional skills",
-                    "level": "B2",
-                    "vi": "cải thiện kỹ năng giảng dạy",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve instructional skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện kỹ năng giảng dạy một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "continuous professional improvement",
-                    "level": "B2",
-                    "vi": "cải thiện chuyên môn liên tục",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to continuous professional improvement effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện chuyên môn liên tục một cách hiệu quả."
-                  }
-                ]
-              },
-              {
-                "id": "group_sol4_resources",
-                "name": "Nhóm 4: Học liệu & Hỗ trợ công nghệ (Learning Materials & Technological Tools)",
+                "id": "group_2",
+                "name": "Nhóm 2: Chất lượng Giáo viên & Công nghệ Học tập (Teacher Quality & Technology)",
                 "icon": "💻",
-                "badge": "Học liệu & Công nghệ",
+                "badge": "Nhóm 2",
                 "items": [
                   {
-                    "phrase": "equip libraries with",
-                    "level": "B2",
-                    "vi": "trang bị cho thư viện",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to equip libraries with effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc trang bị cho thư viện một cách hiệu quả."
+                    "en": "professional qualifications",
+                    "vi": "trình độ chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Improving teachers' professional qualifications directly raises the quality of language lessons.",
+                    "example_vi": "Nâng cao trình độ chuyên môn của giáo viên trực tiếp nâng cao chất lượng các giờ học ngoại ngữ."
                   },
                   {
-                    "phrase": "foreign language books",
-                    "level": "B2",
-                    "vi": "sách ngoại ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to foreign language books effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sách ngoại ngữ một cách hiệu quả."
+                    "en": "teaching skills",
+                    "vi": "kỹ năng giảng dạy",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Specialized workshops help language teachers improve their pronunciation and teaching skills.",
+                    "example_vi": "Các hội thảo chuyên môn giúp giáo viên ngoại ngữ cải thiện phát âm và kỹ năng giảng dạy."
                   },
                   {
-                    "phrase": "reference books",
-                    "level": "B2",
-                    "vi": "sách tham khảo",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to reference books effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sách tham khảo một cách hiệu quả."
+                    "en": "training courses",
+                    "vi": "các khóa đào tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Schools should organize regular training courses so teachers can update their knowledge.",
+                    "example_vi": "Nhà trường nên tổ chức các khóa đào tạo thường xuyên để giáo viên cập nhật kiến thức."
                   },
                   {
-                    "phrase": "supplementary materials",
-                    "level": "B2",
-                    "vi": "tài liệu bổ trợ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to supplementary materials effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tài liệu bổ trợ một cách hiệu quả."
+                    "en": "language proficiency",
+                    "vi": "trình độ ngoại ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Higher language proficiency enables teachers to communicate fluently and guide students well.",
+                    "example_vi": "Trình độ ngoại ngữ cao hơn giúp giáo viên giao tiếp trôi chảy và hướng dẫn học sinh tốt."
                   },
                   {
-                    "phrase": "authentic materials",
-                    "level": "B2",
-                    "vi": "tài liệu thực tế",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to authentic materials effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tài liệu thực tế một cách hiệu quả."
+                    "en": "modern teaching methods",
+                    "vi": "phương pháp giảng dạy hiện đại",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Applying modern teaching methods makes foreign language classes more interactive and engaging.",
+                    "example_vi": "Áp dụng phương pháp giảng dạy hiện đại giúp lớp học ngoại ngữ sinh động và thu hút hơn."
                   },
                   {
-                    "phrase": "foreign language publications",
-                    "level": "B2",
-                    "vi": "các ấn phẩm ngoại ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to foreign language publications effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các ấn phẩm ngoại ngữ một cách hiệu quả."
+                    "en": "class observations",
+                    "vi": "hoạt động dự giờ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Through class observations and meetings, teachers share useful tips and learn from each other.",
+                    "example_vi": "Thông qua hoạt động dự giờ và sinh hoạt chuyên môn, giáo viên chia sẻ kinh nghiệm và học hỏi lẫn nhau."
                   },
                   {
-                    "phrase": "different proficiency levels",
-                    "level": "B2",
-                    "vi": "các trình độ năng lực khác nhau",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to different proficiency levels effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các trình độ năng lực khác nhau một cách hiệu quả."
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Suitable learning materials help students understand lessons more easily at their own level.",
+                    "example_vi": "Tài liệu học tập phù hợp giúp học sinh hiểu bài dễ dàng hơn theo đúng trình độ của mình."
                   },
                   {
-                    "phrase": "a wide range of learning materials",
-                    "level": "B2",
-                    "vi": "nhiều loại tài liệu học tập đa dạng",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to a wide range of learning materials effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nhiều loại tài liệu học tập đa dạng một cách hiệu quả."
+                    "en": "audio-visual materials",
+                    "vi": "tài liệu nghe nhìn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Videos, podcasts, and other audio-visual materials make listening practice much more interesting.",
+                    "example_vi": "Video, podcast và các tài liệu nghe nhìn khác giúp việc luyện nghe thú vị hơn nhiều."
                   },
                   {
-                    "phrase": "provide computers and audiovisual equipment",
-                    "level": "B2",
-                    "vi": "cung cấp máy tính và thiết bị nghe nhìn",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide computers and audiovisual equipment effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cung cấp máy tính và thiết bị nghe nhìn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "audiovisual equipment",
-                    "level": "B2",
-                    "vi": "thiết bị nghe nhìn",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to audiovisual equipment effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thiết bị nghe nhìn một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "stable Internet connection",
-                    "level": "B2",
+                    "en": "stable Internet connection",
                     "vi": "kết nối Internet ổn định",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to stable Internet connection effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc kết nối Internet ổn định một cách hiệu quả."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Language classrooms need computers, headphones, and a stable Internet connection.",
+                    "example_vi": "Phòng học ngoại ngữ cần có máy tính, tai nghe và kết nối Internet ổn định."
                   },
                   {
-                    "phrase": "technological support",
-                    "level": "B2",
-                    "vi": "sự hỗ trợ về công nghệ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to technological support effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc sự hỗ trợ về công nghệ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "digital learning environment",
-                    "level": "B2",
-                    "vi": "môi trường học tập kỹ thuật số",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to digital learning environment effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc môi trường học tập kỹ thuật số một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "support language learning activities",
-                    "level": "B2",
-                    "vi": "hỗ trợ các hoạt động học ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to support language learning activities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc hỗ trợ các hoạt động học ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage the use of",
-                    "level": "B2",
-                    "vi": "khuyến khích việc sử dụng",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage the use of effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích việc sử dụng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "language-learning applications",
-                    "level": "B2",
-                    "vi": "ứng dụng học ngôn ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to language-learning applications effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc ứng dụng học ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "online learning platforms",
-                    "level": "B2",
+                    "en": "online learning platforms",
                     "vi": "nền tảng học tập trực tuyến",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to online learning platforms effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc nền tảng học tập trực tuyến một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "expand one's vocabulary",
-                    "level": "B2",
-                    "vi": "mở rộng vốn từ vựng",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to expand one's vocabulary effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc mở rộng vốn từ vựng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "practise language skills",
-                    "level": "B2",
-                    "vi": "luyện tập các kỹ năng ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to practise language skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc luyện tập các kỹ năng ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "interactive learning tools",
-                    "level": "B2",
-                    "vi": "công cụ học tập tương tác",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to interactive learning tools effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc công cụ học tập tương tác một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve independent learning",
-                    "level": "B2",
-                    "vi": "cải thiện khả năng tự học",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve independent learning effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện khả năng tự học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "develop online resource libraries",
-                    "level": "B2",
-                    "vi": "xây dựng thư viện tài nguyên trực tuyến",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to develop online resource libraries effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc xây dựng thư viện tài nguyên trực tuyến một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "digital libraries",
-                    "level": "B2",
-                    "vi": "thư viện kỹ thuật số",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to digital libraries effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thư viện kỹ thuật số một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "access learning materials",
-                    "level": "B2",
-                    "vi": "truy cập tài liệu học tập",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to access learning materials effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc truy cập tài liệu học tập một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "study anytime and anywhere",
-                    "level": "B2",
-                    "vi": "học mọi lúc, mọi nơi",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to study anytime and anywhere effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc học mọi lúc, mọi nơi một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "facilitate independent learning",
-                    "level": "B2",
-                    "vi": "tạo điều kiện cho việc tự học",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to facilitate independent learning effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tạo điều kiện cho việc tự học một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "support self-directed learning",
-                    "level": "B2",
-                    "vi": "hỗ trợ việc tự học có định hướng",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to support self-directed learning effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc hỗ trợ việc tự học có định hướng một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "provide flexible learning opportunities",
-                    "level": "B2",
-                    "vi": "cung cấp cơ hội học tập linh hoạt",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide flexible learning opportunities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cung cấp cơ hội học tập linh hoạt một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "learn at one's own pace",
-                    "level": "B2",
-                    "vi": "học theo tốc độ của bản thân",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to learn at one's own pace effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc học theo tốc độ của bản thân một cách hiệu quả."
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Students can use mobile apps and online learning platforms to practise vocabulary every day.",
+                    "example_vi": "Học sinh có thể sử dụng ứng dụng di động và nền tảng học tập trực tuyến để luyện từ vựng mỗi ngày."
                   }
                 ]
               },
               {
-                "id": "group_sol5_practice",
-                "name": "Nhóm 5: Môi trường thực hành & Giao lưu thực tế (Practical Communication & Real-life Practice)",
+                "id": "group_3",
+                "name": "Nhóm 3: Thực hành Giao tiếp & Phát triển Kỹ năng (Real-life Practice & Communication)",
                 "icon": "🗣️",
-                "badge": "Thực hành giao tiếp",
+                "badge": "Nhóm 3",
                 "items": [
                   {
-                    "phrase": "establish language clubs",
-                    "level": "B2",
-                    "vi": "thành lập các câu lạc bộ ngoại ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to establish language clubs effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc thành lập các câu lạc bộ ngoại ngữ một cách hiệu quả."
+                    "en": "real-life situations",
+                    "vi": "các tình huống thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Connecting lessons to real-life situations helps learners apply new phrases immediately.",
+                    "example_vi": "Gắn kết bài học với các tình huống thực tế giúp người học áp dụng ngay các cụm từ mới."
                   },
                   {
-                    "phrase": "language practice sessions",
-                    "level": "B2",
-                    "vi": "các buổi thực hành ngôn ngữ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to language practice sessions effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các buổi thực hành ngôn ngữ một cách hiệu quả."
+                    "en": "communicative activities",
+                    "vi": "các hoạt động giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Group work, discussions, and role-play are effective communicative activities in class.",
+                    "example_vi": "Làm việc nhóm, thảo luận và đóng vai là những hoạt động giao tiếp hiệu quả trên lớp."
                   },
                   {
-                    "phrase": "communicate regularly",
-                    "level": "B2",
-                    "vi": "giao tiếp thường xuyên",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to communicate regularly effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp thường xuyên một cách hiệu quả."
+                    "en": "technological tools",
+                    "vi": "các công cụ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Digital dictionaries and speaking apps are helpful technological tools for self-study.",
+                    "example_vi": "Từ điển số và ứng dụng luyện nói là những công cụ công nghệ hữu ích cho việc tự học."
                   },
                   {
-                    "phrase": "interact with other learners",
-                    "level": "B2",
-                    "vi": "tương tác với những người học khác",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to interact with other learners effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tương tác với những người học khác một cách hiệu quả."
+                    "en": "practise independently",
+                    "vi": "chủ động luyện tập độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Online resources allow learners to practise independently outside regular school hours.",
+                    "example_vi": "Các nguồn tài liệu trực tuyến cho phép người học chủ động luyện tập ngoài giờ học chính khóa."
                   },
                   {
-                    "phrase": "practise speaking skills",
-                    "level": "B2",
-                    "vi": "luyện tập kỹ năng nói",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to practise speaking skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc luyện tập kỹ năng nói một cách hiệu quả."
+                    "en": "real-life communication",
+                    "vi": "giao tiếp thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Students need more chances to use foreign languages in real-life communication.",
+                    "example_vi": "Học sinh cần thêm nhiều cơ hội sử dụng ngoại ngữ trong giao tiếp thực tế."
                   },
                   {
-                    "phrase": "create a supportive environment",
-                    "level": "B2",
-                    "vi": "tạo môi trường hỗ trợ",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to create a supportive environment effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tạo môi trường hỗ trợ một cách hiệu quả."
+                    "en": "language clubs",
+                    "vi": "câu lạc bộ ngoại ngữ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Joining school language clubs helps shy students practise speaking without fear.",
+                    "example_vi": "Tham gia câu lạc bộ ngoại ngữ ở trường giúp học sinh rụt rè luyện nói mà không sợ sai."
                   },
                   {
-                    "phrase": "build communication confidence",
-                    "level": "B2",
-                    "vi": "xây dựng sự tự tin trong giao tiếp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to build communication confidence effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc xây dựng sự tự tin trong giao tiếp một cách hiệu quả."
+                    "en": "exchange activities",
+                    "vi": "các hoạt động giao lưu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Cultural exchange activities with foreigners expose students to natural accents and expressions.",
+                    "example_vi": "Các hoạt động giao lưu văn hóa với người nước ngoài giúp học sinh tiếp xúc với giọng đọc và cách diễn đạt tự nhiên."
                   },
                   {
-                    "phrase": "organize public speaking competitions",
-                    "level": "B2",
-                    "vi": "tổ chức các cuộc thi hùng biện",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to organize public speaking competitions effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tổ chức các cuộc thi hùng biện một cách hiệu quả."
+                    "en": "international organizations",
+                    "vi": "các tổ chức quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Universities can partner with international organizations to create useful student projects.",
+                    "example_vi": "Các trường đại học có thể hợp tác với các tổ chức quốc tế để tạo ra những dự án hữu ích cho sinh viên."
                   },
                   {
-                    "phrase": "hold language festivals",
-                    "level": "B2",
-                    "vi": "tổ chức ngày hội ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to hold language festivals effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tổ chức ngày hội ngôn ngữ một cách hiệu quả."
+                    "en": "communication skills",
+                    "vi": "kỹ năng giao tiếp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Regular speaking practice greatly improves learners' confidence and communication skills.",
+                    "example_vi": "Việc luyện nói thường xuyên cải thiện đáng kể sự tự tin và kỹ năng giao tiếp của người học."
                   },
                   {
-                    "phrase": "extracurricular activities",
-                    "level": "B2",
-                    "vi": "các hoạt động ngoại khóa",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to extracurricular activities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các hoạt động ngoại khóa một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage natural language use",
-                    "level": "B2",
-                    "vi": "khuyến khích sử dụng ngôn ngữ tự nhiên",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage natural language use effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích sử dụng ngôn ngữ tự nhiên một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "participate in language events",
-                    "level": "B2",
-                    "vi": "tham gia các sự kiện ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to participate in language events effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tham gia các sự kiện ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "develop presentation skills",
-                    "level": "B2",
-                    "vi": "phát triển kỹ năng thuyết trình",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to develop presentation skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phát triển kỹ năng thuyết trình một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "increase learners' motivation",
-                    "level": "B2",
-                    "vi": "tăng động lực học tập",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to increase learners' motivation effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tăng động lực học tập một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "arrange exchange programs",
-                    "level": "B2",
-                    "vi": "tổ chức các chương trình giao lưu",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to arrange exchange programs effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tổ chức các chương trình giao lưu một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "interact with native speakers",
-                    "level": "B2",
-                    "vi": "tương tác với người bản ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to interact with native speakers effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tương tác với người bản ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "communicate with international students",
-                    "level": "B2",
-                    "vi": "giao tiếp với sinh viên quốc tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to communicate with international students effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp với sinh viên quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "cultural exchange activities",
-                    "level": "B2",
-                    "vi": "các hoạt động giao lưu văn hóa",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to cultural exchange activities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc các hoạt động giao lưu văn hóa một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve communication skills",
-                    "level": "B2",
-                    "vi": "cải thiện kỹ năng giao tiếp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve communication skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện kỹ năng giao tiếp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve speaking fluency",
-                    "level": "B2",
-                    "vi": "cải thiện độ trôi chảy khi nói",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve speaking fluency effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện độ trôi chảy khi nói một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "overcome language barriers",
-                    "level": "B2",
-                    "vi": "vượt qua rào cản ngôn ngữ",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to overcome language barriers effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc vượt qua rào cản ngôn ngữ một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "gain cross-cultural experience",
-                    "level": "B2",
-                    "vi": "tích lũy kinh nghiệm giao tiếp liên văn hóa",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to gain cross-cultural experience effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tích lũy kinh nghiệm giao tiếp liên văn hóa một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "encourage businesses to",
-                    "level": "B2",
-                    "vi": "khuyến khích các doanh nghiệp",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to encourage businesses to effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc khuyến khích các doanh nghiệp một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "provide internship opportunities",
-                    "level": "B2",
-                    "vi": "cung cấp cơ hội thực tập",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to provide internship opportunities effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cung cấp cơ hội thực tập một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "international working environments",
-                    "level": "B2",
-                    "vi": "môi trường làm việc quốc tế",
-                    "type": "n.phr",
-                    "example_en": "Educational institutions focus on how to international working environments effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc môi trường làm việc quốc tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "gain practical experience",
-                    "level": "B2",
-                    "vi": "tích lũy kinh nghiệm thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to gain practical experience effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc tích lũy kinh nghiệm thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "apply language skills in practice",
-                    "level": "B2",
-                    "vi": "áp dụng kỹ năng ngôn ngữ vào thực tế",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to apply language skills in practice effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc áp dụng kỹ năng ngôn ngữ vào thực tế một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "communicate with foreign colleagues",
-                    "level": "B2",
-                    "vi": "giao tiếp với đồng nghiệp nước ngoài",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to communicate with foreign colleagues effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc giao tiếp với đồng nghiệp nước ngoài một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "develop workplace communication skills",
-                    "level": "B2",
-                    "vi": "phát triển kỹ năng giao tiếp tại nơi làm việc",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to develop workplace communication skills effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc phát triển kỹ năng giao tiếp tại nơi làm việc một cách hiệu quả."
-                  },
-                  {
-                    "phrase": "improve future career prospects",
-                    "level": "B2",
-                    "vi": "cải thiện triển vọng nghề nghiệp trong tương lai",
-                    "type": "v.phr",
-                    "example_en": "Educational institutions focus on how to improve future career prospects effectively.",
-                    "example_vi": "Các cơ sở giáo dục tập trung vào việc cải thiện triển vọng nghề nghiệp trong tương lai một cách hiệu quả."
+                    "en": "learning facilities",
+                    "vi": "cơ sở vật chất học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Modern learning facilities create a comfortable environment for practising foreign languages.",
+                    "example_vi": "Cơ sở vật chất học tập hiện đại tạo nên môi trường thoải mái để thực hành ngoại ngữ."
                   }
                 ]
               }
             ]
           },
-          "sample_b1": "In recent years, <strong>promoting language education</strong> has become an increasingly important goal in many parts of the world. Effective language learning brings great benefits for both individuals and society. <strong>This essay will suggest several practical solutions to promote language education effectively.</strong>\n\nOne effective solution is to <strong><em>increase government investment and financial support for language education</em></strong>. Governments can provide more money to schools and language centers to upgrade classrooms and modern teaching equipment. In addition, the state should offer scholarships and financial support to students from low-income families. As a result, more young people can have better chances to learn foreign languages from primary school.\n\nAnother possible measure is to <strong><em>improve school curricula and teaching methods</em></strong>. Schools should design balanced lessons for listening, speaking, reading, and writing instead of only memorizing grammar rules. Moreover, teachers need to include more communicative activities such as group discussions, role-plays, and short presentations in class. Therefore, students can use foreign languages confidently in real-life situations.\n\nA further approach is to <strong><em>improve teachers’ professional skills to ensure high teaching quality</em></strong>. Schools should organize regular training courses to help teachers update their teaching methods. At the same time, teachers should have chances to join workshops or international exchange programs to learn new skills. Consequently, when teaching quality improves, students will learn foreign languages more effectively and enjoyably.\n\nIn conclusion, several practical measures can be taken to <strong>promote language education</strong>. Implementing these solutions is essential to improve language learning in the future. With appropriate action from both schools and authorities, language education can achieve significant progress over time.",
-          "translation_b1": "Trong những năm gần đây, <strong>việc thúc đẩy giáo dục ngoại ngữ</strong> đã trở thành một mục tiêu ngày càng quan trọng ở nhiều nơi trên thế giới. Việc học ngoại ngữ hiệu quả mang lại nhiều lợi ích lớn cho cả cá nhân và xã hội. <strong>Bài luận này sẽ đề xuất một số giải pháp thiết thực để thúc đẩy giáo dục ngoại ngữ một cách hiệu quả.</strong>\n\nMột giải pháp hiệu quả là <strong><em>tăng cường đầu tư và hỗ trợ tài chính của chính phủ cho giáo dục ngoại ngữ</em></strong>. Chính phủ có thể cấp thêm ngân sách cho các trường học và trung tâm ngoại ngữ nhằm nâng cấp phòng học và thiết bị giảng dạy hiện đại. Ngoài ra, nhà nước nên cung cấp học bổng và hỗ trợ học phí cho học sinh thuộc gia đình có thu nhập thấp. Kết quả là nhiều người trẻ có cơ hội học ngoại ngữ tốt hơn ngay từ bậc tiểu học.\n\nMột biện pháp khả thi khác là <strong><em>cải thiện chương trình học và phương pháp giảng dạy tại nhà trường</em></strong>. Nhà trường nên thiết kế các bài học cân bằng bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ học thuộc quy tắc ngữ pháp. Hơn nữa, giáo viên cần đưa thêm nhiều hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình ngắn vào lớp học. Vì vậy, học sinh có thể sử dụng ngoại ngữ tự tin trong các tình huống thực tế.\n\nMột hướng tiếp cận nữa là <strong><em>nâng cao kỹ năng chuyên môn của giáo viên nhằm đảm bảo chất lượng giảng dạy cao</em></strong>. Nhà trường nên tổ chức các khóa tập huấn thường xuyên để giúp giáo viên cập nhật phương pháp giảng dạy mới. Đồng thời, giáo viên cần có cơ hội tham gia hội thảo hoặc các chương trình giao lưu quốc tế để học hỏi kỹ năng mới. Do đó, khi chất lượng giảng dạy tăng lên, học sinh sẽ học ngoại ngữ hiệu quả và hứng thú hơn.\n\nTóm lại, nhiều biện pháp thiết thực có thể được triển khai để <strong>thúc đẩy giáo dục ngoại ngữ</strong>. Áp dụng những giải pháp này là điều cần thiết nhằm nâng cao việc học ngoại ngữ trong tương lai. Với hành động phù hợp từ cả nhà trường và chính quyền, giáo dục ngoại ngữ có thể đạt được những bước tiến đáng kể theo thời gian.",
-          "sample_b2": "In recent years, <strong>promoting language education</strong> has become increasingly important in modern society. Achieving this goal requires appropriate measures and considerable effort. <strong>This essay will suggest several practical ways to achieve this goal.</strong>\n\nOne effective step is to <strong><em>increase government investment and financial support for language education</em></strong>. State authorities can provide a larger budget for schools and language centers to upgrade facilities and install modern teaching equipment. In addition, providing scholarships and financial assistance to disadvantaged students from low-income families ensures equal access to foreign language courses. Furthermore, establishing international partnerships enables domestic institutions to adopt advanced curricula and share valuable teaching resources.\n\nAnother possible measure is to <strong><em>improve curriculum design and modernize language teaching methods</em></strong>. Instead of relying solely on traditional approaches that emphasize grammar rules and rote memorization, schools should design balanced programs covering all four skills: listening, speaking, reading, and writing. Moreover, teachers ought to incorporate communicative activities such as group discussions, role-plays, and presentations to encourage active classroom participation. Using authentic materials related to daily life, travel, and the workplace also prepares students better for real-world communication.\n\nA further approach is to <strong><em>create more opportunities for real-life language practice outside the classroom</em></strong>. Schools and local communities can organize extracurricular language clubs, cultural festivals, and speaking competitions to spark learners' interest. In addition, arranging exchange programs or online conversations with native speakers allows students to overcome language barriers and build confidence naturally. Such immersive experiences make language learning far more engaging and effective in the long term.\n\nIn conclusion, <strong>language education</strong> can be promoted through several practical measures. These approaches can bring significant benefits to both individuals and society. Therefore, consistent efforts are essential to achieving long-term progress.",
-          "translation_b2": "Trong những năm gần đây, <strong>việc thúc đẩy giáo dục ngôn ngữ</strong> đã trở nên ngày càng quan trọng trong xã hội hiện đại. Để đạt được mục tiêu này đòi hỏi những biện pháp phù hợp và nỗ lực đáng kể. <strong>Bài luận này sẽ đề xuất một số cách thức thiết thực để đạt được mục tiêu này.</strong>\n\nMột bước đi hiệu quả là <strong><em>tăng cường đầu tư của chính phủ và hỗ trợ tài chính cho giáo dục ngôn ngữ</em></strong>. Các cơ quan nhà nước có thể phân bổ ngân sách lớn hơn cho trường học và trung tâm ngoại ngữ nhằm nâng cấp cơ sở vật chất và lắp đặt trang thiết bị giảng dạy hiện đại. Bên cạnh đó, việc cấp học bổng và hỗ trợ tài chính cho học sinh có hoàn cảnh khó khăn giúp bảo đảm cơ hội tiếp cận bình đẳng với các khóa học ngoại ngữ. Hơn nữa, thiết lập các mối quan hệ đối tác quốc tế cho phép các cơ sở trong nước áp dụng chương trình tiên tiến và chia sẻ nguồn tài liệu giảng dạy quý giá.\n\nMột biện pháp khả thi khác là <strong><em>cải thiện thiết kế chương trình học và hiện đại hóa phương pháp giảng dạy ngôn ngữ</em></strong>. Thay vì chỉ phụ thuộc vào các phương pháp truyền thống quá chú trọng quy tắc ngữ pháp và học thuộc lòng máy móc, nhà trường nên thiết kế chương trình cân bằng cả bốn kỹ năng: nghe, nói, đọc và viết. Hơn nữa, giáo viên nên lồng ghép các hoạt động giao tiếp như thảo luận nhóm, đóng vai và thuyết trình nhằm khuyến khích sự tham gia tích cực trong lớp học. Sử dụng tài liệu thực tế gắn với đời sống hằng ngày, du lịch và công việc cũng giúp học sinh chuẩn bị tốt hơn cho giao tiếp ngoài đời thực.\n\nMột cách tiếp cận nữa là <strong><em>tạo thêm nhiều cơ hội thực hành ngôn ngữ thực tế bên ngoài lớp học</em></strong>. Nhà trường và cộng đồng địa phương có thể tổ chức các câu lạc bộ ngoại ngữ ngoại khóa, lễ hội văn hóa và các cuộc thi hùng biện nhằm khơi dậy hứng thú của người học. Ngoài ra, sắp xếp các chương trình giao lưu hoặc trò chuyện trực tuyến với người bản ngữ giúp học sinh vượt qua rào cản ngôn ngữ và xây dựng sự tự tin một cách tự nhiên. Những trải nghiệm hòa nhập như vậy giúp việc học ngoại ngữ trở nên hấp dẫn và hiệu quả hơn nhiều về lâu dài.\n\nTóm lại, <strong>giáo dục ngôn ngữ</strong> có thể được thúc đẩy thông qua một số biện pháp thiết thực. Những cách tiếp cận này có thể mang lại lợi ích đáng kể cho cả cá nhân và xã hội. Do đó, những nỗ lực bền bỉ là vô cùng thiết yếu để đạt được tiến bộ lâu dài.",
-          "reference_articles": {
-            "vi": [
-              {
-                "source": "Báo Tuổi Trẻ",
-                "title": "Thí điểm dùng tiếng Anh dạy học: TP.HCM chuẩn bị ra sao?",
-                "summary": "Phân tích lộ trình thí điểm sử dụng tiếng Anh làm ngôn ngữ giảng dạy các môn học, giải pháp bồi dưỡng đội ngũ giáo viên và chuẩn bị cơ sở vật chất.",
-                "url": "https://tuoitre.vn/thi-diem-dung-tieng-anh-day-hoc-tp-hcm-chuan-bi-ra-sao-20240915222528129.htm"
-              },
-              {
-                "source": "VnExpress",
-                "title": "Phương pháp Linearthinking đón đầu xu thế dạy học bằng tiếng Anh",
-                "summary": "Đổi mới phương pháp sư phạm, rèn luyện tư duy logic bằng ngoại ngữ thay vì học thuộc lòng ngữ pháp máy móc, giúp học sinh phát triển phản xạ tự nhiên.",
-                "url": "https://vnexpress.net/phuong-phap-linearthinking-don-dau-xu-the-day-hoc-bang-tieng-anh-4947292.html"
-              },
-              {
-                "source": "VnExpress",
-                "title": "Đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học",
-                "summary": "Chuyên đề tổng hợp chính sách của Chính phủ, đề án đào tạo năng lực giáo viên và đầu tư nguồn lực tài chính nhằm thúc đẩy giáo dục ngoại ngữ toàn diện.",
-                "url": "https://vnexpress.net/topic/dua-tieng-anh-thanh-ngon-ngu-thu-hai-trong-truong-hoc-28330"
-              }
-            ],
-            "en": [
-              {
-                "source": "British Council",
-                "title": "Innovations in Language Teaching and Learning: Global Evidence",
-                "summary": "Comprehensive research detailing innovative communicative language teaching methodologies, teacher development, and technology integration.",
-                "url": "https://www.britishcouncil.org/research-policy-insight/research-reports"
-              },
-              {
-                "source": "UNESCO",
-                "title": "Promoting Multilingual Education and Lifelong Language Learning",
-                "summary": "Global educational guidelines highlighting the importance of early language acquisition, educational equity, and government investment.",
-                "url": "https://www.unesco.org/en/education"
-              },
-              {
-                "source": "Cambridge English",
-                "title": "Digital Technologies in Language Learning and Real-World Communication",
-                "summary": "Expert insights into utilizing digital platforms, interactive multimedia, and authentic communicative resources to accelerate language proficiency.",
-                "url": "https://www.cambridgeenglish.org/research-and-validation/"
-              }
-            ]
-          },
-          "sample_b1_template_note": "Đề cá biệt: 'Thúc đẩy giáo dục ngoại ngữ' là mục tiêu phát triển tích cực chứ không phải khắc phục vấn đề tiêu cực. Do đó, Mở bài và Kết bài được điều chỉnh sắc thái từ 'growing concern / problem' sang 'important goal / positive changes', trong khi vẫn giữ chuẩn khung 5 đoạn và bộ từ nối Đề Chỉ Giải pháp B1 (One effective solution is to... / Another possible measure is to... / A further approach is to...).",
-          "sample_b2_template_note": "Vì 'thúc đẩy giáo dục ngoại ngữ' là mục tiêu phát triển tích cực, Mở bài và Kết bài áp dụng nhánh Dàn ý 6 (cải thiện/thúc đẩy) của ÔN LUẬN B2."
+          "sample_b1": "In today's world, <strong>language education</strong> has become an important aspect of modern life. However, there are several ways to make improvements in this area. <strong>This essay will discuss some practical measures to achieve this goal.</strong>\n\n<strong>One effective solution is to</strong> <strong><em>increase government investment and financial support for language education</em></strong>. First, governments should provide more money for schools to build modern language rooms and upgrade learning facilities. In addition, they should offer scholarships and financial aid to students from poor families. As a result, more learners can join quality language courses without worrying too much about tuition costs.\n\n<strong>Another possible measure is to</strong> <strong><em>improve language curricula and teaching methods</em></strong>. Schools should design balanced courses with all four skills of listening, speaking, reading, and writing instead of focusing only on grammar and vocabulary. Teachers should also organize group work, class discussions, and role-play activities to help students practise speaking regularly. Furthermore, exams should test real-life language use instead of only memory.\n\n<strong>A further approach is to</strong> <strong><em>create more opportunities for learners to use foreign languages in real-life communication</em></strong>. For example, schools should set up language clubs so students can practise speaking with each other every week. Cultural exchange events with foreigners also help learners get used to natural language use in daily situations. Therefore, these experiences help students become more confident and improve their communication skills.\n\nIn conclusion, there are several practical ways to improve this area. By taking appropriate actions, individuals and society can make significant progress. These efforts can contribute to long-term development and bring lasting benefits to the community.",
+          "translation_b1": "Trong thế giới ngày nay, <strong>giáo dục ngôn ngữ</strong> đã trở thành một khía cạnh quan trọng của cuộc sống hiện đại. Tuy nhiên, có nhiều cách để tạo ra những cải thiện trong lĩnh vực này. <strong>Bài luận này sẽ thảo luận một số biện pháp thiết thực để đạt được mục tiêu này.</strong>\n\n<strong>Một giải pháp hiệu quả là</strong> <strong><em>tăng cường đầu tư và hỗ trợ tài chính từ chính phủ cho giáo dục ngôn ngữ</em></strong>. Trước hết, chính phủ nên cấp thêm kinh phí cho các trường học để xây dựng phòng học ngoại ngữ hiện đại và nâng cấp cơ sở vật chất. Ngoài ra, chính phủ nên cung cấp học bổng và hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn. Nhờ đó, nhiều người học hơn có thể tham gia các khóa ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí học tập.\n\n<strong>Một biện pháp khả thi khác là</strong> <strong><em>cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ</em></strong>. Các trường học nên thiết kế chương trình học cân bằng với cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng. Giáo viên cũng nên tổ chức làm việc nhóm, thảo luận trên lớp và hoạt động đóng vai để giúp học sinh luyện nói thường xuyên. Hơn nữa, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì chỉ kiểm tra trí nhớ.\n\n<strong>Một hướng tiếp cận nữa là</strong> <strong><em>tạo thêm cơ hội để người học sử dụng ngoại ngữ trong giao tiếp thực tế</em></strong>. Ví dụ, các trường học nên thành lập câu lạc bộ ngoại ngữ để học sinh có thể luyện nói với nhau mỗi tuần. Các hoạt động giao lưu văn hóa với người nước ngoài cũng giúp người học làm quen với cách sử dụng ngôn ngữ tự nhiên trong các tình huống hằng ngày. Vì vậy, những trải nghiệm này giúp học sinh tự tin hơn và cải thiện kỹ năng giao tiếp.\n\nTóm lại, có nhiều cách thiết thực để cải thiện lĩnh vực này. Bằng cách thực hiện các hành động phù hợp, cá nhân và xã hội có thể đạt được những tiến bộ đáng kể. Những nỗ lực này có thể góp phần vào sự phát triển lâu dài và mang lại lợi ích bền vững cho cộng đồng.",
+          "sample_b2": "In recent years, <strong>promoting language education</strong> has become increasingly important in modern society. Achieving this goal requires appropriate measures and considerable effort. <strong>This essay will suggest several practical ways to achieve this goal.</strong>\n\n<strong>One effective step is to</strong> <strong><em>increase government investment and financial support for language education</em></strong>. First, governments should allocate more budget to schools to improve the quality of foreign language teaching. This funding can be used to build dedicated language classrooms and upgrade essential learning facilities. In addition, governments should offer scholarships and financial support to students from disadvantaged backgrounds. As a result, more learners can access quality language courses without worrying too much about costs.\n\n<strong>Another possible measure is to</strong> <strong><em>improve language curricula and teaching methods</em></strong>. Schools should design a balanced curriculum with all four skills of listening, speaking, reading, and writing instead of focusing only on grammar and vocabulary. Lesson content should connect closely with real-life situations in daily life, study, and work. Furthermore, teachers should organize communicative activities such as group work, discussions, and role-play to encourage regular speaking practice. Besides, exams should evaluate practical language use rather than simple memorization.\n\n<strong>A further approach is to</strong> <strong><em>create more opportunities for real-life language practice</em></strong>. Schools should establish language clubs so students can practise speaking and communicating with each other regularly. Exchange activities with foreigners should also be organized to help learners become familiar with natural ways of using the language. Moreover, universities can cooperate with businesses and international organizations to offer internships and language-based projects. Through these experiences, learners become more confident, strengthen their communication skills, and understand how to use foreign languages in daily life.\n\nIn conclusion, <strong>language education</strong> can be <strong>promoted</strong> through several practical measures. These approaches can bring significant benefits to both individuals and society. Therefore, consistent efforts are essential to achieving long-term progress.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc thúc đẩy giáo dục ngôn ngữ</strong> đã trở nên ngày càng quan trọng trong xã hội hiện đại. Để đạt được mục tiêu này đòi hỏi những biện pháp phù hợp và nỗ lực đáng kể. <strong>Bài luận này sẽ đề xuất một số cách thiết thực để đạt được mục tiêu này.</strong>\n\n<strong>Một bước đi hiệu quả là</strong> <strong><em>tăng cường đầu tư và hỗ trợ tài chính từ chính phủ cho giáo dục ngôn ngữ</em></strong>. Trước hết, chính phủ nên phân bổ thêm ngân sách cho các trường học nhằm cải thiện chất lượng giảng dạy ngoại ngữ. Nguồn kinh phí này có thể được dùng để xây dựng phòng học ngoại ngữ chuyên biệt và nâng cấp cơ sở vật chất học tập thiết yếu. Ngoài ra, chính phủ nên cung cấp học bổng và hỗ trợ tài chính cho học sinh, sinh viên có hoàn cảnh khó khăn. Kết quả là nhiều người học hơn có thể tiếp cận các khóa học ngoại ngữ chất lượng mà không phải quá lo lắng về chi phí.\n\n<strong>Một biện pháp khả thi khác là</strong> <strong><em>cải thiện chương trình học và phương pháp giảng dạy ngoại ngữ</em></strong>. Các trường học nên thiết kế chương trình học cân bằng với cả bốn kỹ năng nghe, nói, đọc và viết thay vì chỉ tập trung vào ngữ pháp và từ vựng. Nội dung bài học nên gắn kết chặt chẽ với các tình huống thực tế trong đời sống, học tập và công việc. Hơn nữa, giáo viên nên tổ chức các hoạt động giao tiếp như làm việc nhóm, thảo luận và đóng vai để khuyến khích luyện nói thường xuyên. Bên cạnh đó, các bài kiểm tra nên đánh giá khả năng sử dụng ngôn ngữ thực tế thay vì ghi nhớ đơn thuần.\n\n<strong>Một hướng tiếp cận nữa là</strong> <strong><em>tạo thêm cơ hội thực hành ngôn ngữ trong thực tế</em></strong>. Các trường học nên thành lập câu lạc bộ ngoại ngữ để học sinh luyện nói và giao tiếp với nhau thường xuyên. Các hoạt động giao lưu với người nước ngoài cũng nên được tổ chức để giúp người học làm quen với nhiều cách sử dụng ngôn ngữ tự nhiên. Hơn nữa, các trường đại học có thể hợp tác với doanh nghiệp và tổ chức quốc tế để mang lại cơ hội thực tập và các dự án sử dụng ngoại ngữ. Qua những trải nghiệm này, người học tự tin hơn, nâng cao kỹ năng giao tiếp và hiểu rõ cách sử dụng ngoại ngữ trong cuộc sống hằng ngày.\n\nTóm lại, <strong>giáo dục ngôn ngữ</strong> có thể được <strong>thúc đẩy</strong> thông qua nhiều biện pháp thiết thực. Những hướng tiếp cận này có thể mang lại lợi ích đáng kể cho cả cá nhân và xã hội. Vì vậy, những nỗ lực bền bỉ là điều thiết yếu để đạt được tiến bộ lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Investing in Foreign Language Education for a Global Workforce",
+              "source": "UNESCO Education Brief",
+              "summary": "Discusses how public funding, upgraded school facilities, and scholarships expand equal access to language courses.",
+              "link": "https://www.unesco.org/en/education"
+            },
+            {
+              "title": "Communicative Language Teaching: Moving Beyond Memorization",
+              "source": "British Council TeachingEnglish",
+              "summary": "Explains why balancing listening, speaking, reading, and writing through group discussions and role-play improves fluency.",
+              "link": "https://www.teachingenglish.org.uk/"
+            },
+            {
+              "title": "Teacher Training and Peer Observation in Language Classrooms",
+              "source": "Cambridge English Research",
+              "summary": "Shows how workshops, training courses, and class observations help teachers adopt modern teaching methods.",
+              "link": "https://www.cambridgeenglish.org/teaching-english/"
+            },
+            {
+              "title": "Using Technology, Language Clubs, and Exchanges to Boost Speaking",
+              "source": "Edutopia World Languages",
+              "summary": "Highlights how online platforms, audio-visual resources, and real-life speaking clubs build learner confidence.",
+              "link": "https://www.edutopia.org/subject/world-languages"
+            }
+          ]
         }
       },
       {
