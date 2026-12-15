@@ -8,7 +8,7 @@
   const VSTEP_AI_ENDPOINT =
     'https://script.google.com/macros/s/AKfycbwUNnMInGfNlI4QqWVqqrhOXEYpwRVJ8FFFCdeBtQl8cA4AmoftBDdWnO13DxCnwgjWvg/exec';
 
-  const CACHE_PREFIX = 'vstep_ai_cache_v5_';
+  const CACHE_PREFIX = 'vstep_ai_cache_v6_';
 
   function escHtml(str) {
     return String(str == null ? '' : str)
@@ -681,6 +681,122 @@
     return data;
   }
 
+
+  // ============================================================================
+  // DÀN Ý & MẪU CÂU CHUẨN MISS NGUYỆT (7 DẠNG THƯ TASK 1 + 4 NHÓM LUẬN TASK 2)
+  // ============================================================================
+  const MISS_NGUYET_MARKER = '[DÀN Ý THAM KHẢO CHUẨN MISS NGUYỆT';
+
+  function detectWritingSubtype(taskType, promptText) {
+    const p = String(promptText || '').toLowerCase();
+    if (taskType === 'task1') {
+      if (/\b(apply|application|applying|position of|vacancy|job opening|cv|resume|candidate|advertised|recruit|hiring|internship)\b/i.test(p)) {
+        return 'application';
+      }
+      if (/\b(apolog[iy]z|apology|sorry|regret|missed|couldn't attend|could not attend|unable to attend|cancel|postpone|forgot|mistake)\b/i.test(p)) {
+        return 'apology';
+      }
+      if (/\b(complain|complaint|dissatisfied|unsatisfied|unhappy|broken|damaged|refund|poor service|faulty|defective|noisy|dirty)\b/i.test(p)) {
+        return 'complaint';
+      }
+      if (/\b(feedback|review|comment on|evaluate|survey|rate the|positive and negative.*experience|satisfied.*improve|opinion about.*service)\b/i.test(p)) {
+        return 'feedback';
+      }
+      if (/\b(advice|advise|suggest|suggestion|recommend|recommendation|what should|tips for|give .* ideas)\b/i.test(p)) {
+        return 'advice';
+      }
+      if (/\b(ask for|asking for|request|inquire|enquire|would like to know|more information|details about|could you tell|find out about|ask about)\b/i.test(p)) {
+        return 'request';
+      }
+      return 'description';
+    }
+
+    // Task 2: Essay
+    if (/\b(discuss both|both views|both sides|two sides|both perspectives|some people .* while others|some people .* other people)\b/i.test(p)) {
+      return 'discussion';
+    }
+    if (/\b(agree or disagree|to what extent|do you agree|whether you agree|support or oppose|in your opinion|give your own opinion|what is your opinion)\b/i.test(p)
+      && !/\b(advantage|disadvantage|benefit|drawback|cause|effect|solution)\b/i.test(p)) {
+      return 'opinion';
+    }
+    const hasCause = /\b(cause|causes|reason|reasons|why is|why do|factors? leading|factors? contribute)\b/i.test(p);
+    const hasEffect = /\b(effect|effects|impact|impacts|consequence|consequences|problems? does|negative effects)\b/i.test(p);
+    const hasSol = /\b(solution|solutions|solve|tackle|measure|measures|what can be done|what should be done|how to solve|how can .* be solved|deal with)\b/i.test(p);
+    if (hasCause || hasEffect || hasSol) {
+      if (hasCause && hasSol) return 'cause-solution';
+      if (hasCause && hasEffect) return 'cause-effect';
+      if (hasEffect && hasSol) return 'effect-solution';
+      if (hasCause) return 'cause-only';
+      if (hasEffect) return 'effect-only';
+      return 'solution-only';
+    }
+    const hasAdv = /\b(advantage|advantages|benefit|benefits|positive|importance of|merit|merits)\b/i.test(p);
+    const hasDisadv = /\b(disadvantage|disadvantages|drawback|drawbacks|negative|pros and cons|outweigh|demerit)\b/i.test(p);
+    if (hasAdv && hasDisadv) return 'adv-disadv';
+    if (hasAdv) return 'adv-only';
+    if (/\b(agree or disagree|to what extent|do you agree|your opinion)\b/i.test(p)) return 'opinion';
+    return 'general-essay';
+  }
+
+  function buildMissNguyetWritingGuide(taskType, targetLevel, promptText) {
+    const type = taskType === 'task2' ? 'task2' : 'task1';
+    const lvlRaw = String(targetLevel || 'B1-C1').toUpperCase();
+    const isB1Only = lvlRaw === 'B1';
+    const isB2Focus = lvlRaw === 'B2' || lvlRaw.includes('B2');
+    const sub = detectWritingSubtype(type, promptText);
+
+    const fairRule = 'Chấm điểm công bằng chuẩn VSTEP QĐ 729/QĐ-BGDĐT (KHÔNG trừ điểm chỉ vì học viên diễn đạt tự nhiên khác khung miễn đúng đề, đúng văn phong và đủ ý); khi viết nhận xét bố cục, gợi ý bổ sung ý và bài sửa mẫu nâng cấp, hãy ƯU TIÊN bám sát đúng dàn ý & mẫu câu Miss Nguyệt sau:';
+
+    if (type === 'task1') {
+      const toneRule = 'Quy tắc khung Thư chuẩn Miss Nguyệt: (1) Đủ 5 phần: Lời chào -> Mở thư nêu mục đích -> Thân thư trả lời hết các gạch đầu dòng -> Kết thư -> Lời chào kết (không ký tên thật); (2) Khớp cặp Lời chào & Văn phong: Thân mật ("Dear [First Name]," <-> "Best wishes,"), Bán trang trọng ("Dear Mr./Ms. [Last Name]," <-> "Yours sincerely,"), Trang trọng ("Dear Sir/Madam," <-> "Yours faithfully,").';
+      const map = {
+        advice: 'DẠNG 01 · LETTER OF ADVICE (Thư khuyên bảo — chủ yếu Thân mật): Mở thư ("Thanks for your letter. I hope you are doing well. I’m writing to give you some advice about..."). Thân thư dùng từ nối First/Second/Next/Finally + cấu trúc khuyên ("You should + Vo", "It would be a good idea to + Vo", "If I were you, I would + Vo", "You can try + V-ing", "Remember to / Don’t forget to + Vo"). Kết thư ("I hope my advice will be helpful to you. Please let me know how everything turns out. Write back soon. Best wishes,").',
+        request: 'DẠNG 02 · LETTER OF REQUEST (Thư yêu cầu/hỏi thông tin): Mở thư Thân mật ("How are you? I’m writing to ask for some information about... because...") hoặc Trang trọng ("I am writing to request some information about... because..."). Thân thư dùng cấu trúc hỏi phù hợp văn phong — Thân mật ("Can you tell me / give me more information about...?", "I want to know more about...") / Trang trọng ("Could you provide me with more details about...?", "I would like to inquire about...", "I am also wondering about..."). Kết thư ("I hope you can help me with this. Write back soon." / "Thank you for your time. I look forward to your reply.").',
+        description: 'DẠNG 03 · LETTER OF DESCRIPTION (Thư cung cấp thông tin / mô tả): Mở thư nhắc lại yêu cầu ("In your letter, you asked me about / to describe..., so here is some information / I am writing to provide you with some details."). Thân thư triển khai lần lượt từng ý đề bài bằng First, Second, Next, Finally. Kết thư bày tỏ hy vọng thông tin hữu ích + hẹn hồi đáp đúng văn phong.',
+        complaint: 'DẠNG 04 · LETTER OF COMPLAINT (Thư phàn nàn — Bán trang trọng / Trang trọng): Mở thư ("I am writing to complain about [vấn đề]. I recently used your [sản phẩm/dịch vụ] and was not satisfied with it."). Thân thư 1 nêu các vấn đề ("The main problem was that...", "Another issue was that...", "Finally, I also found that..."). Thân thư 2 nêu cảm xúc & giải pháp mong muốn ("I was very disappointed... Therefore, I would appreciate it if you could [giải pháp]."). Kết thư ("I hope that you will look into these issues soon. I look forward to receiving your reply soon. Yours faithfully/sincerely,").',
+        feedback: 'DẠNG 05 · LETTER OF FEEDBACK (Thư phản hồi / đánh giá — Bán trang trọng / Trang trọng): Mở thư ("I am writing to give you feedback on... I recently used your [dịch vụ] and would like to share my experience."). Thân thư nêu điểm Khen ("First of all, I would like to mention some positive points... I was very satisfied with / impressed with... because..."), chuyển sang điểm Chê ("However, there were also some areas that needed improvement. I was disappointed with...") rồi đề xuất giải pháp cải thiện. Kết thư lịch sự & hẹn phản hồi.',
+        apology: 'DẠNG 06 · LETTER OF APOLOGY (Thư xin lỗi): Mở thư Thân mật ("I’m really sorry for... Let me explain what happened...") hoặc Trang trọng ("I am writing to apologize for... I understand that this may have caused some inconvenience..."). Thân thư gồm 2 phần rõ ràng: (1) Giải thích lý do ("First of all, let me/I would like to explain why this happened...") và (2) Hành động bù đắp / khắc phục cụ thể. Kết thư xin thông cảm & hẹn hồi đáp.',
+        application: 'DẠNG 07 · LETTER OF APPLICATION (Thư ứng tuyển / xin việc — Trang trọng): Chào "Dear Sir/Madam,". Mở thư ("I am writing to apply for the position of [vị trí] which was advertised on/in [nguồn]."). Thân thư đủ 4 mạch: Lý do hứng thú với vị trí -> Trình độ học vấn & chuyên môn -> Kinh nghiệm & kỹ năng liên quan -> Lý do bản thân phù hợp. Kết thư bày tỏ mong muốn phỏng vấn & "Yours faithfully,".'
+      };
+      return MISS_NGUYET_MARKER + ' — TASK 1 (' + sub.toUpperCase() + ')]\n' + fairRule + '\n- ' + toneRule + '\n- ' + (map[sub] || map.description);
+    }
+
+    // Task 2: Essays (B1 vs B2 nuance)
+    const argGuide = isB1Only
+      ? 'Mức B1: mỗi luận điểm viết câu rõ nghĩa, dùng từ nối cơ bản ("This is because...", "The main reason is that...", "In fact...", "As a result...", "Therefore...", "For example..."), KHÔNG ép từ vựng hàn lâm C1.'
+      : 'Mức B2: ưu tiên phát triển sâu 2–3 luận điểm với dẫn dắt học thuật tự nhiên ("This is because...", "This can be explained by the fact that...", "As a result / Therefore / Consequently...", "This leads to / results in...", "For example / For instance / To illustrate...").';
+
+    const essayMap = {
+      'adv-disadv': isB1Only
+        ? 'DẠNG 01 · THUẬN LỢI & BẤT LỢI (B1): Mở bài ("In recent years, [chủ đề] has become more common in modern society. Although it has some benefits, there are also some drawbacks. This essay will discuss both its advantages and disadvantages."). Thân bài 1 ("On the one hand, [chủ đề] has several advantages. One major benefit is that... Another positive aspect is that... A further good point is that..."). Thân bài 2 ("On the other hand, there are also several disadvantages. One possible drawback is that... Another negative aspect is that... A further problem is that..."). Kết bài ("In conclusion, [chủ đề] has both advantages and disadvantages...").'
+        : 'DẠNG 01 · THUẬN LỢI & BẤT LỢI (B2): Mở bài ("In recent years, [chủ đề] has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. This essay will examine both the advantages and disadvantages."). Thân bài 1 ("On the one hand, [chủ đề] offers several advantages. One major benefit is that... Another positive aspect is that... A further advantage to consider is that..."). Thân bài 2 ("On the other hand, there are some disadvantages that should be considered. One possible drawback is that... Another negative aspect is that... A further concern is that..."). Kết bài ("In conclusion, [chủ đề] has both positive and negative aspects... Therefore, a balanced consideration of both aspects is essential.").',
+      'adv-only': isB1Only
+        ? 'DẠNG 01B · CHỈ THUẬN LỢI (B1): Mở bài ("In recent years, [chủ đề] has become more common in modern society. Many people see this as a positive development. This essay will discuss its main advantages."). Thân bài 2–3 đoạn riêng: "One main advantage is that..." / "Another positive aspect is that..." / "A further benefit is that...". Kết bài ("In conclusion, [chủ đề] offers several benefits... Overall, it is a positive development in modern society.").'
+        : 'DẠNG 01B · CHỈ THUẬN LỢI (B2): Mở bài ("In recent years, [chủ đề] has become increasingly prevalent in modern society. This has led to a range of benefits across different contexts. This essay will focus on the main advantages associated with it."). Thân bài 3 đoạn phát triển sâu: "One major benefit is that..." / "Another positive aspect is that..." / "A further advantage is that...". Kết bài tổng kết vai trò tích cực của chủ đề.',
+      'cause-solution': 'DẠNG 02A · NGUYÊN NHÂN & GIẢI PHÁP: Mở bài ("In recent years, [chủ đề] has become a growing concern... This essay will examine the main causes of this problem and propose practical solutions."). Thân bài 1 — Causes ("There are several factors that contribute to the development of this problem. One major cause is that... Another contributing factor is that... A further reason is that..."). Thân bài 2 — Solutions ("To address this problem, several practical solutions can be implemented. One effective solution is to... Another possible measure is to... Finally, it is necessary to..."). Kết bài tổng hợp nguyên nhân & nhấn mạnh hành động thực tế.',
+      'cause-effect': 'DẠNG 02B · NGUYÊN NHÂN & ẢNH HƯỞNG: Mở bài ("In recent years, [chủ đề] has become a growing concern... This essay will examine the main causes of this problem and discuss its possible effects."). Thân bài 1 — Causes ("There are several factors that contribute to... One major cause is that... Another contributing factor is that..."). Thân bài 2 — Effects ("This situation can have several significant effects on individuals and society. One negative effect is that... Another serious impact is that... A further consequence is that..."). Kết bài tổng hợp mối liên hệ nguyên nhân – hệ quả.',
+      'effect-solution': 'DẠNG 02C · ẢNH HƯỞNG & GIẢI PHÁP: Mở bài ("In recent years, [chủ đề] has become a growing concern... This essay will examine the main effects of this problem and suggest possible solutions."). Thân bài 1 — Effects ("One negative effect is that... Another serious impact is that... A further consequence is that..."). Thân bài 2 — Solutions ("To address this problem, several practical solutions can be implemented. One effective solution is to... Another possible measure is to... Finally, it is necessary to..."). Kết bài nhấn mạnh tính cấp thiết của các giải pháp.',
+      'cause-only': 'DẠNG 02D · CHỈ NGUYÊN NHÂN: Mở bài nêu vấn đề/xu hướng và tuyên bố phân tích nguyên nhân ("This essay will examine the main causes/reasons..."). Thân bài 2–3 đoạn tách từng nguyên nhân: "One major cause is that..." / "Another contributing factor is that..." / "A further reason is that...". Kết bài tóm tắt các nguyên nhân chính.',
+      'effect-only': 'DẠNG 02E · CHỈ ẢNH HƯỞNG: Mở bài tuyên bố phân tích ảnh hưởng. Thân bài 2–3 đoạn tách từng hệ quả: "One negative effect is that..." / "Another serious impact is that..." / "A further consequence is that...". Kết bài nhấn mạnh tác động lâu dài.',
+      'solution-only': 'DẠNG 02F · CHỈ GIẢI PHÁP: Mở bài tuyên bố đề xuất giải pháp. Thân bài 2–3 đoạn tách từng giải pháp: "One effective solution is to..." / "Another possible measure is to..." / "Finally, it is necessary to...". Kết bài khẳng định hiệu quả khi phối hợp các giải pháp.',
+      'opinion': 'DẠNG 03 · OPINION (TRÌNH BÀY QUAN ĐIỂM): Mở bài nêu rõ quan điểm ("In recent years, the idea that [quan điểm] has become a common topic of discussion. From my perspective, I completely agree/disagree with this opinion for several important reasons. This essay will present the main arguments supporting my viewpoint."). Thân bài 2–3 đoạn lập luận nhất quán: "The first reason why I agree/disagree with this opinion is that..." / "Another important reason is that..." / "A further reason supporting my viewpoint is that...". Kết bài khẳng định lại quan điểm ("In conclusion, I strongly agree/disagree with the idea that...").',
+      'discussion': 'DẠNG 04 · DISCUSSION (THẢO LUẬN 2 CHIỀU): Mở bài giới thiệu cả 2 luồng ý kiến ("In recent years, [chủ đề] has become a subject of considerable debate. Some people believe that [ý kiến 1], while others argue that [ý kiến 2]. This essay will discuss both perspectives and present my personal viewpoint."). Thân bài 1 phân tích ý kiến 1 ("On the one hand, it is argued that..."). Thân bài 2 phân tích ý kiến 2 ("On the other hand, it is believed that..."). Kết bài nêu rõ quan điểm cá nhân ("In conclusion, both sides of the argument present valid points. However, I personally believe that [quan điểm cá nhân] because [lý do].").',
+      'general-essay': 'BỐ CỤC CHUẨN TASK 2 MISS NGUYỆT: 4 đoạn (Mở bài paraphrase đề + luận điểm dẫn dắt -> Thân bài 1 & 2, mỗi đoạn phát triển sâu 2–3 luận điểm có giải thích/hệ quả/ví dụ -> Kết bài tóm tắt & chốt quan điểm).'
+    };
+
+    return MISS_NGUYET_MARKER + ' — TASK 2 (' + sub.toUpperCase() + (isB2Focus ? ' · B2' : isB1Only ? ' · B1' : '') + ')]\n' + fairRule + '\n- ' + (essayMap[sub] || essayMap['general-essay']) + '\n- ' + argGuide;
+  }
+
+  function enrichPayloadWithMissNguyetOutline(payload) {
+    if (!payload || typeof payload !== 'object') return payload;
+    const rawPrompt = String(payload.prompt || '').trim();
+    if (!rawPrompt || rawPrompt.includes(MISS_NGUYET_MARKER)) return payload;
+    const guide = buildMissNguyetWritingGuide(payload.taskType, payload.targetLevel, rawPrompt);
+    return Object.assign({}, payload, {
+      prompt: rawPrompt + '\n\n' + guide
+    });
+  }
+
   async function callGraderApi(payload, attempt) {
     const tryNum = attempt || 1;
     const controller = new AbortController();
@@ -689,7 +805,7 @@
       const res = await fetch(VSTEP_AI_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify(enrichPayloadWithMissNguyetOutline(payload)),
         signal: controller.signal
       });
       const text = await res.text();
@@ -1400,6 +1516,8 @@
     endpoint: VSTEP_AI_ENDPOINT,
     grade: callGraderApi,
     mountSingle: mountSingle,
-    mountFullMock: mountFullMock
+    mountFullMock: mountFullMock,
+    detectSubtype: detectWritingSubtype,
+    buildOutlineGuide: buildMissNguyetWritingGuide
   };
 })(window);
