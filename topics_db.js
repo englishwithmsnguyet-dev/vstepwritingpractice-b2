@@ -245474,10 +245474,1075 @@ const ESSAY_DATA = [
         "id": 47,
         "title_en": "Workplace stress – effects on employees and companies",
         "title_vi": "Căng thẳng nơi làm việc – tác động đối với nhân viên và doanh nghiệp",
+        "has_full_details": true,
         "tags": "[Effects]",
         "context": "Workplace stress has become a common issue in many organizations. Employees often face heavy workloads, tight deadlines, long working hours, and high expectations from employers. As a result, stress in the workplace can affect both individual employees and the overall performance of companies. This issue has attracted increasing attention from employers, employees, and policymakers.",
+        "context_vi": "Căng thẳng nơi làm việc đã trở thành một vấn đề phổ biến tại nhiều tổ chức. Nhân viên thường phải đối mặt với khối lượng công việc nặng nề, hạn chót gấp gáp, giờ làm việc kéo dài và kỳ vọng cao từ nhà tuyển dụng. Do đó, căng thẳng tại nơi làm việc có thể ảnh hưởng đến cả từng nhân viên lẫn hiệu suất chung của doanh nghiệp. Vấn đề này ngày càng thu hút sự quan tâm của nhà tuyển dụng, người lao động và các nhà hoạch định chính sách.",
         "prompt": "Write an essay to an educated reader to discuss the effects of workplace stress on employees and companies. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các tác động của căng thẳng nơi làm việc đối với nhân viên và doanh nghiệp. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. (Lưu ý đề đặc biệt: phân tích ảnh hưởng lên 2 nhóm đối tượng riêng biệt — Thân bài 1: Nhân viên, Thân bài 2: Doanh nghiệp).",
+        "paraphrases": [
+          {
+            "en": "heavy workloads, tight deadlines, and high expectations from employers",
+            "vi": "khối lượng công việc nặng nề, hạn chót gấp gáp và kỳ vọng cao từ nhà tuyển dụng"
+          },
+          {
+            "en": "physical and mental health problems, sleep problems, and exhaustion among employees",
+            "vi": "các vấn đề sức khỏe thể chất và tinh thần, rối loạn giấc ngủ và sự kiệt sức ở nhân viên"
+          },
+          {
+            "en": "poor work-life balance, reduced job satisfaction, and lower individual work performance",
+            "vi": "mất cân bằng công việc – cuộc sống, giảm sự hài lòng trong công việc và giảm hiệu suất cá nhân"
+          },
+          {
+            "en": "a decline in overall company productivity and delayed business projects",
+            "vi": "sự sụt giảm năng suất tổng thể của công ty và tình trạng trì hoãn các dự án kinh doanh"
+          },
+          {
+            "en": "frequent employee absences, sick leave, and disrupted daily operations",
+            "vi": "tình trạng nhân viên nghỉ làm thường xuyên, nghỉ ốm và gián đoạn hoạt động hằng ngày"
+          },
+          {
+            "en": "higher employee turnover and rising recruitment and training costs",
+            "vi": "tỷ lệ nhân viên nghỉ việc cao hơn và chi phí tuyển dụng, đào tạo tăng cao"
+          },
+          {
+            "en": "weakened team cooperation, lower product and service quality, and reduced customer satisfaction",
+            "vi": "sự hợp tác nhóm suy yếu, chất lượng sản phẩm và dịch vụ giảm sút và giảm sự hài lòng của khách hàng"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 01: CÁC VẤN ĐỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "Workplace stress can cause various physical health problems for employees.",
+                "point_vi": "Căng thẳng trong công việc có thể gây ra nhiều vấn đề về sức khỏe thể chất cho nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  }
+                ],
+                "evidence_en": "They may suffer from headaches, sleep problems, and tiredness after stressful working days.",
+                "evidence_vi": "Họ có thể bị đau đầu, mất ngủ và cảm thấy mệt mỏi sau những ngày làm việc căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sleep problems",
+                      "vi": "các vấn đề về giấc ngủ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 02: CÁC VẤN ĐỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
+                "point_en": "Workplace stress can have a negative effect on employees' mental health.",
+                "point_vi": "Căng thẳng tại nơi làm việc có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "They may feel anxious, under pressure, and less motivated when they have too many tasks to complete.",
+                "evidence_vi": "Họ có thể cảm thấy lo lắng, áp lực và mất động lực khi phải đối mặt với quá nhiều nhiệm vụ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high expectations",
+                      "vi": "kỳ vọng cao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 03: MẤT CÂN BẰNG CÔNG VIỆC VÀ CUỘC SỐNG (POOR WORK-LIFE BALANCE)",
+                "point_en": "Workplace stress can make it difficult for employees to balance work and personal life.",
+                "point_vi": "Căng thẳng trong công việc có thể khiến nhân viên khó cân bằng giữa công việc và cuộc sống cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  }
+                ],
+                "evidence_en": "They may have to work overtime and have less time for their families, friends, or personal interests.",
+                "evidence_vi": "Họ có thể phải làm thêm giờ và có ít thời gian dành cho gia đình, bạn bè hoặc sở thích cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 04: GIẢM SỰ HÀI LÒNG TRONG CÔNG VIỆC (REDUCED JOB SATISFACTION)",
+                "point_en": "Employees may become dissatisfied with their jobs when they are under constant pressure.",
+                "point_vi": "Nhân viên có thể trở nên không hài lòng với công việc khi họ thường xuyên phải chịu áp lực.",
+                "point_collocations": [
+                  {
+                    "en": "job satisfaction",
+                    "vi": "sự hài lòng trong công việc"
+                  }
+                ],
+                "evidence_en": "They may find their jobs exhausting and lose interest in their daily tasks.",
+                "evidence_vi": "Họ có thể cảm thấy công việc quá mệt mỏi và không còn hứng thú với những nhiệm vụ hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-pressure environment",
+                      "vi": "môi trường áp lực cao"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 05: HIỆU SUẤT LÀM VIỆC KÉM (POOR WORK PERFORMANCE)",
+                "point_en": "Stress can make employees less productive at work.",
+                "point_vi": "Căng thẳng có thể khiến nhân viên làm việc kém hiệu quả hơn.",
+                "point_collocations": [
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu suất làm việc"
+                  }
+                ],
+                "evidence_en": "They may find it difficult to concentrate and make more mistakes when they complete their tasks.",
+                "evidence_vi": "Họ có thể khó tập trung và mắc nhiều lỗi hơn khi hoàn thành nhiệm vụ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stay focused",
+                      "vi": "duy trì sự tập trung"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 01: GIẢM NĂNG SUẤT LAO ĐỘNG (LOWER PRODUCTIVITY)",
+                "point_en": "Employee stress can reduce a company's overall productivity.",
+                "point_vi": "Căng thẳng của nhân viên có thể làm giảm năng suất chung của công ty.",
+                "point_collocations": [
+                  {
+                    "en": "overall productivity",
+                    "vi": "năng suất tổng thể"
+                  }
+                ],
+                "evidence_en": "When employees find it difficult to concentrate and work more slowly, the company may not complete as many tasks as expected.",
+                "evidence_vi": "Khi nhân viên khó tập trung và làm việc chậm hơn, công ty có thể không hoàn thành được nhiều nhiệm vụ như mong đợi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "achieve business goals",
+                      "vi": "đạt được mục tiêu kinh doanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 02: GIA TĂNG TÌNH TRẠNG NGHỈ LÀM (MORE EMPLOYEE ABSENCES)",
+                "point_en": "Stress can cause employees to take more days off work.",
+                "point_vi": "Căng thẳng có thể khiến nhân viên nghỉ làm thường xuyên hơn.",
+                "point_collocations": [
+                  {
+                    "en": "take days off",
+                    "vi": "nghỉ làm"
+                  }
+                ],
+                "evidence_en": "Some people may need to stay home because they feel exhausted or have health problems.",
+                "evidence_vi": "Một số người có thể phải nghỉ làm vì họ bị kiệt sức hoặc gặp các vấn đề về sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sick leave",
+                      "vi": "nghỉ ốm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 03: GIA TĂNG TỶ LỆ NGHỈ VIỆC (HIGHER EMPLOYEE TURNOVER)",
+                "point_en": "Workplace stress can cause more employees to leave their jobs.",
+                "point_vi": "Căng thẳng trong công việc có thể khiến nhiều nhân viên quyết định nghỉ việc.",
+                "point_collocations": [
+                  {
+                    "en": "employee turnover",
+                    "vi": "tỷ lệ nhân viên nghỉ việc"
+                  }
+                ],
+                "evidence_en": "They may look for other jobs with a more comfortable working environment and less pressure.",
+                "evidence_vi": "Họ có thể tìm kiếm những công việc khác có môi trường làm việc thoải mái hơn và ít áp lực hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working environment",
+                      "vi": "môi trường làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 04: GIẢM HIỆU QUẢ LÀM VIỆC NHÓM (POOR TEAMWORK AND RELATIONSHIPS)",
+                "point_en": "Stress can negatively affect relationships between employees.",
+                "point_vi": "Căng thẳng có thể gây ảnh hưởng tiêu cực đến mối quan hệ giữa các nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "disrupt communication",
+                    "vi": "làm gián đoạn giao tiếp"
+                  }
+                ],
+                "evidence_en": "People under a lot of pressure may get angry easily and argue with their colleagues.",
+                "evidence_vi": "Những người chịu nhiều áp lực có thể dễ nổi nóng và xảy ra tranh cãi với đồng nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working environment",
+                      "vi": "môi trường làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 05: GIẢM CHẤT LƯỢNG SẢN PHẨM VÀ DỊCH VỤ (LOWER QUALITY OF PRODUCTS AND SERVICES)",
+                "point_en": "Employee stress can reduce the quality of a company's products and services.",
+                "point_vi": "Căng thẳng của nhân viên có thể làm giảm chất lượng sản phẩm và dịch vụ của công ty.",
+                "point_collocations": [
+                  {
+                    "en": "customer satisfaction",
+                    "vi": "sự hài lòng của khách hàng"
+                  }
+                ],
+                "evidence_en": "When employees are tired and unable to concentrate, they may make mistakes during production or when they serve customers.",
+                "evidence_vi": "Khi nhân viên mệt mỏi và thiếu tập trung, họ có thể mắc lỗi trong quá trình sản xuất hoặc khi phục vụ khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "meet customers' needs",
+                      "vi": "đáp ứng nhu cầu của khách hàng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 01: CÁC VẤN ĐỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "Long-term workplace stress can damage employees' physical health.",
+                "point_vi": "Căng thẳng kéo dài trong công việc có thể làm suy giảm sức khỏe thể chất của nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "long-term stress",
+                    "vi": "căng thẳng kéo dài"
+                  },
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất"
+                  }
+                ],
+                "evidence_en": "Constant work pressure can cause sleep problems and headaches, and it can leave employees feeling exhausted.\nIf it is not managed properly, this condition may increase the risk of more serious health problems.",
+                "evidence_vi": "Áp lực công việc liên tục có thể gây mất ngủ, đau đầu và làm cơ thể luôn trong trạng thái kiệt sức.\nNếu không được kiểm soát, tình trạng này có thể làm tăng nguy cơ mắc các vấn đề sức khỏe nghiêm trọng hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sleep problems",
+                      "vi": "các vấn đề về giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term stress",
+                      "vi": "căng thẳng kéo dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 02: CÁC VẤN ĐỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
+                "point_en": "Prolonged workplace stress can lead to serious mental health problems.",
+                "point_vi": "Căng thẳng trong công việc kéo dài có thể làm gia tăng các vấn đề về sức khỏe tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Employees may frequently feel anxious because they have to meet high expectations from their managers.\nIn some cases, constant pressure can lead to mental exhaustion and reduce their satisfaction with life.",
+                "evidence_vi": "Nhân viên có thể thường xuyên cảm thấy lo lắng vì họ phải đáp ứng những kỳ vọng cao từ cấp trên.\nTrong một số trường hợp, áp lực liên tục có thể dẫn đến kiệt sức về tinh thần và làm giảm sự hài lòng trong cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high expectations",
+                      "vi": "kỳ vọng cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "mental exhaustion",
+                      "vi": "kiệt sức về tinh thần"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 03: MẤT CÂN BẰNG CÔNG VIỆC VÀ CUỘC SỐNG (POOR WORK-LIFE BALANCE)",
+                "point_en": "Excessive work pressure can disrupt employees' personal lives.",
+                "point_vi": "Áp lực công việc quá lớn có thể làm xáo trộn cuộc sống cá nhân của nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  }
+                ],
+                "evidence_en": "When employees regularly work overtime, they may not have enough time to look after their families or take part in personal activities.\nThis can cause conflicts in their relationships and reduce their quality of life.",
+                "evidence_vi": "Khi nhân viên thường xuyên phải làm việc ngoài giờ, họ có thể không còn đủ thời gian chăm sóc gia đình và tham gia các hoạt động cá nhân.\nĐiều này có thể gây ra mâu thuẫn trong các mối quan hệ và làm giảm chất lượng cuộc sống của họ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work overtime",
+                      "vi": "làm thêm giờ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "quality of life",
+                      "vi": "chất lượng cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 04: GIẢM SỰ HÀI LÒNG TRONG CÔNG VIỆC (REDUCED JOB SATISFACTION)",
+                "point_en": "Long-term stress can reduce employees' job satisfaction and commitment.",
+                "point_vi": "Căng thẳng kéo dài có thể làm giảm sự hài lòng và gắn bó của nhân viên đối với công việc.",
+                "point_collocations": [
+                  {
+                    "en": "job satisfaction",
+                    "vi": "sự hài lòng trong công việc"
+                  }
+                ],
+                "evidence_en": "When employees work in a high-pressure environment, they may feel that their efforts are not properly appreciated.\nAs a result, they may lose interest in their jobs and become less willing to make long-term contributions to the company.",
+                "evidence_vi": "Khi phải làm việc trong môi trường áp lực cao, nhân viên có thể cảm thấy những nỗ lực của họ không được đánh giá đúng mức.\nVì vậy, họ có thể mất hứng thú với công việc và không còn muốn đóng góp lâu dài cho công ty.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "high-pressure environment",
+                      "vi": "môi trường áp lực cao"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "job satisfaction",
+                      "vi": "sự hài lòng trong công việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN NHÂN VIÊN 05: HIỆU SUẤT LÀM VIỆC KÉM (POOR WORK PERFORMANCE)",
+                "point_en": "Stress can reduce employees' concentration and work performance.",
+                "point_vi": "Căng thẳng có thể làm suy giảm khả năng tập trung và hiệu suất làm việc của nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu suất làm việc"
+                  }
+                ],
+                "evidence_en": "When employees deal with too many tasks at the same time, they may struggle to organize their work and make accurate decisions.\nThis can make them take longer to complete their tasks and make unnecessary mistakes.",
+                "evidence_vi": "Khi phải xử lý quá nhiều nhiệm vụ cùng lúc, nhân viên có thể gặp khó khăn trong việc sắp xếp công việc và đưa ra quyết định chính xác.\nĐiều này có thể khiến họ mất nhiều thời gian hơn để hoàn thành nhiệm vụ và mắc phải những sai sót không đáng có.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make accurate decisions",
+                      "vi": "đưa ra quyết định chính xác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work performance",
+                      "vi": "hiệu suất làm việc"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 01: GIẢM NĂNG SUẤT LAO ĐỘNG (LOWER PRODUCTIVITY)",
+                "point_en": "Workplace stress can lower a company's overall productivity.",
+                "point_vi": "Căng thẳng trong công việc có thể làm giảm năng suất hoạt động của toàn doanh nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "overall productivity",
+                    "vi": "năng suất tổng thể"
+                  }
+                ],
+                "evidence_en": "Stressed employees often struggle to stay focused and may need more time to complete their tasks.\nAs a result, projects may be delayed, and the company may struggle to achieve its business goals.",
+                "evidence_vi": "Nhân viên bị căng thẳng thường khó duy trì sự tập trung và có thể mất nhiều thời gian hơn để hoàn thành nhiệm vụ.\nDo đó, các dự án có thể bị trì hoãn và công ty khó đạt được những mục tiêu kinh doanh đã đề ra.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stay focused",
+                      "vi": "duy trì sự tập trung"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "delay projects",
+                      "vi": "trì hoãn các dự án"
+                    },
+                    {
+                      "en": "achieve business goals",
+                      "vi": "đạt được mục tiêu kinh doanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 02: GIA TĂNG TÌNH TRẠNG NGHỈ LÀM (MORE EMPLOYEE ABSENCES)",
+                "point_en": "Long-term stress can increase frequent employee absences.",
+                "point_vi": "Căng thẳng kéo dài có thể làm gia tăng tình trạng vắng mặt thường xuyên của nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "sick leave",
+                    "vi": "nghỉ ốm"
+                  }
+                ],
+                "evidence_en": "Employees may frequently take sick leave because of physical and mental health problems.\nWhen many employees are absent, the company may not have enough staff to maintain its daily operations.",
+                "evidence_vi": "Nhân viên có thể thường xuyên xin nghỉ phép vì các vấn đề về thể chất và tinh thần.\nKhi nhiều người vắng mặt, công ty có thể thiếu nhân lực để duy trì các hoạt động hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sick leave",
+                      "vi": "nghỉ ốm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily operations",
+                      "vi": "hoạt động hằng ngày"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 03: GIA TĂNG TỶ LỆ NGHỈ VIỆC (HIGHER EMPLOYEE TURNOVER)",
+                "point_en": "A stressful working environment can increase employee turnover.",
+                "point_vi": "Môi trường làm việc căng thẳng có thể làm gia tăng tỷ lệ nhân viên nghỉ việc.",
+                "point_collocations": [
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc"
+                  },
+                  {
+                    "en": "employee turnover",
+                    "vi": "tỷ lệ nhân viên nghỉ việc"
+                  }
+                ],
+                "evidence_en": "When employees regularly face heavy pressure, they may look for better job opportunities at other companies.\nThe company then has to spend more time and money recruiting and training new employees.",
+                "evidence_vi": "Khi nhân viên thường xuyên phải chịu áp lực nặng, họ có thể tìm kiếm cơ hội việc làm tốt hơn ở các công ty khác.\nCông ty sau đó phải tốn thêm thời gian và tiền bạc để tuyển dụng và đào tạo nhân viên mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "employee turnover",
+                      "vi": "tỷ lệ nhân viên nghỉ việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recruitment costs",
+                      "vi": "chi phí tuyển dụng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 04: GIẢM HIỆU QUẢ LÀM VIỆC NHÓM (POOR TEAMWORK AND RELATIONSHIPS)",
+                "point_en": "Workplace stress can weaken cooperation among employees.",
+                "point_vi": "Căng thẳng trong công việc có thể làm suy yếu tinh thần hợp tác giữa các nhân viên.",
+                "point_collocations": [
+                  {
+                    "en": "disrupt communication",
+                    "vi": "làm gián đoạn giao tiếp"
+                  }
+                ],
+                "evidence_en": "Employees under high pressure may become impatient and have conflicts with their colleagues.\nThis can disrupt communication and make it difficult for teams to work together effectively.",
+                "evidence_vi": "Những nhân viên chịu áp lực cao có thể trở nên thiếu kiên nhẫn và dễ xảy ra xung đột với đồng nghiệp.\nĐiều này có thể làm gián đoạn quá trình trao đổi thông tin và khiến các nhóm khó phối hợp hiệu quả.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "working environment",
+                      "vi": "môi trường làm việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "disrupt communication",
+                      "vi": "làm gián đoạn giao tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG LÊN DOANH NGHIỆP 05: GIẢM CHẤT LƯỢNG SẢN PHẨM VÀ DỊCH VỤ (LOWER QUALITY OF PRODUCTS AND SERVICES)",
+                "point_en": "Workplace stress can lower the quality of a company's products and services.",
+                "point_vi": "Căng thẳng trong công việc có thể làm giảm chất lượng sản phẩm và dịch vụ của doanh nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "customer satisfaction",
+                    "vi": "sự hài lòng của khách hàng"
+                  }
+                ],
+                "evidence_en": "Stressed employees may not be focused enough to check products carefully or meet customers' needs accurately.\nIf this situation continues, customers may become dissatisfied and lose trust in the company.",
+                "evidence_vi": "Nhân viên bị căng thẳng có thể không đủ tập trung để kiểm tra kỹ sản phẩm hoặc đáp ứng chính xác nhu cầu của khách hàng.\nNếu tình trạng này tiếp diễn, khách hàng có thể không hài lòng và mất niềm tin vào doanh nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "meet customers' needs",
+                      "vi": "đáp ứng nhu cầu của khách hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "customer satisfaction",
+                      "vi": "sự hài lòng của khách hàng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "physical health",
+              "vi": "sức khỏe thể chất",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sleep problems",
+              "vi": "các vấn đề về giấc ngủ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "long-term stress",
+              "vi": "căng thẳng kéo dài",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "mental health",
+              "vi": "sức khỏe tinh thần",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "mental exhaustion",
+              "vi": "kiệt sức về tinh thần",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high expectations",
+              "vi": "kỳ vọng cao",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "work-life balance",
+              "vi": "sự cân bằng giữa công việc và cuộc sống",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "work overtime",
+              "vi": "làm thêm giờ",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "quality of life",
+              "vi": "chất lượng cuộc sống",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "high-pressure environment",
+              "vi": "môi trường áp lực cao",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "overall productivity",
+              "vi": "năng suất tổng thể",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "stay focused",
+              "vi": "duy trì sự tập trung",
+              "type": "Verb + Adj",
+              "level": "B1, B2"
+            },
+            {
+              "en": "delay projects",
+              "vi": "trì hoãn các dự án",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "achieve business goals",
+              "vi": "đạt được mục tiêu kinh doanh",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "take days off",
+              "vi": "nghỉ làm",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sick leave",
+              "vi": "nghỉ ốm",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "daily operations",
+              "vi": "hoạt động hằng ngày",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "employee turnover",
+              "vi": "tỷ lệ nhân viên nghỉ việc",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "recruitment costs",
+              "vi": "chi phí tuyển dụng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "working environment",
+              "vi": "môi trường làm việc",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Căng thẳng nơi làm việc – Tác động lên 2 nhóm đối tượng: Nhân viên & Doanh nghiệp (Workplace Stress)",
+            "overview": "Đề đặc biệt phân tích ảnh hưởng lên 2 nhóm đối tượng (Nhân viên & Doanh nghiệp). Bộ 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai trọn vẹn 5 tác động đối với nhân viên và 5 tác động đối với doanh nghiệp.",
+            "single_words": [
+              {
+                "word": "workload",
+                "pos": "n",
+                "ipa": "/ˈwɜːk.ləʊd/",
+                "level": "B1, B2",
+                "vi": "khối lượng công việc",
+                "word_family": "work (n), load (n)",
+                "example_en": "A heavy workload often makes office workers feel tired at the end of the week.",
+                "example_vi": "Khối lượng công việc nặng nề thường khiến nhân viên văn phòng mệt mỏi vào cuối tuần."
+              },
+              {
+                "word": "deadline",
+                "pos": "n",
+                "ipa": "/ˈded.laɪn/",
+                "level": "B1, B2",
+                "vi": "hạn chót",
+                "word_family": "meet a deadline (v phr)",
+                "example_en": "Tight deadlines force many employees to stay at the office until late at night.",
+                "example_vi": "Những hạn chót gấp gáp buộc nhiều nhân viên phải ở lại văn phòng đến tận đêm muộn."
+              },
+              {
+                "word": "exhausted",
+                "pos": "adj",
+                "ipa": "/ɪɡˈzɔː.stɪd/",
+                "level": "B1, B2",
+                "vi": "kiệt sức",
+                "word_family": "exhausting (adj), exhaustion (n)",
+                "example_en": "After working twelve hours a day, staff members feel completely exhausted.",
+                "example_vi": "Sau khi làm việc mười hai giờ mỗi ngày, các nhân viên cảm thấy hoàn toàn kiệt sức."
+              },
+              {
+                "word": "anxious",
+                "pos": "adj",
+                "ipa": "/ˈæŋk.ʃəs/",
+                "level": "B1, B2",
+                "vi": "lo lắng, bất an",
+                "word_family": "anxiety (n), anxiously (adv)",
+                "example_en": "Employees feel anxious when managers expect perfect results in a short time.",
+                "example_vi": "Nhân viên cảm thấy lo lắng khi quản lý kỳ vọng kết quả hoàn hảo trong thời gian ngắn."
+              },
+              {
+                "word": "overtime",
+                "pos": "adv",
+                "ipa": "/ˈəʊ.və.taɪm/",
+                "level": "B1, B2",
+                "vi": "ngoài giờ, tăng ca",
+                "word_family": "overtime pay (n)",
+                "example_en": "Working overtime every week leaves parents very little time with their children.",
+                "example_vi": "Làm thêm giờ mỗi tuần khiến các bậc cha mẹ có rất ít thời gian bên con cái."
+              },
+              {
+                "word": "dissatisfied",
+                "pos": "adj",
+                "ipa": "/dɪsˈsæt.ɪs.faɪd/",
+                "level": "B1, B2",
+                "vi": "không hài lòng",
+                "word_family": "satisfy (v), satisfaction (n), satisfied (adj)",
+                "example_en": "Stressed workers soon become dissatisfied when their efforts are ignored.",
+                "example_vi": "Nhân viên căng thẳng sớm trở nên không hài lòng khi nỗ lực của họ bị phớt lờ."
+              },
+              {
+                "word": "commitment",
+                "pos": "n",
+                "ipa": "/kəˈmɪt.mənt/",
+                "level": "B1, B2",
+                "vi": "sự gắn bó, cam kết",
+                "word_family": "commit (v), committed (adj)",
+                "example_en": "Constant pressure slowly reduces employees' long-term commitment to the company.",
+                "example_vi": "Áp lực liên tục dần làm giảm sự gắn bó lâu dài của nhân viên với công ty."
+              },
+              {
+                "word": "productive",
+                "pos": "adj",
+                "ipa": "/prəˈdʌk.tɪv/",
+                "level": "B1, B2",
+                "vi": "có năng suất, hiệu quả",
+                "word_family": "produce (v), productivity (n)",
+                "example_en": "Well-rested workers are usually much more productive than stressed colleagues.",
+                "example_vi": "Những nhân viên được nghỉ ngơi đầy đủ thường có năng suất cao hơn nhiều so với đồng nghiệp căng thẳng."
+              },
+              {
+                "word": "concentrate",
+                "pos": "v",
+                "ipa": "/ˈkɒn.sən.treɪt/",
+                "level": "B1, B2",
+                "vi": "tập trung",
+                "word_family": "concentration (n)",
+                "example_en": "Tired staff find it hard to concentrate on detailed reports or customer requests.",
+                "example_vi": "Nhân viên mệt mỏi thấy khó tập trung vào các báo cáo chi tiết hoặc yêu cầu của khách hàng."
+              },
+              {
+                "word": "absent",
+                "pos": "adj",
+                "ipa": "/ˈæb.sənt/",
+                "level": "B1, B2",
+                "vi": "vắng mặt",
+                "word_family": "absence (n)",
+                "example_en": "When several workers are absent due to illness, remaining staff face heavier workloads.",
+                "example_vi": "Khi nhiều nhân viên vắng mặt vì ốm, những người ở lại phải gánh khối lượng công việc nặng hơn."
+              },
+              {
+                "word": "turnover",
+                "pos": "n",
+                "ipa": "/ˈtɜːnˌəʊ.vər/",
+                "level": "B1, B2",
+                "vi": "tỷ lệ nhân viên nghỉ việc và thay thế",
+                "word_family": "staff turnover (n)",
+                "example_en": "High employee turnover forces companies to spend a lot of money on hiring.",
+                "example_vi": "Tỷ lệ nhân viên nghỉ việc cao buộc các công ty phải chi nhiều tiền cho việc tuyển dụng."
+              },
+              {
+                "word": "recruit",
+                "pos": "v",
+                "ipa": "/rɪˈkruːt/",
+                "level": "B1, B2",
+                "vi": "tuyển dụng",
+                "word_family": "recruitment (n)",
+                "example_en": "It takes months to recruit and train skilled replacements after staff quit.",
+                "example_vi": "Mất nhiều tháng để tuyển dụng và đào tạo nhân sự thay thế có kỹ năng sau khi nhân viên nghỉ việc."
+              },
+              {
+                "word": "impatient",
+                "pos": "adj",
+                "ipa": "/ɪmˈpeɪ.ʃənt/",
+                "level": "B1, B2",
+                "vi": "thiếu kiên nhẫn",
+                "word_family": "patient (adj), patience (n)",
+                "example_en": "Workers under constant stress often become impatient during team meetings.",
+                "example_vi": "Nhân viên chịu căng thẳng liên tục thường trở nên thiếu kiên nhẫn trong các cuộc họp nhóm."
+              },
+              {
+                "word": "cooperation",
+                "pos": "n",
+                "ipa": "/kəʊˌɒp.əˈreɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự hợp tác",
+                "word_family": "cooperate (v), cooperative (adj)",
+                "example_en": "Good cooperation between departments is essential for completing big projects on time.",
+                "example_vi": "Sự hợp tác tốt giữa các phòng ban là điều thiết yếu để hoàn thành các dự án lớn đúng hạn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "employees",
+                "name": "Nhóm 1: Tác động đối với nhân viên (Effects on Employees)",
+                "icon": "fa-solid fa-user-clock",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "physical health",
+                    "vi": "sức khỏe thể chất",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Long working hours without rest can seriously harm employees' physical health.",
+                    "example_vi": "Làm việc nhiều giờ không nghỉ ngơi có thể gây hại nghiêm trọng cho sức khỏe thể chất của nhân viên."
+                  },
+                  {
+                    "en": "sleep problems",
+                    "vi": "các vấn đề về giấc ngủ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Worrying about office deadlines often causes frequent sleep problems at night.",
+                    "example_vi": "Lo lắng về hạn chót công việc thường gây ra các vấn đề về giấc ngủ vào ban đêm."
+                  },
+                  {
+                    "en": "long-term stress",
+                    "vi": "căng thẳng kéo dài",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Long-term stress weakens the immune system and lowers daily energy levels.",
+                    "example_vi": "Căng thẳng kéo dài làm suy yếu hệ miễn dịch và giảm mức năng lượng hằng ngày."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Unreasonable pressure at work can damage workers' mental health over time.",
+                    "example_vi": "Áp lực vô lý tại nơi làm việc có thể làm tổn hại sức khỏe tinh thần của nhân viên theo thời gian."
+                  },
+                  {
+                    "en": "mental exhaustion",
+                    "vi": "kiệt sức về tinh thần",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Handling endless urgent emails every day can lead to deep mental exhaustion.",
+                    "example_vi": "Xử lý vô số email khẩn cấp mỗi ngày có thể dẫn đến tình trạng kiệt sức sâu sắc về tinh thần."
+                  },
+                  {
+                    "en": "high expectations",
+                    "vi": "kỳ vọng cao",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Employees often feel stressed when they try to meet managers' high expectations.",
+                    "example_vi": "Nhân viên thường cảm thấy căng thẳng khi cố gắng đáp ứng kỳ vọng cao từ quản lý."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Heavy workloads make it hard for young parents to keep a healthy work-life balance.",
+                    "example_vi": "Khối lượng công việc nặng khiến các bậc cha mẹ trẻ khó giữ sự cân bằng lành mạnh giữa công việc và cuộc sống."
+                  },
+                  {
+                    "en": "work overtime",
+                    "vi": "làm thêm giờ",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many office staff have to work overtime to finish projects before Friday.",
+                    "example_vi": "Nhiều nhân viên văn phòng phải làm thêm giờ để hoàn thành dự án trước thứ Sáu."
+                  },
+                  {
+                    "en": "quality of life",
+                    "vi": "chất lượng cuộc sống",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Constant work anxiety reduces family happiness and lowers overall quality of life.",
+                    "example_vi": "Sự lo lắng liên tục về công việc làm giảm hạnh phúc gia đình và hạ thấp chất lượng cuộc sống."
+                  },
+                  {
+                    "en": "high-pressure environment",
+                    "vi": "môi trường áp lực cao",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Working in a high-pressure environment for years leaves staff tired and unhappy.",
+                    "example_vi": "Làm việc trong môi trường áp lực cao suốt nhiều năm khiến nhân viên mệt mỏi và không vui."
+                  },
+                  {
+                    "en": "job satisfaction",
+                    "vi": "sự hài lòng trong công việc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Fair workloads and supportive managers help improve employees' job satisfaction.",
+                    "example_vi": "Khối lượng công việc hợp lý và quản lý biết hỗ trợ giúp nâng cao sự hài lòng trong công việc."
+                  },
+                  {
+                    "en": "work performance",
+                    "vi": "hiệu suất làm việc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Lack of sleep and constant worry quickly lower a person's daily work performance.",
+                    "example_vi": "Thiếu ngủ và lo lắng liên tục nhanh chóng làm giảm hiệu suất làm việc hằng ngày của một người."
+                  },
+                  {
+                    "en": "make accurate decisions",
+                    "vi": "đưa ra quyết định chính xác",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Under extreme stress, managers find it difficult to make accurate decisions.",
+                    "example_vi": "Dưới áp lực cực lớn, các nhà quản lý thấy khó đưa ra những quyết định chính xác."
+                  }
+                ]
+              },
+              {
+                "id": "companies",
+                "name": "Nhóm 2: Tác động đối với doanh nghiệp (Effects on Companies)",
+                "icon": "fa-solid fa-building",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "overall productivity",
+                    "vi": "năng suất tổng thể",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "When half the team feels stressed, a company's overall productivity drops sharply.",
+                    "example_vi": "Khi một nửa đội ngũ bị căng thẳng, năng suất tổng thể của công ty sụt giảm mạnh."
+                  },
+                  {
+                    "en": "stay focused",
+                    "vi": "duy trì sự tập trung",
+                    "type": "Verb + Adj",
+                    "level": "B1, B2",
+                    "example_en": "Exhausted workers struggle to stay focused during long afternoon shifts.",
+                    "example_vi": "Nhân viên kiệt sức gặp khó khăn trong việc duy trì sự tập trung trong các ca làm buổi chiều dài."
+                  },
+                  {
+                    "en": "delay projects",
+                    "vi": "trì hoãn các dự án",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Frequent errors and tired staff can delay projects and disappoint clients.",
+                    "example_vi": "Sai sót thường xuyên và nhân viên mệt mỏi có thể trì hoãn các dự án và làm khách hàng thất vọng."
+                  },
+                  {
+                    "en": "achieve business goals",
+                    "vi": "đạt được mục tiêu kinh doanh",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "A healthy and motivated workforce helps firms achieve business goals faster.",
+                    "example_vi": "Một đội ngũ khỏe mạnh và có động lực giúp doanh nghiệp đạt được mục tiêu kinh doanh nhanh hơn."
+                  },
+                  {
+                    "en": "take days off",
+                    "vi": "nghỉ làm",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Overworked staff often take days off to recover from headaches and fatigue.",
+                    "example_vi": "Nhân viên làm việc quá sức thường xin nghỉ làm để hồi phục sau chứng đau đầu và mệt mỏi."
+                  },
+                  {
+                    "en": "sick leave",
+                    "vi": "nghỉ ốm",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "High workplace stress increases the number of employees taking paid sick leave.",
+                    "example_vi": "Căng thẳng nơi làm việc cao làm tăng số lượng nhân viên xin nghỉ ốm."
+                  },
+                  {
+                    "en": "daily operations",
+                    "vi": "hoạt động hằng ngày",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Sudden staff absences can disrupt a company's smooth daily operations.",
+                    "example_vi": "Việc nhân viên vắng mặt đột ngột có thể làm gián đoạn hoạt động hằng ngày trơn tru của công ty."
+                  },
+                  {
+                    "en": "employee turnover",
+                    "vi": "tỷ lệ nhân viên nghỉ việc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Poor working conditions often cause high employee turnover across departments.",
+                    "example_vi": "Điều kiện làm việc kém thường gây ra tỷ lệ nhân viên nghỉ việc cao ở các phòng ban."
+                  },
+                  {
+                    "en": "recruitment costs",
+                    "vi": "chi phí tuyển dụng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Losing experienced workers raises recruitment costs and slows down team growth.",
+                    "example_vi": "Mất đi những nhân viên giàu kinh nghiệm làm tăng chi phí tuyển dụng và chậm sự phát triển của nhóm."
+                  },
+                  {
+                    "en": "working environment",
+                    "vi": "môi trường làm việc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Talented workers prefer companies with a respectful and supportive working environment.",
+                    "example_vi": "Nhân viên tài năng ưa thích những công ty có môi trường làm việc tôn trọng và giàu sự hỗ trợ."
+                  },
+                  {
+                    "en": "disrupt communication",
+                    "vi": "làm gián đoạn giao tiếp",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Frequent arguments between stressed coworkers can disrupt communication inside a team.",
+                    "example_vi": "Những cuộc tranh cãi thường xuyên giữa các đồng nghiệp căng thẳng có thể làm gián đoạn giao tiếp trong nhóm."
+                  },
+                  {
+                    "en": "meet customers' needs",
+                    "vi": "đáp ứng nhu cầu của khách hàng",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Rushed and tired service staff may fail to meet customers' needs properly.",
+                    "example_vi": "Nhân viên dịch vụ vội vã và mệt mỏi có thể không đáp ứng tốt nhu cầu của khách hàng."
+                  },
+                  {
+                    "en": "customer satisfaction",
+                    "vi": "sự hài lòng của khách hàng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Careless mistakes during production quickly reduce customer satisfaction and brand trust.",
+                    "example_vi": "Những sai sót bất cẩn trong sản xuất nhanh chóng làm giảm sự hài lòng của khách hàng và niềm tin thương hiệu."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Đề đặc biệt – Phân tích ảnh hưởng lên 2 nhóm đối tượng (Employees & Companies): Thay vì chia 3 thân bài đơn lẻ như Dàn ý 5 (Chỉ ảnh hưởng), bài viết chia thành 2 đoạn thân bài rõ ràng: Thân bài 1 nêu tác động đối với nhân viên (3 ý × 1 luận cứ) và Thân bài 2 nêu tác động đối với doanh nghiệp (3 ý × 1 luận cứ); Mở bài và Kết bài được điều chỉnh nhẹ cho khớp cả 2 đối tượng.",
+          "sample_b2_template_note": "Đề đặc biệt – Phân tích ảnh hưởng lên 2 nhóm đối tượng (Employees & Companies): Thay vì chia 3 thân bài đơn lẻ như Dàn ý 5 (Chỉ ảnh hưởng), bài viết chia thành 2 đoạn thân bài phát triển sâu: Thân bài 1 nêu tác động đối với nhân viên (2 ý × 2 luận cứ) và Thân bài 2 nêu tác động đối với doanh nghiệp (2 ý × 2 luận cứ); Mở bài và Kết bài được điều chỉnh nhẹ cho khớp cả 2 đối tượng.",
+          "sample_b1": "In recent years, <strong>workplace stress</strong> has become a growing concern in many parts of the world. This problem affects both individual workers and companies in different ways. <strong>This essay will discuss its main effects on employees and companies.</strong>\n\nFirst, workplace stress can lead to several negative effects on employees. <strong>One serious impact is that</strong> <strong><em>workplace stress can cause various physical health problems for employees</em></strong>. They may suffer from headaches, sleep problems, and tiredness after stressful working days. <strong>Another consequence is that</strong> <strong><em>workplace stress can make it difficult for employees to balance work and personal life</em></strong>. They may have to work overtime and have less time for their families, friends, or personal interests. <strong>A further problem is that</strong> <strong><em>stress can make employees less productive at work</em></strong>. They may find it difficult to concentrate and make more mistakes when they complete their tasks.\n\nSecond, workplace stress also causes serious problems for companies. <strong>One major effect is that</strong> <strong><em>employee stress can reduce a company's overall productivity</em></strong>. When employees find it difficult to concentrate and work more slowly, the company may not complete as many tasks as expected. <strong>Another negative impact is that</strong> <strong><em>stress can cause employees to take more days off work</em></strong>. Some people may need to stay home because they feel exhausted or have health problems. <strong>A further consequence is that</strong> <strong><em>workplace stress can cause more employees to leave their jobs</em></strong>. They may look for other jobs with a more comfortable working environment and less pressure.\n\nIn conclusion, <strong>workplace stress</strong> can lead to several negative effects on both employees and companies. These effects can harm workers' well-being and reduce business success. Therefore, it is important for employers and staff to pay more attention to this issue.",
+          "translation_b1": "Trong những năm gần đây, <strong>căng thẳng nơi làm việc</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả người lao động cá nhân lẫn các doanh nghiệp theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những tác động chính của nó đối với nhân viên và doanh nghiệp.</strong>\n\nThứ nhất, căng thẳng nơi làm việc có thể dẫn đến nhiều tác động tiêu cực đối với nhân viên. <strong>Một tác động nghiêm trọng là</strong> <strong><em>căng thẳng nơi làm việc có thể gây ra nhiều vấn đề về sức khỏe thể chất cho nhân viên</em></strong>. Họ có thể bị đau đầu, gặp các vấn đề về giấc ngủ và mệt mỏi sau những ngày làm việc căng thẳng. <strong>Một hậu quả khác là</strong> <strong><em>căng thẳng nơi làm việc có thể khiến nhân viên khó cân bằng giữa công việc và cuộc sống cá nhân</em></strong>. Họ có thể phải làm thêm giờ và có ít thời gian hơn cho gia đình, bạn bè hoặc sở thích cá nhân. <strong>Một vấn đề nữa là</strong> <strong><em>căng thẳng có thể khiến nhân viên làm việc kém hiệu quả hơn</em></strong>. Họ có thể khó tập trung và mắc nhiều lỗi hơn khi hoàn thành nhiệm vụ.\n\nThứ hai, căng thẳng nơi làm việc cũng gây ra nhiều vấn đề nghiêm trọng cho các doanh nghiệp. <strong>Một tác động lớn là</strong> <strong><em>căng thẳng của nhân viên có thể làm giảm năng suất tổng thể của công ty</em></strong>. Khi nhân viên khó tập trung và làm việc chậm hơn, công ty có thể không hoàn thành nhiều nhiệm vụ như mong đợi. <strong>Một tác động tiêu cực khác là</strong> <strong><em>căng thẳng có thể khiến nhân viên nghỉ làm nhiều ngày hơn</em></strong>. Một số người có thể cần ở nhà vì họ cảm thấy kiệt sức hoặc gặp vấn đề sức khỏe. <strong>Một hậu quả nữa là</strong> <strong><em>căng thẳng nơi làm việc có thể khiến nhiều nhân viên rời bỏ công việc của mình</em></strong>. Họ có thể tìm kiếm những công việc khác có môi trường làm việc thoải mái và ít áp lực hơn.\n\nTóm lại, <strong>căng thẳng nơi làm việc</strong> có thể dẫn đến nhiều tác động tiêu cực cho cả nhân viên và doanh nghiệp. Những tác động này có thể gây hại cho sức khỏe người lao động và làm giảm thành công của doanh nghiệp. Vì vậy, điều quan trọng là cả người sử dụng lao động và nhân viên cần quan tâm hơn đến vấn đề này.\n\n<em>💡 Ghi chú đề đặc biệt: Đề đặc biệt – Phân tích ảnh hưởng lên 2 nhóm đối tượng (Employees & Companies): Thay vì chia 3 thân bài đơn lẻ như Dàn ý 5 (Chỉ ảnh hưởng), bài viết chia thành 2 đoạn thân bài rõ ràng: Thân bài 1 nêu tác động đối với nhân viên (3 ý × 1 luận cứ) và Thân bài 2 nêu tác động đối với doanh nghiệp (3 ý × 1 luận cứ); Mở bài và Kết bài được điều chỉnh nhẹ cho khớp cả 2 đối tượng.</em>",
+          "sample_b2": "In recent years, <strong>workplace stress</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individual workers and organizations. <strong>This essay will examine the main effects of workplace stress on employees and companies.</strong>\n\nFirst, workplace stress can have several negative effects on employees. <strong>One negative effect is that</strong> <strong><em>long-term workplace stress can damage employees' physical health</em></strong>. Constant work pressure can cause sleep problems and headaches, and it can leave employees feeling exhausted. If it is not managed properly, this condition may increase the risk of more serious health problems. <strong>Another serious impact is that</strong> <strong><em>excessive work pressure can disrupt employees' personal lives</em></strong>. When employees regularly work overtime, they may not have enough time to look after their families or take part in personal activities. This can cause conflicts in their relationships and reduce their quality of life.\n\nSecond, this situation can also create serious consequences for companies. <strong>One major effect is that</strong> <strong><em>workplace stress can lower a company's overall productivity</em></strong>. Stressed employees often struggle to stay focused and may need more time to complete their tasks. As a result, projects may be delayed, and the company may struggle to achieve its business goals. <strong>Another serious consequence is that</strong> <strong><em>a stressful working environment can increase employee turnover</em></strong>. When employees regularly face heavy pressure, they may look for better job opportunities at other companies. The company then has to spend more time and money recruiting and training new employees.\n\nIn conclusion, <strong>workplace stress</strong> can have several negative effects on both employees and companies. These consequences can harm personal well-being and weaken business performance and should not be overlooked. Understanding these impacts provides a clearer picture of the seriousness of this issue.",
+          "translation_b2": "Trong những năm gần đây, <strong>căng thẳng nơi làm việc</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả người lao động cá nhân và các tổ chức. <strong>Bài luận này sẽ phân tích những tác động chính của căng thẳng nơi làm việc đối với nhân viên và doanh nghiệp.</strong>\n\nThứ nhất, căng thẳng nơi làm việc có thể gây ra nhiều tác động tiêu cực cho nhân viên. <strong>Một tác động tiêu cực là</strong> <strong><em>căng thẳng kéo dài tại nơi làm việc có thể làm tổn hại sức khỏe thể chất của nhân viên</em></strong>. Áp lực công việc liên tục có thể gây ra các vấn đề về giấc ngủ và đau đầu, đồng thời khiến nhân viên kiệt sức. Nếu không được kiểm soát đúng cách, tình trạng này có thể làm tăng nguy cơ mắc các vấn đề sức khỏe nghiêm trọng hơn. <strong>Một tác động nghiêm trọng khác là</strong> <strong><em>áp lực công việc quá mức có thể làm xáo trộn cuộc sống cá nhân của nhân viên</em></strong>. Khi nhân viên thường xuyên làm thêm giờ, họ có thể không có đủ thời gian chăm sóc gia đình hoặc tham gia các hoạt động cá nhân. Điều này có thể gây ra xung đột trong các mối quan hệ và làm giảm chất lượng cuộc sống của họ.\n\nThứ hai, tình trạng này cũng có thể tạo ra những hậu quả nghiêm trọng cho doanh nghiệp. <strong>Một tác động lớn là</strong> <strong><em>căng thẳng nơi làm việc có thể làm giảm năng suất tổng thể của công ty</em></strong>. Nhân viên bị căng thẳng thường gặp khó khăn trong việc duy trì sự tập trung và có thể cần nhiều thời gian hơn để hoàn thành nhiệm vụ. Kết quả là các dự án có thể bị trì hoãn và công ty khó đạt được mục tiêu kinh doanh. <strong>Một hậu quả nghiêm trọng khác là</strong> <strong><em>môi trường làm việc căng thẳng có thể làm tăng tỷ lệ nhân viên nghỉ việc</em></strong>. Khi nhân viên thường xuyên đối mặt với áp lực nặng nề, họ có thể tìm kiếm cơ hội việc làm tốt hơn ở các công ty khác. Công ty khi đó phải tốn thêm thời gian và tiền bạc để tuyển dụng và đào tạo nhân viên mới.\n\nTóm lại, <strong>căng thẳng nơi làm việc</strong> có thể gây ra nhiều tác động tiêu cực đối với cả nhân viên và doanh nghiệp. Những hậu quả này có thể làm tổn hại sức khỏe cá nhân và suy yếu hiệu quả kinh doanh nên không thể bị xem nhẹ. Hiểu rõ những tác động này mang lại cái nhìn rõ ràng hơn về mức độ nghiêm trọng của vấn đề.\n\n<em>💡 Ghi chú đề đặc biệt: Đề đặc biệt – Phân tích ảnh hưởng lên 2 nhóm đối tượng (Employees & Companies): Thay vì chia 3 thân bài đơn lẻ như Dàn ý 5 (Chỉ ảnh hưởng), bài viết chia thành 2 đoạn thân bài phát triển sâu: Thân bài 1 nêu tác động đối với nhân viên (2 ý × 2 luận cứ) và Thân bài 2 nêu tác động đối với doanh nghiệp (2 ý × 2 luận cứ); Mở bài và Kết bài được điều chỉnh nhẹ cho khớp cả 2 đối tượng.</em>",
+          "reference_articles": [
+            {
+              "title": "Mental Health at Work: Key Facts and Impacts",
+              "source": "World Health Organization (WHO)",
+              "summary": "Explains how excessive workloads and stressful workplaces affect employees' physical and mental health as well as organizational productivity.",
+              "link": "https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work"
+            },
+            {
+              "title": "Workplace Stress: A Collective Challenge",
+              "source": "International Labour Organization (ILO)",
+              "summary": "Reviews the economic costs of work-related stress, including sick leave, staff turnover, and lower service quality.",
+              "link": "https://www.ilo.org/topics/safety-and-health-work"
+            },
+            {
+              "title": "Coping with Stress at Work",
+              "source": "American Psychological Association (APA)",
+              "summary": "Discusses how tight deadlines and high expectations disrupt work-life balance, concentration, and workplace relationships.",
+              "link": "https://www.apa.org/topics/healthy-workplaces/work-stress"
+            },
+            {
+              "title": "Work-Related Stress and Business Performance",
+              "source": "Health and Safety Executive (HSE)",
+              "summary": "Highlights how employee stress affects team cooperation, error rates, and overall company reputation.",
+              "link": "https://www.hse.gov.uk/stress/"
+            }
+          ]
+        }
       },
       {
         "id": 48,
