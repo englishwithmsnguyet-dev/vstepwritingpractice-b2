@@ -413,7 +413,7 @@ function switchCategory(catId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 và DẠNG LUẬN 02!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 và 03!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Dạng luận này tạm thời chưa mở cho lớp ${userClass}. Lớp hiện đã mở Dạng 01, 02 & 03!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1063,7 +1063,7 @@ function startPractice(catId, topicId) {
   const userName = sessionStorage.getItem('current_user_name') || '';
   if (typeof isCategoryAllowedForUser === 'function' && !isCategoryAllowedForUser(catId)) {
     if (userClass === 'B212') {
-      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 và DẠNG LUẬN 02!', 'warning');
+      showToast('🔒 Dạng luận này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 và 03!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài thuộc Dạng luận chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở DẠNG LUẬN 01, 02 & 03!`, 'warning');
     } else if (userClass === 'CB210') {
@@ -1082,7 +1082,7 @@ function startPractice(catId, topicId) {
 
   if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
     if (userClass === 'B212') {
-      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 và DẠNG LUẬN 02 (đủ 5 bước)!', 'warning');
+      showToast('🔒 Đề bài này tạm thời chưa mở cho lớp B212. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 và 03 (đủ 5 bước)!', 'warning');
     } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
       showToast(`🔒 Đề bài này tạm thời chưa mở cho lớp ${userClass}. Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 & 03 (đủ 5 bước)!`, 'warning');
     } else {
@@ -11100,9 +11100,9 @@ function isCategoryAllowedForUser(catId) {
     return true;
   }
 
-  // Class B212: Categories 1 & 2 are opened; Categories 3 & 4 are locked
+  // Class B212: Categories 1, 2 & 3 are opened; Category 4 is locked
   if (userClass === 'B212') {
-    return catId === 1 || catId === 2 || String(catId) === '1' || String(catId) === '2';
+    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
   }
 
   // Classes ONB103, 0NB103, CB211, CB213: ALL categories 1, 2, 3, 4 are opened
@@ -11134,10 +11134,10 @@ function isTopicAllowedForUser(catId, topicId, topic) {
   }
 
   // Class B212:
-  // - Categories 1 & 2 (TYPE 01 & TYPE 02): ALL topics are opened (full 5 steps)
-  // - Categories 3, 4: locked
+  // - Categories 1, 2 & 3 (TYPE 01, 02 & 03): ALL topics are opened (full 5 steps)
+  // - Category 4: locked
   if (userClass === 'B212') {
-    return catId === 1 || String(catId) === '1' || catId === 2 || String(catId) === '2';
+    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
   }
 
   // Classes ONB103, 0NB103, CB211, CB213:
@@ -11160,10 +11160,10 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
   }
 
   // Class B212:
-  // - Categories 1 & 2 (TYPE 01 & TYPE 02): ALL topics have ALL steps (1..5) unlocked!
-  // - Categories 3, 4: locked
+  // - Categories 1, 2 & 3 (TYPE 01, 02 & 03): ALL topics have ALL steps (1..5) unlocked!
+  // - Category 4: locked
   if (userClass === 'B212') {
-    return catId === 1 || String(catId) === '1' || catId === 2 || String(catId) === '2';
+    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
   }
 
   // Classes CB211, ONB103, 0NB103, CB213:
@@ -11194,7 +11194,7 @@ function updateClassAccessUI() {
       link.classList.add('is-locked');
       let lockMsg = 'Dạng luận này tạm thời chưa mở';
       if (isB212) {
-        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01 và DẠNG LUẬN 02)';
+        lockMsg = 'Dạng luận này tạm thời chưa mở cho lớp B212 (Hiện tại lớp đã mở toàn bộ DẠNG LUẬN 01, 02 và 03)';
       } else if (['ONB103', '0NB103', 'CB211', 'CB213'].includes(userClass)) {
         lockMsg = `Dạng luận này tạm thời chưa mở cho lớp ${userClass} (Hiện tại lớp đã mở DẠNG LUẬN 01, 02 & 03)`;
       } else if (isCB210) {
