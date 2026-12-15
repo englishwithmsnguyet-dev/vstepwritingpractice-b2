@@ -2939,7 +2939,9 @@ const ESSAY_DATA = [
             "en": "virtual classrooms and online study",
             "vi": "lớp học ảo và học tập trực tuyến"
           }
-        ]
+        ],
+        "context_vi": "Ngày nay, học trực tuyến đã trở nên ngày càng phổ biến ở nhiều quốc gia. Nhờ sự phát triển của công nghệ, học sinh và sinh viên có thể tham dự lớp học, xem bài giảng và nộp bài tập qua Internet mà không cần đến trường hay đại học. Một số người tin rằng học trực tuyến mang lại nhiều lợi ích, trong khi những người khác cho rằng hình thức này cũng có nhiều bất lợi.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc học trực tuyến. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "Studying abroad",
@@ -5686,7 +5688,9 @@ const ESSAY_DATA = [
             "en": "attending universities overseas",
             "vi": "theo học tại các trường đại học ở nước ngoài"
           }
-        ]
+        ],
+        "context_vi": "Ngày nay, du học đã trở thành một lựa chọn phổ biến của nhiều học sinh, sinh viên. Một số bạn tin rằng học tập ở nước ngoài mang lại cơ hội giáo dục tốt hơn và giúp trải nghiệm nền văn hóa mới. Tuy nhiên, những người khác cho rằng du học cũng đi kèm nhiều thách thức như chi phí sinh hoạt cao, nỗi nhớ nhà và khác biệt văn hóa.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc đi du học. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "The Internet",
@@ -5826,7 +5830,7 @@ const ESSAY_DATA = [
               "vi": "cập nhật thông tin"
             },
             {
-              "en": "broaden/widen/expand one's knowledge",
+              "en": "broaden one's knowledge",
               "vi": "mở rộng hiểu biết"
             },
             {
@@ -7875,7 +7879,7 @@ const ESSAY_DATA = [
                     "example_vi": "Nhờ đó, họ có thể cập nhật tin tức và mở rộng hiểu biết một cách hiệu quả hơn."
                   },
                   {
-                    "en": "broaden/widen/expand one's knowledge",
+                    "en": "broaden one's knowledge",
                     "vi": "mở rộng hiểu biết",
                     "type": "n.phr",
                     "level": "B2",
@@ -8425,7 +8429,9 @@ const ESSAY_DATA = [
             "en": "cyberspace and digital technology",
             "vi": "không gian mạng và công nghệ số"
           }
-        ]
+        ],
+        "context_vi": "Ngày nay, Internet đã trở thành một phần thiết yếu của đời sống hiện đại. Mọi người sử dụng Internet mỗi ngày để học tập, làm việc, giao tiếp, mua sắm và giải trí. Một số người tin rằng Internet mang lại nhiều lợi ích cho cá nhân và xã hội, trong khi những người khác cho rằng nó cũng có thể gây ra nhiều vấn đề.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của Internet. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "Homeschooling",
@@ -11084,7 +11090,9 @@ const ESSAY_DATA = [
             "en": "parent-led home instruction",
             "vi": "hướng dẫn học tập tại nhà do cha mẹ dẫn dắt"
           }
-        ]
+        ],
+        "context_vi": "Ngày nay, giáo dục tại nhà đã trở thành một lựa chọn của một số gia đình thay vì cho con đến trường truyền thống. Một số phụ huynh tin rằng học tại nhà giúp trẻ học tập trong môi trường linh hoạt và thoải mái hơn. Tuy nhiên, những người khác cho rằng giáo dục tại nhà cũng có thể gây ra nhiều vấn đề, đặc biệt là về kỹ năng xã hội và chất lượng học tập.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của giáo dục tại nhà. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "Public transport",
@@ -13632,7 +13640,9 @@ const ESSAY_DATA = [
             "en": "shared public transportation networks",
             "vi": "mạng lưới giao thông công cộng dùng chung"
           }
-        ]
+        ],
+        "context_vi": "Ngày nay, giao thông công cộng đóng vai trò quan trọng tại nhiều thành phố trên thế giới. Mọi người sử dụng xe buýt, tàu hỏa và tàu điện ngầm để đi làm, đi học và đến các địa điểm khác mỗi ngày. Một số người tin rằng giao thông công cộng mang lại nhiều lợi ích cho cá nhân và xã hội, trong khi những người khác cho rằng nó cũng có một số bất lợi.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của giao thông công cộng. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 6,
@@ -16496,7 +16506,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, làm việc tại nhà đã trở nên ngày càng phổ biến ở nhiều quốc gia. Nhờ sự phát triển của công nghệ, nhiều nhân viên có thể hoàn thành công việc, tham dự cuộc họp và trao đổi với đồng nghiệp mà không cần đến văn phòng mỗi ngày. Một số người tin rằng làm việc tại nhà mang lại nhiều lợi ích, trong khi những người khác cho rằng hình thức này cũng tạo ra nhiều thách thức.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc làm việc tại nhà. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 7,
@@ -19140,7 +19152,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, sống trong gia đình hạt nhân đã trở nên phổ biến ở nhiều quốc gia. Gia đình hạt nhân thường gồm cha mẹ và con cái, không có ông bà hoặc họ hàng khác sống chung một nhà. Một số người tin rằng kiểu gia đình này mang lại nhiều sự riêng tư và độc lập hơn, trong khi những người khác cho rằng nó cũng có thể tạo ra nhiều khó khăn trong đời sống hằng ngày.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc sống trong gia đình hạt nhân. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 8,
@@ -21616,7 +21630,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, sống trong gia đình nhiều thế hệ vẫn còn phổ biến ở nhiều nền văn hóa. Gia đình nhiều thế hệ thường gồm ông bà, cha mẹ, con cái và đôi khi có thêm họ hàng cùng sống chung một mái nhà. Một số người tin rằng kiểu gia đình này mang lại nhiều sự hỗ trợ và gắn kết hơn, trong khi những người khác cho rằng nó cũng có thể dẫn đến nhiều khó khăn trong sinh hoạt hằng ngày.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc sống trong gia đình nhiều thế hệ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 9,
@@ -24082,7 +24098,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, du lịch tâm linh đã trở nên ngày càng phổ biến ở nhiều quốc gia. Nhiều người đến thăm chùa, nhà thờ, đền đài và các địa điểm tôn giáo không chỉ để cầu nguyện mà còn để tìm hiểu lịch sử, văn hóa và truyền thống địa phương. Một số người tin rằng du lịch tâm linh mang lại nhiều lợi ích cho cá nhân và cộng đồng, trong khi những người khác cho rằng nó cũng có thể gây ra nhiều vấn đề.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của du lịch tâm linh. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 10,
@@ -28234,7 +28252,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, dịch máy đã được sử dụng rộng rãi ở nhiều quốc gia. Với sự hỗ trợ của các công cụ như Google Translate và các ứng dụng dịch thuật khác, mọi người có thể nhanh chóng dịch từ, câu và cả những văn bản dài sang nhiều ngôn ngữ khác nhau. Một số người tin rằng dịch máy mang lại nhiều lợi ích cho người học và người dùng ngoại ngữ, trong khi những người khác cho rằng nó cũng có nhiều hạn chế.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của dịch máy. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 12,
@@ -30572,7 +30592,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, thói quen xem tivi của trẻ em đã trở thành mối quan tâm chung của nhiều phụ huynh và giáo viên. Nhiều trẻ em dành nhiều thời gian xem hoạt hình, phim, trò chơi truyền hình hoặc chương trình trực tuyến mỗi ngày. Một số người tin rằng xem tivi mang lại một số lợi ích cho trẻ, trong khi những người khác cho rằng nó cũng có thể gây tác động tiêu cực đến sự phát triển của trẻ.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của thói quen xem tivi ở trẻ em. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 13,
@@ -32974,7 +32996,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, năng lượng xanh đã trở thành một giải pháp quan trọng cho các vấn đề môi trường tại nhiều quốc gia. Thay vì dùng nhiên liệu hóa thạch như than đá, dầu mỏ và khí đốt, nhiều chính phủ và doanh nghiệp đang đầu tư vào các nguồn năng lượng thay thế như điện mặt trời, điện gió và thủy điện. Một số người tin rằng năng lượng xanh mang lại nhiều lợi ích, trong khi những người khác cho rằng nó cũng có nhiều hạn chế.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của năng lượng xanh. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 14,
@@ -35606,7 +35630,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, sách giáo khoa vẫn được sử dụng rộng rãi tại các trường học và đại học trên khắp thế giới. Chúng cung cấp cho học sinh các bài học có hệ thống, bài tập hữu ích và kiến thức quan trọng cho nhiều môn học. Tuy nhiên, một số người cho rằng phụ thuộc quá nhiều vào sách giáo khoa có thể hạn chế sự sáng tạo của học sinh và khiến việc học kém linh hoạt.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc sử dụng sách giáo khoa trong giáo dục. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 15,
@@ -37428,7 +37454,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, việc sử dụng nhiều bộ sách giáo khoa trong giáo dục đã trở thành chủ đề thảo luận tại nhiều quốc gia. Thay vì chỉ dùng một bộ sách giáo khoa chính thức cho mỗi môn, nhà trường có thể cho phép giáo viên và học sinh lựa chọn từ nhiều bộ sách khác nhau. Một số người tin rằng cách tiếp cận này mang lại nhiều lợi ích cho việc dạy và học.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm của việc sử dụng nhiều bộ sách giáo khoa trong giáo dục. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 16,
@@ -39139,7 +39167,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, một số trường học được phép tự chọn sách giáo khoa ngoại ngữ thay vì dùng một bộ sách cố định cho mọi học sinh. Chính sách này trao cho nhà trường nhiều quyền chủ động hơn để lựa chọn tài liệu phù hợp với trình độ, mục tiêu học tập và điều kiện giảng dạy địa phương. Một số người tin rằng việc cho phép nhà trường tự chọn sách giáo khoa ngoại ngữ mang lại nhiều lợi ích cho giáo dục ngoại ngữ.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm của việc cho phép nhà trường tự chọn sách giáo khoa ngoại ngữ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 17,
@@ -41807,7 +41837,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, du lịch tại các cộng đồng địa phương đã trở nên ngày càng phổ biến ở nhiều nơi trên thế giới. Hoạt động này thu hút nhiều du khách và có thể mang lại nhiều lợi ích cho kinh tế và văn hóa địa phương. Tuy nhiên, một số người cho rằng sự tăng trưởng của du lịch cũng có thể gây ra nhiều tác động tiêu cực đến môi trường và lối sống truyền thống tại địa phương.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của du lịch đối với cộng đồng địa phương. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 18,
@@ -43456,7 +43488,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, đọc sách tranh được xem là một hoạt động quan trọng đối với trẻ em. Sách tranh kết hợp những câu chuyện đơn giản với hình minh họa nhiều màu sắc nên dễ thu hút sự chú ý và khiến việc đọc trở nên thú vị hơn. Một số người tin rằng đọc sách tranh mang lại nhiều lợi ích cho sự phát triển ngôn ngữ, trí tưởng tượng và thói quen đọc của trẻ.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm của việc đọc sách tranh. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 19,
@@ -46104,7 +46138,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, nhiều trẻ em dành nhiều thời gian chơi trò chơi máy tính và trò chơi điện tử. Các em thường chơi game trên điện thoại thông minh, máy tính bảng hoặc máy tính sau giờ học và vào cuối tuần. Một số người tin rằng chơi game có thể mang lại lợi ích nhất định cho trẻ, trong khi những người khác cho rằng nó cũng có thể gây nhiều vấn đề về sức khỏe, học tập và hành vi.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc trẻ em chơi trò chơi điện tử. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 20,
@@ -48688,7 +48724,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, việc nhảy việc đã trở nên ngày càng phổ biến, đặc biệt ở người lao động trẻ. Thay vì gắn bó lâu dài với một công ty, nhiều nhân viên thay đổi công việc thường xuyên để tìm mức lương tốt hơn, trải nghiệm mới hoặc môi trường làm việc phù hợp hơn. Một số người tin rằng nhảy việc mang lại nhiều lợi ích, trong khi những người khác cho rằng nó cũng có thể tạo ra nhiều vấn đề cho cả người lao động và doanh nghiệp.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc nhảy việc. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 21,
@@ -51276,7 +51314,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, thực phẩm công nghệ sinh học đã trở thành chủ đề thảo luận ở nhiều quốc gia. Nhờ sự phát triển của công nghệ sinh học, các nhà khoa học có thể tạo ra loại thực phẩm phát triển nhanh hơn, bảo quản lâu hơn hoặc chứa nhiều dinh dưỡng hơn. Một số người tin rằng thực phẩm công nghệ sinh học mang lại nhiều lợi ích cho nông nghiệp và người tiêu dùng, trong khi những người khác cho rằng nó cũng tiềm ẩn rủi ro cho sức khỏe và môi trường.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của thực phẩm công nghệ sinh học. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 22,
@@ -52921,7 +52961,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ngày nay, hoạt động phục vụ cộng đồng không lương đã trở thành một hoạt động quan trọng tại nhiều trường học và khu dân cư. Mọi người có thể tham gia nhiều hoạt động tình nguyện khác nhau như dọn vệ sinh nơi công cộng, giúp đỡ người cao tuổi, dạy học cho trẻ em nghèo hoặc hỗ trợ sự kiện từ thiện. Một số người tin rằng tham gia hoạt động cộng đồng không lương mang lại nhiều lợi ích cho cá nhân và xã hội.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm của hoạt động phục vụ cộng đồng không lương. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 23,
@@ -65975,8 +66017,8 @@ const ESSAY_DATA = [
                 "badge": "Liên kết câu",
                 "items": [
                   {
-                    "en": "on the one hand / on the other hand",
-                    "vi": "một mặt / mặt khác",
+                    "en": "on the one hand",
+                    "vi": "một mặt",
                     "type": "adv.phr",
                     "level": "B1",
                     "example_en": "On the one hand, fame brings money; on the other hand, it reduces privacy.",
@@ -66007,8 +66049,8 @@ const ESSAY_DATA = [
                     "example_vi": "Trước hết và quan trọng nhất, sự nổi tiếng mang lại cho các cá nhân sự công nhận rộng rãi."
                   },
                   {
-                    "en": "considerable advantages / noticeable drawbacks",
-                    "vi": "thuận lợi đáng kể / bất lợi rõ rệt",
+                    "en": "considerable advantages",
+                    "vi": "thuận lợi đáng kể",
                     "type": "n.phr",
                     "level": "B2",
                     "example_en": "While stardom offers considerable advantages, it also brings noticeable drawbacks.",
@@ -67192,8 +67234,8 @@ const ESSAY_DATA = [
               "example_vi": "Cám dỗ vật chất có thể đẩy họ vào việc đưa ra những quyết định cá nhân sai lầm."
             },
             {
-              "en": "on the one hand / on the other hand",
-              "vi": "một mặt / mặt khác",
+              "en": "on the one hand",
+              "vi": "một mặt",
               "type": "adv.phr",
               "level": "B1",
               "example_en": "On the one hand, fame brings money; on the other hand, it reduces privacy.",
@@ -67224,8 +67266,8 @@ const ESSAY_DATA = [
               "example_vi": "Trước hết và quan trọng nhất, sự nổi tiếng mang lại cho các cá nhân sự công nhận rộng rãi."
             },
             {
-              "en": "considerable advantages / noticeable drawbacks",
-              "vi": "thuận lợi đáng kể / bất lợi rõ rệt",
+              "en": "considerable advantages",
+              "vi": "thuận lợi đáng kể",
               "type": "n.phr",
               "level": "B2",
               "example_en": "While stardom offers considerable advantages, it also brings noticeable drawbacks.",
@@ -97441,7 +97483,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Trong nhịp sống hiện đại bận rộn, dịch vụ giao đồ ăn đã trở nên phổ biến tại nhiều thành phố. Mọi người có thể đặt bữa ăn từ nhà hàng qua ứng dụng di động hoặc trang web và nhận đồ ăn giao tận nhà, nơi làm việc hoặc trường học. Một số người tin rằng dịch vụ giao đồ ăn mang lại nhiều lợi ích, trong khi những người khác cho rằng nó cũng có thể gây ra nhiều vấn đề.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của dịch vụ giao đồ ăn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 43,
@@ -127308,7 +127352,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Trong các gia đình hiện đại, việc nhà không còn được xem là trách nhiệm của riêng một người. Nhiều gia đình khuyến khích cha mẹ và con cái cùng chia sẻ các công việc như nấu ăn, dọn dẹp, rửa bát và chăm sóc nhà cửa. Cách làm này được tin là tạo ra môi trường gia đình cân bằng và gắn kết hơn. Nhiều người cho rằng chia sẻ việc nhà giữa các thành viên mang lại những lợi ích quan trọng cho cả cá nhân và gia đình.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những lợi ích của việc chia sẻ việc nhà giữa các thành viên trong gia đình. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 62,
@@ -128905,7 +128951,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Học chơi một loại nhạc cụ là hoạt động phổ biến ở nhiều lứa tuổi. Các nhạc cụ như piano, guitar, violin và sáo được nhiều người theo học cho cả mục đích giáo dục lẫn giải trí. Bên cạnh niềm vui, chơi nhạc cụ được tin là góp phần vào sự phát triển cá nhân theo nhiều cách. Nhiều người cho rằng học chơi một nhạc cụ mang lại nhiều lợi ích quan trọng cho mỗi cá nhân.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận tầm quan trọng của việc học chơi một loại nhạc cụ. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 63,
@@ -156924,8 +156972,8 @@ const ESSAY_DATA = [
           "mindmap_img": "obesity_mindmap.jpg",
           "vocab": [
             {
-              "en": "unhealthy / unbalanced diet",
-              "vi": "chế độ ăn không lành mạnh / mất cân đối"
+              "en": "unbalanced diet",
+              "vi": "chế độ ăn mất cân bằng"
             },
             {
               "en": "fast food and fried dishes",
@@ -156936,8 +156984,8 @@ const ESSAY_DATA = [
               "vi": "dư thừa đường, chất béo và calo"
             },
             {
-              "en": "sedentary / inactive lifestyle",
-              "vi": "lối sống ít vận động / ngồi nhiều"
+              "en": "inactive lifestyle",
+              "vi": "lối sống ít vận động"
             },
             {
               "en": "sit in front of screens for hours",
@@ -156952,16 +157000,16 @@ const ESSAY_DATA = [
               "vi": "tích tụ mỡ thừa"
             },
             {
-              "en": "unhealthy / unscientific daily routine",
-              "vi": "thói quen sinh hoạt thiếu khoa học"
+              "en": "unhealthy daily routine",
+              "vi": "thói quen sinh hoạt thiếu lành mạnh"
             },
             {
               "en": "eat in a hurry",
               "vi": "ăn uống vội vàng"
             },
             {
-              "en": "eat / snack late at night",
-              "vi": "hay ăn khuya / ăn vặt vào ban đêm"
+              "en": "snack late at night",
+              "vi": "ăn vặt vào ban đêm"
             },
             {
               "en": "stay up late and get insufficient sleep",
@@ -156992,12 +157040,12 @@ const ESSAY_DATA = [
               "vi": "nhận biết thực phẩm giàu calo"
             },
             {
-              "en": "gain weight easily / rapidly",
-              "vi": "tăng cân dễ dàng / nhanh chóng"
+              "en": "gain weight rapidly",
+              "vi": "tăng cân nhanh chóng"
             },
             {
-              "en": "follow / adopt a balanced and healthy diet",
-              "vi": "ăn uống cân bằng và lành mạnh"
+              "en": "adopt a balanced and healthy diet",
+              "vi": "duy trì chế độ ăn cân bằng và lành mạnh"
             },
             {
               "en": "green vegetables and fresh fruit",
@@ -159953,10 +160001,10 @@ const ESSAY_DATA = [
                 "badge": "Thân bài 1 (Body 1)",
                 "items": [
                   {
-                    "en": "unhealthy / unbalanced diet",
+                    "en": "unbalanced diet",
                     "type": "n.phr",
                     "level": "B1, B2",
-                    "vi": "chế độ ăn không lành mạnh / mất cân đối",
+                    "vi": "chế độ ăn mất cân bằng",
                     "example_en": "Many young people gain weight because they follow an unhealthy diet.",
                     "example_vi": "Nhiều người trẻ tăng cân vì họ theo đuổi một chế độ ăn không lành mạnh."
                   },
@@ -159977,10 +160025,10 @@ const ESSAY_DATA = [
                     "example_vi": "Đồ ăn vặt chế biến sẵn chứa dư thừa đường, chất béo và calo."
                   },
                   {
-                    "en": "sedentary / inactive lifestyle",
+                    "en": "inactive lifestyle",
                     "type": "n.phr",
                     "level": "B1, B2",
-                    "vi": "lối sống ít vận động / ngồi nhiều",
+                    "vi": "lối sống ít vận động",
                     "example_en": "An inactive lifestyle is a major cause of obesity among young people.",
                     "example_vi": "Lối sống ít vận động là nguyên nhân chính gây béo phì ở giới trẻ."
                   },
@@ -160009,10 +160057,10 @@ const ESSAY_DATA = [
                     "example_vi": "Tiêu hao năng lượng thấp khiến cơ thể dần tích tụ mỡ thừa."
                   },
                   {
-                    "en": "unhealthy / unscientific daily routine",
+                    "en": "unhealthy daily routine",
                     "type": "n.phr",
                     "level": "B1, B2",
-                    "vi": "thói quen sinh hoạt thiếu khoa học",
+                    "vi": "thói quen sinh hoạt thiếu lành mạnh",
                     "example_en": "An unscientific daily routine seriously affects weight control.",
                     "example_vi": "Thói quen sinh hoạt thiếu khoa học ảnh hưởng nghiêm trọng đến việc kiểm soát cân nặng."
                   },
@@ -160025,10 +160073,10 @@ const ESSAY_DATA = [
                     "example_vi": "Học sinh bận rộn thường ăn uống vội vàng và nhai không kỹ."
                   },
                   {
-                    "en": "eat / snack late at night",
+                    "en": "snack late at night",
                     "type": "v.phr",
                     "level": "B1, B2",
-                    "vi": "hay ăn khuya / ăn vặt vào ban đêm",
+                    "vi": "ăn vặt vào ban đêm",
                     "example_en": "Eating late at night right before bed easily causes weight gain.",
                     "example_vi": "Ăn khuya ngay trước khi đi ngủ rất dễ gây tăng cân."
                   },
@@ -160089,10 +160137,10 @@ const ESSAY_DATA = [
                     "example_vi": "Người tiêu dùng thường khó nhận biết thực phẩm giàu calo chứa nhiều đường ẩn."
                   },
                   {
-                    "en": "gain weight easily / rapidly",
+                    "en": "gain weight rapidly",
                     "type": "v.phr",
                     "level": "B1, B2",
-                    "vi": "tăng cân dễ dàng / nhanh chóng",
+                    "vi": "tăng cân nhanh chóng",
                     "example_en": "Eating too much fat and exercising little makes people gain weight rapidly.",
                     "example_vi": "Ăn quá nhiều chất béo và ít vận động khiến mọi người tăng cân nhanh chóng."
                   }
@@ -160105,10 +160153,10 @@ const ESSAY_DATA = [
                 "badge": "Thân bài 2 (Body 2)",
                 "items": [
                   {
-                    "en": "follow / adopt a balanced and healthy diet",
+                    "en": "adopt a balanced and healthy diet",
                     "type": "v.phr",
                     "level": "B1, B2",
-                    "vi": "ăn uống cân bằng và lành mạnh",
+                    "vi": "duy trì chế độ ăn cân bằng và lành mạnh",
                     "example_en": "One effective solution is to adopt a balanced and healthy diet.",
                     "example_vi": "Một giải pháp hiệu quả là xây dựng chế độ ăn uống cân bằng và lành mạnh."
                   },
@@ -173956,11 +174004,11 @@ const ESSAY_DATA = [
           "mindmap_img": "single_parent_families_mindmap.jpg",
           "vocab": [
             {
-              "en": "rising / increasing divorce rate",
+              "en": "rising divorce rate",
               "vi": "tỷ lệ ly hôn ngày càng tăng"
             },
             {
-              "en": "prolonged / long-term conflicts",
+              "en": "long-term conflicts",
               "vi": "mâu thuẫn kéo dài"
             },
             {
@@ -173980,8 +174028,8 @@ const ESSAY_DATA = [
               "vi": "có thai khi chưa kết hôn"
             },
             {
-              "en": "participate in child-rearing / raising the child",
-              "vi": "tham gia vào việc nuôi con"
+              "en": "participate in raising children",
+              "vi": "tham gia nuôi dạy con cái"
             },
             {
               "en": "changing views on marriage",
@@ -174024,16 +174072,16 @@ const ESSAY_DATA = [
               "vi": "trụ cột kinh tế duy nhất"
             },
             {
-              "en": "unstable income / financial hardship",
-              "vi": "thu nhập không ổn định / khó khăn tài chính"
+              "en": "financial hardship",
+              "vi": "khó khăn tài chính"
             },
             {
               "en": "suffer from heavy mental pressure",
               "vi": "chịu áp lực tinh thần nặng nề"
             },
             {
-              "en": "balance / juggle work, housework, and childcare",
-              "vi": "cân bằng công việc, việc nhà và nuôi con"
+              "en": "balance work, housework, and childcare",
+              "vi": "cân bằng công việc, việc nhà và chăm con"
             },
             {
               "en": "chronic fatigue, stress, and burnout",
@@ -174064,8 +174112,8 @@ const ESSAY_DATA = [
               "vi": "cạnh tranh tại nơi làm việc"
             },
             {
-              "en": "fewer family responsibilities / obligations",
-              "vi": "ít trách nhiệm / nghĩa vụ gia đình hơn"
+              "en": "fewer family responsibilities",
+              "vi": "ít trách nhiệm gia đình hơn"
             }
           ],
           "key_vocab_notes": [
@@ -176353,7 +176401,7 @@ const ESSAY_DATA = [
                 "badge": "Thân bài 1 (Body 1)",
                 "items": [
                   {
-                    "en": "rising / increasing divorce rate",
+                    "en": "rising divorce rate",
                     "type": "n.phr",
                     "level": "B1, B2",
                     "vi": "tỷ lệ ly hôn ngày càng tăng",
@@ -176361,7 +176409,7 @@ const ESSAY_DATA = [
                     "example_vi": "Một nguyên nhân hàng đầu đứng sau xu hướng này là tỷ lệ ly hôn ngày càng tăng."
                   },
                   {
-                    "en": "prolonged / long-term conflicts",
+                    "en": "long-term conflicts",
                     "type": "n.phr",
                     "level": "B1, B2",
                     "vi": "mâu thuẫn kéo dài",
@@ -176401,10 +176449,10 @@ const ESSAY_DATA = [
                     "example_vi": "Một số phụ nữ có thai khi chưa kết hôn hoặc khi chưa sẵn sàng."
                   },
                   {
-                    "en": "participate in child-rearing / raising the child",
+                    "en": "participate in raising children",
                     "type": "v.phr",
                     "level": "B1, B2",
-                    "vi": "tham gia vào việc nuôi con",
+                    "vi": "tham gia nuôi dạy con cái",
                     "example_en": "When the father does not participate in child-rearing, the mother raises the child alone.",
                     "example_vi": "Khi người cha không tham gia nuôi con, người mẹ phải một mình nuôi dạy con."
                   },
@@ -176497,10 +176545,10 @@ const ESSAY_DATA = [
                     "example_vi": "Làm trụ cột kinh tế duy nhất khiến gia đình ít có khoản dự phòng cho chi tiêu phát sinh."
                   },
                   {
-                    "en": "unstable income / financial hardship",
+                    "en": "financial hardship",
                     "type": "n.phr",
                     "level": "B1, B2",
-                    "vi": "thu nhập không ổn định / khó khăn tài chính",
+                    "vi": "khó khăn tài chính",
                     "example_en": "If their income is unstable, the family can easily fall into financial hardship.",
                     "example_vi": "Nếu thu nhập không ổn định, gia đình rất dễ rơi vào khó khăn tài chính."
                   },
@@ -176513,10 +176561,10 @@ const ESSAY_DATA = [
                     "example_vi": "Bên cạnh nỗi lo tiền bạc, cha mẹ đơn thân còn chịu áp lực tinh thần nặng nề."
                   },
                   {
-                    "en": "balance / juggle work, housework, and childcare",
+                    "en": "balance work, housework, and childcare",
                     "type": "v.phr",
                     "level": "B1, B2",
-                    "vi": "cân bằng công việc, việc nhà và nuôi con",
+                    "vi": "cân bằng công việc, việc nhà và chăm con",
                     "example_en": "Single parents must balance work, housework, and childcare every single day.",
                     "example_vi": "Cha mẹ đơn thân phải cân bằng công việc, việc nhà và nuôi con mỗi ngày."
                   },
@@ -176577,10 +176625,10 @@ const ESSAY_DATA = [
                     "example_vi": "Họ thường thấy khó cạnh tranh tại nơi làm việc với đồng nghiệp có ít trách nhiệm gia đình hơn."
                   },
                   {
-                    "en": "fewer family responsibilities / obligations",
+                    "en": "fewer family responsibilities",
                     "type": "n.phr",
                     "level": "B1, B2",
-                    "vi": "ít trách nhiệm / nghĩa vụ gia đình hơn",
+                    "vi": "ít trách nhiệm gia đình hơn",
                     "example_en": "Employees with fewer family responsibilities can easily accept extra projects.",
                     "example_vi": "Những nhân viên có ít trách nhiệm gia đình hơn có thể dễ dàng nhận thêm dự án."
                   }
@@ -383870,7 +383918,7 @@ const ESSAY_DATA = [
               "vi": "liên kết A với B"
             },
             {
-              "en": "be/become interested in + N/Ving",
+              "en": "become interested in",
               "vi": "hứng thú với"
             },
             {
@@ -383970,8 +384018,8 @@ const ESSAY_DATA = [
               "vi": "công cụ hiệu quả"
             },
             {
-              "en": "play an important role in + N/Ving",
-              "vi": "đóng vai trò quan trọng trong việc"
+              "en": "play an important role in",
+              "vi": "đóng vai trò quan trọng trong"
             },
             {
               "en": "connect A with B",
@@ -384565,7 +384613,7 @@ const ESSAY_DATA = [
                     "example_vi": "Mọi người nên cân nhắc thành tích học tập."
                   },
                   {
-                    "en": "be/become interested in + N/Ving",
+                    "en": "become interested in",
                     "vi": "hứng thú với",
                     "type": "v.phr",
                     "level": "B1",
@@ -384813,8 +384861,8 @@ const ESSAY_DATA = [
                     "example_vi": "Sách tranh đóng vai trò quan trọng trong việc phát triển kỹ năng đọc và học tập của trẻ em."
                   },
                   {
-                    "en": "play an important role in + N/Ving",
-                    "vi": "đóng vai trò quan trọng trong việc",
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong",
                     "type": "v.phr",
                     "level": "B2",
                     "example_en": "Picture books play an important role in developing children's reading and learning abilities.",
@@ -384941,8 +384989,8 @@ const ESSAY_DATA = [
                     "example_vi": "Mọi người nên cân nhắc niềm yêu thích đọc sách."
                   },
                   {
-                    "en": "play an important role in + N/Ving",
-                    "vi": "đóng vai trò quan trọng trong việc",
+                    "en": "play an important role in",
+                    "vi": "đóng vai trò quan trọng trong",
                     "type": "v.phr",
                     "level": "B2",
                     "example_en": "People should consider play an important role in + N/Ving.",
@@ -385159,7 +385207,9 @@ const ESSAY_DATA = [
             ]
           }
         },
-        "id": 1
+        "id": 1,
+        "context_vi": "Đọc sách đóng vai trò quan trọng đối với sự phát triển của trẻ em, và sách tranh là một trong những tài liệu đọc phổ biến nhất dành cho trẻ nhỏ. Một số người tin rằng trẻ em nên đọc sách tranh vì chúng dễ hiểu và thú vị hơn. Tuy nhiên, những người khác cho rằng sách tranh có thể ảnh hưởng tiêu cực đến trí tưởng tượng của trẻ, tương tự như việc xem tivi.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "title_en": "The school curriculum should be decided by the government or by teachers?",
@@ -385271,8 +385321,8 @@ const ESSAY_DATA = [
               "vi": "cho phép ai làm gì"
             },
             {
-              "en": "contribute to + N/Ving",
-              "vi": "góp phần vào việc"
+              "en": "contribute to",
+              "vi": "góp phần vào"
             },
             {
               "en": "have greater control over",
@@ -385896,8 +385946,8 @@ const ESSAY_DATA = [
                     "example_vi": "Chương trình học nên được quyết định bởi chính phủ để đảm bảo chất lượng và tính thống nhất của hệ thống giáo dục."
                   },
                   {
-                    "en": "contribute to + N/Ving",
-                    "vi": "góp phần vào việc",
+                    "en": "contribute to",
+                    "vi": "góp phần vào",
                     "type": "v.phr",
                     "level": "B2",
                     "example_en": "The school curriculum should be determined by the government to ensure educational quality and consistency.",
@@ -386008,8 +386058,8 @@ const ESSAY_DATA = [
                     "example_vi": "Mọi người nên cân nhắc chất lượng giáo dục trên toàn quốc."
                   },
                   {
-                    "en": "contribute to + N/Ving",
-                    "vi": "góp phần vào việc",
+                    "en": "contribute to",
+                    "vi": "góp phần vào",
                     "type": "v.phr",
                     "level": "B2",
                     "example_en": "People should consider contribute to + N/Ving.",
@@ -386162,7 +386212,9 @@ const ESSAY_DATA = [
             ]
           }
         },
-        "id": 2
+        "id": 2,
+        "context_vi": "Giáo dục đóng vai trò then chốt trong việc hình thành kiến thức, kỹ năng và cơ hội tương lai của học sinh. Một vấn đề quan trọng trong giáo dục là ai nên chịu trách nhiệm quyết định chương trình học ở trường. Một số người tin rằng chính phủ hoặc cơ quan giáo dục trung ương nên quyết định chương trình học để đảm bảo tính thống nhất và cơ hội giáo dục bình đẳng cho mọi học sinh. Những người khác cho rằng giáo viên nên có quyền quyết định nội dung giảng dạy vì họ hiểu rõ hơn sở thích, năng lực và nhu cầu học tập của học sinh.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 3,
@@ -390311,7 +390363,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Ở nhiều xã hội, hôn nhân được xem là một trong những quyết định quan trọng nhất trong cuộc đời mỗi người. Trong khi một số người tin rằng hôn nhân sắp đặt ổn định và có lợi hơn vì có sự tham gia của gia đình trong quá trình lựa chọn, những người khác lại cho rằng mỗi người nên tự do lựa chọn bạn đời dựa trên tình yêu và quyết định cá nhân.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Đưa ra lý do và các ví dụ phù hợp từ kiến thức hoặc trải nghiệm của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 7,
@@ -392316,7 +392370,9 @@ const ESSAY_DATA = [
           },
           "sample_b2": "In recent years, <strong>whether families should follow traditional gender roles or share housework equally</strong> has become a subject of considerable debate. Some people believe that <strong>traditional family roles help a household run effectively</strong>, while others argue that <strong>men and women should share household responsibilities equally</strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\n<strong>On the one hand, it is argued that <em>a clear division of traditional family roles can help a household function effectively</em>.</strong> First of all, the father can focus fully on his career and provide a stable source of income for the whole family. Meanwhile, the mother can devote more time to caring for the children and managing daily routines at home. This arrangement can be particularly useful when a family has young children in need of regular care and supervision. Moreover, each parent can focus on specific responsibilities instead of trying to balance too many duties at the same time. For example, a mother at home can prepare nutritious meals, look after young children, and keep the house tidy during the day. Therefore, supporters believe that this model creates stability and clear roles within the family.\n\n<strong>On the other hand, it is believed that <em>family responsibilities should be shared according to abilities and schedules rather than gender</em>.</strong> In modern society, both men and women participate actively in the workforce, so expecting only one person to handle all housework creates unfairness. Sharing daily chores can significantly reduce stress and prevent one partner from feeling exhausted after work. In addition, both parents gain valuable opportunities to become directly involved in raising and guiding their children. For example, a couple can take turns cooking dinner, cleaning the house, and driving their children to school each week. This cooperative approach also teaches children that housework is a shared duty among all family members. Consequently, sharing responsibilities promotes fairness and strengthens cooperation within the home.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>I personally believe that men and women should share housework and childcare equally because modern couples often work full-time and need mutual support to build a happy family</em></strong>. Therefore, people should carefully consider both perspectives before forming a final opinion.",
           "translation_b2": "Trong những năm gần đây, <strong>việc các gia đình nên giữ vai trò giới truyền thống hay chia sẻ công việc nhà bình đẳng</strong> đã trở thành một chủ đề gây nhiều tranh luận. Một số người tin rằng <strong>vai trò gia đình truyền thống giúp gia đình vận hành hiệu quả</strong>, trong khi những người khác lại cho rằng <strong>nam giới và nữ giới nên chia sẻ trách nhiệm việc nhà bình đẳng</strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>sự phân chia rõ ràng theo vai trò gia đình truyền thống có thể giúp gia đình vận hành hiệu quả</em>.</strong> Trước hết, người cha có thể tập trung hoàn toàn vào sự nghiệp và mang lại nguồn thu nhập ổn định cho cả gia đình. Trong khi đó, người mẹ có thể dành nhiều thời gian hơn để chăm sóc con cái và quản lý sinh hoạt hằng ngày tại nhà. Sự sắp xếp này đặc biệt hữu ích khi gia đình có con nhỏ cần được chăm sóc và trông nom thường xuyên. Hơn nữa, mỗi người có thể tập trung vào những trách nhiệm cụ thể thay vì phải cân bằng quá nhiều việc cùng lúc. Ví dụ, người mẹ ở nhà có thể chuẩn bị bữa ăn đủ dinh dưỡng, chăm sóc con nhỏ và giữ nhà cửa gọn gàng trong ngày. Vì vậy, những người ủng hộ tin rằng mô hình này tạo ra sự ổn định và phân công rõ ràng trong gia đình.\n\n<strong>Mặt khác, nhiều người tin rằng <em>trách nhiệm gia đình nên được chia sẻ dựa trên khả năng và lịch trình thay vì giới tính</em>.</strong> Trong xã hội hiện đại, cả nam giới và nữ giới đều tham gia tích cực vào lực lượng lao động, nên việc chỉ kỳ vọng một người gánh toàn bộ việc nhà tạo ra sự bất công. Chia sẻ công việc hằng ngày giúp giảm đáng kể căng thẳng và tránh việc một người bị kiệt sức sau giờ làm. Ngoài ra, cả cha và mẹ đều có cơ hội quý giá để trực tiếp tham gia nuôi dạy và định hướng con cái. Chẳng hạn, hai vợ chồng có thể thay phiên nhau nấu bữa tối, dọn dẹp nhà cửa và đưa đón con đi học mỗi tuần. Cách tiếp cận hợp tác này cũng dạy trẻ rằng việc nhà là trách nhiệm chung của mọi thành viên. Do đó, chia sẻ trách nhiệm thúc đẩy sự công bằng và tăng cường gắn kết trong gia đình.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những lập luận hợp lý. Tuy nhiên, <strong><em>cá nhân tôi tin rằng nam giới và nữ giới nên chia sẻ công việc nhà và chăm sóc con cái bình đẳng vì các cặp vợ chồng hiện đại thường đều đi làm toàn thời gian và cần sự hỗ trợ lẫn nhau để xây dựng gia đình hạnh phúc</em></strong>. Vì vậy, mọi người nên cân nhắc kỹ lưỡng cả hai góc nhìn trước khi đưa ra ý kiến cuối cùng."
-        }
+        },
+        "context_vi": "Vai trò trong gia đình đã thay đổi đáng kể ở nhiều xã hội trong vài thập kỷ qua. Trong khi một số người tin rằng mô hình gia đình truyền thống — trong đó người cha kiếm tiền còn người mẹ ở nhà chăm lo gia đình — là cách sắp xếp hiệu quả nhất, những người khác cho rằng nam giới và phụ nữ nên chia sẻ công việc gia đình bình đẳng không phân biệt giới tính. Vấn đề này vẫn đang được tranh luận sôi nổi trong xã hội hiện đại.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 9,
@@ -395408,7 +395464,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Trí tuệ nhân tạo (AI) ngày càng trở nên phổ biến trong nhiều lĩnh vực của đời sống như giáo dục, y tế, kinh doanh, giao thông và giải trí. Khi công nghệ AI tiếp tục phát triển, mọi người có nhiều quan điểm khác nhau về tác động của nó đối với xã hội. Một số người tin rằng AI nâng cao hiệu suất, hỗ trợ ra quyết định và giúp cuộc sống hằng ngày thuận tiện hơn. Những người khác cho rằng AI có thể dẫn đến mất việc làm, tăng sự phụ thuộc vào công nghệ và đặt ra những lo ngại quan trọng về đạo đức.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 12,
@@ -396645,7 +396703,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Hút thuốc nơi công cộng vẫn là một vấn đề gây tranh cãi tại nhiều quốc gia. Dù hút thuốc là lựa chọn cá nhân, hành vi này cũng có thể ảnh hưởng đến những người xung quanh qua khói thuốc thụ động. Khi chính phủ và cộng đồng nỗ lực cải thiện sức khỏe cộng đồng, nhiều ý kiến khác nhau đã nảy sinh xoay quanh việc có nên cho phép hút thuốc ở khu vực công cộng hay không. Một số người tin rằng nên cấm hút thuốc nơi công cộng để bảo vệ sức khỏe cộng đồng, trong khi những người khác cho rằng lệnh cấm hạn chế tự do cá nhân và ảnh hưởng tiêu cực đến một số hoạt động kinh doanh.",
+        "prompt_vi": "Hút thuốc nơi công cộng vẫn là chủ đề gây tranh cãi trong xã hội hiện đại. Một số người tin rằng nên cấm hút thuốc nơi công cộng, trong khi những người khác cho rằng nên cho phép. Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 13,
@@ -397910,7 +397970,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Hút thuốc nơi công cộng từ lâu đã trở thành chủ đề tranh luận ở nhiều xã hội. Một số người hút thuốc tin rằng hút thuốc là lựa chọn cá nhân và mỗi người cần có quyền tự do hút thuốc ở bất cứ đâu họ muốn. Những người khác cho rằng cần hạn chế hoặc cấm hút thuốc nơi công cộng vì khói thuốc thụ động có thể gây hại cho người không hút thuốc, đặc biệt là trẻ em và các nhóm dễ bị tổn thương. Do đó, nhiều chính phủ đã ban hành quy định nhằm cân bằng giữa quyền cá nhân và sức khỏe cộng đồng.",
+        "prompt_vi": "Hút thuốc nơi công cộng đã trở thành chủ đề gây tranh cãi trong xã hội hiện đại. Một số người tin rằng đây là vấn đề tự do cá nhân, trong khi những người khác cho rằng đây là mối lo ngại nghiêm trọng về sức khỏe cộng đồng. Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 14,
@@ -398785,7 +398847,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Tình bạn là một trong những mối quan hệ quan trọng nhất trong cuộc đời và có tác động lớn đến hạnh phúc cũng như tinh thần của mỗi người. Một số người tin rằng tình bạn là vô giá vì nó mang lại sự sẻ chia tinh thần, tình đồng hành và cảm giác gắn kết trong cả lúc vui lẫn lúc khó khăn. Những người khác lại cho rằng tình bạn thường thiếu bền vững vì hoàn cảnh, mục tiêu và ưu tiên của con người thay đổi khi trưởng thành, khiến mối quan hệ phai nhạt hoặc chấm dứt.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 15,
@@ -399660,7 +399724,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Tình bạn là một phần quan trọng trong cuộc sống con người và có thể ảnh hưởng sâu sắc đến hạnh phúc cũng như sức khỏe tinh thần. Một số người tin rằng tình bạn thực sự là sự gắn bó suốt đời và những người bạn chân thành là vô giá vì họ mang lại niềm tin, sự ủng hộ tinh thần và đồng hành ý nghĩa trong suốt cuộc đời. Những người khác cho rằng tình bạn thường chỉ là mối quan hệ tạm thời kéo dài khi mọi người còn chung sở thích, mục tiêu hoặc nhu cầu, và có thể dần phai nhạt khi hoàn cảnh thay đổi.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 16,
@@ -400150,7 +400216,9 @@ const ESSAY_DATA = [
           },
           "sample_b2": "In recent years, <strong>whether people should eat at restaurants or cook meals at home</strong> has become a subject of considerable debate. Some people believe that <strong>eating at restaurants is a more convenient choice in modern life</strong>, while others argue that <strong>preparing food at home provides greater long-term benefits</strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\n<strong>On the one hand, it is argued that <em>eating at restaurants better meets the need for convenience in modern life</em>.</strong> First of all, busy people do not have to spend hours buying ingredients, cooking meals, and washing dishes afterwards. This advantage is especially helpful for workers with long shifts and students with heavy study schedules. In addition, restaurants offer a wide variety of dishes from different cultures, so customers can enjoy diverse flavours without learning complex recipes. For example, an office worker can visit a local restaurant after a tiring day and enjoy a warm meal right away. Eating out also gives friends, relatives, and colleagues comfortable spaces to meet and socialize. Therefore, for individuals with busy lifestyles, dining at restaurants is a practical and enjoyable option.\n\n<strong>On the other hand, it is believed that <em>preparing food at home brings greater long-term benefits for health, finances, and family life</em>.</strong> When cooking at home, people can choose fresh ingredients and carefully control the amount of oil, salt, and sugar in each dish. As a result, they can maintain a balanced diet and lower the risk of weight gain and diet-related illnesses. Home cooking also reduces daily food expenses, so families can save a considerable amount of money for education or healthcare. For example, a family can buy fresh groceries and prepare dinner together for much less than the cost of restaurant meals. Moreover, cooking and eating together at home give family members regular time to talk and share their daily experiences. Consequently, home-cooked meals support both physical health and stronger family bonds.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>I personally believe that people should eat home-cooked meals on most days and visit restaurants occasionally because cooking at home is healthier, cheaper, and better for family relationships</em></strong>. Therefore, people should carefully consider both perspectives before forming a final opinion.",
           "translation_b2": "Trong những năm gần đây, <strong>việc mọi người nên ăn ở nhà hàng hay tự nấu ăn tại nhà</strong> đã trở thành một chủ đề gây nhiều tranh luận. Một số người tin rằng <strong>ăn tại nhà hàng là lựa chọn tiện lợi hơn trong cuộc sống hiện đại</strong>, trong khi những người khác lại cho rằng <strong>tự chuẩn bị bữa ăn tại nhà mang lại nhiều lợi ích lâu dài hơn</strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>ăn ở nhà hàng đáp ứng tốt hơn nhu cầu tiện lợi trong cuộc sống hiện đại</em>.</strong> Trước hết, những người bận rộn không cần tốn nhiều giờ để mua nguyên liệu, nấu nướng và rửa bát đĩa sau bữa ăn. Lợi thế này đặc biệt hữu ích với người đi làm theo ca dài và sinh viên có lịch học dày đặc. Ngoài ra, nhà hàng cung cấp rất nhiều món ăn từ các nền ẩm thực khác nhau, nên thực khách có thể thưởng thức hương vị đa dạng mà không cần học những công thức phức tạp. Chẳng hạn, một nhân viên văn phòng có thể ghé nhà hàng sau một ngày mệt mỏi và dùng bữa nóng ngay lập tức. Ăn ngoài cũng mang lại cho bạn bè, người thân và đồng nghiệp không gian thoải mái để gặp gỡ và trò chuyện. Vì vậy, với những người có lối sống bận rộn, ăn tại nhà hàng là lựa chọn thiết thực và thú vị.\n\n<strong>Mặt khác, nhiều người tin rằng <em>tự nấu ăn tại nhà mang lại nhiều lợi ích lâu dài hơn cho sức khỏe, tài chính và đời sống gia đình</em>.</strong> Khi nấu ăn tại nhà, mọi người có thể chọn nguyên liệu tươi sạch và kiểm soát kỹ lượng dầu mỡ, muối và đường trong từng món ăn. Nhờ vậy, họ có thể duy trì chế độ ăn cân bằng và giảm nguy cơ tăng cân cũng như các bệnh liên quan đến ăn uống. Nấu ăn tại nhà cũng giúp giảm chi phí ăn uống hằng ngày, nên các gia đình có thể tiết kiệm khoản tiền đáng kể cho giáo dục hoặc y tế. Ví dụ, một gia đình có thể mua thực phẩm tươi và cùng nấu bữa tối với chi phí thấp hơn nhiều so với ăn ở nhà hàng. Hơn nữa, cùng nhau nấu nướng và dùng bữa tại nhà giúp các thành viên có thời gian đều đặn để trò chuyện và chia sẻ chuyện hằng ngày. Do đó, bữa ăn tự nấu vừa tốt cho sức khỏe thể chất vừa gắn kết tình cảm gia đình.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những lập luận hợp lý. Tuy nhiên, <strong><em>cá nhân tôi tin rằng mọi người nên ăn cơm nhà vào hầu hết các ngày và thỉnh thoảng mới ra nhà hàng vì nấu ăn tại nhà lành mạnh hơn, tiết kiệm hơn và tốt cho tình cảm gia đình hơn</em></strong>. Vì vậy, mọi người nên cân nhắc kỹ lưỡng cả hai góc nhìn trước khi đưa ra ý kiến cuối cùng."
-        }
+        },
+        "context_vi": "Thói quen ăn uống đã thay đổi đáng kể trong xã hội hiện đại khi nhiều người cân nhắc giữa việc ăn tại nhà hàng và tự nấu ăn ở nhà. Một số người tin rằng ăn ở nhà hàng là lựa chọn phù hợp hơn với nhịp sống hiện đại. Những người khác cho rằng ăn tại nhà mang lại nhiều lợi ích hơn cho cá nhân và gia đình.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 17,
@@ -404822,7 +404890,9 @@ const ESSAY_DATA = [
           },
           "sample_b2": "In recent years, <strong>the pilot program on installing traffic lights at busy intersections</strong> has become a subject of considerable debate. Some people believe that <strong>traffic lights can regulate traffic more effectively and safely</strong>, while others argue that <strong>they may create extra problems if poorly designed or managed</strong>. <strong>This essay will discuss both perspectives and present my personal viewpoint.</strong>\n\n<strong>On the one hand, it is argued that <em>traffic lights can control vehicle movements more effectively at crowded intersections</em>.</strong> First of all, traffic signals divide travel time fairly among different directions, so vehicles do not have to compete for space at the same moment. This clear system creates a more organized and predictable traffic flow during rush hours. When cars and motorbikes move in an orderly turn, traffic jams and minor collisions can be reduced significantly. In addition, bright lights give drivers clear instructions on when to stop and when to move forward safely. For example, at a busy four-way crossroads, well-timed signals allow each stream of vehicles and pedestrians to cross safely in turn. Therefore, supporters believe that traffic lights improve both traffic efficiency and road safety.\n\n<strong>On the other hand, it is believed that <em>traffic-light systems may cause additional problems if they are poorly planned or maintained</em>.</strong> Unclear or badly placed signals can easily confuse road users, and this may lead to sudden braking and a higher risk of accidents. Moreover, poorly timed signals often force drivers to wait for unnecessarily long periods at quiet crossroads. When waiting times become too long, impatient motorists may try to run red lights, so road safety can actually decrease. For example, if a red light stays on for too long while very few vehicles pass in the other direction, long queues quickly form and worsen congestion. In addition, power cuts or technical failures can cause sudden chaos if traffic police are not present. Consequently, installing traffic lights cannot solve traffic issues automatically unless the system matches real road conditions.\n\nIn conclusion, both sides of the argument present valid points. However, <strong><em>I personally believe that installing traffic lights at busy intersections is a worthwhile measure because careful timing and regular maintenance can make city roads much safer and more organized</em></strong>. Therefore, people should carefully consider both perspectives before forming a final opinion.",
           "translation_b2": "Trong những năm gần đây, <strong>chương trình thí điểm lắp đặt đèn giao thông tại các ngã tư đông đúc</strong> đã trở thành một chủ đề gây nhiều tranh luận. Một số người tin rằng <strong>đèn giao thông có thể điều tiết giao thông hiệu quả và an toàn hơn</strong>, trong khi những người khác lại cho rằng <strong>chúng có thể tạo ra thêm vấn đề nếu thiết kế hoặc quản lý kém</strong>. <strong>Bài luận này sẽ thảo luận cả hai góc nhìn và trình bày quan điểm cá nhân của tôi.</strong>\n\n<strong>Một mặt, có ý kiến cho rằng <em>đèn giao thông có thể kiểm soát luồng phương tiện hiệu quả hơn tại các giao lộ đông đúc</em>.</strong> Trước hết, tín hiệu đèn chia thời gian di chuyển công bằng giữa các hướng, nên các phương tiện không phải tranh giành không gian cùng một lúc. Hệ thống rõ ràng này tạo ra dòng giao thông ngăn nắp và dễ dự đoán hơn vào giờ cao điểm. Khi ô tô và xe máy di chuyển theo lượt trật tự, tình trạng ùn tắc và va chạm nhỏ có thể giảm đáng kể. Ngoài ra, ánh đèn rõ ràng giúp người lái xe biết chính xác khi nào cần dừng lại và khi nào được đi tiếp an toàn. Ví dụ, tại một ngã tư đông đúc, tín hiệu canh giờ hợp lý cho phép từng dòng xe và người đi bộ qua đường an toàn theo lượt. Vì vậy, những người ủng hộ tin rằng đèn giao thông giúp cải thiện cả hiệu quả lưu thông lẫn an toàn đường bộ.\n\n<strong>Mặt khác, nhiều người tin rằng <em>hệ thống đèn giao thông có thể gây thêm rắc rối nếu được thiết kế hoặc bảo trì kém</em>.</strong> Các tín hiệu thiếu rõ ràng hoặc đặt sai vị trí dễ khiến người tham gia giao thông bối rối, và điều này có thể dẫn đến phanh gấp và tăng nguy cơ tai nạn. Hơn nữa, đèn canh thời gian chưa hợp lý thường buộc tài xế phải chờ đợi quá lâu ở những giao lộ vắng. Khi thời gian chờ quá dài, những người lái xe thiếu kiên nhẫn có thể cố vượt đèn đỏ, khiến an toàn giao thông thực tế còn giảm đi. Chẳng hạn, nếu đèn đỏ kéo dài quá lâu trong khi hướng kia có rất ít xe qua lại, hàng dài phương tiện sẽ nhanh chóng ùn ứ và làm kẹt xe nghiêm trọng hơn. Bên cạnh đó, sự cố mất điện hoặc hỏng hóc kỹ thuật có thể gây hỗn loạn đột ngột nếu không có cảnh sát giao thông điều tiết. Do đó, lắp đặt đèn giao thông không thể tự động giải quyết vấn đề nếu hệ thống không phù hợp với điều kiện thực tế.\n\nTóm lại, cả hai phía của cuộc tranh luận đều có những lập luận hợp lý. Tuy nhiên, <strong><em>cá nhân tôi tin rằng lắp đặt đèn giao thông tại các ngã tư đông đúc là biện pháp đáng thực hiện vì việc điều chỉnh thời gian hợp lý và bảo trì thường xuyên có thể giúp đường phố an toàn và trật tự hơn nhiều</em></strong>. Vì vậy, mọi người nên cân nhắc kỹ lưỡng cả hai góc nhìn trước khi đưa ra ý kiến cuối cùng."
-        }
+        },
+        "context_vi": "Ùn tắc giao thông và an toàn đường bộ là những mối lo ngại lớn tại nhiều thành phố. Để giải quyết vấn đề này, một số chính quyền địa phương đã triển khai chương trình thí điểm lắp đặt đèn tín hiệu tại các nút giao đông đúc. Một số người tin rằng lắp đèn giao thông có thể cải thiện lưu thông và giảm ùn tắc nhờ điều tiết xe cộ hiệu quả hơn. Những người khác cho rằng hệ thống này có thể gây lúng túng cho người tham gia giao thông, tăng nguy cơ tai nạn và thậm chí gây chậm trễ thêm nếu không được thiết kế và quản lý hợp lý.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 22,
@@ -406071,7 +406141,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Sử dụng điện thoại di động đã trở thành một phần thiết yếu trong đời sống hằng ngày, ngay cả khi di chuyển. Một số người tin rằng dùng điện thoại khi lái xe có thể chấp nhận được khi cần thiết, chẳng hạn để chỉ đường hoặc xử lý cuộc gọi khẩn cấp. Những người khác cho rằng mọi hành vi dùng điện thoại sau tay lái đều nguy hiểm vì làm mất tập trung và tăng đáng kể nguy cơ tai nạn giao thông.",
+        "prompt_vi": "Một số người tin rằng tài xế không nên dùng điện thoại khi lái xe vì có thể gây nguy hiểm nghiêm trọng trên đường. Tuy nhiên, những người khác cho rằng điện thoại có thể là công cụ hữu ích cho tài xế, chẳng hạn cung cấp cảnh báo về các nguy cơ tiềm ẩn. Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 23,
@@ -409926,7 +409998,9 @@ const ESSAY_DATA = [
               }
             ]
           }
-        }
+        },
+        "context_vi": "Một số người tin rằng đồng hồ đếm ngược trên đèn tín hiệu giao thông tại các ngã tư đông đúc giúp nâng cao an toàn đường bộ và khả năng lưu thông. Tuy nhiên, những người khác cho rằng bỏ đồng hồ đếm ngược có thể khuyến khích lái xe an toàn hơn và giảm các hành vi liều lĩnh.",
+        "prompt_vi": "Thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp."
       },
       {
         "id": 27,
