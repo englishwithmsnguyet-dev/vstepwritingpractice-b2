@@ -128911,9 +128911,1076 @@ const ESSAY_DATA = [
         "id": 63,
         "title_en": "Using mobile phones while driving",
         "title_vi": "Sử dụng điện thoại khi lái xe",
+        "has_full_details": true,
         "context": "The use of mobile phones has become common in many aspects of daily life, including transportation. Some drivers use mobile phones for navigation, communication, or accessing important information while driving. However, many people are concerned that using mobile phones on the road may distract drivers and increase the risk of accidents.",
+        "context_vi": "Việc sử dụng điện thoại di động đã trở nên phổ biến trong nhiều lĩnh vực của đời sống hằng ngày, bao gồm cả giao thông vận tải. Một số tài xế sử dụng điện thoại để chỉ đường, liên lạc hoặc tra cứu thông tin quan trọng khi đang lái xe. Tuy nhiên, nhiều người lo ngại rằng việc dùng điện thoại trên đường có thể làm tài xế mất tập trung và làm tăng nguy cơ tai nạn.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of using mobile phones while driving. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc sử dụng điện thoại di động khi lái xe. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "using map applications for step-by-step directions and avoiding getting lost",
+            "vi": "sử dụng ứng dụng bản đồ để nhận chỉ dẫn từng bước và tránh bị lạc đường"
+          },
+          {
+            "en": "receiving timely updates on traffic congestion, road closures, and alternative routes",
+            "vi": "tiếp nhận thông tin kịp thời về ùn tắc giao thông, đường bị đóng và tuyến đường thay thế"
+          },
+          {
+            "en": "calling emergency services quickly during vehicle breakdowns or road accidents",
+            "vi": "gọi nhanh dịch vụ khẩn cấp khi xe bị hỏng hoặc xảy ra tai nạn giao thông"
+          },
+          {
+            "en": "using hands-free technology and voice-control systems for professional driving tasks",
+            "vi": "sử dụng công nghệ rảnh tay và hệ thống điều khiển bằng giọng nói cho công việc lái xe chuyên nghiệp"
+          },
+          {
+            "en": "driver distraction from taking one's eyes off the road and dividing attention",
+            "vi": "sự mất tập trung của tài xế khi rời mắt khỏi đường và phân chia sự chú ý"
+          },
+          {
+            "en": "slower reaction times, loss of vehicle control, and a higher risk of collisions",
+            "vi": "thời gian phản ứng chậm hơn, mất kiểm soát phương tiện và nguy cơ va chạm cao hơn"
+          },
+          {
+            "en": "breaking traffic regulations and facing heavy fines or legal penalties",
+            "vi": "vi phạm quy định giao thông và phải đối mặt với tiền phạt nặng hoặc hình phạt pháp lý"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CHỈ ĐƯỜNG THUẬN TIỆN HƠN (EASIER NAVIGATION)",
+                "point_en": "Mobile phones help drivers find their way more easily when they travel to unfamiliar places.",
+                "point_vi": "Điện thoại di động giúp tài xế tìm đường dễ dàng hơn khi di chuyển đến những địa điểm xa lạ.",
+                "point_collocations": [
+                  {
+                    "en": "avoid getting lost",
+                    "vi": "tránh bị lạc đường"
+                  }
+                ],
+                "evidence_en": "Map applications can provide directions and help drivers choose suitable routes.",
+                "evidence_vi": "Các ứng dụng bản đồ có thể cung cấp chỉ dẫn và giúp tài xế lựa chọn tuyến đường phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "map applications",
+                      "vi": "ứng dụng bản đồ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: TIẾP NHẬN THÔNG TIN QUAN TRỌNG (RECEIVING IMPORTANT INFORMATION)",
+                "point_en": "Mobile phones help drivers receive important information during their trips.",
+                "point_vi": "Điện thoại giúp tài xế cập nhật những thông tin quan trọng trong suốt chuyến đi.",
+                "point_collocations": [
+                  {
+                    "en": "traffic conditions",
+                    "vi": "tình hình giao thông"
+                  }
+                ],
+                "evidence_en": "They can receive information about traffic conditions, the weather, or changes along their routes.",
+                "evidence_vi": "Họ có thể nhận thông tin về tình hình giao thông, thời tiết hoặc những thay đổi trên tuyến đường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "alternative routes",
+                      "vi": "tuyến đường thay thế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: LIÊN LẠC TRONG TRƯỜNG HỢP KHẨN CẤP (EMERGENCY COMMUNICATION)",
+                "point_en": "Mobile phones help drivers contact others in emergency situations.",
+                "point_vi": "Điện thoại di động giúp tài xế liên lạc với người khác khi xảy ra tình huống khẩn cấp.",
+                "point_collocations": [
+                  {
+                    "en": "emergency services",
+                    "vi": "dịch vụ khẩn cấp"
+                  }
+                ],
+                "evidence_en": "They can call the police, an ambulance, or family members if they have an accident or experience a problem on the road.",
+                "evidence_vi": "Họ có thể gọi cho cảnh sát, xe cứu thương hoặc người thân khi gặp tai nạn hay sự cố trên đường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "break down",
+                      "vi": "bị hỏng (xe)"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: GIAO TIẾP BẰNG THIẾT BỊ RẢNH TAY (HANDS-FREE COMMUNICATION)",
+                "point_en": "Hands-free devices allow drivers to make some calls without holding their phones.",
+                "point_vi": "Các thiết bị rảnh tay cho phép tài xế thực hiện một số cuộc gọi mà không cần cầm điện thoại.",
+                "point_collocations": [
+                  {
+                    "en": "hands-free technology",
+                    "vi": "công nghệ rảnh tay"
+                  }
+                ],
+                "evidence_en": "This allows them to keep both hands on the steering wheel while they exchange necessary information.",
+                "evidence_vi": "Nhờ đó, họ có thể giữ cả hai tay trên vô lăng trong khi trao đổi những thông tin cần thiết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "steering wheel",
+                      "vi": "vô lăng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: THUẬN TIỆN CHO TÀI XẾ CHUYÊN NGHIỆP (CONVENIENCE FOR PROFESSIONAL DRIVERS)",
+                "point_en": "Mobile phones help professional drivers manage their work more conveniently.",
+                "point_vi": "Điện thoại di động giúp tài xế chuyên nghiệp quản lý công việc thuận tiện hơn.",
+                "point_collocations": [
+                  {
+                    "en": "delivery locations",
+                    "vi": "địa điểm giao hàng"
+                  }
+                ],
+                "evidence_en": "They can receive delivery information, contact customers, and update their schedules.",
+                "evidence_vi": "Họ có thể nhận thông tin giao hàng, liên hệ với khách hàng và cập nhật lịch trình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "delivery locations",
+                      "vi": "địa điểm giao hàng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: GÂY MẤT TẬP TRUNG KHI LÁI XE (DRIVER DISTRACTION)",
+                "point_en": "Using mobile phones while driving can distract drivers.",
+                "point_vi": "Sử dụng điện thoại khi lái xe có thể khiến tài xế mất tập trung.",
+                "point_collocations": [
+                  {
+                    "en": "driver distraction",
+                    "vi": "sự mất tập trung của tài xế"
+                  }
+                ],
+                "evidence_en": "They may take their eyes off the road to read messages, look at the screen, or search for information.",
+                "evidence_vi": "Họ có thể rời mắt khỏi đường để đọc tin nhắn, xem màn hình hoặc tìm kiếm thông tin.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take one's eyes off the road",
+                      "vi": "rời mắt khỏi đường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: GIA TĂNG NGUY CƠ TAI NẠN GIAO THÔNG (INCREASED RISK OF ROAD ACCIDENTS)",
+                "point_en": "Using mobile phones while driving can increase the risk of road accidents.",
+                "point_vi": "Sử dụng điện thoại khi lái xe có thể làm tăng nguy cơ xảy ra tai nạn giao thông.",
+                "point_collocations": [
+                  {
+                    "en": "distracted driving",
+                    "vi": "lái xe mất tập trung"
+                  }
+                ],
+                "evidence_en": "Drivers may fail to notice vehicles braking suddenly or pedestrians crossing the road in time.",
+                "evidence_vi": "Tài xế có thể không kịp phát hiện phương tiện phía trước phanh đột ngột hoặc người đi bộ băng qua đường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "brake suddenly",
+                      "vi": "phanh đột ngột"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM TỐC ĐỘ PHẢN ỨNG (SLOWER REACTION TIME)",
+                "point_en": "Using mobile phones can slow drivers' reactions to unexpected situations.",
+                "point_vi": "Sử dụng điện thoại có thể làm chậm phản ứng của tài xế trước những tình huống bất ngờ.",
+                "point_collocations": [
+                  {
+                    "en": "reaction time",
+                    "vi": "thời gian phản ứng"
+                  }
+                ],
+                "evidence_en": "When drivers pay attention to their phones, they may take longer to notice danger and press the brake.",
+                "evidence_vi": "Khi đang chú ý đến điện thoại, tài xế có thể mất nhiều thời gian hơn để nhận ra nguy hiểm và đạp phanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "react in time",
+                      "vi": "phản ứng kịp thời"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: MẤT KHẢ NĂNG KIỂM SOÁT PHƯƠNG TIỆN (LOSS OF VEHICLE CONTROL)",
+                "point_en": "Holding and operating a phone while driving can make it difficult for drivers to control their vehicles.",
+                "point_vi": "Cầm và thao tác điện thoại khi lái xe có thể khiến tài xế khó kiểm soát phương tiện.",
+                "point_collocations": [
+                  {
+                    "en": "lose control of a vehicle",
+                    "vi": "mất kiểm soát phương tiện"
+                  }
+                ],
+                "evidence_en": "They may have to use one hand to hold the phone and cannot control the steering wheel as easily.",
+                "evidence_vi": "Họ có thể phải dùng một tay để cầm điện thoại và không thể điều khiển vô lăng dễ dàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "steering wheel",
+                      "vi": "vô lăng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: HẬU QUẢ PHÁP LÝ VÀ CÁC KHOẢN PHẠT (LEGAL AND FINANCIAL PENALTIES)",
+                "point_en": "Breaking traffic laws by using mobile phones can lead to legal penalties for drivers.",
+                "point_vi": "Vi phạm luật giao thông do sử dụng điện thoại có thể khiến tài xế chịu các hình phạt pháp lý.",
+                "point_collocations": [
+                  {
+                    "en": "legal penalties",
+                    "vi": "hình phạt pháp lý"
+                  }
+                ],
+                "evidence_en": "They may receive fines or face other penalties under local traffic regulations.",
+                "evidence_vi": "Họ có thể bị phạt tiền hoặc bị xử lý theo quy định giao thông tại địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traffic regulations",
+                      "vi": "quy định giao thông"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CHỈ ĐƯỜNG THUẬN TIỆN HƠN (EASIER NAVIGATION)",
+                "point_en": "Mobile phones help drivers navigate and choose more efficient routes while travelling.",
+                "point_vi": "Điện thoại di động giúp tài xế định hướng và lựa chọn tuyến đường hiệu quả hơn khi di chuyển.",
+                "point_collocations": [
+                  {
+                    "en": "map applications",
+                    "vi": "ứng dụng bản đồ"
+                  }
+                ],
+                "evidence_en": "Map applications provide step-by-step directions and show different routes to a destination.\nAs a result, drivers can avoid getting lost and save time when they travel to unfamiliar areas.",
+                "evidence_vi": "Các ứng dụng bản đồ cung cấp chỉ dẫn từng bước và hiển thị các tuyến đường khác nhau đến điểm đến.\nNhờ đó, tài xế có thể tránh bị lạc đường và tiết kiệm thời gian khi đến khu vực xa lạ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "step-by-step directions",
+                      "vi": "chỉ dẫn từng bước"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid getting lost",
+                      "vi": "tránh bị lạc đường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: TIẾP NHẬN THÔNG TIN QUAN TRỌNG (RECEIVING IMPORTANT INFORMATION)",
+                "point_en": "Mobile phones allow drivers to access timely traffic information and adjust their travel plans.",
+                "point_vi": "Điện thoại di động giúp tài xế tiếp cận thông tin giao thông kịp thời để điều chỉnh kế hoạch di chuyển.",
+                "point_collocations": [
+                  {
+                    "en": "traffic conditions",
+                    "vi": "tình hình giao thông"
+                  }
+                ],
+                "evidence_en": "Traffic applications can provide warnings about congestion, accidents, or road closures.\nThis information helps drivers choose alternative routes and avoid areas with difficult traffic conditions.",
+                "evidence_vi": "Các ứng dụng giao thông có thể cảnh báo về ùn tắc, tai nạn hoặc đường bị đóng.\nNhững thông tin này giúp tài xế chọn tuyến đường thay thế và tránh khu vực giao thông bất lợi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traffic congestion",
+                      "vi": "tình trạng ùn tắc giao thông"
+                    },
+                    {
+                      "en": "road closures",
+                      "vi": "tình trạng đường bị đóng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "alternative routes",
+                      "vi": "tuyến đường thay thế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: LIÊN LẠC TRONG TRƯỜNG HỢP KHẨN CẤP (EMERGENCY COMMUNICATION)",
+                "point_en": "Mobile phones play an important role in helping drivers communicate when unexpected problems occur on the road.",
+                "point_vi": "Điện thoại di động đóng vai trò quan trọng giúp tài xế liên lạc khi gặp sự cố bất ngờ trên đường.",
+                "point_collocations": [
+                  {
+                    "en": "emergency services",
+                    "vi": "dịch vụ khẩn cấp"
+                  }
+                ],
+                "evidence_en": "Drivers can quickly contact emergency services or ask for assistance when their vehicles break down or accidents occur.\nTimely communication helps them receive the necessary assistance and may reduce serious consequences.",
+                "evidence_vi": "Tài xế có thể nhanh chóng gọi dịch vụ khẩn cấp hoặc yêu cầu hỗ trợ khi xe hỏng hay xảy ra tai nạn.\nViệc liên lạc kịp thời giúp họ nhận hỗ trợ cần thiết và giảm thiểu hậu quả nghiêm trọng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emergency services",
+                      "vi": "dịch vụ khẩn cấp"
+                    },
+                    {
+                      "en": "break down",
+                      "vi": "bị hỏng (xe)"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "react in time",
+                      "vi": "phản ứng kịp thời"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: GIAO TIẾP BẰNG THIẾT BỊ RẢNH TAY (HANDS-FREE COMMUNICATION)",
+                "point_en": "Hands-free technology can help drivers stay connected without handling their phones directly.",
+                "point_vi": "Công nghệ rảnh tay giúp tài xế duy trì liên lạc mà không cần trực tiếp thao tác trên điện thoại.",
+                "point_collocations": [
+                  {
+                    "en": "hands-free technology",
+                    "vi": "công nghệ rảnh tay"
+                  }
+                ],
+                "evidence_en": "Voice-control systems and Bluetooth allow drivers to make calls or listen to directions without holding their devices.\nThis helps them maintain control of the steering wheel and reduces the need to look away from the road to operate their phones.",
+                "evidence_vi": "Hệ thống điều khiển bằng giọng nói và Bluetooth cho phép tài xế gọi điện hoặc nghe chỉ đường mà không cầm thiết bị.\nĐiều này giúp họ kiểm soát vô lăng và giảm việc rời mắt khỏi đường để thao tác điện thoại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "voice-control systems",
+                      "vi": "hệ thống điều khiển bằng giọng nói"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "steering wheel",
+                      "vi": "vô lăng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: THUẬN TIỆN CHO TÀI XẾ CHUYÊN NGHIỆP (CONVENIENCE FOR PROFESSIONAL DRIVERS)",
+                "point_en": "Mobile phones help professional drivers coordinate their work and receive updates during transportation.",
+                "point_vi": "Điện thoại di động hỗ trợ tài xế chuyên nghiệp phối hợp công việc và cập nhật thông tin khi vận chuyển.",
+                "point_collocations": [
+                  {
+                    "en": "delivery locations",
+                    "vi": "địa điểm giao hàng"
+                  }
+                ],
+                "evidence_en": "Delivery drivers and transport workers can receive information about orders, delivery locations, and schedule changes.\nThis allows them to coordinate better with customers and their companies and respond to work requests quickly.",
+                "evidence_vi": "Tài xế giao hàng và nhân viên vận tải có thể nhận thông tin về đơn hàng, địa điểm giao nhận và thay đổi lịch trình.\nNhờ đó, họ phối hợp tốt hơn với khách hàng, công ty và phản hồi yêu cầu công việc nhanh chóng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "delivery locations",
+                      "vi": "địa điểm giao hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "alternative routes",
+                      "vi": "tuyến đường thay thế"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: GÂY MẤT TẬP TRUNG KHI LÁI XE (DRIVER DISTRACTION)",
+                "point_en": "Using mobile phones while driving can reduce drivers' attention to road conditions.",
+                "point_vi": "Sử dụng điện thoại khi lái xe có thể làm giảm sự tập trung của tài xế vào tình hình đường sá.",
+                "point_collocations": [
+                  {
+                    "en": "driver distraction",
+                    "vi": "sự mất tập trung của tài xế"
+                  },
+                  {
+                    "en": "road conditions",
+                    "vi": "tình hình đường sá"
+                  }
+                ],
+                "evidence_en": "Reading messages, searching for information, or operating the screen forces drivers to divide their attention between their phones and the road ahead.\nThis makes it harder for them to notice sudden changes in traffic and react in time.",
+                "evidence_vi": "Đọc tin nhắn, tìm kiếm thông tin hay thao tác trên màn hình buộc tài xế phân chia sự chú ý giữa điện thoại và con đường phía trước.\nĐiều này khiến họ khó nhận ra thay đổi bất ngờ và phản ứng kịp thời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "divide attention",
+                      "vi": "phân chia sự chú ý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "react in time",
+                      "vi": "phản ứng kịp thời"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: GIA TĂNG NGUY CƠ TAI NẠN GIAO THÔNG (INCREASED RISK OF ROAD ACCIDENTS)",
+                "point_en": "Distraction from mobile phone use can significantly increase the risk of collisions and road accidents.",
+                "point_vi": "Sự mất tập trung do sử dụng điện thoại có thể làm tăng đáng kể nguy cơ va chạm và tai nạn giao thông.",
+                "point_collocations": [
+                  {
+                    "en": "distracted driving",
+                    "vi": "lái xe mất tập trung"
+                  }
+                ],
+                "evidence_en": "When drivers do not watch the road continuously, they may miss dangerous situations such as a vehicle stopping suddenly or another vehicle changing lanes.\nEven a few seconds of distraction may prevent them from braking or avoiding obstacles in time.",
+                "evidence_vi": "Khi không quan sát đường liên tục, tài xế có thể bỏ lỡ tình huống nguy hiểm như xe trước dừng đột ngột hoặc xe khác chuyển làn.\nChỉ vài giây mất tập trung cũng có thể khiến họ không kịp phanh hoặc tránh chướng ngại vật.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "change lanes",
+                      "vi": "chuyển làn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid obstacles",
+                      "vi": "tránh chướng ngại vật"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM TỐC ĐỘ PHẢN ỨNG (SLOWER REACTION TIME)",
+                "point_en": "Processing information on a mobile phone can slow drivers' responses to emergency traffic situations.",
+                "point_vi": "Xử lý thông tin trên điện thoại có thể làm chậm khả năng phản ứng của tài xế trước tình huống khẩn cấp.",
+                "point_collocations": [
+                  {
+                    "en": "reaction time",
+                    "vi": "thời gian phản ứng"
+                  }
+                ],
+                "evidence_en": "Reading or replying to messages requires attention and information processing, so drivers respond more slowly to changes on the road.\nWhen they react slowly, they may not have enough time to brake or change direction to avoid an accident.",
+                "evidence_vi": "Đọc hoặc trả lời tin nhắn đòi hỏi sự chú ý và xử lý thông tin nên tài xế phản ứng chậm hơn với thay đổi trên đường.\nKhi phản ứng chậm, họ có thể không đủ thời gian phanh hoặc đổi hướng để tránh tai nạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reaction time",
+                      "vi": "thời gian phản ứng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "brake suddenly",
+                      "vi": "phanh đột ngột"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: MẤT KHẢ NĂNG KIỂM SOÁT PHƯƠNG TIỆN (LOSS OF VEHICLE CONTROL)",
+                "point_en": "Holding a phone and operating its screen can reduce drivers' ability to control their vehicles safely.",
+                "point_vi": "Cầm điện thoại và thao tác trên màn hình có thể làm giảm khả năng điều khiển phương tiện an toàn.",
+                "point_collocations": [
+                  {
+                    "en": "lose control of a vehicle",
+                    "vi": "mất kiểm soát phương tiện"
+                  }
+                ],
+                "evidence_en": "When one hand is holding a phone, drivers may struggle to adjust the steering wheel or perform necessary actions.\nThis is particularly dangerous when they need to turn the steering wheel quickly or deal with unexpected situations on the road.",
+                "evidence_vi": "Khi một tay cầm điện thoại, tài xế có thể gặp khó khăn khi điều chỉnh vô lăng hoặc thực hiện thao tác cần thiết.\nĐiều này đặc biệt nguy hiểm khi họ cần đánh lái nhanh hoặc xử lý tình huống bất ngờ trên đường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "steering wheel",
+                      "vi": "vô lăng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose control of a vehicle",
+                      "vi": "mất kiểm soát phương tiện"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: HẬU QUẢ PHÁP LÝ VÀ CÁC KHOẢN PHẠT (LEGAL AND FINANCIAL PENALTIES)",
+                "point_en": "Using mobile phones illegally while driving can lead to legal and financial consequences for drivers.",
+                "point_vi": "Sử dụng điện thoại trái quy định khi lái xe có thể dẫn đến hậu quả pháp lý và tài chính đối với tài xế.",
+                "point_collocations": [
+                  {
+                    "en": "legal penalties",
+                    "vi": "hình phạt pháp lý"
+                  }
+                ],
+                "evidence_en": "When drivers break traffic regulations, they may have to pay fines and face other legal penalties.\nIf this behaviour causes an accident, they may also have to pay for damage to other people's property or health.",
+                "evidence_vi": "Khi tài xế vi phạm quy định giao thông, họ có thể phải nộp phạt và chịu các hình phạt pháp lý khác.\nNếu hành vi này gây tai nạn, họ còn phải bồi thường thiệt hại về tài sản hoặc sức khỏe cho người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "traffic regulations",
+                      "vi": "quy định giao thông"
+                    },
+                    {
+                      "en": "legal penalties",
+                      "vi": "hình phạt pháp lý"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "distracted driving",
+                      "vi": "lái xe mất tập trung"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "map applications",
+              "vi": "ứng dụng bản đồ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "step-by-step directions",
+              "vi": "chỉ dẫn từng bước",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "avoid getting lost",
+              "vi": "tránh bị lạc đường",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic conditions",
+              "vi": "tình hình giao thông",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic congestion",
+              "vi": "tình trạng ùn tắc giao thông",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "road closures",
+              "vi": "tình trạng đường bị đóng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "alternative routes",
+              "vi": "tuyến đường thay thế",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "emergency services",
+              "vi": "dịch vụ khẩn cấp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "break down",
+              "vi": "bị hỏng (xe)",
+              "type": "Phrasal Verb",
+              "level": "B1, B2"
+            },
+            {
+              "en": "hands-free technology",
+              "vi": "công nghệ rảnh tay",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "driver distraction",
+              "vi": "sự mất tập trung của tài xế",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "take one's eyes off the road",
+              "vi": "rời mắt khỏi đường",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "divide attention",
+              "vi": "phân chia sự chú ý",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "road conditions",
+              "vi": "tình hình đường sá",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "react in time",
+              "vi": "phản ứng kịp thời",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "distracted driving",
+              "vi": "lái xe mất tập trung",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "brake suddenly",
+              "vi": "phanh đột ngột",
+              "type": "Verb + Adv",
+              "level": "B1, B2"
+            },
+            {
+              "en": "change lanes",
+              "vi": "chuyển làn",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "avoid obstacles",
+              "vi": "tránh chướng ngại vật",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reaction time",
+              "vi": "thời gian phản ứng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Sử dụng điện thoại khi lái xe – Ưu điểm & Nhược điểm (Using Mobile Phones While Driving)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 ưu điểm và 5 nhược điểm của việc sử dụng điện thoại di động khi lái xe.",
+            "single_words": [
+              {
+                "word": "navigation",
+                "pos": "n",
+                "ipa": "/ˌnæv.ɪˈɡeɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự định hướng, chỉ đường",
+                "word_family": "navigate (v)",
+                "example_en": "Smartphone navigation apps make driving in a new city much easier.",
+                "example_vi": "Các ứng dụng chỉ đường trên điện thoại giúp việc lái xe ở thành phố mới dễ dàng hơn nhiều."
+              },
+              {
+                "word": "destination",
+                "pos": "n",
+                "ipa": "/ˌdes.tɪˈneɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "điểm đến",
+                "word_family": "reach a destination (v phr)",
+                "example_en": "Map software calculates the shortest road to a driver's final destination.",
+                "example_vi": "Phần mềm bản đồ tính toán cung đường ngắn nhất đến điểm đến cuối cùng của tài xế."
+              },
+              {
+                "word": "alternative",
+                "pos": "adj",
+                "ipa": "/ɔːlˈtɜː.nə.tɪv/",
+                "level": "B1, B2",
+                "vi": "thay thế",
+                "word_family": "alternative (n)",
+                "example_en": "Traffic alerts help commuters choose an alternative street during rush hour.",
+                "example_vi": "Cảnh báo giao thông giúp người đi làm chọn tuyến đường thay thế vào giờ cao điểm."
+              },
+              {
+                "word": "assistance",
+                "pos": "n",
+                "ipa": "/əˈsɪs.təns/",
+                "level": "B1, B2",
+                "vi": "sự hỗ trợ",
+                "word_family": "assist (v), assistant (n)",
+                "example_en": "Drivers can call roadside assistance right away when a car tire goes flat.",
+                "example_vi": "Tài xế có thể gọi cứu hộ giao thông ngay lập tức khi xe bị xịt lốp."
+              },
+              {
+                "word": "hands-free",
+                "pos": "adj",
+                "ipa": "/ˌhændzˈfriː/",
+                "level": "B1, B2",
+                "vi": "rảnh tay (không cần cầm)",
+                "word_family": "hands-free kit (n)",
+                "example_en": "Modern cars include hands-free audio systems for safer voice calls.",
+                "example_vi": "Xe ô tô hiện đại tích hợp hệ thống âm thanh rảnh tay giúp nghe gọi an toàn hơn."
+              },
+              {
+                "word": "coordinate",
+                "pos": "v",
+                "ipa": "/kəʊˈɔː.dɪ.neɪt/",
+                "level": "B1, B2",
+                "vi": "phối hợp, điều phối",
+                "word_family": "coordination (n)",
+                "example_en": "Delivery apps help drivers coordinate drop-off times smoothly with customers.",
+                "example_vi": "Ứng dụng giao hàng giúp tài xế điều phối thời gian giao nhận suôn sẻ với khách hàng."
+              },
+              {
+                "word": "distracted",
+                "pos": "adj",
+                "ipa": "/dɪˈstræk.tɪd/",
+                "level": "B1, B2",
+                "vi": "mất tập trung",
+                "word_family": "distract (v), distraction (n)",
+                "example_en": "A distracted driver may miss a red traffic light at a busy crossroads.",
+                "example_vi": "Một tài xế mất tập trung có thể bỏ lỡ đèn đỏ tại một ngã tư đông đúc."
+              },
+              {
+                "word": "collision",
+                "pos": "n",
+                "ipa": "/kəˈlɪʒ.ən/",
+                "level": "B1, B2",
+                "vi": "vụ va chạm",
+                "word_family": "collide (v)",
+                "example_en": "Texting on a highway can easily result in a serious car collision.",
+                "example_vi": "Nhắn tin trên đường cao tốc có thể dễ dàng dẫn đến một vụ va chạm ô tô nghiêm trọng."
+              },
+              {
+                "word": "pedestrian",
+                "pos": "n",
+                "ipa": "/pəˈdes.tri.ən/",
+                "level": "B1, B2",
+                "vi": "người đi bộ",
+                "word_family": "pedestrian crossing (n)",
+                "example_en": "Drivers must watch the street carefully to protect every pedestrian crossing ahead.",
+                "example_vi": "Tài xế phải quan sát đường cẩn thận để bảo vệ người đi bộ đang băng qua đường phía trước."
+              },
+              {
+                "word": "brake",
+                "pos": "v",
+                "ipa": "/breɪk/",
+                "level": "B1, B2",
+                "vi": "phanh xe",
+                "word_family": "brake (n)",
+                "example_en": "Looking at a phone screen gives drivers less time to brake in an emergency.",
+                "example_vi": "Nhìn màn hình điện thoại khiến tài xế có ít thời gian phanh hơn trong tình huống khẩn cấp."
+              },
+              {
+                "word": "obstacle",
+                "pos": "n",
+                "ipa": "/ˈɒb.stə.kəl/",
+                "level": "B1, B2",
+                "vi": "chướng ngại vật",
+                "word_family": "avoid an obstacle (v phr)",
+                "example_en": "Careful drivers keep their eyes on the road to steer around any sudden obstacle.",
+                "example_vi": "Tài xế cẩn thận luôn nhìn đường để tránh mọi chướng ngại vật bất ngờ."
+              },
+              {
+                "word": "lane",
+                "pos": "n",
+                "ipa": "/leɪn/",
+                "level": "B1, B2",
+                "vi": "làn đường",
+                "word_family": "bus lane (n)",
+                "example_en": "Checking messages often causes cars to drift out of their traffic lane.",
+                "example_vi": "Kiểm tra tin nhắn thường khiến xe bị lệch ra khỏi làn đường của mình."
+              },
+              {
+                "word": "illegally",
+                "pos": "adv",
+                "ipa": "/ɪˈliː.ɡəl.i/",
+                "level": "B1, B2",
+                "vi": "một cách trái phép",
+                "word_family": "illegal (adj), legal (adj)",
+                "example_en": "Holding a smartphone illegally at the wheel carries strict traffic penalties.",
+                "example_vi": "Cầm điện thoại trái phép khi cầm lái sẽ phải chịu các hình phạt giao thông nghiêm khắc."
+              },
+              {
+                "word": "fine",
+                "pos": "n",
+                "ipa": "/faɪn/",
+                "level": "B1, B2",
+                "vi": "tiền phạt",
+                "word_family": "fine (v)",
+                "example_en": "Police officers can issue a heavy fine to anyone texting in moving traffic.",
+                "example_vi": "Cảnh sát giao thông có thể phạt tiền nặng bất kỳ ai nhắn tin khi xe đang di chuyển."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "advantages",
+                "name": "Nhóm 1: Ưu điểm của điện thoại khi lái xe (Advantages)",
+                "icon": "fa-solid fa-route",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "map applications",
+                    "vi": "ứng dụng bản đồ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Voice-guided map applications help tourists drive confidently in unfamiliar towns.",
+                    "example_vi": "Các ứng dụng bản đồ dẫn đường bằng giọng nói giúp du khách tự tin lái xe ở thị trấn lạ."
+                  },
+                  {
+                    "en": "step-by-step directions",
+                    "vi": "chỉ dẫn từng bước",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Audio maps give clear step-by-step directions before every turn.",
+                    "example_vi": "Bản đồ âm thanh đưa ra chỉ dẫn từng bước rõ ràng trước mỗi khúc rẽ."
+                  },
+                  {
+                    "en": "avoid getting lost",
+                    "vi": "tránh bị lạc đường",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Drivers use mobile GPS maps to avoid getting lost on long countryside trips.",
+                    "example_vi": "Tài xế dùng bản đồ GPS trên điện thoại để tránh bị lạc trong những chuyến đi xa."
+                  },
+                  {
+                    "en": "traffic conditions",
+                    "vi": "tình hình giao thông",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Live apps report real-time traffic conditions along major city highways.",
+                    "example_vi": "Các ứng dụng trực tuyến cập nhật tình hình giao thông thực tế trên các tuyến đường lớn."
+                  },
+                  {
+                    "en": "traffic congestion",
+                    "vi": "tình trạng ùn tắc giao thông",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Early road alerts help commuters avoid severe traffic congestion on Monday mornings.",
+                    "example_vi": "Cảnh báo đường sớm giúp người đi làm tránh tình trạng ùn tắc nghiêm trọng sáng thứ Hai."
+                  },
+                  {
+                    "en": "road closures",
+                    "vi": "tình trạng đường bị đóng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Navigation tools warn drivers quickly about sudden road closures after heavy storms.",
+                    "example_vi": "Công cụ chỉ đường cảnh báo nhanh cho tài xế về các đoạn đường bị đóng sau bão lớn."
+                  },
+                  {
+                    "en": "alternative routes",
+                    "vi": "tuyến đường thay thế",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "When an accident blocks the bridge, map apps suggest faster alternative routes.",
+                    "example_vi": "Khi tai nạn làm tắc cầu, ứng dụng bản đồ gợi ý những tuyến đường thay thế nhanh hơn."
+                  },
+                  {
+                    "en": "emergency services",
+                    "vi": "dịch vụ khẩn cấp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Carrying a charged phone lets motorists call emergency services within moments.",
+                    "example_vi": "Mang theo điện thoại đầy pin giúp người lái xe gọi dịch vụ khẩn cấp chỉ trong chốc lát."
+                  },
+                  {
+                    "en": "break down",
+                    "vi": "bị hỏng (xe)",
+                    "type": "Phrasal Verb",
+                    "level": "B1, B2",
+                    "example_en": "If a car happens to break down at night, a mobile phone is vital for safety.",
+                    "example_vi": "Nếu ô tô chẳng may bị hỏng vào ban đêm, điện thoại di động là vật vô cùng quan trọng để đảm bảo an toàn."
+                  },
+                  {
+                    "en": "hands-free technology",
+                    "vi": "công nghệ rảnh tay",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Hands-free technology enables short urgent calls without lifting a phone.",
+                    "example_vi": "Công nghệ rảnh tay cho phép thực hiện các cuộc gọi khẩn ngắn mà không cần cầm điện thoại."
+                  },
+                  {
+                    "en": "voice-control systems",
+                    "vi": "hệ thống điều khiển bằng giọng nói",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Built-in voice-control systems let drivers request directions using spoken commands.",
+                    "example_vi": "Hệ thống điều khiển bằng giọng nói tích hợp giúp tài xế yêu cầu chỉ đường bằng khẩu lệnh."
+                  },
+                  {
+                    "en": "steering wheel",
+                    "vi": "vô lăng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Safe drivers always keep both hands firmly on the steering wheel.",
+                    "example_vi": "Tài xế an toàn luôn giữ vững cả hai tay trên vô lăng."
+                  },
+                  {
+                    "en": "delivery locations",
+                    "vi": "địa điểm giao hàng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Couriers rely on mobile apps to confirm exact delivery locations quickly.",
+                    "example_vi": "Nhân viên giao hàng dựa vào ứng dụng di động để xác nhận chính xác địa điểm giao hàng."
+                  }
+                ]
+              },
+              {
+                "id": "disadvantages",
+                "name": "Nhóm 2: Nhược điểm & rủi ro khi dùng điện thoại lúc lái xe (Disadvantages)",
+                "icon": "fa-solid fa-car-burst",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "driver distraction",
+                    "vi": "sự mất tập trung của tài xế",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Driver distraction from phone screens is a leading factor in urban crashes.",
+                    "example_vi": "Sự mất tập trung của tài xế do màn hình điện thoại là nguyên nhân hàng đầu gây va chạm đô thị."
+                  },
+                  {
+                    "en": "take one's eyes off the road",
+                    "vi": "rời mắt khỏi đường",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Reading even one short text forces drivers to take their eyes off the road.",
+                    "example_vi": "Đọc dù chỉ một tin nhắn ngắn cũng buộc tài xế phải rời mắt khỏi đường."
+                  },
+                  {
+                    "en": "divide attention",
+                    "vi": "phân chia sự chú ý",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Trying to chat and drive at once makes motorists divide attention dangerously.",
+                    "example_vi": "Vừa trò chuyện vừa lái xe khiến người lái phải phân chia sự chú ý một cách nguy hiểm."
+                  },
+                  {
+                    "en": "road conditions",
+                    "vi": "tình hình đường sá",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Heavy rain demands full focus on wet road conditions rather than mobile phones.",
+                    "example_vi": "Mưa lớn đòi hỏi tập trung hoàn toàn vào mặt đường trơn trượt thay vì điện thoại."
+                  },
+                  {
+                    "en": "react in time",
+                    "vi": "phản ứng kịp thời",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "When staring at a screen, drivers often cannot react in time to stop safely.",
+                    "example_vi": "Khi nhìn chằm chằm vào màn hình, tài xế thường không thể phản ứng kịp thời để dừng an toàn."
+                  },
+                  {
+                    "en": "distracted driving",
+                    "vi": "lái xe mất tập trung",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many countries run national campaigns to warn citizens about distracted driving.",
+                    "example_vi": "Nhiều quốc gia tổ chức chiến dịch toàn quốc cảnh báo người dân về việc lái xe mất tập trung."
+                  },
+                  {
+                    "en": "brake suddenly",
+                    "vi": "phanh đột ngột",
+                    "type": "Verb + Adv",
+                    "level": "B1, B2",
+                    "example_en": "Drivers glancing at phones often fail to notice the car ahead brake suddenly.",
+                    "example_vi": "Tài xế liếc nhìn điện thoại thường không kịp nhận ra xe phía trước phanh đột ngột."
+                  },
+                  {
+                    "en": "change lanes",
+                    "vi": "chuyển làn",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Motorists need clear focus before they safely change lanes on busy streets.",
+                    "example_vi": "Người lái xe cần sự tập trung rõ ràng trước khi chuyển làn an toàn trên đường đông."
+                  },
+                  {
+                    "en": "avoid obstacles",
+                    "vi": "tránh chướng ngại vật",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Two free hands on the wheel help drivers quickly avoid obstacles on the highway.",
+                    "example_vi": "Giữ hai tay rảnh trên vô lăng giúp tài xế nhanh chóng tránh chướng ngại vật trên cao tốc."
+                  },
+                  {
+                    "en": "reaction time",
+                    "vi": "thời gian phản ứng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Replying to messages noticeably slows down a driver's normal reaction time.",
+                    "example_vi": "Trả lời tin nhắn làm chậm đáng kể thời gian phản ứng bình thường của tài xế."
+                  },
+                  {
+                    "en": "lose control of a vehicle",
+                    "vi": "mất kiểm soát phương tiện",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Steer with one hand on a slippery curve and a driver can easily lose control of a vehicle.",
+                    "example_vi": "Lái bằng một tay ở khúc cua trơn trượt rất dễ khiến tài xế mất kiểm soát phương tiện."
+                  },
+                  {
+                    "en": "traffic regulations",
+                    "vi": "quy định giao thông",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Strict traffic regulations forbid drivers from holding mobile phones on public roads.",
+                    "example_vi": "Quy định giao thông nghiêm ngặt cấm tài xế cầm điện thoại khi lưu thông trên đường."
+                  },
+                  {
+                    "en": "legal penalties",
+                    "vi": "hình phạt pháp lý",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Repeat offenders face heavy fines, license suspension, and other legal penalties.",
+                    "example_vi": "Người tái phạm phải đối mặt với tiền phạt nặng, tước bằng lái và các hình phạt pháp lý khác."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>using mobile phones while driving</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, using mobile phones while driving has several advantages. <strong>One major benefit is that</strong> <strong><em>mobile phones help drivers find their way more easily when they travel to unfamiliar places</em></strong>. Map applications can provide directions and help drivers choose suitable routes. <strong>Another positive aspect is that</strong> <strong><em>mobile phones help drivers contact others in emergency situations</em></strong>. They can call the police, an ambulance, or family members if they have an accident or experience a problem on the road. <strong>A further good point is that</strong> <strong><em>hands-free devices allow drivers to make some calls without holding their phones</em></strong>. This allows them to keep both hands on the steering wheel while they exchange necessary information.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>using mobile phones while driving can distract drivers</em></strong>. They may take their eyes off the road to read messages, look at the screen, or search for information. <strong>Another negative aspect is that</strong> <strong><em>using mobile phones while driving can increase the risk of road accidents</em></strong>. Drivers may fail to notice vehicles braking suddenly or pedestrians crossing the road in time. <strong>A further problem is that</strong> <strong><em>breaking traffic laws by using mobile phones can lead to legal penalties for drivers</em></strong>. They may receive fines or face other penalties under local traffic regulations.\n\nIn conclusion, <strong>using mobile phones while driving</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc sử dụng điện thoại di động khi lái xe</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, vẫn có những bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, sử dụng điện thoại di động khi lái xe có một số ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>điện thoại di động giúp tài xế tìm đường dễ dàng hơn khi đi đến những nơi xa lạ</em></strong>. Các ứng dụng bản đồ có thể cung cấp chỉ dẫn và giúp tài xế chọn tuyến đường phù hợp. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>điện thoại giúp tài xế liên lạc với người khác trong tình huống khẩn cấp</em></strong>. Họ có thể gọi cảnh sát, xe cứu thương hoặc người thân nếu gặp tai nạn hay sự cố trên đường. <strong>Một điểm tốt nữa là</strong> <strong><em>các thiết bị rảnh tay cho phép tài xế thực hiện một số cuộc gọi mà không cần cầm điện thoại</em></strong>. Điều này giúp họ giữ cả hai tay trên vô lăng trong khi trao đổi thông tin cần thiết.\n\nMặt khác, cũng có nhiều nhược điểm. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>sử dụng điện thoại khi lái xe có thể làm tài xế mất tập trung</em></strong>. Họ có thể rời mắt khỏi đường để đọc tin nhắn, nhìn màn hình hoặc tìm kiếm thông tin. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>sử dụng điện thoại khi lái xe có thể làm tăng nguy cơ tai nạn giao thông</em></strong>. Tài xế có thể không kịp nhận ra xe phía trước phanh gấp hoặc người đi bộ băng qua đường. <strong>Một vấn đề nữa là</strong> <strong><em>vi phạm luật giao thông bằng cách dùng điện thoại có thể dẫn đến các hình phạt pháp lý cho tài xế</em></strong>. Họ có thể bị phạt tiền hoặc chịu các hình phạt khác theo quy định giao thông địa phương.\n\nTóm lại, <strong>việc sử dụng điện thoại di động khi lái xe</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có nhiều tác động khác nhau đến cuộc sống con người. Vì vậy, điều quan trọng là cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>using mobile phones while driving</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, using mobile phones while driving offers several advantages. <strong>One major benefit is that</strong> <strong><em>mobile phones help drivers navigate and choose more efficient routes while travelling</em></strong>. Map applications provide step-by-step directions and show different routes to a destination. As a result, drivers can avoid getting lost and save time when they travel to unfamiliar areas. <strong>Another positive aspect is that</strong> <strong><em>mobile phones play an important role in helping drivers communicate when unexpected problems occur on the road</em></strong>. Drivers can quickly contact emergency services or ask for assistance when their vehicles break down or accidents occur. Timely communication helps them receive the necessary assistance and may reduce serious consequences.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>using mobile phones while driving can reduce drivers' attention to road conditions</em></strong>. Reading messages, searching for information, or operating the screen forces drivers to divide their attention between their phones and the road ahead. This makes it harder for them to notice sudden changes in traffic and react in time. <strong>Another negative aspect is that</strong> <strong><em>distraction from mobile phone use can significantly increase the risk of collisions and road accidents</em></strong>. When drivers do not watch the road continuously, they may miss dangerous situations such as a vehicle stopping suddenly or another vehicle changing lanes. Even a few seconds of distraction may prevent them from braking or avoiding obstacles in time.\n\nIn conclusion, <strong>using mobile phones while driving</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc sử dụng điện thoại di động khi lái xe</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, sử dụng điện thoại khi lái xe mang lại một số lợi ích. <strong>Một lợi ích lớn là</strong> <strong><em>điện thoại di động giúp tài xế định hướng và chọn tuyến đường hiệu quả hơn khi di chuyển</em></strong>. Các ứng dụng bản đồ cung cấp chỉ dẫn từng bước và hiển thị nhiều tuyến đường đến điểm đến. Nhờ đó, tài xế có thể tránh bị lạc và tiết kiệm thời gian khi đến những khu vực xa lạ. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>điện thoại đóng vai trò quan trọng giúp tài xế liên lạc khi có sự cố bất ngờ trên đường</em></strong>. Tài xế có thể nhanh chóng gọi dịch vụ khẩn cấp hoặc yêu cầu hỗ trợ khi xe bị hỏng hay xảy ra tai nạn. Việc liên lạc kịp thời giúp họ nhận được hỗ trợ cần thiết và có thể giảm thiểu hậu quả nghiêm trọng.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>sử dụng điện thoại khi lái xe có thể làm giảm sự tập trung của tài xế vào tình hình đường sá</em></strong>. Đọc tin nhắn, tìm kiếm thông tin hay thao tác trên màn hình buộc tài xế phân chia sự chú ý giữa điện thoại và con đường phía trước. Điều này khiến họ khó nhận ra những thay đổi bất ngờ trong giao thông và phản ứng kịp thời. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>sự mất tập trung do dùng điện thoại có thể làm tăng đáng kể nguy cơ va chạm và tai nạn giao thông</em></strong>. Khi tài xế không quan sát đường liên tục, họ có thể bỏ lỡ các tình huống nguy hiểm như xe trước dừng đột ngột hoặc xe khác chuyển làn. Chỉ vài giây mất tập trung cũng có thể khiến họ không kịp phanh hoặc tránh chướng ngại vật.\n\nTóm lại, <strong>việc sử dụng điện thoại di động khi lái xe</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại một số lợi ích nhất định, các hạn chế tiềm ẩn của nó cũng có thể kéo theo những hệ quả nghiêm trọng. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Mobile Phone Use: A Growing Problem of Driver Distraction",
+              "source": "World Health Organization (WHO)",
+              "summary": "Analyzes how mobile phone use slows reaction times, impairs lane keeping, and multiplies crash risks on the road.",
+              "link": "https://www.who.int/publications/i/item/mobile-phone-use-a-growing-problem-of-driver-distraction"
+            },
+            {
+              "title": "Distracted Driving: Risks, Laws, and Prevention",
+              "source": "National Highway Traffic Safety Administration (NHTSA)",
+              "summary": "Explains visual, manual, and cognitive distractions from phones and outlines legal penalties for handheld use.",
+              "link": "https://www.nhtsa.gov/risky-driving/distracted-driving"
+            },
+            {
+              "title": "Safe Use of Navigation and Hands-Free Systems",
+              "source": "Royal Society for the Prevention of Accidents (RoSPA)",
+              "summary": "Discusses setting GPS destinations before driving and why even hands-free calls require careful moderation.",
+              "link": "https://www.rospa.com/road-safety"
+            },
+            {
+              "title": "Road Safety and Emergency Communication",
+              "source": "European Commission – Road Safety",
+              "summary": "Highlights the lifesaving role of quick emergency calls during breakdowns while stressing strict phone-free driving habits.",
+              "link": "https://road-safety.transport.ec.europa.eu/"
+            }
+          ]
+        }
       },
       {
         "id": 64,
