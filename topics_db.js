@@ -137213,9 +137213,1088 @@ const ESSAY_DATA = [
         "id": 69,
         "title_en": "Continuing higher education after high school",
         "title_vi": "Học tiếp sau khi tốt nghiệp cấp 3",
+        "has_full_details": true,
         "context": "After graduating from high school, young people have different choices for their future. Some decide to enter the workforce immediately, while others choose to continue their education at universities, colleges, or vocational institutions. Many people believe that pursuing higher education after high school brings important benefits, whereas others argue that it may also have certain disadvantages.",
+        "context_vi": "Sau khi tốt nghiệp trung học phổ thông, người trẻ có những lựa chọn khác nhau cho tương lai. Một số quyết định tham gia thị trường lao động ngay lập tức, trong khi những người khác chọn tiếp tục học lên tại các trường đại học, cao đẳng hoặc cơ sở đào tạo nghề. Nhiều người tin rằng theo học giáo dục bậc cao sau cấp 3 mang lại những lợi ích quan trọng, trong khi những người khác cho rằng lựa chọn này cũng có những bất lợi nhất định.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of continuing higher education after high school. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "expanding career opportunities and meeting strict recruitment requirements",
+            "vi": "mở rộng cơ hội nghề nghiệp và đáp ứng yêu cầu tuyển dụng khắt khe"
+          },
+          {
+            "en": "gaining specialized knowledge and applying skills through internships",
+            "vi": "tiếp thu kiến thức chuyên ngành và áp dụng kỹ năng qua các kỳ thực tập"
+          },
+          {
+            "en": "improving long-term earning potential and prospects for career promotion",
+            "vi": "cải thiện khả năng kiếm thu nhập dài hạn và triển vọng thăng tiến nghề nghiệp"
+          },
+          {
+            "en": "developing independent thinking, problem-solving abilities, and valuable social networks",
+            "vi": "phát triển tư duy độc lập, khả năng giải quyết vấn đề và mạng lưới quan hệ xã hội giá trị"
+          },
+          {
+            "en": "the financial burden of tuition fees, accommodation, and daily living expenses",
+            "vi": "gánh nặng tài chính từ học phí, chỗ ở và chi phí sinh hoạt hằng ngày"
+          },
+          {
+            "en": "delayed entry into the workforce and heavy academic workloads",
+            "vi": "sự trì hoãn gia nhập thị trường lao động và khối lượng học tập nặng nề"
+          },
+          {
+            "en": "lack of practical work experience and uncertainty in a changing labour market",
+            "vi": "thiếu kinh nghiệm làm việc thực tế và sự bấp bênh trong thị trường lao động biến động"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CƠ HỘI NGHỀ NGHIỆP TỐT HƠN (BETTER CAREER OPPORTUNITIES)",
+                "point_en": "Continuing education after high school gives young people more career opportunities.",
+                "point_vi": "Học lên sau khi tốt nghiệp trung học phổ thông giúp người trẻ có nhiều cơ hội nghề nghiệp hơn.",
+                "point_collocations": [
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Many jobs require applicants to have degrees or professional certificates.",
+                "evidence_vi": "Nhiều công việc yêu cầu ứng viên phải có bằng cấp hoặc chứng chỉ chuyên môn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional certificates",
+                      "vi": "chứng chỉ chuyên môn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: KIẾN THỨC CHUYÊN NGÀNH VÀ KỸ NĂNG CHUYÊN MÔN (SPECIALIZED KNOWLEDGE AND PROFESSIONAL SKILLS)",
+                "point_en": "Continuing education helps young people gain useful knowledge and practical skills for their future careers.",
+                "point_vi": "Học lên giúp người trẻ có được kiến thức hữu ích và kỹ năng thực tế cho nghề nghiệp tương lai.",
+                "point_collocations": [
+                  {
+                    "en": "specialized knowledge",
+                    "vi": "kiến thức chuyên ngành"
+                  }
+                ],
+                "evidence_en": "They can study specialized subjects and practise important skills for their chosen fields.",
+                "evidence_vi": "Họ có thể học các môn chuyên ngành và thực hành những kỹ năng quan trọng cho lĩnh vực mình lựa chọn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "chosen fields",
+                      "vi": "lĩnh vực đã lựa chọn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: KHẢ NĂNG CÓ THU NHẬP CAO HƠN (HIGHER EARNING POTENTIAL)",
+                "point_en": "People with higher educational qualifications often have opportunities to earn better salaries.",
+                "point_vi": "Người có trình độ học vấn cao hơn thường có cơ hội nhận được mức lương tốt hơn.",
+                "point_collocations": [
+                  {
+                    "en": "earning potential",
+                    "vi": "khả năng kiếm thu nhập"
+                  }
+                ],
+                "evidence_en": "Some professional jobs offer higher salaries to people with suitable qualifications and skills.",
+                "evidence_vi": "Một số công việc chuyên môn trả lương cao hơn cho những người có bằng cấp và kỹ năng phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attractive salaries",
+                      "vi": "mức lương hấp dẫn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: PHÁT TRIỂN BẢN THÂN VÀ TƯ DUY ĐỘC LẬP (PERSONAL DEVELOPMENT AND INDEPENDENT THINKING)",
+                "point_en": "Higher education helps young people develop themselves and become more confident.",
+                "point_vi": "Giáo dục bậc cao giúp người trẻ phát triển bản thân và trở nên tự tin hơn.",
+                "point_collocations": [
+                  {
+                    "en": "higher education",
+                    "vi": "giáo dục bậc cao"
+                  }
+                ],
+                "evidence_en": "They have opportunities to take part in learning activities, discussions, and teamwork to develop their communication and thinking skills.",
+                "evidence_vi": "Họ có cơ hội tham gia các hoạt động học tập, thảo luận và làm việc nhóm để rèn luyện kỹ năng giao tiếp và tư duy.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "independent thinking",
+                      "vi": "tư duy độc lập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: XÂY DỰNG MẠNG LƯỚI QUAN HỆ XÃ HỘI (BUILDING SOCIAL NETWORKS)",
+                "point_en": "Continuing education helps young people expand their social networks.",
+                "point_vi": "Học lên giúp người trẻ mở rộng các mối quan hệ xã hội.",
+                "point_collocations": [
+                  {
+                    "en": "expand social networks",
+                    "vi": "mở rộng mạng lưới quan hệ xã hội"
+                  }
+                ],
+                "evidence_en": "They can meet friends, lecturers, and people with similar interests or career goals.",
+                "evidence_vi": "Họ có thể gặp gỡ bạn bè, giảng viên và những người có cùng sở thích hoặc mục tiêu nghề nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "career opportunities",
+                      "vi": "cơ hội nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CHI PHÍ HỌC TẬP CAO (HIGH EDUCATION COSTS)",
+                "point_en": "Continuing higher education can create financial pressure for young people and their families.",
+                "point_vi": "Tiếp tục học lên có thể gây áp lực tài chính cho người trẻ và gia đình.",
+                "point_collocations": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính"
+                  }
+                ],
+                "evidence_en": "They have to pay for tuition fees, accommodation, books, and other living expenses.",
+                "evidence_vi": "Họ phải chi trả học phí, tiền thuê nhà, sách vở và các chi phí sinh hoạt khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tuition fees",
+                      "vi": "học phí"
+                    },
+                    {
+                      "en": "living expenses",
+                      "vi": "chi phí sinh hoạt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: TRÌ HOÃN VIỆC THAM GIA THỊ TRƯỜNG LAO ĐỘNG (DELAYED ENTRY INTO THE WORKFORCE)",
+                "point_en": "Continuing higher education makes young people enter the workforce later.",
+                "point_vi": "Việc tiếp tục học lên khiến người trẻ bắt đầu đi làm muộn hơn.",
+                "point_collocations": [
+                  {
+                    "en": "enter the workforce",
+                    "vi": "tham gia thị trường lao động"
+                  }
+                ],
+                "evidence_en": "While students are still studying, other young people can start working right after high school to gain experience and earn an income.",
+                "evidence_vi": "Trong khi sinh viên vẫn đang học, những người trẻ khác có thể bắt đầu đi làm ngay sau trung học phổ thông để tích lũy kinh nghiệm và kiếm thu nhập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "gain work experience",
+                      "vi": "tích lũy kinh nghiệm làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: ÁP LỰC HỌC TẬP VÀ CĂNG THẲNG (ACADEMIC PRESSURE AND STRESS)",
+                "point_en": "Students may face a lot of pressure during higher education.",
+                "point_vi": "Sinh viên có thể đối mặt với nhiều áp lực trong quá trình học tập ở bậc cao hơn.",
+                "point_collocations": [
+                  {
+                    "en": "academic workload",
+                    "vi": "khối lượng học tập"
+                  }
+                ],
+                "evidence_en": "They have to complete assignments, prepare for exams, and meet academic requirements.",
+                "evidence_vi": "Họ phải hoàn thành bài tập, chuẩn bị cho kỳ thi và đáp ứng các yêu cầu học thuật.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic requirements",
+                      "vi": "yêu cầu học thuật"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: THIẾU KINH NGHIỆM LÀM VIỆC THỰC TẾ (LACK OF PRACTICAL WORK EXPERIENCE)",
+                "point_en": "Some students may lack practical work experience after graduation.",
+                "point_vi": "Một số sinh viên có thể thiếu kinh nghiệm làm việc thực tế sau khi tốt nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "gain work experience",
+                    "vi": "tích lũy kinh nghiệm làm việc"
+                  }
+                ],
+                "evidence_en": "They may spend most of their time studying theory and have few opportunities to work in real environments.",
+                "evidence_vi": "Họ có thể dành phần lớn thời gian cho việc học lý thuyết và có ít cơ hội làm việc trong môi trường thực tế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "theoretical knowledge",
+                      "vi": "kiến thức lý thuyết"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ KHÔNG CHẮC CHẮN VỀ VIỆC LÀM TRONG TƯƠNG LAI (UNCERTAINTY ABOUT FUTURE EMPLOYMENT)",
+                "point_en": "Having higher qualifications does not guarantee that young people will find suitable jobs after graduation.",
+                "point_vi": "Có bằng cấp cao hơn không đảm bảo rằng người trẻ sẽ tìm được công việc phù hợp sau khi tốt nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động"
+                  }
+                ],
+                "evidence_en": "Some fields offer limited job opportunities, or too many graduates compete for the same positions.",
+                "evidence_vi": "Một số ngành học có ít cơ hội việc làm, hoặc có quá nhiều sinh viên tốt nghiệp cạnh tranh cho cùng một vị trí.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "labour market",
+                      "vi": "thị trường lao động"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CƠ HỘI NGHỀ NGHIỆP TỐT HƠN (BETTER CAREER OPPORTUNITIES)",
+                "point_en": "Higher education can expand career opportunities and help young people access better job positions.",
+                "point_vi": "Giáo dục sau trung học phổ thông có thể mở rộng cơ hội nghề nghiệp và giúp người trẻ tiếp cận nhiều vị trí công việc tốt hơn.",
+                "point_collocations": [
+                  {
+                    "en": "higher education",
+                    "vi": "giáo dục bậc cao"
+                  },
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp"
+                  }
+                ],
+                "evidence_en": "Many fields, such as healthcare, education, and engineering, require workers to have relevant degrees or professional certificates.\nThese qualifications help applicants meet recruitment requirements and improve their chances of being selected for promising positions.",
+                "evidence_vi": "Nhiều ngành nghề như y tế, giáo dục và kỹ thuật yêu cầu người lao động phải có bằng cấp hoặc chứng chỉ chuyên môn phù hợp.\nNhững bằng cấp này giúp ứng viên đáp ứng yêu cầu tuyển dụng và tăng cơ hội được lựa chọn cho các vị trí có triển vọng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional certificates",
+                      "vi": "chứng chỉ chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recruitment requirements",
+                      "vi": "yêu cầu tuyển dụng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: KIẾN THỨC CHUYÊN NGÀNH VÀ KỸ NĂNG CHUYÊN MÔN (SPECIALIZED KNOWLEDGE AND PROFESSIONAL SKILLS)",
+                "point_en": "Higher education programmes help young people build a foundation of specialized knowledge and develop professional abilities.",
+                "point_vi": "Các chương trình giáo dục sau trung học phổ thông giúp người trẻ xây dựng nền tảng kiến thức chuyên môn và phát triển năng lực nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "specialized knowledge",
+                    "vi": "kiến thức chuyên ngành"
+                  }
+                ],
+                "evidence_en": "Students gain access to in-depth knowledge and working methods relevant to their chosen fields.\nPractical sessions, projects, and internships help them apply their knowledge to real working situations.",
+                "evidence_vi": "Sinh viên được tiếp cận những kiến thức chuyên sâu và các phương pháp làm việc phù hợp với ngành nghề đã lựa chọn.\nCác buổi thực hành, dự án và chương trình thực tập giúp họ áp dụng kiến thức vào những tình huống công việc thực tế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "chosen fields",
+                      "vi": "lĩnh vực đã lựa chọn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply knowledge",
+                      "vi": "áp dụng kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: KHẢ NĂNG CÓ THU NHẬP CAO HƠN (HIGHER EARNING POTENTIAL)",
+                "point_en": "Continuing higher education can improve young people's earning potential in the long term.",
+                "point_vi": "Việc tiếp tục học lên có thể cải thiện khả năng kiếm thu nhập của người trẻ trong dài hạn.",
+                "point_collocations": [
+                  {
+                    "en": "earning potential",
+                    "vi": "khả năng kiếm thu nhập"
+                  }
+                ],
+                "evidence_en": "People with professional qualifications often qualify for high-level positions with advanced requirements and attractive salaries.\nAs they gain more experience and improve their expertise, they may have opportunities for promotion and higher earnings.",
+                "evidence_vi": "Những người có bằng cấp chuyên môn thường đủ điều kiện ứng tuyển vào các vị trí cấp cao có yêu cầu chuyên sâu và mức lương hấp dẫn.\nKhi tích lũy thêm kinh nghiệm và nâng cao chuyên môn, họ có thể có cơ hội thăng tiến và tăng thu nhập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attractive salaries",
+                      "vi": "mức lương hấp dẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gain work experience",
+                      "vi": "tích lũy kinh nghiệm làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: PHÁT TRIỂN BẢN THÂN VÀ TƯ DUY ĐỘC LẬP (PERSONAL DEVELOPMENT AND INDEPENDENT THINKING)",
+                "point_en": "Higher education environments help young people develop independent thinking and problem-solving abilities.",
+                "point_vi": "Môi trường giáo dục bậc cao giúp người trẻ phát triển tư duy độc lập và khả năng giải quyết vấn đề.",
+                "point_collocations": [
+                  {
+                    "en": "independent thinking",
+                    "vi": "tư duy độc lập"
+                  },
+                  {
+                    "en": "problem-solving abilities",
+                    "vi": "khả năng giải quyết vấn đề"
+                  }
+                ],
+                "evidence_en": "Students often have to conduct independent research, analyse information, and express their own views in academic assignments.\nThese experiences help them become more confident and make decisions in both their studies and daily lives.",
+                "evidence_vi": "Sinh viên thường phải tự nghiên cứu tài liệu, phân tích thông tin và đưa ra quan điểm của riêng mình trong các bài tập học thuật.\nNhững trải nghiệm này giúp họ trở nên tự tin hơn và có khả năng đưa ra quyết định trong học tập cũng như cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "conduct independent research",
+                      "vi": "tiến hành nghiên cứu độc lập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "independent thinking",
+                      "vi": "tư duy độc lập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: XÂY DỰNG MẠNG LƯỚI QUAN HỆ XÃ HỘI (BUILDING SOCIAL NETWORKS)",
+                "point_en": "Higher education environments give young people opportunities to build valuable relationships for the future.",
+                "point_vi": "Môi trường giáo dục sau trung học phổ thông tạo cơ hội cho người trẻ xây dựng các mối quan hệ có giá trị cho tương lai.",
+                "point_collocations": [
+                  {
+                    "en": "expand social networks",
+                    "vi": "mở rộng mạng lưới quan hệ xã hội"
+                  }
+                ],
+                "evidence_en": "They can connect with classmates, lecturers, and professionals through academic activities, group projects, and career events.\nThese relationships can help them share knowledge, find internship opportunities, and access future jobs.",
+                "evidence_vi": "Họ có thể kết nối với bạn học, giảng viên và các chuyên gia thông qua hoạt động học tập, dự án nhóm và sự kiện nghề nghiệp.\nNhững mối quan hệ này có thể giúp họ chia sẻ kiến thức, tìm kiếm cơ hội thực tập và tiếp cận công việc trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "expand social networks",
+                      "vi": "mở rộng mạng lưới quan hệ xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career opportunities",
+                      "vi": "cơ hội nghề nghiệp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: CHI PHÍ HỌC TẬP CAO (HIGH EDUCATION COSTS)",
+                "point_en": "The cost of higher education can become a financial burden for many families.",
+                "point_vi": "Chi phí giáo dục bậc cao có thể trở thành gánh nặng tài chính đối với nhiều gia đình.",
+                "point_collocations": [
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính"
+                  }
+                ],
+                "evidence_en": "In addition to tuition fees, students have to pay for accommodation, transportation, study materials, and daily living expenses.\nLow-income families may have to borrow money or use most of their savings to cover educational expenses.",
+                "evidence_vi": "Ngoài học phí, sinh viên còn phải chi trả cho chỗ ở, phương tiện đi lại, tài liệu học tập và các nhu cầu sinh hoạt hằng ngày.\nNhững gia đình có thu nhập thấp có thể phải vay tiền hoặc sử dụng phần lớn khoản tiết kiệm để trang trải chi phí học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tuition fees",
+                      "vi": "học phí"
+                    },
+                    {
+                      "en": "living expenses",
+                      "vi": "chi phí sinh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "cover educational expenses",
+                      "vi": "trang trải chi phí học tập"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: TRÌ HOÃN VIỆC THAM GIA THỊ TRƯỜNG LAO ĐỘNG (DELAYED ENTRY INTO THE WORKFORCE)",
+                "point_en": "Spending several years in higher education can delay the process of gaining work experience and building a career.",
+                "point_vi": "Việc dành nhiều năm cho giáo dục bậc cao có thể trì hoãn quá trình tích lũy kinh nghiệm làm việc và xây dựng sự nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "enter the workforce",
+                    "vi": "tham gia thị trường lao động"
+                  },
+                  {
+                    "en": "gain work experience",
+                    "vi": "tích lũy kinh nghiệm làm việc"
+                  }
+                ],
+                "evidence_en": "Students usually have to complete their training programmes before they can work full-time in their chosen fields.\nDuring this time, young people in the workforce can already gain practical experience and build professional networks.",
+                "evidence_vi": "Sinh viên thường phải hoàn thành chương trình đào tạo trước khi có thể làm việc toàn thời gian trong lĩnh vực đã chọn.\nTrong thời gian đó, những người trẻ đã đi làm có thể tích lũy kinh nghiệm thực tế và xây dựng các mối quan hệ nghề nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work full-time",
+                      "vi": "làm việc toàn thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gain work experience",
+                      "vi": "tích lũy kinh nghiệm làm việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: ÁP LỰC HỌC TẬP VÀ CĂNG THẲNG (ACADEMIC PRESSURE AND STRESS)",
+                "point_en": "The academic workload and requirements of higher education can cause stress among students.",
+                "point_vi": "Khối lượng học tập và những yêu cầu học thuật ở bậc cao hơn có thể gây căng thẳng cho sinh viên.",
+                "point_collocations": [
+                  {
+                    "en": "academic workload",
+                    "vi": "khối lượng học tập"
+                  },
+                  {
+                    "en": "academic requirements",
+                    "vi": "yêu cầu học thuật"
+                  }
+                ],
+                "evidence_en": "Students often have to deal with multiple assignments, projects, and exams within the same period.\nThe pressure to achieve good results can affect their mental health and reduce their motivation to study.",
+                "evidence_vi": "Sinh viên thường phải xử lý nhiều bài tập, dự án và kỳ thi trong cùng một khoảng thời gian.\nÁp lực phải đạt kết quả tốt có thể ảnh hưởng đến sức khỏe tinh thần và làm giảm động lực học tập của họ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic workload",
+                      "vi": "khối lượng học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic requirements",
+                      "vi": "yêu cầu học thuật"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: THIẾU KINH NGHIỆM LÀM VIỆC THỰC TẾ (LACK OF PRACTICAL WORK EXPERIENCE)",
+                "point_en": "An excessive focus on theoretical knowledge may leave some students unprepared for workplace demands.",
+                "point_vi": "Việc quá chú trọng kiến thức lý thuyết có thể khiến một số sinh viên chưa sẵn sàng đáp ứng yêu cầu của môi trường làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "theoretical knowledge",
+                    "vi": "kiến thức lý thuyết"
+                  },
+                  {
+                    "en": "workplace demands",
+                    "vi": "yêu cầu của môi trường làm việc"
+                  }
+                ],
+                "evidence_en": "Some educational programmes may not provide enough practical training or real work experience.\nAs a result, recent graduates may struggle to apply their knowledge at work and adapt to professional environments.",
+                "evidence_vi": "Một số chương trình đào tạo có thể chưa cung cấp đủ cơ hội thực hành hoặc trải nghiệm làm việc thực tế.\nVì vậy, sinh viên mới tốt nghiệp có thể gặp khó khăn khi áp dụng kiến thức đã học vào công việc và thích nghi với môi trường chuyên nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "theoretical knowledge",
+                      "vi": "kiến thức lý thuyết"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply knowledge",
+                      "vi": "áp dụng kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: SỰ KHÔNG CHẮC CHẮN VỀ VIỆC LÀM TRONG TƯƠNG LAI (UNCERTAINTY ABOUT FUTURE EMPLOYMENT)",
+                "point_en": "Investing considerable time and money in higher education does not guarantee that young people will obtain their expected jobs.",
+                "point_vi": "Việc đầu tư nhiều thời gian và tiền bạc vào giáo dục bậc cao không đảm bảo người trẻ sẽ có được công việc như mong đợi.",
+                "point_collocations": [
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động"
+                  }
+                ],
+                "evidence_en": "The labour market can change rapidly, so some fields of study may no longer have as many job opportunities as before.\nWithout sufficient experience or relevant skills, graduates may still struggle to find suitable jobs in their fields of study.",
+                "evidence_vi": "Thị trường lao động có thể thay đổi nhanh chóng, nên một số ngành học không còn có nhiều cơ hội việc làm như trước.\nNếu không có đủ kinh nghiệm hoặc kỹ năng phù hợp, sinh viên tốt nghiệp vẫn có thể gặp khó khăn khi tìm việc phù hợp với chuyên ngành.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "labour market",
+                      "vi": "thị trường lao động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "chosen fields",
+                      "vi": "lĩnh vực đã lựa chọn"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "higher education",
+              "vi": "giáo dục bậc cao",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "career opportunities",
+              "vi": "cơ hội nghề nghiệp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "professional certificates",
+              "vi": "chứng chỉ chuyên môn",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "recruitment requirements",
+              "vi": "yêu cầu tuyển dụng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "specialized knowledge",
+              "vi": "kiến thức chuyên ngành",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "chosen fields",
+              "vi": "lĩnh vực đã lựa chọn",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "apply knowledge",
+              "vi": "áp dụng kiến thức",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "earning potential",
+              "vi": "khả năng kiếm thu nhập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "attractive salaries",
+              "vi": "mức lương hấp dẫn",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "independent thinking",
+              "vi": "tư duy độc lập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial pressure",
+              "vi": "áp lực tài chính",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "tuition fees",
+              "vi": "học phí",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "living expenses",
+              "vi": "chi phí sinh hoạt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial burden",
+              "vi": "gánh nặng tài chính",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "cover educational expenses",
+              "vi": "trang trải chi phí học tập",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "enter the workforce",
+              "vi": "tham gia thị trường lao động",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "gain work experience",
+              "vi": "tích lũy kinh nghiệm làm việc",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "work full-time",
+              "vi": "làm việc toàn thời gian",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic workload",
+              "vi": "khối lượng học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic requirements",
+              "vi": "yêu cầu học thuật",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Tiếp tục học lên sau trung học phổ thông – Ưu điểm & Nhược điểm (Continuing Higher Education After High School)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 ưu điểm và 5 nhược điểm của việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông.",
+            "single_words": [
+              {
+                "word": "qualification",
+                "pos": "n",
+                "ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "bằng cấp, trình độ chuyên môn",
+                "word_family": "qualify (v), qualified (adj)",
+                "example_en": "Many companies expect applicants to hold a university qualification before hiring them.",
+                "example_vi": "Nhiều công ty kỳ vọng ứng viên có bằng cấp đại học trước khi tuyển dụng."
+              },
+              {
+                "word": "certificate",
+                "pos": "n",
+                "ipa": "/səˈtɪf.ɪ.kət/",
+                "level": "B1, B2",
+                "vi": "chứng chỉ",
+                "word_family": "certify (v), certified (adj)",
+                "example_en": "Vocational schools award a professional certificate at the end of a training course.",
+                "example_vi": "Các trường nghề cấp chứng chỉ chuyên môn vào cuối khóa đào tạo."
+              },
+              {
+                "word": "recruitment",
+                "pos": "n",
+                "ipa": "/rɪˈkruːt.mənt/",
+                "level": "B1, B2",
+                "vi": "sự tuyển dụng",
+                "word_family": "recruit (v), recruiter (n)",
+                "example_en": "Strong academic results help graduates pass strict company recruitment stages.",
+                "example_vi": "Kết quả học tập tốt giúp sinh viên tốt nghiệp vượt qua các vòng tuyển dụng khắt khe của công ty."
+              },
+              {
+                "word": "internship",
+                "pos": "n",
+                "ipa": "/ˈɪn.tɜːn.ʃɪp/",
+                "level": "B1, B2",
+                "vi": "kỳ thực tập",
+                "word_family": "intern (n)",
+                "example_en": "A summer internship gives university students valuable experience in real offices.",
+                "example_vi": "Một kỳ thực tập mùa hè mang lại cho sinh viên đại học kinh nghiệm quý giá tại văn phòng thực tế."
+              },
+              {
+                "word": "expertise",
+                "pos": "n",
+                "ipa": "/ˌek.spɜːˈtiːz/",
+                "level": "B1, B2",
+                "vi": "chuyên môn, tay nghề sâu",
+                "word_family": "expert (n, adj)",
+                "example_en": "Doctors need years of medical study to build solid professional expertise.",
+                "example_vi": "Bác sĩ cần nhiều năm học y khoa để xây dựng chuyên môn nghề nghiệp vững chắc."
+              },
+              {
+                "word": "promotion",
+                "pos": "n",
+                "ipa": "/prəˈməʊ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự thăng tiến nghề nghiệp",
+                "word_family": "promote (v)",
+                "example_en": "Employees with strong degrees and experience often earn a faster career promotion.",
+                "example_vi": "Nhân viên có bằng cấp tốt và kinh nghiệm thường đạt được sự thăng tiến nghề nghiệp nhanh hơn."
+              },
+              {
+                "word": "lecturer",
+                "pos": "n",
+                "ipa": "/ˈlek.tʃər.ər/",
+                "level": "B1, B2",
+                "vi": "giảng viên đại học",
+                "word_family": "lecture (n, v)",
+                "example_en": "University students can ask their lecturer for advice on research topics and careers.",
+                "example_vi": "Sinh viên đại học có thể xin lời khuyên từ giảng viên về đề tài nghiên cứu và nghề nghiệp."
+              },
+              {
+                "word": "tuition",
+                "pos": "n",
+                "ipa": "/tjuːˈɪʃ.ən/",
+                "level": "B1, B2",
+                "vi": "học phí",
+                "word_family": "tuition fee (n)",
+                "example_en": "Rising university tuition can make higher study difficult for low-income families.",
+                "example_vi": "Học phí đại học tăng cao có thể khiến việc học lên trở nên khó khăn đối với các gia đình thu nhập thấp."
+              },
+              {
+                "word": "accommodation",
+                "pos": "n",
+                "ipa": "/əˌkɒm.əˈdeɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "chỗ ở",
+                "word_family": "accommodate (v)",
+                "example_en": "Students in big cities must spend a large amount of money on accommodation.",
+                "example_vi": "Sinh viên chuyển đến thành phố lớn phải chi một khoản tiền lớn cho chỗ ở."
+              },
+              {
+                "word": "workforce",
+                "pos": "n",
+                "ipa": "/ˈwɜːk.fɔːs/",
+                "level": "B1, B2",
+                "vi": "lực lượng lao động",
+                "word_family": "worker (n), workplace (n)",
+                "example_en": "Some high school leavers join the workforce right away to support their families.",
+                "example_vi": "Một số học sinh tốt nghiệp cấp 3 tham gia lực lượng lao động ngay để hỗ trợ gia đình."
+              },
+              {
+                "word": "workload",
+                "pos": "n",
+                "ipa": "/ˈwɜːk.ləʊd/",
+                "level": "B1, B2",
+                "vi": "khối lượng công việc, học tập",
+                "word_family": "work (n, v)",
+                "example_en": "A heavy study workload before final exams often makes university students stressed.",
+                "example_vi": "Khối lượng học tập nặng trước kỳ thi cuối kỳ thường khiến sinh viên đại học căng thẳng."
+              },
+              {
+                "word": "theory",
+                "pos": "n",
+                "ipa": "/ˈθɪə.ri/",
+                "level": "B1, B2",
+                "vi": "lý thuyết",
+                "word_family": "theoretical (adj)",
+                "example_en": "Too much classroom theory without practice leaves students unsure at work.",
+                "example_vi": "Quá nhiều lý thuyết trên lớp mà thiếu thực hành khiến sinh viên lúng túng khi đi làm."
+              },
+              {
+                "word": "graduate",
+                "pos": "n",
+                "ipa": "/ˈɡrædʒ.u.ət/",
+                "level": "B1, B2",
+                "vi": "sinh viên tốt nghiệp",
+                "word_family": "graduate (v), graduation (n)",
+                "example_en": "Every fresh graduate hopes to find a stable job soon after leaving university.",
+                "example_vi": "Mỗi sinh viên mới tốt nghiệp đều hy vọng sớm tìm được công việc ổn định sau khi ra trường."
+              },
+              {
+                "word": "guarantee",
+                "pos": "v",
+                "ipa": "/ˌɡær.ənˈtiː/",
+                "level": "B1, B2",
+                "vi": "đảm bảo",
+                "word_family": "guarantee (n)",
+                "example_en": "A university degree alone cannot guarantee immediate success in a competitive job market.",
+                "example_vi": "Chỉ riêng tấm bằng đại học không thể đảm bảo thành công ngay lập tức trong thị trường việc làm cạnh tranh."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "advantages",
+                "name": "Ưu điểm của việc tiếp tục học lên (Advantages)",
+                "icon": "🎓",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "higher education",
+                    "vi": "giáo dục bậc cao",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many families believe higher education prepares young people for stable careers.",
+                    "example_vi": "Nhiều gia đình tin rằng giáo dục bậc cao chuẩn bị cho người trẻ một sự nghiệp ổn định."
+                  },
+                  {
+                    "en": "career opportunities",
+                    "vi": "cơ hội nghề nghiệp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Holding a university degree opens up wider career opportunities in major industries.",
+                    "example_vi": "Sở hữu bằng đại học mở ra nhiều cơ hội nghề nghiệp rộng lớn hơn trong các ngành chính."
+                  },
+                  {
+                    "en": "professional certificates",
+                    "vi": "chứng chỉ chuyên môn",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Engineering and healthcare jobs often demand valid degrees or professional certificates.",
+                    "example_vi": "Các công việc kỹ thuật và y tế thường yêu cầu bằng cấp hoặc chứng chỉ chuyên môn hợp lệ."
+                  },
+                  {
+                    "en": "recruitment requirements",
+                    "vi": "yêu cầu tuyển dụng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Formal training helps young applicants meet strict recruitment requirements easily.",
+                    "example_vi": "Đào tạo bài bản giúp ứng viên trẻ dễ dàng đáp ứng các yêu cầu tuyển dụng khắt khe."
+                  },
+                  {
+                    "en": "specialized knowledge",
+                    "vi": "kiến thức chuyên ngành",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "College courses give students specialized knowledge in fields like finance or medicine.",
+                    "example_vi": "Các khóa học đại học cung cấp cho sinh viên kiến thức chuyên ngành như tài chính hay y khoa."
+                  },
+                  {
+                    "en": "chosen fields",
+                    "vi": "lĩnh vực đã lựa chọn",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Students attend labs and seminars to practise key skills for their chosen fields.",
+                    "example_vi": "Sinh viên tham gia phòng thực hành và hội thảo để rèn kỹ năng chính cho lĩnh vực đã lựa chọn."
+                  },
+                  {
+                    "en": "apply knowledge",
+                    "vi": "áp dụng kiến thức",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Group projects and internships let students apply knowledge to practical tasks.",
+                    "example_vi": "Các dự án nhóm và kỳ thực tập cho phép sinh viên áp dụng kiến thức vào nhiệm vụ thực tế."
+                  },
+                  {
+                    "en": "earning potential",
+                    "vi": "khả năng kiếm thu nhập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Completing a college degree often boosts a young worker's long-term earning potential.",
+                    "example_vi": "Hoàn thành bằng đại học thường nâng cao khả năng kiếm thu nhập lâu dài của người lao động trẻ."
+                  },
+                  {
+                    "en": "attractive salaries",
+                    "vi": "mức lương hấp dẫn",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Qualified specialists in technology and engineering usually receive attractive salaries.",
+                    "example_vi": "Các chuyên gia có bằng cấp trong ngành công nghệ và kỹ thuật thường nhận mức lương hấp dẫn."
+                  },
+                  {
+                    "en": "independent thinking",
+                    "vi": "tư duy độc lập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Class debates and research essays help university students build independent thinking.",
+                    "example_vi": "Các buổi tranh luận trên lớp và bài luận nghiên cứu giúp sinh viên xây dựng tư duy độc lập."
+                  },
+                  {
+                    "en": "problem-solving abilities",
+                    "vi": "khả năng giải quyết vấn đề",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Team projects teach undergraduates strong communication and problem-solving abilities.",
+                    "example_vi": "Các dự án nhóm rèn luyện cho sinh viên khả năng giao tiếp và giải quyết vấn đề vững vàng."
+                  },
+                  {
+                    "en": "conduct independent research",
+                    "vi": "tiến hành nghiên cứu độc lập",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Senior students often conduct independent research to write their graduation papers.",
+                    "example_vi": "Sinh viên năm cuối thường tiến hành nghiên cứu độc lập để viết khóa luận tốt nghiệp."
+                  },
+                  {
+                    "en": "expand social networks",
+                    "vi": "mở rộng mạng lưới quan hệ xã hội",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Campus clubs and career fairs help students expand social networks for the future.",
+                    "example_vi": "Các câu lạc bộ trong trường và ngày hội việc làm giúp sinh viên mở rộng mạng lưới quan hệ cho tương lai."
+                  }
+                ]
+              },
+              {
+                "id": "disadvantages",
+                "name": "Nhược điểm của việc tiếp tục học lên (Disadvantages)",
+                "icon": "⚖️",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "financial pressure",
+                    "vi": "áp lực tài chính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Four years of university study can put heavy financial pressure on parents.",
+                    "example_vi": "Bốn năm học đại học có thể đặt áp lực tài chính nặng nề lên cha mẹ."
+                  },
+                  {
+                    "en": "tuition fees",
+                    "vi": "học phí",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many college students take part-time jobs to help pay their annual tuition fees.",
+                    "example_vi": "Nhiều sinh viên đại học đi làm thêm để phụ giúp trang trải học phí hằng năm."
+                  },
+                  {
+                    "en": "living expenses",
+                    "vi": "chi phí sinh hoạt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Besides school fees, students must afford food, transport, and other living expenses.",
+                    "example_vi": "Bên cạnh tiền học, sinh viên phải tự chi trả tiền ăn, đi lại và các chi phí sinh hoạt khác."
+                  },
+                  {
+                    "en": "financial burden",
+                    "vi": "gánh nặng tài chính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Student loans can become a long-term financial burden for low-income households.",
+                    "example_vi": "Các khoản vay sinh viên có thể trở thành gánh nặng tài chính lâu dài với gia đình thu nhập thấp."
+                  },
+                  {
+                    "en": "cover educational expenses",
+                    "vi": "trang trải chi phí học tập",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Some parents use most of their savings to cover educational expenses for their children.",
+                    "example_vi": "Một số cha mẹ phải dùng phần lớn tiền tiết kiệm để trang trải chi phí học tập cho con."
+                  },
+                  {
+                    "en": "enter the workforce",
+                    "vi": "tham gia thị trường lao động",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "University students usually enter the workforce several years later than high school workers.",
+                    "example_vi": "Sinh viên đại học thường tham gia thị trường lao động muộn hơn vài năm so với người đi làm sớm."
+                  },
+                  {
+                    "en": "gain work experience",
+                    "vi": "tích lũy kinh nghiệm làm việc",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Young people can start jobs early to gain work experience and save money sooner.",
+                    "example_vi": "Người trẻ đi làm sớm có thể tích lũy kinh nghiệm làm việc và tiết kiệm tiền sớm hơn."
+                  },
+                  {
+                    "en": "work full-time",
+                    "vi": "làm việc toàn thời gian",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Undergraduates normally wait until graduation before they can work full-time in their fields.",
+                    "example_vi": "Sinh viên thường phải đợi đến khi tốt nghiệp mới có thể làm việc toàn thời gian đúng chuyên ngành."
+                  },
+                  {
+                    "en": "academic workload",
+                    "vi": "khối lượng học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "A demanding academic workload can leave college students tired and anxious.",
+                    "example_vi": "Khối lượng học tập nặng nề có thể khiến sinh viên đại học mệt mỏi và lo âu."
+                  },
+                  {
+                    "en": "academic requirements",
+                    "vi": "yêu cầu học thuật",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Students must meet strict academic requirements to pass every semester successfully.",
+                    "example_vi": "Sinh viên phải đáp ứng các yêu cầu học thuật nghiêm ngặt để vượt qua mỗi học kỳ."
+                  },
+                  {
+                    "en": "theoretical knowledge",
+                    "vi": "kiến thức lý thuyết",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Courses with too much theoretical knowledge may not prepare learners for real jobs.",
+                    "example_vi": "Các khóa học tập trung chủ yếu vào kiến thức lý thuyết có thể không chuẩn bị tốt cho công việc thực tế."
+                  },
+                  {
+                    "en": "workplace demands",
+                    "vi": "yêu cầu của môi trường làm việc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Without internships, fresh graduates may feel unprepared for daily workplace demands.",
+                    "example_vi": "Nếu không có kỳ thực tập, sinh viên mới ra trường có thể chưa sẵn sàng với yêu cầu công việc hằng ngày."
+                  },
+                  {
+                    "en": "labour market",
+                    "vi": "thị trường lao động",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Rapid changes in the labour market can reduce hiring demand in certain majors.",
+                    "example_vi": "Những thay đổi nhanh trong thị trường lao động có thể làm giảm nhu cầu tuyển dụng ở một số ngành."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>continuing higher education after high school</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, continuing higher education after high school has several advantages. <strong>One major benefit is that</strong> <strong><em>continuing education after high school gives young people more career opportunities</em></strong>. Many jobs require applicants to have degrees or professional certificates. <strong>Another positive aspect is that</strong> <strong><em>continuing education helps young people gain useful knowledge and practical skills for their future careers</em></strong>. They can study specialized subjects and practise important skills for their chosen fields. <strong>A further good point is that</strong> <strong><em>higher education helps young people develop themselves and become more confident</em></strong>. They have opportunities to take part in learning activities, discussions, and teamwork to develop their communication and thinking skills.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>continuing higher education can create financial pressure for young people and their families</em></strong>. They have to pay for tuition fees, accommodation, books, and other living expenses. <strong>Another negative aspect is that</strong> <strong><em>continuing higher education makes young people enter the workforce later</em></strong>. While students are still studying, other young people can start working right after high school to gain experience and earn an income. <strong>A further problem is that</strong> <strong><em>having higher qualifications does not guarantee that young people will find suitable jobs after graduation</em></strong>. Some fields offer limited job opportunities, or too many graduates compete for the same positions.\n\nIn conclusion, <strong>continuing higher education after high school</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, vẫn có những bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, tiếp tục học lên sau trung học phổ thông có nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>việc học lên sau trung học phổ thông giúp người trẻ có nhiều cơ hội nghề nghiệp hơn</em></strong>. Nhiều công việc yêu cầu ứng viên phải có bằng cấp hoặc chứng chỉ chuyên môn. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>việc học lên giúp người trẻ có được kiến thức hữu ích và kỹ năng thực tế cho nghề nghiệp tương lai</em></strong>. Họ có thể học các môn chuyên ngành và thực hành những kỹ năng quan trọng cho lĩnh vực đã lựa chọn. <strong>Một điểm tốt nữa là</strong> <strong><em>giáo dục bậc cao giúp người trẻ phát triển bản thân và trở nên tự tin hơn</em></strong>. Họ có cơ hội tham gia các hoạt động học tập, thảo luận và làm việc nhóm để phát triển kỹ năng giao tiếp và tư duy.\n\nMặt khác, cũng có nhiều nhược điểm. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>tiếp tục học lên có thể tạo ra áp lực tài chính cho người trẻ và gia đình</em></strong>. Họ phải chi trả học phí, chỗ ở, sách vở và các chi phí sinh hoạt khác. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>tiếp tục học lên khiến người trẻ tham gia thị trường lao động muộn hơn</em></strong>. Trong khi sinh viên vẫn đang học, những người trẻ khác có thể bắt đầu đi làm ngay sau cấp 3 để tích lũy kinh nghiệm và kiếm thu nhập. <strong>Một vấn đề nữa là</strong> <strong><em>có bằng cấp cao hơn không đảm bảo rằng người trẻ sẽ tìm được công việc phù hợp sau khi tốt nghiệp</em></strong>. Một số ngành có cơ hội việc làm hạn chế, hoặc quá nhiều sinh viên tốt nghiệp cạnh tranh cho cùng một vị trí.\n\nTóm lại, <strong>việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có nhiều tác động khác nhau đến cuộc sống con người. Vì vậy, điều quan trọng là cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>continuing higher education after high school</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, continuing higher education after high school offers several advantages. <strong>One major benefit is that</strong> <strong><em>higher education can expand career opportunities and help young people access better job positions</em></strong>. Many fields, such as healthcare, education, and engineering, require workers to have relevant degrees or professional certificates. These qualifications help applicants meet recruitment requirements and improve their chances of being selected for promising positions. <strong>Another positive aspect is that</strong> <strong><em>higher education programmes help young people build a foundation of specialized knowledge and develop professional abilities</em></strong>. Students gain access to in-depth knowledge and working methods relevant to their chosen fields. Practical sessions, projects, and internships help them apply their knowledge to real working situations.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>the cost of higher education can become a financial burden for many families</em></strong>. In addition to tuition fees, students have to pay for accommodation, transportation, study materials, and daily living expenses. Low-income families may have to borrow money or use most of their savings to cover educational expenses. <strong>Another negative aspect is that</strong> <strong><em>an excessive focus on theoretical knowledge may leave some students unprepared for workplace demands</em></strong>. Some educational programmes may not provide enough practical training or real work experience. As a result, recent graduates may struggle to apply their knowledge at work and adapt to professional environments.\n\nIn conclusion, <strong>continuing higher education after high school</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, tiếp tục học lên sau trung học phổ thông mang lại nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>giáo dục bậc cao có thể mở rộng cơ hội nghề nghiệp và giúp người trẻ tiếp cận các vị trí công việc tốt hơn</em></strong>. Nhiều lĩnh vực như y tế, giáo dục và kỹ thuật yêu cầu người lao động phải có bằng cấp hoặc chứng chỉ chuyên môn phù hợp. Những bằng cấp này giúp ứng viên đáp ứng yêu cầu tuyển dụng và nâng cao cơ hội được chọn vào các vị trí triển vọng. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>các chương trình giáo dục bậc cao giúp người trẻ xây dựng nền tảng kiến thức chuyên ngành và phát triển năng lực nghề nghiệp</em></strong>. Sinh viên được tiếp cận kiến thức chuyên sâu và phương pháp làm việc phù hợp với lĩnh vực đã lựa chọn. Các buổi thực hành, dự án và kỳ thực tập giúp họ áp dụng kiến thức vào tình huống công việc thực tế.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>chi phí giáo dục bậc cao có thể trở thành gánh nặng tài chính đối với nhiều gia đình</em></strong>. Bên cạnh học phí, sinh viên còn phải chi trả cho chỗ ở, đi lại, tài liệu học tập và chi phí sinh hoạt hằng ngày. Các gia đình thu nhập thấp có thể phải vay tiền hoặc sử dụng phần lớn khoản tiết kiệm để trang trải chi phí học tập. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>việc quá chú trọng kiến thức lý thuyết có thể khiến một số sinh viên chưa sẵn sàng trước yêu cầu công việc</em></strong>. Một số chương trình đào tạo có thể chưa cung cấp đủ thực hành hoặc kinh nghiệm làm việc thực tế. Do đó, sinh viên mới ra trường có thể gặp khó khăn khi áp dụng kiến thức vào công việc và thích nghi với môi trường chuyên nghiệp.\n\nTóm lại, <strong>việc tiếp tục học lên sau khi tốt nghiệp trung học phổ thông</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại một số lợi ích nhất định, các hạn chế tiềm ẩn của nó cũng có thể kéo theo những hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Education at a Glance: Benefits and Costs of Tertiary Education",
+              "source": "OECD Education",
+              "summary": "Compares employment rates, long-term earnings, and tuition costs for university and vocational graduates worldwide.",
+              "link": "https://www.oecd.org/en/publications/education-at-a-glance.html"
+            },
+            {
+              "title": "Higher Education and Employment Outcomes",
+              "source": "UNESCO – Higher Education",
+              "summary": "Examines how higher education equips youth with specialized skills, critical thinking, and wider career mobility.",
+              "link": "https://www.unesco.org/en/higher-education"
+            },
+            {
+              "title": "Education Pays: Earnings and Unemployment by Educational Attainment",
+              "source": "U.S. Bureau of Labor Statistics (BLS)",
+              "summary": "Presents clear statistics showing how higher qualifications relate to median salaries and lower jobless rates.",
+              "link": "https://www.bls.gov/emp/chart-unemployment-earnings-education.htm"
+            },
+            {
+              "title": "Bridging the Skills Gap Between University Theory and Workplace Needs",
+              "source": "World Economic Forum (WEF)",
+              "summary": "Discusses why graduates need internships and practical training alongside academic degrees to adapt to fast-changing job markets.",
+              "link": "https://www.weforum.org/stories/education-and-skills/"
+            }
+          ]
+        }
       },
       {
         "id": 70,
