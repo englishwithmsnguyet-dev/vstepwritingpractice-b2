@@ -323624,797 +323624,206 @@ const ESSAY_DATA = [
         "id": 13,
         "title_en": "Studying art is a waste of time.",
         "title_vi": "Học nghệ thuật là lãng phí thời gian.",
-        "paraphrases": [
-          "Pursuing arts education is considered by some to be a futile use of student time.",
-          "Learning fine arts and creative disciplines has minimal practical utility in contemporary schooling.",
-          "Art instruction should be replaced by STEM subjects to maximize student career prospects.",
-          "Spending time on creative arts curriculum is an unproductive allocation of educational resources."
-        ],
-        "context": "Art is a subject taught in many schools and educational institutions around the world. Through activities such as drawing, painting, design, and creative expression, students can develop various skills and explore their imagination. However, some people argue that art has little practical value and that students should spend more time studying subjects that are directly related to academic achievement or future careers.",
-        "prompt": "Do you agree or disagree that studying art is a waste of time? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
+        "context": "Art is a subject taught in many schools and educational institutions around the world. Through activities such as drawing, painting, design, and creative expression, students can develop various skills and explore their imagination. However, some people argue that art has little practical value and that students should spend more time studying subjects that are directly related to academic achievement or future careers.",
+        "context_vi": "Nghệ thuật là một môn học được giảng dạy tại nhiều trường học và cơ sở giáo dục trên thế giới. Thông qua các hoạt động như vẽ, hội họa, thiết kế và biểu đạt sáng tạo, học sinh có thể phát triển nhiều kỹ năng và khám phá trí tưởng tượng. Tuy nhiên, một số người cho rằng nghệ thuật có ít giá trị thực tiễn và học sinh nên dành nhiều thời gian hơn cho các môn học gắn trực tiếp với thành tích học tập hoặc nghề nghiệp tương lai.",
+        "prompt": "Do you agree or disagree that studying art is a waste of time? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý rằng học nghệ thuật là một sự lãng phí thời gian? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "developing creativity, independent thinking, and imagination through artistic activities",
+            "vi": "phát triển khả năng sáng tạo, tư duy độc lập và trí tưởng tượng qua hoạt động nghệ thuật"
+          },
+          {
+            "en": "strengthening flexible thinking, hand-eye coordination, and attention to detail",
+            "vi": "củng cố tư duy linh hoạt, khả năng phối hợp tay mắt và sự chú ý đến chi tiết"
+          },
+          {
+            "en": "relieving academic pressure, expressing emotions, and supporting mental well-being",
+            "vi": "giải tỏa áp lực học tập, thể hiện cảm xúc và hỗ trợ sức khỏe tinh thần"
+          },
+          {
+            "en": "discovering personal talents and preparing for creative careers in design and media",
+            "vi": "khám phá năng khiếu cá nhân và chuẩn bị cho sự nghiệp sáng tạo trong thiết kế và truyền thông"
+          },
+          {
+            "en": "reducing revision time for core subjects such as Mathematics, Science, and Foreign Languages",
+            "vi": "làm giảm thời gian ôn tập cho các môn học chính như Toán, Khoa học và Ngoại ngữ"
+          },
+          {
+            "en": "limited specialised knowledge for scientific careers and lack of motivation among some students",
+            "vi": "ít kiến thức chuyên môn cho ngành khoa học và sự thiếu động lực ở một số học sinh"
+          },
+          {
+            "en": "learning art through extracurricular activities and allocating limited school budgets to core facilities",
+            "vi": "học nghệ thuật qua hoạt động ngoại khóa và phân bổ ngân sách hạn chế cho cơ sở vật chất cốt lõi"
+          }
+        ],
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Giáo dục nghệ thuật: Chìa khóa nuôi dưỡng tư duy sáng tạo cho học sinh",
-                "source": "Tuổi Trẻ",
-                "url": "https://tuoitre.vn/giao-duc-nghe-thuat-giup-tre-phat-trien-toan-dien-20230514.htm",
-                "summary": "Nhấn mạnh vai trò then chốt của các môn nghệ thuật trong việc phát triển cảm xúc, trí tưởng tượng và khả năng giải quyết vấn đề."
-              },
-              {
-                "title": "Tại sao không nên xem nhẹ môn vẽ và nghệ thuật trong trường học?",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/vai-tro-nghe-thuat-trong-nha-truong-4598124.html",
-                "summary": "Phỏng vấn các nhà giáo dục khẳng định nghệ thuật giúp giải tỏa áp lực học đường và nâng cao chỉ số thông minh cảm xúc (EQ)."
-              },
-              {
-                "title": "Kỹ năng sáng tạo nghệ thuật trong kỷ nguyên trí tuệ nhân tạo",
-                "source": "Dân Trí",
-                "url": "https://dantri.com.vn/giao-duc/nghe-thuat-va-ky-nang-the-ky-21-20230811.htm",
-                "summary": "Khảo sát cho thấy các ngành nghề sáng tạo như thiết kế đồ họa, truyền thông và kiến trúc đều bắt nguồn từ nền tảng mỹ thuật."
-              }
-            ],
-            "en": [
-              {
-                "title": "How Arts Education Fuels Creative and Cognitive Growth",
-                "source": "Edutopia",
-                "url": "https://www.edutopia.org/article/arts-education-creative-growth",
-                "summary": "Explains how artistic expression promotes cognitive flexibility, visual literacy, and neurodevelopmental balance in school children."
-              },
-              {
-                "title": "Why Arts Subjects are Essential for Modern Economic Success",
-                "source": "The Guardian",
-                "url": "https://www.theguardian.com/education/arts-education-economic-value",
-                "summary": "Highlights that creative industries generate billions globally, proving that arts training builds lucrative professional skills."
-              },
-              {
-                "title": "The Arts in Education: Fostering 21st-Century Competencies",
-                "source": "UNESCO",
-                "url": "https://www.unesco.org/en/articles/arts-education-21st-century-skills",
-                "summary": "UNESCO report advocating for integrated arts curricula to cultivate cultural awareness, empathy, and innovative problem-solving."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Giáo dục Nghệ thuật và Tư duy Sáng tạo (Arts Education & Creativity)",
-            "overview": "Từ vựng phân tích lợi ích tinh thần, nhận thức và giá trị kinh tế của môn nghệ thuật trong trường học, phản biện quan điểm coi nhẹ các môn năng khiếu.",
-            "single_words": [
-              {
-                "word": "imagination",
-                "ipa": "/ɪˌmædʒ.ɪˈneɪ.ʃən/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "trí tưởng tượng",
-                "example_en": "Art lessons encourage children to use their imagination freely.",
-                "example_vi": "Các bài học nghệ thuật khuyến khích trẻ em sử dụng trí tưởng tượng một cách tự do.",
-                "family": "imaginative (adj)"
-              },
-              {
-                "word": "cognitive",
-                "ipa": "/ˈkɒɡ.nə.tɪv/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "liên quan đến nhận thức, tư duy",
-                "example_en": "Painting stimulates cognitive development and spatial awareness in early childhood.",
-                "example_vi": "Vẽ tranh kích thích sự phát triển nhận thức và nhận biết không gian ở tuổi thơ ấu.",
-                "family": "cognition (n)"
-              },
-              {
-                "word": "aesthetic",
-                "ipa": "/esˈθet.ɪk/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "có tính thẩm mỹ",
-                "example_en": "Studying art teaches young learners to appreciate aesthetic beauty.",
-                "example_vi": "Học nghệ thuật dạy người học trẻ tuổi biết trân trọng vẻ đẹp thẩm mỹ.",
-                "family": "aesthetically (adv)"
-              },
-              {
-                "word": "therapeutic",
-                "ipa": "/ˌθer.əˈpjuː.tɪk/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "có tính trị liệu, xoa dịu tinh thần",
-                "example_en": "Engaging in sketching offers therapeutic benefits against academic stress.",
-                "example_vi": "Tham gia vẽ phác thảo mang lại những lợi ích trị liệu chống lại căng thẳng học tập.",
-                "family": "therapy (n)"
-              },
-              {
-                "word": "cultivate",
-                "ipa": "/ˈkʌl.tɪ.veɪt/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "nuôi dưỡng, trau dồi (kỹ năng, phẩm chất)",
-                "example_en": "Art classrooms cultivate innovative thinking and emotional expression.",
-                "example_vi": "Lớp học nghệ thuật nuôi dưỡng tư duy đổi mới và sự biểu đạt cảm xúc.",
-                "family": "cultivation (n)"
-              },
-              {
-                "word": "well-rounded",
-                "ipa": "/ˌwel ˈraʊn.dɪd/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "phát triển toàn diện",
-                "example_en": "A well-rounded education includes both scientific subjects and creative arts.",
-                "example_vi": "Một nền giáo dục toàn diện bao gồm cả các môn khoa học và nghệ thuật sáng tạo.",
-                "family": "roundness (n)"
-              },
-              {
-                "word": "lucrative",
-                "ipa": "/ˈluː.krə.tɪv/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "sinh lợi, mang lại thu nhập cao",
-                "example_en": "Digital design and animation have emerged as highly lucrative career paths.",
-                "example_vi": "Thiết kế đồ họa số và hoạt hình đã nổi lên như những con đường sự nghiệp đem lại thu nhập rất cao.",
-                "family": "lucre (n)"
-              },
-              {
-                "word": "creativity",
-                "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
-                "pos": "noun",
-                "level": "B1",
-                "vi": "tính sáng tạo, sức sáng tạo",
-                "example_en": "Creativity is considered an essential skill in the modern workforce.",
-                "example_vi": "Sự sáng tạo được coi là một kỹ năng thiết yếu trong lực lượng lao động hiện đại.",
-                "family": "creative (adj)"
-              },
-              {
-                "word": "emotional",
-                "ipa": "/ɪˈməʊ.ʃən.əl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "thuộc về cảm xúc",
-                "example_en": "Art provides a constructive outlet for emotional expression.",
-                "example_vi": "Nghệ thuật cung cấp một kênh lành mạnh để bộc lộ cảm xúc.",
-                "family": "emotion (n)"
-              },
-              {
-                "word": "innovative",
-                "ipa": "/ˈɪn.ə.və.tɪv/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "có tính đổi mới, sáng tạo đột phá",
-                "example_en": "Innovative designers often draw inspiration from classical paintings.",
-                "example_vi": "Các nhà thiết kế có tư duy đổi mới thường lấy cảm hứng từ những bức tranh cổ điển.",
-                "family": "innovate (v)"
-              },
-              {
-                "word": "relieve",
-                "ipa": "/rɪˈliːv/",
-                "pos": "verb",
-                "level": "B1",
-                "vi": "giải tỏa, làm dịu bớt (căng thẳng)",
-                "example_en": "Creating pottery helps students relieve stress after demanding math exams.",
-                "example_vi": "Làm gốm giúp học sinh giải tỏa áp lực sau các kỳ thi toán căng thẳng.",
-                "family": "relief (n)"
-              },
-              {
-                "word": "perspective",
-                "ipa": "/pəˈspek.tɪv/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "góc nhìn, quan điểm, tầm nhìn",
-                "example_en": "Art exposes learners to diverse cultural perspectives and philosophies.",
-                "example_vi": "Nghệ thuật giúp người học tiếp cận những góc nhìn văn hóa và triết lý đa dạng.",
-                "family": "perspectival (adj)"
-              },
-              {
-                "word": "misconception",
-                "ipa": "/ˌmɪs.kənˈsep.ʃən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "quan niệm sai lầm, định kiến",
-                "example_en": "It is a serious misconception that fine arts lack economic utility.",
-                "example_vi": "Một quan niệm sai lầm nghiêm trọng khi cho rằng mỹ thuật thiếu giá trị kinh tế.",
-                "family": "conceive (v)"
-              },
-              {
-                "word": "express",
-                "ipa": "/ɪkˈspres/",
-                "pos": "verb",
-                "level": "B1",
-                "vi": "bày tỏ, biểu đạt",
-                "example_en": "Students learn how to express complex feelings through watercolors.",
-                "example_vi": "Học sinh học cách bày tỏ những cảm xúc phức tạp thông qua màu nước.",
-                "family": "expression (n)"
-              },
-              {
-                "word": "interdisciplinary",
-                "ipa": "/ˌɪn.təˌdɪs.əˈplɪn.ər.i/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "mang tính liên ngành",
-                "example_en": "Modern engineering requires interdisciplinary skills combining math and aesthetic design.",
-                "example_vi": "Kỹ thuật hiện đại đòi hỏi các kỹ năng liên ngành kết hợp toán học và thiết kế thẩm mỹ.",
-                "family": "discipline (n)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Phát triển Tư duy Sáng tạo & Cân bằng Cảm xúc",
-                "icon": "🎨",
-                "badge": "Creativity & Mental Health",
-                "items": [
-                  {
-                    "en": "foster out-of-the-box thinking",
-                    "vi": "thúc đẩy tư duy đột phá, sáng tạo không giới hạn",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Art workshops foster out-of-the-box thinking among teenagers.",
-                    "example_vi": "Các buổi hội thảo nghệ thuật thúc đẩy tư duy đột phá ở thanh thiếu niên."
-                  },
-                  {
-                    "en": "alleviate intense academic pressure",
-                    "vi": "làm giảm bớt áp lực học tập căng thẳng",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Painting sessions alleviate intense academic pressure caused by examinations.",
-                    "example_vi": "Các buổi vẽ tranh làm giảm bớt áp lực học tập căng thẳng do thi cử gây ra."
-                  },
-                  {
-                    "en": "enhance emotional intelligence and empathy",
-                    "vi": "nâng cao trí thông minh cảm xúc và lòng thấu cảm",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Interpreting historical artwork helps enhance emotional intelligence and empathy.",
-                    "example_vi": "Phân tích tác phẩm nghệ thuật lịch sử giúp nâng cao trí tuệ cảm xúc và sự đồng cảm."
-                  },
-                  {
-                    "en": "unleash creative potential",
-                    "vi": "khai phóng tiềm năng sáng tạo",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Drawing lessons help young kids unleash creative potential early on.",
-                    "example_vi": "Các bài học vẽ giúp trẻ nhỏ khai phóng tiềm năng sáng tạo từ sớm."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Ứng dụng Thực tế & Triển vọng Nghề nghiệp",
-                "icon": "💼",
-                "badge": "Career Applications & Economic Value",
-                "items": [
-                  {
-                    "en": "pursue booming creative industries",
-                    "vi": "theo đuổi các ngành công nghiệp sáng tạo đang bùng nổ",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Art graduates pursue booming creative industries such as video game production.",
-                    "example_vi": "Sinh viên tốt nghiệp nghệ thuật theo đuổi các ngành sáng tạo đang bùng nổ như sản xuất game."
-                  },
-                  {
-                    "en": "integrate aesthetics into technical design",
-                    "vi": "tích hợp tính thẩm mỹ vào thiết kế kỹ thuật",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Successful architects integrate aesthetics into technical design seamlessly.",
-                    "example_vi": "Những kiến trúc sư thành công tích hợp tính thẩm mỹ vào thiết kế kỹ thuật một cách liền mạch."
-                  },
-                  {
-                    "en": "acquire valuable visual literacy",
-                    "vi": "thu nhận khả năng cảm thụ thị giác giá trị",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Students acquire valuable visual literacy that is indispensable in marketing.",
-                    "example_vi": "Học sinh thu nhận khả năng cảm thụ thị giác vô cùng thiết yếu trong ngành tiếp thị."
-                  },
-                  {
-                    "en": "prepare for modern job markets",
-                    "vi": "chuẩn bị cho thị trường việc làm hiện đại",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Artistic skills prepare individuals for modern job markets effectively.",
-                    "example_vi": "Các kỹ năng nghệ thuật chuẩn bị cho cá nhân bước vào thị trường việc làm hiện đại một cách hiệu quả."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: KÍCH THÍCH TƯ DUY SÁNG TẠO VÀ LINH HOẠT",
-                "collocations": [
-                  {
-                    "en": "cognitive imagination",
-                    "vi": "trí tưởng tượng nhận thức"
-                  },
-                  {
-                    "en": "unconventional problem-solving",
-                    "vi": "giải quyết vấn đề một cách đột phá / khác biệt"
-                  },
-                  {
-                    "en": "automated computation",
-                    "vi": "tính toán tự động hóa"
-                  },
-                  {
-                    "en": "repetitive analytical tasks",
-                    "vi": "các nhiệm vụ phân tích lặp đi lặp lại"
-                  },
-                  {
-                    "en": "artistic education",
-                    "vi": "giáo dục nghệ thuật"
-                  },
-                  {
-                    "en": "synthesize multifaceted perspectives",
-                    "vi": "tổng hợp các góc nhìn đa chiều"
-                  },
-                  {
-                    "en": "unprogrammable original concepts",
-                    "vi": "các ý niệm độc đáo không thể lập trình"
-                  },
-                  {
-                    "en": "innovative cognitive flexibility",
-                    "vi": "sự linh hoạt nhận thức đổi mới sáng tạo"
-                  },
-                  {
-                    "en": "corporate leadership",
-                    "vi": "năng lực lãnh đạo doanh nghiệp"
-                  }
-                ],
-                "point_vi": "Học nghệ thuật kích thích trí tưởng tượng và khả năng giải quyết vấn đề sáng tạo vượt ra ngoài khuôn khổ.",
-                "point_en": "Studying the arts stimulates cognitive imagination and fosters unconventional problem-solving capabilities.",
-                "evidence_vi": "Trong kỷ nguyên trí tuệ nhân tạo, những công việc mang tính lặp lại sẽ bị máy móc thay thế hoàn toàn. Nghệ thuật dạy con người cách nhìn thế giới đa chiều và tạo ra những ý tưởng nguyên bản không thể lập trình được. Khả năng tư duy đột phá này là tài sản quý giá trong mọi lĩnh vực khoa học và kinh doanh.",
-                "evidence_en": "In the era of automated computation, algorithmic machines will comfortably replace repetitive analytical tasks. Artistic education trains human minds to synthesize multifaceted perspectives and generate unprogrammable original concepts. This innovative cognitive flexibility represents an indispensable asset across engineering and corporate leadership.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: PHÁT TRIỂN KHẢ NĂNG SÁNG TẠO VÀ TRÍ TƯỞNG TƯỢNG (DEVELOPING CREATIVITY AND IMAGINATION)",
+                "point_en": "Studying art helps students develop their creativity and imagination.",
+                "point_vi": "Học nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng.",
                 "point_collocations": [
                   {
-                    "en": "cognitive imagination",
-                    "vi": "trí tưởng tượng nhận thức"
-                  },
-                  {
-                    "en": "unconventional problem-solving",
-                    "vi": "giải quyết vấn đề một cách đột phá / khác biệt"
+                    "en": "explore new ideas",
+                    "vi": "khám phá những ý tưởng mới"
                   }
                 ],
+                "evidence_en": "Activities such as drawing and designing encourage students to create new ideas instead of simply following instructions.\nStudents have opportunities to express their thoughts and feelings through their artwork.\nThis creativity can also help them find different ways to solve problems in their studies and daily lives.",
+                "evidence_vi": "Các hoạt động như vẽ tranh và thiết kế khuyến khích học sinh tạo ra những ý tưởng mới thay vì chỉ làm theo hướng dẫn có sẵn.\nHọc sinh có cơ hội thể hiện suy nghĩ và cảm xúc thông qua các sản phẩm nghệ thuật.\nKhả năng sáng tạo này cũng giúp các em tìm ra nhiều cách khác nhau để giải quyết vấn đề trong học tập và cuộc sống.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "automated computation",
-                      "vi": "tính toán tự động hóa"
-                    },
-                    {
-                      "en": "repetitive analytical tasks",
-                      "vi": "các nhiệm vụ phân tích lặp đi lặp lại"
+                      "en": "explore new ideas",
+                      "vi": "khám phá những ý tưởng mới"
                     }
                   ],
                   [
                     {
-                      "en": "artistic education",
-                      "vi": "giáo dục nghệ thuật"
-                    },
-                    {
-                      "en": "synthesize multifaceted perspectives",
-                      "vi": "tổng hợp các góc nhìn đa chiều"
-                    },
-                    {
-                      "en": "unprogrammable original concepts",
-                      "vi": "các ý niệm độc đáo không thể lập trình"
+                      "en": "express emotions",
+                      "vi": "thể hiện cảm xúc"
                     }
                   ],
                   [
                     {
-                      "en": "innovative cognitive flexibility",
-                      "vi": "sự linh hoạt nhận thức đổi mới sáng tạo"
-                    },
-                    {
-                      "en": "corporate leadership",
-                      "vi": "năng lực lãnh đạo doanh nghiệp"
+                      "en": "different perspectives",
+                      "vi": "những góc nhìn khác nhau"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIẢI TỎA CĂNG THẲNG VÀ CÂN BẰNG TÂM LÝ",
-                "collocations": [
-                  {
-                    "en": "artistic expression",
-                    "vi": "sự biểu đạt nghệ thuật"
-                  },
-                  {
-                    "en": "emotional outlet",
-                    "vi": "kênh giải tỏa cảm xúc"
-                  },
-                  {
-                    "en": "alleviate academic stress",
-                    "vi": "xoa dịu căng thẳng học tập"
-                  },
-                  {
-                    "en": "psychological equilibrium",
-                    "vi": "sự cân bằng tâm lý"
-                  },
-                  {
-                    "en": "suffocating academic workloads",
-                    "vi": "khối lượng học tập ngột ngạt"
-                  },
-                  {
-                    "en": "unrelenting examination stress",
-                    "vi": "áp lực thi cử không ngừng nghỉ"
-                  },
-                  {
-                    "en": "musical performance",
-                    "vi": "biểu diễn âm nhạc"
-                  },
-                  {
-                    "en": "overloaded neural networks",
-                    "vi": "mạng lưới thần kinh bị quá tải"
-                  },
-                  {
-                    "en": "decompress and recharge",
-                    "vi": "xả stress và nạp lại năng lượng"
-                  },
-                  {
-                    "en": "creative therapy",
-                    "vi": "liệu pháp sáng tạo"
-                  },
-                  {
-                    "en": "clinical anxiety",
-                    "vi": "chứng rối loạn lo âu bệnh lý"
-                  },
-                  {
-                    "en": "teenage depression",
-                    "vi": "trầm cảm tuổi thiếu niên"
-                  }
-                ],
-                "point_vi": "Nghệ thuật là liều thuốc tinh thần tuyệt vời giúp học sinh giải tỏa áp lực học tập và nuôi dưỡng cảm xúc tích cực.",
-                "point_en": "Artistic expression provides an emotional outlet that alleviates academic stress and restores psychological equilibrium.",
-                "evidence_vi": "Học sinh ngày nay phải đối mặt với lịch học dày đặc và áp lực thi cử triền miên. Những giờ học vẽ tranh, chơi đàn hay ca hát giúp não bộ được thả lỏng và phục hồi năng lượng tinh thần. Liệu pháp nghệ thuật giúp thanh thiếu niên phòng ngừa chứng lo âu và trầm cảm học đường.",
-                "evidence_en": "Modern pupils confront suffocating academic workloads and unrelenting examination stress daily. Engaging in painting, musical performance, or dramatic expression allows overloaded neural networks to decompress and recharge. Creative therapy effectively inoculates impressionable adolescents against clinical anxiety and teenage depression.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: PHÁT TRIỂN KHẢ NĂNG TƯ DUY VÀ GIẢI QUYẾT VẤN ĐỀ (DEVELOPING THINKING AND PROBLEM-SOLVING SKILLS)",
+                "point_en": "Studying art helps students improve their thinking and problem-solving skills.",
+                "point_vi": "Học nghệ thuật giúp học sinh cải thiện khả năng tư duy và giải quyết vấn đề.",
                 "point_collocations": [
                   {
-                    "en": "artistic expression",
-                    "vi": "sự biểu đạt nghệ thuật"
-                  },
-                  {
-                    "en": "emotional outlet",
-                    "vi": "kênh giải tỏa cảm xúc"
-                  },
-                  {
-                    "en": "alleviate academic stress",
-                    "vi": "xoa dịu căng thẳng học tập"
-                  },
-                  {
-                    "en": "psychological equilibrium",
-                    "vi": "sự cân bằng tâm lý"
+                    "en": "flexible thinking",
+                    "vi": "tư duy linh hoạt"
                   }
                 ],
+                "evidence_en": "When students draw or design something, they have to think about choosing suitable colours, shapes, and layouts.\nIf their work does not produce the expected results, they have to find ways to change and improve it.\nThese activities help students develop their thinking and decision-making skills.",
+                "evidence_vi": "Khi vẽ hoặc thiết kế một sản phẩm, học sinh phải suy nghĩ về cách chọn màu sắc, hình dạng và bố cục phù hợp.\nNếu sản phẩm chưa đạt kết quả mong muốn, các em phải tìm cách điều chỉnh và cải thiện.\nNhững hoạt động này giúp học sinh rèn luyện khả năng tư duy và ra quyết định.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "suffocating academic workloads",
-                      "vi": "khối lượng học tập ngột ngạt"
-                    },
-                    {
-                      "en": "unrelenting examination stress",
-                      "vi": "áp lực thi cử không ngừng nghỉ"
+                      "en": "creative process",
+                      "vi": "quá trình sáng tạo"
                     }
                   ],
                   [
                     {
-                      "en": "musical performance",
-                      "vi": "biểu diễn âm nhạc"
-                    },
-                    {
-                      "en": "overloaded neural networks",
-                      "vi": "mạng lưới thần kinh bị quá tải"
-                    },
-                    {
-                      "en": "decompress and recharge",
-                      "vi": "xả stress và nạp lại năng lượng"
+                      "en": "make adjustments",
+                      "vi": "thực hiện những điều chỉnh"
                     }
                   ],
                   [
                     {
-                      "en": "creative therapy",
-                      "vi": "liệu pháp sáng tạo"
-                    },
-                    {
-                      "en": "clinical anxiety",
-                      "vi": "chứng rối loạn lo âu bệnh lý"
-                    },
-                    {
-                      "en": "teenage depression",
-                      "vi": "trầm cảm tuổi thiếu niên"
+                      "en": "flexible thinking",
+                      "vi": "tư duy linh hoạt"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: ĐÓNG GÓP TO LỚN CHO NỀN KINH TẾ SÁNG TẠO",
-                "collocations": [
-                  {
-                    "en": "creative and cultural industries",
-                    "vi": "ngành công nghiệp văn hóa và sáng tạo"
-                  },
-                  {
-                    "en": "generate trillions of dollars",
-                    "vi": "tạo ra hàng nghìn tỷ đô la"
-                  },
-                  {
-                    "en": "lucrative career pathways",
-                    "vi": "con đường nghề nghiệp có thu nhập cao"
-                  },
-                  {
-                    "en": "graphic design",
-                    "vi": "thiết kế đồ họa"
-                  },
-                  {
-                    "en": "cinematography",
-                    "vi": "nghệ thuật điện ảnh"
-                  },
-                  {
-                    "en": "artistic training",
-                    "vi": "sự đào tạo nghệ thuật"
-                  },
-                  {
-                    "en": "visionary art directors",
-                    "vi": "giám đốc nghệ thuật có tầm nhìn"
-                  },
-                  {
-                    "en": "command handsome remuneration",
-                    "vi": "nhận mức thù lao hậu hĩnh"
-                  },
-                  {
-                    "en": "dismiss arts as futile",
-                    "vi": "bác bỏ nghệ thuật là vô bổ"
-                  },
-                  {
-                    "en": "booming commercial opportunities",
-                    "vi": "cơ hội thương mại bùng nổ"
-                  }
-                ],
-                "point_vi": "Ngành công nghiệp sáng tạo đóng góp hàng nghìn tỷ đô la và mở ra những nghề nghiệp hấp dẫn có thu nhập cao.",
-                "point_en": "Creative and cultural industries generate trillions of dollars annually and produce highly lucrative modern career pathways.",
-                "evidence_vi": "Các lĩnh vực như thiết kế đồ họa, thời trang, kiến trúc, điện ảnh và trò chơi điện tử đều đòi hỏi nền tảng mỹ thuật vững chắc. Những nhà thiết kế và giám đốc nghệ thuật tài năng luôn được các tập đoàn săn đón với mức đãi ngộ khủng. Xem nhẹ môn nghệ thuật là sự thiển cận làm tước đi cơ hội nghề nghiệp tương lai của giới trẻ.",
-                "evidence_en": "Dynamic sectors such as graphic design, cinematography, architectural rendering, and video game artistry rely fundamentally on artistic training. Visionary art directors and digital illustrators command handsome remuneration across technology and fashion conglomerates. Dismissing arts as futile is shortsighted and blinds students to booming commercial opportunities.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIẢM CĂNG THẲNG VÀ CẢI THIỆN SỨC KHỎE TINH THẦN (REDUCING STRESS AND IMPROVING MENTAL WELL-BEING)",
+                "point_en": "Art activities help students relax and reduce academic pressure.",
+                "point_vi": "Các hoạt động nghệ thuật giúp học sinh thư giãn và giảm áp lực học tập.",
                 "point_collocations": [
                   {
-                    "en": "creative and cultural industries",
-                    "vi": "ngành công nghiệp văn hóa và sáng tạo"
-                  },
-                  {
-                    "en": "generate trillions of dollars",
-                    "vi": "tạo ra hàng nghìn tỷ đô la"
-                  },
-                  {
-                    "en": "lucrative career pathways",
-                    "vi": "con đường nghề nghiệp có thu nhập cao"
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập"
                   }
                 ],
+                "evidence_en": "Students can relax after stressful lessons by drawing, colouring, or making handicrafts.\nThey can express their feelings through artwork instead of keeping negative emotions inside.\nAs a result, students may feel more relaxed and have a better mood when they return to other subjects.",
+                "evidence_vi": "Học sinh có thể thư giãn sau những giờ học căng thẳng bằng cách vẽ tranh, tô màu hoặc làm đồ thủ công.\nCác em có thể thể hiện cảm xúc qua tác phẩm nghệ thuật thay vì giữ cảm xúc tiêu cực trong lòng.\nNhờ đó, học sinh cảm thấy thoải mái hơn và có tinh thần tốt hơn khi quay lại học các môn khác.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "graphic design",
-                      "vi": "thiết kế đồ họa"
-                    },
-                    {
-                      "en": "cinematography",
-                      "vi": "nghệ thuật điện ảnh"
-                    },
-                    {
-                      "en": "artistic training",
-                      "vi": "sự đào tạo nghệ thuật"
+                      "en": "academic pressure",
+                      "vi": "áp lực học tập"
                     }
                   ],
                   [
                     {
-                      "en": "visionary art directors",
-                      "vi": "giám đốc nghệ thuật có tầm nhìn"
-                    },
-                    {
-                      "en": "command handsome remuneration",
-                      "vi": "nhận mức thù lao hậu hĩnh"
+                      "en": "express emotions",
+                      "vi": "thể hiện cảm xúc"
                     }
                   ],
                   [
                     {
-                      "en": "dismiss arts as futile",
-                      "vi": "bác bỏ nghệ thuật là vô bổ"
-                    },
-                    {
-                      "en": "booming commercial opportunities",
-                      "vi": "cơ hội thương mại bùng nổ"
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: BẢO TỒN VÀ PHÁT HUY DI SẢN BẢN SẮC VĂN HÓA",
-                "collocations": [
-                  {
-                    "en": "upcoming generations",
-                    "vi": "các thế hệ kế tiếp"
-                  },
-                  {
-                    "en": "indigenous cultural heritage",
-                    "vi": "di sản văn hóa bản địa / dân tộc"
-                  },
-                  {
-                    "en": "ethnic folk music",
-                    "vi": "âm nhạc dân gian dân tộc"
-                  },
-                  {
-                    "en": "vernacular sculpture",
-                    "vi": "nghệ thuật điêu khắc bản địa"
-                  },
-                  {
-                    "en": "historical soul of a civilization",
-                    "vi": "linh hồn lịch sử của một nền văn minh"
-                  },
-                  {
-                    "en": "artisanal techniques",
-                    "vi": "các kỹ thuật thủ công mỹ nghệ"
-                  },
-                  {
-                    "en": "irreversible extinction",
-                    "vi": "sự mai một / biến mất không thể đảo ngược"
-                  },
-                  {
-                    "en": "patriotic pride",
-                    "vi": "lòng tự hào yêu nước"
-                  },
-                  {
-                    "en": "cultural diplomacy",
-                    "vi": "ngoại giao văn hóa"
-                  }
-                ],
-                "point_vi": "Học nghệ thuật giúp thế hệ trẻ hiểu biết sâu sắc và có ý thức giữ gìn các giá trị văn hóa truyền thống của dân tộc.",
-                "point_en": "Artistic education equips upcoming generations to interpret, preserve, and celebrate their indigenous cultural heritage.",
-                "evidence_vi": "Nghệ thuật truyền thống như hội họa dân gian, âm nhạc dân tộc và điêu khắc chứa đựng linh hồn và lịch sử của một quốc gia. Nếu học sinh không được học nghệ thuật, các làng nghề cổ truyền sẽ đứng trước nguy cơ mai một hoàn toàn. Trân trọng cái đẹp văn hóa giúp xây dựng lòng tự hào dân tộc và vị thế quốc tế của đất nước.",
-                "evidence_en": "Traditional disciplines like ethnic folk music, ceramic pottery, and vernacular sculpture embody the historical soul of a civilization. Absent artistic curriculum exposure, precious artisanal techniques inevitably face irreversible extinction. Appreciating aesthetic traditions nurtures patriotic pride and elevates a country's cultural diplomacy globally.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH VÀ SỰ KHÉO LÉO (DEVELOPING PRACTICAL SKILLS AND HAND-EYE COORDINATION)",
+                "point_en": "Studying art helps students improve hand-eye coordination and develop practical skills.",
+                "point_vi": "Học nghệ thuật giúp học sinh cải thiện khả năng phối hợp tay mắt và phát triển kỹ năng thực hành.",
                 "point_collocations": [
                   {
-                    "en": "upcoming generations",
-                    "vi": "các thế hệ kế tiếp"
-                  },
-                  {
-                    "en": "indigenous cultural heritage",
-                    "vi": "di sản văn hóa bản địa / dân tộc"
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt"
                   }
                 ],
+                "evidence_en": "Activities such as drawing, cutting paper, and making handicrafts require students to use their hands carefully.\nWith regular practice, they can control their hand movements better.\nThese skills can be useful in daily activities and some future jobs.",
+                "evidence_vi": "Các hoạt động như vẽ, cắt giấy và làm đồ thủ công đòi hỏi học sinh sử dụng tay một cách khéo léo và chính xác.\nKhi luyện tập thường xuyên, các em kiểm soát chuyển động của tay tốt hơn.\nNhững kỹ năng này rất hữu ích trong sinh hoạt hằng ngày và một số công việc tương lai.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "ethnic folk music",
-                      "vi": "âm nhạc dân gian dân tộc"
-                    },
-                    {
-                      "en": "vernacular sculpture",
-                      "vi": "nghệ thuật điêu khắc bản địa"
-                    },
-                    {
-                      "en": "historical soul of a civilization",
-                      "vi": "linh hồn lịch sử của một nền văn minh"
+                      "en": "hand-eye coordination",
+                      "vi": "khả năng phối hợp tay và mắt"
                     }
                   ],
                   [
                     {
-                      "en": "artisanal techniques",
-                      "vi": "các kỹ thuật thủ công mỹ nghệ"
-                    },
-                    {
-                      "en": "irreversible extinction",
-                      "vi": "sự mai một / biến mất không thể đảo ngược"
+                      "en": "pay attention to details",
+                      "vi": "chú ý đến chi tiết"
                     }
                   ],
                   [
                     {
-                      "en": "patriotic pride",
-                      "vi": "lòng tự hào yêu nước"
-                    },
-                    {
-                      "en": "cultural diplomacy",
-                      "vi": "ngoại giao văn hóa"
+                      "en": "creative careers",
+                      "vi": "nghề nghiệp sáng tạo"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: PHÁT TRIỂN LÒNG TRẮC ẨN VÀ NHÂN SINH QUAN NHÂN VĂN",
-                "collocations": [
-                  {
-                    "en": "engage the human spirit",
-                    "vi": "chạm tới / lay động tâm hồn con người"
-                  },
-                  {
-                    "en": "profound empathy",
-                    "vi": "sự thấu cảm sâu sắc"
-                  },
-                  {
-                    "en": "refined emotional intelligence",
-                    "vi": "trí tuệ cảm xúc tinh tế"
-                  },
-                  {
-                    "en": "poignant masterpiece",
-                    "vi": "kiệt tác nghệ thuật xúc động"
-                  },
-                  {
-                    "en": "orchestral symphonies",
-                    "vi": "các bản giao hưởng hòa nhạc"
-                  },
-                  {
-                    "en": "shared human suffering and joy",
-                    "vi": "nỗi đau và niềm vui chung của nhân loại"
-                  },
-                  {
-                    "en": "technocratic society",
-                    "vi": "xã hội kỹ trị khô khan"
-                  },
-                  {
-                    "en": "artistic sensibilities",
-                    "vi": "cảm thụ nghệ thuật"
-                  },
-                  {
-                    "en": "transactional materialism",
-                    "vi": "chủ nghĩa vật chất vụ lợi"
-                  },
-                  {
-                    "en": "live compassionately",
-                    "vi": "sống một cách giàu lòng trắc ẩn"
-                  },
-                  {
-                    "en": "sublime beauty of existence",
-                    "vi": "vẻ đẹp cao cả của sự tồn tại"
-                  }
-                ],
-                "point_vi": "Nghệ thuật chạm tới chiều sâu tâm hồn, nuôi dưỡng sự thấu cảm và lòng nhân ái giữa con người với con người.",
-                "point_en": "Arts education engages the human spirit, cultivating profound empathy and refined emotional intelligence.",
-                "evidence_vi": "Khi chiêm ngưỡng một bức tranh hay lắng nghe một bản giao hưởng, người học thấu cảm được nỗi đau và niềm vui của tha nhân. Một xã hội chỉ tôn sùng khoa học kỹ thuật khô khan mà thiếu vắng nghệ thuật sẽ trở nên vô cảm và thực dụng. Nghệ thuật dạy chúng ta cách sống tử tế, biết yêu thương và trân trọng vẻ đẹp cuộc đời.",
-                "evidence_en": "Contemplating a poignant masterpiece or listening to orchestral symphonies connects learners intimately with shared human suffering and joy. A purely technocratic society bereft of artistic sensibilities risks degenerating into cold, transactional materialism. Art teaches humanity how to live compassionately and revere the sublime beauty of existence.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: TẠO CƠ HỘI KHÁM PHÁ NĂNG KHIẾU VÀ ĐỊNH HƯỚNG NGHỀ NGHIỆP (DISCOVERING PERSONAL TALENTS AND CAREER PATHS)",
+                "point_en": "Studying art helps students discover their talents and choose suitable careers in the future.",
+                "point_vi": "Học nghệ thuật giúp học sinh khám phá năng khiếu cá nhân và chọn nghề nghiệp phù hợp trong tương lai.",
                 "point_collocations": [
                   {
-                    "en": "engage the human spirit",
-                    "vi": "chạm tới / lay động tâm hồn con người"
-                  },
-                  {
-                    "en": "profound empathy",
-                    "vi": "sự thấu cảm sâu sắc"
-                  },
-                  {
-                    "en": "refined emotional intelligence",
-                    "vi": "trí tuệ cảm xúc tinh tế"
+                    "en": "discover personal talents",
+                    "vi": "khám phá năng khiếu cá nhân"
                   }
                 ],
+                "evidence_en": "Through artistic activities, students can discover their talents in drawing, design, or music.\nThey have opportunities to learn about many careers in the art field.\nThis helps students choose suitable courses and jobs for their interests and abilities.",
+                "evidence_vi": "Thông qua các hoạt động nghệ thuật, học sinh có thể nhận ra năng khiếu về vẽ tranh, thiết kế hoặc âm nhạc.\nCác em có cơ hội tìm hiểu về nhiều nghề nghiệp trong lĩnh vực nghệ thuật.\nĐiều này giúp học sinh chọn ngành học và công việc phù hợp với sở thích và năng lực.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "poignant masterpiece",
-                      "vi": "kiệt tác nghệ thuật xúc động"
-                    },
-                    {
-                      "en": "orchestral symphonies",
-                      "vi": "các bản giao hưởng hòa nhạc"
-                    },
-                    {
-                      "en": "shared human suffering and joy",
-                      "vi": "nỗi đau và niềm vui chung của nhân loại"
+                      "en": "discover personal talents",
+                      "vi": "khám phá năng khiếu cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "technocratic society",
-                      "vi": "xã hội kỹ trị khô khan"
-                    },
-                    {
-                      "en": "artistic sensibilities",
-                      "vi": "cảm thụ nghệ thuật"
-                    },
-                    {
-                      "en": "transactional materialism",
-                      "vi": "chủ nghĩa vật chất vụ lợi"
+                      "en": "creative careers",
+                      "vi": "nghề nghiệp sáng tạo"
                     }
                   ],
                   [
                     {
-                      "en": "live compassionately",
-                      "vi": "sống một cách giàu lòng trắc ẩn"
-                    },
-                    {
-                      "en": "sublime beauty of existence",
-                      "vi": "vẻ đẹp cao cả của sự tồn tại"
+                      "en": "career goals",
+                      "vi": "mục tiêu nghề nghiệp"
                     }
                   ]
                 ]
@@ -324425,504 +323834,216 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: KÍCH THÍCH TƯ DUY SÁNG TẠO VÀ LINH HOẠT",
-                "collocations": [
-                  {
-                    "en": "cognitive imagination",
-                    "vi": "trí tưởng tượng nhận thức"
-                  },
-                  {
-                    "en": "unconventional problem-solving",
-                    "vi": "giải quyết vấn đề một cách đột phá / khác biệt"
-                  },
-                  {
-                    "en": "automated computation",
-                    "vi": "tính toán tự động hóa"
-                  },
-                  {
-                    "en": "repetitive analytical tasks",
-                    "vi": "các nhiệm vụ phân tích lặp đi lặp lại"
-                  },
-                  {
-                    "en": "artistic education",
-                    "vi": "giáo dục nghệ thuật"
-                  },
-                  {
-                    "en": "synthesize multifaceted perspectives",
-                    "vi": "tổng hợp các góc nhìn đa chiều"
-                  },
-                  {
-                    "en": "unprogrammable original concepts",
-                    "vi": "các ý niệm độc đáo không thể lập trình"
-                  },
-                  {
-                    "en": "innovative cognitive flexibility",
-                    "vi": "sự linh hoạt nhận thức đổi mới sáng tạo"
-                  },
-                  {
-                    "en": "corporate leadership",
-                    "vi": "năng lực lãnh đạo doanh nghiệp"
-                  }
-                ],
-                "point_vi": "Học nghệ thuật kích thích trí tưởng tượng và khả năng giải quyết vấn đề sáng tạo vượt ra ngoài khuôn khổ.",
-                "point_en": "Studying the arts stimulates cognitive imagination and fosters unconventional problem-solving capabilities.",
-                "evidence_vi": "Trong kỷ nguyên trí tuệ nhân tạo, những công việc mang tính lặp lại sẽ bị máy móc thay thế hoàn toàn. Nghệ thuật dạy con người cách nhìn thế giới đa chiều và tạo ra những ý tưởng nguyên bản không thể lập trình được. Khả năng tư duy đột phá này là tài sản quý giá trong mọi lĩnh vực khoa học và kinh doanh.",
-                "evidence_en": "In the era of automated computation, algorithmic machines will comfortably replace repetitive analytical tasks. Artistic education trains human minds to synthesize multifaceted perspectives and generate unprogrammable original concepts. This innovative cognitive flexibility represents an indispensable asset across engineering and corporate leadership.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: PHÁT TRIỂN KHẢ NĂNG SÁNG TẠO VÀ TRÍ TƯỞNG TƯỢNG (DEVELOPING CREATIVITY AND IMAGINATION)",
+                "point_en": "Studying art helps students develop strong creativity and independent imagination.",
+                "point_vi": "Học nghệ thuật giúp học sinh phát triển khả năng sáng tạo mạnh mẽ và trí tưởng tượng độc lập.",
                 "point_collocations": [
                   {
-                    "en": "cognitive imagination",
-                    "vi": "trí tưởng tượng nhận thức"
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập"
                   },
                   {
-                    "en": "unconventional problem-solving",
-                    "vi": "giải quyết vấn đề một cách đột phá / khác biệt"
+                    "en": "explore new ideas",
+                    "vi": "khám phá những ý tưởng mới"
                   }
                 ],
+                "evidence_en": "Artistic activities encourage students to think independently and explore new ideas instead of simply memorising information from textbooks.\nDuring creative projects, students can freely choose colours, images, and ways to express their ideas.\nThis process helps them develop their imagination and look at problems from different perspectives.\nThese abilities can be applied in various fields, such as business, technology, design, and education.",
+                "evidence_vi": "Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và khám phá ý tưởng mới thay vì chỉ học thuộc sách giáo khoa.\nTrong các dự án sáng tạo, học sinh có thể tự do chọn màu sắc, hình ảnh và cách thể hiện ý tưởng.\nQuá trình này giúp các em phát triển trí tưởng tượng và nhìn nhận vấn đề từ nhiều góc độ khác nhau.\nNhững năng lực này có thể áp dụng trong nhiều lĩnh vực như kinh doanh, công nghệ, thiết kế và giáo dục.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "automated computation",
-                      "vi": "tính toán tự động hóa"
-                    },
-                    {
-                      "en": "repetitive analytical tasks",
-                      "vi": "các nhiệm vụ phân tích lặp đi lặp lại"
+                      "en": "think independently",
+                      "vi": "suy nghĩ độc lập"
                     }
                   ],
                   [
                     {
-                      "en": "artistic education",
-                      "vi": "giáo dục nghệ thuật"
-                    },
-                    {
-                      "en": "synthesize multifaceted perspectives",
-                      "vi": "tổng hợp các góc nhìn đa chiều"
-                    },
-                    {
-                      "en": "unprogrammable original concepts",
-                      "vi": "các ý niệm độc đáo không thể lập trình"
+                      "en": "creative process",
+                      "vi": "quá trình sáng tạo"
                     }
                   ],
                   [
                     {
-                      "en": "innovative cognitive flexibility",
-                      "vi": "sự linh hoạt nhận thức đổi mới sáng tạo"
-                    },
+                      "en": "different perspectives",
+                      "vi": "những góc nhìn khác nhau"
+                    }
+                  ],
+                  [
                     {
-                      "en": "corporate leadership",
-                      "vi": "năng lực lãnh đạo doanh nghiệp"
+                      "en": "creative careers",
+                      "vi": "nghề nghiệp sáng tạo"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIẢI TỎA CĂNG THẲNG VÀ CÂN BẰNG TÂM LÝ",
-                "collocations": [
-                  {
-                    "en": "artistic expression",
-                    "vi": "sự biểu đạt nghệ thuật"
-                  },
-                  {
-                    "en": "emotional outlet",
-                    "vi": "kênh giải tỏa cảm xúc"
-                  },
-                  {
-                    "en": "alleviate academic stress",
-                    "vi": "xoa dịu căng thẳng học tập"
-                  },
-                  {
-                    "en": "psychological equilibrium",
-                    "vi": "sự cân bằng tâm lý"
-                  },
-                  {
-                    "en": "suffocating academic workloads",
-                    "vi": "khối lượng học tập ngột ngạt"
-                  },
-                  {
-                    "en": "unrelenting examination stress",
-                    "vi": "áp lực thi cử không ngừng nghỉ"
-                  },
-                  {
-                    "en": "musical performance",
-                    "vi": "biểu diễn âm nhạc"
-                  },
-                  {
-                    "en": "overloaded neural networks",
-                    "vi": "mạng lưới thần kinh bị quá tải"
-                  },
-                  {
-                    "en": "decompress and recharge",
-                    "vi": "xả stress và nạp lại năng lượng"
-                  },
-                  {
-                    "en": "creative therapy",
-                    "vi": "liệu pháp sáng tạo"
-                  },
-                  {
-                    "en": "clinical anxiety",
-                    "vi": "chứng rối loạn lo âu bệnh lý"
-                  },
-                  {
-                    "en": "teenage depression",
-                    "vi": "trầm cảm tuổi thiếu niên"
-                  }
-                ],
-                "point_vi": "Nghệ thuật là liều thuốc tinh thần tuyệt vời giúp học sinh giải tỏa áp lực học tập và nuôi dưỡng cảm xúc tích cực.",
-                "point_en": "Artistic expression provides an emotional outlet that alleviates academic stress and restores psychological equilibrium.",
-                "evidence_vi": "Học sinh ngày nay phải đối mặt với lịch học dày đặc và áp lực thi cử triền miên. Những giờ học vẽ tranh, chơi đàn hay ca hát giúp não bộ được thả lỏng và phục hồi năng lượng tinh thần. Liệu pháp nghệ thuật giúp thanh thiếu niên phòng ngừa chứng lo âu và trầm cảm học đường.",
-                "evidence_en": "Modern pupils confront suffocating academic workloads and unrelenting examination stress daily. Engaging in painting, musical performance, or dramatic expression allows overloaded neural networks to decompress and recharge. Creative therapy effectively inoculates impressionable adolescents against clinical anxiety and teenage depression.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: PHÁT TRIỂN KHẢ NĂNG TƯ DUY VÀ GIẢI QUYẾT VẤN ĐỀ (DEVELOPING THINKING AND PROBLEM-SOLVING SKILLS)",
+                "point_en": "Art education strengthens analytical thinking and practical problem-solving skills.",
+                "point_vi": "Giáo dục nghệ thuật giúp củng cố tư duy phân tích và kỹ năng giải quyết vấn đề thực tế.",
                 "point_collocations": [
                   {
-                    "en": "artistic expression",
-                    "vi": "sự biểu đạt nghệ thuật"
+                    "en": "creative process",
+                    "vi": "quá trình sáng tạo"
                   },
                   {
-                    "en": "emotional outlet",
-                    "vi": "kênh giải tỏa cảm xúc"
-                  },
-                  {
-                    "en": "alleviate academic stress",
-                    "vi": "xoa dịu căng thẳng học tập"
-                  },
-                  {
-                    "en": "psychological equilibrium",
-                    "vi": "sự cân bằng tâm lý"
+                    "en": "flexible thinking",
+                    "vi": "tư duy linh hoạt"
                   }
                 ],
+                "evidence_en": "Art tasks require students to analyse requirements and choose suitable methods to complete their work.\nDuring the creative process, they may face problems with colours, shapes, or the arrangement of different elements.\nStudents have to try different approaches, evaluate the results, and make adjustments until they are satisfied with their work.\nThese experiences help students develop flexible thinking and problem-solving abilities for future studies and careers.",
+                "evidence_vi": "Các bài tập nghệ thuật yêu cầu học sinh phân tích yêu cầu và lựa chọn phương pháp phù hợp để hoàn thành sản phẩm.\nTrong quá trình sáng tạo, các em có thể gặp vấn đề về màu sắc, hình dạng hoặc cách bố trí các chi tiết.\nHọc sinh phải thử nhiều cách tiếp cận, đánh giá kết quả và điều chỉnh cho đến khi hài lòng.\nNhững trải nghiệm này giúp các em hình thành tư duy linh hoạt và khả năng giải quyết vấn đề cho học tập và sự nghiệp tương lai.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "suffocating academic workloads",
-                      "vi": "khối lượng học tập ngột ngạt"
-                    },
-                    {
-                      "en": "unrelenting examination stress",
-                      "vi": "áp lực thi cử không ngừng nghỉ"
+                      "en": "creative process",
+                      "vi": "quá trình sáng tạo"
                     }
                   ],
                   [
                     {
-                      "en": "musical performance",
-                      "vi": "biểu diễn âm nhạc"
-                    },
-                    {
-                      "en": "overloaded neural networks",
-                      "vi": "mạng lưới thần kinh bị quá tải"
-                    },
-                    {
-                      "en": "decompress and recharge",
-                      "vi": "xả stress và nạp lại năng lượng"
+                      "en": "pay attention to details",
+                      "vi": "chú ý đến chi tiết"
                     }
                   ],
                   [
                     {
-                      "en": "creative therapy",
-                      "vi": "liệu pháp sáng tạo"
-                    },
+                      "en": "make adjustments",
+                      "vi": "thực hiện những điều chỉnh"
+                    }
+                  ],
+                  [
                     {
-                      "en": "clinical anxiety",
-                      "vi": "chứng rối loạn lo âu bệnh lý"
-                    },
-                    {
-                      "en": "teenage depression",
-                      "vi": "trầm cảm tuổi thiếu niên"
+                      "en": "flexible thinking",
+                      "vi": "tư duy linh hoạt"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: ĐÓNG GÓP TO LỚN CHO NỀN KINH TẾ SÁNG TẠO",
-                "collocations": [
-                  {
-                    "en": "creative and cultural industries",
-                    "vi": "ngành công nghiệp văn hóa và sáng tạo"
-                  },
-                  {
-                    "en": "generate trillions of dollars",
-                    "vi": "tạo ra hàng nghìn tỷ đô la"
-                  },
-                  {
-                    "en": "lucrative career pathways",
-                    "vi": "con đường nghề nghiệp có thu nhập cao"
-                  },
-                  {
-                    "en": "graphic design",
-                    "vi": "thiết kế đồ họa"
-                  },
-                  {
-                    "en": "cinematography",
-                    "vi": "nghệ thuật điện ảnh"
-                  },
-                  {
-                    "en": "artistic training",
-                    "vi": "sự đào tạo nghệ thuật"
-                  },
-                  {
-                    "en": "visionary art directors",
-                    "vi": "giám đốc nghệ thuật có tầm nhìn"
-                  },
-                  {
-                    "en": "command handsome remuneration",
-                    "vi": "nhận mức thù lao hậu hĩnh"
-                  },
-                  {
-                    "en": "dismiss arts as futile",
-                    "vi": "bác bỏ nghệ thuật là vô bổ"
-                  },
-                  {
-                    "en": "booming commercial opportunities",
-                    "vi": "cơ hội thương mại bùng nổ"
-                  }
-                ],
-                "point_vi": "Ngành công nghiệp sáng tạo đóng góp hàng nghìn tỷ đô la và mở ra những nghề nghiệp hấp dẫn có thu nhập cao.",
-                "point_en": "Creative and cultural industries generate trillions of dollars annually and produce highly lucrative modern career pathways.",
-                "evidence_vi": "Các lĩnh vực như thiết kế đồ họa, thời trang, kiến trúc, điện ảnh và trò chơi điện tử đều đòi hỏi nền tảng mỹ thuật vững chắc. Những nhà thiết kế và giám đốc nghệ thuật tài năng luôn được các tập đoàn săn đón với mức đãi ngộ khủng. Xem nhẹ môn nghệ thuật là sự thiển cận làm tước đi cơ hội nghề nghiệp tương lai của giới trẻ.",
-                "evidence_en": "Dynamic sectors such as graphic design, cinematography, architectural rendering, and video game artistry rely fundamentally on artistic training. Visionary art directors and digital illustrators command handsome remuneration across technology and fashion conglomerates. Dismissing arts as futile is shortsighted and blinds students to booming commercial opportunities.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIẢM CĂNG THẲNG VÀ CẢI THIỆN SỨC KHỎE TINH THẦN (REDUCING STRESS AND IMPROVING MENTAL WELL-BEING)",
+                "point_en": "Art lessons help students relieve academic stress and support their mental well-being.",
+                "point_vi": "Các tiết học nghệ thuật giúp học sinh giải tỏa căng thẳng học đường và nâng cao sức khỏe tinh thần.",
                 "point_collocations": [
                   {
-                    "en": "creative and cultural industries",
-                    "vi": "ngành công nghiệp văn hóa và sáng tạo"
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập"
                   },
                   {
-                    "en": "generate trillions of dollars",
-                    "vi": "tạo ra hàng nghìn tỷ đô la"
-                  },
-                  {
-                    "en": "lucrative career pathways",
-                    "vi": "con đường nghề nghiệp có thu nhập cao"
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần"
                   }
                 ],
+                "evidence_en": "School programmes with many tests and assignments can make students feel stressed for long periods.\nActivities such as drawing, music, and handicrafts give students opportunities to take a break from academic pressure.\nArt also provides a healthy way to express emotions when students find it difficult to put their thoughts into words.\nWhen they feel more relaxed, students can maintain their motivation to study and achieve a better balance between schoolwork and personal life.",
+                "evidence_vi": "Chương trình học nhiều bài kiểm tra và bài tập có thể khiến học sinh căng thẳng trong thời gian dài.\nCác hoạt động như vẽ tranh, âm nhạc và thủ công giúp các em tạm rời xa áp lực học thuật.\nNghệ thuật cũng mang lại cách lành mạnh để bộc lộ cảm xúc khi học sinh khó diễn đạt suy nghĩ bằng lời.\nKhi tinh thần thoải mái hơn, các em duy trì được động lực học tập và cân bằng tốt hơn giữa việc học và đời sống cá nhân.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "graphic design",
-                      "vi": "thiết kế đồ họa"
-                    },
-                    {
-                      "en": "cinematography",
-                      "vi": "nghệ thuật điện ảnh"
-                    },
-                    {
-                      "en": "artistic training",
-                      "vi": "sự đào tạo nghệ thuật"
+                      "en": "academic pressure",
+                      "vi": "áp lực học tập"
                     }
                   ],
                   [
                     {
-                      "en": "visionary art directors",
-                      "vi": "giám đốc nghệ thuật có tầm nhìn"
-                    },
-                    {
-                      "en": "command handsome remuneration",
-                      "vi": "nhận mức thù lao hậu hĩnh"
+                      "en": "mental well-being",
+                      "vi": "sức khỏe tinh thần"
                     }
                   ],
                   [
                     {
-                      "en": "dismiss arts as futile",
-                      "vi": "bác bỏ nghệ thuật là vô bổ"
-                    },
+                      "en": "express emotions",
+                      "vi": "thể hiện cảm xúc"
+                    }
+                  ],
+                  [
                     {
-                      "en": "booming commercial opportunities",
-                      "vi": "cơ hội thương mại bùng nổ"
+                      "en": "lack motivation",
+                      "vi": "thiếu động lực"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: BẢO TỒN VÀ PHÁT HUY DI SẢN BẢN SẮC VĂN HÓA",
-                "collocations": [
-                  {
-                    "en": "upcoming generations",
-                    "vi": "các thế hệ kế tiếp"
-                  },
-                  {
-                    "en": "indigenous cultural heritage",
-                    "vi": "di sản văn hóa bản địa / dân tộc"
-                  },
-                  {
-                    "en": "ethnic folk music",
-                    "vi": "âm nhạc dân gian dân tộc"
-                  },
-                  {
-                    "en": "vernacular sculpture",
-                    "vi": "nghệ thuật điêu khắc bản địa"
-                  },
-                  {
-                    "en": "historical soul of a civilization",
-                    "vi": "linh hồn lịch sử của một nền văn minh"
-                  },
-                  {
-                    "en": "artisanal techniques",
-                    "vi": "các kỹ thuật thủ công mỹ nghệ"
-                  },
-                  {
-                    "en": "irreversible extinction",
-                    "vi": "sự mai một / biến mất không thể đảo ngược"
-                  },
-                  {
-                    "en": "patriotic pride",
-                    "vi": "lòng tự hào yêu nước"
-                  },
-                  {
-                    "en": "cultural diplomacy",
-                    "vi": "ngoại giao văn hóa"
-                  }
-                ],
-                "point_vi": "Học nghệ thuật giúp thế hệ trẻ hiểu biết sâu sắc và có ý thức giữ gìn các giá trị văn hóa truyền thống của dân tộc.",
-                "point_en": "Artistic education equips upcoming generations to interpret, preserve, and celebrate their indigenous cultural heritage.",
-                "evidence_vi": "Nghệ thuật truyền thống như hội họa dân gian, âm nhạc dân tộc và điêu khắc chứa đựng linh hồn và lịch sử của một quốc gia. Nếu học sinh không được học nghệ thuật, các làng nghề cổ truyền sẽ đứng trước nguy cơ mai một hoàn toàn. Trân trọng cái đẹp văn hóa giúp xây dựng lòng tự hào dân tộc và vị thế quốc tế của đất nước.",
-                "evidence_en": "Traditional disciplines like ethnic folk music, ceramic pottery, and vernacular sculpture embody the historical soul of a civilization. Absent artistic curriculum exposure, precious artisanal techniques inevitably face irreversible extinction. Appreciating aesthetic traditions nurtures patriotic pride and elevates a country's cultural diplomacy globally.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH VÀ SỰ KHÉO LÉO (DEVELOPING PRACTICAL SKILLS AND HAND-EYE COORDINATION)",
+                "point_en": "Artistic practice improves hand-eye coordination, patience, and fine motor skills.",
+                "point_vi": "Thực hành nghệ thuật giúp cải thiện khả năng phối hợp tay mắt, sự kiên nhẫn và kỹ năng vận động tinh.",
                 "point_collocations": [
                   {
-                    "en": "upcoming generations",
-                    "vi": "các thế hệ kế tiếp"
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt"
                   },
                   {
-                    "en": "indigenous cultural heritage",
-                    "vi": "di sản văn hóa bản địa / dân tộc"
+                    "en": "pay attention to details",
+                    "vi": "chú ý đến chi tiết"
                   }
                 ],
+                "evidence_en": "Artistic activities require students to coordinate their eyes and hands to produce accurate work.\nUsing paintbrushes, scissors, and craft materials helps them improve control over small movements.\nThese activities also develop patience and concentration because students need to pay attention to every detail of their work.\nThese practical skills can support young people in careers such as design, architecture, fashion, and handicrafts.",
+                "evidence_vi": "Các hoạt động nghệ thuật đòi hỏi học sinh phối hợp mắt và tay để tạo ra sản phẩm có độ chính xác cao.\nSử dụng cọ vẽ, kéo và vật liệu thủ công giúp các em kiểm soát các chuyển động nhỏ tốt hơn.\nHoạt động này còn rèn tính kiên nhẫn và sự tập trung vì học sinh cần chú ý từng chi tiết.\nNhững kỹ năng thực hành này hỗ trợ tốt cho người trẻ trong các ngành thiết kế, kiến trúc, thời trang và thủ công mỹ nghệ.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "ethnic folk music",
-                      "vi": "âm nhạc dân gian dân tộc"
-                    },
-                    {
-                      "en": "vernacular sculpture",
-                      "vi": "nghệ thuật điêu khắc bản địa"
-                    },
-                    {
-                      "en": "historical soul of a civilization",
-                      "vi": "linh hồn lịch sử của một nền văn minh"
+                      "en": "hand-eye coordination",
+                      "vi": "khả năng phối hợp tay và mắt"
                     }
                   ],
                   [
                     {
-                      "en": "artisanal techniques",
-                      "vi": "các kỹ thuật thủ công mỹ nghệ"
-                    },
-                    {
-                      "en": "irreversible extinction",
-                      "vi": "sự mai một / biến mất không thể đảo ngược"
+                      "en": "creative process",
+                      "vi": "quá trình sáng tạo"
                     }
                   ],
                   [
                     {
-                      "en": "patriotic pride",
-                      "vi": "lòng tự hào yêu nước"
-                    },
+                      "en": "pay attention to details",
+                      "vi": "chú ý đến chi tiết"
+                    }
+                  ],
+                  [
                     {
-                      "en": "cultural diplomacy",
-                      "vi": "ngoại giao văn hóa"
+                      "en": "creative careers",
+                      "vi": "nghề nghiệp sáng tạo"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: PHÁT TRIỂN LÒNG TRẮC ẨN VÀ NHÂN SINH QUAN NHÂN VĂN",
-                "collocations": [
-                  {
-                    "en": "engage the human spirit",
-                    "vi": "chạm tới / lay động tâm hồn con người"
-                  },
-                  {
-                    "en": "profound empathy",
-                    "vi": "sự thấu cảm sâu sắc"
-                  },
-                  {
-                    "en": "refined emotional intelligence",
-                    "vi": "trí tuệ cảm xúc tinh tế"
-                  },
-                  {
-                    "en": "poignant masterpiece",
-                    "vi": "kiệt tác nghệ thuật xúc động"
-                  },
-                  {
-                    "en": "orchestral symphonies",
-                    "vi": "các bản giao hưởng hòa nhạc"
-                  },
-                  {
-                    "en": "shared human suffering and joy",
-                    "vi": "nỗi đau và niềm vui chung của nhân loại"
-                  },
-                  {
-                    "en": "technocratic society",
-                    "vi": "xã hội kỹ trị khô khan"
-                  },
-                  {
-                    "en": "artistic sensibilities",
-                    "vi": "cảm thụ nghệ thuật"
-                  },
-                  {
-                    "en": "transactional materialism",
-                    "vi": "chủ nghĩa vật chất vụ lợi"
-                  },
-                  {
-                    "en": "live compassionately",
-                    "vi": "sống một cách giàu lòng trắc ẩn"
-                  },
-                  {
-                    "en": "sublime beauty of existence",
-                    "vi": "vẻ đẹp cao cả của sự tồn tại"
-                  }
-                ],
-                "point_vi": "Nghệ thuật chạm tới chiều sâu tâm hồn, nuôi dưỡng sự thấu cảm và lòng nhân ái giữa con người với con người.",
-                "point_en": "Arts education engages the human spirit, cultivating profound empathy and refined emotional intelligence.",
-                "evidence_vi": "Khi chiêm ngưỡng một bức tranh hay lắng nghe một bản giao hưởng, người học thấu cảm được nỗi đau và niềm vui của tha nhân. Một xã hội chỉ tôn sùng khoa học kỹ thuật khô khan mà thiếu vắng nghệ thuật sẽ trở nên vô cảm và thực dụng. Nghệ thuật dạy chúng ta cách sống tử tế, biết yêu thương và trân trọng vẻ đẹp cuộc đời.",
-                "evidence_en": "Contemplating a poignant masterpiece or listening to orchestral symphonies connects learners intimately with shared human suffering and joy. A purely technocratic society bereft of artistic sensibilities risks degenerating into cold, transactional materialism. Art teaches humanity how to live compassionately and revere the sublime beauty of existence.",
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: TẠO CƠ HỘI KHÁM PHÁ NĂNG KHIẾU VÀ ĐỊNH HƯỚNG NGHỀ NGHIỆP (DISCOVERING PERSONAL TALENTS AND CAREER PATHS)",
+                "point_en": "Art classes allow students to discover personal talents and explore creative career paths.",
+                "point_vi": "Lớp học nghệ thuật cho phép học sinh khám phá năng khiếu cá nhân và tìm hiểu các con đường sự nghiệp sáng tạo.",
                 "point_collocations": [
                   {
-                    "en": "engage the human spirit",
-                    "vi": "chạm tới / lay động tâm hồn con người"
+                    "en": "discover personal talents",
+                    "vi": "khám phá năng khiếu cá nhân"
                   },
                   {
-                    "en": "profound empathy",
-                    "vi": "sự thấu cảm sâu sắc"
-                  },
-                  {
-                    "en": "refined emotional intelligence",
-                    "vi": "trí tuệ cảm xúc tinh tế"
+                    "en": "creative careers",
+                    "vi": "nghề nghiệp sáng tạo"
                   }
                 ],
+                "evidence_en": "Art subjects allow students to experience various creative activities and explore interesting fields.\nSome students may discover special talents in painting, graphic design, photography, or music.\nThese experiences help them understand their interests and strengths before choosing a university major.\nIn the future, they may pursue creative careers and contribute to fields such as advertising, media, fashion, and the entertainment industry.",
+                "evidence_vi": "Các môn nghệ thuật cho phép học sinh trải nghiệm nhiều hoạt động sáng tạo và khám phá các lĩnh vực thú vị.\nMột số em có thể phát hiện năng khiếu đặc biệt về hội họa, thiết kế đồ họa, nhiếp ảnh hoặc âm nhạc.\nNhững trải nghiệm này giúp các em hiểu rõ sở thích và thế mạnh trước khi chọn ngành đại học.\nTrong tương lai, các em có thể theo đuổi sự nghiệp sáng tạo và đóng góp vào ngành quảng cáo, truyền thông, thời trang và giải trí.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "poignant masterpiece",
-                      "vi": "kiệt tác nghệ thuật xúc động"
-                    },
-                    {
-                      "en": "orchestral symphonies",
-                      "vi": "các bản giao hưởng hòa nhạc"
-                    },
-                    {
-                      "en": "shared human suffering and joy",
-                      "vi": "nỗi đau và niềm vui chung của nhân loại"
+                      "en": "explore new ideas",
+                      "vi": "khám phá những ý tưởng mới"
                     }
                   ],
                   [
                     {
-                      "en": "technocratic society",
-                      "vi": "xã hội kỹ trị khô khan"
-                    },
-                    {
-                      "en": "artistic sensibilities",
-                      "vi": "cảm thụ nghệ thuật"
-                    },
-                    {
-                      "en": "transactional materialism",
-                      "vi": "chủ nghĩa vật chất vụ lợi"
+                      "en": "discover personal talents",
+                      "vi": "khám phá năng khiếu cá nhân"
                     }
                   ],
                   [
                     {
-                      "en": "live compassionately",
-                      "vi": "sống một cách giàu lòng trắc ẩn"
-                    },
+                      "en": "career goals",
+                      "vi": "mục tiêu nghề nghiệp"
+                    }
+                  ],
+                  [
                     {
-                      "en": "sublime beauty of existence",
-                      "vi": "vẻ đẹp cao cả của sự tồn tại"
+                      "en": "creative careers",
+                      "vi": "nghề nghiệp sáng tạo"
                     }
                   ]
                 ]
@@ -324930,15 +324051,2375 @@ const ESSAY_DATA = [
             ],
             "drawbacks": []
           },
-          "sample_b1": "Nowadays, the idea that <strong>studying art is a waste of time</strong> has become a common topic of discussion. <strong>From my perspective, I completely disagree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I disagree with this opinion is that <em>studying art helps students develop creativity and imagination</em>.</strong> When students draw, paint, or play music, they learn to think in new ways and create original ideas. Creativity is useful not only in art classes but also in solving everyday problems at school and work. Therefore, art education helps young people become more creative thinkers.\n\n<strong>Another important reason is that <em>art activities help students reduce stress and express their feelings</em>.</strong> Many students feel tired and pressured after long hours of studying maths, science, and preparing for exams. Painting pictures or playing an instrument gives them a peaceful break and improves their mood. This helps protect students' mental health and makes school life more enjoyable.\n\n<strong>A further reason supporting my viewpoint is that <em>art skills can lead to many good careers in the modern economy</em>.</strong> Today, many companies need talented designers, photographers, film makers, and game artists. Learning art at school helps students discover their strengths early and prepare for creative jobs in the future. For this reason, studying art can bring real career benefits.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that schools and parents take this matter into consideration.",
-          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã trở thành một chủ đề thảo luận phổ biến. <strong>Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là <em>học nghệ thuật giúp học sinh phát triển sự sáng tạo và trí tưởng tượng</em>.</strong> Khi học sinh vẽ tranh hoặc chơi nhạc, các em học cách suy nghĩ theo hướng mới và tạo ra những ý tưởng độc đáo. Sự sáng tạo không chỉ hữu ích trong giờ mỹ thuật mà còn trong việc giải quyết các vấn đề hằng ngày ở trường và nơi làm việc. Vì vậy, giáo dục nghệ thuật giúp người trẻ tư duy sáng tạo hơn.\n\n<strong>Một lý do quan trọng khác là <em>các hoạt động nghệ thuật giúp học sinh giảm căng thẳng và thể hiện cảm xúc</em>.</strong> Nhiều học sinh cảm thấy mệt mỏi và áp lực sau nhiều giờ học toán, khoa học và ôn thi. Vẽ tranh hoặc chơi nhạc cụ mang lại khoảng nghỉ thư thái và cải thiện tâm trạng của các em. Điều này giúp bảo vệ sức khỏe tinh thần và khiến đời sống học đường thú vị hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>kỹ năng nghệ thuật có thể mở ra nhiều nghề nghiệp tốt trong nền kinh tế hiện đại</em>.</strong> Ngày nay, nhiều công ty cần những nhà thiết kế, nhiếp ảnh gia, nhà làm phim và họa sĩ game tài năng. Học nghệ thuật ở trường giúp học sinh sớm khám phá thế mạnh và chuẩn bị cho các công việc sáng tạo trong tương lai. Vì lý do này, học nghệ thuật có thể mang lại lợi ích nghề nghiệp thực tế.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là mọi người cần cân nhắc kỹ vấn đề này.",
-          "sample_b2": "In recent years, the idea that <strong>studying art is a waste of time</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely disagree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I disagree with this opinion is that <em>studying art develops creativity and original problem-solving skills</em>.</strong> In today's automated world, computers can handle routine calculations, yet human imagination remains unique and valuable. Art classes encourage students to look at topics from different angles and create original works rather than memorizing fixed answers. These creative habits help young people solve unfamiliar problems effectively in both academic study and future careers.\n\n<strong>Another important reason is that <em>artistic activities provide a healthy way to relieve academic stress and express emotions</em>.</strong> Modern students face heavy homework loads and frequent examinations every school term. Taking part in painting, music, or drama gives learners a safe space to relax, share their personal feelings, and recover their mental energy. As a result, art education supports emotional balance and helps students return to academic subjects with fresh focus.\n\n<strong>A further reason supporting my viewpoint is that <em>artistic training prepares students for many growing and well-paid creative careers</em>.</strong> Modern industries such as graphic design, advertising, architecture, film production, and video game design rely heavily on strong artistic skills. Studying art early allows talented students to build portfolios and gain practical skills for these competitive fields. Therefore, art is far from a waste of time and can lead to rewarding professions.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
-          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. <strong>Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là <em>học nghệ thuật phát triển sự sáng tạo và kỹ năng giải quyết vấn đề độc đáo</em>.</strong> Trong thế giới tự động hóa ngày nay, máy tính có thể xử lý các phép tính lặp lại, nhưng trí tưởng tượng của con người vẫn là giá trị độc nhất. Các lớp học nghệ thuật khuyến khích học sinh nhìn vấn đề từ nhiều góc độ và tạo ra sản phẩm riêng thay vì học thuộc đáp án có sẵn. Những thói quen sáng tạo này giúp người trẻ giải quyết tốt các vấn đề mới trong cả học tập và sự nghiệp.\n\n<strong>Một lý do quan trọng khác là <em>các hoạt động nghệ thuật mang lại cách lành mạnh để giải tỏa áp lực học tập và thể hiện cảm xúc</em>.</strong> Học sinh hiện đại đối mặt với khối lượng bài tập nặng và các kỳ thi dày đặc mỗi học kỳ. Tham gia vẽ tranh, âm nhạc hoặc kịch nghệ mang đến cho người học không gian an toàn để thư giãn, chia sẻ cảm xúc cá nhân và phục hồi năng lượng tinh thần. Nhờ đó, giáo dục nghệ thuật hỗ trợ cân bằng cảm xúc và giúp học sinh quay lại các môn học thuật với sự tập trung tươi mới.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>đào tạo nghệ thuật chuẩn bị cho học sinh nhiều ngành nghề sáng tạo đang phát triển và có thu nhập tốt</em>.</strong> Các ngành hiện đại như thiết kế đồ họa, quảng cáo, kiến trúc, sản xuất phim và thiết kế trò chơi điện tử phụ thuộc rất lớn vào kỹ năng nghệ thuật vững vàng. Học nghệ thuật sớm giúp học sinh có năng khiếu xây dựng hồ sơ tác phẩm và tích lũy kỹ năng thực tế cho những lĩnh vực cạnh tranh này. Vì vậy, nghệ thuật hoàn toàn không lãng phí thời gian mà còn mở ra nhiều nghề nghiệp giá trị.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Những lập luận trình bày ở trên đã giải thích rõ lý do vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại.",
-          "sample_b1_template_note": "Đề nêu nhận định phiến diện ('học nghệ thuật là lãng phí thời gian'), nên bài mẫu triển khai hướng Disagree để bảo vệ giá trị của môn nghệ thuật.",
-          "sample_b2_template_note": "Đề nêu nhận định phiến diện ('học nghệ thuật là lãng phí thời gian'), nên bài mẫu triển khai hướng Disagree để bảo vệ giá trị của môn nghệ thuật."
+          "vocab": [
+            {
+              "en": "think independently",
+              "vi": "suy nghĩ độc lập",
+              "type": "Verb + Adv",
+              "level": "B1, B2"
+            },
+            {
+              "en": "explore new ideas",
+              "vi": "khám phá những ý tưởng mới",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "different perspectives",
+              "vi": "những góc nhìn khác nhau",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "creative process",
+              "vi": "quá trình sáng tạo",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "make adjustments",
+              "vi": "thực hiện những điều chỉnh",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "flexible thinking",
+              "vi": "tư duy linh hoạt",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic pressure",
+              "vi": "áp lực học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "express emotions",
+              "vi": "thể hiện cảm xúc",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "mental well-being",
+              "vi": "sức khỏe tinh thần",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "hand-eye coordination",
+              "vi": "khả năng phối hợp tay và mắt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "core subjects",
+              "vi": "các môn học chính",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic foundations",
+              "vi": "nền tảng học thuật",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic achievement",
+              "vi": "thành tích học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "specialised knowledge",
+              "vi": "kiến thức chuyên môn",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "career goals",
+              "vi": "mục tiêu nghề nghiệp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural talent",
+              "vi": "năng khiếu bẩm sinh",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "lack motivation",
+              "vi": "thiếu động lực",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "subject choices",
+              "vi": "lựa chọn môn học",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "extracurricular activities",
+              "vi": "hoạt động ngoại khóa",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Học nghệ thuật có lãng phí thời gian? (Studying Art in School)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về môn nghệ thuật trong nhà trường.",
+            "single_words": [
+              {
+                "word": "creativity",
+                "pos": "n",
+                "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
+                "level": "B1, B2",
+                "vi": "khả năng sáng tạo",
+                "word_family": "create (v), creative (adj)",
+                "example_en": "Painting and design lessons give young students room to grow their creativity.",
+                "example_vi": "Các tiết hội họa và thiết kế mang lại cho học sinh không gian để phát triển khả năng sáng tạo."
+              },
+              {
+                "word": "imagination",
+                "pos": "n",
+                "ipa": "/ɪˌmædʒ.ɪˈneɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "trí tưởng tượng",
+                "word_family": "imagine (v), imaginative (adj)",
+                "example_en": "Open-ended drawing projects inspire children to use their imagination freely.",
+                "example_vi": "Các dự án vẽ tranh mở truyền cảm hứng cho trẻ tự do sử dụng trí tưởng tượng."
+              },
+              {
+                "word": "perspective",
+                "pos": "n",
+                "ipa": "/pəˈspek.tɪv/",
+                "level": "B1, B2",
+                "vi": "góc nhìn, quan điểm",
+                "word_family": "different perspectives (n phr)",
+                "example_en": "Studying artwork teaches teenagers to look at everyday problems from a fresh perspective.",
+                "example_vi": "Học về nghệ thuật dạy thanh thiếu niên nhìn nhận vấn đề hằng ngày từ góc nhìn mới."
+              },
+              {
+                "word": "layout",
+                "pos": "n",
+                "ipa": "/ˈleɪ.aʊt/",
+                "level": "B1, B2",
+                "vi": "bố cục",
+                "word_family": "page layout (n)",
+                "example_en": "Poster design requires students to plan a balanced and attractive layout.",
+                "example_vi": "Thiết kế áp phích đòi hỏi học sinh lên kế hoạch cho một bố cục cân đối và thu hút."
+              },
+              {
+                "word": "adjustment",
+                "pos": "n",
+                "ipa": "/əˈdʒʌst.mənt/",
+                "level": "B1, B2",
+                "vi": "sự điều chỉnh",
+                "word_family": "adjust (v)",
+                "example_en": "If a sketch looks unbalanced, students make a small adjustment to improve the final piece.",
+                "example_vi": "Nếu bản phác thảo trông mất cân đối, học sinh sẽ điều chỉnh nhỏ để cải thiện tác phẩm."
+              },
+              {
+                "word": "handicraft",
+                "pos": "n",
+                "ipa": "/ˈhæn.di.krɑːft/",
+                "level": "B1, B2",
+                "vi": "đồ thủ công mỹ nghệ",
+                "word_family": "craft (n, v)",
+                "example_en": "Making a simple paper handicraft after maths class helps pupils relax.",
+                "example_vi": "Làm một món đồ thủ công bằng giấy sau giờ toán giúp học sinh thư giãn."
+              },
+              {
+                "word": "patience",
+                "pos": "n",
+                "ipa": "/ˈpeɪ.ʃəns/",
+                "level": "B1, B2",
+                "vi": "sự kiên nhẫn",
+                "word_family": "patient (adj)",
+                "example_en": "Completing a detailed oil painting teaches learners genuine patience and focus.",
+                "example_vi": "Hoàn thành một bức tranh sơn dầu tỉ mỉ dạy người học sự kiên nhẫn và tập trung thực sự."
+              },
+              {
+                "word": "architecture",
+                "pos": "n",
+                "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+                "level": "B1, B2",
+                "vi": "ngành kiến trúc",
+                "word_family": "architect (n), architectural (adj)",
+                "example_en": "Early drawing skills are very helpful for teenagers with dreams of studying architecture.",
+                "example_vi": "Kỹ năng vẽ sớm rất hữu ích cho các bạn trẻ có ước mơ theo học ngành kiến trúc."
+              },
+              {
+                "word": "photography",
+                "pos": "n",
+                "ipa": "/fəˈtɒɡ.rə.fi/",
+                "level": "B1, B2",
+                "vi": "nhiếp ảnh",
+                "word_family": "photograph (n, v), photographer (n)",
+                "example_en": "School art clubs help many students discover a lasting passion for photography.",
+                "example_vi": "Các câu lạc bộ mỹ thuật ở trường giúp nhiều học sinh phát hiện niềm đam mê lâu dài với nhiếp ảnh."
+              },
+              {
+                "word": "curriculum",
+                "pos": "n",
+                "ipa": "/kəˈrɪk.jə.ləm/",
+                "level": "B1, B2",
+                "vi": "chương trình giảng dạy",
+                "word_family": "curricula (n pl)",
+                "example_en": "Educators often debate how many hours art should receive in the national curriculum.",
+                "example_vi": "Các nhà giáo dục thường tranh luận môn nghệ thuật nên có bao nhiêu giờ trong chương trình quốc gia."
+              },
+              {
+                "word": "foundation",
+                "pos": "n",
+                "ipa": "/faʊnˈdeɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "nền tảng",
+                "word_family": "foundational (adj)",
+                "example_en": "Future engineers need a strong foundation in mathematics and physics at high school.",
+                "example_vi": "Các kỹ sư tương lai cần nền tảng vững chắc về toán học và vật lý ở bậc trung học."
+              },
+              {
+                "word": "compulsory",
+                "pos": "adj",
+                "ipa": "/kəmˈpʌl.sər.i/",
+                "level": "B1, B2",
+                "vi": "bắt buộc",
+                "word_family": "optional (antonym)",
+                "example_en": "Some parents prefer art to be an optional club rather than a compulsory exam subject.",
+                "example_vi": "Một số phụ huynh thích mỹ thuật là câu lạc bộ tự chọn hơn là môn thi bắt buộc."
+              },
+              {
+                "word": "extracurricular",
+                "pos": "adj",
+                "ipa": "/ˌek.strə.kəˈrɪk.jə.lər/",
+                "level": "B1, B2",
+                "vi": "ngoại khóa",
+                "word_family": "curriculum (n)",
+                "example_en": "Students can join extracurricular painting classes after regular school hours.",
+                "example_vi": "Học sinh có thể tham gia các lớp vẽ ngoại khóa sau giờ học chính khóa."
+              },
+              {
+                "word": "laboratory",
+                "pos": "n",
+                "ipa": "/ləˈbɒr.ə.tər.i/",
+                "level": "B1, B2",
+                "vi": "phòng thí nghiệm",
+                "word_family": "lab (n)",
+                "example_en": "Schools with tight budgets often upgrade their science laboratory before buying art supplies.",
+                "example_vi": "Các trường có ngân sách eo hẹp thường nâng cấp phòng thí nghiệm khoa học trước khi mua họa cụ."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "disagree",
+                "name": "Lý do Không đồng ý – Giá trị của môn Nghệ thuật (Disagree)",
+                "icon": "🎨",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập",
+                    "type": "Verb + Adv",
+                    "level": "B1, B2",
+                    "example_en": "Art projects encourage teenagers to think independently instead of copying textbook answers.",
+                    "example_vi": "Các dự án nghệ thuật khuyến khích thanh thiếu niên suy nghĩ độc lập thay vì chép đáp án sách giáo khoa."
+                  },
+                  {
+                    "en": "explore new ideas",
+                    "vi": "khám phá những ý tưởng mới",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Creative studio lessons let students explore new ideas without fear of making mistakes.",
+                    "example_vi": "Các tiết thực hành sáng tạo cho phép học sinh khám phá ý tưởng mới mà không sợ mắc lỗi."
+                  },
+                  {
+                    "en": "different perspectives",
+                    "vi": "những góc nhìn khác nhau",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Discussing paintings in class teaches pupils to respect different perspectives.",
+                    "example_vi": "Thảo luận về các bức tranh trên lớp dạy học sinh tôn trọng những góc nhìn khác nhau."
+                  },
+                  {
+                    "en": "creative process",
+                    "vi": "quá trình sáng tạo",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "During the creative process, learners practise planning, testing, and improving their designs.",
+                    "example_vi": "Trong quá trình sáng tạo, người học rèn cách lên kế hoạch, thử nghiệm và cải thiện thiết kế."
+                  },
+                  {
+                    "en": "make adjustments",
+                    "vi": "thực hiện những điều chỉnh",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Good designers evaluate their drafts carefully and make adjustments to fix weak details.",
+                    "example_vi": "Nhà thiết kế giỏi đánh giá bản phác thảo cẩn thận và điều chỉnh để sửa chi tiết yếu."
+                  },
+                  {
+                    "en": "flexible thinking",
+                    "vi": "tư duy linh hoạt",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Solving visual design challenges builds flexible thinking for both school and adult life.",
+                    "example_vi": "Giải quyết các thử thách thiết kế trực quan xây dựng tư duy linh hoạt cho học tập và cuộc sống."
+                  },
+                  {
+                    "en": "academic pressure",
+                    "vi": "áp lực học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Two hours of painting each week give high school students relief from heavy academic pressure.",
+                    "example_vi": "Hai giờ vẽ tranh mỗi tuần giúp học sinh trung học giải tỏa áp lực học tập nặng nề."
+                  },
+                  {
+                    "en": "express emotions",
+                    "vi": "thể hiện cảm xúc",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Drawing offers quiet children a safe and healthy way to express emotions.",
+                    "example_vi": "Vẽ tranh mang đến cho trẻ trầm tính cách an toàn và lành mạnh để thể hiện cảm xúc."
+                  },
+                  {
+                    "en": "mental well-being",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Relaxing creative hobbies play an important role in supporting teenagers' mental well-being.",
+                    "example_vi": "Các sở thích sáng tạo thư giãn đóng vai trò quan trọng trong việc hỗ trợ sức khỏe tinh thần của giới trẻ."
+                  },
+                  {
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Cutting paper, sketching, and clay modelling develop children's hand-eye coordination early.",
+                    "example_vi": "Cắt giấy, phác thảo và nặn đất sét giúp trẻ sớm phát triển khả năng phối hợp tay và mắt."
+                  },
+                  {
+                    "en": "pay attention to details",
+                    "vi": "chú ý đến chi tiết",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Art students learn to slow down and pay attention to details in every drawing.",
+                    "example_vi": "Học sinh mỹ thuật học cách chậm lại và chú ý đến từng chi tiết trong mỗi bức vẽ."
+                  },
+                  {
+                    "en": "discover personal talents",
+                    "vi": "khám phá năng khiếu cá nhân",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "School art classes help young learners discover personal talents in design or photography.",
+                    "example_vi": "Lớp học nghệ thuật ở trường giúp học sinh khám phá năng khiếu cá nhân về thiết kế hay nhiếp ảnh."
+                  },
+                  {
+                    "en": "creative careers",
+                    "vi": "nghề nghiệp sáng tạo",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Many graduates build rewarding creative careers in graphic design, fashion, and media.",
+                    "example_vi": "Nhiều sinh viên tốt nghiệp xây dựng sự nghiệp sáng tạo đáng giá trong thiết kế đồ họa, thời trang và truyền thông."
+                  }
+                ]
+              },
+              {
+                "id": "agree",
+                "name": "Lý do Đồng ý – Ưu tiên môn học chính (Agree)",
+                "icon": "📚",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "core subjects",
+                    "vi": "các môn học chính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many parents want schools to devote more weekly hours to core subjects like maths.",
+                    "example_vi": "Nhiều phụ huynh muốn nhà trường dành thêm giờ mỗi tuần cho các môn chính như toán."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Too many non-exam activities may reduce revision time and affect students' academic performance.",
+                    "example_vi": "Quá nhiều hoạt động ngoài môn thi có thể giảm thời gian ôn tập và ảnh hưởng kết quả học tập."
+                  },
+                  {
+                    "en": "academic foundations",
+                    "vi": "nền tảng học thuật",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Students with weak academic foundations often need extra practice in reading and science.",
+                    "example_vi": "Học sinh có nền tảng học thuật yếu thường cần thêm thời gian luyện tập đọc hiểu và khoa học."
+                  },
+                  {
+                    "en": "academic achievement",
+                    "vi": "thành tích học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "University admissions usually rely heavily on exam scores and overall academic achievement.",
+                    "example_vi": "Tuyển sinh đại học thường dựa nhiều vào điểm thi và thành tích học tập tổng thể."
+                  },
+                  {
+                    "en": "specialised knowledge",
+                    "vi": "kiến thức chuyên môn",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Medicine and engineering demand years of specialised knowledge in science and mathematics.",
+                    "example_vi": "Ngành y và kỹ thuật đòi hỏi nhiều năm tích lũy kiến thức chuyên môn về khoa học và toán."
+                  },
+                  {
+                    "en": "career goals",
+                    "vi": "mục tiêu nghề nghiệp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "High school learners should focus on useful subjects for their long-term career goals.",
+                    "example_vi": "Học sinh cấp 3 nên tập trung vào các môn phù hợp với mục tiêu nghề nghiệp dài hạn."
+                  },
+                  {
+                    "en": "natural talent",
+                    "vi": "năng khiếu bẩm sinh",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Without natural talent for drawing, some pupils feel uncomfortable during compulsory art tests.",
+                    "example_vi": "Không có năng khiếu vẽ bẩm sinh, một số học sinh cảm thấy gò bó trong các bài kiểm tra mỹ thuật bắt buộc."
+                  },
+                  {
+                    "en": "lack motivation",
+                    "vi": "thiếu động lực",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "When students do unsuitable art assignments, they may quickly lose interest and lack motivation.",
+                    "example_vi": "Học sinh bị ép làm bài tập mỹ thuật không phù hợp dễ nhanh chóng mất hứng thú và thiếu động lực."
+                  },
+                  {
+                    "en": "subject choices",
+                    "vi": "lựa chọn môn học",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Offering flexible subject choices allows each teenager to study according to personal strengths.",
+                    "example_vi": "Cung cấp lựa chọn môn học linh hoạt cho phép mỗi bạn trẻ học theo đúng thế mạnh cá nhân."
+                  },
+                  {
+                    "en": "extracurricular activities",
+                    "vi": "hoạt động ngoại khóa",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Pupils with an interest in painting can join extracurricular activities after afternoon classes.",
+                    "example_vi": "Học sinh thích hội họa có thể tham gia các hoạt động ngoại khóa sau giờ học buổi chiều."
+                  },
+                  {
+                    "en": "at one's own pace",
+                    "vi": "theo tốc độ của riêng mình",
+                    "type": "Prep Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Online video tutorials let hobbyists practise sketching at their own pace at home.",
+                    "example_vi": "Các video hướng dẫn trực tuyến cho phép người yêu thích tự luyện phác thảo tại nhà theo tốc độ riêng."
+                  },
+                  {
+                    "en": "limited budgets",
+                    "vi": "ngân sách hạn chế",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Public schools with limited budgets must choose carefully between lab gear and art supplies.",
+                    "example_vi": "Trường công lập có ngân sách hạn chế phải cân nhắc kỹ giữa thiết bị thí nghiệm và họa cụ."
+                  },
+                  {
+                    "en": "allocate funds",
+                    "vi": "phân bổ ngân sách",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "School principals often allocate funds to textbooks, computers, and science rooms first.",
+                    "example_vi": "Hiệu trưởng thường phân bổ ngân sách cho sách giáo khoa, máy tính và phòng khoa học trước tiên."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>studying art is a waste of time</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>studying art helps students develop their creativity and imagination</em></strong>. Activities such as drawing and designing encourage students to create new ideas instead of simply following instructions. Students have opportunities to express their thoughts and feelings through their artwork. This creativity can also help them find different ways to solve problems in their studies and daily lives.\n\n<strong>Another important reason is that</strong> <strong><em>art activities help students relax and reduce academic pressure</em></strong>. Students can relax after stressful lessons by drawing, colouring, or making handicrafts. They can express their feelings through artwork instead of keeping negative emotions inside. As a result, students may feel more relaxed and have a better mood when they return to other subjects.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>studying art helps students discover their talents and choose suitable careers in the future</em></strong>. Through artistic activities, students can discover their talents in drawing, design, or music. They have opportunities to learn about many careers in the art field. This helps students choose suitable courses and jobs for their interests and abilities.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng</em></strong>. Các hoạt động như vẽ tranh và thiết kế khuyến khích học sinh tạo ra những ý tưởng mới thay vì chỉ làm theo hướng dẫn. Học sinh có cơ hội thể hiện suy nghĩ và cảm xúc thông qua tác phẩm của mình. Khả năng sáng tạo này cũng giúp các em tìm ra những cách khác nhau để giải quyết vấn đề trong học tập và cuộc sống hằng ngày.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các hoạt động nghệ thuật giúp học sinh thư giãn và giảm áp lực học tập</em></strong>. Học sinh có thể thư giãn sau những tiết học căng thẳng bằng cách vẽ tranh, tô màu hoặc làm đồ thủ công. Các em có thể bộc lộ cảm xúc qua tác phẩm nghệ thuật thay vì giữ cảm xúc tiêu cực trong lòng. Nhờ đó, học sinh cảm thấy thoải mái hơn và có tâm trạng tốt hơn khi quay lại các môn học khác.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>học nghệ thuật giúp học sinh khám phá năng khiếu và lựa chọn nghề nghiệp phù hợp trong tương lai</em></strong>. Thông qua các hoạt động nghệ thuật, học sinh có thể nhận ra năng khiếu về vẽ tranh, thiết kế hoặc âm nhạc. Các em có cơ hội tìm hiểu về nhiều nghề nghiệp trong lĩnh vực nghệ thuật. Điều này giúp học sinh chọn ngành học và công việc phù hợp với sở thích và năng lực của mình.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>studying art is a waste of time</strong> has attracted considerable public attention and discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>studying art helps students develop strong creativity and independent imagination</em></strong>. Artistic activities encourage students to think independently and explore new ideas instead of simply memorising information from textbooks. During creative projects, learners freely choose colours, images, and visual layouts to express their ideas from different perspectives. These abilities can later be applied in various fields, such as business, technology, design, and education.\n\n<strong>Another important reason is that</strong> <strong><em>art lessons help students relieve academic stress and support their mental well-being</em></strong>. School programmes with frequent tests and heavy assignments often cause long-term pressure for young learners. Drawing, music, and handicrafts give them a healthy break and a safe way to express emotions when words feel difficult. With a relaxed mind, students maintain stronger motivation and a better balance between schoolwork and personal life.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>art classes allow students to discover personal talents and explore creative career paths</em></strong>. Through studio practice, some teenagers uncover special abilities in painting, graphic design, photography, or architecture. These experiences help them understand their strengths before selecting a university major. In the future, they can pursue rewarding creative careers in advertising, media, fashion, and the entertainment industry.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật giúp học sinh phát triển khả năng sáng tạo mạnh mẽ và trí tưởng tượng độc lập</em></strong>. Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và khám phá ý tưởng mới thay vì chỉ ghi nhớ thông tin từ sách giáo khoa. Trong các dự án sáng tạo, người học tự do chọn màu sắc, hình ảnh và bố cục trực quan để thể hiện ý tưởng từ nhiều góc nhìn khác nhau. Những năng lực này sau đó có thể ứng dụng vào nhiều lĩnh vực như kinh doanh, công nghệ, thiết kế và giáo dục.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các tiết học nghệ thuật giúp học sinh giải tỏa căng thẳng học đường và hỗ trợ sức khỏe tinh thần</em></strong>. Chương trình học với nhiều bài kiểm tra và bài tập nặng thường gây áp lực kéo dài cho người học trẻ. Vẽ tranh, âm nhạc và thủ công mang lại khoảng nghỉ lành mạnh và cách an toàn để thể hiện cảm xúc khi lời nói trở nên khó khăn. Với tinh thần thoải mái, học sinh duy trì động lực mạnh mẽ hơn và cân bằng tốt hơn giữa việc học và đời sống cá nhân.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>các lớp nghệ thuật cho phép học sinh khám phá năng khiếu cá nhân và tìm hiểu các con đường sự nghiệp sáng tạo</em></strong>. Qua thực hành, một số bạn trẻ phát hiện năng lực đặc biệt về hội họa, thiết kế đồ họa, nhiếp ảnh hoặc kiến trúc. Những trải nghiệm này giúp các em hiểu rõ thế mạnh trước khi chọn ngành đại học. Trong tương lai, các em có thể theo đuổi sự nghiệp sáng tạo đáng giá trong quảng cáo, truyền thông, thời trang và công nghiệp giải trí.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Why Arts Education Matters for Creativity and Problem Solving",
+              "source": "UNESCO – Arts Education",
+              "summary": "Highlights how visual arts and design nurture independent thinking, emotional expression, and cultural awareness in schools.",
+              "link": "https://www.unesco.org/en/culture-education"
+            },
+            {
+              "title": "Art, Stress Relief, and Student Mental Well-Being",
+              "source": "American Psychological Association (APA)",
+              "summary": "Explains how creative expression lowers school-related stress and supports healthy emotional balance among youth.",
+              "link": "https://www.apa.org/monitor/2018/01/art-therapy"
+            },
+            {
+              "title": "Balancing STEM and Arts in School Curricula",
+              "source": "OECD Education",
+              "summary": "Discusses how schools allocate limited budgets and study hours between core academic subjects and creative electives.",
+              "link": "https://www.oecd.org/en/topics/education.html"
+            },
+            {
+              "title": "Creative Skills in the Future Workforce",
+              "source": "World Economic Forum (WEF)",
+              "summary": "Identifies creative thinking, adaptability, and design literacy among the top career skills for modern economies.",
+              "link": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+            }
+          ]
         },
-        "context_vi": "Nghệ thuật là một môn học được giảng dạy tại nhiều trường học và cơ sở giáo dục trên khắp thế giới. Thông qua các hoạt động như vẽ tranh, hội họa, thiết kế và thể hiện sự sáng tạo, học sinh có thể phát triển nhiều kỹ năng và khám phá trí tưởng tượng của mình. Tuy nhiên, một số người cho rằng nghệ thuật có ít giá trị thực tế và học sinh nên dành nhiều thời gian hơn để học các môn học liên quan trực tiếp đến thành tích học tập hoặc nghề nghiệp tương lai.",
-        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng học nghệ thuật là lãng phí thời gian? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: KHÔNG ĐỒNG Ý (DISAGREE – KHUYÊN DÙNG)",
+            "stance": "disagree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: PHÁT TRIỂN KHẢ NĂNG SÁNG TẠO VÀ TRÍ TƯỞNG TƯỢNG (DEVELOPING CREATIVITY AND IMAGINATION)",
+                    "point_en": "Studying art helps students develop their creativity and imagination.",
+                    "point_vi": "Học nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng.",
+                    "point_collocations": [
+                      {
+                        "en": "explore new ideas",
+                        "vi": "khám phá những ý tưởng mới"
+                      }
+                    ],
+                    "evidence_en": "Activities such as drawing and designing encourage students to create new ideas instead of simply following instructions.\nStudents have opportunities to express their thoughts and feelings through their artwork.\nThis creativity can also help them find different ways to solve problems in their studies and daily lives.",
+                    "evidence_vi": "Các hoạt động như vẽ tranh và thiết kế khuyến khích học sinh tạo ra những ý tưởng mới thay vì chỉ làm theo hướng dẫn có sẵn.\nHọc sinh có cơ hội thể hiện suy nghĩ và cảm xúc thông qua các sản phẩm nghệ thuật.\nKhả năng sáng tạo này cũng giúp các em tìm ra nhiều cách khác nhau để giải quyết vấn đề trong học tập và cuộc sống.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "explore new ideas",
+                          "vi": "khám phá những ý tưởng mới"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "express emotions",
+                          "vi": "thể hiện cảm xúc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "different perspectives",
+                          "vi": "những góc nhìn khác nhau"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: PHÁT TRIỂN KHẢ NĂNG TƯ DUY VÀ GIẢI QUYẾT VẤN ĐỀ (DEVELOPING THINKING AND PROBLEM-SOLVING SKILLS)",
+                    "point_en": "Studying art helps students improve their thinking and problem-solving skills.",
+                    "point_vi": "Học nghệ thuật giúp học sinh cải thiện khả năng tư duy và giải quyết vấn đề.",
+                    "point_collocations": [
+                      {
+                        "en": "flexible thinking",
+                        "vi": "tư duy linh hoạt"
+                      }
+                    ],
+                    "evidence_en": "When students draw or design something, they have to think about choosing suitable colours, shapes, and layouts.\nIf their work does not produce the expected results, they have to find ways to change and improve it.\nThese activities help students develop their thinking and decision-making skills.",
+                    "evidence_vi": "Khi vẽ hoặc thiết kế một sản phẩm, học sinh phải suy nghĩ về cách chọn màu sắc, hình dạng và bố cục phù hợp.\nNếu sản phẩm chưa đạt kết quả mong muốn, các em phải tìm cách điều chỉnh và cải thiện.\nNhững hoạt động này giúp học sinh rèn luyện khả năng tư duy và ra quyết định.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "creative process",
+                          "vi": "quá trình sáng tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "make adjustments",
+                          "vi": "thực hiện những điều chỉnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "flexible thinking",
+                          "vi": "tư duy linh hoạt"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIẢM CĂNG THẲNG VÀ CẢI THIỆN SỨC KHỎE TINH THẦN (REDUCING STRESS AND IMPROVING MENTAL WELL-BEING)",
+                    "point_en": "Art activities help students relax and reduce academic pressure.",
+                    "point_vi": "Các hoạt động nghệ thuật giúp học sinh thư giãn và giảm áp lực học tập.",
+                    "point_collocations": [
+                      {
+                        "en": "academic pressure",
+                        "vi": "áp lực học tập"
+                      }
+                    ],
+                    "evidence_en": "Students can relax after stressful lessons by drawing, colouring, or making handicrafts.\nThey can express their feelings through artwork instead of keeping negative emotions inside.\nAs a result, students may feel more relaxed and have a better mood when they return to other subjects.",
+                    "evidence_vi": "Học sinh có thể thư giãn sau những giờ học căng thẳng bằng cách vẽ tranh, tô màu hoặc làm đồ thủ công.\nCác em có thể thể hiện cảm xúc qua tác phẩm nghệ thuật thay vì giữ cảm xúc tiêu cực trong lòng.\nNhờ đó, học sinh cảm thấy thoải mái hơn và có tinh thần tốt hơn khi quay lại học các môn khác.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "academic pressure",
+                          "vi": "áp lực học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "express emotions",
+                          "vi": "thể hiện cảm xúc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "mental well-being",
+                          "vi": "sức khỏe tinh thần"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH VÀ SỰ KHÉO LÉO (DEVELOPING PRACTICAL SKILLS AND HAND-EYE COORDINATION)",
+                    "point_en": "Studying art helps students improve hand-eye coordination and develop practical skills.",
+                    "point_vi": "Học nghệ thuật giúp học sinh cải thiện khả năng phối hợp tay mắt và phát triển kỹ năng thực hành.",
+                    "point_collocations": [
+                      {
+                        "en": "hand-eye coordination",
+                        "vi": "khả năng phối hợp tay và mắt"
+                      }
+                    ],
+                    "evidence_en": "Activities such as drawing, cutting paper, and making handicrafts require students to use their hands carefully.\nWith regular practice, they can control their hand movements better.\nThese skills can be useful in daily activities and some future jobs.",
+                    "evidence_vi": "Các hoạt động như vẽ, cắt giấy và làm đồ thủ công đòi hỏi học sinh sử dụng tay một cách khéo léo và chính xác.\nKhi luyện tập thường xuyên, các em kiểm soát chuyển động của tay tốt hơn.\nNhững kỹ năng này rất hữu ích trong sinh hoạt hằng ngày và một số công việc tương lai.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "hand-eye coordination",
+                          "vi": "khả năng phối hợp tay và mắt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pay attention to details",
+                          "vi": "chú ý đến chi tiết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative careers",
+                          "vi": "nghề nghiệp sáng tạo"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: TẠO CƠ HỘI KHÁM PHÁ NĂNG KHIẾU VÀ ĐỊNH HƯỚNG NGHỀ NGHIỆP (DISCOVERING PERSONAL TALENTS AND CAREER PATHS)",
+                    "point_en": "Studying art helps students discover their talents and choose suitable careers in the future.",
+                    "point_vi": "Học nghệ thuật giúp học sinh khám phá năng khiếu cá nhân và chọn nghề nghiệp phù hợp trong tương lai.",
+                    "point_collocations": [
+                      {
+                        "en": "discover personal talents",
+                        "vi": "khám phá năng khiếu cá nhân"
+                      }
+                    ],
+                    "evidence_en": "Through artistic activities, students can discover their talents in drawing, design, or music.\nThey have opportunities to learn about many careers in the art field.\nThis helps students choose suitable courses and jobs for their interests and abilities.",
+                    "evidence_vi": "Thông qua các hoạt động nghệ thuật, học sinh có thể nhận ra năng khiếu về vẽ tranh, thiết kế hoặc âm nhạc.\nCác em có cơ hội tìm hiểu về nhiều nghề nghiệp trong lĩnh vực nghệ thuật.\nĐiều này giúp học sinh chọn ngành học và công việc phù hợp với sở thích và năng lực.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "discover personal talents",
+                          "vi": "khám phá năng khiếu cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative careers",
+                          "vi": "nghề nghiệp sáng tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "career goals",
+                          "vi": "mục tiêu nghề nghiệp"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: PHÁT TRIỂN KHẢ NĂNG SÁNG TẠO VÀ TRÍ TƯỞNG TƯỢNG (DEVELOPING CREATIVITY AND IMAGINATION)",
+                    "point_en": "Studying art helps students develop strong creativity and independent imagination.",
+                    "point_vi": "Học nghệ thuật giúp học sinh phát triển khả năng sáng tạo mạnh mẽ và trí tưởng tượng độc lập.",
+                    "point_collocations": [
+                      {
+                        "en": "think independently",
+                        "vi": "suy nghĩ độc lập"
+                      },
+                      {
+                        "en": "explore new ideas",
+                        "vi": "khám phá những ý tưởng mới"
+                      }
+                    ],
+                    "evidence_en": "Artistic activities encourage students to think independently and explore new ideas instead of simply memorising information from textbooks.\nDuring creative projects, students can freely choose colours, images, and ways to express their ideas.\nThis process helps them develop their imagination and look at problems from different perspectives.\nThese abilities can be applied in various fields, such as business, technology, design, and education.",
+                    "evidence_vi": "Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và khám phá ý tưởng mới thay vì chỉ học thuộc sách giáo khoa.\nTrong các dự án sáng tạo, học sinh có thể tự do chọn màu sắc, hình ảnh và cách thể hiện ý tưởng.\nQuá trình này giúp các em phát triển trí tưởng tượng và nhìn nhận vấn đề từ nhiều góc độ khác nhau.\nNhững năng lực này có thể áp dụng trong nhiều lĩnh vực như kinh doanh, công nghệ, thiết kế và giáo dục.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "think independently",
+                          "vi": "suy nghĩ độc lập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative process",
+                          "vi": "quá trình sáng tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "different perspectives",
+                          "vi": "những góc nhìn khác nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative careers",
+                          "vi": "nghề nghiệp sáng tạo"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: PHÁT TRIỂN KHẢ NĂNG TƯ DUY VÀ GIẢI QUYẾT VẤN ĐỀ (DEVELOPING THINKING AND PROBLEM-SOLVING SKILLS)",
+                    "point_en": "Art education strengthens analytical thinking and practical problem-solving skills.",
+                    "point_vi": "Giáo dục nghệ thuật giúp củng cố tư duy phân tích và kỹ năng giải quyết vấn đề thực tế.",
+                    "point_collocations": [
+                      {
+                        "en": "creative process",
+                        "vi": "quá trình sáng tạo"
+                      },
+                      {
+                        "en": "flexible thinking",
+                        "vi": "tư duy linh hoạt"
+                      }
+                    ],
+                    "evidence_en": "Art tasks require students to analyse requirements and choose suitable methods to complete their work.\nDuring the creative process, they may face problems with colours, shapes, or the arrangement of different elements.\nStudents have to try different approaches, evaluate the results, and make adjustments until they are satisfied with their work.\nThese experiences help students develop flexible thinking and problem-solving abilities for future studies and careers.",
+                    "evidence_vi": "Các bài tập nghệ thuật yêu cầu học sinh phân tích yêu cầu và lựa chọn phương pháp phù hợp để hoàn thành sản phẩm.\nTrong quá trình sáng tạo, các em có thể gặp vấn đề về màu sắc, hình dạng hoặc cách bố trí các chi tiết.\nHọc sinh phải thử nhiều cách tiếp cận, đánh giá kết quả và điều chỉnh cho đến khi hài lòng.\nNhững trải nghiệm này giúp các em hình thành tư duy linh hoạt và khả năng giải quyết vấn đề cho học tập và sự nghiệp tương lai.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "creative process",
+                          "vi": "quá trình sáng tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pay attention to details",
+                          "vi": "chú ý đến chi tiết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "make adjustments",
+                          "vi": "thực hiện những điều chỉnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "flexible thinking",
+                          "vi": "tư duy linh hoạt"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: GIẢM CĂNG THẲNG VÀ CẢI THIỆN SỨC KHỎE TINH THẦN (REDUCING STRESS AND IMPROVING MENTAL WELL-BEING)",
+                    "point_en": "Art lessons help students relieve academic stress and support their mental well-being.",
+                    "point_vi": "Các tiết học nghệ thuật giúp học sinh giải tỏa căng thẳng học đường và nâng cao sức khỏe tinh thần.",
+                    "point_collocations": [
+                      {
+                        "en": "academic pressure",
+                        "vi": "áp lực học tập"
+                      },
+                      {
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần"
+                      }
+                    ],
+                    "evidence_en": "School programmes with many tests and assignments can make students feel stressed for long periods.\nActivities such as drawing, music, and handicrafts give students opportunities to take a break from academic pressure.\nArt also provides a healthy way to express emotions when students find it difficult to put their thoughts into words.\nWhen they feel more relaxed, students can maintain their motivation to study and achieve a better balance between schoolwork and personal life.",
+                    "evidence_vi": "Chương trình học nhiều bài kiểm tra và bài tập có thể khiến học sinh căng thẳng trong thời gian dài.\nCác hoạt động như vẽ tranh, âm nhạc và thủ công giúp các em tạm rời xa áp lực học thuật.\nNghệ thuật cũng mang lại cách lành mạnh để bộc lộ cảm xúc khi học sinh khó diễn đạt suy nghĩ bằng lời.\nKhi tinh thần thoải mái hơn, các em duy trì được động lực học tập và cân bằng tốt hơn giữa việc học và đời sống cá nhân.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "academic pressure",
+                          "vi": "áp lực học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "mental well-being",
+                          "vi": "sức khỏe tinh thần"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "express emotions",
+                          "vi": "thể hiện cảm xúc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lack motivation",
+                          "vi": "thiếu động lực"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHÁT TRIỂN KỸ NĂNG THỰC HÀNH VÀ SỰ KHÉO LÉO (DEVELOPING PRACTICAL SKILLS AND HAND-EYE COORDINATION)",
+                    "point_en": "Artistic practice improves hand-eye coordination, patience, and fine motor skills.",
+                    "point_vi": "Thực hành nghệ thuật giúp cải thiện khả năng phối hợp tay mắt, sự kiên nhẫn và kỹ năng vận động tinh.",
+                    "point_collocations": [
+                      {
+                        "en": "hand-eye coordination",
+                        "vi": "khả năng phối hợp tay và mắt"
+                      },
+                      {
+                        "en": "pay attention to details",
+                        "vi": "chú ý đến chi tiết"
+                      }
+                    ],
+                    "evidence_en": "Artistic activities require students to coordinate their eyes and hands to produce accurate work.\nUsing paintbrushes, scissors, and craft materials helps them improve control over small movements.\nThese activities also develop patience and concentration because students need to pay attention to every detail of their work.\nThese practical skills can support young people in careers such as design, architecture, fashion, and handicrafts.",
+                    "evidence_vi": "Các hoạt động nghệ thuật đòi hỏi học sinh phối hợp mắt và tay để tạo ra sản phẩm có độ chính xác cao.\nSử dụng cọ vẽ, kéo và vật liệu thủ công giúp các em kiểm soát các chuyển động nhỏ tốt hơn.\nHoạt động này còn rèn tính kiên nhẫn và sự tập trung vì học sinh cần chú ý từng chi tiết.\nNhững kỹ năng thực hành này hỗ trợ tốt cho người trẻ trong các ngành thiết kế, kiến trúc, thời trang và thủ công mỹ nghệ.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "hand-eye coordination",
+                          "vi": "khả năng phối hợp tay và mắt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative process",
+                          "vi": "quá trình sáng tạo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "pay attention to details",
+                          "vi": "chú ý đến chi tiết"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative careers",
+                          "vi": "nghề nghiệp sáng tạo"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: TẠO CƠ HỘI KHÁM PHÁ NĂNG KHIẾU VÀ ĐỊNH HƯỚNG NGHỀ NGHIỆP (DISCOVERING PERSONAL TALENTS AND CAREER PATHS)",
+                    "point_en": "Art classes allow students to discover personal talents and explore creative career paths.",
+                    "point_vi": "Lớp học nghệ thuật cho phép học sinh khám phá năng khiếu cá nhân và tìm hiểu các con đường sự nghiệp sáng tạo.",
+                    "point_collocations": [
+                      {
+                        "en": "discover personal talents",
+                        "vi": "khám phá năng khiếu cá nhân"
+                      },
+                      {
+                        "en": "creative careers",
+                        "vi": "nghề nghiệp sáng tạo"
+                      }
+                    ],
+                    "evidence_en": "Art subjects allow students to experience various creative activities and explore interesting fields.\nSome students may discover special talents in painting, graphic design, photography, or music.\nThese experiences help them understand their interests and strengths before choosing a university major.\nIn the future, they may pursue creative careers and contribute to fields such as advertising, media, fashion, and the entertainment industry.",
+                    "evidence_vi": "Các môn nghệ thuật cho phép học sinh trải nghiệm nhiều hoạt động sáng tạo và khám phá các lĩnh vực thú vị.\nMột số em có thể phát hiện năng khiếu đặc biệt về hội họa, thiết kế đồ họa, nhiếp ảnh hoặc âm nhạc.\nNhững trải nghiệm này giúp các em hiểu rõ sở thích và thế mạnh trước khi chọn ngành đại học.\nTrong tương lai, các em có thể theo đuổi sự nghiệp sáng tạo và đóng góp vào ngành quảng cáo, truyền thông, thời trang và giải trí.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "explore new ideas",
+                          "vi": "khám phá những ý tưởng mới"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "discover personal talents",
+                          "vi": "khám phá năng khiếu cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "career goals",
+                          "vi": "mục tiêu nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "creative careers",
+                          "vi": "nghề nghiệp sáng tạo"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "think independently",
+                  "vi": "suy nghĩ độc lập",
+                  "type": "Verb + Adv",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "explore new ideas",
+                  "vi": "khám phá những ý tưởng mới",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "different perspectives",
+                  "vi": "những góc nhìn khác nhau",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "creative process",
+                  "vi": "quá trình sáng tạo",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "make adjustments",
+                  "vi": "thực hiện những điều chỉnh",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "flexible thinking",
+                  "vi": "tư duy linh hoạt",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic pressure",
+                  "vi": "áp lực học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "express emotions",
+                  "vi": "thể hiện cảm xúc",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "mental well-being",
+                  "vi": "sức khỏe tinh thần",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "hand-eye coordination",
+                  "vi": "khả năng phối hợp tay và mắt",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "core subjects",
+                  "vi": "các môn học chính",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic performance",
+                  "vi": "kết quả học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic foundations",
+                  "vi": "nền tảng học thuật",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic achievement",
+                  "vi": "thành tích học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "specialised knowledge",
+                  "vi": "kiến thức chuyên môn",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "career goals",
+                  "vi": "mục tiêu nghề nghiệp",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "natural talent",
+                  "vi": "năng khiếu bẩm sinh",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "lack motivation",
+                  "vi": "thiếu động lực",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "subject choices",
+                  "vi": "lựa chọn môn học",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "extracurricular activities",
+                  "vi": "hoạt động ngoại khóa",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Học nghệ thuật có lãng phí thời gian? (Studying Art in School)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về môn nghệ thuật trong nhà trường.",
+                "single_words": [
+                  {
+                    "word": "creativity",
+                    "pos": "n",
+                    "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "khả năng sáng tạo",
+                    "word_family": "create (v), creative (adj)",
+                    "example_en": "Painting and design lessons give young students room to grow their creativity.",
+                    "example_vi": "Các tiết hội họa và thiết kế mang lại cho học sinh không gian để phát triển khả năng sáng tạo."
+                  },
+                  {
+                    "word": "imagination",
+                    "pos": "n",
+                    "ipa": "/ɪˌmædʒ.ɪˈneɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "trí tưởng tượng",
+                    "word_family": "imagine (v), imaginative (adj)",
+                    "example_en": "Open-ended drawing projects inspire children to use their imagination freely.",
+                    "example_vi": "Các dự án vẽ tranh mở truyền cảm hứng cho trẻ tự do sử dụng trí tưởng tượng."
+                  },
+                  {
+                    "word": "perspective",
+                    "pos": "n",
+                    "ipa": "/pəˈspek.tɪv/",
+                    "level": "B1, B2",
+                    "vi": "góc nhìn, quan điểm",
+                    "word_family": "different perspectives (n phr)",
+                    "example_en": "Studying artwork teaches teenagers to look at everyday problems from a fresh perspective.",
+                    "example_vi": "Học về nghệ thuật dạy thanh thiếu niên nhìn nhận vấn đề hằng ngày từ góc nhìn mới."
+                  },
+                  {
+                    "word": "layout",
+                    "pos": "n",
+                    "ipa": "/ˈleɪ.aʊt/",
+                    "level": "B1, B2",
+                    "vi": "bố cục",
+                    "word_family": "page layout (n)",
+                    "example_en": "Poster design requires students to plan a balanced and attractive layout.",
+                    "example_vi": "Thiết kế áp phích đòi hỏi học sinh lên kế hoạch cho một bố cục cân đối và thu hút."
+                  },
+                  {
+                    "word": "adjustment",
+                    "pos": "n",
+                    "ipa": "/əˈdʒʌst.mənt/",
+                    "level": "B1, B2",
+                    "vi": "sự điều chỉnh",
+                    "word_family": "adjust (v)",
+                    "example_en": "If a sketch looks unbalanced, students make a small adjustment to improve the final piece.",
+                    "example_vi": "Nếu bản phác thảo trông mất cân đối, học sinh sẽ điều chỉnh nhỏ để cải thiện tác phẩm."
+                  },
+                  {
+                    "word": "handicraft",
+                    "pos": "n",
+                    "ipa": "/ˈhæn.di.krɑːft/",
+                    "level": "B1, B2",
+                    "vi": "đồ thủ công mỹ nghệ",
+                    "word_family": "craft (n, v)",
+                    "example_en": "Making a simple paper handicraft after maths class helps pupils relax.",
+                    "example_vi": "Làm một món đồ thủ công bằng giấy sau giờ toán giúp học sinh thư giãn."
+                  },
+                  {
+                    "word": "patience",
+                    "pos": "n",
+                    "ipa": "/ˈpeɪ.ʃəns/",
+                    "level": "B1, B2",
+                    "vi": "sự kiên nhẫn",
+                    "word_family": "patient (adj)",
+                    "example_en": "Completing a detailed oil painting teaches learners genuine patience and focus.",
+                    "example_vi": "Hoàn thành một bức tranh sơn dầu tỉ mỉ dạy người học sự kiên nhẫn và tập trung thực sự."
+                  },
+                  {
+                    "word": "architecture",
+                    "pos": "n",
+                    "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+                    "level": "B1, B2",
+                    "vi": "ngành kiến trúc",
+                    "word_family": "architect (n), architectural (adj)",
+                    "example_en": "Early drawing skills are very helpful for teenagers with dreams of studying architecture.",
+                    "example_vi": "Kỹ năng vẽ sớm rất hữu ích cho các bạn trẻ có ước mơ theo học ngành kiến trúc."
+                  },
+                  {
+                    "word": "photography",
+                    "pos": "n",
+                    "ipa": "/fəˈtɒɡ.rə.fi/",
+                    "level": "B1, B2",
+                    "vi": "nhiếp ảnh",
+                    "word_family": "photograph (n, v), photographer (n)",
+                    "example_en": "School art clubs help many students discover a lasting passion for photography.",
+                    "example_vi": "Các câu lạc bộ mỹ thuật ở trường giúp nhiều học sinh phát hiện niềm đam mê lâu dài với nhiếp ảnh."
+                  },
+                  {
+                    "word": "curriculum",
+                    "pos": "n",
+                    "ipa": "/kəˈrɪk.jə.ləm/",
+                    "level": "B1, B2",
+                    "vi": "chương trình giảng dạy",
+                    "word_family": "curricula (n pl)",
+                    "example_en": "Educators often debate how many hours art should receive in the national curriculum.",
+                    "example_vi": "Các nhà giáo dục thường tranh luận môn nghệ thuật nên có bao nhiêu giờ trong chương trình quốc gia."
+                  },
+                  {
+                    "word": "foundation",
+                    "pos": "n",
+                    "ipa": "/faʊnˈdeɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "nền tảng",
+                    "word_family": "foundational (adj)",
+                    "example_en": "Future engineers need a strong foundation in mathematics and physics at high school.",
+                    "example_vi": "Các kỹ sư tương lai cần nền tảng vững chắc về toán học và vật lý ở bậc trung học."
+                  },
+                  {
+                    "word": "compulsory",
+                    "pos": "adj",
+                    "ipa": "/kəmˈpʌl.sər.i/",
+                    "level": "B1, B2",
+                    "vi": "bắt buộc",
+                    "word_family": "optional (antonym)",
+                    "example_en": "Some parents prefer art to be an optional club rather than a compulsory exam subject.",
+                    "example_vi": "Một số phụ huynh thích mỹ thuật là câu lạc bộ tự chọn hơn là môn thi bắt buộc."
+                  },
+                  {
+                    "word": "extracurricular",
+                    "pos": "adj",
+                    "ipa": "/ˌek.strə.kəˈrɪk.jə.lər/",
+                    "level": "B1, B2",
+                    "vi": "ngoại khóa",
+                    "word_family": "curriculum (n)",
+                    "example_en": "Students can join extracurricular painting classes after regular school hours.",
+                    "example_vi": "Học sinh có thể tham gia các lớp vẽ ngoại khóa sau giờ học chính khóa."
+                  },
+                  {
+                    "word": "laboratory",
+                    "pos": "n",
+                    "ipa": "/ləˈbɒr.ə.tər.i/",
+                    "level": "B1, B2",
+                    "vi": "phòng thí nghiệm",
+                    "word_family": "lab (n)",
+                    "example_en": "Schools with tight budgets often upgrade their science laboratory before buying art supplies.",
+                    "example_vi": "Các trường có ngân sách eo hẹp thường nâng cấp phòng thí nghiệm khoa học trước khi mua họa cụ."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Giá trị của môn Nghệ thuật (Disagree)",
+                    "icon": "🎨",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "think independently",
+                        "vi": "suy nghĩ độc lập",
+                        "type": "Verb + Adv",
+                        "level": "B1, B2",
+                        "example_en": "Art projects encourage teenagers to think independently instead of copying textbook answers.",
+                        "example_vi": "Các dự án nghệ thuật khuyến khích thanh thiếu niên suy nghĩ độc lập thay vì chép đáp án sách giáo khoa."
+                      },
+                      {
+                        "en": "explore new ideas",
+                        "vi": "khám phá những ý tưởng mới",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Creative studio lessons let students explore new ideas without fear of making mistakes.",
+                        "example_vi": "Các tiết thực hành sáng tạo cho phép học sinh khám phá ý tưởng mới mà không sợ mắc lỗi."
+                      },
+                      {
+                        "en": "different perspectives",
+                        "vi": "những góc nhìn khác nhau",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Discussing paintings in class teaches pupils to respect different perspectives.",
+                        "example_vi": "Thảo luận về các bức tranh trên lớp dạy học sinh tôn trọng những góc nhìn khác nhau."
+                      },
+                      {
+                        "en": "creative process",
+                        "vi": "quá trình sáng tạo",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "During the creative process, learners practise planning, testing, and improving their designs.",
+                        "example_vi": "Trong quá trình sáng tạo, người học rèn cách lên kế hoạch, thử nghiệm và cải thiện thiết kế."
+                      },
+                      {
+                        "en": "make adjustments",
+                        "vi": "thực hiện những điều chỉnh",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Good designers evaluate their drafts carefully and make adjustments to fix weak details.",
+                        "example_vi": "Nhà thiết kế giỏi đánh giá bản phác thảo cẩn thận và điều chỉnh để sửa chi tiết yếu."
+                      },
+                      {
+                        "en": "flexible thinking",
+                        "vi": "tư duy linh hoạt",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Solving visual design challenges builds flexible thinking for both school and adult life.",
+                        "example_vi": "Giải quyết các thử thách thiết kế trực quan xây dựng tư duy linh hoạt cho học tập và cuộc sống."
+                      },
+                      {
+                        "en": "academic pressure",
+                        "vi": "áp lực học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Two hours of painting each week give high school students relief from heavy academic pressure.",
+                        "example_vi": "Hai giờ vẽ tranh mỗi tuần giúp học sinh trung học giải tỏa áp lực học tập nặng nề."
+                      },
+                      {
+                        "en": "express emotions",
+                        "vi": "thể hiện cảm xúc",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Drawing offers quiet children a safe and healthy way to express emotions.",
+                        "example_vi": "Vẽ tranh mang đến cho trẻ trầm tính cách an toàn và lành mạnh để thể hiện cảm xúc."
+                      },
+                      {
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Relaxing creative hobbies play an important role in supporting teenagers' mental well-being.",
+                        "example_vi": "Các sở thích sáng tạo thư giãn đóng vai trò quan trọng trong việc hỗ trợ sức khỏe tinh thần của giới trẻ."
+                      },
+                      {
+                        "en": "hand-eye coordination",
+                        "vi": "khả năng phối hợp tay và mắt",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Cutting paper, sketching, and clay modelling develop children's hand-eye coordination early.",
+                        "example_vi": "Cắt giấy, phác thảo và nặn đất sét giúp trẻ sớm phát triển khả năng phối hợp tay và mắt."
+                      },
+                      {
+                        "en": "pay attention to details",
+                        "vi": "chú ý đến chi tiết",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Art students learn to slow down and pay attention to details in every drawing.",
+                        "example_vi": "Học sinh mỹ thuật học cách chậm lại và chú ý đến từng chi tiết trong mỗi bức vẽ."
+                      },
+                      {
+                        "en": "discover personal talents",
+                        "vi": "khám phá năng khiếu cá nhân",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "School art classes help young learners discover personal talents in design or photography.",
+                        "example_vi": "Lớp học nghệ thuật ở trường giúp học sinh khám phá năng khiếu cá nhân về thiết kế hay nhiếp ảnh."
+                      },
+                      {
+                        "en": "creative careers",
+                        "vi": "nghề nghiệp sáng tạo",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Many graduates build rewarding creative careers in graphic design, fashion, and media.",
+                        "example_vi": "Nhiều sinh viên tốt nghiệp xây dựng sự nghiệp sáng tạo đáng giá trong thiết kế đồ họa, thời trang và truyền thông."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Ưu tiên môn học chính (Agree)",
+                    "icon": "📚",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "core subjects",
+                        "vi": "các môn học chính",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many parents want schools to devote more weekly hours to core subjects like maths.",
+                        "example_vi": "Nhiều phụ huynh muốn nhà trường dành thêm giờ mỗi tuần cho các môn chính như toán."
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Too many non-exam activities may reduce revision time and affect students' academic performance.",
+                        "example_vi": "Quá nhiều hoạt động ngoài môn thi có thể giảm thời gian ôn tập và ảnh hưởng kết quả học tập."
+                      },
+                      {
+                        "en": "academic foundations",
+                        "vi": "nền tảng học thuật",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Students with weak academic foundations often need extra practice in reading and science.",
+                        "example_vi": "Học sinh có nền tảng học thuật yếu thường cần thêm thời gian luyện tập đọc hiểu và khoa học."
+                      },
+                      {
+                        "en": "academic achievement",
+                        "vi": "thành tích học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "University admissions usually rely heavily on exam scores and overall academic achievement.",
+                        "example_vi": "Tuyển sinh đại học thường dựa nhiều vào điểm thi và thành tích học tập tổng thể."
+                      },
+                      {
+                        "en": "specialised knowledge",
+                        "vi": "kiến thức chuyên môn",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Medicine and engineering demand years of specialised knowledge in science and mathematics.",
+                        "example_vi": "Ngành y và kỹ thuật đòi hỏi nhiều năm tích lũy kiến thức chuyên môn về khoa học và toán."
+                      },
+                      {
+                        "en": "career goals",
+                        "vi": "mục tiêu nghề nghiệp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "High school learners should focus on useful subjects for their long-term career goals.",
+                        "example_vi": "Học sinh cấp 3 nên tập trung vào các môn phù hợp với mục tiêu nghề nghiệp dài hạn."
+                      },
+                      {
+                        "en": "natural talent",
+                        "vi": "năng khiếu bẩm sinh",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Without natural talent for drawing, some pupils feel uncomfortable during compulsory art tests.",
+                        "example_vi": "Không có năng khiếu vẽ bẩm sinh, một số học sinh cảm thấy gò bó trong các bài kiểm tra mỹ thuật bắt buộc."
+                      },
+                      {
+                        "en": "lack motivation",
+                        "vi": "thiếu động lực",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "When students do unsuitable art assignments, they may quickly lose interest and lack motivation.",
+                        "example_vi": "Học sinh bị ép làm bài tập mỹ thuật không phù hợp dễ nhanh chóng mất hứng thú và thiếu động lực."
+                      },
+                      {
+                        "en": "subject choices",
+                        "vi": "lựa chọn môn học",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Offering flexible subject choices allows each teenager to study according to personal strengths.",
+                        "example_vi": "Cung cấp lựa chọn môn học linh hoạt cho phép mỗi bạn trẻ học theo đúng thế mạnh cá nhân."
+                      },
+                      {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Pupils with an interest in painting can join extracurricular activities after afternoon classes.",
+                        "example_vi": "Học sinh thích hội họa có thể tham gia các hoạt động ngoại khóa sau giờ học buổi chiều."
+                      },
+                      {
+                        "en": "at one's own pace",
+                        "vi": "theo tốc độ của riêng mình",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Online video tutorials let hobbyists practise sketching at their own pace at home.",
+                        "example_vi": "Các video hướng dẫn trực tuyến cho phép người yêu thích tự luyện phác thảo tại nhà theo tốc độ riêng."
+                      },
+                      {
+                        "en": "limited budgets",
+                        "vi": "ngân sách hạn chế",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Public schools with limited budgets must choose carefully between lab gear and art supplies.",
+                        "example_vi": "Trường công lập có ngân sách hạn chế phải cân nhắc kỹ giữa thiết bị thí nghiệm và họa cụ."
+                      },
+                      {
+                        "en": "allocate funds",
+                        "vi": "phân bổ ngân sách",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "School principals often allocate funds to textbooks, computers, and science rooms first.",
+                        "example_vi": "Hiệu trưởng thường phân bổ ngân sách cho sách giáo khoa, máy tính và phòng khoa học trước tiên."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>studying art is a waste of time</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>studying art helps students develop their creativity and imagination</em></strong>. Activities such as drawing and designing encourage students to create new ideas instead of simply following instructions. Students have opportunities to express their thoughts and feelings through their artwork. This creativity can also help them find different ways to solve problems in their studies and daily lives.\n\n<strong>Another important reason is that</strong> <strong><em>art activities help students relax and reduce academic pressure</em></strong>. Students can relax after stressful lessons by drawing, colouring, or making handicrafts. They can express their feelings through artwork instead of keeping negative emotions inside. As a result, students may feel more relaxed and have a better mood when they return to other subjects.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>studying art helps students discover their talents and choose suitable careers in the future</em></strong>. Through artistic activities, students can discover their talents in drawing, design, or music. They have opportunities to learn about many careers in the art field. This helps students choose suitable courses and jobs for their interests and abilities.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật giúp học sinh phát triển khả năng sáng tạo và trí tưởng tượng</em></strong>. Các hoạt động như vẽ tranh và thiết kế khuyến khích học sinh tạo ra những ý tưởng mới thay vì chỉ làm theo hướng dẫn. Học sinh có cơ hội thể hiện suy nghĩ và cảm xúc thông qua tác phẩm của mình. Khả năng sáng tạo này cũng giúp các em tìm ra những cách khác nhau để giải quyết vấn đề trong học tập và cuộc sống hằng ngày.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các hoạt động nghệ thuật giúp học sinh thư giãn và giảm áp lực học tập</em></strong>. Học sinh có thể thư giãn sau những tiết học căng thẳng bằng cách vẽ tranh, tô màu hoặc làm đồ thủ công. Các em có thể bộc lộ cảm xúc qua tác phẩm nghệ thuật thay vì giữ cảm xúc tiêu cực trong lòng. Nhờ đó, học sinh cảm thấy thoải mái hơn và có tâm trạng tốt hơn khi quay lại các môn học khác.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>học nghệ thuật giúp học sinh khám phá năng khiếu và lựa chọn nghề nghiệp phù hợp trong tương lai</em></strong>. Thông qua các hoạt động nghệ thuật, học sinh có thể nhận ra năng khiếu về vẽ tranh, thiết kế hoặc âm nhạc. Các em có cơ hội tìm hiểu về nhiều nghề nghiệp trong lĩnh vực nghệ thuật. Điều này giúp học sinh chọn ngành học và công việc phù hợp với sở thích và năng lực của mình.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>studying art is a waste of time</strong> has attracted considerable public attention and discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>studying art helps students develop strong creativity and independent imagination</em></strong>. Artistic activities encourage students to think independently and explore new ideas instead of simply memorising information from textbooks. During creative projects, learners freely choose colours, images, and visual layouts to express their ideas from different perspectives. These abilities can later be applied in various fields, such as business, technology, design, and education.\n\n<strong>Another important reason is that</strong> <strong><em>art lessons help students relieve academic stress and support their mental well-being</em></strong>. School programmes with frequent tests and heavy assignments often cause long-term pressure for young learners. Drawing, music, and handicrafts give them a healthy break and a safe way to express emotions when words feel difficult. With a relaxed mind, students maintain stronger motivation and a better balance between schoolwork and personal life.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>art classes allow students to discover personal talents and explore creative career paths</em></strong>. Through studio practice, some teenagers uncover special abilities in painting, graphic design, photography, or architecture. These experiences help them understand their strengths before selecting a university major. In the future, they can pursue rewarding creative careers in advertising, media, fashion, and the entertainment industry.\n\nIn conclusion, I strongly disagree with the idea that <strong>studying art is a waste of time</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật giúp học sinh phát triển khả năng sáng tạo mạnh mẽ và trí tưởng tượng độc lập</em></strong>. Các hoạt động nghệ thuật khuyến khích học sinh suy nghĩ độc lập và khám phá ý tưởng mới thay vì chỉ ghi nhớ thông tin từ sách giáo khoa. Trong các dự án sáng tạo, người học tự do chọn màu sắc, hình ảnh và bố cục trực quan để thể hiện ý tưởng từ nhiều góc nhìn khác nhau. Những năng lực này sau đó có thể ứng dụng vào nhiều lĩnh vực như kinh doanh, công nghệ, thiết kế và giáo dục.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các tiết học nghệ thuật giúp học sinh giải tỏa căng thẳng học đường và hỗ trợ sức khỏe tinh thần</em></strong>. Chương trình học với nhiều bài kiểm tra và bài tập nặng thường gây áp lực kéo dài cho người học trẻ. Vẽ tranh, âm nhạc và thủ công mang lại khoảng nghỉ lành mạnh và cách an toàn để thể hiện cảm xúc khi lời nói trở nên khó khăn. Với tinh thần thoải mái, học sinh duy trì động lực mạnh mẽ hơn và cân bằng tốt hơn giữa việc học và đời sống cá nhân.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>các lớp nghệ thuật cho phép học sinh khám phá năng khiếu cá nhân và tìm hiểu các con đường sự nghiệp sáng tạo</em></strong>. Qua thực hành, một số bạn trẻ phát hiện năng lực đặc biệt về hội họa, thiết kế đồ họa, nhiếp ảnh hoặc kiến trúc. Những trải nghiệm này giúp các em hiểu rõ thế mạnh trước khi chọn ngành đại học. Trong tương lai, các em có thể theo đuổi sự nghiệp sáng tạo đáng giá trong quảng cáo, truyền thông, thời trang và công nghiệp giải trí.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Why Arts Education Matters for Creativity and Problem Solving",
+                  "source": "UNESCO – Arts Education",
+                  "summary": "Highlights how visual arts and design nurture independent thinking, emotional expression, and cultural awareness in schools.",
+                  "link": "https://www.unesco.org/en/culture-education"
+                },
+                {
+                  "title": "Art, Stress Relief, and Student Mental Well-Being",
+                  "source": "American Psychological Association (APA)",
+                  "summary": "Explains how creative expression lowers school-related stress and supports healthy emotional balance among youth.",
+                  "link": "https://www.apa.org/monitor/2018/01/art-therapy"
+                },
+                {
+                  "title": "Balancing STEM and Arts in School Curricula",
+                  "source": "OECD Education",
+                  "summary": "Discusses how schools allocate limited budgets and study hours between core academic subjects and creative electives.",
+                  "link": "https://www.oecd.org/en/topics/education.html"
+                },
+                {
+                  "title": "Creative Skills in the Future Workforce",
+                  "source": "World Economic Forum (WEF)",
+                  "summary": "Identifies creative thinking, adaptability, and design literacy among the top career skills for modern economies.",
+                  "link": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+                }
+              ]
+            }
+          },
+          {
+            "name": "HƯỚNG 02: ĐỒNG Ý (AGREE)",
+            "stance": "agree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: LÀM GIẢM THỜI GIAN DÀNH CHO CÁC MÔN HỌC CHÍNH (REDUCING TIME FOR CORE SUBJECTS)",
+                    "point_en": "Studying art can take time away from important subjects, such as Mathematics, Science, and Foreign Languages.",
+                    "point_vi": "Học nghệ thuật có thể lấy bớt thời gian dành cho các môn học quan trọng như Toán, Khoa học và Ngoại ngữ.",
+                    "point_collocations": [
+                      {
+                        "en": "core subjects",
+                        "vi": "các môn học chính"
+                      }
+                    ],
+                    "evidence_en": "Students have a limited amount of time to complete their lessons and homework at school.\nIf they have to spend a lot of time on art subjects, they may have less time to review their main subjects.\nThis may affect their academic performance, especially if they are struggling with important subjects.",
+                    "evidence_vi": "Học sinh chỉ có một quỹ thời gian có hạn để hoàn thành bài học và bài tập ở trường.\nNếu phải dành nhiều thời gian cho môn nghệ thuật, các em sẽ có ít thời gian ôn tập các môn chính hơn.\nĐiều này có thể ảnh hưởng đến kết quả học tập, đặc biệt khi các em đang gặp khó khăn với các môn quan trọng.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic performance",
+                          "vi": "kết quả học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic achievement",
+                          "vi": "thành tích học tập"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: KHÔNG TRỰC TIẾP PHỤC VỤ MỤC TIÊU NGHỀ NGHIỆP CỦA NHIỀU HỌC SINH (LIMITED DIRECT VALUE FOR MANY CAREERS)",
+                    "point_en": "Art subjects do not directly provide specialised knowledge for many future careers.",
+                    "point_vi": "Các môn nghệ thuật không trực tiếp cung cấp kiến thức chuyên môn cho nhiều ngành nghề tương lai.",
+                    "point_collocations": [
+                      {
+                        "en": "specialised knowledge",
+                        "vi": "kiến thức chuyên môn"
+                      }
+                    ],
+                    "evidence_en": "Many students want to pursue careers in medicine, engineering, or information technology.\nThese careers require specialised knowledge of science, mathematics, and technology.\nTherefore, some people believe students should spend more time on practical subjects for their future careers.",
+                    "evidence_vi": "Nhiều học sinh muốn theo đuổi các ngành nghề như y học, kỹ thuật hoặc công nghệ thông tin.\nNhững ngành nghề này đòi hỏi kiến thức chuyên môn về khoa học, toán học và công nghệ.\nVì vậy, một số người cho rằng học sinh nên dành nhiều thời gian hơn cho các môn thực tiễn phục vụ nghề nghiệp tương lai.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "career goals",
+                          "vi": "mục tiêu nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "specialised knowledge",
+                          "vi": "kiến thức chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI HỌC SINH NÀO CŨNG CÓ NĂNG KHIẾU HOẶC HỨNG THÚ VỚI NGHỆ THUẬT (LACK OF INTEREST OR TALENT)",
+                    "point_en": "Some students do not have an interest or talent in art, so requiring them to study it may not be very effective.",
+                    "point_vi": "Một số học sinh không có hứng thú hoặc năng khiếu nghệ thuật nên việc bắt buộc học môn này có thể kém hiệu quả.",
+                    "point_collocations": [
+                      {
+                        "en": "natural talent",
+                        "vi": "năng khiếu bẩm sinh"
+                      }
+                    ],
+                    "evidence_en": "Not all students enjoy drawing, designing, or making handicrafts.\nWhen students have no interest in these activities, they may feel bored and lack motivation.\nThey may learn better when they spend time on suitable subjects for their interests and abilities.",
+                    "evidence_vi": "Không phải học sinh nào cũng thích vẽ tranh, thiết kế hoặc làm đồ thủ công.\nKhi không có hứng thú với các hoạt động này, các em dễ cảm thấy nhàm chán và thiếu động lực.\nCác em có thể học tốt hơn khi dành thời gian cho các môn phù hợp với sở thích và năng lực của mình.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "natural talent",
+                          "vi": "năng khiếu bẩm sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lack motivation",
+                          "vi": "thiếu động lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "subject choices",
+                          "vi": "lựa chọn môn học"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: KỸ NĂNG NGHỆ THUẬT CÓ THỂ ĐƯỢC PHÁT TRIỂN NGOÀI TRƯỜNG HỌC (DEVELOPING ARTISTIC SKILLS OUTSIDE SCHOOL)",
+                    "point_en": "Students can develop artistic skills through extracurricular activities or personal hobbies instead of spending time on art lessons in the main school curriculum.",
+                    "point_vi": "Học sinh có thể rèn kỹ năng nghệ thuật qua hoạt động ngoại khóa hoặc sở thích cá nhân thay vì dành thời gian chính khóa ở trường.",
+                    "point_collocations": [
+                      {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa"
+                      }
+                    ],
+                    "evidence_en": "Students can learn drawing or design through courses outside school.\nThey can also practise art at home through instructional books and online videos.\nAs a result, they can spend school time on other important subjects with greater academic value.",
+                    "evidence_vi": "Học sinh có thể học vẽ hoặc thiết kế thông qua các khóa học bên ngoài nhà trường.\nCác em cũng có thể tự luyện tập tại nhà qua sách hướng dẫn và video trực tuyến.\nNhờ đó, các em có thể dành thời gian trên lớp cho các môn học quan trọng hơn về mặt học thuật.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "extracurricular activities",
+                          "vi": "hoạt động ngoại khóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "at one's own pace",
+                          "vi": "theo tốc độ của riêng mình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: NGUỒN LỰC GIÁO DỤC NÊN ĐƯỢC ƯU TIÊN CHO MÔN HỌC THIẾT YẾU (PRIORITISING LIMITED SCHOOL RESOURCES)",
+                    "point_en": "Schools should spend their funding and facilities on essential subjects before investing too much in art education.",
+                    "point_vi": "Nhà trường nên dành ngân sách và cơ sở vật chất cho các môn học thiết yếu trước khi đầu tư quá nhiều vào giáo dục nghệ thuật.",
+                    "point_collocations": [
+                      {
+                        "en": "limited budgets",
+                        "vi": "ngân sách hạn chế"
+                      }
+                    ],
+                    "evidence_en": "Some schools do not have enough money to provide equipment and materials for all subjects.\nArt subjects may require materials such as drawing paper, paints, and design tools.\nTherefore, schools may need to spend their budgets on textbooks, laboratories, and learning equipment first.",
+                    "evidence_vi": "Một số trường không đủ kinh phí để trang bị đầy đủ thiết bị và tài liệu cho tất cả các môn học.\nCác môn nghệ thuật thường cần vật liệu như giấy vẽ, màu vẽ và dụng cụ thiết kế.\nVì vậy, nhà trường cần dành ngân sách cho sách giáo khoa, phòng thí nghiệm và thiết bị học tập trước.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "limited budgets",
+                          "vi": "ngân sách hạn chế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "allocate funds",
+                          "vi": "phân bổ ngân sách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: LÀM GIẢM THỜI GIAN DÀNH CHO CÁC MÔN HỌC CHÍNH (REDUCING TIME FOR CORE SUBJECTS)",
+                    "point_en": "Studying art can reduce valuable study time for core subjects such as Mathematics, Science, and Foreign Languages.",
+                    "point_vi": "Học nghệ thuật có thể làm giảm thời gian quý báu dành cho các môn chính như Toán, Khoa học và Ngoại ngữ.",
+                    "point_collocations": [
+                      {
+                        "en": "core subjects",
+                        "vi": "các môn học chính"
+                      },
+                      {
+                        "en": "academic achievement",
+                        "vi": "thành tích học tập"
+                      }
+                    ],
+                    "evidence_en": "Students often have to complete many assignments and prepare for examinations in core subjects.\nSpending additional time on art subjects may leave less time for reviewing Mathematics, Science, and Foreign Languages.\nThis is particularly disadvantageous for students with weak academic foundations, because they need more time to improve their performance.\nTherefore, some people argue that schools should focus on core subjects with a direct impact on students' academic achievement.",
+                    "evidence_vi": "Học sinh thường phải làm nhiều bài tập và ôn thi cho các môn học chính.\nDành thêm thời gian cho môn nghệ thuật có thể khiến thời gian ôn tập Toán, Khoa học và Ngoại ngữ bị thu hẹp.\nĐiều này đặc biệt bất lợi với học sinh có nền tảng học thuật yếu vì các em cần nhiều thời gian cải thiện kết quả.\nDo đó, nhiều người cho rằng trường học nên tập trung vào các môn chính tác động trực tiếp đến thành tích học tập.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic performance",
+                          "vi": "kết quả học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic foundations",
+                          "vi": "nền tảng học thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic achievement",
+                          "vi": "thành tích học tập"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: KHÔNG TRỰC TIẾP PHỤC VỤ MỤC TIÊU NGHỀ NGHIỆP CỦA NHIỀU HỌC SINH (LIMITED DIRECT VALUE FOR MANY CAREERS)",
+                    "point_en": "Art subjects rarely provide specialised academic knowledge for technical or scientific careers.",
+                    "point_vi": "Các môn nghệ thuật hiếm khi cung cấp kiến thức học thuật chuyên môn cho các ngành kỹ thuật hoặc khoa học.",
+                    "point_collocations": [
+                      {
+                        "en": "specialised knowledge",
+                        "vi": "kiến thức chuyên môn"
+                      },
+                      {
+                        "en": "career goals",
+                        "vi": "mục tiêu nghề nghiệp"
+                      }
+                    ],
+                    "evidence_en": "Some careers require workers to have a strong foundation of specialised knowledge from their school years.\nFor example, future doctors need to focus on Biology and Chemistry, while future engineers need strong knowledge of Mathematics and Physics.\nSpending too much time on non-academic subjects may leave students with less time to develop specialised knowledge.\nTherefore, school curricula should allocate more time to practical subjects for students' career plans.",
+                    "evidence_vi": "Một số nghề nghiệp đòi hỏi người lao động có nền tảng kiến thức chuyên môn vững chắc từ khi còn đi học.\nVí dụ, bác sĩ tương lai cần chú trọng Sinh học và Hóa học, trong khi kỹ sư tương lai cần nắm vững Toán và Vật lý.\nDành quá nhiều thời gian cho các môn không thuộc nhóm học thuật có thể làm giảm thời gian trau dồi kiến thức chuyên ngành.\nVì vậy, chương trình học nên phân bổ nhiều thời lượng hơn cho các môn thực tế phù hợp định hướng nghề nghiệp.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "academic foundations",
+                          "vi": "nền tảng học thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "specialised knowledge",
+                          "vi": "kiến thức chuyên môn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "career goals",
+                          "vi": "mục tiêu nghề nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "subject choices",
+                          "vi": "lựa chọn môn học"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: KHÔNG PHẢI HỌC SINH NÀO CŨNG CÓ NĂNG KHIẾU HOẶC HỨNG THÚ VỚI NGHỆ THUẬT (LACK OF INTEREST OR TALENT)",
+                    "point_en": "Compulsory art lessons may be ineffective for students without natural artistic talent or interest.",
+                    "point_vi": "Các tiết học nghệ thuật bắt buộc có thể kém hiệu quả đối với học sinh không có năng khiếu hoặc niềm yêu thích nghệ thuật.",
+                    "point_collocations": [
+                      {
+                        "en": "natural talent",
+                        "vi": "năng khiếu bẩm sinh"
+                      },
+                      {
+                        "en": "lack motivation",
+                        "vi": "thiếu động lực"
+                      }
+                    ],
+                    "evidence_en": "Students have different interests and talents, so not all of them want to take part in creative activities.\nStudents without an interest in art may not actively participate in drawing, design, or performance tasks.\nRequiring them to complete unsuitable artistic tasks may make them feel pressured and less motivated.\nSchools can provide more subject choices so students can focus on suitable areas for their abilities and personal goals.",
+                    "evidence_vi": "Học sinh có sở thích và năng khiếu khác nhau nên không phải ai cũng muốn tham gia các hoạt động sáng tạo.\nNhững em không yêu thích nghệ thuật có thể không tích cực tham gia bài tập vẽ, thiết kế hoặc biểu diễn.\nBắt buộc các em làm các nhiệm vụ không phù hợp dễ gây áp lực và giảm động lực học tập.\nNhà trường có thể mở rộng lựa chọn môn học để học sinh tập trung vào lĩnh vực hợp năng lực và mục tiêu cá nhân.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "natural talent",
+                          "vi": "năng khiếu bẩm sinh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lack motivation",
+                          "vi": "thiếu động lực"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic pressure",
+                          "vi": "áp lực học tập"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "subject choices",
+                          "vi": "lựa chọn môn học"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: KỸ NĂNG NGHỆ THUẬT CÓ THỂ ĐƯỢC PHÁT TRIỂN NGOÀI TRƯỜNG HỌC (DEVELOPING ARTISTIC SKILLS OUTSIDE SCHOOL)",
+                    "point_en": "Students can develop artistic abilities through extracurricular clubs or independent study outside school.",
+                    "point_vi": "Học sinh có thể phát triển năng lực nghệ thuật thông qua câu lạc bộ ngoại khóa hoặc tự học ngoài trường.",
+                    "point_collocations": [
+                      {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa"
+                      },
+                      {
+                        "en": "at one's own pace",
+                        "vi": "theo tốc độ của riêng mình"
+                      }
+                    ],
+                    "evidence_en": "Nowadays, students can access many online art courses and training programmes outside school.\nGenuinely interested learners can practise independently and develop their skills at their own pace.\nThis gives students the freedom to choose their favourite fields instead of attending compulsory art lessons.\nSince school time is limited, some people argue that it should be used for more practical subjects.",
+                    "evidence_vi": "Ngày nay, học sinh dễ dàng tiếp cận nhiều khóa học nghệ thuật trực tuyến và chương trình đào tạo ngoài trường.\nNhững em thực sự đam mê có thể tự luyện tập và phát triển kỹ năng theo tốc độ riêng.\nĐiều này trao cho học sinh quyền chọn lĩnh vực yêu thích thay vì học các tiết mỹ thuật bắt buộc.\nVì thời lượng ở trường có hạn, nhiều người cho rằng nên dùng thời gian đó cho các môn thực tiễn hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "extracurricular activities",
+                          "vi": "hoạt động ngoại khóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "at one's own pace",
+                          "vi": "theo tốc độ của riêng mình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "subject choices",
+                          "vi": "lựa chọn môn học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: NGUỒN LỰC GIÁO DỤC NÊN ĐƯỢC ƯU TIÊN CHO MÔN HỌC THIẾT YẾU (PRIORITISING LIMITED SCHOOL RESOURCES)",
+                    "point_en": "Schools with limited budgets should allocate funding and facilities to essential academic subjects first.",
+                    "point_vi": "Các trường có ngân sách hạn chế nên phân bổ kinh phí và cơ sở vật chất cho những môn học thuật thiết yếu trước.",
+                    "point_collocations": [
+                      {
+                        "en": "limited budgets",
+                        "vi": "ngân sách hạn chế"
+                      },
+                      {
+                        "en": "allocate funds",
+                        "vi": "phân bổ ngân sách"
+                      }
+                    ],
+                    "evidence_en": "Schools with limited budgets often have to decide how to allocate funds to different educational activities.\nSubjects such as Mathematics, Science, and Foreign Languages may require various facilities and materials to support teaching.\nIf schools invest too much in art equipment and materials, the budgets for other academic areas may be limited.\nTherefore, resources should be allocated according to practical needs and each school's educational priorities.",
+                    "evidence_vi": "Các trường có ngân sách hạn hẹp thường phải cân nhắc cách phân bổ tiền cho từng hoạt động giáo dục.\nNhững môn như Toán, Khoa học và Ngoại ngữ cần nhiều thiết bị và học liệu để hỗ trợ giảng dạy.\nNếu trường chi quá nhiều cho dụng cụ mỹ thuật, ngân sách cho các lĩnh vực học thuật khác có thể bị thu hẹp.\nDo đó, nguồn lực cần được phân bổ dựa trên nhu cầu thực tế và ưu tiên giáo dục của từng trường.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "limited budgets",
+                          "vi": "ngân sách hạn chế"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "allocate funds",
+                          "vi": "phân bổ ngân sách"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "core subjects",
+                          "vi": "các môn học chính"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "academic achievement",
+                          "vi": "thành tích học tập"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "think independently",
+                  "vi": "suy nghĩ độc lập",
+                  "type": "Verb + Adv",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "explore new ideas",
+                  "vi": "khám phá những ý tưởng mới",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "different perspectives",
+                  "vi": "những góc nhìn khác nhau",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "creative process",
+                  "vi": "quá trình sáng tạo",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "make adjustments",
+                  "vi": "thực hiện những điều chỉnh",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "flexible thinking",
+                  "vi": "tư duy linh hoạt",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic pressure",
+                  "vi": "áp lực học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "express emotions",
+                  "vi": "thể hiện cảm xúc",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "mental well-being",
+                  "vi": "sức khỏe tinh thần",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "hand-eye coordination",
+                  "vi": "khả năng phối hợp tay và mắt",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "core subjects",
+                  "vi": "các môn học chính",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic performance",
+                  "vi": "kết quả học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic foundations",
+                  "vi": "nền tảng học thuật",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "academic achievement",
+                  "vi": "thành tích học tập",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "specialised knowledge",
+                  "vi": "kiến thức chuyên môn",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "career goals",
+                  "vi": "mục tiêu nghề nghiệp",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "natural talent",
+                  "vi": "năng khiếu bẩm sinh",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "lack motivation",
+                  "vi": "thiếu động lực",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "subject choices",
+                  "vi": "lựa chọn môn học",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "extracurricular activities",
+                  "vi": "hoạt động ngoại khóa",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Học nghệ thuật có lãng phí thời gian? (Studying Art in School)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về môn nghệ thuật trong nhà trường.",
+                "single_words": [
+                  {
+                    "word": "creativity",
+                    "pos": "n",
+                    "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "khả năng sáng tạo",
+                    "word_family": "create (v), creative (adj)",
+                    "example_en": "Painting and design lessons give young students room to grow their creativity.",
+                    "example_vi": "Các tiết hội họa và thiết kế mang lại cho học sinh không gian để phát triển khả năng sáng tạo."
+                  },
+                  {
+                    "word": "imagination",
+                    "pos": "n",
+                    "ipa": "/ɪˌmædʒ.ɪˈneɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "trí tưởng tượng",
+                    "word_family": "imagine (v), imaginative (adj)",
+                    "example_en": "Open-ended drawing projects inspire children to use their imagination freely.",
+                    "example_vi": "Các dự án vẽ tranh mở truyền cảm hứng cho trẻ tự do sử dụng trí tưởng tượng."
+                  },
+                  {
+                    "word": "perspective",
+                    "pos": "n",
+                    "ipa": "/pəˈspek.tɪv/",
+                    "level": "B1, B2",
+                    "vi": "góc nhìn, quan điểm",
+                    "word_family": "different perspectives (n phr)",
+                    "example_en": "Studying artwork teaches teenagers to look at everyday problems from a fresh perspective.",
+                    "example_vi": "Học về nghệ thuật dạy thanh thiếu niên nhìn nhận vấn đề hằng ngày từ góc nhìn mới."
+                  },
+                  {
+                    "word": "layout",
+                    "pos": "n",
+                    "ipa": "/ˈleɪ.aʊt/",
+                    "level": "B1, B2",
+                    "vi": "bố cục",
+                    "word_family": "page layout (n)",
+                    "example_en": "Poster design requires students to plan a balanced and attractive layout.",
+                    "example_vi": "Thiết kế áp phích đòi hỏi học sinh lên kế hoạch cho một bố cục cân đối và thu hút."
+                  },
+                  {
+                    "word": "adjustment",
+                    "pos": "n",
+                    "ipa": "/əˈdʒʌst.mənt/",
+                    "level": "B1, B2",
+                    "vi": "sự điều chỉnh",
+                    "word_family": "adjust (v)",
+                    "example_en": "If a sketch looks unbalanced, students make a small adjustment to improve the final piece.",
+                    "example_vi": "Nếu bản phác thảo trông mất cân đối, học sinh sẽ điều chỉnh nhỏ để cải thiện tác phẩm."
+                  },
+                  {
+                    "word": "handicraft",
+                    "pos": "n",
+                    "ipa": "/ˈhæn.di.krɑːft/",
+                    "level": "B1, B2",
+                    "vi": "đồ thủ công mỹ nghệ",
+                    "word_family": "craft (n, v)",
+                    "example_en": "Making a simple paper handicraft after maths class helps pupils relax.",
+                    "example_vi": "Làm một món đồ thủ công bằng giấy sau giờ toán giúp học sinh thư giãn."
+                  },
+                  {
+                    "word": "patience",
+                    "pos": "n",
+                    "ipa": "/ˈpeɪ.ʃəns/",
+                    "level": "B1, B2",
+                    "vi": "sự kiên nhẫn",
+                    "word_family": "patient (adj)",
+                    "example_en": "Completing a detailed oil painting teaches learners genuine patience and focus.",
+                    "example_vi": "Hoàn thành một bức tranh sơn dầu tỉ mỉ dạy người học sự kiên nhẫn và tập trung thực sự."
+                  },
+                  {
+                    "word": "architecture",
+                    "pos": "n",
+                    "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+                    "level": "B1, B2",
+                    "vi": "ngành kiến trúc",
+                    "word_family": "architect (n), architectural (adj)",
+                    "example_en": "Early drawing skills are very helpful for teenagers with dreams of studying architecture.",
+                    "example_vi": "Kỹ năng vẽ sớm rất hữu ích cho các bạn trẻ có ước mơ theo học ngành kiến trúc."
+                  },
+                  {
+                    "word": "photography",
+                    "pos": "n",
+                    "ipa": "/fəˈtɒɡ.rə.fi/",
+                    "level": "B1, B2",
+                    "vi": "nhiếp ảnh",
+                    "word_family": "photograph (n, v), photographer (n)",
+                    "example_en": "School art clubs help many students discover a lasting passion for photography.",
+                    "example_vi": "Các câu lạc bộ mỹ thuật ở trường giúp nhiều học sinh phát hiện niềm đam mê lâu dài với nhiếp ảnh."
+                  },
+                  {
+                    "word": "curriculum",
+                    "pos": "n",
+                    "ipa": "/kəˈrɪk.jə.ləm/",
+                    "level": "B1, B2",
+                    "vi": "chương trình giảng dạy",
+                    "word_family": "curricula (n pl)",
+                    "example_en": "Educators often debate how many hours art should receive in the national curriculum.",
+                    "example_vi": "Các nhà giáo dục thường tranh luận môn nghệ thuật nên có bao nhiêu giờ trong chương trình quốc gia."
+                  },
+                  {
+                    "word": "foundation",
+                    "pos": "n",
+                    "ipa": "/faʊnˈdeɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "nền tảng",
+                    "word_family": "foundational (adj)",
+                    "example_en": "Future engineers need a strong foundation in mathematics and physics at high school.",
+                    "example_vi": "Các kỹ sư tương lai cần nền tảng vững chắc về toán học và vật lý ở bậc trung học."
+                  },
+                  {
+                    "word": "compulsory",
+                    "pos": "adj",
+                    "ipa": "/kəmˈpʌl.sər.i/",
+                    "level": "B1, B2",
+                    "vi": "bắt buộc",
+                    "word_family": "optional (antonym)",
+                    "example_en": "Some parents prefer art to be an optional club rather than a compulsory exam subject.",
+                    "example_vi": "Một số phụ huynh thích mỹ thuật là câu lạc bộ tự chọn hơn là môn thi bắt buộc."
+                  },
+                  {
+                    "word": "extracurricular",
+                    "pos": "adj",
+                    "ipa": "/ˌek.strə.kəˈrɪk.jə.lər/",
+                    "level": "B1, B2",
+                    "vi": "ngoại khóa",
+                    "word_family": "curriculum (n)",
+                    "example_en": "Students can join extracurricular painting classes after regular school hours.",
+                    "example_vi": "Học sinh có thể tham gia các lớp vẽ ngoại khóa sau giờ học chính khóa."
+                  },
+                  {
+                    "word": "laboratory",
+                    "pos": "n",
+                    "ipa": "/ləˈbɒr.ə.tər.i/",
+                    "level": "B1, B2",
+                    "vi": "phòng thí nghiệm",
+                    "word_family": "lab (n)",
+                    "example_en": "Schools with tight budgets often upgrade their science laboratory before buying art supplies.",
+                    "example_vi": "Các trường có ngân sách eo hẹp thường nâng cấp phòng thí nghiệm khoa học trước khi mua họa cụ."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Giá trị của môn Nghệ thuật (Disagree)",
+                    "icon": "🎨",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "think independently",
+                        "vi": "suy nghĩ độc lập",
+                        "type": "Verb + Adv",
+                        "level": "B1, B2",
+                        "example_en": "Art projects encourage teenagers to think independently instead of copying textbook answers.",
+                        "example_vi": "Các dự án nghệ thuật khuyến khích thanh thiếu niên suy nghĩ độc lập thay vì chép đáp án sách giáo khoa."
+                      },
+                      {
+                        "en": "explore new ideas",
+                        "vi": "khám phá những ý tưởng mới",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Creative studio lessons let students explore new ideas without fear of making mistakes.",
+                        "example_vi": "Các tiết thực hành sáng tạo cho phép học sinh khám phá ý tưởng mới mà không sợ mắc lỗi."
+                      },
+                      {
+                        "en": "different perspectives",
+                        "vi": "những góc nhìn khác nhau",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Discussing paintings in class teaches pupils to respect different perspectives.",
+                        "example_vi": "Thảo luận về các bức tranh trên lớp dạy học sinh tôn trọng những góc nhìn khác nhau."
+                      },
+                      {
+                        "en": "creative process",
+                        "vi": "quá trình sáng tạo",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "During the creative process, learners practise planning, testing, and improving their designs.",
+                        "example_vi": "Trong quá trình sáng tạo, người học rèn cách lên kế hoạch, thử nghiệm và cải thiện thiết kế."
+                      },
+                      {
+                        "en": "make adjustments",
+                        "vi": "thực hiện những điều chỉnh",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Good designers evaluate their drafts carefully and make adjustments to fix weak details.",
+                        "example_vi": "Nhà thiết kế giỏi đánh giá bản phác thảo cẩn thận và điều chỉnh để sửa chi tiết yếu."
+                      },
+                      {
+                        "en": "flexible thinking",
+                        "vi": "tư duy linh hoạt",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Solving visual design challenges builds flexible thinking for both school and adult life.",
+                        "example_vi": "Giải quyết các thử thách thiết kế trực quan xây dựng tư duy linh hoạt cho học tập và cuộc sống."
+                      },
+                      {
+                        "en": "academic pressure",
+                        "vi": "áp lực học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Two hours of painting each week give high school students relief from heavy academic pressure.",
+                        "example_vi": "Hai giờ vẽ tranh mỗi tuần giúp học sinh trung học giải tỏa áp lực học tập nặng nề."
+                      },
+                      {
+                        "en": "express emotions",
+                        "vi": "thể hiện cảm xúc",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Drawing offers quiet children a safe and healthy way to express emotions.",
+                        "example_vi": "Vẽ tranh mang đến cho trẻ trầm tính cách an toàn và lành mạnh để thể hiện cảm xúc."
+                      },
+                      {
+                        "en": "mental well-being",
+                        "vi": "sức khỏe tinh thần",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Relaxing creative hobbies play an important role in supporting teenagers' mental well-being.",
+                        "example_vi": "Các sở thích sáng tạo thư giãn đóng vai trò quan trọng trong việc hỗ trợ sức khỏe tinh thần của giới trẻ."
+                      },
+                      {
+                        "en": "hand-eye coordination",
+                        "vi": "khả năng phối hợp tay và mắt",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Cutting paper, sketching, and clay modelling develop children's hand-eye coordination early.",
+                        "example_vi": "Cắt giấy, phác thảo và nặn đất sét giúp trẻ sớm phát triển khả năng phối hợp tay và mắt."
+                      },
+                      {
+                        "en": "pay attention to details",
+                        "vi": "chú ý đến chi tiết",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Art students learn to slow down and pay attention to details in every drawing.",
+                        "example_vi": "Học sinh mỹ thuật học cách chậm lại và chú ý đến từng chi tiết trong mỗi bức vẽ."
+                      },
+                      {
+                        "en": "discover personal talents",
+                        "vi": "khám phá năng khiếu cá nhân",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "School art classes help young learners discover personal talents in design or photography.",
+                        "example_vi": "Lớp học nghệ thuật ở trường giúp học sinh khám phá năng khiếu cá nhân về thiết kế hay nhiếp ảnh."
+                      },
+                      {
+                        "en": "creative careers",
+                        "vi": "nghề nghiệp sáng tạo",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Many graduates build rewarding creative careers in graphic design, fashion, and media.",
+                        "example_vi": "Nhiều sinh viên tốt nghiệp xây dựng sự nghiệp sáng tạo đáng giá trong thiết kế đồ họa, thời trang và truyền thông."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Ưu tiên môn học chính (Agree)",
+                    "icon": "📚",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "core subjects",
+                        "vi": "các môn học chính",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many parents want schools to devote more weekly hours to core subjects like maths.",
+                        "example_vi": "Nhiều phụ huynh muốn nhà trường dành thêm giờ mỗi tuần cho các môn chính như toán."
+                      },
+                      {
+                        "en": "academic performance",
+                        "vi": "kết quả học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Too many non-exam activities may reduce revision time and affect students' academic performance.",
+                        "example_vi": "Quá nhiều hoạt động ngoài môn thi có thể giảm thời gian ôn tập và ảnh hưởng kết quả học tập."
+                      },
+                      {
+                        "en": "academic foundations",
+                        "vi": "nền tảng học thuật",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Students with weak academic foundations often need extra practice in reading and science.",
+                        "example_vi": "Học sinh có nền tảng học thuật yếu thường cần thêm thời gian luyện tập đọc hiểu và khoa học."
+                      },
+                      {
+                        "en": "academic achievement",
+                        "vi": "thành tích học tập",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "University admissions usually rely heavily on exam scores and overall academic achievement.",
+                        "example_vi": "Tuyển sinh đại học thường dựa nhiều vào điểm thi và thành tích học tập tổng thể."
+                      },
+                      {
+                        "en": "specialised knowledge",
+                        "vi": "kiến thức chuyên môn",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Medicine and engineering demand years of specialised knowledge in science and mathematics.",
+                        "example_vi": "Ngành y và kỹ thuật đòi hỏi nhiều năm tích lũy kiến thức chuyên môn về khoa học và toán."
+                      },
+                      {
+                        "en": "career goals",
+                        "vi": "mục tiêu nghề nghiệp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "High school learners should focus on useful subjects for their long-term career goals.",
+                        "example_vi": "Học sinh cấp 3 nên tập trung vào các môn phù hợp với mục tiêu nghề nghiệp dài hạn."
+                      },
+                      {
+                        "en": "natural talent",
+                        "vi": "năng khiếu bẩm sinh",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Without natural talent for drawing, some pupils feel uncomfortable during compulsory art tests.",
+                        "example_vi": "Không có năng khiếu vẽ bẩm sinh, một số học sinh cảm thấy gò bó trong các bài kiểm tra mỹ thuật bắt buộc."
+                      },
+                      {
+                        "en": "lack motivation",
+                        "vi": "thiếu động lực",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "When students do unsuitable art assignments, they may quickly lose interest and lack motivation.",
+                        "example_vi": "Học sinh bị ép làm bài tập mỹ thuật không phù hợp dễ nhanh chóng mất hứng thú và thiếu động lực."
+                      },
+                      {
+                        "en": "subject choices",
+                        "vi": "lựa chọn môn học",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Offering flexible subject choices allows each teenager to study according to personal strengths.",
+                        "example_vi": "Cung cấp lựa chọn môn học linh hoạt cho phép mỗi bạn trẻ học theo đúng thế mạnh cá nhân."
+                      },
+                      {
+                        "en": "extracurricular activities",
+                        "vi": "hoạt động ngoại khóa",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Pupils with an interest in painting can join extracurricular activities after afternoon classes.",
+                        "example_vi": "Học sinh thích hội họa có thể tham gia các hoạt động ngoại khóa sau giờ học buổi chiều."
+                      },
+                      {
+                        "en": "at one's own pace",
+                        "vi": "theo tốc độ của riêng mình",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Online video tutorials let hobbyists practise sketching at their own pace at home.",
+                        "example_vi": "Các video hướng dẫn trực tuyến cho phép người yêu thích tự luyện phác thảo tại nhà theo tốc độ riêng."
+                      },
+                      {
+                        "en": "limited budgets",
+                        "vi": "ngân sách hạn chế",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Public schools with limited budgets must choose carefully between lab gear and art supplies.",
+                        "example_vi": "Trường công lập có ngân sách hạn chế phải cân nhắc kỹ giữa thiết bị thí nghiệm và họa cụ."
+                      },
+                      {
+                        "en": "allocate funds",
+                        "vi": "phân bổ ngân sách",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "School principals often allocate funds to textbooks, computers, and science rooms first.",
+                        "example_vi": "Hiệu trưởng thường phân bổ ngân sách cho sách giáo khoa, máy tính và phòng khoa học trước tiên."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>studying art is a waste of time</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>studying art can take time away from important subjects, such as Mathematics, Science, and Foreign Languages</em></strong>. Students have a limited amount of time to complete their lessons and homework at school. If they have to spend a lot of time on art subjects, they may have less time to review their main subjects. This may affect their academic performance, especially if they are struggling with important subjects.\n\n<strong>Another important reason is that</strong> <strong><em>art subjects do not directly provide specialised knowledge for many future careers</em></strong>. Many students want to pursue careers in medicine, engineering, or information technology. These careers require specialised knowledge of science, mathematics, and technology. Therefore, some people believe students should spend more time on practical subjects for their future careers.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>some students do not have an interest or talent in art, so requiring them to study it may not be very effective</em></strong>. Not all students enjoy drawing, designing, or making handicrafts. When students have no interest in these activities, they may feel bored and lack motivation. They may learn better when they spend time on suitable subjects for their interests and abilities.\n\nIn conclusion, I strongly agree with the idea that <strong>studying art is a waste of time</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật có thể lấy bớt thời gian dành cho các môn học quan trọng như Toán, Khoa học và Ngoại ngữ</em></strong>. Học sinh chỉ có một khoảng thời gian giới hạn để hoàn thành bài học và bài tập ở trường. Nếu phải dành nhiều thời gian cho các môn nghệ thuật, các em sẽ có ít thời gian ôn tập các môn chính hơn. Điều này có thể ảnh hưởng đến kết quả học tập, nhất là khi các em đang gặp khó khăn ở những môn quan trọng.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các môn nghệ thuật không trực tiếp cung cấp kiến thức chuyên môn cho nhiều ngành nghề tương lai</em></strong>. Nhiều học sinh muốn theo đuổi các ngành như y học, kỹ thuật hoặc công nghệ thông tin. Những nghề này yêu cầu kiến thức chuyên môn về khoa học, toán học và công nghệ. Vì vậy, một số người tin rằng học sinh nên dành nhiều thời gian hơn cho các môn thực tế phục vụ sự nghiệp tương lai.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>một số học sinh không có hứng thú hoặc năng khiếu nghệ thuật nên việc bắt buộc học môn này có thể kém hiệu quả</em></strong>. Không phải học sinh nào cũng thích vẽ tranh, thiết kế hoặc làm đồ thủ công. Khi không có hứng thú với các hoạt động này, các em có thể thấy nhàm chán và thiếu động lực. Các em có thể học tốt hơn khi dành thời gian cho những môn phù hợp với sở thích và năng lực của mình.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>studying art is a waste of time</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>studying art can reduce valuable study time for core subjects such as Mathematics, Science, and Foreign Languages</em></strong>. Students already face heavy assignments and competitive examinations across their main academic courses. Spending extra classroom hours on art leaves less time for revision, especially for learners with weak academic foundations. Therefore, schools should devote more timetable space to core subjects with a direct impact on academic achievement.\n\n<strong>Another important reason is that</strong> <strong><em>art subjects rarely provide specialised academic knowledge for technical or scientific careers</em></strong>. Future doctors need strong mastery of Biology and Chemistry, while future engineers require deep training in Mathematics and Physics. Devoting compulsory lessons to non-academic tasks leaves students with less time to build these essential foundations. School curricula should therefore allocate more time to practical subjects for students' career plans.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>students can develop artistic abilities through extracurricular clubs or independent study outside school</em></strong>. Today, genuinely interested learners can join weekend courses or follow online tutorials at their own pace. At the same time, schools with limited budgets can allocate funds to textbooks, science laboratories, and modern learning equipment instead of expensive art supplies. This approach respects different talents while using limited educational resources wisely.\n\nIn conclusion, I strongly agree with the idea that <strong>studying art is a waste of time</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>học nghệ thuật là lãng phí thời gian</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>học nghệ thuật có thể làm giảm thời gian quý báu dành cho các môn chính như Toán, Khoa học và Ngoại ngữ</em></strong>. Học sinh vốn đã đối mặt với khối lượng bài tập nặng và các kỳ thi cạnh tranh ở các môn học thuật chính. Dành thêm giờ trên lớp cho nghệ thuật làm giảm thời gian ôn tập, đặc biệt với học sinh có nền tảng học thuật yếu. Vì vậy, nhà trường nên dành nhiều thời lượng hơn cho các môn chính tác động trực tiếp đến thành tích học tập.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các môn nghệ thuật hiếm khi cung cấp kiến thức học thuật chuyên môn cho các ngành kỹ thuật hoặc khoa học</em></strong>. Bác sĩ tương lai cần nắm vững Sinh học và Hóa học, trong khi kỹ sư tương lai cần đào tạo sâu về Toán và Vật lý. Dành các tiết bắt buộc cho nhiệm vụ ngoài học thuật khiến học sinh có ít thời gian xây dựng nền tảng thiết yếu này. Do đó, chương trình học nên phân bổ nhiều thời gian hơn cho các môn thực tế phù hợp định hướng nghề nghiệp.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>học sinh có thể phát triển năng lực nghệ thuật qua câu lạc bộ ngoại khóa hoặc tự học ngoài trường</em></strong>. Ngày nay, những em thực sự đam mê có thể tham gia khóa học cuối tuần hoặc học theo video trực tuyến theo tốc độ riêng. Đồng thời, các trường có ngân sách hạn chế có thể phân bổ kinh phí cho sách giáo khoa, phòng thí nghiệm khoa học và thiết bị học hiện đại thay vì họa cụ tốn kém. Cách tiếp cận này vừa tôn trọng tài năng riêng vừa sử dụng hợp lý nguồn lực giáo dục có hạn.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>học nghệ thuật là lãng phí thời gian</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Why Arts Education Matters for Creativity and Problem Solving",
+                  "source": "UNESCO – Arts Education",
+                  "summary": "Highlights how visual arts and design nurture independent thinking, emotional expression, and cultural awareness in schools.",
+                  "link": "https://www.unesco.org/en/culture-education"
+                },
+                {
+                  "title": "Art, Stress Relief, and Student Mental Well-Being",
+                  "source": "American Psychological Association (APA)",
+                  "summary": "Explains how creative expression lowers school-related stress and supports healthy emotional balance among youth.",
+                  "link": "https://www.apa.org/monitor/2018/01/art-therapy"
+                },
+                {
+                  "title": "Balancing STEM and Arts in School Curricula",
+                  "source": "OECD Education",
+                  "summary": "Discusses how schools allocate limited budgets and study hours between core academic subjects and creative electives.",
+                  "link": "https://www.oecd.org/en/topics/education.html"
+                },
+                {
+                  "title": "Creative Skills in the Future Workforce",
+                  "source": "World Economic Forum (WEF)",
+                  "summary": "Identifies creative thinking, adaptability, and design literacy among the top career skills for modern economies.",
+                  "link": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "id": 14,
