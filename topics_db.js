@@ -8796,8 +8796,8 @@ const ESSAY_DATA = [
                     "vi": "môi trường học tập thoải mái và an toàn hơn"
                   }
                 ],
-                "evidence_vi": "Gia đình có thể tự sắp xếp giờ học linh hoạt theo ngày, vì vậy trẻ không bị áp lực về thời gian biểu cố định như ở trường học.",
-                "evidence_en": "Families can arrange flexible study hours each day, so children do not feel stress from fixed school timetables.",
+                "evidence_vi": "Trẻ tránh được tình trạng bắt nạt học đường, áp lực bạn bè xấu và bạo lực nên cảm thấy an toàn và thoải mái hơn khi học.",
+                "evidence_en": "Children can stay away from school bullying, bad peer pressure, and classroom violence, so they feel safer and more relaxed while studying.",
                 "evidence_collocations": [
                   {
                     "en": "arrange flexible study hours",
@@ -8824,9 +8824,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: TĂNG CƯỜNG SỰ GẮN KẾT GIA ĐÌNH",
-                "point_vi": "Học tại nhà giúp tăng cường sự gắn kết giữa cha mẹ và con cái.",
-                "point_en": "Homeschooling strengthens the bond between parents and children.",
+                "title": "LỢI ÍCH 03: CHA MẸ THEO SÁT TIẾN ĐỘ HỌC TẬP CỦA CON",
+                "point_vi": "Giáo dục tại nhà cho phép cha mẹ theo sát tiến độ học tập của con.",
+                "point_en": "Homeschooling allows parents to monitor their children's learning progress closely.",
                 "point_collocations": [
                   {
                     "en": "strengthen the bond",
@@ -8837,8 +8837,8 @@ const ESSAY_DATA = [
                     "vi": "giữa cha mẹ và con cái"
                   }
                 ],
-                "evidence_vi": "Cha mẹ dành nhiều thời gian đồng hành và trò chuyện cùng con trong các buổi học, nhờ đó tình cảm gia đình trở nên khăng khít hơn.",
-                "evidence_en": "Parents spend more time guiding and talking with their children during lessons, so family relationships become closer.",
+                "evidence_vi": "Cha mẹ có thể sớm nhận ra môn mạnh và môn yếu của con để kịp thời hỗ trợ và điều chỉnh bài học.",
+                "evidence_en": "Parents can quickly notice their child's strong and weak subjects, so they can give timely help and adjust lessons.",
                 "evidence_collocations": [
                   {
                     "en": "guide and talk with children",
@@ -9127,17 +9127,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: ĐÒI HỎI NHIỀU THỜI GIAN VÀ CÔNG SỨC CỦA PHỤ HUYNH",
-                "point_vi": "Dạy con tại nhà đòi hỏi rất nhiều thời gian và công sức của cha mẹ.",
-                "point_en": "Homeschooling demands a lot of time and effort from parents.",
+                "title": "BẤT LỢI 03: THIẾU CƠ SỞ VẬT CHẤT VÀ THIẾT BỊ HỌC TẬP",
+                "point_vi": "Học tại nhà thường thiếu cơ sở vật chất và thiết bị học tập hiện đại.",
+                "point_en": "Homeschooling often lacks school facilities and modern learning resources.",
                 "point_collocations": [
                   {
                     "en": "demand a lot of time and effort",
                     "vi": "đòi hỏi nhiều thời gian và công sức"
                   }
                 ],
-                "evidence_vi": "Cha mẹ phải vừa đi làm kiếm sống vừa chuẩn bị giáo án dạy con mỗi ngày, do đó họ dễ rơi vào trạng thái kiệt sức và căng thẳng.",
-                "evidence_en": "Parents have to work for a living and prepare lesson plans every day, so they can easily become exhausted and stressed.",
+                "evidence_vi": "Ở nhà, trẻ không có phòng thí nghiệm khoa học, thư viện trường hay sân thể thao để tham gia các hoạt động thực hành.",
+                "evidence_en": "At home, children do not have access to science labs, school libraries, or sports fields for practical activities.",
                 "evidence_collocations": [
                   {
                     "en": "work for a living",
@@ -17256,7 +17256,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "THUẬN LỢI 02: HẠN CHẾ MÂU THUẪN KHOẢNG CÁCH THẾ HỆ (FEWER GENERATIONAL CONFLICTS)",
+                "title": "THUẬN LỢI 02: RÈN LUYỆN TRÁCH NHIỆM VÀ TÍNH TỰ LẬP (ENCOURAGE RESPONSIBILITY AND INDEPENDENCE)",
                 "collocations": [
                   {
                     "en": "nuclear families",
@@ -17345,7 +17345,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "THUẬN LỢI 03: DỄ DÀNG QUẢN LÝ TÀI CHÍNH GIA ĐÌNH (EASIER FINANCIAL MANAGEMENT)",
+                "title": "THUẬN LỢI 03: DỄ DÀNG TỔ CHỨC VÀ QUẢN LÝ SINH HOẠT GIA ĐÌNH (EASIER TO MANAGE FAMILY LIFE)",
                 "collocations": [
                   {
                     "en": "nuclear families",
@@ -17792,7 +17792,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: ÁP LỰC TRÁCH NHIỆM LỚN LÊN VAI CHA MẸ (GREATER RESPONSIBILITIES FOR PARENTS)",
+                "title": "BẤT LỢI 03: DỄ TỔN THƯƠNG KHI GẶP BIẾN CỐ ĐỘT NGỘT (VULNERABILITY DURING SUDDEN CRISES)",
                 "collocations": [
                   {
                     "en": "parents",
@@ -17831,10 +17831,10 @@ const ESSAY_DATA = [
                     "vi": "chất lượng cuộc sống"
                   }
                 ],
-                "point_vi": "Cha mẹ có thể phải đối mặt với nhiều trách nhiệm hơn.",
-                "point_en": "Parents may face greater responsibilities.",
-                "evidence_vi": "Họ phải cân bằng giữa công việc, việc nhà và chăm sóc con cái mà không có nhiều sự hỗ trợ. Điều này có thể ảnh hưởng đến sức khỏe và chất lượng cuộc sống của họ.",
-                "evidence_en": "They have to balance work, household chores, and childcare without much support. This may affect their health and overall quality of life.",
+                "point_vi": "Gia đình hạt nhân quy mô nhỏ dễ gặp khó khăn hơn khi có biến cố bất ngờ xảy ra.",
+                "point_en": "Small nuclear families can be more vulnerable when unexpected emergencies occur.",
+                "evidence_vi": "Nếu một phụ huynh bị ốm nặng hoặc đột ngột mất việc, gia đình không có người thân trưởng thành sống cùng để hỗ trợ tài chính hay chăm sóc kịp thời.\nDo đó, cả gia đình có thể chịu áp lực nặng nề cho đến khi vượt qua khó khăn.",
+                "evidence_en": "If one parent falls seriously ill or suddenly loses their job, there are no other adult relatives in the household to provide immediate financial or practical support.\nAs a result, the whole family may face severe pressure until the crisis passes.",
                 "point_collocations": [
                   {
                     "en": "parents",
@@ -19470,9 +19470,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: CHI PHÍ TỔNG THỂ LỚN",
-                "point_vi": "Một gia đình đông người đòi hỏi chi phí ăn uống và tiện ích rất lớn.",
-                "point_en": "A large family requires high spending on food and utilities.",
+                "title": "BẤT LỢI 03: ÁP LỰC TÀI CHÍNH KHI PHẢI NUÔI NHIỀU NGƯỜI PHỤ THUỘC",
+                "point_vi": "Chăm lo cho nhiều thành viên không có thu nhập có thể tạo áp lực tài chính lớn.",
+                "point_en": "Supporting many non-working family members can create heavy financial pressure.",
                 "point_collocations": [
                   {
                     "en": "large family",
@@ -19483,8 +19483,8 @@ const ESSAY_DATA = [
                     "vi": "chi phí ăn uống và tiện ích lớn"
                   }
                 ],
-                "evidence_vi": "Gia đình đông thành viên cần nhiều tiền hơn cho hóa đơn hằng tháng, do đó người đi làm phải chịu nhiều áp lực tài chính.",
-                "evidence_en": "Large families need more money for monthly bills, so working members face heavy financial pressure.",
+                "evidence_vi": "Khi chỉ một vài người lớn đi làm để lo cho ông bà cao tuổi và trẻ nhỏ, việc chi trả thực phẩm, hóa đơn và y tế trở nên rất nặng nề.",
+                "evidence_en": "When only a few adults earn money for elderly grandparents and young children, paying for food, bills, and medical care becomes difficult.",
                 "evidence_collocations": [
                   {
                     "en": "money for monthly bills",
@@ -20230,7 +20230,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: ÁP LỰC CHI PHÍ SINH HOẠT CHO ĐẠI GIA ĐÌNH (INCREASED LIVING EXPENSES FOR LARGE HOUSEHOLDS)",
+                "title": "BẤT LỢI 03: GÁNH NẶNG TÀI CHÍNH KHI CÓ NHIỀU NGƯỜI PHỤ THUỘC (FINANCIAL BURDEN OF SUPPORTING MANY DEPENDENTS)",
                 "collocations": [
                   {
                     "en": "living expenses",
@@ -20261,10 +20261,10 @@ const ESSAY_DATA = [
                     "vi": "các thành viên"
                   }
                 ],
-                "point_vi": "Chi phí sinh hoạt của gia đình có thể cao hơn.",
-                "point_en": "Family living expenses may be higher.",
-                "evidence_vi": "Gia đình đông người cần nhiều tiền hơn cho thực phẩm và các hóa đơn hằng tháng. Điều này có thể tạo áp lực tài chính cho các thành viên.",
-                "evidence_en": "Large families need more money for food and monthly bills. This may place financial pressure on family members.",
+                "point_vi": "Áp lực tài chính có thể rất nặng nề khi vài lao động chính phải nuôi nhiều người thân phụ thuộc.",
+                "point_en": "Financial pressure can be heavy when a few earners must support many non-working relatives.",
+                "evidence_vi": "Dù ở chung giúp tiết kiệm tiền thuê nhà, việc chi trả ăn uống, y tế và học hành cho ông bà lớn tuổi cùng nhiều con nhỏ đòi hỏi khoản ngân sách lớn.\nĐiều này đặt áp lực tài chính nặng lên những lao động chính trong nhà.",
+                "evidence_en": "Although shared housing saves rent, covering food, healthcare, and education for elderly grandparents and several children requires a large budget.\nThis places heavy financial stress on the main breadwinners in the household.",
                 "point_collocations": [
                   {
                     "en": "living expenses",
@@ -20437,8 +20437,8 @@ const ESSAY_DATA = [
                 ],
                 "point_vi": "Người trẻ có thể bị hạn chế sự tự lập và quyền tự quyết cá nhân.",
                 "point_en": "Young adults may experience limited personal independence and decision-making freedom.",
-                "evidence_vi": "Khi sống chung, các thành viên trẻ thường phải hỏi ý kiến người lớn tuổi trước khi đưa ra các quyết định quan trọng hoặc dễ ỷ lại vào sự giúp đỡ của ông bà. Hệ quả là họ có thể chậm trưởng thành và thiếu tính tự lập.",
-                "evidence_en": "Consequently, they may mature more slowly and lack independence.",
+                "evidence_vi": "Người lớn tuổi trong nhà thường can thiệp vào quyết định cá nhân hoặc làm thay việc hằng ngày cho con cháu.\nDo đó, người trẻ có thể trưởng thành chậm hơn và khó đưa ra quyết định độc lập.",
+                "evidence_en": "Older relatives often intervene in personal choices or handle daily chores for younger members.\nConsequently, young adults may mature more slowly and struggle to make independent decisions.",
                 "point_collocations": [
                   {
                     "en": "young adults",
@@ -24363,8 +24363,8 @@ const ESSAY_DATA = [
                     "vi": "cảnh quan đô thị"
                   }
                 ],
-                "evidence_vi": "Tiếng ồn từ tàu chạy và các công trình trên cao có thể làm phiền những người sống gần tuyến đường ray.",
-                "evidence_en": "Noise from passing trains and elevated structures can disturb people living near the tracks.",
+                "evidence_vi": "Tiếng ồn từ các đoàn tàu chạy qua có thể làm phiền cư dân gần đó, còn đường ray trên cao đồ sộ có thể che khuất tầm nhìn đô thị.",
+                "evidence_en": "Noise from passing trains can disturb nearby residents, and large elevated tracks can block city views.",
                 "evidence_collocations": [
                   [
                     {
@@ -33316,9 +33316,9 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "BẤT LỢI 01: THÔNG TIN CHẬM CẬP NHẬT",
-                "point_vi": "Sách giáo khoa thường chậm cập nhật những kiến thức mới nhất.",
-                "point_en": "Textbooks are often slow to update the latest knowledge.",
+                "title": "BẤT LỢI 01: HẠN CHẾ SỰ SÁNG TẠO CỦA HỌC SINH",
+                "point_vi": "Phụ thuộc quá nhiều vào sách giáo khoa có thể hạn chế sự sáng tạo của học sinh.",
+                "point_en": "Relying too much on textbooks may limit students' creativity.",
                 "point_collocations": [
                   {
                     "en": "slow to update",
@@ -33329,8 +33329,8 @@ const ESSAY_DATA = [
                     "vi": "kiến thức mới nhất"
                   }
                 ],
-                "evidence_vi": "Quá trình tái bản sách mất nhiều năm, do đó nhiều số liệu thực tế trong sách đã trở nên lỗi thời.",
-                "evidence_en": "Reprinting books takes many years, so much data in textbooks quickly becomes outdated.",
+                "evidence_vi": "Học sinh thường học thuộc đáp án cố định trong sách thay vì tư duy tự do và nêu ý tưởng riêng.",
+                "evidence_en": "Students often memorise fixed answers in textbooks instead of thinking freely and sharing their own ideas.",
                 "evidence_collocations": [
                   {
                     "en": "reprinting books",
@@ -37484,16 +37484,16 @@ const ESSAY_DATA = [
             "benefits": [
               {
                 "title": "LỢI ÍCH 01: GIẢI THÍCH NGÔN NGỮ RÕ RÀNG VÀ DỄ HIỂU",
-                "point_vi": "Việc sử dụng nhiều sách giáo khoa giúp học sinh hiểu bài sâu hơn.",
-                "point_en": "Using multiple textbooks helps students understand lessons more deeply.",
+                "point_vi": "Lựa chọn sách giáo khoa ngoại ngữ phù hợp giúp học sinh hiểu bài rõ ràng hơn.",
+                "point_en": "Choosing a suitable language textbook helps students understand lessons more clearly.",
                 "point_collocations": [
                   {
                     "en": "understand lessons more deeply",
                     "vi": "hiểu bài học sâu sắc hơn"
                   }
                 ],
-                "evidence_vi": "Mỗi bộ sách ngôn ngữ có phương pháp giải thích ngữ pháp và từ vựng theo cách riêng rất thực tế. Ngoài ra, học sinh có cơ hội tiếp cận nhiều đoạn đối thoại sinh động và ví dụ giao tiếp tự nhiên. Nhờ đó, quá trình học ngoại ngữ trở nên dễ hiểu, lôi cuốn và đạt hiệu quả cao hơn.",
-                "evidence_en": "Each language textbook explains grammar and vocabulary in its own practical way. In addition, students have access to lively dialogues and natural conversational examples. As a result, language learning becomes easier to understand, more engaging, and far more effective.",
+                "evidence_vi": "Nhà trường có thể chọn cuốn sách có giải thích ngữ pháp dễ hiểu, hội thoại sinh động và ví dụ hằng ngày tự nhiên.\nNhờ đó, việc học ngoại ngữ trở nên dễ tiếp thu và hiệu quả hơn nhiều.",
+                "evidence_en": "Schools can pick a book with clear grammar explanations, lively dialogues, and natural daily examples.\nAs a result, language learning becomes easier to understand and much more effective.",
                 "evidence_collocations": [
                   [
                     {
@@ -37609,9 +37609,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: ĐA DẠNG NGUỒN TÀI LIỆU VÀ KỸ NĂNG",
-                "point_vi": "Việc sử dụng các sách giáo khoa khác nhau cung cấp cho học sinh nhiều nguồn tài liệu học tập hơn.",
-                "point_en": "Using different textbooks provides students with more learning resources.",
+                "title": "LỢI ÍCH 03: CHỌN SÁCH CÓ NGUỒN TÀI LIỆU THỰC HÀNH PHONG PHÚ",
+                "point_vi": "Nhà trường có thể chọn những cuốn sách ngoại ngữ hiện đại đi kèm nguồn thực hành phong phú.",
+                "point_en": "Schools can select modern language textbooks with rich practice resources.",
                 "point_collocations": [
                   {
                     "en": "different textbooks",
@@ -37622,8 +37622,8 @@ const ESSAY_DATA = [
                     "vi": "cung cấp nhiều tài liệu học tập hơn"
                   }
                 ],
-                "evidence_vi": "Giáo viên có thể kết hợp những bài đọc hay và bài tập bổ trợ chất lượng từ nhiều đầu sách khác nhau. Hơn nữa, học sinh được tiếp cận kho học liệu đa dạng để rèn luyện đầy đủ cả bốn kỹ năng nghe, nói, đọc, viết. Vì vậy, người học có thể tự tin trau dồi vốn từ và nâng cao năng lực tự học của bản thân.",
-                "evidence_en": "Teachers can combine excellent reading texts and quality supplementary tasks from varied books. Furthermore, students access diverse materials to practice all four skills of listening, speaking, reading, and writing. Therefore, learners can confidently build their vocabulary and develop independent study skills.",
+                "evidence_vi": "Nhiều giáo trình được chọn đi kèm tệp âm thanh, bài đọc và bài tập trực tuyến cho cả bốn kỹ năng.\nVì thế, học sinh có thể luyện nghe, nói, đọc và viết hiệu quả hơn.",
+                "evidence_en": "Many chosen coursebooks include audio files, reading passages, and extra online exercises for all four language skills.\nTherefore, students can practise listening, speaking, reading, and writing more effectively.",
                 "evidence_collocations": [
                   [
                     {
@@ -37890,7 +37890,7 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LỢI ÍCH 01: HIỂU SÂU KIẾN THỨC NGÔN NGỮ (DEVELOP A DEEPER UNDERSTANDING OF LANGUAGE KNOWLEDGE)",
+                "title": "LỢI ÍCH 01: CHỌN GIÁO TRÌNH GIẢI THÍCH NGÔN NGỮ RÕ RÀNG VÀ HIỆU QUẢ (SELECT TEXTBOOKS WITH CLEAR LANGUAGE EXPLANATIONS)",
                 "collocations": [
                   {
                     "en": "use different textbooks",
@@ -37937,10 +37937,10 @@ const ESSAY_DATA = [
                     "vi": "kết quả học tập"
                   }
                 ],
-                "point_vi": "Việc sử dụng nhiều sách giáo khoa giúp học sinh hiểu kiến thức ngôn ngữ sâu sắc hơn.",
-                "point_en": "Using different textbooks helps students develop a deeper understanding of language knowledge.",
-                "evidence_vi": "Các bộ sách giáo khoa khác nhau thường trình bày cùng một điểm ngữ pháp hoặc từ vựng thông qua những cách giải thích và ví dụ phong phú. Nhờ được tiếp cận nhiều góc nhìn đa dạng, học sinh dễ dàng hiểu sâu bản chất của những nội dung phức tạp. Ví dụ, một cuốn sách tập trung vào ngữ cảnh giao tiếp thực tế trong khi cuốn khác cung cấp bài tập phân tích chi tiết. Điều này giúp học sinh xây dựng nền tảng ngôn ngữ vững chắc và nâng cao rõ rệt hiệu quả học tập.",
-                "evidence_en": "Different textbooks often present the same grammar or vocabulary through varied explanations and rich examples. Exposure to multiple perspectives enables students to grasp complex language concepts much more deeply. For example, one coursebook may emphasize authentic dialogue while another offers thorough analytical exercises. Consequently, learners build a solid linguistic foundation and achieve noticeably stronger learning outcomes.",
+                "point_vi": "Cho phép trường tự chọn sách ngoại ngữ giúp học sinh nắm vững ngữ pháp và từ vựng sâu sắc hơn.",
+                "point_en": "Allowing schools to choose their own language textbook helps students build a stronger grasp of grammar and vocabulary.",
+                "evidence_vi": "Giáo viên có thể đánh giá nhiều nhà xuất bản và chọn giáo trình có giải thích rõ ràng, hội thoại chân thực và bài tập thiết thực.\nKhi sách phù hợp tốt với cách dạy trên lớp, học sinh nắm các điểm ngôn ngữ khó nhanh hơn và đạt kết quả tốt hơn.",
+                "evidence_en": "Teachers can evaluate different publishers and pick a coursebook with clear explanations, realistic dialogues, and practical exercises.\nWhen the textbook matches classroom instruction well, learners understand complex language points faster and achieve better results.",
                 "point_collocations": [
                   {
                     "en": "use different textbooks",
@@ -38084,7 +38084,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: BỔ SUNG NGUỒN TÀI LIỆU HỌC TẬP VÀ ÔN LUYỆN (PROVIDE ADDITIONAL RESOURCES FOR LEARNING AND PREPARATION)",
+                "title": "LỢI ÍCH 03: ƯU TIÊN GIÁO TRÌNH CÓ HỌC LIỆU BỔ TRỢ ĐA DẠNG (PRIORITIZE COURSEBOOKS WITH RICH SUPPLEMENTARY RESOURCES)",
                 "collocations": [
                   {
                     "en": "use different textbooks",
@@ -38119,10 +38119,10 @@ const ESSAY_DATA = [
                     "vi": "thói quen học tập suốt đời"
                   }
                 ],
-                "point_vi": "Việc sử dụng nhiều sách giáo khoa cung cấp thêm nguồn tài liệu để học sinh học tập và chuẩn bị tốt hơn.",
-                "point_en": "Using different textbooks provides additional resources for students' learning and preparation.",
-                "evidence_vi": "Việc sử dụng đa dạng sách giáo khoa và tài liệu đi kèm mang lại cho học sinh nhiều nguồn ôn luyện và củng cố kiến thức. Những tài liệu bổ sung này giúp các em nhanh chóng lấp đầy các lỗ hổng về từ vựng, phát âm hay kỹ năng viết. Ví dụ, học sinh có thể kết hợp bài đọc từ nhiều bộ sách khác nhau để chuẩn bị toàn diện hơn cho các kỳ thi chuẩn hóa. Qua quá trình tự tìm tòi và so sánh tài liệu, các em còn hình thành thói quen tự học suốt đời.",
-                "evidence_en": "Using diverse textbooks and supplementary resources gives students wider opportunities to review and reinforce key knowledge. Varied learning materials help them quickly fill gaps in vocabulary, pronunciation, or writing skills. For example, learners can draw on reading passages from several books to prepare more thoroughly for standardized tests. Navigating multiple sources also develops valuable independent and lifelong learning habits.",
+                "point_vi": "Quyền chọn sách cho phép nhà trường chọn giáo trình hiện đại đi kèm hệ thống học liệu bổ trợ chất lượng.",
+                "point_en": "Textbook selection lets schools choose modern coursebooks with strong supplementary learning materials.",
+                "evidence_vi": "Nhà trường có thể chọn bộ sách có bản ghi âm người bản ngữ, sách bài tập phân bậc và ngân hàng đề tương tác.\nNhững học liệu đồng bộ này giúp học sinh rèn đều cả bốn kỹ năng và chuẩn bị kỹ cho các kỳ thi ngoại ngữ.",
+                "evidence_en": "Schools can pick language series with native-speaker recordings, graded workbooks, and interactive test banks.\nThese complete resources help students practise all four skills consistently and prepare thoroughly for language exams.",
                 "point_collocations": [
                   {
                     "en": "use different textbooks",
@@ -39262,8 +39262,8 @@ const ESSAY_DATA = [
                     "vi": "cộng đồng địa phương"
                   }
                 ],
-                "evidence_vi": "Doanh thu từ du lịch khuyến khích người dân bảo tồn làng nghề và di tích lịch sử, vì vậy bản sắc văn hóa địa phương được gìn giữ tốt hơn.",
-                "evidence_en": "Tourism money encourages people to preserve traditional craft villages, so local culture stays well protected.",
+                "evidence_vi": "Du khách chi tiền cho khách sạn, ẩm thực địa phương, đi lại và quà lưu niệm nên các gia đình và cửa hàng nhỏ có thu nhập cao hơn.",
+                "evidence_en": "Visitors spend money on hotels, local food, transport, and souvenirs, so local families and small shops earn higher incomes.",
                 "evidence_collocations": [
                   {
                     "en": "tourism money",
@@ -39294,17 +39294,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: NÂNG CẤP CƠ SỞ HẠ TẦNG ĐỊA PHƯƠNG",
-                "point_vi": "Ngành du lịch thúc đẩy việc nâng cấp cơ sở hạ tầng địa phương.",
-                "point_en": "The tourism industry encourages upgrading local infrastructure.",
+                "title": "LỢI ÍCH 03: BẢO TỒN VĂN HÓA VÀ TRUYỀN THỐNG ĐỊA PHƯƠNG",
+                "point_vi": "Du lịch giúp cộng đồng địa phương bảo tồn văn hóa và truyền thống.",
+                "point_en": "Tourism helps local communities protect their culture and traditions.",
                 "point_collocations": [
                   {
                     "en": "upgrade local infrastructure",
                     "vi": "nâng cấp cơ sở hạ tầng địa phương"
                   }
                 ],
-                "evidence_vi": "Chính quyền đầu tư nâng cấp đường sá, cầu cống và hệ thống chiếu sáng để phục vụ du khách, do đó đời sống của người dân địa phương cũng thuận tiện hơn.",
-                "evidence_en": "Authorities invest in upgrading roads and street lights to serve visitors, so local life becomes much more convenient.",
+                "evidence_vi": "Nguồn thu từ du khách khuyến khích người dân duy trì các lễ hội truyền thống, âm nhạc và làng nghề thủ công.",
+                "evidence_en": "Income from tourists encourages residents to keep traditional festivals, music, and craft villages alive.",
                 "evidence_collocations": [
                   {
                     "en": "invest in upgrading roads",
@@ -39597,17 +39597,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: GÂY ÙN TẮC VÀ ỒN ÀO XÁO TRỘN ĐỜI SỐNG",
-                "point_vi": "Du lịch quá mức làm xáo trộn cuộc sống yên bình của cư dân bản xứ.",
-                "point_en": "Excessive tourism disrupts the quiet lifestyle of local residents.",
+                "title": "BẤT LỢI 03: LÀM THAY ĐỔI LỐI SỐNG VÀ PHONG TỤC TRUYỀN THỐNG",
+                "point_vi": "Du lịch có thể làm thay đổi phong tục và lối sống truyền thống của địa phương.",
+                "point_en": "Tourism can change traditional local customs and lifestyles.",
                 "point_collocations": [
                   {
                     "en": "disrupt the quiet lifestyle",
                     "vi": "làm xáo trộn lối sống yên bình"
                   }
                 ],
-                "evidence_vi": "Các điểm đến du lịch thường xuyên phải đối mặt với tình trạng tắc đường và tiếng ồn lớn, vì vậy sự bình yên vốn có của khu dân cư bị xáo trộn.",
-                "evidence_en": "Popular destinations frequently face traffic jams and loud noise, so the peaceful daily life of residents gets disrupted.",
+                "evidence_vi": "Một số người dân thay đổi lễ hội truyền thống hoặc nếp sống hằng ngày chỉ để thu hút du khách nên giá trị văn hóa gốc dần mai một.",
+                "evidence_en": "Some residents change traditional festivals or daily habits simply to attract tourists, so original cultural values slowly fade.",
                 "evidence_collocations": [
                   {
                     "en": "popular destinations",
@@ -43828,9 +43828,9 @@ const ESSAY_DATA = [
             ],
             "drawbacks": [
               {
-                "title": "BẤT LỢI 01: NGUY CƠ GÂY NGHIỆN VÀ SA SÚT HỌC TẬP",
-                "point_vi": "Chơi game quá nhiều dễ khiến trẻ bị nghiện và bỏ bê bài vở.",
-                "point_en": "Excessive gaming easily leads to addiction and neglected studies.",
+                "title": "BẤT LỢI 01: GÂY SA SÚT KẾT QUẢ HỌC TẬP",
+                "point_vi": "Chơi trò chơi quá nhiều có thể làm sa sút kết quả học tập của trẻ.",
+                "point_en": "Playing games too much can harm children's school performance.",
                 "point_collocations": [
                   {
                     "en": "excessive gaming",
@@ -43845,8 +43845,8 @@ const ESSAY_DATA = [
                     "vi": "học tập bị sa sút (bỏ bê)"
                   }
                 ],
-                "evidence_vi": "Nhiều trẻ em ngồi trước màn hình điện tử nhiều giờ liền mỗi ngày, do đó điểm số và kết quả thi cử bị giảm sút nghiêm trọng.",
-                "evidence_en": "Many children sit in front of screens for hours every day, so their school grades drop seriously.",
+                "evidence_vi": "Nhiều trẻ dành hàng giờ chơi game thay vì làm bài tập về nhà hoặc ôn bài nên điểm số trên lớp giảm sút.",
+                "evidence_en": "Many children spend hours on games instead of doing homework or reviewing lessons, so their school grades drop.",
                 "evidence_collocations": [
                   {
                     "en": "sit in front of screens for hours",
@@ -44036,9 +44036,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 05: TIẾP XÚC VỚI NỘI DUNG KHÔNG PHÙ HỢP VÀ RỦI RO TRỰC TUYẾN",
-                "point_vi": "Trẻ em chơi game trực tuyến mà thiếu sự giám sát có thể tiếp xúc với nội dung bạo lực và các rủi ro trên mạng.",
-                "point_en": "Children playing online games without supervision may be exposed to violent content and online safety risks.",
+                "title": "BẤT LỢI 05: RỦI RO MẤT AN TOÀN TRỰC TUYẾN",
+                "point_vi": "Khi trẻ chơi trò chơi trực tuyến thiếu sự giám sát, các em có thể đối mặt nhiều rủi ro mất an toàn mạng.",
+                "point_en": "When children play online games without supervision, they may face serious online safety risks.",
                 "point_collocations": [
                   {
                     "en": "play online games without supervision",
@@ -44053,8 +44053,8 @@ const ESSAY_DATA = [
                     "vi": "các rủi ro trên mạng"
                   }
                 ],
-                "evidence_vi": "Một số trò chơi chứa đựng hình ảnh bạo lực hoặc ngôn từ tiêu cực từ người lạ, dễ khiến trẻ bắt chước các hành vi hung hăng. Ngoài ra, trẻ còn có nguy cơ trở thành nạn nhân của bắt nạt qua mạng hoặc tự ý nạp tiền vào trò chơi mà cha mẹ không hay biết.",
-                "evidence_en": "Some games contain violent scenes or rude language from strangers, so children may copy aggressive behaviours. Moreover, young players risk experiencing cyberbullying or making unauthorized in-game purchases without parental knowledge.",
+                "evidence_vi": "Người chơi nhỏ tuổi có thể nhận tin nhắn xấu từ người lạ, bị bắt nạt qua mạng hoặc tiêu tiền của cha mẹ mua vật phẩm trong game khi chưa được phép.",
+                "evidence_en": "Young players may receive rude messages from strangers, experience cyberbullying, or spend parents' money on in-game purchases without permission.",
                 "evidence_collocations": [
                   [
                     {
@@ -46245,9 +46245,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: MỞ RỘNG MẠNG LƯỚI QUAN HỆ NGHỀ NGHIỆP",
-                "point_vi": "Nhảy việc giúp xây dựng mạng lưới quan hệ công việc rộng rãi.",
-                "point_en": "Job hopping helps build broader professional networks.",
+                "title": "LỢI ÍCH 03: TÌM ĐƯỢC CÔNG VIỆC PHÙ HỢP HƠN",
+                "point_vi": "Nhảy việc giúp người lao động tìm được vị trí phù hợp hơn với sở thích và thế mạnh.",
+                "point_en": "Job hopping helps workers find more suitable roles for their interests and strengths.",
                 "point_collocations": [
                   {
                     "en": "job hopping",
@@ -46258,8 +46258,8 @@ const ESSAY_DATA = [
                     "vi": "xây dựng mạng lưới quan hệ nghề nghiệp rộng rãi hơn"
                   }
                 ],
-                "evidence_vi": "Người chuyển việc có cơ hội làm quen với nhiều đồng nghiệp và đối tác mới, vì vậy họ dễ dàng tìm kiếm cơ hội thăng tiến trong tương lai.",
-                "evidence_en": "Job switchers meet many new colleagues and industry partners, so they easily find future promotion opportunities.",
+                "evidence_vi": "Nhân viên có thể trải nghiệm nhiều công ty khác nhau cho tới khi tìm được môi trường và công việc mang lại sự hài lòng cao.",
+                "evidence_en": "Employees can try different companies until they discover a workplace and career path with high job satisfaction.",
                 "evidence_collocations": [
                   {
                     "en": "meet new colleagues and partners",
@@ -46491,17 +46491,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 02: ÁP LỰC HÒA NHẬP MÔI TRƯỜNG MỚI",
-                "point_vi": "Thường xuyên đổi chỗ làm tạo ra nhiều căng thẳng cho người lao động.",
-                "point_en": "Frequently changing workplaces creates much stress for workers.",
+                "title": "BẤT LỢI 02: HẠN CHẾ PHÁT TRIỂN CHUYÊN MÔN SÂU VÀ THĂNG TIẾN",
+                "point_vi": "Đổi việc quá thường xuyên có thể làm chậm quá trình phát triển sự nghiệp lâu dài.",
+                "point_en": "Changing jobs too often can slow down long-term career advancement.",
                 "point_collocations": [
                   {
                     "en": "create much stress",
                     "vi": "tạo ra nhiều căng thẳng"
                   }
                 ],
-                "evidence_vi": "Người mới phải liên tục học lại các quy trình và làm quen đồng nghiệp từ đầu, vì vậy họ dễ cảm thấy mệt mỏi và kiệt sức.",
-                "evidence_en": "New employees must constantly learn procedures and adjust to new coworkers, so they easily feel tired and stressed.",
+                "evidence_vi": "Người lao động ở lại mỗi công ty quá ngắn nên khó tích lũy chuyên môn sâu hoặc tạo uy tín để lên vị trí quản lý.",
+                "evidence_en": "Workers stay too briefly at each company to build deep expertise or earn trust for senior management roles.",
                 "evidence_collocations": [
                   {
                     "en": "learn procedures",
@@ -46528,17 +46528,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: ẤN TƯỢNG XẤU VỚI NHÀ TUYỂN DỤNG",
-                "point_vi": "Nhảy việc quá nhiều khiến hồ sơ xin việc trở nên kém hấp dẫn.",
-                "point_en": "Hopping jobs too often makes a resume look unreliable.",
+                "title": "BẤT LỢI 03: TĂNG CHI PHÍ TUYỂN DỤNG VÀ ĐÀO TẠO CHO DOANH NGHIỆP",
+                "point_vi": "Nhảy việc thường xuyên gây chi phí lớn và sự bất ổn nhân sự cho doanh nghiệp.",
+                "point_en": "Frequent job hopping creates heavy costs and instability for companies.",
                 "point_collocations": [
                   {
                     "en": "make a resume look unreliable",
                     "vi": "làm cho hồ sơ xin việc có vẻ thiếu tin cậy"
                   }
                 ],
-                "evidence_vi": "Nhà tuyển dụng e ngại ứng viên thiếu lòng trung thành và dễ bỏ việc, do đó những người này khó được cất nhắc vào các vị trí lãnh đạo quan trọng.",
-                "evidence_en": "Employers doubt candidate loyalty and fear quick resignations, so job hoppers struggle to get hired for senior management roles.",
+                "evidence_vi": "Mỗi khi nhân viên đã đào tạo nghỉ việc sớm, doanh nghiệp phải tốn thêm thời gian và tiền bạc để tuyển dụng và hướng dẫn người mới.",
+                "evidence_en": "Whenever trained employees leave early, companies must spend extra time and money recruiting and training new replacements.",
                 "evidence_collocations": [
                   {
                     "en": "doubt candidate loyalty",
@@ -49122,9 +49122,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 03: SỰ PHỤ THUỘC VÀO CÁC TẬP ĐOÀN ĐỘC QUYỀN",
-                "point_vi": "Nông dân có nguy cơ phụ thuộc hoàn toàn vào các tập đoàn hạt giống lớn.",
-                "point_en": "Farmers risk becoming fully dependent on big seed corporations.",
+                "title": "BẤT LỢI 03: CHI PHÍ NGHIÊN CỨU VÀ SẢN XUẤT CAO",
+                "point_vi": "Phát triển thực phẩm công nghệ sinh học đòi hỏi chi phí nghiên cứu và kiểm định cao.",
+                "point_en": "Developing biotech food requires high research and testing costs.",
                 "point_collocations": [
                   {
                     "en": "fully dependent on",
@@ -49135,8 +49135,8 @@ const ESSAY_DATA = [
                     "vi": "các tập đoàn hạt giống lớn"
                   }
                 ],
-                "evidence_vi": "Hạt giống biến đổi gen được cấp bằng sáng chế độc quyền và không thể tái gieo trồng, vì vậy người nông dân nghèo phải tốn tiền mua hạt mới mỗi mùa vụ.",
-                "evidence_en": "Patented seeds cannot be replanted for next seasons, so poor farmers must spend large sums purchasing new seeds every crop.",
+                "evidence_vi": "Phòng thí nghiệm hiện đại, công nghệ cao và quy trình kiểm định nghiêm ngặt rất tốn kém nên một số sản phẩm có giá thành cao hơn.",
+                "evidence_en": "Modern laboratories, advanced technology, and strict safety checks are expensive, so some biotech products can cost more.",
                 "evidence_collocations": [
                   {
                     "en": "patented seeds",
@@ -66071,9 +66071,9 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "THUẬN LỢI 01: ĐƯỢC NHIỀU NGƯỜI BIẾT ĐẾN VÀ CÔNG NHẬN",
-                "point_vi": "Trở nên nổi tiếng cho phép các cá nhân nhận được sự công nhận rộng rãi của công chúng và sự tôn trọng cho tài năng đặc biệt của họ.",
-                "point_en": "Becoming famous enables individuals to gain widespread public recognition and respect for their special talents.",
+                "title": "THUẬN LỢI 01: XÂY DỰNG UY TÍN CHUYÊN MÔN VÀ CƠ HỘI SỰ NGHIỆP LỚN (PROFESSIONAL CREDIBILITY AND MAJOR CAREER OPPORTUNITIES)",
+                "point_vi": "Sự công nhận của công chúng giúp củng cố uy tín nghề nghiệp và mở ra nhiều cơ hội sự nghiệp danh giá.",
+                "point_en": "Public recognition strengthens professional credibility and opens access to prestigious career opportunities.",
                 "point_collocations": [
                   {
                     "en": "enable individuals to",
@@ -66088,8 +66088,8 @@ const ESSAY_DATA = [
                     "vi": "sự tôn trọng dành cho tài năng đặc biệt"
                   }
                 ],
-                "evidence_vi": "Người nổi tiếng được công chúng công nhận rộng rãi ở bất cứ nơi đâu họ đến và được trân trọng vì những thành tựu đạt được trong sự nghiệp.",
-                "evidence_en": "Celebrities are widely acknowledged by the public wherever they go and appreciated for their professional achievements.",
+                "evidence_vi": "Khi các nhân vật tài năng được công chúng tôn trọng, nhiều hãng phim, thương hiệu và tổ chức lớn chủ động mời họ tham gia dự án trọng điểm.\nUy tín vững chắc này cũng mang lại cho họ sự tự do sáng tạo lớn hơn và sự nghiệp bền vững hơn.",
+                "evidence_en": "When talented figures become widely respected, leading studios, brands, and institutions actively invite them to major projects.\nThis strong reputation also gives them greater creative freedom and long-term career stability.",
                 "evidence_collocations": [
                   {
                     "en": "widely acknowledged",
@@ -67331,9 +67331,9 @@ const ESSAY_DATA = [
           "ideas_b1": {
             "benefits": [
               {
-                "title": "THUẬN LỢI 01: ĐƯỢC NHIỀU NGƯỜI BIẾT ĐẾN VÀ CÔNG NHẬN",
-                "point_vi": "Trở nên nổi tiếng giúp mọi người được nhiều người biết đến và công nhận tài năng.",
-                "point_en": "Becoming famous helps individuals become widely known and recognized for their talents.",
+                "title": "THUẬN LỢI 01: TẠO UY TÍN NGHỀ NGHIỆP VÀ MỞ RỘNG CƠ HỘI LỚN",
+                "point_vi": "Trở nên nổi tiếng giúp xây dựng uy tín nghề nghiệp vững chắc và mở ra nhiều cơ hội lớn hơn.",
+                "point_en": "Becoming famous builds a strong professional reputation and opens doors to bigger career opportunities.",
                 "point_collocations": [
                   {
                     "en": "become widely known",
@@ -67348,8 +67348,8 @@ const ESSAY_DATA = [
                     "vi": "nhận được sự công nhận"
                   }
                 ],
-                "evidence_vi": "Người nổi tiếng thường được công chúng nhận ra ở nơi công cộng và ghi nhận tài năng hoặc thành tựu trong sự nghiệp của họ.",
-                "evidence_en": "Famous people are often recognized by the public in daily life and praised for their career achievements.",
+                "evidence_vi": "Các nghệ sĩ và vận động viên nổi tiếng thường được mời tham gia những dự án lớn, sự kiện quan trọng và hợp tác quốc tế.",
+                "evidence_en": "Well-known artists and athletes are often invited to join major projects, important events, and international partnerships.",
                 "evidence_collocations": [
                   {
                     "en": "recognized by the public",
@@ -95181,9 +95181,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 02: THUẬN TIỆN VÀ NHIỀU LỰA CHỌN MÓN ĂN",
-                "point_vi": "Dịch vụ giao đồ ăn mang lại sự thuận tiện vượt trội cho người dùng.",
-                "point_en": "Food delivery services offer great convenience for users.",
+                "title": "LỢI ÍCH 02: ĐA DẠNG LỰA CHỌN MÓN ĂN",
+                "point_vi": "Dịch vụ giao đồ ăn mang lại cho người dùng nhiều lựa chọn món ăn đa dạng hơn.",
+                "point_en": "Food delivery services offer users a wider variety of meal choices.",
                 "point_collocations": [
                   {
                     "en": "offer great convenience",
@@ -95222,17 +95222,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 03: TẠO THÊM NHIỀU VIỆC LÀM CHO XÃ HỘI",
-                "point_vi": "Ngành giao đồ ăn phát triển tạo ra nhiều cơ hội việc làm linh hoạt.",
-                "point_en": "The food delivery industry creates many flexible job opportunities.",
+                "title": "LỢI ÍCH 03: DỄ SO SÁNH GIÁ CẢ VÀ HƯỞNG ƯU ĐÃI",
+                "point_vi": "Ứng dụng giao đồ ăn giúp khách hàng dễ so sánh giá cả và tận dụng nhiều ưu đãi.",
+                "point_en": "Food delivery apps help customers compare prices easily and enjoy useful discounts.",
                 "point_collocations": [
                   {
                     "en": "flexible job opportunities",
                     "vi": "cơ hội việc làm linh hoạt"
                   }
                 ],
-                "evidence_vi": "Ngành giao đồ ăn phát triển mạnh mẽ tạo ra hàng triệu việc làm cho tài xế và đầu bếp, do đó góp phần thúc đẩy kinh tế địa phương tăng trưởng.",
-                "evidence_en": "The food delivery industry creates many jobs for drivers and cooks, so local businesses grow faster.",
+                "evidence_vi": "Người dùng có thể xem thực đơn, đánh giá của khách khác và mã giảm giá ngay trên một màn hình để chọn bữa ăn hợp túi tiền.",
+                "evidence_en": "Users can check menus, customer reviews, and promotional vouchers on one screen to pick affordable meals.",
                 "evidence_collocations": [
                   {
                     "en": "jobs for drivers and cooks",
@@ -95890,7 +95890,7 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "THUẬN LỢI 03: DỄ DÀNG TIẾP CẬN NHỜ CÔNG NGHỆ HIỆN ĐẠI (HIGH ACCESSIBILITY THROUGH MODERN TECHNOLOGY)",
+                "title": "THUẬN LỢI 03: MINH BẠCH GIÁ CẢ, ĐÁNH GIÁ VÀ NHIỀU KHUYẾN MÃI (PRICE TRANSPARENCY, REVIEWS, AND DISCOUNTS)",
                 "collocations": [
                   {
                     "en": "modern technology",
@@ -95925,10 +95925,10 @@ const ESSAY_DATA = [
                     "vi": "nhanh và thuận tiện"
                   }
                 ],
-                "point_vi": "Công nghệ hiện đại giúp việc đặt đồ ăn trở nên dễ dàng hơn.",
-                "point_en": "Modern technology makes food delivery services more accessible.",
-                "evidence_vi": "Các ứng dụng đặt đồ ăn rất dễ sử dụng. Thanh toán trực tuyến và dịch vụ giao hàng ngày càng nhanh và thuận tiện.",
-                "evidence_en": "Food delivery applications are user-friendly and easy to use. Online payment and delivery services have become faster and more convenient.",
+                "point_vi": "Các nền tảng giao đồ ăn cung cấp giá cả minh bạch, đánh giá khách hàng và nhiều chương trình ưu đãi.",
+                "point_en": "Food delivery platforms provide transparent pricing, customer reviews, and frequent promotional deals.",
+                "evidence_vi": "Trước khi đặt món, người dùng có thể dễ dàng so sánh giá món, phí giao hàng và đánh giá của các quán gần đó.\nMã giảm giá và gói ưu đãi thường xuyên còn giúp sinh viên và nhân viên văn phòng tiết kiệm chi phí ăn uống hằng ngày.",
+                "evidence_en": "Before ordering, users can easily compare meal prices, delivery fees, and ratings across nearby restaurants.\nRegular discount codes and combo offers also help students and office workers save money on everyday meals.",
                 "point_collocations": [
                   {
                     "en": "modern technology",
@@ -97811,8 +97811,8 @@ const ESSAY_DATA = [
               },
               {
                 "title": "BẤT LỢI 02: ẢNH HƯỞNG XẤU ĐẾN SỨC KHỎE TINH THẦN VÀ GÂY TỰ TI",
-                "point_vi": "Thường xuyên so sánh bản thân với hình ảnh hoàn hảo trên mạng có thể gây lo âu, tự ti và buồn bã.",
-                "point_en": "Constantly comparing oneself to perfect online photos can cause worry, insecurity, and low confidence.",
+                "point_vi": "Sử dụng mạng xã hội quá nhiều có thể gây hại sức khỏe tinh thần do so sánh bản thân và bắt nạt trực tuyến.",
+                "point_en": "Using social media too much can harm mental health through social comparison and online bullying.",
                 "point_collocations": [
                   {
                     "en": "low self-esteem",
@@ -97823,8 +97823,8 @@ const ESSAY_DATA = [
                     "vi": "hình ảnh trên mạng"
                   }
                 ],
-                "evidence_vi": "Bên cạnh đó, nạn bắt nạt qua mạng và những bình luận ác ý còn gây tổn thương tâm lý nặng nề cho nhiều thanh thiếu niên.",
-                "evidence_en": "In addition, cyberbullying and cruel online comments can cause serious emotional distress for many teenagers.",
+                "evidence_vi": "Xem ảnh chỉnh sửa về cuộc sống hoàn hảo khiến thanh thiếu niên tự ti, còn bình luận ác ý trên mạng có thể gây buồn bã và lo âu nghiêm trọng.",
+                "evidence_en": "Seeing edited photos of perfect lives makes teenagers feel insecure, and cruel comments online can cause serious sadness and anxiety.",
                 "evidence_collocations": [
                   [
                     {
@@ -105868,9 +105868,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "LỢI ÍCH 05: THANH TOÁN KHÔNG TIỀN MẶT LINH HOẠT VÀ TIỆN LỢI",
-                "point_vi": "Các ứng dụng mua sắm hỗ trợ thanh toán không tiền mặt rất tiện lợi và an toàn.",
-                "point_en": "Shopping applications support cashless payments that are very convenient and secure.",
+                "title": "LỢI ÍCH 05: PHƯƠNG THỨC THANH TOÁN LINH HOẠT VÀ TIỆN LỢI",
+                "point_vi": "Các ứng dụng mua sắm cung cấp nhiều phương thức thanh toán linh hoạt và tiện lợi.",
+                "point_en": "Shopping applications offer flexible and convenient payment options.",
                 "point_collocations": [
                   {
                     "en": "cashless payment",
@@ -105881,8 +105881,8 @@ const ESSAY_DATA = [
                     "vi": "tiện lợi và an toàn"
                   }
                 ],
-                "evidence_vi": "Người dùng có thể chuyển khoản ngân hàng hoặc thanh toán khi nhận hàng, và các phương thức thanh toán linh hoạt giúp việc mua bán diễn ra trơn tru hơn.",
-                "evidence_en": "Users can make bank transfers or choose cash on delivery upon receiving their parcels, and flexible payment options make daily buying transactions run much smoother.",
+                "evidence_vi": "Người mua có thể chọn chuyển khoản ngân hàng, ví điện tử hoặc thanh toán tiền mặt khi nhận hàng nên giao dịch mua sắm hằng ngày diễn ra thuận lợi hơn nhiều.",
+                "evidence_en": "Buyers can choose bank transfers, e-wallets, or cash on delivery upon receiving their parcels, so daily shopping transactions run much more smoothly.",
                 "evidence_collocations": [
                   [
                     {
@@ -107028,17 +107028,17 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 02: GÂY CĂNG THẲNG VÀ MỆT MỎI",
-                "point_vi": "Làm thêm có thể khiến sinh viên cảm thấy căng thẳng và mệt mỏi.",
-                "point_en": "Part-time jobs can make students feel stressed and tired.",
+                "title": "BẤT LỢI 02: GÂY ÁP LỰC TÂM LÝ VÀ CĂNG THẲNG",
+                "point_vi": "Việc làm thêm có thể gây áp lực tâm lý và căng thẳng lớn cho sinh viên.",
+                "point_en": "Part-time jobs can create heavy mental stress for students.",
                 "point_collocations": [
                   {
                     "en": "cause stress and fatigue",
                     "vi": "gây căng thẳng và mệt mỏi"
                   }
                 ],
-                "evidence_vi": "Sinh viên phải dành nhiều thời gian cho cả việc học và công việc, vì vậy họ có ít thời gian nghỉ ngơi hơn.",
-                "evidence_en": "Students have to spend a lot of time on both studying and working, so they have less time to rest.",
+                "evidence_vi": "Vừa phải đáp ứng yêu cầu công việc vừa chạy hạn nộp bài ở trường cùng lúc thường khiến sinh viên lo âu và căng thẳng.",
+                "evidence_en": "Managing strict work targets and urgent school deadlines at the same time often makes students feel anxious and worried.",
                 "evidence_collocations": [
                   [
                     {
@@ -107108,8 +107108,8 @@ const ESSAY_DATA = [
                     "vi": "sức khỏe thể chất"
                   }
                 ],
-                "evidence_vi": "Sinh viên làm việc vào buổi tối có thể ngủ muộn và không có đủ thời gian nghỉ ngơi.",
-                "evidence_en": "When students work in the evening, they may go to bed late and not have enough time to rest.",
+                "evidence_vi": "Khi làm ca tối muộn, sinh viên thường ngủ quá ít, bỏ bữa thường xuyên và cảm thấy suy nhược thể chất.",
+                "evidence_en": "When students work late evening shifts, they often sleep too little, skip regular meals, and feel physically weak.",
                 "evidence_collocations": [
                   [
                     {
@@ -107372,9 +107372,9 @@ const ESSAY_DATA = [
                 ]
               },
               {
-                "title": "BẤT LỢI 02: GÂY CĂNG THẲNG VÀ MỆT MỎI",
-                "point_vi": "Việc phải cân bằng giữa học tập và công việc có thể tạo ra áp lực lớn về thể chất và tinh thần cho sinh viên.",
-                "point_en": "Balancing study and work can create considerable physical and mental pressure for students.",
+                "title": "BẤT LỢI 02: GÂY ÁP LỰC TÂM LÝ VÀ LO ÂU KÉO DÀI (PSYCHOLOGICAL PRESSURE AND ANXIETY)",
+                "point_vi": "Cân bằng giữa hạn nộp bài học thuật và yêu cầu công việc có thể tạo áp lực tâm lý đáng kể cho sinh viên.",
+                "point_en": "Balancing academic deadlines and job expectations can place considerable psychological stress on students.",
                 "point_collocations": [
                   {
                     "en": "physical and mental pressure",
@@ -107385,8 +107385,8 @@ const ESSAY_DATA = [
                     "vi": "căng thẳng kéo dài"
                   }
                 ],
-                "evidence_vi": "Những ca làm việc kéo dài sau giờ học có thể khiến sinh viên kiệt sức và khó tập trung vào các hoạt động học tập. Áp lực từ công việc và các bài tập ở trường có thể gây căng thẳng kéo dài và ảnh hưởng đến sức khỏe tinh thần.",
-                "evidence_en": "Long working shifts after classes can leave students exhausted and make it difficult for them to concentrate on their studies. Pressure from work and school assignments can cause long-term stress and affect mental health.",
+                "evidence_vi": "Cùng lúc đối mặt với khách hàng khó tính, quản lý nghiêm khắc và áp lực thi cử thường gây căng thẳng tinh thần kéo dài.\nLâu dần, gánh nặng tâm lý này có thể làm giảm động lực học tập và sức khỏe cảm xúc của sinh viên.",
+                "evidence_en": "Handling demanding customers, strict supervisors, and exam pressure at the same time often causes constant mental tension.\nOver time, this psychological burden can lower students' motivation and emotional well-being.",
                 "evidence_collocations": [
                   [
                     {
@@ -107506,8 +107506,8 @@ const ESSAY_DATA = [
                     "vi": "tình trạng thiếu ngủ"
                   }
                 ],
-                "evidence_vi": "Sinh viên làm việc vào ban đêm hoặc sau những buổi học kéo dài có thể không ngủ đủ giấc. Tình trạng thiếu ngủ kéo dài có thể làm giảm năng lượng, gây mệt mỏi và ảnh hưởng đến khả năng tập trung trong ngày hôm sau.",
-                "evidence_en": "Students who work at night or after long classes may not get enough sleep. Long-term sleep deprivation can reduce energy, cause fatigue and affect concentration the following day.",
+                "evidence_vi": "Các ca làm đêm muộn thường phá vỡ nhịp ngủ và khiến sinh viên không có đủ thời gian cho bữa ăn bổ dưỡng hay tập thể dục.\nThiếu ngủ và dinh dưỡng kém kéo dài làm suy giảm thể lực và tăng nguy cơ mắc bệnh.",
+                "evidence_en": "Late night shifts often disrupt sleeping patterns and leave students with too little time for nutritious meals or exercise.\nOngoing sleep loss and poor nutrition weaken physical stamina and increase the risk of illness.",
                 "evidence_collocations": [
                   [
                     {
@@ -108741,8 +108741,8 @@ const ESSAY_DATA = [
                     "vi": "chi phí nhiên liệu"
                   }
                 ],
-                "evidence_vi": "Người lái xe có thể sạc pin bằng điện thay vì thường xuyên mua xăng hoặc dầu diesel.",
-                "evidence_en": "Drivers can charge their vehicles with electricity instead of regularly buying petrol or diesel.",
+                "evidence_vi": "Sạc xe bằng điện thường rẻ hơn nhiều so với việc thường xuyên phải mua xăng hoặc dầu diesel.",
+                "evidence_en": "Charging a vehicle with electricity is usually much cheaper than regularly buying petrol or diesel.",
                 "evidence_collocations": [
                   [
                     {
@@ -111049,8 +111049,8 @@ const ESSAY_DATA = [
                     "vi": "sức khỏe thể chất và tinh thần"
                   }
                 ],
-                "evidence_vi": "Việc nhìn màn hình liên tục trong nhiều giờ có thể gây mỏi mắt, đau đầu và làm giảm chất lượng giấc ngủ. Ngồi lâu và ít tham gia các hoạt động thể chất có thể làm tăng nguy cơ thừa cân và các vấn đề sức khỏe khác.",
-                "evidence_en": "Looking at screens continuously for hours can cause eye strain and headaches, and reduce sleep quality. Sitting for long periods and doing little physical activity can increase the risk of being overweight and developing other health problems.",
+                "evidence_vi": "Nhìn màn hình nhiều giờ và ngồi yên một chỗ dễ gây mỏi mắt, ngủ kém và tăng cân không lành mạnh.\nTrong khi đó, xem video một mình đến khuya có thể làm tăng cảm giác cô đơn, lo âu và thất thường cảm xúc vào ban ngày.",
+                "evidence_en": "Staring at screens for long hours and sitting still can cause eye strain, poor sleep, and unhealthy weight gain.\nMeanwhile, watching videos alone late into the night can increase feelings of loneliness, anxiety, and daytime mood swings.",
                 "evidence_collocations": [
                   [
                     {
@@ -112396,16 +112396,16 @@ const ESSAY_DATA = [
             "drawbacks": [
               {
                 "title": "BẤT LỢI 01: PHỤ THUỘC QUÁ MỨC VÀO AI (OVERDEPENDENCE ON AI)",
-                "point_en": "Students may become too dependent on AI tools.",
-                "point_vi": "Học sinh có thể trở nên phụ thuộc quá nhiều vào các công cụ AI.",
+                "point_en": "Students may become too dependent on AI tools and struggle to work without them.",
+                "point_vi": "Học sinh có thể quá phụ thuộc vào công cụ AI và lúng túng khi không có chúng.",
                 "point_collocations": [
                   {
                     "en": "overdependence on AI",
                     "vi": "sự phụ thuộc quá mức vào AI"
                   }
                 ],
-                "evidence_en": "They may use AI to do their assignments instead of thinking independently and finding answers themselves.",
-                "evidence_vi": "Các em có thể sử dụng AI để làm bài tập thay vì tự suy nghĩ và tìm câu trả lời.",
+                "evidence_en": "If they ask AI to finish every homework task, they may fail to complete school tests and real work on their own.",
+                "evidence_vi": "Nếu nhờ AI làm mọi bài tập về nhà, các em có thể không tự hoàn thành nổi bài kiểm tra trên lớp và công việc thực tế.",
                 "evidence_collocations": [
                   [
                     {
@@ -112421,16 +112421,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "BẤT LỢI 02: SUY GIẢM TƯ DUY PHẢN BIỆN VÀ GIẢI QUYẾT VẤN ĐỀ (REDUCED CRITICAL THINKING AND PROBLEM-SOLVING SKILLS)",
-                "point_en": "Excessive use of AI may reduce students' ability to think independently.",
-                "point_vi": "Sử dụng AI quá nhiều có thể làm giảm khả năng tư duy độc lập của học sinh.",
+                "point_en": "Excessive use of AI may weaken students' critical thinking and checking skills.",
+                "point_vi": "Dùng AI quá mức có thể làm suy yếu kỹ năng tư duy phản biện và kiểm chứng của học sinh.",
                 "point_collocations": [
                   {
                     "en": "critical thinking skills",
                     "vi": "kỹ năng tư duy phản biện"
                   }
                 ],
-                "evidence_en": "They may accept AI-generated answers without analyzing or checking the information themselves.",
-                "evidence_vi": "Các em có thể chấp nhận câu trả lời do AI cung cấp mà không tự phân tích hoặc kiểm tra thông tin.",
+                "evidence_en": "Many students accept AI answers immediately without checking facts or comparing different viewpoints.",
+                "evidence_vi": "Nhiều học sinh tin ngay câu trả lời của AI mà không kiểm chứng thông tin hay so sánh các góc nhìn khác nhau.",
                 "evidence_collocations": [
                   [
                     {
@@ -112678,8 +112678,8 @@ const ESSAY_DATA = [
             "drawbacks": [
               {
                 "title": "BẤT LỢI 01: PHỤ THUỘC QUÁ MỨC VÀO AI (OVERDEPENDENCE ON AI)",
-                "point_en": "Overdependence on AI may reduce students' ability to learn independently.",
-                "point_vi": "Việc phụ thuộc quá mức vào AI có thể làm giảm khả năng học tập độc lập của học sinh.",
+                "point_en": "Overdependence on AI can leave students unable to perform independently in exams or real workplaces.",
+                "point_vi": "Phụ thuộc quá mức vào AI có thể khiến học sinh không thể tự xoay xở trong phòng thi hay môi trường làm việc thực tế.",
                 "point_collocations": [
                   {
                     "en": "overdependence on AI",
@@ -112690,8 +112690,8 @@ const ESSAY_DATA = [
                     "vi": "học tập độc lập"
                   }
                 ],
-                "evidence_en": "Some students may frequently ask AI to solve exercises or write essays instead of completing these tasks themselves.\nWithout regular independent practice, they may struggle to solve problems without AI assistance.",
-                "evidence_vi": "Một số học sinh có thể thường xuyên yêu cầu AI giải bài tập hoặc viết bài thay vì tự thực hiện những nhiệm vụ này.\nNếu không tự luyện tập thường xuyên, các em có thể gặp khó khăn khi phải giải quyết vấn đề mà không có sự hỗ trợ của AI.",
+                "evidence_en": "When students rely on AI to draft essays and solve exercises every day, they skip essential independent practice.\nAs a result, they often struggle during closed-book exams or workplace tasks where AI tools are unavailable.",
+                "evidence_vi": "Khi học sinh dựa vào AI để viết luận và giải bài mỗi ngày, các em bỏ qua quá trình tự rèn luyện thiết yếu.\nDo đó, các em thường lúng túng trong các kỳ thi không dùng tài liệu hoặc nhiệm vụ thực tế không có AI hỗ trợ.",
                 "evidence_collocations": [
                   [
                     {
@@ -112709,8 +112709,8 @@ const ESSAY_DATA = [
               },
               {
                 "title": "BẤT LỢI 02: SUY GIẢM TƯ DUY PHẢN BIỆN VÀ GIẢI QUYẾT VẤN ĐỀ (REDUCED CRITICAL THINKING AND PROBLEM-SOLVING SKILLS)",
-                "point_en": "Relying too heavily on AI may limit the development of critical thinking and problem-solving skills.",
-                "point_vi": "Việc dựa quá nhiều vào AI có thể cản trở sự phát triển tư duy phản biện và kỹ năng giải quyết vấn đề.",
+                "point_en": "Relying heavily on instant AI answers can weaken critical thinking and fact-checking habits.",
+                "point_vi": "Dựa dẫm quá nhiều vào đáp án tức thì từ AI có thể làm suy yếu tư duy phản biện và thói quen kiểm chứng thông tin.",
                 "point_collocations": [
                   {
                     "en": "critical thinking skills",
@@ -112721,8 +112721,8 @@ const ESSAY_DATA = [
                     "vi": "kỹ năng giải quyết vấn đề"
                   }
                 ],
-                "evidence_en": "When AI provides ready-made answers, students have fewer opportunities to analyze problems and find solutions themselves.\nThey may gradually lose the habit of asking questions, evaluating evidence and considering different viewpoints.",
-                "evidence_vi": "Khi AI cung cấp câu trả lời có sẵn, học sinh có ít cơ hội tự phân tích vấn đề và tìm ra giải pháp.\nCác em có thể mất dần thói quen đặt câu hỏi, đánh giá bằng chứng và xem xét những quan điểm khác nhau.",
+                "evidence_en": "Receiving ready-made summaries discourages students from questioning claims, evaluating evidence, or weighing opposing views.\nConsequently, they may accept inaccurate or biased AI outputs passively instead of thinking critically.",
+                "evidence_vi": "Nhận bản tóm tắt có sẵn khiến học sinh lười đặt câu hỏi, đánh giá dẫn chứng hay cân nhắc các quan điểm trái chiều.\nHệ quả là các em dễ tiếp nhận thụ động các kết quả sai lệch hoặc thiên vị từ AI thay vì tư duy phản biện.",
                 "evidence_collocations": [
                   [
                     {
@@ -122444,8 +122444,8 @@ const ESSAY_DATA = [
                     "vi": "làm việc hiệu quả"
                   }
                 ],
-                "evidence_en": "A suitable working environment can help them concentrate on their tasks and finish their work on time.",
-                "evidence_vi": "Một không gian làm việc phù hợp có thể giúp họ tập trung vào nhiệm vụ và hoàn thành công việc đúng hạn.",
+                "evidence_en": "Working in a library or quiet cafe helps people avoid home distractions like television and housework, so they can finish tasks on time.",
+                "evidence_vi": "Làm việc ở thư viện hoặc quán cà phê yên tĩnh giúp mọi người tránh xao nhãng ở nhà như tivi hay việc vặt nên hoàn thành công việc đúng hạn.",
                 "evidence_collocations": [
                   [
                     {
@@ -129063,16 +129063,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "ƯU ĐIỂM 04: GIAO TIẾP BẰNG THIẾT BỊ RẢNH TAY (HANDS-FREE COMMUNICATION)",
-                "point_en": "Hands-free devices allow drivers to make some calls without holding their phones.",
-                "point_vi": "Các thiết bị rảnh tay cho phép tài xế thực hiện một số cuộc gọi mà không cần cầm điện thoại.",
+                "point_en": "Hands-free phone devices let drivers handle urgent calls during long trips without stopping.",
+                "point_vi": "Thiết bị điện thoại rảnh tay giúp tài xế xử lý cuộc gọi khẩn cấp trong chuyến đi dài mà không cần dừng xe.",
                 "point_collocations": [
                   {
                     "en": "hands-free technology",
                     "vi": "công nghệ rảnh tay"
                   }
                 ],
-                "evidence_en": "This allows them to keep both hands on the steering wheel while they exchange necessary information.",
-                "evidence_vi": "Nhờ đó, họ có thể giữ cả hai tay trên vô lăng trong khi trao đổi những thông tin cần thiết.",
+                "evidence_en": "Drivers can share important work or family updates by voice while keeping both hands on the steering wheel.",
+                "evidence_vi": "Tài xế có thể trao đổi thông tin công việc hoặc gia đình quan trọng bằng giọng nói trong khi vẫn giữ hai tay trên vô lăng.",
                 "evidence_collocations": [
                   [
                     {
@@ -129136,8 +129136,8 @@ const ESSAY_DATA = [
                     "vi": "lái xe mất tập trung"
                   }
                 ],
-                "evidence_en": "Drivers may fail to notice vehicles braking suddenly or pedestrians crossing the road in time.",
-                "evidence_vi": "Tài xế có thể không kịp phát hiện phương tiện phía trước phanh đột ngột hoặc người đi bộ băng qua đường.",
+                "evidence_en": "Looking away from the road for just a few seconds can cause severe car crashes, injuries, and even loss of life.",
+                "evidence_vi": "Chỉ rời mắt khỏi đường trong vài giây cũng có thể gây ra tai nạn nghiêm trọng, thương tích và thậm chí thiệt hại về người.",
                 "evidence_collocations": [
                   [
                     {
@@ -129305,16 +129305,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "ƯU ĐIỂM 04: GIAO TIẾP BẰNG THIẾT BỊ RẢNH TAY (HANDS-FREE COMMUNICATION)",
-                "point_en": "Hands-free technology can help drivers stay connected without handling their phones directly.",
-                "point_vi": "Công nghệ rảnh tay giúp tài xế duy trì liên lạc mà không cần trực tiếp thao tác trên điện thoại.",
+                "point_en": "Hands-free technology enables drivers to handle urgent work or family calls efficiently on the move.",
+                "point_vi": "Công nghệ rảnh tay giúp tài xế xử lý hiệu quả các cuộc gọi công việc hoặc gia đình khẩn cấp khi đang di chuyển.",
                 "point_collocations": [
                   {
                     "en": "hands-free technology",
                     "vi": "công nghệ rảnh tay"
                   }
                 ],
-                "evidence_en": "Voice-control systems and Bluetooth allow drivers to make calls or listen to directions without holding their devices.\nThis helps them maintain control of the steering wheel and reduces the need to look away from the road to operate their phones.",
-                "evidence_vi": "Hệ thống điều khiển bằng giọng nói và Bluetooth cho phép tài xế gọi điện hoặc nghe chỉ đường mà không cầm thiết bị.\nĐiều này giúp họ kiểm soát vô lăng và giảm việc rời mắt khỏi đường để thao tác điện thoại.",
+                "evidence_en": "Voice-control systems and Bluetooth let commuters confirm schedules or listen to spoken directions without stopping by the roadside.\nThis saves valuable time on long journeys while keeping both hands on the steering wheel.",
+                "evidence_vi": "Hệ thống điều khiển giọng nói và Bluetooth cho phép người đi đường xác nhận lịch hẹn hoặc nghe chỉ đường bằng giọng nói mà không cần tấp vào lề.\nĐiều này tiết kiệm thời gian quý giá trên chặng đường dài trong khi vẫn giữ hai tay trên vô lăng.",
                 "evidence_collocations": [
                   [
                     {
@@ -129400,8 +129400,8 @@ const ESSAY_DATA = [
                     "vi": "lái xe mất tập trung"
                   }
                 ],
-                "evidence_en": "When drivers do not watch the road continuously, they may miss dangerous situations such as a vehicle stopping suddenly or another vehicle changing lanes.\nEven a few seconds of distraction may prevent them from braking or avoiding obstacles in time.",
-                "evidence_vi": "Khi không quan sát đường liên tục, tài xế có thể bỏ lỡ tình huống nguy hiểm như xe trước dừng đột ngột hoặc xe khác chuyển làn.\nChỉ vài giây mất tập trung cũng có thể khiến họ không kịp phanh hoặc tránh chướng ngại vật.",
+                "evidence_en": "Even a brief loss of attention at high speed can lead to serious collisions with other vehicles or pedestrians.\nSuch avoidable crashes often result in severe physical injuries, vehicle damage, and tragic loss of life.",
+                "evidence_vi": "Chỉ một khoảnh khắc mất tập trung ở tốc độ cao cũng có thể dẫn đến va chạm nghiêm trọng với xe khác hoặc người đi bộ.\nNhững vụ tai nạn đáng tiếc này thường gây thương tích nặng, hư hại phương tiện và thiệt hại về tính mạng.",
                 "evidence_collocations": [
                   [
                     {
@@ -134433,8 +134433,8 @@ const ESSAY_DATA = [
                     "vi": "sách giấy"
                   }
                 ],
-                "evidence_en": "Reading on a screen may make them feel less interested than reading a physical book.\nTherefore, people who love printed books may not feel comfortable switching entirely to e-books.",
-                "evidence_vi": "Việc đọc trên màn hình có thể khiến họ cảm thấy ít hứng thú hơn so với việc đọc một cuốn sách thật.\nVì vậy, những người yêu thích sách giấy có thể không cảm thấy thoải mái khi chuyển hoàn toàn sang sách điện tử.",
+                "evidence_en": "Digital files cannot recreate the physical feel of holding a printed book, turning paper pages, or making handwritten notes in the margins.\nFor traditional book lovers, this lack of hands-on experience makes reading on a screen feel less relaxing and enjoyable.",
+                "evidence_vi": "Tệp sách điện tử không thể tái tạo cảm giác cầm cuốn sách giấy trên tay, lật từng trang hay ghi chú tay bên lề.\nVới những người yêu sách truyền thống, thiếu đi trải nghiệm chân thực này khiến việc đọc trên màn hình kém thư giãn và thú vị hơn.",
                 "evidence_collocations": [
                   [
                     {
@@ -136205,16 +136205,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "BẤT LỢI 02: HẠN CHẾ VỀ SỰ SẴN CÓ CỦA THỰC PHẨM QUEN THUỘC (LIMITED AVAILABILITY OF FAMILIAR FOODS)",
-                "point_en": "Local foods may not fully meet foreigners' familiar dietary needs.",
-                "point_vi": "Thực phẩm địa phương có thể không đáp ứng đầy đủ nhu cầu ăn uống quen thuộc của người nước ngoài.",
+                "point_en": "Buying only local foods may make it difficult for foreigners to cook their familiar home-country dishes.",
+                "point_vi": "Chỉ mua thực phẩm địa phương có thể khiến người nước ngoài khó nấu những món ăn quen thuộc ở quê nhà.",
                 "point_collocations": [
                   {
                     "en": "dietary needs",
                     "vi": "nhu cầu ăn uống"
                   }
                 ],
-                "evidence_en": "Some ingredients commonly used in their home countries may be difficult to find in the countries where they live.",
-                "evidence_vi": "Một số nguyên liệu thường được sử dụng ở quê nhà có thể khó tìm thấy tại đất nước họ đang sinh sống.",
+                "evidence_en": "Local markets often do not sell traditional spices or ingredients from a foreigner's home country, so they have to give up some favourite meals.",
+                "evidence_vi": "Chợ địa phương thường không bán các loại gia vị hoặc nguyên liệu truyền thống từ quê hương của người nước ngoài nên họ phải từ bỏ một số món yêu thích.",
                 "evidence_collocations": [
                   [
                     {
@@ -136505,8 +136505,8 @@ const ESSAY_DATA = [
               },
               {
                 "title": "BẤT LỢI 02: HẠN CHẾ VỀ SỰ SẴN CÓ CỦA THỰC PHẨM QUEN THUỘC (LIMITED AVAILABILITY OF FAMILIAR FOODS)",
-                "point_en": "Differences in food availability may make it difficult for foreigners to maintain their familiar diets.",
-                "point_vi": "Sự khác biệt về nguồn cung thực phẩm có thể khiến người nước ngoài khó duy trì chế độ ăn quen thuộc.",
+                "point_en": "Relying on local foods may prevent foreigners from maintaining their traditional diets and familiar recipes.",
+                "point_vi": "Phụ thuộc vào thực phẩm địa phương có thể khiến người nước ngoài khó duy trì chế độ ăn truyền thống và các công thức quen thuộc.",
                 "point_collocations": [
                   {
                     "en": "dietary needs",
@@ -136517,8 +136517,8 @@ const ESSAY_DATA = [
                     "vi": "nguyên liệu quen thuộc"
                   }
                 ],
-                "evidence_en": "Traditional ingredients from their home countries may not be produced or widely sold in their host countries.\nAs a result, they may have to change their recipes or give up some familiar dishes.",
-                "evidence_vi": "Những nguyên liệu đặc trưng của quê nhà có thể không được sản xuất hoặc bày bán rộng rãi tại nước sở tại.\nVì vậy, họ có thể phải thay đổi công thức nấu ăn hoặc từ bỏ một số món ăn quen thuộc.",
+                "evidence_en": "Local staples, seasonings, and fresh produce often differ considerably from the usual ingredients in their home cuisines.\nAs a result, when foreign residents buy only local foods, they may have to change family recipes or miss favourite traditional dishes.",
+                "evidence_vi": "Lương thực, gia vị và nông sản địa phương thường khác biệt đáng kể so với nguyên liệu quen thuộc trong ẩm thực quê hương họ.\nDo đó, khi người sống xa quê chỉ mua thực phẩm bản địa, họ có thể phải thay đổi công thức quen thuộc hoặc bỏ lỡ nhiều món truyền thống yêu thích.",
                 "evidence_collocations": [
                   [
                     {
@@ -144994,7 +144994,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Một số bạn trẻ chỉ ở nhà chơi game hoặc lướt mạng xã hội, khiến họ trở nên lười biếng và mất động lực.",
-                "evidence_en": "Some young people just stay home playing games or scrolling on social media, becoming lazy and unmotivated.",
+                "evidence_en": "Some young people just stay home playing games or scrolling on social media, so they easily become lazy and unmotivated.",
                 "evidence_collocations": [
                   [
                     {
@@ -146036,10 +146036,10 @@ const ESSAY_DATA = [
               "vi": "những lời nhận xét hoài nghi từ họ hàng"
             }
           ],
-          "sample_b1": "In recent years, <strong>taking a gap year</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, taking a gap year has several advantages.</strong> One major benefit is that <strong><em>taking a gap year helps high school graduates relax and recover after stressful exams</em></strong>. Having time to rest before university helps young people start higher education with more energy and motivation. Another positive aspect is that <strong><em>spending a year outside the classroom helps young people become more independent and mature</em></strong>. When working, traveling, or volunteering, they learn to manage money, organize time, and solve problems on their own. A further good point is that <strong><em>a gap year gives students time to think carefully and choose the right major and future career</em></strong>. By trying real work experience first, many youths avoid picking the wrong major and dropping out later.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>taking a year off can cause many students to lose their study habits and struggle to return to school</em></strong>. After a long break from homework and exams, some forget basic knowledge and find university classes harder to follow. Another negative aspect is that <strong><em>a gap year spent traveling or joining overseas programs can be very expensive</em></strong>. Not every family can afford airfares, accommodation, and daily expenses for an entire year. A further problem is that <strong><em>without a clear plan, students can easily waste an entire year without achieving anything useful</em></strong>. Some young people just stay home playing games or scrolling on social media, becoming lazy and unmotivated.\n\nIn conclusion, <strong>taking a gap year</strong> has both advantages and disadvantages. These points show that it has different effects on people’s lives. Therefore, it is important to consider both sides before making a decision.",
+          "sample_b1": "In recent years, <strong>taking a gap year</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both sides of this topic.</strong>\n\n<strong>On the one hand, taking a gap year has several advantages.</strong> One major benefit is that <strong><em>taking a gap year helps high school graduates relax and recover after stressful exams</em></strong>. Having time to rest before university helps young people start higher education with more energy and motivation. Another positive aspect is that <strong><em>spending a year outside the classroom helps young people become more independent and mature</em></strong>. When working, traveling, or volunteering, they learn to manage money, organize time, and solve problems on their own. A further good point is that <strong><em>a gap year gives students time to think carefully and choose the right major and future career</em></strong>. By trying real work experience first, many youths avoid picking the wrong major and dropping out later.\n\n<strong>On the other hand, there are also several disadvantages.</strong> One possible drawback is that <strong><em>taking a year off can cause many students to lose their study habits and struggle to return to school</em></strong>. After a long break from homework and exams, some forget basic knowledge and find university classes harder to follow. Another negative aspect is that <strong><em>a gap year spent traveling or joining overseas programs can be very expensive</em></strong>. Not every family can afford airfares, accommodation, and daily expenses for an entire year. A further problem is that <strong><em>without a clear plan, students can easily waste an entire year without achieving anything useful</em></strong>. Some young people just stay home playing games or scrolling on social media, so they easily become lazy and unmotivated.\n\nIn conclusion, <strong>taking a gap year</strong> has both advantages and disadvantages. These points show that it has different effects on people’s lives. Therefore, it is important to consider both sides before making a decision.",
           "translation_b1": "Trong những năm gần đây, <strong>việc nghỉ một năm (gap year)</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù lựa chọn này mang lại một số lợi ích, nhưng cũng tồn tại những hạn chế nhất định. <strong>Bài luận này sẽ thảo luận cả hai mặt của chủ đề này.</strong>\n\n<strong>Một mặt, nghỉ một năm (gap year) có nhiều lợi ích.</strong> Một lợi ích lớn là <strong><em>nghỉ một năm giúp học sinh tốt nghiệp trung học phổ thông thư giãn và phục hồi sau những kỳ thi căng thẳng</em></strong>. Có thời gian nghỉ ngơi trước khi vào đại học giúp người trẻ bắt đầu bậc học cao hơn với nhiều năng lượng và động lực hơn. Một khía cạnh tích cực khác là <strong><em>dành một năm bên ngoài lớp học giúp người trẻ trở nên tự lập và trưởng thành hơn</em></strong>. Khi đi làm, du lịch hoặc tham gia tình nguyện, các bạn học được cách quản lý tiền bạc, sắp xếp thời gian và tự giải quyết vấn đề. Một điểm tốt nữa là <strong><em>gap year cho học sinh thời gian suy nghĩ kỹ để chọn đúng ngành học và nghề nghiệp tương lai</em></strong>. Nhờ trải nghiệm công việc thực tế trước, nhiều bạn trẻ tránh được việc chọn sai ngành và bỏ học giữa chừng sau này.\n\n<strong>Mặt khác, cũng tồn tại một số bất lợi.</strong> Một bất lợi có thể xảy ra là <strong><em>nghỉ học một năm có thể khiến nhiều học sinh mất thói quen học tập và gặp khó khăn khi quay lại trường</em></strong>. Sau một thời gian dài xa bài tập và thi cử, một số bạn quên kiến thức cơ bản và thấy các lớp học đại học khó theo kịp hơn. Một khía cạnh tiêu cực khác là <strong><em>một năm gap year để đi du lịch hoặc tham gia các chương trình nước ngoài có thể rất tốn kém</em></strong>. Không phải gia đình nào cũng đủ khả năng chi trả tiền vé máy bay, chỗ ở và chi phí sinh hoạt trong suốt một năm. Một vấn đề nữa là <strong><em>nếu không có kế hoạch rõ ràng, học sinh rất dễ lãng phí cả một năm mà không đạt được điều gì hữu ích</em></strong>. Một số bạn trẻ chỉ ở nhà chơi game hoặc lướt mạng xã hội, trở nên lười biếng và thiếu động lực.\n\nTóm lại, <strong>việc nghỉ một năm (gap year)</strong> có cả lợi ích và bất lợi. Những điểm này cho thấy nó có những tác động khác nhau đến cuộc sống của con người. Vì vậy, điều quan trọng là phải cân nhắc cả hai mặt trước khi đưa ra quyết định.",
-          "sample_b2": "In recent years, an increasing proportion of high school graduates have chosen to <strong>defer university enrollment</strong> for a year to travel, work, or volunteer before pursuing higher education or full-time employment. While a purposeful gap year can bring clear personal and academic benefits, it also poses notable academic, financial, and psychological drawbacks.\n\nOn the positive side, taking a <strong>well-structured gap year</strong> offers substantial advantages. One major benefit is that, it helps exhausted students <strong>prevent academic exhaustion</strong> after years of intense exams, and this enables them to begin university with <strong>renewed focus and enthusiasm</strong>. Second, real-world experiences outside classrooms develop confidence, <strong>vital life skills</strong>, and <strong>space for self-discovery</strong>. By testing career paths through internships or employment, young adults can <strong>clarify long-term goals</strong> and significantly <strong>lower university drop-out rates</strong>. Furthermore, working during this year enables graduates to <strong>accumulate useful savings</strong> to ease rising tuition costs while building practical achievements that make them <strong>well-rounded candidates</strong>.\n\nConversely, taking a year off carries serious risks that must not be overlooked. The most pressing concern is <strong>losing academic momentum</strong>: after twelve months away from formal essays and exams, students may struggle to <strong>readjust to formal study</strong> and handle a <strong>rigorous university workload</strong>. Additionally, overseas travel or organized programs often demand <strong>substantial upfront funding</strong> that can drain tuition savings, whereas lacking clear objectives can turn the break into an <strong>unproductive period</strong> of aimless routines. Finally, graduating a year later can slightly <strong>delay career progression</strong> and trigger temporary <strong>social disconnect</strong> as peers move ahead on campus.\n\nIn conclusion, taking a gap year can either enrich a student's maturity, direction, and finances or disrupt study habits and waste valuable time. Ultimately, its success depends entirely on clear goal-setting, financial planning, and strong personal discipline.",
-          "translation_b2": "Trong những năm gần đây, tỷ lệ ngày càng tăng học sinh tốt nghiệp THPT chọn <strong>trì hoãn nhập học đại học</strong> một năm để du lịch, làm việc hoặc tình nguyện trước khi học lên cao hay đi làm toàn thời gian. Dù một năm gap year có mục đích có thể mang lại lợi ích vượt trội về phát triển cá nhân và học tập, nó cũng đặt ra những hạn chế đáng kể về học thuật, tài chính và tâm lý.\n\nỞ khía cạnh tích cực, một <strong>năm gap year có kế hoạch bài bản</strong> mang lại nhiều thuận lợi lớn. Trước hết, nó giúp học sinh mệt mỏi <strong>phòng tránh kiệt sức học đường</strong> sau nhiều năm thi cử căng thẳng, để bước vào đại học với <strong>sự tập trung và hào hứng mới mẻ</strong>. Thứ hai, trải nghiệm thực tế ngoài lớp học rèn luyện bản lĩnh, <strong>kỹ năng sống thiết yếu</strong> và tạo <strong>không gian khám phá bản thân</strong>. Bằng cách thử sức nghề nghiệp qua thực tập hay công việc, người trẻ có thể <strong>làm rõ mục tiêu dài hạn</strong> và <strong>giảm đáng kể tỷ lệ bỏ học đại học</strong>. Hơn nữa, đi làm trong năm này giúp người tốt nghiệp <strong>tích lũy khoản tiết kiệm hữu ích</strong> để giảm nhẹ học phí, đồng thời tạo thành tựu thực tiễn biến họ thành những <strong>ứng viên phát triển toàn diện</strong>.\n\nNgược lại, nghỉ một năm tiềm ẩn những rủi ro nghiêm trọng không thể bỏ qua. Mối lo cấp bách nhất là <strong>đánh mất đà học tập</strong>: sau mười hai tháng xa rời bài luận và thi cử, sinh viên có thể chật vật để <strong>thích nghi lại với việc học chính quy</strong> và đáp ứng <strong>khối lượng học đại học khắt khe</strong>. Thêm vào đó, du lịch nước ngoài hay chương trình trải nghiệm thường đòi hỏi <strong>nguồn vốn ban đầu đáng kể</strong> có thể làm cạn quỹ học phí, còn việc thiếu mục tiêu rõ ràng dễ biến kỳ nghỉ thành một <strong>giai đoạn kém hiệu quả</strong> với thói quen vô định. Cuối cùng, tốt nghiệp muộn một năm có thể hơi <strong>làm chậm tiến trình thăng tiến sự nghiệp</strong> và gây <strong>sự tách biệt xã hội</strong> tạm thời khi bạn bè bước vào đời sống đại học trước.\n\nTóm lại, nghỉ một năm có thể vừa bồi đắp sự trưởng thành, định hướng và tài chính, vừa có thể làm gián đoạn thói quen học tập và lãng phí thời gian. Sau cùng, thành công của nó phụ thuộc hoàn toàn vào việc đặt mục tiêu rõ ràng, lập kế hoạch tài chính và tính kỷ luật cá nhân vững vàng.",
+          "sample_b2": "In recent years, <strong>taking a gap year after high school</strong> has become increasingly common in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\n<strong>On the one hand, taking a gap year offers several clear advantages for young people.</strong> One major benefit is that <strong><em>a well-planned break helps exhausted graduates recover from exam stress and gain real-world maturity</em></strong>. After years of intense academic pressure, resting or travelling helps students begin university with renewed focus and energy. Taking part in part-time work or volunteering also builds independence, money-management skills, and greater confidence. Another positive aspect is that <strong><em>exploring practical work helps students clarify their future career direction</em></strong>. By testing real industries through internships or temporary jobs, young adults discover their genuine interests and avoid choosing the wrong university major.\n\n<strong>On the other hand, there are some disadvantages that should be considered.</strong> One possible drawback is that <strong><em>a long break away from formal classrooms can disrupt study habits and academic progress</em></strong>. After twelve months without regular essays or exams, some students forget core knowledge and struggle to adjust to heavy university workloads. Another negative aspect is that <strong><em>taking a gap year can be costly and easily wasted without a clear plan</em></strong>. Overseas travel or organised programmes require substantial savings, while graduates without clear goals may spend months on unproductive routines and delay their entry into the workforce.\n\nIn conclusion, <strong>taking a gap year</strong> has both positive and negative aspects that should not be overlooked. While it offers valuable maturity and career clarity, academic disruption and financial costs remain real risks. Therefore, a balanced consideration and a clear personal plan are essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc dành một năm nghỉ (gap year) sau khi tốt nghiệp trung học phổ thông</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\n<strong>Một mặt, dành một năm nghỉ mang lại nhiều ưu điểm rõ rệt cho người trẻ.</strong> Một lợi ích lớn là <strong><em>một quãng nghỉ có kế hoạch giúp học sinh kiệt sức phục hồi sau áp lực thi cử và trưởng thành hơn qua trải nghiệm thực tế</em></strong>. Sau nhiều năm học tập căng thẳng, nghỉ ngơi hoặc du lịch giúp các em bước vào đại học với sự tập trung và năng lượng mới. Tham gia công việc bán thời gian hoặc tình nguyện cũng rèn luyện tính tự lập, kỹ năng quản lý tài chính và sự tự tin. Một khía cạnh tích cực khác là <strong><em>trải nghiệm công việc thực tế giúp học sinh xác định rõ định hướng nghề nghiệp tương lai</em></strong>. Nhờ thử sức ở các ngành nghề qua thực tập hoặc việc làm tạm thời, người trẻ khám phá đam mê thực sự và tránh chọn sai ngành đại học.\n\n<strong>Mặt khác, có một số bất lợi cần được cân nhắc.</strong> Một nhược điểm có thể xảy ra là <strong><em>một quãng nghỉ dài rời xa lớp học có thể làm gián đoạn thói quen học tập và tiến độ học tập</em></strong>. Sau mười hai tháng không viết bài luận hay thi cử thường xuyên, một số bạn quên kiến thức nền và chật vật thích nghi với khối lượng học đại học nặng. Một khía cạnh tiêu cực khác là <strong><em>một năm nghỉ có thể tốn kém và dễ bị lãng phí nếu thiếu kế hoạch rõ ràng</em></strong>. Du lịch nước ngoài hoặc chương trình có tổ chức đòi hỏi khoản tiết kiệm lớn, trong khi người tốt nghiệp thiếu mục tiêu cụ thể dễ tốn nhiều tháng vào sinh hoạt vô bổ và trì hoãn việc gia nhập thị trường lao động.\n\nTóm lại, <strong>việc dành một năm nghỉ</strong> có cả mặt tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại sự trưởng thành và định hướng nghề nghiệp rõ ràng, gián đoạn học tập và chi phí tài chính vẫn là rủi ro thực tế. Vì vậy, việc cân nhắc hài hòa cùng một kế hoạch cá nhân rõ ràng là điều thiết yếu.",
           "vocab_step": {
             "theme": "Nghỉ một năm (Gap year) sau THPT (Taking a Gap Year)",
             "overview": "Hệ thống tổng hợp đầy đủ 36 từ đơn và 64 cụm từ liên kết (Collocations) phân cấp rõ chuẩn B1 (50 mục) và B2 (68 mục), bao quát trọn vẹn 5 Lợi ích và 5 Bất lợi của việc nghỉ một năm trước đại học.",
