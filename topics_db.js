@@ -118982,9 +118982,1080 @@ const ESSAY_DATA = [
         "id": 55,
         "title_en": "Technology on communication",
         "title_vi": "Công nghệ đối với giao tiếp",
+        "has_full_details": true,
         "context": "Technology has transformed the way people communicate in modern society. Through smartphones, messaging applications, social media platforms, and video conferencing tools, individuals can stay connected with others regardless of distance. While many people believe that technology has improved communication and strengthened social connections, others argue that it has also created several challenges for interpersonal relationships.",
+        "context_vi": "Công nghệ đã thay đổi cách con người giao tiếp trong xã hội hiện đại. Thông qua điện thoại thông minh, ứng dụng nhắn tin, mạng xã hội và công cụ họp trực tuyến, mỗi cá nhân có thể giữ kết nối với người khác bất kể khoảng cách. Trong khi nhiều người tin rằng công nghệ đã cải thiện giao tiếp và tăng cường kết nối xã hội, những người khác cho rằng nó cũng tạo ra nhiều thách thức đối với các mối quan hệ giữa người với người.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of technology on communication. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của công nghệ đối với giao tiếp. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "staying in touch with distant family members and friends via messaging and video calls",
+            "vi": "giữ liên lạc với gia đình và bạn bè ở xa thông qua tin nhắn và cuộc gọi video"
+          },
+          {
+            "en": "faster information exchange and smoother online collaboration at work and school",
+            "vi": "việc trao đổi thông tin nhanh hơn và phối hợp trực tuyến suôn sẻ hơn trong công việc, học tập"
+          },
+          {
+            "en": "building new social connections and accessing diverse opinions in online communities",
+            "vi": "xây dựng kết nối xã hội mới và tiếp cận các quan điểm đa dạng trong cộng đồng trực tuyến"
+          },
+          {
+            "en": "overdependence on digital tools and declining face-to-face communication",
+            "vi": "sự phụ thuộc quá mức vào công cụ số và sự suy giảm giao tiếp trực tiếp"
+          },
+          {
+            "en": "misunderstandings from missing facial expressions, tone of voice, and body language",
+            "vi": "những hiểu lầm do thiếu nét mặt, giọng điệu và ngôn ngữ cơ thể"
+          },
+          {
+            "en": "weaker interpersonal skills and constant phone interruptions during direct conversations",
+            "vi": "kỹ năng giao tiếp trực tiếp suy giảm và sự gián đoạn liên tục từ điện thoại trong khi trò chuyện"
+          },
+          {
+            "en": "privacy violations and hurtful comments leading to personal conflicts online",
+            "vi": "vi phạm quyền riêng tư và những bình luận gây tổn thương dẫn đến xung đột cá nhân trên mạng"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: DUY TRÌ CÁC MỐI QUAN HỆ Ở XA (MAINTAINING LONG-DISTANCE RELATIONSHIPS)",
+                "point_en": "Technology helps people stay in touch with family and friends even when they live far away from each other.",
+                "point_vi": "Công nghệ giúp mọi người duy trì liên lạc với gia đình và bạn bè dù họ sống ở những nơi xa nhau.",
+                "point_collocations": [
+                  {
+                    "en": "stay in touch with",
+                    "vi": "giữ liên lạc với"
+                  }
+                ],
+                "evidence_en": "They can send messages or make video calls regularly without meeting in person.",
+                "evidence_vi": "Họ có thể gửi tin nhắn hoặc gọi điện video thường xuyên mà không cần gặp mặt trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "messaging applications",
+                      "vi": "các ứng dụng nhắn tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: GIAO TIẾP NHANH CHÓNG VÀ THUẬN TIỆN HƠN (FASTER AND MORE CONVENIENT COMMUNICATION)",
+                "point_en": "Technology allows people to exchange information more quickly and conveniently.",
+                "point_vi": "Công nghệ giúp mọi người trao đổi thông tin nhanh chóng và thuận tiện hơn.",
+                "point_collocations": [
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin"
+                  }
+                ],
+                "evidence_en": "They can send messages or share information immediately instead of meeting in person or sending letters.",
+                "evidence_vi": "Họ có thể gửi tin nhắn hoặc chia sẻ thông tin ngay lập tức thay vì phải gặp trực tiếp hoặc gửi thư.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "within seconds",
+                      "vi": "trong vài giây"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: XÂY DỰNG CÁC MỐI QUAN HỆ XÃ HỘI MỚI (BUILDING NEW SOCIAL CONNECTIONS)",
+                "point_en": "Technology helps people make new friends with similar interests.",
+                "point_vi": "Công nghệ giúp mọi người kết bạn mới với những người có cùng sở thích.",
+                "point_collocations": [
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến"
+                  }
+                ],
+                "evidence_en": "They can join online groups and talk with other members with similar hobbies.",
+                "evidence_vi": "Họ có thể tham gia các nhóm trực tuyến và trò chuyện với các thành viên khác có chung sở thích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online communities",
+                      "vi": "các cộng đồng trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: HỖ TRỢ CÔNG VIỆC VÀ HỌC TẬP (SUPPORTING WORK AND STUDY)",
+                "point_en": "Technology helps people communicate and cooperate more effectively at work and in their studies.",
+                "point_vi": "Công nghệ giúp mọi người giao tiếp và hợp tác hiệu quả hơn trong công việc và học tập.",
+                "point_collocations": [
+                  {
+                    "en": "online meetings",
+                    "vi": "các cuộc họp trực tuyến"
+                  }
+                ],
+                "evidence_en": "They can attend online meetings, take part in group discussions, and share documents without being in the same place.",
+                "evidence_vi": "Họ có thể tham gia các cuộc họp trực tuyến, thảo luận nhóm và chia sẻ tài liệu mà không cần có mặt cùng một địa điểm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "group discussions",
+                      "vi": "các buổi thảo luận nhóm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TIẾP CẬN NHIỀU THÔNG TIN VÀ QUAN ĐIỂM ĐA DẠNG (ACCESS TO DIVERSE OPINIONS)",
+                "point_en": "Technology allows people to access different types of information and opinions.",
+                "point_vi": "Công nghệ giúp mọi người tiếp cận nhiều thông tin và quan điểm khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "diverse opinions",
+                    "vi": "các quan điểm đa dạng"
+                  }
+                ],
+                "evidence_en": "They can read news, join online discussions, and learn about the opinions of people from different cultures.",
+                "evidence_vi": "Họ có thể đọc tin tức, tham gia thảo luận trực tuyến và tìm hiểu quan điểm của những người đến từ các nền văn hóa khác nhau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural backgrounds",
+                      "vi": "nền tảng văn hóa"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: GIẢM GIAO TIẾP TRỰC TIẾP (REDUCED FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Depending too much on technology can reduce face-to-face communication among people.",
+                "point_vi": "Việc phụ thuộc quá nhiều vào công nghệ có thể làm giảm giao tiếp trực tiếp giữa mọi người.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "They may spend more time texting or using social media instead of talking directly with family and friends.",
+                "evidence_vi": "Họ có thể dành nhiều thời gian nhắn tin hoặc sử dụng mạng xã hội thay vì trò chuyện trực tiếp với gia đình và bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "share feelings in person",
+                      "vi": "chia sẻ cảm xúc trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: HIỂU LẦM DO THIẾU GIAO TIẾP PHI NGÔN NGỮ (MISUNDERSTANDINGS)",
+                "point_en": "Online communication can cause misunderstandings because users cannot see each other's facial expressions or body language.",
+                "point_vi": "Giao tiếp trực tuyến có thể gây ra hiểu lầm vì người dùng không thể nhìn thấy nét mặt hoặc ngôn ngữ cơ thể của nhau.",
+                "point_collocations": [
+                  {
+                    "en": "facial expressions",
+                    "vi": "nét mặt"
+                  },
+                  {
+                    "en": "body language",
+                    "vi": "ngôn ngữ cơ thể"
+                  }
+                ],
+                "evidence_en": "A short message may fail to show the sender's real feelings or intentions clearly.",
+                "evidence_vi": "Một tin nhắn ngắn có thể không thể hiện rõ cảm xúc hoặc ý định thực sự của người gửi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tone of voice",
+                      "vi": "giọng điệu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: KỸ NĂNG GIAO TIẾP TRỰC TIẾP SUY GIẢM (WEAKER INTERPERSONAL SKILLS)",
+                "point_en": "Using technology too much can give people fewer opportunities to practise face-to-face communication skills.",
+                "point_vi": "Sử dụng công nghệ quá nhiều có thể khiến mọi người có ít cơ hội thực hành kỹ năng giao tiếp trực tiếp.",
+                "point_collocations": [
+                  {
+                    "en": "interpersonal skills",
+                    "vi": "kỹ năng giao tiếp giữa người với người"
+                  }
+                ],
+                "evidence_en": "They may find it difficult to start conversations or express their opinions in face-to-face situations.",
+                "evidence_vi": "Họ có thể gặp khó khăn khi bắt đầu cuộc trò chuyện hoặc bày tỏ ý kiến trong các tình huống giao tiếp trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "active listening",
+                      "vi": "lắng nghe chủ động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: SỰ XAO NHÃNG VÀ GIÁN ĐOẠN (DISTRACTION AND INTERRUPTIONS)",
+                "point_en": "Smartphones and online applications can distract people during conversations.",
+                "point_vi": "Điện thoại thông minh và các ứng dụng trực tuyến có thể làm mọi người mất tập trung khi trò chuyện.",
+                "point_collocations": [
+                  {
+                    "en": "the flow of conversations",
+                    "vi": "sự liền mạch của cuộc trò chuyện"
+                  }
+                ],
+                "evidence_en": "They may constantly check messages or notifications instead of listening carefully to the people around them.",
+                "evidence_vi": "Họ có thể liên tục kiểm tra tin nhắn hoặc thông báo thay vì lắng nghe cẩn thận những người xung quanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel disrespected",
+                      "vi": "cảm thấy không được tôn trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: VẤN ĐỀ QUYỀN RIÊNG TƯ VÀ XUNG ĐỘT TRỰC TUYẾN (PRIVACY AND CONFLICTS)",
+                "point_en": "Communicating through online platforms can create privacy problems and conflicts among users.",
+                "point_vi": "Giao tiếp qua các nền tảng trực tuyến có thể gây ra những vấn đề về quyền riêng tư và xung đột giữa người dùng.",
+                "point_collocations": [
+                  {
+                    "en": "privacy violations",
+                    "vi": "sự vi phạm quyền riêng tư"
+                  }
+                ],
+                "evidence_en": "Some people may share private information or post hurtful comments online.",
+                "evidence_vi": "Một số người có thể chia sẻ thông tin riêng tư hoặc đăng những bình luận gây tổn thương trên mạng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hurt someone's feelings",
+                      "vi": "làm tổn thương cảm xúc của ai"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: DUY TRÌ CÁC MỐI QUAN HỆ Ở XA (MAINTAINING LONG-DISTANCE RELATIONSHIPS)",
+                "point_en": "Technology enables people to maintain personal relationships regardless of geographical distance.",
+                "point_vi": "Công nghệ giúp mọi người duy trì các mối quan hệ cá nhân bất kể khoảng cách địa lý.",
+                "point_collocations": [
+                  {
+                    "en": "geographical distance",
+                    "vi": "khoảng cách địa lý"
+                  }
+                ],
+                "evidence_en": "Messaging and video-calling applications allow people to regularly share updates about their lives with distant family and friends.\nAs a result, they can maintain emotional connections and feel closer even when they cannot meet frequently.",
+                "evidence_vi": "Các ứng dụng nhắn tin và gọi video cho phép mọi người thường xuyên cập nhật cuộc sống với gia đình và bạn bè ở xa.\nNhờ đó, họ có thể duy trì sự gắn kết tình cảm và cảm thấy gần gũi hơn dù không thể gặp nhau thường xuyên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "messaging applications",
+                      "vi": "các ứng dụng nhắn tin"
+                    },
+                    {
+                      "en": "share updates",
+                      "vi": "chia sẻ thông tin mới"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain emotional connections",
+                      "vi": "duy trì sự gắn kết tình cảm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: GIAO TIẾP NHANH CHÓNG VÀ THUẬN TIỆN HƠN (FASTER AND MORE CONVENIENT COMMUNICATION)",
+                "point_en": "Technology reduces the time needed to exchange information and improves communication in daily life.",
+                "point_vi": "Công nghệ giúp rút ngắn thời gian trao đổi thông tin và nâng cao hiệu quả giao tiếp trong cuộc sống hằng ngày.",
+                "point_collocations": [
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin"
+                  }
+                ],
+                "evidence_en": "People can send messages, pictures, and documents within seconds through smartphones.\nThis helps them deal with work more quickly and save time when they exchange necessary information.",
+                "evidence_vi": "Mọi người có thể gửi tin nhắn, hình ảnh và tài liệu chỉ trong vài giây qua điện thoại thông minh.\nĐiều này giúp họ giải quyết công việc nhanh hơn và tiết kiệm thời gian khi trao đổi thông tin cần thiết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "within seconds",
+                      "vi": "trong vài giây"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exchange information",
+                      "vi": "trao đổi thông tin"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: XÂY DỰNG CÁC MỐI QUAN HỆ XÃ HỘI MỚI (BUILDING NEW SOCIAL CONNECTIONS)",
+                "point_en": "Online platforms expand opportunities for people to build new social relationships.",
+                "point_vi": "Các nền tảng trực tuyến mở rộng cơ hội xây dựng những mối quan hệ xã hội mới.",
+                "point_collocations": [
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến"
+                  }
+                ],
+                "evidence_en": "People can join online communities to meet others with similar interests, views, or goals.\nThis is particularly useful for residents in remote areas or people with difficulty making friends in real life.",
+                "evidence_vi": "Mọi người có thể tham gia các cộng đồng trực tuyến để gặp gỡ người có cùng sở thích, quan điểm hoặc mục tiêu.\nĐiều này đặc biệt hữu ích với cư dân vùng xa hoặc những người gặp khó khăn khi kết bạn ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online communities",
+                      "vi": "các cộng đồng trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stay in touch with",
+                      "vi": "giữ liên lạc với"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: HỖ TRỢ CÔNG VIỆC VÀ HỌC TẬP (SUPPORTING WORK AND STUDY)",
+                "point_en": "Online communication tools improve cooperation among workers and students in different locations.",
+                "point_vi": "Các công cụ giao tiếp trực tuyến cải thiện sự phối hợp giữa nhân viên và học sinh, sinh viên ở những địa điểm khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "digital communication tools",
+                    "vi": "các công cụ giao tiếp kỹ thuật số"
+                  }
+                ],
+                "evidence_en": "Online meeting platforms allow employees and students to exchange ideas, discuss problems, and work together to complete tasks.\nAs a result, teams can maintain their work progress and complete tasks without meeting in person.",
+                "evidence_vi": "Các nền tảng họp trực tuyến cho phép nhân viên và sinh viên trao đổi ý tưởng, thảo luận vấn đề và phối hợp hoàn thành nhiệm vụ.\nNhờ đó, các nhóm có thể duy trì tiến độ công việc và hoàn thành nhiệm vụ mà không cần gặp mặt trực tiếp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online meetings",
+                      "vi": "các cuộc họp trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain work progress",
+                      "vi": "duy trì tiến độ công việc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TIẾP CẬN NHIỀU THÔNG TIN VÀ QUAN ĐIỂM ĐA DẠNG (ACCESS TO DIVERSE OPINIONS)",
+                "point_en": "Technology creates more opportunities to exchange knowledge and access diverse opinions from around the world.",
+                "point_vi": "Công nghệ mở rộng cơ hội trao đổi kiến thức và tiếp cận những quan điểm đa dạng từ khắp nơi trên thế giới.",
+                "point_collocations": [
+                  {
+                    "en": "diverse opinions",
+                    "vi": "các quan điểm đa dạng"
+                  }
+                ],
+                "evidence_en": "Online platforms allow users to take part in discussions on various topics with people from different cultural backgrounds.\nExposure to different opinions can help them understand social issues better and respect differences.",
+                "evidence_vi": "Các nền tảng trực tuyến cho phép người dùng tham gia thảo luận nhiều chủ đề với người có nền tảng văn hóa khác nhau.\nViệc tiếp xúc với nhiều quan điểm giúp họ hiểu rõ hơn các vấn đề xã hội và tôn trọng sự khác biệt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cultural backgrounds",
+                      "vi": "nền tảng văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "diverse opinions",
+                      "vi": "các quan điểm đa dạng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: GIẢM GIAO TIẾP TRỰC TIẾP (REDUCED FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Overdependence on digital communication tools can reduce face-to-face interaction in personal relationships.",
+                "point_vi": "Việc quá phụ thuộc vào các công cụ giao tiếp kỹ thuật số có thể làm suy giảm tương tác trực tiếp trong các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "digital communication tools",
+                    "vi": "các công cụ giao tiếp kỹ thuật số"
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "People may prefer texting and online conversations even when they are in the same place.\nThis reduces opportunities to share feelings in person and may make relationships less close.",
+                "evidence_vi": "Mọi người có thể ưu tiên nhắn tin và trò chuyện trực tuyến ngay cả khi đang ở cùng một địa điểm.\nĐiều này làm giảm cơ hội chia sẻ cảm xúc trực tiếp và có thể khiến các mối quan hệ kém gắn bó hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "share feelings in person",
+                      "vi": "chia sẻ cảm xúc trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: HIỂU LẦM DO THIẾU GIAO TIẾP PHI NGÔN NGỮ (MISUNDERSTANDINGS)",
+                "point_en": "The lack of non-verbal communication cues can make online conversations more likely to lead to misunderstandings.",
+                "point_vi": "Việc thiếu các tín hiệu giao tiếp phi ngôn ngữ có thể khiến trò chuyện trực tuyến dễ xảy ra hiểu lầm hơn.",
+                "point_collocations": [
+                  {
+                    "en": "non-verbal communication cues",
+                    "vi": "các tín hiệu giao tiếp phi ngôn ngữ"
+                  }
+                ],
+                "evidence_en": "Receivers cannot fully observe the sender's facial expressions, tone of voice, or body language to understand the message accurately.\nAs a result, jokes or comments may be seen as disrespectful and lead to unnecessary arguments.",
+                "evidence_vi": "Người nhận không thể quan sát đầy đủ nét mặt, giọng điệu hoặc ngôn ngữ cơ thể của người gửi để hiểu chính xác thông điệp.\nVì vậy, những câu nói đùa hoặc bình luận có thể bị xem là thiếu tôn trọng và dẫn đến tranh cãi không cần thiết.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "facial expressions",
+                      "vi": "nét mặt"
+                    },
+                    {
+                      "en": "tone of voice",
+                      "vi": "giọng điệu"
+                    },
+                    {
+                      "en": "body language",
+                      "vi": "ngôn ngữ cơ thể"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel disrespected",
+                      "vi": "cảm thấy không được tôn trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: KỸ NĂNG GIAO TIẾP TRỰC TIẾP SUY GIẢM (WEAKER INTERPERSONAL SKILLS)",
+                "point_en": "Frequent communication through screens can limit the development of interpersonal communication skills.",
+                "point_vi": "Việc thường xuyên giao tiếp qua màn hình có thể hạn chế sự phát triển các kỹ năng giao tiếp giữa người với người.",
+                "point_collocations": [
+                  {
+                    "en": "interpersonal skills",
+                    "vi": "kỹ năng giao tiếp giữa người với người"
+                  }
+                ],
+                "evidence_en": "Users have fewer opportunities to practise maintaining conversations, listening actively, and responding appropriately in real-life situations.\nThis may make them less confident in face-to-face communication, especially in academic and professional situations.",
+                "evidence_vi": "Người dùng có ít cơ hội rèn luyện cách duy trì cuộc trò chuyện, lắng nghe chủ động và phản hồi phù hợp ngoài đời thực.\nĐiều này khiến họ thiếu tự tin khi giao tiếp trực tiếp, đặc biệt trong môi trường học thuật và công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "active listening",
+                      "vi": "lắng nghe chủ động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: SỰ XAO NHÃNG VÀ GIÁN ĐOẠN (DISTRACTION AND INTERRUPTIONS)",
+                "point_en": "Constant notifications from electronic devices can interrupt face-to-face conversations.",
+                "point_vi": "Việc liên tục nhận thông báo từ các thiết bị điện tử có thể làm gián đoạn những cuộc trò chuyện trực tiếp.",
+                "point_collocations": [
+                  {
+                    "en": "the flow of conversations",
+                    "vi": "sự liền mạch của cuộc trò chuyện"
+                  }
+                ],
+                "evidence_en": "People may frequently look at their phones to check messages, emails, or social media notifications.\nThis behaviour interrupts the flow of conversations and may make the other person feel disrespected.",
+                "evidence_vi": "Mọi người có thể thường xuyên nhìn điện thoại để kiểm tra tin nhắn, email hoặc thông báo mạng xã hội.\nHành vi này làm gián đoạn mạch trò chuyện và có thể khiến người đối diện cảm thấy không được tôn trọng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "the flow of conversations",
+                      "vi": "sự liền mạch của cuộc trò chuyện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel disrespected",
+                      "vi": "cảm thấy không được tôn trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: VẤN ĐỀ QUYỀN RIÊNG TƯ VÀ XUNG ĐỘT TRỰC TUYẾN (PRIVACY AND CONFLICTS)",
+                "point_en": "Careless use of online communication platforms can increase the risk of privacy violations and personal conflicts.",
+                "point_vi": "Việc sử dụng thiếu thận trọng các nền tảng giao tiếp trực tuyến có thể làm tăng nguy cơ vi phạm quyền riêng tư và xung đột cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "privacy violations",
+                    "vi": "sự vi phạm quyền riêng tư"
+                  }
+                ],
+                "evidence_en": "Private information or pictures posted online may be saved or spread by others without permission.\nIn addition, negative comments and thoughtless words can hurt people's feelings and damage relationships.",
+                "evidence_vi": "Thông tin hoặc hình ảnh riêng tư đăng tải trên mạng có thể bị người khác lưu lại hoặc phát tán mà không có sự cho phép.\nNgoài ra, bình luận tiêu cực và lời nói thiếu suy nghĩ có thể làm tổn thương tình cảm và rạn nứt các mối quan hệ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "privacy violations",
+                      "vi": "sự vi phạm quyền riêng tư"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "hurt someone's feelings",
+                      "vi": "làm tổn thương cảm xúc của ai"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "stay in touch with",
+              "vi": "giữ liên lạc với",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "geographical distance",
+              "vi": "khoảng cách địa lý",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "messaging applications",
+              "vi": "các ứng dụng nhắn tin",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "share updates",
+              "vi": "chia sẻ thông tin mới",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "maintain emotional connections",
+              "vi": "duy trì sự gắn kết tình cảm",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "exchange information",
+              "vi": "trao đổi thông tin",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "within seconds",
+              "vi": "trong vài giây",
+              "type": "Prep Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online communities",
+              "vi": "các cộng đồng trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online meetings",
+              "vi": "các cuộc họp trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "group discussions",
+              "vi": "các buổi thảo luận nhóm",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "digital communication tools",
+              "vi": "các công cụ giao tiếp kỹ thuật số",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "share feelings in person",
+              "vi": "chia sẻ cảm xúc trực tiếp",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "non-verbal communication cues",
+              "vi": "các tín hiệu giao tiếp phi ngôn ngữ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "facial expressions",
+              "vi": "nét mặt, biểu cảm khuôn mặt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "body language",
+              "vi": "ngôn ngữ cơ thể",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "tone of voice",
+              "vi": "giọng điệu",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "interpersonal skills",
+              "vi": "kỹ năng giao tiếp giữa người với người",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "active listening",
+              "vi": "lắng nghe chủ động",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "the flow of conversations",
+              "vi": "sự liền mạch của cuộc trò chuyện",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Công nghệ đối với giao tiếp – Ưu điểm & Nhược điểm (Technology on Communication)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 ưu điểm và 5 nhược điểm của công nghệ đối với giao tiếp hiện đại.",
+            "single_words": [
+              {
+                "word": "immediately",
+                "pos": "adv",
+                "ipa": "/ɪˈmiː.di.ət.li/",
+                "level": "B1, B2",
+                "vi": "ngay lập tức",
+                "word_family": "immediate (adj)",
+                "example_en": "Messaging apps let managers send urgent updates to their teams immediately.",
+                "example_vi": "Ứng dụng nhắn tin cho phép quản lý gửi thông báo khẩn cấp cho nhóm ngay lập tức."
+              },
+              {
+                "word": "cooperate",
+                "pos": "v",
+                "ipa": "/kəʊˈɒp.ə.reɪt/",
+                "level": "B1, B2",
+                "vi": "hợp tác",
+                "word_family": "cooperation (n), cooperative (adj)",
+                "example_en": "Video meetings help coworkers in different cities cooperate smoothly on shared projects.",
+                "example_vi": "Họp trực tuyến giúp đồng nghiệp ở các thành phố khác nhau hợp tác suôn sẻ trong các dự án chung."
+              },
+              {
+                "word": "progress",
+                "pos": "n",
+                "ipa": "/ˈprəʊ.ɡres/",
+                "level": "B1, B2",
+                "vi": "tiến độ, sự tiến bộ",
+                "word_family": "progress (v)",
+                "example_en": "Shared online folders allow group members to check project progress every day.",
+                "example_vi": "Thư mục trực tuyến dùng chung cho phép các thành viên nhóm kiểm tra tiến độ dự án mỗi ngày."
+              },
+              {
+                "word": "diverse",
+                "pos": "adj",
+                "ipa": "/daɪˈvɜːs/",
+                "level": "B1, B2",
+                "vi": "đa dạng",
+                "word_family": "diversity (n)",
+                "example_en": "International forums expose students to diverse viewpoints from many countries.",
+                "example_vi": "Các diễn đàn quốc tế giúp sinh viên tiếp xúc với những quan điểm đa dạng từ nhiều quốc gia."
+              },
+              {
+                "word": "texting",
+                "pos": "n",
+                "ipa": "/ˈtek.stɪŋ/",
+                "level": "B1, B2",
+                "vi": "việc nhắn tin",
+                "word_family": "text (v, n)",
+                "example_en": "Many teenagers prefer texting friends rather than making a phone call.",
+                "example_vi": "Nhiều thanh thiếu niên thích nhắn tin cho bạn bè hơn là gọi điện thoại."
+              },
+              {
+                "word": "non-verbal",
+                "pos": "adj",
+                "ipa": "/ˌnɒnˈvɜː.bəl/",
+                "level": "B1, B2",
+                "vi": "phi ngôn ngữ",
+                "word_family": "verbal (adj)",
+                "example_en": "Smiling and nodding are helpful non-verbal signs of agreement during conversations.",
+                "example_vi": "Mỉm cười và gật đầu là những tín hiệu phi ngôn ngữ hữu ích thể hiện sự đồng tình khi trò chuyện."
+              },
+              {
+                "word": "sender",
+                "pos": "n",
+                "ipa": "/ˈsen.dər/",
+                "level": "B1, B2",
+                "vi": "người gửi",
+                "word_family": "send (v)",
+                "example_en": "A brief email may fail to show the sender's polite and friendly attitude.",
+                "example_vi": "Một email ngắn gọn có thể không thể hiện hết thái độ lịch sự và thân thiện của người gửi."
+              },
+              {
+                "word": "receiver",
+                "pos": "n",
+                "ipa": "/rɪˈsiː.vər/",
+                "level": "B1, B2",
+                "vi": "người nhận",
+                "word_family": "receive (v)",
+                "example_en": "Without hearing a voice, the receiver might take a friendly joke too seriously.",
+                "example_vi": "Khi không nghe thấy giọng nói, người nhận có thể hiểu câu đùa thân thiện theo nghĩa quá nghiêm trọng."
+              },
+              {
+                "word": "disrespectful",
+                "pos": "adj",
+                "ipa": "/ˌdɪs.rɪˈspekt.fəl/",
+                "level": "B1, B2",
+                "vi": "thiếu tôn trọng",
+                "word_family": "respect (v, n), respectful (adj)",
+                "example_en": "Checking text messages while a friend is speaking often feels disrespectful.",
+                "example_vi": "Kiểm tra tin nhắn trong khi bạn đang nói thường mang lại cảm giác thiếu tôn trọng."
+              },
+              {
+                "word": "interpersonal",
+                "pos": "adj",
+                "ipa": "/ˌɪn.təˈpɜː.sən.əl/",
+                "level": "B1, B2",
+                "vi": "giữa người với người",
+                "word_family": "person (n), personal (adj)",
+                "example_en": "Strong interpersonal communication skills are essential for success in any job.",
+                "example_vi": "Kỹ năng giao tiếp giữa người với người tốt là điều thiết yếu để thành công trong mọi công việc."
+              },
+              {
+                "word": "distraction",
+                "pos": "n",
+                "ipa": "/dɪˈstræk.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự xao nhãng",
+                "word_family": "distract (v), distracted (adj)",
+                "example_en": "Loud phone alerts are a constant distraction during family dinners.",
+                "example_vi": "Âm báo điện thoại ồn ào là nguồn gây xao nhãng liên tục trong bữa tối gia đình."
+              },
+              {
+                "word": "interruption",
+                "pos": "n",
+                "ipa": "/ˌɪn.təˈrʌp.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự gián đoạn",
+                "word_family": "interrupt (v)",
+                "example_en": "Turning off notifications helps friends enjoy a warm chat without interruption.",
+                "example_vi": "Tắt thông báo giúp bạn bè tận hưởng cuộc trò chuyện ấm áp mà không bị gián đoạn."
+              },
+              {
+                "word": "violation",
+                "pos": "n",
+                "ipa": "/ˌvaɪ.əˈleɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự vi phạm",
+                "word_family": "violate (v)",
+                "example_en": "Posting private chat screenshots without permission is a serious privacy violation.",
+                "example_vi": "Đăng ảnh chụp màn hình tin nhắn riêng tư mà không xin phép là một hành vi vi phạm quyền riêng tư nghiêm trọng."
+              },
+              {
+                "word": "thoughtless",
+                "pos": "adj",
+                "ipa": "/ˈθɔːt.ləs/",
+                "level": "B1, B2",
+                "vi": "thiếu suy nghĩ, vô ý",
+                "word_family": "thoughtful (adj), thought (n)",
+                "example_en": "One thoughtless comment on social media can easily damage a long friendship.",
+                "example_vi": "Một bình luận thiếu suy nghĩ trên mạng xã hội có thể dễ dàng làm rạn nứt tình bạn lâu năm."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "advantages",
+                "name": "Nhóm 1: Ưu điểm của công nghệ đối với giao tiếp (Advantages)",
+                "icon": "fa-solid fa-comments",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "stay in touch with",
+                    "vi": "giữ liên lạc với",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Smartphones make it easy for students abroad to stay in touch with their families.",
+                    "example_vi": "Điện thoại thông minh giúp du học sinh dễ dàng giữ liên lạc với gia đình."
+                  },
+                  {
+                    "en": "geographical distance",
+                    "vi": "khoảng cách địa lý",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Video calls bring close friends together regardless of geographical distance.",
+                    "example_vi": "Các cuộc gọi video kết nối bạn bè thân thiết bất chấp khoảng cách địa lý."
+                  },
+                  {
+                    "en": "messaging applications",
+                    "vi": "các ứng dụng nhắn tin",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Free messaging applications allow users to chat and send photos anytime.",
+                    "example_vi": "Các ứng dụng nhắn tin miễn phí cho phép người dùng trò chuyện và gửi ảnh bất cứ lúc nào."
+                  },
+                  {
+                    "en": "share updates",
+                    "vi": "chia sẻ thông tin mới",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Relatives use family chat groups to share updates about their daily lives.",
+                    "example_vi": "Người thân dùng các nhóm trò chuyện gia đình để chia sẻ thông tin mới về cuộc sống hằng ngày."
+                  },
+                  {
+                    "en": "maintain emotional connections",
+                    "vi": "duy trì sự gắn kết tình cảm",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Regular evening calls help distant family members maintain emotional connections.",
+                    "example_vi": "Những cuộc gọi buổi tối thường xuyên giúp người thân ở xa duy trì sự gắn kết tình cảm."
+                  },
+                  {
+                    "en": "exchange information",
+                    "vi": "trao đổi thông tin",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Digital tools help businesses exchange information with partners much faster.",
+                    "example_vi": "Các công cụ số giúp doanh nghiệp trao đổi thông tin với đối tác nhanh hơn nhiều."
+                  },
+                  {
+                    "en": "within seconds",
+                    "vi": "trong vài giây",
+                    "type": "Prep Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Office workers can send important files to clients around the world within seconds.",
+                    "example_vi": "Nhân viên văn phòng có thể gửi các tệp quan trọng cho khách hàng khắp thế giới chỉ trong vài giây."
+                  },
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Hobby lovers often join online communities to meet people with shared passions.",
+                    "example_vi": "Người yêu thích sở thích cá nhân thường tham gia các cộng đồng trực tuyến để gặp bạn cùng đam mê."
+                  },
+                  {
+                    "en": "online meetings",
+                    "vi": "các cuộc họp trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Online meetings save companies a lot of travel time and transportation costs.",
+                    "example_vi": "Các cuộc họp trực tuyến giúp công ty tiết kiệm rất nhiều thời gian và chi phí đi lại."
+                  },
+                  {
+                    "en": "group discussions",
+                    "vi": "các buổi thảo luận nhóm",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Students use chat platforms to hold group discussions before class presentations.",
+                    "example_vi": "Sinh viên dùng nền tảng trò chuyện để tổ chức thảo luận nhóm trước các bài thuyết trình."
+                  },
+                  {
+                    "en": "maintain work progress",
+                    "vi": "duy trì tiến độ công việc",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Remote collaboration tools allow project teams to maintain work progress smoothly.",
+                    "example_vi": "Công cụ cộng tác từ xa cho phép các nhóm dự án duy trì tiến độ công việc suôn sẻ."
+                  },
+                  {
+                    "en": "diverse opinions",
+                    "vi": "các quan điểm đa dạng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Reading online forums exposes young adults to diverse opinions on global topics.",
+                    "example_vi": "Đọc các diễn đàn trực tuyến giúp người trẻ tiếp cận nhiều quan điểm đa dạng về các chủ đề toàn cầu."
+                  },
+                  {
+                    "en": "cultural backgrounds",
+                    "vi": "nền tảng văn hóa",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Communicating with users from different cultural backgrounds builds mutual respect.",
+                    "example_vi": "Giao tiếp với người dùng có nền tảng văn hóa khác nhau giúp xây dựng sự tôn trọng lẫn nhau."
+                  }
+                ]
+              },
+              {
+                "id": "disadvantages",
+                "name": "Nhóm 2: Nhược điểm của công nghệ đối với giao tiếp (Disadvantages)",
+                "icon": "fa-solid fa-comment-slash",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Heavy smartphone use at home can reduce warm face-to-face communication.",
+                    "example_vi": "Sử dụng điện thoại quá nhiều ở nhà có thể làm giảm giao tiếp trực tiếp ấm áp."
+                  },
+                  {
+                    "en": "digital communication tools",
+                    "vi": "các công cụ giao tiếp kỹ thuật số",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Overreliance on digital communication tools weakens real-world social habits.",
+                    "example_vi": "Phụ thuộc quá mức vào các công cụ giao tiếp kỹ thuật số làm suy yếu thói quen xã hội ngoài đời thực."
+                  },
+                  {
+                    "en": "share feelings in person",
+                    "vi": "chia sẻ cảm xúc trực tiếp",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Close friends still need quiet time together to share feelings in person.",
+                    "example_vi": "Bạn bè thân thiết vẫn cần thời gian yên tĩnh bên nhau để chia sẻ cảm xúc trực tiếp."
+                  },
+                  {
+                    "en": "non-verbal communication cues",
+                    "vi": "các tín hiệu giao tiếp phi ngôn ngữ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Text messages lack non-verbal communication cues such as smiles and gestures.",
+                    "example_vi": "Tin nhắn văn bản thiếu các tín hiệu giao tiếp phi ngôn ngữ như nụ cười và cử chỉ."
+                  },
+                  {
+                    "en": "facial expressions",
+                    "vi": "nét mặt, biểu cảm khuôn mặt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Seeing someone's facial expressions makes it much easier to understand their mood.",
+                    "example_vi": "Nhìn thấy biểu cảm khuôn mặt của ai đó giúp hiểu tâm trạng họ dễ dàng hơn nhiều."
+                  },
+                  {
+                    "en": "body language",
+                    "vi": "ngôn ngữ cơ thể",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "In direct meetings, positive body language helps speakers build trust quickly.",
+                    "example_vi": "Trong các cuộc gặp trực tiếp, ngôn ngữ cơ thể tích cực giúp người nói xây dựng niềm tin nhanh chóng."
+                  },
+                  {
+                    "en": "tone of voice",
+                    "vi": "giọng điệu",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Without hearing a gentle tone of voice, readers may misunderstand honest advice.",
+                    "example_vi": "Nếu không nghe thấy giọng điệu nhẹ nhàng, người đọc có thể hiểu nhầm lời khuyên chân thành."
+                  },
+                  {
+                    "en": "interpersonal skills",
+                    "vi": "kỹ năng giao tiếp giữa người với người",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Teenagers may develop weaker interpersonal skills if they rarely talk face to face.",
+                    "example_vi": "Thanh thiếu niên có thể kém kỹ năng giao tiếp giữa người với người nếu hiếm khi trò chuyện trực tiếp."
+                  },
+                  {
+                    "en": "active listening",
+                    "vi": "lắng nghe chủ động",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Real conversations help students practise eye contact and active listening.",
+                    "example_vi": "Những cuộc trò chuyện thực tế giúp học sinh rèn luyện giao tiếp bằng mắt và lắng nghe chủ động."
+                  },
+                  {
+                    "en": "the flow of conversations",
+                    "vi": "sự liền mạch của cuộc trò chuyện",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Checking phone alerts every minute breaks the flow of conversations at lunch.",
+                    "example_vi": "Kiểm tra thông báo điện thoại từng phút một làm gián đoạn sự liền mạch của cuộc trò chuyện bữa trưa."
+                  },
+                  {
+                    "en": "feel disrespected",
+                    "vi": "cảm thấy không được tôn trọng",
+                    "type": "Verb + Adj",
+                    "level": "B1, B2",
+                    "example_en": "Friends often feel disrespected when someone scrolls on a phone during a chat.",
+                    "example_vi": "Bạn bè thường cảm thấy không được tôn trọng khi ai đó lướt điện thoại lúc đang nói chuyện."
+                  },
+                  {
+                    "en": "privacy violations",
+                    "vi": "sự vi phạm quyền riêng tư",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Forwarding private photos to group chats can lead to serious privacy violations.",
+                    "example_vi": "Chuyển tiếp ảnh riêng tư vào nhóm chat có thể dẫn đến các hành vi vi phạm quyền riêng tư nghiêm trọng."
+                  },
+                  {
+                    "en": "hurt someone's feelings",
+                    "vi": "làm tổn thương cảm xúc của ai",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Rushed and rude replies online can easily hurt someone's feelings.",
+                    "example_vi": "Những câu trả lời vội vàng và thô lỗ trên mạng có thể dễ dàng làm tổn thương cảm xúc của người khác."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>using technology for communication</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, using technology for communication has several advantages. <strong>One major benefit is that</strong> <strong><em>technology helps people stay in touch with family and friends even when they live far away from each other</em></strong>. They can send messages or make video calls regularly without meeting in person. <strong>Another positive aspect is that</strong> <strong><em>technology allows people to exchange information more quickly and conveniently</em></strong>. They can send messages or share information immediately instead of meeting in person or sending letters. <strong>A further good point is that</strong> <strong><em>technology helps people communicate and cooperate more effectively at work and in their studies</em></strong>. They can attend online meetings, take part in group discussions, and share documents without being in the same place.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>depending too much on technology can reduce face-to-face communication among people</em></strong>. They may spend more time texting or using social media instead of talking directly with family and friends. <strong>Another negative aspect is that</strong> <strong><em>online communication can cause misunderstandings because users cannot see each other's facial expressions or body language</em></strong>. A short message may fail to show the sender's real feelings or intentions clearly. <strong>A further problem is that</strong> <strong><em>smartphones and online applications can distract people during conversations</em></strong>. They may constantly check messages or notifications instead of listening carefully to the people around them.\n\nIn conclusion, <strong>using technology for communication</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc sử dụng công nghệ cho giao tiếp</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, vẫn có một số bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, sử dụng công nghệ để giao tiếp có nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>công nghệ giúp mọi người giữ liên lạc với gia đình và bạn bè ngay cả khi sống xa nhau</em></strong>. Họ có thể gửi tin nhắn hoặc gọi điện video thường xuyên mà không cần gặp mặt trực tiếp. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>công nghệ cho phép mọi người trao đổi thông tin nhanh chóng và thuận tiện hơn</em></strong>. Họ có thể gửi tin nhắn hoặc chia sẻ thông tin ngay lập tức thay vì gặp trực tiếp hoặc gửi thư. <strong>Một điểm tốt nữa là</strong> <strong><em>công nghệ giúp mọi người giao tiếp và hợp tác hiệu quả hơn trong công việc và học tập</em></strong>. Họ có thể tham gia họp trực tuyến, thảo luận nhóm và chia sẻ tài liệu mà không cần ở cùng một địa điểm.\n\nMặt khác, cũng có nhiều nhược điểm. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>việc phụ thuộc quá nhiều vào công nghệ có thể làm giảm giao tiếp trực tiếp giữa mọi người</em></strong>. Họ có thể dành nhiều thời gian nhắn tin hoặc dùng mạng xã hội thay vì trò chuyện trực tiếp với gia đình và bạn bè. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>giao tiếp trực tuyến có thể gây ra hiểu lầm vì người dùng không thể nhìn thấy nét mặt hoặc ngôn ngữ cơ thể của nhau</em></strong>. Một tin nhắn ngắn có thể không thể hiện rõ cảm xúc hoặc ý định thực sự của người gửi. <strong>Một vấn đề nữa là</strong> <strong><em>điện thoại thông minh và các ứng dụng trực tuyến có thể làm mọi người mất tập trung khi trò chuyện</em></strong>. Họ có thể liên tục kiểm tra tin nhắn hoặc thông báo thay vì lắng nghe cẩn thận những người xung quanh.\n\nTóm lại, <strong>việc sử dụng công nghệ cho giao tiếp</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có nhiều tác động khác nhau đến cuộc sống con người. Vì vậy, điều quan trọng là cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>using technology for communication</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, using technology for communication offers several advantages. <strong>One major benefit is that</strong> <strong><em>technology enables people to maintain personal relationships regardless of geographical distance</em></strong>. Messaging and video-calling applications allow people to regularly share updates about their lives with distant family and friends. As a result, they can maintain emotional connections and feel closer even when they cannot meet frequently. <strong>Another positive aspect is that</strong> <strong><em>online communication tools improve cooperation among workers and students in different locations</em></strong>. Online meeting platforms allow employees and students to exchange ideas, discuss problems, and work together to complete tasks. As a result, teams can maintain their work progress and complete tasks without meeting in person.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>overdependence on digital communication tools can reduce face-to-face interaction in personal relationships</em></strong>. People may prefer texting and online conversations even when they are in the same place. This reduces opportunities to share feelings in person and may make relationships less close. <strong>Another negative aspect is that</strong> <strong><em>the lack of non-verbal communication cues can make online conversations more likely to lead to misunderstandings</em></strong>. Receivers cannot fully observe the sender's facial expressions, tone of voice, or body language to understand the message accurately. As a result, jokes or comments may be seen as disrespectful and lead to unnecessary arguments.\n\nIn conclusion, <strong>using technology for communication</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc sử dụng công nghệ cho giao tiếp</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, sử dụng công nghệ cho giao tiếp mang lại nhiều lợi ích. <strong>Một lợi ích lớn là</strong> <strong><em>công nghệ cho phép mọi người duy trì các mối quan hệ cá nhân bất kể khoảng cách địa lý</em></strong>. Các ứng dụng nhắn tin và gọi video giúp mọi người thường xuyên chia sẻ thông tin mới về cuộc sống với gia đình và bạn bè ở xa. Kết quả là họ có thể duy trì sự gắn kết tình cảm và cảm thấy gần gũi hơn ngay cả khi không thể gặp nhau thường xuyên. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>các công cụ giao tiếp trực tuyến cải thiện sự phối hợp giữa nhân viên và học sinh, sinh viên ở nhiều địa điểm khác nhau</em></strong>. Các nền tảng họp trực tuyến cho phép họ trao đổi ý tưởng, thảo luận vấn đề và cùng nhau hoàn thành nhiệm vụ. Nhờ đó, các nhóm có thể duy trì tiến độ công việc và hoàn thành nhiệm vụ mà không cần gặp mặt trực tiếp.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>việc phụ thuộc quá mức vào các công cụ giao tiếp kỹ thuật số có thể làm giảm tương tác trực tiếp trong các mối quan hệ cá nhân</em></strong>. Mọi người có thể ưu tiên nhắn tin và trò chuyện trực tuyến ngay cả khi đang ở cùng một nơi. Điều này làm giảm cơ hội chia sẻ cảm xúc trực tiếp và có thể khiến các mối quan hệ kém gắn bó hơn. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>việc thiếu các tín hiệu giao tiếp phi ngôn ngữ có thể khiến trò chuyện trực tuyến dễ dẫn đến hiểu lầm hơn</em></strong>. Người nhận không thể quan sát đầy đủ nét mặt, giọng điệu hay ngôn ngữ cơ thể của người gửi để hiểu chính xác thông điệp. Do đó, những câu đùa hoặc nhận xét có thể bị xem là thiếu tôn trọng và dẫn đến tranh cãi không cần thiết.\n\nTóm lại, <strong>việc sử dụng công nghệ cho giao tiếp</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại những lợi ích nhất định, các mặt hạn chế tiềm ẩn của nó cũng có thể kéo theo những hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "How Digital Communication Shapes Modern Relationships",
+              "source": "Pew Research Center",
+              "summary": "Examines how smartphones and messaging platforms help families stay connected across distances while raising concerns about phone distractions.",
+              "link": "https://www.pewresearch.org/internet/"
+            },
+            {
+              "title": "The Role of Non-Verbal Cues in Human Communication",
+              "source": "American Psychological Association (APA)",
+              "summary": "Explains why facial expressions, tone of voice, and body language prevent misunderstandings during face-to-face talks.",
+              "link": "https://www.apa.org/topics/communication"
+            },
+            {
+              "title": "Remote Collaboration and Workplace Communication Tools",
+              "source": "Harvard Business Review",
+              "summary": "Discusses how video conferencing and shared platforms boost team efficiency and highlights strategies to avoid digital overload.",
+              "link": "https://hbr.org/topic/subject/communication"
+            },
+            {
+              "title": "Online Privacy and Respectful Digital Communication",
+              "source": "Common Sense Media",
+              "summary": "Offers practical advice on protecting personal information and preventing online conflicts among young users.",
+              "link": "https://www.commonsensemedia.org/articles/privacy-and-internet-safety"
+            }
+          ]
+        }
       },
       {
         "id": 56,
