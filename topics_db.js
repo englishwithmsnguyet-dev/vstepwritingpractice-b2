@@ -230197,10 +230197,1085 @@ const ESSAY_DATA = [
         "id": 41,
         "title_en": "Businesses neglecting the environment for profits",
         "title_vi": "Doanh nghiệp xem nhẹ môi trường để tối đa hóa lợi nhuận",
+        "has_full_details": true,
         "tags": "[Problems & Solutions]",
         "context": "In today's competitive business environment, many companies focus heavily on increasing profits and expanding their market share. However, some businesses achieve these goals by neglecting environmental responsibilities, such as causing pollution, overusing natural resources, or failing to manage waste properly. This issue has become a growing concern because of its impact on communities and the environment.",
+        "context_vi": "Trong môi trường kinh doanh cạnh tranh ngày nay, nhiều công ty tập trung mạnh vào việc tăng lợi nhuận và mở rộng thị phần. Tuy nhiên, một số doanh nghiệp đạt được mục tiêu này bằng cách xem nhẹ trách nhiệm bảo vệ môi trường, chẳng hạn như gây ô nhiễm, khai thác quá mức tài nguyên thiên nhiên hoặc không quản lý chất thải đúng cách. Vấn đề này đã trở thành một mối lo ngại ngày càng lớn vì tác động của nó đến cộng đồng và môi trường.",
         "prompt": "Write an essay to an educated reader to discuss the problems caused by businesses neglecting the environment for profits and suggest possible solutions to this issue. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các vấn đề do việc doanh nghiệp xem nhẹ môi trường để kiếm lợi nhuận gây ra và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "irresponsible industrial activities and serious air and water pollution",
+            "vi": "các hoạt động công nghiệp thiếu trách nhiệm và tình trạng ô nhiễm không khí, nguồn nước nghiêm trọng"
+          },
+          {
+            "en": "the overuse of coal, oil, gas, and other limited natural resources",
+            "vi": "việc khai thác quá mức than đá, dầu mỏ, khí đốt và các tài nguyên thiên nhiên hữu hạn khác"
+          },
+          {
+            "en": "rising greenhouse gas emissions and more severe extreme weather events",
+            "vi": "lượng khí thải nhà kính gia tăng và các hiện tượng thời tiết cực đoan nghiêm trọng hơn"
+          },
+          {
+            "en": "health risks for local communities and habitat loss for wildlife",
+            "vi": "rủi ro sức khỏe đối với cộng đồng địa phương và sự mất môi trường sống của động vật hoang dã"
+          },
+          {
+            "en": "strict environmental law enforcement, regular factory inspections, and heavy fines",
+            "vi": "thực thi nghiêm luật bảo vệ môi trường, kiểm tra nhà máy thường xuyên và phạt tiền nặng"
+          },
+          {
+            "en": "investing in clean technology, renewable energy sources, and modern waste treatment systems",
+            "vi": "đầu tư vào công nghệ sạch, các nguồn năng lượng tái tạo và hệ thống xử lý chất thải hiện đại"
+          },
+          {
+            "en": "adopting sustainable production methods and raising corporate environmental awareness",
+            "vi": "áp dụng phương pháp sản xuất bền vững và nâng cao nhận thức về môi trường cho doanh nghiệp"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "VẤN ĐỀ 01: Ô NHIỄM KHÔNG KHÍ VÀ NGUỒN NƯỚC (AIR AND WATER POLLUTION)",
+                "point_en": "Irresponsible business activities can cause air and water pollution.",
+                "point_vi": "Các hoạt động sản xuất thiếu trách nhiệm của doanh nghiệp có thể gây ô nhiễm không khí và nguồn nước.",
+                "point_collocations": [
+                  {
+                    "en": "irresponsible business activities",
+                    "vi": "hoạt động kinh doanh thiếu trách nhiệm"
+                  }
+                ],
+                "evidence_en": "Some factories release harmful smoke and dirty wastewater into the environment, so they damage air and water quality.",
+                "evidence_vi": "Một số nhà máy thải khói độc và nước thải bẩn ra môi trường nên làm tổn hại chất lượng không khí và nguồn nước.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "untreated wastewater",
+                      "vi": "nước thải chưa qua xử lý"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 02: CẠN KIỆT TÀI NGUYÊN THIÊN NHIÊN (DEPLETION OF NATURAL RESOURCES)",
+                "point_en": "Using too many natural resources can cause these resources to run out.",
+                "point_vi": "Việc doanh nghiệp sử dụng quá nhiều tài nguyên thiên nhiên có thể khiến các nguồn tài nguyên này cạn kiệt.",
+                "point_collocations": [
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên"
+                  },
+                  {
+                    "en": "run out",
+                    "vi": "cạn kiệt"
+                  }
+                ],
+                "evidence_en": "Cutting down too many trees and taking too much coal, oil, and gas can reduce natural resources.",
+                "evidence_vi": "Việc chặt phá quá nhiều cây xanh và khai thác quá nhiều than đá, dầu mỏ và khí đốt có thể làm giảm nguồn tài nguyên thiên nhiên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fossil fuels",
+                      "vi": "nhiên liệu hóa thạch"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 03: BIẾN ĐỔI KHÍ HẬU (CLIMATE CHANGE)",
+                "point_en": "Polluting business activities can make climate change worse.",
+                "point_vi": "Các hoạt động kinh doanh gây ô nhiễm có thể làm tình trạng biến đổi khí hậu trở nên nghiêm trọng hơn.",
+                "point_collocations": [
+                  {
+                    "en": "greenhouse gas emissions",
+                    "vi": "lượng khí thải nhà kính"
+                  }
+                ],
+                "evidence_en": "Burning large amounts of fossil fuels during production and transportation increases greenhouse gas emissions in the air.",
+                "evidence_vi": "Việc đốt nhiều nhiên liệu hóa thạch trong quá trình sản xuất và vận chuyển làm tăng lượng khí thải nhà kính trong không khí.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fossil fuels",
+                      "vi": "nhiên liệu hóa thạch"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 04: CÁC VẤN ĐỀ SỨC KHỎE TRONG CỘNG ĐỒNG ĐỊA PHƯƠNG (HEALTH PROBLEMS IN LOCAL COMMUNITIES)",
+                "point_en": "Pollution from irresponsible business activities can lead to health problems in local communities.",
+                "point_vi": "Ô nhiễm từ các hoạt động kinh doanh thiếu trách nhiệm có thể gây ra các vấn đề sức khỏe cho cộng đồng địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
+                  }
+                ],
+                "evidence_en": "Breathing polluted air or drinking dirty water for a long time can cause serious breathing and stomach problems.",
+                "evidence_vi": "Hít thở không khí ô nhiễm hoặc uống nước bẩn trong thời gian dài có thể gây ra các vấn đề nghiêm trọng về hô hấp và tiêu hóa.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "toxic gases",
+                      "vi": "khí độc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 05: SUY GIẢM ĐA DẠNG SINH HỌC VÀ MÔI TRƯỜNG SỐNG (LOSS OF BIODIVERSITY AND HABITATS)",
+                "point_en": "Harmful business activities can destroy the natural habitats of many animals and plants.",
+                "point_vi": "Các hoạt động kinh doanh gây hại có thể phá hủy môi trường sống tự nhiên của nhiều loài động vật và thực vật.",
+                "point_collocations": [
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên"
+                  }
+                ],
+                "evidence_en": "Deforestation, land clearing, and new factories can cause many animals and plants to lose their natural habitats.",
+                "evidence_vi": "Nạn phá rừng, khai hoang đất và xây dựng các nhà máy mới có thể khiến nhiều loài động thực vật mất môi trường sống tự nhiên.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "damage ecosystems",
+                      "vi": "phá hủy hệ sinh thái"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM NGẶT LUẬT BẢO VỆ MÔI TRƯỜNG (ENFORCE ENVIRONMENTAL LAWS STRICTLY)",
+                "point_en": "Governments should strictly enforce environmental laws to control polluting business activities.",
+                "point_vi": "Chính phủ nên thực thi nghiêm ngặt các luật bảo vệ môi trường để kiểm soát hoạt động kinh doanh gây ô nhiễm.",
+                "point_collocations": [
+                  {
+                    "en": "enforce environmental laws",
+                    "vi": "thực thi luật bảo vệ môi trường"
+                  }
+                ],
+                "evidence_en": "If companies break environmental rules, they should pay heavy fines or close down to prevent further harm.",
+                "evidence_vi": "Nếu các công ty vi phạm quy định môi trường, họ nên chịu phạt tiền nặng hoặc ngừng hoạt động để ngăn chặn thiệt hại thêm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "heavy fines",
+                      "vi": "các khoản phạt tiền lớn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: ĐẦU TƯ VÀO CÔNG NGHỆ SẠCH (INVEST IN CLEAN TECHNOLOGY)",
+                "point_en": "Businesses should invest in clean technology to reduce their negative impact on the environment.",
+                "point_vi": "Các doanh nghiệp nên đầu tư vào công nghệ sạch để giảm tác động tiêu cực đến môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "clean technology",
+                    "vi": "công nghệ sạch"
+                  }
+                ],
+                "evidence_en": "They can use energy-saving machines and waste treatment systems to reduce harmful smoke and dirty water.",
+                "evidence_vi": "Họ có thể sử dụng máy móc tiết kiệm năng lượng và hệ thống xử lý chất thải để giảm khói độc và nước bẩn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "waste treatment systems",
+                      "vi": "hệ thống xử lý chất thải"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: QUẢN LÝ CHẤT THẢI ĐÚNG CÁCH (MANAGE WASTE PROPERLY)",
+                "point_en": "Businesses should manage and treat waste properly to limit environmental pollution.",
+                "point_vi": "Các doanh nghiệp nên quản lý và xử lý chất thải đúng cách để hạn chế ô nhiễm môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "industrial waste",
+                    "vi": "chất thải công nghiệp"
+                  }
+                ],
+                "evidence_en": "They should sort, recycle, and treat factory waste before throwing it away.",
+                "evidence_vi": "Họ nên phân loại, tái chế và xử lý chất thải nhà máy trước khi thải bỏ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "separate waste at the source",
+                      "vi": "phân loại chất thải tại nguồn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN BỀN VỮNG (USE NATURAL RESOURCES SUSTAINABLY)",
+                "point_en": "Businesses should use natural resources carefully so that they do not run out.",
+                "point_vi": "Doanh nghiệp nên sử dụng tài nguyên thiên nhiên một cách cẩn trọng để chúng không bị cạn kiệt.",
+                "point_collocations": [
+                  {
+                    "en": "raw materials",
+                    "vi": "nguyên liệu thô"
+                  }
+                ],
+                "evidence_en": "They can save water, use fewer raw materials, and choose renewable energy sources.",
+                "evidence_vi": "Họ có thể tiết kiệm nước, giảm sử dụng nguyên liệu thô và lựa chọn các nguồn năng lượng tái tạo.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "renewable energy sources",
+                      "vi": "các nguồn năng lượng tái tạo"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC VỀ MÔI TRƯỜNG (RAISE ENVIRONMENTAL AWARENESS)",
+                "point_en": "Governments and organisations should raise businesses' awareness of their environmental responsibilities.",
+                "point_vi": "Chính phủ và các tổ chức nên nâng cao nhận thức của doanh nghiệp về trách nhiệm bảo vệ môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "environmental responsibilities",
+                    "vi": "trách nhiệm bảo vệ môi trường"
+                  }
+                ],
+                "evidence_en": "Training programmes and awareness campaigns can help companies understand the harmful effects of polluting activities.",
+                "evidence_vi": "Các chương trình đào tạo và chiến dịch nâng cao nhận thức có thể giúp doanh nghiệp hiểu rõ tác hại của hoạt động gây ô nhiễm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "awareness campaigns",
+                      "vi": "các chiến dịch nâng cao nhận thức"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "VẤN ĐỀ 01: Ô NHIỄM KHÔNG KHÍ VÀ NGUỒN NƯỚC (AIR AND WATER POLLUTION)",
+                "point_en": "Businesses' failure to control industrial waste can lead to serious air and water pollution.",
+                "point_vi": "Việc doanh nghiệp không kiểm soát chất thải công nghiệp có thể dẫn đến ô nhiễm nghiêm trọng không khí và nguồn nước.",
+                "point_collocations": [
+                  {
+                    "en": "industrial waste",
+                    "vi": "chất thải công nghiệp"
+                  },
+                  {
+                    "en": "untreated wastewater",
+                    "vi": "nước thải chưa qua xử lý"
+                  }
+                ],
+                "evidence_en": "Some factories release toxic gases from their production activities into the air, and this reduces air quality in surrounding areas.\nIn addition, releasing untreated wastewater into rivers and lakes can pollute the water sources of local residents.",
+                "evidence_vi": "Một số nhà máy thải khí độc từ hoạt động sản xuất vào không khí, và điều này làm giảm chất lượng không khí tại các khu vực xung quanh.\nNgoài ra, việc xả nước thải chưa qua xử lý xuống sông và hồ có thể làm ô nhiễm nguồn nước của người dân địa phương.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "toxic gases",
+                      "vi": "khí độc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "untreated wastewater",
+                      "vi": "nước thải chưa qua xử lý"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 02: CẠN KIỆT TÀI NGUYÊN THIÊN NHIÊN (DEPLETION OF NATURAL RESOURCES)",
+                "point_en": "The overuse of natural resources for profit can threaten the resources available to future generations.",
+                "point_vi": "Việc khai thác quá mức tài nguyên thiên nhiên để kiếm lợi nhuận có thể đe dọa nguồn tài nguyên dành cho các thế hệ tương lai.",
+                "point_collocations": [
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên"
+                  }
+                ],
+                "evidence_en": "Some businesses extract timber, minerals, and fossil fuels at a rapid rate to meet production and commercial demands.\nIf this activity is not controlled, these limited resources may gradually run out and become difficult to replace.",
+                "evidence_vi": "Một số doanh nghiệp khai thác gỗ, khoáng sản và nhiên liệu hóa thạch với tốc độ cao để đáp ứng nhu cầu sản xuất và kinh doanh.\nNếu hoạt động này không được kiểm soát, những nguồn tài nguyên hữu hạn này có thể dần cạn kiệt và khó thay thế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "fossil fuels",
+                      "vi": "nhiên liệu hóa thạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "run out",
+                      "vi": "cạn kiệt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 03: BIẾN ĐỔI KHÍ HẬU (CLIMATE CHANGE)",
+                "point_en": "Businesses' heavy dependence on fossil fuels can increase greenhouse gas emissions and speed up climate change.",
+                "point_vi": "Việc doanh nghiệp phụ thuộc quá nhiều vào nhiên liệu hóa thạch có thể làm gia tăng lượng khí nhà kính và đẩy nhanh biến đổi khí hậu.",
+                "point_collocations": [
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch"
+                  },
+                  {
+                    "en": "greenhouse gas emissions",
+                    "vi": "khí thải nhà kính"
+                  }
+                ],
+                "evidence_en": "Factories and transport vehicles use large amounts of coal, oil, and gas for production and the distribution of goods.\nRising greenhouse gas emissions trap heat in the atmosphere, and this leads to higher global temperatures and more severe extreme weather events.",
+                "evidence_vi": "Các nhà máy và phương tiện vận chuyển sử dụng nhiều than đá, dầu mỏ và khí đốt để sản xuất và phân phối hàng hóa.\nLượng khí nhà kính gia tăng giữ nhiệt trong khí quyển, và điều này dẫn đến nhiệt độ toàn cầu tăng cao cùng các hiện tượng thời tiết cực đoan nghiêm trọng hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "greenhouse gas emissions",
+                      "vi": "khí thải nhà kính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "extreme weather events",
+                      "vi": "các hiện tượng thời tiết cực đoan"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 04: CÁC VẤN ĐỀ SỨC KHỎE TRONG CỘNG ĐỒNG ĐỊA PHƯƠNG (HEALTH PROBLEMS IN LOCAL COMMUNITIES)",
+                "point_en": "Pollution from industrial activities can threaten the health and quality of life of local residents near industrial areas.",
+                "point_vi": "Ô nhiễm từ các hoạt động công nghiệp có thể đe dọa sức khỏe và chất lượng cuộc sống của người dân sống gần các khu công nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương"
+                  }
+                ],
+                "evidence_en": "Regularly breathing in dust and toxic gases can increase the risk of respiratory diseases.\nIf domestic water sources are polluted by industrial chemicals, local residents may experience digestive problems and other health effects.",
+                "evidence_vi": "Việc thường xuyên hít phải bụi và khí độc có thể làm tăng nguy cơ mắc các bệnh về đường hô hấp.\nNếu nguồn nước sinh hoạt bị ô nhiễm bởi hóa chất công nghiệp, người dân địa phương có thể gặp các vấn đề về tiêu hóa và những ảnh hưởng sức khỏe khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "toxic gases",
+                      "vi": "khí độc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local communities",
+                      "vi": "cộng đồng địa phương"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "VẤN ĐỀ 05: SUY GIẢM ĐA DẠNG SINH HỌC VÀ MÔI TRƯỜNG SỐNG (LOSS OF BIODIVERSITY AND HABITATS)",
+                "point_en": "Focusing only on profits without considering environmental conservation can reduce biodiversity and damage ecosystems.",
+                "point_vi": "Việc chỉ tập trung vào lợi nhuận mà không quan tâm đến bảo tồn môi trường có thể làm suy giảm đa dạng sinh học và phá hủy hệ sinh thái.",
+                "point_collocations": [
+                  {
+                    "en": "damage ecosystems",
+                    "vi": "phá hủy hệ sinh thái"
+                  }
+                ],
+                "evidence_en": "Deforestation and the expansion of industrial areas can destroy the natural habitats of many animal and plant species.\nWhen natural habitats become smaller, some species may decline in number or face the risk of extinction.",
+                "evidence_vi": "Việc chặt phá rừng và mở rộng các khu công nghiệp có thể phá hủy môi trường sống tự nhiên của nhiều loài động vật và thực vật.\nKhi môi trường sống bị thu hẹp, một số loài có thể suy giảm số lượng hoặc đối mặt với nguy cơ tuyệt chủng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "natural habitats",
+                      "vi": "môi trường sống tự nhiên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face the risk of extinction",
+                      "vi": "đối mặt với nguy cơ tuyệt chủng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: THỰC THI NGHIÊM NGẶT LUẬT BẢO VỆ MÔI TRƯỜNG (ENFORCE ENVIRONMENTAL LAWS STRICTLY)",
+                "point_en": "Governments need to strengthen environmental law enforcement and impose strict penalties on polluting businesses.",
+                "point_vi": "Chính phủ cần tăng cường thực thi luật môi trường và áp dụng các hình phạt nghiêm khắc đối với những doanh nghiệp gây ô nhiễm.",
+                "point_collocations": [
+                  {
+                    "en": "enforce environmental laws",
+                    "vi": "thực thi luật bảo vệ môi trường"
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc"
+                  }
+                ],
+                "evidence_en": "Authorities should regularly inspect factories and require businesses to follow environmental standards.\nWhen businesses commit serious violations, they should face heavy fines or temporary closures to prevent repeated offences.",
+                "evidence_vi": "Các cơ quan chức năng nên thường xuyên kiểm tra nhà máy và yêu cầu doanh nghiệp tuân thủ tiêu chuẩn môi trường.\nKhi doanh nghiệp vi phạm nghiêm trọng, họ cần chịu phạt tiền lớn hoặc bị tạm ngừng hoạt động để ngăn chặn tái phạm.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "inspect factories",
+                      "vi": "kiểm tra nhà máy"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "heavy fines",
+                      "vi": "các khoản phạt tiền lớn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: ĐẦU TƯ VÀO CÔNG NGHỆ SẠCH (INVEST IN CLEAN TECHNOLOGY)",
+                "point_en": "Businesses should invest in environmentally friendly technology to reduce pollution during production.",
+                "point_vi": "Doanh nghiệp nên đầu tư vào công nghệ thân thiện với môi trường để giảm ô nhiễm trong quá trình sản xuất.",
+                "point_collocations": [
+                  {
+                    "en": "clean technology",
+                    "vi": "công nghệ sạch"
+                  }
+                ],
+                "evidence_en": "Using energy-efficient machinery and renewable energy sources can help reduce emissions from factories.\nIn addition, modern wastewater treatment systems can remove harmful substances before water is released into the environment.",
+                "evidence_vi": "Việc sử dụng máy móc tiết kiệm năng lượng và nguồn năng lượng tái tạo có thể giúp giảm khí thải từ các nhà máy.\nNgoài ra, các hệ thống xử lý nước thải hiện đại có thể loại bỏ chất độc hại trước khi nước được xả ra môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "energy-efficient machinery",
+                      "vi": "máy móc tiết kiệm năng lượng"
+                    },
+                    {
+                      "en": "renewable energy sources",
+                      "vi": "các nguồn năng lượng tái tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "waste treatment systems",
+                      "vi": "hệ thống xử lý chất thải"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: QUẢN LÝ CHẤT THẢI ĐÚNG CÁCH (MANAGE WASTE PROPERLY)",
+                "point_en": "Businesses need to develop effective waste management systems to reduce environmental pollution.",
+                "point_vi": "Doanh nghiệp cần xây dựng hệ thống quản lý chất thải hiệu quả để giảm ô nhiễm môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "industrial waste",
+                    "vi": "chất thải công nghiệp"
+                  }
+                ],
+                "evidence_en": "They should separate waste at the source and reuse or recycle useful materials.\nDangerous industrial waste needs to be treated with specialised methods before disposal to prevent soil and water pollution.",
+                "evidence_vi": "Họ nên phân loại chất thải tại nguồn và tái sử dụng hoặc tái chế những vật liệu còn hữu ích.\nChất thải công nghiệp nguy hại cần được xử lý bằng phương pháp chuyên biệt trước khi thải bỏ để tránh gây ô nhiễm đất và nước.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "separate waste at the source",
+                      "vi": "phân loại chất thải tại nguồn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "waste treatment systems",
+                      "vi": "hệ thống xử lý chất thải"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: SỬ DỤNG TÀI NGUYÊN THIÊN NHIÊN BỀN VỮNG (USE NATURAL RESOURCES SUSTAINABLY)",
+                "point_en": "Businesses should adopt sustainable production methods to use natural resources more efficiently.",
+                "point_vi": "Các doanh nghiệp nên áp dụng những phương pháp sản xuất bền vững để sử dụng tài nguyên thiên nhiên hiệu quả hơn.",
+                "point_collocations": [
+                  {
+                    "en": "sustainable production methods",
+                    "vi": "phương pháp sản xuất bền vững"
+                  }
+                ],
+                "evidence_en": "They can improve production processes to reduce the amount of water, energy, and raw materials needed.\nIn addition, reusing materials and choosing renewable resources can reduce dependence on limited natural resources.",
+                "evidence_vi": "Họ có thể cải tiến quy trình sản xuất để giảm lượng nước, năng lượng và nguyên liệu thô cần thiết.\nNgoài ra, việc tái sử dụng nguyên liệu và lựa chọn tài nguyên tái tạo có thể giúp giảm sự phụ thuộc vào nguồn tài nguyên hữu hạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "raw materials",
+                      "vi": "nguyên liệu thô"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "renewable energy sources",
+                      "vi": "các nguồn năng lượng tái tạo"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: NÂNG CAO NHẬN THỨC VỀ MÔI TRƯỜNG (RAISE ENVIRONMENTAL AWARENESS)",
+                "point_en": "Governments and environmental organisations should expand awareness programmes to encourage responsible business development.",
+                "point_vi": "Chính phủ và các tổ chức môi trường nên mở rộng các chương trình nâng cao nhận thức để khuyến khích doanh nghiệp phát triển có trách nhiệm.",
+                "point_collocations": [
+                  {
+                    "en": "environmental responsibilities",
+                    "vi": "trách nhiệm bảo vệ môi trường"
+                  },
+                  {
+                    "en": "awareness campaigns",
+                    "vi": "các chiến dịch nâng cao nhận thức"
+                  }
+                ],
+                "evidence_en": "Workshops and training programmes can provide businesses with knowledge about green production and efficient resource management.\nPublicising companies with good environmental records can also encourage other businesses to adopt sustainable practices.",
+                "evidence_vi": "Các hội thảo và chương trình đào tạo có thể cung cấp cho doanh nghiệp kiến thức về sản xuất xanh và quản lý tài nguyên hiệu quả.\nViệc công khai các công ty có thành tích bảo vệ môi trường tốt cũng có thể khuyến khích doanh nghiệp khác áp dụng phương thức kinh doanh bền vững.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sustainable production methods",
+                      "vi": "phương pháp sản xuất bền vững"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmental responsibilities",
+                      "vi": "trách nhiệm bảo vệ môi trường"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "irresponsible business activities",
+              "vi": "hoạt động kinh doanh thiếu trách nhiệm",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "industrial waste",
+              "vi": "chất thải công nghiệp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "untreated wastewater",
+              "vi": "nước thải chưa qua xử lý",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "toxic gases",
+              "vi": "khí độc",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "natural resources",
+              "vi": "tài nguyên thiên nhiên",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fossil fuels",
+              "vi": "nhiên liệu hóa thạch",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "run out",
+              "vi": "cạn kiệt",
+              "type": "Phrasal Verb",
+              "level": "B1, B2"
+            },
+            {
+              "en": "greenhouse gas emissions",
+              "vi": "lượng khí thải nhà kính",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "extreme weather events",
+              "vi": "các hiện tượng thời tiết cực đoan",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "local communities",
+              "vi": "cộng đồng địa phương",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "enforce environmental laws",
+              "vi": "thực thi luật bảo vệ môi trường",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "impose strict penalties",
+              "vi": "áp dụng hình phạt nghiêm khắc",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "inspect factories",
+              "vi": "kiểm tra nhà máy",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "heavy fines",
+              "vi": "các khoản phạt tiền lớn",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "clean technology",
+              "vi": "công nghệ sạch",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "energy-efficient machinery",
+              "vi": "máy móc tiết kiệm năng lượng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "renewable energy sources",
+              "vi": "các nguồn năng lượng tái tạo",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "waste treatment systems",
+              "vi": "hệ thống xử lý chất thải",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "separate waste at the source",
+              "vi": "phân loại chất thải tại nguồn",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sustainable production methods",
+              "vi": "phương pháp sản xuất bền vững",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Doanh nghiệp xem nhẹ môi trường để tối đa hóa lợi nhuận (Businesses Neglecting the Environment for Profits)",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt thực chiến B1–B2 giúp bạn phân tích 5 vấn đề nghiêm trọng và 5 giải pháp khắc phục tình trạng doanh nghiệp xem nhẹ môi trường vì lợi nhuận.",
+            "single_words": [
+              {
+                "word": "profit",
+                "pos": "n",
+                "ipa": "/ˈprɒf.ɪt/",
+                "level": "B1, B2",
+                "vi": "lợi nhuận",
+                "word_family": "profitable (adj)",
+                "example_en": "Some factories ignore safety rules just to increase their annual profit.",
+                "example_vi": "Một số nhà máy phớt lờ quy định an toàn chỉ để tăng lợi nhuận hằng năm."
+              },
+              {
+                "word": "wastewater",
+                "pos": "n",
+                "ipa": "/ˈweɪstˌwɔː.tər/",
+                "level": "B1, B2",
+                "vi": "nước thải",
+                "word_family": "waste (n), water (n)",
+                "example_en": "Factories must clean wastewater before releasing it into local rivers.",
+                "example_vi": "Các nhà máy phải làm sạch nước thải trước khi xả ra các con sông địa phương."
+              },
+              {
+                "word": "toxic",
+                "pos": "adj",
+                "ipa": "/ˈtɒk.sɪk/",
+                "level": "B1, B2",
+                "vi": "độc hại",
+                "word_family": "toxin (n), toxicity (n)",
+                "example_en": "Toxic smoke from old factories can seriously harm nearby neighbourhoods.",
+                "example_vi": "Khói độc từ các nhà máy cũ có thể gây hại nghiêm trọng cho các khu dân cư lân cận."
+              },
+              {
+                "word": "mineral",
+                "pos": "n",
+                "ipa": "/ˈmɪn.ər.əl/",
+                "level": "B1, B2",
+                "vi": "khoáng sản",
+                "word_family": "mining (n)",
+                "example_en": "Overusing minerals and coal reduces the resources left for future generations.",
+                "example_vi": "Khai thác quá mức khoáng sản và than đá làm giảm nguồn tài nguyên cho các thế hệ tương lai."
+              },
+              {
+                "word": "emission",
+                "pos": "n",
+                "ipa": "/iˈmɪʃ.ən/",
+                "level": "B1, B2",
+                "vi": "khí thải",
+                "word_family": "emit (v)",
+                "example_en": "Clean machines help factories cut down harmful gas emissions every year.",
+                "example_vi": "Máy móc sạch giúp các nhà máy cắt giảm lượng khí thải độc hại mỗi năm."
+              },
+              {
+                "word": "atmosphere",
+                "pos": "n",
+                "ipa": "/ˈæt.mə.sfɪər/",
+                "level": "B1, B2",
+                "vi": "khí quyển",
+                "word_family": "atmospheric (adj)",
+                "example_en": "Burning fossil fuels releases too much carbon dioxide into the atmosphere.",
+                "example_vi": "Đốt nhiên liệu hóa thạch thải quá nhiều khí CO2 vào khí quyển."
+              },
+              {
+                "word": "biodiversity",
+                "pos": "n",
+                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                "level": "B1, B2",
+                "vi": "đa dạng sinh học",
+                "word_family": "diverse (adj), diversity (n)",
+                "example_en": "Protecting forests is essential to save wildlife and biodiversity.",
+                "example_vi": "Bảo vệ rừng là điều thiết yếu để cứu động vật hoang dã và đa dạng sinh học."
+              },
+              {
+                "word": "ecosystem",
+                "pos": "n",
+                "ipa": "/ˈiː.kəʊˌsɪs.təm/",
+                "level": "B1, B2",
+                "vi": "hệ sinh thái",
+                "word_family": "ecological (adj)",
+                "example_en": "Water pollution from chemical plants can destroy a whole river ecosystem.",
+                "example_vi": "Ô nhiễm nước từ các nhà máy hóa chất có thể phá hủy cả một hệ sinh thái sông."
+              },
+              {
+                "word": "extinction",
+                "pos": "n",
+                "ipa": "/ɪkˈstɪŋk.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự tuyệt chủng",
+                "word_family": "extinct (adj)",
+                "example_en": "Many forest animals face extinction when companies clear too much land.",
+                "example_vi": "Nhiều loài động vật rừng đối mặt với nguy cơ tuyệt chủng khi doanh nghiệp phá quá nhiều đất rừng."
+              },
+              {
+                "word": "enforce",
+                "pos": "v",
+                "ipa": "/ɪnˈfɔːs/",
+                "level": "B1, B2",
+                "vi": "thực thi (luật, quy định)",
+                "word_family": "enforcement (n)",
+                "example_en": "Local authorities need to enforce environmental laws more strictly.",
+                "example_vi": "Chính quyền địa phương cần thực thi luật bảo vệ môi trường nghiêm ngặt hơn."
+              },
+              {
+                "word": "penalty",
+                "pos": "n",
+                "ipa": "/ˈpen.əl.ti/",
+                "level": "B1, B2",
+                "vi": "hình phạt",
+                "word_family": "penalise (v)",
+                "example_en": "A strict financial penalty discourages companies from dumping waste illegally.",
+                "example_vi": "Hình phạt tài chính nghiêm khắc ngăn cản các công ty đổ rác thải trái phép."
+              },
+              {
+                "word": "inspect",
+                "pos": "v",
+                "ipa": "/ɪnˈspekt/",
+                "level": "B1, B2",
+                "vi": "kiểm tra, thanh tra",
+                "word_family": "inspection (n), inspector (n)",
+                "example_en": "Officials should inspect industrial zones regularly to check waste treatment.",
+                "example_vi": "Cán bộ chức năng nên thường xuyên kiểm tra các khu công nghiệp để rà soát việc xử lý chất thải."
+              },
+              {
+                "word": "disposal",
+                "pos": "n",
+                "ipa": "/dɪˈspəʊ.zəl/",
+                "level": "B1, B2",
+                "vi": "sự thải bỏ, xử lý rác",
+                "word_family": "dispose (v), disposable (adj)",
+                "example_en": "Safe waste disposal stops harmful chemicals from entering soil and water.",
+                "example_vi": "Việc thải bỏ rác an toàn ngăn hóa chất độc hại thấm vào đất và nước."
+              },
+              {
+                "word": "renewable",
+                "pos": "adj",
+                "ipa": "/rɪˈnjuː.ə.bəl/",
+                "level": "B1, B2",
+                "vi": "có thể tái tạo",
+                "word_family": "renew (v), non-renewable (adj)",
+                "example_en": "Solar and wind power are clean renewable energy options for modern factories.",
+                "example_vi": "Điện mặt trời và điện gió là những lựa chọn năng lượng tái tạo sạch cho các nhà máy hiện đại."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "problems",
+                "name": "Nhóm 1: Các vấn đề do doanh nghiệp xem nhẹ môi trường (Problems)",
+                "icon": "fa-solid fa-smog",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "irresponsible business activities",
+                    "vi": "hoạt động kinh doanh thiếu trách nhiệm",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Irresponsible business activities can quickly pollute nearby rivers and farmland.",
+                    "example_vi": "Các hoạt động kinh doanh thiếu trách nhiệm có thể nhanh chóng làm ô nhiễm sông ngòi và đất nông nghiệp gần đó."
+                  },
+                  {
+                    "en": "industrial waste",
+                    "vi": "chất thải công nghiệp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Factories must store and treat industrial waste safely every day.",
+                    "example_vi": "Các nhà máy phải lưu trữ và xử lý chất thải công nghiệp an toàn mỗi ngày."
+                  },
+                  {
+                    "en": "untreated wastewater",
+                    "vi": "nước thải chưa qua xử lý",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Dumping untreated wastewater into lakes kills fish and harms local people.",
+                    "example_vi": "Xả nước thải chưa qua xử lý xuống hồ làm chết cá và gây hại cho người dân địa phương."
+                  },
+                  {
+                    "en": "toxic gases",
+                    "vi": "khí độc",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Old factory chimneys release toxic gases into the surrounding city air.",
+                    "example_vi": "Ống khói nhà máy cũ thải khí độc ra bầu không khí thành phố xung quanh."
+                  },
+                  {
+                    "en": "natural resources",
+                    "vi": "tài nguyên thiên nhiên",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Companies should protect limited natural resources instead of wasting them.",
+                    "example_vi": "Các công ty nên bảo vệ nguồn tài nguyên thiên nhiên hữu hạn thay vì lãng phí chúng."
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Heavy reliance on fossil fuels increases air pollution in industrial zones.",
+                    "example_vi": "Sự phụ thuộc lớn vào nhiên liệu hóa thạch làm tăng ô nhiễm không khí ở các khu công nghiệp."
+                  },
+                  {
+                    "en": "run out",
+                    "vi": "cạn kiệt",
+                    "type": "Phrasal Verb",
+                    "level": "B1, B2",
+                    "example_en": "Coal and oil may run out if industries keep using them carelessly.",
+                    "example_vi": "Than đá và dầu mỏ có thể cạn kiệt nếu các ngành công nghiệp tiếp tục sử dụng bừa bãi."
+                  },
+                  {
+                    "en": "greenhouse gas emissions",
+                    "vi": "lượng khí thải nhà kính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Reducing greenhouse gas emissions is necessary to slow down global warming.",
+                    "example_vi": "Giảm lượng khí thải nhà kính là điều cần thiết để làm chậm sự nóng lên toàn cầu."
+                  },
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Climate change causes more floods, droughts, and other extreme weather events.",
+                    "example_vi": "Biến đổi khí hậu gây ra nhiều lũ lụt, hạn hán và các hiện tượng thời tiết cực đoan khác."
+                  },
+                  {
+                    "en": "local communities",
+                    "vi": "cộng đồng địa phương",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Industrial pollution directly harms the health and income of local communities.",
+                    "example_vi": "Ô nhiễm công nghiệp trực tiếp gây hại cho sức khỏe và thu nhập của cộng đồng địa phương."
+                  },
+                  {
+                    "en": "natural habitats",
+                    "vi": "môi trường sống tự nhiên",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Clearing large forests destroys the natural habitats of wild birds and animals.",
+                    "example_vi": "Chặt phá những khu rừng lớn phá hủy môi trường sống tự nhiên của chim và động vật hoang dã."
+                  },
+                  {
+                    "en": "damage ecosystems",
+                    "vi": "phá hủy hệ sinh thái",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Chemical leaks from factories can damage ecosystems for many years.",
+                    "example_vi": "Rò rỉ hóa chất từ nhà máy có thể phá hủy hệ sinh thái trong nhiều năm."
+                  },
+                  {
+                    "en": "face the risk of extinction",
+                    "vi": "đối mặt với nguy cơ tuyệt chủng",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Rare wildlife species face the risk of extinction when their forests disappear.",
+                    "example_vi": "Các loài động vật hoang dã quý hiếm đối mặt với nguy cơ tuyệt chủng khi rừng biến mất."
+                  }
+                ]
+              },
+              {
+                "id": "solutions",
+                "name": "Nhóm 2: Giải pháp kiểm soát và phát triển bền vững (Solutions)",
+                "icon": "fa-solid fa-leaf",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "enforce environmental laws",
+                    "vi": "thực thi luật bảo vệ môi trường",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Governments must enforce environmental laws strictly across every industry.",
+                    "example_vi": "Chính phủ phải thực thi luật bảo vệ môi trường nghiêm ngặt trên mọi ngành công nghiệp."
+                  },
+                  {
+                    "en": "impose strict penalties",
+                    "vi": "áp dụng hình phạt nghiêm khắc",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Authorities should impose strict penalties on factories after illegal waste dumping.",
+                    "example_vi": "Cơ quan chức năng nên áp dụng hình phạt nghiêm khắc với nhà máy sau hành vi xả thải trái phép."
+                  },
+                  {
+                    "en": "inspect factories",
+                    "vi": "kiểm tra nhà máy",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Environmental officers should inspect factories without prior warning.",
+                    "example_vi": "Cán bộ môi trường nên kiểm tra nhà máy đột xuất không báo trước."
+                  },
+                  {
+                    "en": "heavy fines",
+                    "vi": "các khoản phạt tiền lớn",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Heavy fines make polluting companies take environmental standards more seriously.",
+                    "example_vi": "Các khoản phạt tiền lớn khiến những công ty gây ô nhiễm tuân thủ tiêu chuẩn môi trường nghiêm túc hơn."
+                  },
+                  {
+                    "en": "clean technology",
+                    "vi": "công nghệ sạch",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Investing in clean technology helps companies cut smoke and save power.",
+                    "example_vi": "Đầu tư vào công nghệ sạch giúp doanh nghiệp giảm khói bụi và tiết kiệm điện năng."
+                  },
+                  {
+                    "en": "energy-efficient machinery",
+                    "vi": "máy móc tiết kiệm năng lượng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Modern factories use energy-efficient machinery to lower electricity bills and pollution.",
+                    "example_vi": "Các nhà máy hiện đại sử dụng máy móc tiết kiệm năng lượng để giảm hóa đơn điện và ô nhiễm."
+                  },
+                  {
+                    "en": "renewable energy sources",
+                    "vi": "các nguồn năng lượng tái tạo",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Switching to renewable energy sources reduces carbon emissions during production.",
+                    "example_vi": "Chuyển sang các nguồn năng lượng tái tạo giúp giảm khí thải carbon trong quá trình sản xuất."
+                  },
+                  {
+                    "en": "waste treatment systems",
+                    "vi": "hệ thống xử lý chất thải",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Every large factory should build reliable waste treatment systems before operating.",
+                    "example_vi": "Mọi nhà máy lớn nên xây dựng hệ thống xử lý chất thải đáng tin cậy trước khi vận hành."
+                  },
+                  {
+                    "en": "separate waste at the source",
+                    "vi": "phân loại chất thải tại nguồn",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Workers can separate waste at the source so that factories recycle more materials.",
+                    "example_vi": "Công nhân có thể phân loại chất thải tại nguồn để nhà máy tái chế được nhiều vật liệu hơn."
+                  },
+                  {
+                    "en": "sustainable production methods",
+                    "vi": "phương pháp sản xuất bền vững",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Adopting sustainable production methods protects nature and improves brand image.",
+                    "example_vi": "Áp dụng phương pháp sản xuất bền vững vừa bảo vệ thiên nhiên vừa nâng cao hình ảnh thương hiệu."
+                  },
+                  {
+                    "en": "raw materials",
+                    "vi": "nguyên liệu thô",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Recycling paper and metal helps businesses save valuable raw materials.",
+                    "example_vi": "Tái chế giấy và kim loại giúp doanh nghiệp tiết kiệm nguồn nguyên liệu thô quý giá."
+                  },
+                  {
+                    "en": "environmental responsibilities",
+                    "vi": "trách nhiệm bảo vệ môi trường",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Successful companies balance business growth with their environmental responsibilities.",
+                    "example_vi": "Các công ty thành công biết cân bằng giữa tăng trưởng kinh doanh và trách nhiệm bảo vệ môi trường."
+                  },
+                  {
+                    "en": "awareness campaigns",
+                    "vi": "các chiến dịch nâng cao nhận thức",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Public awareness campaigns encourage firms and consumers to support green products.",
+                    "example_vi": "Các chiến dịch nâng cao nhận thức cộng đồng khuyến khích doanh nghiệp và người tiêu dùng ủng hộ sản phẩm xanh."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>businesses neglecting the environment for profits</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main problems and suggest possible solutions.</strong>\n\nThis issue can lead to several serious problems. <strong>One serious problem is that</strong> <strong><em>irresponsible business activities can cause air and water pollution</em></strong>. Some factories release harmful smoke and dirty wastewater into the environment, so they damage air and water quality. <strong>Another consequence is that</strong> <strong><em>using too many natural resources can cause these resources to run out</em></strong>. Cutting down too many trees and taking too much coal, oil, and gas can reduce natural resources. <strong>A further problem is that</strong> <strong><em>pollution from irresponsible business activities can lead to health problems in local communities</em></strong>. Breathing polluted air or drinking dirty water for a long time can cause serious breathing and stomach problems.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>strictly enforce environmental laws to control polluting business activities</em></strong>. If companies break environmental rules, they should pay heavy fines or close down to prevent further harm. <strong>Another possible measure is to</strong> <strong><em>invest in clean technology to reduce negative impacts on the environment</em></strong>. Businesses can use energy-saving machines and waste treatment systems to reduce harmful smoke and dirty water. <strong>Finally, it is important to</strong> <strong><em>manage and treat waste properly to limit environmental pollution</em></strong>. Companies should sort, recycle, and treat factory waste before throwing it away.\n\nIn conclusion, <strong>businesses neglecting the environment for profits</strong> can lead to several serious problems and requires practical solutions. By applying suitable measures and paying more attention to this issue, people can help improve the situation in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc các doanh nghiệp xem nhẹ môi trường để kiếm lợi nhuận</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những vấn đề chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể dẫn đến nhiều hệ quả nghiêm trọng. <strong>Một vấn đề nghiêm trọng là</strong> <strong><em>các hoạt động kinh doanh thiếu trách nhiệm có thể gây ô nhiễm không khí và nguồn nước</em></strong>. Một số nhà máy thải khói độc và nước thải bẩn ra môi trường nên làm tổn hại chất lượng không khí và nước. <strong>Một hậu quả khác là</strong> <strong><em>việc sử dụng quá nhiều tài nguyên thiên nhiên có thể khiến những tài nguyên này cạn kiệt</em></strong>. Chặt phá quá nhiều cây xanh và khai thác quá nhiều than đá, dầu mỏ và khí đốt có thể làm suy giảm tài nguyên thiên nhiên. <strong>Một vấn đề nữa là</strong> <strong><em>ô nhiễm từ các hoạt động kinh doanh thiếu trách nhiệm có thể dẫn đến các vấn đề sức khỏe cho cộng đồng địa phương</em></strong>. Hít thở không khí ô nhiễm hoặc uống nước bẩn trong thời gian dài có thể gây ra các vấn đề nghiêm trọng về hô hấp và dạ dày.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thực thi nghiêm ngặt luật bảo vệ môi trường để kiểm soát các hoạt động kinh doanh gây ô nhiễm</em></strong>. Nếu doanh nghiệp vi phạm quy định môi trường, họ nên chịu phạt tiền nặng hoặc đóng cửa để ngăn chặn thiệt hại thêm. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đầu tư vào công nghệ sạch để giảm tác động tiêu cực đến môi trường</em></strong>. Doanh nghiệp có thể dùng máy móc tiết kiệm năng lượng và hệ thống xử lý chất thải để giảm khói độc và nước bẩn. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>quản lý và xử lý chất thải đúng cách để hạn chế ô nhiễm môi trường</em></strong>. Các công ty nên phân loại, tái chế và xử lý rác thải nhà máy trước khi thải bỏ.\n\nTóm lại, <strong>việc doanh nghiệp xem nhẹ môi trường để kiếm lợi nhuận</strong> có thể dẫn đến nhiều vấn đề nghiêm trọng và đòi hỏi các giải pháp thiết thực. Bằng cách áp dụng các biện pháp phù hợp và quan tâm hơn đến vấn đề này, mọi người có thể cải thiện tình hình trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.\n\n<em>💡 Ghi chú dàn ý: Đề yêu cầu phân tích Vấn đề & Giải pháp (Problems & Solutions), nên Mở bài, Thân bài 1 và Kết bài được điều chỉnh nhẹ từ Dàn ý 3 (Effects & Solutions) bằng cách thay \"effects\" thành \"problems\" cho sát đề.</em>",
+          "sample_b2": "In recent years, <strong>businesses neglecting the environment for profits</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main problems of this issue and suggest possible solutions.</strong>\n\nThis situation can create several serious problems for individuals and society. <strong>One serious problem is that</strong> <strong><em>businesses' failure to control industrial waste can lead to serious air and water pollution</em></strong>. Some factories release toxic gases from their production activities into the air, and this reduces air quality in surrounding areas. In addition, releasing untreated wastewater into rivers and lakes can pollute the water sources of local residents. <strong>Another major consequence is that</strong> <strong><em>focusing only on profits without considering environmental conservation can reduce biodiversity and damage ecosystems</em></strong>. Deforestation and the expansion of industrial areas can destroy the natural habitats of many animal and plant species. When natural habitats become smaller, some species may decline in number or face the risk of extinction.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>strengthen environmental law enforcement and impose strict penalties on polluting businesses</em></strong>. Authorities should regularly inspect factories and require businesses to follow environmental standards. When businesses commit serious violations, they should face heavy fines or temporary closures to prevent repeated offences. <strong>Another possible measure is to</strong> <strong><em>invest in environmentally friendly technology to reduce pollution during production</em></strong>. Using energy-efficient machinery and renewable energy sources can help reduce emissions from factories. In addition, modern wastewater treatment systems can remove harmful substances before water is released into the environment.\n\nIn conclusion, <strong>businesses neglecting the environment for profits</strong> can cause several serious problems for individuals and society and requires practical solutions. Implementing appropriate measures is essential to addressing these consequences. This would help improve the situation in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc các doanh nghiệp xem nhẹ môi trường để kiếm lợi nhuận</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những vấn đề chính của thực trạng này và đề xuất các giải pháp khả thi.</strong>\n\nTình trạng này có thể tạo ra nhiều vấn đề nghiêm trọng cho cá nhân và xã hội. <strong>Một vấn đề nghiêm trọng là</strong> <strong><em>việc doanh nghiệp không kiểm soát chất thải công nghiệp có thể dẫn đến ô nhiễm nghiêm trọng không khí và nguồn nước</em></strong>. Một số nhà máy thải khí độc từ hoạt động sản xuất vào không khí, và điều này làm giảm chất lượng không khí ở các khu vực xung quanh. Ngoài ra, việc xả nước thải chưa qua xử lý xuống sông và hồ có thể làm ô nhiễm nguồn nước của người dân địa phương. <strong>Một hậu quả lớn khác là</strong> <strong><em>việc chỉ tập trung vào lợi nhuận mà không quan tâm đến bảo tồn môi trường có thể làm giảm đa dạng sinh học và phá hủy hệ sinh thái</em></strong>. Nạn phá rừng và sự mở rộng của các khu công nghiệp có thể phá hủy môi trường sống tự nhiên của nhiều loài động vật và thực vật. Khi môi trường sống tự nhiên bị thu hẹp, một số loài có thể suy giảm số lượng hoặc đối mặt với nguy cơ tuyệt chủng.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>tăng cường thực thi luật môi trường và áp dụng hình phạt nghiêm khắc đối với các doanh nghiệp gây ô nhiễm</em></strong>. Các cơ quan chức năng nên thường xuyên kiểm tra nhà máy và yêu cầu doanh nghiệp tuân thủ tiêu chuẩn môi trường. Khi doanh nghiệp vi phạm nghiêm trọng, họ cần chịu phạt tiền lớn hoặc bị tạm đóng cửa để ngăn chặn tái phạm. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đầu tư vào công nghệ thân thiện với môi trường để giảm ô nhiễm trong quá trình sản xuất</em></strong>. Sử dụng máy móc tiết kiệm năng lượng và các nguồn năng lượng tái tạo có thể giúp giảm khí thải từ các nhà máy. Ngoài ra, các hệ thống xử lý nước thải hiện đại có thể loại bỏ các chất độc hại trước khi nước được thải ra môi trường.\n\nTóm lại, <strong>việc các doanh nghiệp xem nhẹ môi trường để kiếm lợi nhuận</strong> có thể gây ra nhiều vấn đề nghiêm trọng cho cá nhân và xã hội và đòi hỏi các giải pháp thiết thực. Triển khai những biện pháp phù hợp là điều thiết yếu để giải quyết các hậu quả này. Điều này sẽ giúp cải thiện tình hình về lâu dài.\n\n<em>💡 Ghi chú dàn ý: Đề yêu cầu phân tích Vấn đề & Giải pháp (Problems & Solutions), nên Mở bài, Thân bài 1 và Kết bài được điều chỉnh nhẹ từ Dàn ý 3 (Effects & Solutions) bằng cách thay \"effects\" thành \"problems\" cho sát đề.</em>",
+          "reference_articles": [
+            {
+              "title": "Corporate Environmental Responsibility and Sustainable Business",
+              "source": "United Nations Environment Programme (UNEP)",
+              "summary": "Explains how stricter regulations, clean technology, and green production reduce industrial pollution and resource waste.",
+              "link": "https://www.unep.org/explore-topics/resource-efficiency"
+            },
+            {
+              "title": "Industrial Pollution and Public Health Risks",
+              "source": "World Health Organization (WHO)",
+              "summary": "Discusses how factory air emissions and untreated wastewater affect local communities and outlines key preventive measures.",
+              "link": "https://www.who.int/health-topics/air-pollution"
+            },
+            {
+              "title": "Protecting Biodiversity in Global Supply Chains",
+              "source": "World Wide Fund for Nature (WWF)",
+              "summary": "Highlights how deforestation and land expansion threaten ecosystems and how sustainable business practices protect habitats.",
+              "link": "https://www.worldwildlife.org/initiatives/transforming-business"
+            },
+            {
+              "title": "Circular Economy and Industrial Waste Management",
+              "source": "Ellen MacArthur Foundation",
+              "summary": "Shows how separating, reusing, and recycling materials help companies reduce waste and save limited natural resources.",
+              "link": "https://www.ellenmacarthurfoundation.org/topics/circular-economy-introduction/overview"
+            }
+          ]
+        }
       },
       {
         "id": 42,
