@@ -124529,9 +124529,1084 @@ const ESSAY_DATA = [
         "id": 60,
         "title_en": "Young people starting businesses",
         "title_vi": "Người trẻ khởi nghiệp",
+        "has_full_details": true,
         "context": "In recent years, an increasing number of young people have chosen to start their own businesses instead of working for established companies. With access to technology, online platforms, and various sources of information, many young entrepreneurs are turning their ideas into business opportunities. While some people believe that starting a business at a young age offers significant benefits, others argue that it also involves considerable challenges and risks.",
-        "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of young people starting businesses. Include reasons and any relevant examples to support your answer.",
-        "has_full_details": false
+        "context_vi": "Trong những năm gần đây, ngày càng nhiều người trẻ lựa chọn tự khởi nghiệp thay vì làm việc cho các công ty đã có chỗ đứng. Nhờ khả năng tiếp cận công nghệ, nền tảng trực tuyến và nhiều nguồn thông tin, nhiều doanh nhân trẻ đang biến ý tưởng của mình thành cơ hội kinh doanh. Trong khi nhiều người tin rằng khởi nghiệp sớm mang lại những lợi ích đáng kể, những người khác cho rằng con đường này cũng tiềm ẩn nhiều thách thức và rủi ro lớn.",
+        "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of young people starting businesses. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc người trẻ khởi nghiệp. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "achieving financial independence and reinvesting profits to expand a business",
+            "vi": "đạt được sự độc lập tài chính và tái đầu tư lợi nhuận để mở rộng kinh doanh"
+          },
+          {
+            "en": "gaining practical experience in financial planning, staff management, and marketing strategies",
+            "vi": "tích lũy kinh nghiệm thực tế về lập kế hoạch tài chính, quản lý nhân sự và chiến lược tiếp thị"
+          },
+          {
+            "en": "enjoying greater work flexibility and turning creative ideas into real products",
+            "vi": "tận hưởng sự linh hoạt cao hơn trong công việc và biến ý tưởng sáng tạo thành sản phẩm thực tế"
+          },
+          {
+            "en": "creating local employment opportunities and supporting community suppliers",
+            "vi": "tạo cơ hội việc làm tại địa phương và hỗ trợ các nhà cung cấp trong cộng đồng"
+          },
+          {
+            "en": "facing high start-up costs, financial losses, and the risk of falling into debt",
+            "vi": "đối mặt với chi phí khởi nghiệp cao, thua lỗ tài chính và nguy cơ mắc nợ"
+          },
+          {
+            "en": "lacking market research skills, cash flow experience, and strong brand loyalty",
+            "vi": "thiếu kỹ năng nghiên cứu thị trường, kinh nghiệm quản lý dòng tiền và lượng khách hàng trung thành"
+          },
+          {
+            "en": "experiencing constant pressure, unexpected problems, and poor work-life balance",
+            "vi": "trải qua áp lực liên tục, các vấn đề phát sinh và tình trạng mất cân bằng công việc – cuộc sống"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: ĐỘC LẬP VỀ TÀI CHÍNH (FINANCIAL INDEPENDENCE)",
+                "point_en": "Starting a business gives young people the opportunity to earn money and become financially independent.",
+                "point_vi": "Khởi nghiệp giúp người trẻ có cơ hội tự kiếm tiền và độc lập về tài chính.",
+                "point_collocations": [
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính"
+                  }
+                ],
+                "evidence_en": "If their businesses are successful, they can earn a stable income and do not have to depend on a salary from an employer.",
+                "evidence_vi": "Nếu công việc kinh doanh thành công, họ có thể tạo ra nguồn thu nhập ổn định và không phải phụ thuộc vào tiền lương từ người khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stable income",
+                      "vi": "thu nhập ổn định"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: PHÁT TRIỂN CÁC KỸ NĂNG THỰC TẾ (DEVELOPING PRACTICAL SKILLS)",
+                "point_en": "Starting a business helps young people develop many useful skills for work and daily life.",
+                "point_vi": "Khởi nghiệp giúp người trẻ phát triển nhiều kỹ năng hữu ích cho công việc và cuộc sống hằng ngày.",
+                "point_collocations": [
+                  {
+                    "en": "decision-making skills",
+                    "vi": "kỹ năng ra quyết định"
+                  }
+                ],
+                "evidence_en": "They have opportunities to learn how to manage money, communicate with customers, and solve business problems.",
+                "evidence_vi": "Họ có cơ hội học cách quản lý tiền bạc, giao tiếp với khách hàng và giải quyết các vấn đề kinh doanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial planning",
+                      "vi": "lập kế hoạch tài chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: TỰ DO VÀ LINH HOẠT (FREEDOM AND FLEXIBILITY)",
+                "point_en": "Starting a business allows young people to decide how and when they work.",
+                "point_vi": "Khởi nghiệp cho phép người trẻ tự quyết định cách thức và thời gian làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "business strategies",
+                    "vi": "chiến lược kinh doanh"
+                  }
+                ],
+                "evidence_en": "They can arrange their own schedules and choose suitable business goals for their interests.",
+                "evidence_vi": "Họ có thể tự sắp xếp lịch trình và lựa chọn mục tiêu kinh doanh phù hợp với sở thích của mình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business strategies",
+                      "vi": "chiến lược kinh doanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: BIẾN Ý TƯỞNG SÁNG TẠO THÀNH HIỆN THỰC (TURNING CREATIVE IDEAS INTO REALITY)",
+                "point_en": "Starting a business gives young people opportunities to turn creative ideas into real products or services.",
+                "point_vi": "Khởi nghiệp tạo cơ hội cho người trẻ biến những ý tưởng sáng tạo thành sản phẩm hoặc dịch vụ thực tế.",
+                "point_collocations": [
+                  {
+                    "en": "turn ideas into reality",
+                    "vi": "biến ý tưởng thành hiện thực"
+                  }
+                ],
+                "evidence_en": "They can develop new products or provide useful services for customers.",
+                "evidence_vi": "Họ có thể phát triển sản phẩm mới hoặc cung cấp dịch vụ hữu ích cho khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stand out",
+                      "vi": "tạo sự khác biệt, nổi bật"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TẠO CƠ HỘI VIỆC LÀM (CREATING JOB OPPORTUNITIES)",
+                "point_en": "Young people's businesses can create more jobs for others.",
+                "point_vi": "Các doanh nghiệp của người trẻ có thể tạo thêm nhiều việc làm cho người khác.",
+                "point_collocations": [
+                  {
+                    "en": "local economic development",
+                    "vi": "phát triển kinh tế địa phương"
+                  }
+                ],
+                "evidence_en": "As the business grows, its owner may need to hire more employees to meet business demands.",
+                "evidence_vi": "Khi doanh nghiệp phát triển, chủ doanh nghiệp có thể cần tuyển thêm nhân viên để đáp ứng nhu cầu kinh doanh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local economic development",
+                      "vi": "phát triển kinh tế địa phương"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: RỦI RO TÀI CHÍNH VÀ KHẢ NĂNG THUA LỖ (FINANCIAL RISKS AND LOSSES)",
+                "point_en": "Young people may face financial difficulties when they start a business.",
+                "point_vi": "Người trẻ có thể gặp khó khăn về tài chính khi bắt đầu kinh doanh.",
+                "point_collocations": [
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính"
+                  }
+                ],
+                "evidence_en": "They need money to rent an office or shop, buy equipment, and promote products, but the business may not make a profit.",
+                "evidence_vi": "Họ cần tiền để thuê văn phòng hoặc cửa hàng, mua thiết bị và quảng bá sản phẩm, nhưng doanh nghiệp có thể chưa tạo ra lợi nhuận.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "start-up costs",
+                      "vi": "chi phí khởi nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: THIẾU KINH NGHIỆM VÀ KIẾN THỨC KINH DOANH (LACK OF EXPERIENCE)",
+                "point_en": "Young people often lack enough experience to run a successful business.",
+                "point_vi": "Người trẻ thường thiếu kinh nghiệm cần thiết để điều hành một doanh nghiệp thành công.",
+                "point_collocations": [
+                  {
+                    "en": "conduct market research",
+                    "vi": "tiến hành nghiên cứu thị trường"
+                  }
+                ],
+                "evidence_en": "They may struggle to manage employees, plan finances, and make good business decisions.",
+                "evidence_vi": "Họ có thể gặp khó khăn trong việc quản lý nhân viên, lập kế hoạch tài chính và đưa ra những quyết định kinh doanh đúng đắn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "manage cash flow",
+                      "vi": "quản lý dòng tiền"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: MỨC ĐỘ CĂNG THẲNG VÀ ÁP LỰC CAO (HIGH LEVELS OF STRESS AND PRESSURE)",
+                "point_en": "Running their own businesses can cause young people a great deal of stress.",
+                "point_vi": "Điều hành một doanh nghiệp riêng có thể khiến người trẻ chịu nhiều căng thẳng.",
+                "point_collocations": [
+                  {
+                    "en": "unexpected problems",
+                    "vi": "những vấn đề phát sinh"
+                  }
+                ],
+                "evidence_en": "They have to take responsibility for many tasks, such as managing finances, solving problems, and meeting customers' needs.",
+                "evidence_vi": "Họ phải chịu trách nhiệm về nhiều công việc như quản lý tài chính, giải quyết vấn đề và đáp ứng nhu cầu khách hàng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business operations",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: CẠNH TRANH GAY GẮT TRÊN THỊ TRƯỜNG (STRONG MARKET COMPETITION)",
+                "point_en": "Young people may find it difficult to compete with well-known companies.",
+                "point_vi": "Người trẻ có thể gặp khó khăn khi cạnh tranh với các công ty đã nổi tiếng.",
+                "point_collocations": [
+                  {
+                    "en": "established businesses",
+                    "vi": "các doanh nghiệp đã có chỗ đứng"
+                  }
+                ],
+                "evidence_en": "Large companies usually have more experience, financial resources, and loyal customers.",
+                "evidence_vi": "Những công ty lớn thường có nhiều kinh nghiệm, nguồn lực tài chính và khách hàng trung thành hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "loyal customers",
+                      "vi": "khách hàng trung thành"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: KHÓ CÂN BẰNG CÔNG VIỆC VÀ CUỘC SỐNG (DIFFICULTY WITH WORK-LIFE BALANCE)",
+                "point_en": "Young business owners may find it difficult to balance work and personal life.",
+                "point_vi": "Các chủ doanh nghiệp trẻ có thể gặp khó khăn trong việc cân bằng công việc và cuộc sống cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  }
+                ],
+                "evidence_en": "They may have to work long hours every day and have less time for family, friends, or personal interests.",
+                "evidence_vi": "Họ có thể phải làm việc nhiều giờ mỗi ngày và có ít thời gian dành cho gia đình, bạn bè hoặc sở thích cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: ĐỘC LẬP VỀ TÀI CHÍNH (FINANCIAL INDEPENDENCE)",
+                "point_en": "Running their own businesses can help young people build a foundation for financial independence.",
+                "point_vi": "Việc điều hành doanh nghiệp riêng có thể giúp người trẻ xây dựng nền tảng tài chính độc lập.",
+                "point_collocations": [
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính"
+                  }
+                ],
+                "evidence_en": "As their businesses grow, they may generate multiple sources of income and gain greater control over their financial situation.\nThey can also reinvest their profits to expand their businesses and increase their future earnings.",
+                "evidence_vi": "Khi doanh nghiệp phát triển, họ có thể tạo ra nhiều nguồn thu nhập và kiểm soát tốt hơn tình hình tài chính.\nHọ cũng có thể tái đầu tư lợi nhuận để mở rộng hoạt động kinh doanh và tăng thu nhập trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "generate income",
+                      "vi": "tạo ra thu nhập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reinvest profits",
+                      "vi": "tái đầu tư lợi nhuận"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: PHÁT TRIỂN CÁC KỸ NĂNG THỰC TẾ (DEVELOPING PRACTICAL SKILLS)",
+                "point_en": "Directly managing a business allows young people to gain experience and develop professional skills.",
+                "point_vi": "Việc trực tiếp điều hành một doanh nghiệp giúp người trẻ tích lũy kinh nghiệm và phát triển các kỹ năng chuyên môn.",
+                "point_collocations": [
+                  {
+                    "en": "decision-making skills",
+                    "vi": "kỹ năng ra quyết định"
+                  }
+                ],
+                "evidence_en": "They have to perform various tasks, such as planning finances, managing employees, and developing marketing strategies.\nThese practical experiences help them improve their problem-solving, communication, and decision-making skills.",
+                "evidence_vi": "Họ phải thực hiện nhiều nhiệm vụ như lập kế hoạch tài chính, quản lý nhân viên và xây dựng chiến lược tiếp thị.\nNhững trải nghiệm thực tế này giúp họ cải thiện kỹ năng giải quyết vấn đề, giao tiếp và ra quyết định.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial planning",
+                      "vi": "lập kế hoạch tài chính"
+                    },
+                    {
+                      "en": "marketing strategies",
+                      "vi": "chiến lược tiếp thị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "decision-making skills",
+                      "vi": "kỹ năng ra quyết định"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: TỰ DO VÀ LINH HOẠT (FREEDOM AND FLEXIBILITY)",
+                "point_en": "Owning a business gives young people greater freedom to manage their work.",
+                "point_vi": "Sở hữu doanh nghiệp riêng mang lại cho người trẻ nhiều quyền chủ động hơn trong việc quản lý công việc.",
+                "point_collocations": [
+                  {
+                    "en": "business strategies",
+                    "vi": "chiến lược kinh doanh"
+                  }
+                ],
+                "evidence_en": "They can make important decisions about products, services, business strategies, and work arrangements.\nThis flexibility allows them to adjust their business activities according to personal goals and changes in the market.",
+                "evidence_vi": "Họ có thể tự đưa ra các quyết định quan trọng về sản phẩm, dịch vụ, chiến lược kinh doanh và cách tổ chức công việc.\nSự linh hoạt này cho phép họ điều chỉnh hoạt động theo mục tiêu cá nhân và những thay đổi của thị trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business strategies",
+                      "vi": "chiến lược kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "competitive market",
+                      "vi": "thị trường cạnh tranh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: BIẾN Ý TƯỞNG SÁNG TẠO THÀNH HIỆN THỰC (TURNING CREATIVE IDEAS INTO REALITY)",
+                "point_en": "Starting a business allows young people to use their creativity and introduce new business solutions.",
+                "point_vi": "Khởi nghiệp cho phép người trẻ phát huy khả năng sáng tạo và đưa ra những giải pháp kinh doanh mới.",
+                "point_collocations": [
+                  {
+                    "en": "turn ideas into reality",
+                    "vi": "biến ý tưởng thành hiện thực"
+                  }
+                ],
+                "evidence_en": "They can identify unmet needs in the market and develop suitable products or services.\nNew ideas can help businesses stand out and attract customers in a competitive market.",
+                "evidence_vi": "Họ có thể nhận diện những nhu cầu chưa được đáp ứng trên thị trường và phát triển sản phẩm, dịch vụ phù hợp.\nNhững ý tưởng mới giúp doanh nghiệp tạo sự khác biệt và thu hút khách hàng trong thị trường cạnh tranh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unmet needs",
+                      "vi": "những nhu cầu chưa được đáp ứng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "stand out",
+                      "vi": "tạo sự khác biệt, nổi bật"
+                    },
+                    {
+                      "en": "competitive market",
+                      "vi": "thị trường cạnh tranh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: TẠO CƠ HỘI VIỆC LÀM (CREATING JOB OPPORTUNITIES)",
+                "point_en": "New businesses run by young people can contribute to job creation and local economic development.",
+                "point_vi": "Các doanh nghiệp mới do người trẻ điều hành có thể đóng góp vào việc tạo việc làm và phát triển kinh tế địa phương.",
+                "point_collocations": [
+                  {
+                    "en": "local economic development",
+                    "vi": "phát triển kinh tế địa phương"
+                  }
+                ],
+                "evidence_en": "As businesses expand, they can hire local workers and create more employment opportunities for the community.\nBusiness activities can also increase demand for other services, and this supports local companies and suppliers.",
+                "evidence_vi": "Khi mở rộng hoạt động, các doanh nghiệp có thể tuyển lao động địa phương và tạo thêm cơ hội việc làm cho cộng đồng.\nHoạt động kinh doanh cũng làm tăng nhu cầu dịch vụ khác, hỗ trợ các công ty và nhà cung cấp trong khu vực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "local economic development",
+                      "vi": "phát triển kinh tế địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "business operations",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: RỦI RO TÀI CHÍNH VÀ KHẢ NĂNG THUA LỖ (FINANCIAL RISKS AND LOSSES)",
+                "point_en": "Starting a business can expose young people to considerable financial risks.",
+                "point_vi": "Khởi nghiệp có thể khiến người trẻ đối mặt với những rủi ro tài chính đáng kể.",
+                "point_collocations": [
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính"
+                  }
+                ],
+                "evidence_en": "They often need initial capital to cover expenses such as rent, raw materials, and employee salaries.\nIf the business fails to attract enough customers or generate the expected revenue, they may suffer financial losses and fall into debt.",
+                "evidence_vi": "Họ thường cần nguồn vốn ban đầu để trang trải tiền thuê, nguyên liệu thô và lương nhân viên.\nNếu doanh nghiệp không thu hút đủ khách hàng hoặc không đạt doanh thu mong đợi, họ có thể thua lỗ và mắc nợ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "initial capital",
+                      "vi": "vốn ban đầu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "suffer financial losses",
+                      "vi": "chịu thua lỗ"
+                    },
+                    {
+                      "en": "fall into debt",
+                      "vi": "mắc nợ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: THIẾU KINH NGHIỆM VÀ KIẾN THỨC KINH DOANH (LACK OF EXPERIENCE)",
+                "point_en": "A lack of practical experience and professional knowledge may cause young people to make mistakes when they manage a business.",
+                "point_vi": "Việc thiếu kinh nghiệm thực tế và kiến thức chuyên môn có thể khiến người trẻ mắc sai lầm khi điều hành doanh nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "long-term survival",
+                    "vi": "sự tồn tại lâu dài"
+                  }
+                ],
+                "evidence_en": "They may not fully understand how to conduct market research, manage cash flow, or develop suitable business strategies.\nPoor decisions can reduce business efficiency and affect the company's long-term survival.",
+                "evidence_vi": "Họ có thể chưa hiểu rõ cách nghiên cứu thị trường, quản lý dòng tiền hoặc xây dựng chiến lược kinh doanh phù hợp.\nNhững quyết định kém có thể làm giảm hiệu quả hoạt động và ảnh hưởng đến sự tồn tại lâu dài của doanh nghiệp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "conduct market research",
+                      "vi": "tiến hành nghiên cứu thị trường"
+                    },
+                    {
+                      "en": "manage cash flow",
+                      "vi": "quản lý dòng tiền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "long-term survival",
+                      "vi": "sự tồn tại lâu dài"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: MỨC ĐỘ CĂNG THẲNG VÀ ÁP LỰC CAO (HIGH LEVELS OF STRESS AND PRESSURE)",
+                "point_en": "Young entrepreneurs often face considerable pressure because they are responsible for many aspects of their businesses.",
+                "point_vi": "Các doanh nhân trẻ thường đối mặt với áp lực lớn vì phải chịu trách nhiệm cho nhiều khía cạnh của doanh nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "unexpected problems",
+                    "vi": "những vấn đề phát sinh"
+                  }
+                ],
+                "evidence_en": "They have to spend a great deal of time dealing with unexpected problems, managing employees, and maintaining business operations.\nConstant pressure can leave them exhausted and affect their health and personal lives.",
+                "evidence_vi": "Họ phải dành nhiều thời gian xử lý vấn đề phát sinh, quản lý nhân viên và duy trì hoạt động kinh doanh.\nÁp lực liên tục có thể khiến họ kiệt sức và ảnh hưởng đến sức khỏe cũng như cuộc sống cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unexpected problems",
+                      "vi": "những vấn đề phát sinh"
+                    },
+                    {
+                      "en": "business operations",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: CẠNH TRANH GAY GẮT TRÊN THỊ TRƯỜNG (STRONG MARKET COMPETITION)",
+                "point_en": "Newly established businesses often face disadvantages when competing against well-known companies with strong brands and market positions.",
+                "point_vi": "Các doanh nghiệp mới thành lập thường gặp bất lợi khi cạnh tranh với các công ty nổi tiếng có thương hiệu và vị thế vững mạnh.",
+                "point_collocations": [
+                  {
+                    "en": "established businesses",
+                    "vi": "các doanh nghiệp đã có chỗ đứng"
+                  }
+                ],
+                "evidence_en": "Established businesses often have greater financial resources, wider customer networks, and more effective marketing strategies.\nAs a result, young businesses may struggle to attract customers and maintain their operations.",
+                "evidence_vi": "Các doanh nghiệp lâu năm thường có nguồn tài chính lớn hơn, mạng lưới khách hàng rộng hơn và chiến lược tiếp thị hiệu quả hơn.\nDo đó, doanh nghiệp trẻ có thể gặp khó khăn khi thu hút khách hàng và duy trì hoạt động.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "established businesses",
+                      "vi": "các doanh nghiệp đã có chỗ đứng"
+                    },
+                    {
+                      "en": "marketing strategies",
+                      "vi": "chiến lược tiếp thị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "loyal customers",
+                      "vi": "khách hàng trung thành"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: KHÓ CÂN BẰNG CÔNG VIỆC VÀ CUỘC SỐNG (DIFFICULTY WITH WORK-LIFE BALANCE)",
+                "point_en": "The responsibilities of running a business may cause young people to spend too much time working and neglect their personal lives.",
+                "point_vi": "Trách nhiệm điều hành doanh nghiệp có thể khiến người trẻ dành quá nhiều thời gian cho công việc và bỏ bê cuộc sống cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống"
+                  }
+                ],
+                "evidence_en": "They may have to work overtime and deal with business problems in the evenings or at weekends to keep the business running smoothly.\nThis can reduce their time for rest and leave them with fewer opportunities to maintain personal relationships.",
+                "evidence_vi": "Họ có thể phải làm thêm giờ và xử lý vấn đề kinh doanh vào buổi tối hoặc cuối tuần để giữ doanh nghiệp vận hành trơn tru.\nĐiều này làm giảm thời gian nghỉ ngơi và khiến họ ít có cơ hội duy trì các mối quan hệ cá nhân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "business operations",
+                      "vi": "hoạt động kinh doanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work-life balance",
+                      "vi": "sự cân bằng giữa công việc và cuộc sống"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "financial independence",
+              "vi": "sự độc lập về tài chính",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "stable income",
+              "vi": "thu nhập ổn định",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "generate income",
+              "vi": "tạo ra thu nhập",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reinvest profits",
+              "vi": "tái đầu tư lợi nhuận",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial planning",
+              "vi": "lập kế hoạch tài chính",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "marketing strategies",
+              "vi": "chiến lược tiếp thị",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "decision-making skills",
+              "vi": "kỹ năng ra quyết định",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "business strategies",
+              "vi": "chiến lược kinh doanh",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "turn ideas into reality",
+              "vi": "biến ý tưởng thành hiện thực",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "unmet needs",
+              "vi": "những nhu cầu chưa được đáp ứng",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "financial risks",
+              "vi": "rủi ro tài chính",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "initial capital",
+              "vi": "vốn ban đầu",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "start-up costs",
+              "vi": "chi phí khởi nghiệp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "suffer financial losses",
+              "vi": "chịu thua lỗ",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fall into debt",
+              "vi": "mắc nợ",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "conduct market research",
+              "vi": "tiến hành nghiên cứu thị trường",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "manage cash flow",
+              "vi": "quản lý dòng tiền",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "long-term survival",
+              "vi": "sự tồn tại lâu dài",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "unexpected problems",
+              "vi": "những vấn đề phát sinh",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "business operations",
+              "vi": "hoạt động kinh doanh",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Người trẻ khởi nghiệp – Ưu điểm & Nhược điểm (Young People Starting Businesses)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 ưu điểm và 5 nhược điểm của việc người trẻ tự khởi nghiệp.",
+            "single_words": [
+              {
+                "word": "entrepreneur",
+                "pos": "n",
+                "ipa": "/ˌɒn.trə.prəˈnɜːr/",
+                "level": "B1, B2",
+                "vi": "doanh nhân, người khởi nghiệp",
+                "word_family": "entrepreneurship (n)",
+                "example_en": "Every young entrepreneur needs both fresh ideas and careful financial planning.",
+                "example_vi": "Mỗi doanh nhân trẻ đều cần cả ý tưởng mới mẻ lẫn kế hoạch tài chính cẩn thận."
+              },
+              {
+                "word": "reinvest",
+                "pos": "v",
+                "ipa": "/ˌriː.ɪnˈvest/",
+                "level": "B1, B2",
+                "vi": "tái đầu tư",
+                "word_family": "invest (v), investment (n)",
+                "example_en": "Small shop owners often reinvest their first-year profits into better equipment.",
+                "example_vi": "Chủ cửa hàng nhỏ thường tái đầu tư lợi nhuận năm đầu vào thiết bị tốt hơn."
+              },
+              {
+                "word": "expand",
+                "pos": "v",
+                "ipa": "/ɪkˈspænd/",
+                "level": "B1, B2",
+                "vi": "mở rộng",
+                "word_family": "expansion (n)",
+                "example_en": "After gaining steady customers, the young founder decided to expand to a second branch.",
+                "example_vi": "Sau khi có lượng khách ổn định, nhà sáng lập trẻ quyết định mở rộng sang chi nhánh thứ hai."
+              },
+              {
+                "word": "flexibility",
+                "pos": "n",
+                "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                "level": "B1, B2",
+                "vi": "sự linh hoạt",
+                "word_family": "flexible (adj)",
+                "example_en": "Running an online store gives young owners great flexibility in their daily schedules.",
+                "example_vi": "Điều hành cửa hàng trực tuyến mang lại cho chủ trẻ sự linh hoạt lớn trong lịch trình hằng ngày."
+              },
+              {
+                "word": "adjust",
+                "pos": "v",
+                "ipa": "/əˈdʒʌst/",
+                "level": "B1, B2",
+                "vi": "điều chỉnh",
+                "word_family": "adjustment (n)",
+                "example_en": "Small companies can adjust prices and products quickly when customer tastes change.",
+                "example_vi": "Các công ty nhỏ có thể nhanh chóng điều chỉnh giá cả và sản phẩm khi thị hiếu khách hàng thay đổi."
+              },
+              {
+                "word": "supplier",
+                "pos": "n",
+                "ipa": "/səˈplaɪ.ər/",
+                "level": "B1, B2",
+                "vi": "nhà cung cấp",
+                "word_family": "supply (v, n)",
+                "example_en": "Growing local cafés bring steady orders to farmers and food suppliers nearby.",
+                "example_vi": "Các quán cà phê địa phương phát triển mang lại đơn hàng ổn định cho nông dân và nhà cung cấp thực phẩm."
+              },
+              {
+                "word": "capital",
+                "pos": "n",
+                "ipa": "/ˈkæp.ɪ.təl/",
+                "level": "B1, B2",
+                "vi": "nguồn vốn",
+                "word_family": "initial capital (n phr)",
+                "example_en": "Many university graduates struggle to raise enough capital to open their first shop.",
+                "example_vi": "Nhiều sinh viên mới ra trường gặp khó khăn trong việc huy động đủ vốn mở cửa hàng đầu tiên."
+              },
+              {
+                "word": "revenue",
+                "pos": "n",
+                "ipa": "/ˈrev.ən.juː/",
+                "level": "B1, B2",
+                "vi": "doanh thu",
+                "word_family": "generate revenue (v phr)",
+                "example_en": "A new company needs stable monthly revenue to pay staff salaries on time.",
+                "example_vi": "Một công ty mới cần doanh thu hằng tháng ổn định để trả lương nhân viên đúng hạn."
+              },
+              {
+                "word": "debt",
+                "pos": "n",
+                "ipa": "/det/",
+                "level": "B1, B2",
+                "vi": "khoản nợ",
+                "word_family": "fall into debt (v phr)",
+                "example_en": "Borrowing too much money without a clear plan can quickly lead to serious debt.",
+                "example_vi": "Vay quá nhiều tiền mà không có kế hoạch rõ ràng có thể nhanh chóng dẫn đến nợ nần nghiêm trọng."
+              },
+              {
+                "word": "efficiency",
+                "pos": "n",
+                "ipa": "/ɪˈfɪʃ.ən.si/",
+                "level": "B1, B2",
+                "vi": "hiệu quả hoạt động",
+                "word_family": "efficient (adj), efficiently (adv)",
+                "example_en": "Clear workflows and smart software help small teams improve business efficiency.",
+                "example_vi": "Quy trình rõ ràng và phần mềm thông minh giúp các nhóm nhỏ nâng cao hiệu quả kinh doanh."
+              },
+              {
+                "word": "survival",
+                "pos": "n",
+                "ipa": "/səˈvaɪ.vəl/",
+                "level": "B1, B2",
+                "vi": "sự tồn tại, sống sót",
+                "word_family": "survive (v)",
+                "example_en": "Good cash management is essential for the long-term survival of a new business.",
+                "example_vi": "Quản lý dòng tiền tốt là điều thiết yếu cho sự tồn tại lâu dài của doanh nghiệp mới."
+              },
+              {
+                "word": "established",
+                "pos": "adj",
+                "ipa": "/ɪˈstæb.lɪʃt/",
+                "level": "B1, B2",
+                "vi": "đã có chỗ đứng, lâu năm",
+                "word_family": "establish (v)",
+                "example_en": "Small start-ups often find it hard to match the low prices of established brands.",
+                "example_vi": "Các công ty khởi nghiệp nhỏ thường khó cạnh tranh với mức giá thấp của các thương hiệu lâu năm."
+              },
+              {
+                "word": "loyal",
+                "pos": "adj",
+                "ipa": "/ˈlɔɪ.əl/",
+                "level": "B1, B2",
+                "vi": "trung thành",
+                "word_family": "loyalty (n)",
+                "example_en": "Friendly service helps small shops turn first-time buyers into loyal customers.",
+                "example_vi": "Dịch vụ thân thiện giúp cửa hàng nhỏ biến người mua lần đầu thành khách hàng trung thành."
+              },
+              {
+                "word": "neglect",
+                "pos": "v",
+                "ipa": "/nɪˈɡlekt/",
+                "level": "B1, B2",
+                "vi": "bỏ bê, xem nhẹ",
+                "word_family": "neglect (n)",
+                "example_en": "Overworked business owners sometimes neglect their health and family dinners.",
+                "example_vi": "Chủ doanh nghiệp làm việc quá sức đôi khi bỏ bê sức khỏe và bữa cơm gia đình."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "advantages",
+                "name": "Nhóm 1: Ưu điểm của người trẻ khởi nghiệp (Advantages)",
+                "icon": "fa-solid fa-rocket",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "financial independence",
+                    "vi": "sự độc lập về tài chính",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Building a successful brand helps young adults achieve early financial independence.",
+                    "example_vi": "Xây dựng thương hiệu thành công giúp người trẻ sớm đạt được sự độc lập về tài chính."
+                  },
+                  {
+                    "en": "stable income",
+                    "vi": "thu nhập ổn định",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Once a bakery wins regular buyers, it can provide a stable income for its owner.",
+                    "example_vi": "Khi một tiệm bánh có khách quen, nó có thể mang lại thu nhập ổn định cho chủ quán."
+                  },
+                  {
+                    "en": "generate income",
+                    "vi": "tạo ra thu nhập",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Online stores allow creative graduates to generate income from their own designs.",
+                    "example_vi": "Các cửa hàng trực tuyến cho phép sinh viên sáng tạo tạo ra thu nhập từ thiết kế của riêng mình."
+                  },
+                  {
+                    "en": "reinvest profits",
+                    "vi": "tái đầu tư lợi nhuận",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Smart founders reinvest profits into staff training and better customer service.",
+                    "example_vi": "Những nhà sáng lập thông minh tái đầu tư lợi nhuận vào đào tạo nhân viên và dịch vụ tốt hơn."
+                  },
+                  {
+                    "en": "financial planning",
+                    "vi": "lập kế hoạch tài chính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Running a start-up teaches young people careful budgeting and financial planning.",
+                    "example_vi": "Điều hành công ty khởi nghiệp dạy người trẻ cách quản lý ngân sách và lập kế hoạch tài chính cẩn thận."
+                  },
+                  {
+                    "en": "marketing strategies",
+                    "vi": "chiến lược tiếp thị",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Creative social media marketing strategies help small brands reach young buyers.",
+                    "example_vi": "Các chiến lược tiếp thị sáng tạo trên mạng xã hội giúp thương hiệu nhỏ tiếp cận khách hàng trẻ."
+                  },
+                  {
+                    "en": "decision-making skills",
+                    "vi": "kỹ năng ra quyết định",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Handling daily orders and budgets quickly strengthens a founder's decision-making skills.",
+                    "example_vi": "Xử lý đơn hàng và ngân sách hằng ngày nhanh chóng củng cố kỹ năng ra quyết định của người sáng lập."
+                  },
+                  {
+                    "en": "business strategies",
+                    "vi": "chiến lược kinh doanh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Young owners enjoy the freedom to test new business strategies without waiting for approval.",
+                    "example_vi": "Chủ doanh nghiệp trẻ có sự tự do để thử nghiệm các chiến lược kinh doanh mới mà không cần chờ duyệt."
+                  },
+                  {
+                    "en": "turn ideas into reality",
+                    "vi": "biến ý tưởng thành hiện thực",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Starting a tech project allows students to turn ideas into reality through useful apps.",
+                    "example_vi": "Khởi nghiệp công nghệ cho phép sinh viên biến ý tưởng thành hiện thực qua các ứng dụng hữu ích."
+                  },
+                  {
+                    "en": "unmet needs",
+                    "vi": "những nhu cầu chưa được đáp ứng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Successful start-ups often focus on solving unmet needs in local communities.",
+                    "example_vi": "Các dự án khởi nghiệp thành công thường tập trung giải quyết những nhu cầu chưa được đáp ứng tại địa phương."
+                  },
+                  {
+                    "en": "stand out",
+                    "vi": "tạo sự khác biệt, nổi bật",
+                    "type": "Phrasal Verb",
+                    "level": "B1, B2",
+                    "example_en": "Eco-friendly packaging helps new coffee shops stand out from large chains.",
+                    "example_vi": "Bao bì thân thiện với môi trường giúp các quán cà phê mới nổi bật hơn so với các chuỗi lớn."
+                  },
+                  {
+                    "en": "competitive market",
+                    "vi": "thị trường cạnh tranh",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Fresh products and fast delivery are necessary to succeed in a competitive market.",
+                    "example_vi": "Sản phẩm mới mẻ và giao hàng nhanh là điều cần thiết để thành công trong thị trường cạnh tranh."
+                  },
+                  {
+                    "en": "local economic development",
+                    "vi": "phát triển kinh tế địa phương",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Growing youth-led businesses create jobs and support local economic development.",
+                    "example_vi": "Các doanh nghiệp do người trẻ dẫn dắt tạo việc làm và hỗ trợ phát triển kinh tế địa phương."
+                  }
+                ]
+              },
+              {
+                "id": "disadvantages",
+                "name": "Nhóm 2: Nhược điểm và thách thức khi khởi nghiệp (Disadvantages)",
+                "icon": "fa-solid fa-scale-unbalanced",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "financial risks",
+                    "vi": "rủi ro tài chính",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Opening a physical store involves heavy rent and considerable financial risks.",
+                    "example_vi": "Mở một cửa hàng thực tế đi kèm tiền thuê cao và những rủi ro tài chính đáng kể."
+                  },
+                  {
+                    "en": "initial capital",
+                    "vi": "vốn ban đầu",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Without enough initial capital, a promising business idea may struggle to launch.",
+                    "example_vi": "Nếu không có đủ vốn ban đầu, một ý tưởng kinh doanh triển vọng có thể khó khởi chạy."
+                  },
+                  {
+                    "en": "start-up costs",
+                    "vi": "chi phí khởi nghiệp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "High start-up costs for equipment and advertising put pressure on young founders.",
+                    "example_vi": "Chi phí khởi nghiệp cao cho thiết bị và quảng cáo tạo áp lực lớn cho các nhà sáng lập trẻ."
+                  },
+                  {
+                    "en": "suffer financial losses",
+                    "vi": "chịu thua lỗ",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "New restaurants may suffer financial losses during their first quiet months.",
+                    "example_vi": "Các nhà hàng mới có thể chịu thua lỗ trong những tháng đầu ít khách."
+                  },
+                  {
+                    "en": "fall into debt",
+                    "vi": "mắc nợ",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "If sales remain low for too long, young business owners can easily fall into debt.",
+                    "example_vi": "Nếu doanh số thấp kéo dài quá lâu, chủ doanh nghiệp trẻ rất dễ rơi vào cảnh nợ nần."
+                  },
+                  {
+                    "en": "conduct market research",
+                    "vi": "tiến hành nghiên cứu thị trường",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Inexperienced founders sometimes forget to conduct market research before launching a product.",
+                    "example_vi": "Người sáng lập thiếu kinh nghiệm đôi khi quên tiến hành nghiên cứu thị trường trước khi ra mắt sản phẩm."
+                  },
+                  {
+                    "en": "manage cash flow",
+                    "vi": "quản lý dòng tiền",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Many small companies fail because their owners do not know how to manage cash flow.",
+                    "example_vi": "Nhiều công ty nhỏ thất bại vì chủ doanh nghiệp không biết cách quản lý dòng tiền."
+                  },
+                  {
+                    "en": "long-term survival",
+                    "vi": "sự tồn tại lâu dài",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Careful cost control and steady quality are vital for a company's long-term survival.",
+                    "example_vi": "Kiểm soát chi phí cẩn thận và chất lượng ổn định rất quan trọng cho sự tồn tại lâu dài của công ty."
+                  },
+                  {
+                    "en": "unexpected problems",
+                    "vi": "những vấn đề phát sinh",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Small business owners often stay up late solving unexpected problems with deliveries.",
+                    "example_vi": "Chủ doanh nghiệp nhỏ thường thức khuya để xử lý các vấn đề phát sinh trong khâu giao hàng."
+                  },
+                  {
+                    "en": "business operations",
+                    "vi": "hoạt động kinh doanh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Managing daily business operations alone can quickly exhaust a young founder.",
+                    "example_vi": "Tự mình xoay xở hoạt động kinh doanh hằng ngày có thể nhanh chóng làm kiệt sức một nhà sáng lập trẻ."
+                  },
+                  {
+                    "en": "established businesses",
+                    "vi": "các doanh nghiệp đã có chỗ đứng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "New cafés often struggle to win buyers away from established businesses.",
+                    "example_vi": "Các quán cà phê mới thường gặp khó khăn khi thu hút khách từ những doanh nghiệp đã có chỗ đứng."
+                  },
+                  {
+                    "en": "loyal customers",
+                    "vi": "khách hàng trung thành",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Well-known brands already enjoy large numbers of loyal customers and strong trust.",
+                    "example_vi": "Các thương hiệu nổi tiếng đã sở hữu lượng lớn khách hàng trung thành và niềm tin vững chắc."
+                  },
+                  {
+                    "en": "work-life balance",
+                    "vi": "sự cân bằng giữa công việc và cuộc sống",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Working every evening and weekend makes it hard to keep a healthy work-life balance.",
+                    "example_vi": "Làm việc mỗi tối và cuối tuần khiến việc giữ cân bằng giữa công việc và cuộc sống trở nên rất khó khăn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>starting a business at a young age</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, starting a business at a young age has several advantages. <strong>One major benefit is that</strong> <strong><em>starting a business gives young people the opportunity to earn money and become financially independent</em></strong>. If their businesses are successful, they can earn a stable income and do not have to depend on a salary from an employer. <strong>Another positive aspect is that</strong> <strong><em>starting a business helps young people develop many useful skills for work and daily life</em></strong>. They have opportunities to learn how to manage money, communicate with customers, and solve business problems. <strong>A further good point is that</strong> <strong><em>starting a business gives young people opportunities to turn creative ideas into real products or services</em></strong>. They can develop new products or provide useful services for customers.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>young people may face financial difficulties when they start a business</em></strong>. They need money to rent an office or shop, buy equipment, and promote products, but the business may not make a profit. <strong>Another negative aspect is that</strong> <strong><em>young people often lack enough experience to run a successful business</em></strong>. They may struggle to manage employees, plan finances, and make good business decisions. <strong>A further problem is that</strong> <strong><em>young business owners may find it difficult to balance work and personal life</em></strong>. They may have to work long hours every day and have less time for family, friends, or personal interests.\n\nIn conclusion, <strong>starting a business at a young age</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>khởi nghiệp ở độ tuổi trẻ</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, vẫn có những bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, khởi nghiệp ở độ tuổi trẻ có nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>khởi nghiệp mang lại cho người trẻ cơ hội kiếm tiền và độc lập về tài chính</em></strong>. Nếu doanh nghiệp thành công, họ có thể có thu nhập ổn định và không phải phụ thuộc vào tiền lương từ người sử dụng lao động. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>khởi nghiệp giúp người trẻ phát triển nhiều kỹ năng hữu ích cho công việc và đời sống hằng ngày</em></strong>. Họ có cơ hội học cách quản lý tiền bạc, giao tiếp với khách hàng và giải quyết các vấn đề kinh doanh. <strong>Một điểm tốt nữa là</strong> <strong><em>khởi nghiệp cho người trẻ cơ hội biến ý tưởng sáng tạo thành sản phẩm hoặc dịch vụ thực tế</em></strong>. Họ có thể phát triển sản phẩm mới hoặc cung cấp dịch vụ hữu ích cho khách hàng.\n\nMặt khác, cũng có nhiều nhược điểm. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>người trẻ có thể gặp khó khăn tài chính khi khởi nghiệp</em></strong>. Họ cần tiền để thuê văn phòng hoặc cửa hàng, mua thiết bị và quảng bá sản phẩm, nhưng doanh nghiệp có thể chưa có lợi nhuận. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>người trẻ thường thiếu kinh nghiệm để điều hành một doanh nghiệp thành công</em></strong>. Họ có thể gặp khó khăn trong việc quản lý nhân viên, lập kế hoạch tài chính và đưa ra quyết định kinh doanh đúng đắn. <strong>Một vấn đề nữa là</strong> <strong><em>các chủ doanh nghiệp trẻ có thể khó cân bằng giữa công việc và cuộc sống cá nhân</em></strong>. Họ có thể phải làm việc nhiều giờ mỗi ngày và có ít thời gian cho gia đình, bạn bè hoặc sở thích cá nhân.\n\nTóm lại, <strong>khởi nghiệp ở độ tuổi trẻ</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có nhiều tác động khác nhau đến cuộc sống con người. Vì vậy, điều quan trọng là cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>starting a business at a young age</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, starting a business at a young age offers several advantages. <strong>One major benefit is that</strong> <strong><em>running their own businesses can help young people build a foundation for financial independence</em></strong>. As their businesses grow, they may generate multiple sources of income and gain greater control over their financial situation. They can also reinvest their profits to expand their businesses and increase their future earnings. <strong>Another positive aspect is that</strong> <strong><em>directly managing a business allows young people to gain experience and develop professional skills</em></strong>. They have to perform various tasks, such as planning finances, managing employees, and developing marketing strategies. These practical experiences help them improve their problem-solving, communication, and decision-making skills.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>starting a business can expose young people to considerable financial risks</em></strong>. They often need initial capital to cover expenses such as rent, raw materials, and employee salaries. If the business fails to attract enough customers or generate the expected revenue, they may suffer financial losses and fall into debt. <strong>Another negative aspect is that</strong> <strong><em>a lack of practical experience and professional knowledge may cause young people to make mistakes when they manage a business</em></strong>. They may not fully understand how to conduct market research, manage cash flow, or develop suitable business strategies. Poor decisions can reduce business efficiency and affect the company's long-term survival.\n\nIn conclusion, <strong>starting a business at a young age</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>khởi nghiệp ở độ tuổi trẻ</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, khởi nghiệp khi còn trẻ mang lại nhiều lợi ích. <strong>Một lợi ích lớn là</strong> <strong><em>điều hành doanh nghiệp riêng có thể giúp người trẻ xây dựng nền tảng cho sự độc lập tài chính</em></strong>. Khi doanh nghiệp phát triển, họ có thể tạo ra nhiều nguồn thu nhập và kiểm soát tốt hơn tình hình tài chính. Họ cũng có thể tái đầu tư lợi nhuận để mở rộng kinh doanh và tăng thu nhập trong tương lai. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>trực tiếp quản lý doanh nghiệp giúp người trẻ tích lũy kinh nghiệm và phát triển kỹ năng chuyên môn</em></strong>. Họ phải thực hiện nhiều nhiệm vụ như lập kế hoạch tài chính, quản lý nhân viên và xây dựng chiến lược tiếp thị. Những trải nghiệm thực tế này giúp họ nâng cao kỹ năng giải quyết vấn đề, giao tiếp và ra quyết định.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>khởi nghiệp có thể khiến người trẻ đối mặt với những rủi ro tài chính đáng kể</em></strong>. Họ thường cần nguồn vốn ban đầu để chi trả tiền thuê, nguyên liệu thô và lương nhân viên. Nếu doanh nghiệp không thu hút đủ khách hàng hoặc không tạo ra doanh thu như kỳ vọng, họ có thể chịu thua lỗ và mắc nợ. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>việc thiếu kinh nghiệm thực tế và kiến thức chuyên môn có thể khiến người trẻ mắc sai lầm khi điều hành doanh nghiệp</em></strong>. Họ có thể chưa hiểu rõ cách nghiên cứu thị trường, quản lý dòng tiền hoặc xây dựng chiến lược kinh doanh phù hợp. Những quyết định thiếu chính xác có thể làm giảm hiệu quả hoạt động và ảnh hưởng đến sự tồn tại lâu dài của công ty.\n\nTóm lại, <strong>khởi nghiệp ở độ tuổi trẻ</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại những lợi ích nhất định, các hạn chế tiềm ẩn của nó cũng có thể để lại những hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Youth Entrepreneurship: Opportunities and Support Policies",
+              "source": "Organisation for Economic Co-operation and Development (OECD)",
+              "summary": "Examines how starting a business builds skills and creates jobs, while highlighting funding and experience barriers for young founders.",
+              "link": "https://www.oecd.org/en/topics/sub-issues/youth-entrepreneurship.html"
+            },
+            {
+              "title": "Starting a Small Business: Key Financial Risks to Plan For",
+              "source": "U.S. Small Business Administration (SBA)",
+              "summary": "Outlines start-up costs, market research, and cash flow management essentials for new business owners.",
+              "link": "https://www.sba.gov/business-guide/plan-your-business"
+            },
+            {
+              "title": "Young Entrepreneurs and Innovation in the Digital Economy",
+              "source": "World Economic Forum",
+              "summary": "Discusses how online platforms help young people turn creative ideas into products and enter competitive markets.",
+              "link": "https://www.weforum.org/topics/entrepreneurship/"
+            },
+            {
+              "title": "Managing Stress and Work-Life Balance as a Business Owner",
+              "source": "Harvard Business Review",
+              "summary": "Explores the pressures of running a new company and shares practical habits to prevent exhaustion.",
+              "link": "https://hbr.org/topic/subject/entrepreneurship"
+            }
+          ]
+        }
       },
       {
         "id": 61,
