@@ -252136,10 +252136,1079 @@ const ESSAY_DATA = [
         "id": 50,
         "title_en": "The Internet",
         "title_vi": "Tác động của Internet và các giải pháp",
+        "has_full_details": true,
         "tags": "[Effects & Solutions]",
         "context": "The Internet has become an essential part of modern life. People use it for communication, education, work, entertainment, shopping, and access to information. While the Internet has brought many benefits to individuals and society, its widespread use has also created several challenges and concerns. As a result, governments, educators, and communities are seeking ways to minimize its negative impacts.",
+        "context_vi": "Internet đã trở thành một phần thiết yếu của cuộc sống hiện đại. Mọi người sử dụng Internet để giao tiếp, học tập, làm việc, giải trí, mua sắm và tiếp cận thông tin. Mặc dù Internet mang lại nhiều lợi ích cho cá nhân và xã hội, việc sử dụng phổ biến cũng tạo ra nhiều thách thức và mối lo ngại. Do đó, chính phủ, các nhà giáo dục và cộng đồng đang tìm cách giảm thiểu các tác động tiêu cực của nó.",
         "prompt": "Write an essay to an educated reader to discuss the effects of the Internet and suggest possible solutions to its negative effects. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các tác động của Internet và đề xuất giải pháp khả thi cho những tác động tiêu cực của nó. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. (Lưu ý đề đặc biệt: Thân bài 1 nêu cả tác động Tích cực lẫn Tiêu cực; Thân bài 2 tập trung giải pháp khắc phục mặt Tiêu cực).",
+        "paraphrases": [
+          {
+            "en": "maintaining personal relationships and expanding learning opportunities online",
+            "vi": "duy trì các mối quan hệ cá nhân và mở rộng cơ hội học tập trực tuyến"
+          },
+          {
+            "en": "excessive dependence on online entertainment, wasted time, and lower productivity",
+            "vi": "sự phụ thuộc quá mức vào giải trí trực tuyến, lãng phí thời gian và giảm năng suất"
+          },
+          {
+            "en": "eye strain, headaches, poor sleep quality, and less physical activity from long screen time",
+            "vi": "mỏi mắt, đau đầu, giảm chất lượng giấc ngủ và ít vận động do nhìn màn hình lâu"
+          },
+          {
+            "en": "unverified news, false information, and online scams threatening user safety",
+            "vi": "tin tức chưa kiểm chứng, thông tin sai lệch và lừa đảo trực tuyến đe dọa an toàn người dùng"
+          },
+          {
+            "en": "setting daily time limits and promoting active outdoor and real-life activities",
+            "vi": "đặt giới hạn thời gian hằng ngày và khuyến khích các hoạt động ngoài trời, ngoài đời thực"
+          },
+          {
+            "en": "providing digital literacy education and strengthening parental supervision",
+            "vi": "cung cấp giáo dục kỹ năng số và tăng cường sự giám sát của cha mẹ"
+          },
+          {
+            "en": "upgrading security systems and taking strict action against online scammers",
+            "vi": "nâng cấp hệ thống bảo mật và xử lý nghiêm các hành vi lừa đảo trực tuyến"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 01: GIAO TIẾP THUẬN TIỆN HƠN (EASIER COMMUNICATION)",
+                "point_en": "The Internet makes it easier for people to communicate, even when they live far away from each other.",
+                "point_vi": "Internet giúp mọi người giao tiếp với nhau dễ dàng hơn, ngay cả khi họ sống ở những nơi xa nhau.",
+                "point_collocations": [
+                  {
+                    "en": "stay in contact with",
+                    "vi": "giữ liên lạc với"
+                  }
+                ],
+                "evidence_en": "They can make video calls or send messages to their family and friends at any time.",
+                "evidence_vi": "Họ có thể gọi điện video hoặc gửi tin nhắn cho gia đình và bạn bè bất cứ lúc nào.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "emotional connections",
+                      "vi": "sự gắn kết tình cảm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 02: TIẾP CẬN THÔNG TIN VÀ GIÁO DỤC TỐT HƠN (BETTER ACCESS TO INFORMATION)",
+                "point_en": "The Internet allows people to access information and knowledge quickly.",
+                "point_vi": "Internet giúp mọi người tiếp cận thông tin và kiến thức một cách nhanh chóng.",
+                "point_collocations": [
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập"
+                  }
+                ],
+                "evidence_en": "Students can find learning materials, watch educational videos, and take online courses.",
+                "evidence_vi": "Học sinh, sinh viên có thể tìm tài liệu học tập, xem video bài giảng và tham gia các khóa học trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital libraries",
+                      "vi": "thư viện điện tử"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 01: NGHIỆN INTERNET VÀ GIẢM NĂNG SUẤT (INTERNET ADDICTION)",
+                "point_en": "Using the Internet too much can make people waste time and become less productive.",
+                "point_vi": "Việc sử dụng Internet quá nhiều có thể khiến mọi người lãng phí thời gian và giảm năng suất.",
+                "point_collocations": [
+                  {
+                    "en": "Internet addiction",
+                    "vi": "chứng nghiện Internet"
+                  }
+                ],
+                "evidence_en": "They may spend hours watching videos or using social media instead of completing their work and studies.",
+                "evidence_vi": "Họ có thể dành hàng giờ để xem video hoặc sử dụng mạng xã hội thay vì hoàn thành công việc và học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online entertainment",
+                      "vi": "giải trí trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 02: CÁC VẤN ĐỀ VỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Using the Internet for long periods can cause health problems.",
+                "point_vi": "Sử dụng Internet trong thời gian dài có thể gây ra các vấn đề về sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt"
+                  }
+                ],
+                "evidence_en": "Looking at screens for too long can cause eye strain and headaches, and it can make people less physically active.",
+                "evidence_vi": "Nhìn màn hình quá lâu có thể gây mỏi mắt, đau đầu và khiến mọi người ít vận động hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sleep quality",
+                      "vi": "chất lượng giấc ngủ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 03: THÔNG TIN SAI LỆCH VÀ LỪA ĐẢO TRỰC TUYẾN (FALSE INFORMATION AND SCAMS)",
+                "point_en": "Internet users can easily face false information and online scams.",
+                "point_vi": "Người dùng Internet dễ gặp phải thông tin sai lệch và các hành vi lừa đảo trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "false information",
+                    "vi": "thông tin sai lệch"
+                  },
+                  {
+                    "en": "online scams",
+                    "vi": "các vụ lừa đảo trực tuyến"
+                  }
+                ],
+                "evidence_en": "Some websites and social media accounts share wrong information or send fake links to trick users.",
+                "evidence_vi": "Một số trang web và tài khoản mạng xã hội đăng tải thông tin sai lệch hoặc gửi những đường link giả mạo để lừa người dùng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online scams",
+                      "vi": "các vụ lừa đảo trực tuyến"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT GIỚI HẠN THỜI GIAN SỬ DỤNG HỢP LÝ (SET REASONABLE TIME LIMITS)",
+                "point_en": "People should set daily limits on their Internet use.",
+                "point_vi": "Mọi người nên đặt giới hạn thời gian sử dụng Internet mỗi ngày.",
+                "point_collocations": [
+                  {
+                    "en": "set time limits",
+                    "vi": "đặt giới hạn thời gian"
+                  }
+                ],
+                "evidence_en": "This helps them avoid spending too much time on online activities and gives them more time for work and study.",
+                "evidence_vi": "Điều này giúp họ tránh dành quá nhiều thời gian cho các hoạt động trực tuyến và có thêm thời gian cho công việc, học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "real-life activities",
+                      "vi": "các hoạt động ngoài đời thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: KHUYẾN KHÍCH HOẠT ĐỘNG THỂ CHẤT VÀ NGOÀI TRỜI (PROMOTE PHYSICAL ACTIVITIES)",
+                "point_en": "People should take part in more physical activities instead of spending all their time in front of screens.",
+                "point_vi": "Mọi người nên tham gia nhiều hoạt động thể chất hơn thay vì dành toàn bộ thời gian trước màn hình.",
+                "point_collocations": [
+                  {
+                    "en": "active lifestyle",
+                    "vi": "lối sống năng động"
+                  }
+                ],
+                "evidence_en": "Playing sports, walking, or cycling helps them stay active and improve their health.",
+                "evidence_vi": "Chơi thể thao, đi bộ hoặc đạp xe giúp họ vận động cơ thể và cải thiện sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: GIÁO DỤC KỸ NĂNG SỐ (PROVIDE DIGITAL LITERACY EDUCATION)",
+                "point_en": "Schools should teach students how to use the Internet safely and responsibly.",
+                "point_vi": "Các trường học nên dạy học sinh cách sử dụng Internet an toàn và có trách nhiệm.",
+                "point_collocations": [
+                  {
+                    "en": "use the Internet responsibly",
+                    "vi": "sử dụng Internet có trách nhiệm"
+                  }
+                ],
+                "evidence_en": "Students need to know how to identify false information and protect their personal information online.",
+                "evidence_vi": "Học sinh cần biết cách nhận diện thông tin sai lệch và bảo vệ thông tin cá nhân khi lên mạng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital literacy education",
+                      "vi": "giáo dục kỹ năng số"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: TĂNG CƯỜNG SỰ GIÁM SÁT CỦA CHA MẸ (INCREASE PARENTAL SUPERVISION)",
+                "point_en": "Parents should pay attention to and supervise how their children use the Internet.",
+                "point_vi": "Cha mẹ nên quan tâm và giám sát cách con cái sử dụng Internet.",
+                "point_collocations": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "They can check their children's online content and set suitable rules for screen time.",
+                "evidence_vi": "Họ có thể kiểm tra nội dung con xem trên mạng và đặt ra những quy định phù hợp về thời gian sử dụng màn hình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "parental control tools",
+                      "vi": "công cụ kiểm soát của phụ huynh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: TĂNG CƯỜNG BẢO MẬT TRỰC TUYẾN (STRENGTHEN ONLINE SECURITY)",
+                "point_en": "Technology companies should improve their security systems to protect Internet users.",
+                "point_vi": "Các công ty công nghệ nên cải thiện hệ thống bảo mật để bảo vệ người dùng Internet.",
+                "point_collocations": [
+                  {
+                    "en": "security systems",
+                    "vi": "hệ thống bảo mật"
+                  }
+                ],
+                "evidence_en": "They can warn users about strange links and block fake accounts.",
+                "evidence_vi": "Họ có thể cảnh báo người dùng về các đường link lạ và chặn những tài khoản giả mạo.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take strict action against",
+                      "vi": "có biện pháp xử lý nghiêm đối với"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 01: GIAO TIẾP THUẬN TIỆN HƠN (EASIER COMMUNICATION)",
+                "point_en": "The Internet helps people maintain personal relationships regardless of geographical distance.",
+                "point_vi": "Internet giúp mọi người duy trì các mối quan hệ cá nhân bất kể khoảng cách địa lý.",
+                "point_collocations": [
+                  {
+                    "en": "geographical distance",
+                    "vi": "khoảng cách địa lý"
+                  }
+                ],
+                "evidence_en": "Messaging and video-calling applications allow people to stay in regular contact with distant family and friends.\nThis helps them maintain emotional connections and reduces feelings of loneliness when they live far from their loved ones.",
+                "evidence_vi": "Các ứng dụng nhắn tin và gọi video cho phép mọi người liên lạc thường xuyên với gia đình và bạn bè ở xa.\nĐiều này giúp họ duy trì sự gắn kết tình cảm và giảm cảm giác cô đơn khi sống xa những người thân yêu.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "stay in contact with",
+                      "vi": "giữ liên lạc với"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "emotional connections",
+                      "vi": "sự gắn kết tình cảm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 02: TIẾP CẬN THÔNG TIN VÀ GIÁO DỤC TỐT HƠN (BETTER ACCESS TO INFORMATION)",
+                "point_en": "The Internet expands learning opportunities by giving people access to a wide range of knowledge.",
+                "point_vi": "Internet mở rộng cơ hội học tập bằng cách giúp mọi người tiếp cận nguồn kiến thức đa dạng.",
+                "point_collocations": [
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập"
+                  }
+                ],
+                "evidence_en": "Learners can use online courses, digital libraries, and educational videos to improve their knowledge.\nThese resources are particularly useful for residents in remote areas with few quality schools or training centers.",
+                "evidence_vi": "Người học có thể sử dụng các khóa học trực tuyến, thư viện điện tử và video giáo dục để nâng cao kiến thức.\nNhững tài nguyên này đặc biệt hữu ích đối với người dân ở vùng xa, nơi có ít trường học hoặc trung tâm đào tạo chất lượng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital libraries",
+                      "vi": "thư viện điện tử"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "remote areas",
+                      "vi": "vùng xa"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 01: NGHIỆN INTERNET VÀ GIẢM NĂNG SUẤT (INTERNET ADDICTION)",
+                "point_en": "Excessive dependence on the Internet can reduce people's concentration and their effectiveness at school and work.",
+                "point_vi": "Việc phụ thuộc quá nhiều vào Internet có thể làm giảm khả năng tập trung và hiệu quả học tập, làm việc.",
+                "point_collocations": [
+                  {
+                    "en": "Internet addiction",
+                    "vi": "chứng nghiện Internet"
+                  }
+                ],
+                "evidence_en": "Online games, videos, and social media can encourage users to spend too much time on online entertainment.\nAs a result, they may delay important tasks and struggle to complete their work on time.",
+                "evidence_vi": "Các trò chơi trực tuyến, video và mạng xã hội có thể khiến người dùng dành quá nhiều thời gian cho giải trí trên mạng.\nDo đó, họ có thể trì hoãn nhiệm vụ quan trọng và gặp khó khăn trong việc hoàn thành công việc đúng hạn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online entertainment",
+                      "vi": "giải trí trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "delay important tasks",
+                      "vi": "trì hoãn các nhiệm vụ quan trọng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 02: CÁC VẤN ĐỀ VỀ SỨC KHỎE (HEALTH PROBLEMS)",
+                "point_en": "Spending too much time in front of screens can negatively affect people's physical and mental health.",
+                "point_vi": "Việc dành quá nhiều thời gian trước màn hình có thể ảnh hưởng tiêu cực đến sức khỏe thể chất và tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt"
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ"
+                  }
+                ],
+                "evidence_en": "Looking at screens for long periods can cause eye strain and headaches, and it can affect sleep quality.\nIn addition, spending most of their time on online activities can reduce the time people have for exercise and outdoor activities.",
+                "evidence_vi": "Nhìn vào màn hình trong thời gian dài có thể gây mỏi mắt, đau đầu và ảnh hưởng đến chất lượng giấc ngủ.\nNgoài ra, việc dành phần lớn thời gian cho các hoạt động trực tuyến có thể làm giảm thời gian tập thể dục và hoạt động ngoài trời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "eye strain",
+                      "vi": "mỏi mắt"
+                    },
+                    {
+                      "en": "sleep quality",
+                      "vi": "chất lượng giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "active lifestyle",
+                      "vi": "lối sống năng động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 03: THÔNG TIN SAI LỆCH VÀ LỪA ĐẢO TRỰC TUYẾN (FALSE INFORMATION AND SCAMS)",
+                "point_en": "The spread of false information and online scams can threaten Internet users' safety.",
+                "point_vi": "Sự lan truyền thông tin sai lệch và các hoạt động lừa đảo trực tuyến có thể đe dọa sự an toàn của người dùng Internet.",
+                "point_collocations": [
+                  {
+                    "en": "false information",
+                    "vi": "thông tin sai lệch"
+                  },
+                  {
+                    "en": "online scams",
+                    "vi": "các vụ lừa đảo trực tuyến"
+                  }
+                ],
+                "evidence_en": "Users may believe unverified news and make poor decisions in their studies, work, or daily lives.\nIn addition, scammers may use fake websites or suspicious messages to steal personal information and money.",
+                "evidence_vi": "Người dùng có thể tin vào những tin tức chưa được kiểm chứng và đưa ra quyết định sai lầm trong học tập, công việc hoặc cuộc sống.\nNgoài ra, kẻ lừa đảo có thể sử dụng trang web giả mạo hoặc tin nhắn đáng ngờ để đánh cắp thông tin cá nhân và tiền bạc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "false information",
+                      "vi": "thông tin sai lệch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal data",
+                      "vi": "dữ liệu cá nhân"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT GIỚI HẠN THỜI GIAN SỬ DỤNG HỢP LÝ (SET REASONABLE TIME LIMITS)",
+                "point_en": "People should develop controlled Internet habits to avoid becoming overly dependent on online activities.",
+                "point_vi": "Mọi người nên xây dựng thói quen sử dụng Internet có kiểm soát để tránh phụ thuộc quá mức vào các hoạt động trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "controlled Internet habits",
+                    "vi": "thói quen sử dụng Internet có kiểm soát"
+                  }
+                ],
+                "evidence_en": "They can set time limits for social media, online games, and other forms of entertainment.\nThis allows them to spend more time on work, study, and real-life activities.",
+                "evidence_vi": "Họ có thể đặt giới hạn thời gian cho mạng xã hội, trò chơi trực tuyến và các hình thức giải trí khác.\nNhờ đó, họ có thể dành nhiều thời gian hơn cho công việc, học tập và các hoạt động ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set time limits",
+                      "vi": "đặt giới hạn thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "real-life activities",
+                      "vi": "các hoạt động ngoài đời thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: KHUYẾN KHÍCH HOẠT ĐỘNG THỂ CHẤT VÀ NGOÀI TRỜI (PROMOTE PHYSICAL ACTIVITIES)",
+                "point_en": "Families and schools should encourage people to take part in outdoor activities to reduce their Internet use.",
+                "point_vi": "Các gia đình và trường học nên khuyến khích mọi người tham gia các hoạt động ngoài trời để giảm thời gian sử dụng Internet.",
+                "point_collocations": [
+                  {
+                    "en": "active lifestyle",
+                    "vi": "lối sống năng động"
+                  }
+                ],
+                "evidence_en": "Activities such as playing sports, walking, and joining clubs help people maintain an active lifestyle.\nThese activities also create opportunities for face-to-face communication and improve physical health.",
+                "evidence_vi": "Các hoạt động như chơi thể thao, đi bộ và tham gia câu lạc bộ giúp mọi người duy trì lối sống năng động.\nNhững hoạt động này cũng tạo cơ hội giao tiếp trực tiếp và cải thiện sức khỏe thể chất.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "active lifestyle",
+                      "vi": "lối sống năng động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: GIÁO DỤC KỸ NĂNG SỐ (PROVIDE DIGITAL LITERACY EDUCATION)",
+                "point_en": "Schools should include digital literacy education in their curricula to help students become responsible Internet users.",
+                "point_vi": "Các trường học nên đưa giáo dục kỹ năng số vào chương trình giảng dạy để giúp học sinh trở thành những người dùng Internet có trách nhiệm.",
+                "point_collocations": [
+                  {
+                    "en": "digital literacy education",
+                    "vi": "giáo dục kỹ năng số"
+                  }
+                ],
+                "evidence_en": "Students need to learn how to check the reliability of information sources before sharing or using online content.\nThey also need to understand online risks and learn how to protect their personal data from scams.",
+                "evidence_vi": "Học sinh cần học cách kiểm tra độ tin cậy của nguồn thông tin trước khi chia sẻ hoặc sử dụng nội dung trực tuyến.\nCác em cũng cần hiểu rủi ro trên mạng và biết cách bảo vệ dữ liệu cá nhân trước các hành vi lừa đảo.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "check the reliability of",
+                      "vi": "kiểm tra độ tin cậy của"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal data",
+                      "vi": "dữ liệu cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: TĂNG CƯỜNG SỰ GIÁM SÁT CỦA CHA MẸ (INCREASE PARENTAL SUPERVISION)",
+                "point_en": "Parents need to play an active role in guiding their children to use the Internet safely and appropriately.",
+                "point_vi": "Cha mẹ cần đóng vai trò tích cực trong việc hướng dẫn con cái sử dụng Internet một cách an toàn và hợp lý.",
+                "point_collocations": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "They should talk to their children about online dangers, such as Internet scams and sharing personal information.\nIn addition, parents can use parental control tools to limit inappropriate content and screen time.",
+                "evidence_vi": "Họ nên trao đổi với con về những nguy hiểm trên mạng, chẳng hạn như lừa đảo trực tuyến và việc chia sẻ thông tin cá nhân.\nBên cạnh đó, cha mẹ có thể sử dụng các công cụ kiểm soát của phụ huynh để giới hạn nội dung không phù hợp và thời gian dùng màn hình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online scams",
+                      "vi": "các vụ lừa đảo trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "parental control tools",
+                      "vi": "công cụ kiểm soát của phụ huynh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: TĂNG CƯỜNG BẢO MẬT TRỰC TUYẾN (STRENGTHEN ONLINE SECURITY)",
+                "point_en": "Technology companies and authorities should work together to improve online safety.",
+                "point_vi": "Các công ty công nghệ và cơ quan chức năng cần phối hợp để tăng cường an toàn trên không gian mạng.",
+                "point_collocations": [
+                  {
+                    "en": "security systems",
+                    "vi": "hệ thống bảo mật"
+                  }
+                ],
+                "evidence_en": "Technology companies should develop smart systems to detect and warn users about suspicious websites or accounts.\nAt the same time, authorities should take strict action against online scams to protect users' rights.",
+                "evidence_vi": "Các công ty công nghệ nên phát triển những hệ thống thông minh để phát hiện và cảnh báo người dùng về các trang web hoặc tài khoản đáng ngờ.\nĐồng thời, cơ quan chức năng cần xử lý nghiêm các hành vi lừa đảo trực tuyến để bảo vệ quyền lợi người dùng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "security systems",
+                      "vi": "hệ thống bảo mật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "take strict action against",
+                      "vi": "có biện pháp xử lý nghiêm đối với"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "geographical distance",
+              "vi": "khoảng cách địa lý",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "stay in contact with",
+              "vi": "giữ liên lạc với",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "emotional connections",
+              "vi": "sự gắn kết tình cảm",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "learning opportunities",
+              "vi": "cơ hội học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "digital libraries",
+              "vi": "thư viện điện tử",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "remote areas",
+              "vi": "vùng xa, khu vực hẻo lánh",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "Internet addiction",
+              "vi": "chứng nghiện Internet",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online entertainment",
+              "vi": "giải trí trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "delay important tasks",
+              "vi": "trì hoãn các nhiệm vụ quan trọng",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "eye strain",
+              "vi": "mỏi mắt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "set time limits",
+              "vi": "đặt giới hạn thời gian",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "controlled Internet habits",
+              "vi": "thói quen sử dụng Internet có kiểm soát",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "real-life activities",
+              "vi": "các hoạt động ngoài đời thực",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "active lifestyle",
+              "vi": "lối sống năng động",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "digital literacy education",
+              "vi": "giáo dục kỹ năng số",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "use the Internet responsibly",
+              "vi": "sử dụng Internet có trách nhiệm",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "check the reliability of",
+              "vi": "kiểm tra độ tin cậy của",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "personal data",
+              "vi": "dữ liệu cá nhân",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "parental supervision",
+              "vi": "sự giám sát của cha mẹ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Tác động của Internet (Tích cực & Tiêu cực) và Giải pháp hạn chế mặt tiêu cực (The Internet)",
+            "overview": "Đề đặc biệt: Thân bài 1 phân tích cả tác động tích cực lẫn tiêu cực của Internet, Thân bài 2 đề xuất giải pháp khắc phục mặt tiêu cực. Bộ 40 thẻ từ vựng B1–B2 bám sát trọn vẹn 5 tác động và 5 giải pháp.",
+            "single_words": [
+              {
+                "word": "distance",
+                "pos": "n",
+                "ipa": "/ˈdɪs.təns/",
+                "level": "B1, B2",
+                "vi": "khoảng cách",
+                "word_family": "distant (adj)",
+                "example_en": "Video calls help close relatives stay connected despite long geographical distance.",
+                "example_vi": "Các cuộc gọi video giúp người thân gắn kết bất chấp khoảng cách địa lý xa xôi."
+              },
+              {
+                "word": "remote",
+                "pos": "adj",
+                "ipa": "/rɪˈməʊt/",
+                "level": "B1, B2",
+                "vi": "xa xôi, hẻo lánh",
+                "word_family": "remotely (adv)",
+                "example_en": "Online courses bring quality lessons to students in remote mountain villages.",
+                "example_vi": "Các khóa học trực tuyến mang bài giảng chất lượng đến học sinh ở những bản làng miền núi xa xôi."
+              },
+              {
+                "word": "addiction",
+                "pos": "n",
+                "ipa": "/əˈdɪk.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự nghiện",
+                "word_family": "addicted (adj), addictive (adj)",
+                "example_en": "Internet addiction can make teenagers stay up late and fall behind at school.",
+                "example_vi": "Chứng nghiện Internet có thể khiến thanh thiếu niên thức khuya và học sa sút ở trường."
+              },
+              {
+                "word": "delay",
+                "pos": "v",
+                "ipa": "/dɪˈleɪ/",
+                "level": "B1, B2",
+                "vi": "trì hoãn",
+                "word_family": "delay (n), delayed (adj)",
+                "example_en": "Watching short videos for hours often causes students to delay important homework.",
+                "example_vi": "Xem video ngắn hàng giờ thường khiến học sinh trì hoãn bài tập quan trọng."
+              },
+              {
+                "word": "scam",
+                "pos": "n",
+                "ipa": "/skæm/",
+                "level": "B1, B2",
+                "vi": "vụ lừa đảo",
+                "word_family": "scammer (n)",
+                "example_en": "Users should never click unknown links so they can avoid an online scam.",
+                "example_vi": "Người dùng không bao giờ nên bấm vào đường link lạ để tránh lừa đảo trực tuyến."
+              },
+              {
+                "word": "scammer",
+                "pos": "n",
+                "ipa": "/ˈskæm.ər/",
+                "level": "B1, B2",
+                "vi": "kẻ lừa đảo",
+                "word_family": "scam (n, v)",
+                "example_en": "An online scammer often sends fake bank messages to steal people's passwords.",
+                "example_vi": "Kẻ lừa đảo trực tuyến thường gửi tin nhắn ngân hàng giả để đánh cắp mật khẩu của mọi người."
+              },
+              {
+                "word": "unverified",
+                "pos": "adj",
+                "ipa": "/ˌʌnˈver.ɪ.faɪd/",
+                "level": "B1, B2",
+                "vi": "chưa được kiểm chứng",
+                "word_family": "verify (v), verified (adj)",
+                "example_en": "Sharing unverified news on social media can easily cause public confusion.",
+                "example_vi": "Chia sẻ tin tức chưa được kiểm chứng trên mạng xã hội có thể dễ dàng gây hoang mang."
+              },
+              {
+                "word": "suspicious",
+                "pos": "adj",
+                "ipa": "/səˈspɪʃ.əs/",
+                "level": "B1, B2",
+                "vi": "đáng ngờ",
+                "word_family": "suspect (v), suspicion (n)",
+                "example_en": "Internet users should immediately report suspicious messages asking for bank details.",
+                "example_vi": "Người dùng Internet nên báo cáo ngay các tin nhắn đáng ngờ yêu cầu thông tin ngân hàng."
+              },
+              {
+                "word": "reliability",
+                "pos": "n",
+                "ipa": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
+                "level": "B1, B2",
+                "vi": "độ tin cậy",
+                "word_family": "reliable (adj), rely (v)",
+                "example_en": "Students should always check the reliability of websites before using them for essays.",
+                "example_vi": "Học sinh nên luôn kiểm tra độ tin cậy của trang web trước khi dùng làm tài liệu viết bài."
+              },
+              {
+                "word": "identify",
+                "pos": "v",
+                "ipa": "/aɪˈden.tɪ.faɪ/",
+                "level": "B1, B2",
+                "vi": "nhận diện, xác định",
+                "word_family": "identification (n)",
+                "example_en": "Digital skills help young people identify fake news and unsafe links quickly.",
+                "example_vi": "Kỹ năng số giúp người trẻ nhanh chóng nhận diện tin giả và đường link không an toàn."
+              },
+              {
+                "word": "supervise",
+                "pos": "v",
+                "ipa": "/ˈsuː.pə.vaɪz/",
+                "level": "B1, B2",
+                "vi": "giám sát",
+                "word_family": "supervision (n), supervisor (n)",
+                "example_en": "Parents should supervise young children when they browse websites or watch videos.",
+                "example_vi": "Cha mẹ nên giám sát trẻ nhỏ khi các em lướt web hoặc xem video."
+              },
+              {
+                "word": "inappropriate",
+                "pos": "adj",
+                "ipa": "/ˌɪn.əˈprəʊ.pri.ət/",
+                "level": "B1, B2",
+                "vi": "không phù hợp",
+                "word_family": "appropriate (adj)",
+                "example_en": "Safety filters help block inappropriate videos on children's smartphones and tablets.",
+                "example_vi": "Bộ lọc an toàn giúp chặn các video không phù hợp trên điện thoại và máy tính bảng của trẻ."
+              },
+              {
+                "word": "detect",
+                "pos": "v",
+                "ipa": "/dɪˈtekt/",
+                "level": "B1, B2",
+                "vi": "phát hiện",
+                "word_family": "detection (n), detector (n)",
+                "example_en": "Modern security software can quickly detect fake websites and warn users.",
+                "example_vi": "Phần mềm bảo mật hiện đại có thể nhanh chóng phát hiện trang web giả và cảnh báo người dùng."
+              },
+              {
+                "word": "authority",
+                "pos": "n",
+                "ipa": "/ɔːˈθɒr.ə.ti/",
+                "level": "B1, B2",
+                "vi": "cơ quan chức năng",
+                "word_family": "authorities (n pl)",
+                "example_en": "Local authorities need to punish online scammers strictly to protect citizens.",
+                "example_vi": "Các cơ quan chức năng cần xử phạt nghiêm kẻ lừa đảo trực tuyến để bảo vệ người dân."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "effects",
+                "name": "Nhóm 1: Tác động tích cực & tiêu cực của Internet (Effects)",
+                "icon": "fa-solid fa-globe",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "geographical distance",
+                    "vi": "khoảng cách địa lý",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Messaging apps let families chat every evening despite geographical distance.",
+                    "example_vi": "Các ứng dụng nhắn tin giúp gia đình trò chuyện mỗi tối bất chấp khoảng cách địa lý."
+                  },
+                  {
+                    "en": "stay in contact with",
+                    "vi": "giữ liên lạc với",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Students abroad use the Internet to stay in contact with their parents easily.",
+                    "example_vi": "Du học sinh sử dụng Internet để giữ liên lạc với cha mẹ một cách dễ dàng."
+                  },
+                  {
+                    "en": "emotional connections",
+                    "vi": "sự gắn kết tình cảm",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Regular video calls help distant relatives maintain warm emotional connections.",
+                    "example_vi": "Các cuộc gọi video thường xuyên giúp người thân ở xa duy trì sự gắn kết tình cảm ấm áp."
+                  },
+                  {
+                    "en": "learning opportunities",
+                    "vi": "cơ hội học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Free educational platforms expand learning opportunities for people of all ages.",
+                    "example_vi": "Các nền tảng giáo dục miễn phí mở rộng cơ hội học tập cho mọi lứa tuổi."
+                  },
+                  {
+                    "en": "digital libraries",
+                    "vi": "thư viện điện tử",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "University students can read thousands of academic books through digital libraries.",
+                    "example_vi": "Sinh viên đại học có thể đọc hàng nghìn cuốn sách học thuật qua thư viện điện tử."
+                  },
+                  {
+                    "en": "remote areas",
+                    "vi": "vùng xa, khu vực hẻo lánh",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Online lessons are especially helpful for learners in remote areas.",
+                    "example_vi": "Các bài học trực tuyến đặc biệt hữu ích cho người học ở vùng xa."
+                  },
+                  {
+                    "en": "Internet addiction",
+                    "vi": "chứng nghiện Internet",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Uncontrolled gaming and social media browsing can easily lead to Internet addiction.",
+                    "example_vi": "Chơi game và lướt mạng xã hội không kiểm soát có thể dễ dàng dẫn đến chứng nghiện Internet."
+                  },
+                  {
+                    "en": "online entertainment",
+                    "vi": "giải trí trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Spending too many hours on online entertainment lowers study performance.",
+                    "example_vi": "Dành quá nhiều giờ cho giải trí trực tuyến làm giảm kết quả học tập."
+                  },
+                  {
+                    "en": "delay important tasks",
+                    "vi": "trì hoãn các nhiệm vụ quan trọng",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Constant phone notifications often tempt office workers to delay important tasks.",
+                    "example_vi": "Thông báo điện thoại liên tục thường khiến nhân viên văn phòng trì hoãn các nhiệm vụ quan trọng."
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Staring at bright computer screens all day causes eye strain and headaches.",
+                    "example_vi": "Nhìn màn hình máy tính sáng suốt cả ngày gây mỏi mắt và đau đầu."
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Using smartphones right before bed seriously reduces people's sleep quality.",
+                    "example_vi": "Sử dụng điện thoại ngay trước khi ngủ làm giảm nghiêm trọng chất lượng giấc ngủ."
+                  },
+                  {
+                    "en": "false information",
+                    "vi": "thông tin sai lệch",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Careless social media sharing helps false information spread within minutes.",
+                    "example_vi": "Việc chia sẻ bất cẩn trên mạng xã hội khiến thông tin sai lệch lan truyền chỉ trong vài phút."
+                  },
+                  {
+                    "en": "online scams",
+                    "vi": "các vụ lừa đảo trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Older users often become easy targets for fake messages and online scams.",
+                    "example_vi": "Người dùng lớn tuổi thường trở thành mục tiêu dễ bị tấn công của tin nhắn giả và lừa đảo trực tuyến."
+                  }
+                ]
+              },
+              {
+                "id": "solutions",
+                "name": "Nhóm 2: Giải pháp hạn chế tác động tiêu cực (Solutions)",
+                "icon": "fa-solid fa-shield-halved",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "set time limits",
+                    "vi": "đặt giới hạn thời gian",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Users should set time limits on social media apps to protect their productivity.",
+                    "example_vi": "Người dùng nên đặt giới hạn thời gian cho ứng dụng mạng xã hội để bảo vệ năng suất."
+                  },
+                  {
+                    "en": "controlled Internet habits",
+                    "vi": "thói quen sử dụng Internet có kiểm soát",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Building controlled Internet habits helps students balance study and relaxation.",
+                    "example_vi": "Xây dựng thói quen sử dụng Internet có kiểm soát giúp học sinh cân bằng giữa học tập và thư giãn."
+                  },
+                  {
+                    "en": "real-life activities",
+                    "vi": "các hoạt động ngoài đời thực",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Spending weekends on real-life activities keeps families healthier and happier.",
+                    "example_vi": "Dành cuối tuần cho các hoạt động ngoài đời thực giúp gia đình khỏe mạnh và hạnh phúc hơn."
+                  },
+                  {
+                    "en": "active lifestyle",
+                    "vi": "lối sống năng động",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Daily jogging and weekend sports help young people maintain an active lifestyle.",
+                    "example_vi": "Chạy bộ hằng ngày và chơi thể thao cuối tuần giúp người trẻ duy trì lối sống năng động."
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Community clubs create wonderful chances for warm face-to-face communication.",
+                    "example_vi": "Các câu lạc bộ cộng đồng tạo ra những cơ hội tuyệt vời cho giao tiếp trực tiếp ấm áp."
+                  },
+                  {
+                    "en": "digital literacy education",
+                    "vi": "giáo dục kỹ năng số",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Digital literacy education prepares students to navigate the online world safely.",
+                    "example_vi": "Giáo dục kỹ năng số trang bị cho học sinh khả năng sử dụng thế giới trực tuyến an toàn."
+                  },
+                  {
+                    "en": "use the Internet responsibly",
+                    "vi": "sử dụng Internet có trách nhiệm",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Teachers should guide teenagers to use the Internet responsibly every day.",
+                    "example_vi": "Giáo viên nên hướng dẫn thanh thiếu niên sử dụng Internet có trách nhiệm mỗi ngày."
+                  },
+                  {
+                    "en": "check the reliability of",
+                    "vi": "kiểm tra độ tin cậy của",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Readers must check the reliability of news articles before sharing them online.",
+                    "example_vi": "Người đọc phải kiểm tra độ tin cậy của các bài báo trước khi chia sẻ chúng lên mạng."
+                  },
+                  {
+                    "en": "personal data",
+                    "vi": "dữ liệu cá nhân",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Strong passwords help users protect their personal data from online thieves.",
+                    "example_vi": "Mật khẩu mạnh giúp người dùng bảo vệ dữ liệu cá nhân khỏi kẻ đánh cắp trực tuyến."
+                  },
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Close parental supervision keeps young children safe from harmful websites.",
+                    "example_vi": "Sự giám sát chặt chẽ của cha mẹ giữ trẻ nhỏ an toàn trước các trang web độc hại."
+                  },
+                  {
+                    "en": "parental control tools",
+                    "vi": "công cụ kiểm soát của phụ huynh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Parents can install parental control tools to block unsafe apps at night.",
+                    "example_vi": "Cha mẹ có thể cài đặt công cụ kiểm soát của phụ huynh để chặn ứng dụng không an toàn vào ban đêm."
+                  },
+                  {
+                    "en": "security systems",
+                    "vi": "hệ thống bảo mật",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Banks and tech firms should update security systems regularly to stop hackers.",
+                    "example_vi": "Ngân hàng và công ty công nghệ nên cập nhật hệ thống bảo mật thường xuyên để ngăn tin tặc."
+                  },
+                  {
+                    "en": "take strict action against",
+                    "vi": "có biện pháp xử lý nghiêm đối với",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Governments must take strict action against online scams to protect users.",
+                    "example_vi": "Chính phủ phải có biện pháp xử lý nghiêm đối với các vụ lừa đảo trực tuyến để bảo vệ người dùng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Đề đặc biệt – Tác động (cả Tích cực & Tiêu cực) + Giải pháp khắc phục mặt Tiêu cực: Khác với Dàn ý 3 thông thường (chỉ nêu tác động tiêu cực), Thân bài 1 của đề này nêu 1 tác động tích cực và 2 tác động tiêu cực của Internet; Thân bài 2 nêu 3 giải pháp hạn chế các tác động tiêu cực. Mở bài và Kết bài được điều chỉnh nhẹ để phản ánh đúng cả hai mặt của Internet.",
+          "sample_b2_template_note": "Đề đặc biệt – Tác động (cả Tích cực & Tiêu cực) + Giải pháp khắc phục mặt Tiêu cực: Khác với Dàn ý 3 thông thường (chỉ nêu tác động tiêu cực), Thân bài 1 phát triển sâu 1 tác động tích cực (2 luận cứ) và 1 tác động tiêu cực (2 luận cứ); Thân bài 2 phát triển sâu 2 giải pháp hạn chế mặt tiêu cực (mỗi giải pháp 2 luận cứ). Mở bài và Kết bài được điều chỉnh nhẹ cho khớp yêu cầu đề.",
+          "sample_b1": "In recent years, <strong>the Internet</strong> has become an essential part of modern life around the world. Although it brings many positive effects, it also creates several serious problems for individuals and society. <strong>This essay will discuss the main effects of the Internet and suggest possible solutions to its negative impacts.</strong>\n\nThe Internet has both positive and negative effects on people's daily lives. <strong>On the positive side,</strong> <strong><em>the Internet makes it easier for people to communicate, even when they live far away from each other</em></strong>. They can make video calls or send messages to their family and friends at any time. <strong>However, one serious negative effect is that</strong> <strong><em>using the Internet too much can make people waste time and become less productive</em></strong>. They may spend hours watching videos or using social media instead of completing their work and studies. <strong>A further problem is that</strong> <strong><em>Internet users can easily face false information and online scams</em></strong>. Some websites and social media accounts share wrong information or send fake links to trick users.\n\nTo reduce these negative effects, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>set daily limits on Internet use</em></strong>. This helps people avoid spending too much time on online activities and gives them more time for work and study. <strong>Another possible measure is to</strong> <strong><em>teach students how to use the Internet safely and responsibly</em></strong>. Students need to know how to identify false information and protect their personal information online. <strong>Finally, it is important to</strong> <strong><em>improve security systems to protect Internet users</em></strong>. Technology companies can warn users about strange links and block fake accounts.\n\nIn conclusion, <strong>the Internet</strong> brings clear benefits, but its negative effects require practical solutions. By applying suitable measures and using the Internet wisely, people can reduce these problems in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>Internet</strong> đã trở thành một phần thiết yếu của cuộc sống hiện đại trên khắp thế giới. Mặc dù nó mang lại nhiều tác động tích cực, nó cũng tạo ra nhiều vấn đề nghiêm trọng cho cá nhân và xã hội. <strong>Bài luận này sẽ thảo luận những tác động chính của Internet và đề xuất các giải pháp khả thi cho những ảnh hưởng tiêu cực của nó.</strong>\n\nInternet có cả tác động tích cực và tiêu cực đến đời sống hằng ngày của mọi người. <strong>Về mặt tích cực,</strong> <strong><em>Internet giúp mọi người giao tiếp dễ dàng hơn, ngay cả khi họ sống cách xa nhau</em></strong>. Họ có thể gọi điện video hoặc gửi tin nhắn cho gia đình và bạn bè bất cứ lúc nào. <strong>Tuy nhiên, một tác động tiêu cực nghiêm trọng là</strong> <strong><em>việc sử dụng Internet quá nhiều có thể khiến mọi người lãng phí thời gian và làm việc kém hiệu quả hơn</em></strong>. Họ có thể dành hàng giờ xem video hoặc dùng mạng xã hội thay vì hoàn thành công việc và học tập. <strong>Một vấn đề nữa là</strong> <strong><em>người dùng Internet có thể dễ dàng gặp phải thông tin sai lệch và lừa đảo trực tuyến</em></strong>. Một số trang web và tài khoản mạng xã hội chia sẻ thông tin sai lệch hoặc gửi đường link giả để lừa người dùng.\n\nĐể giảm những tác động tiêu cực này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>đặt giới hạn hằng ngày cho việc sử dụng Internet</em></strong>. Điều này giúp mọi người tránh dành quá nhiều thời gian cho các hoạt động trực tuyến và có thêm thời gian cho công việc và học tập. <strong>Một biện pháp khả thi khác là</strong> <strong><em>dạy học sinh cách sử dụng Internet an toàn và có trách nhiệm</em></strong>. Học sinh cần biết cách nhận diện thông tin sai lệch và bảo vệ thông tin cá nhân trực tuyến. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>cải thiện hệ thống bảo mật để bảo vệ người dùng Internet</em></strong>. Các công ty công nghệ có thể cảnh báo người dùng về các đường link lạ và chặn tài khoản giả mạo.\n\nTóm lại, <strong>Internet</strong> mang lại những lợi ích rõ rệt, nhưng các tác động tiêu cực của nó đòi hỏi các giải pháp thiết thực. Bằng cách áp dụng các biện pháp phù hợp và sử dụng Internet khôn ngoan, mọi người có thể giảm bớt những vấn đề này trong tương lai. Những hành động này có thể mang lại thay đổi tích cực cho cả cá nhân và xã hội.\n\n<em>💡 Ghi chú đề đặc biệt: Đề đặc biệt – Tác động (cả Tích cực & Tiêu cực) + Giải pháp khắc phục mặt Tiêu cực: Khác với Dàn ý 3 thông thường (chỉ nêu tác động tiêu cực), Thân bài 1 của đề này nêu 1 tác động tích cực và 2 tác động tiêu cực của Internet; Thân bài 2 nêu 3 giải pháp hạn chế các tác động tiêu cực. Mở bài và Kết bài được điều chỉnh nhẹ để phản ánh đúng cả hai mặt của Internet.</em>",
+          "sample_b2": "In recent years, <strong>the Internet</strong> has become an essential part of modern society. While it brings considerable benefits to individuals and communities, its widespread use has also created several serious challenges. <strong>This essay will examine the main effects of the Internet and propose practical solutions to its negative impacts.</strong>\n\nThe Internet has significant positive and negative effects on modern life. <strong>On the positive side,</strong> <strong><em>the Internet expands learning opportunities by giving people access to a wide range of knowledge</em></strong>. Learners can use online courses, digital libraries, and educational videos to improve their knowledge. These resources are particularly useful for residents in remote areas with few quality schools or training centers. <strong>On the negative side,</strong> <strong><em>the spread of false information and online scams can threaten Internet users' safety</em></strong>. Users may believe unverified news and make poor decisions in their studies, work, or daily lives. In addition, scammers may use fake websites or suspicious messages to steal personal information and money.\n\nTo address these negative effects, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>develop controlled Internet habits to avoid becoming overly dependent on online activities</em></strong>. People can set time limits for social media, online games, and other forms of entertainment. This allows them to spend more time on work, study, and real-life activities. <strong>Another possible measure is to</strong> <strong><em>include digital literacy education in school curricula to help students become responsible Internet users</em></strong>. Students need to learn how to check the reliability of information sources before sharing or using online content. They also need to understand online risks and learn how to protect their personal data from scams.\n\nIn conclusion, <strong>the Internet</strong> has both valuable benefits and serious drawbacks that require practical solutions. Implementing appropriate measures is essential to minimizing its negative consequences while enjoying its advantages. This would help create a safer and healthier digital environment in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>Internet</strong> đã trở thành một phần thiết yếu của xã hội hiện đại. Dù mang lại những lợi ích đáng kể cho cá nhân và cộng đồng, việc sử dụng rộng rãi Internet cũng tạo ra nhiều thách thức nghiêm trọng. <strong>Bài luận này sẽ phân tích những tác động chính của Internet và đề xuất các giải pháp thiết thực cho những ảnh hưởng tiêu cực của nó.</strong>\n\nInternet mang lại những tác động tích cực và tiêu cực đáng kể đối với đời sống hiện đại. <strong>Về mặt tích cực,</strong> <strong><em>Internet mở rộng cơ hội học tập bằng cách giúp mọi người tiếp cận nguồn kiến thức đa dạng</em></strong>. Người học có thể sử dụng các khóa học trực tuyến, thư viện điện tử và video giáo dục để nâng cao kiến thức. Những tài nguyên này đặc biệt hữu ích đối với người dân ở vùng xa, nơi có ít trường học hoặc trung tâm đào tạo chất lượng. <strong>Về mặt tiêu cực,</strong> <strong><em>sự lan truyền thông tin sai lệch và các vụ lừa đảo trực tuyến có thể đe dọa sự an toàn của người dùng Internet</em></strong>. Người dùng có thể tin vào tin tức chưa được kiểm chứng và đưa ra quyết định sai lầm trong học tập, công việc hoặc cuộc sống hằng ngày. Ngoài ra, kẻ lừa đảo có thể dùng trang web giả mạo hoặc tin nhắn đáng ngờ để đánh cắp thông tin cá nhân và tiền bạc.\n\nĐể giải quyết những tác động tiêu cực này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>xây dựng thói quen sử dụng Internet có kiểm soát để tránh phụ thuộc quá mức vào các hoạt động trực tuyến</em></strong>. Mọi người có thể đặt giới hạn thời gian cho mạng xã hội, trò chơi trực tuyến và các hình thức giải trí khác. Điều này cho phép họ dành nhiều thời gian hơn cho công việc, học tập và các hoạt động ngoài đời thực. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đưa giáo dục kỹ năng số vào chương trình học để giúp học sinh trở thành những người dùng Internet có trách nhiệm</em></strong>. Học sinh cần học cách kiểm tra độ tin cậy của nguồn thông tin trước khi chia sẻ hoặc sử dụng nội dung trực tuyến. Các em cũng cần hiểu các rủi ro trên mạng và biết cách bảo vệ dữ liệu cá nhân trước các vụ lừa đảo.\n\nTóm lại, <strong>Internet</strong> có cả những lợi ích giá trị lẫn các hạn chế nghiêm trọng đòi hỏi những giải pháp thiết thực. Việc triển khai các biện pháp phù hợp là điều thiết yếu để giảm thiểu hậu quả tiêu cực trong khi vẫn tận dụng được ưu điểm của nó. Điều này sẽ giúp xây dựng một môi trường số an toàn và lành mạnh hơn về lâu dài.\n\n<em>💡 Ghi chú đề đặc biệt: Đề đặc biệt – Tác động (cả Tích cực & Tiêu cực) + Giải pháp khắc phục mặt Tiêu cực: Khác với Dàn ý 3 thông thường (chỉ nêu tác động tiêu cực), Thân bài 1 phát triển sâu 1 tác động tích cực (2 luận cứ) và 1 tác động tiêu cực (2 luận cứ); Thân bài 2 phát triển sâu 2 giải pháp hạn chế mặt tiêu cực (mỗi giải pháp 2 luận cứ). Mở bài và Kết bài được điều chỉnh nhẹ cho khớp yêu cầu đề.</em>",
+          "reference_articles": [
+            {
+              "title": "Digital Literacy and Online Safety for Youth",
+              "source": "UNESCO",
+              "summary": "Explains how digital literacy education helps learners evaluate information reliability and stay safe from online scams.",
+              "link": "https://www.unesco.org/en/digital-education"
+            },
+            {
+              "title": "Healthy Screen Habits and Internet Balance",
+              "source": "World Health Organization (WHO)",
+              "summary": "Discusses the effects of prolonged screen time on eye health, sleep quality, and physical activity, with practical daily limits.",
+              "link": "https://www.who.int/health-topics/digital-health"
+            },
+            {
+              "title": "Protecting Children Online: Guidance for Parents",
+              "source": "UNICEF",
+              "summary": "Highlights parental supervision, open family discussions, and parental control tools to reduce online risks.",
+              "link": "https://www.unicef.org/protection/violence-against-children-online"
+            },
+            {
+              "title": "How to Spot and Prevent Online Scams",
+              "source": "Federal Trade Commission (FTC)",
+              "summary": "Provides practical steps for identifying fake websites, suspicious messages, and protecting personal data.",
+              "link": "https://consumer.ftc.gov/scams"
+            }
+          ]
+        }
       },
       {
         "id": 51,
