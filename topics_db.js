@@ -246548,10 +246548,1087 @@ const ESSAY_DATA = [
         "id": 48,
         "title_en": "Playing computer or video games",
         "title_vi": "Chơi trò chơi điện tử / game máy tính",
+        "has_full_details": true,
         "tags": "[Positive & Negative Effects]",
         "context": "Playing computer or video games has become one of the most popular leisure activities among people of all ages, especially children and young adults. Advances in technology have made games more accessible and engaging than ever before. While many people believe that playing computer or video games can provide entertainment and certain educational benefits, others argue that excessive gaming may have negative consequences for individuals and society.",
+        "context_vi": "Chơi trò chơi điện tử hoặc game máy tính đã trở thành một trong những hoạt động giải trí phổ biến nhất ở mọi lứa tuổi, đặc biệt là trẻ em và người trẻ. Những tiến bộ công nghệ giúp trò chơi ngày càng dễ tiếp cận và hấp dẫn hơn bao giờ hết. Trong khi nhiều người tin rằng chơi game mang lại sự giải trí và một số lợi ích giáo dục, những người khác cho rằng chơi game quá mức có thể gây ra nhiều hậu quả tiêu cực cho cá nhân và xã hội.",
         "prompt": "Write an essay to an educated reader to discuss the positive and negative effects of playing computer or video games. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những tác động tích cực và tiêu cực của việc chơi trò chơi điện tử hoặc game máy tính. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "relieving mental pressure and improving players' mood after tiring study or work hours",
+            "vi": "giải tỏa áp lực tinh thần và cải thiện tâm trạng sau những giờ học tập hoặc làm việc mệt mỏi"
+          },
+          {
+            "en": "developing logical thinking, strategic problem-solving, and foreign language skills",
+            "vi": "phát triển tư duy logic, kỹ năng giải quyết vấn đề mang tính chiến lược và kỹ năng ngoại ngữ"
+          },
+          {
+            "en": "enhancing hand-eye coordination, reaction speed, and online teamwork skills",
+            "vi": "nâng cao khả năng phối hợp tay mắt, tốc độ phản ứng và kỹ năng làm việc nhóm trực tuyến"
+          },
+          {
+            "en": "gaming addiction, distraction from schoolwork, and declining academic performance",
+            "vi": "chứng nghiện game, sự sao nhãng việc học và kết quả học tập sa sút"
+          },
+          {
+            "en": "back pain, eye strain, posture problems, and unhealthy weight gain from prolonged sitting",
+            "vi": "đau lưng, mỏi mắt, các vấn đề về tư thế và tăng cân không lành mạnh do ngồi lâu"
+          },
+          {
+            "en": "irritability, social isolation, and weaker real-life family relationships",
+            "vi": "sự dễ cáu gắt, cô lập xã hội và suy yếu các mối quan hệ gia đình ngoài đời thực"
+          },
+          {
+            "en": "exposure to violent content and the risk of aggressive behaviour among young players",
+            "vi": "tiếp xúc với nội dung bạo lực và nguy cơ hình thành hành vi hung hăng ở người chơi trẻ tuổi"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 01: GIẢI TRÍ VÀ GIẢM CĂNG THẲNG (ENTERTAINMENT AND STRESS RELIEF)",
+                "point_en": "Playing video games helps people relax and reduce stress after tiring hours of study or work.",
+                "point_vi": "Chơi trò chơi điện tử giúp mọi người thư giãn và giải tỏa căng thẳng sau những giờ học tập hoặc làm việc mệt mỏi.",
+                "point_collocations": [
+                  {
+                    "en": "relieve mental pressure",
+                    "vi": "giải tỏa áp lực tinh thần"
+                  }
+                ],
+                "evidence_en": "They can forget their daily pressures for a while and enjoy their free time.",
+                "evidence_vi": "Họ có thể tạm thời quên đi những áp lực hằng ngày và tận hưởng thời gian rảnh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "improve one's mood",
+                      "vi": "cải thiện tâm trạng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 02: CẢI THIỆN KỸ NĂNG GIẢI QUYẾT VẤN ĐỀ (IMPROVING PROBLEM-SOLVING SKILLS)",
+                "point_en": "Some video games help players develop problem-solving skills.",
+                "point_vi": "Một số trò chơi điện tử giúp người chơi phát triển kỹ năng giải quyết vấn đề.",
+                "point_collocations": [
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  }
+                ],
+                "evidence_en": "Players have to think and find ways to overcome challenges in games.",
+                "evidence_vi": "Người chơi phải suy nghĩ và tìm cách vượt qua các thử thách trong trò chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "overcome challenges",
+                      "vi": "vượt qua thử thách"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 03: PHÁT TRIỂN KỸ NĂNG NGÔN NGỮ (DEVELOPING LANGUAGE SKILLS)",
+                "point_en": "Some video games help players improve their foreign language skills.",
+                "point_vi": "Một số trò chơi điện tử giúp người chơi cải thiện khả năng sử dụng ngoại ngữ.",
+                "point_collocations": [
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ"
+                  }
+                ],
+                "evidence_en": "Players can learn new vocabulary and expressions through conversations and instructions in games.",
+                "evidence_vi": "Người chơi có thể học từ vựng và cách diễn đạt mới thông qua các đoạn hội thoại và hướng dẫn trong trò chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "regular exposure to",
+                      "vi": "sự tiếp xúc thường xuyên với"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 04: PHỐI HỢP TAY MẮT VÀ TỐC ĐỘ PHẢN ỨNG (HAND-EYE COORDINATION)",
+                "point_en": "Playing certain video games can improve hand-eye coordination.",
+                "point_vi": "Chơi một số trò chơi điện tử có thể cải thiện khả năng phối hợp giữa tay và mắt.",
+                "point_collocations": [
+                  {
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt"
+                  }
+                ],
+                "evidence_en": "Players have to watch the screen and control characters quickly and accurately.",
+                "evidence_vi": "Người chơi phải quan sát màn hình và điều khiển nhân vật một cách nhanh chóng và chính xác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reaction speed",
+                      "vi": "tốc độ phản ứng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 05: KẾT NỐI XÃ HỘI VÀ LÀM VIỆC NHÓM (SOCIAL CONNECTIONS AND TEAMWORK)",
+                "point_en": "Online video games help players make friends and learn to work in teams.",
+                "point_vi": "Trò chơi điện tử trực tuyến giúp người chơi kết bạn và học cách làm việc nhóm.",
+                "point_collocations": [
+                  {
+                    "en": "multiplayer online games",
+                    "vi": "trò chơi trực tuyến nhiều người chơi"
+                  }
+                ],
+                "evidence_en": "They can communicate and work together with other players to complete shared tasks.",
+                "evidence_vi": "Họ có thể giao tiếp và phối hợp với những người chơi khác để hoàn thành các nhiệm vụ chung.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "achieve common goals",
+                      "vi": "đạt được mục tiêu chung"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 01: NGHIỆN GAME VÀ KẾT QUẢ HỌC TẬP KÉM (GAMING ADDICTION)",
+                "point_en": "Playing video games too much can distract students from their studies and lead to poor academic performance.",
+                "point_vi": "Chơi trò chơi điện tử quá nhiều có thể khiến học sinh sao nhãng việc học và đạt kết quả học tập kém.",
+                "point_collocations": [
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
+                  }
+                ],
+                "evidence_en": "They may spend too much time gaming instead of doing homework or reviewing lessons.",
+                "evidence_vi": "Các em có thể dành quá nhiều thời gian chơi game thay vì làm bài tập hoặc ôn bài.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "gaming addiction",
+                      "vi": "chứng nghiện trò chơi điện tử"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 02: CÁC VẤN ĐỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "Playing video games for long periods can cause physical health problems.",
+                "point_vi": "Chơi game trong thời gian dài có thể gây ra các vấn đề về sức khỏe thể chất.",
+                "point_collocations": [
+                  {
+                    "en": "back pain",
+                    "vi": "đau lưng"
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt"
+                  }
+                ],
+                "evidence_en": "Sitting in front of a screen for too long can cause back pain and eye strain, and it can make players less physically active.",
+                "evidence_vi": "Ngồi quá lâu trước màn hình có thể gây đau lưng, mỏi mắt và khiến người chơi ít vận động.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "weight gain",
+                      "vi": "tăng cân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 03: CÁC VẤN ĐỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
+                "point_en": "Playing video games too much can affect players' mental health.",
+                "point_vi": "Chơi game quá nhiều có thể ảnh hưởng đến sức khỏe tinh thần của người chơi.",
+                "point_collocations": [
+                  {
+                    "en": "control emotions",
+                    "vi": "kiểm soát cảm xúc"
+                  }
+                ],
+                "evidence_en": "Some people may feel angry or upset when they lose or fail to achieve their goals in games.",
+                "evidence_vi": "Một số người có thể cảm thấy tức giận hoặc buồn bực khi thua cuộc hoặc không đạt mục tiêu trong trò chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "virtual world",
+                      "vi": "thế giới ảo"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 04: CÔ LẬP XÃ HỘI VÀ SUY YẾU QUAN HỆ GIA ĐÌNH (SOCIAL ISOLATION)",
+                "point_en": "Spending too much time playing games can weaken real-life relationships.",
+                "point_vi": "Dành quá nhiều thời gian chơi game có thể làm suy yếu các mối quan hệ ngoài đời thực.",
+                "point_collocations": [
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội"
+                  }
+                ],
+                "evidence_en": "Players may talk less and spend less time with their family and friends.",
+                "evidence_vi": "Người chơi có thể ít trò chuyện và dành ít thời gian hơn cho gia đình và bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "excessive gaming",
+                      "vi": "việc chơi game quá mức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 05: HÀNH VI HUNG HĂNG (AGGRESSIVE BEHAVIOUR)",
+                "point_en": "Some violent video games may negatively affect the behaviour of young players.",
+                "point_vi": "Một số trò chơi có nội dung bạo lực có thể ảnh hưởng tiêu cực đến hành vi của người chơi trẻ tuổi.",
+                "point_collocations": [
+                  {
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
+                  }
+                ],
+                "evidence_en": "When children often see violent scenes in games, they may copy these actions in their daily lives.",
+                "evidence_vi": "Khi trẻ thường xuyên nhìn thấy các cảnh bạo lực trong trò chơi, các em có thể bắt chước những hành động đó trong cuộc sống hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "aggressive behaviour",
+                      "vi": "hành vi hung hăng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 01: GIẢI TRÍ VÀ GIẢM CĂNG THẲNG (ENTERTAINMENT AND STRESS RELIEF)",
+                "point_en": "Video games provide an enjoyable form of entertainment and help players relieve mental pressure.",
+                "point_vi": "Trò chơi điện tử cung cấp một hình thức giải trí thú vị và giúp người chơi giải tỏa áp lực tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "relieve mental pressure",
+                    "vi": "giải tỏa áp lực tinh thần"
+                  }
+                ],
+                "evidence_en": "Engaging games allow players to take a temporary break from the pressures of study, work, and daily life.\nThis can improve their mood and help them feel more relaxed after stressful periods.",
+                "evidence_vi": "Những trò chơi hấp dẫn cho phép người chơi tạm thời thoát khỏi áp lực học tập, công việc và cuộc sống hằng ngày.\nĐiều này có thể cải thiện tâm trạng và giúp họ cảm thấy thoải mái hơn sau những giai đoạn căng thẳng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "relieve mental pressure",
+                      "vi": "giải tỏa áp lực tinh thần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve one's mood",
+                      "vi": "cải thiện tâm trạng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 02: CẢI THIỆN KỸ NĂNG GIẢI QUYẾT VẤN ĐỀ (IMPROVING PROBLEM-SOLVING SKILLS)",
+                "point_en": "Strategy video games can improve players' logical thinking and problem-solving abilities.",
+                "point_vi": "Các trò chơi chiến lược có thể cải thiện khả năng tư duy logic và giải quyết vấn đề của người chơi.",
+                "point_collocations": [
+                  {
+                    "en": "strategic thinking",
+                    "vi": "tư duy chiến lược"
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề"
+                  }
+                ],
+                "evidence_en": "Players have to analyze situations, choose strategies, and make decisions to complete tasks.\nThese activities help them develop logical thinking and deal with difficult situations.",
+                "evidence_vi": "Người chơi phải phân tích tình huống, lựa chọn chiến thuật và đưa ra quyết định để hoàn thành nhiệm vụ.\nNhững hoạt động này giúp họ phát triển tư duy logic và xử lý các tình huống khó khăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "make decisions",
+                      "vi": "đưa ra quyết định"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcome challenges",
+                      "vi": "vượt qua thử thách"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 03: PHÁT TRIỂN KỸ NĂNG NGÔN NGỮ (DEVELOPING LANGUAGE SKILLS)",
+                "point_en": "Foreign-language games can give players valuable opportunities to practise and become familiar with a new language.",
+                "point_vi": "Các trò chơi có sử dụng ngoại ngữ có thể mang lại cho người chơi cơ hội quý giá để thực hành và làm quen với ngôn ngữ mới.",
+                "point_collocations": [
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ"
+                  }
+                ],
+                "evidence_en": "Players can learn additional vocabulary and expressions through conversations, missions, and instructions in games.\nRegular exposure to language in specific situations can help them understand how to use words more naturally.",
+                "evidence_vi": "Người chơi có thể học thêm từ vựng và cách diễn đạt qua các cuộc hội thoại, nhiệm vụ và hướng dẫn trong trò chơi.\nSự tiếp xúc thường xuyên với ngôn ngữ trong tình huống cụ thể giúp họ hiểu cách dùng từ tự nhiên hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign language skills",
+                      "vi": "kỹ năng ngoại ngữ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regular exposure to",
+                      "vi": "sự tiếp xúc thường xuyên với"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 04: PHỐI HỢP TAY MẮT VÀ TỐC ĐỘ PHẢN ỨNG (HAND-EYE COORDINATION)",
+                "point_en": "Some fast-paced video games can help players improve their hand-eye coordination and reaction speed.",
+                "point_vi": "Một số trò chơi có nhịp độ nhanh có thể giúp người chơi cải thiện khả năng phối hợp tay mắt và tốc độ phản ứng.",
+                "point_collocations": [
+                  {
+                    "en": "fast-paced games",
+                    "vi": "trò chơi có nhịp độ nhanh"
+                  },
+                  {
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt"
+                  }
+                ],
+                "evidence_en": "Players have to watch movements on the screen and perform accurate actions within a short time.\nRegular practice can help them react more quickly to constantly changing situations in games.",
+                "evidence_vi": "Người chơi phải quan sát chuyển động trên màn hình và thực hiện thao tác chính xác trong thời gian ngắn.\nViệc luyện tập thường xuyên giúp họ phản ứng nhanh hơn trước các tình huống thay đổi liên tục.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hand-eye coordination",
+                      "vi": "khả năng phối hợp tay và mắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reaction speed",
+                      "vi": "tốc độ phản ứng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TÍCH CỰC 05: KẾT NỐI XÃ HỘI VÀ LÀM VIỆC NHÓM (SOCIAL CONNECTIONS AND TEAMWORK)",
+                "point_en": "Multiplayer online games can create opportunities to build social relationships and develop cooperation skills.",
+                "point_vi": "Các trò chơi trực tuyến nhiều người chơi có thể tạo cơ hội xây dựng mối quan hệ xã hội và phát triển kỹ năng hợp tác.",
+                "point_collocations": [
+                  {
+                    "en": "multiplayer online games",
+                    "vi": "trò chơi trực tuyến nhiều người chơi"
+                  }
+                ],
+                "evidence_en": "Players can meet people with similar interests and maintain friendships through online activities.\nWhen players join team-based games, they have to share information, support teammates, and cooperate to achieve common goals.",
+                "evidence_vi": "Người chơi có thể gặp gỡ người có cùng sở thích và duy trì tình bạn qua hoạt động trực tuyến.\nKhi tham gia trò chơi theo đội, họ phải chia sẻ thông tin, hỗ trợ đồng đội và phối hợp để đạt mục tiêu chung.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "multiplayer online games",
+                      "vi": "trò chơi trực tuyến nhiều người chơi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "achieve common goals",
+                      "vi": "đạt được mục tiêu chung"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 01: NGHIỆN GAME VÀ KẾT QUẢ HỌC TẬP KÉM (GAMING ADDICTION)",
+                "point_en": "Video game addiction can seriously affect students' academic performance.",
+                "point_vi": "Việc nghiện trò chơi điện tử có thể ảnh hưởng nghiêm trọng đến kết quả học tập của học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "gaming addiction",
+                    "vi": "chứng nghiện trò chơi điện tử"
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập"
+                  }
+                ],
+                "evidence_en": "Some students spend most of their free time gaming and no longer have enough time for homework or revision.\nThis can make them lose concentration in class, fail to complete schoolwork, and achieve lower grades.",
+                "evidence_vi": "Một số học sinh dành phần lớn thời gian rảnh để chơi game và không còn đủ thời gian cho bài tập hoặc ôn tập.\nĐiều này khiến các em mất tập trung trong lớp, không hoàn thành việc học và đạt điểm số thấp hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "excessive gaming",
+                      "vi": "việc chơi game quá mức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "lose concentration",
+                      "vi": "mất tập trung"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 02: CÁC VẤN ĐỀ SỨC KHỎE THỂ CHẤT (PHYSICAL HEALTH PROBLEMS)",
+                "point_en": "Excessive gaming can have negative effects on players' physical health.",
+                "point_vi": "Việc chơi game quá mức có thể ảnh hưởng tiêu cực đến sức khỏe thể chất của người chơi.",
+                "point_collocations": [
+                  {
+                    "en": "excessive gaming",
+                    "vi": "việc chơi game quá mức"
+                  }
+                ],
+                "evidence_en": "Sitting for long periods and looking at screens continuously can cause back pain, eye strain, and posture problems.\nIn addition, players may take part in fewer physical activities, and this can increase the risk of weight gain and other health problems.",
+                "evidence_vi": "Ngồi lâu và nhìn màn hình liên tục có thể gây đau lưng, mỏi mắt và các vấn đề về tư thế.\nNgoài ra, người chơi ít tham gia hoạt động thể chất hơn, làm tăng nguy cơ tăng cân và các vấn đề sức khỏe khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "back pain",
+                      "vi": "đau lưng"
+                    },
+                    {
+                      "en": "posture problems",
+                      "vi": "các vấn đề về tư thế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "weight gain",
+                      "vi": "tăng cân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 03: CÁC VẤN ĐỀ SỨC KHỎE TINH THẦN (MENTAL HEALTH PROBLEMS)",
+                "point_en": "Excessive dependence on video games can have negative effects on mental health.",
+                "point_vi": "Việc phụ thuộc quá nhiều vào trò chơi điện tử có thể gây ảnh hưởng tiêu cực đến sức khỏe tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "control emotions",
+                    "vi": "kiểm soát cảm xúc"
+                  }
+                ],
+                "evidence_en": "Players may become irritable and find it difficult to control their emotions when they cannot continue gaming.\nIf they spend too much time in the virtual world, some people may feel isolated and struggle to maintain real-life social activities.",
+                "evidence_vi": "Người chơi có thể trở nên cáu gắt và khó kiểm soát cảm xúc khi không thể tiếp tục chơi game.\nNếu dành quá nhiều thời gian trong thế giới ảo, một số người có thể cảm thấy cô lập và khó duy trì các hoạt động xã hội ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "control emotions",
+                      "vi": "kiểm soát cảm xúc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "virtual world",
+                      "vi": "thế giới ảo"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 04: CÔ LẬP XÃ HỘI VÀ SUY YẾU QUAN HỆ GIA ĐÌNH (SOCIAL ISOLATION)",
+                "point_en": "Being too focused on video games can reduce face-to-face interaction and harm personal relationships.",
+                "point_vi": "Việc quá tập trung vào trò chơi điện tử có thể làm giảm sự tương tác trực tiếp và ảnh hưởng xấu đến các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội"
+                  }
+                ],
+                "evidence_en": "Players may choose online activities over conversations and shared activities with their family members.\nOver time, a lack of face-to-face communication can make family members become distant and understand each other less.",
+                "evidence_vi": "Người chơi có thể chọn các hoạt động trực tuyến thay vì trò chuyện và sinh hoạt chung với người thân.\nTheo thời gian, sự thiếu giao tiếp trực tiếp khiến các thành viên trong gia đình trở nên xa cách và ít thấu hiểu nhau hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "excessive gaming",
+                      "vi": "việc chơi game quá mức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social isolation",
+                      "vi": "sự cô lập xã hội"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "TÁC ĐỘNG TIÊU CỰC 05: HÀNH VI HUNG HĂNG (AGGRESSIVE BEHAVIOUR)",
+                "point_en": "Frequent exposure to violent content in some games may increase the risk of aggressive behaviour among young players.",
+                "point_vi": "Việc tiếp xúc thường xuyên với nội dung bạo lực trong một số trò chơi có thể làm tăng nguy cơ hành vi hung hăng ở người chơi trẻ tuổi.",
+                "point_collocations": [
+                  {
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực"
+                  },
+                  {
+                    "en": "aggressive behaviour",
+                    "vi": "hành vi hung hăng"
+                  }
+                ],
+                "evidence_en": "Children may imitate fighting or violent ways of solving conflicts from video games.\nWithout proper guidance, they may find it difficult to distinguish between behaviour in games and appropriate actions in real life.",
+                "evidence_vi": "Trẻ em có thể bắt chước hành động đánh nhau hoặc cách giải quyết xung đột bằng bạo lực từ trò chơi điện tử.\nNếu không được hướng dẫn phù hợp, các em có thể khó phân biệt hành vi trong game với cách ứng xử đúng đắn ngoài đời thực.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "violent content",
+                      "vi": "nội dung bạo lực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "aggressive behaviour",
+                      "vi": "hành vi hung hăng"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "relieve mental pressure",
+              "vi": "giải tỏa áp lực tinh thần",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "improve one's mood",
+              "vi": "cải thiện tâm trạng",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "problem-solving skills",
+              "vi": "kỹ năng giải quyết vấn đề",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "strategic thinking",
+              "vi": "tư duy chiến lược",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "overcome challenges",
+              "vi": "vượt qua thử thách",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "make decisions",
+              "vi": "đưa ra quyết định",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "foreign language skills",
+              "vi": "kỹ năng ngoại ngữ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "regular exposure to",
+              "vi": "sự tiếp xúc thường xuyên với",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "hand-eye coordination",
+              "vi": "khả năng phối hợp tay và mắt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reaction speed",
+              "vi": "tốc độ phản ứng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "gaming addiction",
+              "vi": "chứng nghiện trò chơi điện tử",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "excessive gaming",
+              "vi": "việc chơi game quá mức",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic performance",
+              "vi": "kết quả học tập",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "lose concentration",
+              "vi": "mất tập trung",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "back pain",
+              "vi": "đau lưng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "eye strain",
+              "vi": "mỏi mắt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "posture problems",
+              "vi": "các vấn đề về tư thế",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "weight gain",
+              "vi": "tăng cân",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "control emotions",
+              "vi": "kiểm soát cảm xúc",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "virtual world",
+              "vi": "thế giới ảo",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Chơi trò chơi điện tử / game máy tính – Tác động tích cực & tiêu cực (Playing Computer or Video Games)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 tác động tích cực và 5 tác động tiêu cực của việc chơi trò chơi điện tử / game máy tính.",
+            "single_words": [
+              {
+                "word": "engaging",
+                "pos": "adj",
+                "ipa": "/ɪnˈɡeɪ.dʒɪŋ/",
+                "level": "B1, B2",
+                "vi": "hấp dẫn, lôi cuốn",
+                "word_family": "engage (v), engagement (n)",
+                "example_en": "Engaging puzzle games keep players interested while exercising their brains.",
+                "example_vi": "Những trò chơi giải đố hấp dẫn khiến người chơi hứng thú đồng thời rèn luyện trí não."
+              },
+              {
+                "word": "mood",
+                "pos": "n",
+                "ipa": "/muːd/",
+                "level": "B1, B2",
+                "vi": "tâm trạng",
+                "word_family": "moody (adj)",
+                "example_en": "Playing a light game for thirty minutes can improve a worker's mood after a busy day.",
+                "example_vi": "Chơi một trò chơi nhẹ nhàng ba mươi phút có thể cải thiện tâm trạng sau một ngày bận rộn."
+              },
+              {
+                "word": "strategy",
+                "pos": "n",
+                "ipa": "/ˈstræt.ə.dʒi/",
+                "level": "B1, B2",
+                "vi": "chiến lược, chiến thuật",
+                "word_family": "strategic (adj)",
+                "example_en": "Players need a smart strategy to win difficult team matches online.",
+                "example_vi": "Người chơi cần một chiến thuật thông minh để chiến thắng các trận đấu đồng đội khó."
+              },
+              {
+                "word": "logical",
+                "pos": "adj",
+                "ipa": "/ˈlɒdʒ.ɪ.kəl/",
+                "level": "B1, B2",
+                "vi": "hợp lý, có tư duy logic",
+                "word_family": "logic (n), logically (adv)",
+                "example_en": "Solving complex game puzzles helps students build strong logical thinking.",
+                "example_vi": "Giải các câu đố phức tạp trong trò chơi giúp học sinh xây dựng tư duy logic vững vàng."
+              },
+              {
+                "word": "instruction",
+                "pos": "n",
+                "ipa": "/ɪnˈstrʌk.ʃən/",
+                "level": "B1, B2",
+                "vi": "lời hướng dẫn",
+                "word_family": "instruct (v), instructor (n)",
+                "example_en": "Reading English instructions in video games helps teenagers learn practical verbs.",
+                "example_vi": "Đọc hướng dẫn bằng tiếng Anh trong trò chơi điện tử giúp thanh thiếu niên học động từ thực tế."
+              },
+              {
+                "word": "exposure",
+                "pos": "n",
+                "ipa": "/ɪkˈspəʊ.ʒər/",
+                "level": "B1, B2",
+                "vi": "sự tiếp xúc",
+                "word_family": "expose (v)",
+                "example_en": "Daily exposure to English dialogues in games improves listening skills naturally.",
+                "example_vi": "Sự tiếp xúc hằng ngày với hội thoại tiếng Anh trong trò chơi cải thiện kỹ năng nghe tự nhiên."
+              },
+              {
+                "word": "coordination",
+                "pos": "n",
+                "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự phối hợp",
+                "word_family": "coordinate (v)",
+                "example_en": "Fast action games require quick reactions and strong hand-eye coordination.",
+                "example_vi": "Các trò chơi hành động nhanh đòi hỏi phản ứng lẹ và khả năng phối hợp tay mắt tốt."
+              },
+              {
+                "word": "reaction",
+                "pos": "n",
+                "ipa": "/riˈæk.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự phản ứng",
+                "word_family": "react (v)",
+                "example_en": "Regular gaming practice can sharpen a player's visual attention and reaction time.",
+                "example_vi": "Luyện tập chơi game điều độ có thể nâng cao sự chú ý thị giác và thời gian phản ứng."
+              },
+              {
+                "word": "teammate",
+                "pos": "n",
+                "ipa": "/ˈtiːm.meɪt/",
+                "level": "B1, B2",
+                "vi": "đồng đội",
+                "word_family": "team (n), teamwork (n)",
+                "example_en": "In online team games, players must communicate clearly with every teammate.",
+                "example_vi": "Trong trò chơi đồng đội trực tuyến, người chơi phải giao tiếp rõ ràng với từng đồng đội."
+              },
+              {
+                "word": "distract",
+                "pos": "v",
+                "ipa": "/dɪˈstrækt/",
+                "level": "B1, B2",
+                "vi": "làm sao nhãng",
+                "word_family": "distraction (n), distracted (adj)",
+                "example_en": "Mobile games can easily distract students from finishing their evening homework.",
+                "example_vi": "Trò chơi di động có thể dễ dàng làm học sinh sao nhãng việc hoàn thành bài tập buổi tối."
+              },
+              {
+                "word": "posture",
+                "pos": "n",
+                "ipa": "/ˈpɒs.tʃər/",
+                "level": "B1, B2",
+                "vi": "tư thế (ngồi, đứng)",
+                "word_family": "bad posture (n phr)",
+                "example_en": "Sitting in front of a computer for six hours often causes poor posture and back pain.",
+                "example_vi": "Ngồi trước máy tính sáu giờ liền thường gây tư thế xấu và đau lưng."
+              },
+              {
+                "word": "irritable",
+                "pos": "adj",
+                "ipa": "/ˈɪr.ɪ.tə.bəl/",
+                "level": "B1, B2",
+                "vi": "dễ cáu gắt",
+                "word_family": "irritate (v), irritation (n)",
+                "example_en": "Addicted gamers often become irritable when parents ask them to turn off the computer.",
+                "example_vi": "Người nghiện game thường trở nên dễ cáu gắt khi cha mẹ yêu cầu tắt máy tính."
+              },
+              {
+                "word": "isolated",
+                "pos": "adj",
+                "ipa": "/ˈaɪ.sə.leɪ.tɪd/",
+                "level": "B1, B2",
+                "vi": "bị cô lập, tách biệt",
+                "word_family": "isolate (v), isolation (n)",
+                "example_en": "Teenagers may feel isolated if they replace real friendships with online gaming.",
+                "example_vi": "Thanh thiếu niên có thể cảm thấy cô lập nếu thay thế tình bạn thật bằng chơi game trực tuyến."
+              },
+              {
+                "word": "imitate",
+                "pos": "v",
+                "ipa": "/ˈɪm.ɪ.teɪt/",
+                "level": "B1, B2",
+                "vi": "bắt chước",
+                "word_family": "imitation (n)",
+                "example_en": "Young children sometimes imitate rough behaviour after watching violent game characters.",
+                "example_vi": "Trẻ nhỏ đôi khi bắt chước hành vi thô bạo sau khi xem các nhân vật bạo lực trong game."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "positive",
+                "name": "Nhóm 1: Tác động tích cực của trò chơi điện tử (Positive Effects)",
+                "icon": "fa-solid fa-gamepad",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "relieve mental pressure",
+                    "vi": "giải tỏa áp lực tinh thần",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Relaxing adventure games help university students relieve mental pressure after exams.",
+                    "example_vi": "Các trò chơi phiêu lưu nhẹ nhàng giúp sinh viên giải tỏa áp lực tinh thần sau kỳ thi."
+                  },
+                  {
+                    "en": "improve one's mood",
+                    "vi": "cải thiện tâm trạng",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Enjoying a fun game with friends on weekends can quickly improve one's mood.",
+                    "example_vi": "Chơi một trò chơi vui vẻ cùng bạn bè vào cuối tuần có thể nhanh chóng cải thiện tâm trạng."
+                  },
+                  {
+                    "en": "problem-solving skills",
+                    "vi": "kỹ năng giải quyết vấn đề",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Puzzle and building games help young learners sharpen their problem-solving skills.",
+                    "example_vi": "Trò chơi giải đố và xây dựng giúp học sinh rèn luyện kỹ năng giải quyết vấn đề."
+                  },
+                  {
+                    "en": "strategic thinking",
+                    "vi": "tư duy chiến lược",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Board-style video games encourage careful planning and strategic thinking.",
+                    "example_vi": "Các trò chơi điện tử kiểu bàn cờ khuyến khích lập kế hoạch cẩn thận và tư duy chiến lược."
+                  },
+                  {
+                    "en": "overcome challenges",
+                    "vi": "vượt qua thử thách",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Gamers learn patience when they try different methods to overcome challenges.",
+                    "example_vi": "Người chơi học được sự kiên nhẫn khi thử nhiều cách khác nhau để vượt qua thử thách."
+                  },
+                  {
+                    "en": "make decisions",
+                    "vi": "đưa ra quyết định",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Action games train players to stay calm and make decisions within seconds.",
+                    "example_vi": "Trò chơi hành động rèn cho người chơi giữ bình tĩnh và đưa ra quyết định trong vài giây."
+                  },
+                  {
+                    "en": "foreign language skills",
+                    "vi": "kỹ năng ngoại ngữ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Story-based English games help students build useful foreign language skills.",
+                    "example_vi": "Các trò chơi tiếng Anh có cốt truyện giúp học sinh xây dựng kỹ năng ngoại ngữ hữu ích."
+                  },
+                  {
+                    "en": "regular exposure to",
+                    "vi": "sự tiếp xúc thường xuyên với",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Regular exposure to spoken English in games improves pronunciation and vocabulary.",
+                    "example_vi": "Sự tiếp xúc thường xuyên với tiếng Anh nói trong game cải thiện phát âm và từ vựng."
+                  },
+                  {
+                    "en": "hand-eye coordination",
+                    "vi": "khả năng phối hợp tay và mắt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Sports and racing games are well known for improving hand-eye coordination.",
+                    "example_vi": "Trò chơi thể thao và đua xe nổi tiếng với khả năng cải thiện sự phối hợp tay và mắt."
+                  },
+                  {
+                    "en": "reaction speed",
+                    "vi": "tốc độ phản ứng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Practising quick-response games in moderation can boost a player's reaction speed.",
+                    "example_vi": "Chơi các trò phản xạ nhanh một cách điều độ có thể tăng tốc độ phản ứng của người chơi."
+                  },
+                  {
+                    "en": "fast-paced games",
+                    "vi": "trò chơi có nhịp độ nhanh",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Fast-paced games train players to notice sudden changes on the screen quickly.",
+                    "example_vi": "Trò chơi có nhịp độ nhanh rèn cho người chơi nhận biết nhanh các thay đổi bất ngờ trên màn hình."
+                  },
+                  {
+                    "en": "multiplayer online games",
+                    "vi": "trò chơi trực tuyến nhiều người chơi",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Multiplayer online games allow players from different cities to build lasting friendships.",
+                    "example_vi": "Trò chơi trực tuyến nhiều người chơi cho phép người chơi ở nhiều thành phố xây dựng tình bạn bền lâu."
+                  },
+                  {
+                    "en": "achieve common goals",
+                    "vi": "đạt được mục tiêu chung",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Team members must share resources and cooperate to achieve common goals in a match.",
+                    "example_vi": "Các thành viên trong đội phải chia sẻ tài nguyên và phối hợp để đạt được mục tiêu chung."
+                  }
+                ]
+              },
+              {
+                "id": "negative",
+                "name": "Nhóm 2: Tác động tiêu cực của trò chơi điện tử (Negative Effects)",
+                "icon": "fa-solid fa-triangle-exclamation",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "gaming addiction",
+                    "vi": "chứng nghiện trò chơi điện tử",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Without daily time limits, teenagers can easily develop serious gaming addiction.",
+                    "example_vi": "Nếu không có giới hạn thời gian hằng ngày, thanh thiếu niên dễ mắc chứng nghiện game nghiêm trọng."
+                  },
+                  {
+                    "en": "excessive gaming",
+                    "vi": "việc chơi game quá mức",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Excessive gaming late at night leaves students sleepy and unfocused in class.",
+                    "example_vi": "Chơi game quá mức vào đêm khuya khiến học sinh buồn ngủ và thiếu tập trung trên lớp."
+                  },
+                  {
+                    "en": "academic performance",
+                    "vi": "kết quả học tập",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Skipping revision to play video games quickly harms a student's academic performance.",
+                    "example_vi": "Bỏ qua việc ôn bài để chơi game nhanh chóng gây hại cho kết quả học tập của học sinh."
+                  },
+                  {
+                    "en": "lose concentration",
+                    "vi": "mất tập trung",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Students addicted to online matches often lose concentration during important lectures.",
+                    "example_vi": "Học sinh nghiện các trận đấu trực tuyến thường mất tập trung trong những bài giảng quan trọng."
+                  },
+                  {
+                    "en": "back pain",
+                    "vi": "đau lưng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Sitting in the same chair for hours while gaming often leads to back pain.",
+                    "example_vi": "Ngồi một chỗ nhiều giờ khi chơi game thường dẫn đến đau lưng."
+                  },
+                  {
+                    "en": "eye strain",
+                    "vi": "mỏi mắt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Playing video games in a dark room puts heavy pressure on the eyes and causes eye strain.",
+                    "example_vi": "Chơi game trong phòng tối tạo áp lực lớn cho mắt và gây mỏi mắt."
+                  },
+                  {
+                    "en": "posture problems",
+                    "vi": "các vấn đề về tư thế",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Leaning too close to computer screens every day causes neck and posture problems.",
+                    "example_vi": "Cúi quá sát màn hình máy tính mỗi ngày gây ra các vấn đề về cổ và tư thế."
+                  },
+                  {
+                    "en": "weight gain",
+                    "vi": "tăng cân",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Snacking while gaming and skipping sports can easily lead to unhealthy weight gain.",
+                    "example_vi": "Ăn vặt khi chơi game và bỏ thể thao có thể dễ dàng dẫn đến tăng cân không lành mạnh."
+                  },
+                  {
+                    "en": "control emotions",
+                    "vi": "kiểm soát cảm xúc",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Some young players struggle to control emotions after losing an intense online match.",
+                    "example_vi": "Một số người chơi trẻ gặp khó khăn trong việc kiểm soát cảm xúc sau khi thua một trận đấu căng thẳng."
+                  },
+                  {
+                    "en": "virtual world",
+                    "vi": "thế giới ảo",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Spending all weekend in a virtual world reduces interest in real-life hobbies.",
+                    "example_vi": "Dành cả cuối tuần trong thế giới ảo làm giảm hứng thú với các sở thích ngoài đời thực."
+                  },
+                  {
+                    "en": "social isolation",
+                    "vi": "sự cô lập xã hội",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Avoiding family dinners to keep gaming can gradually cause social isolation.",
+                    "example_vi": "Tránh các bữa tối gia đình để tiếp tục chơi game có thể dần dẫn đến sự cô lập xã hội."
+                  },
+                  {
+                    "en": "violent content",
+                    "vi": "nội dung bạo lực",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Parents should check age ratings so young children avoid games with violent content.",
+                    "example_vi": "Cha mẹ nên kiểm tra độ tuổi khuyến nghị để trẻ nhỏ tránh các trò chơi có nội dung bạo lực."
+                  },
+                  {
+                    "en": "aggressive behaviour",
+                    "vi": "hành vi hung hăng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Repeated exposure to fighting scenes may encourage aggressive behaviour at school.",
+                    "example_vi": "Tiếp xúc lặp đi lặp lại với các cảnh đánh nhau có thể làm tăng hành vi hung hăng ở trường."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1_template_note": "Đề yêu cầu phân tích cả tác động tích cực và tiêu cực (Positive & Negative Effects), nên Mở bài và Kết bài được điều chỉnh nhẹ từ khung Dàn ý 1 (Advantages & Disadvantages) cho khớp đề.",
+          "sample_b2_template_note": "Đề yêu cầu phân tích cả tác động tích cực và tiêu cực (Positive & Negative Effects), nên Mở bài và Kết bài được điều chỉnh nhẹ từ khung Dàn ý 1 (Advantages & Disadvantages) cho khớp đề.",
+          "sample_b1": "In recent years, <strong>playing computer or video games</strong> has become more common in modern society. Although it brings some positive effects, there are also some negative impacts. <strong>This essay will discuss both its positive and negative effects.</strong>\n\nOn the one hand, playing video games has several positive effects. <strong>One major positive effect is that</strong> <strong><em>playing video games helps people relax and reduce stress after tiring hours of study or work</em></strong>. They can forget their daily pressures for a while and enjoy their free time. <strong>Another positive aspect is that</strong> <strong><em>some video games help players develop problem-solving skills</em></strong>. Players have to think and find ways to overcome challenges in games. <strong>A further good point is that</strong> <strong><em>online video games help players make friends and learn to work in teams</em></strong>. They can communicate and work together with other players to complete shared tasks.\n\nOn the other hand, there are also several negative effects. <strong>One possible drawback is that</strong> <strong><em>playing video games too much can distract students from their studies and lead to poor academic performance</em></strong>. They may spend too much time gaming instead of doing homework or reviewing lessons. <strong>Another negative aspect is that</strong> <strong><em>playing video games for long periods can cause physical health problems</em></strong>. Sitting in front of a screen for too long can cause back pain and eye strain, and it can make players less physically active. <strong>A further problem is that</strong> <strong><em>spending too much time playing games can weaken real-life relationships</em></strong>. Players may talk less and spend less time with their family and friends.\n\nIn conclusion, <strong>playing computer or video games</strong> has both positive and negative effects. These points show that it influences people's lives in different ways. Therefore, it is important to play games in a balanced and sensible way.",
+          "translation_b1": "Trong những năm gần đây, <strong>chơi trò chơi điện tử hoặc game máy tính</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó mang lại một số tác động tích cực, vẫn có những ảnh hưởng tiêu cực. <strong>Bài luận này sẽ thảo luận cả những tác động tích cực và tiêu cực của nó.</strong>\n\nMột mặt, chơi trò chơi điện tử có nhiều tác động tích cực. <strong>Một tác động tích cực lớn là</strong> <strong><em>chơi trò chơi điện tử giúp mọi người thư giãn và giảm căng thẳng sau những giờ học tập hoặc làm việc mệt mỏi</em></strong>. Họ có thể tạm quên đi những áp lực hằng ngày và tận hưởng thời gian rảnh. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>một số trò chơi điện tử giúp người chơi phát triển kỹ năng giải quyết vấn đề</em></strong>. Người chơi phải suy nghĩ và tìm cách vượt qua các thử thách trong trò chơi. <strong>Một điểm tốt nữa là</strong> <strong><em>trò chơi điện tử trực tuyến giúp người chơi kết bạn và học cách làm việc nhóm</em></strong>. Họ có thể giao tiếp và phối hợp cùng những người chơi khác để hoàn thành nhiệm vụ chung.\n\nMặt khác, cũng có nhiều tác động tiêu cực. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>chơi trò chơi điện tử quá nhiều có thể làm học sinh sao nhãng việc học và dẫn đến kết quả học tập kém</em></strong>. Các em có thể dành quá nhiều thời gian chơi game thay vì làm bài tập hoặc ôn bài. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>chơi trò chơi điện tử trong thời gian dài có thể gây ra các vấn đề về sức khỏe thể chất</em></strong>. Ngồi trước màn hình quá lâu có thể gây đau lưng, mỏi mắt và khiến người chơi ít vận động hơn. <strong>Một vấn đề nữa là</strong> <strong><em>dành quá nhiều thời gian chơi game có thể làm suy yếu các mối quan hệ ngoài đời thực</em></strong>. Người chơi có thể ít trò chuyện và dành ít thời gian hơn cho gia đình và bạn bè.\n\nTóm lại, <strong>chơi trò chơi điện tử hoặc game máy tính</strong> có cả tác động tích cực và tiêu cực. Những điểm này cho thấy nó ảnh hưởng đến cuộc sống con người theo nhiều cách khác nhau. Vì vậy, điều quan trọng là chơi game một cách cân bằng và hợp lý.\n\n<em>💡 Ghi chú dàn ý: Đề yêu cầu phân tích cả tác động tích cực và tiêu cực (Positive & Negative Effects), nên Mở bài và Kết bài được điều chỉnh nhẹ từ khung Dàn ý 1 (Advantages & Disadvantages) cho khớp đề.</em>",
+          "sample_b2": "In recent years, <strong>playing computer or video games</strong> has become increasingly prevalent in modern society. Although it brings certain positive effects, there are also some negative aspects. <strong>This essay will examine both the positive and negative effects of playing video games.</strong>\n\nOn the one hand, playing video games offers several positive effects. <strong>One major positive effect is that</strong> <strong><em>video games provide an enjoyable form of entertainment and help players relieve mental pressure</em></strong>. Engaging games allow players to take a temporary break from the pressures of study, work, and daily life. This can improve their mood and help them feel more relaxed after stressful periods. <strong>Another positive aspect is that</strong> <strong><em>strategy video games can improve players' logical thinking and problem-solving abilities</em></strong>. Players have to analyze situations, choose strategies, and make decisions to complete tasks. These activities help them develop logical thinking and deal with difficult situations.\n\nOn the other hand, there are some negative effects that should be considered. <strong>One possible drawback is that</strong> <strong><em>video game addiction can seriously affect students' academic performance</em></strong>. Some students spend most of their free time gaming and no longer have enough time for homework or revision. This can make them lose concentration in class, fail to complete schoolwork, and achieve lower grades. <strong>Another negative aspect is that</strong> <strong><em>excessive gaming can have negative effects on players' physical health</em></strong>. Sitting for long periods and looking at screens continuously can cause back pain, eye strain, and posture problems. In addition, players may take part in fewer physical activities, and this can increase the risk of weight gain and other health problems.\n\nIn conclusion, <strong>playing computer or video games</strong> has both positive and negative effects that should not be overlooked. While it offers certain benefits for entertainment and thinking skills, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>chơi trò chơi điện tử hoặc game máy tính</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những tác động tích cực nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả những tác động tích cực và tiêu cực của việc chơi trò chơi điện tử.</strong>\n\nMột mặt, chơi trò chơi điện tử mang lại nhiều tác động tích cực. <strong>Một tác động tích cực lớn là</strong> <strong><em>trò chơi điện tử cung cấp một hình thức giải trí thú vị và giúp người chơi giải tỏa áp lực tinh thần</em></strong>. Những trò chơi hấp dẫn cho phép người chơi tạm nghỉ khỏi áp lực học tập, công việc và đời sống hằng ngày. Điều này có thể cải thiện tâm trạng và giúp họ cảm thấy thư giãn hơn sau những khoảng thời gian căng thẳng. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>các trò chơi chiến lược có thể cải thiện tư duy logic và khả năng giải quyết vấn đề của người chơi</em></strong>. Người chơi phải phân tích tình huống, lựa chọn chiến thuật và đưa ra quyết định để hoàn thành nhiệm vụ. Những hoạt động này giúp họ phát triển tư duy logic và xử lý các tình huống khó khăn.\n\nMặt khác, có một số tác động tiêu cực cần được xem xét. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>chứng nghiện trò chơi điện tử có thể ảnh hưởng nghiêm trọng đến kết quả học tập của học sinh</em></strong>. Một số học sinh dành phần lớn thời gian rảnh để chơi game và không còn đủ thời gian cho bài tập hoặc ôn tập. Điều này có thể khiến các em mất tập trung trong lớp, không hoàn thành bài vở và đạt điểm thấp hơn. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>việc chơi game quá mức có thể gây ra những tác động tiêu cực đến sức khỏe thể chất của người chơi</em></strong>. Ngồi trong thời gian dài và nhìn màn hình liên tục có thể gây đau lưng, mỏi mắt và các vấn đề về tư thế. Ngoài ra, người chơi có thể ít tham gia các hoạt động thể chất hơn, làm tăng nguy cơ tăng cân và các vấn đề sức khỏe khác.\n\nTóm lại, <strong>chơi trò chơi điện tử hoặc game máy tính</strong> có cả những tác động tích cực và tiêu cực không nên xem nhẹ. Dù mang lại những lợi ích nhất định về giải trí và kỹ năng tư duy, các hạn chế tiềm ẩn của nó cũng có thể để lại nhiều hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.\n\n<em>💡 Ghi chú dàn ý: Đề yêu cầu phân tích cả tác động tích cực và tiêu cực (Positive & Negative Effects), nên Mở bài và Kết bài được điều chỉnh nhẹ từ khung Dàn ý 1 (Advantages & Disadvantages) cho khớp đề.</em>",
+          "reference_articles": [
+            {
+              "title": "The Benefits of Playing Video Games",
+              "source": "American Psychological Association (APA)",
+              "summary": "Reviews research on how strategic and cooperative video games support problem-solving, mood regulation, and social skills.",
+              "link": "https://www.apa.org/monitor/2014/02/video-game"
+            },
+            {
+              "title": "Gaming Disorder: Questions and Answers",
+              "source": "World Health Organization (WHO)",
+              "summary": "Explains the signs of excessive gaming and its effects on daily responsibilities, sleep, and mental well-being.",
+              "link": "https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder"
+            },
+            {
+              "title": "Healthy Video Game Habits for Children and Teens",
+              "source": "American Academy of Pediatrics",
+              "summary": "Discusses choosing age-appropriate games, preventing eye strain and posture issues, and protecting family time.",
+              "link": "https://www.healthychildren.org/English/family-life/Media/Pages/Unhealthy-Video-Gaming.aspx"
+            },
+            {
+              "title": "Video Games and Learning: Language and Cognitive Skills",
+              "source": "Harvard Health Publishing",
+              "summary": "Explores how moderate gaming can enhance hand-eye coordination and language exposure while warning against overuse.",
+              "link": "https://www.health.harvard.edu/blog/the-health-effects-of-too-much-gaming-2020122221645"
+            }
+          ]
+        }
       },
       {
         "id": 49,
