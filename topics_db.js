@@ -138300,9 +138300,1080 @@ const ESSAY_DATA = [
         "id": 70,
         "title_en": "Limiting time on social media platforms",
         "title_vi": "Giới hạn thời gian sử dụng mạng xã hội",
-        "context": "Social media platforms have become an important part of daily life for many people. They allow users to communicate, share information, access entertainment, and stay updated on current events. However, excessive use of social media may lead to problems such as distraction, reduced productivity, mental health issues, and less face-to-face interaction. As a result, many people believe that limiting the amount of time spent on social media is necessary",
+        "has_full_details": true,
+        "context": "Social media platforms have become an important part of daily life for many people. They allow users to communicate, share information, access entertainment, and stay updated on current events. However, excessive use of social media may lead to problems such as distraction, reduced productivity, mental health issues, and less face-to-face interaction. As a result, many people believe that limiting the amount of time spent on social media is necessary.",
+        "context_vi": "Các nền tảng mạng xã hội đã trở thành một phần quan trọng trong đời sống hằng ngày của nhiều người. Chúng cho phép người dùng giao tiếp, chia sẻ thông tin, giải trí và cập nhật các sự kiện hiện tại. Tuy nhiên, việc sử dụng mạng xã hội quá mức có thể dẫn đến nhiều vấn đề như mất tập trung, giảm năng suất, vấn đề sức khỏe tinh thần và ít giao tiếp trực tiếp hơn. Do đó, nhiều người tin rằng việc giới hạn thời gian sử dụng mạng xã hội là cần thiết.",
         "prompt": "Write an essay to an educated reader to discuss the advantages and disadvantages of limiting time on social media platforms. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận những ưu điểm và nhược điểm của việc giới hạn thời gian sử dụng các nền tảng mạng xã hội. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "managing time effectively and improving productivity in work and studies",
+            "vi": "quản lý thời gian hiệu quả và nâng cao năng suất trong công việc và học tập"
+          },
+          {
+            "en": "protecting mental health and reducing psychological pressure from online comparisons",
+            "vi": "bảo vệ sức khỏe tinh thần và giảm áp lực tâm lý từ sự so sánh trực tuyến"
+          },
+          {
+            "en": "improving sleep quality by avoiding phone screens before bedtime",
+            "vi": "cải thiện chất lượng giấc ngủ bằng cách tránh màn hình điện thoại trước giờ đi ngủ"
+          },
+          {
+            "en": "encouraging face-to-face communication and building a balanced daily lifestyle",
+            "vi": "khuyến khích giao tiếp trực tiếp và xây dựng lối sống hằng ngày cân bằng"
+          },
+          {
+            "en": "missing timely announcements, updates on ongoing events, and useful opportunities",
+            "vi": "bỏ lỡ các thông báo kịp thời, cập nhật về sự kiện đang diễn ra và cơ hội hữu ích"
+          },
+          {
+            "en": "reduced access to online communities, educational resources, and entertainment",
+            "vi": "giảm khả năng tiếp cận cộng đồng trực tuyến, tài nguyên giáo dục và giải trí"
+          },
+          {
+            "en": "inconvenience in staying in touch and maintaining connections with distant loved ones",
+            "vi": "sự bất tiện khi giữ liên lạc và duy trì kết nối với người thân ở xa"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CẢI THIỆN NĂNG SUẤT (IMPROVING PRODUCTIVITY)",
+                "point_en": "Limiting time on social media helps people concentrate better on their work and studies.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội giúp mọi người tập trung hơn vào công việc và học tập.",
+                "point_collocations": [
+                  {
+                    "en": "improve productivity",
+                    "vi": "cải thiện năng suất"
+                  }
+                ],
+                "evidence_en": "They can spend more time completing assignments and important tasks instead of constantly checking their phones.",
+                "evidence_vi": "Họ có thể dành nhiều thời gian hơn để hoàn thành bài tập và các nhiệm vụ quan trọng thay vì liên tục kiểm tra điện thoại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "complete work on time",
+                      "vi": "hoàn thành công việc đúng hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: BẢO VỆ SỨC KHỎE TINH THẦN (PROTECTING MENTAL HEALTH)",
+                "point_en": "Spending less time on social media can help protect mental health.",
+                "point_vi": "Dành ít thời gian hơn trên mạng xã hội có thể giúp bảo vệ sức khỏe tinh thần.",
+                "point_collocations": [
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "People see less negative content and compare their lives with others less often.",
+                "evidence_vi": "Mọi người ít tiếp xúc với nội dung tiêu cực hơn và ít so sánh cuộc sống của mình với người khác hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "negative content",
+                      "vi": "nội dung tiêu cực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: CẢI THIỆN CHẤT LƯỢNG GIẤC NGỦ (IMPROVING SLEEP QUALITY)",
+                "point_en": "Limiting time on social media can help people sleep better.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể giúp mọi người ngủ ngon hơn.",
+                "point_collocations": [
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ"
+                  }
+                ],
+                "evidence_en": "They can avoid using their phones late at night and spend more time resting.",
+                "evidence_vi": "Họ có thể tránh sử dụng điện thoại quá khuya và dành nhiều thời gian hơn để nghỉ ngơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "go to bed on time",
+                      "vi": "đi ngủ đúng giờ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: KHUYẾN KHÍCH GIAO TIẾP TRỰC TIẾP (ENCOURAGING FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Limiting time on social media gives people more opportunities for face-to-face communication.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội giúp mọi người có nhiều cơ hội giao tiếp trực tiếp hơn.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "They can spend more time talking and taking part in activities with family and friends.",
+                "evidence_vi": "Họ có thể dành nhiều thời gian trò chuyện và tham gia các hoạt động cùng gia đình và bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "strengthen personal relationships",
+                      "vi": "củng cố các mối quan hệ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: HÌNH THÀNH THÓI QUEN SINH HOẠT LÀNH MẠNH HƠN (DEVELOPING HEALTHIER DAILY HABITS)",
+                "point_en": "Limiting time on social media gives people more time for healthy activities.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội giúp mọi người có thêm thời gian cho các hoạt động lành mạnh.",
+                "point_collocations": [
+                  {
+                    "en": "balanced lifestyle",
+                    "vi": "lối sống cân bằng"
+                  }
+                ],
+                "evidence_en": "They can use their free time to exercise, read books, or take part in outdoor activities.",
+                "evidence_vi": "Họ có thể sử dụng thời gian rảnh để tập thể dục, đọc sách hoặc tham gia các hoạt động ngoài trời.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor activities",
+                      "vi": "các hoạt động ngoài trời"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: BỎ LỠ THÔNG TIN VÀ CẬP NHẬT QUAN TRỌNG (MISSING IMPORTANT INFORMATION AND UPDATES)",
+                "point_en": "Limiting time on social media may cause people to miss some important information.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể khiến mọi người bỏ lỡ một số thông tin quan trọng.",
+                "point_collocations": [
+                  {
+                    "en": "miss important information",
+                    "vi": "bỏ lỡ thông tin quan trọng"
+                  }
+                ],
+                "evidence_en": "They may not receive news, announcements, or updates about ongoing events in time.",
+                "evidence_vi": "Họ có thể không nhận được kịp thời tin tức, thông báo hoặc cập nhật về những sự kiện đang diễn ra.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "ongoing events",
+                      "vi": "các sự kiện đang diễn ra"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: GIẢM CƠ HỘI TƯƠNG TÁC XÃ HỘI VÀ MỞ RỘNG QUAN HỆ (REDUCED SOCIAL INTERACTION AND NETWORKING OPPORTUNITIES)",
+                "point_en": "Limiting time on social media may reduce opportunities to connect with new people.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể làm giảm cơ hội kết nối với những người mới.",
+                "point_collocations": [
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến"
+                  }
+                ],
+                "evidence_en": "Users have less time to join online groups and talk with people with similar interests.",
+                "evidence_vi": "Người dùng có ít thời gian hơn để tham gia các nhóm trực tuyến và trò chuyện với những người có cùng sở thích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "similar interests",
+                      "vi": "sở thích tương đồng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM KHẢ NĂNG TIẾP CẬN TÀI NGUYÊN HỌC TẬP (REDUCED ACCESS TO EDUCATIONAL RESOURCES)",
+                "point_en": "Limiting time on social media may reduce learners' access to online learning materials.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể khiến người học ít tiếp cận các tài liệu học tập trực tuyến hơn.",
+                "point_collocations": [
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập"
+                  }
+                ],
+                "evidence_en": "Many teachers and educational organizations share useful lessons, videos, and materials on these platforms.",
+                "evidence_vi": "Nhiều giáo viên và tổ chức giáo dục chia sẻ bài giảng, video và tài liệu hữu ích trên các nền tảng này.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "educational resources",
+                      "vi": "tài nguyên giáo dục"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: GIẢM KHẢ NĂNG TIẾP CẬN GIẢI TRÍ VÀ THƯ GIÃN (REDUCED ACCESS TO ENTERTAINMENT AND RELAXATION)",
+                "point_en": "Limiting time on social media may reduce some people's opportunities for entertainment.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể làm giảm cơ hội giải trí của một số người.",
+                "point_collocations": [
+                  {
+                    "en": "online entertainment",
+                    "vi": "giải trí trực tuyến"
+                  }
+                ],
+                "evidence_en": "They have less time to watch funny videos, listen to music, or follow their favourite content.",
+                "evidence_vi": "Họ có ít thời gian hơn để xem video hài hước, nghe nhạc hoặc theo dõi những nội dung yêu thích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online entertainment",
+                      "vi": "giải trí trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: KHÓ KHĂN TRONG GIAO TIẾP Ở MỘT SỐ TÌNH HUỐNG (COMMUNICATION DIFFICULTIES IN CERTAIN SITUATIONS)",
+                "point_en": "Limiting time on social media may make it difficult for some people to stay in touch with distant friends.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể khiến một số người khó giữ liên lạc với bạn bè ở xa.",
+                "point_collocations": [
+                  {
+                    "en": "stay in touch",
+                    "vi": "giữ liên lạc"
+                  }
+                ],
+                "evidence_en": "They may have fewer chances to send messages or join online chats with friends in other cities or countries.",
+                "evidence_vi": "Họ có thể ít có cơ hội nhắn tin hoặc trò chuyện trực tuyến với bạn bè ở các thành phố hay quốc gia khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "maintain connections",
+                      "vi": "duy trì sự kết nối"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "ƯU ĐIỂM 01: CẢI THIỆN NĂNG SUẤT (IMPROVING PRODUCTIVITY)",
+                "point_en": "Limiting time on social media helps people manage their time effectively and improve their productivity.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội giúp mọi người quản lý thời gian hiệu quả và nâng cao năng suất.",
+                "point_collocations": [
+                  {
+                    "en": "manage time effectively",
+                    "vi": "quản lý thời gian hiệu quả"
+                  },
+                  {
+                    "en": "improve productivity",
+                    "vi": "cải thiện năng suất"
+                  }
+                ],
+                "evidence_en": "When people spend less time browsing social media, they can devote more focus to difficult tasks and important goals.\nThis helps them complete their work on time and achieve better results in both their studies and jobs.",
+                "evidence_vi": "Khi dành ít thời gian hơn để lướt mạng xã hội, họ có thể tập trung nhiều hơn vào các nhiệm vụ khó và những mục tiêu quan trọng.\nĐiều này giúp họ hoàn thành công việc đúng hạn và đạt được kết quả tốt hơn trong cả học tập lẫn công việc.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "manage time effectively",
+                      "vi": "quản lý thời gian hiệu quả"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "complete work on time",
+                      "vi": "hoàn thành công việc đúng hạn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 02: BẢO VỆ SỨC KHỎE TINH THẦN (PROTECTING MENTAL HEALTH)",
+                "point_en": "Limiting time on social media can help reduce psychological pressure from the online environment.",
+                "point_vi": "Giới hạn thời gian sử dụng mạng xã hội có thể giúp giảm những áp lực tâm lý từ môi trường trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý"
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần"
+                  }
+                ],
+                "evidence_en": "Users see fewer images and posts about other people's perfect lives, so they feel less pressure to compare themselves with others.\nThey can also avoid some negative comments and stressful online arguments.",
+                "evidence_vi": "Người dùng thấy ít hình ảnh và bài đăng về cuộc sống hoàn hảo của người khác hơn, nên giảm áp lực so sánh bản thân với người khác.\nHọ cũng có thể tránh được phần nào những bình luận tiêu cực và các cuộc tranh luận căng thẳng trên mạng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "negative content",
+                      "vi": "nội dung tiêu cực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online arguments",
+                      "vi": "các cuộc tranh luận trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 03: CẢI THIỆN CHẤT LƯỢNG GIẤC NGỦ (IMPROVING SLEEP QUALITY)",
+                "point_en": "Limiting social media use in the evening can improve sleeping habits and sleep quality.",
+                "point_vi": "Hạn chế sử dụng mạng xã hội vào buổi tối có thể cải thiện thói quen ngủ và chất lượng giấc ngủ.",
+                "point_collocations": [
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ"
+                  }
+                ],
+                "evidence_en": "Stopping social media use before bedtime helps people avoid spending long periods watching videos and reading posts.\nAs a result, they can go to bed on time and feel more alert the following day.",
+                "evidence_vi": "Ngừng lướt mạng xã hội trước giờ đi ngủ giúp mọi người tránh bị cuốn vào các video và bài đăng trong thời gian dài.\nNhờ đó, họ có thể đi ngủ đúng giờ và cảm thấy tỉnh táo hơn vào ngày hôm sau.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sleep quality",
+                      "vi": "chất lượng giấc ngủ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "go to bed on time",
+                      "vi": "đi ngủ đúng giờ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 04: KHUYẾN KHÍCH GIAO TIẾP TRỰC TIẾP (ENCOURAGING FACE-TO-FACE COMMUNICATION)",
+                "point_en": "Reducing social media use can improve face-to-face interaction and strengthen personal relationships.",
+                "point_vi": "Giảm thời gian sử dụng mạng xã hội có thể cải thiện sự tương tác trực tiếp và củng cố các mối quan hệ cá nhân.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  },
+                  {
+                    "en": "strengthen personal relationships",
+                    "vi": "củng cố các mối quan hệ cá nhân"
+                  }
+                ],
+                "evidence_en": "People can spend more time having face-to-face conversations instead of constantly looking at their phone screens.\nThese interactions help them understand each other's feelings better and maintain close relationships with family and friends.",
+                "evidence_vi": "Mọi người có thể dành nhiều thời gian hơn cho những cuộc trò chuyện trực tiếp thay vì liên tục nhìn vào màn hình điện thoại.\nNhững tương tác này giúp họ hiểu cảm xúc của nhau tốt hơn và duy trì sự gắn kết với gia đình, bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "strengthen personal relationships",
+                      "vi": "củng cố các mối quan hệ cá nhân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "ƯU ĐIỂM 05: HÌNH THÀNH THÓI QUEN SINH HOẠT LÀNH MẠNH HƠN (DEVELOPING HEALTHIER DAILY HABITS)",
+                "point_en": "Controlling social media use encourages people to develop a healthier and more balanced lifestyle.",
+                "point_vi": "Kiểm soát thời gian sử dụng mạng xã hội khuyến khích mọi người xây dựng lối sống cân bằng và lành mạnh hơn.",
+                "point_collocations": [
+                  {
+                    "en": "balanced lifestyle",
+                    "vi": "lối sống cân bằng"
+                  }
+                ],
+                "evidence_en": "Extra free time can be used for exercise, reading, and developing personal interests.\nThese activities help people maintain their physical health and enjoy more meaningful experiences outside the online environment.",
+                "evidence_vi": "Thời gian rảnh tiết kiệm được có thể dùng cho việc tập thể dục, đọc sách và phát triển sở thích cá nhân.\nNhững hoạt động này giúp mọi người duy trì sức khỏe thể chất và có thêm những trải nghiệm ý nghĩa ngoài môi trường trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outdoor activities",
+                      "vi": "các hoạt động ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "balanced lifestyle",
+                      "vi": "lối sống cân bằng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "NHƯỢC ĐIỂM 01: BỎ LỠ THÔNG TIN VÀ CẬP NHẬT QUAN TRỌNG (MISSING IMPORTANT INFORMATION AND UPDATES)",
+                "point_en": "Spending less time on social media can limit users' access to timely updates and important information.",
+                "point_vi": "Dành ít thời gian hơn trên mạng xã hội có thể hạn chế khả năng tiếp cận thông tin và cập nhật kịp thời của người dùng.",
+                "point_collocations": [
+                  {
+                    "en": "access to information",
+                    "vi": "khả năng tiếp cận thông tin"
+                  },
+                  {
+                    "en": "miss important information",
+                    "vi": "bỏ lỡ thông tin quan trọng"
+                  }
+                ],
+                "evidence_en": "Many organizations and communities use social media to post announcements about events, activities, and important changes.\nIf users do not check these platforms regularly, they may receive information late and miss useful opportunities.",
+                "evidence_vi": "Nhiều tổ chức và cộng đồng sử dụng mạng xã hội để đăng tải thông báo về sự kiện, hoạt động và những thay đổi quan trọng.\nNếu không thường xuyên kiểm tra các nền tảng này, người dùng có thể nhận thông tin muộn và bỏ lỡ một số cơ hội hữu ích.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "post announcements",
+                      "vi": "đăng thông báo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "ongoing events",
+                      "vi": "các sự kiện đang diễn ra"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 02: GIẢM CƠ HỘI TƯƠNG TÁC XÃ HỘI VÀ MỞ RỘNG QUAN HỆ (REDUCED SOCIAL INTERACTION AND NETWORKING OPPORTUNITIES)",
+                "point_en": "Limiting social media use may reduce opportunities to build relationships and expand online social networks.",
+                "point_vi": "Hạn chế sử dụng mạng xã hội có thể làm giảm cơ hội xây dựng các mối quan hệ và mở rộng mạng lưới xã hội trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến"
+                  }
+                ],
+                "evidence_en": "These platforms allow users to meet people with similar interests, fields of study, or career goals.\nIf they spend too little time on online communities, they may miss opportunities to exchange knowledge and build valuable relationships.",
+                "evidence_vi": "Các nền tảng này cho phép người dùng gặp gỡ những người có cùng sở thích, lĩnh vực học tập hoặc mục tiêu nghề nghiệp.\nNếu dành quá ít thời gian cho các cộng đồng trực tuyến, họ có thể bỏ lỡ cơ hội trao đổi kiến thức và xây dựng các mối quan hệ giá trị.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "similar interests",
+                      "vi": "sở thích tương đồng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exchange knowledge",
+                      "vi": "trao đổi kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 03: GIẢM KHẢ NĂNG TIẾP CẬN TÀI NGUYÊN HỌC TẬP (REDUCED ACCESS TO EDUCATIONAL RESOURCES)",
+                "point_en": "Limiting time on social media may reduce opportunities to access valuable educational resources on online platforms.",
+                "point_vi": "Hạn chế thời gian trên mạng xã hội có thể làm giảm cơ hội tiếp cận những nguồn tài nguyên giáo dục giá trị trên các nền tảng trực tuyến.",
+                "point_collocations": [
+                  {
+                    "en": "educational resources",
+                    "vi": "tài nguyên giáo dục"
+                  }
+                ],
+                "evidence_en": "Some teachers, experts, and educational organizations regularly share lessons, courses, and academic information on social media.\nIf learners spend less time on these platforms, they may miss useful materials and opportunities to exchange knowledge.",
+                "evidence_vi": "Một số giáo viên, chuyên gia và tổ chức giáo dục thường xuyên đăng tải bài giảng, khóa học và thông tin học thuật trên mạng xã hội.\nNếu người học dành ít thời gian trên các nền tảng này, họ có thể bỏ lỡ tài liệu hữu ích và cơ hội trao đổi kiến thức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "learning materials",
+                      "vi": "tài liệu học tập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "exchange knowledge",
+                      "vi": "trao đổi kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 04: GIẢM KHẢ NĂNG TIẾP CẬN GIẢI TRÍ VÀ THƯ GIÃN (REDUCED ACCESS TO ENTERTAINMENT AND RELAXATION)",
+                "point_en": "Limiting social media use may reduce access to popular forms of online entertainment.",
+                "point_vi": "Hạn chế sử dụng mạng xã hội có thể làm giảm cơ hội tiếp cận những hình thức giải trí trực tuyến phổ biến.",
+                "point_collocations": [
+                  {
+                    "en": "online entertainment",
+                    "vi": "giải trí trực tuyến"
+                  }
+                ],
+                "evidence_en": "These platforms offer various forms of entertainment, such as videos, online shows, and interactive activities.\nMany users rely on social media to relax, so they may feel less comfortable under strict time limits.",
+                "evidence_vi": "Các nền tảng này cung cấp nhiều nội dung giải trí như video, chương trình trực tuyến và các hoạt động tương tác.\nNhiều người dùng dựa vào mạng xã hội để thư giãn, nên họ có thể cảm thấy kém thoải mái khi bị giới hạn thời gian quá chặt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online entertainment",
+                      "vi": "giải trí trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "online communities",
+                      "vi": "các cộng đồng trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NHƯỢC ĐIỂM 05: KHÓ KHĂN TRONG GIAO TIẾP Ở MỘT SỐ TÌNH HUỐNG (COMMUNICATION DIFFICULTIES IN CERTAIN SITUATIONS)",
+                "point_en": "Limiting social media use may cause inconvenience when people rely on these platforms to stay connected.",
+                "point_vi": "Hạn chế sử dụng mạng xã hội có thể gây bất tiện khi mọi người phụ thuộc vào các nền tảng này để giữ liên lạc.",
+                "point_collocations": [
+                  {
+                    "en": "stay in touch",
+                    "vi": "giữ liên lạc"
+                  },
+                  {
+                    "en": "maintain connections",
+                    "vi": "duy trì sự kết nối"
+                  }
+                ],
+                "evidence_en": "When people live far from their families or friends, they often use social media as a regular means of communication.\nIf their usage time is restricted too much, they may find it difficult to arrange conversations and maintain connections with their loved ones.",
+                "evidence_vi": "Khi sống xa gia đình hoặc bạn bè, mọi người thường dùng mạng xã hội như một phương tiện liên lạc thường xuyên.\nNếu thời gian sử dụng bị giới hạn quá nhiều, họ có thể khó sắp xếp các cuộc trò chuyện và duy trì sự kết nối với người thân yêu.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "means of communication",
+                      "vi": "phương tiện liên lạc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain connections",
+                      "vi": "duy trì sự kết nối"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "improve productivity",
+              "vi": "cải thiện năng suất",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "manage time effectively",
+              "vi": "quản lý thời gian hiệu quả",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "complete work on time",
+              "vi": "hoàn thành công việc đúng hạn",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "mental health",
+              "vi": "sức khỏe tinh thần",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "psychological pressure",
+              "vi": "áp lực tâm lý",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "negative content",
+              "vi": "nội dung tiêu cực",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online arguments",
+              "vi": "các cuộc tranh luận trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sleep quality",
+              "vi": "chất lượng giấc ngủ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "go to bed on time",
+              "vi": "đi ngủ đúng giờ",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "miss important information",
+              "vi": "bỏ lỡ thông tin quan trọng",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "ongoing events",
+              "vi": "các sự kiện đang diễn ra",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "post announcements",
+              "vi": "đăng thông báo",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "access to information",
+              "vi": "khả năng tiếp cận thông tin",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online communities",
+              "vi": "các cộng đồng trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "similar interests",
+              "vi": "sở thích tương đồng",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "exchange knowledge",
+              "vi": "trao đổi kiến thức",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "educational resources",
+              "vi": "tài nguyên giáo dục",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "learning materials",
+              "vi": "tài liệu học tập",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online entertainment",
+              "vi": "giải trí trực tuyến",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Giới hạn thời gian sử dụng mạng xã hội – Ưu điểm & Nhược điểm (Limiting Time on Social Media Platforms)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn phân tích trọn vẹn 5 ưu điểm và 5 nhược điểm của việc giới hạn thời gian trên các nền tảng mạng xã hội.",
+            "single_words": [
+              {
+                "word": "productivity",
+                "pos": "n",
+                "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+                "level": "B1, B2",
+                "vi": "năng suất làm việc, học tập",
+                "word_family": "productive (adj), produce (v)",
+                "example_en": "Turning off phone alerts during work hours can greatly increase daily productivity.",
+                "example_vi": "Tắt thông báo điện thoại trong giờ làm việc có thể tăng đáng kể năng suất hằng ngày."
+              },
+              {
+                "word": "concentrate",
+                "pos": "v",
+                "ipa": "/ˈkɒn.sən.treɪt/",
+                "level": "B1, B2",
+                "vi": "tập trung",
+                "word_family": "concentration (n)",
+                "example_en": "Students find it easier to concentrate on exams without constant social media messages.",
+                "example_vi": "Học sinh dễ tập trung vào kỳ thi hơn khi không có tin nhắn mạng xã hội liên tục."
+              },
+              {
+                "word": "browse",
+                "pos": "v",
+                "ipa": "/braʊz/",
+                "level": "B1, B2",
+                "vi": "lướt xem (mạng, trang web)",
+                "word_family": "browser (n)",
+                "example_en": "Many young people browse short videos for hours after dinner without noticing the time.",
+                "example_vi": "Nhiều người trẻ lướt xem video ngắn hàng giờ sau bữa tối mà không để ý thời gian."
+              },
+              {
+                "word": "devote",
+                "pos": "v",
+                "ipa": "/dɪˈvəʊt/",
+                "level": "B1, B2",
+                "vi": "dành (thời gian, công sức)",
+                "word_family": "devotion (n)",
+                "example_en": "Spending less time online lets students devote more hours to reading and sports.",
+                "example_vi": "Dành ít thời gian trực tuyến hơn giúp học sinh dành nhiều giờ hơn cho việc đọc sách và thể thao."
+              },
+              {
+                "word": "argument",
+                "pos": "n",
+                "ipa": "/ˈɑːɡ.jə.mənt/",
+                "level": "B1, B2",
+                "vi": "cuộc tranh luận, cãi vã",
+                "word_family": "argue (v)",
+                "example_en": "Reading angry comments online can pull users into a stressful argument with strangers.",
+                "example_vi": "Đọc các bình luận tức giận trên mạng có thể cuốn người dùng vào cuộc tranh cãi căng thẳng với người lạ."
+              },
+              {
+                "word": "bedtime",
+                "pos": "n",
+                "ipa": "/ˈbed.taɪm/",
+                "level": "B1, B2",
+                "vi": "giờ đi ngủ",
+                "word_family": "bed (n)",
+                "example_en": "Putting smartphones away one hour before bedtime helps both teenagers and adults rest better.",
+                "example_vi": "Đặt điện thoại ra xa một giờ trước khi ngủ giúp cả thanh thiếu niên lẫn người lớn nghỉ ngơi tốt hơn."
+              },
+              {
+                "word": "alert",
+                "pos": "adj",
+                "ipa": "/əˈlɜːt/",
+                "level": "B1, B2",
+                "vi": "tỉnh táo",
+                "word_family": "alertness (n)",
+                "example_en": "After eight hours of good sleep, employees feel energetic and alert at the office.",
+                "example_vi": "Sau tám tiếng ngủ ngon, nhân viên cảm thấy tràn đầy năng lượng và tỉnh táo tại văn phòng."
+              },
+              {
+                "word": "interaction",
+                "pos": "n",
+                "ipa": "/ˌɪn.tərˈæk.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự tương tác",
+                "word_family": "interact (v), interactive (adj)",
+                "example_en": "Family dinners without smartphones encourage warm conversation and real social interaction.",
+                "example_vi": "Những bữa tối gia đình không điện thoại khuyến khích trò chuyện ấm áp và tương tác xã hội thực sự."
+              },
+              {
+                "word": "balanced",
+                "pos": "adj",
+                "ipa": "/ˈbæl.ənst/",
+                "level": "B1, B2",
+                "vi": "cân bằng",
+                "word_family": "balance (n, v)",
+                "example_en": "Clear daily screen limits help young people enjoy a healthier and more balanced routine.",
+                "example_vi": "Giới hạn thời gian màn hình rõ ràng hằng ngày giúp người trẻ có nhịp sinh hoạt lành mạnh và cân bằng hơn."
+              },
+              {
+                "word": "announcement",
+                "pos": "n",
+                "ipa": "/əˈnaʊns.mənt/",
+                "level": "B1, B2",
+                "vi": "thông báo",
+                "word_family": "announce (v)",
+                "example_en": "Many clubs publish an important event announcement on their official social media pages.",
+                "example_vi": "Nhiều câu lạc bộ đăng thông báo sự kiện quan trọng trên trang mạng xã hội chính thức."
+              },
+              {
+                "word": "networking",
+                "pos": "n",
+                "ipa": "/ˈnet.wɜː.kɪŋ/",
+                "level": "B1, B2",
+                "vi": "việc mở rộng mạng lưới quan hệ",
+                "word_family": "network (n, v)",
+                "example_en": "Professional online platforms play a helpful role in job hunting and career networking.",
+                "example_vi": "Các nền tảng chuyên nghiệp trực tuyến đóng vai trò hữu ích trong tìm việc và mở rộng quan hệ nghề nghiệp."
+              },
+              {
+                "word": "platform",
+                "pos": "n",
+                "ipa": "/ˈplæt.fɔːm/",
+                "level": "B1, B2",
+                "vi": "nền tảng (trực tuyến)",
+                "word_family": "digital platform (n)",
+                "example_en": "Each social media platform offers different tools for sharing news, photos, and study tips.",
+                "example_vi": "Mỗi nền tảng mạng xã hội cung cấp các công cụ khác nhau để chia sẻ tin tức, ảnh và mẹo học tập."
+              },
+              {
+                "word": "restrict",
+                "pos": "v",
+                "ipa": "/rɪˈstrɪkt/",
+                "level": "B1, B2",
+                "vi": "hạn chế, giới hạn",
+                "word_family": "restriction (n), restrictive (adj)",
+                "example_en": "Some parents restrict their children's phone use to one hour each evening.",
+                "example_vi": "Một số cha mẹ giới hạn thời gian dùng điện thoại của con xuống một giờ mỗi tối."
+              },
+              {
+                "word": "inconvenient",
+                "pos": "adj",
+                "ipa": "/ˌɪn.kənˈviː.ni.ənt/",
+                "level": "B1, B2",
+                "vi": "bất tiện",
+                "word_family": "inconvenience (n), convenient (adj)",
+                "example_en": "Very strict online limits can feel inconvenient for workers in international teams.",
+                "example_vi": "Giới hạn trực tuyến quá nghiêm ngặt có thể gây bất tiện cho nhân viên trong các nhóm quốc tế."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "advantages",
+                "name": "Ưu điểm của việc giới hạn mạng xã hội (Advantages)",
+                "icon": "⏳",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "improve productivity",
+                    "vi": "cải thiện năng suất",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Taking short breaks from social media apps can quickly improve productivity at school.",
+                    "example_vi": "Tạm rời các ứng dụng mạng xã hội có thể nhanh chóng cải thiện năng suất ở trường."
+                  },
+                  {
+                    "en": "manage time effectively",
+                    "vi": "quản lý thời gian hiệu quả",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Setting daily app timers helps busy university students manage time effectively.",
+                    "example_vi": "Đặt bộ hẹn giờ ứng dụng hằng ngày giúp sinh viên bận rộn quản lý thời gian hiệu quả."
+                  },
+                  {
+                    "en": "complete work on time",
+                    "vi": "hoàn thành công việc đúng hạn",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Without phone distractions, office staff can complete work on time with fewer mistakes.",
+                    "example_vi": "Không bị điện thoại làm xao nhãng, nhân viên văn phòng có thể hoàn thành công việc đúng hạn và ít sai sót hơn."
+                  },
+                  {
+                    "en": "mental health",
+                    "vi": "sức khỏe tinh thần",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Reducing endless scrolling protects teenagers' mental health and lowers daily anxiety.",
+                    "example_vi": "Giảm việc lướt mạng liên tục giúp bảo vệ sức khỏe tinh thần của thanh thiếu niên và giảm lo âu hằng ngày."
+                  },
+                  {
+                    "en": "psychological pressure",
+                    "vi": "áp lực tâm lý",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Comparing lifestyles online often creates unnecessary psychological pressure for young users.",
+                    "example_vi": "So sánh lối sống trên mạng thường tạo ra áp lực tâm lý không cần thiết cho người dùng trẻ."
+                  },
+                  {
+                    "en": "negative content",
+                    "vi": "nội dung tiêu cực",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Limiting daily feeds helps users avoid harmful rumours and negative content.",
+                    "example_vi": "Giới hạn bảng tin hằng ngày giúp người dùng tránh tin đồn có hại và nội dung tiêu cực."
+                  },
+                  {
+                    "en": "online arguments",
+                    "vi": "các cuộc tranh luận trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Stepping away from comment sections keeps people out of stressful online arguments.",
+                    "example_vi": "Tránh xa mục bình luận giúp mọi người không vướng vào các cuộc tranh luận trực tuyến căng thẳng."
+                  },
+                  {
+                    "en": "sleep quality",
+                    "vi": "chất lượng giấc ngủ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Avoiding bright phone screens at night noticeably improves a person's sleep quality.",
+                    "example_vi": "Tránh màn hình điện thoại sáng vào ban đêm cải thiện rõ rệt chất lượng giấc ngủ của một người."
+                  },
+                  {
+                    "en": "go to bed on time",
+                    "vi": "đi ngủ đúng giờ",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "When students stop checking apps at ten o'clock, they can go to bed on time.",
+                    "example_vi": "Khi học sinh ngừng kiểm tra ứng dụng lúc 10 giờ, các em có thể đi ngủ đúng giờ."
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Less screen time leaves more room for warm face-to-face communication at home.",
+                    "example_vi": "Ít thời gian màn hình hơn để lại nhiều không gian cho giao tiếp trực tiếp ấm áp ở nhà."
+                  },
+                  {
+                    "en": "strengthen personal relationships",
+                    "vi": "củng cố các mối quan hệ cá nhân",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Shared weekend outings without phones help strengthen personal relationships with loved ones.",
+                    "example_vi": "Những chuyến đi chơi cuối tuần không điện thoại giúp củng cố các mối quan hệ cá nhân với người thân."
+                  },
+                  {
+                    "en": "balanced lifestyle",
+                    "vi": "lối sống cân bằng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Combining exercise, reading, and limited screen time builds a balanced lifestyle.",
+                    "example_vi": "Kết hợp tập thể dục, đọc sách và giới hạn thời gian màn hình tạo nên lối sống cân bằng."
+                  },
+                  {
+                    "en": "outdoor activities",
+                    "vi": "các hoạt động ngoài trời",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Young people can spend their extra free hours on sports and outdoor activities.",
+                    "example_vi": "Người trẻ có thể dành thời gian rảnh dôi ra cho thể thao và các hoạt động ngoài trời."
+                  }
+                ]
+              },
+              {
+                "id": "disadvantages",
+                "name": "Nhược điểm của việc giới hạn mạng xã hội (Disadvantages)",
+                "icon": "📱",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "miss important information",
+                    "vi": "bỏ lỡ thông tin quan trọng",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Rarely opening social apps may cause students to miss important information about class changes.",
+                    "example_vi": "Ít khi mở ứng dụng mạng xã hội có thể khiến sinh viên bỏ lỡ thông tin quan trọng về thay đổi lịch học."
+                  },
+                  {
+                    "en": "ongoing events",
+                    "vi": "các sự kiện đang diễn ra",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "People stay informed about local festivals and ongoing events through community pages.",
+                    "example_vi": "Mọi người cập nhật về lễ hội địa phương và các sự kiện đang diễn ra qua các trang cộng đồng."
+                  },
+                  {
+                    "en": "post announcements",
+                    "vi": "đăng thông báo",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Universities and local authorities regularly post announcements on official social accounts.",
+                    "example_vi": "Các trường đại học và chính quyền địa phương thường xuyên đăng thông báo trên tài khoản mạng xã hội chính thức."
+                  },
+                  {
+                    "en": "access to information",
+                    "vi": "khả năng tiếp cận thông tin",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Strict limits on online platforms can reduce a user's quick access to information.",
+                    "example_vi": "Giới hạn chặt trên các nền tảng trực tuyến có thể làm giảm khả năng tiếp cận thông tin nhanh của người dùng."
+                  },
+                  {
+                    "en": "online communities",
+                    "vi": "các cộng đồng trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Hobbyists often join online communities to share advice, photos, and local events.",
+                    "example_vi": "Những người có sở thích chung thường tham gia các cộng đồng trực tuyến để chia sẻ lời khuyên, ảnh và sự kiện."
+                  },
+                  {
+                    "en": "similar interests",
+                    "vi": "sở thích tương đồng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Social groups make it easy to connect with learners with similar interests worldwide.",
+                    "example_vi": "Các hội nhóm mạng xã hội giúp dễ dàng kết nối với người học có sở thích tương đồng trên toàn cầu."
+                  },
+                  {
+                    "en": "exchange knowledge",
+                    "vi": "trao đổi kiến thức",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Study groups on social media allow students to ask questions and exchange knowledge freely.",
+                    "example_vi": "Các nhóm học tập trên mạng xã hội cho phép học sinh đặt câu hỏi và trao đổi kiến thức thoải mái."
+                  },
+                  {
+                    "en": "educational resources",
+                    "vi": "tài nguyên giáo dục",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many language teachers upload free videos and educational resources on public channels.",
+                    "example_vi": "Nhiều giáo viên ngoại ngữ đăng tải video miễn phí và tài nguyên giáo dục trên các kênh công khai."
+                  },
+                  {
+                    "en": "learning materials",
+                    "vi": "tài liệu học tập",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Spending less time on study pages may limit learners' access to useful learning materials.",
+                    "example_vi": "Dành ít thời gian trên các trang học tập có thể hạn chế việc tiếp cận tài liệu học tập hữu ích."
+                  },
+                  {
+                    "en": "online entertainment",
+                    "vi": "giải trí trực tuyến",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Short comedy clips and music streams are popular forms of online entertainment after work.",
+                    "example_vi": "Các đoạn clip hài ngắn và chương trình âm nhạc là hình thức giải trí trực tuyến phổ biến sau giờ làm."
+                  },
+                  {
+                    "en": "stay in touch",
+                    "vi": "giữ liên lạc",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Messaging apps help overseas students stay in touch with relatives in their hometowns.",
+                    "example_vi": "Các ứng dụng nhắn tin giúp du học sinh giữ liên lạc với người thân ở quê nhà."
+                  },
+                  {
+                    "en": "means of communication",
+                    "vi": "phương tiện liên lạc",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "For many long-distance friends, social media serves as a fast and cheap means of communication.",
+                    "example_vi": "Với nhiều bạn bè ở xa, mạng xã hội đóng vai trò là phương tiện liên lạc nhanh và rẻ."
+                  },
+                  {
+                    "en": "maintain connections",
+                    "vi": "duy trì sự kết nối",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Strict phone restrictions can make it harder to maintain connections with overseas colleagues.",
+                    "example_vi": "Hạn chế dùng điện thoại quá chặt có thể khiến việc duy trì kết nối với đồng nghiệp ở nước ngoài khó hơn."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>limiting time on social media platforms</strong> has become more common in modern society. Although it has some benefits, there are also some drawbacks. <strong>This essay will discuss both its advantages and disadvantages.</strong>\n\nOn the one hand, limiting time on social media platforms has several advantages. <strong>One major benefit is that</strong> <strong><em>limiting time on social media helps people concentrate better on their work and studies</em></strong>. They can spend more time completing assignments and important tasks instead of constantly checking their phones. <strong>Another positive aspect is that</strong> <strong><em>spending less time on social media can help protect mental health</em></strong>. People see less negative content and compare their lives with others less often. <strong>A further good point is that</strong> <strong><em>limiting time on social media gives people more opportunities for face-to-face communication</em></strong>. They can spend more time talking and taking part in activities with family and friends.\n\nOn the other hand, there are also several disadvantages. <strong>One possible drawback is that</strong> <strong><em>limiting time on social media may cause people to miss some important information</em></strong>. They may not receive news, announcements, or updates about ongoing events in time. <strong>Another negative aspect is that</strong> <strong><em>limiting time on social media may reduce learners' access to online learning materials</em></strong>. Many teachers and educational organizations share useful lessons, videos, and materials on these platforms. <strong>A further problem is that</strong> <strong><em>limiting time on social media may make it difficult for some people to stay in touch with distant friends</em></strong>. They may have fewer chances to send messages or join online chats with friends in other cities or countries.\n\nIn conclusion, <strong>limiting time on social media platforms</strong> has both advantages and disadvantages. These points show that it has different effects on people's lives. Therefore, it is important to consider both sides before making a decision.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc giới hạn thời gian trên các nền tảng mạng xã hội</strong> đã trở nên phổ biến hơn trong xã hội hiện đại. Mặc dù nó có một số lợi ích, vẫn có những bất lợi. <strong>Bài luận này sẽ thảo luận cả ưu điểm và nhược điểm của nó.</strong>\n\nMột mặt, giới hạn thời gian trên mạng xã hội có nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội giúp mọi người tập trung tốt hơn vào công việc và học tập</em></strong>. Họ có thể dành nhiều thời gian hơn để hoàn thành bài tập và các nhiệm vụ quan trọng thay vì liên tục kiểm tra điện thoại. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>dành ít thời gian hơn cho mạng xã hội có thể giúp bảo vệ sức khỏe tinh thần</em></strong>. Mọi người ít thấy nội dung tiêu cực hơn và ít so sánh cuộc sống của mình với người khác hơn. <strong>Một điểm tốt nữa là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội mang lại cho mọi người nhiều cơ hội giao tiếp trực tiếp hơn</em></strong>. Họ có thể dành nhiều thời gian trò chuyện và tham gia các hoạt động cùng gia đình và bạn bè.\n\nMặt khác, cũng có nhiều nhược điểm. <strong>Một bất lợi có thể xảy ra là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội có thể khiến mọi người bỏ lỡ một số thông tin quan trọng</em></strong>. Họ có thể không nhận kịp thời tin tức, thông báo hoặc cập nhật về những sự kiện đang diễn ra. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội có thể làm giảm khả năng tiếp cận tài liệu học trực tuyến của người học</em></strong>. Nhiều giáo viên và tổ chức giáo dục chia sẻ bài giảng, video và tài liệu hữu ích trên các nền tảng này. <strong>Một vấn đề nữa là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội có thể khiến một số người khó giữ liên lạc với bạn bè ở xa</em></strong>. Họ có thể ít cơ hội nhắn tin hoặc trò chuyện trực tuyến với bạn bè ở các thành phố hay quốc gia khác.\n\nTóm lại, <strong>việc giới hạn thời gian trên các nền tảng mạng xã hội</strong> có cả ưu điểm và nhược điểm. Những điểm này cho thấy nó có nhiều tác động khác nhau đến cuộc sống con người. Vì vậy, điều quan trọng là cân nhắc cả hai mặt trước khi đưa ra quyết định.",
+          "sample_b2": "In recent years, <strong>limiting time on social media platforms</strong> has become increasingly prevalent in modern society. Although it brings certain benefits, there are also some negative aspects. <strong>This essay will examine both the advantages and disadvantages.</strong>\n\nOn the one hand, limiting time on social media platforms offers several advantages. <strong>One major benefit is that</strong> <strong><em>limiting time on social media helps people manage their time effectively and improve their productivity</em></strong>. When people spend less time browsing social media, they can devote more focus to difficult tasks and important goals. This helps them complete their work on time and achieve better results in both their studies and jobs. <strong>Another positive aspect is that</strong> <strong><em>limiting time on social media can help reduce psychological pressure from the online environment</em></strong>. Users see fewer images and posts about other people's perfect lives, so they feel less pressure to compare themselves with others. They can also avoid some negative comments and stressful online arguments.\n\nOn the other hand, there are some disadvantages that should be considered. <strong>One possible drawback is that</strong> <strong><em>spending less time on social media can limit users' access to timely updates and important information</em></strong>. Many organizations and communities use social media to post announcements about events, activities, and important changes. If users do not check these platforms regularly, they may receive information late and miss useful opportunities. <strong>Another negative aspect is that</strong> <strong><em>limiting social media use may cause inconvenience when people rely on these platforms to stay connected</em></strong>. When people live far from their families or friends, they often use social media as a regular means of communication. If their usage time is restricted too much, they may find it difficult to arrange conversations and maintain connections with their loved ones.\n\nIn conclusion, <strong>limiting time on social media platforms</strong> has both positive and negative aspects that should not be overlooked. While it offers certain benefits, its potential drawbacks may also have significant implications. Therefore, a balanced consideration of both aspects is essential.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc giới hạn thời gian trên các nền tảng mạng xã hội</strong> đã trở nên ngày càng phổ biến trong xã hội hiện đại. Mặc dù nó mang lại những lợi ích nhất định, vẫn tồn tại một số khía cạnh tiêu cực. <strong>Bài luận này sẽ phân tích cả ưu điểm và nhược điểm.</strong>\n\nMột mặt, giới hạn thời gian trên các nền tảng mạng xã hội mang lại nhiều ưu điểm. <strong>Một lợi ích lớn là</strong> <strong><em>giới hạn thời gian dùng mạng xã hội giúp mọi người quản lý thời gian hiệu quả và nâng cao năng suất</em></strong>. Khi dành ít thời gian lướt mạng xã hội hơn, họ có thể tập trung nhiều hơn vào các nhiệm vụ khó và những mục tiêu quan trọng. Điều này giúp họ hoàn thành công việc đúng hạn và đạt kết quả tốt hơn trong cả học tập lẫn công việc. <strong>Một khía cạnh tích cực khác là</strong> <strong><em>giới hạn thời gian trên mạng xã hội có thể giúp giảm áp lực tâm lý từ môi trường trực tuyến</em></strong>. Người dùng thấy ít hình ảnh và bài đăng về cuộc sống hoàn hảo của người khác hơn, nên giảm áp lực so sánh bản thân với người khác. Họ cũng có thể tránh được một phần bình luận tiêu cực và các cuộc tranh luận căng thẳng trên mạng.\n\nMặt khác, có một số bất lợi cần được cân nhắc. <strong>Một nhược điểm có thể xảy ra là</strong> <strong><em>dành ít thời gian hơn trên mạng xã hội có thể hạn chế khả năng tiếp cận thông tin cập nhật kịp thời của người dùng</em></strong>. Nhiều tổ chức và cộng đồng sử dụng mạng xã hội để đăng thông báo về sự kiện, hoạt động và những thay đổi quan trọng. Nếu người dùng không kiểm tra các nền tảng này thường xuyên, họ có thể nhận thông tin muộn và bỏ lỡ cơ hội hữu ích. <strong>Một khía cạnh tiêu cực khác là</strong> <strong><em>hạn chế dùng mạng xã hội có thể gây bất tiện khi mọi người phụ thuộc vào các nền tảng này để giữ kết nối</em></strong>. Khi sống xa gia đình hoặc bạn bè, họ thường dùng mạng xã hội như một phương tiện liên lạc thường xuyên. Nếu thời gian sử dụng bị giới hạn quá nhiều, họ có thể khó sắp xếp trò chuyện và duy trì sự kết nối với người thân yêu.\n\nTóm lại, <strong>việc giới hạn thời gian trên các nền tảng mạng xã hội</strong> có cả những khía cạnh tích cực và tiêu cực không nên bị bỏ qua. Dù mang lại một số lợi ích nhất định, các hạn chế tiềm ẩn của nó cũng có thể kéo theo những hệ quả đáng kể. Vì vậy, việc cân nhắc hài hòa cả hai khía cạnh là điều thiết yếu.",
+          "reference_articles": [
+            {
+              "title": "Social Media and Youth Mental Health: Advisory Report",
+              "source": "U.S. Department of Health and Human Services (HHS)",
+              "summary": "Reviews evidence on how limiting daily social media time reduces anxiety, social comparison, and sleep disruption.",
+              "link": "https://www.hhs.gov/surgeongeneral/priorities/youth-mental-health/social-media/index.html"
+            },
+            {
+              "title": "How Screen Time Before Bed Affects Sleep Quality",
+              "source": "Sleep Foundation",
+              "summary": "Explains how avoiding social media before bedtime improves sleep duration and daytime alertness.",
+              "link": "https://www.sleepfoundation.org/how-sleep-works/how-electronics-affect-sleep"
+            },
+            {
+              "title": "Digital Well-Being: Balancing Online Connection and Real-Life Focus",
+              "source": "American Psychological Association (APA)",
+              "summary": "Discusses both the benefits of healthy social media limits and the role of online groups in learning and social support.",
+              "link": "https://www.apa.org/topics/social-media-internet"
+            },
+            {
+              "title": "Teens, Social Media, and Technology Trends",
+              "source": "Pew Research Center",
+              "summary": "Explores how young users rely on social platforms for news, educational videos, entertainment, and keeping in touch.",
+              "link": "https://www.pewresearch.org/internet/topic/social-media/"
+            }
+          ]
+        }
       },
       {
         "id": 71,
