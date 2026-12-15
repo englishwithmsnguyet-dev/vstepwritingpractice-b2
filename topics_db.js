@@ -222553,9 +222553,1082 @@ const ESSAY_DATA = [
         "title_en": "Children’s unhealthy eating habits",
         "title_vi": "Thói quen ăn uống không lành mạnh của trẻ em",
         "tags": "[Causes & Solutions]",
-        "context": "Children’s unhealthy eating habits have become a growing concern in many countries. Many children regularly consume fast food, sugary drinks, snacks, and other unhealthy foods instead of maintaining a balanced diet. These eating habits can negatively affect their physical health, growth, and overall well-being. As a result, parents, schools, and health experts are paying increasing attention to this issue.",
-        "prompt": "Write an essay to an educated reader to discuss the causes of children’s unhealthy eating habits and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "context": "Children's unhealthy eating habits have become a growing concern in many countries. Many children regularly consume fast food, sugary drinks, snacks, and other unhealthy foods instead of maintaining a balanced diet. These eating habits can negatively affect their physical health, growth, and overall well-being. As a result, parents, schools, and health experts are paying increasing attention to this issue.",
+        "prompt": "Write an essay to an educated reader to discuss the causes of children's unhealthy eating habits and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "has_full_details": true,
+        "context_vi": "Thói quen ăn uống không lành mạnh của trẻ em đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều quốc gia. Nhiều trẻ em thường xuyên tiêu thụ thức ăn nhanh, nước ngọt có đường, đồ ăn vặt và các thực phẩm không lành mạnh khác thay vì duy trì chế độ ăn cân bằng. Những thói quen ăn uống này có thể ảnh hưởng tiêu cực đến sức khỏe thể chất, sự phát triển và sức khỏe tổng thể của các em. Do đó, phụ huynh, nhà trường và các chuyên gia y tế ngày càng quan tâm đến vấn đề này.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân gây ra thói quen ăn uống không lành mạnh của trẻ em và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "the habit of copying parents' eating habits and making unhealthy food choices at home",
+            "vi": "thói quen bắt chước cách ăn uống của cha mẹ và đưa ra lựa chọn thực phẩm không lành mạnh tại nhà"
+          },
+          {
+            "en": "easy access to fast food, sweets, and sugary drinks at convenience stores and near schools",
+            "vi": "việc dễ dàng tiếp cận thức ăn nhanh, bánh kẹo và nước ngọt tại cửa hàng tiện lợi và gần trường học"
+          },
+          {
+            "en": "the strong influence of colourful advertisements, cartoon characters, and special offers on children's food preferences",
+            "vi": "ảnh hưởng mạnh mẽ của quảng cáo nhiều màu sắc, nhân vật hoạt hình và chương trình ưu đãi đến sở thích ăn uống của trẻ"
+          },
+          {
+            "en": "preferring sweet, salty, or fatty snacks over vegetables, fruit, and nutritious meals",
+            "vi": "ưa thích đồ ăn vặt ngọt, mặn hoặc béo hơn rau củ, trái cây và bữa ăn giàu dinh dưỡng"
+          },
+          {
+            "en": "setting a good example and creating a healthy eating environment with balanced meals at home",
+            "vi": "làm gương tốt và tạo môi trường ăn uống lành mạnh với những bữa ăn cân bằng tại nhà"
+          },
+          {
+            "en": "providing nutrition education, planning healthy menus, and improving school canteen food",
+            "vi": "cung cấp giáo dục dinh dưỡng, lập thực đơn lành mạnh và cải thiện thực phẩm tại căng tin trường học"
+          },
+          {
+            "en": "introducing stricter advertising regulations and making healthy food more affordable for low-income families",
+            "vi": "ban hành các quy định quảng cáo nghiêm ngặt hơn và giúp thực phẩm lành mạnh có giá phải chăng hơn cho gia đình thu nhập thấp"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH CỦA CHA MẸ (PARENTS' UNHEALTHY EATING HABITS)",
+                "point_en": "Children may develop unhealthy eating habits when their parents regularly choose unhealthy foods.",
+                "point_vi": "Trẻ em có thể hình thành thói quen ăn uống không lành mạnh khi cha mẹ thường xuyên lựa chọn những thực phẩm không tốt cho sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "develop unhealthy eating habits",
+                    "vi": "hình thành thói quen ăn uống không lành mạnh"
+                  }
+                ],
+                "evidence_en": "Children often copy the eating habits of their parents and other family members.",
+                "evidence_vi": "Trẻ thường bắt chước cách ăn uống của cha mẹ và các thành viên trong gia đình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "copy eating habits",
+                      "vi": "bắt chước thói quen ăn uống"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: DỄ DÀNG TIẾP CẬN THỰC PHẨM KHÔNG LÀNH MẠNH (EASY ACCESS TO UNHEALTHY FOOD)",
+                "point_en": "Children may develop unhealthy eating habits because fast food and snacks are widely available.",
+                "point_vi": "Trẻ em dễ hình thành thói quen ăn uống không lành mạnh vì đồ ăn nhanh và đồ ăn vặt được bán rộng rãi.",
+                "point_collocations": [
+                  {
+                    "en": "be widely available",
+                    "vi": "có mặt rộng rãi"
+                  }
+                ],
+                "evidence_en": "These foods are often sold in convenience stores and near schools, so children can easily buy them.",
+                "evidence_vi": "Những thực phẩm này thường được bán tại cửa hàng tiện lợi và gần trường học nên trẻ có thể dễ dàng mua chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "convenience stores",
+                      "vi": "cửa hàng tiện lợi"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUẢNG CÁO HẤP DẪN (ATTRACTIVE ADVERTISING)",
+                "point_en": "Attractive advertisements can encourage children to consume more unhealthy foods.",
+                "point_vi": "Những quảng cáo hấp dẫn có thể khuyến khích trẻ em tiêu thụ nhiều thực phẩm không lành mạnh.",
+                "point_collocations": [
+                  {
+                    "en": "attractive advertisements",
+                    "vi": "quảng cáo hấp dẫn"
+                  }
+                ],
+                "evidence_en": "Companies often use colourful images and cartoon characters to attract children's attention.",
+                "evidence_vi": "Các công ty thường sử dụng hình ảnh bắt mắt và nhân vật hoạt hình để thu hút sự chú ý của trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "colourful images",
+                      "vi": "hình ảnh đầy màu sắc"
+                    },
+                    {
+                      "en": "cartoon characters",
+                      "vi": "nhân vật hoạt hình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: SỞ THÍCH ĐỐI VỚI THỰC PHẨM NGỌT VÀ NGON MIỆNG (PREFERENCE FOR SWEET AND TASTY FOOD)",
+                "point_en": "Children often prefer foods high in sugar, salt, and fat because they have appealing flavours.",
+                "point_vi": "Trẻ thường thích những thực phẩm có nhiều đường, muối và chất béo vì chúng có hương vị hấp dẫn.",
+                "point_collocations": [
+                  {
+                    "en": "appealing flavours",
+                    "vi": "hương vị hấp dẫn"
+                  }
+                ],
+                "evidence_en": "As a result, they may refuse vegetables and fruit and choose sweets, chips, or soft drinks instead.",
+                "evidence_vi": "Vì vậy, trẻ có thể từ chối rau củ và trái cây và chọn bánh kẹo, khoai tây chiên hoặc nước ngọt thay thế.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường, nước ngọt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC VỀ DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_en": "A lack of nutritional knowledge makes it difficult for children to choose healthy foods.",
+                "point_vi": "Việc thiếu kiến thức về dinh dưỡng khiến trẻ khó lựa chọn những thực phẩm tốt cho sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "nutritional knowledge",
+                    "vi": "kiến thức dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Many children do not understand how consuming too much sugar, salt, and fat can harm their health.",
+                "evidence_vi": "Nhiều trẻ không hiểu rõ việc tiêu thụ quá nhiều đường, muối và chất béo có thể gây hại cho sức khỏe.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harm one's health",
+                      "vi": "gây hại cho sức khỏe"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: LÀM GƯƠNG TỐT TẠI NHÀ (SET A GOOD EXAMPLE AT HOME)",
+                "point_en": "Parents should set a good example by maintaining healthy eating habits at home.",
+                "point_vi": "Cha mẹ nên làm gương bằng cách duy trì thói quen ăn uống lành mạnh trong gia đình.",
+                "point_collocations": [
+                  {
+                    "en": "set a good example",
+                    "vi": "làm gương tốt"
+                  }
+                ],
+                "evidence_en": "They should eat more vegetables and fruit and limit their consumption of fast food and sugary drinks.",
+                "evidence_vi": "Họ nên ăn nhiều rau củ, trái cây và hạn chế sử dụng thức ăn nhanh và nước ngọt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "limit the consumption of",
+                      "vi": "hạn chế việc tiêu thụ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: GIÁO DỤC DINH DƯỠNG TẠI TRƯỜNG HỌC (PROVIDE NUTRITION EDUCATION AT SCHOOL)",
+                "point_en": "Schools should provide nutrition education to help children understand the importance of healthy eating.",
+                "point_vi": "Các trường học nên cung cấp kiến thức dinh dưỡng để giúp trẻ hiểu tầm quan trọng của việc ăn uống lành mạnh.",
+                "point_collocations": [
+                  {
+                    "en": "provide nutrition education",
+                    "vi": "cung cấp giáo dục dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Teachers can help students identify different food groups and understand the benefits of a balanced diet.",
+                "evidence_vi": "Giáo viên có thể hướng dẫn học sinh nhận biết các nhóm thực phẩm và lợi ích của một chế độ ăn cân bằng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "a balanced diet",
+                      "vi": "chế độ ăn cân bằng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: CẢI THIỆN DỊCH VỤ ĂN UỐNG TẠI TRƯỜNG (IMPROVE SCHOOL FOOD SERVICES)",
+                "point_en": "Schools should provide healthy meals and snacks for students.",
+                "point_vi": "Nhà trường nên cung cấp những bữa ăn và đồ ăn nhẹ lành mạnh cho học sinh.",
+                "point_collocations": [
+                  {
+                    "en": "nutritious meals",
+                    "vi": "những bữa ăn giàu dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "School canteens should sell fruit, milk, and nutritious meals instead of mainly offering fast food and sugary drinks.",
+                "evidence_vi": "Căng tin trường học nên bán trái cây, sữa và những món ăn giàu dinh dưỡng thay vì chủ yếu bán thức ăn nhanh và nước ngọt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "school canteens",
+                      "vi": "căng tin trường học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT QUẢNG CÁO NHẮM ĐẾN TRẺ EM (CONTROL ADVERTISEMENTS FOR CHILDREN)",
+                "point_en": "Governments should control unhealthy food advertisements for children.",
+                "point_vi": "Chính phủ nên kiểm soát quảng cáo thực phẩm không lành mạnh dành cho trẻ em.",
+                "point_collocations": [
+                  {
+                    "en": "control advertisements",
+                    "vi": "kiểm soát quảng cáo"
+                  }
+                ],
+                "evidence_en": "This can reduce the influence of advertisements on children's food preferences and choices.",
+                "evidence_vi": "Điều này có thể hạn chế ảnh hưởng của quảng cáo đến sở thích và quyết định lựa chọn thực phẩm của trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "food choices",
+                      "vi": "lựa chọn thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: GIÚP THỰC PHẨM LÀNH MẠNH CÓ GIÁ HỢP LÝ VÀ DỄ TIẾP CẬN (MAKE HEALTHY FOOD MORE AFFORDABLE)",
+                "point_en": "Governments should help families buy healthy food at reasonable prices.",
+                "point_vi": "Chính phủ nên giúp các gia đình mua thực phẩm lành mạnh với giá cả hợp lý.",
+                "point_collocations": [
+                  {
+                    "en": "reasonable prices",
+                    "vi": "giá cả hợp lý"
+                  }
+                ],
+                "evidence_en": "This helps low-income families buy vegetables, fruit, and nutritious foods more easily.",
+                "evidence_vi": "Điều này giúp các gia đình có thu nhập thấp dễ dàng mua rau củ, trái cây và những thực phẩm giàu dinh dưỡng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "low-income families",
+                      "vi": "các gia đình có thu nhập thấp"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: THÓI QUEN ĂN UỐNG KHÔNG LÀNH MẠNH CỦA CHA MẸ (PARENTS' UNHEALTHY EATING HABITS)",
+                "point_en": "Parents' eating habits have a strong influence on their children's food choices.",
+                "point_vi": "Thói quen ăn uống của cha mẹ có ảnh hưởng lớn đến việc lựa chọn thực phẩm của trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "have a strong influence on",
+                    "vi": "có ảnh hưởng lớn đến"
+                  },
+                  {
+                    "en": "food choices",
+                    "vi": "lựa chọn thực phẩm"
+                  }
+                ],
+                "evidence_en": "Children often copy their parents, especially when they regularly eat fast food or drink sugary drinks.\nIf these foods regularly appear in family meals, children may consider them normal food choices.",
+                "evidence_vi": "Trẻ thường bắt chước cha mẹ, đặc biệt khi họ thường xuyên ăn thức ăn nhanh hoặc uống nước ngọt.\nNếu những thực phẩm này xuất hiện thường xuyên trong các bữa ăn gia đình, trẻ có thể xem chúng là lựa chọn ăn uống bình thường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "copy eating habits",
+                      "vi": "bắt chước thói quen ăn uống"
+                    },
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường, nước ngọt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "normal food choices",
+                      "vi": "những lựa chọn ăn uống bình thường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: DỄ DÀNG TIẾP CẬN THỰC PHẨM KHÔNG LÀNH MẠNH (EASY ACCESS TO UNHEALTHY FOOD)",
+                "point_en": "Easy access to unhealthy food gives children more opportunities to consume these products.",
+                "point_vi": "Việc dễ dàng tiếp cận thực phẩm không lành mạnh khiến trẻ có nhiều cơ hội tiêu thụ những sản phẩm này.",
+                "point_collocations": [
+                  {
+                    "en": "easy access to unhealthy food",
+                    "vi": "dễ dàng tiếp cận thực phẩm không lành mạnh"
+                  }
+                ],
+                "evidence_en": "Fast food, sweets, and sugary drinks are often sold in convenience stores, supermarkets, and areas near schools.\nAs these foods are easy to buy and available in many places, children may choose them instead of nutritious meals.",
+                "evidence_vi": "Thức ăn nhanh, bánh kẹo và nước ngọt thường được bán tại các cửa hàng tiện lợi, siêu thị và khu vực gần trường học.\nVì những thực phẩm này dễ mua và có sẵn ở nhiều nơi, trẻ có thể lựa chọn chúng thay vì những bữa ăn đầy đủ dinh dưỡng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "convenience stores",
+                      "vi": "cửa hàng tiện lợi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "nutritious meals",
+                      "vi": "những bữa ăn giàu dinh dưỡng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: QUẢNG CÁO HẤP DẪN (ATTRACTIVE ADVERTISING)",
+                "point_en": "Food advertisements have a strong influence on children's preferences and purchasing decisions.",
+                "point_vi": "Quảng cáo thực phẩm có sức ảnh hưởng lớn đến sở thích và quyết định mua hàng của trẻ em.",
+                "point_collocations": [
+                  {
+                    "en": "attractive advertisements",
+                    "vi": "quảng cáo hấp dẫn"
+                  },
+                  {
+                    "en": "purchasing decisions",
+                    "vi": "quyết định mua hàng"
+                  }
+                ],
+                "evidence_en": "Companies often use colourful images, cartoon characters, and special offers to make their products more attractive.\nChildren may want to try advertised products and regularly ask their parents to buy them.",
+                "evidence_vi": "Các công ty thường sử dụng hình ảnh bắt mắt, nhân vật hoạt hình và chương trình khuyến mãi để làm cho sản phẩm trở nên hấp dẫn hơn.\nTrẻ có thể muốn thử những sản phẩm được quảng cáo và thường xuyên yêu cầu cha mẹ mua chúng.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cartoon characters",
+                      "vi": "nhân vật hoạt hình"
+                    },
+                    {
+                      "en": "special offers",
+                      "vi": "chương trình ưu đãi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "purchasing decisions",
+                      "vi": "quyết định mua hàng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: SỞ THÍCH ĐỐI VỚI THỰC PHẨM NGỌT VÀ NGON MIỆNG (PREFERENCE FOR SWEET AND TASTY FOOD)",
+                "point_en": "Children's preference for tasty foods makes them less likely to choose healthy options.",
+                "point_vi": "Sở thích đối với những món ăn có hương vị hấp dẫn khiến trẻ ít lựa chọn thực phẩm lành mạnh hơn.",
+                "point_collocations": [
+                  {
+                    "en": "healthy options",
+                    "vi": "những lựa chọn lành mạnh"
+                  }
+                ],
+                "evidence_en": "Children often enjoy sweets, chips, and soft drinks because these products have appealing sweet, salty, or fatty flavours.\nTherefore, they may refuse vegetables and fruit because these foods are less attractive than snacks.",
+                "evidence_vi": "Trẻ thường thích bánh kẹo, khoai tây chiên và nước ngọt vì những thực phẩm này có vị ngọt, mặn hoặc béo hấp dẫn.\nDo đó, các em có thể từ chối rau củ và trái cây vì những thực phẩm này không hấp dẫn bằng đồ ăn vặt.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "appealing flavours",
+                      "vi": "hương vị hấp dẫn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "healthy options",
+                      "vi": "những lựa chọn lành mạnh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: THIẾU KIẾN THỨC VỀ DINH DƯỠNG (LACK OF NUTRITIONAL KNOWLEDGE)",
+                "point_en": "A lack of nutritional knowledge makes it difficult for children to understand the nutritional value and health effects of different foods.",
+                "point_vi": "Thiếu kiến thức dinh dưỡng khiến trẻ khó đánh giá giá trị và tác động của các loại thực phẩm đối với sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "nutritional knowledge",
+                    "vi": "kiến thức dinh dưỡng"
+                  },
+                  {
+                    "en": "nutritional value",
+                    "vi": "giá trị dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Many children do not know that consuming too much sugar, salt, and fat can increase the risk of health problems.\nAs a result, they may focus more on taste than on nutritional value when they choose food.",
+                "evidence_vi": "Nhiều trẻ không biết rằng việc tiêu thụ quá nhiều đường, muối và chất béo có thể làm tăng nguy cơ mắc các vấn đề sức khỏe.\nVì vậy, các em có thể chú trọng hương vị hơn giá trị dinh dưỡng khi lựa chọn thức ăn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harm one's health",
+                      "vi": "gây hại cho sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "nutritional value",
+                      "vi": "giá trị dinh dưỡng"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: LÀM GƯƠNG TỐT TẠI NHÀ (SET A GOOD EXAMPLE AT HOME)",
+                "point_en": "Parents should create a healthy eating environment to help children develop good habits.",
+                "point_vi": "Cha mẹ nên tạo môi trường ăn uống lành mạnh để giúp trẻ hình thành những thói quen tốt.",
+                "point_collocations": [
+                  {
+                    "en": "healthy eating environment",
+                    "vi": "môi trường ăn uống lành mạnh"
+                  }
+                ],
+                "evidence_en": "They should regularly prepare balanced meals with vegetables, fruit, and nutritious foods.\nIn addition, parents should limit the purchase of sweets, snacks, and sugary drinks for their children.",
+                "evidence_vi": "Họ nên thường xuyên chuẩn bị những bữa ăn cân bằng với rau củ, trái cây và các thực phẩm giàu dinh dưỡng.\nNgoài ra, cha mẹ nên hạn chế mua bánh kẹo, đồ ăn vặt và nước ngọt cho con.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limit the consumption of",
+                      "vi": "hạn chế việc tiêu thụ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: GIÁO DỤC DINH DƯỠNG TẠI TRƯỜNG HỌC (PROVIDE NUTRITION EDUCATION AT SCHOOL)",
+                "point_en": "Schools should include nutrition education in their lessons to raise students' awareness of health.",
+                "point_vi": "Các trường học nên đưa giáo dục dinh dưỡng vào chương trình học để nâng cao nhận thức của học sinh về sức khỏe.",
+                "point_collocations": [
+                  {
+                    "en": "provide nutrition education",
+                    "vi": "cung cấp giáo dục dinh dưỡng"
+                  }
+                ],
+                "evidence_en": "Teachers can explain the harmful effects of consuming too much sugar, salt, and fat.\nPractical activities such as planning healthy menus can help students apply this knowledge to their daily lives.",
+                "evidence_vi": "Giáo viên có thể giải thích tác hại của việc tiêu thụ quá nhiều đường, muối và chất béo.\nCác hoạt động thực hành như lập thực đơn lành mạnh có thể giúp học sinh áp dụng kiến thức vào cuộc sống hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "harm one's health",
+                      "vi": "gây hại cho sức khỏe"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "plan healthy menus",
+                      "vi": "lập thực đơn lành mạnh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: CẢI THIỆN DỊCH VỤ ĂN UỐNG TẠI TRƯỜNG (IMPROVE SCHOOL FOOD SERVICES)",
+                "point_en": "Schools should improve their menus and control the food available at school.",
+                "point_vi": "Nhà trường nên cải thiện thực đơn và kiểm soát những thực phẩm được bán trong trường học.",
+                "point_collocations": [
+                  {
+                    "en": "improve school menus",
+                    "vi": "cải thiện thực đơn ở trường"
+                  }
+                ],
+                "evidence_en": "Canteens should offer more healthy choices such as fruit, milk, and balanced meals.\nSchools should limit the sale of foods with too much sugar, salt, and fat to reduce students' consumption of unhealthy foods.",
+                "evidence_vi": "Căng tin nên cung cấp nhiều lựa chọn lành mạnh như trái cây, sữa và các bữa ăn cân bằng.\nNhà trường nên hạn chế bán những sản phẩm chứa quá nhiều đường, muối và chất béo để giảm việc tiêu thụ thực phẩm không lành mạnh của học sinh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "school canteens",
+                      "vi": "căng tin trường học"
+                    },
+                    {
+                      "en": "balanced meals",
+                      "vi": "những bữa ăn cân bằng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limit the sale of",
+                      "vi": "hạn chế việc bán"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: KIỂM SOÁT QUẢNG CÁO NHẮM ĐẾN TRẺ EM (CONTROL ADVERTISEMENTS FOR CHILDREN)",
+                "point_en": "Governments should introduce stricter regulations on unhealthy food advertisements for children.",
+                "point_vi": "Chính phủ nên ban hành các quy định nghiêm ngặt hơn đối với quảng cáo thực phẩm không lành mạnh dành cho trẻ em.",
+                "point_collocations": [
+                  {
+                    "en": "introduce stricter regulations",
+                    "vi": "ban hành các quy định nghiêm ngặt hơn"
+                  },
+                  {
+                    "en": "control advertisements",
+                    "vi": "kiểm soát quảng cáo"
+                  }
+                ],
+                "evidence_en": "These regulations can limit the use of cartoon characters and special offers to encourage children to buy unhealthy products.\nFood companies should provide clear nutritional information so parents can choose suitable products for their children.",
+                "evidence_vi": "Các quy định này có thể hạn chế việc sử dụng nhân vật hoạt hình và chương trình khuyến mãi để thu hút trẻ mua những sản phẩm không tốt cho sức khỏe.\nCác công ty thực phẩm nên cung cấp thông tin dinh dưỡng rõ ràng để cha mẹ có thể lựa chọn sản phẩm phù hợp cho con.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "cartoon characters",
+                      "vi": "nhân vật hoạt hình"
+                    },
+                    {
+                      "en": "special offers",
+                      "vi": "chương trình ưu đãi"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "clear nutritional information",
+                      "vi": "thông tin dinh dưỡng rõ ràng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: GIÚP THỰC PHẨM LÀNH MẠNH CÓ GIÁ HỢP LÝ VÀ DỄ TIẾP CẬN (MAKE HEALTHY FOOD MORE AFFORDABLE)",
+                "point_en": "Governments should support the production and distribution of healthy food to make these products more accessible to families.",
+                "point_vi": "Chính phủ nên hỗ trợ sản xuất và phân phối thực phẩm lành mạnh để giúp các gia đình dễ dàng tiếp cận những sản phẩm này.",
+                "point_collocations": [
+                  {
+                    "en": "production and distribution",
+                    "vi": "sản xuất và phân phối"
+                  }
+                ],
+                "evidence_en": "Governments can support farmers and suppliers to reduce the costs of producing and distributing vegetables and fruit.\nWhen healthy food is more affordable and easier to buy, families will have more opportunities to choose it for their daily meals.",
+                "evidence_vi": "Chính phủ có thể hỗ trợ nông dân và các nhà cung cấp để giảm chi phí sản xuất và phân phối rau củ, trái cây.\nKhi thực phẩm lành mạnh có giá cả hợp lý và dễ mua hơn, các gia đình sẽ có nhiều cơ hội lựa chọn chúng cho bữa ăn hằng ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "farmers and suppliers",
+                      "vi": "nông dân và các nhà cung cấp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reasonable prices",
+                      "vi": "giá cả hợp lý"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "develop unhealthy eating habits",
+              "vi": "hình thành thói quen ăn uống không lành mạnh",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "copy eating habits",
+              "vi": "bắt chước thói quen ăn uống",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "have a strong influence on",
+              "vi": "có ảnh hưởng lớn đến",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "food choices",
+              "vi": "lựa chọn thực phẩm",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "normal food choices",
+              "vi": "những lựa chọn ăn uống bình thường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "easy access to unhealthy food",
+              "vi": "dễ dàng tiếp cận thực phẩm không lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "be widely available",
+              "vi": "có mặt rộng rãi",
+              "type": "Cụm tính từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "convenience stores",
+              "vi": "cửa hàng tiện lợi",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "attractive advertisements",
+              "vi": "quảng cáo hấp dẫn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "colourful images",
+              "vi": "hình ảnh đầy màu sắc",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "set a good example",
+              "vi": "làm gương tốt",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "healthy eating environment",
+              "vi": "môi trường ăn uống lành mạnh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "limit the consumption of",
+              "vi": "hạn chế việc tiêu thụ",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "balanced meals",
+              "vi": "những bữa ăn cân bằng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "provide nutrition education",
+              "vi": "cung cấp giáo dục dinh dưỡng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "a balanced diet",
+              "vi": "chế độ ăn cân bằng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "plan healthy menus",
+              "vi": "lập thực đơn lành mạnh",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "school canteens",
+              "vi": "căng tin trường học",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "improve school menus",
+              "vi": "cải thiện thực đơn ở trường",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "introduce stricter regulations",
+              "vi": "ban hành các quy định nghiêm ngặt hơn",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Thói quen ăn uống không lành mạnh của trẻ em (Children's Unhealthy Eating Habits)",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt thực chiến B1–B2 giúp bạn phân tích 5 nguyên nhân và 5 giải pháp khắc phục thói quen ăn uống không lành mạnh của trẻ em.",
+            "single_words": [
+              {
+                "word": "consume",
+                "ipa": "/kənˈsjuːm/",
+                "pos": "v",
+                "vi": "tiêu thụ, ăn uống",
+                "level": "B1, B2",
+                "example_en": "Many children consume too many sweets, chips, and sugary drinks every week.",
+                "example_vi": "Nhiều trẻ em tiêu thụ quá nhiều bánh kẹo, khoai tây chiên và nước ngọt mỗi tuần."
+              },
+              {
+                "word": "snack",
+                "ipa": "/snæk/",
+                "pos": "n",
+                "vi": "đồ ăn vặt, bữa nhẹ",
+                "level": "B1, B2",
+                "example_en": "Fruit and yogurt are much healthier snacks than fried potato chips.",
+                "example_vi": "Trái cây và sữa chua là những món ăn nhẹ lành mạnh hơn nhiều so với khoai tây chiên."
+              },
+              {
+                "word": "sugary",
+                "ipa": "/ˈʃʊɡ.ər.i/",
+                "pos": "adj",
+                "vi": "nhiều đường, ngọt gắt",
+                "level": "B1, B2",
+                "example_en": "Drinking sugary soft drinks daily can harm children's teeth and body weight.",
+                "example_vi": "Uống nước ngọt nhiều đường hằng ngày có thể gây hại cho răng và cân nặng của trẻ."
+              },
+              {
+                "word": "available",
+                "ipa": "/əˈveɪ.lə.bəl/",
+                "pos": "adj",
+                "vi": "có sẵn, dễ tìm mua",
+                "level": "B1, B2",
+                "example_en": "Unhealthy snacks are widely available at small shops near primary schools.",
+                "example_vi": "Đồ ăn vặt không lành mạnh có bán rộng rãi tại các cửa hàng nhỏ gần trường tiểu học."
+              },
+              {
+                "word": "advertisement",
+                "ipa": "/ədˈvɜː.tɪs.mənt/",
+                "pos": "n",
+                "vi": "quảng cáo",
+                "level": "B1, B2",
+                "example_en": "Bright television advertisements often make children ask parents for junk food.",
+                "example_vi": "Các quảng cáo truyền hình bắt mắt thường khiến trẻ đòi cha mẹ mua đồ ăn vặt."
+              },
+              {
+                "word": "preference",
+                "ipa": "/ˈpref.ər.əns/",
+                "pos": "n",
+                "vi": "sở thích, sự ưa thích",
+                "level": "B1, B2",
+                "example_en": "Early family meals play a big part in shaping children's food preferences.",
+                "example_vi": "Những bữa ăn gia đình từ nhỏ đóng vai trò lớn trong việc hình thành sở thích ăn uống của trẻ."
+              },
+              {
+                "word": "flavour",
+                "ipa": "/ˈfleɪ.vər/",
+                "pos": "n",
+                "vi": "hương vị",
+                "level": "B1, B2",
+                "example_en": "Children often enjoy fast food because of its strong sweet, salty, or fatty flavours.",
+                "example_vi": "Trẻ em thường thích thức ăn nhanh vì hương vị ngọt, mặn hoặc béo đậm đà của nó."
+              },
+              {
+                "word": "refuse",
+                "ipa": "/rɪˈfjuːz/",
+                "pos": "v",
+                "vi": "từ chối",
+                "level": "B1, B2",
+                "example_en": "Some young children refuse green vegetables when they are used to eating snacks.",
+                "example_vi": "Một số trẻ nhỏ từ chối ăn rau xanh khi các em đã quen ăn đồ ăn vặt."
+              },
+              {
+                "word": "nutrition",
+                "ipa": "/njuːˈtrɪʃ.ən/",
+                "pos": "n",
+                "vi": "dinh dưỡng",
+                "level": "B1, B2",
+                "example_en": "Basic nutrition lessons at school help pupils understand what their bodies need.",
+                "example_vi": "Các bài học dinh dưỡng cơ bản ở trường giúp học sinh hiểu cơ thể mình cần gì."
+              },
+              {
+                "word": "nutritious",
+                "ipa": "/njuːˈtrɪʃ.əs/",
+                "pos": "adj",
+                "vi": "giàu dinh dưỡng, bổ dưỡng",
+                "level": "B1, B2",
+                "example_en": "Parents should cook fresh and nutritious meals for the whole family every evening.",
+                "example_vi": "Cha mẹ nên nấu những bữa ăn tươi ngon và bổ dưỡng cho cả gia đình mỗi tối."
+              },
+              {
+                "word": "canteen",
+                "ipa": "/kænˈtiːn/",
+                "pos": "n",
+                "vi": "căng tin",
+                "level": "B1, B2",
+                "example_en": "School canteens should replace sugary drinks with fresh milk, water, and fruit.",
+                "example_vi": "Căng tin trường học nên thay nước ngọt bằng sữa tươi, nước lọc và trái cây."
+              },
+              {
+                "word": "regulation",
+                "ipa": "/ˌreɡ.jəˈleɪ.ʃən/",
+                "pos": "n",
+                "vi": "quy định",
+                "level": "B1, B2",
+                "example_en": "Strict regulations can limit junk food advertisements during children's cartoon hours.",
+                "example_vi": "Các quy định nghiêm ngặt có thể hạn chế quảng cáo đồ ăn vặt trong khung giờ hoạt hình của trẻ em."
+              },
+              {
+                "word": "affordable",
+                "ipa": "/əˈfɔː.də.bəl/",
+                "pos": "adj",
+                "vi": "có giá cả phải chăng",
+                "level": "B1, B2",
+                "example_en": "Making fruit and vegetables more affordable helps low-income families eat better.",
+                "example_vi": "Giúp trái cây và rau củ có giá phải chăng hơn giúp các gia đình thu nhập thấp ăn uống tốt hơn."
+              },
+              {
+                "word": "distribution",
+                "ipa": "/ˌdɪs.trɪˈbjuː.ʃən/",
+                "pos": "n",
+                "vi": "sự phân phối",
+                "level": "B1, B2",
+                "example_en": "Better food distribution lowers prices and brings fresh produce to more neighbourhoods.",
+                "example_vi": "Phân phối thực phẩm tốt hơn giúp giảm giá thành và đưa nông sản tươi đến nhiều khu dân cư hơn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Nguyên nhân Hình thành Thói quen Ăn uống Không Lành mạnh (Causes)",
+                "icon": "🍟",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "develop unhealthy eating habits",
+                    "vi": "hình thành thói quen ăn uống không lành mạnh",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Children easily develop unhealthy eating habits if their families eat fast food often.",
+                    "example_vi": "Trẻ em dễ dàng hình thành thói quen ăn uống không lành mạnh nếu gia đình thường xuyên ăn thức ăn nhanh."
+                  },
+                  {
+                    "en": "copy eating habits",
+                    "vi": "bắt chước thói quen ăn uống",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Young kids naturally copy the eating habits of their parents and older siblings.",
+                    "example_vi": "Trẻ nhỏ tự nhiên bắt chước thói quen ăn uống của cha mẹ và anh chị."
+                  },
+                  {
+                    "en": "have a strong influence on",
+                    "vi": "có ảnh hưởng lớn đến",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Parents' daily meals have a strong influence on their children's food preferences.",
+                    "example_vi": "Các bữa ăn hằng ngày của cha mẹ có ảnh hưởng lớn đến sở thích ăn uống của con cái."
+                  },
+                  {
+                    "en": "food choices",
+                    "vi": "lựa chọn thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Busy schedules and advertisements strongly affect children's daily food choices.",
+                    "example_vi": "Lịch trình bận rộn và quảng cáo ảnh hưởng mạnh đến lựa chọn thực phẩm hằng ngày của trẻ."
+                  },
+                  {
+                    "en": "normal food choices",
+                    "vi": "những lựa chọn ăn uống bình thường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "When burgers appear regularly at dinner, kids start seeing them as normal food choices.",
+                    "example_vi": "Khi hamburger xuất hiện thường xuyên trong bữa tối, trẻ bắt đầu xem chúng là những lựa chọn ăn uống bình thường."
+                  },
+                  {
+                    "en": "easy access to unhealthy food",
+                    "vi": "dễ dàng tiếp cận thực phẩm không lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Easy access to unhealthy food near schools encourages pupils to buy snacks daily.",
+                    "example_vi": "Việc dễ dàng tiếp cận thực phẩm không lành mạnh gần trường học khuyến khích học sinh mua đồ ăn vặt hằng ngày."
+                  },
+                  {
+                    "en": "be widely available",
+                    "vi": "có mặt rộng rãi",
+                    "type": "Cụm tính từ",
+                    "level": "B1, B2",
+                    "example_en": "Sweet drinks and packaged snacks are widely available at supermarkets and street kiosks.",
+                    "example_vi": "Nước ngọt và đồ ăn vặt đóng gói có mặt rộng rãi ở siêu thị và các quầy hàng ven đường."
+                  },
+                  {
+                    "en": "convenience stores",
+                    "vi": "cửa hàng tiện lợi",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many students stop by convenience stores after school to buy chips and soft drinks.",
+                    "example_vi": "Nhiều học sinh ghé cửa hàng tiện lợi sau giờ học để mua khoai tây chiên và nước ngọt."
+                  },
+                  {
+                    "en": "attractive advertisements",
+                    "vi": "quảng cáo hấp dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Attractive advertisements on television and online videos persuade kids to want sugary snacks.",
+                    "example_vi": "Các quảng cáo hấp dẫn trên truyền hình và video trực tuyến thuyết phục trẻ muốn ăn đồ ngọt."
+                  },
+                  {
+                    "en": "colourful images",
+                    "vi": "hình ảnh đầy màu sắc",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Food brands use colourful images and bright packaging to catch young shoppers' eyes.",
+                    "example_vi": "Các hãng thực phẩm dùng hình ảnh đầy màu sắc và bao bì bắt mắt để thu hút ánh nhìn của trẻ nhỏ."
+                  },
+                  {
+                    "en": "cartoon characters",
+                    "vi": "nhân vật hoạt hình",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Putting popular cartoon characters on snack boxes makes unhealthy products more exciting.",
+                    "example_vi": "In các nhân vật hoạt hình nổi tiếng lên hộp bánh kẹo khiến các sản phẩm không lành mạnh trở nên hấp dẫn hơn."
+                  },
+                  {
+                    "en": "purchasing decisions",
+                    "vi": "quyết định mua hàng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Children's requests at supermarkets often affect their parents' purchasing decisions.",
+                    "example_vi": "Những yêu cầu của trẻ tại siêu thị thường ảnh hưởng đến quyết định mua hàng của cha mẹ."
+                  },
+                  {
+                    "en": "nutritional knowledge",
+                    "vi": "kiến thức dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Without basic nutritional knowledge, children usually pick food based only on taste.",
+                    "example_vi": "Nếu không có kiến thức dinh dưỡng cơ bản, trẻ thường chọn đồ ăn chỉ dựa vào hương vị."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Giải pháp Gia đình, Nhà trường & Chính phủ (Solutions)",
+                "icon": "🥗",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "set a good example",
+                    "vi": "làm gương tốt",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Parents can set a good example by eating fruit and vegetables at every family meal.",
+                    "example_vi": "Cha mẹ có thể làm gương tốt bằng cách ăn trái cây và rau củ trong mọi bữa ăn gia đình."
+                  },
+                  {
+                    "en": "healthy eating environment",
+                    "vi": "môi trường ăn uống lành mạnh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Keeping fresh fruit on the table helps create a healthy eating environment at home.",
+                    "example_vi": "Đặt trái cây tươi trên bàn giúp tạo môi trường ăn uống lành mạnh tại nhà."
+                  },
+                  {
+                    "en": "limit the consumption of",
+                    "vi": "hạn chế việc tiêu thụ",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Families should limit the consumption of fried food, sweets, and sugary drinks.",
+                    "example_vi": "Các gia đình nên hạn chế việc tiêu thụ đồ chiên rán, bánh kẹo và đồ uống có đường."
+                  },
+                  {
+                    "en": "balanced meals",
+                    "vi": "những bữa ăn cân bằng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Preparing balanced meals at home gives growing children the energy they need.",
+                    "example_vi": "Chuẩn bị những bữa ăn cân bằng tại nhà cung cấp cho trẻ đang lớn nguồn năng lượng cần thiết."
+                  },
+                  {
+                    "en": "provide nutrition education",
+                    "vi": "cung cấp giáo dục dinh dưỡng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Primary schools should provide nutrition education to teach pupils about healthy diets.",
+                    "example_vi": "Các trường tiểu học nên cung cấp giáo dục dinh dưỡng để dạy học sinh về chế độ ăn lành mạnh."
+                  },
+                  {
+                    "en": "a balanced diet",
+                    "vi": "chế độ ăn cân bằng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Teachers can explain how a balanced diet supports strong growth and good concentration.",
+                    "example_vi": "Giáo viên có thể giải thích chế độ ăn cân bằng hỗ trợ sự phát triển khỏe mạnh và tập trung tốt như thế nào."
+                  },
+                  {
+                    "en": "plan healthy menus",
+                    "vi": "lập thực đơn lành mạnh",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Classroom projects let students plan healthy menus and practise making smart food choices.",
+                    "example_vi": "Các dự án trên lớp cho phép học sinh lập thực đơn lành mạnh và tập đưa ra lựa chọn thực phẩm thông minh."
+                  },
+                  {
+                    "en": "school canteens",
+                    "vi": "căng tin trường học",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "School canteens should offer fresh fruit, milk, and warm home-style dishes every day.",
+                    "example_vi": "Căng tin trường học nên phục vụ trái cây tươi, sữa và các món ăn ấm nóng hằng ngày."
+                  },
+                  {
+                    "en": "improve school menus",
+                    "vi": "cải thiện thực đơn ở trường",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Headteachers should work with nutrition experts to improve school menus.",
+                    "example_vi": "Hiệu trưởng nên phối hợp với chuyên gia dinh dưỡng để cải thiện thực đơn ở trường."
+                  },
+                  {
+                    "en": "introduce stricter regulations",
+                    "vi": "ban hành các quy định nghiêm ngặt hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Governments should introduce stricter regulations on junk food advertising for young viewers.",
+                    "example_vi": "Chính phủ nên ban hành các quy định nghiêm ngặt hơn đối với quảng cáo đồ ăn vặt cho khán giả nhỏ tuổi."
+                  },
+                  {
+                    "en": "clear nutritional information",
+                    "vi": "thông tin dinh dưỡng rõ ràng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Food labels with clear nutritional information help parents avoid high-sugar products.",
+                    "example_vi": "Nhãn thực phẩm có thông tin dinh dưỡng rõ ràng giúp cha mẹ tránh các sản phẩm nhiều đường."
+                  },
+                  {
+                    "en": "reasonable prices",
+                    "vi": "giá cả hợp lý",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Government support can help stores sell fresh produce at reasonable prices.",
+                    "example_vi": "Sự hỗ trợ của chính phủ có thể giúp các cửa hàng bán nông sản tươi với giá cả hợp lý."
+                  },
+                  {
+                    "en": "low-income families",
+                    "vi": "các gia đình có thu nhập thấp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Affordable vegetables and fruit make healthy cooking much easier for low-income families.",
+                    "example_vi": "Rau củ và trái cây giá hợp lý giúp việc nấu ăn lành mạnh dễ dàng hơn nhiều đối với các gia đình thu nhập thấp."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>children's unhealthy eating habits</strong> have become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\nThis problem can be caused by several factors. <strong>One major cause is that</strong> <strong><em>children may develop unhealthy eating habits when their parents regularly choose unhealthy foods</em></strong>. Children often copy the eating habits of their parents and other family members. <strong>Another contributing factor is that</strong> <strong><em>children may develop unhealthy eating habits because fast food and snacks are widely available</em></strong>. These foods are often sold in convenience stores and near schools, so children can easily buy them. <strong>A further reason is that</strong> <strong><em>attractive advertisements can encourage children to consume more unhealthy foods</em></strong>. Companies often use colourful images and cartoon characters to attract children's attention.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>set a good example by maintaining healthy eating habits at home</em></strong>. Parents should eat more vegetables and fruit and limit their consumption of fast food and sugary drinks. <strong>Another possible measure is to</strong> <strong><em>provide nutrition education at school to help children understand the importance of healthy eating</em></strong>. Teachers can help students identify different food groups and understand the benefits of a balanced diet. <strong>Finally, it is important to</strong> <strong><em>control unhealthy food advertisements for children</em></strong>. This can reduce the influence of advertisements on children's food preferences and choices.\n\nIn conclusion, <strong>children's unhealthy eating habits</strong> have several causes and require practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>thói quen ăn uống không lành mạnh của trẻ em</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể xuất phát từ nhiều yếu tố. <strong>Một nguyên nhân chính là</strong> <strong><em>trẻ em có thể hình thành thói quen ăn uống không lành mạnh khi cha mẹ thường xuyên lựa chọn những thực phẩm không tốt cho sức khỏe</em></strong>. Trẻ thường bắt chước thói quen ăn uống của cha mẹ và các thành viên khác trong gia đình. <strong>Một yếu tố góp phần khác là</strong> <strong><em>trẻ em có thể hình thành thói quen ăn uống không lành mạnh vì thức ăn nhanh và đồ ăn vặt có mặt rộng rãi</em></strong>. Những thực phẩm này thường được bán tại cửa hàng tiện lợi và gần trường học nên trẻ có thể dễ dàng mua chúng. <strong>Một lý do nữa là</strong> <strong><em>những quảng cáo hấp dẫn có thể khuyến khích trẻ em tiêu thụ nhiều thực phẩm không lành mạnh hơn</em></strong>. Các công ty thường dùng hình ảnh đầy màu sắc và nhân vật hoạt hình để thu hút sự chú ý của trẻ.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>làm gương tốt bằng cách duy trì thói quen ăn uống lành mạnh tại nhà</em></strong>. Cha mẹ nên ăn nhiều rau củ, trái cây và hạn chế tiêu thụ thức ăn nhanh và nước ngọt. <strong>Một biện pháp khả thi khác là</strong> <strong><em>cung cấp giáo dục dinh dưỡng tại trường để giúp trẻ hiểu tầm quan trọng của ăn uống lành mạnh</em></strong>. Giáo viên có thể giúp học sinh nhận biết các nhóm thực phẩm khác nhau và hiểu lợi ích của chế độ ăn cân bằng. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>kiểm soát quảng cáo thực phẩm không lành mạnh dành cho trẻ em</em></strong>. Điều này có thể làm giảm ảnh hưởng của quảng cáo đến sở thích và lựa chọn thực phẩm của trẻ.\n\nTóm lại, <strong>thói quen ăn uống không lành mạnh của trẻ em</strong> có nhiều nguyên nhân và đòi hỏi các giải pháp thiết thực. Bằng cách giải quyết những nguyên nhân này và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm bớt trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>children's unhealthy eating habits</strong> have become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and propose practical solutions.</strong>\n\nThere are several factors that contribute to the development of this problem. <strong>One major cause is that</strong> <strong><em>parents' eating habits have a strong influence on their children's food choices</em></strong>. Children often copy their parents, especially when they regularly eat fast food or drink sugary drinks. If these foods regularly appear in family meals, children may consider them normal food choices. <strong>Another contributing factor is that</strong> <strong><em>easy access to unhealthy food gives children more opportunities to consume these products</em></strong>. Fast food, sweets, and sugary drinks are often sold in convenience stores, supermarkets, and areas near schools. As these foods are easy to buy and available in many places, children may choose them instead of nutritious meals.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>create a healthy eating environment at home to help children develop good habits</em></strong>. Parents should regularly prepare balanced meals with vegetables, fruit, and nutritious foods. In addition, they should limit the purchase of sweets, snacks, and sugary drinks for their children. <strong>Another possible measure is to</strong> <strong><em>include nutrition education in school lessons to raise students' awareness of health</em></strong>. Teachers can explain the harmful effects of consuming too much sugar, salt, and fat. Furthermore, practical activities such as planning healthy menus can help students apply this knowledge to their daily lives.\n\nIn conclusion, <strong>children's unhealthy eating habits</strong> stem from several underlying factors and require appropriate action. By tackling the main causes, it is possible to improve the current situation. This would help bring about positive changes in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>thói quen ăn uống không lành mạnh của trẻ em</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và đề xuất các giải pháp thiết thực.</strong>\n\nCó nhiều yếu tố góp phần làm phát sinh vấn đề này. <strong>Một nguyên nhân chính là</strong> <strong><em>thói quen ăn uống của cha mẹ có ảnh hưởng lớn đến lựa chọn thực phẩm của con cái</em></strong>. Trẻ thường bắt chước cha mẹ, đặc biệt khi họ thường xuyên ăn thức ăn nhanh hoặc uống nước ngọt. Nếu những thực phẩm này thường xuyên xuất hiện trong các bữa ăn gia đình, trẻ có thể xem chúng là những lựa chọn ăn uống bình thường. <strong>Một yếu tố góp phần khác là</strong> <strong><em>việc dễ dàng tiếp cận thực phẩm không lành mạnh mang lại cho trẻ nhiều cơ hội tiêu thụ những sản phẩm này</em></strong>. Thức ăn nhanh, bánh kẹo và nước ngọt thường được bán tại cửa hàng tiện lợi, siêu thị và khu vực gần trường học. Vì những thực phẩm này dễ mua và có sẵn ở nhiều nơi, trẻ có thể chọn chúng thay vì các bữa ăn giàu dinh dưỡng.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>tạo môi trường ăn uống lành mạnh tại nhà để giúp trẻ hình thành những thói quen tốt</em></strong>. Cha mẹ nên thường xuyên chuẩn bị những bữa ăn cân bằng với rau củ, trái cây và thực phẩm giàu dinh dưỡng. Ngoài ra, họ nên hạn chế mua bánh kẹo, đồ ăn vặt và nước ngọt cho con. <strong>Một biện pháp khả thi khác là</strong> <strong><em>đưa giáo dục dinh dưỡng vào bài học trên trường để nâng cao nhận thức của học sinh về sức khỏe</em></strong>. Giáo viên có thể giải thích tác hại của việc tiêu thụ quá nhiều đường, muối và chất béo. Hơn nữa, các hoạt động thực hành như lập thực đơn lành mạnh có thể giúp học sinh áp dụng kiến thức này vào cuộc sống hằng ngày.\n\nTóm lại, <strong>thói quen ăn uống không lành mạnh của trẻ em</strong> bắt nguồn từ nhiều yếu tố sâu xa và đòi hỏi hành động phù hợp. Bằng cách giải quyết các nguyên nhân chính, chúng ta có thể cải thiện tình hình hiện tại. Điều này sẽ giúp mang lại những thay đổi tích cực về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "How Parents Shape Children's Eating Habits From an Early Age",
+              "source": "NHS Better Health Families",
+              "summary": "Explains why children copy family meal routines and offers easy steps to build healthy eating habits at home.",
+              "link": "https://www.nhs.uk/healthier-families/"
+            },
+            {
+              "title": "Protecting Children From Unhealthy Food Marketing",
+              "source": "World Health Organization (WHO)",
+              "summary": "Reviews how colourful advertisements and cartoon characters influence kids' food preferences and why stronger rules help.",
+              "link": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+            },
+            {
+              "title": "Improving School Canteen Menus and Nutrition Education",
+              "source": "UNICEF Nutrition",
+              "summary": "Highlights how classroom nutrition lessons and healthier school canteens encourage pupils to eat fruit and balanced meals.",
+              "link": "https://www.unicef.org/nutrition"
+            },
+            {
+              "title": "Making Healthy Food More Affordable for All Families",
+              "source": "FAO Food Policy",
+              "summary": "Discusses how supporting local farmers and distribution lowers the cost of fresh vegetables and fruit.",
+              "link": "https://www.fao.org/nutrition/en/"
+            }
+          ]
+        }
       },
       {
         "id": 38,
