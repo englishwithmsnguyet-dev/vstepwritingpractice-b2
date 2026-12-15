@@ -352929,821 +352929,206 @@ const ESSAY_DATA = [
         "id": 25,
         "title_en": "Using public transport instead of private vehicles contributes to social development.",
         "title_vi": "Việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội.",
-        "paraphrases": [
-          "Embracing public transit over private automobiles acts as a powerful catalyst for comprehensive social progress.",
-          "Prioritizing mass transit networks over personal motor vehicles significantly accelerates equitable urban development.",
-          "The widespread adoption of communal transportation systems fosters socioeconomic equality and environmental well-being.",
-          "Transitioning from personal motorization to public transport underpins sustainable economic growth and social cohesion."
-        ],
-        "context": "Transportation plays an important role in the development of modern society. While many people prefer using private vehicles because of their convenience and flexibility, public transportation systems such as buses, trains, and subways are becoming increasingly important in urban areas. Some people believe that choosing public transport instead of private vehicles can bring significant benefits not only to individuals but also to society as a whole.",
-        "prompt": "What is your opinion on the view that using public transport instead of private vehicles contributes to social development? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
         "has_full_details": true,
+        "context": "Transportation plays an important role in the development of modern society. While many people prefer using private vehicles because of their convenience and flexibility, public transportation systems such as buses, trains, and subways are becoming increasingly important in urban areas. Some people believe that choosing public transport instead of private vehicles can bring significant benefits not only to individuals but also to society as a whole.",
+        "context_vi": "Giao thông vận tải đóng vai trò quan trọng trong sự phát triển của xã hội hiện đại. Trong khi nhiều người ưa thích sử dụng phương tiện cá nhân vì sự tiện lợi và linh hoạt, các hệ thống giao thông công cộng như xe buýt, tàu hỏa và tàu điện ngầm ngày càng trở nên quan trọng ở khu vực đô thị. Một số người tin rằng lựa chọn phương tiện công cộng thay cho phương tiện cá nhân có thể mang lại lợi ích lớn không chỉ cho cá nhân mà còn cho toàn xã hội.",
+        "prompt": "What is your opinion on the view that using public transport instead of private vehicles contributes to social development? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Quan điểm của bạn về ý kiến cho rằng sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội là gì? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "saving daily travel expenses, fuel costs, and vehicle maintenance budgets",
+            "vi": "tiết kiệm chi phí đi lại hằng ngày, tiền nhiên liệu và ngân sách bảo dưỡng xe"
+          },
+          {
+            "en": "reducing private vehicles on road networks and easing traffic congestion",
+            "vi": "giảm lượng xe cá nhân trên mạng lưới đường sá và giảm nhẹ ùn tắc giao thông"
+          },
+          {
+            "en": "lowering vehicle emissions, improving air quality, and protecting public health",
+            "vi": "giảm khí thải phương tiện, cải thiện chất lượng không khí và bảo vệ sức khỏe cộng đồng"
+          },
+          {
+            "en": "creating equal access to jobs, essential services, and sustainable urban planning",
+            "vi": "tạo cơ hội tiếp cận bình đẳng với việc làm, dịch vụ thiết yếu và quy hoạch đô thị bền vững"
+          },
+          {
+            "en": "limited public transport coverage in rural and suburban areas",
+            "vi": "độ phủ sóng hạn chế của giao thông công cộng tại vùng nông thôn và ngoại ô"
+          },
+          {
+            "en": "longer travel times from fixed schedules, waiting, and route transfers",
+            "vi": "thời gian di chuyển kéo dài do lịch trình cố định, chờ đợi và chuyển tuyến"
+          },
+          {
+            "en": "overcrowding, unreliable services, and greater flexibility for special travel needs",
+            "vi": "tình trạng quá đông đúc, dịch vụ thiếu ổn định và sự linh hoạt cao hơn cho nhu cầu đi lại đặc biệt"
+          }
+        ],
         "details": {
-          "reference_articles": {
-            "vi": [
-              {
-                "title": "Giao thông công cộng: Đòn bẩy phát triển đô thị văn minh, hiện đại và công bằng xã hội",
-                "source": "Báo Xây Dựng",
-                "url": "https://baoxaydung.com.vn/giao-thong-cong-cong-don-bay-do-thi-post342110.html",
-                "summary": "Phân tích vai trò của đường sắt đô thị và xe buýt nhanh trong việc thu hẹp khoảng cách giàu nghèo và mở rộng cơ hội việc làm."
-              },
-              {
-                "title": "Phát triển xe buýt và metro: Lợi ích kinh tế, môi trường và sức khỏe cộng đồng lâu dài",
-                "source": "Tuổi Trẻ",
-                "url": "https://tuoitre.vn/phat-trien-xe-buyt-metro-loi-ich-xa-hoi-20231019.htm",
-                "summary": "Khảo sát cho thấy người dân chuyển sang đi metro tiết kiệm được 30% chi phí đi lại và giảm đáng kể nguy cơ tai nạn giao thông."
-              },
-              {
-                "title": "Giao thông xanh kết nối xã hội và nâng cao chất lượng cuộc sống đô thị tại Việt Nam",
-                "source": "VnExpress",
-                "url": "https://vnexpress.net/giao-thong-xanh-ket-noi-xa-hoi-4672190.html",
-                "summary": "Nhấn mạnh văn hóa nhường nhịn, giao lưu cộng đồng và giảm thiểu căng thẳng thần kinh khi sử dụng phương tiện công cộng."
-              }
-            ],
-            "en": [
-              {
-                "title": "Public Transit as an Engine of Inclusive Economic and Social Growth",
-                "source": "World Bank",
-                "url": "https://www.worldbank.org/en/topic/transport/publication/public-transit-inclusive-growth",
-                "summary": "Data revealing that accessible transit connects low-income citizens to higher education, healthcare, and upward social mobility."
-              },
-              {
-                "title": "How Mass Transportation Fosters Social Cohesion and Reduces Inequality",
-                "source": "UITP",
-                "url": "https://www.uitp.org/news/public-transport-social-cohesion-report",
-                "summary": "Global public transport association report highlighting community benefits, enhanced public health, and lower traffic fatalities."
-              },
-              {
-                "title": "Sustainable Urban Mobility and Social Inclusion in 21st Century Cities",
-                "source": "UN-Habitat",
-                "url": "https://unhabitat.org/topic/urban-mobility-social-development",
-                "summary": "UN research linking expanded public transit access to lowered carbon footprints and resilient, cohesive urban spaces."
-              }
-            ]
-          },
-          "vocab_step": {
-            "theme": "Giao thông Công cộng và Tiến bộ Xã hội (Public Transit & Social Progress)",
-            "overview": "Từ vựng về tính công bằng xã hội (social equity), tính di động đô thị (urban mobility), giảm thiểu tai nạn giao thông và phát triển kinh tế bền vững.",
-            "single_words": [
-              {
-                "word": "mobility",
-                "ipa": "/məʊˈbɪl.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự di động, khả năng đi lại dễ dàng",
-                "example_en": "Efficient public transit provides affordable mobility for low-income residents.",
-                "example_vi": "Giao thông công cộng hiệu quả mang lại sự di động vừa túi tiền cho cư dân có thu nhập thấp.",
-                "family": "mobile (adj)"
-              },
-              {
-                "word": "cohesion",
-                "ipa": "/kəʊˈhiː.ʒən/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự gắn kết, sự hòa hợp xã hội",
-                "example_en": "Shared public spaces in subways foster civic cohesion among diverse groups.",
-                "example_vi": "Các không gian công cộng chung trên tàu điện ngầm nuôi dưỡng sự gắn kết công dân giữa các nhóm người đa dạng.",
-                "family": "cohesive (adj)"
-              },
-              {
-                "word": "inclusivity",
-                "ipa": "/ˌɪn.kluːˈsɪv.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "tính hòa nhập, tính bao hàm mọi người",
-                "example_en": "Bus networks promote social inclusivity by accommodating elderly and disabled citizens.",
-                "example_vi": "Mạng lưới xe buýt thúc đẩy tính hòa nhập xã hội bằng cách phục vụ người già và người khuyết tật.",
-                "family": "inclusive (adj)"
-              },
-              {
-                "word": "fatality",
-                "ipa": "/fəˈtæl.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "ca tử vong (do tai nạn)",
-                "example_en": "Expanding rail transport leads to a sharp decline in road traffic fatalities.",
-                "example_vi": "Mở rộng giao thông đường sắt dẫn đến sự sụt giảm mạnh về số ca tử vong do tai nạn giao thông.",
-                "family": "fatal (adj)"
-              },
-              {
-                "word": "equitable",
-                "ipa": "/ˈek.wɪ.tə.bəl/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "công bằng, bình đẳng",
-                "example_en": "An equitable society guarantees accessible transportation for all economic classes.",
-                "example_vi": "Một xã hội công bằng đảm bảo giao thông dễ tiếp cận cho mọi tầng lớp kinh tế.",
-                "family": "equity (n)"
-              },
-              {
-                "word": "catalyst",
-                "ipa": "/ˈkæt.əl.ɪst/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "chất xúc tác, nhân tố thúc đẩy",
-                "example_en": "Modern metro infrastructure acts as a catalyst for suburban economic growth.",
-                "example_vi": "Cơ sở hạ tầng tàu điện ngầm hiện đại đóng vai trò như một chất xúc tác cho sự tăng trưởng kinh tế ngoại ô.",
-                "family": "catalyze (v)"
-              },
-              {
-                "word": "affordable",
-                "ipa": "/əˈfɔː.də.bəl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "có giá cả phải chăng, vừa túi tiền",
-                "example_en": "Affordable ticket fares allow students to attend university without buying motorbikes.",
-                "example_vi": "Giá vé phải chăng cho phép sinh viên đi học đại học mà không cần mua xe máy.",
-                "family": "afford (v)"
-              },
-              {
-                "word": "gridlock",
-                "ipa": "/ˈɡrɪd.lɒk/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự tắc nghẽn giao thông toàn diện",
-                "example_en": "Heavy reliance on private cars creates unbearable citywide gridlock.",
-                "example_vi": "Sự phụ thuộc nhiều vào xe cá nhân tạo ra sự tắc nghẽn giao thông không thể chịu nổi trên toàn thành phố.",
-                "family": "lock (n)"
-              },
-              {
-                "word": "sustainable",
-                "ipa": "/səˈsteɪ.nə.bəl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "bền vững",
-                "example_en": "Public transit is the foundation of sustainable urban master planning.",
-                "example_vi": "Giao thông công cộng là nền tảng của quy hoạch tổng thể đô thị bền vững.",
-                "family": "sustainability (n)"
-              },
-              {
-                "word": "civic",
-                "ipa": "/ˈsɪv.ɪk/",
-                "pos": "adjective",
-                "level": "B2",
-                "vi": "thuộc công dân, đô thị",
-                "example_en": "Riding public buses encourages civic responsibility and politeness.",
-                "example_vi": "Đi xe buýt công cộng khuyến khích trách nhiệm công dân và sự lịch sự.",
-                "family": "civil (adj)"
-              },
-              {
-                "word": "accessible",
-                "ipa": "/əkˈses.ə.bəl/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "dễ tiếp cận, thuận lợi",
-                "example_en": "Metro stations should be physically accessible to wheelchair users.",
-                "example_vi": "Các ga tàu điện ngầm nên thuận tiện cho người đi xe lăn tiếp cận.",
-                "family": "accessibility (n)"
-              },
-              {
-                "word": "disparity",
-                "ipa": "/dɪˈspær.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sự chênh lệch, khoảng cách giàu nghèo",
-                "example_en": "Cheap public transportation bridges the spatial disparity between rich and poor districts.",
-                "example_vi": "Giao thông công cộng giá rẻ thu hẹp khoảng cách không gian giữa các quận giàu và nghèo.",
-                "family": "disparate (adj)"
-              },
-              {
-                "word": "convenient",
-                "ipa": "/kənˈviː.ni.ənt/",
-                "pos": "adjective",
-                "level": "B1",
-                "vi": "tiện lợi",
-                "example_en": "High-speed electric trains make commuting between distant provinces convenient.",
-                "example_vi": "Tàu điện cao tốc làm cho việc đi lại giữa các tỉnh xa trở nên tiện lợi.",
-                "family": "convenience (n)"
-              },
-              {
-                "word": "democratize",
-                "ipa": "/dɪˈmɒk.rə.taɪz/",
-                "pos": "verb",
-                "level": "B2",
-                "vi": "bình đẳng hóa, phổ cập đến mọi người",
-                "example_en": "Mass transit systems democratize access to economic and cultural opportunities.",
-                "example_vi": "Các hệ thống giao thông công cộng bình đẳng hóa việc tiếp cận các cơ hội kinh tế và văn hóa.",
-                "family": "democracy (n)"
-              },
-              {
-                "word": "vitality",
-                "ipa": "/vaɪˈtæl.ə.ti/",
-                "pos": "noun",
-                "level": "B2",
-                "vi": "sức sống, sự phát triển năng động",
-                "example_en": "Pedestrian-friendly transit hubs inject vibrant economic vitality into neighborhoods.",
-                "example_vi": "Các trung tâm giao thông thân thiện với người đi bộ truyền sức sống kinh tế năng động vào các khu dân cư.",
-                "family": "vital (adj)"
-              }
-            ],
-            "collocation_groups": [
-              {
-                "id": "group_1",
-                "name": "Nhóm 1: Công bằng Xã hội & Cơ hội Di chuyển Bình đẳng",
-                "icon": "🤝",
-                "badge": "Social Equity & Inclusive Mobility",
-                "items": [
-                  {
-                    "en": "bridge spatial and socioeconomic disparities",
-                    "vi": "thu hẹp các khoảng cách về không gian và kinh tế xã hội",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Comprehensive transit lines bridge spatial and socioeconomic disparities between suburbs and urban cores.",
-                    "example_vi": "Các tuyến giao thông toàn diện thu hẹp khoảng cách không gian và kinh tế xã hội giữa ngoại ô và trung tâm."
-                  },
-                  {
-                    "en": "democratize access to employment and education",
-                    "vi": "bình đẳng hóa quyền tiếp cận việc làm và giáo dục",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Affordable train fares democratize access to employment and education for underprivileged youth.",
-                    "example_vi": "Giá vé tàu phải chăng bình đẳng hóa cơ hội việc làm và học tập cho thanh niên có hoàn cảnh khó khăn."
-                  },
-                  {
-                    "en": "enhance overall road safety and lower fatalities",
-                    "vi": "nâng cao an toàn giao thông tổng thể và giảm thiểu tử vong",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Transitioning to rail helps enhance overall road safety and lower fatalities significantly.",
-                    "example_vi": "Chuyển sang đường sắt giúp nâng cao an toàn giao thông tổng thể và giảm số ca tử vong rõ rệt."
-                  },
-                  {
-                    "en": "travel easily at low cost",
-                    "vi": "đi lại dễ dàng với chi phí thấp",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Elderly people can travel easily at low cost using municipal buses.",
-                    "example_vi": "Người cao tuổi có thể đi lại dễ dàng với chi phí thấp bằng xe buýt thành phố."
-                  }
-                ]
-              },
-              {
-                "id": "group_2",
-                "name": "Nhóm 2: Bảo vệ Môi trường & Nâng cao Năng suất Đô thị",
-                "icon": "🏙️",
-                "badge": "Environmental Protection & Productivity",
-                "items": [
-                  {
-                    "en": "mitigate crippling traffic congestion",
-                    "vi": "giảm thiểu sự tắc nghẽn giao thông làm tê liệt xã hội",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Subways carry millions daily to mitigate crippling traffic congestion on highways.",
-                    "example_vi": "Tàu điện ngầm chở hàng triệu người mỗi ngày để giảm thiểu sự tắc nghẽn giao thông tê liệt trên cao tốc."
-                  },
-                  {
-                    "en": "drastically shrink per capita carbon footprints",
-                    "vi": "thu hẹp mạnh mẽ lượng phát thải carbon bình quân đầu người",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Mass transit fleets drastically shrink per capita carbon footprints compared to private cars.",
-                    "example_vi": "Đội phương tiện công cộng thu hẹp mạnh lượng phát thải carbon bình quân đầu người so với ô tô riêng."
-                  },
-                  {
-                    "en": "stimulate compact and sustainable urban development",
-                    "vi": "thúc đẩy sự phát triển đô thị nén và bền vững",
-                    "type": "v.phr",
-                    "level": "B2",
-                    "example_en": "Transit hubs stimulate compact and sustainable urban development around stations.",
-                    "example_vi": "Các đầu mối giao thông thúc đẩy phát triển đô thị nén và bền vững xung quanh các nhà ga."
-                  },
-                  {
-                    "en": "save money on gasoline and parking",
-                    "vi": "tiết kiệm tiền xăng và phí đỗ xe",
-                    "type": "v.phr",
-                    "level": "B1",
-                    "example_en": "Riding the bus helps commuters save money on gasoline and parking fees.",
-                    "example_vi": "Đi xe buýt giúp người đi làm tiết kiệm tiền xăng xe và phí đỗ xe."
-                  }
-                ]
-              }
-            ]
-          },
+          "mindmap_img": "",
           "ideas_b1": {
             "benefits": [
               {
-                "title": "LÝ DO 01: THÚC ĐẨY BÌNH ĐẲNG XÃ HỘI VÀ KHẢ NĂNG TIẾP CẬN CƠ HỘI",
-                "collocations": [
-                  {
-                    "en": "democratize urban mobility",
-                    "vi": "bình đẳng hóa việc đi lại đô thị"
-                  },
-                  {
-                    "en": "equal access to",
-                    "vi": "sự tiếp cận bình đẳng đối với"
-                  },
-                  {
-                    "en": "employment hubs",
-                    "vi": "trung tâm việc làm"
-                  },
-                  {
-                    "en": "underprivileged individuals",
-                    "vi": "những cá nhân có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "commute seamlessly",
-                    "vi": "đi lại làm việc một cách liền mạch"
-                  },
-                  {
-                    "en": "sharing transit carriages",
-                    "vi": "chia sẻ toa tàu / phương tiện công cộng"
-                  },
-                  {
-                    "en": "socioeconomic classes",
-                    "vi": "các tầng lớp kinh tế xã hội"
-                  },
-                  {
-                    "en": "foster social cohesion",
-                    "vi": "vun đắp sự gắn kết xã hội"
-                  },
-                  {
-                    "en": "dissolve demographic segregation",
-                    "vi": "xóa bỏ sự phân biệt / chia rẽ nhân khẩu học"
-                  },
-                  {
-                    "en": "sophisticated transit network",
-                    "vi": "mạng lưới giao thông tinh vi / hiện đại"
-                  },
-                  {
-                    "en": "definitive hallmark",
-                    "vi": "dấu ấn rõ nét / tiêu chuẩn xác định"
-                  },
-                  {
-                    "en": "egalitarian civilization",
-                    "vi": "nền văn minh bình đẳng"
-                  }
-                ],
-                "point_vi": "Giao thông công cộng xóa nhòa khoảng cách giai cấp, giúp mọi người dân bình đẳng tiếp cận việc làm và giáo dục.",
-                "point_en": "Public transit democratizes urban mobility, ensuring equal access to employment hubs and educational institutions for all citizens.",
-                "evidence_vi": "Người thu nhập thấp không đủ khả năng mua ô tô riêng vẫn có thể đi làm và học tập ở các khu trung tâm nhờ mạng lưới xe buýt và tàu điện. Việc đi chung một chuyến tàu giữa các tầng lớp xã hội tạo ra sự gắn kết cộng đồng và xóa bỏ sự phân biệt đối xử. Một hệ thống giao thông công cộng phát triển là thước đo của một xã hội công bằng và văn minh.",
-                "evidence_en": "Underprivileged individuals lacking funds for private automobiles can commute seamlessly to urban commercial centers via buses and metros. Sharing transit carriages among diverse socioeconomic classes fosters social cohesion and dissolves demographic segregation. A sophisticated public transit network represents the definitive hallmark of an egalitarian and progressive civilization.",
+                "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO NGƯỜI DÂN (SAVING TRAVEL EXPENSES)",
+                "point_en": "Using public transport helps people save travel expenses and improve their personal financial situation.",
+                "point_vi": "Sử dụng phương tiện giao thông công cộng giúp người dân tiết kiệm chi phí đi lại và cải thiện tình hình tài chính cá nhân.",
                 "point_collocations": [
                   {
-                    "en": "democratize urban mobility",
-                    "vi": "bình đẳng hóa việc đi lại đô thị"
-                  },
-                  {
-                    "en": "equal access to",
-                    "vi": "sự tiếp cận bình đẳng đối với"
-                  },
-                  {
-                    "en": "employment hubs",
-                    "vi": "trung tâm việc làm"
+                    "en": "travel expenses",
+                    "vi": "chi phí đi lại"
                   }
                 ],
+                "evidence_en": "People can save money on fuel because they do not need to use their own cars or motorbikes for daily journeys.\nThey also do not have to pay regularly for maintaining and repairing private vehicles.\nThis extra money can be spent on other important needs, such as food, education, and healthcare.",
+                "evidence_vi": "Người dân có thể tiết kiệm tiền xăng dầu vì không cần dùng ô tô hoặc xe máy riêng cho những chuyến đi hằng ngày.\nHọ cũng không phải thường xuyên chi trả cho việc bảo dưỡng và sửa chữa phương tiện cá nhân.\nKhoản tiền tiết kiệm này có thể được dùng cho những nhu cầu quan trọng khác như thực phẩm, giáo dục và chăm sóc sức khỏe.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "underprivileged individuals",
-                      "vi": "những cá nhân có hoàn cảnh khó khăn"
-                    },
-                    {
-                      "en": "commute seamlessly",
-                      "vi": "đi lại làm việc một cách liền mạch"
+                      "en": "travel expenses",
+                      "vi": "chi phí đi lại"
                     }
                   ],
                   [
                     {
-                      "en": "sharing transit carriages",
-                      "vi": "chia sẻ toa tàu / phương tiện công cộng"
-                    },
-                    {
-                      "en": "socioeconomic classes",
-                      "vi": "các tầng lớp kinh tế xã hội"
-                    },
-                    {
-                      "en": "foster social cohesion",
-                      "vi": "vun đắp sự gắn kết xã hội"
-                    },
-                    {
-                      "en": "dissolve demographic segregation",
-                      "vi": "xóa bỏ sự phân biệt / chia rẽ nhân khẩu học"
+                      "en": "parking fees",
+                      "vi": "phí đỗ xe"
                     }
                   ],
                   [
                     {
-                      "en": "sophisticated transit network",
-                      "vi": "mạng lưới giao thông tinh vi / hiện đại"
-                    },
-                    {
-                      "en": "definitive hallmark",
-                      "vi": "dấu ấn rõ nét / tiêu chuẩn xác định"
-                    },
-                    {
-                      "en": "egalitarian civilization",
-                      "vi": "nền văn minh bình đẳng"
+                      "en": "monthly budget",
+                      "vi": "ngân sách hằng tháng"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIẢM THIỂU TAI NẠN GIAO THÔNG VÀ TỔN THẤT NHÂN MẠNG",
-                "collocations": [
-                  {
-                    "en": "mass transit infrastructures",
-                    "vi": "cơ sở hạ tầng vận tải khối lượng lớn"
-                  },
-                  {
-                    "en": "superior safety records",
-                    "vi": "hồ sơ an toàn vượt trội"
-                  },
-                  {
-                    "en": "hazardous private motorcycle travel",
-                    "vi": "việc đi lại bằng xe máy cá nhân đầy nguy hiểm"
-                  },
-                  {
-                    "en": "emerging economies",
-                    "vi": "các nền kinh tế mới nổi"
-                  },
-                  {
-                    "en": "foremost driver of fatalities",
-                    "vi": "nguyên nhân hàng đầu gây tử vong"
-                  },
-                  {
-                    "en": "permanent physical disabilities",
-                    "vi": "thương tật thể chất vĩnh viễn"
-                  },
-                  {
-                    "en": "rapid transit rail",
-                    "vi": "đường sắt đô thị nhanh"
-                  },
-                  {
-                    "en": "protected bus corridors",
-                    "vi": "hành lang xe buýt được bảo vệ riêng"
-                  },
-                  {
-                    "en": "curtail lethal collisions",
-                    "vi": "cắt giảm các vụ va chạm chết người"
-                  },
-                  {
-                    "en": "transit patronage",
-                    "vi": "sự sử dụng phương tiện công cộng"
-                  },
-                  {
-                    "en": "preserve precious lives",
-                    "vi": "bảo toàn những sinh mạng quý giá"
-                  }
-                ],
-                "point_vi": "Hệ thống vận tải hành khách khối lượng lớn an toàn hơn gấp hàng chục lần so với việc lưu thông bằng xe máy cá nhân.",
-                "point_en": "Mass transit infrastructures deliver exponentially superior safety records compared to hazardous private motorcycle travel.",
-                "evidence_vi": "Tại các nước đang phát triển, tai nạn xe máy là nguyên nhân hàng đầu cướp đi sinh mạng của thanh niên và để lại gánh nặng tàn phế. Xe buýt và tàu điện ngầm có làn đường riêng và hệ thống điều hành chuyên nghiệp nên hầu như không xảy ra va chạm chết người. Càng nhiều người đi phương tiện công cộng, số gia đình phải chịu cảnh tang thương vì tai nạn giao thông càng giảm đi.",
-                "evidence_en": "In emerging economies, motorbike collisions constitute the foremost driver of fatalities and permanent physical disabilities among youths. Rapid transit rail and protected bus corridors are orchestrated by professional logistics, drastically curtailing lethal collisions. Increasing transit patronage preserves thousands of precious lives and protects family happiness.",
+                "title": "LÝ DO ĐỒNG Ý 02: GIẢM ÙN TẮC GIAO THÔNG (REDUCING TRAFFIC CONGESTION)",
+                "point_en": "Using public transport helps reduce the number of private vehicles on the roads and limit traffic congestion.",
+                "point_vi": "Sử dụng phương tiện giao thông công cộng giúp giảm số lượng phương tiện cá nhân trên đường và hạn chế ùn tắc giao thông.",
                 "point_collocations": [
                   {
-                    "en": "mass transit infrastructures",
-                    "vi": "cơ sở hạ tầng vận tải khối lượng lớn"
-                  },
-                  {
-                    "en": "superior safety records",
-                    "vi": "hồ sơ an toàn vượt trội"
-                  },
-                  {
-                    "en": "hazardous private motorcycle travel",
-                    "vi": "việc đi lại bằng xe máy cá nhân đầy nguy hiểm"
+                    "en": "traffic congestion",
+                    "vi": "ùn tắc giao thông"
                   }
                 ],
+                "evidence_en": "Buses and trains can carry many passengers at the same time and replace a large number of private cars and motorbikes.\nWhen there are fewer private vehicles, streets become less crowded, especially during rush hours.\nAs a result, people can travel more easily, save time, and feel less stressed when going to work or school.",
+                "evidence_vi": "Xe buýt và tàu điện có thể chở nhiều hành khách cùng một lúc và thay thế cho một lượng lớn ô tô, xe máy cá nhân.\nKhi có ít phương tiện cá nhân hơn, đường phố sẽ bớt đông đúc, đặc biệt là vào giờ cao điểm.\nNhờ đó, người dân có thể di chuyển thuận lợi hơn, tiết kiệm thời gian và giảm căng thẳng khi đi làm hoặc đi học.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "emerging economies",
-                      "vi": "các nền kinh tế mới nổi"
-                    },
-                    {
-                      "en": "foremost driver of fatalities",
-                      "vi": "nguyên nhân hàng đầu gây tử vong"
-                    },
-                    {
-                      "en": "permanent physical disabilities",
-                      "vi": "thương tật thể chất vĩnh viễn"
+                      "en": "traffic congestion",
+                      "vi": "ùn tắc giao thông"
                     }
                   ],
                   [
                     {
-                      "en": "rapid transit rail",
-                      "vi": "đường sắt đô thị nhanh"
-                    },
-                    {
-                      "en": "protected bus corridors",
-                      "vi": "hành lang xe buýt được bảo vệ riêng"
-                    },
-                    {
-                      "en": "curtail lethal collisions",
-                      "vi": "cắt giảm các vụ va chạm chết người"
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
                     }
                   ],
                   [
                     {
-                      "en": "transit patronage",
-                      "vi": "sự sử dụng phương tiện công cộng"
-                    },
-                    {
-                      "en": "preserve precious lives",
-                      "vi": "bảo toàn những sinh mạng quý giá"
+                      "en": "commuting time",
+                      "vi": "thời gian đi lại hằng ngày"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: TỐI ƯU HÓA KHÔNG GIAN ĐÔ THỊ VÀ BẢO VỆ MÔI TRƯỜNG",
-                "collocations": [
-                  {
-                    "en": "curb private automobiles",
-                    "vi": "hạn chế ô tô cá nhân"
-                  },
-                  {
-                    "en": "reclaim urban acreage",
-                    "vi": "giành lại diện tích đất đô thị"
-                  },
-                  {
-                    "en": "asphalt parking lots",
-                    "vi": "bãi đỗ xe trải nhựa đường"
-                  },
-                  {
-                    "en": "community greenways",
-                    "vi": "không gian xanh cộng đồng"
-                  },
-                  {
-                    "en": "disproportionate street real estate",
-                    "vi": "diện tích mặt đường bất cân xứng"
-                  },
-                  {
-                    "en": "parking garages",
-                    "vi": "nhà để xe"
-                  },
-                  {
-                    "en": "shrink parking footprint",
-                    "vi": "thu nhỏ diện tích đất đỗ xe"
-                  },
-                  {
-                    "en": "pedestrian promenades",
-                    "vi": "đại lộ dành cho người đi bộ"
-                  },
-                  {
-                    "en": "botanical gardens",
-                    "vi": "vườn bách thảo"
-                  },
-                  {
-                    "en": "liveable urban topology",
-                    "vi": "cấu trúc đô thị đáng sống"
-                  },
-                  {
-                    "en": "civic pride",
-                    "vi": "niềm tự hào công dân"
-                  }
-                ],
-                "point_vi": "Giảm xe cá nhân giúp giải phóng mặt đất khỏi các bãi đỗ xe bê tông để xây dựng công viên và không gian công cộng xanh.",
-                "point_en": "Curbing private automobiles reclaims valuable urban acreage from asphalt parking lots for public parks and community greenways.",
-                "evidence_vi": "Một chiếc ô tô con chở một người nhưng chiếm dụng diện tích mặt đường và bãi đỗ xe gấp hàng chục lần một hành khách đi xe buýt. Khi thành phố không còn bị chiếm đóng bởi bãi đỗ xe, đất đai quý báu có thể chuyển thành quảng trường đi bộ và sân chơi trẻ em. Không gian đô thị nhân văn này nâng cao chỉ số hạnh phúc và sức khỏe của cộng đồng dân cư.",
-                "evidence_en": "Private automobiles carrying single drivers consume disproportionate street real estate and cavernous multi-level parking garages. By shrinking parking footprint requirements, precious land can be dedicated to pedestrian promenades, botanical gardens, and community sports plazas. This liveable urban topology elevates public happiness and civic pride.",
+                "title": "LÝ DO ĐỒNG Ý 03: BẢO VỆ MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG (PROTECTING THE ENVIRONMENT AND PUBLIC HEALTH)",
+                "point_en": "Using public transport helps reduce air pollution and protect people's health.",
+                "point_vi": "Sử dụng phương tiện giao thông công cộng góp phần giảm ô nhiễm không khí và bảo vệ sức khỏe người dân.",
                 "point_collocations": [
                   {
-                    "en": "curb private automobiles",
-                    "vi": "hạn chế ô tô cá nhân"
-                  },
-                  {
-                    "en": "reclaim urban acreage",
-                    "vi": "giành lại diện tích đất đô thị"
-                  },
-                  {
-                    "en": "asphalt parking lots",
-                    "vi": "bãi đỗ xe trải nhựa đường"
-                  },
-                  {
-                    "en": "community greenways",
-                    "vi": "không gian xanh cộng đồng"
+                    "en": "vehicle emissions",
+                    "vi": "khí thải phương tiện"
                   }
                 ],
+                "evidence_en": "When more people use buses and trains, the number of private cars and motorbikes on the roads will decrease.\nThis helps reduce emissions from vehicles and improve air quality.\nCleaner air helps people lower the risk of lung and breathing problems and enjoy a healthier living environment.",
+                "evidence_vi": "Khi nhiều người dùng xe buýt và tàu điện, số lượng ô tô và xe máy cá nhân trên đường sẽ giảm.\nĐiều này giúp giảm lượng khí thải từ phương tiện giao thông và cải thiện chất lượng không khí.\nKhông khí sạch hơn giúp người dân giảm nguy cơ mắc các vấn đề về phổi, hô hấp và có môi trường sống lành mạnh hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "disproportionate street real estate",
-                      "vi": "diện tích mặt đường bất cân xứng"
-                    },
-                    {
-                      "en": "parking garages",
-                      "vi": "nhà để xe"
+                      "en": "fuel consumption",
+                      "vi": "mức tiêu thụ nhiên liệu"
                     }
                   ],
                   [
                     {
-                      "en": "shrink parking footprint",
-                      "vi": "thu nhỏ diện tích đất đỗ xe"
-                    },
-                    {
-                      "en": "pedestrian promenades",
-                      "vi": "đại lộ dành cho người đi bộ"
-                    },
-                    {
-                      "en": "botanical gardens",
-                      "vi": "vườn bách thảo"
+                      "en": "vehicle emissions",
+                      "vi": "khí thải phương tiện"
                     }
                   ],
                   [
                     {
-                      "en": "liveable urban topology",
-                      "vi": "cấu trúc đô thị đáng sống"
-                    },
-                    {
-                      "en": "civic pride",
-                      "vi": "niềm tự hào công dân"
+                      "en": "green spaces",
+                      "vi": "không gian xanh"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: TIẾT KIỆM NĂNG LƯỢNG VÀ BẢO ĐẢM AN NINH KINH TẾ QUỐC GIA",
-                "collocations": [
-                  {
-                    "en": "thermodynamic efficiency",
-                    "vi": "hiệu suất nhiệt động học / năng lượng"
-                  },
-                  {
-                    "en": "foreign petroleum imports",
-                    "vi": "nhập khẩu dầu mỏ nước ngoài"
-                  },
-                  {
-                    "en": "foreign exchange reserves",
-                    "vi": "dự trữ ngoại hối"
-                  },
-                  {
-                    "en": "volatile global oil shocks",
-                    "vi": "cú sốc giá dầu thế giới đầy biến động"
-                  },
-                  {
-                    "en": "electrified subways",
-                    "vi": "tàu điện ngầm chạy điện"
-                  },
-                  {
-                    "en": "energy sovereignty",
-                    "vi": "sự tự chủ / chủ quyền năng lượng"
-                  },
-                  {
-                    "en": "conserved foreign capital",
-                    "vi": "nguồn vốn ngoại tệ được bảo tồn"
-                  },
-                  {
-                    "en": "high-tech industrial manufacturing",
-                    "vi": "sản xuất công nghiệp công nghệ cao"
-                  }
-                ],
-                "point_vi": "Phương tiện công cộng sử dụng năng lượng hiệu quả hơn nhiều lần, giảm sự phụ thuộc vào nhập khẩu dầu mỏ đắt đỏ.",
-                "point_en": "Public transit systems maximize thermodynamic efficiency per passenger, sharply reducing national dependence on foreign petroleum imports.",
-                "evidence_vi": "Lượng dầu tiêu thụ cho hàng triệu xe cá nhân làm tiêu tốn lượng ngoại tệ khổng lồ của quốc gia và khiến nền kinh tế dễ bị tổn thương khi giá xăng dầu thế giới biến động. Xe điện và tàu điện ngầm chạy bằng điện nội địa giúp quốc gia tự chủ về an ninh năng lượng. Nguồn vốn ngoại tệ tiết kiệm được có thể tái đầu tư vào công nghiệp công nghệ cao.",
-                "evidence_en": "Fueling millions of private vehicles drains critical foreign exchange reserves and leaves domestic economies vulnerable to volatile global oil shocks. Electrified subways powered by domestic renewable energy secure energy sovereignty. Conserved foreign capital can be strategically redirected into high-tech industrial manufacturing.",
+                "title": "LÝ DO ĐỒNG Ý 04: TẠO CƠ HỘI ĐI LẠI BÌNH ĐẲNG CHO NHIỀU NHÓM NGƯỜI (CREATING EQUAL TRAVEL OPPORTUNITIES)",
+                "point_en": "Public transport helps people without private vehicles access education, employment, and essential services.",
+                "point_vi": "Giao thông công cộng giúp những người không có phương tiện cá nhân tiếp cận giáo dục, việc làm và các dịch vụ thiết yếu.",
                 "point_collocations": [
                   {
-                    "en": "thermodynamic efficiency",
-                    "vi": "hiệu suất nhiệt động học / năng lượng"
-                  },
-                  {
-                    "en": "foreign petroleum imports",
-                    "vi": "nhập khẩu dầu mỏ nước ngoài"
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu"
                   }
                 ],
+                "evidence_en": "People with low incomes can still use buses to go to work or other necessary places.\nSchool and university students can go to school without needing their parents to drive them.\nOlder people and citizens without a driving licence also have a safe option for going to hospitals or shops.",
+                "evidence_vi": "Người có thu nhập thấp vẫn có thể đi xe buýt đến nơi làm việc hoặc những địa điểm cần thiết.\nHọc sinh và sinh viên có thể tự đến trường mà không cần cha mẹ đưa đón bằng xe cá nhân.\nNgười cao tuổi và người không có bằng lái cũng có thêm lựa chọn an toàn để đi khám bệnh hoặc mua sắm.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "foreign exchange reserves",
-                      "vi": "dự trữ ngoại hối"
-                    },
-                    {
-                      "en": "volatile global oil shocks",
-                      "vi": "cú sốc giá dầu thế giới đầy biến động"
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
                     }
                   ],
                   [
                     {
-                      "en": "electrified subways",
-                      "vi": "tàu điện ngầm chạy điện"
-                    },
-                    {
-                      "en": "energy sovereignty",
-                      "vi": "sự tự chủ / chủ quyền năng lượng"
+                      "en": "commuting time",
+                      "vi": "thời gian đi lại hằng ngày"
                     }
                   ],
                   [
                     {
-                      "en": "conserved foreign capital",
-                      "vi": "nguồn vốn ngoại tệ được bảo tồn"
-                    },
-                    {
-                      "en": "high-tech industrial manufacturing",
-                      "vi": "sản xuất công nghiệp công nghệ cao"
+                      "en": "fairer society",
+                      "vi": "một xã hội công bằng hơn"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: HÌNH THÀNH LỐI SỐNG NĂNG ĐỘNG VÀ BẢO VỆ SỨC KHỎE THỂ CHẤT",
-                "collocations": [
-                  {
-                    "en": "utilize transit systems",
-                    "vi": "sử dụng hệ thống giao thông công cộng"
-                  },
-                  {
-                    "en": "incorporate daily walking",
-                    "vi": "kết hợp việc đi bộ hàng ngày"
-                  },
-                  {
-                    "en": "transit hubs",
-                    "vi": "trung tâm / trạm trung chuyển giao thông"
-                  },
-                  {
-                    "en": "everyday routines",
-                    "vi": "thói quen sinh hoạt thường nhật"
-                  },
-                  {
-                    "en": "foster sedentary habits",
-                    "vi": "tạo ra thói quen lười vận động"
-                  },
-                  {
-                    "en": "without walking a step",
-                    "vi": "không đi lấy một bước chân"
-                  },
-                  {
-                    "en": "transit commuters",
-                    "vi": "người đi lại bằng phương tiện công cộng"
-                  },
-                  {
-                    "en": "daily aerobic steps",
-                    "vi": "các bước chân vận động hiếu khí hàng ngày"
-                  },
-                  {
-                    "en": "transfer stations",
-                    "vi": "các ga / trạm chuyển tuyến"
-                  },
-                  {
-                    "en": "spontaneous exercise",
-                    "vi": "sự vận động tự nhiên / tự phát"
-                  },
-                  {
-                    "en": "mitigate chronic ailments",
-                    "vi": "giảm thiểu các chứng bệnh mãn tính"
-                  },
-                  {
-                    "en": "mental alertness",
-                    "vi": "sự tỉnh táo và minh mẫn về tinh thần"
-                  }
-                ],
-                "point_vi": "Đi xe buýt và tàu điện ngầm buộc người dân phải đi bộ từ nhà đến trạm đón, hình thành thói quen rèn luyện thể lực tự nhiên.",
-                "point_en": "Utilizing transit systems inherently incorporates daily walking to transit hubs, embedding healthy physical activity into everyday routines.",
-                "evidence_vi": "Người đi xe máy có xu hướng lười vận động vì có thể phi thẳng xe vào tận cửa nhà hay cửa hàng. Ngược lại, người đi phương tiện công cộng thường đi bộ trung bình từ 3.000 đến 5.000 bước mỗi ngày giữa các trạm trung chuyển. Thói quen vận động tự nhiên này giúp giảm nguy cơ béo phì, bệnh tim mạch và mang lại tinh thần sảng khoái.",
-                "evidence_en": "Motorbike riders foster sedentary habits by motoring directly up to storefronts and home doorways without walking a single step. In contrast, transit commuters effortlessly achieve thousands of daily aerobic steps walking between interconnecting transfer stations. This spontaneous exercise mitigates chronic ailments and fosters mental alertness.",
+                "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN ĐÔ THỊ BỀN VỮNG (PROMOTING SUSTAINABLE URBAN DEVELOPMENT)",
+                "point_en": "Public transport helps create more modern, convenient, and liveable cities.",
+                "point_vi": "Giao thông công cộng góp phần xây dựng những thành phố hiện đại, thuận tiện và đáng sống hơn.",
                 "point_collocations": [
                   {
-                    "en": "utilize transit systems",
-                    "vi": "sử dụng hệ thống giao thông công cộng"
-                  },
-                  {
-                    "en": "incorporate daily walking",
-                    "vi": "kết hợp việc đi bộ hàng ngày"
-                  },
-                  {
-                    "en": "transit hubs",
-                    "vi": "trung tâm / trạm trung chuyển giao thông"
-                  },
-                  {
-                    "en": "everyday routines",
-                    "vi": "thói quen sinh hoạt thường nhật"
+                    "en": "green spaces",
+                    "vi": "không gian xanh"
                   }
                 ],
+                "evidence_en": "When fewer people use private cars, cities will need less space for parking areas.\nLocal authorities can use that land to build parks, schools, and public facilities.\nPeople will have more green spaces and public places for relaxation, exercise, and social activities.",
+                "evidence_vi": "Khi ít người sử dụng ô tô cá nhân hơn, thành phố sẽ cần ít diện tích cho bãi đỗ xe hơn.\nChính quyền địa phương có thể dùng phần đất đó để xây công viên, trường học và công trình công cộng.\nNgười dân sẽ có thêm không gian xanh và địa điểm công cộng để thư giãn, tập thể dục và sinh hoạt.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "foster sedentary habits",
-                      "vi": "tạo ra thói quen lười vận động"
-                    },
-                    {
-                      "en": "without walking a step",
-                      "vi": "không đi lấy một bước chân"
+                      "en": "parking fees",
+                      "vi": "phí đỗ xe"
                     }
                   ],
                   [
                     {
-                      "en": "transit commuters",
-                      "vi": "người đi lại bằng phương tiện công cộng"
-                    },
-                    {
-                      "en": "daily aerobic steps",
-                      "vi": "các bước chân vận động hiếu khí hàng ngày"
-                    },
-                    {
-                      "en": "transfer stations",
-                      "vi": "các ga / trạm chuyển tuyến"
+                      "en": "sustainable urban planning",
+                      "vi": "quy hoạch đô thị bền vững"
                     }
                   ],
                   [
                     {
-                      "en": "spontaneous exercise",
-                      "vi": "sự vận động tự nhiên / tự phát"
-                    },
-                    {
-                      "en": "mitigate chronic ailments",
-                      "vi": "giảm thiểu các chứng bệnh mãn tính"
-                    },
-                    {
-                      "en": "mental alertness",
-                      "vi": "sự tỉnh táo và minh mẫn về tinh thần"
+                      "en": "green spaces",
+                      "vi": "không gian xanh"
                     }
                   ]
                 ]
@@ -353754,528 +353139,216 @@ const ESSAY_DATA = [
           "ideas_b2": {
             "benefits": [
               {
-                "title": "LÝ DO 01: THÚC ĐẨY BÌNH ĐẲNG XÃ HỘI VÀ KHẢ NĂNG TIẾP CẬN CƠ HỘI",
-                "collocations": [
-                  {
-                    "en": "democratize urban mobility",
-                    "vi": "bình đẳng hóa việc đi lại đô thị"
-                  },
-                  {
-                    "en": "equal access to",
-                    "vi": "sự tiếp cận bình đẳng đối với"
-                  },
-                  {
-                    "en": "employment hubs",
-                    "vi": "trung tâm việc làm"
-                  },
-                  {
-                    "en": "underprivileged individuals",
-                    "vi": "những cá nhân có hoàn cảnh khó khăn"
-                  },
-                  {
-                    "en": "commute seamlessly",
-                    "vi": "đi lại làm việc một cách liền mạch"
-                  },
-                  {
-                    "en": "sharing transit carriages",
-                    "vi": "chia sẻ toa tàu / phương tiện công cộng"
-                  },
-                  {
-                    "en": "socioeconomic classes",
-                    "vi": "các tầng lớp kinh tế xã hội"
-                  },
-                  {
-                    "en": "foster social cohesion",
-                    "vi": "vun đắp sự gắn kết xã hội"
-                  },
-                  {
-                    "en": "dissolve demographic segregation",
-                    "vi": "xóa bỏ sự phân biệt / chia rẽ nhân khẩu học"
-                  },
-                  {
-                    "en": "sophisticated transit network",
-                    "vi": "mạng lưới giao thông tinh vi / hiện đại"
-                  },
-                  {
-                    "en": "definitive hallmark",
-                    "vi": "dấu ấn rõ nét / tiêu chuẩn xác định"
-                  },
-                  {
-                    "en": "egalitarian civilization",
-                    "vi": "nền văn minh bình đẳng"
-                  }
-                ],
-                "point_vi": "Giao thông công cộng xóa nhòa khoảng cách giai cấp, giúp mọi người dân bình đẳng tiếp cận việc làm và giáo dục.",
-                "point_en": "Public transit democratizes urban mobility, ensuring equal access to employment hubs and educational institutions for all citizens.",
-                "evidence_vi": "Người thu nhập thấp không đủ khả năng mua ô tô riêng vẫn có thể đi làm và học tập ở các khu trung tâm nhờ mạng lưới xe buýt và tàu điện. Việc đi chung một chuyến tàu giữa các tầng lớp xã hội tạo ra sự gắn kết cộng đồng và xóa bỏ sự phân biệt đối xử. Một hệ thống giao thông công cộng phát triển là thước đo của một xã hội công bằng và văn minh.",
-                "evidence_en": "Underprivileged individuals lacking funds for private automobiles can commute seamlessly to urban commercial centers via buses and metros. Sharing transit carriages among diverse socioeconomic classes fosters social cohesion and dissolves demographic segregation. A sophisticated public transit network represents the definitive hallmark of an egalitarian and progressive civilization.",
+                "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO NGƯỜI DÂN (SAVING TRAVEL EXPENSES)",
+                "point_en": "Using public transport helps people reduce daily travel expenses and improve their financial stability.",
+                "point_vi": "Sử dụng phương tiện công cộng giúp người dân giảm chi phí đi lại hằng ngày và cải thiện sự ổn định tài chính.",
                 "point_collocations": [
                   {
-                    "en": "democratize urban mobility",
-                    "vi": "bình đẳng hóa việc đi lại đô thị"
+                    "en": "travel expenses",
+                    "vi": "chi phí đi lại"
                   },
                   {
-                    "en": "equal access to",
-                    "vi": "sự tiếp cận bình đẳng đối với"
-                  },
-                  {
-                    "en": "employment hubs",
-                    "vi": "trung tâm việc làm"
+                    "en": "monthly budget",
+                    "vi": "ngân sách hằng tháng"
                   }
                 ],
+                "evidence_en": "Bus and train passengers do not have to spend much money on fuel, especially when they travel long distances every day.\nThey can reduce vehicle-related expenses such as parking fees, insurance, and regular maintenance costs.\nThis is particularly beneficial for students and low-income workers because transportation costs often account for a considerable part of their monthly budgets.\nWith less financial pressure, people can spend more money on education, healthcare, and other activities for a better quality of life.",
+                "evidence_vi": "Hành khách đi xe buýt hoặc tàu điện không cần chi quá nhiều tiền cho nhiên liệu, nhất là khi di chuyển quãng đường dài mỗi ngày.\nHọ có thể giảm các khoản chi liên quan đến xe cá nhân như phí đỗ xe, bảo hiểm và chi phí bảo dưỡng định kỳ.\nĐiều này đặc biệt có lợi cho sinh viên và người lao động thu nhập thấp vì chi phí đi lại thường chiếm phần đáng kể trong ngân sách hằng tháng.\nKhi giảm áp lực tài chính, người dân có thể chi nhiều hơn cho giáo dục, y tế và các hoạt động nâng cao chất lượng sống.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "underprivileged individuals",
-                      "vi": "những cá nhân có hoàn cảnh khó khăn"
-                    },
-                    {
-                      "en": "commute seamlessly",
-                      "vi": "đi lại làm việc một cách liền mạch"
+                      "en": "fuel consumption",
+                      "vi": "mức tiêu thụ nhiên liệu"
                     }
                   ],
                   [
                     {
-                      "en": "sharing transit carriages",
-                      "vi": "chia sẻ toa tàu / phương tiện công cộng"
-                    },
-                    {
-                      "en": "socioeconomic classes",
-                      "vi": "các tầng lớp kinh tế xã hội"
-                    },
-                    {
-                      "en": "foster social cohesion",
-                      "vi": "vun đắp sự gắn kết xã hội"
-                    },
-                    {
-                      "en": "dissolve demographic segregation",
-                      "vi": "xóa bỏ sự phân biệt / chia rẽ nhân khẩu học"
+                      "en": "parking fees",
+                      "vi": "phí đỗ xe"
                     }
                   ],
                   [
                     {
-                      "en": "sophisticated transit network",
-                      "vi": "mạng lưới giao thông tinh vi / hiện đại"
-                    },
+                      "en": "monthly budget",
+                      "vi": "ngân sách hằng tháng"
+                    }
+                  ],
+                  [
                     {
-                      "en": "definitive hallmark",
-                      "vi": "dấu ấn rõ nét / tiêu chuẩn xác định"
-                    },
-                    {
-                      "en": "egalitarian civilization",
-                      "vi": "nền văn minh bình đẳng"
+                      "en": "travel expenses",
+                      "vi": "chi phí đi lại"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 02: GIẢM THIỂU TAI NẠN GIAO THÔNG VÀ TỔN THẤT NHÂN MẠNG",
-                "collocations": [
-                  {
-                    "en": "mass transit infrastructures",
-                    "vi": "cơ sở hạ tầng vận tải khối lượng lớn"
-                  },
-                  {
-                    "en": "superior safety records",
-                    "vi": "hồ sơ an toàn vượt trội"
-                  },
-                  {
-                    "en": "hazardous private motorcycle travel",
-                    "vi": "việc đi lại bằng xe máy cá nhân đầy nguy hiểm"
-                  },
-                  {
-                    "en": "emerging economies",
-                    "vi": "các nền kinh tế mới nổi"
-                  },
-                  {
-                    "en": "foremost driver of fatalities",
-                    "vi": "nguyên nhân hàng đầu gây tử vong"
-                  },
-                  {
-                    "en": "permanent physical disabilities",
-                    "vi": "thương tật thể chất vĩnh viễn"
-                  },
-                  {
-                    "en": "rapid transit rail",
-                    "vi": "đường sắt đô thị nhanh"
-                  },
-                  {
-                    "en": "protected bus corridors",
-                    "vi": "hành lang xe buýt được bảo vệ riêng"
-                  },
-                  {
-                    "en": "curtail lethal collisions",
-                    "vi": "cắt giảm các vụ va chạm chết người"
-                  },
-                  {
-                    "en": "transit patronage",
-                    "vi": "sự sử dụng phương tiện công cộng"
-                  },
-                  {
-                    "en": "preserve precious lives",
-                    "vi": "bảo toàn những sinh mạng quý giá"
-                  }
-                ],
-                "point_vi": "Hệ thống vận tải hành khách khối lượng lớn an toàn hơn gấp hàng chục lần so với việc lưu thông bằng xe máy cá nhân.",
-                "point_en": "Mass transit infrastructures deliver exponentially superior safety records compared to hazardous private motorcycle travel.",
-                "evidence_vi": "Tại các nước đang phát triển, tai nạn xe máy là nguyên nhân hàng đầu cướp đi sinh mạng của thanh niên và để lại gánh nặng tàn phế. Xe buýt và tàu điện ngầm có làn đường riêng và hệ thống điều hành chuyên nghiệp nên hầu như không xảy ra va chạm chết người. Càng nhiều người đi phương tiện công cộng, số gia đình phải chịu cảnh tang thương vì tai nạn giao thông càng giảm đi.",
-                "evidence_en": "In emerging economies, motorbike collisions constitute the foremost driver of fatalities and permanent physical disabilities among youths. Rapid transit rail and protected bus corridors are orchestrated by professional logistics, drastically curtailing lethal collisions. Increasing transit patronage preserves thousands of precious lives and protects family happiness.",
+                "title": "LÝ DO ĐỒNG Ý 02: GIẢM ÙN TẮC GIAO THÔNG (REDUCING TRAFFIC CONGESTION)",
+                "point_en": "Widespread use of public transport helps cut down the number of private vehicles and ease traffic congestion.",
+                "point_vi": "Sử dụng rộng rãi phương tiện công cộng giúp giảm lượng xe cá nhân và giảm nhẹ ùn tắc giao thông.",
                 "point_collocations": [
                   {
-                    "en": "mass transit infrastructures",
-                    "vi": "cơ sở hạ tầng vận tải khối lượng lớn"
+                    "en": "traffic congestion",
+                    "vi": "ùn tắc giao thông"
                   },
                   {
-                    "en": "superior safety records",
-                    "vi": "hồ sơ an toàn vượt trội"
-                  },
-                  {
-                    "en": "hazardous private motorcycle travel",
-                    "vi": "việc đi lại bằng xe máy cá nhân đầy nguy hiểm"
+                    "en": "road networks",
+                    "vi": "mạng lưới đường sá"
                   }
                 ],
+                "evidence_en": "A single bus can carry dozens of passengers, while the same number of people may need many private cars or motorbikes.\nReducing the number of private vehicles helps ease pressure on road networks, especially in densely populated cities.\nReduced traffic congestion can help workers and students save commuting time every day.\nEconomic activities can also become more efficient because workers and delivery vehicles face fewer traffic jams.",
+                "evidence_vi": "Một chiếc xe buýt có thể chở hàng chục hành khách, trong khi cùng số người đó có thể cần rất nhiều ô tô hoặc xe máy riêng.\nGiảm lượng phương tiện cá nhân giúp giảm áp lực lên mạng lưới đường sá, nhất là ở các thành phố đông dân.\nTình trạng ùn tắc giảm giúp người lao động và học sinh, sinh viên tiết kiệm thời gian đi lại mỗi ngày.\nHoạt động kinh tế cũng hiệu quả hơn vì người lao động và xe giao hàng ít gặp tắc đường hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "emerging economies",
-                      "vi": "các nền kinh tế mới nổi"
-                    },
-                    {
-                      "en": "foremost driver of fatalities",
-                      "vi": "nguyên nhân hàng đầu gây tử vong"
-                    },
-                    {
-                      "en": "permanent physical disabilities",
-                      "vi": "thương tật thể chất vĩnh viễn"
+                      "en": "traffic congestion",
+                      "vi": "ùn tắc giao thông"
                     }
                   ],
                   [
                     {
-                      "en": "rapid transit rail",
-                      "vi": "đường sắt đô thị nhanh"
-                    },
-                    {
-                      "en": "protected bus corridors",
-                      "vi": "hành lang xe buýt được bảo vệ riêng"
-                    },
-                    {
-                      "en": "curtail lethal collisions",
-                      "vi": "cắt giảm các vụ va chạm chết người"
+                      "en": "road networks",
+                      "vi": "mạng lưới đường sá"
                     }
                   ],
                   [
                     {
-                      "en": "transit patronage",
-                      "vi": "sự sử dụng phương tiện công cộng"
-                    },
+                      "en": "commuting time",
+                      "vi": "thời gian đi lại hằng ngày"
+                    }
+                  ],
+                  [
                     {
-                      "en": "preserve precious lives",
-                      "vi": "bảo toàn những sinh mạng quý giá"
+                      "en": "rush hours",
+                      "vi": "giờ cao điểm"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 03: TỐI ƯU HÓA KHÔNG GIAN ĐÔ THỊ VÀ BẢO VỆ MÔI TRƯỜNG",
-                "collocations": [
-                  {
-                    "en": "curb private automobiles",
-                    "vi": "hạn chế ô tô cá nhân"
-                  },
-                  {
-                    "en": "reclaim urban acreage",
-                    "vi": "giành lại diện tích đất đô thị"
-                  },
-                  {
-                    "en": "asphalt parking lots",
-                    "vi": "bãi đỗ xe trải nhựa đường"
-                  },
-                  {
-                    "en": "community greenways",
-                    "vi": "không gian xanh cộng đồng"
-                  },
-                  {
-                    "en": "disproportionate street real estate",
-                    "vi": "diện tích mặt đường bất cân xứng"
-                  },
-                  {
-                    "en": "parking garages",
-                    "vi": "nhà để xe"
-                  },
-                  {
-                    "en": "shrink parking footprint",
-                    "vi": "thu nhỏ diện tích đất đỗ xe"
-                  },
-                  {
-                    "en": "pedestrian promenades",
-                    "vi": "đại lộ dành cho người đi bộ"
-                  },
-                  {
-                    "en": "botanical gardens",
-                    "vi": "vườn bách thảo"
-                  },
-                  {
-                    "en": "liveable urban topology",
-                    "vi": "cấu trúc đô thị đáng sống"
-                  },
-                  {
-                    "en": "civic pride",
-                    "vi": "niềm tự hào công dân"
-                  }
-                ],
-                "point_vi": "Giảm xe cá nhân giúp giải phóng mặt đất khỏi các bãi đỗ xe bê tông để xây dựng công viên và không gian công cộng xanh.",
-                "point_en": "Curbing private automobiles reclaims valuable urban acreage from asphalt parking lots for public parks and community greenways.",
-                "evidence_vi": "Một chiếc ô tô con chở một người nhưng chiếm dụng diện tích mặt đường và bãi đỗ xe gấp hàng chục lần một hành khách đi xe buýt. Khi thành phố không còn bị chiếm đóng bởi bãi đỗ xe, đất đai quý báu có thể chuyển thành quảng trường đi bộ và sân chơi trẻ em. Không gian đô thị nhân văn này nâng cao chỉ số hạnh phúc và sức khỏe của cộng đồng dân cư.",
-                "evidence_en": "Private automobiles carrying single drivers consume disproportionate street real estate and cavernous multi-level parking garages. By shrinking parking footprint requirements, precious land can be dedicated to pedestrian promenades, botanical gardens, and community sports plazas. This liveable urban topology elevates public happiness and civic pride.",
+                "title": "LÝ DO ĐỒNG Ý 03: BẢO VỆ MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG (PROTECTING THE ENVIRONMENT AND PUBLIC HEALTH)",
+                "point_en": "Choosing public transport helps reduce air pollution and protect public health.",
+                "point_vi": "Lựa chọn phương tiện công cộng góp phần giảm ô nhiễm không khí và bảo vệ sức khỏe cộng đồng.",
                 "point_collocations": [
                   {
-                    "en": "curb private automobiles",
-                    "vi": "hạn chế ô tô cá nhân"
+                    "en": "vehicle emissions",
+                    "vi": "khí thải phương tiện"
                   },
                   {
-                    "en": "reclaim urban acreage",
-                    "vi": "giành lại diện tích đất đô thị"
-                  },
-                  {
-                    "en": "asphalt parking lots",
-                    "vi": "bãi đỗ xe trải nhựa đường"
-                  },
-                  {
-                    "en": "community greenways",
-                    "vi": "không gian xanh cộng đồng"
+                    "en": "fuel consumption",
+                    "vi": "mức tiêu thụ nhiên liệu"
                   }
                 ],
+                "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per person can be reduced.\nThis helps limit air pollutants, especially in areas with heavy traffic.\nPeople have less exposure to dust and harmful substances, so their risk of lung and heart diseases decreases.\nIn the long term, a cleaner environment can reduce pressure on the healthcare system and improve the community's quality of life.",
+                "evidence_vi": "Khi nhiều hành khách dùng chung một phương tiện, mức tiêu thụ nhiên liệu và khí thải tính trên mỗi người sẽ giảm.\nĐiều này giúp hạn chế chất gây ô nhiễm không khí, đặc biệt tại khu vực giao thông đông đúc.\nNgười dân ít tiếp xúc với khói bụi và chất độc hại hơn, nhờ đó giảm nguy cơ bệnh phổi và tim mạch.\nVề lâu dài, môi trường trong lành hơn giúp giảm áp lực lên hệ thống y tế và nâng cao chất lượng sống của cộng đồng.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "disproportionate street real estate",
-                      "vi": "diện tích mặt đường bất cân xứng"
-                    },
-                    {
-                      "en": "parking garages",
-                      "vi": "nhà để xe"
+                      "en": "fuel consumption",
+                      "vi": "mức tiêu thụ nhiên liệu"
                     }
                   ],
                   [
                     {
-                      "en": "shrink parking footprint",
-                      "vi": "thu nhỏ diện tích đất đỗ xe"
-                    },
-                    {
-                      "en": "pedestrian promenades",
-                      "vi": "đại lộ dành cho người đi bộ"
-                    },
-                    {
-                      "en": "botanical gardens",
-                      "vi": "vườn bách thảo"
+                      "en": "vehicle emissions",
+                      "vi": "khí thải phương tiện"
                     }
                   ],
                   [
                     {
-                      "en": "liveable urban topology",
-                      "vi": "cấu trúc đô thị đáng sống"
-                    },
+                      "en": "green spaces",
+                      "vi": "không gian xanh"
+                    }
+                  ],
+                  [
                     {
-                      "en": "civic pride",
-                      "vi": "niềm tự hào công dân"
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 04: TIẾT KIỆM NĂNG LƯỢNG VÀ BẢO ĐẢM AN NINH KINH TẾ QUỐC GIA",
-                "collocations": [
-                  {
-                    "en": "thermodynamic efficiency",
-                    "vi": "hiệu suất nhiệt động học / năng lượng"
-                  },
-                  {
-                    "en": "foreign petroleum imports",
-                    "vi": "nhập khẩu dầu mỏ nước ngoài"
-                  },
-                  {
-                    "en": "foreign exchange reserves",
-                    "vi": "dự trữ ngoại hối"
-                  },
-                  {
-                    "en": "volatile global oil shocks",
-                    "vi": "cú sốc giá dầu thế giới đầy biến động"
-                  },
-                  {
-                    "en": "electrified subways",
-                    "vi": "tàu điện ngầm chạy điện"
-                  },
-                  {
-                    "en": "energy sovereignty",
-                    "vi": "sự tự chủ / chủ quyền năng lượng"
-                  },
-                  {
-                    "en": "conserved foreign capital",
-                    "vi": "nguồn vốn ngoại tệ được bảo tồn"
-                  },
-                  {
-                    "en": "high-tech industrial manufacturing",
-                    "vi": "sản xuất công nghiệp công nghệ cao"
-                  }
-                ],
-                "point_vi": "Phương tiện công cộng sử dụng năng lượng hiệu quả hơn nhiều lần, giảm sự phụ thuộc vào nhập khẩu dầu mỏ đắt đỏ.",
-                "point_en": "Public transit systems maximize thermodynamic efficiency per passenger, sharply reducing national dependence on foreign petroleum imports.",
-                "evidence_vi": "Lượng dầu tiêu thụ cho hàng triệu xe cá nhân làm tiêu tốn lượng ngoại tệ khổng lồ của quốc gia và khiến nền kinh tế dễ bị tổn thương khi giá xăng dầu thế giới biến động. Xe điện và tàu điện ngầm chạy bằng điện nội địa giúp quốc gia tự chủ về an ninh năng lượng. Nguồn vốn ngoại tệ tiết kiệm được có thể tái đầu tư vào công nghiệp công nghệ cao.",
-                "evidence_en": "Fueling millions of private vehicles drains critical foreign exchange reserves and leaves domestic economies vulnerable to volatile global oil shocks. Electrified subways powered by domestic renewable energy secure energy sovereignty. Conserved foreign capital can be strategically redirected into high-tech industrial manufacturing.",
+                "title": "LÝ DO ĐỒNG Ý 04: TẠO CƠ HỘI ĐI LẠI BÌNH ĐẲNG CHO NHIỀU NHÓM NGƯỜI (CREATING EQUAL TRAVEL OPPORTUNITIES)",
+                "point_en": "Public transport provides equal mobility for people without private vehicles to access education, work, and essential services.",
+                "point_vi": "Giao thông công cộng tạo điều kiện đi lại bình đẳng cho người không có xe riêng tiếp cận giáo dục, việc làm và dịch vụ thiết yếu.",
                 "point_collocations": [
                   {
-                    "en": "thermodynamic efficiency",
-                    "vi": "hiệu suất nhiệt động học / năng lượng"
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu"
                   },
                   {
-                    "en": "foreign petroleum imports",
-                    "vi": "nhập khẩu dầu mỏ nước ngoài"
+                    "en": "fairer society",
+                    "vi": "một xã hội công bằng hơn"
                   }
                 ],
+                "evidence_en": "Public transportation allows people to travel without owning their own cars or motorbikes.\nLow-income workers can travel to areas with more employment opportunities without spending too much money on private vehicles.\nStudents and older people can access schools, hospitals, and essential services at reasonable costs.\nThis helps reduce differences in travel opportunities among people from different economic backgrounds and contributes to a fairer society.",
+                "evidence_vi": "Hệ thống giao thông công cộng cho phép người dân di chuyển mà không cần sở hữu ô tô hay xe máy riêng.\nNgười lao động thu nhập thấp có thể đến khu vực có nhiều cơ hội việc làm hơn mà không tốn quá nhiều tiền mua xe.\nHọc sinh, sinh viên và người cao tuổi có thể tiếp cận trường học, bệnh viện và dịch vụ thiết yếu với chi phí hợp lý.\nĐiều này giúp thu hẹp chênh lệch cơ hội đi lại giữa các nhóm thu nhập và góp phần xây dựng một xã hội công bằng hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "foreign exchange reserves",
-                      "vi": "dự trữ ngoại hối"
-                    },
-                    {
-                      "en": "volatile global oil shocks",
-                      "vi": "cú sốc giá dầu thế giới đầy biến động"
+                      "en": "travel expenses",
+                      "vi": "chi phí đi lại"
                     }
                   ],
                   [
                     {
-                      "en": "electrified subways",
-                      "vi": "tàu điện ngầm chạy điện"
-                    },
-                    {
-                      "en": "energy sovereignty",
-                      "vi": "sự tự chủ / chủ quyền năng lượng"
+                      "en": "monthly budget",
+                      "vi": "ngân sách hằng tháng"
                     }
                   ],
                   [
                     {
-                      "en": "conserved foreign capital",
-                      "vi": "nguồn vốn ngoại tệ được bảo tồn"
-                    },
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
+                    }
+                  ],
+                  [
                     {
-                      "en": "high-tech industrial manufacturing",
-                      "vi": "sản xuất công nghiệp công nghệ cao"
+                      "en": "fairer society",
+                      "vi": "một xã hội công bằng hơn"
                     }
                   ]
                 ]
               },
               {
-                "title": "LÝ DO 05: HÌNH THÀNH LỐI SỐNG NĂNG ĐỘNG VÀ BẢO VỆ SỨC KHỎE THỂ CHẤT",
-                "collocations": [
-                  {
-                    "en": "utilize transit systems",
-                    "vi": "sử dụng hệ thống giao thông công cộng"
-                  },
-                  {
-                    "en": "incorporate daily walking",
-                    "vi": "kết hợp việc đi bộ hàng ngày"
-                  },
-                  {
-                    "en": "transit hubs",
-                    "vi": "trung tâm / trạm trung chuyển giao thông"
-                  },
-                  {
-                    "en": "everyday routines",
-                    "vi": "thói quen sinh hoạt thường nhật"
-                  },
-                  {
-                    "en": "foster sedentary habits",
-                    "vi": "tạo ra thói quen lười vận động"
-                  },
-                  {
-                    "en": "without walking a step",
-                    "vi": "không đi lấy một bước chân"
-                  },
-                  {
-                    "en": "transit commuters",
-                    "vi": "người đi lại bằng phương tiện công cộng"
-                  },
-                  {
-                    "en": "daily aerobic steps",
-                    "vi": "các bước chân vận động hiếu khí hàng ngày"
-                  },
-                  {
-                    "en": "transfer stations",
-                    "vi": "các ga / trạm chuyển tuyến"
-                  },
-                  {
-                    "en": "spontaneous exercise",
-                    "vi": "sự vận động tự nhiên / tự phát"
-                  },
-                  {
-                    "en": "mitigate chronic ailments",
-                    "vi": "giảm thiểu các chứng bệnh mãn tính"
-                  },
-                  {
-                    "en": "mental alertness",
-                    "vi": "sự tỉnh táo và minh mẫn về tinh thần"
-                  }
-                ],
-                "point_vi": "Đi xe buýt và tàu điện ngầm buộc người dân phải đi bộ từ nhà đến trạm đón, hình thành thói quen rèn luyện thể lực tự nhiên.",
-                "point_en": "Utilizing transit systems inherently incorporates daily walking to transit hubs, embedding healthy physical activity into everyday routines.",
-                "evidence_vi": "Người đi xe máy có xu hướng lười vận động vì có thể phi thẳng xe vào tận cửa nhà hay cửa hàng. Ngược lại, người đi phương tiện công cộng thường đi bộ trung bình từ 3.000 đến 5.000 bước mỗi ngày giữa các trạm trung chuyển. Thói quen vận động tự nhiên này giúp giảm nguy cơ béo phì, bệnh tim mạch và mang lại tinh thần sảng khoái.",
-                "evidence_en": "Motorbike riders foster sedentary habits by motoring directly up to storefronts and home doorways without walking a single step. In contrast, transit commuters effortlessly achieve thousands of daily aerobic steps walking between interconnecting transfer stations. This spontaneous exercise mitigates chronic ailments and fosters mental alertness.",
+                "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN ĐÔ THỊ BỀN VỮNG (PROMOTING SUSTAINABLE URBAN DEVELOPMENT)",
+                "point_en": "Public transport supports sustainable urban planning and helps build modern, liveable cities.",
+                "point_vi": "Giao thông công cộng hỗ trợ quy hoạch đô thị bền vững và góp phần xây dựng các thành phố hiện đại, đáng sống.",
                 "point_collocations": [
                   {
-                    "en": "utilize transit systems",
-                    "vi": "sử dụng hệ thống giao thông công cộng"
+                    "en": "sustainable urban planning",
+                    "vi": "quy hoạch đô thị bền vững"
                   },
                   {
-                    "en": "incorporate daily walking",
-                    "vi": "kết hợp việc đi bộ hàng ngày"
-                  },
-                  {
-                    "en": "transit hubs",
-                    "vi": "trung tâm / trạm trung chuyển giao thông"
-                  },
-                  {
-                    "en": "everyday routines",
-                    "vi": "thói quen sinh hoạt thường nhật"
+                    "en": "green spaces",
+                    "vi": "không gian xanh"
                   }
                 ],
+                "evidence_en": "The widespread use of public transport reduces the need to build large parking areas and expand roads for private vehicles.\nLocal authorities can allocate more space for parks, playgrounds, and public facilities.\nAn effective public transportation system also connects residential areas with schools, hospitals, and shopping centres.\nAs a result, people can access essential services more easily, while cities can develop through better and more sustainable planning.",
+                "evidence_vi": "Sử dụng phương tiện công cộng rộng rãi giúp giảm nhu cầu xây bãi đỗ xe lớn và mở rộng đường sá cho xe cá nhân.\nChính quyền có thể phân bổ nhiều không gian hơn cho công viên, sân chơi và công trình công cộng.\nHệ thống giao thông công cộng hiệu quả còn kết nối khu dân cư với trường học, bệnh viện và trung tâm thương mại.\nNhờ đó, người dân tiếp cận dịch vụ thiết yếu thuận tiện hơn và thành phố phát triển theo hướng quy hoạch bền vững hơn.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "foster sedentary habits",
-                      "vi": "tạo ra thói quen lười vận động"
-                    },
-                    {
-                      "en": "without walking a step",
-                      "vi": "không đi lấy một bước chân"
+                      "en": "road networks",
+                      "vi": "mạng lưới đường sá"
                     }
                   ],
                   [
                     {
-                      "en": "transit commuters",
-                      "vi": "người đi lại bằng phương tiện công cộng"
-                    },
-                    {
-                      "en": "daily aerobic steps",
-                      "vi": "các bước chân vận động hiếu khí hàng ngày"
-                    },
-                    {
-                      "en": "transfer stations",
-                      "vi": "các ga / trạm chuyển tuyến"
+                      "en": "green spaces",
+                      "vi": "không gian xanh"
                     }
                   ],
                   [
                     {
-                      "en": "spontaneous exercise",
-                      "vi": "sự vận động tự nhiên / tự phát"
-                    },
+                      "en": "essential services",
+                      "vi": "dịch vụ thiết yếu"
+                    }
+                  ],
+                  [
                     {
-                      "en": "mitigate chronic ailments",
-                      "vi": "giảm thiểu các chứng bệnh mãn tính"
-                    },
-                    {
-                      "en": "mental alertness",
-                      "vi": "sự tỉnh táo và minh mẫn về tinh thần"
+                      "en": "sustainable urban planning",
+                      "vi": "quy hoạch đô thị bền vững"
                     }
                   ]
                 ]
@@ -354283,13 +353356,2375 @@ const ESSAY_DATA = [
             ],
             "drawbacks": []
           },
-          "sample_b1": "Nowadays, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has become a common topic of discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>public transport gives all citizens equal access to jobs, schools, and public services</em>.</strong> Not everyone can afford to buy a car or motorbike in big cities. Affordable buses and trains allow students, elderly people, and low-income workers to travel safely to school, work, and hospitals every day. This fairness helps more people improve their lives and contribute to society.\n\n<strong>Another important reason is that <em>public transport is much safer than private motorbikes and reduces traffic accidents</em>.</strong> In many cities, motorbike and car accidents cause thousands of injuries and deaths each year. Public buses and trains are driven by trained professional drivers and follow clear safety rules. Therefore, encouraging public transport protects citizens' lives and reduces pressure on hospitals.\n\n<strong>A further reason supporting my viewpoint is that <em>reducing private cars frees up valuable city land for parks and community spaces</em>.</strong> Private cars require large roads and huge parking lots in crowded urban areas. When more people choose public transport, cities need less parking space and can build more green parks, playgrounds, and wider pavements. Cleaner, greener neighbourhoods make city life healthier and happier for everyone.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that governments and citizens take this matter into consideration.",
-          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. <strong>Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là <em>giao thông công cộng mang lại cho mọi người dân cơ hội tiếp cận bình đẳng với việc làm, trường học và dịch vụ công</em>.</strong> Không phải ai cũng đủ khả năng mua ô tô hay xe máy ở các thành phố lớn. Xe buýt và tàu điện giá hợp lý cho phép học sinh, người cao tuổi và người lao động thu nhập thấp di chuyển an toàn đến trường, nơi làm việc và bệnh viện mỗi ngày. Sự công bằng này giúp nhiều người cải thiện cuộc sống và đóng góp cho xã hội.\n\n<strong>Một lý do quan trọng khác là <em>giao thông công cộng an toàn hơn nhiều so với xe máy cá nhân và giúp giảm tai nạn giao thông</em>.</strong> Ở nhiều thành phố, tai nạn xe máy và ô tô gây ra hàng nghìn ca thương tích và tử vong mỗi năm. Xe buýt và tàu điện công cộng được điều khiển bởi tài xế chuyên nghiệp được đào tạo bài bản và tuân thủ quy tắc an toàn rõ ràng. Vì vậy, khuyến khích giao thông công cộng bảo vệ tính mạng người dân và giảm áp lực cho bệnh viện.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giảm bớt xe cá nhân giải phóng quỹ đất đô thị quý giá cho công viên và không gian cộng đồng</em>.</strong> Ô tô cá nhân cần những con đường lớn và bãi đỗ xe khổng lồ tại các khu đô thị đông đúc. Khi nhiều người chọn giao thông công cộng hơn, thành phố cần ít diện tích đỗ xe hơn và có thể xây thêm công viên xanh, sân chơi và vỉa hè rộng hơn. Các khu dân cư sạch đẹp và xanh mát hơn giúp cuộc sống đô thị khỏe mạnh và hạnh phúc hơn cho mọi người.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là mọi người cần cân nhắc kỹ vấn đề này.",
-          "sample_b2": "In recent years, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has attracted considerable public attention and discussion. <strong>From my perspective, I completely agree with this opinion for several important reasons.</strong> This essay will present the main arguments supporting my viewpoint.\n\n<strong>The first reason why I agree with this opinion is that <em>reliable public transport ensures fair access to employment, education, and essential services for everyone</em>.</strong> Many low-income workers, university students, and elderly residents cannot afford or safely drive private cars. Affordable bus and train networks connect suburban neighbourhoods smoothly with business centres, universities, and hospitals. When every citizen can move around the city easily, society becomes fairer and more people can take part in economic growth.\n\n<strong>Another important reason is that <em>mass transit systems greatly improve road safety and lower the social costs of traffic accidents</em>.</strong> Private motorbikes and cars are involved in a large share of serious road collisions, causing tragic losses of life and heavy medical expenses for families. In contrast, public trains and buses are operated by trained professionals on well-organized routes with strict safety checks. Shifting commuters to public transport protects public safety and saves healthcare resources.\n\n<strong>A further reason supporting my viewpoint is that <em>reducing private vehicle numbers allows cities to turn parking areas into parks and public facilities</em>.</strong> Millions of private cars occupy enormous amounts of valuable urban land for wide highways and multi-storey car parks. When residents rely more on buses and metros, city planners can redesign crowded districts with wider sidewalks, cycling paths, green parks, and community centres. Cleaner air and welcoming public spaces improve social well-being and support sustainable urban development.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
-          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. <strong>Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng.</strong> Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là <em>giao thông công cộng đáng tin cậy đảm bảo cơ hội tiếp cận công bằng với việc làm, giáo dục và dịch vụ thiết yếu cho mọi người</em>.</strong> Nhiều người lao động thu nhập thấp, sinh viên đại học và cư dân cao tuổi không đủ khả năng mua hoặc lái ô tô cá nhân an toàn. Mạng lưới xe buýt và tàu điện giá hợp lý kết nối trôi chảy các khu ngoại ô với trung tâm thương mại, trường đại học và bệnh viện. Khi mọi công dân đều có thể di chuyển dễ dàng trong thành phố, xã hội trở nên công bằng hơn và nhiều người hơn có thể tham gia phát triển kinh tế.\n\n<strong>Một lý do quan trọng khác là <em>hệ thống vận tải công cộng cải thiện đáng kể an toàn đường bộ và giảm chi phí xã hội do tai nạn giao thông</em>.</strong> Xe máy và ô tô cá nhân chiếm tỷ lệ lớn trong các vụ va chạm nghiêm trọng, gây thiệt hại đáng tiếc về người và chi phí y tế nặng nề cho gia đình. Ngược lại, tàu điện và xe buýt công cộng được vận hành bởi đội ngũ chuyên nghiệp trên các tuyến đường tổ chức chặt chẽ và kiểm tra an toàn nghiêm ngặt. Chuyển người đi làm sang giao thông công cộng bảo vệ an toàn chung và tiết kiệm nguồn lực y tế.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>giảm số lượng xe cá nhân cho phép thành phố biến các khu đỗ xe thành công viên và tiện ích cộng đồng</em>.</strong> Hàng triệu ô tô cá nhân chiếm diện tích khổng lồ quỹ đất đô thị quý giá cho đường cao tốc rộng lớn và nhà để xe nhiều tầng. Khi cư dân dựa nhiều hơn vào xe buýt và tàu điện, nhà quy hoạch đô thị có thể thiết kế lại các khu đông đúc với vỉa hè rộng hơn, làn xe đạp, công viên xanh và trung tâm sinh hoạt cộng đồng. Không khí sạch hơn và không gian công cộng thân thiện nâng cao đời sống xã hội và thúc đẩy phát triển đô thị bền vững.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội</strong>. Những lập luận trình bày ở trên đã giải thích rõ lý do vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại."
+          "vocab": [
+            {
+              "en": "travel expenses",
+              "vi": "chi phí đi lại",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "parking fees",
+              "vi": "phí đỗ xe",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "monthly budget",
+              "vi": "ngân sách hằng tháng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "traffic congestion",
+              "vi": "ùn tắc giao thông",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rush hours",
+              "vi": "giờ cao điểm",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "road networks",
+              "vi": "mạng lưới đường sá",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "commuting time",
+              "vi": "thời gian đi lại hằng ngày",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "vehicle emissions",
+              "vi": "khí thải phương tiện",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fuel consumption",
+              "vi": "mức tiêu thụ nhiên liệu",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "essential services",
+              "vi": "dịch vụ thiết yếu",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rural areas",
+              "vi": "vùng nông thôn",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "city centres",
+              "vi": "trung tâm thành phố",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "transportation infrastructure",
+              "vi": "cơ sở hạ tầng giao thông",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "direct connections",
+              "vi": "kết nối trực tiếp",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "fixed schedules",
+              "vi": "lịch trình cố định",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "change routes",
+              "vi": "chuyển tuyến",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "arrive on time",
+              "vi": "đến đúng giờ",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "personal space",
+              "vi": "không gian cá nhân",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "infectious diseases",
+              "vi": "bệnh truyền nhiễm",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "special travel needs",
+              "vi": "nhu cầu đi lại đặc biệt",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Giao thông công cộng & Phát triển xã hội (Public Transport and Social Development)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn lập luận thuyết phục cho cả hai hướng Đồng ý (5 lý do) và Không đồng ý (5 lý do) về vai trò của giao thông công cộng.",
+            "single_words": [
+              {
+                "word": "fuel",
+                "pos": "n",
+                "ipa": "/fjuːəl/",
+                "level": "B1, B2",
+                "vi": "nhiên liệu, xăng dầu",
+                "word_family": "fuel consumption (n)",
+                "example_en": "Taking the bus to work helps commuters spend much less money on fuel.",
+                "example_vi": "Đi xe buýt đến chỗ làm giúp người đi làm tiết kiệm đáng kể tiền xăng dầu."
+              },
+              {
+                "word": "maintenance",
+                "pos": "n",
+                "ipa": "/ˈmeɪn.tən.əns/",
+                "level": "B1, B2",
+                "vi": "việc bảo dưỡng",
+                "word_family": "maintain (v)",
+                "example_en": "Car owners have to pay for regular maintenance and sudden repair bills.",
+                "example_vi": "Chủ xe ô tô phải trả tiền bảo dưỡng định kỳ và các hóa đơn sửa chữa đột xuất."
+              },
+              {
+                "word": "budget",
+                "pos": "n",
+                "ipa": "/ˈbʌdʒ.ɪt/",
+                "level": "B1, B2",
+                "vi": "ngân sách",
+                "word_family": "budget (v)",
+                "example_en": "Affordable bus tickets help students manage their monthly budget more easily.",
+                "example_vi": "Vé xe buýt giá phải chăng giúp sinh viên quản lý ngân sách hằng tháng dễ dàng hơn."
+              },
+              {
+                "word": "congestion",
+                "pos": "n",
+                "ipa": "/kənˈdʒes.tʃən/",
+                "level": "B1, B2",
+                "vi": "sự ùn tắc",
+                "word_family": "congested (adj)",
+                "example_en": "More metro lines can greatly reduce severe traffic congestion in capital cities.",
+                "example_vi": "Thêm nhiều tuyến tàu điện ngầm có thể giảm đáng kể tình trạng ùn tắc giao thông nghiêm trọng ở các thủ đô."
+              },
+              {
+                "word": "commute",
+                "pos": "v",
+                "ipa": "/kəˈmjuːt/",
+                "level": "B1, B2",
+                "vi": "đi lại hằng ngày giữa nhà và nơi làm việc",
+                "word_family": "commuter (n), commuting (n)",
+                "example_en": "Thousands of office workers commute by train every morning to avoid traffic jams.",
+                "example_vi": "Hàng nghìn nhân viên văn phòng đi làm hằng ngày bằng tàu điện để tránh tắc đường."
+              },
+              {
+                "word": "emissions",
+                "pos": "n",
+                "ipa": "/ɪˈmɪʃ.ənz/",
+                "level": "B1, B2",
+                "vi": "khí thải",
+                "word_family": "emit (v)",
+                "example_en": "Electric buses produce far fewer harmful emissions than hundreds of private cars.",
+                "example_vi": "Xe buýt điện tạo ra ít khí thải độc hại hơn rất nhiều so với hàng trăm ô tô cá nhân."
+              },
+              {
+                "word": "pollutant",
+                "pos": "n",
+                "ipa": "/pəˈluː.tənt/",
+                "level": "B1, B2",
+                "vi": "chất gây ô nhiễm",
+                "word_family": "pollute (v), pollution (n)",
+                "example_en": "Heavy city traffic releases dangerous air pollutants onto crowded main streets.",
+                "example_vi": "Giao thông đông đúc ở thành phố thải ra các chất gây ô nhiễm không khí nguy hiểm trên đường phố chính."
+              },
+              {
+                "word": "liveable",
+                "pos": "adj",
+                "ipa": "/ˈlɪv.ə.bəl/",
+                "level": "B1, B2",
+                "vi": "đáng sống",
+                "word_family": "live (v), living (n)",
+                "example_en": "Green parks and clean trains make big urban areas much more liveable.",
+                "example_vi": "Công viên xanh và tàu điện sạch sẽ khiến các khu đô thị lớn trở nên đáng sống hơn nhiều."
+              },
+              {
+                "word": "suburban",
+                "pos": "adj",
+                "ipa": "/səˈbɜː.bən/",
+                "level": "B1, B2",
+                "vi": "thuộc ngoại ô",
+                "word_family": "suburb (n)",
+                "example_en": "Many suburban neighbourhoods still lack fast bus routes into the city centre.",
+                "example_vi": "Nhiều khu vực ngoại ô vẫn thiếu các tuyến xe buýt nhanh vào trung tâm thành phố."
+              },
+              {
+                "word": "infrastructure",
+                "pos": "n",
+                "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                "level": "B1, B2",
+                "vi": "cơ sở hạ tầng",
+                "word_family": "urban infrastructure (n)",
+                "example_en": "Governments must invest in modern transport infrastructure before limiting private cars.",
+                "example_vi": "Chính phủ cần đầu tư vào hạ tầng giao thông hiện đại trước khi hạn chế ô tô cá nhân."
+              },
+              {
+                "word": "overcrowding",
+                "pos": "n",
+                "ipa": "/ˌəʊ.vəˈkraʊ.dɪŋ/",
+                "level": "B1, B2",
+                "vi": "tình trạng quá đông đúc",
+                "word_family": "overcrowded (adj), crowd (n)",
+                "example_en": "Morning overcrowding on subway trains makes many passengers feel exhausted.",
+                "example_vi": "Tình trạng quá đông đúc trên tàu điện ngầm buổi sáng khiến nhiều hành khách kiệt sức."
+              },
+              {
+                "word": "capacity",
+                "pos": "n",
+                "ipa": "/kəˈpæs.ə.ti/",
+                "level": "B1, B2",
+                "vi": "sức chứa",
+                "word_family": "capable (adj)",
+                "example_en": "During peak hours, passenger numbers often exceed the normal capacity of local buses.",
+                "example_vi": "Vào giờ cao điểm, lượng hành khách thường vượt quá sức chứa bình thường của xe buýt địa phương."
+              },
+              {
+                "word": "flexibility",
+                "pos": "n",
+                "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                "level": "B1, B2",
+                "vi": "sự linh hoạt",
+                "word_family": "flexible (adj)",
+                "example_en": "Many families choose private cars for the flexibility to travel at any hour.",
+                "example_vi": "Nhiều gia đình chọn ô tô cá nhân vì sự linh hoạt có thể đi lại vào bất kỳ giờ nào."
+              },
+              {
+                "word": "unreliable",
+                "pos": "adj",
+                "ipa": "/ˌʌn.rɪˈlaɪ.ə.bəl/",
+                "level": "B1, B2",
+                "vi": "không đáng tin cậy, thất thường",
+                "word_family": "rely (v), reliable (adj)",
+                "example_en": "Late arrivals and sudden cancellations make some bus routes seem unreliable.",
+                "example_vi": "Việc đến muộn và hủy chuyến đột ngột khiến một số tuyến xe buýt có vẻ không đáng tin cậy."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree",
+                "name": "Lý do Đồng ý – Lợi ích đối với xã hội (Agree)",
+                "icon": "🚆",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "travel expenses",
+                    "vi": "chi phí đi lại",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Using monthly subway passes helps workers cut down their daily travel expenses.",
+                    "example_vi": "Sử dụng vé tháng tàu điện ngầm giúp người lao động cắt giảm chi phí đi lại hằng ngày."
+                  },
+                  {
+                    "en": "parking fees",
+                    "vi": "phí đỗ xe",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "City drivers often spend a large amount of money on downtown parking fees.",
+                    "example_vi": "Tài xế trong thành phố thường tốn một khoản lớn cho phí đỗ xe khu trung tâm."
+                  },
+                  {
+                    "en": "monthly budget",
+                    "vi": "ngân sách hằng tháng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Lower transport costs leave extra money in a family's monthly budget for education.",
+                    "example_vi": "Chi phí đi lại thấp hơn giúp ngân sách hằng tháng của gia đình dư ra cho giáo dục."
+                  },
+                  {
+                    "en": "traffic congestion",
+                    "vi": "ùn tắc giao thông",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Replacing private cars with modern trains helps cities solve serious traffic congestion.",
+                    "example_vi": "Thay thế ô tô cá nhân bằng tàu điện hiện đại giúp thành phố giải quyết ùn tắc giao thông nghiêm trọng."
+                  },
+                  {
+                    "en": "rush hours",
+                    "vi": "giờ cao điểm",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Main roads become far less crowded during rush hours when more citizens take buses.",
+                    "example_vi": "Các tuyến đường chính bớt đông đúc hơn nhiều vào giờ cao điểm khi nhiều người đi xe buýt."
+                  },
+                  {
+                    "en": "road networks",
+                    "vi": "mạng lưới đường sá",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Fewer private vehicles ease heavy pressure on crowded urban road networks.",
+                    "example_vi": "Ít phương tiện cá nhân hơn giúp giảm áp lực nặng nề lên mạng lưới đường sá đô thị đông đúc."
+                  },
+                  {
+                    "en": "commuting time",
+                    "vi": "thời gian đi lại hằng ngày",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Fast metro lines allow employees to cut their daily commuting time in half.",
+                    "example_vi": "Các tuyến tàu điện nhanh cho phép nhân viên rút ngắn một nửa thời gian đi lại hằng ngày."
+                  },
+                  {
+                    "en": "vehicle emissions",
+                    "vi": "khí thải phương tiện",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Encouraging public transport plays a major role in lowering harmful vehicle emissions.",
+                    "example_vi": "Khuyến khích giao thông công cộng đóng vai trò lớn trong việc giảm khí thải độc hại từ xe cộ."
+                  },
+                  {
+                    "en": "fuel consumption",
+                    "vi": "mức tiêu thụ nhiên liệu",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Sharing one bus reduces overall fuel consumption compared to driving dozens of cars.",
+                    "example_vi": "Đi chung một chiếc xe buýt giúp giảm tổng mức tiêu thụ nhiên liệu so với lái hàng chục ô tô."
+                  },
+                  {
+                    "en": "essential services",
+                    "vi": "dịch vụ thiết yếu",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Public buses help elderly citizens reach hospitals, markets, and other essential services.",
+                    "example_vi": "Xe buýt công cộng giúp người cao tuổi tiếp cận bệnh viện, chợ và các dịch vụ thiết yếu khác."
+                  },
+                  {
+                    "en": "fairer society",
+                    "vi": "một xã hội công bằng hơn",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Affordable transport gives everyone equal mobility and helps build a fairer society.",
+                    "example_vi": "Giao thông giá phải chăng mang lại cơ hội đi lại bình đẳng và giúp xây dựng xã hội công bằng hơn."
+                  },
+                  {
+                    "en": "green spaces",
+                    "vi": "không gian xanh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "When cities need fewer car parks, councils can create more parks and green spaces.",
+                    "example_vi": "Khi thành phố cần ít bãi đỗ xe hơn, chính quyền có thể tạo thêm công viên và không gian xanh."
+                  },
+                  {
+                    "en": "sustainable urban planning",
+                    "vi": "quy hoạch đô thị bền vững",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Reliable train networks form the backbone of modern sustainable urban planning.",
+                    "example_vi": "Mạng lưới tàu điện đáng tin cậy tạo nên nền tảng của quy hoạch đô thị bền vững hiện đại."
+                  }
+                ]
+              },
+              {
+                "id": "disagree",
+                "name": "Lý do Không đồng ý – Hạn chế thực tế (Disagree)",
+                "icon": "🚗",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "rural areas",
+                    "vi": "vùng nông thôn",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Residents in remote rural areas rarely have frequent buses near their homes.",
+                    "example_vi": "Cư dân ở các vùng nông thôn xa xôi hiếm khi có xe buýt thường xuyên gần nhà."
+                  },
+                  {
+                    "en": "city centres",
+                    "vi": "trung tâm thành phố",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Most subway stations sit inside busy city centres rather than outer districts.",
+                    "example_vi": "Phần lớn ga tàu điện ngầm nằm trong trung tâm thành phố sầm uất thay vì vùng ngoại vi."
+                  },
+                  {
+                    "en": "transportation infrastructure",
+                    "vi": "cơ sở hạ tầng giao thông",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many developing towns still suffer from weak and outdated transportation infrastructure.",
+                    "example_vi": "Nhiều thị trấn đang phát triển vẫn đối mặt với cơ sở hạ tầng giao thông yếu và lạc hậu."
+                  },
+                  {
+                    "en": "direct connections",
+                    "vi": "kết nối trực tiếp",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Suburban workers often complain about the lack of direct connections to industrial zones.",
+                    "example_vi": "Người lao động ngoại ô thường phàn nàn về việc thiếu kết nối trực tiếp đến các khu công nghiệp."
+                  },
+                  {
+                    "en": "fixed schedules",
+                    "vi": "lịch trình cố định",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Because trains run on fixed schedules, passengers cannot depart at any minute they like.",
+                    "example_vi": "Vì tàu chạy theo lịch trình cố định, hành khách không thể khởi hành vào bất cứ phút nào họ muốn."
+                  },
+                  {
+                    "en": "change routes",
+                    "vi": "chuyển tuyến",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Having to change routes twice adds thirty minutes to a worker's morning trip.",
+                    "example_vi": "Phải chuyển tuyến hai lần làm tăng thêm ba mươi phút cho chuyến đi làm buổi sáng."
+                  },
+                  {
+                    "en": "arrive on time",
+                    "vi": "đến đúng giờ",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Slow buses and long waits make it hard for office staff to arrive on time.",
+                    "example_vi": "Xe buýt chậm và thời gian chờ lâu khiến nhân viên văn phòng khó đến đúng giờ."
+                  },
+                  {
+                    "en": "personal space",
+                    "vi": "không gian cá nhân",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Packed commuter trains leave passengers with almost no personal space during peak hours.",
+                    "example_vi": "Những chuyến tàu đi làm chật cứng khiến hành khách hầu như không có không gian cá nhân vào giờ cao điểm."
+                  },
+                  {
+                    "en": "infectious diseases",
+                    "vi": "bệnh truyền nhiễm",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Standing tightly together in closed carriages can spread flu and other infectious diseases.",
+                    "example_vi": "Đứng chen chúc trong toa xe kín có thể làm lây lan cúm và các bệnh truyền nhiễm khác."
+                  },
+                  {
+                    "en": "special travel needs",
+                    "vi": "nhu cầu đi lại đặc biệt",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Private vehicles serve young families and patients with special travel needs much better.",
+                    "example_vi": "Phương tiện cá nhân phục vụ các gia đình có con nhỏ và bệnh nhân có nhu cầu đi lại đặc biệt tốt hơn nhiều."
+                  },
+                  {
+                    "en": "people with disabilities",
+                    "vi": "người khuyết tật",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Old buses with high steps create real barriers for elderly riders and people with disabilities.",
+                    "example_vi": "Xe buýt cũ có bậc bước cao tạo ra rào cản thực sự cho người cao tuổi và người khuyết tật."
+                  },
+                  {
+                    "en": "technical problems",
+                    "vi": "vấn đề kỹ thuật",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Sudden technical problems on train tracks can delay thousands of commuters at once.",
+                    "example_vi": "Các vấn đề kỹ thuật đột xuất trên đường ray có thể làm trễ hàng nghìn người đi làm cùng lúc."
+                  },
+                  {
+                    "en": "lose confidence in",
+                    "vi": "mất niềm tin vào",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Frequent delays cause everyday passengers to lose confidence in local bus services.",
+                    "example_vi": "Tình trạng trễ chuyến thường xuyên khiến hành khách mất niềm tin vào dịch vụ xe buýt địa phương."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>using public transport helps people save travel expenses and improve their personal financial situation</em></strong>. People can save money on fuel because they do not need to use their own cars or motorbikes for daily journeys. They also do not have to pay regularly for maintaining and repairing private vehicles. This extra money can be spent on other important needs, such as food, education, and healthcare.\n\n<strong>Another important reason is that</strong> <strong><em>using public transport helps reduce the number of private vehicles on the roads and limit traffic congestion</em></strong>. Buses and trains can carry many passengers at the same time and replace a large number of private cars and motorbikes. When there are fewer private vehicles, streets become less crowded, especially during rush hours. As a result, people can travel more easily, save time, and feel less stressed when going to work or school.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>using public transport helps reduce air pollution and protect people's health</em></strong>. When more people use buses and trains, the number of private cars and motorbikes on the roads will decrease. This helps reduce emissions from vehicles and improve air quality. Cleaner air helps people lower the risk of lung and breathing problems and enjoy a healthier living environment.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that <strong>governments and citizens</strong> take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>sử dụng phương tiện giao thông công cộng giúp người dân tiết kiệm chi phí đi lại và cải thiện tình hình tài chính cá nhân</em></strong>. Người dân có thể tiết kiệm tiền xăng dầu vì họ không cần dùng ô tô hay xe máy riêng cho những chuyến đi hằng ngày. Họ cũng không phải thường xuyên trả tiền bảo dưỡng và sửa chữa phương tiện cá nhân. Khoản tiền tiết kiệm này có thể được chi cho những nhu cầu quan trọng khác như thực phẩm, giáo dục và chăm sóc sức khỏe.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>sử dụng phương tiện công cộng giúp giảm số lượng phương tiện cá nhân trên đường và hạn chế ùn tắc giao thông</em></strong>. Xe buýt và tàu điện có thể chở nhiều hành khách cùng lúc và thay thế cho một lượng lớn ô tô, xe máy cá nhân. Khi có ít xe cá nhân hơn, đường phố trở nên bớt đông đúc, đặc biệt vào giờ cao điểm. Nhờ đó, người dân có thể di chuyển dễ dàng hơn, tiết kiệm thời gian và bớt căng thẳng khi đi làm hoặc đi học.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>sử dụng phương tiện công cộng giúp giảm ô nhiễm không khí và bảo vệ sức khỏe người dân</em></strong>. Khi nhiều người đi xe buýt và tàu điện hơn, số lượng ô tô và xe máy cá nhân trên đường sẽ giảm. Điều này giúp giảm khí thải từ phương tiện và cải thiện chất lượng không khí. Không khí sạch hơn giúp người dân giảm nguy cơ các vấn đề về phổi, hô hấp và tận hưởng môi trường sống lành mạnh hơn.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là <strong>chính phủ và người dân</strong> cần xem xét kỹ vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>using public transport helps people reduce daily travel expenses and improve their financial stability</em></strong>. Bus and train passengers spend much less on fuel, parking fees, insurance, and regular vehicle maintenance. This is particularly beneficial for students and low-income workers because transport often takes up a large part of their monthly budgets. With less financial pressure, families can invest more in education, healthcare, and a better quality of life.\n\n<strong>Another important reason is that</strong> <strong><em>widespread use of public transport helps cut down the number of private vehicles and ease traffic congestion</em></strong>. A single bus can carry dozens of passengers and replace many private cars and motorbikes on crowded road networks. Reduced congestion helps workers and students save commuting time every day. Economic activities also run more smoothly because employees and delivery vehicles face fewer traffic jams.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>choosing public transport helps reduce air pollution and protect public health</em></strong>. When many passengers share one vehicle, fuel consumption and air pollutants per person drop significantly in areas with heavy traffic. Residents have less exposure to dust and harmful substances, so their risk of lung and heart diseases decreases. In the long term, cleaner air reduces pressure on the healthcare system and improves urban living standards.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>sử dụng phương tiện công cộng giúp người dân giảm chi phí đi lại hằng ngày và cải thiện sự ổn định tài chính</em></strong>. Hành khách đi xe buýt và tàu điện chi ít hơn rất nhiều cho nhiên liệu, phí đỗ xe, bảo hiểm và bảo dưỡng xe định kỳ. Điều này đặc biệt có lợi cho sinh viên và người lao động thu nhập thấp vì đi lại thường chiếm phần lớn ngân sách hằng tháng. Khi giảm áp lực tài chính, các gia đình có thể đầu tư nhiều hơn vào giáo dục, y tế và chất lượng sống tốt hơn.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>việc sử dụng rộng rãi phương tiện công cộng giúp giảm lượng xe cá nhân và giảm nhẹ ùn tắc giao thông</em></strong>. Một chiếc xe buýt có thể chở hàng chục hành khách và thay thế nhiều ô tô, xe máy cá nhân trên mạng lưới đường sá đông đúc. Giảm ùn tắc giúp người lao động và học sinh, sinh viên tiết kiệm thời gian đi lại mỗi ngày. Các hoạt động kinh tế cũng diễn ra suôn sẻ hơn vì nhân viên và xe giao hàng ít gặp tắc đường hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>lựa chọn phương tiện công cộng giúp giảm ô nhiễm không khí và bảo vệ sức khỏe cộng đồng</em></strong>. Khi nhiều hành khách dùng chung một phương tiện, mức tiêu thụ nhiên liệu và chất ô nhiễm không khí trên mỗi người giảm đáng kể ở khu vực giao thông đông đúc. Người dân ít tiếp xúc với khói bụi và chất độc hại hơn, nên nguy cơ bệnh phổi và tim mạch giảm xuống. Về lâu dài, không khí trong lành hơn giảm áp lực lên hệ thống y tế và nâng cao chất lượng sống đô thị.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Public Transport and Sustainable Urban Development",
+              "source": "UN-Habitat",
+              "summary": "Explains how accessible bus and rail networks cut urban emissions, reduce congestion, and connect low-income groups to jobs.",
+              "link": "https://unhabitat.org/topic/mobility"
+            },
+            {
+              "title": "Transport, Air Pollution, and Public Health",
+              "source": "World Health Organization (WHO)",
+              "summary": "Highlights the link between reduced private vehicle emissions, cleaner city air, and lower lung and heart disease rates.",
+              "link": "https://www.who.int/health-topics/air-pollution"
+            },
+            {
+              "title": "Public Transport Equity and Rural Connectivity Challenges",
+              "source": "International Transport Forum (ITF – OECD)",
+              "summary": "Examines service gaps in rural and suburban areas, fixed-schedule limits, and accessibility barriers for elderly riders.",
+              "link": "https://www.itf-oecd.org/"
+            },
+            {
+              "title": "Economic Benefits of Public Transportation Investment",
+              "source": "American Public Transportation Association (APTA)",
+              "summary": "Shows how public transit saves household fuel and maintenance budgets while supporting more efficient urban economies.",
+              "link": "https://www.apta.com/research-technical-resources/public-transportation-benefits/"
+            }
+          ]
         },
-        "context_vi": "Giao thông vận tải đóng một vai trò quan trọng trong sự phát triển của xã hội hiện đại. Mặc dù nhiều người thích sử dụng phương tiện cá nhân vì sự tiện lợi và linh hoạt của chúng, các hệ thống giao thông công cộng như xe buýt, tàu hỏa và tàu điện ngầm đang ngày càng trở nên quan trọng ở các khu vực đô thị. Một số người tin rằng việc lựa chọn phương tiện giao thông công cộng thay vì phương tiện cá nhân có thể mang lại những lợi ích đáng kể không chỉ cho các cá nhân mà còn cho toàn xã hội.",
-        "prompt_vi": "Quan điểm của bạn là gì về ý kiến cho rằng việc sử dụng phương tiện giao thông công cộng thay vì xe cá nhân góp phần thúc đẩy sự phát triển xã hội? Hãy đưa ra lý do và các ví dụ phù hợp để củng cố cho câu trả lời của bạn. Viết bài luận ít nhất 250 từ."
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "stance": "agree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO NGƯỜI DÂN (SAVING TRAVEL EXPENSES)",
+                    "point_en": "Using public transport helps people save travel expenses and improve their personal financial situation.",
+                    "point_vi": "Sử dụng phương tiện giao thông công cộng giúp người dân tiết kiệm chi phí đi lại và cải thiện tình hình tài chính cá nhân.",
+                    "point_collocations": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí đi lại"
+                      }
+                    ],
+                    "evidence_en": "People can save money on fuel because they do not need to use their own cars or motorbikes for daily journeys.\nThey also do not have to pay regularly for maintaining and repairing private vehicles.\nThis extra money can be spent on other important needs, such as food, education, and healthcare.",
+                    "evidence_vi": "Người dân có thể tiết kiệm tiền xăng dầu vì không cần dùng ô tô hoặc xe máy riêng cho những chuyến đi hằng ngày.\nHọ cũng không phải thường xuyên chi trả cho việc bảo dưỡng và sửa chữa phương tiện cá nhân.\nKhoản tiền tiết kiệm này có thể được dùng cho những nhu cầu quan trọng khác như thực phẩm, giáo dục và chăm sóc sức khỏe.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "travel expenses",
+                          "vi": "chi phí đi lại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "parking fees",
+                          "vi": "phí đỗ xe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "monthly budget",
+                          "vi": "ngân sách hằng tháng"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: GIẢM ÙN TẮC GIAO THÔNG (REDUCING TRAFFIC CONGESTION)",
+                    "point_en": "Using public transport helps reduce the number of private vehicles on the roads and limit traffic congestion.",
+                    "point_vi": "Sử dụng phương tiện giao thông công cộng giúp giảm số lượng phương tiện cá nhân trên đường và hạn chế ùn tắc giao thông.",
+                    "point_collocations": [
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông"
+                      }
+                    ],
+                    "evidence_en": "Buses and trains can carry many passengers at the same time and replace a large number of private cars and motorbikes.\nWhen there are fewer private vehicles, streets become less crowded, especially during rush hours.\nAs a result, people can travel more easily, save time, and feel less stressed when going to work or school.",
+                    "evidence_vi": "Xe buýt và tàu điện có thể chở nhiều hành khách cùng một lúc và thay thế cho một lượng lớn ô tô, xe máy cá nhân.\nKhi có ít phương tiện cá nhân hơn, đường phố sẽ bớt đông đúc, đặc biệt là vào giờ cao điểm.\nNhờ đó, người dân có thể di chuyển thuận lợi hơn, tiết kiệm thời gian và giảm căng thẳng khi đi làm hoặc đi học.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "traffic congestion",
+                          "vi": "ùn tắc giao thông"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rush hours",
+                          "vi": "giờ cao điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "commuting time",
+                          "vi": "thời gian đi lại hằng ngày"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: BẢO VỆ MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG (PROTECTING THE ENVIRONMENT AND PUBLIC HEALTH)",
+                    "point_en": "Using public transport helps reduce air pollution and protect people's health.",
+                    "point_vi": "Sử dụng phương tiện giao thông công cộng góp phần giảm ô nhiễm không khí và bảo vệ sức khỏe người dân.",
+                    "point_collocations": [
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải phương tiện"
+                      }
+                    ],
+                    "evidence_en": "When more people use buses and trains, the number of private cars and motorbikes on the roads will decrease.\nThis helps reduce emissions from vehicles and improve air quality.\nCleaner air helps people lower the risk of lung and breathing problems and enjoy a healthier living environment.",
+                    "evidence_vi": "Khi nhiều người dùng xe buýt và tàu điện, số lượng ô tô và xe máy cá nhân trên đường sẽ giảm.\nĐiều này giúp giảm lượng khí thải từ phương tiện giao thông và cải thiện chất lượng không khí.\nKhông khí sạch hơn giúp người dân giảm nguy cơ mắc các vấn đề về phổi, hô hấp và có môi trường sống lành mạnh hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fuel consumption",
+                          "vi": "mức tiêu thụ nhiên liệu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vehicle emissions",
+                          "vi": "khí thải phương tiện"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "green spaces",
+                          "vi": "không gian xanh"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: TẠO CƠ HỘI ĐI LẠI BÌNH ĐẲNG CHO NHIỀU NHÓM NGƯỜI (CREATING EQUAL TRAVEL OPPORTUNITIES)",
+                    "point_en": "Public transport helps people without private vehicles access education, employment, and essential services.",
+                    "point_vi": "Giao thông công cộng giúp những người không có phương tiện cá nhân tiếp cận giáo dục, việc làm và các dịch vụ thiết yếu.",
+                    "point_collocations": [
+                      {
+                        "en": "essential services",
+                        "vi": "dịch vụ thiết yếu"
+                      }
+                    ],
+                    "evidence_en": "People with low incomes can still use buses to go to work or other necessary places.\nSchool and university students can go to school without needing their parents to drive them.\nOlder people and citizens without a driving licence also have a safe option for going to hospitals or shops.",
+                    "evidence_vi": "Người có thu nhập thấp vẫn có thể đi xe buýt đến nơi làm việc hoặc những địa điểm cần thiết.\nHọc sinh và sinh viên có thể tự đến trường mà không cần cha mẹ đưa đón bằng xe cá nhân.\nNgười cao tuổi và người không có bằng lái cũng có thêm lựa chọn an toàn để đi khám bệnh hoặc mua sắm.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "essential services",
+                          "vi": "dịch vụ thiết yếu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "commuting time",
+                          "vi": "thời gian đi lại hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fairer society",
+                          "vi": "một xã hội công bằng hơn"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN ĐÔ THỊ BỀN VỮNG (PROMOTING SUSTAINABLE URBAN DEVELOPMENT)",
+                    "point_en": "Public transport helps create more modern, convenient, and liveable cities.",
+                    "point_vi": "Giao thông công cộng góp phần xây dựng những thành phố hiện đại, thuận tiện và đáng sống hơn.",
+                    "point_collocations": [
+                      {
+                        "en": "green spaces",
+                        "vi": "không gian xanh"
+                      }
+                    ],
+                    "evidence_en": "When fewer people use private cars, cities will need less space for parking areas.\nLocal authorities can use that land to build parks, schools, and public facilities.\nPeople will have more green spaces and public places for relaxation, exercise, and social activities.",
+                    "evidence_vi": "Khi ít người sử dụng ô tô cá nhân hơn, thành phố sẽ cần ít diện tích cho bãi đỗ xe hơn.\nChính quyền địa phương có thể dùng phần đất đó để xây công viên, trường học và công trình công cộng.\nNgười dân sẽ có thêm không gian xanh và địa điểm công cộng để thư giãn, tập thể dục và sinh hoạt.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "parking fees",
+                          "vi": "phí đỗ xe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sustainable urban planning",
+                          "vi": "quy hoạch đô thị bền vững"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "green spaces",
+                          "vi": "không gian xanh"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: TIẾT KIỆM CHI PHÍ ĐI LẠI CHO NGƯỜI DÂN (SAVING TRAVEL EXPENSES)",
+                    "point_en": "Using public transport helps people reduce daily travel expenses and improve their financial stability.",
+                    "point_vi": "Sử dụng phương tiện công cộng giúp người dân giảm chi phí đi lại hằng ngày và cải thiện sự ổn định tài chính.",
+                    "point_collocations": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí đi lại"
+                      },
+                      {
+                        "en": "monthly budget",
+                        "vi": "ngân sách hằng tháng"
+                      }
+                    ],
+                    "evidence_en": "Bus and train passengers do not have to spend much money on fuel, especially when they travel long distances every day.\nThey can reduce vehicle-related expenses such as parking fees, insurance, and regular maintenance costs.\nThis is particularly beneficial for students and low-income workers because transportation costs often account for a considerable part of their monthly budgets.\nWith less financial pressure, people can spend more money on education, healthcare, and other activities for a better quality of life.",
+                    "evidence_vi": "Hành khách đi xe buýt hoặc tàu điện không cần chi quá nhiều tiền cho nhiên liệu, nhất là khi di chuyển quãng đường dài mỗi ngày.\nHọ có thể giảm các khoản chi liên quan đến xe cá nhân như phí đỗ xe, bảo hiểm và chi phí bảo dưỡng định kỳ.\nĐiều này đặc biệt có lợi cho sinh viên và người lao động thu nhập thấp vì chi phí đi lại thường chiếm phần đáng kể trong ngân sách hằng tháng.\nKhi giảm áp lực tài chính, người dân có thể chi nhiều hơn cho giáo dục, y tế và các hoạt động nâng cao chất lượng sống.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fuel consumption",
+                          "vi": "mức tiêu thụ nhiên liệu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "parking fees",
+                          "vi": "phí đỗ xe"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "monthly budget",
+                          "vi": "ngân sách hằng tháng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "travel expenses",
+                          "vi": "chi phí đi lại"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: GIẢM ÙN TẮC GIAO THÔNG (REDUCING TRAFFIC CONGESTION)",
+                    "point_en": "Widespread use of public transport helps cut down the number of private vehicles and ease traffic congestion.",
+                    "point_vi": "Sử dụng rộng rãi phương tiện công cộng giúp giảm lượng xe cá nhân và giảm nhẹ ùn tắc giao thông.",
+                    "point_collocations": [
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông"
+                      },
+                      {
+                        "en": "road networks",
+                        "vi": "mạng lưới đường sá"
+                      }
+                    ],
+                    "evidence_en": "A single bus can carry dozens of passengers, while the same number of people may need many private cars or motorbikes.\nReducing the number of private vehicles helps ease pressure on road networks, especially in densely populated cities.\nReduced traffic congestion can help workers and students save commuting time every day.\nEconomic activities can also become more efficient because workers and delivery vehicles face fewer traffic jams.",
+                    "evidence_vi": "Một chiếc xe buýt có thể chở hàng chục hành khách, trong khi cùng số người đó có thể cần rất nhiều ô tô hoặc xe máy riêng.\nGiảm lượng phương tiện cá nhân giúp giảm áp lực lên mạng lưới đường sá, nhất là ở các thành phố đông dân.\nTình trạng ùn tắc giảm giúp người lao động và học sinh, sinh viên tiết kiệm thời gian đi lại mỗi ngày.\nHoạt động kinh tế cũng hiệu quả hơn vì người lao động và xe giao hàng ít gặp tắc đường hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "traffic congestion",
+                          "vi": "ùn tắc giao thông"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "road networks",
+                          "vi": "mạng lưới đường sá"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "commuting time",
+                          "vi": "thời gian đi lại hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rush hours",
+                          "vi": "giờ cao điểm"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: BẢO VỆ MÔI TRƯỜNG VÀ SỨC KHỎE CỘNG ĐỒNG (PROTECTING THE ENVIRONMENT AND PUBLIC HEALTH)",
+                    "point_en": "Choosing public transport helps reduce air pollution and protect public health.",
+                    "point_vi": "Lựa chọn phương tiện công cộng góp phần giảm ô nhiễm không khí và bảo vệ sức khỏe cộng đồng.",
+                    "point_collocations": [
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải phương tiện"
+                      },
+                      {
+                        "en": "fuel consumption",
+                        "vi": "mức tiêu thụ nhiên liệu"
+                      }
+                    ],
+                    "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per person can be reduced.\nThis helps limit air pollutants, especially in areas with heavy traffic.\nPeople have less exposure to dust and harmful substances, so their risk of lung and heart diseases decreases.\nIn the long term, a cleaner environment can reduce pressure on the healthcare system and improve the community's quality of life.",
+                    "evidence_vi": "Khi nhiều hành khách dùng chung một phương tiện, mức tiêu thụ nhiên liệu và khí thải tính trên mỗi người sẽ giảm.\nĐiều này giúp hạn chế chất gây ô nhiễm không khí, đặc biệt tại khu vực giao thông đông đúc.\nNgười dân ít tiếp xúc với khói bụi và chất độc hại hơn, nhờ đó giảm nguy cơ bệnh phổi và tim mạch.\nVề lâu dài, môi trường trong lành hơn giúp giảm áp lực lên hệ thống y tế và nâng cao chất lượng sống của cộng đồng.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fuel consumption",
+                          "vi": "mức tiêu thụ nhiên liệu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vehicle emissions",
+                          "vi": "khí thải phương tiện"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "green spaces",
+                          "vi": "không gian xanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential services",
+                          "vi": "dịch vụ thiết yếu"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: TẠO CƠ HỘI ĐI LẠI BÌNH ĐẲNG CHO NHIỀU NHÓM NGƯỜI (CREATING EQUAL TRAVEL OPPORTUNITIES)",
+                    "point_en": "Public transport provides equal mobility for people without private vehicles to access education, work, and essential services.",
+                    "point_vi": "Giao thông công cộng tạo điều kiện đi lại bình đẳng cho người không có xe riêng tiếp cận giáo dục, việc làm và dịch vụ thiết yếu.",
+                    "point_collocations": [
+                      {
+                        "en": "essential services",
+                        "vi": "dịch vụ thiết yếu"
+                      },
+                      {
+                        "en": "fairer society",
+                        "vi": "một xã hội công bằng hơn"
+                      }
+                    ],
+                    "evidence_en": "Public transportation allows people to travel without owning their own cars or motorbikes.\nLow-income workers can travel to areas with more employment opportunities without spending too much money on private vehicles.\nStudents and older people can access schools, hospitals, and essential services at reasonable costs.\nThis helps reduce differences in travel opportunities among people from different economic backgrounds and contributes to a fairer society.",
+                    "evidence_vi": "Hệ thống giao thông công cộng cho phép người dân di chuyển mà không cần sở hữu ô tô hay xe máy riêng.\nNgười lao động thu nhập thấp có thể đến khu vực có nhiều cơ hội việc làm hơn mà không tốn quá nhiều tiền mua xe.\nHọc sinh, sinh viên và người cao tuổi có thể tiếp cận trường học, bệnh viện và dịch vụ thiết yếu với chi phí hợp lý.\nĐiều này giúp thu hẹp chênh lệch cơ hội đi lại giữa các nhóm thu nhập và góp phần xây dựng một xã hội công bằng hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "travel expenses",
+                          "vi": "chi phí đi lại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "monthly budget",
+                          "vi": "ngân sách hằng tháng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential services",
+                          "vi": "dịch vụ thiết yếu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fairer society",
+                          "vi": "một xã hội công bằng hơn"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: THÚC ĐẨY PHÁT TRIỂN ĐÔ THỊ BỀN VỮNG (PROMOTING SUSTAINABLE URBAN DEVELOPMENT)",
+                    "point_en": "Public transport supports sustainable urban planning and helps build modern, liveable cities.",
+                    "point_vi": "Giao thông công cộng hỗ trợ quy hoạch đô thị bền vững và góp phần xây dựng các thành phố hiện đại, đáng sống.",
+                    "point_collocations": [
+                      {
+                        "en": "sustainable urban planning",
+                        "vi": "quy hoạch đô thị bền vững"
+                      },
+                      {
+                        "en": "green spaces",
+                        "vi": "không gian xanh"
+                      }
+                    ],
+                    "evidence_en": "The widespread use of public transport reduces the need to build large parking areas and expand roads for private vehicles.\nLocal authorities can allocate more space for parks, playgrounds, and public facilities.\nAn effective public transportation system also connects residential areas with schools, hospitals, and shopping centres.\nAs a result, people can access essential services more easily, while cities can develop through better and more sustainable planning.",
+                    "evidence_vi": "Sử dụng phương tiện công cộng rộng rãi giúp giảm nhu cầu xây bãi đỗ xe lớn và mở rộng đường sá cho xe cá nhân.\nChính quyền có thể phân bổ nhiều không gian hơn cho công viên, sân chơi và công trình công cộng.\nHệ thống giao thông công cộng hiệu quả còn kết nối khu dân cư với trường học, bệnh viện và trung tâm thương mại.\nNhờ đó, người dân tiếp cận dịch vụ thiết yếu thuận tiện hơn và thành phố phát triển theo hướng quy hoạch bền vững hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "road networks",
+                          "vi": "mạng lưới đường sá"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "green spaces",
+                          "vi": "không gian xanh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential services",
+                          "vi": "dịch vụ thiết yếu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sustainable urban planning",
+                          "vi": "quy hoạch đô thị bền vững"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "travel expenses",
+                  "vi": "chi phí đi lại",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "parking fees",
+                  "vi": "phí đỗ xe",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "monthly budget",
+                  "vi": "ngân sách hằng tháng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "traffic congestion",
+                  "vi": "ùn tắc giao thông",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "rush hours",
+                  "vi": "giờ cao điểm",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "road networks",
+                  "vi": "mạng lưới đường sá",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "commuting time",
+                  "vi": "thời gian đi lại hằng ngày",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "vehicle emissions",
+                  "vi": "khí thải phương tiện",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "fuel consumption",
+                  "vi": "mức tiêu thụ nhiên liệu",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "essential services",
+                  "vi": "dịch vụ thiết yếu",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "rural areas",
+                  "vi": "vùng nông thôn",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "city centres",
+                  "vi": "trung tâm thành phố",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "transportation infrastructure",
+                  "vi": "cơ sở hạ tầng giao thông",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "direct connections",
+                  "vi": "kết nối trực tiếp",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "fixed schedules",
+                  "vi": "lịch trình cố định",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "change routes",
+                  "vi": "chuyển tuyến",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "arrive on time",
+                  "vi": "đến đúng giờ",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "personal space",
+                  "vi": "không gian cá nhân",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "infectious diseases",
+                  "vi": "bệnh truyền nhiễm",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "special travel needs",
+                  "vi": "nhu cầu đi lại đặc biệt",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Giao thông công cộng & Phát triển xã hội (Public Transport and Social Development)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn lập luận thuyết phục cho cả hai hướng Đồng ý (5 lý do) và Không đồng ý (5 lý do) về vai trò của giao thông công cộng.",
+                "single_words": [
+                  {
+                    "word": "fuel",
+                    "pos": "n",
+                    "ipa": "/fjuːəl/",
+                    "level": "B1, B2",
+                    "vi": "nhiên liệu, xăng dầu",
+                    "word_family": "fuel consumption (n)",
+                    "example_en": "Taking the bus to work helps commuters spend much less money on fuel.",
+                    "example_vi": "Đi xe buýt đến chỗ làm giúp người đi làm tiết kiệm đáng kể tiền xăng dầu."
+                  },
+                  {
+                    "word": "maintenance",
+                    "pos": "n",
+                    "ipa": "/ˈmeɪn.tən.əns/",
+                    "level": "B1, B2",
+                    "vi": "việc bảo dưỡng",
+                    "word_family": "maintain (v)",
+                    "example_en": "Car owners have to pay for regular maintenance and sudden repair bills.",
+                    "example_vi": "Chủ xe ô tô phải trả tiền bảo dưỡng định kỳ và các hóa đơn sửa chữa đột xuất."
+                  },
+                  {
+                    "word": "budget",
+                    "pos": "n",
+                    "ipa": "/ˈbʌdʒ.ɪt/",
+                    "level": "B1, B2",
+                    "vi": "ngân sách",
+                    "word_family": "budget (v)",
+                    "example_en": "Affordable bus tickets help students manage their monthly budget more easily.",
+                    "example_vi": "Vé xe buýt giá phải chăng giúp sinh viên quản lý ngân sách hằng tháng dễ dàng hơn."
+                  },
+                  {
+                    "word": "congestion",
+                    "pos": "n",
+                    "ipa": "/kənˈdʒes.tʃən/",
+                    "level": "B1, B2",
+                    "vi": "sự ùn tắc",
+                    "word_family": "congested (adj)",
+                    "example_en": "More metro lines can greatly reduce severe traffic congestion in capital cities.",
+                    "example_vi": "Thêm nhiều tuyến tàu điện ngầm có thể giảm đáng kể tình trạng ùn tắc giao thông nghiêm trọng ở các thủ đô."
+                  },
+                  {
+                    "word": "commute",
+                    "pos": "v",
+                    "ipa": "/kəˈmjuːt/",
+                    "level": "B1, B2",
+                    "vi": "đi lại hằng ngày giữa nhà và nơi làm việc",
+                    "word_family": "commuter (n), commuting (n)",
+                    "example_en": "Thousands of office workers commute by train every morning to avoid traffic jams.",
+                    "example_vi": "Hàng nghìn nhân viên văn phòng đi làm hằng ngày bằng tàu điện để tránh tắc đường."
+                  },
+                  {
+                    "word": "emissions",
+                    "pos": "n",
+                    "ipa": "/ɪˈmɪʃ.ənz/",
+                    "level": "B1, B2",
+                    "vi": "khí thải",
+                    "word_family": "emit (v)",
+                    "example_en": "Electric buses produce far fewer harmful emissions than hundreds of private cars.",
+                    "example_vi": "Xe buýt điện tạo ra ít khí thải độc hại hơn rất nhiều so với hàng trăm ô tô cá nhân."
+                  },
+                  {
+                    "word": "pollutant",
+                    "pos": "n",
+                    "ipa": "/pəˈluː.tənt/",
+                    "level": "B1, B2",
+                    "vi": "chất gây ô nhiễm",
+                    "word_family": "pollute (v), pollution (n)",
+                    "example_en": "Heavy city traffic releases dangerous air pollutants onto crowded main streets.",
+                    "example_vi": "Giao thông đông đúc ở thành phố thải ra các chất gây ô nhiễm không khí nguy hiểm trên đường phố chính."
+                  },
+                  {
+                    "word": "liveable",
+                    "pos": "adj",
+                    "ipa": "/ˈlɪv.ə.bəl/",
+                    "level": "B1, B2",
+                    "vi": "đáng sống",
+                    "word_family": "live (v), living (n)",
+                    "example_en": "Green parks and clean trains make big urban areas much more liveable.",
+                    "example_vi": "Công viên xanh và tàu điện sạch sẽ khiến các khu đô thị lớn trở nên đáng sống hơn nhiều."
+                  },
+                  {
+                    "word": "suburban",
+                    "pos": "adj",
+                    "ipa": "/səˈbɜː.bən/",
+                    "level": "B1, B2",
+                    "vi": "thuộc ngoại ô",
+                    "word_family": "suburb (n)",
+                    "example_en": "Many suburban neighbourhoods still lack fast bus routes into the city centre.",
+                    "example_vi": "Nhiều khu vực ngoại ô vẫn thiếu các tuyến xe buýt nhanh vào trung tâm thành phố."
+                  },
+                  {
+                    "word": "infrastructure",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                    "level": "B1, B2",
+                    "vi": "cơ sở hạ tầng",
+                    "word_family": "urban infrastructure (n)",
+                    "example_en": "Governments must invest in modern transport infrastructure before limiting private cars.",
+                    "example_vi": "Chính phủ cần đầu tư vào hạ tầng giao thông hiện đại trước khi hạn chế ô tô cá nhân."
+                  },
+                  {
+                    "word": "overcrowding",
+                    "pos": "n",
+                    "ipa": "/ˌəʊ.vəˈkraʊ.dɪŋ/",
+                    "level": "B1, B2",
+                    "vi": "tình trạng quá đông đúc",
+                    "word_family": "overcrowded (adj), crowd (n)",
+                    "example_en": "Morning overcrowding on subway trains makes many passengers feel exhausted.",
+                    "example_vi": "Tình trạng quá đông đúc trên tàu điện ngầm buổi sáng khiến nhiều hành khách kiệt sức."
+                  },
+                  {
+                    "word": "capacity",
+                    "pos": "n",
+                    "ipa": "/kəˈpæs.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "sức chứa",
+                    "word_family": "capable (adj)",
+                    "example_en": "During peak hours, passenger numbers often exceed the normal capacity of local buses.",
+                    "example_vi": "Vào giờ cao điểm, lượng hành khách thường vượt quá sức chứa bình thường của xe buýt địa phương."
+                  },
+                  {
+                    "word": "flexibility",
+                    "pos": "n",
+                    "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "sự linh hoạt",
+                    "word_family": "flexible (adj)",
+                    "example_en": "Many families choose private cars for the flexibility to travel at any hour.",
+                    "example_vi": "Nhiều gia đình chọn ô tô cá nhân vì sự linh hoạt có thể đi lại vào bất kỳ giờ nào."
+                  },
+                  {
+                    "word": "unreliable",
+                    "pos": "adj",
+                    "ipa": "/ˌʌn.rɪˈlaɪ.ə.bəl/",
+                    "level": "B1, B2",
+                    "vi": "không đáng tin cậy, thất thường",
+                    "word_family": "rely (v), reliable (adj)",
+                    "example_en": "Late arrivals and sudden cancellations make some bus routes seem unreliable.",
+                    "example_vi": "Việc đến muộn và hủy chuyến đột ngột khiến một số tuyến xe buýt có vẻ không đáng tin cậy."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Lợi ích đối với xã hội (Agree)",
+                    "icon": "🚆",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí đi lại",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Using monthly subway passes helps workers cut down their daily travel expenses.",
+                        "example_vi": "Sử dụng vé tháng tàu điện ngầm giúp người lao động cắt giảm chi phí đi lại hằng ngày."
+                      },
+                      {
+                        "en": "parking fees",
+                        "vi": "phí đỗ xe",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "City drivers often spend a large amount of money on downtown parking fees.",
+                        "example_vi": "Tài xế trong thành phố thường tốn một khoản lớn cho phí đỗ xe khu trung tâm."
+                      },
+                      {
+                        "en": "monthly budget",
+                        "vi": "ngân sách hằng tháng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Lower transport costs leave extra money in a family's monthly budget for education.",
+                        "example_vi": "Chi phí đi lại thấp hơn giúp ngân sách hằng tháng của gia đình dư ra cho giáo dục."
+                      },
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Replacing private cars with modern trains helps cities solve serious traffic congestion.",
+                        "example_vi": "Thay thế ô tô cá nhân bằng tàu điện hiện đại giúp thành phố giải quyết ùn tắc giao thông nghiêm trọng."
+                      },
+                      {
+                        "en": "rush hours",
+                        "vi": "giờ cao điểm",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Main roads become far less crowded during rush hours when more citizens take buses.",
+                        "example_vi": "Các tuyến đường chính bớt đông đúc hơn nhiều vào giờ cao điểm khi nhiều người đi xe buýt."
+                      },
+                      {
+                        "en": "road networks",
+                        "vi": "mạng lưới đường sá",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fewer private vehicles ease heavy pressure on crowded urban road networks.",
+                        "example_vi": "Ít phương tiện cá nhân hơn giúp giảm áp lực nặng nề lên mạng lưới đường sá đô thị đông đúc."
+                      },
+                      {
+                        "en": "commuting time",
+                        "vi": "thời gian đi lại hằng ngày",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fast metro lines allow employees to cut their daily commuting time in half.",
+                        "example_vi": "Các tuyến tàu điện nhanh cho phép nhân viên rút ngắn một nửa thời gian đi lại hằng ngày."
+                      },
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải phương tiện",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Encouraging public transport plays a major role in lowering harmful vehicle emissions.",
+                        "example_vi": "Khuyến khích giao thông công cộng đóng vai trò lớn trong việc giảm khí thải độc hại từ xe cộ."
+                      },
+                      {
+                        "en": "fuel consumption",
+                        "vi": "mức tiêu thụ nhiên liệu",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Sharing one bus reduces overall fuel consumption compared to driving dozens of cars.",
+                        "example_vi": "Đi chung một chiếc xe buýt giúp giảm tổng mức tiêu thụ nhiên liệu so với lái hàng chục ô tô."
+                      },
+                      {
+                        "en": "essential services",
+                        "vi": "dịch vụ thiết yếu",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Public buses help elderly citizens reach hospitals, markets, and other essential services.",
+                        "example_vi": "Xe buýt công cộng giúp người cao tuổi tiếp cận bệnh viện, chợ và các dịch vụ thiết yếu khác."
+                      },
+                      {
+                        "en": "fairer society",
+                        "vi": "một xã hội công bằng hơn",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Affordable transport gives everyone equal mobility and helps build a fairer society.",
+                        "example_vi": "Giao thông giá phải chăng mang lại cơ hội đi lại bình đẳng và giúp xây dựng xã hội công bằng hơn."
+                      },
+                      {
+                        "en": "green spaces",
+                        "vi": "không gian xanh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "When cities need fewer car parks, councils can create more parks and green spaces.",
+                        "example_vi": "Khi thành phố cần ít bãi đỗ xe hơn, chính quyền có thể tạo thêm công viên và không gian xanh."
+                      },
+                      {
+                        "en": "sustainable urban planning",
+                        "vi": "quy hoạch đô thị bền vững",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Reliable train networks form the backbone of modern sustainable urban planning.",
+                        "example_vi": "Mạng lưới tàu điện đáng tin cậy tạo nên nền tảng của quy hoạch đô thị bền vững hiện đại."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Hạn chế thực tế (Disagree)",
+                    "icon": "🚗",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "rural areas",
+                        "vi": "vùng nông thôn",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Residents in remote rural areas rarely have frequent buses near their homes.",
+                        "example_vi": "Cư dân ở các vùng nông thôn xa xôi hiếm khi có xe buýt thường xuyên gần nhà."
+                      },
+                      {
+                        "en": "city centres",
+                        "vi": "trung tâm thành phố",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Most subway stations sit inside busy city centres rather than outer districts.",
+                        "example_vi": "Phần lớn ga tàu điện ngầm nằm trong trung tâm thành phố sầm uất thay vì vùng ngoại vi."
+                      },
+                      {
+                        "en": "transportation infrastructure",
+                        "vi": "cơ sở hạ tầng giao thông",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many developing towns still suffer from weak and outdated transportation infrastructure.",
+                        "example_vi": "Nhiều thị trấn đang phát triển vẫn đối mặt với cơ sở hạ tầng giao thông yếu và lạc hậu."
+                      },
+                      {
+                        "en": "direct connections",
+                        "vi": "kết nối trực tiếp",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Suburban workers often complain about the lack of direct connections to industrial zones.",
+                        "example_vi": "Người lao động ngoại ô thường phàn nàn về việc thiếu kết nối trực tiếp đến các khu công nghiệp."
+                      },
+                      {
+                        "en": "fixed schedules",
+                        "vi": "lịch trình cố định",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Because trains run on fixed schedules, passengers cannot depart at any minute they like.",
+                        "example_vi": "Vì tàu chạy theo lịch trình cố định, hành khách không thể khởi hành vào bất cứ phút nào họ muốn."
+                      },
+                      {
+                        "en": "change routes",
+                        "vi": "chuyển tuyến",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Having to change routes twice adds thirty minutes to a worker's morning trip.",
+                        "example_vi": "Phải chuyển tuyến hai lần làm tăng thêm ba mươi phút cho chuyến đi làm buổi sáng."
+                      },
+                      {
+                        "en": "arrive on time",
+                        "vi": "đến đúng giờ",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Slow buses and long waits make it hard for office staff to arrive on time.",
+                        "example_vi": "Xe buýt chậm và thời gian chờ lâu khiến nhân viên văn phòng khó đến đúng giờ."
+                      },
+                      {
+                        "en": "personal space",
+                        "vi": "không gian cá nhân",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Packed commuter trains leave passengers with almost no personal space during peak hours.",
+                        "example_vi": "Những chuyến tàu đi làm chật cứng khiến hành khách hầu như không có không gian cá nhân vào giờ cao điểm."
+                      },
+                      {
+                        "en": "infectious diseases",
+                        "vi": "bệnh truyền nhiễm",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Standing tightly together in closed carriages can spread flu and other infectious diseases.",
+                        "example_vi": "Đứng chen chúc trong toa xe kín có thể làm lây lan cúm và các bệnh truyền nhiễm khác."
+                      },
+                      {
+                        "en": "special travel needs",
+                        "vi": "nhu cầu đi lại đặc biệt",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Private vehicles serve young families and patients with special travel needs much better.",
+                        "example_vi": "Phương tiện cá nhân phục vụ các gia đình có con nhỏ và bệnh nhân có nhu cầu đi lại đặc biệt tốt hơn nhiều."
+                      },
+                      {
+                        "en": "people with disabilities",
+                        "vi": "người khuyết tật",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Old buses with high steps create real barriers for elderly riders and people with disabilities.",
+                        "example_vi": "Xe buýt cũ có bậc bước cao tạo ra rào cản thực sự cho người cao tuổi và người khuyết tật."
+                      },
+                      {
+                        "en": "technical problems",
+                        "vi": "vấn đề kỹ thuật",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Sudden technical problems on train tracks can delay thousands of commuters at once.",
+                        "example_vi": "Các vấn đề kỹ thuật đột xuất trên đường ray có thể làm trễ hàng nghìn người đi làm cùng lúc."
+                      },
+                      {
+                        "en": "lose confidence in",
+                        "vi": "mất niềm tin vào",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Frequent delays cause everyday passengers to lose confidence in local bus services.",
+                        "example_vi": "Tình trạng trễ chuyến thường xuyên khiến hành khách mất niềm tin vào dịch vụ xe buýt địa phương."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>using public transport helps people save travel expenses and improve their personal financial situation</em></strong>. People can save money on fuel because they do not need to use their own cars or motorbikes for daily journeys. They also do not have to pay regularly for maintaining and repairing private vehicles. This extra money can be spent on other important needs, such as food, education, and healthcare.\n\n<strong>Another important reason is that</strong> <strong><em>using public transport helps reduce the number of private vehicles on the roads and limit traffic congestion</em></strong>. Buses and trains can carry many passengers at the same time and replace a large number of private cars and motorbikes. When there are fewer private vehicles, streets become less crowded, especially during rush hours. As a result, people can travel more easily, save time, and feel less stressed when going to work or school.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>using public transport helps reduce air pollution and protect people's health</em></strong>. When more people use buses and trains, the number of private cars and motorbikes on the roads will decrease. This helps reduce emissions from vehicles and improve air quality. Cleaner air helps people lower the risk of lung and breathing problems and enjoy a healthier living environment.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that <strong>governments and citizens</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>sử dụng phương tiện giao thông công cộng giúp người dân tiết kiệm chi phí đi lại và cải thiện tình hình tài chính cá nhân</em></strong>. Người dân có thể tiết kiệm tiền xăng dầu vì họ không cần dùng ô tô hay xe máy riêng cho những chuyến đi hằng ngày. Họ cũng không phải thường xuyên trả tiền bảo dưỡng và sửa chữa phương tiện cá nhân. Khoản tiền tiết kiệm này có thể được chi cho những nhu cầu quan trọng khác như thực phẩm, giáo dục và chăm sóc sức khỏe.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>sử dụng phương tiện công cộng giúp giảm số lượng phương tiện cá nhân trên đường và hạn chế ùn tắc giao thông</em></strong>. Xe buýt và tàu điện có thể chở nhiều hành khách cùng lúc và thay thế cho một lượng lớn ô tô, xe máy cá nhân. Khi có ít xe cá nhân hơn, đường phố trở nên bớt đông đúc, đặc biệt vào giờ cao điểm. Nhờ đó, người dân có thể di chuyển dễ dàng hơn, tiết kiệm thời gian và bớt căng thẳng khi đi làm hoặc đi học.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>sử dụng phương tiện công cộng giúp giảm ô nhiễm không khí và bảo vệ sức khỏe người dân</em></strong>. Khi nhiều người đi xe buýt và tàu điện hơn, số lượng ô tô và xe máy cá nhân trên đường sẽ giảm. Điều này giúp giảm khí thải từ phương tiện và cải thiện chất lượng không khí. Không khí sạch hơn giúp người dân giảm nguy cơ các vấn đề về phổi, hô hấp và tận hưởng môi trường sống lành mạnh hơn.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là <strong>chính phủ và người dân</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>using public transport helps people reduce daily travel expenses and improve their financial stability</em></strong>. Bus and train passengers spend much less on fuel, parking fees, insurance, and regular vehicle maintenance. This is particularly beneficial for students and low-income workers because transport often takes up a large part of their monthly budgets. With less financial pressure, families can invest more in education, healthcare, and a better quality of life.\n\n<strong>Another important reason is that</strong> <strong><em>widespread use of public transport helps cut down the number of private vehicles and ease traffic congestion</em></strong>. A single bus can carry dozens of passengers and replace many private cars and motorbikes on crowded road networks. Reduced congestion helps workers and students save commuting time every day. Economic activities also run more smoothly because employees and delivery vehicles face fewer traffic jams.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>choosing public transport helps reduce air pollution and protect public health</em></strong>. When many passengers share one vehicle, fuel consumption and air pollutants per person drop significantly in areas with heavy traffic. Residents have less exposure to dust and harmful substances, so their risk of lung and heart diseases decreases. In the long term, cleaner air reduces pressure on the healthcare system and improves urban living standards.\n\nIn conclusion, I strongly agree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>sử dụng phương tiện công cộng giúp người dân giảm chi phí đi lại hằng ngày và cải thiện sự ổn định tài chính</em></strong>. Hành khách đi xe buýt và tàu điện chi ít hơn rất nhiều cho nhiên liệu, phí đỗ xe, bảo hiểm và bảo dưỡng xe định kỳ. Điều này đặc biệt có lợi cho sinh viên và người lao động thu nhập thấp vì đi lại thường chiếm phần lớn ngân sách hằng tháng. Khi giảm áp lực tài chính, các gia đình có thể đầu tư nhiều hơn vào giáo dục, y tế và chất lượng sống tốt hơn.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>việc sử dụng rộng rãi phương tiện công cộng giúp giảm lượng xe cá nhân và giảm nhẹ ùn tắc giao thông</em></strong>. Một chiếc xe buýt có thể chở hàng chục hành khách và thay thế nhiều ô tô, xe máy cá nhân trên mạng lưới đường sá đông đúc. Giảm ùn tắc giúp người lao động và học sinh, sinh viên tiết kiệm thời gian đi lại mỗi ngày. Các hoạt động kinh tế cũng diễn ra suôn sẻ hơn vì nhân viên và xe giao hàng ít gặp tắc đường hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>lựa chọn phương tiện công cộng giúp giảm ô nhiễm không khí và bảo vệ sức khỏe cộng đồng</em></strong>. Khi nhiều hành khách dùng chung một phương tiện, mức tiêu thụ nhiên liệu và chất ô nhiễm không khí trên mỗi người giảm đáng kể ở khu vực giao thông đông đúc. Người dân ít tiếp xúc với khói bụi và chất độc hại hơn, nên nguy cơ bệnh phổi và tim mạch giảm xuống. Về lâu dài, không khí trong lành hơn giảm áp lực lên hệ thống y tế và nâng cao chất lượng sống đô thị.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Public Transport and Sustainable Urban Development",
+                  "source": "UN-Habitat",
+                  "summary": "Explains how accessible bus and rail networks cut urban emissions, reduce congestion, and connect low-income groups to jobs.",
+                  "link": "https://unhabitat.org/topic/mobility"
+                },
+                {
+                  "title": "Transport, Air Pollution, and Public Health",
+                  "source": "World Health Organization (WHO)",
+                  "summary": "Highlights the link between reduced private vehicle emissions, cleaner city air, and lower lung and heart disease rates.",
+                  "link": "https://www.who.int/health-topics/air-pollution"
+                },
+                {
+                  "title": "Public Transport Equity and Rural Connectivity Challenges",
+                  "source": "International Transport Forum (ITF – OECD)",
+                  "summary": "Examines service gaps in rural and suburban areas, fixed-schedule limits, and accessibility barriers for elderly riders.",
+                  "link": "https://www.itf-oecd.org/"
+                },
+                {
+                  "title": "Economic Benefits of Public Transportation Investment",
+                  "source": "American Public Transportation Association (APTA)",
+                  "summary": "Shows how public transit saves household fuel and maintenance budgets while supporting more efficient urban economies.",
+                  "link": "https://www.apta.com/research-technical-resources/public-transportation-benefits/"
+                }
+              ]
+            }
+          },
+          {
+            "name": "HƯỚNG 02: KHÔNG ĐỒNG Ý (DISAGREE)",
+            "stance": "disagree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: GIAO THÔNG CÔNG CỘNG CHƯA ĐÁP ỨNG NHU CẦU Ở MỌI KHU VỰC (LIMITED COVERAGE ACROSS AREAS)",
+                    "point_en": "Public transportation systems do not cover all areas, so people still have to depend on private vehicles.",
+                    "point_vi": "Hệ thống giao thông công cộng chưa phủ sóng đầy đủ ở mọi khu vực, nên người dân vẫn phải phụ thuộc vào phương tiện cá nhân.",
+                    "point_collocations": [
+                      {
+                        "en": "rural areas",
+                        "vi": "vùng nông thôn"
+                      }
+                    ],
+                    "evidence_en": "Many rural and suburban areas do not have many bus or train routes.\nPeople may have to walk a long distance to reach the nearest bus stop.\nTherefore, motorbikes and private cars are still more convenient options for local residents in these areas.",
+                    "evidence_vi": "Nhiều vùng nông thôn và khu vực ngoại ô không có nhiều tuyến xe buýt hoặc tàu điện.\nNgười dân có thể phải đi bộ một quãng đường dài mới đến được trạm xe gần nhất.\nVì vậy, xe máy và ô tô cá nhân vẫn là lựa chọn thuận tiện hơn đối với cư dân tại các khu vực này.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "rural areas",
+                          "vi": "vùng nông thôn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "direct connections",
+                          "vi": "kết nối trực tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "transportation infrastructure",
+                          "vi": "cơ sở hạ tầng giao thông"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: SỬ DỤNG PHƯƠNG TIỆN CÔNG CỘNG CÓ THỂ MẤT NHIỀU THỜI GIAN (LONGER TRAVEL TIME)",
+                    "point_en": "Using public transport can increase travel time because passengers have to wait and change routes.",
+                    "point_vi": "Sử dụng phương tiện công cộng có thể kéo dài thời gian di chuyển vì hành khách phải chờ đợi và chuyển tuyến.",
+                    "point_collocations": [
+                      {
+                        "en": "change routes",
+                        "vi": "chuyển tuyến"
+                      }
+                    ],
+                    "evidence_en": "Passengers have to wait for buses or trains to arrive according to their schedules.\nIf they want to reach a place without a direct route, they may have to change several vehicles.\nThis may make them spend more time travelling and have difficulty arriving on time.",
+                    "evidence_vi": "Hành khách phải chờ xe buýt hoặc tàu điện đến trạm theo lịch trình.\nNếu muốn đến nơi không có tuyến đi thẳng, họ có thể phải đổi nhiều phương tiện khác nhau.\nĐiều này khiến họ mất nhiều thời gian di chuyển hơn và gặp khó khăn khi cần đến nơi đúng giờ.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fixed schedules",
+                          "vi": "lịch trình cố định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "change routes",
+                          "vi": "chuyển tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "arrive on time",
+                          "vi": "đến đúng giờ"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: PHƯƠNG TIỆN CÔNG CỘNG THƯỜNG ĐÔNG ĐÚC VÀ THIẾU THOẢI MÁI (OVERCROWDING AND DISCOMFORT)",
+                    "point_en": "Overcrowding on public transport can make passengers feel tired and uncomfortable.",
+                    "point_vi": "Tình trạng đông đúc trên phương tiện công cộng có thể khiến hành khách cảm thấy mệt mỏi và không thoải mái.",
+                    "point_collocations": [
+                      {
+                        "en": "personal space",
+                        "vi": "không gian cá nhân"
+                      }
+                    ],
+                    "evidence_en": "Buses and trains often carry many passengers in the morning and afternoon.\nSome people have to stand throughout their journeys because there are no seats available.\nThis can make them feel tired, especially when they have to travel for a long time.",
+                    "evidence_vi": "Xe buýt và tàu điện thường chở rất đông hành khách vào buổi sáng và buổi chiều.\nMột số người phải đứng suốt chuyến đi vì không còn chỗ ngồi.\nĐiều này có thể khiến họ mệt mỏi, nhất là khi phải di chuyển trong thời gian dài.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "rush hours",
+                          "vi": "giờ cao điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal space",
+                          "vi": "không gian cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "infectious diseases",
+                          "vi": "bệnh truyền nhiễm"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHƯƠNG TIỆN CÁ NHÂN ĐÁP ỨNG TỐT HƠN NHU CẦU ĐI LẠI ĐẶC BIỆT (BETTER FLEXIBILITY FOR SPECIAL TRAVEL NEEDS)",
+                    "point_en": "Private vehicles offer greater flexibility and are more suitable for people with special travel needs.",
+                    "point_vi": "Phương tiện cá nhân mang lại sự linh hoạt cao hơn và phù hợp hơn với những người có nhu cầu đi lại đặc biệt.",
+                    "point_collocations": [
+                      {
+                        "en": "special travel needs",
+                        "vi": "nhu cầu đi lại đặc biệt"
+                      }
+                    ],
+                    "evidence_en": "Parents can take their children to school without depending on bus schedules.\nOlder people and people with disabilities may find it difficult to get on and off crowded public transport.\nWhen people need to visit several places in one day, they can save time by using private vehicles.",
+                    "evidence_vi": "Cha mẹ có thể chủ động đưa đón con đến trường mà không phụ thuộc vào lịch trình xe buýt.\nNgười cao tuổi và người khuyết tật có thể gặp khó khăn khi lên xuống phương tiện công cộng đông đúc.\nKhi cần đến nhiều địa điểm trong một ngày, mọi người có thể tiết kiệm thời gian bằng cách dùng phương tiện cá nhân.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fixed schedules",
+                          "vi": "lịch trình cố định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "people with disabilities",
+                          "vi": "người khuyết tật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "special travel needs",
+                          "vi": "nhu cầu đi lại đặc biệt"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CHẤT LƯỢNG DỊCH VỤ GIAO THÔNG CÔNG CỘNG CHƯA ỔN ĐỊNH (UNRELIABLE SERVICE QUALITY)",
+                    "point_en": "Unreliable public transport services can make travelling difficult and affect people's work.",
+                    "point_vi": "Chất lượng dịch vụ giao thông công cộng không ổn định có thể gây khó khăn cho việc đi lại và ảnh hưởng đến công việc.",
+                    "point_collocations": [
+                      {
+                        "en": "technical problems",
+                        "vi": "vấn đề kỹ thuật"
+                      }
+                    ],
+                    "evidence_en": "Buses may arrive late or fail to follow their announced schedules.\nSome vehicles may be old and not maintained regularly.\nThis makes it difficult for passengers to manage their time and may cause them to arrive late for work or school.",
+                    "evidence_vi": "Xe buýt có thể đến muộn hoặc không chạy đúng lịch trình đã thông báo.\nMột số phương tiện có thể đã cũ và không được bảo dưỡng thường xuyên.\nĐiều này khiến hành khách khó sắp xếp thời gian và có thể đến nơi làm việc hoặc trường học muộn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fixed schedules",
+                          "vi": "lịch trình cố định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "technical problems",
+                          "vi": "vấn đề kỹ thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "arrive on time",
+                          "vi": "đến đúng giờ"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: GIAO THÔNG CÔNG CỘNG CHƯA ĐÁP ỨNG NHU CẦU Ở MỌI KHU VỰC (LIMITED COVERAGE ACROSS AREAS)",
+                    "point_en": "Public transportation networks remain limited in many regions, so residents still depend heavily on private vehicles.",
+                    "point_vi": "Mạng lưới giao thông công cộng vẫn còn hạn chế ở nhiều khu vực nên người dân vẫn phụ thuộc nhiều vào xe cá nhân.",
+                    "point_collocations": [
+                      {
+                        "en": "transportation infrastructure",
+                        "vi": "cơ sở hạ tầng giao thông"
+                      },
+                      {
+                        "en": "rural areas",
+                        "vi": "vùng nông thôn"
+                      }
+                    ],
+                    "evidence_en": "Public transportation systems are often concentrated in city centres, while areas far from the centre have fewer services.\nSome routes do not provide direct connections to residential areas, schools, or workplaces.\nPassengers may have to walk long distances or use other vehicles to complete their journeys.\nThis makes it difficult for public transport to become the main choice for residents in areas with limited transportation infrastructure.",
+                    "evidence_vi": "Các hệ thống giao thông công cộng thường tập trung nhiều ở trung tâm thành phố, trong khi vùng xa trung tâm có ít tuyến phục vụ.\nMột số tuyến không kết nối trực tiếp với khu dân cư, trường học hoặc nơi làm việc.\nHành khách có thể phải đi bộ xa hoặc dùng thêm phương tiện khác để hoàn thành hành trình.\nĐiều này khiến giao thông công cộng khó trở thành lựa chọn chính tại những khu vực có hạ tầng giao thông hạn chế.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "city centres",
+                          "vi": "trung tâm thành phố"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "direct connections",
+                          "vi": "kết nối trực tiếp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "rural areas",
+                          "vi": "vùng nông thôn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "transportation infrastructure",
+                          "vi": "cơ sở hạ tầng giao thông"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: SỬ DỤNG PHƯƠNG TIỆN CÔNG CỘNG CÓ THỂ MẤT NHIỀU THỜI GIAN (LONGER TRAVEL TIME)",
+                    "point_en": "Relying on public transport can lengthen daily journeys due to waiting times and route transfers.",
+                    "point_vi": "Phụ thuộc vào giao thông công cộng có thể kéo dài hành trình hằng ngày do thời gian chờ đợi và chuyển tuyến.",
+                    "point_collocations": [
+                      {
+                        "en": "fixed schedules",
+                        "vi": "lịch trình cố định"
+                      },
+                      {
+                        "en": "change routes",
+                        "vi": "chuyển tuyến"
+                      }
+                    ],
+                    "evidence_en": "Public transport usually operates according to fixed schedules, so passengers cannot leave whenever they want.\nIf buses arrive late or run infrequently, passengers may have to wait for a long time.\nChanging routes and walking between stops can significantly increase the total travel time.\nThis creates inconvenience for workers with busy schedules and travellers with urgent trips.",
+                    "evidence_vi": "Phương tiện công cộng thường hoạt động theo lịch trình cố định nên hành khách không thể khởi hành tùy lúc.\nNếu xe buýt đến muộn hoặc tần suất hoạt động thấp, hành khách có thể phải chờ rất lâu.\nViệc chuyển tuyến và đi bộ giữa các trạm có thể làm tăng đáng kể tổng thời gian di chuyển.\nĐiều này gây bất tiện cho người lao động bận rộn và những người cần di chuyển gấp.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "fixed schedules",
+                          "vi": "lịch trình cố định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "arrive on time",
+                          "vi": "đến đúng giờ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "change routes",
+                          "vi": "chuyển tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "commuting time",
+                          "vi": "thời gian đi lại hằng ngày"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: PHƯƠNG TIỆN CÔNG CỘNG THƯỜNG ĐÔNG ĐÚC VÀ THIẾU THOẢI MÁI (OVERCROWDING AND DISCOMFORT)",
+                    "point_en": "Overcrowded public vehicles can cause physical discomfort and discourage daily use.",
+                    "point_vi": "Phương tiện công cộng quá đông đúc có thể gây khó chịu về thể chất và khiến người dân ngại sử dụng hằng ngày.",
+                    "point_collocations": [
+                      {
+                        "en": "personal space",
+                        "vi": "không gian cá nhân"
+                      },
+                      {
+                        "en": "infectious diseases",
+                        "vi": "bệnh truyền nhiễm"
+                      }
+                    ],
+                    "evidence_en": "During rush hours, the number of passengers may exceed the capacity of buses and trains.\nPassengers often have to stand close to one another and do not have enough personal space to feel comfortable.\nCrowded environments may also increase the risk of theft or exposure to infectious diseases.\nThese uncomfortable experiences may encourage many people to continue using private vehicles despite their higher costs.",
+                    "evidence_vi": "Vào giờ cao điểm, lượng hành khách có thể vượt quá sức chứa của xe buýt và tàu điện.\nHành khách thường phải đứng sát nhau và không có đủ không gian cá nhân để thấy thoải mái.\nMôi trường đông đúc cũng có thể làm tăng nguy cơ mất cắp hoặc tiếp xúc với bệnh truyền nhiễm.\nNhững trải nghiệm không thoải mái này khiến nhiều người tiếp tục chọn xe cá nhân dù chi phí cao hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "rush hours",
+                          "vi": "giờ cao điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal space",
+                          "vi": "không gian cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "infectious diseases",
+                          "vi": "bệnh truyền nhiễm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "travel expenses",
+                          "vi": "chi phí đi lại"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: PHƯƠNG TIỆN CÁ NHÂN ĐÁP ỨNG TỐT HƠN NHU CẦU ĐI LẠI ĐẶC BIỆT (BETTER FLEXIBILITY FOR SPECIAL TRAVEL NEEDS)",
+                    "point_en": "Private vehicles provide greater flexibility for groups with demanding or special travel needs.",
+                    "point_vi": "Phương tiện cá nhân mang lại sự linh hoạt cao hơn cho những nhóm có nhu cầu đi lại đặc biệt hoặc lịch trình phức tạp.",
+                    "point_collocations": [
+                      {
+                        "en": "special travel needs",
+                        "vi": "nhu cầu đi lại đặc biệt"
+                      },
+                      {
+                        "en": "people with disabilities",
+                        "vi": "người khuyết tật"
+                      }
+                    ],
+                    "evidence_en": "Families with young children often need private vehicles to take their children to school and carry necessary items.\nOlder people or people with disabilities often need suitable transportation for their mobility and health conditions.\nShift workers with changing schedules often find it difficult to depend on bus and train timetables.\nPrivate vehicles allow them to choose suitable travel times, routes, and destinations for their daily needs.",
+                    "evidence_vi": "Gia đình có trẻ nhỏ thường cần xe riêng để đưa đón con đi học và mang theo đồ dùng cần thiết.\nNgười cao tuổi hoặc người khuyết tật thường cần phương tiện phù hợp với khả năng di chuyển và tình trạng sức khỏe.\nNgười làm việc theo ca với lịch trình thay đổi thường khó phụ thuộc vào giờ chạy của xe buýt và tàu điện.\nPhương tiện cá nhân cho phép họ chủ động chọn thời gian, lộ trình và điểm đến phù hợp với nhu cầu hằng ngày.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "special travel needs",
+                          "vi": "nhu cầu đi lại đặc biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "people with disabilities",
+                          "vi": "người khuyết tật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fixed schedules",
+                          "vi": "lịch trình cố định"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "direct connections",
+                          "vi": "kết nối trực tiếp"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CHẤT LƯỢNG DỊCH VỤ GIAO THÔNG CÔNG CỘNG CHƯA ỔN ĐỊNH (UNRELIABLE SERVICE QUALITY)",
+                    "point_en": "Unreliable public transport services can disrupt daily routines and reduce public trust.",
+                    "point_vi": "Dịch vụ giao thông công cộng thiếu ổn định có thể làm gián đoạn lịch sinh hoạt hằng ngày và làm giảm niềm tin của người dân.",
+                    "point_collocations": [
+                      {
+                        "en": "technical problems",
+                        "vi": "vấn đề kỹ thuật"
+                      },
+                      {
+                        "en": "lose confidence in",
+                        "vi": "mất niềm tin vào"
+                      }
+                    ],
+                    "evidence_en": "Some public transportation systems do not have enough vehicles to serve large numbers of passengers.\nBuses may be delayed or cancelled because of technical problems, weather conditions, or operational difficulties.\nUnreliable services can affect passengers' work schedules, study plans, and important appointments.\nIf these problems are not addressed, people may lose confidence in public transportation and continue using private vehicles.",
+                    "evidence_vi": "Một số hệ thống giao thông công cộng chưa có đủ phương tiện để phục vụ lượng hành khách lớn.\nXe buýt có thể bị trễ hoặc hủy chuyến do sự cố kỹ thuật, thời tiết hoặc khó khăn vận hành.\nDịch vụ thiếu ổn định có thể ảnh hưởng đến lịch làm việc, kế hoạch học tập và các cuộc hẹn quan trọng.\nNếu những vấn đề này không được giải quyết, người dân có thể mất niềm tin vào giao thông công cộng và tiếp tục dùng xe cá nhân.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "transportation infrastructure",
+                          "vi": "cơ sở hạ tầng giao thông"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "technical problems",
+                          "vi": "vấn đề kỹ thuật"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "arrive on time",
+                          "vi": "đến đúng giờ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lose confidence in",
+                          "vi": "mất niềm tin vào"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "travel expenses",
+                  "vi": "chi phí đi lại",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "parking fees",
+                  "vi": "phí đỗ xe",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "monthly budget",
+                  "vi": "ngân sách hằng tháng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "traffic congestion",
+                  "vi": "ùn tắc giao thông",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "rush hours",
+                  "vi": "giờ cao điểm",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "road networks",
+                  "vi": "mạng lưới đường sá",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "commuting time",
+                  "vi": "thời gian đi lại hằng ngày",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "vehicle emissions",
+                  "vi": "khí thải phương tiện",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "fuel consumption",
+                  "vi": "mức tiêu thụ nhiên liệu",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "essential services",
+                  "vi": "dịch vụ thiết yếu",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "rural areas",
+                  "vi": "vùng nông thôn",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "city centres",
+                  "vi": "trung tâm thành phố",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "transportation infrastructure",
+                  "vi": "cơ sở hạ tầng giao thông",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "direct connections",
+                  "vi": "kết nối trực tiếp",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "fixed schedules",
+                  "vi": "lịch trình cố định",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "change routes",
+                  "vi": "chuyển tuyến",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "arrive on time",
+                  "vi": "đến đúng giờ",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "personal space",
+                  "vi": "không gian cá nhân",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "infectious diseases",
+                  "vi": "bệnh truyền nhiễm",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "special travel needs",
+                  "vi": "nhu cầu đi lại đặc biệt",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Giao thông công cộng & Phát triển xã hội (Public Transport and Social Development)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn lập luận thuyết phục cho cả hai hướng Đồng ý (5 lý do) và Không đồng ý (5 lý do) về vai trò của giao thông công cộng.",
+                "single_words": [
+                  {
+                    "word": "fuel",
+                    "pos": "n",
+                    "ipa": "/fjuːəl/",
+                    "level": "B1, B2",
+                    "vi": "nhiên liệu, xăng dầu",
+                    "word_family": "fuel consumption (n)",
+                    "example_en": "Taking the bus to work helps commuters spend much less money on fuel.",
+                    "example_vi": "Đi xe buýt đến chỗ làm giúp người đi làm tiết kiệm đáng kể tiền xăng dầu."
+                  },
+                  {
+                    "word": "maintenance",
+                    "pos": "n",
+                    "ipa": "/ˈmeɪn.tən.əns/",
+                    "level": "B1, B2",
+                    "vi": "việc bảo dưỡng",
+                    "word_family": "maintain (v)",
+                    "example_en": "Car owners have to pay for regular maintenance and sudden repair bills.",
+                    "example_vi": "Chủ xe ô tô phải trả tiền bảo dưỡng định kỳ và các hóa đơn sửa chữa đột xuất."
+                  },
+                  {
+                    "word": "budget",
+                    "pos": "n",
+                    "ipa": "/ˈbʌdʒ.ɪt/",
+                    "level": "B1, B2",
+                    "vi": "ngân sách",
+                    "word_family": "budget (v)",
+                    "example_en": "Affordable bus tickets help students manage their monthly budget more easily.",
+                    "example_vi": "Vé xe buýt giá phải chăng giúp sinh viên quản lý ngân sách hằng tháng dễ dàng hơn."
+                  },
+                  {
+                    "word": "congestion",
+                    "pos": "n",
+                    "ipa": "/kənˈdʒes.tʃən/",
+                    "level": "B1, B2",
+                    "vi": "sự ùn tắc",
+                    "word_family": "congested (adj)",
+                    "example_en": "More metro lines can greatly reduce severe traffic congestion in capital cities.",
+                    "example_vi": "Thêm nhiều tuyến tàu điện ngầm có thể giảm đáng kể tình trạng ùn tắc giao thông nghiêm trọng ở các thủ đô."
+                  },
+                  {
+                    "word": "commute",
+                    "pos": "v",
+                    "ipa": "/kəˈmjuːt/",
+                    "level": "B1, B2",
+                    "vi": "đi lại hằng ngày giữa nhà và nơi làm việc",
+                    "word_family": "commuter (n), commuting (n)",
+                    "example_en": "Thousands of office workers commute by train every morning to avoid traffic jams.",
+                    "example_vi": "Hàng nghìn nhân viên văn phòng đi làm hằng ngày bằng tàu điện để tránh tắc đường."
+                  },
+                  {
+                    "word": "emissions",
+                    "pos": "n",
+                    "ipa": "/ɪˈmɪʃ.ənz/",
+                    "level": "B1, B2",
+                    "vi": "khí thải",
+                    "word_family": "emit (v)",
+                    "example_en": "Electric buses produce far fewer harmful emissions than hundreds of private cars.",
+                    "example_vi": "Xe buýt điện tạo ra ít khí thải độc hại hơn rất nhiều so với hàng trăm ô tô cá nhân."
+                  },
+                  {
+                    "word": "pollutant",
+                    "pos": "n",
+                    "ipa": "/pəˈluː.tənt/",
+                    "level": "B1, B2",
+                    "vi": "chất gây ô nhiễm",
+                    "word_family": "pollute (v), pollution (n)",
+                    "example_en": "Heavy city traffic releases dangerous air pollutants onto crowded main streets.",
+                    "example_vi": "Giao thông đông đúc ở thành phố thải ra các chất gây ô nhiễm không khí nguy hiểm trên đường phố chính."
+                  },
+                  {
+                    "word": "liveable",
+                    "pos": "adj",
+                    "ipa": "/ˈlɪv.ə.bəl/",
+                    "level": "B1, B2",
+                    "vi": "đáng sống",
+                    "word_family": "live (v), living (n)",
+                    "example_en": "Green parks and clean trains make big urban areas much more liveable.",
+                    "example_vi": "Công viên xanh và tàu điện sạch sẽ khiến các khu đô thị lớn trở nên đáng sống hơn nhiều."
+                  },
+                  {
+                    "word": "suburban",
+                    "pos": "adj",
+                    "ipa": "/səˈbɜː.bən/",
+                    "level": "B1, B2",
+                    "vi": "thuộc ngoại ô",
+                    "word_family": "suburb (n)",
+                    "example_en": "Many suburban neighbourhoods still lack fast bus routes into the city centre.",
+                    "example_vi": "Nhiều khu vực ngoại ô vẫn thiếu các tuyến xe buýt nhanh vào trung tâm thành phố."
+                  },
+                  {
+                    "word": "infrastructure",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                    "level": "B1, B2",
+                    "vi": "cơ sở hạ tầng",
+                    "word_family": "urban infrastructure (n)",
+                    "example_en": "Governments must invest in modern transport infrastructure before limiting private cars.",
+                    "example_vi": "Chính phủ cần đầu tư vào hạ tầng giao thông hiện đại trước khi hạn chế ô tô cá nhân."
+                  },
+                  {
+                    "word": "overcrowding",
+                    "pos": "n",
+                    "ipa": "/ˌəʊ.vəˈkraʊ.dɪŋ/",
+                    "level": "B1, B2",
+                    "vi": "tình trạng quá đông đúc",
+                    "word_family": "overcrowded (adj), crowd (n)",
+                    "example_en": "Morning overcrowding on subway trains makes many passengers feel exhausted.",
+                    "example_vi": "Tình trạng quá đông đúc trên tàu điện ngầm buổi sáng khiến nhiều hành khách kiệt sức."
+                  },
+                  {
+                    "word": "capacity",
+                    "pos": "n",
+                    "ipa": "/kəˈpæs.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "sức chứa",
+                    "word_family": "capable (adj)",
+                    "example_en": "During peak hours, passenger numbers often exceed the normal capacity of local buses.",
+                    "example_vi": "Vào giờ cao điểm, lượng hành khách thường vượt quá sức chứa bình thường của xe buýt địa phương."
+                  },
+                  {
+                    "word": "flexibility",
+                    "pos": "n",
+                    "ipa": "/ˌflek.səˈbɪl.ə.ti/",
+                    "level": "B1, B2",
+                    "vi": "sự linh hoạt",
+                    "word_family": "flexible (adj)",
+                    "example_en": "Many families choose private cars for the flexibility to travel at any hour.",
+                    "example_vi": "Nhiều gia đình chọn ô tô cá nhân vì sự linh hoạt có thể đi lại vào bất kỳ giờ nào."
+                  },
+                  {
+                    "word": "unreliable",
+                    "pos": "adj",
+                    "ipa": "/ˌʌn.rɪˈlaɪ.ə.bəl/",
+                    "level": "B1, B2",
+                    "vi": "không đáng tin cậy, thất thường",
+                    "word_family": "rely (v), reliable (adj)",
+                    "example_en": "Late arrivals and sudden cancellations make some bus routes seem unreliable.",
+                    "example_vi": "Việc đến muộn và hủy chuyến đột ngột khiến một số tuyến xe buýt có vẻ không đáng tin cậy."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Lợi ích đối với xã hội (Agree)",
+                    "icon": "🚆",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí đi lại",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Using monthly subway passes helps workers cut down their daily travel expenses.",
+                        "example_vi": "Sử dụng vé tháng tàu điện ngầm giúp người lao động cắt giảm chi phí đi lại hằng ngày."
+                      },
+                      {
+                        "en": "parking fees",
+                        "vi": "phí đỗ xe",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "City drivers often spend a large amount of money on downtown parking fees.",
+                        "example_vi": "Tài xế trong thành phố thường tốn một khoản lớn cho phí đỗ xe khu trung tâm."
+                      },
+                      {
+                        "en": "monthly budget",
+                        "vi": "ngân sách hằng tháng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Lower transport costs leave extra money in a family's monthly budget for education.",
+                        "example_vi": "Chi phí đi lại thấp hơn giúp ngân sách hằng tháng của gia đình dư ra cho giáo dục."
+                      },
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Replacing private cars with modern trains helps cities solve serious traffic congestion.",
+                        "example_vi": "Thay thế ô tô cá nhân bằng tàu điện hiện đại giúp thành phố giải quyết ùn tắc giao thông nghiêm trọng."
+                      },
+                      {
+                        "en": "rush hours",
+                        "vi": "giờ cao điểm",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Main roads become far less crowded during rush hours when more citizens take buses.",
+                        "example_vi": "Các tuyến đường chính bớt đông đúc hơn nhiều vào giờ cao điểm khi nhiều người đi xe buýt."
+                      },
+                      {
+                        "en": "road networks",
+                        "vi": "mạng lưới đường sá",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fewer private vehicles ease heavy pressure on crowded urban road networks.",
+                        "example_vi": "Ít phương tiện cá nhân hơn giúp giảm áp lực nặng nề lên mạng lưới đường sá đô thị đông đúc."
+                      },
+                      {
+                        "en": "commuting time",
+                        "vi": "thời gian đi lại hằng ngày",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fast metro lines allow employees to cut their daily commuting time in half.",
+                        "example_vi": "Các tuyến tàu điện nhanh cho phép nhân viên rút ngắn một nửa thời gian đi lại hằng ngày."
+                      },
+                      {
+                        "en": "vehicle emissions",
+                        "vi": "khí thải phương tiện",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Encouraging public transport plays a major role in lowering harmful vehicle emissions.",
+                        "example_vi": "Khuyến khích giao thông công cộng đóng vai trò lớn trong việc giảm khí thải độc hại từ xe cộ."
+                      },
+                      {
+                        "en": "fuel consumption",
+                        "vi": "mức tiêu thụ nhiên liệu",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Sharing one bus reduces overall fuel consumption compared to driving dozens of cars.",
+                        "example_vi": "Đi chung một chiếc xe buýt giúp giảm tổng mức tiêu thụ nhiên liệu so với lái hàng chục ô tô."
+                      },
+                      {
+                        "en": "essential services",
+                        "vi": "dịch vụ thiết yếu",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Public buses help elderly citizens reach hospitals, markets, and other essential services.",
+                        "example_vi": "Xe buýt công cộng giúp người cao tuổi tiếp cận bệnh viện, chợ và các dịch vụ thiết yếu khác."
+                      },
+                      {
+                        "en": "fairer society",
+                        "vi": "một xã hội công bằng hơn",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Affordable transport gives everyone equal mobility and helps build a fairer society.",
+                        "example_vi": "Giao thông giá phải chăng mang lại cơ hội đi lại bình đẳng và giúp xây dựng xã hội công bằng hơn."
+                      },
+                      {
+                        "en": "green spaces",
+                        "vi": "không gian xanh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "When cities need fewer car parks, councils can create more parks and green spaces.",
+                        "example_vi": "Khi thành phố cần ít bãi đỗ xe hơn, chính quyền có thể tạo thêm công viên và không gian xanh."
+                      },
+                      {
+                        "en": "sustainable urban planning",
+                        "vi": "quy hoạch đô thị bền vững",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Reliable train networks form the backbone of modern sustainable urban planning.",
+                        "example_vi": "Mạng lưới tàu điện đáng tin cậy tạo nên nền tảng của quy hoạch đô thị bền vững hiện đại."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Hạn chế thực tế (Disagree)",
+                    "icon": "🚗",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "rural areas",
+                        "vi": "vùng nông thôn",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Residents in remote rural areas rarely have frequent buses near their homes.",
+                        "example_vi": "Cư dân ở các vùng nông thôn xa xôi hiếm khi có xe buýt thường xuyên gần nhà."
+                      },
+                      {
+                        "en": "city centres",
+                        "vi": "trung tâm thành phố",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Most subway stations sit inside busy city centres rather than outer districts.",
+                        "example_vi": "Phần lớn ga tàu điện ngầm nằm trong trung tâm thành phố sầm uất thay vì vùng ngoại vi."
+                      },
+                      {
+                        "en": "transportation infrastructure",
+                        "vi": "cơ sở hạ tầng giao thông",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many developing towns still suffer from weak and outdated transportation infrastructure.",
+                        "example_vi": "Nhiều thị trấn đang phát triển vẫn đối mặt với cơ sở hạ tầng giao thông yếu và lạc hậu."
+                      },
+                      {
+                        "en": "direct connections",
+                        "vi": "kết nối trực tiếp",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Suburban workers often complain about the lack of direct connections to industrial zones.",
+                        "example_vi": "Người lao động ngoại ô thường phàn nàn về việc thiếu kết nối trực tiếp đến các khu công nghiệp."
+                      },
+                      {
+                        "en": "fixed schedules",
+                        "vi": "lịch trình cố định",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Because trains run on fixed schedules, passengers cannot depart at any minute they like.",
+                        "example_vi": "Vì tàu chạy theo lịch trình cố định, hành khách không thể khởi hành vào bất cứ phút nào họ muốn."
+                      },
+                      {
+                        "en": "change routes",
+                        "vi": "chuyển tuyến",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Having to change routes twice adds thirty minutes to a worker's morning trip.",
+                        "example_vi": "Phải chuyển tuyến hai lần làm tăng thêm ba mươi phút cho chuyến đi làm buổi sáng."
+                      },
+                      {
+                        "en": "arrive on time",
+                        "vi": "đến đúng giờ",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Slow buses and long waits make it hard for office staff to arrive on time.",
+                        "example_vi": "Xe buýt chậm và thời gian chờ lâu khiến nhân viên văn phòng khó đến đúng giờ."
+                      },
+                      {
+                        "en": "personal space",
+                        "vi": "không gian cá nhân",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Packed commuter trains leave passengers with almost no personal space during peak hours.",
+                        "example_vi": "Những chuyến tàu đi làm chật cứng khiến hành khách hầu như không có không gian cá nhân vào giờ cao điểm."
+                      },
+                      {
+                        "en": "infectious diseases",
+                        "vi": "bệnh truyền nhiễm",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Standing tightly together in closed carriages can spread flu and other infectious diseases.",
+                        "example_vi": "Đứng chen chúc trong toa xe kín có thể làm lây lan cúm và các bệnh truyền nhiễm khác."
+                      },
+                      {
+                        "en": "special travel needs",
+                        "vi": "nhu cầu đi lại đặc biệt",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Private vehicles serve young families and patients with special travel needs much better.",
+                        "example_vi": "Phương tiện cá nhân phục vụ các gia đình có con nhỏ và bệnh nhân có nhu cầu đi lại đặc biệt tốt hơn nhiều."
+                      },
+                      {
+                        "en": "people with disabilities",
+                        "vi": "người khuyết tật",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Old buses with high steps create real barriers for elderly riders and people with disabilities.",
+                        "example_vi": "Xe buýt cũ có bậc bước cao tạo ra rào cản thực sự cho người cao tuổi và người khuyết tật."
+                      },
+                      {
+                        "en": "technical problems",
+                        "vi": "vấn đề kỹ thuật",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Sudden technical problems on train tracks can delay thousands of commuters at once.",
+                        "example_vi": "Các vấn đề kỹ thuật đột xuất trên đường ray có thể làm trễ hàng nghìn người đi làm cùng lúc."
+                      },
+                      {
+                        "en": "lose confidence in",
+                        "vi": "mất niềm tin vào",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Frequent delays cause everyday passengers to lose confidence in local bus services.",
+                        "example_vi": "Tình trạng trễ chuyến thường xuyên khiến hành khách mất niềm tin vào dịch vụ xe buýt địa phương."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>public transportation systems do not cover all areas, so people still have to depend on private vehicles</em></strong>. Many rural and suburban areas do not have many bus or train routes. People may have to walk a long distance to reach the nearest bus stop. Therefore, motorbikes and private cars are still more convenient options for local residents in these areas.\n\n<strong>Another important reason is that</strong> <strong><em>using public transport can increase travel time because passengers have to wait and change routes</em></strong>. Passengers have to wait for buses or trains to arrive according to their schedules. If they want to reach a place without a direct route, they may have to change several vehicles. This may make them spend more time travelling and have difficulty arriving on time.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>private vehicles offer greater flexibility and are more suitable for people with special travel needs</em></strong>. Parents can take their children to school without depending on bus schedules. Older people and people with disabilities may find it difficult to get on and off crowded public transport. When people need to visit several places in one day, they can save time by using private vehicles.\n\nIn conclusion, I strongly disagree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that <strong>governments and citizens</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>hệ thống giao thông công cộng chưa phủ sóng mọi khu vực nên người dân vẫn phải phụ thuộc vào phương tiện cá nhân</em></strong>. Nhiều vùng nông thôn và khu vực ngoại ô không có nhiều tuyến xe buýt hoặc tàu điện. Người dân có thể phải đi bộ một quãng đường dài để đến trạm xe gần nhất. Vì vậy, xe máy và ô tô cá nhân vẫn là lựa chọn thuận tiện hơn cho cư dân tại những khu vực này.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>sử dụng phương tiện công cộng có thể làm tăng thời gian di chuyển vì hành khách phải chờ đợi và chuyển tuyến</em></strong>. Hành khách phải chờ xe buýt hoặc tàu điện đến theo lịch trình. Nếu muốn đến nơi không có tuyến đi thẳng, họ có thể phải đổi nhiều phương tiện. Điều này khiến họ mất nhiều thời gian đi lại hơn và khó đến đúng giờ.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>phương tiện cá nhân mang lại sự linh hoạt cao hơn và phù hợp hơn với những người có nhu cầu đi lại đặc biệt</em></strong>. Cha mẹ có thể đưa đón con đi học mà không phụ thuộc vào lịch trình xe buýt. Người cao tuổi và người khuyết tật có thể gặp khó khăn khi lên xuống phương tiện công cộng đông đúc. Khi cần đến nhiều địa điểm trong một ngày, mọi người có thể tiết kiệm thời gian nhờ sử dụng phương tiện cá nhân.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là <strong>chính phủ và người dân</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>using public transport instead of private vehicles contributes to social development</strong> has attracted considerable public attention and discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>public transportation networks remain limited in many regions, so residents still depend heavily on private vehicles</em></strong>. Public transport systems are often concentrated in city centres, while suburban and rural areas have far fewer services. Many routes lack direct connections to residential areas, schools, or workplaces. Consequently, passengers often have to walk long distances or combine several vehicles, so private transport stays far more practical.\n\n<strong>Another important reason is that</strong> <strong><em>relying on public transport can lengthen daily journeys due to waiting times and route transfers</em></strong>. Buses and trains operate on fixed schedules, so passengers cannot depart whenever they need to. When services arrive late or run infrequently, waiting and changing routes can add considerable time to a daily trip. This creates serious inconvenience for busy workers and travellers with urgent schedules.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>overcrowded and unreliable public services often discourage daily use and fail to meet special travel needs</em></strong>. During rush hours, passenger numbers frequently exceed vehicle capacity, so people have little personal space and face a higher risk of infectious diseases. Moreover, technical problems and unexpected delays can disrupt work schedules and important appointments. Families with young children, elderly residents, and people with disabilities therefore still rely on private vehicles for comfort and flexibility.\n\nIn conclusion, I strongly disagree with the idea that <strong>using public transport instead of private vehicles contributes to social development</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>mạng lưới giao thông công cộng vẫn còn hạn chế ở nhiều khu vực nên người dân vẫn phụ thuộc nhiều vào xe cá nhân</em></strong>. Hệ thống giao thông công cộng thường tập trung ở trung tâm thành phố, trong khi vùng ngoại ô và nông thôn có rất ít tuyến phục vụ. Nhiều tuyến thiếu kết nối trực tiếp đến khu dân cư, trường học hoặc nơi làm việc. Do đó, hành khách thường phải đi bộ xa hoặc kết hợp nhiều phương tiện, khiến xe cá nhân thực tế hơn nhiều.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>phụ thuộc vào giao thông công cộng có thể kéo dài hành trình hằng ngày do thời gian chờ đợi và chuyển tuyến</em></strong>. Xe buýt và tàu điện chạy theo lịch trình cố định nên hành khách không thể khởi hành bất cứ lúc nào cần. Khi chuyến xe đến muộn hoặc chạy thưa, việc chờ đợi và chuyển tuyến có thể kéo dài đáng kể thời gian đi lại. Điều này gây bất tiện nghiêm trọng cho người lao động bận rộn và những người có lịch trình gấp.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>dịch vụ công cộng quá đông đúc và thiếu ổn định thường khiến người dân ngại dùng và không đáp ứng được nhu cầu đi lại đặc biệt</em></strong>. Vào giờ cao điểm, lượng hành khách thường vượt sức chứa của phương tiện, khiến mọi người thiếu không gian cá nhân và tăng nguy cơ lây nhiễm bệnh. Hơn nữa, sự cố kỹ thuật và trễ chuyến bất ngờ có thể làm gián đoạn lịch làm việc và các cuộc hẹn quan trọng. Vì vậy, gia đình có trẻ nhỏ, người cao tuổi và người khuyết tật vẫn cần phương tiện cá nhân để có sự thoải mái và linh hoạt.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>sử dụng phương tiện giao thông công cộng thay cho phương tiện cá nhân góp phần vào sự phát triển xã hội</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Public Transport and Sustainable Urban Development",
+                  "source": "UN-Habitat",
+                  "summary": "Explains how accessible bus and rail networks cut urban emissions, reduce congestion, and connect low-income groups to jobs.",
+                  "link": "https://unhabitat.org/topic/mobility"
+                },
+                {
+                  "title": "Transport, Air Pollution, and Public Health",
+                  "source": "World Health Organization (WHO)",
+                  "summary": "Highlights the link between reduced private vehicle emissions, cleaner city air, and lower lung and heart disease rates.",
+                  "link": "https://www.who.int/health-topics/air-pollution"
+                },
+                {
+                  "title": "Public Transport Equity and Rural Connectivity Challenges",
+                  "source": "International Transport Forum (ITF – OECD)",
+                  "summary": "Examines service gaps in rural and suburban areas, fixed-schedule limits, and accessibility barriers for elderly riders.",
+                  "link": "https://www.itf-oecd.org/"
+                },
+                {
+                  "title": "Economic Benefits of Public Transportation Investment",
+                  "source": "American Public Transportation Association (APTA)",
+                  "summary": "Shows how public transit saves household fuel and maintenance budgets while supporting more efficient urban economies.",
+                  "link": "https://www.apta.com/research-technical-resources/public-transportation-benefits/"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "id": 26,
