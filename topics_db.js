@@ -231410,10 +231410,1073 @@ const ESSAY_DATA = [
         "id": 43,
         "title_en": "Children’s overuse of digital devices",
         "title_vi": "Trẻ em sử dụng quá nhiều thiết bị kỹ thuật số như điện thoại, máy tính bảng",
+        "has_full_details": true,
         "tags": "[Causes & Solutions]",
         "context": "The use of digital devices such as smartphones, tablets, computers, and gaming consoles has become increasingly common among children. While these technologies can support learning, communication, and entertainment, many children spend excessive amounts of time using digital devices every day. This trend has raised concerns among parents, educators, and health professionals because of its potential impact on children's development and well-being.",
-        "prompt": "Write an essay to an educated reader to discuss the causes of children’s overuse of digital devices and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "context_vi": "Việc sử dụng các thiết bị kỹ thuật số như điện thoại thông minh, máy tính bảng, máy tính và máy chơi game ngày càng trở nên phổ biến ở trẻ em. Mặc dù những công nghệ này có thể hỗ trợ học tập, giao tiếp và giải trí, nhiều trẻ em dành quá nhiều thời gian sử dụng thiết bị kỹ thuật số mỗi ngày. Xu hướng này đã làm dấy lên nhiều lo ngại trong phụ huynh, nhà giáo dục và các chuyên gia y tế vì tác động tiềm ẩn của nó đối với sự phát triển và sức khỏe tổng thể của trẻ.",
+        "prompt": "Write an essay to an educated reader to discuss the causes of children's overuse of digital devices and suggest possible solutions to this problem. Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
+        "prompt_vi": "Viết một bài luận gửi đến độc giả có học thức để thảo luận các nguyên nhân khiến trẻ em sử dụng quá mức các thiết bị kỹ thuật số và đề xuất những giải pháp khả thi cho vấn đề này. Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "excessive daily screen time among young children and teenagers",
+            "vi": "thời gian sử dụng màn hình hằng ngày quá mức ở trẻ nhỏ và thanh thiếu niên"
+          },
+          {
+            "en": "a lack of parental supervision and clear rules about device usage at home",
+            "vi": "việc thiếu sự giám sát của cha mẹ và các quy định rõ ràng về việc sử dụng thiết bị tại nhà"
+          },
+          {
+            "en": "the strong appeal of short videos, online games, and frequent app notifications",
+            "vi": "sức hấp dẫn mạnh mẽ của video ngắn, trò chơi trực tuyến và thông báo ứng dụng thường xuyên"
+          },
+          {
+            "en": "peer pressure and limited safe outdoor spaces for sports and play",
+            "vi": "áp lực bạn bè và sự hạn chế về không gian ngoài trời an toàn để chơi thể thao và vui chơi"
+          },
+          {
+            "en": "setting daily screen-time limits and device-free periods during meals and before bedtime",
+            "vi": "đặt ra giới hạn thời gian sử dụng màn hình hằng ngày và khoảng thời gian không dùng thiết bị trong bữa ăn cũng như trước giờ đi ngủ"
+          },
+          {
+            "en": "increasing parental involvement and providing digital literacy education at school",
+            "vi": "tăng cường sự tham gia của cha mẹ và cung cấp giáo dục kỹ năng số tại trường học"
+          },
+          {
+            "en": "using parental control tools, content filters, and promoting offline recreational activities",
+            "vi": "sử dụng công cụ kiểm soát của cha mẹ, bộ lọc nội dung và khuyến khích các hoạt động giải trí ngoài đời thực"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: THIẾU SỰ GIÁM SÁT CỦA CHA MẸ (LACK OF PARENTAL SUPERVISION)",
+                "point_en": "Children may overuse digital devices when their parents do not control their screen time.",
+                "point_vi": "Trẻ em có thể sử dụng thiết bị kỹ thuật số quá mức khi cha mẹ không kiểm soát thời gian sử dụng của con.",
+                "point_collocations": [
+                  {
+                    "en": "control screen time",
+                    "vi": "kiểm soát thời gian sử dụng màn hình"
+                  }
+                ],
+                "evidence_en": "Without clear limits, children may spend many hours every day watching videos, playing games, or using social media.",
+                "evidence_vi": "Khi không có giới hạn rõ ràng, trẻ có thể dành nhiều giờ mỗi ngày để xem video, chơi game hoặc sử dụng mạng xã hội.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set clear limits",
+                      "vi": "đặt ra giới hạn rõ ràng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: NỘI DUNG HẤP DẪN VÀ DỄ GÂY NGHIỆN (ATTRACTIVE AND ADDICTIVE CONTENT)",
+                "point_en": "Attractive entertainment content on digital devices can make children want to use them frequently.",
+                "point_vi": "Những nội dung giải trí hấp dẫn trên các thiết bị kỹ thuật số có thể khiến trẻ muốn sử dụng chúng thường xuyên.",
+                "point_collocations": [
+                  {
+                    "en": "digital entertainment platforms",
+                    "vi": "các nền tảng giải trí kỹ thuật số"
+                  }
+                ],
+                "evidence_en": "Video games and short videos often have colourful images, interesting sounds, and new content, so children want to keep watching or playing.",
+                "evidence_vi": "Các trò chơi điện tử và video ngắn thường có hình ảnh sinh động, âm thanh thú vị và nhiều nội dung mới nên trẻ muốn tiếp tục xem hoặc chơi.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "attract users' attention",
+                      "vi": "thu hút sự chú ý của người dùng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ÁP LỰC BẠN BÈ VÀ ẢNH HƯỞNG XÃ HỘI (PEER PRESSURE AND SOCIAL INFLUENCE)",
+                "point_en": "Peer influence can encourage children to spend more time using digital devices.",
+                "point_vi": "Ảnh hưởng từ bạn bè có thể khiến trẻ dành nhiều thời gian hơn cho các thiết bị kỹ thuật số.",
+                "point_collocations": [
+                  {
+                    "en": "peer pressure",
+                    "vi": "áp lực từ bạn bè"
+                  }
+                ],
+                "evidence_en": "Children may want to play popular games or join online groups so that they do not feel left out by their friends.",
+                "evidence_vi": "Trẻ có thể muốn chơi những trò chơi phổ biến hoặc tham gia các nhóm trực tuyến để không cảm thấy bị tách khỏi bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel left out",
+                      "vi": "cảm thấy bị bỏ rơi, đứng ngoài cuộc"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: CÁC HOẠT ĐỘNG NGOÀI TRỜI CÒN HẠN CHẾ (LIMITED OUTDOOR ACTIVITIES)",
+                "point_en": "A lack of outdoor activities can make children spend more time using digital devices.",
+                "point_vi": "Việc thiếu các hoạt động ngoài trời có thể khiến trẻ dành nhiều thời gian hơn cho thiết bị kỹ thuật số.",
+                "point_collocations": [
+                  {
+                    "en": "main source of entertainment",
+                    "vi": "nguồn giải trí chính"
+                  }
+                ],
+                "evidence_en": "When children do not have many opportunities to play sports or take part in outdoor activities, they may choose to watch videos or play games for entertainment.",
+                "evidence_vi": "Khi không có nhiều cơ hội chơi thể thao hoặc tham gia các hoạt động bên ngoài, trẻ có thể chọn xem video hoặc chơi game để giải trí.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "real-life entertainment options",
+                      "vi": "các lựa chọn giải trí ngoài đời thực"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỬ DỤNG THIẾT BỊ KỸ THUẬT SỐ ĐỂ HỌC TẬP (USING DIGITAL DEVICES FOR LEARNING)",
+                "point_en": "Using digital devices for learning can increase the total amount of time children spend in front of screens.",
+                "point_vi": "Việc sử dụng thiết bị kỹ thuật số cho mục đích học tập có thể làm tăng tổng thời gian trẻ tiếp xúc với màn hình.",
+                "point_collocations": [
+                  {
+                    "en": "growing dependence on technology",
+                    "vi": "sự phụ thuộc ngày càng tăng vào công nghệ"
+                  }
+                ],
+                "evidence_en": "Children may need to use computers or tablets to do homework, attend online classes, and search for learning materials.",
+                "evidence_vi": "Trẻ có thể phải sử dụng máy tính hoặc máy tính bảng để làm bài tập, tham gia lớp học trực tuyến và tìm kiếm tài liệu học tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "manage online time",
+                      "vi": "quản lý thời gian trực tuyến"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT RA GIỚI HẠN THỜI GIAN SỬ DỤNG MÀN HÌNH (SET CLEAR SCREEN-TIME LIMITS)",
+                "point_en": "Parents should set limits on their children's digital device usage.",
+                "point_vi": "Cha mẹ nên đặt ra giới hạn thời gian sử dụng thiết bị kỹ thuật số cho con.",
+                "point_collocations": [
+                  {
+                    "en": "daily screen-time limit",
+                    "vi": "giới hạn thời gian sử dụng màn hình hằng ngày"
+                  }
+                ],
+                "evidence_en": "They can set a daily screen-time limit so that children have enough time to study, rest, and take part in other activities.",
+                "evidence_vi": "Họ có thể quy định số giờ sử dụng thiết bị mỗi ngày để trẻ có đủ thời gian học tập, nghỉ ngơi và tham gia các hoạt động khác.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "establish clear rules",
+                      "vi": "thiết lập những quy định rõ ràng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG SỰ THAM GIA CỦA CHA MẸ (INCREASE PARENTAL INVOLVEMENT)",
+                "point_en": "Parents should spend more time with their children to reduce their dependence on digital devices.",
+                "point_vi": "Cha mẹ nên dành nhiều thời gian hơn cho con để giảm sự phụ thuộc của trẻ vào thiết bị kỹ thuật số.",
+                "point_collocations": [
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp"
+                  }
+                ],
+                "evidence_en": "They can talk, read books, or take part in family activities with their children instead of letting them use phones during their free time.",
+                "evidence_vi": "Họ có thể trò chuyện, đọc sách hoặc tham gia các hoạt động gia đình cùng con thay vì để trẻ sử dụng điện thoại trong thời gian rảnh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "set a good example",
+                      "vi": "làm gương tốt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: GIÁO DỤC KỸ NĂNG SỐ TẠI TRƯỜNG HỌC (PROVIDE DIGITAL LITERACY EDUCATION)",
+                "point_en": "Schools should teach students how to use digital devices responsibly.",
+                "point_vi": "Các trường học nên hướng dẫn học sinh cách sử dụng thiết bị kỹ thuật số một cách hợp lý.",
+                "point_collocations": [
+                  {
+                    "en": "use digital devices responsibly",
+                    "vi": "sử dụng thiết bị kỹ thuật số có trách nhiệm"
+                  }
+                ],
+                "evidence_en": "Teachers can explain the negative effects of spending too much time in front of screens and teach students how to manage their time online.",
+                "evidence_vi": "Giáo viên có thể giải thích những tác động tiêu cực của việc sử dụng màn hình quá lâu và hướng dẫn học sinh quản lý thời gian trực tuyến.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital literacy education",
+                      "vi": "giáo dục kỹ năng số"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: SỬ DỤNG CÁC CÔNG CỤ KIỂM SOÁT CỦA CHA MẸ (USE PARENTAL CONTROL TOOLS)",
+                "point_en": "Parents should use parental control tools to manage their children's use of digital devices.",
+                "point_vi": "Cha mẹ nên sử dụng các công cụ kiểm soát để quản lý việc sử dụng thiết bị kỹ thuật số của con.",
+                "point_collocations": [
+                  {
+                    "en": "parental control tools",
+                    "vi": "công cụ kiểm soát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "These tools can help parents limit app usage time and block unsuitable content for children.",
+                "evidence_vi": "Những công cụ này có thể giúp cha mẹ giới hạn thời gian sử dụng ứng dụng và chặn các nội dung không phù hợp với trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "block unsuitable content",
+                      "vi": "chặn nội dung không phù hợp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: KHUYẾN KHÍCH CÁC HOẠT ĐỘNG NGOÀI TRỜI (PROMOTE OUTDOOR AND OFFLINE ACTIVITIES)",
+                "point_en": "Parents and schools should encourage children to take part in more outdoor activities.",
+                "point_vi": "Cha mẹ và nhà trường nên khuyến khích trẻ tham gia nhiều hoạt động ngoài trời hơn.",
+                "point_collocations": [
+                  {
+                    "en": "real-life entertainment options",
+                    "vi": "các lựa chọn giải trí ngoài đời thực"
+                  }
+                ],
+                "evidence_en": "Children can play sports, ride bicycles, or take part in group games instead of spending all their free time on phones and computers.",
+                "evidence_vi": "Trẻ có thể chơi thể thao, đạp xe hoặc tham gia các trò chơi tập thể thay vì dành toàn bộ thời gian rảnh cho điện thoại và máy tính.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "device-free periods",
+                      "vi": "khoảng thời gian không sử dụng thiết bị"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "NGUYÊN NHÂN 01: THIẾU SỰ GIÁM SÁT CỦA CHA MẸ (LACK OF PARENTAL SUPERVISION)",
+                "point_en": "A lack of parental supervision can cause children to develop excessive screen-time habits.",
+                "point_vi": "Việc thiếu sự giám sát của cha mẹ có thể khiến trẻ hình thành thói quen sử dụng màn hình quá mức.",
+                "point_collocations": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ"
+                  },
+                  {
+                    "en": "excessive screen-time habits",
+                    "vi": "thói quen dùng màn hình quá mức"
+                  }
+                ],
+                "evidence_en": "When parents do not monitor device usage, children may spend many hours every day watching videos or playing games.\nWithout specific rules about screen time, children may find it difficult to control themselves and continue using devices even when it is time to study or go to bed.",
+                "evidence_vi": "Khi cha mẹ không theo dõi thời gian sử dụng thiết bị, trẻ có thể dành nhiều giờ mỗi ngày để xem video hoặc chơi game.\nNếu không có quy định cụ thể về thời gian sử dụng, trẻ có thể khó tự kiểm soát bản thân và tiếp tục sử dụng thiết bị ngay cả khi đã đến giờ học hoặc đi ngủ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "monitor device usage",
+                      "vi": "theo dõi việc sử dụng thiết bị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "establish clear rules",
+                      "vi": "thiết lập những quy định rõ ràng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 02: NỘI DUNG HẤP DẪN VÀ DỄ GÂY NGHIỆN (ATTRACTIVE AND ADDICTIVE CONTENT)",
+                "point_en": "Digital entertainment platforms are designed to attract users' attention, so it is difficult for children to stop using their devices.",
+                "point_vi": "Các nền tảng giải trí kỹ thuật số được thiết kế để thu hút sự chú ý của người dùng nên trẻ rất khó ngừng sử dụng thiết bị.",
+                "point_collocations": [
+                  {
+                    "en": "digital entertainment platforms",
+                    "vi": "các nền tảng giải trí kỹ thuật số"
+                  },
+                  {
+                    "en": "attract users' attention",
+                    "vi": "thu hút sự chú ý của người dùng"
+                  }
+                ],
+                "evidence_en": "Short videos and video games often provide a continuous stream of new content, so children always want to watch or play more.\nSome applications also automatically play the next video or send frequent notifications, and this encourages children to return to their devices many times a day.",
+                "evidence_vi": "Những video ngắn và trò chơi điện tử thường cung cấp dòng nội dung mới liên tục nên trẻ luôn muốn xem hoặc chơi thêm.\nMột số ứng dụng còn tự động phát video tiếp theo hoặc gửi thông báo thường xuyên, và điều này khuyến khích trẻ quay lại sử dụng thiết bị nhiều lần trong ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "digital entertainment platforms",
+                      "vi": "các nền tảng giải trí kỹ thuật số"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "frequent notifications",
+                      "vi": "thông báo thường xuyên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 03: ÁP LỰC BẠN BÈ VÀ ẢNH HƯỞNG XÃ HỘI (PEER PRESSURE AND SOCIAL INFLUENCE)",
+                "point_en": "Peer pressure and the need to maintain online relationships can increase children's screen time.",
+                "point_vi": "Áp lực từ bạn bè và nhu cầu duy trì các mối quan hệ trực tuyến có thể làm tăng thời gian sử dụng thiết bị của trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "peer pressure",
+                    "vi": "áp lực từ bạn bè"
+                  },
+                  {
+                    "en": "maintain online relationships",
+                    "vi": "duy trì các mối quan hệ trực tuyến"
+                  }
+                ],
+                "evidence_en": "Children may play online games for hours because their friends often invite them to join matches or group activities.\nIn addition, they may frequently check messages and social media because they do not want to miss conversations or updates from their friends.",
+                "evidence_vi": "Trẻ có thể chơi game trực tuyến trong nhiều giờ vì bạn bè thường xuyên rủ các em tham gia những trận đấu hoặc hoạt động chung.\nNgoài ra, các em có thể thường xuyên kiểm tra tin nhắn và mạng xã hội vì không muốn bỏ lỡ những cuộc trò chuyện hoặc thông tin từ bạn bè.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "feel left out",
+                      "vi": "cảm thấy bị bỏ rơi, đứng ngoài cuộc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain online relationships",
+                      "vi": "duy trì các mối quan hệ trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 04: CÁC HOẠT ĐỘNG NGOÀI TRỜI CÒN HẠN CHẾ (LIMITED OUTDOOR ACTIVITIES)",
+                "point_en": "A lack of suitable spaces and recreational activities can make digital devices children's main source of entertainment.",
+                "point_vi": "Việc thiếu không gian và hoạt động giải trí phù hợp có thể khiến thiết bị kỹ thuật số trở thành lựa chọn giải trí chính của trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "main source of entertainment",
+                    "vi": "nguồn giải trí chính"
+                  }
+                ],
+                "evidence_en": "In some areas, children do not have enough playgrounds, parks, or safe sports facilities for outdoor activities.\nWithout other entertainment options, children may rely more on smartphones, tablets, and video games to pass the time.",
+                "evidence_vi": "Ở một số khu vực, trẻ không có đủ sân chơi, công viên hoặc cơ sở thể thao an toàn để tham gia các hoạt động ngoài trời.\nKhi không có những lựa chọn giải trí khác, trẻ có thể phụ thuộc nhiều hơn vào điện thoại, máy tính bảng và trò chơi điện tử để giết thời gian.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "real-life entertainment options",
+                      "vi": "các lựa chọn giải trí ngoài đời thực"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "main source of entertainment",
+                      "vi": "nguồn giải trí chính"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "NGUYÊN NHÂN 05: SỬ DỤNG THIẾT BỊ KỸ THUẬT SỐ ĐỂ HỌC TẬP (USING DIGITAL DEVICES FOR LEARNING)",
+                "point_en": "The growing dependence on technology in education can cause children to spend too much time in front of screens.",
+                "point_vi": "Sự phụ thuộc ngày càng tăng vào công nghệ trong giáo dục có thể khiến trẻ dành quá nhiều thời gian trước màn hình.",
+                "point_collocations": [
+                  {
+                    "en": "growing dependence on technology",
+                    "vi": "sự phụ thuộc ngày càng tăng vào công nghệ"
+                  }
+                ],
+                "evidence_en": "Many schools require students to use computers or tablets to complete assignments and access online materials.\nAfter finishing their schoolwork, children may continue using the same devices to watch videos or play games, and this increases their total daily screen time.",
+                "evidence_vi": "Nhiều trường học yêu cầu học sinh sử dụng máy tính hoặc máy tính bảng để hoàn thành bài tập và truy cập tài liệu trực tuyến.\nSau khi hoàn thành việc học, trẻ vẫn có thể tiếp tục sử dụng chính những thiết bị này để xem video hoặc chơi game, và điều này làm tăng tổng thời gian sử dụng mỗi ngày.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "growing dependence on technology",
+                      "vi": "sự phụ thuộc ngày càng tăng vào công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily screen-time limit",
+                      "vi": "giới hạn thời gian sử dụng màn hình hằng ngày"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": [
+              {
+                "title": "GIẢI PHÁP 01: ĐẶT RA GIỚI HẠN THỜI GIAN SỬ DỤNG MÀN HÌNH (SET CLEAR SCREEN-TIME LIMITS)",
+                "point_en": "Parents should establish clear rules about children's screen time and the purposes of device use.",
+                "point_vi": "Cha mẹ nên thiết lập những quy định cụ thể về thời gian và mục đích sử dụng thiết bị của trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "establish clear rules",
+                    "vi": "thiết lập những quy định rõ ràng"
+                  }
+                ],
+                "evidence_en": "They can limit daily hours of digital entertainment and require children to finish their homework before playing games or watching videos.\nParents should also establish device-free periods, such as during meals and before bedtime.",
+                "evidence_vi": "Họ có thể giới hạn số giờ giải trí kỹ thuật số mỗi ngày và yêu cầu trẻ hoàn thành bài tập trước khi chơi game hoặc xem video.\nCha mẹ cũng nên quy định thời gian không sử dụng thiết bị, chẳng hạn trong bữa ăn và trước khi đi ngủ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "daily screen-time limit",
+                      "vi": "giới hạn thời gian sử dụng màn hình hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "device-free periods",
+                      "vi": "khoảng thời gian không sử dụng thiết bị"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 02: TĂNG CƯỜNG SỰ THAM GIA CỦA CHA MẸ (INCREASE PARENTAL INVOLVEMENT)",
+                "point_en": "Parents should take an active role in their children's daily activities to guide them towards more responsible technology use.",
+                "point_vi": "Cha mẹ nên chủ động tham gia vào các hoạt động hằng ngày của con để hướng trẻ đến cách sử dụng công nghệ hợp lý hơn.",
+                "point_collocations": [
+                  {
+                    "en": "take an active role in",
+                    "vi": "đóng vai trò tích cực trong"
+                  }
+                ],
+                "evidence_en": "They should regularly talk to their children and organise family activities to create opportunities for face-to-face communication.\nIn addition, parents should set a good example by limiting their own phone use during family time.",
+                "evidence_vi": "Họ nên thường xuyên trò chuyện và tổ chức các hoạt động gia đình để tạo cơ hội giao tiếp trực tiếp với con.\nNgoài ra, cha mẹ nên làm gương bằng cách hạn chế sử dụng điện thoại trong thời gian dành cho gia đình.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "set a good example",
+                      "vi": "làm gương tốt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 03: GIÁO DỤC KỸ NĂNG SỐ TẠI TRƯỜNG HỌC (PROVIDE DIGITAL LITERACY EDUCATION)",
+                "point_en": "Schools should include digital literacy education in their curriculum to help students use technology safely and responsibly.",
+                "point_vi": "Các trường học nên đưa giáo dục kỹ năng số vào chương trình học để giúp học sinh sử dụng công nghệ một cách an toàn và có trách nhiệm.",
+                "point_collocations": [
+                  {
+                    "en": "digital literacy education",
+                    "vi": "giáo dục kỹ năng số"
+                  }
+                ],
+                "evidence_en": "Teachers can show students how to distinguish between using devices for educational and entertainment purposes.\nStudents should also be taught how to manage their time online and recognise the signs of excessive device use.",
+                "evidence_vi": "Giáo viên có thể hướng dẫn học sinh phân biệt giữa việc sử dụng thiết bị cho mục đích học tập và giải trí.\nHọc sinh cũng nên được hướng dẫn cách quản lý thời gian trực tuyến và nhận biết những dấu hiệu của việc sử dụng thiết bị quá mức.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "use digital devices responsibly",
+                      "vi": "sử dụng thiết bị kỹ thuật số có trách nhiệm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "manage online time",
+                      "vi": "quản lý thời gian trực tuyến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 04: SỬ DỤNG CÁC CÔNG CỤ KIỂM SOÁT CỦA CHA MẸ (USE PARENTAL CONTROL TOOLS)",
+                "point_en": "Parents should make use of device control features to prevent children from overusing technology.",
+                "point_vi": "Cha mẹ nên tận dụng các tính năng kiểm soát trên thiết bị để hạn chế việc trẻ sử dụng công nghệ quá mức.",
+                "point_collocations": [
+                  {
+                    "en": "parental control tools",
+                    "vi": "công cụ kiểm soát của cha mẹ"
+                  }
+                ],
+                "evidence_en": "Parental control applications can monitor screen time and automatically lock certain apps after a usage limit has been reached.\nParents can also use content filters to prevent children from accessing unsuitable videos, games, or websites.",
+                "evidence_vi": "Các ứng dụng kiểm soát của cha mẹ có thể theo dõi thời gian sử dụng và tự động khóa một số ứng dụng sau khi đạt đến giới hạn.\nCha mẹ cũng có thể sử dụng bộ lọc nội dung để ngăn trẻ tiếp cận những video, trò chơi hoặc trang web không phù hợp.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "monitor device usage",
+                      "vi": "theo dõi việc sử dụng thiết bị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "content filters",
+                      "vi": "bộ lọc nội dung"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "GIẢI PHÁP 05: KHUYẾN KHÍCH CÁC HOẠT ĐỘNG NGOÀI TRỜI (PROMOTE OUTDOOR AND OFFLINE ACTIVITIES)",
+                "point_en": "Parents and schools should create more opportunities for children to take part in offline activities to reduce their screen time.",
+                "point_vi": "Cha mẹ và nhà trường nên tạo thêm cơ hội cho trẻ tham gia các hoạt động trực tiếp để giảm thời gian sử dụng thiết bị kỹ thuật số.",
+                "point_collocations": [
+                  {
+                    "en": "real-life entertainment options",
+                    "vi": "các lựa chọn giải trí ngoài đời thực"
+                  }
+                ],
+                "evidence_en": "Activities such as playing sports, joining clubs, and taking part in group activities help children improve their physical health and communication skills.\nWhen children have more real-life entertainment options, they will become less dependent on smartphones, tablets, and video games.",
+                "evidence_vi": "Các hoạt động như chơi thể thao, tham gia câu lạc bộ và hoạt động nhóm giúp trẻ phát triển thể chất cũng như kỹ năng giao tiếp.\nKhi có nhiều lựa chọn giải trí ngoài đời thực, trẻ sẽ ít phụ thuộc vào điện thoại, máy tính bảng và trò chơi điện tử hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "face-to-face communication",
+                      "vi": "giao tiếp trực tiếp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "real-life entertainment options",
+                      "vi": "các lựa chọn giải trí ngoài đời thực"
+                    }
+                  ]
+                ]
+              }
+            ]
+          },
+          "vocab": [
+            {
+              "en": "parental supervision",
+              "vi": "sự giám sát của cha mẹ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "control screen time",
+              "vi": "kiểm soát thời gian sử dụng màn hình",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "set clear limits",
+              "vi": "đặt ra giới hạn rõ ràng",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "monitor device usage",
+              "vi": "theo dõi việc sử dụng thiết bị",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "excessive screen-time habits",
+              "vi": "thói quen sử dụng màn hình quá mức",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "digital entertainment platforms",
+              "vi": "các nền tảng giải trí kỹ thuật số",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "attract users' attention",
+              "vi": "thu hút sự chú ý của người dùng",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "frequent notifications",
+              "vi": "thông báo thường xuyên",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "peer pressure",
+              "vi": "áp lực từ bạn bè",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "feel left out",
+              "vi": "cảm thấy bị bỏ rơi, đứng ngoài cuộc",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "daily screen-time limit",
+              "vi": "giới hạn thời gian sử dụng màn hình hằng ngày",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "establish clear rules",
+              "vi": "thiết lập những quy định rõ ràng",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "device-free periods",
+              "vi": "khoảng thời gian không sử dụng thiết bị",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "take an active role in",
+              "vi": "đóng vai trò tích cực trong",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "face-to-face communication",
+              "vi": "giao tiếp trực tiếp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "set a good example",
+              "vi": "làm gương tốt",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "digital literacy education",
+              "vi": "giáo dục kỹ năng số",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "use digital devices responsibly",
+              "vi": "sử dụng thiết bị kỹ thuật số có trách nhiệm",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "manage online time",
+              "vi": "quản lý thời gian trực tuyến",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "parental control tools",
+              "vi": "công cụ kiểm soát của cha mẹ",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Trẻ em sử dụng quá mức thiết bị kỹ thuật số (Children's Overuse of Digital Devices)",
+            "overview": "Hệ thống từ vựng cốt lõi và cụm diễn đạt thực chiến B1–B2 giúp bạn phân tích 5 nguyên nhân và 5 giải pháp hạn chế việc trẻ em sử dụng quá mức thiết bị kỹ thuật số.",
+            "single_words": [
+              {
+                "word": "supervision",
+                "pos": "n",
+                "ipa": "/ˌsuː.pəˈvɪʒ.ən/",
+                "level": "B1, B2",
+                "word_family": "supervise (v), supervisor (n)",
+                "example_en": "Young children need close parental supervision when they use smartphones or tablets.",
+                "example_vi": "Trẻ nhỏ cần sự giám sát chặt chẽ của cha mẹ khi sử dụng điện thoại thông minh hoặc máy tính bảng.",
+                "vi": "sự giám sát"
+              },
+              {
+                "word": "overuse",
+                "pos": "v",
+                "ipa": "/ˌəʊ.vəˈjuːz/",
+                "level": "B1, B2",
+                "word_family": "overuse (n), overused (adj)",
+                "example_en": "Children may overuse digital devices if there are no rules at home.",
+                "example_vi": "Trẻ em có thể sử dụng thiết bị kỹ thuật số quá mức nếu không có quy định ở nhà.",
+                "vi": "sử dụng quá mức"
+              },
+              {
+                "word": "limit",
+                "pos": "n",
+                "ipa": "/ˈlɪm.ɪt/",
+                "level": "B1, B2",
+                "word_family": "limit (v), limited (adj), limitation (n)",
+                "example_en": "Setting a clear daily limit helps children balance study and rest.",
+                "example_vi": "Đặt ra giới hạn hằng ngày rõ ràng giúp trẻ cân bằng giữa học tập và nghỉ ngơi.",
+                "vi": "giới hạn"
+              },
+              {
+                "word": "monitor",
+                "pos": "v",
+                "ipa": "/ˈmɒn.ɪ.tər/",
+                "level": "B1, B2",
+                "word_family": "monitoring (n), monitor (n)",
+                "example_en": "Parents should monitor how much time their children spend on video games.",
+                "example_vi": "Cha mẹ nên theo dõi con cái dành bao nhiêu thời gian cho trò chơi điện tử.",
+                "vi": "theo dõi, giám sát"
+              },
+              {
+                "word": "notification",
+                "pos": "n",
+                "ipa": "/ˌnəʊ.tɪ.fɪˈkeɪ.ʃən/",
+                "level": "B1, B2",
+                "word_family": "notify (v)",
+                "example_en": "Frequent notifications often distract children from their homework.",
+                "example_vi": "Các thông báo thường xuyên thường làm trẻ mất tập trung khi làm bài tập về nhà.",
+                "vi": "thông báo (trên điện thoại, ứng dụng)"
+              },
+              {
+                "word": "peer",
+                "pos": "n",
+                "ipa": "/pɪər/",
+                "level": "B1, B2",
+                "word_family": "peer group (n), peer pressure (n)",
+                "example_en": "Teenagers often play popular online games to stay close to their peers.",
+                "example_vi": "Thanh thiếu niên thường chơi các trò chơi trực tuyến phổ biến để gắn kết với bạn bè cùng trang lứa.",
+                "vi": "bạn bè cùng trang lứa"
+              },
+              {
+                "word": "playground",
+                "pos": "n",
+                "ipa": "/ˈpleɪ.ɡraʊnd/",
+                "level": "B1, B2",
+                "word_family": "play (v), playful (adj)",
+                "example_en": "Safe playgrounds encourage children to spend more time outdoors.",
+                "example_vi": "Những sân chơi an toàn khuyến khích trẻ dành nhiều thời gian ở ngoài trời hơn.",
+                "vi": "sân chơi"
+              },
+              {
+                "word": "schoolwork",
+                "pos": "n",
+                "ipa": "/ˈskuːl.wɜːk/",
+                "level": "B1, B2",
+                "word_family": "school (n), homework (n)",
+                "example_en": "Students should finish their schoolwork before watching videos online.",
+                "example_vi": "Học sinh nên hoàn thành việc học ở trường trước khi xem video trực tuyến.",
+                "vi": "bài tập và việc học ở trường"
+              },
+              {
+                "word": "involvement",
+                "pos": "n",
+                "ipa": "/ɪnˈvɒlv.mənt/",
+                "level": "B1, B2",
+                "word_family": "involve (v), involved (adj)",
+                "example_en": "Active parental involvement helps children form healthier daily habits.",
+                "example_vi": "Sự tham gia tích cực của cha mẹ giúp trẻ hình thành những thói quen hằng ngày lành mạnh hơn.",
+                "vi": "sự tham gia, quan tâm"
+              },
+              {
+                "word": "bedtime",
+                "pos": "n",
+                "ipa": "/ˈbed.taɪm/",
+                "level": "B1, B2",
+                "word_family": "bed (n), bedroom (n)",
+                "example_en": "Turning off phones before bedtime helps children sleep better.",
+                "example_vi": "Tắt điện thoại trước giờ đi ngủ giúp trẻ ngủ ngon hơn.",
+                "vi": "giờ đi ngủ"
+              },
+              {
+                "word": "responsibly",
+                "pos": "adv",
+                "ipa": "/rɪˈspɒn.sə.bli/",
+                "level": "B1, B2",
+                "word_family": "responsible (adj), responsibility (n)",
+                "example_en": "Schools should teach children how to use the Internet responsibly.",
+                "example_vi": "Nhà trường nên dạy trẻ em cách sử dụng Internet một cách có trách nhiệm.",
+                "vi": "một cách có trách nhiệm"
+              },
+              {
+                "word": "distinguish",
+                "pos": "v",
+                "ipa": "/dɪˈstɪŋ.ɡwɪʃ/",
+                "level": "B1, B2",
+                "word_family": "distinction (n), distinct (adj)",
+                "example_en": "Teachers help students distinguish between study time and entertainment time.",
+                "example_vi": "Giáo viên giúp học sinh phân biệt giữa thời gian học tập và thời gian giải trí.",
+                "vi": "phân biệt"
+              },
+              {
+                "word": "filter",
+                "pos": "n",
+                "ipa": "/ˈfɪl.tər/",
+                "level": "B1, B2",
+                "word_family": "filter (v), filtered (adj)",
+                "example_en": "Parents can install a content filter to protect children online.",
+                "example_vi": "Cha mẹ có thể cài đặt bộ lọc nội dung để bảo vệ trẻ em khi trực tuyến.",
+                "vi": "bộ lọc"
+              },
+              {
+                "word": "offline",
+                "pos": "adj",
+                "ipa": "/ˌɒfˈlaɪn/",
+                "level": "B1, B2",
+                "word_family": "online (adj)",
+                "example_en": "Offline activities like cycling and drawing keep children active and creative.",
+                "example_vi": "Các hoạt động không dùng mạng như đạp xe và vẽ giúp trẻ năng động và sáng tạo.",
+                "vi": "ngoại tuyến, không dùng mạng"
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "causes",
+                "name": "Nhóm 1: Nguyên nhân trẻ sử dụng thiết bị quá mức (Causes)",
+                "icon": "fa-solid fa-mobile-screen-button",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "parental supervision",
+                    "vi": "sự giám sát của cha mẹ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "A lack of parental supervision often leads to long hours of phone use.",
+                    "example_vi": "Việc thiếu sự giám sát của cha mẹ thường dẫn đến nhiều giờ sử dụng điện thoại."
+                  },
+                  {
+                    "en": "control screen time",
+                    "vi": "kiểm soát thời gian sử dụng màn hình",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Busy parents sometimes struggle to control screen time for their children.",
+                    "example_vi": "Những bậc cha mẹ bận rộn đôi khi gặp khó khăn trong việc kiểm soát thời gian dùng màn hình của con."
+                  },
+                  {
+                    "en": "set clear limits",
+                    "vi": "đặt ra giới hạn rõ ràng",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Without families to set clear limits, children may play games all evening.",
+                    "example_vi": "Nếu gia đình không đặt ra giới hạn rõ ràng, trẻ có thể chơi game suốt cả buổi tối."
+                  },
+                  {
+                    "en": "monitor device usage",
+                    "vi": "theo dõi việc sử dụng thiết bị",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Parents need to monitor device usage to protect their children's health.",
+                    "example_vi": "Cha mẹ cần theo dõi việc sử dụng thiết bị để bảo vệ sức khỏe của con."
+                  },
+                  {
+                    "en": "excessive screen-time habits",
+                    "vi": "thói quen sử dụng màn hình quá mức",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Poor rules at home can lead to excessive screen-time habits among young children.",
+                    "example_vi": "Quy định lỏng lẻo ở nhà có thể dẫn đến thói quen sử dụng màn hình quá mức ở trẻ nhỏ."
+                  },
+                  {
+                    "en": "digital entertainment platforms",
+                    "vi": "các nền tảng giải trí kỹ thuật số",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Digital entertainment platforms offer endless short videos and online games.",
+                    "example_vi": "Các nền tảng giải trí kỹ thuật số cung cấp vô số video ngắn và trò chơi trực tuyến."
+                  },
+                  {
+                    "en": "attract users' attention",
+                    "vi": "thu hút sự chú ý của người dùng",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Bright colours and exciting sounds quickly attract users' attention.",
+                    "example_vi": "Màu sắc rực rỡ và âm thanh thú vị nhanh chóng thu hút sự chú ý của người dùng."
+                  },
+                  {
+                    "en": "frequent notifications",
+                    "vi": "thông báo thường xuyên",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Frequent notifications make children check their smartphones many times a day.",
+                    "example_vi": "Thông báo thường xuyên khiến trẻ kiểm tra điện thoại thông minh nhiều lần trong ngày."
+                  },
+                  {
+                    "en": "peer pressure",
+                    "vi": "áp lực từ bạn bè",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Peer pressure pushes many students to spend extra hours playing online games.",
+                    "example_vi": "Áp lực từ bạn bè thúc đẩy nhiều học sinh dành thêm hàng giờ chơi trò chơi trực tuyến."
+                  },
+                  {
+                    "en": "feel left out",
+                    "vi": "cảm thấy bị bỏ rơi, đứng ngoài cuộc",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Children often join chat groups because they do not want to feel left out.",
+                    "example_vi": "Trẻ thường tham gia các nhóm trò chuyện vì không muốn cảm thấy bị đứng ngoài cuộc."
+                  },
+                  {
+                    "en": "maintain online relationships",
+                    "vi": "duy trì các mối quan hệ trực tuyến",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Teenagers spend a lot of time on social media to maintain online relationships.",
+                    "example_vi": "Thanh thiếu niên dành nhiều thời gian trên mạng xã hội để duy trì các mối quan hệ trực tuyến."
+                  },
+                  {
+                    "en": "main source of entertainment",
+                    "vi": "nguồn giải trí chính",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Without parks nearby, smartphones become children's main source of entertainment.",
+                    "example_vi": "Khi không có công viên gần nhà, điện thoại thông minh trở thành nguồn giải trí chính của trẻ."
+                  },
+                  {
+                    "en": "growing dependence on technology",
+                    "vi": "sự phụ thuộc ngày càng tăng vào công nghệ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "A growing dependence on technology in schools increases students' daily screen time.",
+                    "example_vi": "Sự phụ thuộc ngày càng tăng vào công nghệ ở trường học làm tăng thời gian nhìn màn hình hằng ngày của học sinh."
+                  }
+                ]
+              },
+              {
+                "id": "solutions",
+                "name": "Nhóm 2: Giải pháp hạn chế sử dụng quá mức (Solutions)",
+                "icon": "fa-solid fa-shield-heart",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "daily screen-time limit",
+                    "vi": "giới hạn thời gian sử dụng màn hình hằng ngày",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Families should agree on a clear daily screen-time limit for each child.",
+                    "example_vi": "Các gia đình nên thống nhất một giới hạn thời gian sử dụng màn hình hằng ngày rõ ràng cho mỗi trẻ."
+                  },
+                  {
+                    "en": "establish clear rules",
+                    "vi": "thiết lập những quy định rõ ràng",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Parents should establish clear rules about when children can use tablets.",
+                    "example_vi": "Cha mẹ nên thiết lập những quy định rõ ràng về thời điểm trẻ được phép dùng máy tính bảng."
+                  },
+                  {
+                    "en": "device-free periods",
+                    "vi": "khoảng thời gian không sử dụng thiết bị",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Device-free periods during dinner encourage warmer family conversations.",
+                    "example_vi": "Khoảng thời gian không sử dụng thiết bị trong bữa tối khuyến khích những cuộc trò chuyện gia đình ấm áp hơn."
+                  },
+                  {
+                    "en": "take an active role in",
+                    "vi": "đóng vai trò tích cực trong",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Parents should take an active role in planning their children's weekend activities.",
+                    "example_vi": "Cha mẹ nên đóng vai trò tích cực trong việc lên kế hoạch hoạt động cuối tuần cho con."
+                  },
+                  {
+                    "en": "face-to-face communication",
+                    "vi": "giao tiếp trực tiếp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Family games create wonderful chances for face-to-face communication.",
+                    "example_vi": "Các trò chơi gia đình tạo ra những cơ hội tuyệt vời để giao tiếp trực tiếp."
+                  },
+                  {
+                    "en": "set a good example",
+                    "vi": "làm gương tốt",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Adults can set a good example by putting away their phones at the dinner table.",
+                    "example_vi": "Người lớn có thể làm gương tốt bằng cách cất điện thoại khi ngồi vào bàn ăn."
+                  },
+                  {
+                    "en": "digital literacy education",
+                    "vi": "giáo dục kỹ năng số",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Digital literacy education teaches students to use online tools safely and wisely.",
+                    "example_vi": "Giáo dục kỹ năng số dạy học sinh sử dụng các công cụ trực tuyến một cách an toàn và khôn ngoan."
+                  },
+                  {
+                    "en": "use digital devices responsibly",
+                    "vi": "sử dụng thiết bị kỹ thuật số có trách nhiệm",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Teachers guide young learners to use digital devices responsibly for studying.",
+                    "example_vi": "Giáo viên hướng dẫn học sinh nhỏ tuổi sử dụng thiết bị kỹ thuật số có trách nhiệm cho việc học."
+                  },
+                  {
+                    "en": "manage online time",
+                    "vi": "quản lý thời gian trực tuyến",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Learning how to manage online time helps students avoid screen addiction.",
+                    "example_vi": "Học cách quản lý thời gian trực tuyến giúp học sinh tránh tình trạng nghiện màn hình."
+                  },
+                  {
+                    "en": "parental control tools",
+                    "vi": "công cụ kiểm soát của cha mẹ",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Parental control tools allow families to lock apps after one hour of play.",
+                    "example_vi": "Công cụ kiểm soát của cha mẹ cho phép gia đình khóa ứng dụng sau một giờ chơi."
+                  },
+                  {
+                    "en": "block unsuitable content",
+                    "vi": "chặn nội dung không phù hợp",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Modern safety apps can block unsuitable content on children's smartphones.",
+                    "example_vi": "Các ứng dụng an toàn hiện đại có thể chặn nội dung không phù hợp trên điện thoại của trẻ."
+                  },
+                  {
+                    "en": "content filters",
+                    "vi": "bộ lọc nội dung",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Parents can turn on content filters to stop children from viewing harmful videos.",
+                    "example_vi": "Cha mẹ có thể bật bộ lọc nội dung để ngăn trẻ xem các video có hại."
+                  },
+                  {
+                    "en": "real-life entertainment options",
+                    "vi": "các lựa chọn giải trí ngoài đời thực",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Sports clubs and music classes give children fun real-life entertainment options.",
+                    "example_vi": "Các câu lạc bộ thể thao và lớp học âm nhạc mang đến cho trẻ những lựa chọn giải trí ngoài đời thực thú vị."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "In recent years, <strong>children's overuse of digital devices</strong> has become a growing concern in many parts of the world. This problem affects both individuals and society in different ways. <strong>This essay will discuss its main causes and suggest possible solutions.</strong>\n\nThis problem can be caused by several factors. <strong>One major cause is that</strong> <strong><em>children may overuse digital devices when their parents do not control their screen time</em></strong>. Without clear limits, children may spend many hours every day watching videos, playing games, or using social media. <strong>Another contributing factor is that</strong> <strong><em>peer influence can encourage children to spend more time using digital devices</em></strong>. Children may want to play popular games or join online groups so that they do not feel left out by their friends. <strong>A further reason is that</strong> <strong><em>a lack of outdoor activities can make children spend more time using digital devices</em></strong>. When children do not have many chances to play sports outside, they often watch videos or play games instead.\n\nTo solve this problem, several measures can be taken. <strong>One effective solution is to</strong> <strong><em>set limits on children's digital device usage</em></strong>. Parents can set a daily screen-time limit so that children have enough time to study, rest, and take part in other activities. <strong>Another possible measure is to</strong> <strong><em>teach students how to use digital devices responsibly</em></strong>. Teachers can explain the negative effects of too much screen time and show students how to manage their time online. <strong>Finally, it is important to</strong> <strong><em>use parental control tools to manage children's device use</em></strong>. These tools can help parents limit app usage time and block unsuitable content for children.\n\nIn conclusion, <strong>children's overuse of digital devices</strong> has several causes and requires practical solutions. By addressing these causes and applying suitable measures, this problem can be reduced in the future. These actions can bring positive changes to both individuals and society.",
+          "translation_b1": "Trong những năm gần đây, <strong>việc trẻ em sử dụng quá mức các thiết bị kỹ thuật số</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này ảnh hưởng đến cả cá nhân và xã hội theo nhiều cách khác nhau. <strong>Bài luận này sẽ thảo luận những nguyên nhân chính của nó và đề xuất các giải pháp khả thi.</strong>\n\nVấn đề này có thể xuất phát từ nhiều yếu tố. <strong>Một nguyên nhân chính là</strong> <strong><em>trẻ em có thể sử dụng thiết bị kỹ thuật số quá mức khi cha mẹ không kiểm soát thời gian sử dụng màn hình của con</em></strong>. Khi không có giới hạn rõ ràng, trẻ có thể dành nhiều giờ mỗi ngày để xem video, chơi game hoặc sử dụng mạng xã hội. <strong>Một yếu tố góp phần khác là</strong> <strong><em>ảnh hưởng từ bạn bè có thể khuyến khích trẻ dành nhiều thời gian hơn cho thiết bị kỹ thuật số</em></strong>. Trẻ có thể muốn chơi những trò chơi phổ biến hoặc tham gia các nhóm trực tuyến để không cảm thấy bị tách khỏi bạn bè. <strong>Một lý do nữa là</strong> <strong><em>việc thiếu các hoạt động ngoài trời có thể khiến trẻ dành nhiều thời gian hơn cho thiết bị kỹ thuật số</em></strong>. Khi trẻ không có nhiều cơ hội chơi thể thao bên ngoài, các em thường xem video hoặc chơi game thay thế.\n\nĐể giải quyết vấn đề này, nhiều biện pháp có thể được áp dụng. <strong>Một giải pháp hiệu quả là</strong> <strong><em>đặt ra giới hạn đối với việc sử dụng thiết bị kỹ thuật số của trẻ</em></strong>. Cha mẹ có thể đặt giới hạn thời gian sử dụng màn hình hằng ngày để trẻ có đủ thời gian học tập, nghỉ ngơi và tham gia các hoạt động khác. <strong>Một biện pháp khả thi khác là</strong> <strong><em>hướng dẫn học sinh cách sử dụng thiết bị kỹ thuật số có trách nhiệm</em></strong>. Giáo viên có thể giải thích những tác động tiêu cực của việc dùng màn hình quá nhiều và hướng dẫn học sinh cách quản lý thời gian trực tuyến. <strong>Cuối cùng, điều quan trọng là</strong> <strong><em>sử dụng các công cụ kiểm soát của cha mẹ để quản lý việc dùng thiết bị của trẻ</em></strong>. Những công cụ này có thể giúp cha mẹ giới hạn thời gian dùng ứng dụng và chặn nội dung không phù hợp cho trẻ.\n\nTóm lại, <strong>việc trẻ em sử dụng quá mức các thiết bị kỹ thuật số</strong> có nhiều nguyên nhân và đòi hỏi các giải pháp thiết thực. Bằng cách giải quyết những nguyên nhân này và áp dụng các biện pháp phù hợp, vấn đề này có thể được giảm bớt trong tương lai. Những hành động này có thể mang lại những thay đổi tích cực cho cả cá nhân và xã hội.",
+          "sample_b2": "In recent years, <strong>children's overuse of digital devices</strong> has become a growing concern in many parts of the world. This issue has created several challenges for both individuals and society. <strong>This essay will examine the main causes of this problem and propose practical solutions.</strong>\n\nThere are several factors that contribute to the development of this problem. <strong>One major cause is that</strong> <strong><em>a lack of parental supervision can cause children to develop excessive screen-time habits</em></strong>. When parents do not monitor device usage, children may spend many hours daily watching videos or playing games. Without clear screen-time rules, children may struggle to control themselves and keep using devices at study time or bedtime. <strong>Another contributing factor is that</strong> <strong><em>a lack of suitable spaces and recreational activities can make digital devices children's main source of entertainment</em></strong>. In some areas, children lack safe playgrounds, parks, or sports facilities for outdoor play. Without other entertainment options, they rely more on smartphones, tablets, and video games to pass the time.\n\nTo address this problem, several practical solutions can be implemented. <strong>One effective solution is to</strong> <strong><em>establish clear rules about children's screen time and the purposes of device use</em></strong>. Parents can limit daily entertainment hours and require children to finish homework before playing games or watching videos. They should also establish device-free periods, such as during meals and before bedtime. <strong>Another possible measure is to</strong> <strong><em>create more opportunities for children to take part in offline activities</em></strong>. Playing sports, joining clubs, and taking part in group activities improve children's physical health and communication skills. With more real-life entertainment options, children become less dependent on smartphones, tablets, and video games.\n\nIn conclusion, <strong>children's overuse of digital devices</strong> stems from several underlying factors and requires appropriate action. By tackling the main causes, it is possible to improve the current situation. This would help bring about positive changes in the long term.",
+          "translation_b2": "Trong những năm gần đây, <strong>việc trẻ em sử dụng quá mức các thiết bị kỹ thuật số</strong> đã trở thành một mối lo ngại ngày càng gia tăng ở nhiều nơi trên thế giới. Vấn đề này đã tạo ra nhiều thách thức cho cả cá nhân và xã hội. <strong>Bài luận này sẽ phân tích những nguyên nhân chính của vấn đề này và đề xuất các giải pháp thiết thực.</strong>\n\nCó nhiều yếu tố góp phần làm phát sinh vấn đề này. <strong>Một nguyên nhân chính là</strong> <strong><em>việc thiếu sự giám sát của cha mẹ có thể khiến trẻ hình thành thói quen sử dụng màn hình quá mức</em></strong>. Khi cha mẹ không theo dõi việc sử dụng thiết bị, trẻ có thể dành nhiều giờ mỗi ngày để xem video hoặc chơi game. Nếu không có quy định rõ ràng về thời gian sử dụng màn hình, trẻ có thể khó tự kiểm soát bản thân và tiếp tục dùng thiết bị vào giờ học hoặc giờ đi ngủ. <strong>Một yếu tố góp phần khác là</strong> <strong><em>việc thiếu không gian và hoạt động giải trí phù hợp có thể khiến thiết bị kỹ thuật số trở thành nguồn giải trí chính của trẻ</em></strong>. Ở một số khu vực, trẻ thiếu sân chơi, công viên hoặc cơ sở thể thao an toàn cho hoạt động ngoài trời. Khi không có những lựa chọn giải trí khác, trẻ phụ thuộc nhiều hơn vào điện thoại thông minh, máy tính bảng và trò chơi điện tử để giết thời gian.\n\nĐể giải quyết vấn đề này, nhiều giải pháp thiết thực có thể được triển khai. <strong>Một giải pháp hiệu quả là</strong> <strong><em>thiết lập những quy định rõ ràng về thời gian sử dụng màn hình và mục đích dùng thiết bị của trẻ</em></strong>. Cha mẹ có thể giới hạn số giờ giải trí hằng ngày và yêu cầu con hoàn thành bài tập trước khi chơi game hoặc xem video. Họ cũng nên đặt ra những khoảng thời gian không sử dụng thiết bị, chẳng hạn như trong bữa ăn và trước giờ đi ngủ. <strong>Một biện pháp khả thi khác là</strong> <strong><em>tạo thêm cơ hội cho trẻ tham gia các hoạt động ngoại tuyến</em></strong>. Chơi thể thao, tham gia câu lạc bộ và tham gia hoạt động nhóm giúp cải thiện sức khỏe thể chất và kỹ năng giao tiếp của trẻ. Khi có nhiều lựa chọn giải trí ngoài đời thực hơn, trẻ sẽ ít phụ thuộc vào điện thoại thông minh, máy tính bảng và trò chơi điện tử hơn.\n\nTóm lại, <strong>việc trẻ em sử dụng quá mức các thiết bị kỹ thuật số</strong> bắt nguồn từ nhiều yếu tố sâu xa và đòi hỏi hành động phù hợp. Bằng cách giải quyết các nguyên nhân chính, chúng ta có thể cải thiện tình hình hiện tại. Điều này sẽ giúp mang lại những thay đổi tích cực về lâu dài.",
+          "reference_articles": [
+            {
+              "title": "Screen Time and Children: Guidelines for Healthy Media Use",
+              "source": "American Academy of Pediatrics",
+              "summary": "Explains how clear screen-time limits, device-free meals, and bedtime rules support healthy child development.",
+              "link": "https://www.healthychildren.org/English/family-life/Media/Pages/default.aspx"
+            },
+            {
+              "title": "Guidelines on Physical Activity, Sedentary Behaviour, and Sleep for Children",
+              "source": "World Health Organization (WHO)",
+              "summary": "Highlights why limiting daily screen exposure and encouraging active outdoor play protect children's physical and mental health.",
+              "link": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+            },
+            {
+              "title": "Children in a Digital World: Balancing Online Learning and Safety",
+              "source": "UNICEF",
+              "summary": "Discusses how parental involvement, digital literacy education, and safety tools help children use technology responsibly.",
+              "link": "https://www.unicef.org/child-rights-and-business/digital-safety"
+            },
+            {
+              "title": "How Digital Platforms Keep Young Users Engaged",
+              "source": "Common Sense Media",
+              "summary": "Examines autoplay features, notifications, and peer influence, and offers practical advice for families.",
+              "link": "https://www.commonsensemedia.org/articles/screen-time"
+            }
+          ]
+        }
       },
       {
         "id": 44,
