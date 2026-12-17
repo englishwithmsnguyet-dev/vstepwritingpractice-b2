@@ -11100,9 +11100,9 @@ function isCategoryAllowedForUser(catId) {
     return true;
   }
 
-  // Class B212: Categories 1, 2 & 3 are opened; Category 4 is locked
+  // Class B212: ALL categories 1, 2, 3, 4 are opened
   if (userClass === 'B212') {
-    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
+    return true;
   }
 
   // Classes ONB103, 0NB103, CB211, CB213: ALL categories 1, 2, 3, 4 are opened
@@ -11134,10 +11134,9 @@ function isTopicAllowedForUser(catId, topicId, topic) {
   }
 
   // Class B212:
-  // - Categories 1, 2 & 3 (TYPE 01, 02 & 03): ALL topics are opened (full 5 steps)
-  // - Category 4: locked
+  // - ALL categories 1, 2, 3, 4 (TYPE 01..04): ALL topics are opened (full 5 steps)
   if (userClass === 'B212') {
-    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
+    return true;
   }
 
   // Classes ONB103, 0NB103, CB211, CB213:
@@ -11160,10 +11159,9 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
   }
 
   // Class B212:
-  // - Categories 1, 2 & 3 (TYPE 01, 02 & 03): ALL topics have ALL steps (1..5) unlocked!
-  // - Category 4: locked
+  // - ALL categories 1, 2, 3, 4 (TYPE 01..04): ALL topics have ALL steps (1..5) unlocked!
   if (userClass === 'B212') {
-    return catId === 1 || catId === 2 || catId === 3 || String(catId) === '1' || String(catId) === '2' || String(catId) === '3';
+    return true;
   }
 
   // Classes CB211, ONB103, 0NB103, CB213:
